@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de transcrição offline para Mac: 10 opções para arquivos, legendas e legendas ao vivo',
-  seoTitle: 'Melhores apps de transcrição offline para Mac: 10 opções',
-  metaDescription: 'Dez apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.',
-  twitterDescription: 'Qual app de voz para texto escolher no Mac? Dez apps para arquivos, legendas e legendas ao vivo, por chip e necessidade, com preço e licença tirados dos registros.',
-  intro: 'Dez apps cobrem a maioria das formas de transformar uma gravação em texto no Mac: {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} e {app:whisper-cpp}. Esta é a edição para Mac da [lista de apps de transcrição offline](/power-local-llm/best-offline-speech-to-text-apps), com opções escolhidas pela forma como os apps são instalados e funcionam no macOS. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela longa no final reúne os {N} apps analisados cujo registro cita macOS.',
+  title: 'Melhores apps de transcrição offline para Mac: 12 opções para arquivos, legendas e legendas ao vivo',
+  seoTitle: 'Melhores apps de transcrição offline para Mac: 12 opções',
+  metaDescription: 'Doze apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.',
+  twitterDescription: 'Qual app de voz para texto escolher no Mac? Doze apps para arquivos, legendas e legendas ao vivo, por chip e necessidade, com preço e licença tirados dos registros.',
+  intro: 'Doze apps cobrem a maioria das formas de transformar uma gravação em texto no Mac: {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} e {app:whisper-cpp}. Esta é a edição para Mac da [lista de apps de transcrição offline](/power-local-llm/best-offline-speech-to-text-apps), com opções escolhidas pela forma como os apps são instalados e funcionam no macOS. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela longa no final reúne os {N} apps analisados cujo registro cita macOS.',
   audience: 'Usuários de Mac que querem transformar entrevistas, aulas, chamadas e vídeos em texto, ou legendar o áudio que o Mac reproduz, sem enviá-lo a um serviço de transcrição',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de transcrição offline para Mac',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Dez apps de voz para texto escolhidos para o Mac por chip e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
+    one: 'Doze apps de voz para texto escolhidos para o Mac por chip e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
     plain: 'Voz para texto transforma fala em texto escrito. “Local” significa que o app faz o trabalho no seu próprio Mac, em vez de enviar o áudio a um serviço na web. Alguns apps também oferecem mecanismos online ou serviços de tradução opcionais, então confira a coluna “Execução”.',
     items: [
       '{app:vibe-transcribe}: download direto gratuito, para arquivos e áudio do sistema. {app:macparakeet}: gratuito, só para Apple silicon, para arquivos, links e reuniões.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Ditar texto em outros apps do Mac é outra tarefa, com lista própria: [apps de ditado offline para Mac](/power-local-llm/best-offline-dictation-apps-for-mac).',
       'Arquivos e legendas ao vivo com falantes: {app:huiyi}.',
       'Arquivos pelo terminal ou por script: {app:ostt} (Linux, macOS).',
+      'Atas em japonês conferidas com o áudio: {app:kea-voice} (Mac e Windows).',
+      'Transcrições gratuitas e abertas com lista de termos: {app:local-transcriber}.',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**Scripts e servidores locais em Apple silicon:** {app:mlx-audio} para Python, {app:whisper-cpp} para a linha de comando e um servidor HTTP.',
       '**Gravações com nomes de quem fala, em uma janela:** {app:huiyi}.',
       '**Transcrever arquivos pelo terminal no Linux ou no Mac:** {app:ostt}.',
+      '**Reuniões que precisam de ata em japonês:** {app:kea-voice}, gratuito para uso pessoal até 45 minutos por reunião.',
+      '**Gravações cheias de nomes e termos técnicos, de graça:** {app:local-transcriber}.',
     ],
   },
   picks: [
@@ -120,9 +124,23 @@ export const copy: ListCopy = {
       why: '**O OSTT é uma ferramenta de linha de comando gratuita sob licença MIT que, segundo o [README](https://github.com/kristoferlund/ostt), transcreve arquivos de áudio com modelos locais Parakeet, Whisper, Moonshine ou Voxtral.** Lê WAV, MP3, M4A e outros formatos sem ffmpeg, refaz uma transcrição com outro modelo e gera JSON para scripts. No Mac usa a GPU com Metal, e a versão 0.0.40 tem arquivos para Apple silicon e Intel.',
       skip: 'Pule se você quer uma janela com botões, um app de celular ou Windows: ele é usado no terminal do Linux e do macOS. Com um modelo na nuvem, o áudio vai para esse provedor.',
     },
+    {
+      slug: 'kea-voice',
+      role: 'Atas em japonês que você confere com o áudio',
+      bestFor: 'Atas em japonês, Mac e Windows',
+      why: '**Kea Voice é um app para Mac e Windows que, segundo [a página do produto](https://www.elysai.io/keavoice), grava reuniões ou recebe arquivos de áudio e vídeo e os transcreve no seu computador.** Nenhum bot entra na chamada. Ele escreve atas em japonês que você pode conferir com o áudio e exporta TXT, SRT e PDF.',
+      skip: 'Dispense se você precisa de atas em outro idioma, de um app para Mac com Intel ou Linux, ou de uso empresarial gratuito. O uso pessoal é gratuito até 45 minutos por reunião, empresas precisam de licença após 30 dias de teste, e o desenvolvedor indica 16 GB de memória para as atas. O código é fechado.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Transcrições gratuitas e de código aberto com glossário de nomes',
+      bestFor: 'Grátis, com glossário de nomes',
+      why: '**Local Transcriber é um app gratuito sob AGPL-3.0 que, segundo [o desenvolvedor](https://koiyal.com/tools/local-transcriber), transcreve e resume gravações no seu computador.** Ele grava no próprio app, usa faster-whisper, aceita um glossário de nomes e termos e adiciona rótulos de falantes, que o desenvolvedor marca como experimentais.',
+      skip: 'Dispense se você quer um app de Mac assinado ou uma versão para Mac com Intel: o download para Mac não é assinado e é para Apple silicon. O desenvolvedor chama a versão Linux de versão de teste, e os resumos de gravações muito longas por um modelo local cortam o meio; leia também a transcrição.',
+    },
   ],
   table: {
-    title: 'Comparação das 10 opções',
+    title: 'Comparação das 12 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -143,7 +161,7 @@ export const copy: ListCopy = {
     title: 'Como escolhemos',
     content: [
       'Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma só vez, no registro de cada app no diretório. Esta página lê esses dados de lá e, por isso, não pode contradizer a análise do app. Uma licença citada aqui vale para o app em si; os modelos de voz que um app baixa têm licenças próprias.',
-      'As dez opções foram escolhidas para o Mac e seguem o site, o README ou a página de loja de cada criador, com link na própria opção. O PromptQuorum não executou nem mediu esses apps em um Mac para esta lista e, por isso, não faz nenhuma afirmação sobre precisão ou velocidade.',
+      'As doze opções foram escolhidas para o Mac e seguem o site, o README ou a página de loja de cada criador, com link na própria opção. O PromptQuorum não executou nem mediu esses apps em um Mac para esta lista e, por isso, não faz nenhuma afirmação sobre precisão ou velocidade.',
       'Um app só aparece com análise própria do PromptQuorum e só vira opção quando o registro mostra uma atualização datada. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.',
     ],
   },

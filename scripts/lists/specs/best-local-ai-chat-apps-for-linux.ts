@@ -13,11 +13,11 @@ import { copy as ko } from './best-local-ai-chat-apps-for-linux/ko'
 // (Flatpak, .deb, .rpm, AppImage, Snap, pip, Docker). Not the one-app-per-job list best-local-ai-apps-for-linux.
 // Install routes, driver and sandbox notes are the makers' own words (docs, READMEs, release pages read 2026-12-26).
 export const en: ListCopy = {
-  title: 'Best Local AI Chat Apps for Linux: 9 Picks for Flatpak, AppImage and Docker',
-  seoTitle: 'Best Local AI Chat Apps for Linux: 9 Picks to Try',
-  metaDescription: 'Nine local AI chat apps for Linux: Jan, Alpaca, Newelle, Chatbox, GreenCube, PyGPT, Open WebUI and more, with the install routes each maker names.',
-  twitterDescription: 'Which local AI chat app should you pick on Linux? Nine apps by install route (Flatpak, .deb, AppImage, Snap, pip, Docker), with price, platforms and licence from the app records.',
-  intro: 'Nine apps cover the main ways to chat with a local AI model on a Linux desktop or home server: {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:greencube}, {app:pygpt} and {app:open-webui}. This list is about chat apps on Linux, so each pick names the install routes its maker documents (Flatpak, .deb, .rpm, AppImage, Snap, pip or Docker) and what the maker says about drivers and sandboxing. For one app per job on Linux, see the [Linux list for every job](/power-local-llm/best-local-ai-apps-for-linux), and for all systems the [chat app list](/power-local-llm/best-local-ai-chat-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} chat apps whose record lists Linux.',
+  title: 'Best Local AI Chat Apps for Linux: 10 Picks for Flatpak, AppImage and Docker',
+  seoTitle: 'Best Local AI Chat Apps for Linux: 10 Picks to Try',
+  metaDescription: 'Ten local AI chat apps for Linux: Jan, Alpaca, Newelle, Chatbox, GreenCube, PyGPT, Open WebUI and more, with the install routes each maker names.',
+  twitterDescription: 'Which local AI chat app should you pick on Linux? Ten apps by install route (Flatpak, .deb, AppImage, Snap, pip, Docker), with price, platforms and licence from the app records.',
+  intro: 'Ten apps cover the main ways to chat with a local AI model on a Linux desktop or home server: {app:ai-go}, {app:jan}, {app:alpaca}, {app:newelle}, {app:cherry-studio}, {app:deepchat}, {app:chatbox}, {app:greencube}, {app:pygpt} and {app:open-webui}. This list is about chat apps on Linux, so each pick names the install routes its maker documents (Flatpak, .deb, .rpm, AppImage, Snap, pip or Docker) and what the maker says about drivers and sandboxing. For one app per job on Linux, see the [Linux list for every job](/power-local-llm/best-local-ai-apps-for-linux), and for all systems the [chat app list](/power-local-llm/best-local-ai-chat-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} chat apps whose record lists Linux.',
   audience: 'Linux users who want an app for chatting with a local AI model and care about how it installs: Flatpak, .deb, AppImage, Snap, pip or Docker',
   readTime: '8 min read',
   primaryTerm: 'local AI chat apps for Linux',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine local AI chat apps for Linux are picked by install route and engine, with each maker’s package formats named and price, platforms and licence read from the app records.',
+    one: 'Ten local AI chat apps for Linux are picked by install route and engine, with each maker’s package formats named and price, platforms and licence read from the app records.',
     plain: 'A chat app is the window where you talk to a model. On Linux, apps reach you as a Flatpak, a .deb or .rpm package, an AppImage, a Snap, a pip package or a Docker image, so the install line of each pick matters. “Local” means the model runs on your own computer or server, and some apps also connect to hosted models, so check the Runs column.',
     items: [
       'An app that runs models itself: {app:jan}. An Ollama client as a Flatpak: {app:alpaca}. Chat with voice, documents and tools: {app:newelle}.',
@@ -45,6 +45,7 @@ export const en: ListCopy = {
       'A web chat page for a server: {app:open-webui}, with Docker, pip or a desktop app.',
       'GPU and sandbox notes differ per app; the picks quote each maker, and this page sets no minimums.',
       'Chat apps by licence or by where the model runs have their own lists, linked in the next section.',
+      'Several computers sharing the work: {app:ai-go} (Mac, Windows, Linux).',
     ],
   },
   which: {
@@ -57,6 +58,7 @@ export const en: ListCopy = {
       '**A free, MIT-licensed app with a built-in engine, as an AppImage or .deb:** {app:greencube}.',
       '**A Snap, an AppImage or a pip install:** {app:pygpt}.',
       '**A chat page for a home server or a team, with Docker or pip:** {app:open-webui}.',
+      '**More than one computer at home or in a small team:** {app:ai-go}.',
       '**Chat apps by licence or by where the model runs:** the [open-source chat apps](/power-local-llm/best-local-ai-chat-apps-open-source) and [offline chat apps](/power-local-llm/best-local-ai-chat-apps-offline) lists. **Another system:** the [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android) lists.',
     ],
   },
@@ -124,9 +126,16 @@ export const en: ListCopy = {
       why: '**Open WebUI is a free chat interface that you open in a browser, and the maker’s docs call Linux the recommended platform for production.** The [quick start](https://docs.openwebui.com/getting-started/quick-start/) documents Docker, a pip install on Python 3.11 or 3.12 and Kubernetes with Helm, and the separate [desktop app](https://github.com/open-webui/desktop) lists .deb, AppImage, Snap and Flatpak packages for x64 and ARM64 Linux.',
       skip: 'Skip it if you need a standard open-source licence or an AMD GPU image: the [licence page](https://docs.openwebui.com/license/) says versions from v0.6.6 are not OSI-approved open source because of a branding clause, and the quick start says there is no ROCm image, so AMD users run Ollama’s ROCm image for GPU inference.',
     },
+    {
+      slug: 'ai-go',
+      role: 'One App That Pools the Computers on Your Network',
+      bestFor: 'Several computers, one model',
+      why: '**AI:GO is a free app from Lablup that, according to [its site](https://go.backend.ai), runs local models and can pool the computers on your network.** It combines model downloads, chat, documents and agents, needs no account and offers a Mac installer, a Windows installer and Linux AppImage, deb and rpm files.',
+      skip: 'Skip it if you require published source code, because the builds are Apache-2.0 but the source is not published, or if you have an Intel Mac. The maker names 8 GB of memory as the minimum. A cloud model you add receives your prompt and attached text.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -171,9 +180,9 @@ export const en: ListCopy = {
       { q: 'Which of these chat apps install as a Flatpak?', a: 'Alpaca and Newelle are installed from Flathub according to their READMEs, and Jan’s Linux guide calls Flatpak from Flathub its recommended route. The Open WebUI desktop app lists Flatpak among its Linux packages. Cherry Studio, DeepChat and Chatbox name AppImage, .deb or .rpm files instead.' },
       { q: 'Do I need Ollama to use these chat apps?', a: 'It depends on the app. Jan runs models with its own engine, Newelle can run local models with Llama.cpp or Ollama, DeepChat manages Ollama downloads, and Alpaca’s README calls it an Ollama client. Chatbox and Open WebUI mainly connect to Ollama or another server or key. The [Linux list for every job](/power-local-llm/best-local-ai-apps-for-linux) covers Ollama itself.' },
       { q: 'Do these chat apps need a GPU or special drivers?', a: 'It depends on the app, and the makers word it differently. Jan’s guide names the NVIDIA driver with a bundled CUDA 13 engine and a Vulkan fallback, and Open WebUI’s docs describe CUDA images that need the NVIDIA Container Toolkit and say there is no ROCm image. The other pages read for this list give no driver steps, and this page sets no minimums.' },
-      { q: 'Do these chat apps work on Wayland and X11?', a: 'The maker pages read for this list do not state Wayland or X11 support for any of the nine picks, so this page makes no claim either way. Check each project’s documentation or issue tracker for your desktop session before you rely on a feature such as global shortcuts.' },
+      { q: 'Do these chat apps work on Wayland and X11?', a: 'The maker pages read for this list do not state Wayland or X11 support for any of the ten picks, so this page makes no claim either way. Check each project’s documentation or issue tracker for your desktop session before you rely on a feature such as global shortcuts.' },
       { q: 'How do these chat apps update on Linux?', a: 'It depends on the route. Jan’s Flatpak updates through Flathub, its AppImage has an updater and its .deb needs a newer file; PyGPT’s README describes sudo snap refresh for the Snap. Check each maker’s page for the route you chose.' },
-      { q: 'Are these Linux chat apps free?', a: 'All nine are listed as free in the directory records, and the table shows each licence. Open WebUI’s licence page says its licence from v0.6.6 is not OSI-approved open source, and models an app downloads carry their own licences. Check each review for optional paid parts such as hosted services.' },
+      { q: 'Are these Linux chat apps free?', a: 'All ten are listed as free in the directory records, and the table shows each licence. Open WebUI’s licence page says its licence from v0.6.6 is not OSI-approved open source, and models an app downloads carry their own licences. Check each review for optional paid parts such as hosted services.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
   },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAIパーソナルアシスタントおすすめ8選：PC、GPU、承認機能で選ぶ',
-  seoTitle: 'Windows向けローカルAIアシスタントおすすめ8選と選び方',
-  metaDescription: 'Windowsで使えるローカルAIパーソナルアシスタント8本を紹介。Row-Bot、Local by Base Compute、Enconvoなど。インストーラー、GPU、価格、ライセンスを掲載。',
-  twitterDescription: 'WindowsのPCで使うローカルAIパーソナルアシスタントはどれがよいか。インストーラー、64ビット版、GPUの記載、承認機能の別に8本を紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'WindowsのPCでパーソナルアシスタントを使う主な方法は、{app:row-bot}、{app:local-by-base-compute}、{app:enconvo}、{app:mercury-agent}、{app:lobsterai}、{app:isair-jarvis}、{app:openhuman}、{app:locul}の8つのアプリでカバーできます。このリストは、自分のメール、ファイル、チャットアプリ、コンピューターに対して動き、Windows向けに選んだアシスタント（インストーラー、64ビット版、タスクトレイやショートカット、提供元が示すGPUの記載）が対象です。単なるチャット画面は[Windows向けアプリのリスト](/power-local-llm/best-local-ai-apps-for-windows)を、全端末については[親リスト](/power-local-llm/best-local-ai-personal-assistants)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはPromptQuorumのレビューがあり「パーソナルアシスタント」に分類されたWindowsアプリ{N}本を載せています。',
+  title: 'Windows向けローカルAIパーソナルアシスタントおすすめ9選：PC、GPU、承認機能で選ぶ',
+  seoTitle: 'Windows向けローカルAIアシスタントおすすめ9選と選び方',
+  metaDescription: 'Windowsで使えるローカルAIパーソナルアシスタント9本を紹介。Row-Bot、Local by Base Compute、Enconvoなど。インストーラー、GPU、価格、ライセンスを掲載。',
+  twitterDescription: 'WindowsのPCで使うローカルAIパーソナルアシスタントはどれがよいか。インストーラー、64ビット版、GPUの記載、承認機能の別に9本を紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'WindowsのPCでパーソナルアシスタントを使う主な方法は、{app:braina}、{app:row-bot}、{app:local-by-base-compute}、{app:enconvo}、{app:mercury-agent}、{app:lobsterai}、{app:isair-jarvis}、{app:openhuman}、{app:locul}の9つのアプリでカバーできます。このリストは、自分のメール、ファイル、チャットアプリ、コンピューターに対して動き、Windows向けに選んだアシスタント（インストーラー、64ビット版、タスクトレイやショートカット、提供元が示すGPUの記載）が対象です。単なるチャット画面は[Windows向けアプリのリスト](/power-local-llm/best-local-ai-apps-for-windows)を、全端末については[親リスト](/power-local-llm/best-local-ai-personal-assistants)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはPromptQuorumのレビューがあり「パーソナルアシスタント」に分類されたWindowsアプリ{N}本を載せています。',
   audience: '自分のメール、ファイル、チャットアプリ、コンピューターに対して動くアシスタントを探していて、自分のPC上で動かせるモデルを好むWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルAIパーソナルアシスタント',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けのアシスタント8本を、インストーラー、64ビット版、GPUの記載、承認機能で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Windows向けのアシスタント9本を、インストーラー、64ビット版、GPUの記載、承認機能で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'パーソナルアシスタントは、メール、ファイル、チャットアプリ、コンピューターを読み取って作業を代行します。単なるチャット画面にはこれができません。「ローカル」とは、アプリが自分のPC上で動くモデルを使えるという意味です。ホスト型のモデルも選べるアプリが多いため、「動作環境」列を確認してください。インストーラー、64ビット、GPUの情報は提供元のページに基づくもので、PromptQuorumのテスト結果ではありません。',
     items: [
       'ユーザー単位のインストーラーがある無料のオープンソース：{app:row-bot}。権限モードとフォルダー単位の範囲指定：{app:mercury-agent}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'OfficeファイルとWeChatやDingTalkなどのチャットアプリ：{app:lobsterai}。押し続けて録音するキーでの音声操作：{app:isair-jarvis}。',
       '初期ベータで多くのアプリ接続とMCP：{app:openhuman}。共有メモリを持ちスケジュールで動くボット：{app:locul}。',
       '単なるチャット画面や何時間も単独で動くエージェントは別の用途です。[Windows向けアプリのリスト](/power-local-llm/best-local-ai-apps-for-windows)と[Windows向けエージェントのリスト](/power-local-llm/best-local-ai-agents-for-windows)をご覧ください。',
+      'Windowsの音声コマンドとマクロ：{app:braina}。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**OfficeファイルとWeChat、DingTalk、Feishuなどのチャットアプリ：**{app:lobsterai}。**押し続けて録音するキーとタスクトレイのメニューでの音声操作：**{app:isair-jarvis}。',
       '**共有メモリを持ち、スケジュールで動くボット：**{app:locul}。**初期ベータで多くのアプリ接続とMCPサーバー：**{app:openhuman}。',
       '**「読む、実行する、確認する、しない」を設定できるメールのコネクタ：**{app:local-by-base-compute}。**メールとチャットから作るタスクリスト：**[親リスト](/power-local-llm/best-local-ai-personal-assistants)をご覧ください。',
+      '**Windows PCを声で操作：** {app:braina}。',
       '**何時間も単独で動く、または画面を操作するエージェント：**[Windows向けエージェントのリスト](/power-local-llm/best-local-ai-agents-for-windows)と[コンピューター操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)をご覧ください。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Loculは、スケジュールで動き、メモから作った共有メモリを使うAIボットのデスクトップアプリです。** [提供元のサイト](https://locul.ai)には、Windowsで動くこと、Ollama、LM Studio、llama.cpp、vLLM、Janによる自分のコンピューター上のオープンモデル、ボットをローカルモデルにとどめるローカル専用モード、下書きを残して確認を待ち、ウェブサイトを使う前に確認するボットが記載されています。',
       skip: '無料やオープンソースのアプリを求める方は見送ってください。[サイト](https://locul.ai)には7日間の無料トライアルがあり、Proを申し込まないとLoculは一時停止すると記載され、記録ではプロプライエタリです。サイトにはWindowsのインストーラーの詳細や対応プロセッサーの記載はなく、ボットはコンピューターの電源が入っている間に動くとあります。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows PCの音声コマンドと文書への質問',
+      bestFor: 'PCを声で操作',
+      why: '**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、声でファイルを開き、リマインダーを設定し、キー操作を自動化し、手元の文書への質問に答えるソース非公開のアシスタントです。** GGUF形式やOllama形式のローカルモデル、またはクラウドモデルを使えます。',
+      skip: 'オープンソースや、ライセンスなしの業務利用を求める場合は見送ってください。商用ライセンスがなければ非商用利用に限られます。クラウドモデルには入力内容が送られ、開発元によると永続メモリーにはインターネット接続が必要です。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '1行を横に読むと1つのアプリを、1列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録に基づいています。',
   },
   how: {
@@ -114,7 +123,7 @@ export const copy: ListCopy = {
       '**まずPCが64ビット版のWindowsかを確認します。** Row-Bot、Enconvo、Local by Base Compute、Mercury Agent、LobsterAI、Jarvis（isair）は64ビット版またはx64を挙げています。OpenHumanとLoculは対応プロセッサーを示しておらず、これらの推奨アプリの提供元ページにWindows on Armの記載はありません。インストール前に「設定」「システム」「バージョン情報」で確認してください。',
       '**インストール方法を確認します。** 各推奨アプリにリンクした提供元のページにMicrosoft Storeやwingetの記載はありません。Row-Bot、Mercury Agent、LobsterAIはインストーラー、OpenHumanは.msi、.exe、PowerShellコマンド、Jarvis（isair）はJarvis.exeを含むzipを挙げているため、提供元のページからだけインストールしてください。',
       '**起動方法を決めます。** Row-Botはタスクトレイのアイコンがあるネイティブのウィンドウで動き、Jarvis（isair）はタスクトレイのメニューと押し続けて録音するキーの組み合わせがあり、Enconvoはショートカットやスケジュールでスキルを起動します。キーが既存のショートカットとぶつからないか確認してください。',
-      '**GPUやチップの記載は、提供元が示している場合にだけ参考にします。** Local by Base ComputeはNVIDIAのGPUとAMD Ryzen AIチップを挙げ、Row-Botはグラフィックスカードに合うモデルをダウンロードできます。そのほかの推奨アプリは、ここにリンクしたページでGPUやNPUの情報を示していないため、必要なメモリは選ぶモデルで決まります。',
+      '**GPUやチップの記載は、提供元が示している場合にだけ参考にします。** Local by Base ComputeはNVIDIAのGPUとAMD Ryzen AIチップを挙げ、Row-Botはグラフィックスカードに合うモデルをダウンロードできます。Brainaの開発元は、ファイル文字起こしがCPUかGPUで動くとしています。そのほかの推奨アプリは、ここにリンクしたページでGPUやNPUの情報を示していないため、必要なメモリは選ぶモデルで決まります。',
       '**何ができるか、どう確認を求めるかを先に見ます。** Row-Botはリスクのある操作で承認または拒否を待ち、Mercury AgentはAsk Meモードで始まってAllow Allも選べ、Local by Base Computeは各コネクタを「読む、実行する、常に、確認する、しない」に設定できます。1つのメールボックスか1つのフォルダーから始め、確認をオンにしてください。',
       '**モデルがどこで動くかを確認し、更新日を読みます。** 「動作環境」列にはローカルまたはハイブリッドと表示され、ハイブリッドのアプリはテキストをホスト型のモデルに送ることがあります。3か月以上更新のないアプリにはタイルに警告が表示され、推奨アプリにはこのページにも表示されます。',
     ],
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: 'Windows向けのローカルAIパーソナルアシスタントでおすすめはどれですか？', a: 'お使いのPCと、アシスタントの操作をどこまで管理したいかによって変わります。Row-Botはユーザー単位のインストーラーと承認の確認がある無料のオープンソース、Local by Base ComputeはNVIDIAのGPUとAMD Ryzen AIチップを挙げ、Enconvoは無料プランのあるネイティブのWindowsアプリです。理由は上の各推奨アプリに書いています。' },
       { q: 'Windowsにはすでにアシスタントが組み込まれていませんか？', a: '組み込まれています。Microsoftの[サポートページ](https://support.microsoft.com/ja-jp/microsoft-copilot/getting-started-with-copilot-on-windows)は、Copilotを、PCにまだ入っていなければMicrosoft Storeからダウンロードできるアプリとして説明しています。このリストが扱うのは独立したアプリで、提供元はローカルモデルの選択、自分のファイル、チャットアプリといった追加機能を説明しています。PromptQuorumは、これらをCopilotと比較していません。' },
       { q: 'これらのアシスタントはWindows on Armや古いバージョンのWindowsで動きますか？', a: 'Row-Bot、Enconvo、Local by Base Compute、Mercury Agent、LobsterAI、Jarvis（isair）は64ビット版またはx64を挙げ、Row-BotとLobsterAIはWindows 10と11を、[Enconvoのサイト](https://enconvo.com)はWindows 10バージョン2004以降を挙げています。OpenHumanとLoculは対応プロセッサーを示しておらず、これらの推奨アプリの提供元ページにWindows on Armの記載はないため、ArmのPCに入れる前に各提供元のページを確認してください。' },
-      { q: 'これらのアシスタントにはGPUやNPUが必要ですか？', a: '提供元の記載は多くありません。Local by Base ComputeはNVIDIAのGPUとAMD Ryzen AIチップを挙げ、Row-Botはグラフィックスカードに合うモデルをダウンロードできます。そのほかの推奨アプリは、ここにリンクしたページでGPUやNPUの情報を示していません。ホスト型のモデルにテキストを送るアプリはそのモデルをPCで動かさず、ローカルモデルに必要なメモリは選ぶモデルで決まります。' },
+      { q: 'これらのアシスタントにはGPUやNPUが必要ですか？', a: '提供元の記載は多くありません。Local by Base ComputeはNVIDIAのGPUとAMD Ryzen AIチップを挙げ、Row-Botはグラフィックスカードに合うモデルをダウンロードできます。Brainaの開発元は、ファイル文字起こしがCPUかGPUで動くとしています。そのほかの推奨アプリは、ここにリンクしたページでGPUやNPUの情報を示していません。ホスト型のモデルにテキストを送るアプリはそのモデルをPCで動かさず、ローカルモデルに必要なメモリは選ぶモデルで決まります。' },
       { q: 'これらのWindows向けアシスタントのうち、無料なのはどれですか？', a: 'Row-Bot、Mercury Agent、OpenHumanは無料として記録されています。Jarvis（isair）は非商用のライセンスで個人利用に限り無料、Enconvoは有料ライセンスとは別に上限のある無料プランがあり、LobsterAIはフリーミアムとして記録されています。Local by Base Computeは無料として記録されていますがページに価格の記載はなく、Loculは7日間の無料トライアルのあと有料のProプランがあると説明しているため、価格を信頼する前に「価格」列と各レビューを確認してください。' },
       { q: 'これらのアシスタントは管理者権限なしでインストールでき、インストーラーは署名されていますか？', a: '[Row-BotのREADME](https://github.com/siddsachar/row-bot)は管理者権限なしのユーザー単位のインストールを説明し、[Mercury Agentのサイト](https://mercuryagent.sh)はデスクトップアプリがまだコード署名されておらず、初回の起動前にコンピューターが1回確認を求めると述べています。そのほかの推奨アプリのリンク先ページには、どちらの記載もありません。各確認画面を読み、提供元のページからだけインストールしてください。' },
       { q: 'これらのアシスタントはPC上でモデルを動かせますか？インターネットは必要ですか？', a: '複数のアプリがローカルの経路を挙げています。Row-BotはOllama、LM Studio、vLLM、llama.cpp、EnconvoはOllamaとLM Studio、Mercury AgentはOllama、LobsterAIはOllamaとLM Studio、Jarvis（isair）はOllamaまたはOpenAI互換サーバー、OpenHumanはOllamaとLM Studio、LoculはOllama、LM Studio、llama.cpp、vLLM、Janです。ローカルモデルは通常1回ダウンロードするため、最初は接続が必要です。Local by Base Computeの提供元は、その後はオフラインで動き続けると述べていますが、Web検索、クラウドモデル、リモートのMCPサーバーにはインターネットが必要です。' },

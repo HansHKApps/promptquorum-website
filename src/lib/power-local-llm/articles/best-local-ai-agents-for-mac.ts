@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Voice control, own model or key"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Building and running your own agents"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Sprachsteuerung, eigenes Modell oder Schlüssel"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Eigene Agenten bauen und ausführen"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Commande vocale, votre modèle ou clé"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Créer et exécuter vos propres agents"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "音声操作、自分のモデルやキー"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "自分のエージェントを作って実行"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "语音控制，自带模型或密钥"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "搭建并运行自己的智能体"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Control por voz, modelo o clave propios"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Crear y ejecutar tus agentes"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Controle por voz, modelo ou chave próprios"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Criar e rodar seus agentes"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "التحكم بالصوت بنموذج أو مفتاح خاص"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "بناء وكلائك وتشغيلهم"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "음성 제어, 내 모델이나 키"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "나만의 에이전트 만들고 실행"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac`,
-    seoTitle: `Best Local AI Agents for Mac: 9 Picks to Run on a Mac`,
-    intro: `Nine apps cover the main ways to let a local AI agent do multi-step tasks on a Mac: ${reviewLink('voik', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('grux-ai', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('coil', 'en')}, ${reviewLink('cogitae', 'en')}, ${reviewLink('eigent', 'en')}, ${reviewLink('agenvoy', 'en')} and ${reviewLink('zeraix', 'en')}. This list is for agents that carry out a task on your Mac; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged autonomous agents.`,
-    metaDescription: `Nine local AI agents for the Mac that do multi-step tasks: Abu, Grux AI, Local, Coil, Cogitae and more. Chip, install route, price and licence per app.`,
-    twitterDescription: `Which local AI agent should you pick on a Mac? Nine agents compared by chip, install route, price, licence and the approval and sandbox behaviour the makers document.`,
+    title: `Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac`,
+    seoTitle: `Best Local AI Agents for Mac: 10 Picks to Run on a Mac`,
+    intro: `Ten apps cover the main ways to let a local AI agent do multi-step tasks on a Mac: ${reviewLink('penguinharness', 'en')}, ${reviewLink('voik', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('grux-ai', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('coil', 'en')}, ${reviewLink('cogitae', 'en')}, ${reviewLink('eigent', 'en')}, ${reviewLink('agenvoy', 'en')} and ${reviewLink('zeraix', 'en')}. This list is for agents that carry out a task on your Mac; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged autonomous agents.`,
+    metaDescription: `Ten local AI agents for the Mac that do multi-step tasks: Abu, Grux AI, Local, Coil, Cogitae and more. Chip, install route, price and licence per app.`,
+    twitterDescription: `Which local AI agent should you pick on a Mac? Ten agents compared by chip, install route, price, licence and the approval and sandbox behaviour the makers document.`,
     audience: `Mac users who want an agent that carries out multi-step tasks on their own Mac, and want to know the chip, install route and permissions of each one`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: Terminal Agent With a macOS Sandbox and Schedules`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: Open-Source Workspace With Its Own Local Model Runtime`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: Voice Agent That Works With Your Own Ollama Model or Cloud Key`, anchor: 'pick-voik' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`, anchor: 'pick-penguinharness' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by Chip, Install Route, Permissions and Where the Model Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Mac Agent Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine local AI agents for the Mac are picked by chip, install route, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten local AI agents for the Mac are picked by chip, install route, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. “Local” means the app runs on your own Mac and can use a model you host. Many also offer hosted models, so check the Runs column.` },
         ],
         items: [
@@ -570,6 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `A terminal agent with a macOS sandbox: ${reviewLink('agenvoy', 'en')}. A workspace that runs GGUF models on Apple silicon: ${reviewLink('zeraix', 'en')}.`,
           `Operating apps by voice with your own Ollama model or cloud key: ${reviewLink('voik', 'en')} (closed source, paid after 7 days).`,
           `Before you connect real files or accounts, read each app’s approval and sandbox settings; coding agents, browser agents and phone assistants are separate jobs with their own lists.`,
+          `Building your own agents on a model you choose: ${reviewLink('penguinharness', 'en')}.`,
         ],
       },
       whichApp: {
@@ -583,6 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**The Mac App Store and a one-time price:** ${reviewLink('coil', 'en')}. **A free version, a trial and a paid licence for scheduled agents:** ${reviewLink('cogitae', 'en')}.`,
           `**A team of agents working on your files, a browser and a terminal:** ${reviewLink('eigent', 'en')}. **A free open-source workspace that downloads and runs GGUF models on Apple silicon, with sub-agents:** ${reviewLink('zeraix', 'en')}.`,
           `**You want to speak a task and choose the model yourself, including a local Ollama model:** ${reviewLink('voik', 'en')}.`,
+          `**Your own agents with browser and desktop control:** ${reviewLink('penguinharness', 'en')}.`,
           `**Another job or device:** [Windows](/power-local-llm/best-local-ai-agents-for-windows) and [open-source](/power-local-llm/best-local-ai-agents-open-source) agent lists, [computer-use agents](/power-local-llm/best-local-computer-use-agents), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -667,9 +706,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`,
+        content: [
+          `**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.`,
+          `${factsLine('penguinharness', 'en', LABELS.en)}`,
+          `Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy, and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -753,8 +801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac`,
-      description: `Nine local AI agents for the Mac that do multi-step tasks: Abu, Grux AI, Local, Coil, Cogitae and more. Chip, install route, price and licence per app.`,
+      headline: `Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac`,
+      description: `Ten local AI agents for the Mac that do multi-step tasks: Abu, Grux AI, Local, Coil, Cogitae and more. Chip, install route, price and licence per app.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -774,7 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -786,11 +834,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste lokale KI-Agenten für den Mac: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac`,
-    seoTitle: `Beste lokale KI-Agenten für den Mac: 9 Empfehlungen`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten auf dem Mac mehrstufige Aufgaben erledigen zu lassen: ${reviewLink('voik', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('grux-ai', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('coil', 'de')}, ${reviewLink('cogitae', 'de')}, ${reviewLink('eigent', 'de')}, ${reviewLink('agenvoy', 'de')} und ${reviewLink('zeraix', 'de')}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem Mac ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle ${N} Mac-Apps mit dem Tag autonome Agenten.`,
-    metaDescription: `Neun lokale KI-Agenten für den Mac, die mehrstufige Aufgaben erledigen: Abu, Grux AI, Local, Coil, Cogitae u. a. Chip, Installation, Preis und Lizenz.`,
-    twitterDescription: `Welcher lokale KI-Agent passt auf Ihren Mac? Neun Agenten im Vergleich nach Chip, Installationsweg, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.`,
+    title: `Beste lokale KI-Agenten für den Mac: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac`,
+    seoTitle: `Beste lokale KI-Agenten für den Mac: 10 Empfehlungen`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten auf dem Mac mehrstufige Aufgaben erledigen zu lassen: ${reviewLink('penguinharness', 'de')}, ${reviewLink('voik', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('grux-ai', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('coil', 'de')}, ${reviewLink('cogitae', 'de')}, ${reviewLink('eigent', 'de')}, ${reviewLink('agenvoy', 'de')} und ${reviewLink('zeraix', 'de')}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem Mac ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle ${N} Mac-Apps mit dem Tag autonome Agenten.`,
+    metaDescription: `Zehn lokale KI-Agenten für den Mac, die mehrstufige Aufgaben erledigen: Abu, Grux AI, Local, Coil, Cogitae u. a. Chip, Installation, Preis und Lizenz.`,
+    twitterDescription: `Welcher lokale KI-Agent passt auf Ihren Mac? Zehn Agenten im Vergleich nach Chip, Installationsweg, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.`,
     audience: `Mac-Nutzer, die einen Agenten für mehrstufige Aufgaben auf dem eigenen Mac suchen und wissen möchten, welchen Chip, Installationsweg und welche Berechtigungen jeder braucht`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -833,7 +881,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: Terminal-Agent mit macOS-Sandbox und Zeitplänen`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: Open-Source-Arbeitsbereich mit eigener lokaler Modell-Laufzeit`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: Sprachagent für Ihr eigenes Ollama-Modell oder Ihren Cloud-Schlüssel`, anchor: 'pick-voik' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`, anchor: 'pick-penguinharness' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Chip, Installationsweg, Berechtigungen und Ausführungsort des Modells wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Mac-Agenten-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -848,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun lokale KI-Agenten für den Mac, nach Chip, Installationsweg, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn lokale KI-Agenten für den Mac, nach Chip, Installationsweg, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und macht weiter, bis die Aufgabe erledigt ist; ein Chatfenster tut das nicht. „Lokal“ heißt, dass die App auf Ihrem eigenen Mac läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -858,6 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Terminal-Agent mit macOS-Sandbox: ${reviewLink('agenvoy', 'de')}. Arbeitsbereich mit GGUF-Modellen auf Apple Silicon: ${reviewLink('zeraix', 'de')}.`,
           `Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: ${reviewLink('voik', 'de')} (Closed Source, nach 7 Tagen kostenpflichtig).`,
           `Lesen Sie vor dem Anbinden echter Dateien oder Konten die Freigabe- und Sandbox-Einstellungen jeder App; Coding-Agenten, Browser-Agenten und Smartphone-Assistenten sind eigene Aufgaben mit eigenen Listen.`,
+          `Eigene Agenten mit einem Modell Ihrer Wahl bauen: ${reviewLink('penguinharness', 'de')}.`,
         ],
       },
       whichApp: {
@@ -871,6 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Der Mac App Store und ein Einmalpreis:** ${reviewLink('coil', 'de')}. **Eine kostenlose Version, eine Testphase und eine bezahlte Lizenz für zeitgesteuerte Agenten:** ${reviewLink('cogitae', 'de')}.`,
           `**Ein Team von Agenten, das mit Ihren Dateien, einem Browser und einem Terminal arbeitet:** ${reviewLink('eigent', 'de')}. **Ein kostenloser Open-Source-Arbeitsbereich, der GGUF-Modelle auf Apple Silicon herunterlädt und ausführt, mit Unteragenten:** ${reviewLink('zeraix', 'de')}.`,
           `**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** ${reviewLink('voik', 'de')}.`,
+          `**Eigene Agenten mit Browser- und Desktop-Steuerung:** ${reviewLink('penguinharness', 'de')}.`,
           `**Eine andere Aufgabe oder ein anderes Gerät:** die Listen für [Windows](/de/power-local-llm/best-local-ai-agents-for-windows) und [Open Source](/de/power-local-llm/best-local-ai-agents-open-source), [Computer-Use-Agenten](/de/power-local-llm/best-local-computer-use-agents), [Terminal-Coding-Agenten](/de/power-local-llm/best-local-terminal-coding-agents) und [persönliche Assistenten](/de/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -955,9 +1006,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`,
+        content: [
+          `**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.`,
+          `${factsLine('penguinharness', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand keine Datenschutzerklärung, und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu vergleichen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1041,8 +1101,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Agenten für den Mac: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac`,
-      description: `Neun lokale KI-Agenten für den Mac, die mehrstufige Aufgaben erledigen: Abu, Grux AI, Local, Coil, Cogitae u. a. Chip, Installation, Preis und Lizenz.`,
+      headline: `Beste lokale KI-Agenten für den Mac: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac`,
+      description: `Zehn lokale KI-Agenten für den Mac, die mehrstufige Aufgaben erledigen: Abu, Grux AI, Local, Coil, Cogitae u. a. Chip, Installation, Preis und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1062,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten für den Mac: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten für den Mac: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -1074,11 +1134,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs agents IA locaux pour Mac : 9 choix pour des tâches en plusieurs étapes sur votre Mac`,
-    seoTitle: `Meilleurs agents IA locaux pour Mac : 9 choix à essayer`,
-    intro: `Neuf applications couvrent les principales façons de confier à un agent IA local des tâches en plusieurs étapes sur un Mac : ${reviewLink('voik', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('grux-ai', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('coil', 'fr')}, ${reviewLink('cogitae', 'fr')}, ${reviewLink('eigent', 'fr')}, ${reviewLink('agenvoy', 'fr')} et ${reviewLink('zeraix', 'fr')}. Cette liste concerne les agents qui exécutent une tâche sur votre Mac ; pour tous les appareils, voyez la [liste des agents IA locaux](/fr/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications Mac classées dans les agents autonomes.`,
-    metaDescription: `Neuf agents IA locaux pour Mac qui mènent des tâches en plusieurs étapes : Abu, Grux AI, Local, Coil, Cogitae et plus. Puce, installation, prix et licence.`,
-    twitterDescription: `Quel agent IA local choisir sur un Mac ? Neuf agents comparés selon la puce, l’installation, le prix, la licence et les validations et bacs à sable que les éditeurs documentent.`,
+    title: `Meilleurs agents IA locaux pour Mac : 10 choix pour des tâches en plusieurs étapes sur votre Mac`,
+    seoTitle: `Meilleurs agents IA locaux pour Mac : 10 choix à essayer`,
+    intro: `Dix applications couvrent les principales façons de confier à un agent IA local des tâches en plusieurs étapes sur un Mac : ${reviewLink('penguinharness', 'fr')}, ${reviewLink('voik', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('grux-ai', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('coil', 'fr')}, ${reviewLink('cogitae', 'fr')}, ${reviewLink('eigent', 'fr')}, ${reviewLink('agenvoy', 'fr')} et ${reviewLink('zeraix', 'fr')}. Cette liste concerne les agents qui exécutent une tâche sur votre Mac ; pour tous les appareils, voyez la [liste des agents IA locaux](/fr/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications Mac classées dans les agents autonomes.`,
+    metaDescription: `Dix agents IA locaux pour Mac qui mènent des tâches en plusieurs étapes : Abu, Grux AI, Local, Coil, Cogitae et plus. Puce, installation, prix et licence.`,
+    twitterDescription: `Quel agent IA local choisir sur un Mac ? Dix agents comparés selon la puce, l’installation, le prix, la licence et les validations et bacs à sable que les éditeurs documentent.`,
     audience: `Les utilisateurs de Mac qui veulent un agent capable de mener des tâches en plusieurs étapes sur leur propre Mac et connaître la puce, l’installation et les autorisations de chacun`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1121,7 +1181,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: Agent en terminal avec bac à sable macOS et planifications`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: Espace de travail open source avec son propre moteur de modèles locaux`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: Agent vocal compatible avec votre modèle Ollama ou votre clé cloud`, anchor: 'pick-voik' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`, anchor: 'pick-penguinharness' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la puce, l’installation, les autorisations et le lieu d’exécution du modèle`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications d’agents pour Mac du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1136,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf agents IA locaux pour Mac, choisis selon la puce, l’installation, le prix et la part d’autonomie, avec plateformes, prix et licence lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix agents IA locaux pour Mac, choisis selon la puce, l’installation, le prix et la part d’autonomie, avec plateformes, prix et licence lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Un agent IA local reçoit un objectif, planifie les étapes, utilise des outils comme des fichiers, un shell ou un navigateur et continue jusqu’à ce que le travail soit fait, ce qu’une fenêtre de discussion ne fait pas. « Local » signifie que l’application tourne sur votre propre Mac et peut utiliser un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés : vérifiez la colonne Exécution.` },
         ],
         items: [
@@ -1146,6 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Agent en terminal avec bac à sable macOS : ${reviewLink('agenvoy', 'fr')}. Espace de travail avec modèles GGUF sur Apple silicon : ${reviewLink('zeraix', 'fr')}.`,
           `Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : ${reviewLink('voik', 'fr')} (code fermé, payant après 7 jours).`,
           `Avant de connecter de vrais fichiers ou comptes, lisez les réglages de validation et de bac à sable de chaque application ; agents de code, agents de navigateur et assistants pour téléphone sont d’autres métiers, avec leurs propres listes.`,
+          `Créer vos agents sur le modèle de votre choix : ${reviewLink('penguinharness', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1159,6 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Le Mac App Store et un prix unique :** ${reviewLink('coil', 'fr')}. **Une version gratuite, un essai et une licence payante pour des agents planifiés :** ${reviewLink('cogitae', 'fr')}.`,
           `**Une équipe d’agents qui travaille sur vos fichiers, un navigateur et un terminal :** ${reviewLink('eigent', 'fr')}. **Un espace de travail open source gratuit qui télécharge et exécute des modèles GGUF sur Apple silicon, avec des sous-agents :** ${reviewLink('zeraix', 'fr')}.`,
           `**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** ${reviewLink('voik', 'fr')}.`,
+          `**Vos propres agents avec pilotage du navigateur et du bureau :** ${reviewLink('penguinharness', 'fr')}.`,
           `**Un autre métier ou un autre appareil :** les listes pour [Windows](/fr/power-local-llm/best-local-ai-agents-for-windows) et [open source](/fr/power-local-llm/best-local-ai-agents-open-source), les [agents de contrôle d’ordinateur](/fr/power-local-llm/best-local-computer-use-agents), les [agents de code en terminal](/fr/power-local-llm/best-local-terminal-coding-agents) et les [assistants personnels](/fr/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -1243,9 +1306,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`,
+        content: [
+          `**PenguinHarness est un atelier gratuit sous Apache-2.0 qui, selon [son éditeur](https://github.com/Prism-Shadow/penguin-harness), exécute des agents IA avec plugins, serveurs MCP, mémoire modifiable et tâches planifiées.** Les agents peuvent piloter un navigateur et des programmes de bureau. Il existe en application de bureau pour Mac, Windows et Linux, en application web et en ligne de commande, avec des modèles cloud ou votre propre serveur.`,
+          `${factsLine('penguinharness', 'fr', LABELS.fr)}`,
+          `Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité, et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1329,8 +1401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs agents IA locaux pour Mac : 9 choix pour des tâches en plusieurs étapes sur votre Mac`,
-      description: `Neuf agents IA locaux pour Mac qui mènent des tâches en plusieurs étapes : Abu, Grux AI, Local, Coil, Cogitae et plus. Puce, installation, prix et licence.`,
+      headline: `Meilleurs agents IA locaux pour Mac : 10 choix pour des tâches en plusieurs étapes sur votre Mac`,
+      description: `Dix agents IA locaux pour Mac qui mènent des tâches en plusieurs étapes : Abu, Grux AI, Local, Coil, Cogitae et plus. Puce, installation, prix et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1350,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs agents IA locaux pour Mac : 9 choix pour des tâches en plusieurs étapes sur votre Mac`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs agents IA locaux pour Mac : 10 choix pour des tâches en plusieurs étapes sur votre Mac`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -1362,11 +1434,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mac向けローカルAIエージェントおすすめ9選：Mac上で複数ステップの作業を任せる`,
-    seoTitle: `Mac向けローカルAIエージェントおすすめ9選と選び方`,
-    intro: `MacでローカルAIエージェントに複数ステップの作業を任せる主な方法を、9つのアプリで押さえます：${reviewLink('voik', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('grux-ai', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('coil', 'ja')}、${reviewLink('cogitae', 'ja')}、${reviewLink('eigent', 'ja')}、${reviewLink('agenvoy', 'ja')}、${reviewLink('zeraix', 'ja')}。このリストはMac上で作業を実行するエージェントが対象です。すべての端末を対象にした一覧は[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には「自律エージェント」タグが付いたMacアプリ${N}件を載せています。`,
-    metaDescription: `Macで複数ステップの作業を任せられるローカルAIエージェント9つを紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。`,
-    twitterDescription: `MacにはどのローカルAIエージェントが向いている？チップ、入手方法、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで9つを比較します。`,
+    title: `Mac向けローカルAIエージェントおすすめ10選：Mac上で複数ステップの作業を任せる`,
+    seoTitle: `Mac向けローカルAIエージェントおすすめ10選と選び方`,
+    intro: `MacでローカルAIエージェントに複数ステップの作業を任せる主な方法を、10個のアプリで押さえます：${reviewLink('penguinharness', 'ja')}、${reviewLink('voik', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('grux-ai', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('coil', 'ja')}、${reviewLink('cogitae', 'ja')}、${reviewLink('eigent', 'ja')}、${reviewLink('agenvoy', 'ja')}、${reviewLink('zeraix', 'ja')}。このリストはMac上で作業を実行するエージェントが対象です。すべての端末を対象にした一覧は[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には「自律エージェント」タグが付いたMacアプリ${N}件を載せています。`,
+    metaDescription: `Macで複数ステップの作業を任せられるローカルAIエージェント10個を紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。`,
+    twitterDescription: `MacにはどのローカルAIエージェントが向いている？チップ、入手方法、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで10個を比較します。`,
     audience: `自分のMac上で複数ステップの作業をこなすエージェントを探し、各アプリのチップ、入手方法、権限を知りたいMacユーザー`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1409,7 +1481,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: macOSのサンドボックスとスケジュール機能を備えたターミナルエージェント`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: 独自のローカルモデル実行環境を持つオープンソースのワークスペース`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: 自分のOllamaモデルやクラウドキーで使える音声エージェント`, anchor: 'pick-voik' },
-      { label: `9つのおすすめの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`, anchor: 'pick-penguinharness' },
+      { label: `10個のおすすめの比較`, anchor: 'picks-table' },
       { label: `チップ、入手方法、権限、モデルの動作場所で選びます`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向けエージェントアプリ全${N}件`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1424,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac向けローカルAIエージェント9つを、チップ、入手方法、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録によります。` },
+          { type: 'one-sentence', text: `Mac向けローカルAIエージェント10個を、チップ、入手方法、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録によります。` },
           { type: 'plain-terms', text: `ローカルAIエージェントは、目標を受け取って手順を計画し、ファイル、シェル、ブラウザなどのツールを使って作業が終わるまで進めます。チャット画面だけではできないことです。「ローカル」とは、アプリが自分のMac上で動き、自分でホストするモデルも使えるという意味です。クラウドのモデルも使えるアプリが多いので、「動作環境」列を確認してください。` },
         ],
         items: [
@@ -1434,6 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `macOSのサンドボックス付きターミナルエージェント：${reviewLink('agenvoy', 'ja')}。Apple siliconでGGUFモデルを動かすワークスペース：${reviewLink('zeraix', 'ja')}。`,
           `自分のOllamaモデルやクラウドキーで、音声でアプリを操作：${reviewLink('voik', 'ja')}（クローズドソース、7日後は有料）。`,
           `実際のファイルやアカウントをつなぐ前に、各アプリの承認とサンドボックスの設定を読んでください。コーディングエージェント、ブラウザエージェント、スマホ向けアシスタントは別の用途で、それぞれ専用のリストがあります。`,
+          `選んだモデルで自分のエージェントを作る：${reviewLink('penguinharness', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1447,6 +1521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mac App Storeと買い切り価格：**${reviewLink('coil', 'ja')}。**無料版、試用、有料ライセンスでスケジュール実行のエージェントを使う：**${reviewLink('cogitae', 'ja')}。`,
           `**ファイル、ブラウザ、ターミナルを使うエージェントチーム：**${reviewLink('eigent', 'ja')}。**Apple siliconでGGUFモデルをダウンロードして動かせる、サブエージェント付きの無料オープンソースワークスペース：**${reviewLink('zeraix', 'ja')}。`,
           `**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**${reviewLink('voik', 'ja')}。`,
+          `**ブラウザーやデスクトップも操作する自作エージェント：** ${reviewLink('penguinharness', 'ja')}。`,
           `**別の用途や別の端末：**[Windows](/ja/power-local-llm/best-local-ai-agents-for-windows)と[オープンソース](/ja/power-local-llm/best-local-ai-agents-open-source)のリスト、[コンピューター操作エージェント](/ja/power-local-llm/best-local-computer-use-agents)、[ターミナル型コーディングエージェント](/ja/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/ja/power-local-llm/best-local-ai-personal-assistants)。`,
         ],
       },
@@ -1531,9 +1606,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`,
+        content: [
+          `**PenguinHarnessは、[開発元](https://github.com/Prism-Shadow/penguin-harness)によると、プラグイン、MCPサーバー、編集可能なメモリー、定期タスクを備えたAIエージェントを動かすApache-2.0の無料ツールです。** エージェントはブラウザーやデスクトップのプログラムを操作できます。Mac・Windows・Linuxのデスクトップアプリ、Webアプリ、コマンドラインがあり、クラウドモデルか自分のサーバーを使います。`,
+          `${factsLine('penguinharness', 'ja', LABELS.ja)}`,
+          `公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumはプライバシーポリシーを確認できず、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つのおすすめの比較`,
+        title: `10個のおすすめの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューを開きます。情報はすべてディレクトリ記録によります。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1617,8 +1701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けローカルAIエージェントおすすめ9選：Mac上で複数ステップの作業を任せる`,
-      description: `Macで複数ステップの作業を任せられるローカルAIエージェント9つを紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。`,
+      headline: `Mac向けローカルAIエージェントおすすめ10選：Mac上で複数ステップの作業を任せる`,
+      description: `Macで複数ステップの作業を任せられるローカルAIエージェント10個を紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1638,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAIエージェントおすすめ9選：Mac上で複数ステップの作業を任せる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAIエージェントおすすめ10選：Mac上で複数ステップの作業を任せる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -1650,11 +1734,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mac 本地 AI 智能体推荐：9 款可在 Mac 上完成多步骤任务的应用`,
-    seoTitle: `Mac 本地 AI 智能体推荐：9 款可选应用与选择方法`,
-    intro: `9 款应用覆盖了在 Mac 上让本地 AI 智能体完成多步骤任务的主要方式：${reviewLink('voik', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('grux-ai', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('coil', 'zh')}、${reviewLink('cogitae', 'zh')}、${reviewLink('eigent', 'zh')}、${reviewLink('agenvoy', 'zh')} 和 ${reviewLink('zeraix', 'zh')}。本榜单只收录在你的 Mac 上执行任务的智能体；覆盖所有设备的榜单见[本地 AI 智能体榜单](/zh/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末表格列出了带“自主智能体”标签的全部 ${N} 款 Mac 应用。`,
-    metaDescription: `9 款能在 Mac 上完成多步骤任务的本地 AI 智能体：Abu、Grux AI、Local、Coil、Cogitae 等。按芯片、安装方式、价格和许可证逐款说明。`,
-    twitterDescription: `Mac 上该选哪款本地 AI 智能体？按芯片、安装方式、价格、许可证以及开发者公开的审批与沙盒机制，对比 9 款应用。`,
+    title: `Mac 本地 AI 智能体推荐：10 款可在 Mac 上完成多步骤任务的应用`,
+    seoTitle: `Mac 本地 AI 智能体推荐：10 款可选应用与选择方法`,
+    intro: `10 款应用覆盖了在 Mac 上让本地 AI 智能体完成多步骤任务的主要方式：${reviewLink('penguinharness', 'zh')}、${reviewLink('voik', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('grux-ai', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('coil', 'zh')}、${reviewLink('cogitae', 'zh')}、${reviewLink('eigent', 'zh')}、${reviewLink('agenvoy', 'zh')} 和 ${reviewLink('zeraix', 'zh')}。本榜单只收录在你的 Mac 上执行任务的智能体；覆盖所有设备的榜单见[本地 AI 智能体榜单](/zh/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末表格列出了带“自主智能体”标签的全部 ${N} 款 Mac 应用。`,
+    metaDescription: `10 款能在 Mac 上完成多步骤任务的本地 AI 智能体：Abu、Grux AI、Local、Coil、Cogitae 等。按芯片、安装方式、价格和许可证逐款说明。`,
+    twitterDescription: `Mac 上该选哪款本地 AI 智能体？按芯片、安装方式、价格、许可证以及开发者公开的审批与沙盒机制，对比 10 款应用。`,
     audience: `想在自己的 Mac 上运行能完成多步骤任务的智能体，并想了解每款应用的芯片要求、安装方式和权限的 Mac 用户`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1697,7 +1781,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: 带 macOS 沙盒和定时任务的终端智能体`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: 自带本地模型运行环境的开源工作区`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: 可用自己的 Ollama 模型或云端密钥的语音智能体`, anchor: 'pick-voik' },
-      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`, anchor: 'pick-penguinharness' },
+      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按芯片、安装方式、权限和模型运行位置来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Mac 智能体应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1712,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9 款 Mac 本地 AI 智能体按芯片、安装方式、价格和可自主行动的范围挑选，平台、价格和许可证读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `10 款 Mac 本地 AI 智能体按芯片、安装方式、价格和可自主行动的范围挑选，平台、价格和许可证读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `本地 AI 智能体接收一个目标，规划步骤，使用文件、shell 或浏览器等工具，并持续工作直到任务完成，这是聊天窗口做不到的。“本地”指应用在你自己的 Mac 上运行，并且可以使用你自己托管的模型。许多应用也提供云端托管模型，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1722,6 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `带 macOS 沙盒的终端智能体：${reviewLink('agenvoy', 'zh')}。在 Apple 芯片上运行 GGUF 模型的工作区：${reviewLink('zeraix', 'zh')}。`,
           `用自己的 Ollama 模型或云端密钥语音操作应用：${reviewLink('voik', 'zh')}（闭源，7 天后收费）。`,
           `连接真实文件或账号之前，请先阅读每款应用的审批和沙盒设置；编程智能体、浏览器智能体和手机助手是另外的用途，各有独立榜单。`,
+          `用自选模型搭建自己的智能体：${reviewLink('penguinharness', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1735,6 +1821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mac App Store 和一次付费：**${reviewLink('coil', 'zh')}。**免费版、试用和付费许可证，用于定时运行的智能体：**${reviewLink('cogitae', 'zh')}。`,
           `**能处理你的文件、浏览器和终端的智能体团队：**${reviewLink('eigent', 'zh')}。**在 Apple 芯片上下载并运行 GGUF 模型、带子智能体的免费开源工作区：**${reviewLink('zeraix', 'zh')}。`,
           `**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**${reviewLink('voik', 'zh')}。`,
+          `**能控制浏览器和桌面的自建智能体：** ${reviewLink('penguinharness', 'zh')}。`,
           `**其他用途或其他设备：**[Windows](/zh/power-local-llm/best-local-ai-agents-for-windows) 和[开源](/zh/power-local-llm/best-local-ai-agents-open-source)榜单、[电脑操作智能体](/zh/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/zh/power-local-llm/best-local-terminal-coding-agents)以及[个人助手](/zh/power-local-llm/best-local-ai-personal-assistants)。`,
         ],
       },
@@ -1819,9 +1906,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`,
+        content: [
+          `**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。`,
+          `${factsLine('penguinharness', 'zh', LABELS.zh)}`,
+          `如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未找到隐私政策，安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9 款推荐应用对比`,
+        title: `10 款推荐应用对比`,
         content: `横向读一行可比较单个应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1905,8 +2001,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 本地 AI 智能体推荐：9 款可在 Mac 上完成多步骤任务的应用`,
-      description: `9 款能在 Mac 上完成多步骤任务的本地 AI 智能体：Abu、Grux AI、Local、Coil、Cogitae 等。按芯片、安装方式、价格和许可证逐款说明。`,
+      headline: `Mac 本地 AI 智能体推荐：10 款可在 Mac 上完成多步骤任务的应用`,
+      description: `10 款能在 Mac 上完成多步骤任务的本地 AI 智能体：Abu、Grux AI、Local、Coil、Cogitae 等。按芯片、安装方式、价格和许可证逐款说明。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1926,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 智能体推荐：9 款可在 Mac 上完成多步骤任务的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 智能体推荐：10 款可在 Mac 上完成多步骤任务的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -1938,11 +2034,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores agentes de IA local para Mac: 9 opciones para tareas de varios pasos en tu Mac`,
-    seoTitle: `Mejores agentes de IA local para Mac: 9 opciones`,
-    intro: `Nueve apps cubren las principales formas de dejar que un agente de IA local haga tareas de varios pasos en un Mac: ${reviewLink('voik', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('grux-ai', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('coil', 'es')}, ${reviewLink('cogitae', 'es')}, ${reviewLink('eigent', 'es')}, ${reviewLink('agenvoy', 'es')} y ${reviewLink('zeraix', 'es')}. Esta lista es para agentes que ejecutan una tarea en tu Mac; para todos los dispositivos, consulta la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final recoge las ${N} apps para Mac con la etiqueta de agentes autónomos.`,
-    metaDescription: `Nueve agentes de IA local para Mac que hacen tareas de varios pasos: Abu, Grux AI, Local, Coil, Cogitae y más. Chip, instalación, precio y licencia.`,
-    twitterDescription: `¿Qué agente de IA local elegir en un Mac? Nueve agentes comparados por chip, instalación, precio, licencia y las aprobaciones y sandboxes que documentan sus creadores.`,
+    title: `Mejores agentes de IA local para Mac: 10 opciones para tareas de varios pasos en tu Mac`,
+    seoTitle: `Mejores agentes de IA local para Mac: 10 opciones`,
+    intro: `Diez apps cubren las principales formas de dejar que un agente de IA local haga tareas de varios pasos en un Mac: ${reviewLink('penguinharness', 'es')}, ${reviewLink('voik', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('grux-ai', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('coil', 'es')}, ${reviewLink('cogitae', 'es')}, ${reviewLink('eigent', 'es')}, ${reviewLink('agenvoy', 'es')} y ${reviewLink('zeraix', 'es')}. Esta lista es para agentes que ejecutan una tarea en tu Mac; para todos los dispositivos, consulta la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final recoge las ${N} apps para Mac con la etiqueta de agentes autónomos.`,
+    metaDescription: `Diez agentes de IA local para Mac que hacen tareas de varios pasos: Abu, Grux AI, Local, Coil, Cogitae y más. Chip, instalación, precio y licencia.`,
+    twitterDescription: `¿Qué agente de IA local elegir en un Mac? Diez agentes comparados por chip, instalación, precio, licencia y las aprobaciones y sandboxes que documentan sus creadores.`,
     audience: `Usuarios de Mac que quieren un agente que haga tareas de varios pasos en su propio Mac y saber qué chip, qué instalación y qué permisos necesita cada uno`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1985,7 +2081,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: Agente de terminal con sandbox de macOS y programaciones`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: Espacio de trabajo de código abierto con su propio motor de modelos locales`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: Agente de voz que funciona con tu modelo de Ollama o tu clave en la nube`, anchor: 'pick-voik' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`, anchor: 'pick-penguinharness' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elige por chip, instalación, permisos y dónde se ejecuta el modelo`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de agentes para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2000,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve agentes de IA local para Mac, elegidos por chip, instalación, precio y margen de acción, con plataformas, precio y licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez agentes de IA local para Mac, elegidos por chip, instalación, precio y margen de acción, con plataformas, precio y licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Un agente de IA local recibe un objetivo, planifica los pasos, usa herramientas como archivos, una shell o un navegador y sigue hasta terminar el trabajo, algo que una ventana de chat no hace. «Local» significa que la app se ejecuta en tu propio Mac y puede usar un modelo que tú alojas. Muchos ofrecen también modelos alojados, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -2010,6 +2107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Agente de terminal con sandbox de macOS: ${reviewLink('agenvoy', 'es')}. Espacio de trabajo con modelos GGUF en Apple silicon: ${reviewLink('zeraix', 'es')}.`,
           `Manejar apps por voz con tu modelo de Ollama o tu clave: ${reviewLink('voik', 'es')} (código cerrado, de pago tras 7 días).`,
           `Antes de conectar archivos o cuentas reales, lee los ajustes de aprobación y de sandbox de cada app; los agentes de programación, los de navegador y los asistentes de móvil son otros trabajos, con sus propias listas.`,
+          `Crear tus propios agentes con el modelo que elijas: ${reviewLink('penguinharness', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2023,6 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**La Mac App Store y un precio único:** ${reviewLink('coil', 'es')}. **Una versión gratuita, una prueba y una licencia de pago para agentes programados:** ${reviewLink('cogitae', 'es')}.`,
           `**Un equipo de agentes que trabaja con tus archivos, un navegador y un terminal:** ${reviewLink('eigent', 'es')}. **Un espacio de trabajo de código abierto y gratuito que descarga y ejecuta modelos GGUF en Apple silicon, con subagentes:** ${reviewLink('zeraix', 'es')}.`,
           `**Quieres decir la tarea en voz alta y elegir el modelo, incluido uno local de Ollama:** ${reviewLink('voik', 'es')}.`,
+          `**Agentes propios con control del navegador y del escritorio:** ${reviewLink('penguinharness', 'es')}.`,
           `**Otro trabajo u otro dispositivo:** las listas para [Windows](/es/power-local-llm/best-local-ai-agents-for-windows) y de [código abierto](/es/power-local-llm/best-local-ai-agents-open-source), los [agentes de control del ordenador](/es/power-local-llm/best-local-computer-use-agents), los [agentes de programación en terminal](/es/power-local-llm/best-local-terminal-coding-agents) y los [asistentes personales](/es/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2107,9 +2206,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres software gratis o de código abierto: con tu IA es de pago tras 7 días gratis. El fabricante dice que es una versión temprana que puede equivocarse y pasar por alto un botón arriesgado, y no se ofrece en algunos países, entre ellos China y Rusia.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`,
+        content: [
+          `**PenguinHarness es un banco de trabajo gratuito bajo Apache-2.0 que, según [su desarrollador](https://github.com/Prism-Shadow/penguin-harness), ejecuta agentes de IA con plugins, servidores MCP, memoria editable y tareas programadas.** Los agentes pueden manejar un navegador y programas de escritorio. Se ofrece como app de escritorio para Mac, Windows y Linux, app web y línea de comandos, con modelos en la nube o tu propio servidor.`,
+          `${factsLine('penguinharness', 'es', LABELS.es)}`,
+          `Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad, y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2193,8 +2301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores agentes de IA local para Mac: 9 opciones para tareas de varios pasos en tu Mac`,
-      description: `Nueve agentes de IA local para Mac que hacen tareas de varios pasos: Abu, Grux AI, Local, Coil, Cogitae y más. Chip, instalación, precio y licencia.`,
+      headline: `Mejores agentes de IA local para Mac: 10 opciones para tareas de varios pasos en tu Mac`,
+      description: `Diez agentes de IA local para Mac que hacen tareas de varios pasos: Abu, Grux AI, Local, Coil, Cogitae y más. Chip, instalación, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2214,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local para Mac: 9 opciones para tareas de varios pasos en tu Mac`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local para Mac: 10 opciones para tareas de varios pasos en tu Mac`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -2226,11 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores agentes de IA local para Mac: 9 opções para tarefas de vários passos no seu Mac`,
-    seoTitle: `Melhores agentes de IA local para Mac: 9 escolhas`,
-    intro: `Nove apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos em um Mac: ${reviewLink('voik', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('grux-ai', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('coil', 'pt')}, ${reviewLink('cogitae', 'pt')}, ${reviewLink('eigent', 'pt')}, ${reviewLink('agenvoy', 'pt')} e ${reviewLink('zeraix', 'pt')}. Esta lista é para agentes que executam uma tarefa no seu Mac; para todos os dispositivos, veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os ${N} apps para Mac com a etiqueta de agentes autônomos.`,
-    metaDescription: `Nove agentes de IA local para Mac que fazem tarefas de vários passos: Abu, Grux AI, Local, Coil, Cogitae e mais. Chip, instalação, preço e licença.`,
-    twitterDescription: `Qual agente de IA local escolher no Mac? Nove agentes comparados por chip, instalação, preço, licença e as aprovações e sandboxes que os criadores documentam.`,
+    title: `Melhores agentes de IA local para Mac: 10 opções para tarefas de vários passos no seu Mac`,
+    seoTitle: `Melhores agentes de IA local para Mac: 10 escolhas`,
+    intro: `Dez apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos em um Mac: ${reviewLink('penguinharness', 'pt')}, ${reviewLink('voik', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('grux-ai', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('coil', 'pt')}, ${reviewLink('cogitae', 'pt')}, ${reviewLink('eigent', 'pt')}, ${reviewLink('agenvoy', 'pt')} e ${reviewLink('zeraix', 'pt')}. Esta lista é para agentes que executam uma tarefa no seu Mac; para todos os dispositivos, veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os ${N} apps para Mac com a etiqueta de agentes autônomos.`,
+    metaDescription: `Dez agentes de IA local para Mac que fazem tarefas de vários passos: Abu, Grux AI, Local, Coil, Cogitae e mais. Chip, instalação, preço e licença.`,
+    twitterDescription: `Qual agente de IA local escolher no Mac? Dez agentes comparados por chip, instalação, preço, licença e as aprovações e sandboxes que os criadores documentam.`,
     audience: `Usuários de Mac que querem um agente que faça tarefas de vários passos no próprio Mac e querem saber o chip, a instalação e as permissões de cada um`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2273,7 +2381,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: Agente de terminal com sandbox do macOS e agendamentos`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: Espaço de trabalho de código aberto com motor próprio de modelos locais`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: Agente de voz que funciona com seu modelo do Ollama ou sua chave na nuvem`, anchor: 'pick-voik' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`, anchor: 'pick-penguinharness' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolha por chip, instalação, permissões e onde o modelo roda`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de agentes para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2288,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove agentes de IA local para Mac, escolhidos por chip, instalação, preço e margem de ação, com plataformas, preço e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez agentes de IA local para Mac, escolhidos por chip, instalação, preço e margem de ação, com plataformas, preço e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Um agente de IA local recebe um objetivo, planeja os passos, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. “Local” significa que o app roda no seu próprio Mac e pode usar um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna Execução.` },
         ],
         items: [
@@ -2298,6 +2407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Agente de terminal com sandbox do macOS: ${reviewLink('agenvoy', 'pt')}. Espaço de trabalho com modelos GGUF em Apple silicon: ${reviewLink('zeraix', 'pt')}.`,
           `Operar apps por voz com seu modelo do Ollama ou sua chave: ${reviewLink('voik', 'pt')} (código fechado, pago após 7 dias).`,
           `Antes de conectar arquivos ou contas reais, leia as configurações de aprovação e de sandbox de cada app; agentes de programação, agentes de navegador e assistentes de celular são outros trabalhos, com listas próprias.`,
+          `Criar seus próprios agentes com o modelo que você escolher: ${reviewLink('penguinharness', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2311,6 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A Mac App Store e um preço único:** ${reviewLink('coil', 'pt')}. **Uma versão gratuita, um período de teste e uma licença paga para agentes agendados:** ${reviewLink('cogitae', 'pt')}.`,
           `**Uma equipe de agentes que trabalha com seus arquivos, um navegador e um terminal:** ${reviewLink('eigent', 'pt')}. **Um espaço de trabalho de código aberto e gratuito que baixa e executa modelos GGUF em Apple silicon, com subagentes:** ${reviewLink('zeraix', 'pt')}.`,
           `**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** ${reviewLink('voik', 'pt')}.`,
+          `**Agentes próprios com controle de navegador e desktop:** ${reviewLink('penguinharness', 'pt')}.`,
           `**Outro trabalho ou outro dispositivo:** as listas para [Windows](/pt/power-local-llm/best-local-ai-agents-for-windows) e de [código aberto](/pt/power-local-llm/best-local-ai-agents-open-source), os [agentes de controle do computador](/pt/power-local-llm/best-local-computer-use-agents), os [agentes de programação no terminal](/pt/power-local-llm/best-local-terminal-coding-agents) e os [assistentes pessoais](/pt/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2395,9 +2506,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`,
+        content: [
+          `**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.`,
+          `${factsLine('penguinharness', 'pt', LABELS.pt)}`,
+          `Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2481,8 +2601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores agentes de IA local para Mac: 9 opções para tarefas de vários passos no seu Mac`,
-      description: `Nove agentes de IA local para Mac que fazem tarefas de vários passos: Abu, Grux AI, Local, Coil, Cogitae e mais. Chip, instalação, preço e licença.`,
+      headline: `Melhores agentes de IA local para Mac: 10 opções para tarefas de vários passos no seu Mac`,
+      description: `Dez agentes de IA local para Mac que fazem tarefas de vários passos: Abu, Grux AI, Local, Coil, Cogitae e mais. Chip, instalação, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2502,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local para Mac: 9 opções para tarefas de vários passos no seu Mac`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local para Mac: 10 opções para tarefas de vários passos no seu Mac`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -2514,11 +2634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 9 اختيارات للمهام متعددة الخطوات على جهازك`,
-    seoTitle: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Mac: 9 خيارات`,
-    intro: `تغطي تسعة تطبيقات أهم طرق إسناد مهامّ متعددة الخطوات إلى وكيل ذكاء اصطناعي محلي على Mac: ${reviewLink('voik', 'ar')}، ${reviewLink('abu', 'ar')} و${reviewLink('grux-ai', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('coil', 'ar')} و${reviewLink('cogitae', 'ar')} و${reviewLink('eigent', 'ar')} و${reviewLink('agenvoy', 'ar')} و${reviewLink('zeraix', 'ar')}. هذه القائمة للوكلاء الذين ينفذون المهمة على جهاز Mac لديك؛ أما القائمة الشاملة لكل الأجهزة فهي [قائمة وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/best-local-ai-agents). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Mac الـ ${N} الموسومة بالوكلاء المستقلين.`,
-    metaDescription: `تسعة وكلاء ذكاء اصطناعي محليين لنظام Mac ينفذون مهامّ متعددة الخطوات: Abu وGrux AI وLocal وCoil وCogitae وغيرها. المعالج والتثبيت والسعر والرخصة.`,
-    twitterDescription: `أي وكيل ذكاء اصطناعي محلي تختار على Mac؟ تسعة وكلاء مقارنة بحسب المعالج وطريقة التثبيت والسعر والرخصة وآليات الموافقة والعزل التي يوثّقها المطوّرون.`,
+    title: `أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 10 اختيارات للمهام متعددة الخطوات على جهازك`,
+    seoTitle: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Mac: 10 خيارات`,
+    intro: `تغطي 10 تطبيقات أهم طرق إسناد مهامّ متعددة الخطوات إلى وكيل ذكاء اصطناعي محلي على Mac: ${reviewLink('penguinharness', 'ar')} و${reviewLink('voik', 'ar')}، ${reviewLink('abu', 'ar')} و${reviewLink('grux-ai', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('coil', 'ar')} و${reviewLink('cogitae', 'ar')} و${reviewLink('eigent', 'ar')} و${reviewLink('agenvoy', 'ar')} و${reviewLink('zeraix', 'ar')}. هذه القائمة للوكلاء الذين ينفذون المهمة على جهاز Mac لديك؛ أما القائمة الشاملة لكل الأجهزة فهي [قائمة وكلاء الذكاء الاصطناعي المحليين](/ar/power-local-llm/best-local-ai-agents). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Mac الـ ${N} الموسومة بالوكلاء المستقلين.`,
+    metaDescription: `10 وكلاء ذكاء اصطناعي محليين لنظام Mac ينفذون مهامّ متعددة الخطوات: Abu وGrux AI وLocal وCoil وCogitae وغيرها. المعالج والتثبيت والسعر والرخصة.`,
+    twitterDescription: `أي وكيل ذكاء اصطناعي محلي تختار على Mac؟ 10 وكلاء مقارنة بحسب المعالج وطريقة التثبيت والسعر والرخصة وآليات الموافقة والعزل التي يوثّقها المطوّرون.`,
     audience: `مستخدمو Mac الذين يريدون وكيلًا ينفذ مهامّ متعددة الخطوات على جهازهم، ويريدون معرفة المعالج وطريقة التثبيت والأذونات لكل تطبيق`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2561,7 +2681,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: وكيل طرفية مع عزل في macOS وجداول زمنية`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: مساحة عمل مفتوحة المصدر ببيئة تشغيل نماذج محلية خاصة بها`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: وكيل صوتي يعمل بنموذج Ollama الخاص بك أو بمفتاحك السحابي`, anchor: 'pick-voik' },
-      { label: `مقارنة الاختيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`, anchor: 'pick-penguinharness' },
+      { label: `مقارنة الاختيارات 10`, anchor: 'picks-table' },
       { label: `اختر بحسب المعالج وطريقة التثبيت والأذونات ومكان تشغيل النموذج`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات وكلاء Mac الـ ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2576,7 +2697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة وكلاء ذكاء اصطناعي محليين لنظام Mac اختيروا بحسب المعالج وطريقة التثبيت والسعر وقدر ما يُسمح لهم بفعله، مع المنصات والسعر والرخصة المقروءة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `10 وكلاء ذكاء اصطناعي محليين لنظام Mac اختيروا بحسب المعالج وطريقة التثبيت والسعر وقدر ما يُسمح لهم بفعله، مع المنصات والسعر والرخصة المقروءة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `يتلقى وكيل الذكاء الاصطناعي المحلي هدفًا، ويخطط الخطوات، ويستخدم أدوات مثل الملفات أو واجهة الأوامر أو المتصفح، ويواصل العمل حتى تنتهي المهمة، وهذا ما لا تفعله نافذة الدردشة. تعني كلمة «محلي» أن التطبيق يعمل على جهاز Mac الخاص بك ويمكنه استخدام نموذج تستضيفه بنفسك. كثير منها يوفّر أيضًا نماذج مستضافة، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2586,6 +2707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `وكيل طرفية مع عزل في macOS: ${reviewLink('agenvoy', 'ar')}. مساحة عمل بنماذج GGUF على Apple silicon: ${reviewLink('zeraix', 'ar')}.`,
           `تشغيل التطبيقات بالصوت بنموذج Ollama أو مفتاحك: ${reviewLink('voik', 'ar')} (مغلق المصدر، مدفوع بعد 7 أيام).`,
           `قبل ربط ملفات أو حسابات حقيقية، اقرأ إعدادات الموافقة والعزل في كل تطبيق؛ وكلاء البرمجة ووكلاء المتصفح ومساعدو الهاتف مهامّ أخرى ولها قوائمها الخاصة.`,
+          `بناء وكلائك على نموذج تختاره: ${reviewLink('penguinharness', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2599,6 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mac App Store وسعر لمرة واحدة:** ${reviewLink('coil', 'ar')}. **نسخة مجانية وفترة تجريبية ورخصة مدفوعة لوكلاء مجدولين:** ${reviewLink('cogitae', 'ar')}.`,
           `**فريق من الوكلاء يعمل على ملفاتك ومتصفح وطرفية:** ${reviewLink('eigent', 'ar')}. **مساحة عمل مفتوحة المصدر ومجانية تنزّل نماذج GGUF وتشغّلها على Apple silicon، مع وكلاء فرعيين:** ${reviewLink('zeraix', 'ar')}.`,
           `**تريد نطق المهمة واختيار النموذج بنفسك، بما فيه نموذج Ollama محلي:** ${reviewLink('voik', 'ar')}.`,
+          `**وكلاؤك الخاصون مع التحكم في المتصفح وسطح المكتب:** ${reviewLink('penguinharness', 'ar')}.`,
           `**مهمة أخرى أو جهاز آخر:** قائمتا [Windows](/ar/power-local-llm/best-local-ai-agents-for-windows) و[المصدر المفتوح](/ar/power-local-llm/best-local-ai-agents-open-source)، و[وكلاء التحكم بالحاسوب](/ar/power-local-llm/best-local-computer-use-agents)، و[وكلاء البرمجة في الطرفية](/ar/power-local-llm/best-local-terminal-coding-agents)، و[المساعدون الشخصيون](/ar/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2683,9 +2806,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت برنامجاً مجانياً أو مفتوح المصدر: مع ذكائك الخاص يصبح مدفوعاً بعد 7 أيام مجانية. يقول المطوّر إنه إصدار مبكر قد يخطئ ويفوته زر خطِر، ولا يُقدَّم في بعض الدول منها الصين وروسيا.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`,
+        content: [
+          `**PenguinHarness منصة مجانية برخصة Apache-2.0 تشغّل وكلاء ذكاء اصطناعي مع إضافات وخوادم MCP وذاكرة قابلة للتعديل ومهام مجدولة، بحسب [مطوّرها](https://github.com/Prism-Shadow/penguin-harness).** يستطيع الوكلاء تشغيل المتصفح وبرامج سطح المكتب. وتتوفر تطبيقًا لسطح المكتب على Mac وWindows وLinux وتطبيق ويب وسطر أوامر، مع نماذج سحابية أو خادمك الخاص.`,
+          `${factsLine('penguinharness', 'ar', LABELS.ar)}`,
+          `تجاوزها إن احتجت إلى سياسة خصوصية منشورة أو إصدار مستقر: لم يجد PromptQuorum سياسة خصوصية، وتقول سياسة الأمان إن المشروع قبل الإصدار 1.0. يمكن للوكلاء تنفيذ الأوامر، فتحقق أولًا من بيئة العزل ووضع الأذونات. النموذج السحابي يستقبل طلباتك والملفات التي يقرؤها الوكيل.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الاختيارات التسعة`,
+        title: `مقارنة الاختيارات 10`,
         content: `اقرأ الصف لمقارنة تطبيق واحد، أو العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2769,8 +2901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 9 اختيارات للمهام متعددة الخطوات على جهازك`,
-      description: `تسعة وكلاء ذكاء اصطناعي محليين لنظام Mac ينفذون مهامّ متعددة الخطوات: Abu وGrux AI وLocal وCoil وCogitae وغيرها. المعالج والتثبيت والسعر والرخصة.`,
+      headline: `أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 10 اختيارات للمهام متعددة الخطوات على جهازك`,
+      description: `10 وكلاء ذكاء اصطناعي محليين لنظام Mac ينفذون مهامّ متعددة الخطوات: Abu وGrux AI وLocal وCoil وCogitae وغيرها. المعالج والتثبيت والسعر والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2790,7 +2922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 9 اختيارات للمهام متعددة الخطوات على جهازك`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحليين لنظام Mac: 10 اختيارات للمهام متعددة الخطوات على جهازك`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },
@@ -2802,11 +2934,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mac용 로컬 AI 에이전트 추천 9선: Mac에서 여러 단계 작업을 맡기는 방법`,
-    seoTitle: `Mac용 로컬 AI 에이전트 추천 9선: 칩과 설치 방법별 선택`,
-    intro: `Mac에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 9개로 정리했습니다: ${reviewLink('voik', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('grux-ai', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('coil', 'ko')}, ${reviewLink('cogitae', 'ko')}, ${reviewLink('eigent', 'ko')}, ${reviewLink('agenvoy', 'ko')}, ${reviewLink('zeraix', 'ko')}. 이 목록은 내 Mac에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Mac 앱 ${N}개가 모두 나와 있습니다.`,
-    metaDescription: `Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 9개를 소개합니다. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.`,
-    twitterDescription: `Mac에는 어떤 로컬 AI 에이전트가 맞을까요? 칩, 설치 방법, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 9개를 비교합니다.`,
+    title: `Mac용 로컬 AI 에이전트 추천 10선: Mac에서 여러 단계 작업을 맡기는 방법`,
+    seoTitle: `Mac용 로컬 AI 에이전트 추천 10선: 칩과 설치 방법별 선택`,
+    intro: `Mac에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 10개로 정리했습니다: ${reviewLink('penguinharness', 'ko')}, ${reviewLink('voik', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('grux-ai', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('coil', 'ko')}, ${reviewLink('cogitae', 'ko')}, ${reviewLink('eigent', 'ko')}, ${reviewLink('agenvoy', 'ko')}, ${reviewLink('zeraix', 'ko')}. 이 목록은 내 Mac에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Mac 앱 ${N}개가 모두 나와 있습니다.`,
+    metaDescription: `Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 10개 소개. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.`,
+    twitterDescription: `Mac에는 어떤 로컬 AI 에이전트가 맞을까요? 칩, 설치 방법, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 10개를 비교합니다.`,
     audience: `자기 Mac에서 여러 단계 작업을 해내는 에이전트를 찾고, 각 앱의 칩 요건, 설치 방법, 권한을 알고 싶은 Mac 사용자`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2849,7 +2981,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agenvoy').name}: macOS 샌드박스와 예약 실행을 갖춘 터미널 에이전트`, anchor: 'pick-agenvoy' },
       { label: `${toolOf('zeraix').name}: 자체 로컬 모델 실행 환경을 갖춘 오픈소스 작업 공간`, anchor: 'pick-zeraix' },
       { label: `${toolOf('voik').name}: 내 Ollama 모델이나 클라우드 키로 쓰는 음성 에이전트`, anchor: 'pick-voik' },
-      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`, anchor: 'pick-penguinharness' },
+      { label: `추천 앱 10개 비교`, anchor: 'picks-table' },
       { label: `칩, 설치 방법, 권한, 모델이 실행되는 곳으로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac 에이전트 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2864,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac용 로컬 AI 에이전트 9개를 칩, 설치 방법, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Mac용 로컬 AI 에이전트 10개를 칩, 설치 방법, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 사용하며, 작업이 끝날 때까지 계속 진행합니다. 채팅 창은 이렇게 하지 못합니다. “로컬”은 앱이 내 Mac에서 실행되고 직접 호스팅하는 모델도 쓸 수 있다는 뜻입니다. 호스팅 모델을 함께 제공하는 앱이 많으므로 ‘실행 방식’ 열을 확인하십시오.` },
         ],
         items: [
@@ -2874,6 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `macOS 샌드박스가 있는 터미널 에이전트: ${reviewLink('agenvoy', 'ko')}. Apple silicon에서 GGUF 모델을 실행하는 작업 공간: ${reviewLink('zeraix', 'ko')}.`,
           `내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: ${reviewLink('voik', 'ko')}(비공개 소스, 7일 후 유료).`,
           `실제 파일이나 계정을 연결하기 전에 각 앱의 승인과 샌드박스 설정을 읽으십시오. 코딩 에이전트, 브라우저 에이전트, 휴대폰 어시스턴트는 별도 용도이며 각각 전용 목록이 있습니다.`,
+          `원하는 모델로 나만의 에이전트 만들기: ${reviewLink('penguinharness', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2887,6 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Mac App Store와 한 번 결제하는 가격:** ${reviewLink('coil', 'ko')}. **예약 에이전트를 위한 무료 버전, 체험, 유료 라이선스:** ${reviewLink('cogitae', 'ko')}.`,
           `**파일, 브라우저, 터미널에서 일하는 에이전트 팀:** ${reviewLink('eigent', 'ko')}. **Apple silicon에서 GGUF 모델을 내려받아 실행하며 하위 에이전트를 갖춘 무료 오픈소스 작업 공간:** ${reviewLink('zeraix', 'ko')}.`,
           `**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** ${reviewLink('voik', 'ko')}.`,
+          `**브라우저와 데스크톱을 제어하는 자체 에이전트:** ${reviewLink('penguinharness', 'ko')}.`,
           `**다른 용도나 다른 기기:** [Windows](/ko/power-local-llm/best-local-ai-agents-for-windows)와 [오픈소스](/ko/power-local-llm/best-local-ai-agents-open-source) 목록, [컴퓨터 제어 에이전트](/ko/power-local-llm/best-local-computer-use-agents), [터미널 코딩 에이전트](/ko/power-local-llm/best-local-terminal-coding-agents), [개인 어시스턴트](/ko/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2971,9 +3106,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`,
+        content: [
+          `**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.`,
+          `${factsLine('penguinharness', 'ko', LABELS.ko)}`,
+          `공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고, 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 9개 비교`,
+        title: `추천 앱 10개 비교`,
         content: `한 행을 가로로 읽으면 앱 하나를, 한 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3057,8 +3201,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac용 로컬 AI 에이전트 추천 9선: Mac에서 여러 단계 작업을 맡기는 방법`,
-      description: `Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 9개를 소개합니다. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.`,
+      headline: `Mac용 로컬 AI 에이전트 추천 10선: Mac에서 여러 단계 작업을 맡기는 방법`,
+      description: `Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 10개 소개. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3078,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 에이전트 추천 9선: Mac에서 여러 단계 작업을 맡기는 방법`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 에이전트 추천 10선: Mac에서 여러 단계 작업을 맡기는 방법`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents-for-mac' },
       ],
     },
   },

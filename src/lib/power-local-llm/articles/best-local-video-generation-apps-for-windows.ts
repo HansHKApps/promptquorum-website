@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "A Steam purchase with a free video add-on"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "No node wiring, Windows"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "Ein Steam-Kauf mit kostenlosem Video-Zusatz"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "Ohne Knotengraph, Windows"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "Un achat Steam avec un module vidéo gratuit"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "Sans câblage de nœuds, Windows"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "無料の動画アドオンがつくSteamでの購入"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "ノード接続不要、Windows"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "购买 Steam 应用，并使用免费的视频附加组件"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "无需连接节点，Windows"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "Una compra en Steam con un complemento de vídeo gratuito"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "Sin conectar nodos, Windows"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "Uma compra na Steam com um complemento de vídeo grátis"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "Sem ligar nós, Windows"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "شراء من Steam مع إضافة فيديو مجانية"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "دون ربط عُقد، على Windows"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "friedrichai",
       "bestFor": "무료 영상 애드온이 있는 Steam 구매"
+    },
+    {
+      "slug": "ia-locale-facile-studio",
+      "bestFor": "노드 연결 없음, Windows"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM`,
-    seoTitle: `Best Local AI Video Generator Apps for Windows: 8 Picks`,
-    intro: `Eight apps cover the main ways to generate video clips on a Windows PC: ${reviewLink('amuse', 'en')}, ${reviewLink('comfyui', 'en')}, ${reviewLink('ltx-desktop', 'en')}, ${reviewLink('mix-studio', 'en')}, ${reviewLink('locally-uncensored', 'en')}, ${reviewLink('iv-studio', 'en')}, ${reviewLink('guaardvark', 'en')} and ${reviewLink('friedrichai', 'en')}. This list tells you which one to pick for your graphics card, its VRAM and your install route, and it quotes each maker’s own limits instead of a minimum of its own; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} reviewed Windows apps for video generation, including ones that call online models.`,
-    metaDescription: `Eight local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.`,
-    twitterDescription: `Which app should you pick to generate video on a Windows PC? Eight picks by graphics card, VRAM and install route, with the makers’ own limits and facts from the app records.`,
+    title: `Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM`,
+    seoTitle: `Best Local AI Video Generator Apps for Windows: 9 Picks`,
+    intro: `Nine apps cover the main ways to generate video clips on a Windows PC: ${reviewLink('ia-locale-facile-studio', 'en')}, ${reviewLink('amuse', 'en')}, ${reviewLink('comfyui', 'en')}, ${reviewLink('ltx-desktop', 'en')}, ${reviewLink('mix-studio', 'en')}, ${reviewLink('locally-uncensored', 'en')}, ${reviewLink('iv-studio', 'en')}, ${reviewLink('guaardvark', 'en')} and ${reviewLink('friedrichai', 'en')}. This list tells you which one to pick for your graphics card, its VRAM and your install route, and it quotes each maker’s own limits instead of a minimum of its own; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} reviewed Windows apps for video generation, including ones that call online models.`,
+    metaDescription: `Nine local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.`,
+    twitterDescription: `Which app should you pick to generate video on a Windows PC? Nine picks by graphics card, VRAM and install route, with the makers’ own limits and facts from the app records.`,
     audience: `Windows PC owners who want to generate short video clips from text or still images and need an app that fits their graphics card, its VRAM and their install route`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: Desktop Film Studio on Your Own ComfyUI or a Cloud GPU`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Full Studio on Windows 11 Through WSL2 or Docker Desktop`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: Steam App With an Experimental Video Add-On`, anchor: 'pick-friedrichai' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: Windows Studio for Images and Video Without Nodes`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows Video Generation Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight video generation apps are picked by graphics card, VRAM and install route, with price, platforms and licence read from each app’s directory record and the limits taken from the makers’ own pages.` },
+          { type: 'one-sentence', text: `Nine video generation apps are picked by graphics card, VRAM and install route, with price, platforms and licence read from each app’s directory record and the limits taken from the makers’ own pages.` },
           { type: 'plain-terms', text: `Local video generation means an app on your PC turns a text prompt or a still image into a short clip with a video model that you download once. Video models load into the graphics card’s own memory (VRAM) where they can, so VRAM largely decides which models an app offers, and the makers state their own figures. “Local” means the work runs on your own hardware; some apps also offer online options, so check the Runs column.` },
         ],
         items: [
@@ -532,6 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `An installer that sets up ComfyUI: ${reviewLink('locally-uncensored', 'en')}. A film studio: ${reviewLink('iv-studio', 'en')}.`,
           `A studio that runs on Windows 11 through WSL2 or Docker Desktop: ${reviewLink('guaardvark', 'en')}. A Steam app with a video add-on: ${reviewLink('friedrichai', 'en')}.`,
           `PromptQuorum did not run or benchmark these apps, so the list says nothing about video quality or speed.`,
+          `Windows with no node wiring: ${reviewLink('ia-locale-facile-studio', 'en')}.`,
         ],
       },
       whichApp: {
@@ -545,6 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A film studio driven through your own ComfyUI or a cloud GPU:** ${reviewLink('iv-studio', 'en')}, whose README says MiniMax H3 and LTX 2.5 run free on your PC and the other video models run online. Check MiniMax’s H3 licence for your country before you use H3.`,
           `**A full studio through WSL2:** ${reviewLink('guaardvark', 'en')}, which its install guide says runs on Windows 11 inside WSL2 or through Docker Desktop. **A Steam app with a video add-on:** ${reviewLink('friedrichai', 'en')}, whose store page calls video generation experimental and hardware-heavy.`,
           `**Online video models directed from a PC:** ${reviewLink('arcreel', 'en')} manages online model providers and ${reviewLink('cozyclay', 'en')} stages shots in 3D as a reference for a video model, according to their READMEs; neither is a local generator and neither is a pick. **Still images, cutting clips or music instead:** the [image list](/power-local-llm/best-local-image-generation-apps), the [Windows video editing list](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and the [Windows music and audio list](/power-local-llm/best-local-ai-music-audio-apps-for-windows).`,
+          `**Windows PC with an NVIDIA or Intel Arc card and no wish to wire nodes:** ${reviewLink('ia-locale-facile-studio', 'en')}.`,
         ],
       },
       pick_amuse: {
@@ -619,9 +658,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want open-source software or a free base app: it is a paid Steam app with a proprietary licence. The Steam page says the app itself works with Wi-Fi turned off but does not say whether the video add-on does, and it labels AMD GPU support beta.`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: Windows Studio for Images and Video Without Nodes`,
+        content: [
+          `**IA Locale Facile Studio is a Windows app that, according to [its README](https://github.com/gm59110-blip/ia-locale-facile-studio), installs the ComfyUI engine and models into its own folder and needs no node wiring.** It covers images, short Wan 2.2 video clips, audio and chat, with a free edition and a one-time Premium licence.`,
+          `${factsLine('ia-locale-facile-studio', 'en', LABELS.en)}`,
+          `Skip it if you have an AMD graphics card, a Mac or Linux, or if you require open source. The maker names 6 GB of video memory, 16 GB of RAM and 40 GB of disk as the minimum. The app is very new, made by one person, and the free edition contacts a licence server.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -716,8 +764,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM`,
-      description: `Eight local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.`,
+      headline: `Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM`,
+      description: `Nine local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -737,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM`, item: 'https://www.promptquorum.com/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM`, item: 'https://www.promptquorum.com/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -749,11 +797,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Beste lokale KI-Videogenerator-Apps für Windows: 8 Empfehlungen nach GPU und VRAM`,
-    seoTitle: `Beste lokale KI-Videogenerator-Apps für Windows: 8 Tipps`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC Videoclips zu erzeugen: ${reviewLink('amuse', 'de')}, ${reviewLink('comfyui', 'de')}, ${reviewLink('ltx-desktop', 'de')}, ${reviewLink('mix-studio', 'de')}, ${reviewLink('locally-uncensored', 'de')}, ${reviewLink('iv-studio', 'de')}, ${reviewLink('guaardvark', 'de')} und ${reviewLink('friedrichai', 'de')}. Diese Liste sagt Ihnen, welche App zu Grafikkarte, VRAM und Installationsweg passt, und nennt die Grenzen der Hersteller statt eines eigenen Mindestwerts; für andere Systeme gibt es die [Liste für alle Systeme](/de/power-local-llm/best-local-video-generation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} rezensierten Windows-Apps für Videogenerierung auf, auch solche, die Online-Modelle aufrufen.`,
-    metaDescription: `Acht lokale KI-Videogenerator-Apps für Windows-PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio u. a., mit den GPU- und VRAM-Angaben der Hersteller.`,
-    twitterDescription: `Welche App passt, um auf einem Windows-PC Videos zu erzeugen? Acht Empfehlungen nach Grafikkarte, VRAM und Installationsweg, mit den Grenzen der Hersteller und Angaben aus den App-Einträgen.`,
+    title: `Beste lokale KI-Videogenerator-Apps für Windows: 9 Empfehlungen nach GPU und VRAM`,
+    seoTitle: `Beste lokale KI-Videogenerator-Apps für Windows: 9 Tipps`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC Videoclips zu erzeugen: ${reviewLink('ia-locale-facile-studio', 'de')}, ${reviewLink('amuse', 'de')}, ${reviewLink('comfyui', 'de')}, ${reviewLink('ltx-desktop', 'de')}, ${reviewLink('mix-studio', 'de')}, ${reviewLink('locally-uncensored', 'de')}, ${reviewLink('iv-studio', 'de')}, ${reviewLink('guaardvark', 'de')} und ${reviewLink('friedrichai', 'de')}. Diese Liste sagt Ihnen, welche App zu Grafikkarte, VRAM und Installationsweg passt, und nennt die Grenzen der Hersteller statt eines eigenen Mindestwerts; für andere Systeme gibt es die [Liste für alle Systeme](/de/power-local-llm/best-local-video-generation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} rezensierten Windows-Apps für Videogenerierung auf, auch solche, die Online-Modelle aufrufen.`,
+    metaDescription: `Neun lokale KI-Videogenerator-Apps für Windows-PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio u. a., mit den GPU- und VRAM-Angaben der Hersteller.`,
+    twitterDescription: `Welche App passt, um auf einem Windows-PC Videos zu erzeugen? Neun Empfehlungen nach Grafikkarte, VRAM und Installationsweg, mit den Grenzen der Hersteller und Angaben aus den App-Einträgen.`,
     audience: `Windows-PC-Nutzer, die kurze Videoclips aus Text oder Standbildern erzeugen möchten und eine App brauchen, die zu Grafikkarte, VRAM und Installationsweg passt`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -795,7 +843,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: Desktop-Filmstudio auf Ihrem eigenen ComfyUI oder einer Cloud-GPU`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Rundum-Studio unter Windows 11 über WSL2 oder Docker Desktop`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: Steam-App mit experimentellem Video-Zusatz`, anchor: 'pick-friedrichai' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: Windows-Studio für Bilder und Video ohne Knoten`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie die passende App`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-Apps für Videogenerierung im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -810,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Apps für Videogenerierung, nach Grafikkarte, VRAM und Installationsweg ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App, die Grenzen von den Seiten der Hersteller.` },
+          { type: 'one-sentence', text: `Neun Apps für Videogenerierung, nach Grafikkarte, VRAM und Installationsweg ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App, die Grenzen von den Seiten der Hersteller.` },
           { type: 'plain-terms', text: `Lokale Videogenerierung heißt: Eine App auf Ihrem PC macht aus einem Text oder einem Standbild einen kurzen Clip, mit einem Videomodell, das Sie einmal herunterladen. Videomodelle werden, wo es geht, in den eigenen Speicher der Grafikkarte (VRAM) geladen, daher bestimmt der VRAM weitgehend, welche Modelle eine App anbietet, und die Hersteller nennen ihre eigenen Werte. „Lokal“ heißt, dass die Arbeit auf Ihrer eigenen Hardware läuft; manche Apps bieten zusätzlich Online-Optionen, prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -819,6 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ein Installer, der ComfyUI einrichtet: ${reviewLink('locally-uncensored', 'de')}. Ein Filmstudio: ${reviewLink('iv-studio', 'de')}.`,
           `Ein Studio, das unter Windows 11 über WSL2 oder Docker Desktop läuft: ${reviewLink('guaardvark', 'de')}. Eine Steam-App mit Video-Zusatz: ${reviewLink('friedrichai', 'de')}.`,
           `PromptQuorum hat diese Apps weder ausgeführt noch gemessen; die Liste sagt daher nichts über Videoqualität oder Geschwindigkeit.`,
+          `Windows ohne Knoten verdrahten: ${reviewLink('ia-locale-facile-studio', 'de')}.`,
         ],
       },
       whichApp: {
@@ -832,6 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ein Filmstudio über Ihr eigenes ComfyUI oder eine Cloud-GPU:** ${reviewLink('iv-studio', 'de')}, deren README sagt, MiniMax H3 und LTX 2.5 liefen kostenlos auf Ihrem PC und die übrigen Videomodelle online. Prüfen Sie die H3-Lizenz von MiniMax für Ihr Land, bevor Sie H3 nutzen.`,
           `**Ein Rundum-Studio über WSL2:** ${reviewLink('guaardvark', 'de')}, das laut Installationsanleitung unter Windows 11 in WSL2 oder über Docker Desktop läuft. **Eine Steam-App mit Video-Zusatz:** ${reviewLink('friedrichai', 'de')}, deren Store-Seite Videogenerierung als experimentell und hardwarehungrig bezeichnet.`,
           `**Online-Videomodelle, vom PC aus gesteuert:** ${reviewLink('arcreel', 'de')} verwaltet Online-Modellanbieter, und ${reviewLink('cozyclay', 'de')} stellt Szenen in 3D als Vorlage für ein Videomodell nach, laut ihren READMEs; keine der beiden ist ein lokaler Generator und keine ist eine Empfehlung. **Stattdessen Standbilder, Schnitt oder Musik:** die [Bildliste](/de/power-local-llm/best-local-image-generation-apps), die [Videoschnitt-Liste für Windows](/de/power-local-llm/best-local-ai-video-editing-apps-for-windows) und die [Musik- und Audioliste für Windows](/de/power-local-llm/best-local-ai-music-audio-apps-for-windows).`,
+          `**Windows-PC mit NVIDIA- oder Intel-Arc-Karte, ohne Knoten zu verdrahten:** ${reviewLink('ia-locale-facile-studio', 'de')}.`,
         ],
       },
       pick_amuse: {
@@ -906,9 +957,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Open-Source-Software oder eine kostenlose Basis-App wollen: Es ist eine kostenpflichtige Steam-App mit proprietärer Lizenz. Die Steam-Seite sagt, die App selbst funktioniere bei ausgeschaltetem WLAN, sagt aber nicht, ob das auch für den Video-Zusatz gilt, und kennzeichnet die AMD-GPU-Unterstützung als Beta.`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: Windows-Studio für Bilder und Video ohne Knoten`,
+        content: [
+          `**IA Locale Facile Studio ist eine Windows-App, die laut [README](https://github.com/gm59110-blip/ia-locale-facile-studio) die ComfyUI-Engine und Modelle in ihren eigenen Ordner installiert und kein Verdrahten von Knoten verlangt.** Sie deckt Bilder, kurze Wan-2.2-Videoclips, Audio und Chat ab, mit kostenloser Ausgabe und einmaliger Premium-Lizenz.`,
+          `${factsLine('ia-locale-facile-studio', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine AMD-Grafikkarte, einen Mac oder Linux haben oder Open Source verlangen. Der Hersteller nennt mindestens 6 GB Grafikspeicher, 16 GB RAM und 40 GB Festplatte. Die App ist sehr neu, stammt von einer einzelnen Person, und die kostenlose Ausgabe kontaktiert einen Lizenzserver.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1003,8 +1063,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Videogenerator-Apps für Windows: 8 Empfehlungen nach GPU und VRAM`,
-      description: `Acht lokale KI-Videogenerator-Apps für Windows-PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio u. a., mit den GPU- und VRAM-Angaben der Hersteller.`,
+      headline: `Beste lokale KI-Videogenerator-Apps für Windows: 9 Empfehlungen nach GPU und VRAM`,
+      description: `Neun lokale KI-Videogenerator-Apps für Windows-PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio u. a., mit den GPU- und VRAM-Angaben der Hersteller.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1024,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Videogenerator-Apps für Windows: 8 Empfehlungen nach GPU und VRAM`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Videogenerator-Apps für Windows: 9 Empfehlungen nach GPU und VRAM`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -1036,11 +1096,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Meilleures applications locales de génération vidéo par IA pour Windows : 8 choix selon le GPU et la VRAM`,
-    seoTitle: `Meilleures applis vidéo IA locales pour Windows : 8 choix`,
-    intro: `Huit applications couvrent les principales façons de générer des clips vidéo sur un PC Windows : ${reviewLink('amuse', 'fr')}, ${reviewLink('comfyui', 'fr')}, ${reviewLink('ltx-desktop', 'fr')}, ${reviewLink('mix-studio', 'fr')}, ${reviewLink('locally-uncensored', 'fr')}, ${reviewLink('iv-studio', 'fr')}, ${reviewLink('guaardvark', 'fr')} et ${reviewLink('friedrichai', 'fr')}. Cette liste vous indique laquelle choisir selon votre carte graphique, sa VRAM et votre mode d’installation, et cite les limites annoncées par chaque éditeur plutôt qu’un minimum maison ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/fr/power-local-llm/best-local-video-generation-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} applications Windows dotées d’un avis PromptQuorum pour la génération vidéo, y compris celles qui appellent des modèles en ligne.`,
-    metaDescription: `Huit applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.`,
-    twitterDescription: `Quelle application choisir pour générer de la vidéo sur un PC Windows ? Huit choix selon la carte graphique, la VRAM et le mode d’installation, avec les limites des éditeurs et les fiches du répertoire.`,
+    title: `Meilleures applications locales de génération vidéo par IA pour Windows : 9 choix selon le GPU et la VRAM`,
+    seoTitle: `Meilleures applis vidéo IA locales pour Windows : 9 choix`,
+    intro: `Neuf applications couvrent les principales façons de générer des clips vidéo sur un PC Windows : ${reviewLink('ia-locale-facile-studio', 'fr')}, ${reviewLink('amuse', 'fr')}, ${reviewLink('comfyui', 'fr')}, ${reviewLink('ltx-desktop', 'fr')}, ${reviewLink('mix-studio', 'fr')}, ${reviewLink('locally-uncensored', 'fr')}, ${reviewLink('iv-studio', 'fr')}, ${reviewLink('guaardvark', 'fr')} et ${reviewLink('friedrichai', 'fr')}. Cette liste vous indique laquelle choisir selon votre carte graphique, sa VRAM et votre mode d’installation, et cite les limites annoncées par chaque éditeur plutôt qu’un minimum maison ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/fr/power-local-llm/best-local-video-generation-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} applications Windows dotées d’un avis PromptQuorum pour la génération vidéo, y compris celles qui appellent des modèles en ligne.`,
+    metaDescription: `Neuf applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.`,
+    twitterDescription: `Quelle application choisir pour générer de la vidéo sur un PC Windows ? Neuf choix selon la carte graphique, la VRAM et le mode d’installation, avec les limites des éditeurs et les fiches du répertoire.`,
     audience: `Utilisateurs de PC Windows qui veulent générer de courts clips vidéo à partir d’un texte ou d’une image fixe et cherchent une application adaptée à leur carte graphique, à sa VRAM et à leur mode d’installation`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1082,7 +1142,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: Studio de film de bureau sur votre propre ComfyUI ou un GPU cloud`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Studio complet sous Windows 11 via WSL2 ou Docker Desktop`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: Application Steam avec un module vidéo expérimental`, anchor: 'pick-friedrichai' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: Studio Windows pour images et vidéo sans nœuds`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications Windows de génération vidéo du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1097,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de génération vidéo choisies selon la carte graphique, la VRAM et le mode d’installation, avec le prix, les plateformes et la licence lus dans la fiche de chaque application et les limites tirées des pages des éditeurs.` },
+          { type: 'one-sentence', text: `Neuf applications de génération vidéo choisies selon la carte graphique, la VRAM et le mode d’installation, avec le prix, les plateformes et la licence lus dans la fiche de chaque application et les limites tirées des pages des éditeurs.` },
           { type: 'plain-terms', text: `La génération vidéo locale signifie qu’une application sur votre PC transforme un texte ou une image fixe en un court clip avec un modèle vidéo que vous téléchargez une fois. Les modèles vidéo se chargent, quand c’est possible, dans la mémoire propre de la carte graphique (VRAM), si bien que la VRAM décide en grande partie des modèles proposés par une application, et les éditeurs donnent leurs propres chiffres. « Local » signifie que le travail s’exécute sur votre propre matériel ; certaines applications proposent aussi des options en ligne, vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1106,6 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un installateur qui configure ComfyUI : ${reviewLink('locally-uncensored', 'fr')}. Un studio de film : ${reviewLink('iv-studio', 'fr')}.`,
           `Un studio qui tourne sous Windows 11 via WSL2 ou Docker Desktop : ${reviewLink('guaardvark', 'fr')}. Une application Steam avec un module vidéo : ${reviewLink('friedrichai', 'fr')}.`,
           `PromptQuorum n’a ni exécuté ni mesuré ces applications ; la liste ne dit donc rien de la qualité vidéo ni de la vitesse.`,
+          `Windows sans relier de nœuds : ${reviewLink('ia-locale-facile-studio', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1119,6 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un studio de film piloté via votre propre ComfyUI ou un GPU cloud :** ${reviewLink('iv-studio', 'fr')}, dont le README dit que MiniMax H3 et LTX 2.5 tournent gratuitement sur votre PC et que les autres modèles vidéo tournent en ligne. Vérifiez la licence H3 de MiniMax pour votre pays avant d’utiliser H3.`,
           `**Un studio complet via WSL2 :** ${reviewLink('guaardvark', 'fr')}, qui tourne d’après son guide d’installation sous Windows 11 dans WSL2 ou via Docker Desktop. **Une application Steam avec un module vidéo :** ${reviewLink('friedrichai', 'fr')}, dont la page de la boutique qualifie la génération vidéo d’expérimentale et gourmande en matériel.`,
           `**Des modèles vidéo en ligne pilotés depuis un PC :** ${reviewLink('arcreel', 'fr')} gère des fournisseurs de modèles en ligne et ${reviewLink('cozyclay', 'fr')} met en scène des plans en 3D comme référence pour un modèle vidéo, d’après leurs README ; aucune des deux n’est un générateur local et aucune n’est un choix recommandé. **Images fixes, montage ou musique à la place :** la [liste d’images](/fr/power-local-llm/best-local-image-generation-apps), la [liste de montage vidéo pour Windows](/fr/power-local-llm/best-local-ai-video-editing-apps-for-windows) et la [liste musique et audio pour Windows](/fr/power-local-llm/best-local-ai-music-audio-apps-for-windows).`,
+          `**PC Windows avec carte NVIDIA ou Intel Arc, sans relier de nœuds :** ${reviewLink('ia-locale-facile-studio', 'fr')}.`,
         ],
       },
       pick_amuse: {
@@ -1193,9 +1256,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Écartez-la si vous voulez un logiciel open source ou une application de base gratuite : c’est une application Steam payante sous licence propriétaire. La page Steam dit que l’application elle-même fonctionne avec le Wi-Fi coupé mais ne dit pas si le module vidéo en fait autant, et elle qualifie la prise en charge des GPU AMD de bêta.`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: Studio Windows pour images et vidéo sans nœuds`,
+        content: [
+          `**IA Locale Facile Studio est une application Windows qui, selon son [README](https://github.com/gm59110-blip/ia-locale-facile-studio), installe le moteur ComfyUI et les modèles dans son propre dossier, sans nœuds à relier.** Elle couvre les images, de courtes vidéos Wan 2.2, l’audio et le chat, avec une édition gratuite et une licence Premium à paiement unique.`,
+          `${factsLine('ia-locale-facile-studio', 'fr', LABELS.fr)}`,
+          `Passez votre chemin avec une carte AMD, un Mac ou Linux, ou si vous exigez un logiciel libre. L’éditeur indique au minimum 6 Go de mémoire vidéo, 16 Go de RAM et 40 Go de disque. L’application est très récente, réalisée par une seule personne, et l’édition gratuite contacte un serveur de licence.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour comparer une application, ou une colonne pour comparer un critère. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1290,8 +1362,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications locales de génération vidéo par IA pour Windows : 8 choix selon le GPU et la VRAM`,
-      description: `Huit applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.`,
+      headline: `Meilleures applications locales de génération vidéo par IA pour Windows : 9 choix selon le GPU et la VRAM`,
+      description: `Neuf applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1311,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications locales de génération vidéo par IA pour Windows : 8 choix selon le GPU et la VRAM`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications locales de génération vidéo par IA pour Windows : 9 choix selon le GPU et la VRAM`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -1323,11 +1395,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Windows向けローカル動画生成AIアプリおすすめ8選：GPUとVRAMで選ぶ`,
-    seoTitle: `Windows向けローカル動画生成AIアプリ8選と選び方`,
-    intro: `Windows PCで動画クリップを生成する主な方法は、${reviewLink('amuse', 'ja')}、${reviewLink('comfyui', 'ja')}、${reviewLink('ltx-desktop', 'ja')}、${reviewLink('mix-studio', 'ja')}、${reviewLink('locally-uncensored', 'ja')}、${reviewLink('iv-studio', 'ja')}、${reviewLink('guaardvark', 'ja')}、${reviewLink('friedrichai', 'ja')}の8本でカバーできます。このリストは、お使いのグラフィックスカード、そのVRAM、インストール方法に合うアプリを選べるようにするもので、独自の最低要件は設けず、各開発元が示す条件をそのまま引用します。ほかのOSは[全システム向けリスト](/ja/power-local-llm/best-local-video-generation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはオンラインモデルを呼び出すものも含め、レビュー済みのWindows向け動画生成アプリ全${N}本を並べています。`,
-    metaDescription: `Windows PCで動画を作れるローカル動画生成AIアプリ8本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。`,
-    twitterDescription: `Windows PCで動画を生成するならどのアプリがよいか。グラフィックスカード、VRAM、インストール方法で選んだ8本を、各開発元が示す条件とアプリ記録の情報つきで紹介します。`,
+    title: `Windows向けローカル動画生成AIアプリおすすめ9選：GPUとVRAMで選ぶ`,
+    seoTitle: `Windows向けローカル動画生成AIアプリ9選と選び方`,
+    intro: `Windows PCで動画クリップを生成する主な方法は、${reviewLink('ia-locale-facile-studio', 'ja')}、${reviewLink('amuse', 'ja')}、${reviewLink('comfyui', 'ja')}、${reviewLink('ltx-desktop', 'ja')}、${reviewLink('mix-studio', 'ja')}、${reviewLink('locally-uncensored', 'ja')}、${reviewLink('iv-studio', 'ja')}、${reviewLink('guaardvark', 'ja')}、${reviewLink('friedrichai', 'ja')}の9本でカバーできます。このリストは、お使いのグラフィックスカード、そのVRAM、インストール方法に合うアプリを選べるようにするもので、独自の最低要件は設けず、各開発元が示す条件をそのまま引用します。ほかのOSは[全システム向けリスト](/ja/power-local-llm/best-local-video-generation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはオンラインモデルを呼び出すものも含め、レビュー済みのWindows向け動画生成アプリ全${N}本を並べています。`,
+    metaDescription: `Windows PCで動画を作れるローカル動画生成AIアプリ9本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。`,
+    twitterDescription: `Windows PCで動画を生成するならどのアプリがよいか。グラフィックスカード、VRAM、インストール方法で選んだ9本を、各開発元が示す条件とアプリ記録の情報つきで紹介します。`,
     audience: `テキストや静止画から短い動画クリップを生成したいWindows PCユーザーで、グラフィックスカード、VRAM、インストール方法に合うアプリを探している方`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1369,7 +1441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: 自分のComfyUIまたはクラウドGPUで使うデスクトップの映像制作スタジオ`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Windows 11でWSL2またはDocker Desktop経由で動く総合スタジオ`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: 実験的な動画アドオンがつくSteamアプリ`, anchor: 'pick-friedrichai' },
-      { label: `8つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: ノードなしで画像と動画を作るWindows向けスタジオ`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
       { label: `GPU、VRAM、インストール方法、動作場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向け動画生成アプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1384,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `グラフィックスカード、VRAM、インストール方法で選んだ動画生成アプリ8本です。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から、各種条件は開発元のページから取得しています。` },
+          { type: 'one-sentence', text: `グラフィックスカード、VRAM、インストール方法で選んだ動画生成アプリ9本です。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から、各種条件は開発元のページから取得しています。` },
           { type: 'plain-terms', text: `ローカル動画生成とは、PC上のアプリが、一度ダウンロードした動画モデルを使って、テキストや静止画から短いクリップを作ることです。動画モデルは、可能であればグラフィックスカード自身のメモリ（VRAM）に読み込まれるため、VRAMの容量がアプリで使えるモデルを大きく左右し、開発元がそれぞれ独自の数値を示しています。「ローカル」は処理が自分のハードウェアで動くという意味で、オンラインの選択肢を持つアプリもあるため、「動作環境」列を確認してください。` },
         ],
         items: [
@@ -1393,6 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ComfyUIをまとめて設定するインストーラー：${reviewLink('locally-uncensored', 'ja')}。映像制作スタジオ：${reviewLink('iv-studio', 'ja')}。`,
           `Windows 11でWSL2またはDocker Desktop経由で動くスタジオ：${reviewLink('guaardvark', 'ja')}。動画アドオンつきのSteamアプリ：${reviewLink('friedrichai', 'ja')}。`,
           `PromptQuorumはこれらのアプリを実行も計測もしていないため、動画の品質や速度については何も述べていません。`,
+          `Windowsでノード接続なし：${reviewLink('ia-locale-facile-studio', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1406,6 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**自分のComfyUIまたはクラウドGPUで動かす映像制作スタジオ：**${reviewLink('iv-studio', 'ja')}。READMEによれば、MiniMax H3とLTX 2.5はPC上で無料で動き、ほかの動画モデルはオンラインで動きます。H3を使う前に、MiniMaxのH3ライセンスがお住まいの国で使えるか確認してください。`,
           `**WSL2経由の総合スタジオ：**${reviewLink('guaardvark', 'ja')}。インストールガイドによれば、Windows 11のWSL2内またはDocker Desktop経由で動きます。**動画アドオンつきのSteamアプリ：**${reviewLink('friedrichai', 'ja')}。ストアのページは動画生成を実験的でハードウェアへの負荷が大きいものとしています。`,
           `**PCから操作するオンラインの動画モデル：**READMEによれば、${reviewLink('arcreel', 'ja')}はオンラインのモデル提供元を管理し、${reviewLink('cozyclay', 'ja')}は動画モデルへの参照用に3Dでカットを組み立てます。どちらもローカル生成ツールではなく、おすすめには含めていません。**静止画、カット編集、音楽が目的の場合：**[画像生成リスト](/ja/power-local-llm/best-local-image-generation-apps)、[Windows向け動画編集リスト](/ja/power-local-llm/best-local-ai-video-editing-apps-for-windows)、[Windows向け音楽・音声リスト](/ja/power-local-llm/best-local-ai-music-audio-apps-for-windows)をご覧ください。`,
+          `**NVIDIAまたはIntel Arcを搭載し、ノードをつなぎたくないWindows PC：** ${reviewLink('ia-locale-facile-studio', 'ja')}。`,
         ],
       },
       pick_amuse: {
@@ -1480,9 +1555,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `オープンソースのソフトウェアや無料の本体アプリを求める場合は向きません。独自ライセンスの有料のSteamアプリです。Steamのページは、アプリ本体はWi-Fiをオフにしても動くと述べていますが、動画アドオンも同様かどうかは述べておらず、AMD GPUへの対応はベータとしています。`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: ノードなしで画像と動画を作るWindows向けスタジオ`,
+        content: [
+          `**IA Locale Facile Studioは、[README](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、ComfyUIエンジンとモデルを専用フォルダーに導入し、ノードをつなぐ必要がないWindowsアプリです。** 画像、Wan 2.2の短い動画、音声、チャットに対応し、無料版と買い切りのPremiumライセンスがあります。`,
+          `${factsLine('ia-locale-facile-studio', 'ja', LABELS.ja)}`,
+          `AMD製グラフィックボード、Mac、Linuxの場合や、オープンソースが必須の場合は見送ってください。開発元はVRAM 6 GB、RAM 16 GB、ディスク40 GBを最低条件としています。非常に新しく1人で開発されており、無料版はライセンスサーバーに接続します。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨アプリの比較`,
+        title: `9つの推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1577,8 +1661,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカル動画生成AIアプリおすすめ8選：GPUとVRAMで選ぶ`,
-      description: `Windows PCで動画を作れるローカル動画生成AIアプリ8本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。`,
+      headline: `Windows向けローカル動画生成AIアプリおすすめ9選：GPUとVRAMで選ぶ`,
+      description: `Windows PCで動画を作れるローカル動画生成AIアプリ9本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1598,7 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカル動画生成AIアプリおすすめ8選：GPUとVRAMで選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカル動画生成AIアプリおすすめ9選：GPUとVRAMで選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -1610,11 +1694,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 8 款`,
-    seoTitle: `Windows 本地 AI 视频生成应用推荐：8 款，含显存要求`,
-    intro: `在 Windows PC 上生成视频片段，主要有 8 款应用可选：${reviewLink('amuse', 'zh')}、${reviewLink('comfyui', 'zh')}、${reviewLink('ltx-desktop', 'zh')}、${reviewLink('mix-studio', 'zh')}、${reviewLink('locally-uncensored', 'zh')}、${reviewLink('iv-studio', 'zh')}、${reviewLink('guaardvark', 'zh')} 和 ${reviewLink('friedrichai', 'zh')}。本列表帮你按显卡、显存和安装方式挑选，只引用各厂商自己给出的限制，不设自定义的最低配置；其他系统请看[全系统列表](/zh/power-local-llm/best-local-video-generation-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出全部 ${N} 款已评测的 Windows 视频生成应用，其中也包括调用在线模型的应用。`,
-    metaDescription: `在 Windows PC 上本地生成视频的 8 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。`,
-    twitterDescription: `想在 Windows PC 上生成视频，该选哪款应用？按显卡、显存和安装方式选出 8 款，附厂商自己给出的限制和应用记录中的信息。`,
+    title: `Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 9 款`,
+    seoTitle: `Windows 本地 AI 视频生成应用推荐：9 款，含显存要求`,
+    intro: `在 Windows PC 上生成视频片段，主要有 9 款应用可选：${reviewLink('ia-locale-facile-studio', 'zh')}、${reviewLink('amuse', 'zh')}、${reviewLink('comfyui', 'zh')}、${reviewLink('ltx-desktop', 'zh')}、${reviewLink('mix-studio', 'zh')}、${reviewLink('locally-uncensored', 'zh')}、${reviewLink('iv-studio', 'zh')}、${reviewLink('guaardvark', 'zh')} 和 ${reviewLink('friedrichai', 'zh')}。本列表帮你按显卡、显存和安装方式挑选，只引用各厂商自己给出的限制，不设自定义的最低配置；其他系统请看[全系统列表](/zh/power-local-llm/best-local-video-generation-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出全部 ${N} 款已评测的 Windows 视频生成应用，其中也包括调用在线模型的应用。`,
+    metaDescription: `在 Windows PC 上本地生成视频的 9 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。`,
+    twitterDescription: `想在 Windows PC 上生成视频，该选哪款应用？按显卡、显存和安装方式选出 9 款，附厂商自己给出的限制和应用记录中的信息。`,
     audience: `想用文字或静态图片生成短视频片段，并需要一款适配自己显卡、显存和安装方式的应用的 Windows PC 用户`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1656,7 +1740,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: 基于自己的 ComfyUI 或云端 GPU 的桌面影片制作工作室`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: 在 Windows 11 上通过 WSL2 或 Docker Desktop 运行的综合工作室`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: 带实验性视频附加组件的 Steam 应用`, anchor: 'pick-friedrichai' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: 无需节点的 Windows 图像与视频工作室`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按显卡、显存、安装方式和运行位置选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Windows 视频生成应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1671,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按显卡、显存和安装方式挑选的 8 款视频生成应用；价格、平台和许可证读取自各应用的目录记录，各项限制来自厂商自己的页面。` },
+          { type: 'one-sentence', text: `按显卡、显存和安装方式挑选的 9 款视频生成应用；价格、平台和许可证读取自各应用的目录记录，各项限制来自厂商自己的页面。` },
           { type: 'plain-terms', text: `本地视频生成，是指电脑上的应用用一次下载好的视频模型，把文字或静态图片变成短片段。视频模型会尽可能加载到显卡自己的内存（显存）里，所以显存大小在很大程度上决定应用能提供哪些模型，各厂商都给出了自己的数字。“本地”指处理在你自己的硬件上运行；有些应用还提供在线选项，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1680,6 +1765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `帮你配置好 ComfyUI 的安装程序：${reviewLink('locally-uncensored', 'zh')}。影片制作工作室：${reviewLink('iv-studio', 'zh')}。`,
           `在 Windows 11 上通过 WSL2 或 Docker Desktop 运行的工作室：${reviewLink('guaardvark', 'zh')}。带视频附加组件的 Steam 应用：${reviewLink('friedrichai', 'zh')}。`,
           `PromptQuorum 没有运行或测评这些应用，因此本列表不涉及视频质量或速度。`,
+          `Windows 上无需连接节点：${reviewLink('ia-locale-facile-studio', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1693,6 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**基于自己的 ComfyUI 或云端 GPU 的影片制作工作室：**${reviewLink('iv-studio', 'zh')}，其 README 说 MiniMax H3 和 LTX 2.5 在你的电脑上免费运行，其他视频模型在线运行。使用 H3 之前，请先核对 MiniMax 的 H3 许可证是否适用于你所在的国家或地区。`,
           `**通过 WSL2 使用的综合工作室：**${reviewLink('guaardvark', 'zh')}，其安装指南说它在 Windows 11 上运行于 WSL2 内或通过 Docker Desktop。**带视频附加组件的 Steam 应用：**${reviewLink('friedrichai', 'zh')}，其商店页面把视频生成称为实验性功能，且对硬件要求高。`,
           `**在电脑上操控在线视频模型：**据其 README，${reviewLink('arcreel', 'zh')} 管理在线模型提供商，${reviewLink('cozyclay', 'zh')} 用 3D 搭建镜头作为视频模型的参考；两者都不是本地生成工具，也不在推荐之列。**想做静态图片、剪辑或音乐：**请看[图片生成列表](/zh/power-local-llm/best-local-image-generation-apps)、[Windows 视频剪辑列表](/zh/power-local-llm/best-local-ai-video-editing-apps-for-windows)和 [Windows 音乐与音频列表](/zh/power-local-llm/best-local-ai-music-audio-apps-for-windows)。`,
+          `**配备 NVIDIA 或 Intel Arc 显卡、不想连节点的 Windows 电脑：** ${reviewLink('ia-locale-facile-studio', 'zh')}。`,
         ],
       },
       pick_amuse: {
@@ -1767,9 +1854,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要开源软件或免费的主程序，就不要选：它是采用专有许可证的付费 Steam 应用。Steam 页面说应用本身在关闭 Wi-Fi 时可以运行，但没有说视频附加组件是否也可以，并把 AMD 显卡支持标为测试版。`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: 无需节点的 Windows 图像与视频工作室`,
+        content: [
+          `**据其 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)，IA Locale Facile Studio 是一款 Windows 应用，把 ComfyUI 引擎和模型安装到自己的文件夹中，无需连接节点。** 支持图像、Wan 2.2 短视频、音频和聊天，提供免费版和一次性购买的 Premium 许可。`,
+          `${factsLine('ia-locale-facile-studio', 'zh', LABELS.zh)}`,
+          `如果你使用 AMD 显卡、Mac 或 Linux，或要求开源，请跳过。开发者称最低需要 6 GB 显存、16 GB 内存和 40 GB 磁盘空间。应用非常新，由一人开发，免费版会连接许可服务器。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `9 款推荐应用对比`,
         content: `横向阅读一行可以比较一款应用，纵向阅读一列可以比较某一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1864,8 +1960,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 8 款`,
-      description: `在 Windows PC 上本地生成视频的 8 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。`,
+      headline: `Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 9 款`,
+      description: `在 Windows PC 上本地生成视频的 9 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1885,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 8 款`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 9 款`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -1897,11 +1993,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mejores apps locales de generación de vídeo con IA para Windows: 8 opciones según GPU y VRAM`,
-    seoTitle: `Mejores apps de vídeo IA local para Windows: 8 opciones`,
-    intro: `Ocho apps cubren las formas principales de generar clips de vídeo en un PC con Windows: ${reviewLink('amuse', 'es')}, ${reviewLink('comfyui', 'es')}, ${reviewLink('ltx-desktop', 'es')}, ${reviewLink('mix-studio', 'es')}, ${reviewLink('locally-uncensored', 'es')}, ${reviewLink('iv-studio', 'es')}, ${reviewLink('guaardvark', 'es')} y ${reviewLink('friedrichai', 'es')}. Esta lista te dice cuál elegir según tu tarjeta gráfica, su VRAM y cómo quieras instalar, y cita los límites que da cada creador en lugar de un mínimo propio; para otros sistemas tienes la [lista para todos los sistemas](/es/power-local-llm/best-local-video-generation-apps). El precio, las plataformas, la licencia y la última actualización salen de la ficha de cada app en el directorio, y la tabla final reúne las ${N} apps de Windows con reseña para generar vídeo, incluidas las que llaman a modelos en línea.`,
-    metaDescription: `Ocho apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.`,
-    twitterDescription: `¿Qué app elegir para generar vídeo en un PC con Windows? Ocho opciones según la tarjeta gráfica, la VRAM y la forma de instalar, con los límites de los creadores y datos de las fichas.`,
+    title: `Mejores apps locales de generación de vídeo con IA para Windows: 9 opciones según GPU y VRAM`,
+    seoTitle: `Mejores apps de vídeo IA local para Windows: 9 opciones`,
+    intro: `Nueve apps cubren las formas principales de generar clips de vídeo en un PC con Windows: ${reviewLink('ia-locale-facile-studio', 'es')}, ${reviewLink('amuse', 'es')}, ${reviewLink('comfyui', 'es')}, ${reviewLink('ltx-desktop', 'es')}, ${reviewLink('mix-studio', 'es')}, ${reviewLink('locally-uncensored', 'es')}, ${reviewLink('iv-studio', 'es')}, ${reviewLink('guaardvark', 'es')} y ${reviewLink('friedrichai', 'es')}. Esta lista te dice cuál elegir según tu tarjeta gráfica, su VRAM y cómo quieras instalar, y cita los límites que da cada creador en lugar de un mínimo propio; para otros sistemas tienes la [lista para todos los sistemas](/es/power-local-llm/best-local-video-generation-apps). El precio, las plataformas, la licencia y la última actualización salen de la ficha de cada app en el directorio, y la tabla final reúne las ${N} apps de Windows con reseña para generar vídeo, incluidas las que llaman a modelos en línea.`,
+    metaDescription: `Nueve apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.`,
+    twitterDescription: `¿Qué app elegir para generar vídeo en un PC con Windows? Nueve opciones según la tarjeta gráfica, la VRAM y la forma de instalar, con los límites de los creadores y datos de las fichas.`,
     audience: `Usuarios de un PC con Windows que quieren generar clips de vídeo cortos a partir de texto o de imágenes fijas y necesitan una app que encaje con su tarjeta gráfica, su VRAM y su forma de instalar`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1943,7 +2039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: Estudio de cine de escritorio sobre tu propio ComfyUI o una GPU en la nube`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Estudio completo en Windows 11 mediante WSL2 o Docker Desktop`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: App de Steam con un complemento de vídeo experimental`, anchor: 'pick-friedrichai' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: Estudio para Windows de imagen y vídeo sin nodos`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según la GPU, la VRAM, la instalación y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de generación de vídeo para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1958,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de generación de vídeo elegidas por tarjeta gráfica, VRAM y forma de instalar, con el precio, las plataformas y la licencia leídos de la ficha de cada app y los límites tomados de las páginas de los creadores.` },
+          { type: 'one-sentence', text: `Nueve apps de generación de vídeo elegidas por tarjeta gráfica, VRAM y forma de instalar, con el precio, las plataformas y la licencia leídos de la ficha de cada app y los límites tomados de las páginas de los creadores.` },
           { type: 'plain-terms', text: `Generar vídeo en local significa que una app de tu PC convierte un texto o una imagen fija en un clip corto con un modelo de vídeo que descargas una vez. Los modelos de vídeo se cargan, cuando es posible, en la memoria propia de la tarjeta gráfica (VRAM), así que la VRAM decide en gran parte qué modelos ofrece una app, y los creadores dan sus propias cifras. «Local» significa que el trabajo se ejecuta en tu propio hardware; algunas apps ofrecen además opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1967,6 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un instalador que configura ComfyUI: ${reviewLink('locally-uncensored', 'es')}. Un estudio de cine: ${reviewLink('iv-studio', 'es')}.`,
           `Un estudio que funciona en Windows 11 mediante WSL2 o Docker Desktop: ${reviewLink('guaardvark', 'es')}. Una app de Steam con un complemento de vídeo: ${reviewLink('friedrichai', 'es')}.`,
           `PromptQuorum no ejecutó ni midió estas apps, así que la lista no dice nada sobre la calidad del vídeo ni la velocidad.`,
+          `Windows sin conectar nodos: ${reviewLink('ia-locale-facile-studio', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1980,6 +2078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un estudio de cine dirigido desde tu propio ComfyUI o una GPU en la nube:** ${reviewLink('iv-studio', 'es')}, cuyo README dice que MiniMax H3 y LTX 2.5 funcionan gratis en tu PC y que los demás modelos de vídeo funcionan en línea. Revisa la licencia H3 de MiniMax para tu país antes de usar H3.`,
           `**Un estudio completo mediante WSL2:** ${reviewLink('guaardvark', 'es')}, que según su guía de instalación funciona en Windows 11 dentro de WSL2 o mediante Docker Desktop. **Una app de Steam con un complemento de vídeo:** ${reviewLink('friedrichai', 'es')}, cuya ficha de la tienda describe la generación de vídeo como experimental y exigente con el hardware.`,
           `**Modelos de vídeo en línea dirigidos desde un PC:** ${reviewLink('arcreel', 'es')} gestiona proveedores de modelos en línea y ${reviewLink('cozyclay', 'es')} prepara planos en 3D como referencia para un modelo de vídeo, según sus README; ninguna es un generador local y ninguna es una opción recomendada. **Imágenes fijas, edición o música:** la [lista de imágenes](/es/power-local-llm/best-local-image-generation-apps), la [lista de edición de vídeo para Windows](/es/power-local-llm/best-local-ai-video-editing-apps-for-windows) y la [lista de música y audio para Windows](/es/power-local-llm/best-local-ai-music-audio-apps-for-windows).`,
+          `**PC con Windows y tarjeta NVIDIA o Intel Arc, sin conectar nodos:** ${reviewLink('ia-locale-facile-studio', 'es')}.`,
         ],
       },
       pick_amuse: {
@@ -2054,9 +2153,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres software de código abierto o una app base gratuita: es una app de pago de Steam con licencia propietaria. La página de Steam dice que la propia app funciona con el Wi-Fi apagado pero no dice si el complemento de vídeo también, y marca como beta la compatibilidad con GPU AMD.`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: Estudio para Windows de imagen y vídeo sin nodos`,
+        content: [
+          `**IA Locale Facile Studio es una app para Windows que, según su [README](https://github.com/gm59110-blip/ia-locale-facile-studio), instala el motor ComfyUI y los modelos en su propia carpeta y no requiere conectar nodos.** Cubre imágenes, clips cortos de vídeo con Wan 2.2, audio y chat, con una edición gratuita y una licencia Premium de pago único.`,
+          `${factsLine('ia-locale-facile-studio', 'es', LABELS.es)}`,
+          `Descártala si tienes una tarjeta AMD, un Mac o Linux, o si exiges código abierto. El desarrollador indica como mínimo 6 GB de memoria de vídeo, 16 GB de RAM y 40 GB de disco. La app es muy nueva, la hace una sola persona y la edición gratuita contacta con un servidor de licencias.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en el nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de las fichas del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2151,8 +2259,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps locales de generación de vídeo con IA para Windows: 8 opciones según GPU y VRAM`,
-      description: `Ocho apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.`,
+      headline: `Mejores apps locales de generación de vídeo con IA para Windows: 9 opciones según GPU y VRAM`,
+      description: `Nueve apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2172,7 +2280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps locales de generación de vídeo con IA para Windows: 8 opciones según GPU y VRAM`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps locales de generación de vídeo con IA para Windows: 9 opciones según GPU y VRAM`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -2184,11 +2292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Melhores apps locais de geração de vídeo com IA para Windows: 8 opções por GPU e VRAM`,
-    seoTitle: `Melhores apps de vídeo IA local para Windows: 8 opções`,
-    intro: `Oito apps cobrem as principais formas de gerar clipes de vídeo em um PC com Windows: ${reviewLink('amuse', 'pt')}, ${reviewLink('comfyui', 'pt')}, ${reviewLink('ltx-desktop', 'pt')}, ${reviewLink('mix-studio', 'pt')}, ${reviewLink('locally-uncensored', 'pt')}, ${reviewLink('iv-studio', 'pt')}, ${reviewLink('guaardvark', 'pt')} e ${reviewLink('friedrichai', 'pt')}. Esta lista mostra qual escolher de acordo com a sua placa de vídeo, a VRAM dela e a forma de instalar e cita os limites de cada criador em vez de um mínimo próprio; para outros sistemas, veja a [lista para todos os sistemas](/pt/power-local-llm/best-local-video-generation-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps de Windows com análise para geração de vídeo, inclusive os que chamam modelos online.`,
-    metaDescription: `Oito apps locais de vídeo com IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio e mais, com os números de GPU e VRAM de cada criador.`,
-    twitterDescription: `Qual app escolher para gerar vídeo em um PC com Windows? Oito opções por placa de vídeo, VRAM e forma de instalar, com os limites dos próprios criadores e dados dos registros dos apps.`,
+    title: `Melhores apps locais de geração de vídeo com IA para Windows: 9 opções por GPU e VRAM`,
+    seoTitle: `Melhores apps de vídeo IA local para Windows: 9 opções`,
+    intro: `Nove apps cobrem as principais formas de gerar clipes de vídeo em um PC com Windows: ${reviewLink('ia-locale-facile-studio', 'pt')}, ${reviewLink('amuse', 'pt')}, ${reviewLink('comfyui', 'pt')}, ${reviewLink('ltx-desktop', 'pt')}, ${reviewLink('mix-studio', 'pt')}, ${reviewLink('locally-uncensored', 'pt')}, ${reviewLink('iv-studio', 'pt')}, ${reviewLink('guaardvark', 'pt')} e ${reviewLink('friedrichai', 'pt')}. Esta lista mostra qual escolher de acordo com a sua placa de vídeo, a VRAM dela e a forma de instalar e cita os limites de cada criador em vez de um mínimo próprio; para outros sistemas, veja a [lista para todos os sistemas](/pt/power-local-llm/best-local-video-generation-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps de Windows com análise para geração de vídeo, inclusive os que chamam modelos online.`,
+    metaDescription: `Nove apps locais de vídeo com IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio e mais, com os números de GPU e VRAM de cada criador.`,
+    twitterDescription: `Qual app escolher para gerar vídeo em um PC com Windows? Nove opções por placa de vídeo, VRAM e forma de instalar, com os limites dos próprios criadores e dados dos registros dos apps.`,
     audience: `Donos de PC com Windows que querem gerar clipes de vídeo curtos a partir de texto ou de imagens estáticas e precisam de um app que combine com a placa de vídeo, a VRAM e a forma de instalar`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2230,7 +2338,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: Estúdio de cinema de desktop sobre o seu próprio ComfyUI ou uma GPU na nuvem`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Estúdio completo no Windows 11 via WSL2 ou Docker Desktop`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: App da Steam com um complemento de vídeo experimental`, anchor: 'pick-friedrichai' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: Estúdio para Windows de imagens e vídeo sem nós`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pela GPU, pela VRAM, pela instalação e por onde roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de geração de vídeo para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2245,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de geração de vídeo escolhidos por placa de vídeo, VRAM e forma de instalar, com preço, plataformas e licença lidos do registro de cada app e os limites tirados das páginas dos próprios criadores.` },
+          { type: 'one-sentence', text: `Nove apps de geração de vídeo escolhidos por placa de vídeo, VRAM e forma de instalar, com preço, plataformas e licença lidos do registro de cada app e os limites tirados das páginas dos próprios criadores.` },
           { type: 'plain-terms', text: `Gerar vídeo localmente significa que um app no seu PC transforma um texto ou uma imagem estática em um clipe curto com um modelo de vídeo que você baixa uma vez. Os modelos de vídeo são carregados, quando possível, na memória própria da placa de vídeo (VRAM), então a VRAM decide em grande parte quais modelos um app oferece, e os criadores informam os próprios números. “Local” significa que o trabalho roda no seu próprio hardware; alguns apps também oferecem opções online, por isso confira a coluna “Execução”.` },
         ],
         items: [
@@ -2254,6 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Um instalador que configura o ComfyUI: ${reviewLink('locally-uncensored', 'pt')}. Um estúdio de cinema: ${reviewLink('iv-studio', 'pt')}.`,
           `Um estúdio que roda no Windows 11 via WSL2 ou Docker Desktop: ${reviewLink('guaardvark', 'pt')}. Um app da Steam com um complemento de vídeo: ${reviewLink('friedrichai', 'pt')}.`,
           `A PromptQuorum não executou nem mediu esses apps, então a lista não diz nada sobre a qualidade do vídeo nem sobre a velocidade.`,
+          `Windows sem ligar nós: ${reviewLink('ia-locale-facile-studio', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2267,6 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um estúdio de cinema dirigido a partir do seu próprio ComfyUI ou de uma GPU na nuvem:** ${reviewLink('iv-studio', 'pt')}, cujo README diz que MiniMax H3 e LTX 2.5 rodam de graça no seu PC e que os outros modelos de vídeo rodam online. Confira a licença H3 da MiniMax para o seu país antes de usar o H3.`,
           `**Um estúdio completo via WSL2:** ${reviewLink('guaardvark', 'pt')}, que segundo o guia de instalação roda no Windows 11 dentro do WSL2 ou via Docker Desktop. **Um app da Steam com um complemento de vídeo:** ${reviewLink('friedrichai', 'pt')}, cuja página na loja descreve a geração de vídeo como experimental e pesada para o hardware.`,
           `**Modelos de vídeo online dirigidos a partir de um PC:** ${reviewLink('arcreel', 'pt')} gerencia provedores de modelos online e ${reviewLink('cozyclay', 'pt')} monta cenas em 3D como referência para um modelo de vídeo, segundo os READMEs; nenhum dos dois é um gerador local e nenhum é uma opção recomendada. **Imagens estáticas, edição ou música:** a [lista de imagens](/pt/power-local-llm/best-local-image-generation-apps), a [lista de edição de vídeo para Windows](/pt/power-local-llm/best-local-ai-video-editing-apps-for-windows) e a [lista de música e áudio para Windows](/pt/power-local-llm/best-local-ai-music-audio-apps-for-windows).`,
+          `**PC com Windows e placa NVIDIA ou Intel Arc, sem ligar nós:** ${reviewLink('ia-locale-facile-studio', 'pt')}.`,
         ],
       },
       pick_amuse: {
@@ -2341,9 +2452,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descarte-o se você quer software de código aberto ou um app base gratuito: é um app pago da Steam com licença proprietária. A página da Steam diz que o app em si funciona com o Wi-Fi desligado, mas não diz se o complemento de vídeo também funciona, e marca como beta o suporte a GPUs AMD.`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: Estúdio para Windows de imagens e vídeo sem nós`,
+        content: [
+          `**IA Locale Facile Studio é um app para Windows que, segundo o [README](https://github.com/gm59110-blip/ia-locale-facile-studio), instala o motor ComfyUI e os modelos na própria pasta e não exige ligar nós.** Cobre imagens, vídeos curtos com Wan 2.2, áudio e chat, com uma edição gratuita e uma licença Premium de pagamento único.`,
+          `${factsLine('ia-locale-facile-studio', 'pt', LABELS.pt)}`,
+          `Dispense se você tem placa AMD, Mac ou Linux, ou se exige código aberto. O desenvolvedor indica no mínimo 6 GB de memória de vídeo, 16 GB de RAM e 40 GB de disco. O app é muito novo, feito por uma única pessoa, e a edição gratuita contata um servidor de licenças.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para comparar um app ou uma coluna para comparar um dado. Clique no nome para abrir a análise dele na PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2438,8 +2558,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps locais de geração de vídeo com IA para Windows: 8 opções por GPU e VRAM`,
-      description: `Oito apps locais de vídeo com IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio e mais, com os números de GPU e VRAM de cada criador.`,
+      headline: `Melhores apps locais de geração de vídeo com IA para Windows: 9 opções por GPU e VRAM`,
+      description: `Nove apps locais de vídeo com IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio e mais, com os números de GPU e VRAM de cada criador.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2459,7 +2579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de geração de vídeo com IA para Windows: 8 opções por GPU e VRAM`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de geração de vídeo com IA para Windows: 9 opções por GPU e VRAM`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -2471,11 +2591,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز: 8 خيارات بحسب وحدة الرسومات وذاكرة VRAM`,
-    seoTitle: `أفضل تطبيقات توليد الفيديو المحلي على ويندوز: 8 خيارات`,
-    intro: `تغطي ثمانية تطبيقات الطرق الرئيسية لتوليد مقاطع الفيديو على حاسوب ويندوز: ${reviewLink('amuse', 'ar')} و${reviewLink('comfyui', 'ar')} و${reviewLink('ltx-desktop', 'ar')} و${reviewLink('mix-studio', 'ar')} و${reviewLink('locally-uncensored', 'ar')} و${reviewLink('iv-studio', 'ar')} و${reviewLink('guaardvark', 'ar')} و${reviewLink('friedrichai', 'ar')}. تبيّن لك هذه القائمة أيّها تختار بحسب بطاقة الرسومات لديك وذاكرة VRAM فيها وطريقة التثبيت، وتنقل حدود كل مطوّر بدلًا من وضع حدّ أدنى خاص بنا؛ وللأنظمة الأخرى راجع [القائمة العامة لكل الأنظمة](/ar/power-local-llm/best-local-video-generation-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويجمع الجدول الأخير تطبيقات ويندوز الـ ${N} التي لها مراجعة لتوليد الفيديو، بما فيها التي تستدعي نماذج عبر الإنترنت.`,
-    metaDescription: `ثمانية تطبيقات محلية لتوليد الفيديو على ويندوز: Amuse وComfyUI وLTX Desktop وMix Studio، مع أرقام وحدة الرسومات وذاكرة VRAM كما يذكرها مطوّروها.`,
-    twitterDescription: `أي تطبيق تختار لتوليد الفيديو على حاسوب ويندوز؟ ثمانية خيارات بحسب بطاقة الرسومات وذاكرة VRAM وطريقة التثبيت، مع الحدود التي يذكرها المطوّرون وبيانات سجلات التطبيقات.`,
+    title: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز: 9 خيارات بحسب وحدة الرسومات وذاكرة VRAM`,
+    seoTitle: `أفضل تطبيقات توليد الفيديو المحلي على ويندوز: 9 خيارات`,
+    intro: `تغطي 9 تطبيقات الطرق الرئيسية لتوليد مقاطع الفيديو على حاسوب ويندوز: ${reviewLink('ia-locale-facile-studio', 'ar')} و${reviewLink('amuse', 'ar')} و${reviewLink('comfyui', 'ar')} و${reviewLink('ltx-desktop', 'ar')} و${reviewLink('mix-studio', 'ar')} و${reviewLink('locally-uncensored', 'ar')} و${reviewLink('iv-studio', 'ar')} و${reviewLink('guaardvark', 'ar')} و${reviewLink('friedrichai', 'ar')}. تبيّن لك هذه القائمة أيّها تختار بحسب بطاقة الرسومات لديك وذاكرة VRAM فيها وطريقة التثبيت، وتنقل حدود كل مطوّر بدلًا من وضع حدّ أدنى خاص بنا؛ وللأنظمة الأخرى راجع [القائمة العامة لكل الأنظمة](/ar/power-local-llm/best-local-video-generation-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويجمع الجدول الأخير تطبيقات ويندوز الـ ${N} التي لها مراجعة لتوليد الفيديو، بما فيها التي تستدعي نماذج عبر الإنترنت.`,
+    metaDescription: `9 تطبيقات محلية لتوليد الفيديو على ويندوز: Amuse وComfyUI وLTX Desktop وMix Studio، مع أرقام وحدة الرسومات وذاكرة VRAM كما يذكرها مطوّروها.`,
+    twitterDescription: `أي تطبيق تختار لتوليد الفيديو على حاسوب ويندوز؟ 9 خيارات بحسب بطاقة الرسومات وذاكرة VRAM وطريقة التثبيت، مع الحدود التي يذكرها المطوّرون وبيانات سجلات التطبيقات.`,
     audience: `مستخدمو حواسيب ويندوز الذين يريدون توليد مقاطع فيديو قصيرة من نص أو من صور ثابتة ويحتاجون إلى تطبيق يناسب بطاقة الرسومات لديهم وذاكرة VRAM فيها وطريقة التثبيت`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2517,7 +2637,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: استوديو أفلام لسطح المكتب فوق ComfyUI الخاص بك أو وحدة معالجة رسومية سحابية`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: استوديو شامل على ويندوز 11 عبر WSL2 أو Docker Desktop`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: تطبيق على Steam مع إضافة فيديو تجريبية`, anchor: 'pick-friedrichai' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: استوديو Windows للصور والفيديو دون عُقد`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `مقارنة الخيارات 9`, anchor: 'picks-table' },
       { label: `اختر بحسب بطاقة الرسومات وVRAM وطريقة التثبيت ومكان التشغيل`, anchor: 'how-to-choose' },
       { label: `تطبيقات توليد الفيديو الـ ${N} لنظام ويندوز في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2532,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات لتوليد الفيديو اختيرت بحسب بطاقة الرسومات وذاكرة VRAM وطريقة التثبيت، مع قراءة السعر والمنصات والترخيص من سجل كل تطبيق وأخذ الحدود من صفحات المطوّرين أنفسهم.` },
+          { type: 'one-sentence', text: `9 تطبيقات لتوليد الفيديو اختيرت بحسب بطاقة الرسومات وذاكرة VRAM وطريقة التثبيت، مع قراءة السعر والمنصات والترخيص من سجل كل تطبيق وأخذ الحدود من صفحات المطوّرين أنفسهم.` },
           { type: 'plain-terms', text: `توليد الفيديو محليًا يعني أن تطبيقًا على حاسوبك يحوّل نصًا أو صورة ثابتة إلى مقطع قصير بنموذج فيديو تنزّله مرة واحدة. تُحمَّل نماذج الفيديو حيثما أمكن في ذاكرة بطاقة الرسومات نفسها (VRAM)، لذلك تحدد هذه الذاكرة إلى حد كبير النماذج التي يقدمها التطبيق، ويذكر المطوّرون أرقامهم الخاصة. تعني كلمة «محلي» أن العمل يجري على عتادك أنت؛ وبعض التطبيقات يقدّم خيارات عبر الإنترنت أيضًا، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2541,6 +2662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `مثبّت يعدّ ComfyUI: ${reviewLink('locally-uncensored', 'ar')}. استوديو أفلام: ${reviewLink('iv-studio', 'ar')}.`,
           `استوديو يعمل على ويندوز 11 عبر WSL2 أو Docker Desktop: ${reviewLink('guaardvark', 'ar')}. تطبيق على Steam مع إضافة فيديو: ${reviewLink('friedrichai', 'ar')}.`,
           `لم تشغّل PromptQuorum هذه التطبيقات ولم تقِس أداءها، لذا لا تقول القائمة شيئًا عن جودة الفيديو أو سرعته.`,
+          `على Windows دون ربط عُقد: ${reviewLink('ia-locale-facile-studio', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2554,6 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**استوديو أفلام يُدار عبر ComfyUI الخاص بك أو وحدة معالجة رسومية سحابية:** ${reviewLink('iv-studio', 'ar')}، ويقول ملف README الخاص به إن MiniMax H3 وLTX 2.5 يعملان مجانًا على حاسوبك وإن نماذج الفيديو الأخرى تعمل عبر الإنترنت. راجع ترخيص H3 من MiniMax لبلدك قبل استخدام H3.`,
           `**استوديو شامل عبر WSL2:** ${reviewLink('guaardvark', 'ar')}، ويذكر دليل تثبيته أنه يعمل على ويندوز 11 داخل WSL2 أو عبر Docker Desktop. **تطبيق على Steam مع إضافة فيديو:** ${reviewLink('friedrichai', 'ar')}، وتصف صفحته في المتجر توليد الفيديو بأنه تجريبي ومرهق للعتاد.`,
           `**نماذج فيديو عبر الإنترنت تُدار من حاسوب:** يدير ${reviewLink('arcreel', 'ar')} مزوّدي نماذج عبر الإنترنت ويُعدّ ${reviewLink('cozyclay', 'ar')} مشاهد ثلاثية الأبعاد مرجعًا لنموذج فيديو، بحسب ملفات README الخاصة بهما؛ وليس أيٌّ منهما مولّدًا محليًا وليس أيٌّ منهما خيارًا موصى به. **صور ثابتة أو تحرير مقاطع أو موسيقى:** [قائمة الصور](/ar/power-local-llm/best-local-image-generation-apps) و[قائمة تحرير الفيديو لنظام ويندوز](/ar/power-local-llm/best-local-ai-video-editing-apps-for-windows) و[قائمة الموسيقى والصوت لنظام ويندوز](/ar/power-local-llm/best-local-ai-music-audio-apps-for-windows).`,
+          `**حاسوب Windows ببطاقة NVIDIA أو Intel Arc دون ربط عُقد:** ${reviewLink('ia-locale-facile-studio', 'ar')}.`,
         ],
       },
       pick_amuse: {
@@ -2628,9 +2751,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا كنت تريد برنامجًا مفتوح المصدر أو تطبيقًا أساسيًا مجانيًا: فهو تطبيق مدفوع على Steam بترخيص مملوك. تقول صفحة Steam إن التطبيق نفسه يعمل مع إيقاف Wi-Fi لكنها لا تقول هل تعمل إضافة الفيديو كذلك، وتصف دعم بطاقات AMD بأنه تجريبي (بيتا).`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: استوديو Windows للصور والفيديو دون عُقد`,
+        content: [
+          `**IA Locale Facile Studio تطبيق Windows يثبّت محرك ComfyUI والنماذج داخل مجلده ولا يتطلب ربط عُقد، بحسب [README](https://github.com/gm59110-blip/ia-locale-facile-studio).** يغطي الصور ومقاطع Wan 2.2 القصيرة والصوت والمحادثة، بإصدار مجاني وترخيص Premium يُدفع مرة واحدة.`,
+          `${factsLine('ia-locale-facile-studio', 'ar', LABELS.ar)}`,
+          `تجاوزه إن كانت بطاقتك من AMD أو كنت على Mac أو Linux، أو إن اشترطت المصدر المفتوح. يذكر المطوّر 6 GB من ذاكرة الفيديو و16 GB من الذاكرة و40 GB على القرص حدًا أدنى. التطبيق حديث جدًا ويطوّره شخص واحد، والإصدار المجاني يتصل بخادم تراخيص.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات 9`,
         content: `اقرأ صفًا لمقارنة تطبيق واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. كل البيانات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2725,8 +2857,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز: 8 خيارات بحسب وحدة الرسومات وذاكرة VRAM`,
-      description: `ثمانية تطبيقات محلية لتوليد الفيديو على ويندوز: Amuse وComfyUI وLTX Desktop وMix Studio، مع أرقام وحدة الرسومات وذاكرة VRAM كما يذكرها مطوّروها.`,
+      headline: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز: 9 خيارات بحسب وحدة الرسومات وذاكرة VRAM`,
+      description: `9 تطبيقات محلية لتوليد الفيديو على ويندوز: Amuse وComfyUI وLTX Desktop وMix Studio، مع أرقام وحدة الرسومات وذاكرة VRAM كما يذكرها مطوّروها.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2746,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز: 8 خيارات بحسب وحدة الرسومات وذاكرة VRAM`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي على ويندوز: 9 خيارات بحسب وحدة الرسومات وذاكرة VRAM`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },
@@ -2758,11 +2890,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Windows용 로컬 AI 영상 생성 앱 추천 8선: GPU와 VRAM 기준`,
-    seoTitle: `Windows용 로컬 AI 영상 생성 앱 8선: GPU·VRAM 기준`,
-    intro: `Windows PC에서 영상 클립을 만드는 주요 방법은 8개 앱으로 정리됩니다. ${reviewLink('amuse', 'ko')}, ${reviewLink('comfyui', 'ko')}, ${reviewLink('ltx-desktop', 'ko')}, ${reviewLink('mix-studio', 'ko')}, ${reviewLink('locally-uncensored', 'ko')}, ${reviewLink('iv-studio', 'ko')}, ${reviewLink('guaardvark', 'ko')}, ${reviewLink('friedrichai', 'ko')}입니다. 이 목록은 그래픽카드, 그 VRAM, 설치 방식에 맞는 앱을 안내하며, 자체 최소 사양 대신 각 개발사가 밝힌 조건을 그대로 인용합니다. 다른 운영체제는 [전체 운영체제용 목록](/ko/power-local-llm/best-local-video-generation-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 디렉터리의 각 앱 기록에서 가져왔으며, 마지막 표에는 온라인 모델을 호출하는 앱을 포함해 리뷰가 있는 영상 생성용 Windows 앱 ${N}개가 정리되어 있습니다.`,
-    metaDescription: `Windows PC에서 쓸 로컬 AI 영상 생성 앱 8개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.`,
-    twitterDescription: `Windows PC에서 영상을 만들려면 어떤 앱을 골라야 할까요? 그래픽카드, VRAM, 설치 방식에 따라 고른 8개 앱과 개발사가 밝힌 조건, 앱 기록의 정보를 정리했습니다.`,
+    title: `Windows용 로컬 AI 영상 생성 앱 추천 9선: GPU와 VRAM 기준`,
+    seoTitle: `Windows용 로컬 AI 영상 생성 앱 9선: GPU·VRAM 기준`,
+    intro: `Windows PC에서 영상 클립을 만드는 주요 방법은 9개 앱으로 정리됩니다. ${reviewLink('ia-locale-facile-studio', 'ko')}, ${reviewLink('amuse', 'ko')}, ${reviewLink('comfyui', 'ko')}, ${reviewLink('ltx-desktop', 'ko')}, ${reviewLink('mix-studio', 'ko')}, ${reviewLink('locally-uncensored', 'ko')}, ${reviewLink('iv-studio', 'ko')}, ${reviewLink('guaardvark', 'ko')}, ${reviewLink('friedrichai', 'ko')}입니다. 이 목록은 그래픽카드, 그 VRAM, 설치 방식에 맞는 앱을 안내하며, 자체 최소 사양 대신 각 개발사가 밝힌 조건을 그대로 인용합니다. 다른 운영체제는 [전체 운영체제용 목록](/ko/power-local-llm/best-local-video-generation-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 디렉터리의 각 앱 기록에서 가져왔으며, 마지막 표에는 온라인 모델을 호출하는 앱을 포함해 리뷰가 있는 영상 생성용 Windows 앱 ${N}개가 정리되어 있습니다.`,
+    metaDescription: `Windows PC에서 쓸 로컬 AI 영상 생성 앱 9개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.`,
+    twitterDescription: `Windows PC에서 영상을 만들려면 어떤 앱을 골라야 할까요? 그래픽카드, VRAM, 설치 방식에 따라 고른 9개 앱과 개발사가 밝힌 조건, 앱 기록의 정보를 정리했습니다.`,
     audience: `텍스트나 정지 이미지에서 짧은 영상 클립을 만들고 싶고, 자신의 그래픽카드, VRAM, 설치 방식에 맞는 앱이 필요한 Windows PC 사용자`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2804,7 +2936,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('iv-studio').name}: 내 ComfyUI나 클라우드 GPU 위에서 쓰는 데스크톱 영화 제작 스튜디오`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('guaardvark').name}: Windows 11에서 WSL2나 Docker Desktop으로 실행하는 풀 스튜디오`, anchor: 'pick-guaardvark' },
       { label: `${toolOf('friedrichai').name}: 실험적인 영상 애드온이 있는 Steam 앱`, anchor: 'pick-friedrichai' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('ia-locale-facile-studio').name}: 노드 없이 이미지와 영상을 만드는 Windows 스튜디오`, anchor: 'pick-ia-locale-facile-studio' },
+      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
       { label: `GPU, VRAM, 설치 방식, 실행 위치로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 영상 생성 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2819,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `그래픽카드, VRAM, 설치 방식에 따라 고른 영상 생성 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 기록에서, 조건은 개발사의 자체 페이지에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `그래픽카드, VRAM, 설치 방식에 따라 고른 영상 생성 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 기록에서, 조건은 개발사의 자체 페이지에서 가져왔습니다.` },
           { type: 'plain-terms', text: `로컬 영상 생성이란 PC의 앱이 한 번 내려받은 영상 모델로 텍스트나 정지 이미지를 짧은 클립으로 바꾸는 것을 뜻합니다. 영상 모델은 가능하면 그래픽카드 자체의 메모리(VRAM)에 올라가므로 VRAM이 앱이 제공하는 모델을 크게 좌우하며, 개발사가 각자의 수치를 밝힙니다. “로컬”은 작업이 내 하드웨어에서 실행된다는 뜻이며, 일부 앱은 온라인 옵션도 제공하므로 “실행 방식” 열을 확인하십시오.` },
         ],
         items: [
@@ -2828,6 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ComfyUI를 대신 설정해 주는 설치 프로그램: ${reviewLink('locally-uncensored', 'ko')}. 영화 제작 스튜디오: ${reviewLink('iv-studio', 'ko')}.`,
           `Windows 11에서 WSL2나 Docker Desktop으로 실행되는 스튜디오: ${reviewLink('guaardvark', 'ko')}. 영상 애드온이 있는 Steam 앱: ${reviewLink('friedrichai', 'ko')}.`,
           `PromptQuorum은 이 앱들을 실행하거나 성능을 측정하지 않았으므로, 이 목록은 영상 품질이나 속도에 대해 아무것도 말하지 않습니다.`,
+          `Windows에서 노드 연결 없이: ${reviewLink('ia-locale-facile-studio', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2841,6 +2975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**내 ComfyUI나 클라우드 GPU로 지휘하는 영화 제작 스튜디오:** ${reviewLink('iv-studio', 'ko')}. README는 MiniMax H3와 LTX 2.5는 내 PC에서 무료로 실행되고 다른 영상 모델은 온라인에서 실행된다고 밝힙니다. H3를 사용하기 전에 MiniMax의 H3 라이선스가 거주 국가에서 허용되는지 확인하십시오.`,
           `**WSL2로 쓰는 풀 스튜디오:** ${reviewLink('guaardvark', 'ko')}. 설치 가이드에 따르면 Windows 11의 WSL2 안이나 Docker Desktop으로 실행됩니다. **영상 애드온이 있는 Steam 앱:** ${reviewLink('friedrichai', 'ko')}. 스토어 페이지는 영상 생성을 실험적이며 하드웨어 부담이 크다고 설명합니다.`,
           `**PC에서 지휘하는 온라인 영상 모델:** README에 따르면 ${reviewLink('arcreel', 'ko')}은 온라인 모델 제공업체를 관리하고 ${reviewLink('cozyclay', 'ko')}는 영상 모델의 참고용으로 3D 장면을 구성합니다. 둘 다 로컬 생성기가 아니며 추천 앱도 아닙니다. **정지 이미지, 클립 편집, 음악이 필요하다면:** [이미지 목록](/ko/power-local-llm/best-local-image-generation-apps), [Windows용 영상 편집 목록](/ko/power-local-llm/best-local-ai-video-editing-apps-for-windows), [Windows용 음악·오디오 목록](/ko/power-local-llm/best-local-ai-music-audio-apps-for-windows)을 보십시오.`,
+          `**NVIDIA나 Intel Arc 카드가 있고 노드를 연결하고 싶지 않은 Windows PC:** ${reviewLink('ia-locale-facile-studio', 'ko')}.`,
         ],
       },
       pick_amuse: {
@@ -2915,9 +3050,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `오픈소스 소프트웨어나 무료 기본 앱을 원한다면 제외하십시오. 독점 라이선스의 유료 Steam 앱입니다. Steam 페이지는 앱 자체는 Wi-Fi를 끈 채로 작동한다고 밝히지만 영상 애드온도 그런지는 밝히지 않으며, AMD GPU 지원을 베타로 표시합니다.`,
         ],
       },
+      pick_ia_locale_facile_studio: {
+        id: 'pick-ia-locale-facile-studio',
+        title: `${toolOf('ia-locale-facile-studio').name}: 노드 없이 이미지와 영상을 만드는 Windows 스튜디오`,
+        content: [
+          `**IA Locale Facile Studio는 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)에 따르면 ComfyUI 엔진과 모델을 자체 폴더에 설치하며 노드를 연결할 필요가 없는 Windows 앱입니다.** 이미지, Wan 2.2 짧은 영상, 오디오, 채팅을 지원하고 무료판과 일회성 Premium 라이선스가 있습니다.`,
+          `${factsLine('ia-locale-facile-studio', 'ko', LABELS.ko)}`,
+          `AMD 그래픽카드, Mac, Linux를 쓰거나 오픈소스가 필수라면 적합하지 않습니다. 개발사는 최소 VRAM 6 GB, RAM 16 GB, 디스크 40 GB를 제시합니다. 매우 새로운 앱으로 한 사람이 만들며, 무료판은 라이선스 서버에 접속합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 9개 비교`,
         content: `한 앱을 비교하려면 행을, 한 항목을 비교하려면 열을 읽으십시오. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3012,8 +3156,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 AI 영상 생성 앱 추천 8선: GPU와 VRAM 기준`,
-      description: `Windows PC에서 쓸 로컬 AI 영상 생성 앱 8개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.`,
+      headline: `Windows용 로컬 AI 영상 생성 앱 추천 9선: GPU와 VRAM 기준`,
+      description: `Windows PC에서 쓸 로컬 AI 영상 생성 앱 9개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-video-generation-apps-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3033,7 +3177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 영상 생성 앱 추천 8선: GPU와 VRAM 기준`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-video-generation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 영상 생성 앱 추천 9선: GPU와 VRAM 기준`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-video-generation-apps-for-windows' },
       ],
     },
   },

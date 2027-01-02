@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores agentes de IA local de código aberto: 8 opções e o que cada licença significa',
-  seoTitle: 'Melhores agentes de IA local open source: 8 por licença',
-  metaDescription: 'Oito agentes de IA local de código aberto comparados por licença: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent. Licença, preço e instalação.',
-  twitterDescription: 'Qual agente de IA local de código aberto escolher? Oito agentes comparados por licença, preço, instalação e as permissões e o sandbox que os criadores documentam.',
-  intro: 'Oito apps mostram o que o código aberto significa para um agente de IA local que executa uma tarefa no seu computador: {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} e {app:agenvoy}. Cada opção indica a licença lida no repositório e o que ela permite e o que não permite; para todos os dispositivos e licenças, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). O preço, as plataformas, a licença e a última atualização vêm do registro de cada app, e a tabela final lista os {N} apps de agentes de código aberto com a etiqueta de agentes autônomos.',
+  title: 'Melhores agentes de IA local de código aberto: 9 opções e o que cada licença significa',
+  seoTitle: 'Melhores agentes de IA local open source: 9 por licença',
+  metaDescription: 'Nove agentes de IA local de código aberto comparados por licença: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent. Licença, preço e instalação.',
+  twitterDescription: 'Qual agente de IA local de código aberto escolher? Nove agentes comparados por licença, preço, instalação e as permissões e o sandbox que os criadores documentam.',
+  intro: 'Nove apps mostram o que o código aberto significa para um agente de IA local que executa uma tarefa no seu computador: {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} e {app:agenvoy}. Cada opção indica a licença lida no repositório e o que ela permite e o que não permite; para todos os dispositivos e licenças, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). O preço, as plataformas, a licença e a última atualização vêm do registro de cada app, e a tabela final lista os {N} apps de agentes de código aberto com a etiqueta de agentes autônomos.',
   audience: 'Pessoas que procuram um agente de IA local cujo código-fonte possam ler e querem saber o que cada licença permite e quais partes ficam sob outras condições',
   readTime: '9 min de leitura',
   primaryTerm: 'agentes de IA local de código aberto',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito agentes de IA local de código aberto escolhidos por família de licença, governança e possibilidade de verificar uma versão, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Nove agentes de IA local de código aberto escolhidos por família de licença, governança e possibilidade de verificar uma versão, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um agente de IA local recebe um objetivo, planeja os passos, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. Código aberto significa que o código é publicado sob uma licença que você pode ler, e a licença decide o que você pode fazer com ele. Ela não diz se o agente é seguro nem se envia dados para algum lugar; confira por isso a coluna “Execução” e as notas de cada app.',
     items: [
       'Apache-2.0 em incubação numa fundação: {app:apache-maka}. MIT com três modos de permissão: {app:mercury-agent}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Apache-2.0 com edição Enterprise paga: {app:abu}. Agente de desktop GPL-3.0 em beta inicial: {app:openhuman}.',
       'AGPL-3.0 com caminho por permissão escrita: {app:lexora}. AGPL-3.0 ou licença comercial num único binário Go: {app:agenvoy}.',
       'Código aberto não significa auditado nem privado: leia a licença, as configurações de permissão e as notas sobre dados antes de conectar arquivos ou contas reais.',
+      'Criar seus próprios agentes com o modelo que você escolher: {app:penguinharness}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Condições de copyleft:** {app:openhuman} é GPL-3.0, e {app:lexora} e {app:agenvoy} são AGPL-3.0; os README deles dizem que uma versão modificada acessada pelos usuários por uma rede deve oferecer a eles o código-fonte.',
       '**Um caminho para outras condições:** {app:lexora} diz que um derivado fechado precisa de permissão prévia por escrito, e {app:agenvoy} diz que há uma licença comercial para um uso que não consegue cumprir a AGPL.',
       '**Versões verificáveis:** {app:atomic-agent} documenta somas de verificação assinadas e atestados de build, e {app:apache-maka} diz que suas versões oficiais são arquivos-fonte assinados. **Uma edição paga ao lado do código aberto:** {app:abu}.',
+      '**Agentes próprios com controle de navegador e desktop:** {app:penguinharness}.',
       '**Outra tarefa ou outro dispositivo:** as listas para [Mac](/power-local-llm/best-local-ai-agents-for-mac) e [Windows](/power-local-llm/best-local-ai-agents-for-windows), os [agentes de controle do computador](/power-local-llm/best-local-computer-use-agents), os [agentes de código no terminal](/power-local-llm/best-local-terminal-coding-agents) e os [assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O Agenvoy é um agente num único binário Go com interface de terminal, painel web, agendamentos, memória e servidor e cliente MCP.** O [README](https://github.com/pardnchiu/Agenvoy) diz que ele tem licença dupla AGPL-3.0 ou licença comercial, executa os comandos num sandbox do sistema com a rede desligada até você aprová-la para a chamada, e funciona com Ollama ou LM Studio.',
       skip: 'Deixe de lado se você quer um app nativo para Windows: o README cita macOS e Linux e diz para rodá-lo dentro do WSL no Windows. Ele é AGPL-3.0, então um derivado ou um serviço de rede construído sobre ele deve ser publicado sob a mesma licença, a menos que você adquira a licença comercial, como o README descreve.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Bancada aberta de agentes para modelos próprios ou na nuvem',
+      bestFor: 'Criar e rodar seus agentes',
+      why: '**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.',
+      skip: 'Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Ao clicar no nome, abre-se a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
       { q: 'Quais desses agentes têm licença permissiva e quais copyleft?', a: 'Os arquivos LICENSE dos repositórios indicam MIT para Mercury Agent, Agent Zero e Atomic Agent, Apache-2.0 para Apache Maka e Abu, GPL-3.0 para OpenHuman e AGPL-3.0 para Lexora e Agenvoy. MIT e Apache-2.0 são permissivas, GPL-3.0 e AGPL-3.0 são licenças copyleft, e o texto da licença decide o que você pode fazer.' },
       { q: 'Posso usar esses agentes de código aberto comercialmente?', a: 'Os README diferem. O do Abu diz que a Apache 2.0 cobre o uso comercial mantidos os avisos de direitos autorais e que a edição Enterprise exige uma licença, o do Lexora que o uso comercial não precisa de licença separada se você cumprir a AGPL, e o do Agenvoy que há uma licença comercial para um uso que não consegue cumprir a AGPL. Nos demais, leia o arquivo LICENSE; a PromptQuorum não é um escritório de advocacia e isto não é aconselhamento jurídico.' },
       { q: 'Quais desses agentes de código aberto executam o modelo no meu computador?', a: 'Vários podem. Segundo os criadores, o Atomic Agent executa modelos pelo llama.cpp, Apache Maka, Mercury Agent e Agenvoy citam Ollama e LM Studio, o OpenHuman cita Ollama, LM Studio e MLX, o Agent Zero oferece uma opção de modelo local e o Lexora oferece um plugin de modelos locais. A coluna “Execução” mostra Local ou Híbrido, e um agente híbrido também pode usar modelos hospedados.' },
-      { q: 'Código aberto é o mesmo que grátis?', a: 'Não, uma licença diz o que você pode fazer com o código e o preço é outra coisa. Os registros classificam sete dessas opções como gratuitas e o Abu como freemium, cujo README diz que uma edição Enterprise exige uma licença, e o README do Lexora diz que créditos de modelo não estão incluídos e que os provedores cobram à parte.' },
+      { q: 'Código aberto é o mesmo que grátis?', a: 'Não, uma licença diz o que você pode fazer com o código e o preço é outra coisa. Os registros classificam oito dessas opções como gratuitas e o Abu como freemium, cujo README diz que uma edição Enterprise exige uma licença, e o README do Lexora diz que créditos de modelo não estão incluídos e que os provedores cobram à parte.' },
       { q: 'Quais desses agentes têm downloads verificáveis?', a: 'O README do Atomic Agent documenta um arquivo de somas de verificação assinado, um atestado de build do GitHub para cada arquivo, um binário do macOS notarizado e binários do Windows assinados com Authenticode. O README do Apache Maka diz que suas versões oficiais são arquivos-fonte assinados e seus instaladores builds de conveniência, e os demais README lidos para esta lista não descrevem uma etapa de verificação.' },
       { q: 'Onde estão os agentes para Mac ou Windows, ou os que escrevem código ou navegam na web?', a: 'Eles têm listas próprias: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [agentes de código no terminal](/power-local-llm/best-local-terminal-coding-agents), [agentes de controle do computador](/power-local-llm/best-local-computer-use-agents) e [assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'A PromptQuorum ganha dinheiro com esses links?', a: 'No momento da redação, a PromptQuorum não tem nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.' },

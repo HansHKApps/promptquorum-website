@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 오프라인 음성 텍스트 변환 프로그램 추천: 파일·실시간 자막 10선',
-  seoTitle: 'Windows 오프라인 음성 텍스트 변환 앱 추천 10선',
-  metaDescription: 'Windows PC에서 오프라인으로 쓰는 음성 텍스트 변환 앱 10개를 소개합니다. Vibe, Buzz, Subtitle Edit 등을 설치 방식, GPU, 실시간 자막 기준으로 비교합니다.',
-  twitterDescription: 'Windows에 어떤 음성 텍스트 변환 앱을 설치해야 할까요? 파일, 자막, 실시간 자막용 10개를 소개하며 가격과 라이선스는 앱 기록을 따릅니다.',
-  intro: 'Windows PC에서 오디오를 텍스트로 바꾸는 방법은 대부분 다음 10개 앱으로 다룰 수 있습니다. {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp}, {app:faster-whisper}입니다. 이 목록은 파일, 자막 파일, 실시간 자막, 직접 만든 스크립트 가운데 무엇에 어느 앱을 설치해야 하는지와, 각 제작사가 설치 방식과 그래픽카드에 대해 밝힌 내용을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Windows를 명시한 음성 텍스트 변환 태그 앱 {N}개를 모두 실었습니다.',
+  title: 'Windows 오프라인 음성 텍스트 변환 프로그램 추천: 파일·실시간 자막 14선',
+  seoTitle: 'Windows 오프라인 음성 텍스트 변환 앱 추천 14선',
+  metaDescription: 'Windows PC에서 오프라인으로 쓰는 음성 텍스트 변환 앱 14개를 소개합니다. Vibe, Buzz, Subtitle Edit 등을 설치 방식, GPU, 실시간 자막 기준으로 비교합니다.',
+  twitterDescription: 'Windows에 어떤 음성 텍스트 변환 앱을 설치해야 할까요? 파일, 자막, 실시간 자막용 14개를 소개하며 가격과 라이선스는 앱 기록을 따릅니다.',
+  intro: 'Windows PC에서 오디오를 텍스트로 바꾸는 방법은 대부분 다음 14개 앱으로 다룰 수 있습니다. {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp}, {app:faster-whisper}입니다. 이 목록은 파일, 자막 파일, 실시간 자막, 직접 만든 스크립트 가운데 무엇에 어느 앱을 설치해야 하는지와, 각 제작사가 설치 방식과 그래픽카드에 대해 밝힌 내용을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Windows를 명시한 음성 텍스트 변환 태그 앱 {N}개를 모두 실었습니다.',
   audience: '오디오를 전사 서비스에 올리지 않고 녹음, 영상, 실시간 오디오를 텍스트로 바꾸고 싶은 Windows PC 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Windows 오프라인 음성 텍스트 변환',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '설치 방식, 제작사가 밝힌 그래픽카드, 출력 형식을 기준으로 Windows PC용으로 고른 음성 텍스트 변환 앱 10개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '설치 방식, 제작사가 밝힌 그래픽카드, 출력 형식을 기준으로 Windows PC용으로 고른 음성 텍스트 변환 앱 14개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '음성 텍스트 변환은 말을 글로 바꾸는 기술입니다. "로컬"은 앱이 오디오를 웹 서비스로 보내지 않고 내 PC에서 처리한다는 뜻입니다. 온라인 엔진을 함께 제공하는 앱도 있으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Windows 설치 프로그램이 있는 무료 범용 앱: {app:vibe-transcribe}.',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       '녹음 폴더를 SRT 파일까지, 하루 3개 무료: {app:transcribeit}.',
       '음성 입력(말로 타이핑)과 회의 노트는 다른 용도이며 각각 별도의 목록이 있습니다.',
       '화자 구분 파일 전사와 실시간 자막: {app:huiyi}.',
+      'Windows에서 음성 명령과 함께 쓰는 파일 전사: {app:braina}.',
+      '설치 프로그램 없이 Windows에서 녹음 전사: {app:fully-local-transcribe}.',
+      '음성과 대조하는 일본어 회의록: {app:kea-voice}(Mac, Windows).',
+      '용어 목록을 쓰는 무료 오픈소스 전사: {app:local-transcriber}.',
     ],
   },
   which: {
@@ -47,6 +51,10 @@ export const copy: ListCopy = {
       '**인터뷰나 강의 녹음 폴더를 화면에서 텍스트와 SRT 파일로 만들기:** {app:transcribeit}, 하루 3개 파일 무료.',
       '**ARM 기반 Windows PC:** 먼저 다운로드 목록을 읽어 보십시오. Subtitle Edit은 ARM64 zip을 제공하고, Vibe, OpenASR, AudioScript, Whispy는 x64를 명시합니다.',
       '**화자 이름이 붙는 녹음 전사(창 방식):** {app:huiyi}.',
+      '**음성으로도 제어하는 Windows PC의 오디오 파일:** {app:braina}.',
+      '**소프트웨어를 설치할 수 없는 Windows PC:** {app:fully-local-transcribe}의 압축을 풀어 폴더에서 실행합니다.',
+      '**일본어 회의록이 필요한 회의:** {app:kea-voice}. 개인 사용은 회의당 45분까지 무료입니다.',
+      '**이름과 전문 용어가 많은 녹음을 무료로:** {app:local-transcriber}.',
     ],
   },
   picks: [
@@ -120,9 +128,37 @@ export const copy: ListCopy = {
       why: '**HuiYi는 Apache-2.0 라이선스의 무료 앱으로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 음성·영상 파일을 가져와 SenseVoice나 Whisper로 기기에서 받아 적고 회의 실시간 자막도 제공합니다.** 화자를 구분하고 텍스트, Word, Markdown, SRT·VTT 자막으로 내보냅니다. README는 Windows 10·11, 설치 파일, 인식용 프로세서 스레드 1~8개를 명시하며 그래픽 카드는 언급하지 않습니다.',
       skip: '설정이 적은 단순 전사만 필요하면 Vibe가 더 간단합니다. 개발사에 따르면 Mac 빌드는 공증되지 않았으며, Soniox나 클라우드 엔진을 선택하면 음성이 해당 서비스로 전송됩니다.',
     },
+    {
+      slug: 'braina',
+      role: 'Windows 음성 비서에 포함된 파일 전사',
+      bestFor: '오디오 파일과 음성 제어',
+      why: '**Braina는 [공식 사이트](https://www.brainasoft.com/braina/)에 따르면 오디오·비디오 파일을 전사하고 음성 명령과 받아쓰기도 지원하는 비공개 소스 프로그램입니다.** 개발사는 오디오 파일 전사가 오프라인으로 작동하며 CPU나 그래픽카드에서 실행된다고 설명합니다.',
+      skip: '오픈소스나 무료 비디오 전사가 필요하다면 적합하지 않습니다. 개발사에 따르면 비디오 파일은 유료 Pro 요금제가 필요합니다. 약관상 상업용 라이선스가 없으면 비상업적 용도로만 쓸 수 있습니다. Mac 버전에 어떤 기능이 포함되는지는 PromptQuorum이 확인하지 못했습니다.',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: '압축을 풀고 바로 쓰는 Windows 파일 전사',
+      bestFor: '설치 없는 Windows 파일 전사',
+      why: '**Fully Local Transcribe는 [공식 사이트](https://fullylocaltranscribe.com)에 따르면 녹음하거나 파일을 열어 PC에서 전사하는 Windows 앱입니다.** 개발사는 압축을 풀어 실행하는 ZIP, 화자 분리를 갖춘 Whisper large-v3-turbo, 10개 언어, TXT·Word·SRT·VTT 등의 내보내기를 설명하며, 요약은 로컬 Gemma 모델이 작성합니다.',
+      skip: 'Mac이나 Linux를 쓰거나 녹음 중 언어가 바뀐다면 적합하지 않습니다. 파일당 한 언어만 감지합니다. 먼저 라이선스 조건을 읽으십시오. 일본어 페이지와 영어 페이지가 다르며, 일본어 페이지는 개인 무료 사용에서 화자 분리와 AI 요약을 2주로 제한합니다. 소스는 공개되지 않습니다.',
+    },
+    {
+      slug: 'kea-voice',
+      role: '음성과 대조해 확인하는 일본어 회의록',
+      bestFor: '일본어 회의록, Mac과 Windows',
+      why: '**Kea Voice는 [제품 페이지](https://www.elysai.io/keavoice)에 따르면 회의를 녹음하거나 오디오·비디오 파일을 받아 컴퓨터에서 전사하는 Mac·Windows 앱입니다.** 통화에 봇이 참여하지 않습니다. 음성과 대조해 확인할 수 있는 일본어 회의록을 작성하며 TXT, SRT, PDF로 내보냅니다.',
+      skip: '다른 언어의 회의록, Intel Mac이나 Linux용 앱, 무료 업무 사용이 필요하다면 적합하지 않습니다. 개인 사용은 회의당 45분까지 무료이고, 기업은 30일 체험 후 라이선스가 필요하며, 개발사는 회의록 작성에 16 GB 메모리를 제시합니다. 소스는 공개되지 않습니다.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '이름 용어집을 지원하는 무료 오픈소스 전사',
+      bestFor: '무료, 이름 용어집',
+      why: '**Local Transcriber는 [개발사](https://koiyal.com/tools/local-transcriber)에 따르면 녹음을 컴퓨터에서 전사하고 요약하는 AGPL-3.0 무료 앱입니다.** 앱에서 녹음하고 faster-whisper를 사용하며, 이름과 용어 목록을 등록할 수 있고 화자 표시를 추가합니다. 개발사는 화자 표시를 실험적 기능으로 표기합니다.',
+      skip: '서명된 Mac 앱이나 Intel Mac 버전이 필요하다면 적합하지 않습니다. Mac 다운로드는 서명되지 않았고 Apple silicon용입니다. 개발사는 Linux 빌드를 테스트 빌드라고 하며, 아주 긴 녹음을 로컬 모델로 요약하면 중간 부분이 잘리므로 전사문도 확인하십시오.',
+    },
   ],
   table: {
-    title: '추천 10개 비교',
+    title: '추천 14개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -143,7 +179,7 @@ export const copy: ListCopy = {
     title: '선정 방법',
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 거기서 읽어 오므로 앱의 리뷰와 어긋날 수 없습니다. 여기에 적은 라이선스는 앱 자체에 해당하며, 앱이 내려받는 음성 모델에는 각각 별도의 라이선스가 있습니다.',
-      '추천 10개는 표의 {N}개 앱 가운데 Windows 기준으로 골랐습니다. 설치 방식, 제작사가 밝힌 그래픽카드, 출력 결과가 기준입니다. 각 추천 앱의 Windows 관련 정보는 제작사의 README, 릴리스 페이지, 웹사이트에서 가져왔으며 해당 줄에 링크했습니다. PromptQuorum은 이 목록을 위해 앱을 실행하거나 측정하지 않았으므로 정확도나 속도에 대해 아무 주장도 하지 않습니다.',
+      '추천 14개는 표의 {N}개 앱 가운데 Windows 기준으로 골랐습니다. 설치 방식, 제작사가 밝힌 그래픽카드, 출력 결과가 기준입니다. 각 추천 앱의 Windows 관련 정보는 제작사의 README, 릴리스 페이지, 웹사이트에서 가져왔으며 해당 줄에 링크했습니다. PromptQuorum은 이 목록을 위해 앱을 실행하거나 측정하지 않았으므로 정확도나 속도에 대해 아무 주장도 하지 않습니다.',
       '앱은 PromptQuorum 리뷰가 있을 때만 실립니다. 날짜가 있는 업데이트가 없는 앱은 날짜 없이 표시하며, "업데이트 없음"으로 표시하지 않습니다.',
     ],
   },

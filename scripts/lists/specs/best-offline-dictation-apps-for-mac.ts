@@ -13,11 +13,11 @@ import { copy as ko } from './best-offline-dictation-apps-for-mac/ko'
 // Picks chosen for the Mac: chip (Apple silicon vs Intel), macOS version, install route, price model; each verified on the maker's own page on 2026-12-26.
 // HeyNixi pick added 2026-12-30 (heynixi.app, release notes v0.6.4, privacy page and EULA read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App',
-  seoTitle: 'Best Offline Dictation Apps for Mac: 10 Picks to Try',
-  metaDescription: 'Ten Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.',
-  twitterDescription: 'Which dictation app should you pick on a Mac? Ten apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.',
-  intro: 'Ten apps cover the main ways to type by voice on a Mac: {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} and {app:heynixi}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged dictation.',
+  title: 'Best Offline Dictation Apps for Mac: 11 Picks for Typing by Voice in Any Mac App',
+  seoTitle: 'Best Offline Dictation Apps for Mac: 11 Picks to Try',
+  metaDescription: 'Eleven Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.',
+  twitterDescription: 'Which dictation app should you pick on a Mac? Eleven apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.',
+  intro: 'Eleven apps cover the main ways to type by voice on a Mac: {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} and {app:heynixi}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged dictation.',
   audience: 'Mac users who want to dictate into any app and prefer a speech model that runs on their own Mac',
   readTime: '7 min read',
   primaryTerm: 'offline dictation apps for Mac',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.',
+    one: 'Eleven Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.',
     plain: 'Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own Mac instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free menu-bar app for Apple silicon Macs: {app:vocamac}. A free app that also runs on Windows and Linux: {app:handy}.',
@@ -46,6 +46,7 @@ export const en: ListCopy = {
       'Free dictation with voice commands on Mac: {app:heynixi}.',
       'Recordings and video files are a different job and have their own list: see the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
       'Scriptable hotkey dictation from the terminal: {app:ostt} (Linux, macOS).',
+      'Paid Mac dictation with replay: {app:vocaldi}.',
     ],
   },
   which: {
@@ -60,6 +61,7 @@ export const en: ListCopy = {
       '**Free dictation plus voice commands on Mac, in beta:** {app:heynixi}.',
       '**Dictate from the terminal and pipe the text into your own commands:** {app:ostt}.',
       '**German dictation with a local Mac mode:** {app:sprich}. **Another device:** the [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) and [Android](/power-local-llm/best-offline-dictation-apps-for-android) dictation lists.',
+      '**Mac, replaying a dictation that came out wrong:** {app:vocaldi}.',
     ],
   },
   picks: [
@@ -133,9 +135,16 @@ export const en: ListCopy = {
       why: '**OSTT is a free, MIT-licensed tool that, according to its [README](https://github.com/kristoferlund/ostt), records when you press a hotkey, transcribes with a model on your machine and pastes the text into the app you were using.** You can also send the text to a file, a shell command or an AI agent before it is delivered. Release 0.0.40 has files for Apple silicon and Intel, and a separate beta menu bar app for macOS 15 or later is offered at [ostt.ai/macos](https://ostt.ai/macos).',
       skip: 'Skip it if you do not want to use a terminal or set up a global shortcut yourself, or if you need Windows or a phone. If you add a cloud model or a cloud agent, your audio or text is sent there.',
     },
+    {
+      slug: 'vocaldi',
+      role: 'Mac Dictation You Can Replay and Transcribe Again',
+      bestFor: 'Replay a dictation, one-time price',
+      why: '**Vocaldi is a Mac menu bar app that, according to [its site](https://vocaldi.com), types your speech at the cursor with a Parakeet model on the Mac.** Its history can play the original recording and transcribe it again, and it is sold with a one-time licence after a free trial.',
+      skip: 'Skip it if you want open source or a finished 1.0 release: it is closed source and sold as a paid beta. It needs Apple silicon and macOS 14 or newer. The privacy policy says keeping original recordings is on by default, so check that setting.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

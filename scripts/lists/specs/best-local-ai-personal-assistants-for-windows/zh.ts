@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 个人助手推荐：按电脑、显卡和审批方式挑选的 8 款',
-  seoTitle: 'Windows 本地 AI 个人助手推荐：8 款精选与选择方法',
-  metaDescription: '精选 8 款适用于 Windows 的本地 AI 个人助手：Row-Bot、Local by Base Compute、Enconvo 等。逐款列出安装方式、GPU 说明、价格与许可证。',
-  twitterDescription: '在 Windows 电脑上用哪款本地 AI 个人助手？8 款应用按安装方式、64 位版本、GPU 说明和审批控制整理，信息均来自应用记录。',
-  intro: '在 Windows 电脑上获得个人助手的主要方式，可以用 8 款应用概括：{app:row-bot}、{app:local-by-base-compute}、{app:enconvo}、{app:mercury-agent}、{app:lobsterai}、{app:isair-jarvis}、{app:openhuman} 和 {app:locul}。本榜单针对能处理你自己的邮件、文件、聊天应用或电脑的助手，并按 Windows 的特点（安装程序、64 位版本、托盘或快捷键、开发者给出的 GPU 说明）挑选；只想要聊天窗口请看 [Windows 应用榜单](/power-local-llm/best-local-ai-apps-for-windows)，覆盖所有设备的总榜见[上级榜单](/power-local-llm/best-local-ai-personal-assistants)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了 {N} 款已有评测、归类为个人助手的 Windows 应用。',
+  title: 'Windows 本地 AI 个人助手推荐：按电脑、显卡和审批方式挑选的 9 款',
+  seoTitle: 'Windows 本地 AI 个人助手推荐：9 款精选与选择方法',
+  metaDescription: '精选 9 款适用于 Windows 的本地 AI 个人助手：Row-Bot、Local by Base Compute、Enconvo 等。逐款列出安装方式、GPU 说明、价格与许可证。',
+  twitterDescription: '在 Windows 电脑上用哪款本地 AI 个人助手？9 款应用按安装方式、64 位版本、GPU 说明和审批控制整理，信息均来自应用记录。',
+  intro: '在 Windows 电脑上获得个人助手的主要方式，可以用 9 款应用概括：{app:braina}、{app:row-bot}、{app:local-by-base-compute}、{app:enconvo}、{app:mercury-agent}、{app:lobsterai}、{app:isair-jarvis}、{app:openhuman} 和 {app:locul}。本榜单针对能处理你自己的邮件、文件、聊天应用或电脑的助手，并按 Windows 的特点（安装程序、64 位版本、托盘或快捷键、开发者给出的 GPU 说明）挑选；只想要聊天窗口请看 [Windows 应用榜单](/power-local-llm/best-local-ai-apps-for-windows)，覆盖所有设备的总榜见[上级榜单](/power-local-llm/best-local-ai-personal-assistants)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了 {N} 款已有评测、归类为个人助手的 Windows 应用。',
   audience: '希望助手能处理自己的邮件、文件、聊天应用或电脑，并且更倾向于使用能在自己电脑上运行的模型的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 本地 AI 个人助手',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款 Windows 助手按安装方式、64 位版本、GPU 说明和审批控制挑选，平台、价格与许可证来自各应用的目录记录。',
+    one: '这 9 款 Windows 助手按安装方式、64 位版本、GPU 说明和审批控制挑选，平台、价格与许可证来自各应用的目录记录。',
     plain: '个人助手会读取你的邮件、文件、聊天应用或电脑并替你完成任务，这是单纯的聊天窗口做不到的。“本地”指应用可以使用运行在你自己电脑上的模型；很多应用同时也提供云端托管模型，所以请查看“运行方式”一列。安装程序、64 位和 GPU 的信息来自开发者自己的页面，而不是 PromptQuorum 的测试。',
     items: [
       '免费开源且按用户安装：{app:row-bot}。权限模式和文件夹范围：{app:mercury-agent}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Office 文件以及微信、钉钉等聊天应用：{app:lobsterai}。按住录音键的语音操作：{app:isair-jarvis}。',
       '早期测试版中的大量应用连接和 MCP：{app:openhuman}。带共享记忆、按计划运行的机器人：{app:locul}。',
       '单纯的聊天窗口和能独立工作数小时的智能体是另外的用途，请看 [Windows 应用榜单](/power-local-llm/best-local-ai-apps-for-windows)和 [Windows 智能体榜单](/power-local-llm/best-local-ai-agents-for-windows)。',
+      'Windows 上的语音命令和宏：{app:braina}。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Office 文件以及微信、钉钉、飞书等聊天应用：**{app:lobsterai}。**按住录音键并带托盘菜单的语音操作：**{app:isair-jarvis}。',
       '**带共享记忆、按计划运行的机器人：**{app:locul}。**处于早期测试版、带有大量应用连接和 MCP 服务器：**{app:openhuman}。',
       '**可设为读取、执行、询问或从不的邮件连接器：**{app:local-by-base-compute}。**根据邮件和聊天生成的任务清单：**请看[上级榜单](/power-local-llm/best-local-ai-personal-assistants)。',
+      '**用语音控制 Windows 电脑：** {app:braina}。',
       '**独立工作数小时或操作屏幕的智能体：**请看 [Windows 智能体榜单](/power-local-llm/best-local-ai-agents-for-windows)和[电脑操作智能体榜单](/power-local-llm/best-local-computer-use-agents)。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Locul 是一款桌面应用，用来运行按计划工作的 AI 机器人，它们共用由你的笔记建立的记忆。** [开发者网站](https://locul.ai)写明可在 Windows 上运行，列出经 Ollama、LM Studio、llama.cpp、vLLM 或 Jan 在你自己电脑上运行的开放模型，让机器人只用本地模型的“仅本地”模式，以及会留下草稿等你审阅、使用网站前先询问的机器人。',
       skip: '如果你想要免费或开源的应用，请跳过：[网站](https://locul.ai)描述了 7 天免费试用，试用结束后若不订阅 Pro，Locul 会暂停，而记录将该应用列为专有软件。网站没有给出 Windows 安装程序的细节或支持的处理器，并写明机器人在电脑开机时运行。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows 电脑上的语音命令与文档问答',
+      bestFor: '用语音控制电脑',
+      why: '**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源助手，可用语音打开文件、设置提醒、自动执行按键，并回答有关你文档的问题。** 它可使用 GGUF 或 Ollama 格式的本地模型，也可使用云端模型。',
+      skip: '如果你想要开源软件，或无需许可即可用于工作，请跳过：未购买商业许可只能用于非商业用途。云端模型会接收你的提问，开发者称持久记忆需要联网。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '沿着一行横向阅读可以比较一款应用，沿着一列纵向阅读可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -114,7 +123,7 @@ export const copy: ListCopy = {
       '**先确认电脑运行的是 64 位的 Windows。** Row-Bot、Enconvo、Local by Base Compute、Mercury Agent、LobsterAI 和 Jarvis（isair）写明 64 位或 x64 版本，OpenHuman 和 Locul 没有说明支持哪些处理器，这些推荐应用的开发者页面也都没有提到 Windows on Arm；安装前请在“设置”“系统”“系统信息”中查看。',
       '**确认安装方式。** 各款推荐中链接的开发者页面都没有提到 Microsoft Store 或 winget：Row-Bot、Mercury Agent 和 LobsterAI 提供安装程序，OpenHuman 提供 .msi、.exe 或 PowerShell 命令，Jarvis（isair）提供含 Jarvis.exe 的压缩包，因此请只从开发者的页面安装。',
       '**决定怎样启动它。** Row-Bot 在带托盘图标的原生窗口中运行，Jarvis（isair）有托盘菜单和按住录音的组合键，Enconvo 的技能由快捷键或计划任务触发；请确认所用按键不会与已有快捷键冲突。',
-      '**只在开发者写明时才参考 GPU 和芯片信息。** Local by Base Compute 写明 NVIDIA 显卡和 AMD Ryzen AI 芯片，Row-Bot 可以下载适合你显卡的模型；其他推荐应用在这里链接的页面中没有给出 GPU 或 NPU 信息，所以需要多大内存取决于你选的模型。',
+      '**只在开发者写明时才参考 GPU 和芯片信息。** Local by Base Compute 写明 NVIDIA 显卡和 AMD Ryzen AI 芯片，Row-Bot 可以下载适合你显卡的模型；Braina 开发者称文件转写可在处理器或显卡上运行。其他推荐应用在这里链接的页面中没有给出 GPU 或 NPU 信息，所以需要多大内存取决于你选的模型。',
       '**先看它能做什么，以及它怎样询问。** Row-Bot 对有风险的操作会等待批准或拒绝，Mercury Agent 从 Ask Me 模式开始并提供 Allow All，Local by Base Compute 让你把每个连接器设为读取、执行、始终、询问或从不；先从一个邮箱或一个文件夹开始，并保持审批开启。',
       '**确认模型在哪里运行，再看更新日期。** “运行方式”一列会显示本地或混合，混合型应用可能把你的文字发送到托管模型；超过三个月没有更新的应用，其卡片上会有警告，入选的应用在本页也会有。',
     ],
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: 'Windows 上最好的本地 AI 个人助手是哪款？', a: '这取决于你的电脑，以及想对助手的操作有多大的控制权。Row-Bot 是免费开源之选，按用户安装并有审批提示，Local by Base Compute 写明支持 NVIDIA 显卡和 AMD Ryzen AI 芯片，Enconvo 是有免费方案的 Windows 原生应用。上面的各款推荐给出了各自的理由。' },
       { q: 'Windows 不是已经内置助手了吗？', a: '是的：微软的[支持页面](https://support.microsoft.com/zh-cn/microsoft-copilot/getting-started-with-copilot-on-windows)把 Copilot 描述为一款 Windows 应用，如果电脑上还没有，可从 Microsoft Store 下载。本榜单涵盖的是独立应用，开发者描述了它们的附加能力，例如可选择本地模型、使用你自己的文件或聊天应用；PromptQuorum 没有把它们与 Copilot 做比较。' },
       { q: '这些助手能在 Windows on Arm 或较旧的 Windows 版本上运行吗？', a: 'Row-Bot、Enconvo、Local by Base Compute、Mercury Agent、LobsterAI 和 Jarvis（isair）写明 64 位或 x64 版本，Row-Bot 和 LobsterAI 列出 Windows 10 和 11，[Enconvo 的网站](https://enconvo.com)列出 Windows 10 2004 及以上版本。OpenHuman 和 Locul 没有说明支持哪些处理器，这些推荐应用的开发者页面也都没有提到 Windows on Arm，所以在 Arm 电脑上安装前，请先查看各开发者的页面。' },
-      { q: '这些助手需要 GPU 或 NPU 吗？', a: '开发者给出的信息不多：Local by Base Compute 写明 NVIDIA 显卡和 AMD Ryzen AI 芯片，Row-Bot 可以下载适合你显卡的模型。其他推荐应用在这里链接的页面中没有给出 GPU 或 NPU 信息；把文字发送到托管模型的应用不会在你的电脑上运行该模型，本地模型需要多少内存则取决于你选的模型。' },
+      { q: '这些助手需要 GPU 或 NPU 吗？', a: '开发者给出的信息不多：Local by Base Compute 写明 NVIDIA 显卡和 AMD Ryzen AI 芯片，Row-Bot 可以下载适合你显卡的模型。Braina 开发者称文件转写可在处理器或显卡上运行。其他推荐应用在这里链接的页面中没有给出 GPU 或 NPU 信息；把文字发送到托管模型的应用不会在你的电脑上运行该模型，本地模型需要多少内存则取决于你选的模型。' },
       { q: '这些 Windows 助手中哪些是免费的？', a: 'Row-Bot、Mercury Agent 和 OpenHuman 在记录中是免费的，Jarvis（isair）在非商用许可证下仅限个人使用免费，Enconvo 在付费许可之外有带用量限制的免费方案，LobsterAI 在记录中是免费增值。Local by Base Compute 在记录中是免费，但其页面没有写明价格，Locul 描述的是 7 天免费试用，之后是付费的 Pro 方案，所以在依赖价格之前请查看“价格”列和各自的评测。' },
       { q: '这些助手安装时需要管理员权限吗？安装程序有签名吗？', a: '[Row-Bot 的 README](https://github.com/siddsachar/row-bot) 描述的是无需管理员权限、按用户安装，[Mercury Agent 的网站](https://mercuryagent.sh)则说明桌面应用尚未做代码签名，所以首次启动前电脑会询问一次。其他推荐应用链接的页面都没有说明这两点；请阅读每个提示，并且只从开发者自己的页面安装。' },
       { q: '这些助手能在电脑本机运行模型吗？需要联网吗？', a: '多款应用列出了本地途径：Row-Bot 有 Ollama、LM Studio、vLLM 和 llama.cpp，Enconvo 有 Ollama 和 LM Studio，Mercury Agent 有 Ollama，LobsterAI 有 Ollama 和 LM Studio，Jarvis（isair）有 Ollama 或兼容 OpenAI 的服务器，OpenHuman 有 Ollama 和 LM Studio，Locul 有 Ollama、LM Studio、llama.cpp、vLLM 和 Jan。本地模型通常只需下载一次，所以第一次需要联网；Local by Base Compute 的开发者说之后应用可以离线继续运行，而网络搜索、云端模型和远程 MCP 服务器则需要联网。' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de transcription hors ligne pour Mac : 10 choix pour fichiers, sous-titres et sous-titres en direct',
+  title: 'Meilleures applications de transcription hors ligne pour Mac : 12 choix pour fichiers, sous-titres et sous-titres en direct',
   seoTitle: 'Meilleures applis de transcription hors ligne pour Mac',
-  metaDescription: 'Dix applications de transcription pour Mac qui travaillent sur votre appareil : Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp… Prix, puce, licence.',
-  twitterDescription: 'Quelle application de transcription choisir sur Mac ? Dix applications pour fichiers, sous-titres et sous-titres en direct, selon la puce et le besoin, avec prix et licence issus des fiches.',
-  intro: 'Dix applications couvrent l’essentiel des façons de transformer un enregistrement en texte sur un Mac : {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} et {app:whisper-cpp}. C’est l’édition Mac de la [liste des applications de transcription hors ligne](/power-local-llm/best-offline-speech-to-text-apps), avec des choix faits d’après l’installation et le fonctionnement sous macOS. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application, et le long tableau final réunit les {N} applications évaluées dont la fiche mentionne macOS.',
+  metaDescription: 'Douze applications de transcription pour Mac qui travaillent sur votre appareil : Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp… Prix, puce, licence.',
+  twitterDescription: 'Quelle application de transcription choisir sur Mac ? Douze applications pour fichiers, sous-titres et sous-titres en direct, selon la puce et le besoin, avec prix et licence issus des fiches.',
+  intro: 'Douze applications couvrent l’essentiel des façons de transformer un enregistrement en texte sur un Mac : {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} et {app:whisper-cpp}. C’est l’édition Mac de la [liste des applications de transcription hors ligne](/power-local-llm/best-offline-speech-to-text-apps), avec des choix faits d’après l’installation et le fonctionnement sous macOS. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application, et le long tableau final réunit les {N} applications évaluées dont la fiche mentionne macOS.',
   audience: 'Les utilisateurs de Mac qui veulent transformer entretiens, cours, appels et vidéos en texte, ou sous-titrer le son de leur Mac, sans l’envoyer à un service de transcription',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de transcription hors ligne pour Mac',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Dix applications de transcription choisies pour le Mac selon la puce et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Douze applications de transcription choisies pour le Mac selon la puce et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'La transcription transforme la parole en texte écrit. « Local » signifie que l’application travaille sur votre propre Mac au lieu d’envoyer le son à un service web. Certaines applications proposent aussi des moteurs en ligne ou des services de traduction facultatifs ; vérifiez donc la colonne « Exécution ».',
     items: [
       '{app:vibe-transcribe} : téléchargement direct gratuit, pour fichiers et son du système. {app:macparakeet} : gratuite, réservée à Apple silicon, pour fichiers, liens et réunions.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Dicter du texte dans d’autres applications du Mac est une autre tâche, avec sa propre liste : [applications de dictée hors ligne pour Mac](/power-local-llm/best-offline-dictation-apps-for-mac).',
       'Fichiers et sous-titres en direct avec les voix : {app:huiyi}.',
       'Fichiers depuis le terminal ou un script : {app:ostt} (Linux, macOS).',
+      'Comptes rendus japonais à vérifier avec l’audio : {app:kea-voice} (Mac et Windows).',
+      'Transcriptions gratuites et libres avec une liste de termes : {app:local-transcriber}.',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**Scripts et serveurs locaux sur Apple silicon :** {app:mlx-audio} pour Python, {app:whisper-cpp} pour la ligne de commande et un serveur HTTP.',
       '**Enregistrements avec les noms des voix, en fenêtre :** {app:huiyi}.',
       '**Transcrire des fichiers dans le terminal sous Linux ou sur Mac :** {app:ostt}.',
+      '**Réunions qui exigent un compte rendu en japonais :** {app:kea-voice}, gratuit pour un usage personnel jusqu’à 45 minutes par réunion.',
+      '**Enregistrements pleins de noms et de termes spécialisés, gratuitement :** {app:local-transcriber}.',
     ],
   },
   picks: [
@@ -120,9 +124,23 @@ export const copy: ListCopy = {
       why: '**OSTT est un outil en ligne de commande gratuit sous licence MIT qui, selon son [README](https://github.com/kristoferlund/ostt), transcrit des fichiers audio avec des modèles locaux Parakeet, Whisper, Moonshine ou Voxtral.** Il lit WAV, MP3, M4A et d’autres formats sans ffmpeg, relance une transcription avec un autre modèle et produit du JSON pour les scripts. Sur Mac, il utilise le GPU via Metal, et la version 0.0.40 propose des fichiers pour Apple silicon et Intel.',
       skip: 'Passez votre chemin si vous voulez une fenêtre avec des boutons, une application mobile ou Windows : il s’utilise dans le terminal sous Linux et macOS. Avec un modèle cloud, l’audio part chez ce fournisseur.',
     },
+    {
+      slug: 'kea-voice',
+      role: 'Comptes rendus en japonais à vérifier avec l’audio',
+      bestFor: 'Comptes rendus japonais, Mac et Windows',
+      why: '**Kea Voice est une application Mac et Windows qui, selon [sa page produit](https://www.elysai.io/keavoice), enregistre des réunions ou reçoit des fichiers audio et vidéo et les transcrit sur votre ordinateur.** Aucun bot ne rejoint l’appel. Elle rédige en japonais des comptes rendus à vérifier avec l’audio et exporte en TXT, SRT et PDF.',
+      skip: 'Passez votre chemin s’il vous faut des comptes rendus dans une autre langue, une application pour Mac Intel ou Linux, ou un usage professionnel gratuit. L’usage personnel est gratuit jusqu’à 45 minutes par réunion, les entreprises ont besoin d’une licence après 30 jours d’essai, et l’éditeur indique 16 Go de mémoire pour les comptes rendus. Le code n’est pas ouvert.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Transcriptions libres et gratuites avec un glossaire des noms',
+      bestFor: 'Gratuit, glossaire des noms',
+      why: '**Local Transcriber est une application gratuite sous AGPL-3.0 qui, selon [son éditeur](https://koiyal.com/tools/local-transcriber), transcrit et résume les enregistrements sur votre ordinateur.** Elle enregistre dans l’application, utilise faster-whisper, prend un glossaire de noms et de termes et ajoute des étiquettes de locuteurs, que l’éditeur qualifie d’expérimentales.',
+      skip: 'Passez votre chemin si vous voulez une application Mac signée ou une version pour Mac Intel : le téléchargement Mac n’est pas signé et vise Apple Silicon. L’éditeur présente la version Linux comme une version de test, et les résumés d’enregistrements très longs par un modèle local tronquent le milieu ; lisez donc aussi la transcription.',
+    },
   ],
   table: {
-    title: 'Comparaison des 10 choix',
+    title: 'Comparaison des 12 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -143,7 +161,7 @@ export const copy: ListCopy = {
     title: 'Comment nous avons choisi',
     content: [
       'Prix, licence, plateformes, lieu d’exécution et date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire l’avis sur l’application. Une licence citée ici couvre l’application elle-même ; les modèles vocaux qu’une application télécharge ont leurs propres licences.',
-      'Les dix choix ont été faits pour le Mac et suivent le site, le README ou la fiche de store de chaque éditeur, liés dans le choix. PromptQuorum n’a ni exécuté ni mesuré ces applications sur un Mac pour cette liste et n’avance donc rien sur leur précision ou leur vitesse.',
+      'Les douze choix ont été faits pour le Mac et suivent le site, le README ou la fiche de store de chaque éditeur, liés dans le choix. PromptQuorum n’a ni exécuté ni mesuré ces applications sur un Mac pour cette liste et n’avance donc rien sur leur précision ou leur vitesse.',
       'Une application n’apparaît qu’avec son propre avis PromptQuorum, et elle ne devient un choix que si sa fiche montre une mise à jour datée. Les applications sans mise à jour datée s’affichent sans date, jamais comme « aucune mise à jour ».',
     ],
   },

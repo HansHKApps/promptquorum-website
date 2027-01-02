@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAI議事録アプリのおすすめ9選：Windows PCでの通話に',
-  seoTitle: 'Windows向けローカルAI議事録アプリのおすすめ9選',
-  metaDescription: '通話を録音してPC上で議事録を作るWindows向けアプリ9選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。',
-  twitterDescription: 'Windows PCではどの議事録アプリを選べばよいでしょうか。通話を録音し、自分のPCでメモを作る9つのアプリを、インストーラー、開発元が挙げる通話アプリ、価格で整理しました。情報はアプリの記録に基づきます。',
-  intro: 'Windows PCでの通話を文字起こしとメモにする主な方法は、次の9つのアプリでほぼカバーできます。{app:huiyi}、{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes}、{app:wafflenote}です。このリストは会議用で、通話を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[Windows向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-windows)を、録音ファイルを文字にしたい場合は[Windows向け音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いたWindows対応の{N}個のアプリすべてを掲載しています。',
+  title: 'Windows向けローカルAI議事録アプリのおすすめ13選：Windows PCでの通話に',
+  seoTitle: 'Windows向けローカルAI議事録アプリのおすすめ13選',
+  metaDescription: '通話を録音してPC上で議事録を作るWindows向けアプリ13選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。',
+  twitterDescription: 'Windows PCではどの議事録アプリを選べばよいでしょうか。通話を録音し、自分のPCでメモを作る13個のアプリを、インストーラー、開発元が挙げる通話アプリ、価格で整理しました。情報はアプリの記録に基づきます。',
+  intro: 'Windows PCでの通話を文字起こしとメモにする主な方法は、次の13個のアプリでほぼカバーできます。{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes}、{app:wafflenote}です。このリストは会議用で、通話を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[Windows向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-windows)を、録音ファイルを文字にしたい場合は[Windows向け音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いたWindows対応の{N}個のアプリすべてを掲載しています。',
   audience: '通話や会議を録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たいWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルAI議事録アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けの議事録アプリ9つを、インストーラー、必要なハードウェア、開発元が挙げる通話アプリ、価格で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'Windows向けの議事録アプリ13個を、インストーラー、必要なハードウェア、開発元が挙げる通話アプリ、価格で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: '議事録アプリは、通話を録音して文字起こしを作り、その後にメモやアクション項目を含む要約を作ります。「ローカル」とは、Webサービスではなく自分のPC上で処理することを指し、「ボットなし」は録音用のボットが通話に参加しないことだけを意味します。オンラインのエンジンを選べるアプリもあるため、動作環境の列を確認してください。',
     items: [
       '無料でオープンソース：{app:yogurt}（MIT）と {app:autodoc}（AGPL-3.0、画面も録画）。有料プランのある無料版：{app:meetily}。',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       'Microsoft Storeに掲載：{app:clearminutes}。手順ごとにローカルかクラウドを選択：{app:wafflenote}。',
       '音声入力と録音ファイルの文字起こしは別の用途で、それぞれ専用のリストがあります。[Windows向け音声入力リスト](/power-local-llm/best-offline-dictation-apps-for-windows)と[Windows向け音声文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。',
       'Mac・Windows・Androidで話者名付き字幕：{app:huiyi}（無料、Apache-2.0）。',
+      'インストーラーなしでWindowsの録音を文字起こし：{app:fully-local-transcribe}。',
+      '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
+      '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
+      'WindowsとLinuxで無料の会議文字起こし：{app:voiceflow}。',
     ],
   },
   which: {
@@ -45,6 +49,10 @@ export const copy: ListCopy = {
       '**管理者権限なしでMicrosoft Storeからインストール：**{app:clearminutes}。**Slack、Discord、WhatsApp、Telegramの通話で、手順ごとにローカルかクラウドを選択：**{app:wafflenote}。',
       '**あわせて確認したいアプリ：**初期バージョンのWindows専用オープンソースアプリ {app:phorminx}、WhisperとOllamaでメモを作る {app:note67}、会議をMarkdownファイルとして保存する {app:minutes}。[オープンソースのリスト](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)で比較しています。',
       '**話者名付きのライブ字幕を無料で：**{app:huiyi}。',
+      '**ソフトをインストールできないWindows PC：** {app:fully-local-transcribe}をフォルダーに展開して起動します。',
+      '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
+      '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
+      '**WindowsやLinuxで無料の会議文字起こし：** {app:voiceflow}。要約は接続したモデルが作成します。',
       '**ほかの端末：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)と[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)の議事録アプリのリストです。',
     ],
   },
@@ -112,9 +120,37 @@ export const copy: ListCopy = {
       why: '**HuiYiはApache-2.0の無料会議アシスタントです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、ボットなしでマイクとパソコンの音を取り込み、音声認識と話者分離は標準で端末上で実行します。** ライブ字幕を表示し、接続したAIサービス（ローカルのOllamaサーバーも可）でメモを作成します。READMEはx64のWindows 10・11を記載し、管理者権限が不要なセットアップファイルとポータブル版zipがあります。',
       skip: 'iPhoneやLinux版が必要な場合（[README](https://github.com/LingyiChen-AI/huiyi)に記載はありません）や、Macでセキュリティ確認を避けたい場合は向きません。開発元によればMac版は公証されていません。クラウド認識、翻訳、AIメモは音声や文章を選んだサービスに送るため、設定も確認してください。',
     },
+    {
+      slug: 'fully-local-transcribe',
+      role: '展開して起動するWindowsのファイル文字起こし',
+      bestFor: 'インストール不要のWindows版',
+      why: '**Fully Local Transcribeは、[公式サイト](https://fullylocaltranscribe.com)によると、録音するかファイルを開いてPC上で文字起こしするWindowsアプリです。** 開発元は、ZIPを展開して起動する方式、話者分離付きのWhisper large-v3-turbo、10言語、TXT・Word・SRT・VTTなどへの書き出しを説明しており、要約はローカルのGemmaモデルが作成します。',
+      skip: 'MacやLinuxを使う場合や、録音中に言語が切り替わる場合は見送ってください。言語の判定はファイルごとに1つです。まずライセンス条件をお読みください。日本語ページと英語ページで内容が異なり、日本語ページでは個人の無料利用における話者分離とAI要約は2週間に限られます。ソースコードは非公開です。',
+    },
+    {
+      slug: 'kea-voice',
+      role: '音声で確かめられる日本語の議事録',
+      bestFor: '日本語議事録、MacとWindows',
+      why: '**Kea Voiceは、[製品ページ](https://www.elysai.io/keavoice)によると、会議の録音や音声・動画ファイルの読み込みを行い、手元のコンピューターで文字起こしするMacとWindows向けアプリです。** 通話にボットは参加しません。音声と照らし合わせて確認できる日本語の議事録を作成し、TXT・SRT・PDFで書き出せます。',
+      skip: '日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には16 GBのメモリが挙げられています。ソースコードは非公開です。',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '固有名詞の用語集が使える無料のオープンソース文字起こし',
+      bestFor: '無料、用語集に対応',
+      why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
+      skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'WindowsとLinuxで使える無料の会議文字起こし',
+      bestFor: '無料、MIT、Windows・Linux',
+      why: '**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、マイクと通話音声を別々に録音し、手元のコンピューターで文字起こしするMITライセンスの無料アプリです。** アカウントは不要です。音声入力アプリでもあり、ローカルのOllamaサーバーなど接続したAIサービスで要約も作成できます。',
+      skip: 'モデルを接続せずに要約したい場合や、完成度の高いMacアプリを求める場合は見送ってください。開発元はmacOSを実験的とし、WindowsとHyprland環境のLinuxを動作確認済みとしています。インストーラーは署名がなく、クラウドの要約サービスを使うと文字起こしが送られます。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '13個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録に基づきます。',
   },
   how: {

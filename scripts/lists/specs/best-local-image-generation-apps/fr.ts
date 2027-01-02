@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs générateurs d’images IA locaux : 8 applications pour Windows, Mac et Linux',
-  seoTitle: 'Meilleurs générateurs d’images IA locaux : 8 choix',
-  metaDescription: 'Huit applications pour générer des images avec une IA locale sur Windows, Mac et Linux : Amuse, Easy Diffusion, ComfyUI, Invoke. Plateformes, licence.',
-  twitterDescription: 'Quelle application choisir pour générer des images sur votre propre ordinateur ? Huit choix pour Windows, Mac et Linux, avec plateformes, licence et dernière mise à jour issues des fiches du répertoire.',
-  intro: 'Huit applications couvrent les principales façons de générer des images avec une IA locale sur votre propre ordinateur : {app:amuse}, {app:easy-diffusion}, {app:stability-matrix}, {app:comfyui}, {app:invoke-ai}, {app:krita-ai-diffusion}, {app:diffusionbear} et {app:radiant-canvas}. Cette liste vous dit laquelle choisir selon votre système, votre carte graphique ou votre puce et le temps de configuration que vous acceptez. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les {N} applications marquées génération d’images.',
+  title: 'Meilleurs générateurs d’images IA locaux : 9 applications pour Windows, Mac et Linux',
+  seoTitle: 'Meilleurs générateurs d’images IA locaux : 9 choix',
+  metaDescription: 'Neuf applications pour générer des images avec une IA locale sur Windows, Mac et Linux : Amuse, Easy Diffusion, ComfyUI, Invoke. Plateformes, licence.',
+  twitterDescription: 'Quelle application choisir pour générer des images sur votre propre ordinateur ? Neuf choix pour Windows, Mac et Linux, avec plateformes, licence et dernière mise à jour issues des fiches du répertoire.',
+  intro: 'Neuf applications couvrent les principales façons de générer des images avec une IA locale sur votre propre ordinateur : {app:ia-locale-facile-studio}, {app:amuse}, {app:easy-diffusion}, {app:stability-matrix}, {app:comfyui}, {app:invoke-ai}, {app:krita-ai-diffusion}, {app:diffusionbear} et {app:radiant-canvas}. Cette liste vous dit laquelle choisir selon votre système, votre carte graphique ou votre puce et le temps de configuration que vous acceptez. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les {N} applications marquées génération d’images.',
   audience: 'Personnes qui veulent générer des images avec une IA locale sur leur propre PC Windows, Mac ou Linux et cherchent une application adaptée à leur matériel et au temps de configuration qu’elles acceptent',
   readTime: '9 min de lecture',
   primaryTerm: 'meilleur générateur d’images IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de génération d’images, choisies selon le système et le temps de configuration, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Neuf applications de génération d’images, choisies selon le système et le temps de configuration, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'Générer des images en local signifie qu’une application sur votre ordinateur transforme un texte en image grâce à un modèle d’images que vous téléchargez une fois. L’application et le modèle sont deux choses différentes, et chaque modèle a sa propre licence, qui peut limiter l’usage commercial. « Local » veut dire que le travail se fait sur votre propre carte graphique ou puce ; quelques applications proposent aussi des options en ligne, vérifiez donc la colonne Exécution.',
     items: [
       'Windows : {app:amuse} pour les cartes NVIDIA, AMD et Intel. N’importe quel système avec démarrage en un clic : {app:easy-diffusion}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Plus de contrôle : {app:comfyui} pour les graphes de nœuds, {app:invoke-ai} pour un canevas et {app:krita-ai-diffusion} dans Krita ; {app:stability-matrix} installe plusieurs interfaces et permet de passer de l’une à l’autre.',
       'L’application et le modèle sont distincts : chaque modèle d’images a sa propre licence, lisez-la avant de partager ou de vendre des images.',
       'PromptQuorum n’a ni exécuté ni comparé ces applications : la liste ne dit rien de la qualité des images ni de la vitesse.',
+      'Windows sans relier de nœuds : {app:ia-locale-facile-studio}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**iPhone, iPad ou Android :** le tableau liste {app:conjure}, {app:genva}, {app:localpix} et {app:sdai}.',
       '**AUTOMATIC1111, Fooocus ou DiffusionBee :** {app:automatic1111-webui}, {app:fooocus} et {app:diffusionbee} restent des noms familiers, mais leurs fiches du répertoire n’indiquent aucune mise à jour depuis plus de trois mois, d’où un avertissement dans le tableau. {app:stability-matrix} cite AUTOMATIC1111 et Fooocus parmi les interfaces qu’il installe.',
       '**Un modèle plutôt qu’une application (FLUX, Stable Diffusion 3.5, Qwen-Image) :** voir [Images IA locales ou cloud](/power-local-llm/local-ai-image-generation-vs-cloud), qui compare les familles de modèles par licence et mémoire vidéo.',
+      '**PC Windows avec carte NVIDIA ou Intel Arc, sans relier de nœuds :** {app:ia-locale-facile-studio}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-image-generation-apps-for-mac).',
     ],
   },
@@ -104,20 +106,27 @@ export const copy: ListCopy = {
       why: '**Radiant Canvas est une application du Mac App Store qui crée et retouche des images sur un Mac à puce Apple, avec un niveau gratuit et un niveau PRO facultatif.** Sa page cite des modèles d’images comme FLUX.2 Klein, Qwen Image Edit et Z-Image, la comparaison de modèles, l’agrandissement et un Studio à nœuds, et indique que la création et la retouche se font sur le Mac une fois les modèles téléchargés. Le niveau PRO se vend en abonnement mensuel, annuel ou en achat unique.',
       skip: 'Passez votre chemin sous Windows, Linux, avec un Mac Intel ou un macOS antérieur à 26.2, ou si vous voulez du code ouvert : le code est fermé. Selon sa page, les réglages manuels, les invites négatives et les adaptateurs LoRA ou LoKr relèvent du niveau PRO, et les licences des modèles diffèrent et s’affichent avant chaque téléchargement.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Studio Windows pour images et vidéo sans nœuds',
+      bestFor: 'Sans câblage de nœuds, Windows',
+      why: '**IA Locale Facile Studio est une application Windows qui, selon son [README](https://github.com/gm59110-blip/ia-locale-facile-studio), installe le moteur ComfyUI et les modèles dans son propre dossier, sans nœuds à relier.** Elle couvre les images, de courtes vidéos Wan 2.2, l’audio et le chat, avec une édition gratuite et une licence Premium à paiement unique.',
+      skip: 'Passez votre chemin avec une carte AMD, un Mac ou Linux, ou si vous exigez un logiciel libre. L’éditeur indique au minimum 6 Go de mémoire vidéo, 16 Go de RAM et 40 Go de disque. L’application est très récente, réalisée par une seule personne, et l’édition gratuite contacte un serveur de licence.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
     title: 'Comment choisir',
     items: [
-      '**Partez de votre ordinateur.** Amuse ne fonctionne que sous Windows, DiffusionBear et Radiant Canvas que sur les Mac à puce Apple, et les autres choix citent Windows, Mac et Linux ; consultez la colonne Plateformes.',
+      '**Partez de votre ordinateur.** Amuse et IA Locale Facile Studio ne fonctionnent que sous Windows, DiffusionBear et Radiant Canvas que sur les Mac à puce Apple, et les autres choix citent Windows, Mac et Linux ; consultez la colonne Plateformes.',
       '**Adaptez le modèle à votre mémoire graphique.** C’est le modèle, pas l’application, qui détermine la mémoire vidéo ou unifiée nécessaire : le README d’Invoke indique un minimum par famille de modèles, et le site d’Amuse donne des chiffres différents pour les petits modèles d’images et pour la vidéo.',
       '**Décidez du temps de configuration que vous acceptez.** Amuse, Easy Diffusion et les deux applications Mac démarrent depuis un installateur ou l’App Store, Stability Matrix installe d’autres interfaces à votre place, et ComfyUI et Invoke ajoutent des flux à nœuds et un canevas à calques.',
       '**Distinguez la licence de l’application et celle du modèle.** Une application peut être sous MIT, Apache-2.0 ou GPL alors que le modèle chargé est non commercial ou plafonné selon le chiffre d’affaires ; lisez la licence du modèle avant de partager ou de vendre des images.',
       '**Vérifiez où le travail s’effectue.** La colonne Exécution indique Local ou Hybride : Krita AI Diffusion peut utiliser le service payant Interstice.cloud, le README d’Invoke dit que des fournisseurs hébergés peuvent être ajoutés, et celui de ComfyUI mentionne des nœuds d’API payants facultatifs.',
-      '**Vérifiez la date de mise à jour.** Une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page ; selon leurs fiches, les huit choix affichent, au moment de la rédaction, une mise à jour datant de moins de trois mois.',
+      '**Vérifiez la date de mise à jour.** Une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire et, pour les choix, sur cette page ; selon leurs fiches, les neuf choix affichent, au moment de la rédaction, une mise à jour datant de moins de trois mois.',
     ],
   },
   all: {

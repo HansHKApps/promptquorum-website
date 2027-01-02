@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIチャットアプリおすすめ8選：パソコン・スマホ・ブラウザ別の選び方',
-  seoTitle: 'ローカルAIチャットアプリおすすめ8選｜PC・スマホ・ブラウザ',
-  metaDescription: 'ローカルAIとチャットできるアプリ8選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。',
-  twitterDescription: 'ローカルAIとチャットするならどのアプリ？ パソコン、スマホ、ブラウザ、自前サーバー向けの8本を、価格・対応環境・ライセンスとともに紹介します。',
-  intro: '自分のパソコン、スマホ、サーバーでローカルAIとチャットする方法は、次の8つのアプリでほぼカバーできます：{app:jan}、{app:msty}、{app:cherry-studio}、{app:ensu}、{app:chatbox}、{app:page-assist}、{app:open-webui}、{app:librechat}。このリストでは、無料で始められるデスクトップアプリ、多機能なアプリ、スマホアプリ、ブラウザのサイドバー、自前サーバー向けのWeb画面など、何を優先するかに応じて選び方を示します。価格、対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「汎用チャットアプリ」のタグが付いた{N}個すべてを掲載しています。',
+  title: 'ローカルAIチャットアプリおすすめ9選：パソコン・スマホ・ブラウザ別の選び方',
+  seoTitle: 'ローカルAIチャットアプリおすすめ9選｜PC・スマホ・ブラウザ',
+  metaDescription: 'ローカルAIとチャットできるアプリ9選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。',
+  twitterDescription: 'ローカルAIとチャットするならどのアプリ？ パソコン、スマホ、ブラウザ、自前サーバー向けの9本を、価格・対応環境・ライセンスとともに紹介します。',
+  intro: '自分のパソコン、スマホ、サーバーでローカルAIとチャットする方法は、次の9つのアプリでほぼカバーできます：{app:ai-go}、{app:jan}、{app:msty}、{app:cherry-studio}、{app:ensu}、{app:chatbox}、{app:page-assist}、{app:open-webui}、{app:librechat}。このリストでは、無料で始められるデスクトップアプリ、多機能なアプリ、スマホアプリ、ブラウザのサイドバー、自前サーバー向けのWeb画面など、何を優先するかに応じて選び方を示します。価格、対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「汎用チャットアプリ」のタグが付いた{N}個すべてを掲載しています。',
   audience: '自分のパソコン、スマホ、サーバーでローカルAIとチャットするためのアプリを探している人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAIチャットアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAIチャットアプリ8本を、チャットする場所と許容できる設定の手間で選び、価格・対応環境・ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'ローカルAIチャットアプリ9本を、チャットする場所と許容できる設定の手間で選び、価格・対応環境・ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'チャットアプリは、モデルと会話するための画面です。「ローカル」とは、モデルが自分のパソコン・スマホ・サーバーで動くか、自分で用意したモデルにアプリがつなぐことを指します。ホスト型モデルも使えるアプリが多いので、「動作環境」の列を確認してください。',
     items: [
       'Mac・Windows・Linux のデスクトップ：入門は{app:jan}、ローカルとクラウドのモデルを並べるなら{app:msty}、エージェントやツールなら{app:cherry-studio}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'ブラウザ：{app:page-assist}。Chrome・Firefox・Edge 用のチャットサイドバーです。',
       '自前サーバー：ブラウザで使う{app:open-webui}か{app:librechat}。1人でもチームでも使えます。',
       'Mac・iPhone・Android など1つのデバイスに絞ったリストはさらに詳しく、このリストは用途別に選びます。',
+      '複数のコンピューターで処理を分担：{app:ai-go}（Mac、Windows、Linux）。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**ページを読みながらブラウザでチャット：**{app:page-assist}。',
       '**自宅サーバーやチーム向けのWeb画面：**{app:open-webui}。MITライセンスがよければ{app:librechat}。',
       '**1つのデバイスだけ：**[Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone)、[Android](/power-local-llm/best-local-llm-apps-android)のリストをご覧ください。下の表には{app:private-mind}や{app:pocketpal-ai}などのスマホアプリも載っています。',
+      '**自宅や少人数チームに2台以上ある場合：** {app:ai-go}。',
       '**さらに絞り込んだリスト：**[オープンソースのアプリ](/power-local-llm/best-local-ai-chat-apps-open-source)、[オフラインで使えるアプリ](/power-local-llm/best-local-ai-chat-apps-offline)、[Linux](/power-local-llm/best-local-ai-chat-apps-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**LibreChat は、Docker で自分でホストし、ブラウザで開く、無料の MIT ライセンスのチャットプラットフォームです。** Ollama などのローカルサーバーやホスト型プロバイダーにつなげ、エージェント、MCP ツール、ファイルチャット、複数ユーザー向けのサインインを追加します。自分1人でも、チームにアカウントを配っても使えます。',
       skip: 'サーバーを運用したくないなら見送ってください。自分でホストする方式で、[README](https://github.com/danny-avila/LibreChat) には構築用の Docker Compose スタックが付属しています。Docker での構築と定期的な更新を見込んでください。',
     },
+    {
+      slug: 'ai-go',
+      role: 'ネットワーク内のコンピューターをまとめて使うアプリ',
+      bestFor: '複数台で1つのモデル',
+      why: '**AI:GOは、[公式サイト](https://go.backend.ai)によると、ローカルモデルを実行し、ネットワーク内のコンピューターをまとめて使えるLablupの無料アプリです。** モデルのダウンロード、チャット、文書、エージェントを1つにまとめ、アカウントは不要です。MacとWindowsのインストーラー、Linux向けのAppImage・deb・rpmがあります。',
+      skip: '公開されたソースコードが必須の場合（ビルドはApache-2.0ですがソースは非公開です）や、Intel Macの場合は見送ってください。開発元は最低8 GBのメモリを挙げています。クラウドモデルを追加すると、入力内容と添付テキストがそのサービスに送られます。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックすると、PromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づきます。',
   },
   how: {

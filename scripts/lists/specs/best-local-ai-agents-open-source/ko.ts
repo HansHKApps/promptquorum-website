@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 에이전트 추천 8선: 라이선스별로 무엇이 다른지',
-  seoTitle: '오픈소스 로컬 AI 에이전트 추천 8선: 라이선스별 비교',
-  metaDescription: '라이선스별로 비교한 오픈소스 로컬 AI 에이전트 8개: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent 등. 앱별 라이선스, 가격, 설치 방법.',
-  twitterDescription: '어떤 오픈소스 로컬 AI 에이전트를 고를까요? 라이선스, 가격, 설치 방법, 개발자가 문서화한 승인과 샌드박스 동작으로 8개 에이전트를 비교합니다.',
-  intro: '오픈소스가 내 컴퓨터에서 작업을 수행하는 로컬 AI 에이전트에 무엇을 뜻하는지 8개 앱으로 살펴봅니다: {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora}, {app:agenvoy}. 각 추천에는 저장소에서 확인한 라이선스와 그 라이선스가 허용하는 것과 허용하지 않는 것이 적혀 있으며, 모든 기기와 라이선스를 보려면 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 오픈소스 에이전트 앱 {N}개가 모두 나옵니다.',
+  title: '오픈소스 로컬 AI 에이전트 추천 9선: 라이선스별로 무엇이 다른지',
+  seoTitle: '오픈소스 로컬 AI 에이전트 추천 9선: 라이선스별 비교',
+  metaDescription: '라이선스별로 비교한 오픈소스 로컬 AI 에이전트 9개: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent 등. 앱별 라이선스, 가격, 설치 방법.',
+  twitterDescription: '어떤 오픈소스 로컬 AI 에이전트를 고를까요? 라이선스, 가격, 설치 방법, 개발자가 문서화한 승인과 샌드박스 동작으로 9개 에이전트를 비교합니다.',
+  intro: '오픈소스가 내 컴퓨터에서 작업을 수행하는 로컬 AI 에이전트에 무엇을 뜻하는지 9개 앱으로 살펴봅니다: {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora}, {app:agenvoy}. 각 추천에는 저장소에서 확인한 라이선스와 그 라이선스가 허용하는 것과 허용하지 않는 것이 적혀 있으며, 모든 기기와 라이선스를 보려면 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 오픈소스 에이전트 앱 {N}개가 모두 나옵니다.',
   audience: '소스 코드를 직접 읽을 수 있는 로컬 AI 에이전트를 찾고, 각 라이선스가 무엇을 허용하며 어떤 부분이 다른 조건을 따르는지 알고 싶은 분',
   readTime: '9분 읽기',
   primaryTerm: '오픈소스 로컬 AI 에이전트',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '오픈소스 로컬 AI 에이전트 8개를 라이선스 계열, 거버넌스, 릴리스를 검증할 수 있는지로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '오픈소스 로컬 AI 에이전트 9개를 라이선스 계열, 거버넌스, 릴리스를 검증할 수 있는지로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 쓰며, 작업이 끝날 때까지 계속 진행합니다. 채팅 창은 이렇게 하지 못합니다. 오픈소스는 코드가 읽을 수 있는 라이선스로 공개되어 있다는 뜻이며, 그 코드로 무엇을 해도 되는지는 라이선스가 정합니다. 라이선스는 에이전트가 안전한지, 데이터를 어딘가로 보내는지는 알려 주지 않으므로 “실행 방식” 열과 각 앱의 설명을 확인하십시오.',
     items: [
       '재단 인큐베이션 중인 Apache-2.0: {app:apache-maka}. 권한 모드 3가지가 있는 MIT: {app:mercury-agent}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '유료 Enterprise 에디션이 있는 Apache-2.0: {app:abu}. 초기 베타 단계의 GPL-3.0 데스크톱 에이전트: {app:openhuman}.',
       '서면 허가 경로가 있는 AGPL-3.0: {app:lexora}. 단일 Go 바이너리의 AGPL-3.0 또는 상용 라이선스: {app:agenvoy}.',
       '오픈소스는 감사를 받았다거나 비공개라는 뜻이 아닙니다. 실제 파일이나 계정을 연결하기 전에 라이선스, 권한 설정, 데이터 안내를 읽으십시오.',
+      '원하는 모델로 나만의 에이전트 만들기: {app:penguinharness}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**카피레프트 조건:** {app:openhuman}은 GPL-3.0이고, {app:lexora}와 {app:agenvoy}는 AGPL-3.0입니다. 두 README는 네트워크로 사용자가 접근하는 수정 버전은 그 사용자에게 소스를 제공해야 한다고 설명합니다.',
       '**다른 조건으로 가는 경로:** {app:lexora}는 비공개 소스 파생물에 사전 서면 허가가 필요하다고 하고, {app:agenvoy}는 AGPL을 충족할 수 없는 용도에 상용 라이선스를 제공한다고 합니다.',
       '**검증할 수 있는 릴리스:** {app:atomic-agent}는 서명된 체크섬과 빌드 증명을 문서화했고, {app:apache-maka}는 공식 릴리스가 서명된 소스 아카이브라고 합니다. **오픈 코드 옆의 유료 에디션:** {app:abu}.',
+      '**브라우저와 데스크톱을 제어하는 자체 에이전트:** {app:penguinharness}.',
       '**다른 작업이나 다른 기기:** [Mac](/power-local-llm/best-local-ai-agents-for-mac)과 [Windows](/power-local-llm/best-local-ai-agents-for-windows) 에이전트 목록, [컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [개인 비서](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Agenvoy는 터미널 인터페이스, 웹 대시보드, 스케줄, 메모리, MCP 서버와 클라이언트가 있는 단일 Go 바이너리 에이전트입니다.** [README](https://github.com/pardnchiu/Agenvoy)는 AGPL-3.0 또는 상용 라이선스의 이중 라이선스이고, 명령을 OS 네이티브 샌드박스에서 실행하며 호출마다 승인하지 않으면 네트워크가 꺼져 있고, Ollama 또는 LM Studio와 함께 동작한다고 설명합니다.',
       skip: '네이티브 Windows 앱을 원한다면 건너뛰십시오. README에는 macOS와 Linux가 나와 있고 Windows에서는 WSL 안에서 실행하라고 합니다. AGPL-3.0이므로, README에 설명된 대로 상용 라이선스를 받지 않는 한 이를 바탕으로 한 파생물이나 네트워크 서비스는 같은 라이선스로 공개해야 합니다.',
     },
+    {
+      slug: 'penguinharness',
+      role: '자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대',
+      bestFor: '나만의 에이전트 만들고 실행',
+      why: '**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.',
+      skip: '공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고, 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
       { q: '이 에이전트 중 어떤 것이 허용적 라이선스이고 어떤 것이 카피레프트입니까?', a: '저장소의 LICENSE 파일에는 Mercury Agent, Agent Zero, Atomic Agent가 MIT, Apache Maka와 Abu가 Apache-2.0, OpenHuman이 GPL-3.0, Lexora와 Agenvoy가 AGPL-3.0으로 되어 있습니다. MIT와 Apache-2.0은 허용적이고 GPL-3.0과 AGPL-3.0은 카피레프트 라이선스이며, 무엇을 해도 되는지는 라이선스 원문이 정합니다.' },
       { q: '이 오픈소스 에이전트를 상업적으로 사용할 수 있습니까?', a: 'README마다 다릅니다. Abu의 README는 저작권 고지를 유지하면 Apache 2.0이 상업적 사용을 허용하고 Enterprise 에디션에는 라이선스가 필요하다고 하고, Lexora의 README는 AGPL을 지키면 상업적 사용에 별도 라이선스가 필요 없다고 하며, Agenvoy의 README는 AGPL을 충족할 수 없는 용도에 상용 라이선스를 제공한다고 합니다. 나머지는 LICENSE 파일을 읽으십시오. PromptQuorum은 법률 사무소가 아니며 이는 법률 자문이 아닙니다.' },
       { q: '이 오픈소스 에이전트 중 어떤 것이 내 컴퓨터에서 모델을 실행합니까?', a: '여러 개가 가능합니다. 개발자에 따르면 Atomic Agent는 llama.cpp로 모델을 실행하고, Apache Maka, Mercury Agent, Agenvoy는 Ollama와 LM Studio를 나열하며, OpenHuman은 Ollama, LM Studio, MLX를 나열하고, Agent Zero는 로컬 모델 옵션을, Lexora는 로컬 모델 플러그인을 제공합니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 에이전트는 호스팅 모델도 사용할 수 있습니다.' },
-      { q: '오픈소스는 무료와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드로 무엇을 해도 되는지를 알려 주고 가격은 별개입니다. 기록은 이 추천 중 7개를 무료로, Abu를 프리미엄으로 분류하며, Abu의 README는 Enterprise 에디션에 라이선스가 필요하다고 하고, Lexora의 README는 모델 크레딧이 포함되어 있지 않으며 제공자가 별도로 청구한다고 합니다.' },
+      { q: '오픈소스는 무료와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드로 무엇을 해도 되는지를 알려 주고 가격은 별개입니다. 기록은 이 추천 중 8개를 무료로, Abu를 프리미엄으로 분류하며, Abu의 README는 Enterprise 에디션에 라이선스가 필요하다고 하고, Lexora의 README는 모델 크레딧이 포함되어 있지 않으며 제공자가 별도로 청구한다고 합니다.' },
       { q: '이 에이전트 중 다운로드를 검증할 수 있는 것은 어떤 것입니까?', a: 'Atomic Agent의 README는 서명된 체크섬 파일, 파일별 GitHub 빌드 출처 증명, 공증된 macOS 바이너리, Authenticode로 서명된 Windows 바이너리를 문서화했습니다. Apache Maka의 README는 공식 릴리스가 서명된 소스 아카이브이고 설치 파일은 편의용 빌드라고 하며, 이 목록을 위해 읽은 다른 README에는 검증 절차가 나와 있지 않습니다.' },
       { q: 'Mac이나 Windows용 에이전트, 또는 코드를 작성하거나 웹을 탐색하는 에이전트는 어디에 있습니까?', a: '각각 별도의 목록이 있습니다: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [개인 비서](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

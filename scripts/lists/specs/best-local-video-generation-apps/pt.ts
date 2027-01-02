@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps locais de geração de vídeo com IA: 8 opções para Windows, Mac e Linux',
-  seoTitle: 'Melhores apps locais de vídeo com IA: 8 opções para PC',
-  metaDescription: 'Oito apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.',
-  twitterDescription: 'Qual app escolher para gerar clipes de vídeo no seu próprio computador? Oito opções para Windows, Mac e Linux, com plataformas, licença e os requisitos de hardware informados pelos fabricantes.',
-  intro: 'Oito apps cobrem as principais formas de gerar clipes de vídeo a partir de texto ou imagens no seu próprio computador: {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} e {app:iv-studio}. Esta lista diz qual escolher conforme o seu sistema operacional e a sua placa de vídeo ou chip, e cita os requisitos de hardware informados por cada fabricante em vez de um mínimo próprio. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os {N} apps com a etiqueta de geração de vídeo.',
+  title: 'Melhores apps locais de geração de vídeo com IA: 9 opções para Windows, Mac e Linux',
+  seoTitle: 'Melhores apps locais de vídeo com IA: 9 opções para PC',
+  metaDescription: 'Nove apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.',
+  twitterDescription: 'Qual app escolher para gerar clipes de vídeo no seu próprio computador? Nove opções para Windows, Mac e Linux, com plataformas, licença e os requisitos de hardware informados pelos fabricantes.',
+  intro: 'Nove apps cobrem as principais formas de gerar clipes de vídeo a partir de texto ou imagens no seu próprio computador: {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} e {app:iv-studio}. Esta lista diz qual escolher conforme o seu sistema operacional e a sua placa de vídeo ou chip, e cita os requisitos de hardware informados por cada fabricante em vez de um mínimo próprio. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os {N} apps com a etiqueta de geração de vídeo.',
   audience: 'Pessoas que querem gerar clipes de vídeo curtos a partir de texto ou imagens estáticas no próprio PC com Windows, Mac ou Linux e precisam de um app que combine com a placa de vídeo ou o chip e com a quantidade de configuração que aceitam fazer',
   readTime: '9 min de leitura',
   primaryTerm: 'melhores apps locais de vídeo com IA',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de geração de vídeo escolhidos pelo sistema operacional e pelo hardware gráfico; preço, plataformas e licença vêm do registro de cada app, e os dados de hardware vêm das páginas dos fabricantes.',
+    one: 'Nove apps de geração de vídeo escolhidos pelo sistema operacional e pelo hardware gráfico; preço, plataformas e licença vêm do registro de cada app, e os dados de hardware vêm das páginas dos fabricantes.',
     plain: 'Gerar vídeo localmente significa que um app no seu computador transforma um prompt de texto ou uma imagem estática em um clipe curto, usando um modelo de vídeo que você baixa uma vez. O app e o modelo são coisas diferentes, e cada modelo tem a sua própria licença, que pode limitar o uso comercial ou até onde um clipe pode ser usado. “Local” significa que o trabalho roda na sua própria placa de vídeo ou chip; alguns apps da tabela chamam modelos de vídeo online, então confira a coluna Execução.',
     items: [
       'Windows: {app:amuse}. Mac com Apple silicon: {app:phosphene}. Modelos LTX no Windows, Linux ou Mac: {app:ltx-desktop}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Controles simples sobre o ComfyUI: {app:mix-studio}. Um estúdio de cinema com personagens recorrentes: {app:iv-studio}.',
       'Vídeo exige muita memória gráfica e espaço em disco, por isso esta lista cita os requisitos dos fabricantes e não inventa nenhum mínimo.',
       'A PromptQuorum não executou nem comparou estes apps, então a lista não diz nada sobre qualidade ou velocidade do vídeo.',
+      'Windows sem ligar nós: {app:ia-locale-facile-studio}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Um assistente de programação com IA que produz vídeos inteiros:** {app:openmontage}; o README menciona chaves de provedores online e uma configuração de vídeo local opcional para quem tem GPU. **Modelos na nuvem primeiro, motor local opcional:** {app:open-generative-ai}, cujo README descreve um app de desktop que pode controlar uma instalação do Wan2GP para vídeo local.',
       '**AnimateDiff:** {app:animatediff} continua sendo um nome conhecido de guias antigos, mas o registro no diretório não mostra atualização há mais de três meses, por isso a tabela traz um aviso; o [guia do AnimateDiff](/power-local-llm/animatediff-video-generation-guide) explica o que ele faz.',
       '**Um modelo em vez de um app (Wan, LTX, HunyuanVideo):** veja [Invideo versus vídeo com IA local](/power-local-llm/local-ai-video-generation-vs-cloud), que compara modelos de vídeo locais com um serviço na nuvem.',
+      '**PC com Windows e placa NVIDIA ou Intel Arc, sem ligar nós:** {app:ia-locale-facile-studio}.',
       '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
     ],
   },
@@ -105,15 +107,22 @@ export const copy: ListCopy = {
       why: '**O IV Studio é um estúdio de cinema de desktop gratuito que, segundo o README, mantém personagens, rostos e vozes consistentes de um plano para outro e acrescenta imagens, música e um editor.** Ele funciona pelo seu próprio ComfyUI no Windows 10 ou 11 e no Linux, oferece sete modelos de vídeo em um seletor, alguns rodando no seu PC e outros por meio das suas próprias contas online, e pode renderizar em uma GPU da sua própria conta RunPod ou Modal se você não tiver uma placa potente.',
       skip: 'Descarte se você quer tudo no seu próprio computador ou usa um Mac: o README diz que os Macs renderizam na nuvem. Ele recomenda uma placa NVIDIA com 24 GB de VRAM (16 GB funcionam), ComfyUI 0.33 ou posterior e 64 GB de RAM, e afirma que usar o MiniMax H3 pelo IV Studio significa concordar com termos que incluem as restrições de uso da MiniMax.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Estúdio para Windows de imagens e vídeo sem nós',
+      bestFor: 'Sem ligar nós, Windows',
+      why: '**IA Locale Facile Studio é um app para Windows que, segundo o [README](https://github.com/gm59110-blip/ia-locale-facile-studio), instala o motor ComfyUI e os modelos na própria pasta e não exige ligar nós.** Cobre imagens, vídeos curtos com Wan 2.2, áudio e chat, com uma edição gratuita e uma licença Premium de pagamento único.',
+      skip: 'Dispense se você tem placa AMD, Mac ou Linux, ou se exige código aberto. O desenvolvedor indica no mínimo 6 GB de memória de vídeo, 16 GB de RAM e 40 GB de disco. O app é muito novo, feito por uma única pessoa, e a edição gratuita contata um servidor de licenças.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique no nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Como escolher',
     items: [
-      '**Comece pelo seu computador.** O Amuse só roda no Windows, o Phosphene só em Macs com Apple silicon e o Phasyn Studio só no Linux; as outras opções listam vários sistemas, mas uma versão pode fazer menos em algum deles, como a versão para Windows publicada do Mold (somente CPU e hosts remotos) ou o IV Studio em um Mac (renderiza na nuvem).',
+      '**Comece pelo seu computador.** O Amuse e o IA Locale Facile Studio só rodam no Windows, o Phosphene só em Macs com Apple silicon e o Phasyn Studio só no Linux; as outras opções listam vários sistemas, mas uma versão pode fazer menos em algum deles, como a versão para Windows publicada do Mold (somente CPU e hosts remotos) ou o IV Studio em um Mac (renderiza na nuvem).',
       '**Compare os dados de hardware dos fabricantes com a sua placa ou chip.** Os números variam muito: o site do Amuse recomenda 16 GB ou mais de memória de vídeo para vídeo, o README do Guaardvark indica o modelo Wan 2.2 padrão a partir de 6 GB e o README do LTX Desktop indica 24 GB ou mais de VRAM no Windows e no Linux. A PromptQuorum não tem um mínimo próprio.',
       '**Planeje o espaço em disco.** Modelos de vídeo são downloads grandes: o README do LTX Desktop pede 100 GB ou mais de espaço livre e o do Phasyn Studio cerca de 200 GB para os pesos de vídeo.',
       '**Decida quanta configuração você aceita.** Amuse, LTX Desktop e Phosphene começam por um instalador, Phasyn Studio e Guaardvark por um script, Mix Studio e IV Studio funcionam ambos pelo ComfyUI, e o Mold traz uma linha de comando ao lado dos seus apps.',

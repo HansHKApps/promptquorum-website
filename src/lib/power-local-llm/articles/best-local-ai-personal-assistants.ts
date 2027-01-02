@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "One memory for AI agents"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Voice control of a PC"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "Ein Gedächtnis für KI-Agenten"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "PC per Sprache steuern"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "Une mémoire pour les agents IA"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Piloter un PC à la voix"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "AIエージェントの共有記憶"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "PCを声で操作"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "多个智能体共用记忆"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "用语音控制电脑"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "Una memoria para agentes de IA"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Controlar un PC por voz"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "Uma memória para agentes de IA"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Controlar um PC por voz"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "ذاكرة واحدة للوكلاء"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "التحكم في الحاسوب بالصوت"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "akatheon",
       "bestFor": "AI 에이전트 공유 기억"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "음성으로 PC 제어"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks`,
+    title: `Best Local AI Personal Assistants: 10 Picks for Mail, Notes and Daily Tasks`,
     seoTitle: `Best Local AI Assistants for Mail, Notes and Daily Tasks`,
-    intro: `Nine apps cover most ways to get a personal assistant that runs on your own computer, phone or server: ${reviewLink('rowboat', 'en')}, ${reviewLink('khoj', 'en')}, ${reviewLink('sentient-os', 'en')}, ${reviewLink('taskuary', 'en')}, ${reviewLink('qwenpaw', 'en')}, ${reviewLink('nekoni', 'en')}, ${reviewLink('jenny', 'en')}, ${reviewLink('tater', 'en')} and ${reviewLink('akatheon', 'en')}. This list tells you which one to pick for your mail, notes, files or home. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged personal assistants.`,
-    metaDescription: `Nine local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.`,
-    twitterDescription: `Which local AI personal assistant should you pick? Nine apps for mail, notes, tasks, phone and home, with price, platforms and licence from the app records.`,
+    intro: `Ten apps cover most ways to get a personal assistant that runs on your own computer, phone or server: ${reviewLink('braina', 'en')}, ${reviewLink('rowboat', 'en')}, ${reviewLink('khoj', 'en')}, ${reviewLink('sentient-os', 'en')}, ${reviewLink('taskuary', 'en')}, ${reviewLink('qwenpaw', 'en')}, ${reviewLink('nekoni', 'en')}, ${reviewLink('jenny', 'en')}, ${reviewLink('tater', 'en')} and ${reviewLink('akatheon', 'en')}. This list tells you which one to pick for your mail, notes, files or home. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged personal assistants.`,
+    metaDescription: `Ten local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.`,
+    twitterDescription: `Which local AI personal assistant should you pick? Ten apps for mail, notes, tasks, phone and home, with price, platforms and licence from the app records.`,
     audience: `People who want an assistant for their mail, calendar, notes, files or daily tasks that runs on their own computer, phone or server`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -543,7 +579,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: Free Android Agent With Memory on the Phone`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: Local Assistant for Your Home, With Voice`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: Shared Memory for Your AI Agents`, anchor: 'pick-akatheon' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Voice Commands and Document Chat on a Windows PC`, anchor: 'pick-braina' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Personal Assistant Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -558,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine local AI personal assistants are picked by the job they handle and where they run, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten local AI personal assistants are picked by the job they handle and where they run, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A personal assistant reads your mail, notes, files or calendar and does tasks for you, which a plain chat window does not. “Local” means the app runs on your own computer, phone or server and can use a model you host. Many also offer hosted models, so check the Runs column.` },
         ],
         items: [
@@ -567,6 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Your own computer or server: ${reviewLink('qwenpaw', 'en')} for chat apps, ${reviewLink('nekoni', 'en')} for an iPhone app, ${reviewLink('tater', 'en')} for the home.`,
           `Android phone: ${reviewLink('jenny', 'en')}.`,
           `Plain chat windows and autonomous agents are different jobs; the chat guide covers the first.`,
+          `Voice commands and macros on Windows: ${reviewLink('braina', 'en')}.`,
         ],
       },
       whichApp: {
@@ -581,6 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**An Android phone:** ${reviewLink('jenny', 'en')}. **Voice and smart-home help from your own server:** ${reviewLink('tater', 'en')}.`,
           `**One memory for several coding agents, plus to-dos and scheduled checks:** ${reviewLink('akatheon', 'en')}.`,
           `**Only chatting with a model, no tasks:** use a chat app, see [Local Chat Apps & Assistants Compared](/power-local-llm/local-llm-chat-assistants-compared). Agents that work alone for hours or write code are a different job.`,
+          `**Controlling a Windows PC by voice:** ${reviewLink('braina', 'en')}.`,
           `**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac) and [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows).`,
         ],
       },
@@ -665,9 +704,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a free or open-source app. The program is closed and needs an account, the agents you connect still send questions to their own AI providers, and the [Customer Terms](https://www.akatheon.com/legal/customer-terms) say usage counts go to the maker by default on a single-person machine and can be turned off.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Voice Commands and Document Chat on a Windows PC`,
+        content: [
+          `**Braina is a closed-source assistant that, according to [its site](https://www.brainasoft.com/braina/), opens files, sets reminders and automates keystrokes by voice and answers questions about your documents.** It can use local models in GGUF or Ollama format, or cloud models.`,
+          `${factsLine('braina', 'en', LABELS.en)}`,
+          `Skip it if you want open source or work use without a licence: the terms allow non-commercial use only unless you buy a commercial licence. Cloud models receive your prompts, and the maker says persistent memory needs an internet connection.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -750,8 +798,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks`,
-      description: `Nine local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.`,
+      headline: `Best Local AI Personal Assistants: 10 Picks for Mail, Notes and Daily Tasks`,
+      description: `Ten local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -771,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Personal Assistants: 10 Picks for Mail, Notes and Daily Tasks`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -783,11 +831,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Beste lokale KI-Assistenten: 9 Empfehlungen für Mail, Notizen und Alltagsaufgaben`,
-    seoTitle: `Lokale KI-Assistenten: 9 Empfehlungen für Mail und Notizen`,
-    intro: `Neun Apps decken die meisten Wege ab, einen persönlichen Assistenten auf dem eigenen Computer, Smartphone oder Server zu betreiben: ${reviewLink('rowboat', 'de')}, ${reviewLink('khoj', 'de')}, ${reviewLink('sentient-os', 'de')}, ${reviewLink('taskuary', 'de')}, ${reviewLink('qwenpaw', 'de')}, ${reviewLink('nekoni', 'de')}, ${reviewLink('jenny', 'de')}, ${reviewLink('tater', 'de')} und ${reviewLink('akatheon', 'de')}. Diese Liste sagt Ihnen, welchen Assistenten Sie für Ihre Mails, Notizen, Dateien oder Ihr Zuhause wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Persönliche Assistenten“ auf.`,
-    metaDescription: `Neun lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.`,
-    twitterDescription: `Welcher lokale KI-Assistent passt zu Ihnen? Neun Apps für Mail, Notizen, Aufgaben, Smartphone und Zuhause, mit Preis, Plattformen und Lizenz aus den App-Einträgen.`,
+    title: `Beste lokale KI-Assistenten: 10 Empfehlungen für Mail, Notizen und Alltagsaufgaben`,
+    seoTitle: `Lokale KI-Assistenten: 10 Tipps für Mail und Notizen`,
+    intro: `Zehn Apps decken die meisten Wege ab, einen persönlichen Assistenten auf dem eigenen Computer, Smartphone oder Server zu betreiben: ${reviewLink('braina', 'de')}, ${reviewLink('rowboat', 'de')}, ${reviewLink('khoj', 'de')}, ${reviewLink('sentient-os', 'de')}, ${reviewLink('taskuary', 'de')}, ${reviewLink('qwenpaw', 'de')}, ${reviewLink('nekoni', 'de')}, ${reviewLink('jenny', 'de')}, ${reviewLink('tater', 'de')} und ${reviewLink('akatheon', 'de')}. Diese Liste sagt Ihnen, welchen Assistenten Sie für Ihre Mails, Notizen, Dateien oder Ihr Zuhause wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Persönliche Assistenten“ auf.`,
+    metaDescription: `Zehn lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.`,
+    twitterDescription: `Welcher lokale KI-Assistent passt zu Ihnen? Zehn Apps für Mail, Notizen, Aufgaben, Smartphone und Zuhause, mit Preis, Plattformen und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die einen Assistenten für Mails, Kalender, Notizen, Dateien oder Alltagsaufgaben suchen, der auf dem eigenen Computer, Smartphone oder Server läuft`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -828,7 +876,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: Kostenloser Android-Agent mit Gedächtnis auf dem Smartphone`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: Lokaler Assistent fürs Zuhause, mit Sprache`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: Gemeinsames Gedächtnis für Ihre KI-Agenten`, anchor: 'pick-akatheon' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Sprachbefehle und Dokumentenchat auf dem Windows-PC`, anchor: 'pick-braina' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Apps für persönliche Assistenten im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -843,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun lokale KI-Assistenten, ausgewählt nach Aufgabe und Betriebsort; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn lokale KI-Assistenten, ausgewählt nach Aufgabe und Betriebsort; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Ein persönlicher Assistent liest Ihre Mails, Notizen, Dateien oder Ihren Kalender und erledigt Aufgaben für Sie, was ein reines Chatfenster nicht tut. „Lokal“ heißt, dass die App auf Ihrem eigenen Computer, Smartphone oder Server läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle an; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -852,6 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Auf Ihrem eigenen Computer oder Server: ${reviewLink('qwenpaw', 'de')} für Chat-Apps, ${reviewLink('nekoni', 'de')} für eine iPhone-App, ${reviewLink('tater', 'de')} fürs Zuhause.`,
           `Android-Smartphone: ${reviewLink('jenny', 'de')}.`,
           `Reine Chatfenster und autonome Agenten sind andere Aufgaben; der Chat-Leitfaden deckt das Erste ab.`,
+          `Sprachbefehle und Makros unter Windows: ${reviewLink('braina', 'de')}.`,
         ],
       },
       whichApp: {
@@ -866,6 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ein Android-Smartphone:** ${reviewLink('jenny', 'de')}. **Sprach- und Smart-Home-Hilfe vom eigenen Server:** ${reviewLink('tater', 'de')}.`,
           `**Ein Gedächtnis für mehrere Coding-Agenten, dazu Aufgaben und geplante Prüfungen:** ${reviewLink('akatheon', 'de')}.`,
           `**Nur mit einem Modell chatten, ohne Aufgaben:** nehmen Sie eine Chat-App, siehe [Lokale Chat-Apps und Assistenten im Vergleich](/de/power-local-llm/local-llm-chat-assistants-compared). Agenten, die stundenlang allein arbeiten oder Code schreiben, sind eine andere Aufgabe.`,
+          `**Einen Windows-PC per Sprache steuern:** ${reviewLink('braina', 'de')}.`,
           `**Nur ein bestimmtes Gerät:** Für [Android](/de/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/de/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/de/power-local-llm/best-local-ai-personal-assistants-for-mac) und [Windows](/de/power-local-llm/best-local-ai-personal-assistants-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
@@ -950,9 +1001,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine kostenlose oder quelloffene App wollen. Das Programm ist geschlossen und braucht ein Konto, die verbundenen Agenten senden Fragen weiterhin an ihre KI-Anbieter, und laut den [Kundenbedingungen](https://www.akatheon.com/legal/customer-terms) gehen auf Einzelplatzrechnern standardmäßig Nutzungszahlen an den Hersteller; das lässt sich abschalten.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Sprachbefehle und Dokumentenchat auf dem Windows-PC`,
+        content: [
+          `**Braina ist ein Assistent mit geschlossenem Quellcode, der laut [Website des Herstellers](https://www.brainasoft.com/braina/) per Sprache Dateien öffnet, Erinnerungen setzt, Tastenfolgen automatisiert und Fragen zu Ihren Dokumenten beantwortet.** Er kann lokale Modelle im GGUF- oder Ollama-Format oder Cloud-Modelle nutzen.`,
+          `${factsLine('braina', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Open Source oder eine berufliche Nutzung ohne Lizenz wollen: Die Bedingungen erlauben ohne gewerbliche Lizenz nur nicht-kommerzielle Nutzung. Cloud-Modelle erhalten Ihre Eingaben, und das dauerhafte Gedächtnis braucht laut Hersteller eine Internetverbindung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1035,8 +1095,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Assistenten: 9 Empfehlungen für Mail, Notizen und Alltagsaufgaben`,
-      description: `Neun lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.`,
+      headline: `Beste lokale KI-Assistenten: 10 Empfehlungen für Mail, Notizen und Alltagsaufgaben`,
+      description: `Zehn lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1056,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Assistenten: 9 Empfehlungen für Mail, Notizen und Alltagsaufgaben`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Assistenten: 10 Empfehlungen für Mail, Notizen und Alltagsaufgaben`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -1068,11 +1128,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Meilleurs assistants IA locaux : 9 choix pour les e-mails, les notes et les tâches du quotidien`,
+    title: `Meilleurs assistants IA locaux : 10 choix pour les e-mails, les notes et les tâches du quotidien`,
     seoTitle: `Meilleurs assistants IA locaux : courrier, notes et tâches`,
-    intro: `Neuf applications couvrent la plupart des façons d’avoir un assistant personnel qui tourne sur votre propre ordinateur, téléphone ou serveur : ${reviewLink('rowboat', 'fr')}, ${reviewLink('khoj', 'fr')}, ${reviewLink('sentient-os', 'fr')}, ${reviewLink('taskuary', 'fr')}, ${reviewLink('qwenpaw', 'fr')}, ${reviewLink('nekoni', 'fr')}, ${reviewLink('jenny', 'fr')}, ${reviewLink('tater', 'fr')} et ${reviewLink('akatheon', 'fr')}. Cette liste vous dit lequel choisir pour vos e-mails, vos notes, vos fichiers ou votre maison. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications étiquetées assistants personnels.`,
-    metaDescription: `Neuf assistants personnels d’IA locale pour courrier, agenda, notes et tâches : Rowboat, Khoj, Sentient OS, QwenPaw. Prix, plateformes, licence.`,
-    twitterDescription: `Quel assistant personnel d’IA locale choisir ? Neuf applications pour les e-mails, les notes, les tâches, le téléphone et la maison, avec prix, plateformes et licence issus des fiches du répertoire.`,
+    intro: `Dix applications couvrent la plupart des façons d’avoir un assistant personnel qui tourne sur votre propre ordinateur, téléphone ou serveur : ${reviewLink('braina', 'fr')}, ${reviewLink('rowboat', 'fr')}, ${reviewLink('khoj', 'fr')}, ${reviewLink('sentient-os', 'fr')}, ${reviewLink('taskuary', 'fr')}, ${reviewLink('qwenpaw', 'fr')}, ${reviewLink('nekoni', 'fr')}, ${reviewLink('jenny', 'fr')}, ${reviewLink('tater', 'fr')} et ${reviewLink('akatheon', 'fr')}. Cette liste vous dit lequel choisir pour vos e-mails, vos notes, vos fichiers ou votre maison. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications étiquetées assistants personnels.`,
+    metaDescription: `Dix assistants personnels d’IA locale pour courrier, agenda, notes et tâches : Rowboat, Khoj, Sentient OS, QwenPaw. Prix, plateformes, licence.`,
+    twitterDescription: `Quel assistant personnel d’IA locale choisir ? Dix applications pour les e-mails, les notes, les tâches, le téléphone et la maison, avec prix, plateformes et licence issus des fiches du répertoire.`,
     audience: `Les personnes qui veulent un assistant pour leurs e-mails, leur agenda, leurs notes, leurs fichiers ou leurs tâches, qui tourne sur leur propre ordinateur, téléphone ou serveur`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1113,7 +1173,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: Agent Android gratuit avec mémoire sur le téléphone`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: Assistant local pour la maison, avec la voix`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: Mémoire commune pour vos agents IA`, anchor: 'pick-akatheon' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Commandes vocales et questions sur vos documents sous Windows`, anchor: 'pick-braina' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications d’assistant personnel du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1128,7 +1189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf assistants personnels d’IA locale, choisis selon la tâche et le lieu d’exécution ; prix, plateformes et licence viennent de la fiche de chaque application dans le répertoire.` },
+          { type: 'one-sentence', text: `Dix assistants personnels d’IA locale, choisis selon la tâche et le lieu d’exécution ; prix, plateformes et licence viennent de la fiche de chaque application dans le répertoire.` },
           { type: 'plain-terms', text: `Un assistant personnel lit vos e-mails, notes, fichiers ou votre agenda et effectue des tâches pour vous, ce que ne fait pas une simple fenêtre de chat. « Local » signifie que l’application tourne sur votre propre ordinateur, téléphone ou serveur et peut utiliser un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés : vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1137,6 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Sur votre propre ordinateur ou serveur : ${reviewLink('qwenpaw', 'fr')} pour les applis de chat, ${reviewLink('nekoni', 'fr')} pour une appli iPhone, ${reviewLink('tater', 'fr')} pour la maison.`,
           `Téléphone Android : ${reviewLink('jenny', 'fr')}.`,
           `Les simples fenêtres de chat et les agents autonomes sont d’autres usages ; le guide des applis de chat traite le premier.`,
+          `Commandes vocales et macros sous Windows : ${reviewLink('braina', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1151,6 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un téléphone Android :** ${reviewLink('jenny', 'fr')}. **Aide vocale et domotique depuis votre propre serveur :** ${reviewLink('tater', 'fr')}.`,
           `**Une mémoire pour plusieurs agents de code, avec tâches et vérifications programmées :** ${reviewLink('akatheon', 'fr')}.`,
           `**Simplement discuter avec un modèle, sans tâches :** prenez une appli de chat, voir [Applications de chat et assistants locaux comparés](/fr/power-local-llm/local-llm-chat-assistants-compared). Les agents qui travaillent seuls pendant des heures ou écrivent du code sont un autre usage.`,
+          `**Piloter un PC Windows à la voix :** ${reviewLink('braina', 'fr')}.`,
           `**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/fr/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/fr/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/fr/power-local-llm/best-local-ai-personal-assistants-for-mac) et [Windows](/fr/power-local-llm/best-local-ai-personal-assistants-for-windows).`,
         ],
       },
@@ -1235,9 +1298,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une application gratuite ou open source. Le programme est fermé et exige un compte, les agents connectés envoient toujours les questions à leurs fournisseurs d’IA, et selon les [conditions client](https://www.akatheon.com/legal/customer-terms) des chiffres d’utilisation partent par défaut vers l’éditeur sur un poste individuel ; on peut les désactiver.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Commandes vocales et questions sur vos documents sous Windows`,
+        content: [
+          `**Braina est un assistant à code fermé qui, selon [le site de l’éditeur](https://www.brainasoft.com/braina/), ouvre des fichiers, crée des rappels et automatise des frappes à la voix, et répond à des questions sur vos documents.** Il peut utiliser des modèles locaux au format GGUF ou Ollama, ou des modèles cloud.`,
+          `${factsLine('braina', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez un logiciel libre ou un usage professionnel sans licence : les conditions limitent à un usage non commercial sans licence commerciale. Les modèles cloud reçoivent vos requêtes, et selon l’éditeur la mémoire persistante exige une connexion Internet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1320,8 +1392,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs assistants IA locaux : 9 choix pour les e-mails, les notes et les tâches du quotidien`,
-      description: `Neuf assistants personnels d’IA locale pour courrier, agenda, notes et tâches : Rowboat, Khoj, Sentient OS, QwenPaw. Prix, plateformes, licence.`,
+      headline: `Meilleurs assistants IA locaux : 10 choix pour les e-mails, les notes et les tâches du quotidien`,
+      description: `Dix assistants personnels d’IA locale pour courrier, agenda, notes et tâches : Rowboat, Khoj, Sentient OS, QwenPaw. Prix, plateformes, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1341,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs assistants IA locaux : 9 choix pour les e-mails, les notes et les tâches du quotidien`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs assistants IA locaux : 10 choix pour les e-mails, les notes et les tâches du quotidien`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -1353,11 +1425,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `ローカルAIアシスタントおすすめ9選：メール・メモ・日常タスクを任せられるアプリ`,
-    seoTitle: `ローカルAIアシスタントおすすめ9選｜メール・メモ・タスク`,
-    intro: `自分のパソコン、スマートフォン、サーバーで動くパーソナルアシスタントは、ほとんどが次の9つのアプリでカバーできます。${reviewLink('rowboat', 'ja')}、${reviewLink('khoj', 'ja')}、${reviewLink('sentient-os', 'ja')}、${reviewLink('taskuary', 'ja')}、${reviewLink('qwenpaw', 'ja')}、${reviewLink('nekoni', 'ja')}、${reviewLink('jenny', 'ja')}、${reviewLink('tater', 'ja')}、${reviewLink('akatheon', 'ja')}です。このリストは、メール、メモ、ファイル、自宅のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはパーソナルアシスタントのタグが付いた${N}個のアプリをすべて載せています。`,
-    metaDescription: `メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント9つを紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。`,
-    twitterDescription: `どのローカルAIアシスタントを選ぶべきか。メール、メモ、タスク、スマートフォン、自宅向けの9つのアプリを紹介します。価格、対応環境、ライセンスはアプリ記録に基づきます。`,
+    title: `ローカルAIアシスタントおすすめ10選：メール・メモ・日常タスクを任せられるアプリ`,
+    seoTitle: `ローカルAIアシスタントおすすめ10選｜メール・メモ・タスク`,
+    intro: `自分のパソコン、スマートフォン、サーバーで動くパーソナルアシスタントは、ほとんどが次の10個のアプリでカバーできます。${reviewLink('braina', 'ja')}、${reviewLink('rowboat', 'ja')}、${reviewLink('khoj', 'ja')}、${reviewLink('sentient-os', 'ja')}、${reviewLink('taskuary', 'ja')}、${reviewLink('qwenpaw', 'ja')}、${reviewLink('nekoni', 'ja')}、${reviewLink('jenny', 'ja')}、${reviewLink('tater', 'ja')}、${reviewLink('akatheon', 'ja')}です。このリストは、メール、メモ、ファイル、自宅のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはパーソナルアシスタントのタグが付いた${N}個のアプリをすべて載せています。`,
+    metaDescription: `メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント10個を紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。`,
+    twitterDescription: `どのローカルAIアシスタントを選ぶべきか。メール、メモ、タスク、スマートフォン、自宅向けの10個のアプリを紹介します。価格、対応環境、ライセンスはアプリ記録に基づきます。`,
     audience: `自分のパソコン、スマートフォン、サーバーで動かして、メール、予定、メモ、ファイル、日常のタスクを任せたい人`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1398,7 +1470,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: スマートフォンに記憶を持つ無料のAndroidエージェント`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: 音声に対応した自宅向けのローカルアシスタント`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: AIエージェント向けの共有記憶`, anchor: 'pick-akatheon' },
-      { label: `9つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Windows PCの音声コマンドと文書への質問`, anchor: 'pick-braina' },
+      { label: `10個の候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個のパーソナルアシスタントアプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1413,7 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `任せたい作業と動かす場所で選んだ9つのローカルAIパーソナルアシスタントです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `任せたい作業と動かす場所で選んだ10個のローカルAIパーソナルアシスタントです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `パーソナルアシスタントは、メール、ノート、ファイル、予定を読み取り、あなたに代わって作業をするアプリで、単なるチャット画面とは異なります。「ローカル」とは、アプリが自分のパソコン、スマートフォン、サーバーの上で動き、自分でホストするモデルを使えることを指します。ホスト型のモデルを選べるアプリも多いため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1422,6 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `自分のパソコンやサーバーで：チャットアプリ向けは${reviewLink('qwenpaw', 'ja')}、iPhoneアプリ向けは${reviewLink('nekoni', 'ja')}、自宅向けは${reviewLink('tater', 'ja')}。`,
           `Androidスマートフォン：${reviewLink('jenny', 'ja')}。`,
           `単なるチャット画面と自律型エージェントは別の用途です。前者はチャットアプリのガイドで扱っています。`,
+          `Windowsの音声コマンドとマクロ：${reviewLink('braina', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1436,6 +1510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Androidスマートフォン：**${reviewLink('jenny', 'ja')}。**自分のサーバーで音声とスマートホームを手伝う：**${reviewLink('tater', 'ja')}。`,
           `**複数のコーディングエージェントで記憶を共有し、ToDoと定期確認も使う：**${reviewLink('akatheon', 'ja')}。`,
           `**モデルと会話するだけでタスクは不要：**チャットアプリを使います。[ローカルチャットアプリとAIアシスタント比較](/ja/power-local-llm/local-llm-chat-assistants-compared)を参照してください。何時間も単独で動くエージェントやコードを書くエージェントは別の用途です。`,
+          `**Windows PCを声で操作：** ${reviewLink('braina', 'ja')}。`,
           `**特定の端末だけ：**[Android](/ja/power-local-llm/best-local-ai-personal-assistants-for-android)、[iPhone](/ja/power-local-llm/best-local-ai-personal-assistants-for-iphone)、[Mac](/ja/power-local-llm/best-local-ai-personal-assistants-for-mac)、[Windows](/ja/power-local-llm/best-local-ai-personal-assistants-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
@@ -1520,9 +1595,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料またはオープンソースのアプリを求める場合は向きません。本体は非公開でアカウントが必要です。接続したエージェントは引き続き自社のAIプロバイダーに質問を送ります。[顧客規約](https://www.akatheon.com/legal/customer-terms)によれば、個人利用の端末では利用回数が初期設定で開発元に送られ、停止できます。`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Windows PCの音声コマンドと文書への質問`,
+        content: [
+          `**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、声でファイルを開き、リマインダーを設定し、キー操作を自動化し、手元の文書への質問に答えるソース非公開のアシスタントです。** GGUF形式やOllama形式のローカルモデル、またはクラウドモデルを使えます。`,
+          `${factsLine('braina', 'ja', LABELS.ja)}`,
+          `オープンソースや、ライセンスなしの業務利用を求める場合は見送ってください。商用ライセンスがなければ非商用利用に限られます。クラウドモデルには入力内容が送られ、開発元によると永続メモリーにはインターネット接続が必要です。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの候補の比較`,
+        title: `10個の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1605,8 +1689,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIアシスタントおすすめ9選：メール・メモ・日常タスクを任せられるアプリ`,
-      description: `メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント9つを紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。`,
+      headline: `ローカルAIアシスタントおすすめ10選：メール・メモ・日常タスクを任せられるアプリ`,
+      description: `メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント10個を紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1626,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIアシスタントおすすめ9選：メール・メモ・日常タスクを任せられるアプリ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIアシスタントおすすめ10選：メール・メモ・日常タスクを任せられるアプリ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -1638,11 +1722,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `最佳本地 AI 个人助手：9款适合邮件、笔记和日常任务的应用推荐`,
-    seoTitle: `最佳本地 AI 助手：邮件、笔记、日常任务9款推荐`,
-    intro: `想在自己的电脑、手机或服务器上运行个人助手，大多数需求都能由这9款应用覆盖：${reviewLink('rowboat', 'zh')}、${reviewLink('khoj', 'zh')}、${reviewLink('sentient-os', 'zh')}、${reviewLink('taskuary', 'zh')}、${reviewLink('qwenpaw', 'zh')}、${reviewLink('nekoni', 'zh')}、${reviewLink('jenny', 'zh')}、${reviewLink('tater', 'zh')} 和 ${reviewLink('akatheon', 'zh')}。本列表告诉你，邮件、笔记、文件或家庭场景分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带个人助手标签的 ${N} 款应用。`,
-    metaDescription: `9款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。`,
-    twitterDescription: `该选哪款本地 AI 个人助手？9款应用覆盖邮件、笔记、任务、手机和家庭场景，价格、平台与许可证来自应用记录。`,
+    title: `最佳本地 AI 个人助手：10款适合邮件、笔记和日常任务的应用推荐`,
+    seoTitle: `最佳本地 AI 助手：邮件、笔记、日常任务10款推荐`,
+    intro: `想在自己的电脑、手机或服务器上运行个人助手，大多数需求都能由这10款应用覆盖：${reviewLink('braina', 'zh')}、${reviewLink('rowboat', 'zh')}、${reviewLink('khoj', 'zh')}、${reviewLink('sentient-os', 'zh')}、${reviewLink('taskuary', 'zh')}、${reviewLink('qwenpaw', 'zh')}、${reviewLink('nekoni', 'zh')}、${reviewLink('jenny', 'zh')}、${reviewLink('tater', 'zh')} 和 ${reviewLink('akatheon', 'zh')}。本列表告诉你，邮件、笔记、文件或家庭场景分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带个人助手标签的 ${N} 款应用。`,
+    metaDescription: `10款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。`,
+    twitterDescription: `该选哪款本地 AI 个人助手？10款应用覆盖邮件、笔记、任务、手机和家庭场景，价格、平台与许可证来自应用记录。`,
     audience: `想让助手处理邮件、日历、笔记、文件或日常任务，并且希望它运行在自己的电脑、手机或服务器上的人`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1683,7 +1767,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: 把记忆保存在手机上的免费 Android 代理`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: 带语音的本地家庭助手`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: AI 智能体的共享记忆`, anchor: 'pick-akatheon' },
-      { label: `9款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Windows 电脑上的语音命令与文档问答`, anchor: 'pick-braina' },
+      { label: `10款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款个人助手应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1698,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9款本地 AI 个人助手，按任务和运行位置挑选，价格、平台和许可证均来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `10款本地 AI 个人助手，按任务和运行位置挑选，价格、平台和许可证均来自各应用的目录记录。` },
           { type: 'plain-terms', text: `个人助手会读取你的邮件、笔记、文件或日历并替你完成任务，普通聊天窗口则不会。“本地”指应用运行在你自己的电脑、手机或服务器上，并且可以使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1707,6 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `运行在你自己的电脑或服务器上：聊天应用用 ${reviewLink('qwenpaw', 'zh')}，iPhone 应用用 ${reviewLink('nekoni', 'zh')}，家庭场景用 ${reviewLink('tater', 'zh')}。`,
           `Android 手机：${reviewLink('jenny', 'zh')}。`,
           `普通聊天窗口和自主代理是另外的用途；前者见聊天应用指南。`,
+          `Windows 上的语音命令和宏：${reviewLink('braina', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1721,6 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Android 手机：**${reviewLink('jenny', 'zh')}。**在自己的服务器上提供语音和智能家居帮助：**${reviewLink('tater', 'zh')}。`,
           `**让多个编程智能体共用记忆，并带待办和定时检查：**${reviewLink('akatheon', 'zh')}。`,
           `**只想和模型聊天、不需要任务：**用聊天应用，见[本地聊天应用与助手对比](/zh/power-local-llm/local-llm-chat-assistants-compared)。连续数小时独自工作或编写代码的代理是另一类用途。`,
+          `**用语音控制 Windows 电脑：** ${reviewLink('braina', 'zh')}。`,
           `**只看某一种设备：**[安卓](/zh/power-local-llm/best-local-ai-personal-assistants-for-android)、[iPhone](/zh/power-local-llm/best-local-ai-personal-assistants-for-iphone)、[Mac](/zh/power-local-llm/best-local-ai-personal-assistants-for-mac) 和 [Windows](/zh/power-local-llm/best-local-ai-personal-assistants-for-windows) 各有一份单独的列表，有各自的推荐。`,
         ],
       },
@@ -1805,9 +1892,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果您想要免费或开源应用，请略过它。主程序闭源且需要账号，所连接的智能体仍会把问题发给各自的 AI 服务商；根据[客户条款](https://www.akatheon.com/legal/customer-terms)，个人设备默认向厂商发送使用次数，可关闭。`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Windows 电脑上的语音命令与文档问答`,
+        content: [
+          `**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源助手，可用语音打开文件、设置提醒、自动执行按键，并回答有关你文档的问题。** 它可使用 GGUF 或 Ollama 格式的本地模型，也可使用云端模型。`,
+          `${factsLine('braina', 'zh', LABELS.zh)}`,
+          `如果你想要开源软件，或无需许可即可用于工作，请跳过：未购买商业许可只能用于非商业用途。云端模型会接收你的提问，开发者称持久记忆需要联网。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9款推荐应用对比`,
+        title: `10款推荐应用对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1890,8 +1986,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地 AI 个人助手：9款适合邮件、笔记和日常任务的应用推荐`,
-      description: `9款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。`,
+      headline: `最佳本地 AI 个人助手：10款适合邮件、笔记和日常任务的应用推荐`,
+      description: `10款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1911,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地 AI 个人助手：9款适合邮件、笔记和日常任务的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地 AI 个人助手：10款适合邮件、笔记和日常任务的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -1923,11 +2019,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Mejores asistentes personales de IA local: 9 opciones para correo, notas y tareas diarias`,
+    title: `Mejores asistentes personales de IA local: 10 opciones para correo, notas y tareas diarias`,
     seoTitle: `Mejores asistentes de IA local para correo, notas y tareas`,
-    intro: `Nueve apps cubren casi todas las formas de tener un asistente personal que funcione en tu propio ordenador, móvil o servidor: ${reviewLink('rowboat', 'es')}, ${reviewLink('khoj', 'es')}, ${reviewLink('sentient-os', 'es')}, ${reviewLink('taskuary', 'es')}, ${reviewLink('qwenpaw', 'es')}, ${reviewLink('nekoni', 'es')}, ${reviewLink('jenny', 'es')}, ${reviewLink('tater', 'es')} y ${reviewLink('akatheon', 'es')}. Esta lista te dice cuál elegir para tu correo, tus notas, tus archivos o tu casa. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como asistentes personales.`,
-    metaDescription: `Nueve asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.`,
-    twitterDescription: `¿Qué asistente personal de IA local elegir? Nueve apps para correo, notas, tareas, móvil y hogar, con precio, plataformas y licencia tomados de los registros de las apps.`,
+    intro: `Diez apps cubren casi todas las formas de tener un asistente personal que funcione en tu propio ordenador, móvil o servidor: ${reviewLink('braina', 'es')}, ${reviewLink('rowboat', 'es')}, ${reviewLink('khoj', 'es')}, ${reviewLink('sentient-os', 'es')}, ${reviewLink('taskuary', 'es')}, ${reviewLink('qwenpaw', 'es')}, ${reviewLink('nekoni', 'es')}, ${reviewLink('jenny', 'es')}, ${reviewLink('tater', 'es')} y ${reviewLink('akatheon', 'es')}. Esta lista te dice cuál elegir para tu correo, tus notas, tus archivos o tu casa. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como asistentes personales.`,
+    metaDescription: `Diez asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.`,
+    twitterDescription: `¿Qué asistente personal de IA local elegir? Diez apps para correo, notas, tareas, móvil y hogar, con precio, plataformas y licencia tomados de los registros de las apps.`,
     audience: `Personas que quieren un asistente para su correo, calendario, notas, archivos o tareas diarias que funcione en su propio ordenador, móvil o servidor`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1968,7 +2064,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: Agente gratuito de Android con memoria en el móvil`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: Asistente local para tu hogar, con voz`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: Memoria común para tus agentes de IA`, anchor: 'pick-akatheon' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Órdenes de voz y preguntas sobre documentos en Windows`, anchor: 'pick-braina' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de asistente personal del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1983,7 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve asistentes personales de IA local elegidos por la tarea y el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Diez asistentes personales de IA local elegidos por la tarea y el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `Un asistente personal lee tu correo, tus notas, tus archivos o tu calendario y hace tareas por ti, algo que una simple ventana de chat no hace. «Local» significa que la app funciona en tu propio ordenador, móvil o servidor y puede usar un modelo que tú alojas. Muchas ofrecen también modelos alojados, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1992,6 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `En tu propio ordenador o servidor: ${reviewLink('qwenpaw', 'es')} para apps de chat, ${reviewLink('nekoni', 'es')} para una app de iPhone, ${reviewLink('tater', 'es')} para el hogar.`,
           `Móvil Android: ${reviewLink('jenny', 'es')}.`,
           `Las simples ventanas de chat y los agentes autónomos son otros trabajos; la guía de apps de chat cubre el primero.`,
+          `Órdenes de voz y macros en Windows: ${reviewLink('braina', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2006,6 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un móvil Android:** ${reviewLink('jenny', 'es')}. **Ayuda por voz y para el hogar desde tu propio servidor:** ${reviewLink('tater', 'es')}.`,
           `**Una memoria para varios agentes de código, con tareas y revisiones programadas:** ${reviewLink('akatheon', 'es')}.`,
           `**Solo charlar con un modelo, sin tareas:** usa una app de chat, mira [Apps de chat y asistentes locales, comparados](/es/power-local-llm/local-llm-chat-assistants-compared). Los agentes que trabajan solos durante horas o escriben código son otro trabajo.`,
+          `**Controlar un PC con Windows por voz:** ${reviewLink('braina', 'es')}.`,
           `**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/es/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/es/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/es/power-local-llm/best-local-ai-personal-assistants-for-mac) y [Windows](/es/power-local-llm/best-local-ai-personal-assistants-for-windows).`,
         ],
       },
@@ -2090,9 +2189,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres una app gratuita o de código abierto. El programa es cerrado y exige cuenta, los agentes conectados siguen enviando las preguntas a sus proveedores de IA y, según las [condiciones de cliente](https://www.akatheon.com/legal/customer-terms), en un equipo individual se envían cifras de uso al fabricante por defecto; se pueden desactivar.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Órdenes de voz y preguntas sobre documentos en Windows`,
+        content: [
+          `**Braina es un asistente de código cerrado que, según [su web](https://www.brainasoft.com/braina/), abre archivos, crea recordatorios y automatiza pulsaciones por voz, y responde preguntas sobre tus documentos.** Puede usar modelos locales en formato GGUF u Ollama, o modelos en la nube.`,
+          `${factsLine('braina', 'es', LABELS.es)}`,
+          `Descártalo si quieres código abierto o uso laboral sin licencia: las condiciones solo permiten uso no comercial sin una licencia comercial. Los modelos en la nube reciben tus peticiones, y según el desarrollador la memoria persistente requiere conexión a internet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2175,8 +2283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores asistentes personales de IA local: 9 opciones para correo, notas y tareas diarias`,
-      description: `Nueve asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.`,
+      headline: `Mejores asistentes personales de IA local: 10 opciones para correo, notas y tareas diarias`,
+      description: `Diez asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2196,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores asistentes personales de IA local: 9 opciones para correo, notas y tareas diarias`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `Mejores asistentes personales de IA local: 10 opciones para correo, notas y tareas diarias`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -2208,11 +2316,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Melhores assistentes pessoais de IA local: 9 opções para e-mail, notas e tarefas do dia a dia`,
+    title: `Melhores assistentes pessoais de IA local: 10 opções para e-mail, notas e tarefas do dia a dia`,
     seoTitle: `Melhores assistentes de IA local: e-mail, notas e tarefas`,
-    intro: `Nove apps cobrem a maioria das formas de ter um assistente pessoal que roda no seu próprio computador, celular ou servidor: ${reviewLink('rowboat', 'pt')}, ${reviewLink('khoj', 'pt')}, ${reviewLink('sentient-os', 'pt')}, ${reviewLink('taskuary', 'pt')}, ${reviewLink('qwenpaw', 'pt')}, ${reviewLink('nekoni', 'pt')}, ${reviewLink('jenny', 'pt')}, ${reviewLink('tater', 'pt')} e ${reviewLink('akatheon', 'pt')}. Esta lista diz qual escolher para o seu e-mail, suas notas, seus arquivos ou a sua casa. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como assistentes pessoais.`,
-    metaDescription: `Nove assistentes pessoais de IA local para e-mail, agenda, notas e tarefas: Rowboat, Khoj, Sentient OS, QwenPaw. Plataformas, preço e licença.`,
-    twitterDescription: `Qual assistente pessoal de IA local escolher? Nove apps para e-mail, notas, tarefas, celular e casa, com preço, plataformas e licença tirados dos registros dos apps.`,
+    intro: `Dez apps cobrem a maioria das formas de ter um assistente pessoal que roda no seu próprio computador, celular ou servidor: ${reviewLink('braina', 'pt')}, ${reviewLink('rowboat', 'pt')}, ${reviewLink('khoj', 'pt')}, ${reviewLink('sentient-os', 'pt')}, ${reviewLink('taskuary', 'pt')}, ${reviewLink('qwenpaw', 'pt')}, ${reviewLink('nekoni', 'pt')}, ${reviewLink('jenny', 'pt')}, ${reviewLink('tater', 'pt')} e ${reviewLink('akatheon', 'pt')}. Esta lista diz qual escolher para o seu e-mail, suas notas, seus arquivos ou a sua casa. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como assistentes pessoais.`,
+    metaDescription: `Dez assistentes pessoais de IA local para e-mail, agenda, notas e tarefas: Rowboat, Khoj, Sentient OS, QwenPaw. Plataformas, preço e licença.`,
+    twitterDescription: `Qual assistente pessoal de IA local escolher? Dez apps para e-mail, notas, tarefas, celular e casa, com preço, plataformas e licença tirados dos registros dos apps.`,
     audience: `Pessoas que querem um assistente para e-mail, agenda, notas, arquivos ou tarefas do dia a dia que rode no próprio computador, celular ou servidor`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2253,7 +2361,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: Agente Android gratuito com memória no celular`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: Assistente local para a sua casa, com voz`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: Memória comum para seus agentes de IA`, anchor: 'pick-akatheon' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Comandos de voz e perguntas sobre documentos no Windows`, anchor: 'pick-braina' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de assistente pessoal do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2268,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove assistentes pessoais de IA local escolhidos pela tarefa e pelo lugar onde rodam; preço, plataformas e licença vêm do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Dez assistentes pessoais de IA local escolhidos pela tarefa e pelo lugar onde rodam; preço, plataformas e licença vêm do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Um assistente pessoal lê seu e-mail, suas notas, seus arquivos ou sua agenda e faz tarefas por você, o que uma simples janela de chat não faz. “Local” significa que o app roda no seu próprio computador, celular ou servidor e pode usar um modelo que você mesmo hospeda. Muitos oferecem também modelos hospedados, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2277,6 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `No seu próprio computador ou servidor: ${reviewLink('qwenpaw', 'pt')} para apps de chat, ${reviewLink('nekoni', 'pt')} para um app de iPhone, ${reviewLink('tater', 'pt')} para a casa.`,
           `Celular Android: ${reviewLink('jenny', 'pt')}.`,
           `Simples janelas de chat e agentes autônomos são outros trabalhos; o guia de apps de chat cobre o primeiro.`,
+          `Comandos de voz e macros no Windows: ${reviewLink('braina', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2291,6 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um celular Android:** ${reviewLink('jenny', 'pt')}. **Ajuda por voz e para a casa a partir do seu próprio servidor:** ${reviewLink('tater', 'pt')}.`,
           `**Uma memória para vários agentes de código, com tarefas e verificações agendadas:** ${reviewLink('akatheon', 'pt')}.`,
           `**Só conversar com um modelo, sem tarefas:** use um app de chat, veja [Apps de chat e assistentes locais comparados](/pt/power-local-llm/local-llm-chat-assistants-compared). Agentes que trabalham sozinhos por horas ou escrevem código são outro trabalho.`,
+          `**Controlar um PC com Windows por voz:** ${reviewLink('braina', 'pt')}.`,
           `**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Android](/pt/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/pt/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/pt/power-local-llm/best-local-ai-personal-assistants-for-mac) e [Windows](/pt/power-local-llm/best-local-ai-personal-assistants-for-windows).`,
         ],
       },
@@ -2375,9 +2486,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se você quer um app gratuito ou de código aberto. O programa é fechado e exige conta, os agentes conectados continuam enviando perguntas aos próprios provedores de IA e, segundo os [termos de cliente](https://www.akatheon.com/legal/customer-terms), em um computador individual contagens de uso vão ao fabricante por padrão; dá para desligar.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Comandos de voz e perguntas sobre documentos no Windows`,
+        content: [
+          `**Braina é um assistente de código fechado que, segundo [o site dele](https://www.brainasoft.com/braina/), abre arquivos, cria lembretes e automatiza teclas por voz, e responde perguntas sobre seus documentos.** Pode usar modelos locais em formato GGUF ou Ollama, ou modelos na nuvem.`,
+          `${factsLine('braina', 'pt', LABELS.pt)}`,
+          `Dispense se você quer código aberto ou uso profissional sem licença: os termos permitem apenas uso não comercial sem uma licença comercial. Modelos na nuvem recebem seus pedidos, e segundo o desenvolvedor a memória persistente precisa de internet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2460,8 +2580,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores assistentes pessoais de IA local: 9 opções para e-mail, notas e tarefas do dia a dia`,
-      description: `Nove assistentes pessoais de IA local para e-mail, agenda, notas e tarefas: Rowboat, Khoj, Sentient OS, QwenPaw. Plataformas, preço e licença.`,
+      headline: `Melhores assistentes pessoais de IA local: 10 opções para e-mail, notas e tarefas do dia a dia`,
+      description: `Dez assistentes pessoais de IA local para e-mail, agenda, notas e tarefas: Rowboat, Khoj, Sentient OS, QwenPaw. Plataformas, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2481,7 +2601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores assistentes pessoais de IA local: 9 opções para e-mail, notas e tarefas do dia a dia`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `Melhores assistentes pessoais de IA local: 10 opções para e-mail, notas e tarefas do dia a dia`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -2493,11 +2613,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 9 خيارات للبريد والملاحظات والمهام`,
-    seoTitle: `أفضل 9 مساعدين شخصيين بالذكاء الاصطناعي المحلي`,
-    intro: `تغطي تسعة تطبيقات معظم الطرق للحصول على مساعد شخصي يعمل على حاسوبك أو هاتفك أو خادمك: ${reviewLink('rowboat', 'ar')} و${reviewLink('khoj', 'ar')} و${reviewLink('sentient-os', 'ar')} و${reviewLink('taskuary', 'ar')} و${reviewLink('qwenpaw', 'ar')} و${reviewLink('nekoni', 'ar')} و${reviewLink('jenny', 'ar')} و${reviewLink('tater', 'ar')} و${reviewLink('akatheon', 'ar')}. تخبرك هذه القائمة أيها تختار لبريدك أو ملاحظاتك أو ملفاتك أو منزلك. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بالمساعدين الشخصيين.`,
-    metaDescription: `تسعة مساعدين شخصيين بالذكاء الاصطناعي المحلي للبريد والتقويم والملاحظات والمهام: Rowboat وKhoj وSentient OS وQwenPaw. المنصات والسعر والترخيص.`,
-    twitterDescription: `أي مساعد شخصي بالذكاء الاصطناعي المحلي تختار؟ تسعة تطبيقات للبريد والملاحظات والمهام والهاتف والمنزل، مع السعر والمنصات والترخيص من سجلات التطبيقات.`,
+    title: `أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 10 خيارات للبريد والملاحظات والمهام`,
+    seoTitle: `أفضل 10 مساعدين شخصيين بالذكاء الاصطناعي المحلي`,
+    intro: `تغطي 10 تطبيقات معظم الطرق للحصول على مساعد شخصي يعمل على حاسوبك أو هاتفك أو خادمك: ${reviewLink('braina', 'ar')} و${reviewLink('rowboat', 'ar')} و${reviewLink('khoj', 'ar')} و${reviewLink('sentient-os', 'ar')} و${reviewLink('taskuary', 'ar')} و${reviewLink('qwenpaw', 'ar')} و${reviewLink('nekoni', 'ar')} و${reviewLink('jenny', 'ar')} و${reviewLink('tater', 'ar')} و${reviewLink('akatheon', 'ar')}. تخبرك هذه القائمة أيها تختار لبريدك أو ملاحظاتك أو ملفاتك أو منزلك. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بالمساعدين الشخصيين.`,
+    metaDescription: `10 مساعدين شخصيين بالذكاء الاصطناعي المحلي للبريد والتقويم والملاحظات والمهام: Rowboat وKhoj وSentient OS وQwenPaw. المنصات والسعر والترخيص.`,
+    twitterDescription: `أي مساعد شخصي بالذكاء الاصطناعي المحلي تختار؟ 10 تطبيقات للبريد والملاحظات والمهام والهاتف والمنزل، مع السعر والمنصات والترخيص من سجلات التطبيقات.`,
     audience: `من يريدون مساعدًا لبريدهم أو تقويمهم أو ملاحظاتهم أو ملفاتهم أو مهامهم اليومية يعمل على حاسوبهم أو هاتفهم أو خادمهم`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2538,7 +2658,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: وكيل Android مجاني بذاكرة على الهاتف`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: مساعد محلي لمنزلك مع الصوت`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: ذاكرة مشتركة لوكلاء الذكاء الاصطناعي`, anchor: 'pick-akatheon' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: أوامر صوتية وأسئلة عن مستنداتك على Windows`, anchor: 'pick-braina' },
+      { label: `مقارنة الخيارات 10`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات المساعدين الشخصيين الـ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2553,7 +2674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة مساعدين شخصيين بالذكاء الاصطناعي المحلي يُختارون بحسب المهمة التي يتولونها ومكان تشغيلهم، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `10 مساعدين شخصيين بالذكاء الاصطناعي المحلي يُختارون بحسب المهمة التي يتولونها ومكان تشغيلهم، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `يقرأ المساعد الشخصي بريدك أو ملاحظاتك أو ملفاتك أو تقويمك وينفّذ مهام نيابةً عنك، وهذا ما لا تفعله نافذة الدردشة العادية. تعني كلمة «محلي» أن التطبيق يعمل على حاسوبك أو هاتفك أو خادمك ويمكنه استخدام نموذج تستضيفه بنفسك. كثير منها يوفر أيضًا نماذج مستضافة، لذا راجع عمود التشغيل.` },
         ],
         items: [
@@ -2562,6 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `حاسوبك أو خادمك: ${reviewLink('qwenpaw', 'ar')} لتطبيقات المحادثة، و${reviewLink('nekoni', 'ar')} لتطبيق iPhone، و${reviewLink('tater', 'ar')} للمنزل.`,
           `هاتف Android: ${reviewLink('jenny', 'ar')}.`,
           `نوافذ الدردشة العادية والوكلاء المستقلون مهمتان مختلفتان؛ يغطي دليل الدردشة الأولى.`,
+          `أوامر صوتية وماكرو على Windows: ${reviewLink('braina', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2576,6 +2698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**هاتف Android:** ${reviewLink('jenny', 'ar')}. **مساعدة صوتية ومنزلية ذكية من خادمك الخاص:** ${reviewLink('tater', 'ar')}.`,
           `**ذاكرة واحدة لعدة وكلاء برمجة، مع المهام والفحوص المجدولة:** ${reviewLink('akatheon', 'ar')}.`,
           `**الدردشة مع نموذج فقط دون مهام:** استخدم تطبيق دردشة، وانظر [مقارنة تطبيقات الدردشة والمساعدات المحلية](/ar/power-local-llm/local-llm-chat-assistants-compared). أما الوكلاء الذين يعملون وحدهم لساعات أو يكتبون الشيفرة فمهمتهم مختلفة.`,
+          `**التحكم في حاسوب Windows بالصوت:** ${reviewLink('braina', 'ar')}.`,
           `**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Android](/ar/power-local-llm/best-local-ai-personal-assistants-for-android) و[iPhone](/ar/power-local-llm/best-local-ai-personal-assistants-for-iphone) و[Mac](/ar/power-local-llm/best-local-ai-personal-assistants-for-mac) و[Windows](/ar/power-local-llm/best-local-ai-personal-assistants-for-windows).`,
         ],
       },
@@ -2660,9 +2783,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كنت تريد تطبيقًا مجانيًا أو مفتوح المصدر. البرنامج مغلق ويتطلب حسابًا، وتظل الوكلاء المتصلة ترسل الأسئلة إلى مزوّديها، وبحسب [شروط العملاء](https://www.akatheon.com/legal/customer-terms) تُرسل أعداد الاستخدام إلى الشركة افتراضيًا على الجهاز الفردي ويمكن إيقافها.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: أوامر صوتية وأسئلة عن مستنداتك على Windows`,
+        content: [
+          `**Braina مساعد مغلق المصدر يفتح الملفات ويضبط التذكيرات ويؤتمت ضغطات المفاتيح بالصوت ويجيب عن أسئلة حول مستنداتك، بحسب [موقعه](https://www.brainasoft.com/braina/).** يمكنه استخدام نماذج محلية بصيغة GGUF أو Ollama أو نماذج سحابية.`,
+          `${factsLine('braina', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت مصدرًا مفتوحًا أو استخدامًا في العمل دون ترخيص: تقصر الشروط الاستخدام على غير التجاري ما لم تشترِ ترخيصًا تجاريًا. النماذج السحابية تستقبل طلباتك، ويقول المطوّر إن الذاكرة الدائمة تحتاج إلى اتصال بالإنترنت.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات 10`,
         content: `اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. اضغط على الاسم لفتح مراجعته في PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2745,8 +2877,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 9 خيارات للبريد والملاحظات والمهام`,
-      description: `تسعة مساعدين شخصيين بالذكاء الاصطناعي المحلي للبريد والتقويم والملاحظات والمهام: Rowboat وKhoj وSentient OS وQwenPaw. المنصات والسعر والترخيص.`,
+      headline: `أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 10 خيارات للبريد والملاحظات والمهام`,
+      description: `10 مساعدين شخصيين بالذكاء الاصطناعي المحلي للبريد والتقويم والملاحظات والمهام: Rowboat وKhoj وSentient OS وQwenPaw. المنصات والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2766,7 +2898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 9 خيارات للبريد والملاحظات والمهام`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 10 خيارات للبريد والملاحظات والمهام`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },
@@ -2778,11 +2910,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `로컬 AI 개인 비서 추천 9선: 메일·메모·일상 업무용`,
-    seoTitle: `로컬 AI 개인 비서 앱 추천 9선: 메일·메모·작업`,
-    intro: `내 컴퓨터, 휴대폰, 서버에서 돌아가는 개인 비서는 대부분 다음 9개 앱으로 해결됩니다. ${reviewLink('rowboat', 'ko')}, ${reviewLink('khoj', 'ko')}, ${reviewLink('sentient-os', 'ko')}, ${reviewLink('taskuary', 'ko')}, ${reviewLink('qwenpaw', 'ko')}, ${reviewLink('nekoni', 'ko')}, ${reviewLink('jenny', 'ko')}, ${reviewLink('tater', 'ko')}, ${reviewLink('akatheon', 'ko')}입니다. 이 목록은 메일, 메모, 파일, 집 중 무엇을 맡기느냐에 따라 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 개인 비서 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
-    metaDescription: `메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 9개를 소개합니다. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.`,
-    twitterDescription: `어떤 로컬 AI 개인 비서를 고를까요? 메일, 메모, 작업, 휴대폰, 집에 맞는 앱 9개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.`,
+    title: `로컬 AI 개인 비서 추천 10선: 메일·메모·일상 업무용`,
+    seoTitle: `로컬 AI 개인 비서 앱 추천 10선: 메일·메모·작업`,
+    intro: `내 컴퓨터, 휴대폰, 서버에서 돌아가는 개인 비서는 대부분 다음 10개 앱으로 해결됩니다. ${reviewLink('braina', 'ko')}, ${reviewLink('rowboat', 'ko')}, ${reviewLink('khoj', 'ko')}, ${reviewLink('sentient-os', 'ko')}, ${reviewLink('taskuary', 'ko')}, ${reviewLink('qwenpaw', 'ko')}, ${reviewLink('nekoni', 'ko')}, ${reviewLink('jenny', 'ko')}, ${reviewLink('tater', 'ko')}, ${reviewLink('akatheon', 'ko')}입니다. 이 목록은 메일, 메모, 파일, 집 중 무엇을 맡기느냐에 따라 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 개인 비서 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
+    metaDescription: `메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 10개 소개. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.`,
+    twitterDescription: `어떤 로컬 AI 개인 비서를 고를까요? 메일, 메모, 작업, 휴대폰, 집에 맞는 앱 10개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.`,
     audience: `메일, 일정, 메모, 파일, 일상 업무를 처리해 주는 비서를 자신의 컴퓨터, 휴대폰, 서버에서 쓰고 싶은 분`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2823,7 +2955,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('jenny').name}: 기억을 휴대폰에 두는 무료 Android 에이전트`, anchor: 'pick-jenny' },
       { label: `${toolOf('tater').name}: 음성을 갖춘 우리 집 로컬 비서`, anchor: 'pick-tater' },
       { label: `${toolOf('akatheon').name}: AI 에이전트를 위한 공유 기억`, anchor: 'pick-akatheon' },
-      { label: `추천 9선 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Windows PC의 음성 명령과 문서 질의`, anchor: 'pick-braina' },
+      { label: `추천 10선 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 개인 비서 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2838,7 +2971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `로컬 AI 개인 비서 9개를 맡기는 일과 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `로컬 AI 개인 비서 10개를 맡기는 일과 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `개인 비서는 내 메일, 메모, 파일, 일정을 읽고 대신 작업을 처리하지만, 일반 채팅 창은 그렇게 하지 않습니다. “로컬”은 앱이 내 컴퓨터, 휴대폰, 서버에서 실행되며 직접 호스팅한 모델을 쓸 수 있다는 뜻입니다. 호스팅 모델도 함께 제공하는 앱이 많으니 실행 방식 열을 확인하십시오.` },
         ],
         items: [
@@ -2847,6 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `내 컴퓨터나 서버: 채팅 앱에는 ${reviewLink('qwenpaw', 'ko')}, iPhone 앱에는 ${reviewLink('nekoni', 'ko')}, 집에는 ${reviewLink('tater', 'ko')}.`,
           `Android 휴대폰: ${reviewLink('jenny', 'ko')}.`,
           `일반 채팅 창과 자율 에이전트는 다른 용도이며, 앞의 것은 채팅 가이드에서 다룹니다.`,
+          `Windows의 음성 명령과 매크로: ${reviewLink('braina', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2861,6 +2995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Android 휴대폰:** ${reviewLink('jenny', 'ko')}. **내 서버에서 음성과 스마트홈을 돕는 비서:** ${reviewLink('tater', 'ko')}.`,
           `**여러 코딩 에이전트의 기억을 공유하고 할 일과 예약 점검까지:** ${reviewLink('akatheon', 'ko')}.`,
           `**작업 없이 모델과 대화만 할 때:** 채팅 앱을 쓰십시오. [로컬 채팅 앱·AI 어시스턴트 비교](/ko/power-local-llm/local-llm-chat-assistants-compared)를 참고하십시오. 몇 시간씩 혼자 일하거나 코드를 쓰는 에이전트는 다른 용도입니다.`,
+          `**Windows PC를 음성으로 제어:** ${reviewLink('braina', 'ko')}.`,
           `**한 가지 기기만 쓸 때:** [Android](/ko/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/ko/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/ko/power-local-llm/best-local-ai-personal-assistants-for-mac), [Windows](/ko/power-local-llm/best-local-ai-personal-assistants-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
@@ -2945,9 +3080,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 또는 오픈 소스 앱을 원하면 건너뛰십시오. 본체는 비공개이고 계정이 필요하며, 연결한 에이전트는 계속 각자의 AI 제공업체에 질문을 보냅니다. [고객 약관](https://www.akatheon.com/legal/customer-terms)에 따르면 개인용 기기에서는 사용 횟수가 기본으로 제조사에 전송되며 끌 수 있습니다.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Windows PC의 음성 명령과 문서 질의`,
+        content: [
+          `**Braina는 [공식 사이트](https://www.brainasoft.com/braina/)에 따르면 음성으로 파일을 열고 알림을 설정하며 키 입력을 자동화하고 문서에 관한 질문에 답하는 비공개 소스 비서입니다.** GGUF나 Ollama 형식의 로컬 모델 또는 클라우드 모델을 사용할 수 있습니다.`,
+          `${factsLine('braina', 'ko', LABELS.ko)}`,
+          `오픈소스나 라이선스 없는 업무 사용을 원한다면 적합하지 않습니다. 상업용 라이선스가 없으면 비상업적 용도로만 쓸 수 있습니다. 클라우드 모델에는 입력 내용이 전송되며, 개발사에 따르면 지속 메모리는 인터넷 연결이 필요합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 9선 비교`,
+        title: `추천 10선 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3030,8 +3174,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 개인 비서 추천 9선: 메일·메모·일상 업무용`,
-      description: `메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 9개를 소개합니다. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.`,
+      headline: `로컬 AI 개인 비서 추천 10선: 메일·메모·일상 업무용`,
+      description: `메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 10개 소개. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-personal-assistants',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3051,7 +3195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 개인 비서 추천 9선: 메일·메모·일상 업무용`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-personal-assistants' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 개인 비서 추천 10선: 메일·메모·일상 업무용`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-personal-assistants' },
       ],
     },
   },

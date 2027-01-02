@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Voice control, own model or key"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Building and running your own agents"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Sprachsteuerung, eigenes Modell oder Schlüssel"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Eigene Agenten bauen und ausführen"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Commande vocale, votre modèle ou clé"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Créer et exécuter vos propres agents"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "音声操作、自分のモデルやキー"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "自分のエージェントを作って実行"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "语音控制，自带模型或密钥"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "搭建并运行自己的智能体"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Control por voz, modelo o clave propios"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Crear y ejecutar tus agentes"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Controle por voz, modelo ou chave próprios"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Criar e rodar seus agentes"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "التحكم بالصوت بنموذج أو مفتاح خاص"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "بناء وكلائك وتشغيلهم"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "음성 제어, 내 모델이나 키"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "나만의 에이전트 만들고 실행"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms`,
-    seoTitle: `Best Local AI Computer and Browser Agents: 9 Picks`,
-    intro: `Nine apps cover the main ways to let a local AI agent control a browser, a computer or a phone: ${reviewLink('voik', 'en')}, ${reviewLink('nanobrowser', 'en')}, ${reviewLink('browser-use', 'en')}, ${reviewLink('skyvern', 'en')}, ${reviewLink('local-operator', 'en')}, ${reviewLink('peekaboo', 'en')}, ${reviewLink('cua', 'en')}, ${reviewLink('mika', 'en')} and ${reviewLink('openadapt', 'en')}. This list is for agents that click, type and fill forms for you; for agents that carry out multi-step tasks in general see the [local AI agents list](/power-local-llm/best-local-ai-agents), and for MCP servers and skills the [MCP list](/power-local-llm/best-local-mcp-servers). Platforms, licence, price and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged computer and browser agents.`,
-    metaDescription: `Nine local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.`,
-    twitterDescription: `Which local AI agent can control your computer or browser? Nine picks for the browser, the desktop and Android, with platforms, licence and price from the app records and approval notes from the makers’ own documentation.`,
+    title: `Best Local AI Computer and Browser Agents: 10 Picks for Clicking, Typing and Forms`,
+    seoTitle: `Best Local AI Computer and Browser Agents: 10 Picks`,
+    intro: `Ten apps cover the main ways to let a local AI agent control a browser, a computer or a phone: ${reviewLink('penguinharness', 'en')}, ${reviewLink('voik', 'en')}, ${reviewLink('nanobrowser', 'en')}, ${reviewLink('browser-use', 'en')}, ${reviewLink('skyvern', 'en')}, ${reviewLink('local-operator', 'en')}, ${reviewLink('peekaboo', 'en')}, ${reviewLink('cua', 'en')}, ${reviewLink('mika', 'en')} and ${reviewLink('openadapt', 'en')}. This list is for agents that click, type and fill forms for you; for agents that carry out multi-step tasks in general see the [local AI agents list](/power-local-llm/best-local-ai-agents), and for MCP servers and skills the [MCP list](/power-local-llm/best-local-mcp-servers). Platforms, licence, price and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged computer and browser agents.`,
+    metaDescription: `Ten local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.`,
+    twitterDescription: `Which local AI agent can control your computer or browser? Ten picks for the browser, the desktop and Android, with platforms, licence and price from the app records and approval notes from the makers’ own documentation.`,
     audience: `People who want an AI agent to click, type and fill forms in their browser, on their computer or on an Android phone, and who want to know what each one can touch`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: Free Open-Source Android Agent That Operates Your Phone Apps`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: Record a Task Once and Replay It With Checks`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: Voice Agent That Works With Your Own Ollama Model or Cloud Key`, anchor: 'pick-voik' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`, anchor: 'pick-penguinharness' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by What It Controls, Where the Model Runs and What It May Do Without Asking`, anchor: 'how-to-choose' },
       { label: `All ${N} Computer and Browser Agents in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine agents are picked by what they control (a browser, a desktop or a phone) and by how they ask before acting, with platforms, licence and price read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten agents are picked by what they control (a browser, a desktop or a phone) and by how they ask before acting, with platforms, licence and price read from each app’s directory record.` },
           { type: 'plain-terms', text: `A computer or browser agent looks at a page or a screen, decides what to do and then clicks and types for you, working from screenshots or from the page structure. “Local” here means the agent software runs on your own device, while the model it asks may be local or hosted, so check the Runs column and each pick’s line. An agent that can click can also click the wrong thing, so what it may do without asking matters as much as which one you choose.` },
         ],
         items: [
@@ -570,6 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Safety: use a separate profile or account, grant only the permissions the task needs and keep an approval step on; ${reviewLink('mika', 'en')}, ${reviewLink('cua', 'en')} and ${reviewLink('local-operator', 'en')} can act without asking by default, per their documentation.`,
           `Operating apps by voice with your own Ollama model or cloud key: ${reviewLink('voik', 'en')} (closed source, paid after 7 days).`,
           `General task agents and MCP servers have their own lists: see the [local AI agents list](/power-local-llm/best-local-ai-agents) and the [MCP list](/power-local-llm/best-local-mcp-servers).`,
+          `Building your own agents on a model you choose: ${reviewLink('penguinharness', 'en')}.`,
         ],
       },
       whichApp: {
@@ -583,6 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Windows or Linux desktop apps, driven by a coding agent you already use:** ${reviewLink('cua', 'en')}; ${reviewLink('usecomputer', 'en')} and ${reviewLink('deskdive', 'en')} are command-line options in the table.`,
           `**An Android phone:** ${reviewLink('mika', 'en')}. **The same data entry over and over:** ${reviewLink('openadapt', 'en')}.`,
           `**You want to speak a task and choose the model yourself, including a local Ollama model:** ${reviewLink('voik', 'en')}.`,
+          `**Your own agents with browser and desktop control:** ${reviewLink('penguinharness', 'en')}.`,
           `**On a Mac:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-computer-use-agents-for-mac).`,
         ],
       },
@@ -667,9 +706,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`,
+        content: [
+          `**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.`,
+          `${factsLine('penguinharness', 'en', LABELS.en)}`,
+          `Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy, and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -752,8 +800,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms`,
-      description: `Nine local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.`,
+      headline: `Best Local AI Computer and Browser Agents: 10 Picks for Clicking, Typing and Forms`,
+      description: `Ten local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -773,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms`, item: 'https://www.promptquorum.com/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Computer and Browser Agents: 10 Picks for Clicking, Typing and Forms`, item: 'https://www.promptquorum.com/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -785,11 +833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste lokale KI-Agenten für Computer und Browser: 9 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen`,
-    seoTitle: `Beste lokale KI-Agenten für Computer und Browser (9)`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten einen Browser, einen Computer oder ein Smartphone steuern zu lassen: ${reviewLink('voik', 'de')}, ${reviewLink('nanobrowser', 'de')}, ${reviewLink('browser-use', 'de')}, ${reviewLink('skyvern', 'de')}, ${reviewLink('local-operator', 'de')}, ${reviewLink('peekaboo', 'de')}, ${reviewLink('cua', 'de')}, ${reviewLink('mika', 'de')} und ${reviewLink('openadapt', 'de')}. Diese Liste gilt für Agenten, die für Sie klicken, tippen und Formulare ausfüllen; für Agenten, die allgemein mehrstufige Aufgaben erledigen, siehe die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents), für MCP-Server und Skills die [MCP-Liste](/de/power-local-llm/best-local-mcp-servers). Plattformen, Lizenz, Preis und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Computer- und Browser-Agenten auf.`,
-    metaDescription: `9 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.`,
-    twitterDescription: `Welcher lokale KI-Agent steuert Ihren Computer oder Browser? Neun Empfehlungen für Browser, Desktop und Android, mit Plattformen, Lizenz und Preis aus den App-Einträgen sowie Hinweisen zur Bestätigung aus der Dokumentation der Hersteller.`,
+    title: `Beste lokale KI-Agenten für Computer und Browser: 10 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen`,
+    seoTitle: `Beste lokale KI-Agenten für Computer und Browser (10)`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten einen Browser, einen Computer oder ein Smartphone steuern zu lassen: ${reviewLink('penguinharness', 'de')}, ${reviewLink('voik', 'de')}, ${reviewLink('nanobrowser', 'de')}, ${reviewLink('browser-use', 'de')}, ${reviewLink('skyvern', 'de')}, ${reviewLink('local-operator', 'de')}, ${reviewLink('peekaboo', 'de')}, ${reviewLink('cua', 'de')}, ${reviewLink('mika', 'de')} und ${reviewLink('openadapt', 'de')}. Diese Liste gilt für Agenten, die für Sie klicken, tippen und Formulare ausfüllen; für Agenten, die allgemein mehrstufige Aufgaben erledigen, siehe die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents), für MCP-Server und Skills die [MCP-Liste](/de/power-local-llm/best-local-mcp-servers). Plattformen, Lizenz, Preis und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Computer- und Browser-Agenten auf.`,
+    metaDescription: `10 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.`,
+    twitterDescription: `Welcher lokale KI-Agent steuert Ihren Computer oder Browser? Zehn Empfehlungen für Browser, Desktop und Android, mit Plattformen, Lizenz und Preis aus den App-Einträgen sowie Hinweisen zur Bestätigung aus der Dokumentation der Hersteller.`,
     audience: `Menschen, die einen KI-Agenten in ihrem Browser, auf ihrem Computer oder auf einem Android-Smartphone klicken, tippen und Formulare ausfüllen lassen möchten und wissen wollen, worauf jeder Zugriff hat`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -832,7 +880,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: Kostenloser Open-Source-Agent für Android, der Apps auf Ihrem Smartphone bedient`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: Eine Aufgabe einmal aufzeichnen und mit Prüfungen wiederholen`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: Sprachagent für Ihr eigenes Ollama-Modell oder Ihren Cloud-Schlüssel`, anchor: 'pick-voik' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`, anchor: 'pick-penguinharness' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Danach wählen, was gesteuert wird, wo das Modell läuft und was ohne Rückfrage geschieht`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Computer- und Browser-Agenten im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -847,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun Agenten, ausgewählt danach, was sie steuern (Browser, Desktop oder Smartphone) und wie sie vor einer Aktion nachfragen; Plattformen, Lizenz und Preis stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn Agenten, ausgewählt danach, was sie steuern (Browser, Desktop oder Smartphone) und wie sie vor einer Aktion nachfragen; Plattformen, Lizenz und Preis stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Ein Computer- oder Browser-Agent betrachtet eine Seite oder den Bildschirm, entscheidet, was zu tun ist, und klickt und tippt dann für Sie, anhand von Screenshots oder der Seitenstruktur. „Lokal“ heißt hier, dass die Agenten-Software auf Ihrem eigenen Gerät läuft, während das Modell, das sie befragt, lokal oder gehostet sein kann; prüfen Sie daher die Spalte „Ausführung“ und die Zeile der jeweiligen Empfehlung. Ein Agent, der klicken kann, kann auch falsch klicken; was er ohne Rückfrage tun darf, ist deshalb so wichtig wie die Wahl des Agenten.` },
         ],
         items: [
@@ -857,6 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Sicherheit: Nutzen Sie ein eigenes Profil oder Konto, vergeben Sie nur die Berechtigungen, die die Aufgabe braucht, und lassen Sie eine Bestätigung eingeschaltet; ${reviewLink('mika', 'de')}, ${reviewLink('cua', 'de')} und ${reviewLink('local-operator', 'de')} können laut ihrer Dokumentation standardmäßig ohne Rückfrage handeln.`,
           `Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: ${reviewLink('voik', 'de')} (Closed Source, nach 7 Tagen kostenpflichtig).`,
           `Allgemeine Aufgaben-Agenten und MCP-Server haben eigene Listen: siehe die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents) und die [MCP-Liste](/de/power-local-llm/best-local-mcp-servers).`,
+          `Eigene Agenten mit einem Modell Ihrer Wahl bauen: ${reviewLink('penguinharness', 'de')}.`,
         ],
       },
       whichApp: {
@@ -870,6 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Desktop-Apps unter Windows oder Linux, gesteuert von einem Coding-Agenten, den Sie schon nutzen:** ${reviewLink('cua', 'de')}; ${reviewLink('usecomputer', 'de')} und ${reviewLink('deskdive', 'de')} sind Kommandozeilen-Optionen in der Tabelle.`,
           `**Ein Android-Smartphone:** ${reviewLink('mika', 'de')}. **Immer dieselbe Dateneingabe:** ${reviewLink('openadapt', 'de')}.`,
           `**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** ${reviewLink('voik', 'de')}.`,
+          `**Eigene Agenten mit Browser- und Desktop-Steuerung:** ${reviewLink('penguinharness', 'de')}.`,
           `**Auf dem Mac:** Für den [Mac](/de/power-local-llm/best-local-computer-use-agents-for-mac) gibt es eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
@@ -954,9 +1005,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`,
+        content: [
+          `**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.`,
+          `${factsLine('penguinharness', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand keine Datenschutzerklärung, und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1039,8 +1099,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Agenten für Computer und Browser: 9 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen`,
-      description: `9 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.`,
+      headline: `Beste lokale KI-Agenten für Computer und Browser: 10 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen`,
+      description: `10 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1060,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten für Computer und Browser: 9 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten für Computer und Browser: 10 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -1072,11 +1132,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs agents d’IA locale pour ordinateur et navigateur : 9 choix pour cliquer, saisir et remplir des formulaires`,
+    title: `Meilleurs agents d’IA locale pour ordinateur et navigateur : 10 choix pour cliquer, saisir et remplir des formulaires`,
     seoTitle: `Meilleurs agents IA locaux pour ordinateur et navigateur`,
-    intro: `Neuf applications couvrent les principales façons de laisser un agent d’IA locale piloter un navigateur, un ordinateur ou un téléphone : ${reviewLink('voik', 'fr')}, ${reviewLink('nanobrowser', 'fr')}, ${reviewLink('browser-use', 'fr')}, ${reviewLink('skyvern', 'fr')}, ${reviewLink('local-operator', 'fr')}, ${reviewLink('peekaboo', 'fr')}, ${reviewLink('cua', 'fr')}, ${reviewLink('mika', 'fr')} et ${reviewLink('openadapt', 'fr')}. Cette liste concerne les agents qui cliquent, saisissent et remplissent des formulaires à votre place ; pour les agents qui exécutent des tâches en plusieurs étapes en général, voir la [liste des agents d’IA locale](/fr/power-local-llm/best-local-ai-agents), et pour les serveurs MCP et les skills la [liste MCP](/fr/power-local-llm/best-local-mcp-servers). Les plateformes, la licence, le prix et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final recense les ${N} applications classées agents d’ordinateur et de navigateur.`,
-    metaDescription: `9 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Licence, prix.`,
-    twitterDescription: `Quel agent d’IA locale peut piloter votre ordinateur ou votre navigateur ? Neuf choix pour le navigateur, le bureau et Android, avec plateformes, licence et prix tirés des fiches, et notes sur les validations tirées de la documentation des éditeurs.`,
+    intro: `Dix applications couvrent les principales façons de laisser un agent d’IA locale piloter un navigateur, un ordinateur ou un téléphone : ${reviewLink('penguinharness', 'fr')}, ${reviewLink('voik', 'fr')}, ${reviewLink('nanobrowser', 'fr')}, ${reviewLink('browser-use', 'fr')}, ${reviewLink('skyvern', 'fr')}, ${reviewLink('local-operator', 'fr')}, ${reviewLink('peekaboo', 'fr')}, ${reviewLink('cua', 'fr')}, ${reviewLink('mika', 'fr')} et ${reviewLink('openadapt', 'fr')}. Cette liste concerne les agents qui cliquent, saisissent et remplissent des formulaires à votre place ; pour les agents qui exécutent des tâches en plusieurs étapes en général, voir la [liste des agents d’IA locale](/fr/power-local-llm/best-local-ai-agents), et pour les serveurs MCP et les skills la [liste MCP](/fr/power-local-llm/best-local-mcp-servers). Les plateformes, la licence, le prix et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final recense les ${N} applications classées agents d’ordinateur et de navigateur.`,
+    metaDescription: `10 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Prix.`,
+    twitterDescription: `Quel agent d’IA locale peut piloter votre ordinateur ou votre navigateur ? Dix choix pour le navigateur, le bureau et Android, avec plateformes, licence et prix tirés des fiches, et notes sur les validations tirées de la documentation des éditeurs.`,
     audience: `Les personnes qui veulent qu’un agent d’IA clique, saisisse et remplisse des formulaires dans leur navigateur, sur leur ordinateur ou sur un téléphone Android, et qui veulent savoir ce que chacun peut toucher`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1119,7 +1179,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: Agent Android open source gratuit qui utilise les applications de votre téléphone`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: Enregistrer une tâche une fois et la rejouer avec des contrôles`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: Agent vocal compatible avec votre modèle Ollama ou votre clé cloud`, anchor: 'pick-voik' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`, anchor: 'pick-penguinharness' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon ce qui est piloté, le lieu d’exécution du modèle et ce qui se fait sans demander`, anchor: 'how-to-choose' },
       { label: `Les ${N} agents d’ordinateur et de navigateur du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1134,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf agents choisis selon ce qu’ils pilotent (un navigateur, un bureau ou un téléphone) et la façon dont ils demandent avant d’agir, avec plateformes, licence et prix lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix agents choisis selon ce qu’ils pilotent (un navigateur, un bureau ou un téléphone) et la façon dont ils demandent avant d’agir, avec plateformes, licence et prix lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Un agent d’ordinateur ou de navigateur regarde une page ou un écran, décide quoi faire, puis clique et saisit à votre place, à partir de captures d’écran ou de la structure de la page. « Local » signifie ici que le logiciel de l’agent tourne sur votre propre appareil, alors que le modèle qu’il interroge peut être local ou hébergé ; vérifiez donc la colonne Exécution et la ligne de chaque choix. Un agent qui peut cliquer peut aussi cliquer au mauvais endroit : ce qu’il peut faire sans demander compte autant que le choix de l’agent.` },
         ],
         items: [
@@ -1144,6 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Sécurité : utilisez un profil ou un compte séparé, n’accordez que les autorisations nécessaires à la tâche et gardez une étape de validation activée ; ${reviewLink('mika', 'fr')}, ${reviewLink('cua', 'fr')} et ${reviewLink('local-operator', 'fr')} peuvent agir sans demander par défaut, d’après leur documentation.`,
           `Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : ${reviewLink('voik', 'fr')} (code fermé, payant après 7 jours).`,
           `Les agents de tâches générales et les serveurs MCP ont leurs propres listes : voir la [liste des agents d’IA locale](/fr/power-local-llm/best-local-ai-agents) et la [liste MCP](/fr/power-local-llm/best-local-mcp-servers).`,
+          `Créer vos agents sur le modèle de votre choix : ${reviewLink('penguinharness', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1157,6 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Des applications de bureau Windows ou Linux, pilotées par un agent de code que vous utilisez déjà :** ${reviewLink('cua', 'fr')} ; ${reviewLink('usecomputer', 'fr')} et ${reviewLink('deskdive', 'fr')} sont des options en ligne de commande dans le tableau.`,
           `**Un téléphone Android :** ${reviewLink('mika', 'fr')}. **La même saisie encore et encore :** ${reviewLink('openadapt', 'fr')}.`,
           `**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** ${reviewLink('voik', 'fr')}.`,
+          `**Vos propres agents avec pilotage du navigateur et du bureau :** ${reviewLink('penguinharness', 'fr')}.`,
           `**Sur Mac :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-computer-use-agents-for-mac).`,
         ],
       },
@@ -1173,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-browser-use',
         title: `${toolOf('browser-use').name}: Bibliothèque Python open source pour développeurs qui automatisent des sites`,
         content: [
-          `**Browser Use est une bibliothèque Python sous licence MIT, avec un outil en ligne de commande, où un modèle pilote un vrai navigateur pour mener à bien une tâche web.** D’après son [README](https://github.com/browser-use/browser-use), elle peut utiliser un Chromium local neuf, et sa [documentation du navigateur](https://docs.browser-use.com/customize/browser/real-browser) décrit l’usage de votre propre Chrome ouvert avec ses connexions. Un modèle local Ollama fonctionne [par un point d’accès compatible OpenAI](https://docs.browser-use.com/customize/agent/supported-models), mais la configuration par défaut utilise le navigateur cloud et le modèle hébergé de l’éditeur, facturés séparément.`,
+          `**Browser Use est une bibliothèque Python sous licence MIT, avec un outil en ligne de commande, où un modèle pilote un vrai navigateur pour mener à bien une tâche web.** D’après son [README](https://github.com/browser-use/browser-use), elle peut utiliser un Chromium local dix, et sa [documentation du navigateur](https://docs.browser-use.com/customize/browser/real-browser) décrit l’usage de votre propre Chrome ouvert avec ses connexions. Un modèle local Ollama fonctionne [par un point d’accès compatible OpenAI](https://docs.browser-use.com/customize/agent/supported-models), mais la configuration par défaut utilise le navigateur cloud et le modèle hébergé de l’éditeur, facturés séparément.`,
           `${factsLine('browser-use', 'fr', LABELS.fr)}`,
           `Passez votre chemin si vous voulez une application toute prête : elle exige Python 3.11 ou plus récent et un terminal, et le README conseille de figer une version exacte car les versions se succèdent vite. Le README indique que ses limites de domaines et le masquage des secrets ne sont pas un bac à sable, la documentation du navigateur avertit que le code écrit par le modèle peut lire les cookies d’un Chrome que vous lui donnez, et avec la configuration hébergée le cloud de l’éditeur exécute l’agent et le navigateur ; lisez donc d’abord ses conditions et sa politique de confidentialité.`,
         ],
@@ -1241,9 +1304,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`,
+        content: [
+          `**PenguinHarness est un atelier gratuit sous Apache-2.0 qui, selon [son éditeur](https://github.com/Prism-Shadow/penguin-harness), exécute des agents IA avec plugins, serveurs MCP, mémoire modifiable et tâches planifiées.** Les agents peuvent piloter un navigateur et des programmes de bureau. Il existe en application de bureau pour Mac, Windows et Linux, en application web et en ligne de commande, avec des modèles cloud ou votre propre serveur.`,
+          `${factsLine('penguinharness', 'fr', LABELS.fr)}`,
+          `Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité, et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1326,8 +1398,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs agents d’IA locale pour ordinateur et navigateur : 9 choix pour cliquer, saisir et remplir des formulaires`,
-      description: `9 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Licence, prix.`,
+      headline: `Meilleurs agents d’IA locale pour ordinateur et navigateur : 10 choix pour cliquer, saisir et remplir des formulaires`,
+      description: `10 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Prix.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1347,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs agents d’IA locale pour ordinateur et navigateur : 9 choix pour cliquer, saisir et remplir des formulaires`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs agents d’IA locale pour ordinateur et navigateur : 10 choix pour cliquer, saisir et remplir des formulaires`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -1359,11 +1431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `ローカルAIのPC・ブラウザ操作エージェントおすすめ9選：クリック・入力・フォーム入力を任せる`,
-    seoTitle: `ローカルAIのPC・ブラウザ操作エージェントおすすめ9選`,
-    intro: `ローカルAIエージェントにブラウザ、パソコン、スマートフォンを操作させる主な方法を、9つのアプリで一通りカバーしています。${reviewLink('voik', 'ja')}、${reviewLink('nanobrowser', 'ja')}、${reviewLink('browser-use', 'ja')}、${reviewLink('skyvern', 'ja')}、${reviewLink('local-operator', 'ja')}、${reviewLink('peekaboo', 'ja')}、${reviewLink('cua', 'ja')}、${reviewLink('mika', 'ja')}、${reviewLink('openadapt', 'ja')}です。このリストは、クリック、入力、フォーム入力を代わりに行うエージェントが対象です。複数ステップの作業全般を任せるエージェントは[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)、MCPサーバーとスキルは[MCPのリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。プラットフォーム、ライセンス、価格、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはコンピューター・ブラウザ操作エージェントのタグが付いた${N}個すべてを掲載しています。`,
-    metaDescription: `ブラウザ、デスクトップ、Androidでクリックや入力、フォーム入力を行うローカルAIエージェント9つを紹介します。Nanobrowser、Skyvern、Peekabooなど。ライセンスと価格つきです。`,
-    twitterDescription: `パソコンやブラウザを操作できるローカルAIエージェントはどれ？ ブラウザ、デスクトップ、Android向けの9つを、プラットフォーム、ライセンス、価格をアプリ記録から、確認に関するメモを開発元のドキュメントから紹介します。`,
+    title: `ローカルAIのPC・ブラウザ操作エージェントおすすめ10選：クリック・入力・フォーム入力を任せる`,
+    seoTitle: `ローカルAIのPC・ブラウザ操作エージェントおすすめ10選`,
+    intro: `ローカルAIエージェントにブラウザ、パソコン、スマートフォンを操作させる主な方法を、10個のアプリで一通りカバーしています。${reviewLink('penguinharness', 'ja')}、${reviewLink('voik', 'ja')}、${reviewLink('nanobrowser', 'ja')}、${reviewLink('browser-use', 'ja')}、${reviewLink('skyvern', 'ja')}、${reviewLink('local-operator', 'ja')}、${reviewLink('peekaboo', 'ja')}、${reviewLink('cua', 'ja')}、${reviewLink('mika', 'ja')}、${reviewLink('openadapt', 'ja')}です。このリストは、クリック、入力、フォーム入力を代わりに行うエージェントが対象です。複数ステップの作業全般を任せるエージェントは[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)、MCPサーバーとスキルは[MCPのリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。プラットフォーム、ライセンス、価格、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはコンピューター・ブラウザ操作エージェントのタグが付いた${N}個すべてを掲載しています。`,
+    metaDescription: `ブラウザ、デスクトップ、Androidでクリックや入力、フォーム入力を行うローカルAIエージェント10個を紹介します。Nanobrowser、Skyvern、Peekabooなど。ライセンスと価格つきです。`,
+    twitterDescription: `パソコンやブラウザを操作できるローカルAIエージェントはどれ？ ブラウザ、デスクトップ、Android向けの10個を、プラットフォーム、ライセンス、価格をアプリ記録から、確認に関するメモを開発元のドキュメントから紹介します。`,
     audience: `ブラウザ、パソコン、Androidスマートフォンで、クリック、入力、フォーム入力をAIエージェントに任せたい方、そして各エージェントが何に触れられるかを知りたい方`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1406,7 +1478,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: スマートフォンのアプリを操作する無料のオープンソースAndroidエージェント`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: 作業を一度記録し、チェック付きで再生する`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: 自分のOllamaモデルやクラウドキーで使える音声エージェント`, anchor: 'pick-voik' },
-      { label: `9つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`, anchor: 'pick-penguinharness' },
+      { label: `10個の候補の比較`, anchor: 'picks-table' },
       { label: `何を操作するか、モデルがどこで動くか、確認なしで何ができるかで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個のコンピューター・ブラウザ操作エージェントすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1421,7 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9つのエージェントを、何を操作するか（ブラウザ、デスクトップ、スマートフォン）と動作前の確認方法で選びました。プラットフォーム、ライセンス、価格は各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `10個のエージェントを、何を操作するか（ブラウザ、デスクトップ、スマートフォン）と動作前の確認方法で選びました。プラットフォーム、ライセンス、価格は各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `パソコン・ブラウザ操作エージェントは、ページや画面を見て何をするか判断し、スクリーンショットやページ構造をもとに代わりにクリックや入力を行います。ここでの「ローカル」は、エージェントのソフトウェアが自分の端末で動くことを指し、問い合わせ先のモデルはローカルでもホスト型でもありえるので、「動作環境」の列と各候補の説明を確認してください。クリックできるエージェントは誤ったクリックもしうるため、確認なしで何ができるかは、どれを選ぶかと同じくらい重要です。` },
         ],
         items: [
@@ -1431,6 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `安全面：別のプロファイルかアカウントを使い、作業に必要な権限だけを与え、確認の手順をオンにしておいてください。ドキュメントによると、${reviewLink('mika', 'ja')}、${reviewLink('cua', 'ja')}、${reviewLink('local-operator', 'ja')}は既定で確認なしに動作する場合があります。`,
           `自分のOllamaモデルやクラウドキーで、音声でアプリを操作：${reviewLink('voik', 'ja')}（クローズドソース、7日後は有料）。`,
           `汎用のタスクエージェントとMCPサーバーには別のリストがあります。[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)と[MCPのリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。`,
+          `選んだモデルで自分のエージェントを作る：${reviewLink('penguinharness', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1444,6 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**すでに使っているコーディングエージェントでWindowsやLinuxのデスクトップアプリを操作：**${reviewLink('cua', 'ja')}。${reviewLink('usecomputer', 'ja')}と${reviewLink('deskdive', 'ja')}は表にあるコマンドラインの選択肢です。`,
           `**Androidスマートフォン：**${reviewLink('mika', 'ja')}。**同じデータ入力の繰り返し：**${reviewLink('openadapt', 'ja')}。`,
           `**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**${reviewLink('voik', 'ja')}。`,
+          `**ブラウザーやデスクトップも操作する自作エージェント：** ${reviewLink('penguinharness', 'ja')}。`,
           `**Macで使う場合：**[Mac](/ja/power-local-llm/best-local-computer-use-agents-for-mac)には、独自のおすすめを載せた別リストがあります。`,
         ],
       },
@@ -1528,9 +1603,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`,
+        content: [
+          `**PenguinHarnessは、[開発元](https://github.com/Prism-Shadow/penguin-harness)によると、プラグイン、MCPサーバー、編集可能なメモリー、定期タスクを備えたAIエージェントを動かすApache-2.0の無料ツールです。** エージェントはブラウザーやデスクトップのプログラムを操作できます。Mac・Windows・Linuxのデスクトップアプリ、Webアプリ、コマンドラインがあり、クラウドモデルか自分のサーバーを使います。`,
+          `${factsLine('penguinharness', 'ja', LABELS.ja)}`,
+          `公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumはプライバシーポリシーを確認できず、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの候補の比較`,
+        title: `10個の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1613,8 +1697,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIのPC・ブラウザ操作エージェントおすすめ9選：クリック・入力・フォーム入力を任せる`,
-      description: `ブラウザ、デスクトップ、Androidでクリックや入力、フォーム入力を行うローカルAIエージェント9つを紹介します。Nanobrowser、Skyvern、Peekabooなど。ライセンスと価格つきです。`,
+      headline: `ローカルAIのPC・ブラウザ操作エージェントおすすめ10選：クリック・入力・フォーム入力を任せる`,
+      description: `ブラウザ、デスクトップ、Androidでクリックや入力、フォーム入力を行うローカルAIエージェント10個を紹介します。Nanobrowser、Skyvern、Peekabooなど。ライセンスと価格つきです。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1634,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIのPC・ブラウザ操作エージェントおすすめ9選：クリック・入力・フォーム入力を任せる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIのPC・ブラウザ操作エージェントおすすめ10選：クリック・入力・フォーム入力を任せる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -1646,11 +1730,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `本地AI电脑与浏览器智能体推荐：点击、输入和填表的9款精选`,
-    seoTitle: `本地AI电脑与浏览器智能体推荐：9款能点击和输入的工具`,
-    intro: `9款应用涵盖了让本地AI智能体操控浏览器、电脑或手机的主要方式：${reviewLink('voik', 'zh')}、${reviewLink('nanobrowser', 'zh')}、${reviewLink('browser-use', 'zh')}、${reviewLink('skyvern', 'zh')}、${reviewLink('local-operator', 'zh')}、${reviewLink('peekaboo', 'zh')}、${reviewLink('cua', 'zh')}、${reviewLink('mika', 'zh')} 和 ${reviewLink('openadapt', 'zh')}。这份清单针对替你点击、输入和填写表单的智能体；若想了解一般的多步骤任务智能体，请看[本地AI智能体清单](/zh/power-local-llm/best-local-ai-agents)，MCP 服务器和技能请看[MCP清单](/zh/power-local-llm/best-local-mcp-servers)。平台、许可证、价格和最近更新都来自各应用的目录记录，文末的表格列出了带有电脑与浏览器智能体标签的全部 ${N} 款应用。`,
-    metaDescription: `9款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。`,
-    twitterDescription: `哪款本地AI智能体可以操控你的电脑或浏览器？9款适用于浏览器、桌面和安卓的精选，附平台、许可证和价格（来自应用记录），以及来自各开发者文档的确认说明。`,
+    title: `本地AI电脑与浏览器智能体推荐：点击、输入和填表的10款精选`,
+    seoTitle: `本地AI电脑与浏览器智能体推荐：10款能点击和输入的工具`,
+    intro: `10款应用涵盖了让本地AI智能体操控浏览器、电脑或手机的主要方式：${reviewLink('penguinharness', 'zh')}、${reviewLink('voik', 'zh')}、${reviewLink('nanobrowser', 'zh')}、${reviewLink('browser-use', 'zh')}、${reviewLink('skyvern', 'zh')}、${reviewLink('local-operator', 'zh')}、${reviewLink('peekaboo', 'zh')}、${reviewLink('cua', 'zh')}、${reviewLink('mika', 'zh')} 和 ${reviewLink('openadapt', 'zh')}。这份清单针对替你点击、输入和填写表单的智能体；若想了解一般的多步骤任务智能体，请看[本地AI智能体清单](/zh/power-local-llm/best-local-ai-agents)，MCP 服务器和技能请看[MCP清单](/zh/power-local-llm/best-local-mcp-servers)。平台、许可证、价格和最近更新都来自各应用的目录记录，文末的表格列出了带有电脑与浏览器智能体标签的全部 ${N} 款应用。`,
+    metaDescription: `10款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。`,
+    twitterDescription: `哪款本地AI智能体可以操控你的电脑或浏览器？10款适用于浏览器、桌面和安卓的精选，附平台、许可证和价格（来自应用记录），以及来自各开发者文档的确认说明。`,
     audience: `想让AI智能体在浏览器、电脑或安卓手机上替自己点击、输入和填写表单，并想弄清每款智能体能接触哪些内容的人`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1693,7 +1777,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: 操作手机应用的免费开源安卓智能体`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: 录制一次任务，带检查地重放`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: 可用自己的 Ollama 模型或云端密钥的语音智能体`, anchor: 'pick-voik' },
-      { label: `9款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`, anchor: 'pick-penguinharness' },
+      { label: `10款推荐应用对比`, anchor: 'picks-table' },
       { label: `按操控对象、模型运行位置和不询问时能做什么来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款电脑与浏览器智能体`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1708,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9款智能体按它们操控的对象（浏览器、桌面或手机）以及行动前如何询问来挑选，平台、许可证和价格读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `10款智能体按它们操控的对象（浏览器、桌面或手机）以及行动前如何询问来挑选，平台、许可证和价格读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `电脑或浏览器智能体会查看页面或屏幕，判断该做什么，然后根据截图或页面结构替你点击和输入。这里的“本地”是指智能体软件运行在你自己的设备上，而它调用的模型可以是本地的，也可以是托管的，所以请查看“运行方式”一列和每款推荐的说明。能点击的智能体也可能点错，因此它不询问就能做什么，和你选哪一款同样重要。` },
         ],
         items: [
@@ -1718,6 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `安全：使用单独的配置文件或账号，只授予任务所需的权限，并保持确认步骤开启；根据文档，${reviewLink('mika', 'zh')}、${reviewLink('cua', 'zh')} 和 ${reviewLink('local-operator', 'zh')} 默认可能在不询问的情况下执行操作。`,
           `用自己的 Ollama 模型或云端密钥语音操作应用：${reviewLink('voik', 'zh')}（闭源，7 天后收费）。`,
           `一般的任务智能体和 MCP 服务器有各自的清单：见[本地AI智能体清单](/zh/power-local-llm/best-local-ai-agents)和[MCP清单](/zh/power-local-llm/best-local-mcp-servers)。`,
+          `用自选模型搭建自己的智能体：${reviewLink('penguinharness', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1731,6 +1817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**由你已在用的编程智能体驱动 Windows 或 Linux 桌面应用：**${reviewLink('cua', 'zh')}；${reviewLink('usecomputer', 'zh')} 和 ${reviewLink('deskdive', 'zh')} 是表中的命令行选项。`,
           `**安卓手机：**${reviewLink('mika', 'zh')}。**反复做同样的数据录入：**${reviewLink('openadapt', 'zh')}。`,
           `**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**${reviewLink('voik', 'zh')}。`,
+          `**能控制浏览器和桌面的自建智能体：** ${reviewLink('penguinharness', 'zh')}。`,
           `**用 Mac 的话：**[Mac](/zh/power-local-llm/best-local-computer-use-agents-for-mac) 有一份单独的列表，有各自的推荐。`,
         ],
       },
@@ -1815,9 +1902,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`,
+        content: [
+          `**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。`,
+          `${factsLine('penguinharness', 'zh', LABELS.zh)}`,
+          `如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未找到隐私政策，安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9款推荐应用对比`,
+        title: `10款推荐应用对比`,
         content: `横向读一行可以了解一款应用，纵向读一列可以比较某一项信息。点击名称即可打开其 PromptQuorum 评测。所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1900,8 +1996,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `本地AI电脑与浏览器智能体推荐：点击、输入和填表的9款精选`,
-      description: `9款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。`,
+      headline: `本地AI电脑与浏览器智能体推荐：点击、输入和填表的10款精选`,
+      description: `10款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1921,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `本地AI电脑与浏览器智能体推荐：点击、输入和填表的9款精选`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `本地AI电脑与浏览器智能体推荐：点击、输入和填表的10款精选`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -1933,11 +2029,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores agentes de IA local para tu equipo y tu navegador: 9 opciones para hacer clic, escribir y rellenar formularios`,
-    seoTitle: `Mejores agentes de IA local para PC y navegador: 9`,
-    intro: `Nueve apps cubren las formas principales de dejar que un agente de IA local controle un navegador, un equipo o un teléfono: ${reviewLink('voik', 'es')}, ${reviewLink('nanobrowser', 'es')}, ${reviewLink('browser-use', 'es')}, ${reviewLink('skyvern', 'es')}, ${reviewLink('local-operator', 'es')}, ${reviewLink('peekaboo', 'es')}, ${reviewLink('cua', 'es')}, ${reviewLink('mika', 'es')} y ${reviewLink('openadapt', 'es')}. Esta lista es para agentes que hacen clic, escriben y rellenan formularios por ti; para agentes que realizan tareas de varios pasos en general mira la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents), y para servidores MCP y skills la [lista de MCP](/es/power-local-llm/best-local-mcp-servers). Las plataformas, la licencia, el precio y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps marcadas como agentes de equipo y de navegador.`,
-    metaDescription: `Nueve agentes de IA local que hacen clic, escriben y rellenan formularios en el navegador, el escritorio o Android: Nanobrowser, Skyvern, Peekaboo y más.`,
-    twitterDescription: `¿Qué agente de IA local puede controlar tu equipo o tu navegador? Nueve opciones para el navegador, el escritorio y Android, con plataformas, licencia y precio sacados de los registros, y notas de confirmación sacadas de la documentación de los fabricantes.`,
+    title: `Mejores agentes de IA local para tu equipo y tu navegador: 10 opciones para hacer clic, escribir y rellenar formularios`,
+    seoTitle: `Mejores agentes de IA local para PC y navegador: 10`,
+    intro: `Diez apps cubren las formas principales de dejar que un agente de IA local controle un navegador, un equipo o un teléfono: ${reviewLink('penguinharness', 'es')}, ${reviewLink('voik', 'es')}, ${reviewLink('nanobrowser', 'es')}, ${reviewLink('browser-use', 'es')}, ${reviewLink('skyvern', 'es')}, ${reviewLink('local-operator', 'es')}, ${reviewLink('peekaboo', 'es')}, ${reviewLink('cua', 'es')}, ${reviewLink('mika', 'es')} y ${reviewLink('openadapt', 'es')}. Esta lista es para agentes que hacen clic, escriben y rellenan formularios por ti; para agentes que realizan tareas de varios pasos en general mira la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents), y para servidores MCP y skills la [lista de MCP](/es/power-local-llm/best-local-mcp-servers). Las plataformas, la licencia, el precio y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps marcadas como agentes de equipo y de navegador.`,
+    metaDescription: `Diez agentes de IA local que hacen clic, escriben y rellenan formularios en el navegador, el escritorio o Android: Nanobrowser, Skyvern, Peekaboo y más.`,
+    twitterDescription: `¿Qué agente de IA local puede controlar tu equipo o tu navegador? Diez opciones para el navegador, el escritorio y Android, con plataformas, licencia y precio sacados de los registros, y notas de confirmación sacadas de la documentación de los fabricantes.`,
     audience: `Personas que quieren que un agente de IA haga clic, escriba y rellene formularios en su navegador, en su equipo o en un teléfono Android, y que quieren saber qué puede tocar cada uno`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1980,7 +2076,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: Agente de Android gratuito y de código abierto que maneja las apps de tu teléfono`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: Graba una tarea una vez y repítela con comprobaciones`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: Agente de voz que funciona con tu modelo de Ollama o tu clave en la nube`, anchor: 'pick-voik' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`, anchor: 'pick-penguinharness' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elige según lo que controla, dónde se ejecuta el modelo y qué puede hacer sin preguntar`, anchor: 'how-to-choose' },
       { label: `Los ${N} agentes de equipo y de navegador del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1995,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve agentes elegidos por lo que controlan (un navegador, un escritorio o un teléfono) y por cómo preguntan antes de actuar, con plataformas, licencia y precio leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez agentes elegidos por lo que controlan (un navegador, un escritorio o un teléfono) y por cómo preguntan antes de actuar, con plataformas, licencia y precio leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Un agente de equipo o de navegador mira una página o una pantalla, decide qué hacer y luego hace clic y escribe por ti, a partir de capturas de pantalla o de la estructura de la página. «Local» significa aquí que el software del agente se ejecuta en tu propio dispositivo, mientras que el modelo al que consulta puede ser local o alojado, así que revisa la columna Ejecución y la línea de cada opción. Un agente que puede hacer clic también puede hacer clic donde no debe, de modo que lo que puede hacer sin preguntar importa tanto como cuál elijas.` },
         ],
         items: [
@@ -2005,6 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Seguridad: usa un perfil o una cuenta aparte, concede solo los permisos que necesita la tarea y mantén activado un paso de confirmación; según su documentación, ${reviewLink('mika', 'es')}, ${reviewLink('cua', 'es')} y ${reviewLink('local-operator', 'es')} pueden actuar sin preguntar por defecto.`,
           `Manejar apps por voz con tu modelo de Ollama o tu clave: ${reviewLink('voik', 'es')} (código cerrado, de pago tras 7 días).`,
           `Los agentes de tareas generales y los servidores MCP tienen sus propias listas: mira la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents) y la [lista de MCP](/es/power-local-llm/best-local-mcp-servers).`,
+          `Crear tus propios agentes con el modelo que elijas: ${reviewLink('penguinharness', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2018,6 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Apps de escritorio de Windows o Linux, manejadas por un agente de programación que ya usas:** ${reviewLink('cua', 'es')}; ${reviewLink('usecomputer', 'es')} y ${reviewLink('deskdive', 'es')} son opciones de línea de comandos en la tabla.`,
           `**Un teléfono Android:** ${reviewLink('mika', 'es')}. **La misma entrada de datos una y otra vez:** ${reviewLink('openadapt', 'es')}.`,
           `**Quieres decir la tarea en voz alta y elegir el modelo, incluido uno local de Ollama:** ${reviewLink('voik', 'es')}.`,
+          `**Agentes propios con control del navegador y del escritorio:** ${reviewLink('penguinharness', 'es')}.`,
           `**Si usas un Mac:** hay una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-computer-use-agents-for-mac).`,
         ],
       },
@@ -2102,9 +2201,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres software gratis o de código abierto: con tu IA es de pago tras 7 días gratis. El fabricante dice que es una versión temprana que puede equivocarse y pasar por alto un botón arriesgado, y no se ofrece en algunos países, entre ellos China y Rusia.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`,
+        content: [
+          `**PenguinHarness es un banco de trabajo gratuito bajo Apache-2.0 que, según [su desarrollador](https://github.com/Prism-Shadow/penguin-harness), ejecuta agentes de IA con plugins, servidores MCP, memoria editable y tareas programadas.** Los agentes pueden manejar un navegador y programas de escritorio. Se ofrece como app de escritorio para Mac, Windows y Linux, app web y línea de comandos, con modelos en la nube o tu propio servidor.`,
+          `${factsLine('penguinharness', 'es', LABELS.es)}`,
+          `Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad, y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2187,8 +2295,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores agentes de IA local para tu equipo y tu navegador: 9 opciones para hacer clic, escribir y rellenar formularios`,
-      description: `Nueve agentes de IA local que hacen clic, escriben y rellenan formularios en el navegador, el escritorio o Android: Nanobrowser, Skyvern, Peekaboo y más.`,
+      headline: `Mejores agentes de IA local para tu equipo y tu navegador: 10 opciones para hacer clic, escribir y rellenar formularios`,
+      description: `Diez agentes de IA local que hacen clic, escriben y rellenan formularios en el navegador, el escritorio o Android: Nanobrowser, Skyvern, Peekaboo y más.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2208,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local para tu equipo y tu navegador: 9 opciones para hacer clic, escribir y rellenar formularios`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local para tu equipo y tu navegador: 10 opciones para hacer clic, escribir y rellenar formularios`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -2220,11 +2328,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores agentes de IA local para computador e navegador: 9 opções para clicar, digitar e preencher formulários`,
+    title: `Melhores agentes de IA local para computador e navegador: 10 opções para clicar, digitar e preencher formulários`,
     seoTitle: `Melhores agentes de IA local para computador e navegador`,
-    intro: `Nove apps cobrem as principais formas de deixar um agente de IA local controlar um navegador, um computador ou um celular: ${reviewLink('voik', 'pt')}, ${reviewLink('nanobrowser', 'pt')}, ${reviewLink('browser-use', 'pt')}, ${reviewLink('skyvern', 'pt')}, ${reviewLink('local-operator', 'pt')}, ${reviewLink('peekaboo', 'pt')}, ${reviewLink('cua', 'pt')}, ${reviewLink('mika', 'pt')} e ${reviewLink('openadapt', 'pt')}. Esta lista é para agentes que clicam, digitam e preenchem formulários por você; para agentes que executam tarefas de vários passos em geral veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents), e para servidores MCP e skills a [lista de MCP](/pt/power-local-llm/best-local-mcp-servers). Plataformas, licença, preço e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como agentes de computador e de navegador.`,
-    metaDescription: `Nove agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.`,
-    twitterDescription: `Qual agente de IA local pode controlar seu computador ou navegador? Nove opções para o navegador, o desktop e o Android, com plataformas, licença e preço tirados dos registros, e notas de confirmação tiradas da documentação dos fabricantes.`,
+    intro: `Dez apps cobrem as principais formas de deixar um agente de IA local controlar um navegador, um computador ou um celular: ${reviewLink('penguinharness', 'pt')}, ${reviewLink('voik', 'pt')}, ${reviewLink('nanobrowser', 'pt')}, ${reviewLink('browser-use', 'pt')}, ${reviewLink('skyvern', 'pt')}, ${reviewLink('local-operator', 'pt')}, ${reviewLink('peekaboo', 'pt')}, ${reviewLink('cua', 'pt')}, ${reviewLink('mika', 'pt')} e ${reviewLink('openadapt', 'pt')}. Esta lista é para agentes que clicam, digitam e preenchem formulários por você; para agentes que executam tarefas de vários passos em geral veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents), e para servidores MCP e skills a [lista de MCP](/pt/power-local-llm/best-local-mcp-servers). Plataformas, licença, preço e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como agentes de computador e de navegador.`,
+    metaDescription: `Dez agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.`,
+    twitterDescription: `Qual agente de IA local pode controlar seu computador ou navegador? Dez opções para o navegador, o desktop e o Android, com plataformas, licença e preço tirados dos registros, e notas de confirmação tiradas da documentação dos fabricantes.`,
     audience: `Pessoas que querem que um agente de IA clique, digite e preencha formulários no navegador, no computador ou em um celular Android, e que querem saber o que cada um pode tocar`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2267,7 +2375,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: Agente gratuito e de código aberto para Android que opera os apps do seu celular`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: Grave uma tarefa uma vez e repita com verificações`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: Agente de voz que funciona com seu modelo do Ollama ou sua chave na nuvem`, anchor: 'pick-voik' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`, anchor: 'pick-penguinharness' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo que controla, pelo lugar onde o modelo roda e pelo que pode fazer sem perguntar`, anchor: 'how-to-choose' },
       { label: `Os ${N} agentes de computador e de navegador do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2282,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove agentes escolhidos pelo que controlam (um navegador, um desktop ou um celular) e pela forma como perguntam antes de agir, com plataformas, licença e preço lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez agentes escolhidos pelo que controlam (um navegador, um desktop ou um celular) e pela forma como perguntam antes de agir, com plataformas, licença e preço lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Um agente de computador ou de navegador olha uma página ou uma tela, decide o que fazer e depois clica e digita por você, a partir de capturas de tela ou da estrutura da página. “Local” significa aqui que o software do agente roda no seu próprio dispositivo, enquanto o modelo que ele consulta pode ser local ou hospedado, então confira a coluna Execução e a linha de cada opção. Um agente que clica também pode clicar no lugar errado, de modo que o que ele pode fazer sem perguntar importa tanto quanto qual você escolhe.` },
         ],
         items: [
@@ -2292,6 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Segurança: use um perfil ou uma conta separada, conceda só as permissões de que a tarefa precisa e mantenha uma etapa de confirmação ligada; segundo a documentação, ${reviewLink('mika', 'pt')}, ${reviewLink('cua', 'pt')} e ${reviewLink('local-operator', 'pt')} podem agir sem perguntar por padrão.`,
           `Operar apps por voz com seu modelo do Ollama ou sua chave: ${reviewLink('voik', 'pt')} (código fechado, pago após 7 dias).`,
           `Agentes de tarefas gerais e servidores MCP têm listas próprias: veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents) e a [lista de MCP](/pt/power-local-llm/best-local-mcp-servers).`,
+          `Criar seus próprios agentes com o modelo que você escolher: ${reviewLink('penguinharness', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2305,6 +2415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Apps de desktop do Windows ou do Linux, controlados por um agente de programação que você já usa:** ${reviewLink('cua', 'pt')}; ${reviewLink('usecomputer', 'pt')} e ${reviewLink('deskdive', 'pt')} são opções de linha de comando na tabela.`,
           `**Um celular Android:** ${reviewLink('mika', 'pt')}. **A mesma entrada de dados várias vezes:** ${reviewLink('openadapt', 'pt')}.`,
           `**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** ${reviewLink('voik', 'pt')}.`,
+          `**Agentes próprios com controle de navegador e desktop:** ${reviewLink('penguinharness', 'pt')}.`,
           `**Se você usa um Mac:** há uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-computer-use-agents-for-mac).`,
         ],
       },
@@ -2389,9 +2500,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`,
+        content: [
+          `**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.`,
+          `${factsLine('penguinharness', 'pt', LABELS.pt)}`,
+          `Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2474,8 +2594,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores agentes de IA local para computador e navegador: 9 opções para clicar, digitar e preencher formulários`,
-      description: `Nove agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.`,
+      headline: `Melhores agentes de IA local para computador e navegador: 10 opções para clicar, digitar e preencher formulários`,
+      description: `Dez agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2495,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local para computador e navegador: 9 opções para clicar, digitar e preencher formulários`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local para computador e navegador: 10 opções para clicar, digitar e preencher formulários`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -2507,11 +2627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 9 خيارات للنقر والكتابة وتعبئة النماذج`,
+    title: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 10 خيارات للنقر والكتابة وتعبئة النماذج`,
     seoTitle: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح`,
-    intro: `تغطي تسعة تطبيقات الطرق الرئيسية لتترك وكيل ذكاء اصطناعي محلي يتحكم في متصفح أو حاسوب أو هاتف: ${reviewLink('voik', 'ar')}، ${reviewLink('nanobrowser', 'ar')} و${reviewLink('browser-use', 'ar')} و${reviewLink('skyvern', 'ar')} و${reviewLink('local-operator', 'ar')} و${reviewLink('peekaboo', 'ar')} و${reviewLink('cua', 'ar')} و${reviewLink('mika', 'ar')} و${reviewLink('openadapt', 'ar')}. هذه القائمة للوكلاء الذين ينقرون ويكتبون ويعبّئون النماذج نيابةً عنك؛ وللوكلاء الذين ينفّذون مهام متعددة الخطوات بوجه عام راجع [قائمة وكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-ai-agents)، ولخوادم MCP والمهارات راجع [قائمة MCP](/ar/power-local-llm/best-local-mcp-servers). تأتي المنصات والرخصة والسعر وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بوكلاء الحاسوب والمتصفح.`,
-    metaDescription: `تسعة وكلاء ذكاء اصطناعي محلي ينقرون ويكتبون ويعبّئون النماذج في المتصفح أو سطح المكتب أو Android: Nanobrowser وSkyvern وPeekaboo. الرخصة والسعر.`,
-    twitterDescription: `أي وكيل ذكاء اصطناعي محلي يستطيع التحكم في حاسوبك أو متصفحك؟ تسعة خيارات للمتصفح وسطح المكتب وAndroid، مع المنصات والرخصة والسعر من سجلات التطبيقات وملاحظات التأكيد من وثائق الشركات المطوّرة.`,
+    intro: `تغطي 10 تطبيقات الطرق الرئيسية لتترك وكيل ذكاء اصطناعي محلي يتحكم في متصفح أو حاسوب أو هاتف: ${reviewLink('penguinharness', 'ar')} و${reviewLink('voik', 'ar')}، ${reviewLink('nanobrowser', 'ar')} و${reviewLink('browser-use', 'ar')} و${reviewLink('skyvern', 'ar')} و${reviewLink('local-operator', 'ar')} و${reviewLink('peekaboo', 'ar')} و${reviewLink('cua', 'ar')} و${reviewLink('mika', 'ar')} و${reviewLink('openadapt', 'ar')}. هذه القائمة للوكلاء الذين ينقرون ويكتبون ويعبّئون النماذج نيابةً عنك؛ وللوكلاء الذين ينفّذون مهام متعددة الخطوات بوجه عام راجع [قائمة وكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-ai-agents)، ولخوادم MCP والمهارات راجع [قائمة MCP](/ar/power-local-llm/best-local-mcp-servers). تأتي المنصات والرخصة والسعر وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بوكلاء الحاسوب والمتصفح.`,
+    metaDescription: `10 وكلاء ذكاء اصطناعي محلي ينقرون ويكتبون ويعبّئون النماذج في المتصفح أو سطح المكتب أو Android: Nanobrowser وSkyvern وPeekaboo. الرخصة والسعر.`,
+    twitterDescription: `أي وكيل ذكاء اصطناعي محلي يستطيع التحكم في حاسوبك أو متصفحك؟ 10 خيارات للمتصفح وسطح المكتب وAndroid، مع المنصات والرخصة والسعر من سجلات التطبيقات وملاحظات التأكيد من وثائق الشركات المطوّرة.`,
     audience: `من يريدون أن ينقر وكيل ذكاء اصطناعي ويكتب ويعبّئ النماذج في متصفحهم أو حاسوبهم أو هاتف Android، ويريدون معرفة ما يمكن أن يصل إليه كل وكيل`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2554,7 +2674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: وكيل Android مجاني ومفتوح المصدر يشغّل تطبيقات هاتفك`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: سجّل مهمة مرة واحدة وأعدها مع فحوص`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: وكيل صوتي يعمل بنموذج Ollama الخاص بك أو بمفتاحك السحابي`, anchor: 'pick-voik' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`, anchor: 'pick-penguinharness' },
+      { label: `مقارنة الخيارات 10`, anchor: 'picks-table' },
       { label: `اختر بحسب ما يتحكم فيه الوكيل ومكان تشغيل النموذج وما يفعله دون سؤال`, anchor: 'how-to-choose' },
       { label: `جميع وكلاء الحاسوب والمتصفح في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2569,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة وكلاء اختيروا بحسب ما يتحكمون فيه (متصفح أو سطح مكتب أو هاتف) وبحسب طريقة سؤالهم قبل التصرف، مع المنصات والرخصة والسعر المقروءة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `10 وكلاء اختيروا بحسب ما يتحكمون فيه (متصفح أو سطح مكتب أو هاتف) وبحسب طريقة سؤالهم قبل التصرف، مع المنصات والرخصة والسعر المقروءة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `يطّلع وكيل الحاسوب أو المتصفح على صفحة أو شاشة، ويقرر ما يفعله، ثم ينقر ويكتب نيابةً عنك اعتمادًا على لقطات الشاشة أو بنية الصفحة. تعني كلمة «محلي» هنا أن برنامج الوكيل يعمل على جهازك، بينما قد يكون النموذج الذي يستشيره محليًا أو مستضافًا، فراجع عمود «التشغيل» وسطر كل خيار. والوكيل القادر على النقر قد ينقر في المكان الخطأ، لذا فما يستطيع فعله دون سؤال لا يقل أهمية عن اختيار الوكيل نفسه.` },
         ],
         items: [
@@ -2579,6 +2700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `السلامة: استخدم ملف تعريف أو حسابًا منفصلًا، ولا تمنح إلا الأذونات التي تحتاجها المهمة، وأبقِ خطوة التأكيد مفعّلة؛ وبحسب وثائقها قد يتصرف ${reviewLink('mika', 'ar')} و${reviewLink('cua', 'ar')} و${reviewLink('local-operator', 'ar')} دون سؤال افتراضيًا.`,
           `تشغيل التطبيقات بالصوت بنموذج Ollama أو مفتاحك: ${reviewLink('voik', 'ar')} (مغلق المصدر، مدفوع بعد 7 أيام).`,
           `وكلاء المهام العامة وخوادم MCP لها قوائمها الخاصة: راجع [قائمة وكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-ai-agents) و[قائمة MCP](/ar/power-local-llm/best-local-mcp-servers).`,
+          `بناء وكلائك على نموذج تختاره: ${reviewLink('penguinharness', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2592,6 +2714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تطبيقات سطح مكتب Windows أو Linux يقودها وكيل برمجة تستخدمه أصلًا:** ${reviewLink('cua', 'ar')}؛ و${reviewLink('usecomputer', 'ar')} و${reviewLink('deskdive', 'ar')} خياران بسطر الأوامر في الجدول.`,
           `**هاتف Android:** ${reviewLink('mika', 'ar')}. **إدخال البيانات نفسه مرارًا:** ${reviewLink('openadapt', 'ar')}.`,
           `**تريد نطق المهمة واختيار النموذج بنفسك، بما فيه نموذج Ollama محلي:** ${reviewLink('voik', 'ar')}.`,
+          `**وكلاؤك الخاصون مع التحكم في المتصفح وسطح المكتب:** ${reviewLink('penguinharness', 'ar')}.`,
           `**على جهاز Mac:** توجد قائمة منفصلة بخياراتها الخاصة لجهاز [Mac](/ar/power-local-llm/best-local-computer-use-agents-for-mac).`,
         ],
       },
@@ -2676,9 +2799,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت برنامجاً مجانياً أو مفتوح المصدر: مع ذكائك الخاص يصبح مدفوعاً بعد 7 أيام مجانية. يقول المطوّر إنه إصدار مبكر قد يخطئ ويفوته زر خطِر، ولا يُقدَّم في بعض الدول منها الصين وروسيا.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`,
+        content: [
+          `**PenguinHarness منصة مجانية برخصة Apache-2.0 تشغّل وكلاء ذكاء اصطناعي مع إضافات وخوادم MCP وذاكرة قابلة للتعديل ومهام مجدولة، بحسب [مطوّرها](https://github.com/Prism-Shadow/penguin-harness).** يستطيع الوكلاء تشغيل المتصفح وبرامج سطح المكتب. وتتوفر تطبيقًا لسطح المكتب على Mac وWindows وLinux وتطبيق ويب وسطر أوامر، مع نماذج سحابية أو خادمك الخاص.`,
+          `${factsLine('penguinharness', 'ar', LABELS.ar)}`,
+          `تجاوزها إن احتجت إلى سياسة خصوصية منشورة أو إصدار مستقر: لم يجد PromptQuorum سياسة خصوصية، وتقول سياسة الأمان إن المشروع قبل الإصدار 1.0. يمكن للوكلاء تنفيذ الأوامر، فتحقق أولًا من بيئة العزل ووضع الأذونات. النموذج السحابي يستقبل طلباتك والملفات التي يقرؤها الوكيل.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات 10`,
         content: `اقرأ صفًا لتقارن تطبيقًا واحدًا، أو عمودًا لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2761,8 +2893,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 9 خيارات للنقر والكتابة وتعبئة النماذج`,
-      description: `تسعة وكلاء ذكاء اصطناعي محلي ينقرون ويكتبون ويعبّئون النماذج في المتصفح أو سطح المكتب أو Android: Nanobrowser وSkyvern وPeekaboo. الرخصة والسعر.`,
+      headline: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 10 خيارات للنقر والكتابة وتعبئة النماذج`,
+      description: `10 وكلاء ذكاء اصطناعي محلي ينقرون ويكتبون ويعبّئون النماذج في المتصفح أو سطح المكتب أو Android: Nanobrowser وSkyvern وPeekaboo. الرخصة والسعر.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2782,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 9 خيارات للنقر والكتابة وتعبئة النماذج`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحلي للحاسوب والمتصفح: 10 خيارات للنقر والكتابة وتعبئة النماذج`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },
@@ -2794,11 +2926,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `로컬 AI 컴퓨터·브라우저 에이전트 추천 9선: 클릭, 입력, 양식 작성`,
-    seoTitle: `로컬 AI 컴퓨터·브라우저 에이전트 추천 9선: 클릭·입력`,
-    intro: `9개 앱이 로컬 AI 에이전트에게 브라우저, 컴퓨터, 스마트폰을 맡기는 주요 방식을 다룹니다. ${reviewLink('voik', 'ko')}, ${reviewLink('nanobrowser', 'ko')}, ${reviewLink('browser-use', 'ko')}, ${reviewLink('skyvern', 'ko')}, ${reviewLink('local-operator', 'ko')}, ${reviewLink('peekaboo', 'ko')}, ${reviewLink('cua', 'ko')}, ${reviewLink('mika', 'ko')}, ${reviewLink('openadapt', 'ko')}입니다. 이 목록은 사용자를 대신해 클릭하고 입력하고 양식을 채우는 에이전트를 다루며, 여러 단계의 작업을 처리하는 범용 에이전트는 [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents), MCP 서버와 스킬은 [MCP 목록](/ko/power-local-llm/best-local-mcp-servers)을 참고하십시오. 플랫폼, 라이선스, 가격, 마지막 업데이트는 디렉터리의 앱 기록에서 가져오며, 마지막 표는 컴퓨터·브라우저 에이전트 태그가 붙은 앱 ${N}개를 모두 보여 줍니다.`,
-    metaDescription: `브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 9개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.`,
-    twitterDescription: `어떤 로컬 AI 에이전트가 내 컴퓨터나 브라우저를 조작할 수 있을까요? 브라우저, 데스크톱, Android용 9개를 플랫폼, 라이선스, 가격은 앱 기록에서, 확인 단계 메모는 개발사 문서에서 정리했습니다.`,
+    title: `로컬 AI 컴퓨터·브라우저 에이전트 추천 10선: 클릭, 입력, 양식 작성`,
+    seoTitle: `로컬 AI 컴퓨터·브라우저 에이전트 추천 10선: 클릭·입력`,
+    intro: `10개 앱이 로컬 AI 에이전트에게 브라우저, 컴퓨터, 스마트폰을 맡기는 주요 방식을 다룹니다. ${reviewLink('penguinharness', 'ko')}, ${reviewLink('voik', 'ko')}, ${reviewLink('nanobrowser', 'ko')}, ${reviewLink('browser-use', 'ko')}, ${reviewLink('skyvern', 'ko')}, ${reviewLink('local-operator', 'ko')}, ${reviewLink('peekaboo', 'ko')}, ${reviewLink('cua', 'ko')}, ${reviewLink('mika', 'ko')}, ${reviewLink('openadapt', 'ko')}입니다. 이 목록은 사용자를 대신해 클릭하고 입력하고 양식을 채우는 에이전트를 다루며, 여러 단계의 작업을 처리하는 범용 에이전트는 [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents), MCP 서버와 스킬은 [MCP 목록](/ko/power-local-llm/best-local-mcp-servers)을 참고하십시오. 플랫폼, 라이선스, 가격, 마지막 업데이트는 디렉터리의 앱 기록에서 가져오며, 마지막 표는 컴퓨터·브라우저 에이전트 태그가 붙은 앱 ${N}개를 모두 보여 줍니다.`,
+    metaDescription: `브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 10개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.`,
+    twitterDescription: `어떤 로컬 AI 에이전트가 내 컴퓨터나 브라우저를 조작할 수 있을까요? 브라우저, 데스크톱, Android용 10개를 플랫폼, 라이선스, 가격은 앱 기록에서, 확인 단계 메모는 개발사 문서에서 정리했습니다.`,
     audience: `브라우저, 컴퓨터, Android 스마트폰에서 AI 에이전트가 클릭하고 입력하고 양식을 채우게 하려는 분, 그리고 각 에이전트가 무엇에 접근할 수 있는지 알고 싶은 분`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2841,7 +2973,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mika').name}: 내 스마트폰의 앱을 조작하는 무료 오픈소스 Android 에이전트`, anchor: 'pick-mika' },
       { label: `${toolOf('openadapt').name}: 작업을 한 번 기록해 점검과 함께 다시 실행`, anchor: 'pick-openadapt' },
       { label: `${toolOf('voik').name}: 내 Ollama 모델이나 클라우드 키로 쓰는 음성 에이전트`, anchor: 'pick-voik' },
-      { label: `추천 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`, anchor: 'pick-penguinharness' },
+      { label: `추천 10개 비교`, anchor: 'picks-table' },
       { label: `에이전트가 무엇을 조작하는지, 모델이 어디서 실행되는지, 묻지 않고 무엇을 하는지로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 모든 컴퓨터·브라우저 에이전트(${N}개)`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2856,7 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 요약`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `무엇을 조작하는지(브라우저, 데스크톱, 스마트폰)와 행동 전에 묻는 방식을 기준으로 고른 에이전트 9개이며, 플랫폼, 라이선스, 가격은 각 앱의 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `무엇을 조작하는지(브라우저, 데스크톱, 스마트폰)와 행동 전에 묻는 방식을 기준으로 고른 에이전트 10개이며, 플랫폼, 라이선스, 가격은 각 앱의 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `컴퓨터·브라우저 에이전트는 페이지나 화면을 보고, 무엇을 할지 정한 뒤, 스크린샷이나 페이지 구조를 바탕으로 사용자를 대신해 클릭하고 입력합니다. 여기서 "로컬"은 에이전트 프로그램이 내 기기에서 실행된다는 뜻이며, 에이전트가 질문하는 모델은 로컬일 수도 있고 호스팅일 수도 있으므로 "실행 방식" 열과 각 항목의 설명을 확인하십시오. 클릭할 수 있는 에이전트는 엉뚱한 곳을 클릭할 수도 있으므로, 묻지 않고 무엇을 할 수 있는지가 에이전트 선택만큼 중요합니다.` },
         ],
         items: [
@@ -2866,6 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `안전: 별도 프로필이나 계정을 사용하고, 작업에 필요한 권한만 부여하고, 확인 단계를 켜 두십시오. 각 문서에 따르면 ${reviewLink('mika', 'ko')}, ${reviewLink('cua', 'ko')}, ${reviewLink('local-operator', 'ko')}는 기본 설정에서 묻지 않고 행동할 수 있습니다.`,
           `내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: ${reviewLink('voik', 'ko')}(비공개 소스, 7일 후 유료).`,
           `범용 작업 에이전트와 MCP 서버는 별도 목록이 있습니다. [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents)과 [MCP 목록](/ko/power-local-llm/best-local-mcp-servers)을 참고하십시오.`,
+          `원하는 모델로 나만의 에이전트 만들기: ${reviewLink('penguinharness', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2879,6 +3013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**이미 쓰고 있는 코딩 에이전트가 Windows·Linux 데스크톱 앱을 조작하게 하려면:** ${reviewLink('cua', 'ko')}. ${reviewLink('usecomputer', 'ko')}와 ${reviewLink('deskdive', 'ko')}는 표에 있는 명령줄 옵션입니다.`,
           `**Android 스마트폰:** ${reviewLink('mika', 'ko')}. **같은 입력 작업을 반복:** ${reviewLink('openadapt', 'ko')}.`,
           `**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** ${reviewLink('voik', 'ko')}.`,
+          `**브라우저와 데스크톱을 제어하는 자체 에이전트:** ${reviewLink('penguinharness', 'ko')}.`,
           `**Mac을 쓸 때:** [Mac](/ko/power-local-llm/best-local-computer-use-agents-for-mac)용으로는 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
@@ -2963,9 +3098,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`,
+        content: [
+          `**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.`,
+          `${factsLine('penguinharness', 'ko', LABELS.ko)}`,
+          `공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고, 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 9개 비교`,
+        title: `추천 10개 비교`,
         content: `행을 읽으면 앱 하나를, 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3048,8 +3192,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 컴퓨터·브라우저 에이전트 추천 9선: 클릭, 입력, 양식 작성`,
-      description: `브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 9개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.`,
+      headline: `로컬 AI 컴퓨터·브라우저 에이전트 추천 10선: 클릭, 입력, 양식 작성`,
+      description: `브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 10개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-computer-use-agents',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3069,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 컴퓨터·브라우저 에이전트 추천 9선: 클릭, 입력, 양식 작성`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-computer-use-agents' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 컴퓨터·브라우저 에이전트 추천 10선: 클릭, 입력, 양식 작성`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-computer-use-agents' },
       ],
     },
   },

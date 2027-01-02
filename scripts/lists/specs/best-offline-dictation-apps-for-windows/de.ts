@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Diktier-Apps für Windows: 9 Empfehlungen zum Tippen per Sprache am PC',
-  seoTitle: 'Beste Diktier-Apps offline für Windows-PC: 9 Empfehlungen',
-  metaDescription: 'Neun Diktier-Apps, die Ihre Sprache in jede Windows-App tippen: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse u. a. Installation, Preis, Lizenz.',
-  twitterDescription: 'Welche Diktier-App installieren Sie auf einem Windows-PC? Neun Apps, die Ihre Stimme in andere Apps tippen, nach Installationsweg, Preis und Lizenz.',
-  intro: 'Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC per Sprache zu tippen: {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} und {app:heynixi}. Diese Liste gilt nur für das Diktieren unter Windows, also das Sprechen in die App, in der gerade der Cursor steht; Aufnahmen und Videodateien wandeln Sie mit der [Speech-to-Text-Liste für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um, und für andere Geräte gibt es die [Diktierliste für alle Geräte](/power-local-llm/best-offline-dictation-apps). Die Tabelle am Ende führt alle {N} rezensierten Diktier-Apps auf, deren Eintrag Windows nennt.',
+  title: 'Beste Offline-Diktier-Apps für Windows: 11 Empfehlungen zum Tippen per Sprache am PC',
+  seoTitle: 'Beste Diktier-Apps offline für Windows-PC: 11 Empfehlungen',
+  metaDescription: 'Elf Diktier-Apps, die Ihre Sprache in jede Windows-App tippen: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse u. a. Installation, Preis, Lizenz.',
+  twitterDescription: 'Welche Diktier-App installieren Sie auf einem Windows-PC? Elf Apps, die Ihre Stimme in andere Apps tippen, nach Installationsweg, Preis und Lizenz.',
+  intro: 'Elf Apps decken die wichtigsten Wege ab, auf einem Windows-PC per Sprache zu tippen: {app:braina}, {app:voiceflow}, {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} und {app:heynixi}. Diese Liste gilt nur für das Diktieren unter Windows, also das Sprechen in die App, in der gerade der Cursor steht; Aufnahmen und Videodateien wandeln Sie mit der [Speech-to-Text-Liste für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um, und für andere Geräte gibt es die [Diktierliste für alle Geräte](/power-local-llm/best-offline-dictation-apps). Die Tabelle am Ende führt alle {N} rezensierten Diktier-Apps auf, deren Eintrag Windows nennt.',
   audience: 'Menschen mit einem Windows-PC, die in jede App per Sprache tippen möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Computer läuft',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'Offline-Diktier-Apps für Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun Diktier-Apps für einen Windows-PC, nach Installationsweg und Preismodell ausgewählt und jeweils an der Windows-Seite des Herstellers geprüft.',
+    one: 'Elf Diktier-Apps für einen Windows-PC, nach Installationsweg und Preismodell ausgewählt und jeweils an der Windows-Seite des Herstellers geprüft.',
     plain: 'Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, in der der Cursor steht. „Offline“ heißt hier, dass das Sprachmodell nach einem einmaligen Modell-Download auf Ihrem eigenen PC läuft; manche Apps können zusätzlich Online-Dienste nutzen, prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlos für die meisten PCs: {app:handy}. Ohne Grafikkarte: {app:murmure}. Nur für Windows: {app:audiobud} und {app:writher}.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Kostenlos und Open Source mit Wortliste: {app:amical}.',
       'Kostenlos diktieren mit Sprachbefehlen unter Windows: {app:heynixi}.',
       'Aufnahmen und Videodateien haben eine eigene Liste: siehe die [Speech-to-Text-Liste für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Kostenpflichtiges Diktat mit Sprachbefehlen unter Windows: {app:braina}.',
+      'Kostenloses Diktat mit Nachweis, wohin jeder Text ging: {app:voiceflow} (Windows und Linux).',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**Eine kostenlose App mit eigener Liste für Namen und Fachbegriffe:** {app:amical} oder {app:audiobud}.',
       '**Diktieren plus Notizen und Erinnerungen über einen lokalen Modell-Server:** {app:writher}.',
       '**Kostenloses Diktieren plus Sprachbefehle unter Windows, in der Beta:** {app:heynixi}.',
+      '**Windows, Diktat und Sprachsteuerung zusammen, kostenpflichtig:** {app:braina}.',
+      '**Lange Diktate unter Windows oder Hyprland, kostenlos:** {app:voiceflow}.',
       '**Anderes Gerät oder andere Aufgabe:** für das Diktieren gibt es eigene Listen für [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) und [Android](/power-local-llm/best-offline-dictation-apps-for-android), Aufnahmen stehen in der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**HeyNixi ist ein kostenloser Sprachassistent in der Betaphase für Windows und Mac: Sie drücken die rechte Alt-Taste und sprechen zum Diktieren, und er kann auch Apps öffnen, Timer stellen und Dateien suchen.** Laut [Website des Herstellers](https://heynixi.app) laufen Spracherkennung und die integrierte KI auf Ihrem Computer, das Diktieren ist kostenlos und ohne Wortlimit, und die Kernfunktionen arbeiten nach der Einrichtung offline. Die [Versionshinweise](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) nennen für den Windows-Agenten ein Modell auf dem PC, einen eigenen KI-Server, ChatGPT oder Claude.',
       skip: 'Verzichten Sie darauf, wenn Sie Open Source oder ein signiertes Installationsprogramm wollen: Die App ist Closed Source mit einer [Lizenzvereinbarung](https://heynixi.app/eula), und der Hersteller bestätigt, dass das Beta-Installationsprogramm nicht codesigniert ist, sodass Windows eine SmartScreen-Warnung zeigen kann. Laut [Datenschutzseite](https://heynixi.app/privacy) läuft immer eine tägliche Abfrage, die Version und System übermittelt, ohne Kennung.',
     },
+    {
+      slug: 'braina',
+      role: 'Diktat und Sprachbefehle in einem Windows-Programm',
+      bestFor: 'Diktat plus Sprachbefehle',
+      why: '**Braina ist ein Programm mit geschlossenem Quellcode, das laut [Website des Herstellers](https://www.brainasoft.com/braina/) Gesprochenes in etwa 90 Sprachen in andere Programme schreibt und auch Sprachbefehle und Tastaturmakros ausführt.** Der Hersteller bewirbt das Diktat online und offline.',
+      skip: 'Verzichten Sie darauf, wenn Sie kostenlos diktieren möchten, denn das Diktat gehört zu den zeitlich befristeten Bezahltarifen. Prüfen Sie vor vertraulichen Diktaten, welche Spracherkennung gewählt ist, denn die Bedingungen nennen Systeme von Drittanbietern. Den Funktionsumfang der Mac-Version konnte PromptQuorum nicht bestätigen.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Kostenloses Diktat, das zeigt, wohin Ihr Text ging',
+      bestFor: 'Kostenlos, lange Diktate',
+      why: '**VoiceFlow ist eine kostenlose Diktier-App unter MIT-Lizenz für Windows und Linux, deren Spracherkennung laut [README](https://github.com/infiniV/VoiceFlow) auf Ihrem Computer läuft.** Sie halten Strg und die Windows- oder Super-Taste, sprechen und lassen los; jedes Diktat wird schon beim Sprechen gespeichert und zeigt an, ob es auf dem Computer blieb.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine fertige Mac-App, die der Hersteller experimentell nennt, oder ein signiertes Installationsprogramm wollen. Mehrere Linux-Desktops sind nur durch automatische Tests abgedeckt. Das Umformulieren ist anfangs aus, und ein dafür verbundener Cloud-Dienst erhält Ihren Text.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Die Angaben und die Tabelle stammen aus den Verzeichniseinträgen, nicht aus PromptQuorum-Tests.',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
       '**Beginnen Sie damit, wie Sie die App installieren möchten.** Die Empfehlungen nutzen einen normalen Download ({app:handy}, {app:amical}), einen winget-Befehl ({app:murmure}), einen Eintrag im Microsoft Store ({app:talk-dat}), ein signiertes Installationsprogramm oder MSI ({app:audiobud}, {app:weesper-neon-flow}) oder eine ZIP-Datei ({app:writher}).',
       '**Prüfen Sie Ihre Windows-Version auf der Seite des Herstellers.** Die [README von Murmure](https://github.com/Kieirra/murmure) nennt Windows 10 oder neuer, [SpeechPulse](https://speechpulse.com/download/) nennt Windows 10 64-Bit ab Version 1809 oder Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) nennt Windows 10 ab Build 19041 oder Windows 11, und [Talk DAT!](https://www.talkdat.app/download.html) nennt Windows 10 und 11.',
       '**Entscheiden Sie, wie Sie zahlen möchten.** Die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig; SpeechPulse wird auf der Kaufseite als Einmalkauf beschrieben, während Weesper Neon Flow und Talk DAT! laut ihren Websites auch Monats- oder Lifetime-Tarife anbieten.',
-      '**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen; alle neun Empfehlungen sind als Lokal eingetragen, und einige bieten dennoch optionale Online-Teile.',
+      '**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen; zehn der elf Empfehlungen sind als Lokal eingetragen, Braina als Hybrid, und einige bieten dennoch optionale Online-Teile.',
       '**Planen Sie den ersten Modell-Download ein.** Die meisten lokalen Apps laden vor dem ersten Diktat ein Sprachmodell; tun Sie das online und testen Sie danach ein Diktat ohne Netzwerk.',
       '**Probieren Sie das Tastenkürzel in den Apps aus, die Sie wirklich nutzen.** Push-to-talk- und Umschalt-Kürzel unterscheiden sich von App zu App, und Apps mit Administratorrechten können eingefügten Text blockieren; testen Sie daher zuerst Ihren eigenen Editor, Browser und Chat.',
     ],

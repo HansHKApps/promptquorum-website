@@ -178,6 +178,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Free captions on Windows"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "Windows files, no installer"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "Japanese minutes, Mac and Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "Free, with a name glossary"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Free, MIT, Windows and Linux"
     }
   ],
   "de": [
@@ -216,6 +232,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Untertitel unter Windows"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "Windows-Dateien, ohne Installation"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "Japanische Protokolle, Mac und Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "Kostenlos, mit Namensglossar"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Kostenlos, MIT, Windows und Linux"
     }
   ],
   "fr": [
@@ -254,6 +286,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Sous-titres sous Windows"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "Fichiers Windows, sans installation"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "Comptes rendus japonais, Mac et Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "Gratuit, glossaire des noms"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Gratuit, MIT, Windows et Linux"
     }
   ],
   "ja": [
@@ -292,6 +340,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Windowsの無料字幕"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "インストール不要のWindows版"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "日本語議事録、MacとWindows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "無料、用語集に対応"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "無料、MIT、Windows・Linux"
     }
   ],
   "zh": [
@@ -330,6 +394,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Windows 免费字幕"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "Windows 文件转写，无需安装"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "日语纪要，支持 Mac 与 Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "免费，支持术语表"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "免费，MIT，Windows 与 Linux"
     }
   ],
   "es": [
@@ -368,6 +448,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Subtítulos en Windows"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "Archivos en Windows, sin instalador"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "Actas en japonés, Mac y Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "Gratis, con glosario de nombres"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Gratis, MIT, Windows y Linux"
     }
   ],
   "pt": [
@@ -406,6 +502,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Legendas no Windows"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "Arquivos no Windows, sem instalador"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "Atas em japonês, Mac e Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "Grátis, com glossário de nomes"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Grátis, MIT, Windows e Linux"
     }
   ],
   "ar": [
@@ -444,6 +556,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "نص حي على Windows"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "ملفات Windows دون تثبيت"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "محاضر يابانية على Mac وWindows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "مجاني مع مسرد للأسماء"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "مجاني، MIT، على Windows وLinux"
     }
   ],
   "ko": [
@@ -482,6 +610,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "huiyi",
       "bestFor": "Windows 무료 자막"
+    },
+    {
+      "slug": "fully-local-transcribe",
+      "bestFor": "설치 없는 Windows 파일 전사"
+    },
+    {
+      "slug": "kea-voice",
+      "bestFor": "일본어 회의록, Mac과 Windows"
+    },
+    {
+      "slug": "local-transcriber",
+      "bestFor": "무료, 이름 용어집"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "무료, MIT, Windows·Linux"
     }
   ]
 }
@@ -498,11 +642,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC`,
+    title: `Best Local AI Meeting Notes Apps for Windows: 13 Picks for Calls on a Windows PC`,
     seoTitle: `Best Local AI Meeting Notes Apps for Windows PCs`,
-    intro: `Nine apps cover the main ways to turn a call on a Windows PC into a transcript and notes: ${reviewLink('huiyi', 'en')}, ${reviewLink('yogurt', 'en')}, ${reviewLink('autodoc', 'en')}, ${reviewLink('meetily', 'en')}, ${reviewLink('scrieb', 'en')}, ${reviewLink('aloe-scribe', 'en')}, ${reviewLink('talat', 'en')}, ${reviewLink('clearminutes', 'en')} and ${reviewLink('wafflenote', 'en')}. This list is for meetings, which means capturing a call and getting notes back; for typing by voice use the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows), and for turning recordings into text the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged meeting notes.`,
-    metaDescription: `Nine meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.`,
-    twitterDescription: `Which meeting notes app should you pick on a Windows PC? Nine apps that record a call and write the notes on your own PC, by installer, call apps the maker names and price, with facts from the app records.`,
+    intro: `Thirteen apps cover the main ways to turn a call on a Windows PC into a transcript and notes: ${reviewLink('fully-local-transcribe', 'en')}, ${reviewLink('kea-voice', 'en')}, ${reviewLink('local-transcriber', 'en')}, ${reviewLink('voiceflow', 'en')}, ${reviewLink('huiyi', 'en')}, ${reviewLink('yogurt', 'en')}, ${reviewLink('autodoc', 'en')}, ${reviewLink('meetily', 'en')}, ${reviewLink('scrieb', 'en')}, ${reviewLink('aloe-scribe', 'en')}, ${reviewLink('talat', 'en')}, ${reviewLink('clearminutes', 'en')} and ${reviewLink('wafflenote', 'en')}. This list is for meetings, which means capturing a call and getting notes back; for typing by voice use the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows), and for turning recordings into text the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged meeting notes.`,
+    metaDescription: `Thirteen meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.`,
+    twitterDescription: `Which meeting notes app should you pick on a Windows PC? Thirteen apps that record a call and write the notes on your own PC, by installer, call apps the maker names and price, with facts from the app records.`,
     audience: `Windows users who want to record calls and meetings and get a transcript and a summary without sending the audio to a cloud notetaker`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +689,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Per-User Installer and Microsoft Store Listing`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: Many Call Apps, With Local or Cloud Chosen for Each Step`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Free Bot-Free Captions With Speaker Names on Windows`, anchor: 'pick-huiyi' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: Unzip-and-Run File Transcription on Windows`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: Japanese Minutes You Can Check Against the Audio`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: Free Open-Source Transcripts With a Glossary for Names`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Free Meeting Transcripts on Windows and Linux`, anchor: 'pick-voiceflow' },
+      { label: `Comparison of the 13 Picks`, anchor: 'picks-table' },
       { label: `Choose by Windows Version, Sound Capture, Price and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows Meeting-Notes Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine meeting-notes apps for Windows are picked by installer, hardware needs, call apps the maker names and price, with platforms, price and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Thirteen meeting-notes apps for Windows are picked by installer, hardware needs, call apps the maker names and price, with platforms, price and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A meeting-notes app records a call, writes a transcript and then a summary with notes or action items. “Local” means the app does that work on your own PC instead of a web service, while “bot-free” only means that no recorder joins the call. Some apps also offer optional online engines, so check the Runs column.` },
         ],
         items: [
@@ -570,6 +718,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Microsoft Store listing: ${reviewLink('clearminutes', 'en')}. Local or cloud chosen for each step: ${reviewLink('wafflenote', 'en')}.`,
           `Typing by voice and plain recordings are different jobs and have their own lists: see the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows) and the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
           `Captions with speaker names on Mac, Windows and Android: ${reviewLink('huiyi', 'en')} (free, Apache-2.0).`,
+          `Recordings on Windows without an installer: ${reviewLink('fully-local-transcribe', 'en')}.`,
+          `Japanese minutes checked against the audio: ${reviewLink('kea-voice', 'en')} (Mac and Windows).`,
+          `Free, open-source transcripts with a term list: ${reviewLink('local-transcriber', 'en')}.`,
+          `Free meeting transcripts on Windows and Linux: ${reviewLink('voiceflow', 'en')}.`,
         ],
       },
       whichApp: {
@@ -583,6 +735,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Install from the Microsoft Store without admin rights:** ${reviewLink('clearminutes', 'en')}. **Calls in Slack, Discord, WhatsApp or Telegram, local or cloud for each step:** ${reviewLink('wafflenote', 'en')}.`,
           `**Also worth a look:** ${reviewLink('phorminx', 'en')}, a Windows-only open-source app in early versions, ${reviewLink('note67', 'en')} for Whisper and Ollama notes, and ${reviewLink('minutes', 'en')} for meetings saved as Markdown files; the [open-source list](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) compares them.`,
           `**Free live captions with speaker names:** ${reviewLink('huiyi', 'en')}.`,
+          `**Windows PC where you cannot install software:** ${reviewLink('fully-local-transcribe', 'en')}, unzipped and started from a folder.`,
+          `**Meetings that need minutes in Japanese:** ${reviewLink('kea-voice', 'en')}, free for personal use up to 45 minutes per meeting.`,
+          `**Recordings full of names and specialist terms, free:** ${reviewLink('local-transcriber', 'en')}.`,
+          `**Free meeting transcripts on Windows or Linux:** ${reviewLink('voiceflow', 'en')}, with a summary through a model you connect.`,
           `**Another device:** the [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) and [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) meeting notes lists.`,
         ],
       },
@@ -667,9 +823,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want an iPhone or Linux app, which the [README](https://github.com/LingyiChen-AI/huiyi) does not list, or no security prompt on a Mac: the maker says the Mac build is not notarised. Check the settings too, because remote recognition, translation and AI notes send audio or text to the service you choose.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: Unzip-and-Run File Transcription on Windows`,
+        content: [
+          `**Fully Local Transcribe is a Windows app that, according to [its site](https://fullylocaltranscribe.com), records or opens a file and transcribes it on the PC.** The maker describes a ZIP you unzip and start, Whisper large-v3-turbo with speaker separation, ten languages and export to TXT, Word, SRT, VTT and more, with summaries by a local Gemma model.`,
+          `${factsLine('fully-local-transcribe', 'en', LABELS.en)}`,
+          `Skip it if you use a Mac or Linux, or if your recordings switch between languages, because one language is detected per file. Read the licence terms first: the Japanese and English pages differ, and the Japanese pages limit free private use of speaker separation and AI summaries to two weeks. It is closed source.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: Japanese Minutes You Can Check Against the Audio`,
+        content: [
+          `**Kea Voice is a Mac and Windows app that, according to [its product page](https://www.elysai.io/keavoice), records meetings or takes audio and video files and transcribes them on your computer.** No bot joins the call. It writes minutes in Japanese that you can check against the audio, and exports TXT, SRT and PDF.`,
+          `${factsLine('kea-voice', 'en', LABELS.en)}`,
+          `Skip it if you need minutes in another language, an Intel Mac or Linux app, or free business use. Personal use is free up to 45 minutes per meeting, companies need a licence after a 30-day trial, and the maker names 16 GB of memory for minutes. It is closed source.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: Free Open-Source Transcripts With a Glossary for Names`,
+        content: [
+          `**Local Transcriber is a free, AGPL-3.0 app that, according to [its maker](https://koiyal.com/tools/local-transcriber), transcribes and summarizes recordings on your computer.** It records in the app, uses faster-whisper, takes a glossary of names and terms and adds speaker labels, which the maker marks as experimental.`,
+          `${factsLine('local-transcriber', 'en', LABELS.en)}`,
+          `Skip it if you want a signed Mac app or an Intel Mac build: the Mac download is unsigned and for Apple silicon. The maker calls the Linux build a test build, and says local-model summaries of very long recordings trim the middle, so read the transcript too.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Free Meeting Transcripts on Windows and Linux`,
+        content: [
+          `**VoiceFlow is a free, MIT-licensed app that, according to its [README](https://github.com/infiniV/VoiceFlow), records your microphone and the call sound apart and transcribes on your computer.** No account is needed. It is also a dictation app, and it can write a meeting summary through an AI service you connect, such as a local Ollama server.`,
+          `${factsLine('voiceflow', 'en', LABELS.en)}`,
+          `Skip it if you want summaries without connecting a model, or a finished Mac app: the maker calls macOS experimental and marks Windows and Linux with Hyprland as working. The installers are unsigned, and a cloud summary service receives the transcript.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 13 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -753,8 +945,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC`,
-      description: `Nine meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.`,
+      headline: `Best Local AI Meeting Notes Apps for Windows: 13 Picks for Calls on a Windows PC`,
+      description: `Thirteen meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -774,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Meeting Notes Apps for Windows: 13 Picks for Calls on a Windows PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -786,11 +978,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Apps für Meeting-Notizen unter Windows: 9 Empfehlungen für Gespräche am Windows-PC`,
+    title: `Beste lokale KI-Apps für Meeting-Notizen unter Windows: 13 Empfehlungen für Gespräche am Windows-PC`,
     seoTitle: `Beste lokale KI-Meeting-Notizen-Apps für Windows-PCs`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, ein Gespräch am Windows-PC in ein Transkript und Notizen zu verwandeln: ${reviewLink('huiyi', 'de')}, ${reviewLink('yogurt', 'de')}, ${reviewLink('autodoc', 'de')}, ${reviewLink('meetily', 'de')}, ${reviewLink('scrieb', 'de')}, ${reviewLink('aloe-scribe', 'de')}, ${reviewLink('talat', 'de')}, ${reviewLink('clearminutes', 'de')} und ${reviewLink('wafflenote', 'de')}. Diese Liste gilt für Meetings, also dafür, ein Gespräch aufzunehmen und Notizen zurückzubekommen; zum Tippen per Sprache gibt es die [Diktier-Liste für Windows](/de/power-local-llm/best-offline-dictation-apps-for-windows), und Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag Meeting-Notizen auf.`,
-    metaDescription: `Neun Apps für Meeting-Notizen unter Windows, die Gespräche aufnehmen und die Notizen auf Ihrem PC schreiben: Yogurt, AutoDoc, Meetily u. a. Preis, Lizenz.`,
-    twitterDescription: `Welche App für Meeting-Notizen passt auf Ihren Windows-PC? Neun Apps, die ein Gespräch aufnehmen und die Notizen auf dem eigenen PC schreiben, nach Installer, genannten Anruf-Apps und Preis, mit Angaben aus den App-Einträgen.`,
+    intro: `Dreizehn Apps decken die wichtigsten Wege ab, ein Gespräch am Windows-PC in ein Transkript und Notizen zu verwandeln: ${reviewLink('fully-local-transcribe', 'de')}, ${reviewLink('kea-voice', 'de')}, ${reviewLink('local-transcriber', 'de')}, ${reviewLink('voiceflow', 'de')}, ${reviewLink('huiyi', 'de')}, ${reviewLink('yogurt', 'de')}, ${reviewLink('autodoc', 'de')}, ${reviewLink('meetily', 'de')}, ${reviewLink('scrieb', 'de')}, ${reviewLink('aloe-scribe', 'de')}, ${reviewLink('talat', 'de')}, ${reviewLink('clearminutes', 'de')} und ${reviewLink('wafflenote', 'de')}. Diese Liste gilt für Meetings, also dafür, ein Gespräch aufzunehmen und Notizen zurückzubekommen; zum Tippen per Sprache gibt es die [Diktier-Liste für Windows](/de/power-local-llm/best-offline-dictation-apps-for-windows), und Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag Meeting-Notizen auf.`,
+    metaDescription: `Dreizehn Apps für Meeting-Notizen unter Windows, die Gespräche aufnehmen und die Notizen auf Ihrem PC schreiben: Yogurt, AutoDoc, Meetily u. a. Lizenz.`,
+    twitterDescription: `Welche App für Meeting-Notizen passt auf Ihren Windows-PC? Dreizehn Apps, die ein Gespräch aufnehmen und die Notizen auf dem eigenen PC schreiben, nach Installer, genannten Anruf-Apps und Preis, mit Angaben aus den App-Einträgen.`,
     audience: `Windows-Nutzer, die Gespräche und Meetings aufnehmen und ein Transkript samt Zusammenfassung erhalten möchten, ohne das Audio an einen Cloud-Notetaker zu schicken`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -833,7 +1025,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Installer pro Benutzer und Eintrag im Microsoft Store`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: Viele Anruf-Apps, lokal oder Cloud pro Schritt wählbar`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Kostenlose Untertitel ohne Bot unter Windows`, anchor: 'pick-huiyi' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: Datei-Transkription unter Windows: entpacken und starten`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: Japanische Protokolle, am Ton überprüfbar`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: Kostenlose Open-Source-Transkripte mit Namensglossar`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Kostenlose Meeting-Transkripte unter Windows und Linux`, anchor: 'pick-voiceflow' },
+      { label: `Vergleich der 13 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Windows-Version, Tonaufnahme, Preis und Ausführungsort wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-Apps für Meeting-Notizen im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -848,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun Apps für Meeting-Notizen unter Windows, nach Installer, Hardware-Anforderungen, genannten Anruf-Apps und Preis ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Dreizehn Apps für Meeting-Notizen unter Windows, nach Installer, Hardware-Anforderungen, genannten Anruf-Apps und Preis ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Eine App für Meeting-Notizen nimmt ein Gespräch auf, schreibt ein Transkript und danach eine Zusammenfassung mit Notizen oder Aufgaben. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen PC erledigt statt in einem Webdienst, während „ohne Bot“ nur bedeutet, dass kein Aufnahmegerät dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -858,6 +1054,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Eintrag im Microsoft Store: ${reviewLink('clearminutes', 'de')}. Lokal oder Cloud pro Schritt wählbar: ${reviewLink('wafflenote', 'de')}.`,
           `Tippen per Sprache und reine Aufnahmen sind andere Aufgaben und haben eigene Listen: siehe die [Diktier-Liste für Windows](/de/power-local-llm/best-offline-dictation-apps-for-windows) und die [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
           `Untertitel mit Sprechernamen auf Mac, Windows und Android: ${reviewLink('huiyi', 'de')} (kostenlos, Apache-2.0).`,
+          `Aufnahmen unter Windows ohne Installationsprogramm: ${reviewLink('fully-local-transcribe', 'de')}.`,
+          `Japanische Protokolle mit Abgleich am Ton: ${reviewLink('kea-voice', 'de')} (Mac und Windows).`,
+          `Kostenlose, quelloffene Transkripte mit Begriffsliste: ${reviewLink('local-transcriber', 'de')}.`,
+          `Kostenlose Meeting-Transkripte unter Windows und Linux: ${reviewLink('voiceflow', 'de')}.`,
         ],
       },
       whichApp: {
@@ -871,6 +1071,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Installation aus dem Microsoft Store ohne Administratorrechte:** ${reviewLink('clearminutes', 'de')}. **Gespräche in Slack, Discord, WhatsApp oder Telegram, lokal oder Cloud pro Schritt:** ${reviewLink('wafflenote', 'de')}.`,
           `**Außerdem einen Blick wert:** ${reviewLink('phorminx', 'de')}, eine Open-Source-App nur für Windows in frühen Versionen, ${reviewLink('note67', 'de')} für Notizen mit Whisper und Ollama und ${reviewLink('minutes', 'de')} für Meetings als Markdown-Dateien; die [Open-Source-Liste](/de/power-local-llm/best-local-ai-meeting-notes-apps-open-source) vergleicht sie.`,
           `**Kostenlose Live-Untertitel mit Sprechernamen:** ${reviewLink('huiyi', 'de')}.`,
+          `**Windows-PC, auf dem Sie keine Software installieren dürfen:** ${reviewLink('fully-local-transcribe', 'de')}, entpackt und aus einem Ordner gestartet.`,
+          `**Meetings, die ein Protokoll auf Japanisch brauchen:** ${reviewLink('kea-voice', 'de')}, privat kostenlos bis 45 Minuten je Meeting.`,
+          `**Aufnahmen voller Namen und Fachbegriffe, kostenlos:** ${reviewLink('local-transcriber', 'de')}.`,
+          `**Kostenlose Meeting-Transkripte unter Windows oder Linux:** ${reviewLink('voiceflow', 'de')}, Zusammenfassung über ein Modell, das Sie verbinden.`,
           `**Ein anderes Gerät:** die Listen für Meeting-Notizen auf dem [iPhone](/de/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) und dem [Mac](/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).`,
         ],
       },
@@ -955,9 +1159,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine iPhone- oder Linux-App brauchen, die die [README](https://github.com/LingyiChen-AI/huiyi) nicht nennt, oder auf dem Mac keine Sicherheitsabfrage wollen: Laut Hersteller ist die Mac-Version nicht notarisiert. Prüfen Sie auch die Einstellungen, denn Cloud-Erkennung, Übersetzung und KI-Notizen senden Audio oder Text an den gewählten Dienst.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: Datei-Transkription unter Windows: entpacken und starten`,
+        content: [
+          `**Fully Local Transcribe ist eine Windows-App, die laut [Website des Herstellers](https://fullylocaltranscribe.com) aufnimmt oder eine Datei öffnet und sie auf dem PC transkribiert.** Der Hersteller beschreibt ein ZIP zum Entpacken und Starten, Whisper large-v3-turbo mit Sprechertrennung, zehn Sprachen und Export als TXT, Word, SRT, VTT und mehr; Zusammenfassungen schreibt ein lokales Gemma-Modell.`,
+          `${factsLine('fully-local-transcribe', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Mac oder Linux nutzen oder Ihre Aufnahmen die Sprache wechseln, denn pro Datei wird eine Sprache erkannt. Lesen Sie zuerst die Lizenzbedingungen: Die japanischen und englischen Seiten weichen ab, und die japanischen begrenzen Sprechertrennung und KI-Zusammenfassungen bei kostenloser Privatnutzung auf zwei Wochen. Der Quellcode ist nicht offen.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: Japanische Protokolle, am Ton überprüfbar`,
+        content: [
+          `**Kea Voice ist eine App für Mac und Windows, die laut [Produktseite](https://www.elysai.io/keavoice) Meetings aufnimmt oder Audio- und Videodateien annimmt und sie auf Ihrem Computer transkribiert.** Kein Bot tritt dem Gespräch bei. Sie schreibt Protokolle auf Japanisch, die sich am Ton prüfen lassen, und exportiert TXT, SRT und PDF.`,
+          `${factsLine('kea-voice', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Protokolle in einer anderen Sprache, eine App für Intel-Macs oder Linux oder eine kostenlose gewerbliche Nutzung brauchen. Die private Nutzung ist bis 45 Minuten je Meeting kostenlos, Unternehmen benötigen nach 30 Testtagen eine Lizenz, und für Protokolle nennt der Hersteller 16 GB Arbeitsspeicher. Der Quellcode ist nicht offen.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: Kostenlose Open-Source-Transkripte mit Namensglossar`,
+        content: [
+          `**Local Transcriber ist eine kostenlose App unter AGPL-3.0, die laut [Hersteller](https://koiyal.com/tools/local-transcriber) Aufnahmen auf Ihrem Computer transkribiert und zusammenfasst.** Sie nimmt in der App auf, nutzt faster-whisper, verwendet ein Glossar für Namen und Fachbegriffe und ergänzt Sprecherkennzeichnungen, die der Hersteller als experimentell bezeichnet.`,
+          `${factsLine('local-transcriber', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine signierte Mac-App oder eine Version für Intel-Macs wollen: Der Mac-Download ist unsigniert und für Apple Silicon. Den Linux-Build nennt der Hersteller einen Testbuild, und Zusammenfassungen sehr langer Aufnahmen durch ein lokales Modell kürzen den Mittelteil; lesen Sie daher auch das Transkript.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Kostenlose Meeting-Transkripte unter Windows und Linux`,
+        content: [
+          `**VoiceFlow ist eine kostenlose App unter MIT-Lizenz, die laut [README](https://github.com/infiniV/VoiceFlow) Mikrofon und Gesprächston getrennt aufnimmt und auf Ihrem Computer transkribiert.** Ein Konto ist nicht nötig. Sie ist auch eine Diktier-App und kann eine Zusammenfassung über einen KI-Dienst schreiben, den Sie verbinden, etwa einen lokalen Ollama-Server.`,
+          `${factsLine('voiceflow', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie Zusammenfassungen ohne verbundenes Modell oder eine fertige Mac-App wollen: Der Hersteller nennt macOS experimentell und führt Windows und Linux mit Hyprland als funktionierend. Die Installationsdateien sind unsigniert, und ein Cloud-Dienst für Zusammenfassungen erhält das Transkript.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 13 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1041,8 +1281,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Apps für Meeting-Notizen unter Windows: 9 Empfehlungen für Gespräche am Windows-PC`,
-      description: `Neun Apps für Meeting-Notizen unter Windows, die Gespräche aufnehmen und die Notizen auf Ihrem PC schreiben: Yogurt, AutoDoc, Meetily u. a. Preis, Lizenz.`,
+      headline: `Beste lokale KI-Apps für Meeting-Notizen unter Windows: 13 Empfehlungen für Gespräche am Windows-PC`,
+      description: `Dreizehn Apps für Meeting-Notizen unter Windows, die Gespräche aufnehmen und die Notizen auf Ihrem PC schreiben: Yogurt, AutoDoc, Meetily u. a. Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1062,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Apps für Meeting-Notizen unter Windows: 9 Empfehlungen für Gespräche am Windows-PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Apps für Meeting-Notizen unter Windows: 13 Empfehlungen für Gespräche am Windows-PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -1074,11 +1314,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications locales de notes de réunion pour Windows : 9 choix pour les appels sur un PC Windows`,
-    seoTitle: `Notes de réunion IA locales sur Windows : 9 applications`,
-    intro: `Neuf applications couvrent les principales façons de transformer un appel sur un PC Windows en transcription et en notes : ${reviewLink('huiyi', 'fr')}, ${reviewLink('yogurt', 'fr')}, ${reviewLink('autodoc', 'fr')}, ${reviewLink('meetily', 'fr')}, ${reviewLink('scrieb', 'fr')}, ${reviewLink('aloe-scribe', 'fr')}, ${reviewLink('talat', 'fr')}, ${reviewLink('clearminutes', 'fr')} et ${reviewLink('wafflenote', 'fr')}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel et recevoir des notes en retour ; pour taper à la voix, voyez la [liste de dictée pour Windows](/fr/power-local-llm/best-offline-dictation-apps-for-windows), et pour transformer des enregistrements en texte la [liste de transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final présente les ${N} applications Windows classées dans les notes de réunion.`,
-    metaDescription: `Neuf applications de notes de réunion pour Windows qui enregistrent vos appels et écrivent les notes sur le PC : Yogurt, AutoDoc, Meetily. Prix, licence.`,
-    twitterDescription: `Quelle application de notes de réunion choisir sur un PC Windows ? Neuf applications qui enregistrent un appel et rédigent les notes sur votre propre PC, selon l’installeur, les applications d’appel citées et le prix, avec les informations des fiches.`,
+    title: `Meilleures applications locales de notes de réunion pour Windows : 13 choix pour les appels sur un PC Windows`,
+    seoTitle: `Notes de réunion IA locales sur Windows : 13 applications`,
+    intro: `Treize applications couvrent les principales façons de transformer un appel sur un PC Windows en transcription et en notes : ${reviewLink('fully-local-transcribe', 'fr')}, ${reviewLink('kea-voice', 'fr')}, ${reviewLink('local-transcriber', 'fr')}, ${reviewLink('voiceflow', 'fr')}, ${reviewLink('huiyi', 'fr')}, ${reviewLink('yogurt', 'fr')}, ${reviewLink('autodoc', 'fr')}, ${reviewLink('meetily', 'fr')}, ${reviewLink('scrieb', 'fr')}, ${reviewLink('aloe-scribe', 'fr')}, ${reviewLink('talat', 'fr')}, ${reviewLink('clearminutes', 'fr')} et ${reviewLink('wafflenote', 'fr')}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel et recevoir des notes en retour ; pour taper à la voix, voyez la [liste de dictée pour Windows](/fr/power-local-llm/best-offline-dictation-apps-for-windows), et pour transformer des enregistrements en texte la [liste de transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final présente les ${N} applications Windows classées dans les notes de réunion.`,
+    metaDescription: `Treize applications de notes de réunion pour Windows qui enregistrent vos appels et écrivent les notes sur le PC : Yogurt, AutoDoc, Meetily. Prix, licence.`,
+    twitterDescription: `Quelle application de notes de réunion choisir sur un PC Windows ? Treize applications qui enregistrent un appel et rédigent les notes sur votre propre PC, selon l’installeur, les applications d’appel citées et le prix, avec les informations des fiches.`,
     audience: `Les utilisateurs de Windows qui veulent enregistrer des appels et des réunions et obtenir une transcription et un résumé sans envoyer l’audio à un service de notes dans le cloud`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1121,7 +1361,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Installeur par utilisateur et fiche sur le Microsoft Store`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: Nombreuses applications d’appel, local ou cloud choisi à chaque étape`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Sous-titres gratuits sans bot sous Windows`, anchor: 'pick-huiyi' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: Transcription de fichiers sous Windows : décompresser et lancer`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: Comptes rendus en japonais à vérifier avec l’audio`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: Transcriptions libres et gratuites avec un glossaire des noms`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Transcriptions de réunions gratuites sous Windows et Linux`, anchor: 'pick-voiceflow' },
+      { label: `Comparaison des 13 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la version de Windows, la capture du son, le prix et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications Windows de notes de réunion du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1136,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applications de notes de réunion pour Windows, choisies selon l’installeur, la configuration requise, les applications d’appel citées et le prix ; plateformes, prix et licence proviennent de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Treize applications de notes de réunion pour Windows, choisies selon l’installeur, la configuration requise, les applications d’appel citées et le prix ; plateformes, prix et licence proviennent de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Une application de notes de réunion enregistre un appel, rédige une transcription puis un résumé avec des notes ou des actions à mener. « Local » signifie que l’application fait ce travail sur votre propre PC plutôt que dans un service web, tandis que « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applications proposent aussi des moteurs en ligne optionnels ; consultez donc la colonne Exécution.` },
         ],
         items: [
@@ -1146,6 +1390,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Fiche sur le Microsoft Store : ${reviewLink('clearminutes', 'fr')}. Local ou cloud choisi à chaque étape : ${reviewLink('wafflenote', 'fr')}.`,
           `Taper à la voix et transcrire des enregistrements sont d’autres tâches qui ont leurs propres listes : voyez la [liste de dictée pour Windows](/fr/power-local-llm/best-offline-dictation-apps-for-windows) et la [liste de transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
           `Sous-titres avec noms des intervenants sur Mac, Windows et Android : ${reviewLink('huiyi', 'fr')} (gratuit, Apache-2.0).`,
+          `Enregistrements sous Windows sans programme d’installation : ${reviewLink('fully-local-transcribe', 'fr')}.`,
+          `Comptes rendus japonais à vérifier avec l’audio : ${reviewLink('kea-voice', 'fr')} (Mac et Windows).`,
+          `Transcriptions gratuites et libres avec une liste de termes : ${reviewLink('local-transcriber', 'fr')}.`,
+          `Transcriptions de réunions gratuites sous Windows et Linux : ${reviewLink('voiceflow', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1159,6 +1407,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Installer depuis le Microsoft Store sans droits d’administrateur :** ${reviewLink('clearminutes', 'fr')}. **Appels dans Slack, Discord, WhatsApp ou Telegram, local ou cloud à chaque étape :** ${reviewLink('wafflenote', 'fr')}.`,
           `**À regarder aussi :** ${reviewLink('phorminx', 'fr')}, une application open source réservée à Windows dans ses premières versions, ${reviewLink('note67', 'fr')} pour des notes avec Whisper et Ollama, et ${reviewLink('minutes', 'fr')} pour des réunions enregistrées en fichiers Markdown ; la [liste open source](/fr/power-local-llm/best-local-ai-meeting-notes-apps-open-source) les compare.`,
           `**Sous-titres en direct gratuits avec noms des voix :** ${reviewLink('huiyi', 'fr')}.`,
+          `**PC Windows où vous ne pouvez rien installer :** ${reviewLink('fully-local-transcribe', 'fr')}, décompressé et lancé depuis un dossier.`,
+          `**Réunions qui exigent un compte rendu en japonais :** ${reviewLink('kea-voice', 'fr')}, gratuit pour un usage personnel jusqu’à 45 minutes par réunion.`,
+          `**Enregistrements pleins de noms et de termes spécialisés, gratuitement :** ${reviewLink('local-transcriber', 'fr')}.`,
+          `**Transcriptions de réunions gratuites sous Windows ou Linux :** ${reviewLink('voiceflow', 'fr')}, résumé via un modèle que vous connectez.`,
           `**Un autre appareil :** les listes de notes de réunion pour [iPhone](/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) et pour [Mac](/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).`,
         ],
       },
@@ -1243,9 +1495,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une application iPhone ou Linux, que le [README](https://github.com/LingyiChen-AI/huiyi) ne cite pas, ou aucune alerte de sécurité sur Mac : l’éditeur indique que la version Mac n’est pas notariée. Vérifiez aussi les réglages, car la reconnaissance distante, la traduction et les notes par IA envoient l’audio ou le texte au service choisi.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: Transcription de fichiers sous Windows : décompresser et lancer`,
+        content: [
+          `**Fully Local Transcribe est une application Windows qui, selon [le site de l’éditeur](https://fullylocaltranscribe.com), enregistre ou ouvre un fichier et le transcrit sur le PC.** L’éditeur décrit un ZIP à décompresser et lancer, Whisper large-v3-turbo avec séparation des locuteurs, dix langues et l’export en TXT, Word, SRT, VTT et plus, avec des résumés par un modèle Gemma local.`,
+          `${factsLine('fully-local-transcribe', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous utilisez un Mac ou Linux, ou si vos enregistrements changent de langue, car une seule langue est détectée par fichier. Lisez d’abord les conditions de licence : les pages japonaises et anglaises diffèrent, et les pages japonaises limitent à deux semaines la séparation des locuteurs et les résumés IA en usage privé gratuit. Le code n’est pas ouvert.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: Comptes rendus en japonais à vérifier avec l’audio`,
+        content: [
+          `**Kea Voice est une application Mac et Windows qui, selon [sa page produit](https://www.elysai.io/keavoice), enregistre des réunions ou reçoit des fichiers audio et vidéo et les transcrit sur votre ordinateur.** Aucun bot ne rejoint l’appel. Elle rédige en japonais des comptes rendus à vérifier avec l’audio et exporte en TXT, SRT et PDF.`,
+          `${factsLine('kea-voice', 'fr', LABELS.fr)}`,
+          `Passez votre chemin s’il vous faut des comptes rendus dans une autre langue, une application pour Mac Intel ou Linux, ou un usage professionnel gratuit. L’usage personnel est gratuit jusqu’à 45 minutes par réunion, les entreprises ont besoin d’une licence après 30 jours d’essai, et l’éditeur indique 16 Go de mémoire pour les comptes rendus. Le code n’est pas ouvert.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: Transcriptions libres et gratuites avec un glossaire des noms`,
+        content: [
+          `**Local Transcriber est une application gratuite sous AGPL-3.0 qui, selon [son éditeur](https://koiyal.com/tools/local-transcriber), transcrit et résume les enregistrements sur votre ordinateur.** Elle enregistre dans l’application, utilise faster-whisper, prend un glossaire de noms et de termes et ajoute des étiquettes de locuteurs, que l’éditeur qualifie d’expérimentales.`,
+          `${factsLine('local-transcriber', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application Mac signée ou une version pour Mac Intel : le téléchargement Mac n’est pas signé et vise Apple Silicon. L’éditeur présente la version Linux comme une version de test, et les résumés d’enregistrements très longs par un modèle local tronquent le milieu ; lisez donc aussi la transcription.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Transcriptions de réunions gratuites sous Windows et Linux`,
+        content: [
+          `**VoiceFlow est une application gratuite sous licence MIT qui, selon son [README](https://github.com/infiniV/VoiceFlow), enregistre séparément votre micro et le son de l’appel et transcrit sur votre ordinateur.** Aucun compte n’est requis. C’est aussi une application de dictée, et elle peut rédiger un résumé via un service IA que vous connectez, comme un serveur Ollama local.`,
+          `${factsLine('voiceflow', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez des résumés sans connecter de modèle, ou une application Mac aboutie : l’éditeur juge macOS expérimental et indique Windows et Linux avec Hyprland comme fonctionnels. Les installateurs ne sont pas signés, et un service cloud de résumé reçoit la transcription.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 13 choix`,
         content: `Lisez une ligne pour évaluer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1329,8 +1617,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications locales de notes de réunion pour Windows : 9 choix pour les appels sur un PC Windows`,
-      description: `Neuf applications de notes de réunion pour Windows qui enregistrent vos appels et écrivent les notes sur le PC : Yogurt, AutoDoc, Meetily. Prix, licence.`,
+      headline: `Meilleures applications locales de notes de réunion pour Windows : 13 choix pour les appels sur un PC Windows`,
+      description: `Treize applications de notes de réunion pour Windows qui enregistrent vos appels et écrivent les notes sur le PC : Yogurt, AutoDoc, Meetily. Prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1350,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications locales de notes de réunion pour Windows : 9 choix pour les appels sur un PC Windows`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications locales de notes de réunion pour Windows : 13 choix pour les appels sur un PC Windows`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -1362,11 +1650,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows向けローカルAI議事録アプリのおすすめ9選：Windows PCでの通話に`,
-    seoTitle: `Windows向けローカルAI議事録アプリのおすすめ9選`,
-    intro: `Windows PCでの通話を文字起こしとメモにする主な方法は、次の9つのアプリでほぼカバーできます。${reviewLink('huiyi', 'ja')}、${reviewLink('yogurt', 'ja')}、${reviewLink('autodoc', 'ja')}、${reviewLink('meetily', 'ja')}、${reviewLink('scrieb', 'ja')}、${reviewLink('aloe-scribe', 'ja')}、${reviewLink('talat', 'ja')}、${reviewLink('clearminutes', 'ja')}、${reviewLink('wafflenote', 'ja')}です。このリストは会議用で、通話を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[Windows向け音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps-for-windows)を、録音ファイルを文字にしたい場合は[Windows向け音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いたWindows対応の${N}個のアプリすべてを掲載しています。`,
-    metaDescription: `通話を録音してPC上で議事録を作るWindows向けアプリ9選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。`,
-    twitterDescription: `Windows PCではどの議事録アプリを選べばよいでしょうか。通話を録音し、自分のPCでメモを作る9つのアプリを、インストーラー、開発元が挙げる通話アプリ、価格で整理しました。情報はアプリの記録に基づきます。`,
+    title: `Windows向けローカルAI議事録アプリのおすすめ13選：Windows PCでの通話に`,
+    seoTitle: `Windows向けローカルAI議事録アプリのおすすめ13選`,
+    intro: `Windows PCでの通話を文字起こしとメモにする主な方法は、次の13個のアプリでほぼカバーできます。${reviewLink('fully-local-transcribe', 'ja')}、${reviewLink('kea-voice', 'ja')}、${reviewLink('local-transcriber', 'ja')}、${reviewLink('voiceflow', 'ja')}、${reviewLink('huiyi', 'ja')}、${reviewLink('yogurt', 'ja')}、${reviewLink('autodoc', 'ja')}、${reviewLink('meetily', 'ja')}、${reviewLink('scrieb', 'ja')}、${reviewLink('aloe-scribe', 'ja')}、${reviewLink('talat', 'ja')}、${reviewLink('clearminutes', 'ja')}、${reviewLink('wafflenote', 'ja')}です。このリストは会議用で、通話を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[Windows向け音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps-for-windows)を、録音ファイルを文字にしたい場合は[Windows向け音声文字起こしアプリのリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いたWindows対応の${N}個のアプリすべてを掲載しています。`,
+    metaDescription: `通話を録音してPC上で議事録を作るWindows向けアプリ13選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。`,
+    twitterDescription: `Windows PCではどの議事録アプリを選べばよいでしょうか。通話を録音し、自分のPCでメモを作る13個のアプリを、インストーラー、開発元が挙げる通話アプリ、価格で整理しました。情報はアプリの記録に基づきます。`,
     audience: `通話や会議を録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たいWindowsユーザー`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1409,7 +1697,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: ユーザー単位のインストーラーとMicrosoft Store掲載`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: 多くの通話アプリに対応し、手順ごとにローカルかクラウドを選べる`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: ボットなしで話者名付き字幕を出すWindows向け無料アプリ`, anchor: 'pick-huiyi' },
-      { label: `9つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: 展開して起動するWindowsのファイル文字起こし`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: 音声で確かめられる日本語の議事録`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: 固有名詞の用語集が使える無料のオープンソース文字起こし`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: WindowsとLinuxで使える無料の会議文字起こし`, anchor: 'pick-voiceflow' },
+      { label: `13個の候補の比較`, anchor: 'picks-table' },
       { label: `Windowsのバージョン、音の取り込み方、価格、動作する場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows対応の議事録アプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1424,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows向けの議事録アプリ9つを、インストーラー、必要なハードウェア、開発元が挙げる通話アプリ、価格で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。` },
+          { type: 'one-sentence', text: `Windows向けの議事録アプリ13個を、インストーラー、必要なハードウェア、開発元が挙げる通話アプリ、価格で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。` },
           { type: 'plain-terms', text: `議事録アプリは、通話を録音して文字起こしを作り、その後にメモやアクション項目を含む要約を作ります。「ローカル」とは、Webサービスではなく自分のPC上で処理することを指し、「ボットなし」は録音用のボットが通話に参加しないことだけを意味します。オンラインのエンジンを選べるアプリもあるため、動作環境の列を確認してください。` },
         ],
         items: [
@@ -1434,6 +1726,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Microsoft Storeに掲載：${reviewLink('clearminutes', 'ja')}。手順ごとにローカルかクラウドを選択：${reviewLink('wafflenote', 'ja')}。`,
           `音声入力と録音ファイルの文字起こしは別の用途で、それぞれ専用のリストがあります。[Windows向け音声入力リスト](/ja/power-local-llm/best-offline-dictation-apps-for-windows)と[Windows向け音声文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。`,
           `Mac・Windows・Androidで話者名付き字幕：${reviewLink('huiyi', 'ja')}（無料、Apache-2.0）。`,
+          `インストーラーなしでWindowsの録音を文字起こし：${reviewLink('fully-local-transcribe', 'ja')}。`,
+          `音声で確認できる日本語議事録：${reviewLink('kea-voice', 'ja')}（MacとWindows）。`,
+          `用語リストが使える無料のオープンソース文字起こし：${reviewLink('local-transcriber', 'ja')}。`,
+          `WindowsとLinuxで無料の会議文字起こし：${reviewLink('voiceflow', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1447,6 +1743,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**管理者権限なしでMicrosoft Storeからインストール：**${reviewLink('clearminutes', 'ja')}。**Slack、Discord、WhatsApp、Telegramの通話で、手順ごとにローカルかクラウドを選択：**${reviewLink('wafflenote', 'ja')}。`,
           `**あわせて確認したいアプリ：**初期バージョンのWindows専用オープンソースアプリ ${reviewLink('phorminx', 'ja')}、WhisperとOllamaでメモを作る ${reviewLink('note67', 'ja')}、会議をMarkdownファイルとして保存する ${reviewLink('minutes', 'ja')}。[オープンソースのリスト](/ja/power-local-llm/best-local-ai-meeting-notes-apps-open-source)で比較しています。`,
           `**話者名付きのライブ字幕を無料で：**${reviewLink('huiyi', 'ja')}。`,
+          `**ソフトをインストールできないWindows PC：** ${reviewLink('fully-local-transcribe', 'ja')}をフォルダーに展開して起動します。`,
+          `**日本語の議事録が必要な会議：** ${reviewLink('kea-voice', 'ja')}。個人利用は1会議45分まで無料です。`,
+          `**人名や専門用語が多い録音を無料で：** ${reviewLink('local-transcriber', 'ja')}。`,
+          `**WindowsやLinuxで無料の会議文字起こし：** ${reviewLink('voiceflow', 'ja')}。要約は接続したモデルが作成します。`,
           `**ほかの端末：**[iPhone](/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)と[Mac](/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)の議事録アプリのリストです。`,
         ],
       },
@@ -1531,9 +1831,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `iPhoneやLinux版が必要な場合（[README](https://github.com/LingyiChen-AI/huiyi)に記載はありません）や、Macでセキュリティ確認を避けたい場合は向きません。開発元によればMac版は公証されていません。クラウド認識、翻訳、AIメモは音声や文章を選んだサービスに送るため、設定も確認してください。`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: 展開して起動するWindowsのファイル文字起こし`,
+        content: [
+          `**Fully Local Transcribeは、[公式サイト](https://fullylocaltranscribe.com)によると、録音するかファイルを開いてPC上で文字起こしするWindowsアプリです。** 開発元は、ZIPを展開して起動する方式、話者分離付きのWhisper large-v3-turbo、10言語、TXT・Word・SRT・VTTなどへの書き出しを説明しており、要約はローカルのGemmaモデルが作成します。`,
+          `${factsLine('fully-local-transcribe', 'ja', LABELS.ja)}`,
+          `MacやLinuxを使う場合や、録音中に言語が切り替わる場合は見送ってください。言語の判定はファイルごとに1つです。まずライセンス条件をお読みください。日本語ページと英語ページで内容が異なり、日本語ページでは個人の無料利用における話者分離とAI要約は2週間に限られます。ソースコードは非公開です。`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: 音声で確かめられる日本語の議事録`,
+        content: [
+          `**Kea Voiceは、[製品ページ](https://www.elysai.io/keavoice)によると、会議の録音や音声・動画ファイルの読み込みを行い、手元のコンピューターで文字起こしするMacとWindows向けアプリです。** 通話にボットは参加しません。音声と照らし合わせて確認できる日本語の議事録を作成し、TXT・SRT・PDFで書き出せます。`,
+          `${factsLine('kea-voice', 'ja', LABELS.ja)}`,
+          `日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には16 GBのメモリが挙げられています。ソースコードは非公開です。`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: 固有名詞の用語集が使える無料のオープンソース文字起こし`,
+        content: [
+          `**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。`,
+          `${factsLine('local-transcriber', 'ja', LABELS.ja)}`,
+          `署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: WindowsとLinuxで使える無料の会議文字起こし`,
+        content: [
+          `**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、マイクと通話音声を別々に録音し、手元のコンピューターで文字起こしするMITライセンスの無料アプリです。** アカウントは不要です。音声入力アプリでもあり、ローカルのOllamaサーバーなど接続したAIサービスで要約も作成できます。`,
+          `${factsLine('voiceflow', 'ja', LABELS.ja)}`,
+          `モデルを接続せずに要約したい場合や、完成度の高いMacアプリを求める場合は見送ってください。開発元はmacOSを実験的とし、WindowsとHyprland環境のLinuxを動作確認済みとしています。インストーラーは署名がなく、クラウドの要約サービスを使うと文字起こしが送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの候補の比較`,
+        title: `13個の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録に基づきます。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1617,8 +1953,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルAI議事録アプリのおすすめ9選：Windows PCでの通話に`,
-      description: `通話を録音してPC上で議事録を作るWindows向けアプリ9選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。`,
+      headline: `Windows向けローカルAI議事録アプリのおすすめ13選：Windows PCでの通話に`,
+      description: `通話を録音してPC上で議事録を作るWindows向けアプリ13選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1638,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAI議事録アプリのおすすめ9選：Windows PCでの通話に`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAI議事録アプリのおすすめ13選：Windows PCでの通話に`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -1650,11 +1986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 9 款选择`,
-    seoTitle: `Windows 本地 AI 会议纪要应用推荐，9 款可选`,
-    intro: `9 款应用基本涵盖了在 Windows 电脑上把通话变成文字记录和纪要的主要方式：${reviewLink('huiyi', 'zh')}、${reviewLink('yogurt', 'zh')}、${reviewLink('autodoc', 'zh')}、${reviewLink('meetily', 'zh')}、${reviewLink('scrieb', 'zh')}、${reviewLink('aloe-scribe', 'zh')}、${reviewLink('talat', 'zh')}、${reviewLink('clearminutes', 'zh')} 和 ${reviewLink('wafflenote', 'zh')}。本列表针对会议，也就是录制通话并拿回纪要；如果想用语音打字，请看 [Windows 语音输入列表](/zh/power-local-llm/best-offline-dictation-apps-for-windows)，如果想把录音转成文字，请看 [Windows 语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有标记为会议纪要且支持 Windows 的 ${N} 款应用。`,
-    metaDescription: `9 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。`,
-    twitterDescription: `Windows 电脑上该选哪款会议纪要应用？9 款可录制通话、在本机生成纪要的应用，按安装方式、开发者列出的通话应用和价格整理，信息来自应用记录。`,
+    title: `Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 13 款选择`,
+    seoTitle: `Windows 本地 AI 会议纪要应用推荐，13 款可选`,
+    intro: `13 款应用基本涵盖了在 Windows 电脑上把通话变成文字记录和纪要的主要方式：${reviewLink('fully-local-transcribe', 'zh')}、${reviewLink('kea-voice', 'zh')}、${reviewLink('local-transcriber', 'zh')}、${reviewLink('voiceflow', 'zh')}、${reviewLink('huiyi', 'zh')}、${reviewLink('yogurt', 'zh')}、${reviewLink('autodoc', 'zh')}、${reviewLink('meetily', 'zh')}、${reviewLink('scrieb', 'zh')}、${reviewLink('aloe-scribe', 'zh')}、${reviewLink('talat', 'zh')}、${reviewLink('clearminutes', 'zh')} 和 ${reviewLink('wafflenote', 'zh')}。本列表针对会议，也就是录制通话并拿回纪要；如果想用语音打字，请看 [Windows 语音输入列表](/zh/power-local-llm/best-offline-dictation-apps-for-windows)，如果想把录音转成文字，请看 [Windows 语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有标记为会议纪要且支持 Windows 的 ${N} 款应用。`,
+    metaDescription: `13 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。`,
+    twitterDescription: `Windows 电脑上该选哪款会议纪要应用？13 款可录制通话、在本机生成纪要的应用，按安装方式、开发者列出的通话应用和价格整理，信息来自应用记录。`,
     audience: `想录制通话和会议、获得文字记录与摘要，又不想把音频发送给云端纪要服务的 Windows 用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1697,7 +2033,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: 按用户安装的安装程序和 Microsoft Store 上架`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: 支持众多通话应用，每一步可选本地或云端`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Windows 上无机器人的免费发言人字幕`, anchor: 'pick-huiyi' },
-      { label: `9款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: 解压即用的 Windows 文件转写`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: 可对照音频核查的日语会议纪要`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: 带人名术语表的免费开源转写`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Windows 与 Linux 上的免费会议转写`, anchor: 'pick-voiceflow' },
+      { label: `13款推荐应用对比`, anchor: 'picks-table' },
       { label: `按 Windows 版本、声音采集、价格和运行位置来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Windows 会议纪要应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1712,7 +2052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9 款 Windows 会议纪要应用按安装方式、硬件要求、开发者列出的通话应用和价格挑选，平台、价格和许可证来自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `13 款 Windows 会议纪要应用按安装方式、硬件要求、开发者列出的通话应用和价格挑选，平台、价格和许可证来自每款应用的目录记录。` },
           { type: 'plain-terms', text: `会议纪要应用会录下通话，写出文字记录，再生成包含笔记或待办事项的摘要。“本地”指应用在你自己的电脑上完成这些工作，而不是交给网络服务；“无机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，所以请看“运行方式”一列。` },
         ],
         items: [
@@ -1722,6 +2062,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `上架 Microsoft Store：${reviewLink('clearminutes', 'zh')}。每一步可选本地或云端：${reviewLink('wafflenote', 'zh')}。`,
           `语音打字和录音转文字是另外的用途，各有专门的列表：请看 [Windows 语音输入列表](/zh/power-local-llm/best-offline-dictation-apps-for-windows)和 [Windows 语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)。`,
           `在 Mac、Windows 和安卓上获得带发言人的字幕：${reviewLink('huiyi', 'zh')}（免费，Apache-2.0）。`,
+          `在 Windows 上无需安装程序即可处理录音：${reviewLink('fully-local-transcribe', 'zh')}。`,
+          `可对照音频核查的日语纪要：${reviewLink('kea-voice', 'zh')}（Mac 和 Windows）。`,
+          `带术语列表的免费开源转写：${reviewLink('local-transcriber', 'zh')}。`,
+          `Windows 和 Linux 上的免费会议转写：${reviewLink('voiceflow', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1735,6 +2079,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**无需管理员权限，从 Microsoft Store 安装：**${reviewLink('clearminutes', 'zh')}。**Slack、Discord、WhatsApp 或 Telegram 里的通话，每一步可选本地或云端：**${reviewLink('wafflenote', 'zh')}。`,
           `**也值得一看：**${reviewLink('phorminx', 'zh')}，仅限 Windows、处于早期版本的开源应用；${reviewLink('note67', 'zh')}，用 Whisper 和 Ollama 生成笔记；${reviewLink('minutes', 'zh')}，把会议保存为 Markdown 文件。[开源列表](/zh/power-local-llm/best-local-ai-meeting-notes-apps-open-source)对它们做了比较。`,
           `**免费的发言人实时字幕：**${reviewLink('huiyi', 'zh')}。`,
+          `**无法安装软件的 Windows 电脑：** ${reviewLink('fully-local-transcribe', 'zh')}，解压后从文件夹启动。`,
+          `**需要日语纪要的会议：** ${reviewLink('kea-voice', 'zh')}，个人使用每场 45 分钟以内免费。`,
+          `**人名和专业术语多的录音，免费处理：** ${reviewLink('local-transcriber', 'zh')}。`,
+          `**在 Windows 或 Linux 上免费转写会议：** ${reviewLink('voiceflow', 'zh')}，摘要由你连接的模型生成。`,
           `**其他设备：**[iPhone](/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)和 [Mac](/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 的会议纪要列表。`,
         ],
       },
@@ -1819,9 +2167,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你需要 iPhone 或 Linux 版（[README](https://github.com/LingyiChen-AI/huiyi) 未列出），或不想在 Mac 上遇到安全提示，请跳过：开发者称 Mac 版本未经公证。另请检查设置，因为远程识别、翻译和 AI 纪要会把音频或文字发送给所选服务。`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: 解压即用的 Windows 文件转写`,
+        content: [
+          `**据[官网](https://fullylocaltranscribe.com)介绍，Fully Local Transcribe 是一款 Windows 应用，可录音或打开文件，并在电脑上完成转写。** 开发者称其为解压即可启动的 ZIP 包，使用带说话人分离的 Whisper large-v3-turbo，支持十种语言，可导出 TXT、Word、SRT、VTT 等格式，摘要由本地 Gemma 模型生成。`,
+          `${factsLine('fully-local-transcribe', 'zh', LABELS.zh)}`,
+          `如果你使用 Mac 或 Linux，或录音中会切换语言，请跳过：每个文件只识别一种语言。请先阅读许可条款：日文页面与英文页面不同，日文页面将个人免费使用中的说话人分离和 AI 摘要限制为两周。软件不开源。`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: 可对照音频核查的日语会议纪要`,
+        content: [
+          `**据[产品页面](https://www.elysai.io/keavoice)介绍，Kea Voice 是一款 Mac 和 Windows 应用，可录制会议或导入音视频文件，并在你的电脑上转写。** 无机器人加入通话。它生成可对照音频核查的日语纪要，可导出 TXT、SRT 和 PDF。`,
+          `${factsLine('kea-voice', 'zh', LABELS.zh)}`,
+          `如果你需要其他语言的纪要、Intel Mac 或 Linux 版本，或免费的商业使用，请跳过。个人使用每场会议 45 分钟以内免费，公司在 30 天试用后需购买许可，开发者称生成纪要需要 16 GB 内存。软件不开源。`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: 带人名术语表的免费开源转写`,
+        content: [
+          `**据[开发者](https://koiyal.com/tools/local-transcriber)介绍，Local Transcriber 是一款 AGPL-3.0 免费应用，在你的电脑上转写并总结录音。** 它可在应用内录音，使用 faster-whisper，支持人名和术语表，并添加说话人标签（开发者标注为实验性功能）。`,
+          `${factsLine('local-transcriber', 'zh', LABELS.zh)}`,
+          `如果你需要已签名的 Mac 应用或 Intel Mac 版本，请跳过：Mac 下载包未签名，面向 Apple silicon。开发者称 Linux 版为测试版，并说明本地模型总结超长录音时会裁掉中间部分，因此也请阅读转写原文。`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Windows 与 Linux 上的免费会议转写`,
+        content: [
+          `**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款 MIT 许可的免费应用，分别录制麦克风和通话声音，并在你的电脑上转写。** 无需账户。它同时也是听写应用，还可通过你连接的 AI 服务（例如本地 Ollama 服务器）生成会议摘要。`,
+          `${factsLine('voiceflow', 'zh', LABELS.zh)}`,
+          `如果你希望不连接模型就能生成摘要，或需要成熟的 Mac 应用，请跳过：开发者称 macOS 支持为实验性，并标注 Windows 和使用 Hyprland 的 Linux 可正常使用。安装包未签名；使用云端摘要服务时，转写文本会发送给该服务。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9款推荐应用对比`,
+        title: `13款推荐应用对比`,
         content: `横向读一行可评估一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1905,8 +2289,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 9 款选择`,
-      description: `9 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。`,
+      headline: `Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 13 款选择`,
+      description: `13 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1926,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 9 款选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 13 款选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -1938,11 +2322,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Las mejores apps locales de notas de reuniones para Windows: 9 opciones para llamadas en un PC con Windows`,
+    title: `Las mejores apps locales de notas de reuniones para Windows: 13 opciones para llamadas en un PC con Windows`,
     seoTitle: `Mejores apps de actas de reunión con IA local en Windows`,
-    intro: `Nueve apps cubren las formas principales de convertir una llamada en un PC con Windows en una transcripción y unas notas: ${reviewLink('huiyi', 'es')}, ${reviewLink('yogurt', 'es')}, ${reviewLink('autodoc', 'es')}, ${reviewLink('meetily', 'es')}, ${reviewLink('scrieb', 'es')}, ${reviewLink('aloe-scribe', 'es')}, ${reviewLink('talat', 'es')}, ${reviewLink('clearminutes', 'es')} y ${reviewLink('wafflenote', 'es')}. Esta lista es para reuniones, es decir, grabar una llamada y recibir notas; para escribir con la voz mira la [lista de dictado para Windows](/es/power-local-llm/best-offline-dictation-apps-for-windows), y para convertir grabaciones en texto la [lista de voz a texto para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps de Windows etiquetadas como notas de reuniones.`,
-    metaDescription: `Nueve apps de notas de reuniones para Windows que graban tus llamadas y escriben las notas en tu PC: Yogurt, AutoDoc, Meetily y más. Precio y licencia.`,
-    twitterDescription: `¿Qué app de notas de reuniones elegir en un PC con Windows? Nueve apps que graban una llamada y escriben las notas en tu propio PC, según instalador, apps de llamadas que cita el fabricante y precio, con datos de los registros.`,
+    intro: `Trece apps cubren las formas principales de convertir una llamada en un PC con Windows en una transcripción y unas notas: ${reviewLink('fully-local-transcribe', 'es')}, ${reviewLink('kea-voice', 'es')}, ${reviewLink('local-transcriber', 'es')}, ${reviewLink('voiceflow', 'es')}, ${reviewLink('huiyi', 'es')}, ${reviewLink('yogurt', 'es')}, ${reviewLink('autodoc', 'es')}, ${reviewLink('meetily', 'es')}, ${reviewLink('scrieb', 'es')}, ${reviewLink('aloe-scribe', 'es')}, ${reviewLink('talat', 'es')}, ${reviewLink('clearminutes', 'es')} y ${reviewLink('wafflenote', 'es')}. Esta lista es para reuniones, es decir, grabar una llamada y recibir notas; para escribir con la voz mira la [lista de dictado para Windows](/es/power-local-llm/best-offline-dictation-apps-for-windows), y para convertir grabaciones en texto la [lista de voz a texto para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps de Windows etiquetadas como notas de reuniones.`,
+    metaDescription: `Trece apps de notas de reuniones para Windows que graban tus llamadas y escriben las notas en tu PC: Yogurt, AutoDoc, Meetily y más. Precio y licencia.`,
+    twitterDescription: `¿Qué app de notas de reuniones elegir en un PC con Windows? Trece apps que graban una llamada y escriben las notas en tu propio PC, según instalador, apps de llamadas que cita el fabricante y precio, con datos de los registros.`,
     audience: `Usuarios de Windows que quieren grabar llamadas y reuniones y obtener una transcripción y un resumen sin enviar el audio a un servicio de notas en la nube`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1985,7 +2369,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Instalador por usuario y ficha en Microsoft Store`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: Muchas apps de llamadas, con local o nube elegido en cada paso`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Subtítulos gratis sin bot en Windows`, anchor: 'pick-huiyi' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: Transcripción de archivos en Windows: descomprimir y abrir`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: Actas en japonés que puedes cotejar con el audio`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: Transcripciones gratis y de código abierto con glosario de nombres`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Transcripciones de reuniones gratis en Windows y Linux`, anchor: 'pick-voiceflow' },
+      { label: `Comparación de las 13 opciones`, anchor: 'picks-table' },
       { label: `Elige según la versión de Windows, la captura de sonido, el precio y dónde se ejecuta el trabajo`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de notas de reuniones para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2000,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de notas de reuniones para Windows, elegidas por instalador, requisitos de hardware, apps de llamadas que cita el fabricante y precio; las plataformas, el precio y la licencia salen del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Trece apps de notas de reuniones para Windows, elegidas por instalador, requisitos de hardware, apps de llamadas que cita el fabricante y precio; las plataformas, el precio y la licencia salen del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `Una app de notas de reuniones graba una llamada, escribe una transcripción y después un resumen con notas o tareas. «Local» significa que la app hace ese trabajo en tu propio PC en lugar de en un servicio web, mientras que «sin bot» solo significa que ningún grabador se une a la llamada. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -2010,6 +2398,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ficha en Microsoft Store: ${reviewLink('clearminutes', 'es')}. Local o nube elegido en cada paso: ${reviewLink('wafflenote', 'es')}.`,
           `Escribir con la voz y transcribir grabaciones son otras tareas y tienen sus propias listas: mira la [lista de dictado para Windows](/es/power-local-llm/best-offline-dictation-apps-for-windows) y la [lista de voz a texto para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
           `Subtítulos con nombres de hablantes en Mac, Windows y Android: ${reviewLink('huiyi', 'es')} (gratis, Apache-2.0).`,
+          `Grabaciones en Windows sin instalador: ${reviewLink('fully-local-transcribe', 'es')}.`,
+          `Actas en japonés cotejables con el audio: ${reviewLink('kea-voice', 'es')} (Mac y Windows).`,
+          `Transcripciones gratis y de código abierto con lista de términos: ${reviewLink('local-transcriber', 'es')}.`,
+          `Transcripciones de reuniones gratis en Windows y Linux: ${reviewLink('voiceflow', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2023,6 +2415,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Instalar desde Microsoft Store sin permisos de administrador:** ${reviewLink('clearminutes', 'es')}. **Llamadas en Slack, Discord, WhatsApp o Telegram, local o nube en cada paso:** ${reviewLink('wafflenote', 'es')}.`,
           `**También merecen un vistazo:** ${reviewLink('phorminx', 'es')}, una app de código abierto solo para Windows en versiones tempranas, ${reviewLink('note67', 'es')} para notas con Whisper y Ollama y ${reviewLink('minutes', 'es')} para reuniones guardadas como archivos Markdown; la [lista de código abierto](/es/power-local-llm/best-local-ai-meeting-notes-apps-open-source) las compara.`,
           `**Subtítulos en directo gratis con hablantes:** ${reviewLink('huiyi', 'es')}.`,
+          `**PC con Windows donde no puedes instalar programas:** ${reviewLink('fully-local-transcribe', 'es')}, descomprimida y abierta desde una carpeta.`,
+          `**Reuniones que necesitan un acta en japonés:** ${reviewLink('kea-voice', 'es')}, gratis para uso personal hasta 45 minutos por reunión.`,
+          `**Grabaciones llenas de nombres y términos especializados, gratis:** ${reviewLink('local-transcriber', 'es')}.`,
+          `**Transcripciones de reuniones gratis en Windows o Linux:** ${reviewLink('voiceflow', 'es')}, con resumen mediante un modelo que conectas.`,
           `**Otro dispositivo:** las listas de notas de reuniones para [iPhone](/es/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) y para [Mac](/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).`,
         ],
       },
@@ -2107,9 +2503,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres una app para iPhone o Linux, que el [README](https://github.com/LingyiChen-AI/huiyi) no menciona, o ningún aviso de seguridad en el Mac: el desarrollador indica que la versión de Mac no está notarizada. Revisa además los ajustes, porque el reconocimiento remoto, la traducción y las notas con IA envían audio o texto al servicio que elijas.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: Transcripción de archivos en Windows: descomprimir y abrir`,
+        content: [
+          `**Fully Local Transcribe es una app para Windows que, según [su web](https://fullylocaltranscribe.com), graba o abre un archivo y lo transcribe en el PC.** El desarrollador describe un ZIP que descomprimes y abres, Whisper large-v3-turbo con separación de hablantes, diez idiomas y exportación a TXT, Word, SRT, VTT y más, con resúmenes mediante un modelo Gemma local.`,
+          `${factsLine('fully-local-transcribe', 'es', LABELS.es)}`,
+          `Descártala si usas Mac o Linux, o si tus grabaciones cambian de idioma, porque se detecta un idioma por archivo. Lee antes las condiciones de licencia: las páginas japonesas e inglesas difieren, y las japonesas limitan a dos semanas la separación de hablantes y los resúmenes con IA en el uso privado gratuito. Es de código cerrado.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: Actas en japonés que puedes cotejar con el audio`,
+        content: [
+          `**Kea Voice es una app para Mac y Windows que, según [su página de producto](https://www.elysai.io/keavoice), graba reuniones o admite archivos de audio y vídeo y los transcribe en tu ordenador.** Ningún bot entra en la llamada. Redacta actas en japonés que puedes cotejar con el audio y exporta TXT, SRT y PDF.`,
+          `${factsLine('kea-voice', 'es', LABELS.es)}`,
+          `Descártala si necesitas actas en otro idioma, una app para Mac con Intel o Linux, o uso empresarial gratuito. El uso personal es gratis hasta 45 minutos por reunión, las empresas necesitan licencia tras 30 días de prueba y el desarrollador indica 16 GB de memoria para las actas. Es de código cerrado.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: Transcripciones gratis y de código abierto con glosario de nombres`,
+        content: [
+          `**Local Transcriber es una app gratuita bajo AGPL-3.0 que, según [su desarrollador](https://koiyal.com/tools/local-transcriber), transcribe y resume grabaciones en tu ordenador.** Graba dentro de la app, usa faster-whisper, admite un glosario de nombres y términos y añade etiquetas de hablantes, que el desarrollador marca como experimentales.`,
+          `${factsLine('local-transcriber', 'es', LABELS.es)}`,
+          `Descártala si quieres una app de Mac firmada o una versión para Mac con Intel: la descarga para Mac no está firmada y es para Apple silicon. El desarrollador llama versión de prueba a la de Linux, y los resúmenes de grabaciones muy largas con un modelo local recortan la parte central, así que lee también la transcripción.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Transcripciones de reuniones gratis en Windows y Linux`,
+        content: [
+          `**VoiceFlow es una app gratuita con licencia MIT que, según su [README](https://github.com/infiniV/VoiceFlow), graba por separado tu micrófono y el sonido de la llamada y transcribe en tu ordenador.** No pide cuenta. También es una app de dictado y puede redactar un resumen mediante un servicio de IA que conectes, como un servidor Ollama local.`,
+          `${factsLine('voiceflow', 'es', LABELS.es)}`,
+          `Descártala si quieres resúmenes sin conectar un modelo o una app de Mac terminada: el desarrollador considera macOS experimental y marca como operativos Windows y Linux con Hyprland. Los instaladores no están firmados, y un servicio de resumen en la nube recibe la transcripción.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 13 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Un clic en el nombre abre la reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2193,8 +2625,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Las mejores apps locales de notas de reuniones para Windows: 9 opciones para llamadas en un PC con Windows`,
-      description: `Nueve apps de notas de reuniones para Windows que graban tus llamadas y escriben las notas en tu PC: Yogurt, AutoDoc, Meetily y más. Precio y licencia.`,
+      headline: `Las mejores apps locales de notas de reuniones para Windows: 13 opciones para llamadas en un PC con Windows`,
+      description: `Trece apps de notas de reuniones para Windows que graban tus llamadas y escriben las notas en tu PC: Yogurt, AutoDoc, Meetily y más. Precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2214,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Las mejores apps locales de notas de reuniones para Windows: 9 opciones para llamadas en un PC con Windows`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Las mejores apps locales de notas de reuniones para Windows: 13 opciones para llamadas en un PC con Windows`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -2226,11 +2658,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps locais de notas de reunião para Windows: 9 opções para chamadas em um PC com Windows`,
+    title: `Melhores apps locais de notas de reunião para Windows: 13 opções para chamadas em um PC com Windows`,
     seoTitle: `Melhores apps de ata de reunião com IA local no Windows`,
-    intro: `Nove apps cobrem as principais formas de transformar uma chamada em um PC com Windows em transcrição e notas: ${reviewLink('huiyi', 'pt')}, ${reviewLink('yogurt', 'pt')}, ${reviewLink('autodoc', 'pt')}, ${reviewLink('meetily', 'pt')}, ${reviewLink('scrieb', 'pt')}, ${reviewLink('aloe-scribe', 'pt')}, ${reviewLink('talat', 'pt')}, ${reviewLink('clearminutes', 'pt')} e ${reviewLink('wafflenote', 'pt')}. Esta lista é para reuniões, ou seja, gravar uma chamada e receber notas de volta; para digitar com a voz veja a [lista de ditado para Windows](/pt/power-local-llm/best-offline-dictation-apps-for-windows), e para transformar gravações em texto a [lista de fala para texto para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim lista os ${N} apps de Windows marcados como notas de reunião.`,
-    metaDescription: `Nove apps de notas de reunião para Windows que gravam suas chamadas e escrevem as notas no seu PC: Yogurt, AutoDoc, Meetily e mais. Preço e licença.`,
-    twitterDescription: `Qual app de notas de reunião escolher em um PC com Windows? Nove apps que gravam uma chamada e escrevem as notas no seu próprio PC, por instalador, apps de chamada citados pelo fabricante e preço, com dados dos registros.`,
+    intro: `Treze apps cobrem as principais formas de transformar uma chamada em um PC com Windows em transcrição e notas: ${reviewLink('fully-local-transcribe', 'pt')}, ${reviewLink('kea-voice', 'pt')}, ${reviewLink('local-transcriber', 'pt')}, ${reviewLink('voiceflow', 'pt')}, ${reviewLink('huiyi', 'pt')}, ${reviewLink('yogurt', 'pt')}, ${reviewLink('autodoc', 'pt')}, ${reviewLink('meetily', 'pt')}, ${reviewLink('scrieb', 'pt')}, ${reviewLink('aloe-scribe', 'pt')}, ${reviewLink('talat', 'pt')}, ${reviewLink('clearminutes', 'pt')} e ${reviewLink('wafflenote', 'pt')}. Esta lista é para reuniões, ou seja, gravar uma chamada e receber notas de volta; para digitar com a voz veja a [lista de ditado para Windows](/pt/power-local-llm/best-offline-dictation-apps-for-windows), e para transformar gravações em texto a [lista de fala para texto para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim lista os ${N} apps de Windows marcados como notas de reunião.`,
+    metaDescription: `Treze apps de notas de reunião para Windows que gravam suas chamadas e escrevem as notas no seu PC: Yogurt, AutoDoc, Meetily e mais. Preço e licença.`,
+    twitterDescription: `Qual app de notas de reunião escolher em um PC com Windows? Treze apps que gravam uma chamada e escrevem as notas no seu próprio PC, por instalador, apps de chamada citados pelo fabricante e preço, com dados dos registros.`,
     audience: `Usuários de Windows que querem gravar chamadas e reuniões e obter transcrição e resumo sem enviar o áudio a um serviço de notas na nuvem`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2273,7 +2705,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: Instalador por usuário e página na Microsoft Store`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: Muitos apps de chamada, com local ou nuvem escolhido em cada etapa`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Legendas grátis sem bot no Windows`, anchor: 'pick-huiyi' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: Transcrição de arquivos no Windows: descompactar e abrir`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: Atas em japonês que você confere com o áudio`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: Transcrições gratuitas e de código aberto com glossário de nomes`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Transcrições de reuniões grátis no Windows e no Linux`, anchor: 'pick-voiceflow' },
+      { label: `Comparação das 13 opções`, anchor: 'picks-table' },
       { label: `Escolha pela versão do Windows, captura de som, preço e onde o trabalho roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de notas de reunião para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2288,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de notas de reunião para Windows, escolhidos por instalador, requisitos de hardware, apps de chamada citados pelo fabricante e preço; plataformas, preço e licença vêm do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Treze apps de notas de reunião para Windows, escolhidos por instalador, requisitos de hardware, apps de chamada citados pelo fabricante e preço; plataformas, preço e licença vêm do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Um app de notas de reunião grava uma chamada, escreve uma transcrição e depois um resumo com notas ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio PC em vez de em um serviço web, enquanto “sem bot” só significa que nenhum gravador entra na chamada. Alguns apps também oferecem mecanismos online opcionais, por isso confira a coluna Execução.` },
         ],
         items: [
@@ -2298,6 +2734,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Página na Microsoft Store: ${reviewLink('clearminutes', 'pt')}. Local ou nuvem escolhido em cada etapa: ${reviewLink('wafflenote', 'pt')}.`,
           `Digitar com a voz e transcrever gravações são outras tarefas e têm listas próprias: veja a [lista de ditado para Windows](/pt/power-local-llm/best-offline-dictation-apps-for-windows) e a [lista de fala para texto para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
           `Legendas com nomes de falantes no Mac, Windows e Android: ${reviewLink('huiyi', 'pt')} (grátis, Apache-2.0).`,
+          `Gravações no Windows sem instalador: ${reviewLink('fully-local-transcribe', 'pt')}.`,
+          `Atas em japonês conferidas com o áudio: ${reviewLink('kea-voice', 'pt')} (Mac e Windows).`,
+          `Transcrições gratuitas e abertas com lista de termos: ${reviewLink('local-transcriber', 'pt')}.`,
+          `Transcrições de reuniões grátis no Windows e no Linux: ${reviewLink('voiceflow', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2311,6 +2751,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Instalar pela Microsoft Store sem direitos de administrador:** ${reviewLink('clearminutes', 'pt')}. **Chamadas no Slack, Discord, WhatsApp ou Telegram, local ou nuvem em cada etapa:** ${reviewLink('wafflenote', 'pt')}.`,
           `**Também vale conferir:** ${reviewLink('phorminx', 'pt')}, um app de código aberto só para Windows em versões iniciais, ${reviewLink('note67', 'pt')} para notas com Whisper e Ollama e ${reviewLink('minutes', 'pt')} para reuniões salvas como arquivos Markdown; a [lista de código aberto](/pt/power-local-llm/best-local-ai-meeting-notes-apps-open-source) compara esses apps.`,
           `**Legendas ao vivo grátis com falantes:** ${reviewLink('huiyi', 'pt')}.`,
+          `**PC com Windows em que você não pode instalar programas:** ${reviewLink('fully-local-transcribe', 'pt')}, descompactado e aberto de uma pasta.`,
+          `**Reuniões que precisam de ata em japonês:** ${reviewLink('kea-voice', 'pt')}, gratuito para uso pessoal até 45 minutos por reunião.`,
+          `**Gravações cheias de nomes e termos técnicos, de graça:** ${reviewLink('local-transcriber', 'pt')}.`,
+          `**Transcrições de reuniões grátis no Windows ou Linux:** ${reviewLink('voiceflow', 'pt')}, com resumo por um modelo que você conecta.`,
           `**Outro dispositivo:** as listas de notas de reunião para [iPhone](/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) e para [Mac](/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).`,
         ],
       },
@@ -2395,9 +2839,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você quer um app para iPhone ou Linux, que o [README](https://github.com/LingyiChen-AI/huiyi) não cita, ou nenhum aviso de segurança no Mac: o desenvolvedor informa que a versão para Mac não é notarizada. Confira também os ajustes, pois o reconhecimento remoto, a tradução e as atas por IA enviam áudio ou texto ao serviço escolhido.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: Transcrição de arquivos no Windows: descompactar e abrir`,
+        content: [
+          `**Fully Local Transcribe é um app para Windows que, segundo [o site dele](https://fullylocaltranscribe.com), grava ou abre um arquivo e o transcreve no PC.** O desenvolvedor descreve um ZIP que você descompacta e abre, Whisper large-v3-turbo com separação de falantes, dez idiomas e exportação para TXT, Word, SRT, VTT e outros, com resumos por um modelo Gemma local.`,
+          `${factsLine('fully-local-transcribe', 'pt', LABELS.pt)}`,
+          `Dispense se você usa Mac ou Linux, ou se suas gravações trocam de idioma, pois é detectado um idioma por arquivo. Leia antes os termos de licença: as páginas japonesas e inglesas diferem, e as japonesas limitam a duas semanas a separação de falantes e os resumos de IA no uso pessoal gratuito. O código é fechado.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: Atas em japonês que você confere com o áudio`,
+        content: [
+          `**Kea Voice é um app para Mac e Windows que, segundo [a página do produto](https://www.elysai.io/keavoice), grava reuniões ou recebe arquivos de áudio e vídeo e os transcreve no seu computador.** Nenhum bot entra na chamada. Ele escreve atas em japonês que você pode conferir com o áudio e exporta TXT, SRT e PDF.`,
+          `${factsLine('kea-voice', 'pt', LABELS.pt)}`,
+          `Dispense se você precisa de atas em outro idioma, de um app para Mac com Intel ou Linux, ou de uso empresarial gratuito. O uso pessoal é gratuito até 45 minutos por reunião, empresas precisam de licença após 30 dias de teste, e o desenvolvedor indica 16 GB de memória para as atas. O código é fechado.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: Transcrições gratuitas e de código aberto com glossário de nomes`,
+        content: [
+          `**Local Transcriber é um app gratuito sob AGPL-3.0 que, segundo [o desenvolvedor](https://koiyal.com/tools/local-transcriber), transcreve e resume gravações no seu computador.** Ele grava no próprio app, usa faster-whisper, aceita um glossário de nomes e termos e adiciona rótulos de falantes, que o desenvolvedor marca como experimentais.`,
+          `${factsLine('local-transcriber', 'pt', LABELS.pt)}`,
+          `Dispense se você quer um app de Mac assinado ou uma versão para Mac com Intel: o download para Mac não é assinado e é para Apple silicon. O desenvolvedor chama a versão Linux de versão de teste, e os resumos de gravações muito longas por um modelo local cortam o meio; leia também a transcrição.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Transcrições de reuniões grátis no Windows e no Linux`,
+        content: [
+          `**VoiceFlow é um app gratuito com licença MIT que, segundo o [README](https://github.com/infiniV/VoiceFlow), grava separadamente seu microfone e o som da chamada e transcreve no seu computador.** Não exige conta. Também é um app de ditado e pode escrever um resumo por meio de um serviço de IA que você conectar, como um servidor Ollama local.`,
+          `${factsLine('voiceflow', 'pt', LABELS.pt)}`,
+          `Dispense se você quer resumos sem conectar um modelo ou um app de Mac finalizado: o desenvolvedor considera o macOS experimental e marca como funcionando o Windows e o Linux com Hyprland. Os instaladores não são assinados, e um serviço de resumo na nuvem recebe a transcrição.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 13 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2481,8 +2961,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps locais de notas de reunião para Windows: 9 opções para chamadas em um PC com Windows`,
-      description: `Nove apps de notas de reunião para Windows que gravam suas chamadas e escrevem as notas no seu PC: Yogurt, AutoDoc, Meetily e mais. Preço e licença.`,
+      headline: `Melhores apps locais de notas de reunião para Windows: 13 opções para chamadas em um PC com Windows`,
+      description: `Treze apps de notas de reunião para Windows que gravam suas chamadas e escrevem as notas no seu PC: Yogurt, AutoDoc, Meetily e mais. Preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2502,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de notas de reunião para Windows: 9 opções para chamadas em um PC com Windows`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de notas de reunião para Windows: 13 opções para chamadas em um PC com Windows`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -2514,11 +2994,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات لمكالمات حاسوب Windows`,
+    title: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي لنظام Windows: 13 خيارًا لمكالمات حاسوب Windows`,
     seoTitle: `أفضل تطبيقات محاضر الاجتماعات المحلية لنظام Windows`,
-    intro: `تسعة تطبيقات تغطي الطرق الرئيسية لتحويل مكالمة على حاسوب Windows إلى نص مفرَّغ وملاحظات: ${reviewLink('huiyi', 'ar')} و${reviewLink('yogurt', 'ar')} و${reviewLink('autodoc', 'ar')} و${reviewLink('meetily', 'ar')} و${reviewLink('scrieb', 'ar')} و${reviewLink('aloe-scribe', 'ar')} و${reviewLink('talat', 'ar')} و${reviewLink('clearminutes', 'ar')} و${reviewLink('wafflenote', 'ar')}. هذه القائمة للاجتماعات، أي تسجيل مكالمة والحصول على ملاحظات؛ وللكتابة بالصوت راجع [قائمة الإملاء لنظام Windows](/ar/power-local-llm/best-offline-dictation-apps-for-windows)، ولتحويل التسجيلات إلى نص راجع [قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows). السعر والمنصات والرخصة وآخر تحديث تأتي من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Windows (${N}) الموسومة بمحاضر الاجتماعات.`,
-    metaDescription: `تسعة تطبيقات لمحاضر الاجتماعات على Windows تسجّل مكالماتك وتكتب الملاحظات على حاسوبك: Yogurt وAutoDoc وMeetily وغيرها. المثبّت والسعر والرخصة.`,
-    twitterDescription: `أي تطبيق لمحاضر الاجتماعات تختار على حاسوب Windows؟ تسعة تطبيقات تسجّل المكالمة وتكتب الملاحظات على حاسوبك، حسب المثبّت وتطبيقات المكالمات التي تذكرها الجهة المطوّرة والسعر، مع معلومات من سجلات التطبيقات.`,
+    intro: `13 تطبيقًا تغطي الطرق الرئيسية لتحويل مكالمة على حاسوب Windows إلى نص مفرَّغ وملاحظات: ${reviewLink('fully-local-transcribe', 'ar')} و${reviewLink('kea-voice', 'ar')} و${reviewLink('local-transcriber', 'ar')} و${reviewLink('voiceflow', 'ar')} و${reviewLink('huiyi', 'ar')} و${reviewLink('yogurt', 'ar')} و${reviewLink('autodoc', 'ar')} و${reviewLink('meetily', 'ar')} و${reviewLink('scrieb', 'ar')} و${reviewLink('aloe-scribe', 'ar')} و${reviewLink('talat', 'ar')} و${reviewLink('clearminutes', 'ar')} و${reviewLink('wafflenote', 'ar')}. هذه القائمة للاجتماعات، أي تسجيل مكالمة والحصول على ملاحظات؛ وللكتابة بالصوت راجع [قائمة الإملاء لنظام Windows](/ar/power-local-llm/best-offline-dictation-apps-for-windows)، ولتحويل التسجيلات إلى نص راجع [قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows). السعر والمنصات والرخصة وآخر تحديث تأتي من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات Windows (${N}) الموسومة بمحاضر الاجتماعات.`,
+    metaDescription: `13 تطبيقًا لمحاضر الاجتماعات على Windows تسجّل مكالماتك وتكتب الملاحظات على حاسوبك: Yogurt وAutoDoc وMeetily وغيرها. المثبّت والسعر والرخصة.`,
+    twitterDescription: `أي تطبيق لمحاضر الاجتماعات تختار على حاسوب Windows؟ 13 تطبيقًا تسجّل المكالمة وتكتب الملاحظات على حاسوبك، حسب المثبّت وتطبيقات المكالمات التي تذكرها الجهة المطوّرة والسعر، مع معلومات من سجلات التطبيقات.`,
     audience: `مستخدمو Windows الذين يريدون تسجيل المكالمات والاجتماعات والحصول على نص مفرَّغ وملخص دون إرسال الصوت إلى خدمة ملاحظات سحابية`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2561,7 +3041,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: مثبّت لكل مستخدم وإدراج في متجر Microsoft`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: تطبيقات مكالمات كثيرة مع اختيار المحلي أو السحابي في كل خطوة`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: نص حي مجاني دون بوت على Windows`, anchor: 'pick-huiyi' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: تفريغ الملفات على Windows: فك الضغط ثم التشغيل`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: محاضر باليابانية يمكنك مطابقتها مع الصوت`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: تفريغ مجاني مفتوح المصدر مع مسرد للأسماء`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: تفريغ مجاني للاجتماعات على Windows وLinux`, anchor: 'pick-voiceflow' },
+      { label: `مقارنة الخيارات 13`, anchor: 'picks-table' },
       { label: `اختر حسب إصدار Windows والتقاط الصوت والسعر ومكان تنفيذ العمل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات محاضر الاجتماعات لنظام Windows في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2576,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات لمحاضر الاجتماعات على Windows، اختيرت حسب المثبّت ومتطلبات العتاد وتطبيقات المكالمات التي تذكرها الجهة المطوّرة والسعر، وتأتي المنصات والسعر والرخصة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `13 تطبيقًا لمحاضر الاجتماعات على Windows، اختيرت حسب المثبّت ومتطلبات العتاد وتطبيقات المكالمات التي تذكرها الجهة المطوّرة والسعر، وتأتي المنصات والسعر والرخصة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `يسجّل تطبيق محاضر الاجتماعات مكالمة ويكتب نصًا مفرَّغًا ثم ملخصًا بملاحظات أو مهام. «محلي» يعني أن التطبيق ينجز هذا العمل على حاسوبك بدل خدمة ويب، أما «بدون بوت» فيعني فقط أن أداة تسجيل لا تنضم إلى المكالمة. تقدّم بعض التطبيقات أيضًا محركات اختيارية عبر الإنترنت، لذا راجع عمود التشغيل.` },
         ],
         items: [
@@ -2586,6 +3070,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `مدرج في متجر Microsoft: ${reviewLink('clearminutes', 'ar')}. المحلي أو السحابي يُختار في كل خطوة: ${reviewLink('wafflenote', 'ar')}.`,
           `الكتابة بالصوت وتحويل التسجيلات إلى نص مهمتان مختلفتان ولكل منهما قائمتها: راجع [قائمة الإملاء لنظام Windows](/ar/power-local-llm/best-offline-dictation-apps-for-windows) و[قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
           `نص حي بأسماء المتحدثين على Mac وWindows وAndroid: ${reviewLink('huiyi', 'ar')} (مجاني، Apache-2.0).`,
+          `تفريغ التسجيلات على Windows دون برنامج تثبيت: ${reviewLink('fully-local-transcribe', 'ar')}.`,
+          `محاضر يابانية تطابقها مع الصوت: ${reviewLink('kea-voice', 'ar')} (Mac وWindows).`,
+          `تفريغ مجاني مفتوح المصدر مع قائمة مصطلحات: ${reviewLink('local-transcriber', 'ar')}.`,
+          `تفريغ مجاني للاجتماعات على Windows وLinux: ${reviewLink('voiceflow', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2599,6 +3087,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**التثبيت من متجر Microsoft دون صلاحيات المسؤول:** ${reviewLink('clearminutes', 'ar')}. **مكالمات في Slack أو Discord أو WhatsApp أو Telegram مع اختيار المحلي أو السحابي في كل خطوة:** ${reviewLink('wafflenote', 'ar')}.`,
           `**يستحق النظر أيضًا:** ${reviewLink('phorminx', 'ar')}، وهو تطبيق مفتوح المصدر لنظام Windows فقط في إصدارات مبكرة، و${reviewLink('note67', 'ar')} لملاحظات Whisper وOllama، و${reviewLink('minutes', 'ar')} لحفظ الاجتماعات في ملفات Markdown؛ وتقارنها [قائمة التطبيقات مفتوحة المصدر](/ar/power-local-llm/best-local-ai-meeting-notes-apps-open-source).`,
           `**نص حي مجاني بأسماء المتحدثين:** ${reviewLink('huiyi', 'ar')}.`,
+          `**حاسوب Windows لا يمكنك تثبيت البرامج عليه:** ${reviewLink('fully-local-transcribe', 'ar')}، تفك ضغطه وتشغّله من مجلد.`,
+          `**اجتماعات تحتاج إلى محضر باليابانية:** ${reviewLink('kea-voice', 'ar')}، مجاني للاستخدام الشخصي حتى 45 دقيقة لكل اجتماع.`,
+          `**تسجيلات مليئة بالأسماء والمصطلحات المتخصصة، مجانًا:** ${reviewLink('local-transcriber', 'ar')}.`,
+          `**تفريغ مجاني للاجتماعات على Windows أو Linux:** ${reviewLink('voiceflow', 'ar')}، مع ملخص عبر نموذج تربطه.`,
           `**جهاز آخر:** قائمتا محاضر الاجتماعات لـ [iPhone](/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) و[Mac](/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).`,
         ],
       },
@@ -2683,9 +3175,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن أردت تطبيقًا لـ iPhone أو Linux، إذ لا يذكرهما [README](https://github.com/LingyiChen-AI/huiyi)، أو لا تريد تنبيه أمان على Mac: يقول المطوّر إن نسخة ماك غير موثّقة من Apple. وتحقق من الإعدادات أيضًا، لأن التعرف السحابي والترجمة والملاحظات بالذكاء الاصطناعي ترسل الصوت أو النص إلى الخدمة التي تختارها.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: تفريغ الملفات على Windows: فك الضغط ثم التشغيل`,
+        content: [
+          `**Fully Local Transcribe تطبيق لنظام Windows يسجّل أو يفتح ملفًا ويفرّغه على الحاسوب، بحسب [موقعه](https://fullylocaltranscribe.com).** يصف المطوّر ملف ZIP تفك ضغطه وتشغّله، ونموذج Whisper large-v3-turbo مع فصل المتحدثين، وعشر لغات، وتصديرًا إلى TXT وWord وSRT وVTT وغيرها، مع ملخصات بنموذج Gemma محلي.`,
+          `${factsLine('fully-local-transcribe', 'ar', LABELS.ar)}`,
+          `تجاوزه إن كنت تستخدم Mac أو Linux، أو إن كانت تسجيلاتك تنتقل بين لغتين، فالتطبيق يتعرّف على لغة واحدة لكل ملف. اقرأ شروط الترخيص أولًا: تختلف الصفحات اليابانية عن الإنجليزية، وتحدّ اليابانية فصل المتحدثين وملخصات الذكاء الاصطناعي في الاستخدام الشخصي المجاني بأسبوعين. مصدره مغلق.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: محاضر باليابانية يمكنك مطابقتها مع الصوت`,
+        content: [
+          `**Kea Voice تطبيق لنظامي Mac وWindows يسجّل الاجتماعات أو يقبل ملفات الصوت والفيديو ويفرّغها على حاسوبك، بحسب [صفحة المنتج](https://www.elysai.io/keavoice).** لا ينضم بوت إلى المكالمة. يكتب محاضر باليابانية يمكنك مطابقتها مع الصوت، ويصدّر إلى TXT وSRT وPDF.`,
+          `${factsLine('kea-voice', 'ar', LABELS.ar)}`,
+          `تجاوزه إن احتجت إلى محاضر بلغة أخرى، أو تطبيق لأجهزة Mac بمعالج Intel أو لنظام Linux، أو استخدام تجاري مجاني. الاستخدام الشخصي مجاني حتى 45 دقيقة لكل اجتماع، وتحتاج الشركات إلى ترخيص بعد تجربة 30 يومًا، ويذكر المطوّر 16 GB من الذاكرة لإعداد المحاضر. مصدره مغلق.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: تفريغ مجاني مفتوح المصدر مع مسرد للأسماء`,
+        content: [
+          `**Local Transcriber تطبيق مجاني برخصة AGPL-3.0 يفرّغ التسجيلات ويلخّصها على حاسوبك، بحسب [مطوّره](https://koiyal.com/tools/local-transcriber).** يسجّل داخل التطبيق، ويستخدم faster-whisper، ويقبل مسردًا للأسماء والمصطلحات، ويضيف وسوم المتحدثين التي يصفها المطوّر بأنها تجريبية.`,
+          `${factsLine('local-transcriber', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت تطبيق Mac موقّعًا أو نسخة لمعالجات Intel: تنزيل Mac غير موقّع ومخصص لـ Apple silicon. يسمّي المطوّر نسخة Linux نسخة اختبارية، وملخصات التسجيلات الطويلة جدًا بنموذج محلي تقتطع الجزء الأوسط، لذا اقرأ التفريغ أيضًا.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: تفريغ مجاني للاجتماعات على Windows وLinux`,
+        content: [
+          `**VoiceFlow تطبيق مجاني برخصة MIT يسجّل الميكروفون وصوت المكالمة كلًّا على حدة ويفرّغهما على حاسوبك، بحسب [README](https://github.com/infiniV/VoiceFlow).** لا يحتاج إلى حساب. وهو أيضًا تطبيق إملاء، ويمكنه كتابة ملخص عبر خدمة ذكاء اصطناعي تربطها، مثل خادم Ollama محلي.`,
+          `${factsLine('voiceflow', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت ملخصات دون ربط نموذج أو تطبيق Mac مكتملًا: يصف المطوّر دعم macOS بأنه تجريبي، ويعدّ Windows وLinux مع Hyprland عاملين. ملفات التثبيت غير موقّعة، وخدمة التلخيص السحابية تستقبل نص التفريغ.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات 13`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات تأتي من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2769,8 +3297,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات لمكالمات حاسوب Windows`,
-      description: `تسعة تطبيقات لمحاضر الاجتماعات على Windows تسجّل مكالماتك وتكتب الملاحظات على حاسوبك: Yogurt وAutoDoc وMeetily وغيرها. المثبّت والسعر والرخصة.`,
+      headline: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي لنظام Windows: 13 خيارًا لمكالمات حاسوب Windows`,
+      description: `13 تطبيقًا لمحاضر الاجتماعات على Windows تسجّل مكالماتك وتكتب الملاحظات على حاسوبك: Yogurt وAutoDoc وMeetily وغيرها. المثبّت والسعر والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2790,7 +3318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات لمكالمات حاسوب Windows`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي لنظام Windows: 13 خيارًا لمكالمات حاسوب Windows`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },
@@ -2802,11 +3330,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows용 로컬 AI 회의록 앱 추천 9선: Windows PC 통화에 맞는 선택`,
-    seoTitle: `Windows용 로컬 AI 회의록 앱 추천 9선: 설치·가격`,
-    intro: `9개 앱이 Windows PC의 통화를 대화록과 메모로 바꾸는 주요 방법을 대부분 다룹니다. ${reviewLink('huiyi', 'ko')}, ${reviewLink('yogurt', 'ko')}, ${reviewLink('autodoc', 'ko')}, ${reviewLink('meetily', 'ko')}, ${reviewLink('scrieb', 'ko')}, ${reviewLink('aloe-scribe', 'ko')}, ${reviewLink('talat', 'ko')}, ${reviewLink('clearminutes', 'ko')}, ${reviewLink('wafflenote', 'ko')}입니다. 이 목록은 통화를 녹음하고 메모를 돌려받는 회의용입니다. 음성으로 타이핑하려면 [Windows용 음성 입력 목록](/ko/power-local-llm/best-offline-dictation-apps-for-windows)을, 녹음 파일을 텍스트로 바꾸려면 [Windows용 음성 받아쓰기 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 회의록 태그가 붙은 Windows 지원 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `통화를 녹음해 내 PC에서 회의록을 만드는 Windows용 앱 9종. Yogurt, AutoDoc, Meetily 등을 설치 방식, 가격, 라이선스로 비교합니다.`,
-    twitterDescription: `Windows PC에서는 어떤 회의록 앱을 골라야 할까요? 통화를 녹음하고 내 PC에서 메모를 작성하는 앱 9종을 설치 방식, 개발사가 밝힌 통화 앱, 가격 기준으로 정리했습니다. 정보는 앱 기록에 기반합니다.`,
+    title: `Windows용 로컬 AI 회의록 앱 추천 13선: Windows PC 통화에 맞는 선택`,
+    seoTitle: `Windows용 로컬 AI 회의록 앱 추천 13선: 설치·가격`,
+    intro: `13개 앱이 Windows PC의 통화를 대화록과 메모로 바꾸는 주요 방법을 대부분 다룹니다. ${reviewLink('fully-local-transcribe', 'ko')}, ${reviewLink('kea-voice', 'ko')}, ${reviewLink('local-transcriber', 'ko')}, ${reviewLink('voiceflow', 'ko')}, ${reviewLink('huiyi', 'ko')}, ${reviewLink('yogurt', 'ko')}, ${reviewLink('autodoc', 'ko')}, ${reviewLink('meetily', 'ko')}, ${reviewLink('scrieb', 'ko')}, ${reviewLink('aloe-scribe', 'ko')}, ${reviewLink('talat', 'ko')}, ${reviewLink('clearminutes', 'ko')}, ${reviewLink('wafflenote', 'ko')}입니다. 이 목록은 통화를 녹음하고 메모를 돌려받는 회의용입니다. 음성으로 타이핑하려면 [Windows용 음성 입력 목록](/ko/power-local-llm/best-offline-dictation-apps-for-windows)을, 녹음 파일을 텍스트로 바꾸려면 [Windows용 음성 받아쓰기 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 회의록 태그가 붙은 Windows 지원 앱 ${N}개를 모두 실었습니다.`,
+    metaDescription: `통화를 녹음해 내 PC에서 회의록을 만드는 Windows용 앱 13종. Yogurt, AutoDoc, Meetily 등을 설치 방식, 가격, 라이선스로 비교합니다.`,
+    twitterDescription: `Windows PC에서는 어떤 회의록 앱을 골라야 할까요? 통화를 녹음하고 내 PC에서 메모를 작성하는 앱 13종을 설치 방식, 개발사가 밝힌 통화 앱, 가격 기준으로 정리했습니다. 정보는 앱 기록에 기반합니다.`,
     audience: `통화와 회의를 녹음하고, 오디오를 클라우드 메모 서비스에 보내지 않고 대화록과 요약을 얻고 싶은 Windows 사용자`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2849,7 +3377,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('clearminutes').name}: 사용자별 설치 파일과 Microsoft Store 등록`, anchor: 'pick-clearminutes' },
       { label: `${toolOf('wafflenote').name}: 다양한 통화 앱 지원, 단계마다 로컬 또는 클라우드 선택`, anchor: 'pick-wafflenote' },
       { label: `${toolOf('huiyi').name}: Windows용 봇 없는 무료 화자별 자막`, anchor: 'pick-huiyi' },
-      { label: `추천 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('fully-local-transcribe').name}: 압축을 풀고 바로 쓰는 Windows 파일 전사`, anchor: 'pick-fully-local-transcribe' },
+      { label: `${toolOf('kea-voice').name}: 음성과 대조해 확인하는 일본어 회의록`, anchor: 'pick-kea-voice' },
+      { label: `${toolOf('local-transcriber').name}: 이름 용어집을 지원하는 무료 오픈소스 전사`, anchor: 'pick-local-transcriber' },
+      { label: `${toolOf('voiceflow').name}: Windows와 Linux의 무료 회의 전사`, anchor: 'pick-voiceflow' },
+      { label: `추천 13개 비교`, anchor: 'picks-table' },
       { label: `Windows 버전, 소리 수집 방식, 가격, 작동 위치로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows 회의록 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2864,7 +3396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows용 회의록 앱 9개를 설치 방식, 하드웨어 요건, 개발사가 밝힌 통화 앱, 가격으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.` },
+          { type: 'one-sentence', text: `Windows용 회의록 앱 13개를 설치 방식, 하드웨어 요건, 개발사가 밝힌 통화 앱, 가격으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.` },
           { type: 'plain-terms', text: `회의록 앱은 통화를 녹음하고 대화록을 만든 뒤 메모나 할 일이 담긴 요약을 만듭니다. “로컬”은 웹 서비스가 아니라 내 PC에서 그 작업을 처리한다는 뜻이고, “봇 없음”은 녹음용 봇이 통화에 들어오지 않는다는 뜻일 뿐입니다. 온라인 엔진을 선택할 수 있는 앱도 있으므로 실행 방식 열을 확인하십시오.` },
         ],
         items: [
@@ -2874,6 +3406,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Microsoft Store 등록: ${reviewLink('clearminutes', 'ko')}. 단계마다 로컬 또는 클라우드 선택: ${reviewLink('wafflenote', 'ko')}.`,
           `음성 타이핑과 녹음 파일 받아쓰기는 다른 용도이며 각각 별도 목록이 있습니다. [Windows용 음성 입력 목록](/ko/power-local-llm/best-offline-dictation-apps-for-windows)과 [Windows용 음성 받아쓰기 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오.`,
           `Mac·Windows·Android에서 화자별 자막: ${reviewLink('huiyi', 'ko')}(무료, Apache-2.0).`,
+          `설치 프로그램 없이 Windows에서 녹음 전사: ${reviewLink('fully-local-transcribe', 'ko')}.`,
+          `음성과 대조하는 일본어 회의록: ${reviewLink('kea-voice', 'ko')}(Mac, Windows).`,
+          `용어 목록을 쓰는 무료 오픈소스 전사: ${reviewLink('local-transcriber', 'ko')}.`,
+          `Windows와 Linux의 무료 회의 전사: ${reviewLink('voiceflow', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2887,6 +3423,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**관리자 권한 없이 Microsoft Store에서 설치:** ${reviewLink('clearminutes', 'ko')}. **Slack, Discord, WhatsApp, Telegram 통화를 지원하고 단계마다 로컬 또는 클라우드 선택:** ${reviewLink('wafflenote', 'ko')}.`,
           `**함께 볼 만한 앱:** 초기 버전의 Windows 전용 오픈소스 앱 ${reviewLink('phorminx', 'ko')}, Whisper와 Ollama로 메모를 만드는 ${reviewLink('note67', 'ko')}, 회의를 Markdown 파일로 저장하는 ${reviewLink('minutes', 'ko')}. [오픈소스 목록](/ko/power-local-llm/best-local-ai-meeting-notes-apps-open-source)에서 비교합니다.`,
           `**무료 화자별 실시간 자막:** ${reviewLink('huiyi', 'ko')}.`,
+          `**소프트웨어를 설치할 수 없는 Windows PC:** ${reviewLink('fully-local-transcribe', 'ko')}의 압축을 풀어 폴더에서 실행합니다.`,
+          `**일본어 회의록이 필요한 회의:** ${reviewLink('kea-voice', 'ko')}. 개인 사용은 회의당 45분까지 무료입니다.`,
+          `**이름과 전문 용어가 많은 녹음을 무료로:** ${reviewLink('local-transcriber', 'ko')}.`,
+          `**Windows나 Linux에서 무료 회의 전사:** ${reviewLink('voiceflow', 'ko')}. 요약은 연결한 모델이 작성합니다.`,
           `**다른 기기:** [iPhone](/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)과 [Mac](/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)의 회의록 앱 목록입니다.`,
         ],
       },
@@ -2971,9 +3511,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `iPhone이나 Linux 앱이 필요하거나([README](https://github.com/LingyiChen-AI/huiyi)에 없음) Mac에서 보안 경고를 원하지 않는다면 맞지 않습니다. 개발사에 따르면 Mac 빌드는 공증되지 않았습니다. 원격 인식, 번역, AI 회의록은 음성이나 글을 선택한 서비스로 보내므로 설정도 확인하십시오.`,
         ],
       },
+      pick_fully_local_transcribe: {
+        id: 'pick-fully-local-transcribe',
+        title: `${toolOf('fully-local-transcribe').name}: 압축을 풀고 바로 쓰는 Windows 파일 전사`,
+        content: [
+          `**Fully Local Transcribe는 [공식 사이트](https://fullylocaltranscribe.com)에 따르면 녹음하거나 파일을 열어 PC에서 전사하는 Windows 앱입니다.** 개발사는 압축을 풀어 실행하는 ZIP, 화자 분리를 갖춘 Whisper large-v3-turbo, 10개 언어, TXT·Word·SRT·VTT 등의 내보내기를 설명하며, 요약은 로컬 Gemma 모델이 작성합니다.`,
+          `${factsLine('fully-local-transcribe', 'ko', LABELS.ko)}`,
+          `Mac이나 Linux를 쓰거나 녹음 중 언어가 바뀐다면 적합하지 않습니다. 파일당 한 언어만 감지합니다. 먼저 라이선스 조건을 읽으십시오. 일본어 페이지와 영어 페이지가 다르며, 일본어 페이지는 개인 무료 사용에서 화자 분리와 AI 요약을 2주로 제한합니다. 소스는 공개되지 않습니다.`,
+        ],
+      },
+      pick_kea_voice: {
+        id: 'pick-kea-voice',
+        title: `${toolOf('kea-voice').name}: 음성과 대조해 확인하는 일본어 회의록`,
+        content: [
+          `**Kea Voice는 [제품 페이지](https://www.elysai.io/keavoice)에 따르면 회의를 녹음하거나 오디오·비디오 파일을 받아 컴퓨터에서 전사하는 Mac·Windows 앱입니다.** 통화에 봇이 참여하지 않습니다. 음성과 대조해 확인할 수 있는 일본어 회의록을 작성하며 TXT, SRT, PDF로 내보냅니다.`,
+          `${factsLine('kea-voice', 'ko', LABELS.ko)}`,
+          `다른 언어의 회의록, Intel Mac이나 Linux용 앱, 무료 업무 사용이 필요하다면 적합하지 않습니다. 개인 사용은 회의당 45분까지 무료이고, 기업은 30일 체험 후 라이선스가 필요하며, 개발사는 회의록 작성에 16 GB 메모리를 제시합니다. 소스는 공개되지 않습니다.`,
+        ],
+      },
+      pick_local_transcriber: {
+        id: 'pick-local-transcriber',
+        title: `${toolOf('local-transcriber').name}: 이름 용어집을 지원하는 무료 오픈소스 전사`,
+        content: [
+          `**Local Transcriber는 [개발사](https://koiyal.com/tools/local-transcriber)에 따르면 녹음을 컴퓨터에서 전사하고 요약하는 AGPL-3.0 무료 앱입니다.** 앱에서 녹음하고 faster-whisper를 사용하며, 이름과 용어 목록을 등록할 수 있고 화자 표시를 추가합니다. 개발사는 화자 표시를 실험적 기능으로 표기합니다.`,
+          `${factsLine('local-transcriber', 'ko', LABELS.ko)}`,
+          `서명된 Mac 앱이나 Intel Mac 버전이 필요하다면 적합하지 않습니다. Mac 다운로드는 서명되지 않았고 Apple silicon용입니다. 개발사는 Linux 빌드를 테스트 빌드라고 하며, 아주 긴 녹음을 로컬 모델로 요약하면 중간 부분이 잘리므로 전사문도 확인하십시오.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Windows와 Linux의 무료 회의 전사`,
+        content: [
+          `**VoiceFlow는 [README](https://github.com/infiniV/VoiceFlow)에 따르면 마이크와 통화 소리를 따로 녹음해 컴퓨터에서 전사하는 MIT 라이선스 무료 앱입니다.** 계정이 필요 없습니다. 받아쓰기 앱이기도 하며, 로컬 Ollama 서버처럼 사용자가 연결한 AI 서비스로 회의 요약을 작성할 수 있습니다.`,
+          `${factsLine('voiceflow', 'ko', LABELS.ko)}`,
+          `모델 연결 없이 요약하거나 완성된 Mac 앱이 필요하다면 적합하지 않습니다. 개발사는 macOS를 실험적이라 하고 Windows와 Hyprland 환경의 Linux를 작동 대상으로 표시합니다. 설치 파일은 서명되지 않았으며, 클라우드 요약 서비스를 쓰면 전사문이 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 9개 비교`,
+        title: `추천 13개 비교`,
         content: `행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3057,8 +3633,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 AI 회의록 앱 추천 9선: Windows PC 통화에 맞는 선택`,
-      description: `통화를 녹음해 내 PC에서 회의록을 만드는 Windows용 앱 9종. Yogurt, AutoDoc, Meetily 등을 설치 방식, 가격, 라이선스로 비교합니다.`,
+      headline: `Windows용 로컬 AI 회의록 앱 추천 13선: Windows PC 통화에 맞는 선택`,
+      description: `통화를 녹음해 내 PC에서 회의록을 만드는 Windows용 앱 13종. Yogurt, AutoDoc, Meetily 등을 설치 방식, 가격, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3078,7 +3654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 회의록 앱 추천 9선: Windows PC 통화에 맞는 선택`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 회의록 앱 추천 13선: Windows PC 통화에 맞는 선택`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-windows' },
       ],
     },
   },

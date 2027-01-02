@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de notes de réunion IA locales open source : 9 choix avec la licence citée',
+  title: 'Meilleures applications de notes de réunion IA locales open source : 12 choix avec la licence citée',
   seoTitle: 'Meilleures applis de notes de réunion open source',
-  metaDescription: 'Neuf applis open source de notes de réunion qui enregistrent en local, licence lue dans chaque dépôt : Yogurt, Note67, AutoDoc, Minutes et d’autres.',
-  twitterDescription: 'Quelle appli open source de notes de réunion choisir ? Neuf applis par système et famille de licence (MIT, Apache-2.0 ou AGPL-3.0), licence lue dans le dépôt de chaque éditeur.',
-  intro: 'Neuf applications publient leur code sous une licence open source courante et enregistrent les réunions sur votre propre ordinateur : {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} et {app:phorminx}. Cette liste porte sur la licence et sur la forme de chaque appli : chaque choix cite la licence indiquée par le dépôt de l’éditeur, les systèmes qu’il mentionne et l’endroit où finissent les notes, et pour un seul appareil il existe les listes pour [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) et [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Le prix, les plateformes, l’étiquette de licence et la dernière mise à jour viennent de la fiche de chaque application du répertoire, et le tableau final liste les {N} applications open source de notes de réunion du répertoire.',
+  metaDescription: 'Douze applis open source de notes de réunion qui enregistrent en local, licence lue dans chaque dépôt : Yogurt, Note67, AutoDoc, Minutes et d’autres.',
+  twitterDescription: 'Quelle appli open source de notes de réunion choisir ? Douze applis par système et famille de licence (MIT, Apache-2.0 ou AGPL-3.0), licence lue dans le dépôt de chaque éditeur.',
+  intro: 'Douze applications publient leur code sous une licence open source courante et enregistrent les réunions sur votre propre ordinateur : {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} et {app:phorminx}. Cette liste porte sur la licence et sur la forme de chaque appli : chaque choix cite la licence indiquée par le dépôt de l’éditeur, les systèmes qu’il mentionne et l’endroit où finissent les notes, et pour un seul appareil il existe les listes pour [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) et [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Le prix, les plateformes, l’étiquette de licence et la dernière mise à jour viennent de la fiche de chaque application du répertoire, et le tableau final liste les {N} applications open source de notes de réunion du répertoire.',
   audience: 'Les personnes qui veulent enregistrer des réunions et obtenir une transcription et un résumé avec une appli dont le code est publié sous une licence open source, et savoir quelle licence, quel système et quel format de stockage chaque appli propose',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de notes de réunion IA locales open source',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applis open source de notes de réunion, choisies par système, famille de licence et format de stockage, avec chaque licence lue dans le dépôt de l’éditeur et le prix, les plateformes et la date de mise à jour tirés des fiches des applications.',
+    one: 'Douze applis open source de notes de réunion, choisies par système, famille de licence et format de stockage, avec chaque licence lue dans le dépôt de l’éditeur et le prix, les plateformes et la date de mise à jour tirés des fiches des applications.',
     plain: '« Open source » signifie que l’éditeur publie le code sous une licence courante. La MIT est permissive ; l’AGPL-3.0 est copyleft et demande le code source complet d’une version modifiée, y compris quand des utilisateurs y accèdent par un réseau. Une licence ne dit pas si le code a été audité ni où le travail s’exécute, et les modèles qu’une appli télécharge ont leurs propres licences. Apache-2.0 est aussi permissive et ajoute une concession de brevets.',
     items: [
       'MIT sur Mac, Windows et Linux : {app:yogurt}. MIT sur Mac Apple silicon : {app:openoats} et {app:muesli}.',
@@ -33,6 +33,9 @@ export const copy: ListCopy = {
       'Une appli uniquement Windows, en alpha : {app:phorminx} (MIT).',
       'Autres appareils et usages : les listes de notes de réunion pour [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) et [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), et la [liste de dictée](/power-local-llm/best-offline-dictation-apps) pour taper à la voix.',
       'Sous-titres avec noms des intervenants sur Mac, Windows et Android : {app:huiyi} (gratuit, Apache-2.0).',
+      'Transcriptions gratuites et libres avec une liste de termes : {app:local-transcriber}.',
+      'Enregistreur de la barre des menus avec un mode local à activer : {app:oats} (MIT).',
+      'Transcriptions de réunions gratuites sous Windows et Linux : {app:voiceflow}.',
     ],
   },
   which: {
@@ -46,6 +49,9 @@ export const copy: ListCopy = {
       '**Une appli uniquement Windows, en alpha :** {app:phorminx} (MIT).',
       '**Open source avec une option payante :** {app:meetily} et {app:anarlog} sont des applis open source dont les fiches indiquent un prix freemium ; la [liste principale](/power-local-llm/best-local-ai-meeting-notes-apps) les compare.',
       '**Mac, Windows et Android sous Apache-2.0 :** {app:huiyi}.',
+      '**Enregistrements pleins de noms et de termes spécialisés, gratuitement :** {app:local-transcriber}.',
+      '**Enregistreur libre dans la barre des menus sur Apple Silicon :** {app:oats}, mode local sélectionné.',
+      '**Transcriptions de réunions gratuites sous Windows ou Linux :** {app:voiceflow}, résumé via un modèle que vous connectez.',
       '**Un autre appareil ou un autre usage :** les listes pour [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) et [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps) pour les enregistrements et la [liste de dictée](/power-local-llm/best-offline-dictation-apps) pour taper à la voix.',
     ],
   },
@@ -113,9 +119,30 @@ export const copy: ListCopy = {
       why: '**HuiYi est un assistant de réunion gratuit sous Apache-2.0 qui, selon son [README](https://github.com/LingyiChen-AI/huiyi), capte le micro et le son de l’ordinateur sans bot et exécute par défaut la reconnaissance vocale et la séparation des voix sur l’appareil.** Il affiche des sous-titres en direct et rédige les notes via un service d’IA que vous connectez, par exemple un serveur Ollama local. Son [dépôt](https://github.com/LingyiChen-AI/huiyi) nomme la licence Apache-2.0 et cite macOS, Windows et Android.',
       skip: 'Passez votre chemin si vous voulez une application iPhone ou Linux, que le [README](https://github.com/LingyiChen-AI/huiyi) ne cite pas, ou aucune alerte de sécurité sur Mac : l’éditeur indique que la version Mac n’est pas notariée. Vérifiez aussi les réglages, car la reconnaissance distante, la traduction et les notes par IA envoient l’audio ou le texte au service choisi.',
     },
+    {
+      slug: 'local-transcriber',
+      role: 'Transcriptions libres et gratuites avec un glossaire des noms',
+      bestFor: 'Gratuit, glossaire des noms',
+      why: '**Local Transcriber est une application gratuite sous AGPL-3.0 qui, selon [son éditeur](https://koiyal.com/tools/local-transcriber), transcrit et résume les enregistrements sur votre ordinateur.** Elle enregistre dans l’application, utilise faster-whisper, prend un glossaire de noms et de termes et ajoute des étiquettes de locuteurs, que l’éditeur qualifie d’expérimentales.',
+      skip: 'Passez votre chemin si vous voulez une application Mac signée ou une version pour Mac Intel : le téléchargement Mac n’est pas signé et vise Apple Silicon. L’éditeur présente la version Linux comme une version de test, et les résumés d’enregistrements très longs par un modèle local tronquent le milieu ; lisez donc aussi la transcription.',
+    },
+    {
+      slug: 'oats',
+      role: 'Enregistreur libre dans la barre des menus, avec mode local',
+      bestFor: 'Barre des menus, mode local',
+      why: '**OATS est une application gratuite de la barre des menus sous licence MIT qui, selon son [README](https://github.com/ariso-ai/oats), enregistre les réunions sans bot et fournit une transcription avec le nom des locuteurs, un résumé et des actions.** En mode local, l’enregistrement, la transcription, l’identification des locuteurs et les notes fonctionnent hors ligne.',
+      skip: 'Passez votre chemin si vous ne voulez pas choisir vous-même le mode : le service par défaut est le cloud d’Ariso, qui reçoit votre audio. Selon le README, le mode local n’est pas multilingue, l’application Mac exige Apple Silicon et macOS 14 ou plus récent, et la version Windows est une préversion.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Transcriptions de réunions gratuites sous Windows et Linux',
+      bestFor: 'Gratuit, MIT, Windows et Linux',
+      why: '**VoiceFlow est une application gratuite sous licence MIT qui, selon son [README](https://github.com/infiniV/VoiceFlow), enregistre séparément votre micro et le son de l’appel et transcrit sur votre ordinateur.** Aucun compte n’est requis. C’est aussi une application de dictée, et elle peut rédiger un résumé via un service IA que vous connectez, comme un serveur Ollama local.',
+      skip: 'Passez votre chemin si vous voulez des résumés sans connecter de modèle, ou une application Mac aboutie : l’éditeur juge macOS expérimental et indique Windows et Linux avec Hyprland comme fonctionnels. Les installateurs ne sont pas signés, et un service cloud de résumé reçoit la transcription.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 12 choix',
     text: 'Lisez une ligne pour évaluer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

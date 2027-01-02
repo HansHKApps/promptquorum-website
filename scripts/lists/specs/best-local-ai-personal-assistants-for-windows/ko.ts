@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 AI 개인 비서 추천 8선: PC, GPU, 승인 방식에 맞는 앱',
-  seoTitle: 'Windows용 로컬 AI 개인 비서 추천 8선: 설치와 승인 방식별',
-  metaDescription: 'Windows용 로컬 AI 개인 비서 8개를 소개합니다. Row-Bot, Local by Base Compute, Enconvo 등의 설치 방법, GPU, 가격, 라이선스를 정리했습니다.',
-  twitterDescription: 'Windows PC에서는 어떤 로컬 AI 개인 비서를 고를까요? 설치 방식, 64비트 빌드, GPU 안내, 승인 제어별로 앱 8개를 정리했으며 정보는 앱 기록을 따릅니다.',
-  intro: 'Windows PC에서 개인 비서를 쓰는 주요 방법은 {app:row-bot}, {app:local-by-base-compute}, {app:enconvo}, {app:mercury-agent}, {app:lobsterai}, {app:isair-jarvis}, {app:openhuman}, {app:locul} 8개 앱으로 정리할 수 있습니다. 이 목록은 내 메일, 파일, 채팅 앱, 컴퓨터에서 일하는 비서를 다루며, Windows의 특성(설치 프로그램, 64비트 빌드, 트레이나 단축키, 개발사가 밝힌 GPU 안내)에 맞춰 골랐습니다. 단순한 채팅 창은 [Windows 앱 목록](/power-local-llm/best-local-ai-apps-for-windows)을, 모든 기기를 다루는 목록은 [상위 목록](/power-local-llm/best-local-ai-personal-assistants)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 읽었고, 끝의 표에는 리뷰가 있고 개인 비서로 분류된 Windows 앱 {N}개가 있습니다.',
+  title: 'Windows용 로컬 AI 개인 비서 추천 9선: PC, GPU, 승인 방식에 맞는 앱',
+  seoTitle: 'Windows용 로컬 AI 개인 비서 추천 9선: 설치와 승인 방식별',
+  metaDescription: 'Windows용 로컬 AI 개인 비서 9개를 소개합니다. Row-Bot, Local by Base Compute, Enconvo 등의 설치 방법, GPU, 가격, 라이선스를 정리했습니다.',
+  twitterDescription: 'Windows PC에서는 어떤 로컬 AI 개인 비서를 고를까요? 설치 방식, 64비트 빌드, GPU 안내, 승인 제어별로 앱 9개를 정리했으며 정보는 앱 기록을 따릅니다.',
+  intro: 'Windows PC에서 개인 비서를 쓰는 주요 방법은 {app:braina}, {app:row-bot}, {app:local-by-base-compute}, {app:enconvo}, {app:mercury-agent}, {app:lobsterai}, {app:isair-jarvis}, {app:openhuman}, {app:locul} 9개 앱으로 정리할 수 있습니다. 이 목록은 내 메일, 파일, 채팅 앱, 컴퓨터에서 일하는 비서를 다루며, Windows의 특성(설치 프로그램, 64비트 빌드, 트레이나 단축키, 개발사가 밝힌 GPU 안내)에 맞춰 골랐습니다. 단순한 채팅 창은 [Windows 앱 목록](/power-local-llm/best-local-ai-apps-for-windows)을, 모든 기기를 다루는 목록은 [상위 목록](/power-local-llm/best-local-ai-personal-assistants)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 읽었고, 끝의 표에는 리뷰가 있고 개인 비서로 분류된 Windows 앱 {N}개가 있습니다.',
   audience: '자신의 메일, 파일, 채팅 앱, 컴퓨터에서 일하는 비서를 원하고, 자기 PC에서 돌릴 수 있는 모델을 선호하는 Windows 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Windows용 로컬 AI 개인 비서',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows 비서 8개를 설치 방식, 64비트 빌드, GPU 안내, 승인 제어로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 읽었습니다.',
+    one: 'Windows 비서 9개를 설치 방식, 64비트 빌드, GPU 안내, 승인 제어로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 읽었습니다.',
     plain: '개인 비서는 메일, 파일, 채팅 앱, 컴퓨터를 읽고 대신 작업을 처리하며, 단순한 채팅 창은 이런 일을 하지 못합니다. "로컬"은 앱이 내 PC에서 돌아가는 모델을 쓸 수 있다는 뜻이고, 호스팅 모델도 함께 제공하는 앱이 많으므로 "실행 방식" 열을 확인하십시오. 설치 프로그램, 64비트, GPU 정보는 개발사의 페이지에 근거하며 PromptQuorum의 테스트 결과가 아닙니다.',
     items: [
       '사용자별 설치 프로그램이 있는 무료 오픈소스: {app:row-bot}. 권한 모드와 폴더 범위: {app:mercury-agent}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Office 파일과 WeChat, DingTalk 같은 채팅 앱: {app:lobsterai}. 눌러서 녹음하는 키로 쓰는 음성 조작: {app:isair-jarvis}.',
       '초기 베타에서 많은 앱 연결과 MCP: {app:openhuman}. 공유 메모리를 쓰고 일정에 따라 도는 봇: {app:locul}.',
       '단순한 채팅 창과 몇 시간씩 혼자 일하는 에이전트는 다른 용도입니다. [Windows 앱 목록](/power-local-llm/best-local-ai-apps-for-windows)과 [Windows 에이전트 목록](/power-local-llm/best-local-ai-agents-for-windows)을 보십시오.',
+      'Windows의 음성 명령과 매크로: {app:braina}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Office 파일과 WeChat, DingTalk, Feishu 같은 채팅 앱:** {app:lobsterai}. **눌러서 녹음하는 키와 트레이 메뉴로 쓰는 음성 조작:** {app:isair-jarvis}.',
       '**공유 메모리를 쓰고 일정에 따라 도는 봇:** {app:locul}. **초기 베타에서 많은 앱 연결과 MCP 서버:** {app:openhuman}.',
       '**읽기, 실행, 확인, 안 함으로 설정할 수 있는 메일 커넥터:** {app:local-by-base-compute}. **메일과 채팅으로 만드는 할 일 목록:** [상위 목록](/power-local-llm/best-local-ai-personal-assistants)을 보십시오.',
+      '**Windows PC를 음성으로 제어:** {app:braina}.',
       '**몇 시간씩 혼자 일하거나 화면을 조작하는 에이전트:** [Windows 에이전트 목록](/power-local-llm/best-local-ai-agents-for-windows)과 [컴퓨터 조작 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을 보십시오.',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Locul은 일정에 따라 돌면서 내 메모로 만든 공유 메모리를 쓰는 AI 봇을 위한 데스크톱 앱입니다.** [개발사 사이트](https://locul.ai)는 Windows에서 동작한다고 밝히고, Ollama, LM Studio, llama.cpp, vLLM, Jan으로 내 컴퓨터에서 돌리는 오픈 모델, 봇을 로컬 모델에만 두는 로컬 전용 모드, 초안을 남겨 두어 내가 검토하게 하고 웹사이트를 쓰기 전에 묻는 봇을 적어 둡니다.',
       skip: '무료 앱이나 오픈소스 앱을 원한다면 건너뛰십시오. [사이트](https://locul.ai)는 7일 무료 체험을 설명하며 Pro를 구독하지 않으면 Locul이 일시 중지된다고 하고, 기록은 이 앱을 독점 소프트웨어로 분류합니다. 사이트는 Windows 설치 프로그램 세부 정보나 지원 프로세서를 적지 않으며, 봇은 컴퓨터가 켜져 있는 동안 돈다고 밝힙니다.',
     },
+    {
+      slug: 'braina',
+      role: 'Windows PC의 음성 명령과 문서 질의',
+      bestFor: '음성으로 PC 제어',
+      why: '**Braina는 [공식 사이트](https://www.brainasoft.com/braina/)에 따르면 음성으로 파일을 열고 알림을 설정하며 키 입력을 자동화하고 문서에 관한 질문에 답하는 비공개 소스 비서입니다.** GGUF나 Ollama 형식의 로컬 모델 또는 클라우드 모델을 사용할 수 있습니다.',
+      skip: '오픈소스나 라이선스 없는 업무 사용을 원한다면 적합하지 않습니다. 상업용 라이선스가 없으면 비상업적 용도로만 쓸 수 있습니다. 클라우드 모델에는 입력 내용이 전송되며, 개발사에 따르면 지속 메모리는 인터넷 연결이 필요합니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '한 행을 가로로 읽으면 앱 하나를, 한 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에 근거합니다.',
   },
   how: {
@@ -114,7 +123,7 @@ export const copy: ListCopy = {
       '**먼저 PC가 64비트 Windows인지 확인합니다.** Row-Bot, Enconvo, Local by Base Compute, Mercury Agent, LobsterAI, Jarvis(isair)는 64비트나 x64 빌드를 명시하고, OpenHuman과 Locul은 지원 프로세서를 밝히지 않으며, 이 추천 앱들의 개발사 페이지 어디에도 Windows on Arm은 나오지 않습니다. 설치 전에 설정, 시스템, 정보에서 확인하십시오.',
       '**설치 방식을 확인합니다.** 각 추천에 링크한 개발사 페이지 어디에도 Microsoft Store나 winget은 나오지 않습니다. Row-Bot, Mercury Agent, LobsterAI는 설치 프로그램을, OpenHuman은 .msi, .exe, PowerShell 명령을, Jarvis(isair)는 Jarvis.exe가 든 zip을 제공하므로 개발사 페이지에서만 설치하십시오.',
       '**어떻게 시작할지 정합니다.** Row-Bot은 트레이 아이콘이 있는 네이티브 창에서 돌아가고, Jarvis(isair)에는 트레이 메뉴와 눌러서 녹음하는 키 조합이 있으며, Enconvo는 단축키나 일정으로 스킬을 시작합니다. 키가 이미 쓰는 단축키와 겹치지 않는지 확인하십시오.',
-      '**GPU와 칩 정보는 개발사가 밝힌 경우에만 참고합니다.** Local by Base Compute는 NVIDIA GPU와 AMD Ryzen AI 칩을 명시하고 Row-Bot은 그래픽 카드에 맞는 모델을 내려받을 수 있습니다. 나머지 추천은 여기에 링크한 페이지에서 GPU나 NPU 정보를 주지 않으므로, 필요한 메모리는 고르는 모델이 정합니다.',
+      '**GPU와 칩 정보는 개발사가 밝힌 경우에만 참고합니다.** Local by Base Compute는 NVIDIA GPU와 AMD Ryzen AI 칩을 명시하고 Row-Bot은 그래픽 카드에 맞는 모델을 내려받을 수 있습니다. Braina 개발사는 파일 전사가 CPU나 그래픽카드에서 실행된다고 설명합니다. 나머지 추천은 여기에 링크한 페이지에서 GPU나 NPU 정보를 주지 않으므로, 필요한 메모리는 고르는 모델이 정합니다.',
       '**무엇을 할 수 있는지, 어떻게 먼저 묻는지 봅니다.** Row-Bot은 위험한 작업에서 승인이나 거부를 기다리고, Mercury Agent는 Ask Me 모드로 시작해 Allow All도 제공하며, Local by Base Compute는 각 커넥터를 읽기, 실행, 항상, 확인, 안 함으로 설정하게 합니다. 메일함 하나나 폴더 하나로 시작하고 승인을 켜 두십시오.',
       '**모델이 어디서 도는지 확인하고 업데이트 날짜를 읽습니다.** "실행 방식" 열에는 로컬이나 하이브리드가 표시되며, 하이브리드 앱은 텍스트를 호스팅 모델로 보낼 수 있습니다. 3개월 넘게 업데이트가 없는 앱에는 타일에 경고가 붙고, 추천 앱이면 이 페이지에도 붙습니다.',
     ],
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: 'Windows용 최고의 로컬 AI 개인 비서는 무엇입니까?', a: 'PC와 비서의 작업을 얼마나 직접 통제하고 싶은지에 따라 달라집니다. Row-Bot은 사용자별 설치 프로그램과 승인 확인이 있는 무료 오픈소스 선택지이고, Local by Base Compute는 NVIDIA GPU와 AMD Ryzen AI 칩을 명시하며, Enconvo는 무료 요금제가 있는 네이티브 Windows 앱입니다. 이유는 위의 각 추천에 적었습니다.' },
       { q: 'Windows에는 이미 내장 비서가 있지 않습니까?', a: '있습니다. Microsoft의 [지원 페이지](https://support.microsoft.com/ko-kr/microsoft-copilot/getting-started-with-copilot-on-windows)는 Copilot을 PC에 아직 없다면 Microsoft Store에서 내려받을 수 있는 Windows 앱으로 설명합니다. 이 목록은 별도의 앱을 다루며, 개발사는 이 앱들이 로컬 모델 선택, 내 파일, 채팅 앱 같은 추가 기능을 갖췄다고 설명합니다. PromptQuorum은 이를 Copilot과 비교하지 않았습니다.' },
       { q: '이 비서들은 Windows on Arm이나 오래된 Windows 버전에서 동작합니까?', a: 'Row-Bot, Enconvo, Local by Base Compute, Mercury Agent, LobsterAI, Jarvis(isair)는 64비트나 x64 빌드를 명시하고, Row-Bot과 LobsterAI는 Windows 10과 11을, [Enconvo 사이트](https://enconvo.com)는 Windows 10 버전 2004 이상을 명시합니다. OpenHuman과 Locul은 지원 프로세서를 밝히지 않고, 이 추천 앱들의 개발사 페이지 어디에도 Windows on Arm은 나오지 않으므로, Arm PC에 설치하기 전에 각 개발사 페이지를 확인하십시오.' },
-      { q: '이 비서들에 GPU나 NPU가 필요합니까?', a: '개발사가 밝힌 정보는 많지 않습니다. Local by Base Compute는 NVIDIA GPU와 AMD Ryzen AI 칩을 명시하고, Row-Bot은 그래픽 카드에 맞는 모델을 내려받을 수 있습니다. 나머지 추천은 여기에 링크한 페이지에서 GPU나 NPU 정보를 주지 않습니다. 호스팅 모델로 텍스트를 보내는 앱은 그 모델을 내 PC에서 돌리지 않으며, 로컬 모델에 필요한 메모리는 고르는 모델에 달려 있습니다.' },
+      { q: '이 비서들에 GPU나 NPU가 필요합니까?', a: '개발사가 밝힌 정보는 많지 않습니다. Local by Base Compute는 NVIDIA GPU와 AMD Ryzen AI 칩을 명시하고, Row-Bot은 그래픽 카드에 맞는 모델을 내려받을 수 있습니다. Braina 개발사는 파일 전사가 CPU나 그래픽카드에서 실행된다고 설명합니다. 나머지 추천은 여기에 링크한 페이지에서 GPU나 NPU 정보를 주지 않습니다. 호스팅 모델로 텍스트를 보내는 앱은 그 모델을 내 PC에서 돌리지 않으며, 로컬 모델에 필요한 메모리는 고르는 모델에 달려 있습니다.' },
       { q: '이 Windows 비서 중 무료인 것은 무엇입니까?', a: 'Row-Bot, Mercury Agent, OpenHuman은 무료로 기록되어 있고, Jarvis(isair)는 비상업 라이선스로 개인 사용에 한해 무료이며, Enconvo는 유료 라이선스와 함께 사용 한도가 있는 무료 요금제가 있고, LobsterAI는 프리미엄으로 기록되어 있습니다. Local by Base Compute는 무료로 기록되어 있지만 페이지에 가격이 없고, Locul은 7일 무료 체험 뒤 유료 Pro 요금제를 설명하므로, 가격을 믿기 전에 "가격" 열과 각 리뷰를 확인하십시오.' },
       { q: '이 비서들은 관리자 권한 없이 설치할 수 있습니까? 설치 프로그램은 서명되어 있습니까?', a: '[Row-Bot README](https://github.com/siddsachar/row-bot)는 관리자 권한 없는 사용자별 설치를 설명하고, [Mercury Agent 사이트](https://mercuryagent.sh)는 데스크톱 앱이 아직 코드 서명이 되어 있지 않아 첫 실행 전에 컴퓨터가 한 번 확인을 요구한다고 밝힙니다. 나머지 추천에 링크한 페이지는 둘 다 설명하지 않으므로, 각 경고를 읽고 개발사 페이지에서만 설치하십시오.' },
       { q: '이 비서들은 PC에서 모델을 직접 돌릴 수 있습니까? 인터넷이 필요합니까?', a: '여러 앱이 로컬 경로를 명시합니다. Row-Bot은 Ollama, LM Studio, vLLM, llama.cpp를, Enconvo는 Ollama와 LM Studio를, Mercury Agent는 Ollama를, LobsterAI는 Ollama와 LM Studio를, Jarvis(isair)는 Ollama나 OpenAI 호환 서버를, OpenHuman은 Ollama와 LM Studio를, Locul은 Ollama, LM Studio, llama.cpp, vLLM, Jan을 제시합니다. 로컬 모델은 보통 한 번 내려받으므로 처음에는 연결이 필요합니다. Local by Base Compute의 개발사는 이후 오프라인에서도 계속 동작한다고 밝히지만, 웹 검색, 클라우드 모델, 원격 MCP 서버에는 인터넷이 필요합니다.' },

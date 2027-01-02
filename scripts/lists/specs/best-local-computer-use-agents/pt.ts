@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores agentes de IA local para computador e navegador: 9 opções para clicar, digitar e preencher formulários',
+  title: 'Melhores agentes de IA local para computador e navegador: 10 opções para clicar, digitar e preencher formulários',
   seoTitle: 'Melhores agentes de IA local para computador e navegador',
-  metaDescription: 'Nove agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.',
-  twitterDescription: 'Qual agente de IA local pode controlar seu computador ou navegador? Nove opções para o navegador, o desktop e o Android, com plataformas, licença e preço tirados dos registros, e notas de confirmação tiradas da documentação dos fabricantes.',
-  intro: 'Nove apps cobrem as principais formas de deixar um agente de IA local controlar um navegador, um computador ou um celular: {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} e {app:openadapt}. Esta lista é para agentes que clicam, digitam e preenchem formulários por você; para agentes que executam tarefas de vários passos em geral veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents), e para servidores MCP e skills a [lista de MCP](/power-local-llm/best-local-mcp-servers). Plataformas, licença, preço e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps marcados como agentes de computador e de navegador.',
+  metaDescription: 'Dez agentes de IA local que clicam, digitam e preenchem formulários no navegador, no desktop ou no Android: Nanobrowser, Skyvern, Peekaboo e outros.',
+  twitterDescription: 'Qual agente de IA local pode controlar seu computador ou navegador? Dez opções para o navegador, o desktop e o Android, com plataformas, licença e preço tirados dos registros, e notas de confirmação tiradas da documentação dos fabricantes.',
+  intro: 'Dez apps cobrem as principais formas de deixar um agente de IA local controlar um navegador, um computador ou um celular: {app:penguinharness}, {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} e {app:openadapt}. Esta lista é para agentes que clicam, digitam e preenchem formulários por você; para agentes que executam tarefas de vários passos em geral veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents), e para servidores MCP e skills a [lista de MCP](/power-local-llm/best-local-mcp-servers). Plataformas, licença, preço e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps marcados como agentes de computador e de navegador.',
   audience: 'Pessoas que querem que um agente de IA clique, digite e preencha formulários no navegador, no computador ou em um celular Android, e que querem saber o que cada um pode tocar',
   readTime: '9 min de leitura',
   primaryTerm: 'agentes de IA local para computador e navegador',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove agentes escolhidos pelo que controlam (um navegador, um desktop ou um celular) e pela forma como perguntam antes de agir, com plataformas, licença e preço lidos do registro de cada app.',
+    one: 'Dez agentes escolhidos pelo que controlam (um navegador, um desktop ou um celular) e pela forma como perguntam antes de agir, com plataformas, licença e preço lidos do registro de cada app.',
     plain: 'Um agente de computador ou de navegador olha uma página ou uma tela, decide o que fazer e depois clica e digita por você, a partir de capturas de tela ou da estrutura da página. “Local” significa aqui que o software do agente roda no seu próprio dispositivo, enquanto o modelo que ele consulta pode ser local ou hospedado, então confira a coluna Execução e a linha de cada opção. Um agente que clica também pode clicar no lugar errado, de modo que o que ele pode fazer sem perguntar importa tanto quanto qual você escolhe.',
     items: [
       'Navegador, grátis: {app:nanobrowser} (Chrome e Edge). Para desenvolvedores: {app:browser-use} (biblioteca Python) e {app:skyvern} (servidor auto-hospedado).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Segurança: use um perfil ou uma conta separada, conceda só as permissões de que a tarefa precisa e mantenha uma etapa de confirmação ligada; segundo a documentação, {app:mika}, {app:cua} e {app:local-operator} podem agir sem perguntar por padrão.',
       'Operar apps por voz com seu modelo do Ollama ou sua chave: {app:voik} (código fechado, pago após 7 dias).',
       'Agentes de tarefas gerais e servidores MCP têm listas próprias: veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents) e a [lista de MCP](/power-local-llm/best-local-mcp-servers).',
+      'Criar seus próprios agentes com o modelo que você escolher: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Apps de desktop do Windows ou do Linux, controlados por um agente de programação que você já usa:** {app:cua}; {app:usecomputer} e {app:deskdive} são opções de linha de comando na tabela.',
       '**Um celular Android:** {app:mika}. **A mesma entrada de dados várias vezes:** {app:openadapt}.',
       '**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** {app:voik}.',
+      '**Agentes próprios com controle de navegador e desktop:** {app:penguinharness}.',
       '**Se você usa um Mac:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-computer-use-agents-for-mac).',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**O Voik é um agente de voz de código fechado para macOS 14 ou superior em Apple silicon que abre apps, clica e digita quando você pede.** O [site](https://voik.app/) diz que você pode usar um plano do Voik, sua chave na nuvem ou um modelo local pelo Ollama ou programa compatível, e que ele foi feito para perguntar antes de enviar, apagar ou publicar.',
       skip: 'Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Bancada aberta de agentes para modelos próprios ou na nuvem',
+      bestFor: 'Criar e rodar seus agentes',
+      why: '**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.',
+      skip: 'Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

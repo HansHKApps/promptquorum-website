@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر بالذكاء الاصطناعي: 9 خيارات مع ذكر الرخصة',
+  title: 'أفضل تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر بالذكاء الاصطناعي: 12 خيارًا مع ذكر الرخصة',
   seoTitle: 'أفضل تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر',
-  metaDescription: 'تسعة تطبيقات مفتوحة المصدر لمحاضر الاجتماعات تسجّل على حاسوبك، مع الرخصة المقروءة من مستودع كل تطبيق: Yogurt وNote67 وAutoDoc وMinutes وغيرها.',
-  twitterDescription: 'أي تطبيق مفتوح المصدر لمحاضر الاجتماعات تختار؟ تسعة تطبيقات حسب النظام وعائلة الرخصة (MIT، Apache-2.0 أو AGPL-3.0)، وقد قرأنا كل رخصة في المستودع الخاص بجهته المطوّرة.',
-  intro: 'تسعة تطبيقات تنشر شيفرتها برخصة مفتوحة المصدر معروفة وتسجّل الاجتماعات على حاسوبك: {app:huiyi} و{app:yogurt} و{app:note67} و{app:autodoc} و{app:minutes} و{app:stenoai} و{app:openoats} و{app:muesli} و{app:phorminx}. تتناول هذه القائمة الرخصة وشكل كل تطبيق، لذلك يذكر كل خيار الرخصة التي يذكرها مستودع مطوّره والأنظمة التي يعرضها ومكان حفظ الملاحظات؛ ولجهاز واحد استخدم قائمة [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) أو [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) أو [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). السعر والمنصات ووسم الرخصة وآخر تحديث تأتي من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات محاضر الاجتماعات مفتوحة المصدر في الدليل ({N}).',
+  metaDescription: '12 تطبيقًا مفتوحًا المصدر لمحاضر الاجتماعات تسجّل على حاسوبك، مع الرخصة المقروءة من مستودع كل تطبيق: Yogurt وNote67 وAutoDoc وMinutes وغيرها.',
+  twitterDescription: 'أي تطبيق مفتوح المصدر لمحاضر الاجتماعات تختار؟ 12 تطبيقًا حسب النظام وعائلة الرخصة (MIT، Apache-2.0 أو AGPL-3.0)، وقد قرأنا كل رخصة في المستودع الخاص بجهته المطوّرة.',
+  intro: '12 تطبيقًا تنشر شيفرتها برخصة مفتوحة المصدر معروفة وتسجّل الاجتماعات على حاسوبك: {app:local-transcriber} و{app:oats} و{app:voiceflow} و{app:huiyi} و{app:yogurt} و{app:note67} و{app:autodoc} و{app:minutes} و{app:stenoai} و{app:openoats} و{app:muesli} و{app:phorminx}. تتناول هذه القائمة الرخصة وشكل كل تطبيق، لذلك يذكر كل خيار الرخصة التي يذكرها مستودع مطوّره والأنظمة التي يعرضها ومكان حفظ الملاحظات؛ ولجهاز واحد استخدم قائمة [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) أو [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) أو [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). السعر والمنصات ووسم الرخصة وآخر تحديث تأتي من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات محاضر الاجتماعات مفتوحة المصدر في الدليل ({N}).',
   audience: 'من يريدون تسجيل الاجتماعات والحصول على نص مفرَّغ وملخص من تطبيق تُنشر شيفرته برخصة مفتوحة المصدر، ويريدون معرفة رخصة كل تطبيق ونظامه وصيغة حفظ ملاحظاته',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'تسعة تطبيقات مفتوحة المصدر لمحاضر الاجتماعات اختيرت حسب النظام وعائلة الرخصة وطريقة حفظ الملاحظات، وقد قرأنا كل رخصة في مستودع جهتها المطوّرة، أما السعر والمنصات وتاريخ التحديث فمن سجلات التطبيقات.',
+    one: '12 تطبيقًا مفتوحًا المصدر لمحاضر الاجتماعات اختيرت حسب النظام وعائلة الرخصة وطريقة حفظ الملاحظات، وقد قرأنا كل رخصة في مستودع جهتها المطوّرة، أما السعر والمنصات وتاريخ التحديث فمن سجلات التطبيقات.',
     plain: 'تعني عبارة «مفتوح المصدر» أن الجهة المطوّرة تنشر الشيفرة برخصة معروفة. رخصة MIT متساهلة، أما AGPL-3.0 فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة، بما فيها النسخة التي يصل إليها المستخدمون عبر الشبكة. والرخصة لا تخبرك إن كانت الشيفرة قد دُققت ولا أين يجري العمل، وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة. ورخصة Apache-2.0 متساهلة أيضًا وتضيف منح براءات الاختراع.',
     items: [
       'MIT على Mac وWindows وLinux: {app:yogurt}. MIT على أجهزة Mac بمعالج Apple silicon: {app:openoats} و{app:muesli}.',
@@ -33,6 +33,9 @@ export const copy: ListCopy = {
       'تطبيق لنظام Windows فقط بإصدار ألفا: {app:phorminx} (MIT).',
       'أجهزة ومهام أخرى: قوائم محاضر الاجتماعات لـ[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) و[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) و[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)، و[قائمة الإملاء](/power-local-llm/best-offline-dictation-apps) للكتابة بالصوت.',
       'نص حي بأسماء المتحدثين على Mac وWindows وAndroid: {app:huiyi} (مجاني، Apache-2.0).',
+      'تفريغ مجاني مفتوح المصدر مع قائمة مصطلحات: {app:local-transcriber}.',
+      'مسجّل في شريط القوائم بوضع محلي تفعّله أنت: {app:oats} (MIT).',
+      'تفريغ مجاني للاجتماعات على Windows وLinux: {app:voiceflow}.',
     ],
   },
   which: {
@@ -46,6 +49,9 @@ export const copy: ListCopy = {
       '**تطبيق لنظام Windows فقط، بإصدار ألفا:** {app:phorminx} (MIT).',
       '**مفتوح المصدر مع خيار مدفوع:** {app:meetily} و{app:anarlog} تطبيقان مفتوحا المصدر تذكر سجلاتهما سعرًا بنظام فريميوم؛ وتقارن بينهما [القائمة الرئيسية](/power-local-llm/best-local-ai-meeting-notes-apps).',
       '**أنظمة Mac وWindows وAndroid برخصة Apache-2.0:** {app:huiyi}.',
+      '**تسجيلات مليئة بالأسماء والمصطلحات المتخصصة، مجانًا:** {app:local-transcriber}.',
+      '**مسجّل مفتوح المصدر في شريط القوائم على Apple silicon:** {app:oats} مع اختيار الوضع المحلي.',
+      '**تفريغ مجاني للاجتماعات على Windows أو Linux:** {app:voiceflow}، مع ملخص عبر نموذج تربطه.',
       '**جهاز آخر أو مهمة أخرى:** قوائم [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) و[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) و[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)، و[قائمة تحويل الكلام إلى نص](/power-local-llm/best-offline-speech-to-text-apps) للتسجيلات، و[قائمة الإملاء](/power-local-llm/best-offline-dictation-apps) للكتابة بالصوت.',
     ],
   },
@@ -113,9 +119,30 @@ export const copy: ListCopy = {
       why: '**HuiYi مساعد اجتماعات مجاني برخصة Apache-2.0 يلتقط، بحسب [README](https://github.com/LingyiChen-AI/huiyi)، صوت الميكروفون والحاسوب دون بوت، ويشغّل التعرف على الكلام وفصل المتحدثين على الجهاز افتراضيًا.** يعرض نصًا حيًا ويكتب الملاحظات عبر خدمة ذكاء اصطناعي تربطها، ويمكن أن تكون خادم Ollama محليًا. يذكر [المستودع](https://github.com/LingyiChen-AI/huiyi) رخصة Apache-2.0 وأنظمة macOS وWindows وAndroid.',
       skip: 'تجاوزه إن أردت تطبيقًا لـ iPhone أو Linux، إذ لا يذكرهما [README](https://github.com/LingyiChen-AI/huiyi)، أو لا تريد تنبيه أمان على Mac: يقول المطوّر إن نسخة ماك غير موثّقة من Apple. وتحقق من الإعدادات أيضًا، لأن التعرف السحابي والترجمة والملاحظات بالذكاء الاصطناعي ترسل الصوت أو النص إلى الخدمة التي تختارها.',
     },
+    {
+      slug: 'local-transcriber',
+      role: 'تفريغ مجاني مفتوح المصدر مع مسرد للأسماء',
+      bestFor: 'مجاني مع مسرد للأسماء',
+      why: '**Local Transcriber تطبيق مجاني برخصة AGPL-3.0 يفرّغ التسجيلات ويلخّصها على حاسوبك، بحسب [مطوّره](https://koiyal.com/tools/local-transcriber).** يسجّل داخل التطبيق، ويستخدم faster-whisper، ويقبل مسردًا للأسماء والمصطلحات، ويضيف وسوم المتحدثين التي يصفها المطوّر بأنها تجريبية.',
+      skip: 'تجاوزه إن أردت تطبيق Mac موقّعًا أو نسخة لمعالجات Intel: تنزيل Mac غير موقّع ومخصص لـ Apple silicon. يسمّي المطوّر نسخة Linux نسخة اختبارية، وملخصات التسجيلات الطويلة جدًا بنموذج محلي تقتطع الجزء الأوسط، لذا اقرأ التفريغ أيضًا.',
+    },
+    {
+      slug: 'oats',
+      role: 'مسجّل مفتوح المصدر في شريط القوائم مع وضع محلي',
+      bestFor: 'شريط القوائم ووضع محلي',
+      why: '**OATS تطبيق مجاني برخصة MIT في شريط القوائم يسجّل الاجتماعات دون بوت ويعيد تفريغًا بأسماء المتحدثين وملخصًا ومهام، بحسب [README](https://github.com/ariso-ai/oats).** في الوضع المحلي يعمل التسجيل والتفريغ ووسم المتحدثين والملاحظات دون اتصال.',
+      skip: 'تجاوزه إن كنت لا تريد اختيار الوضع بنفسك: الخدمة الافتراضية هي سحابة Ariso التي تستقبل صوتك. وبحسب README لا يدعم الوضع المحلي لغات متعددة، ويتطلب تطبيق Mac معالج Apple silicon ونظام macOS 14 أو أحدث، ونسخة Windows إصدار تمهيدي.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'تفريغ مجاني للاجتماعات على Windows وLinux',
+      bestFor: 'مجاني، MIT، على Windows وLinux',
+      why: '**VoiceFlow تطبيق مجاني برخصة MIT يسجّل الميكروفون وصوت المكالمة كلًّا على حدة ويفرّغهما على حاسوبك، بحسب [README](https://github.com/infiniV/VoiceFlow).** لا يحتاج إلى حساب. وهو أيضًا تطبيق إملاء، ويمكنه كتابة ملخص عبر خدمة ذكاء اصطناعي تربطها، مثل خادم Ollama محلي.',
+      skip: 'تجاوزه إن أردت ملخصات دون ربط نموذج أو تطبيق Mac مكتملًا: يصف المطوّر دعم macOS بأنه تجريبي، ويعدّ Windows وLinux مع Hyprland عاملين. ملفات التثبيت غير موقّعة، وخدمة التلخيص السحابية تستقبل نص التفريغ.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات التسعة',
+    title: 'مقارنة الخيارات 12',
     text: 'اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات تأتي من سجلات الدليل.',
   },
   how: {

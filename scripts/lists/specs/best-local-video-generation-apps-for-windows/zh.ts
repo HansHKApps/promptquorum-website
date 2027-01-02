@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 8 款',
-  seoTitle: 'Windows 本地 AI 视频生成应用推荐：8 款，含显存要求',
-  metaDescription: '在 Windows PC 上本地生成视频的 8 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。',
-  twitterDescription: '想在 Windows PC 上生成视频，该选哪款应用？按显卡、显存和安装方式选出 8 款，附厂商自己给出的限制和应用记录中的信息。',
-  intro: '在 Windows PC 上生成视频片段，主要有 8 款应用可选：{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark} 和 {app:friedrichai}。本列表帮你按显卡、显存和安装方式挑选，只引用各厂商自己给出的限制，不设自定义的最低配置；其他系统请看[全系统列表](/power-local-llm/best-local-video-generation-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出全部 {N} 款已评测的 Windows 视频生成应用，其中也包括调用在线模型的应用。',
+  title: 'Windows 本地 AI 视频生成应用推荐：按显卡和显存选出的 9 款',
+  seoTitle: 'Windows 本地 AI 视频生成应用推荐：9 款，含显存要求',
+  metaDescription: '在 Windows PC 上本地生成视频的 9 款应用：Amuse、ComfyUI、LTX Desktop、Mix Studio 等，附厂商给出的显卡与显存要求。',
+  twitterDescription: '想在 Windows PC 上生成视频，该选哪款应用？按显卡、显存和安装方式选出 9 款，附厂商自己给出的限制和应用记录中的信息。',
+  intro: '在 Windows PC 上生成视频片段，主要有 9 款应用可选：{app:ia-locale-facile-studio}、{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark} 和 {app:friedrichai}。本列表帮你按显卡、显存和安装方式挑选，只引用各厂商自己给出的限制，不设自定义的最低配置；其他系统请看[全系统列表](/power-local-llm/best-local-video-generation-apps)。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末表格列出全部 {N} 款已评测的 Windows 视频生成应用，其中也包括调用在线模型的应用。',
   audience: '想用文字或静态图片生成短视频片段，并需要一款适配自己显卡、显存和安装方式的应用的 Windows PC 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Windows 本地 AI 视频生成',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按显卡、显存和安装方式挑选的 8 款视频生成应用；价格、平台和许可证读取自各应用的目录记录，各项限制来自厂商自己的页面。',
+    one: '按显卡、显存和安装方式挑选的 9 款视频生成应用；价格、平台和许可证读取自各应用的目录记录，各项限制来自厂商自己的页面。',
     plain: '本地视频生成，是指电脑上的应用用一次下载好的视频模型，把文字或静态图片变成短片段。视频模型会尽可能加载到显卡自己的内存（显存）里，所以显存大小在很大程度上决定应用能提供哪些模型，各厂商都给出了自己的数字。“本地”指处理在你自己的硬件上运行；有些应用还提供在线选项，请查看“运行方式”一列。',
     items: [
       '支持多个显卡品牌的 Windows 原生应用：{app:amuse}。节点图：{app:comfyui}。ComfyUI 上更简单的界面：{app:mix-studio}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '帮你配置好 ComfyUI 的安装程序：{app:locally-uncensored}。影片制作工作室：{app:iv-studio}。',
       '在 Windows 11 上通过 WSL2 或 Docker Desktop 运行的工作室：{app:guaardvark}。带视频附加组件的 Steam 应用：{app:friedrichai}。',
       'PromptQuorum 没有运行或测评这些应用，因此本列表不涉及视频质量或速度。',
+      'Windows 上无需连接节点：{app:ia-locale-facile-studio}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**基于自己的 ComfyUI 或云端 GPU 的影片制作工作室：**{app:iv-studio}，其 README 说 MiniMax H3 和 LTX 2.5 在你的电脑上免费运行，其他视频模型在线运行。使用 H3 之前，请先核对 MiniMax 的 H3 许可证是否适用于你所在的国家或地区。',
       '**通过 WSL2 使用的综合工作室：**{app:guaardvark}，其安装指南说它在 Windows 11 上运行于 WSL2 内或通过 Docker Desktop。**带视频附加组件的 Steam 应用：**{app:friedrichai}，其商店页面把视频生成称为实验性功能，且对硬件要求高。',
       '**在电脑上操控在线视频模型：**据其 README，{app:arcreel} 管理在线模型提供商，{app:cozyclay} 用 3D 搭建镜头作为视频模型的参考；两者都不是本地生成工具，也不在推荐之列。**想做静态图片、剪辑或音乐：**请看[图片生成列表](/power-local-llm/best-local-image-generation-apps)、[Windows 视频剪辑列表](/power-local-llm/best-local-ai-video-editing-apps-for-windows)和 [Windows 音乐与音频列表](/power-local-llm/best-local-ai-music-audio-apps-for-windows)。',
+      '**配备 NVIDIA 或 Intel Arc 显卡、不想连节点的 Windows 电脑：** {app:ia-locale-facile-studio}。',
     ],
   },
   picks: [
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**FriedrichAI 是一款在 Steam 上销售的 Windows 助手应用，带有名为 FriedrichAI Video Generation 的免费附加组件。** 据其 [Steam 页面](https://store.steampowered.com/app/4111530)，它运行于 Windows 10 和 11，把显存 10 GB 以上的 NVIDIA RTX 3080 列为应用的建议最低配置，并把视频生成、图生视频和变形工作流称为实验性功能，且对硬件要求高。对于视频，页面建议 12 GB 以上显存，较长或较重的片段建议 16 GB 以上。',
       skip: '如果你想要开源软件或免费的主程序，就不要选：它是采用专有许可证的付费 Steam 应用。Steam 页面说应用本身在关闭 Wi-Fi 时可以运行，但没有说视频附加组件是否也可以，并把 AMD 显卡支持标为测试版。',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: '无需节点的 Windows 图像与视频工作室',
+      bestFor: '无需连接节点，Windows',
+      why: '**据其 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)，IA Locale Facile Studio 是一款 Windows 应用，把 ComfyUI 引擎和模型安装到自己的文件夹中，无需连接节点。** 支持图像、Wan 2.2 短视频、音频和聊天，提供免费版和一次性购买的 Premium 许可。',
+      skip: '如果你使用 AMD 显卡、Mac 或 Linux，或要求开源，请跳过。开发者称最低需要 6 GB 显存、16 GB 内存和 40 GB 磁盘空间。应用非常新，由一人开发，免费版会连接许可服务器。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以比较一款应用，纵向阅读一列可以比较某一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {

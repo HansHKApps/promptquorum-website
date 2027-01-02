@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 회의록 앱 추천 9선: 라이선스를 명시한 선택',
-  seoTitle: '오픈소스 로컬 AI 회의록 앱 추천 9선: 라이선스 확인',
-  metaDescription: '회의를 녹음해 내 컴퓨터에서 회의록을 만드는 오픈소스 앱 9종. 각 저장소에서 확인한 라이선스와 함께 Yogurt, Note67, AutoDoc, Minutes 등을 소개합니다.',
-  twitterDescription: '어떤 오픈소스 회의록 앱을 고를까요? 시스템과 라이선스 계열(MIT, Apache-2.0 또는 AGPL-3.0)별로 고른 앱 9개이며, 각 라이선스는 제작사 저장소에서 확인했습니다.',
-  intro: '표준 오픈소스 라이선스로 코드를 공개하고 내 컴퓨터에서 회의를 녹음하는 앱이 9개 있습니다. {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli}, {app:phorminx}입니다. 이 목록은 라이선스와 앱의 형태를 기준으로 하므로 각 추천에 제작사 저장소가 밝힌 라이선스, 앱이 나열한 시스템, 메모가 저장되는 위치를 적었고, 기기 하나만 볼 때는 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 목록을 이용하십시오. 가격, 플랫폼, 라이선스 표기, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 오픈소스 회의록 앱 {N}개가 모두 나옵니다.',
+  title: '오픈소스 로컬 AI 회의록 앱 추천 12선: 라이선스를 명시한 선택',
+  seoTitle: '오픈소스 로컬 AI 회의록 앱 추천 12선: 라이선스 확인',
+  metaDescription: '회의를 녹음해 내 컴퓨터에서 회의록을 만드는 오픈소스 앱 12종. 각 저장소에서 확인한 라이선스와 함께 Yogurt, Note67, AutoDoc, Minutes 등을 소개합니다.',
+  twitterDescription: '어떤 오픈소스 회의록 앱을 고를까요? 시스템과 라이선스 계열(MIT, Apache-2.0 또는 AGPL-3.0)별로 고른 앱 12개이며, 각 라이선스는 제작사 저장소에서 확인했습니다.',
+  intro: '표준 오픈소스 라이선스로 코드를 공개하고 내 컴퓨터에서 회의를 녹음하는 앱이 12개 있습니다. {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli}, {app:phorminx}입니다. 이 목록은 라이선스와 앱의 형태를 기준으로 하므로 각 추천에 제작사 저장소가 밝힌 라이선스, 앱이 나열한 시스템, 메모가 저장되는 위치를 적었고, 기기 하나만 볼 때는 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 목록을 이용하십시오. 가격, 플랫폼, 라이선스 표기, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 오픈소스 회의록 앱 {N}개가 모두 나옵니다.',
   audience: '회의를 녹음해 대화록과 요약을 얻고 싶고, 코드가 오픈소스 라이선스로 공개된 앱을 원하며, 앱마다 라이선스와 시스템과 저장 형식이 어떤지 알고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '오픈소스 로컬 AI 회의록 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '오픈소스 회의록 앱 9개를 시스템, 라이선스 계열, 메모 저장 방식으로 골랐으며, 각 라이선스는 제작사 저장소에서 확인했고 가격, 플랫폼, 업데이트 날짜는 앱 기록에서 가져왔습니다.',
+    one: '오픈소스 회의록 앱 12개를 시스템, 라이선스 계열, 메모 저장 방식으로 골랐으며, 각 라이선스는 제작사 저장소에서 확인했고 가격, 플랫폼, 업데이트 날짜는 앱 기록에서 가져왔습니다.',
     plain: '“오픈소스”는 제작사가 코드를 일반적인 라이선스로 공개한다는 뜻입니다. MIT는 허용형이고, AGPL-3.0은 카피레프트로서 수정한 버전(사용자가 네트워크로 이용하는 버전 포함)의 전체 소스 코드를 요구합니다. 라이선스는 코드가 감사를 받았는지, 작업이 어디서 실행되는지 알려 주지 않으며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다. Apache-2.0도 허용형이며 특허 허여가 추가됩니다.',
     items: [
       'Mac, Windows, Linux에서 MIT: {app:yogurt}. Apple 실리콘 Mac에서 MIT: {app:openoats}와 {app:muesli}.',
@@ -33,6 +33,9 @@ export const copy: ListCopy = {
       'Windows 전용이며 알파 단계: {app:phorminx}(MIT).',
       '다른 기기와 용도: [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 회의록 목록과 음성 타이핑용 [음성 입력 목록](/power-local-llm/best-offline-dictation-apps).',
       'Mac·Windows·Android에서 화자별 자막: {app:huiyi}(무료, Apache-2.0).',
+      '용어 목록을 쓰는 무료 오픈소스 전사: {app:local-transcriber}.',
+      '로컬 모드를 켜서 쓰는 메뉴 막대 녹음: {app:oats}(MIT).',
+      'Windows와 Linux의 무료 회의 전사: {app:voiceflow}.',
     ],
   },
   which: {
@@ -46,6 +49,9 @@ export const copy: ListCopy = {
       '**Windows 전용, 알파 단계:** {app:phorminx}(MIT).',
       '**유료 옵션이 있는 오픈소스:** {app:meetily}와 {app:anarlog}는 기록에 프리미엄 가격이 나오는 오픈소스 앱이며, [종합 목록](/power-local-llm/best-local-ai-meeting-notes-apps)에서 비교합니다.',
       '**Apache-2.0의 Mac·Windows·Android:** {app:huiyi}.',
+      '**이름과 전문 용어가 많은 녹음을 무료로:** {app:local-transcriber}.',
+      '**Apple silicon의 오픈소스 메뉴 막대 녹음:** {app:oats}에서 로컬 모드를 선택합니다.',
+      '**Windows나 Linux에서 무료 회의 전사:** {app:voiceflow}. 요약은 연결한 모델이 작성합니다.',
       '**다른 기기나 용도:** [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 목록, 녹음 파일용 [음성 받아쓰기 목록](/power-local-llm/best-offline-speech-to-text-apps), 음성 타이핑용 [음성 입력 목록](/power-local-llm/best-offline-dictation-apps).',
     ],
   },
@@ -113,9 +119,30 @@ export const copy: ListCopy = {
       why: '**HuiYi는 Apache-2.0 라이선스의 무료 회의 도우미로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 봇 없이 마이크와 컴퓨터 소리를 녹음하고 음성 인식과 화자 분리를 기본적으로 기기에서 실행합니다.** 실시간 자막을 보여 주고, 연결한 AI 서비스(로컬 Ollama 서버도 가능)로 회의록을 작성합니다. [저장소](https://github.com/LingyiChen-AI/huiyi)는 Apache-2.0 라이선스와 macOS, Windows, Android를 명시합니다.',
       skip: 'iPhone이나 Linux 앱이 필요하거나([README](https://github.com/LingyiChen-AI/huiyi)에 없음) Mac에서 보안 경고를 원하지 않는다면 맞지 않습니다. 개발사에 따르면 Mac 빌드는 공증되지 않았습니다. 원격 인식, 번역, AI 회의록은 음성이나 글을 선택한 서비스로 보내므로 설정도 확인하십시오.',
     },
+    {
+      slug: 'local-transcriber',
+      role: '이름 용어집을 지원하는 무료 오픈소스 전사',
+      bestFor: '무료, 이름 용어집',
+      why: '**Local Transcriber는 [개발사](https://koiyal.com/tools/local-transcriber)에 따르면 녹음을 컴퓨터에서 전사하고 요약하는 AGPL-3.0 무료 앱입니다.** 앱에서 녹음하고 faster-whisper를 사용하며, 이름과 용어 목록을 등록할 수 있고 화자 표시를 추가합니다. 개발사는 화자 표시를 실험적 기능으로 표기합니다.',
+      skip: '서명된 Mac 앱이나 Intel Mac 버전이 필요하다면 적합하지 않습니다. Mac 다운로드는 서명되지 않았고 Apple silicon용입니다. 개발사는 Linux 빌드를 테스트 빌드라고 하며, 아주 긴 녹음을 로컬 모델로 요약하면 중간 부분이 잘리므로 전사문도 확인하십시오.',
+    },
+    {
+      slug: 'oats',
+      role: '로컬 모드를 갖춘 오픈소스 메뉴 막대 녹음 앱',
+      bestFor: '메뉴 막대, 로컬 모드',
+      why: '**OATS는 [README](https://github.com/ariso-ai/oats)에 따르면 봇 없이 회의를 녹음하고 화자 이름이 있는 전사문, 요약, 할 일을 제공하는 MIT 라이선스 무료 메뉴 막대 앱입니다.** 로컬 모드에서는 녹음, 전사, 화자 표시, 노트가 오프라인으로 동작합니다.',
+      skip: '모드를 직접 선택하고 싶지 않다면 적합하지 않습니다. 기본 백엔드는 Ariso의 클라우드이며 음성이 전송됩니다. README에 따르면 로컬 모드는 다국어를 지원하지 않고, Mac 앱은 Apple silicon과 macOS 14 이상이 필요하며, Windows 버전은 프리뷰입니다.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Windows와 Linux의 무료 회의 전사',
+      bestFor: '무료, MIT, Windows·Linux',
+      why: '**VoiceFlow는 [README](https://github.com/infiniV/VoiceFlow)에 따르면 마이크와 통화 소리를 따로 녹음해 컴퓨터에서 전사하는 MIT 라이선스 무료 앱입니다.** 계정이 필요 없습니다. 받아쓰기 앱이기도 하며, 로컬 Ollama 서버처럼 사용자가 연결한 AI 서비스로 회의 요약을 작성할 수 있습니다.',
+      skip: '모델 연결 없이 요약하거나 완성된 Mac 앱이 필요하다면 적합하지 않습니다. 개발사는 macOS를 실험적이라 하고 Windows와 Hyprland 환경의 Linux를 작동 대상으로 표시합니다. 설치 파일은 서명되지 않았으며, 클라우드 요약 서비스를 쓰면 전사문이 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 12개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

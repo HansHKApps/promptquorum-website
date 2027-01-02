@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Agenten für Computer und Browser: 9 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen',
-  seoTitle: 'Beste lokale KI-Agenten für Computer und Browser (9)',
-  metaDescription: '9 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.',
-  twitterDescription: 'Welcher lokale KI-Agent steuert Ihren Computer oder Browser? Neun Empfehlungen für Browser, Desktop und Android, mit Plattformen, Lizenz und Preis aus den App-Einträgen sowie Hinweisen zur Bestätigung aus der Dokumentation der Hersteller.',
-  intro: 'Neun Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten einen Browser, einen Computer oder ein Smartphone steuern zu lassen: {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} und {app:openadapt}. Diese Liste gilt für Agenten, die für Sie klicken, tippen und Formulare ausfüllen; für Agenten, die allgemein mehrstufige Aufgaben erledigen, siehe die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents), für MCP-Server und Skills die [MCP-Liste](/power-local-llm/best-local-mcp-servers). Plattformen, Lizenz, Preis und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Computer- und Browser-Agenten auf.',
+  title: 'Beste lokale KI-Agenten für Computer und Browser: 10 Empfehlungen zum Klicken, Tippen und Ausfüllen von Formularen',
+  seoTitle: 'Beste lokale KI-Agenten für Computer und Browser (10)',
+  metaDescription: '10 lokale KI-Agenten, die im Browser, am Desktop oder unter Android klicken, tippen und Formulare ausfüllen: Nanobrowser, Skyvern, Peekaboo. Lizenz, Preis.',
+  twitterDescription: 'Welcher lokale KI-Agent steuert Ihren Computer oder Browser? Zehn Empfehlungen für Browser, Desktop und Android, mit Plattformen, Lizenz und Preis aus den App-Einträgen sowie Hinweisen zur Bestätigung aus der Dokumentation der Hersteller.',
+  intro: 'Zehn Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten einen Browser, einen Computer oder ein Smartphone steuern zu lassen: {app:penguinharness}, {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} und {app:openadapt}. Diese Liste gilt für Agenten, die für Sie klicken, tippen und Formulare ausfüllen; für Agenten, die allgemein mehrstufige Aufgaben erledigen, siehe die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents), für MCP-Server und Skills die [MCP-Liste](/power-local-llm/best-local-mcp-servers). Plattformen, Lizenz, Preis und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Computer- und Browser-Agenten auf.',
   audience: 'Menschen, die einen KI-Agenten in ihrem Browser, auf ihrem Computer oder auf einem Android-Smartphone klicken, tippen und Formulare ausfüllen lassen möchten und wissen wollen, worauf jeder Zugriff hat',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokale KI-Agenten für Computer und Browser',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun Agenten, ausgewählt danach, was sie steuern (Browser, Desktop oder Smartphone) und wie sie vor einer Aktion nachfragen; Plattformen, Lizenz und Preis stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn Agenten, ausgewählt danach, was sie steuern (Browser, Desktop oder Smartphone) und wie sie vor einer Aktion nachfragen; Plattformen, Lizenz und Preis stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein Computer- oder Browser-Agent betrachtet eine Seite oder den Bildschirm, entscheidet, was zu tun ist, und klickt und tippt dann für Sie, anhand von Screenshots oder der Seitenstruktur. „Lokal“ heißt hier, dass die Agenten-Software auf Ihrem eigenen Gerät läuft, während das Modell, das sie befragt, lokal oder gehostet sein kann; prüfen Sie daher die Spalte „Ausführung“ und die Zeile der jeweiligen Empfehlung. Ein Agent, der klicken kann, kann auch falsch klicken; was er ohne Rückfrage tun darf, ist deshalb so wichtig wie die Wahl des Agenten.',
     items: [
       'Browser, kostenlos: {app:nanobrowser} (Chrome und Edge). Für Entwickler: {app:browser-use} (Python-Bibliothek) und {app:skyvern} (selbst gehosteter Server).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Sicherheit: Nutzen Sie ein eigenes Profil oder Konto, vergeben Sie nur die Berechtigungen, die die Aufgabe braucht, und lassen Sie eine Bestätigung eingeschaltet; {app:mika}, {app:cua} und {app:local-operator} können laut ihrer Dokumentation standardmäßig ohne Rückfrage handeln.',
       'Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: {app:voik} (Closed Source, nach 7 Tagen kostenpflichtig).',
       'Allgemeine Aufgaben-Agenten und MCP-Server haben eigene Listen: siehe die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents) und die [MCP-Liste](/power-local-llm/best-local-mcp-servers).',
+      'Eigene Agenten mit einem Modell Ihrer Wahl bauen: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Desktop-Apps unter Windows oder Linux, gesteuert von einem Coding-Agenten, den Sie schon nutzen:** {app:cua}; {app:usecomputer} und {app:deskdive} sind Kommandozeilen-Optionen in der Tabelle.',
       '**Ein Android-Smartphone:** {app:mika}. **Immer dieselbe Dateneingabe:** {app:openadapt}.',
       '**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** {app:voik}.',
+      '**Eigene Agenten mit Browser- und Desktop-Steuerung:** {app:penguinharness}.',
       '**Auf dem Mac:** Für den [Mac](/power-local-llm/best-local-computer-use-agents-for-mac) gibt es eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik ist ein proprietärer Sprachagent für macOS 14 oder neuer auf Apple Silicon, der auf Zuruf Apps öffnet, klickt und tippt.** Laut [Website](https://voik.app/) nutzen Sie einen Voik-Tarif, einen eigenen Cloud-Schlüssel oder ein lokales Modell über Ollama oder ein kompatibles Programm, und er soll vor dem Senden, Löschen oder Veröffentlichen nachfragen.',
       skip: 'Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Offene Agenten-Werkbank für eigene oder Cloud-Modelle',
+      bestFor: 'Eigene Agenten bauen und ausführen',
+      why: '**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand keine Datenschutzerklärung, und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

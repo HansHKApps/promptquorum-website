@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '开源本地 AI 会议纪要应用推荐：9 款并标明许可证',
-  seoTitle: '开源本地 AI 会议纪要应用推荐：9 款并标明许可证',
-  metaDescription: '9 款开源会议纪要应用，可在你的电脑上录音，并附每个开发者仓库中核对过的许可证：Yogurt、Note67、AutoDoc、Minutes 等。',
-  twitterDescription: '该选哪款开源会议纪要应用？按系统和许可证类型（MIT、Apache-2.0 或 AGPL-3.0）挑出 9 款，每个许可证都在开发者自己的仓库中核对。',
-  intro: '有 9 款应用以常见的开源许可证公开代码，并在你自己的电脑上录制会议：{app:huiyi}、{app:yogurt}、{app:note67}、{app:autodoc}、{app:minutes}、{app:stenoai}、{app:openoats}、{app:muesli} 和 {app:phorminx}。本列表关注许可证和应用的形态，所以每个推荐都写明开发者仓库给出的许可证、列出的系统和笔记的保存位置；只看某一种设备，请用 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 或 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 列表。价格、平台、许可证标注和最近更新来自每款应用的目录记录，文末表格列出了目录中全部 {N} 款开源会议纪要应用。',
+  title: '开源本地 AI 会议纪要应用推荐：12 款并标明许可证',
+  seoTitle: '开源本地 AI 会议纪要应用推荐：12 款并标明许可证',
+  metaDescription: '12 款开源会议纪要应用，可在你的电脑上录音，并附每个开发者仓库中核对过的许可证：Yogurt、Note67、AutoDoc、Minutes 等。',
+  twitterDescription: '该选哪款开源会议纪要应用？按系统和许可证类型（MIT、Apache-2.0 或 AGPL-3.0）挑出 12 款，每个许可证都在开发者自己的仓库中核对。',
+  intro: '有 12 款应用以常见的开源许可证公开代码，并在你自己的电脑上录制会议：{app:local-transcriber}、{app:oats}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:note67}、{app:autodoc}、{app:minutes}、{app:stenoai}、{app:openoats}、{app:muesli} 和 {app:phorminx}。本列表关注许可证和应用的形态，所以每个推荐都写明开发者仓库给出的许可证、列出的系统和笔记的保存位置；只看某一种设备，请用 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 或 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 列表。价格、平台、许可证标注和最近更新来自每款应用的目录记录，文末表格列出了目录中全部 {N} 款开源会议纪要应用。',
   audience: '想录制会议并获得文字记录和摘要，希望用代码以开源许可证公开的应用，并想了解每款应用的许可证、系统和存储格式的人',
   readTime: '阅读约8分钟',
   primaryTerm: '开源本地 AI 会议纪要应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9 款开源会议纪要应用按系统、许可证类型和笔记保存方式挑选，每个许可证都在开发者自己的仓库中核对，价格、平台和更新日期来自应用记录。',
+    one: '12 款开源会议纪要应用按系统、许可证类型和笔记保存方式挑选，每个许可证都在开发者自己的仓库中核对，价格、平台和更新日期来自应用记录。',
     plain: '“开源”是指开发者以常见许可证公开代码。MIT 属于宽松型，AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码，包括用户通过网络使用的版本。许可证不说明代码是否经过审计，也不说明工作在哪里运行，应用下载的模型有各自的许可证。Apache-2.0 同样属于宽松型，并附带专利授权。',
     items: [
       'Mac、Windows 和 Linux 上的 MIT：{app:yogurt}。Apple 芯片 Mac 上的 MIT：{app:openoats} 和 {app:muesli}。',
@@ -33,6 +33,9 @@ export const copy: ListCopy = {
       '只支持 Windows 且处于 alpha 阶段：{app:phorminx}（MIT）。',
       '其他设备和用途：[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 和 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 会议纪要列表，以及用语音打字的[语音输入列表](/power-local-llm/best-offline-dictation-apps)。',
       '在 Mac、Windows 和安卓上获得带发言人的字幕：{app:huiyi}（免费，Apache-2.0）。',
+      '带术语列表的免费开源转写：{app:local-transcriber}。',
+      '可切换到本地模式的菜单栏录音：{app:oats}（MIT）。',
+      'Windows 和 Linux 上的免费会议转写：{app:voiceflow}。',
     ],
   },
   which: {
@@ -46,6 +49,9 @@ export const copy: ListCopy = {
       '**只支持 Windows，处于 alpha 阶段：**{app:phorminx}（MIT）。',
       '**开源但有付费选项：**{app:meetily} 和 {app:anarlog} 是开源应用，记录中的价格为免费增值；[总列表](/power-local-llm/best-local-ai-meeting-notes-apps)对它们做了比较。',
       '**Apache-2.0 许可的 Mac、Windows 和安卓应用：**{app:huiyi}。',
+      '**人名和专业术语多的录音，免费处理：** {app:local-transcriber}。',
+      '**Apple silicon 上的开源菜单栏录音：** {app:oats}，并选择本地模式。',
+      '**在 Windows 或 Linux 上免费转写会议：** {app:voiceflow}，摘要由你连接的模型生成。',
       '**其他设备或用途：**[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 和 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 列表，处理录音请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)，用语音打字请看[语音输入列表](/power-local-llm/best-offline-dictation-apps)。',
     ],
   },
@@ -113,9 +119,30 @@ export const copy: ListCopy = {
       why: '**HuiYi 是一款免费的 Apache-2.0 会议助手，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，无需机器人即可录制麦克风和电脑声音，语音识别和说话人分离默认在设备上运行。** 它显示实时字幕，并通过你接入的 AI 服务生成纪要，也可以是本地 Ollama 服务器。其[仓库](https://github.com/LingyiChen-AI/huiyi)标明 Apache-2.0 许可证，支持 macOS、Windows 和 Android。',
       skip: '如果你需要 iPhone 或 Linux 版（[README](https://github.com/LingyiChen-AI/huiyi) 未列出），或不想在 Mac 上遇到安全提示，请跳过：开发者称 Mac 版本未经公证。另请检查设置，因为远程识别、翻译和 AI 纪要会把音频或文字发送给所选服务。',
     },
+    {
+      slug: 'local-transcriber',
+      role: '带人名术语表的免费开源转写',
+      bestFor: '免费，支持术语表',
+      why: '**据[开发者](https://koiyal.com/tools/local-transcriber)介绍，Local Transcriber 是一款 AGPL-3.0 免费应用，在你的电脑上转写并总结录音。** 它可在应用内录音，使用 faster-whisper，支持人名和术语表，并添加说话人标签（开发者标注为实验性功能）。',
+      skip: '如果你需要已签名的 Mac 应用或 Intel Mac 版本，请跳过：Mac 下载包未签名，面向 Apple silicon。开发者称 Linux 版为测试版，并说明本地模型总结超长录音时会裁掉中间部分，因此也请阅读转写原文。',
+    },
+    {
+      slug: 'oats',
+      role: '带本地模式的开源菜单栏录音应用',
+      bestFor: '菜单栏，本地模式',
+      why: '**据其 [README](https://github.com/ariso-ai/oats)，OATS 是一款 MIT 许可的免费菜单栏应用，无机器人录制会议，并给出带说话人姓名的转写、摘要和待办事项。** 在本地模式下，录音、转写、说话人标注和笔记均离线运行。',
+      skip: '如果你不想自己选择模式，请跳过：默认后端是 Ariso 的云端，会接收你的音频。据 README，本地模式不支持多语言，Mac 版需要 Apple silicon 和 macOS 14 或更高版本，Windows 版为预览版。',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Windows 与 Linux 上的免费会议转写',
+      bestFor: '免费，MIT，Windows 与 Linux',
+      why: '**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款 MIT 许可的免费应用，分别录制麦克风和通话声音，并在你的电脑上转写。** 无需账户。它同时也是听写应用，还可通过你连接的 AI 服务（例如本地 Ollama 服务器）生成会议摘要。',
+      skip: '如果你希望不连接模型就能生成摘要，或需要成熟的 Mac 应用，请跳过：开发者称 macOS 支持为实验性，并标注 Windows 和使用 Hyprland 的 Linux 可正常使用。安装包未签名；使用云端摘要服务时，转写文本会发送给该服务。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '12款推荐应用对比',
     text: '横向读一行可评估一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

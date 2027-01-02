@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "Self-hosted chat under an MIT licence"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "Several computers, one model"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "Selbst gehosteter Chat unter MIT-Lizenz"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "Mehrere Computer, ein Modell"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "Chat auto-hébergé sous licence MIT"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "Plusieurs ordinateurs, un modèle"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "MIT ライセンスのセルフホスト型チャット"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "複数台で1つのモデル"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "MIT 许可的自托管聊天"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "多台电脑，一个模型"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "Chat autoalojado con licencia MIT"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "Varios ordenadores, un modelo"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "Chat auto-hospedado com licença MIT"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "Vários computadores, um modelo"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "دردشة ذاتية الاستضافة برخصة MIT"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "عدة حواسيب ونموذج واحد"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "librechat",
       "bestFor": "MIT 라이선스 자체 호스팅 채팅"
+    },
+    {
+      "slug": "ai-go",
+      "bestFor": "여러 컴퓨터, 하나의 모델"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser`,
-    seoTitle: `Best Local AI Chat Apps: 8 Picks for Desktop and Phone`,
-    intro: `Eight apps cover most ways to chat with a local AI model on your own computer, phone or server: ${reviewLink('jan', 'en')}, ${reviewLink('msty', 'en')}, ${reviewLink('cherry-studio', 'en')}, ${reviewLink('ensu', 'en')}, ${reviewLink('chatbox', 'en')}, ${reviewLink('page-assist', 'en')}, ${reviewLink('open-webui', 'en')} and ${reviewLink('librechat', 'en')}. This list tells you which one to pick by what you need first: a free desktop start, more features, a phone app, a browser sidebar or a web interface for your own server. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged as general chat apps.`,
-    metaDescription: `Eight local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.`,
-    twitterDescription: `Which app should you pick to chat with a local AI model? Eight chat apps for desktop, phone, browser and your own server, with price, platforms and licence from the app records.`,
+    title: `Best Local AI Chat Apps: 9 Picks for Desktop, Phone and Browser`,
+    seoTitle: `Best Local AI Chat Apps: 9 Picks for Desktop and Phone`,
+    intro: `Nine apps cover most ways to chat with a local AI model on your own computer, phone or server: ${reviewLink('ai-go', 'en')}, ${reviewLink('jan', 'en')}, ${reviewLink('msty', 'en')}, ${reviewLink('cherry-studio', 'en')}, ${reviewLink('ensu', 'en')}, ${reviewLink('chatbox', 'en')}, ${reviewLink('page-assist', 'en')}, ${reviewLink('open-webui', 'en')} and ${reviewLink('librechat', 'en')}. This list tells you which one to pick by what you need first: a free desktop start, more features, a phone app, a browser sidebar or a web interface for your own server. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged as general chat apps.`,
+    metaDescription: `Nine local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.`,
+    twitterDescription: `Which app should you pick to chat with a local AI model? Nine chat apps for desktop, phone, browser and your own server, with price, platforms and licence from the app records.`,
     audience: `People who want an app for chatting with a local AI model on their own computer, phone or server`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -507,7 +543,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: Browser Sidebar for Chatting With a Local Model`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: Self-Hosted Web Interface for a Home or Team Server`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: MIT-Licensed Self-Hosted Chat for Teams`, anchor: 'pick-librechat' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: One App That Pools the Computers on Your Network`, anchor: 'pick-ai-go' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Chat Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -522,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight local AI chat apps are picked by where you chat and how much setup you accept, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine local AI chat apps are picked by where you chat and how much setup you accept, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A chat app is the window where you talk to a model. “Local” means the model runs on your own computer, phone or server, or the app connects to one you host. Many also offer hosted models, so check the Runs column.` },
         ],
         items: [
@@ -531,6 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Browser: ${reviewLink('page-assist', 'en')}, a chat sidebar for Chrome, Firefox and Edge.`,
           `Your own server: ${reviewLink('open-webui', 'en')} or ${reviewLink('librechat', 'en')} in a browser, for one person or a team.`,
           `Lists for one device (Mac, iPhone, Android) go deeper; this list picks by need.`,
+          `Several computers sharing the work: ${reviewLink('ai-go', 'en')} (Mac, Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -544,6 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Chatting in your browser while you read a page:** ${reviewLink('page-assist', 'en')}.`,
           `**A web interface for your home server or your team:** ${reviewLink('open-webui', 'en')}, or ${reviewLink('librechat', 'en')} if you want an MIT licence.`,
           `**Only one device:** see the lists for [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android). The table below also lists phone apps such as ${reviewLink('private-mind', 'en')} and ${reviewLink('pocketpal-ai', 'en')}.`,
+          `**More than one computer at home or in a small team:** ${reviewLink('ai-go', 'en')}.`,
           `**A narrower list:** a separate list with its own picks exists for [open-source apps](/power-local-llm/best-local-ai-chat-apps-open-source), [offline apps](/power-local-llm/best-local-ai-chat-apps-offline) and [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).`,
         ],
       },
@@ -619,9 +658,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you do not want to run a server: you host it yourself, and the [README](https://github.com/danny-avila/LibreChat) bundles Docker Compose stacks for setup. Plan for a Docker setup and regular updates.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: One App That Pools the Computers on Your Network`,
+        content: [
+          `**AI:GO is a free app from Lablup that, according to [its site](https://go.backend.ai), runs local models and can pool the computers on your network.** It combines model downloads, chat, documents and agents, needs no account and offers a Mac installer, a Windows installer and Linux AppImage, deb and rpm files.`,
+          `${factsLine('ai-go', 'en', LABELS.en)}`,
+          `Skip it if you require published source code, because the builds are Apache-2.0 but the source is not published, or if you have an Intel Mac. The maker names 8 GB of memory as the minimum. A cloud model you add receives your prompt and attached text.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -704,8 +752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser`,
-      description: `Eight local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.`,
+      headline: `Best Local AI Chat Apps: 9 Picks for Desktop, Phone and Browser`,
+      description: `Nine local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -725,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Chat Apps: 9 Picks for Desktop, Phone and Browser`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -737,11 +785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Beste lokale KI-Chat-Apps: 8 Empfehlungen für Desktop, Smartphone und Browser`,
-    seoTitle: `Lokale KI-Chat-Apps: 8 Empfehlungen für PC und Handy`,
-    intro: `Acht Apps decken die meisten Wege ab, mit einer lokalen KI auf dem eigenen Computer, Smartphone oder Server zu chatten: ${reviewLink('jan', 'de')}, ${reviewLink('msty', 'de')}, ${reviewLink('cherry-studio', 'de')}, ${reviewLink('ensu', 'de')}, ${reviewLink('chatbox', 'de')}, ${reviewLink('page-assist', 'de')}, ${reviewLink('open-webui', 'de')} und ${reviewLink('librechat', 'de')}. Diese Liste sagt Ihnen, welche Sie je nach Bedarf wählen sollten: ein kostenloser Einstieg am Desktop, mehr Funktionen, eine Smartphone-App, eine Browser-Seitenleiste oder eine Weboberfläche für den eigenen Server. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Allgemeine Chat-Apps“ auf.`,
-    metaDescription: `Acht lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.`,
-    twitterDescription: `Welche App passt zum Chatten mit einer lokalen KI? Acht Chat-Apps für Desktop, Smartphone, Browser und den eigenen Server, mit Preis, Plattformen und Lizenz aus den App-Einträgen.`,
+    title: `Beste lokale KI-Chat-Apps: 9 Empfehlungen für Desktop, Smartphone und Browser`,
+    seoTitle: `Lokale KI-Chat-Apps: 9 Empfehlungen für PC und Handy`,
+    intro: `Neun Apps decken die meisten Wege ab, mit einer lokalen KI auf dem eigenen Computer, Smartphone oder Server zu chatten: ${reviewLink('ai-go', 'de')}, ${reviewLink('jan', 'de')}, ${reviewLink('msty', 'de')}, ${reviewLink('cherry-studio', 'de')}, ${reviewLink('ensu', 'de')}, ${reviewLink('chatbox', 'de')}, ${reviewLink('page-assist', 'de')}, ${reviewLink('open-webui', 'de')} und ${reviewLink('librechat', 'de')}. Diese Liste sagt Ihnen, welche Sie je nach Bedarf wählen sollten: ein kostenloser Einstieg am Desktop, mehr Funktionen, eine Smartphone-App, eine Browser-Seitenleiste oder eine Weboberfläche für den eigenen Server. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Allgemeine Chat-Apps“ auf.`,
+    metaDescription: `Neun lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.`,
+    twitterDescription: `Welche App passt zum Chatten mit einer lokalen KI? Neun Chat-Apps für Desktop, Smartphone, Browser und den eigenen Server, mit Preis, Plattformen und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die eine App zum Chatten mit einer lokalen KI auf dem eigenen Computer, Smartphone oder Server suchen`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -782,7 +830,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: Browser-Seitenleiste zum Chatten mit einem lokalen Modell`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: Selbst gehostete Weboberfläche für Heim- oder Team-Server`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: Selbst gehosteter Chat unter MIT-Lizenz für Teams`, anchor: 'pick-librechat' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: Eine App, die die Computer in Ihrem Netzwerk bündelt`, anchor: 'pick-ai-go' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Chat-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -797,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht lokale KI-Chat-Apps, ausgewählt danach, wo Sie chatten und wie viel Einrichtung Sie wollen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun lokale KI-Chat-Apps, ausgewählt danach, wo Sie chatten und wie viel Einrichtung Sie wollen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Eine Chat-App ist das Fenster, in dem Sie mit einem Modell sprechen. „Lokal“ heißt, dass das Modell auf Ihrem eigenen Computer, Smartphone oder Server läuft oder die App sich mit einem Modell verbindet, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle an; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -806,6 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Browser: ${reviewLink('page-assist', 'de')}, eine Chat-Seitenleiste für Chrome, Firefox und Edge.`,
           `Eigener Server: ${reviewLink('open-webui', 'de')} oder ${reviewLink('librechat', 'de')} im Browser, für eine Person oder ein Team.`,
           `Listen für ein einzelnes Gerät (Mac, iPhone, Android) gehen tiefer; diese Liste wählt nach Bedarf.`,
+          `Mehrere Computer teilen sich die Arbeit: ${reviewLink('ai-go', 'de')} (Mac, Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -819,6 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Im Browser chatten, während Sie eine Seite lesen:** ${reviewLink('page-assist', 'de')}.`,
           `**Eine Weboberfläche für Ihren Heimserver oder Ihr Team:** ${reviewLink('open-webui', 'de')}, oder ${reviewLink('librechat', 'de')}, wenn Sie eine MIT-Lizenz wollen.`,
           `**Nur ein einzelnes Gerät:** siehe die Listen für [Mac](/de/power-local-llm/best-local-llm-apps-mac), [iPhone](/de/power-local-llm/best-local-llm-apps-iphone) und [Android](/de/power-local-llm/best-local-llm-apps-android). Die Tabelle unten führt außerdem Smartphone-Apps wie ${reviewLink('private-mind', 'de')} und ${reviewLink('pocketpal-ai', 'de')} auf.`,
+          `**Mehr als ein Computer zu Hause oder im kleinen Team:** ${reviewLink('ai-go', 'de')}.`,
           `**Eine engere Liste:** Für [Open-Source-Apps](/de/power-local-llm/best-local-ai-chat-apps-open-source), [Offline-Apps](/de/power-local-llm/best-local-ai-chat-apps-offline) und [Linux](/de/power-local-llm/best-local-ai-chat-apps-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
@@ -894,9 +945,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie keinen Server betreiben möchten: Sie hosten sie selbst, und die [README](https://github.com/danny-avila/LibreChat) liefert Docker-Compose-Stacks für die Einrichtung mit. Planen Sie eine Docker-Einrichtung und regelmäßige Updates ein.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: Eine App, die die Computer in Ihrem Netzwerk bündelt`,
+        content: [
+          `**AI:GO ist eine kostenlose App von Lablup, die laut [Website des Herstellers](https://go.backend.ai) lokale Modelle ausführt und die Computer in Ihrem Netzwerk zusammenschalten kann.** Sie verbindet Modell-Downloads, Chat, Dokumente und Agenten, braucht kein Konto und bietet Installationsprogramme für Mac und Windows sowie AppImage, deb und rpm für Linux.`,
+          `${factsLine('ai-go', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie veröffentlichten Quellcode verlangen, denn die Builds stehen unter Apache-2.0, der Quellcode ist aber nicht veröffentlicht, oder wenn Sie einen Intel-Mac haben. Der Hersteller nennt 8 GB Arbeitsspeicher als Minimum. Ein hinzugefügtes Cloud-Modell erhält Ihre Eingabe und angehängten Text.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -979,8 +1039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Chat-Apps: 8 Empfehlungen für Desktop, Smartphone und Browser`,
-      description: `Acht lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.`,
+      headline: `Beste lokale KI-Chat-Apps: 9 Empfehlungen für Desktop, Smartphone und Browser`,
+      description: `Neun lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1000,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Chat-Apps: 8 Empfehlungen für Desktop, Smartphone und Browser`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Chat-Apps: 9 Empfehlungen für Desktop, Smartphone und Browser`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -1012,11 +1072,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Meilleures applications de chat IA locale : 8 choix pour ordinateur, téléphone et navigateur`,
-    seoTitle: `Meilleures applis de chat IA locale : 8 choix à comparer`,
-    intro: `Huit applications couvrent la plupart des façons de discuter avec une IA locale sur votre ordinateur, votre téléphone ou votre serveur : ${reviewLink('jan', 'fr')}, ${reviewLink('msty', 'fr')}, ${reviewLink('cherry-studio', 'fr')}, ${reviewLink('ensu', 'fr')}, ${reviewLink('chatbox', 'fr')}, ${reviewLink('page-assist', 'fr')}, ${reviewLink('open-webui', 'fr')} et ${reviewLink('librechat', 'fr')}. Cette liste vous dit laquelle choisir selon votre besoin : un départ gratuit sur ordinateur, plus de fonctions, une appli pour téléphone, une barre latérale de navigateur ou une interface web pour votre propre serveur. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application ; le tableau final présente les ${N} applications classées comme applis de chat généralistes.`,
-    metaDescription: `Huit applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.`,
-    twitterDescription: `Quelle application choisir pour discuter avec une IA locale ? Huit applis de chat pour ordinateur, téléphone, navigateur et serveur personnel, avec prix, plateformes et licence issus des fiches.`,
+    title: `Meilleures applications de chat IA locale : 9 choix pour ordinateur, téléphone et navigateur`,
+    seoTitle: `Meilleures applis de chat IA locale : 9 choix à comparer`,
+    intro: `Neuf applications couvrent la plupart des façons de discuter avec une IA locale sur votre ordinateur, votre téléphone ou votre serveur : ${reviewLink('ai-go', 'fr')}, ${reviewLink('jan', 'fr')}, ${reviewLink('msty', 'fr')}, ${reviewLink('cherry-studio', 'fr')}, ${reviewLink('ensu', 'fr')}, ${reviewLink('chatbox', 'fr')}, ${reviewLink('page-assist', 'fr')}, ${reviewLink('open-webui', 'fr')} et ${reviewLink('librechat', 'fr')}. Cette liste vous dit laquelle choisir selon votre besoin : un départ gratuit sur ordinateur, plus de fonctions, une appli pour téléphone, une barre latérale de navigateur ou une interface web pour votre propre serveur. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application ; le tableau final présente les ${N} applications classées comme applis de chat généralistes.`,
+    metaDescription: `Neuf applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.`,
+    twitterDescription: `Quelle application choisir pour discuter avec une IA locale ? Neuf applis de chat pour ordinateur, téléphone, navigateur et serveur personnel, avec prix, plateformes et licence issus des fiches.`,
     audience: `Les personnes qui cherchent une application pour discuter avec une IA locale sur leur ordinateur, leur téléphone ou leur serveur`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1057,7 +1117,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: Barre latérale de navigateur pour discuter avec un modèle local`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: Interface web auto-hébergée pour serveur personnel ou d’équipe`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: Chat auto-hébergé sous licence MIT pour les équipes`, anchor: 'pick-librechat' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: Une application qui réunit les ordinateurs de votre réseau`, anchor: 'pick-ai-go' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applis de chat du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1072,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applis de chat IA locale, choisies selon l’endroit où vous discutez et le temps de configuration accepté ; prix, plateformes et licence sont lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applis de chat IA locale, choisies selon l’endroit où vous discutez et le temps de configuration accepté ; prix, plateformes et licence sont lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Une appli de chat est la fenêtre où vous parlez à un modèle. « Local » signifie que le modèle tourne sur votre ordinateur, votre téléphone ou votre serveur, ou que l’appli se connecte à un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés : vérifiez la colonne « Exécution ».` },
         ],
         items: [
@@ -1081,6 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Navigateur : ${reviewLink('page-assist', 'fr')}, une barre latérale de chat pour Chrome, Firefox et Edge.`,
           `Votre propre serveur : ${reviewLink('open-webui', 'fr')} ou ${reviewLink('librechat', 'fr')} dans un navigateur, pour une personne ou une équipe.`,
           `Les listes par appareil (Mac, iPhone, Android) vont plus loin ; cette liste choisit selon le besoin.`,
+          `Plusieurs ordinateurs se partagent le travail : ${reviewLink('ai-go', 'fr')} (Mac, Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -1094,6 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Discuter dans votre navigateur pendant que vous lisez une page :** ${reviewLink('page-assist', 'fr')}.`,
           `**Une interface web pour votre serveur personnel ou votre équipe :** ${reviewLink('open-webui', 'fr')}, ou ${reviewLink('librechat', 'fr')} si vous voulez une licence MIT.`,
           `**Un seul appareil :** consultez les listes pour [Mac](/fr/power-local-llm/best-local-llm-apps-mac), [iPhone](/fr/power-local-llm/best-local-llm-apps-iphone) et [Android](/fr/power-local-llm/best-local-llm-apps-android). Le tableau ci-dessous présente aussi des applis pour téléphone comme ${reviewLink('private-mind', 'fr')} et ${reviewLink('pocketpal-ai', 'fr')}.`,
+          `**Plus d’un ordinateur à la maison ou dans une petite équipe :** ${reviewLink('ai-go', 'fr')}.`,
           `**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour les [applis open source](/fr/power-local-llm/best-local-ai-chat-apps-open-source), les [applis hors ligne](/fr/power-local-llm/best-local-ai-chat-apps-offline) et [Linux](/fr/power-local-llm/best-local-ai-chat-apps-for-linux).`,
         ],
       },
@@ -1169,9 +1232,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous ne voulez pas gérer de serveur : vous l’hébergez vous-même, et le [README](https://github.com/danny-avila/LibreChat) fournit des piles Docker Compose pour l’installation. Prévoyez une installation Docker et des mises à jour régulières.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: Une application qui réunit les ordinateurs de votre réseau`,
+        content: [
+          `**AI:GO est une application gratuite de Lablup qui, selon [le site de l’éditeur](https://go.backend.ai), exécute des modèles locaux et peut mettre en commun les ordinateurs de votre réseau.** Elle réunit téléchargement de modèles, chat, documents et agents, sans compte, avec des installateurs Mac et Windows et des fichiers AppImage, deb et rpm pour Linux.`,
+          `${factsLine('ai-go', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous exigez un code source publié, car les versions sont sous Apache-2.0 mais le code n’est pas publié, ou si vous avez un Mac Intel. L’éditeur indique 8 Go de mémoire au minimum. Un modèle cloud ajouté reçoit votre requête et le texte joint.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour évaluer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1254,8 +1326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de chat IA locale : 8 choix pour ordinateur, téléphone et navigateur`,
-      description: `Huit applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.`,
+      headline: `Meilleures applications de chat IA locale : 9 choix pour ordinateur, téléphone et navigateur`,
+      description: `Neuf applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1275,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de chat IA locale : 8 choix pour ordinateur, téléphone et navigateur`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de chat IA locale : 9 choix pour ordinateur, téléphone et navigateur`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -1287,11 +1359,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `ローカルAIチャットアプリおすすめ8選：パソコン・スマホ・ブラウザ別の選び方`,
-    seoTitle: `ローカルAIチャットアプリおすすめ8選｜PC・スマホ・ブラウザ`,
-    intro: `自分のパソコン、スマホ、サーバーでローカルAIとチャットする方法は、次の8つのアプリでほぼカバーできます：${reviewLink('jan', 'ja')}、${reviewLink('msty', 'ja')}、${reviewLink('cherry-studio', 'ja')}、${reviewLink('ensu', 'ja')}、${reviewLink('chatbox', 'ja')}、${reviewLink('page-assist', 'ja')}、${reviewLink('open-webui', 'ja')}、${reviewLink('librechat', 'ja')}。このリストでは、無料で始められるデスクトップアプリ、多機能なアプリ、スマホアプリ、ブラウザのサイドバー、自前サーバー向けのWeb画面など、何を優先するかに応じて選び方を示します。価格、対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「汎用チャットアプリ」のタグが付いた${N}個すべてを掲載しています。`,
-    metaDescription: `ローカルAIとチャットできるアプリ8選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。`,
-    twitterDescription: `ローカルAIとチャットするならどのアプリ？ パソコン、スマホ、ブラウザ、自前サーバー向けの8本を、価格・対応環境・ライセンスとともに紹介します。`,
+    title: `ローカルAIチャットアプリおすすめ9選：パソコン・スマホ・ブラウザ別の選び方`,
+    seoTitle: `ローカルAIチャットアプリおすすめ9選｜PC・スマホ・ブラウザ`,
+    intro: `自分のパソコン、スマホ、サーバーでローカルAIとチャットする方法は、次の9つのアプリでほぼカバーできます：${reviewLink('ai-go', 'ja')}、${reviewLink('jan', 'ja')}、${reviewLink('msty', 'ja')}、${reviewLink('cherry-studio', 'ja')}、${reviewLink('ensu', 'ja')}、${reviewLink('chatbox', 'ja')}、${reviewLink('page-assist', 'ja')}、${reviewLink('open-webui', 'ja')}、${reviewLink('librechat', 'ja')}。このリストでは、無料で始められるデスクトップアプリ、多機能なアプリ、スマホアプリ、ブラウザのサイドバー、自前サーバー向けのWeb画面など、何を優先するかに応じて選び方を示します。価格、対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「汎用チャットアプリ」のタグが付いた${N}個すべてを掲載しています。`,
+    metaDescription: `ローカルAIとチャットできるアプリ9選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。`,
+    twitterDescription: `ローカルAIとチャットするならどのアプリ？ パソコン、スマホ、ブラウザ、自前サーバー向けの9本を、価格・対応環境・ライセンスとともに紹介します。`,
     audience: `自分のパソコン、スマホ、サーバーでローカルAIとチャットするためのアプリを探している人`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1332,7 +1404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: ローカルモデルとチャットするブラウザのサイドバー`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: 自宅サーバーやチーム向けのセルフホスト型Web画面`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: チーム向けの MIT ライセンスのセルフホスト型チャット`, anchor: 'pick-librechat' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: ネットワーク内のコンピューターをまとめて使うアプリ`, anchor: 'pick-ai-go' },
+      { label: `9つの候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるチャットアプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1347,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ローカルAIチャットアプリ8本を、チャットする場所と許容できる設定の手間で選び、価格・対応環境・ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `ローカルAIチャットアプリ9本を、チャットする場所と許容できる設定の手間で選び、価格・対応環境・ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `チャットアプリは、モデルと会話するための画面です。「ローカル」とは、モデルが自分のパソコン・スマホ・サーバーで動くか、自分で用意したモデルにアプリがつなぐことを指します。ホスト型モデルも使えるアプリが多いので、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1356,6 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ブラウザ：${reviewLink('page-assist', 'ja')}。Chrome・Firefox・Edge 用のチャットサイドバーです。`,
           `自前サーバー：ブラウザで使う${reviewLink('open-webui', 'ja')}か${reviewLink('librechat', 'ja')}。1人でもチームでも使えます。`,
           `Mac・iPhone・Android など1つのデバイスに絞ったリストはさらに詳しく、このリストは用途別に選びます。`,
+          `複数のコンピューターで処理を分担：${reviewLink('ai-go', 'ja')}（Mac、Windows、Linux）。`,
         ],
       },
       whichApp: {
@@ -1369,6 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ページを読みながらブラウザでチャット：**${reviewLink('page-assist', 'ja')}。`,
           `**自宅サーバーやチーム向けのWeb画面：**${reviewLink('open-webui', 'ja')}。MITライセンスがよければ${reviewLink('librechat', 'ja')}。`,
           `**1つのデバイスだけ：**[Mac](/ja/power-local-llm/best-local-llm-apps-mac)、[iPhone](/ja/power-local-llm/best-local-llm-apps-iphone)、[Android](/ja/power-local-llm/best-local-llm-apps-android)のリストをご覧ください。下の表には${reviewLink('private-mind', 'ja')}や${reviewLink('pocketpal-ai', 'ja')}などのスマホアプリも載っています。`,
+          `**自宅や少人数チームに2台以上ある場合：** ${reviewLink('ai-go', 'ja')}。`,
           `**さらに絞り込んだリスト：**[オープンソースのアプリ](/ja/power-local-llm/best-local-ai-chat-apps-open-source)、[オフラインで使えるアプリ](/ja/power-local-llm/best-local-ai-chat-apps-offline)、[Linux](/ja/power-local-llm/best-local-ai-chat-apps-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
@@ -1444,9 +1519,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `サーバーを運用したくないなら見送ってください。自分でホストする方式で、[README](https://github.com/danny-avila/LibreChat) には構築用の Docker Compose スタックが付属しています。Docker での構築と定期的な更新を見込んでください。`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: ネットワーク内のコンピューターをまとめて使うアプリ`,
+        content: [
+          `**AI:GOは、[公式サイト](https://go.backend.ai)によると、ローカルモデルを実行し、ネットワーク内のコンピューターをまとめて使えるLablupの無料アプリです。** モデルのダウンロード、チャット、文書、エージェントを1つにまとめ、アカウントは不要です。MacとWindowsのインストーラー、Linux向けのAppImage・deb・rpmがあります。`,
+          `${factsLine('ai-go', 'ja', LABELS.ja)}`,
+          `公開されたソースコードが必須の場合（ビルドはApache-2.0ですがソースは非公開です）や、Intel Macの場合は見送ってください。開発元は最低8 GBのメモリを挙げています。クラウドモデルを追加すると、入力内容と添付テキストがそのサービスに送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `9つの候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックすると、PromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づきます。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1529,8 +1613,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIチャットアプリおすすめ8選：パソコン・スマホ・ブラウザ別の選び方`,
-      description: `ローカルAIとチャットできるアプリ8選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。`,
+      headline: `ローカルAIチャットアプリおすすめ9選：パソコン・スマホ・ブラウザ別の選び方`,
+      description: `ローカルAIとチャットできるアプリ9選。Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI、LibreChatを対応環境・ライセンス・価格で比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1550,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIチャットアプリおすすめ8選：パソコン・スマホ・ブラウザ別の選び方`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIチャットアプリおすすめ9選：パソコン・スマホ・ブラウザ別の選び方`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -1562,11 +1646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `最佳本地 AI 聊天应用：桌面、手机和浏览器的8款推荐`,
-    seoTitle: `本地 AI 聊天应用推荐：8款桌面、手机与浏览器之选`,
-    intro: `下面8款应用基本涵盖了在自己的电脑、手机或服务器上与本地 AI 模型聊天的主要方式：${reviewLink('jan', 'zh')}、${reviewLink('msty', 'zh')}、${reviewLink('cherry-studio', 'zh')}、${reviewLink('ensu', 'zh')}、${reviewLink('chatbox', 'zh')}、${reviewLink('page-assist', 'zh')}、${reviewLink('open-webui', 'zh')} 和 ${reviewLink('librechat', 'zh')}。这份清单按你最看重的需求来选：免费的桌面入门、更多功能、手机应用、浏览器侧边栏，或自建服务器的网页界面。价格、平台、许可证和最近更新均取自各应用的目录记录，文末表格列出了标记为通用聊天应用的全部 ${N} 款应用。`,
-    metaDescription: `8款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。`,
-    twitterDescription: `想和本地 AI 模型聊天，该选哪款应用？8款适用于桌面、手机、浏览器和自建服务器的聊天应用，价格、平台和许可证均来自应用记录。`,
+    title: `最佳本地 AI 聊天应用：桌面、手机和浏览器的9款推荐`,
+    seoTitle: `本地 AI 聊天应用推荐：9款桌面、手机与浏览器之选`,
+    intro: `下面9款应用基本涵盖了在自己的电脑、手机或服务器上与本地 AI 模型聊天的主要方式：${reviewLink('ai-go', 'zh')}、${reviewLink('jan', 'zh')}、${reviewLink('msty', 'zh')}、${reviewLink('cherry-studio', 'zh')}、${reviewLink('ensu', 'zh')}、${reviewLink('chatbox', 'zh')}、${reviewLink('page-assist', 'zh')}、${reviewLink('open-webui', 'zh')} 和 ${reviewLink('librechat', 'zh')}。这份清单按你最看重的需求来选：免费的桌面入门、更多功能、手机应用、浏览器侧边栏，或自建服务器的网页界面。价格、平台、许可证和最近更新均取自各应用的目录记录，文末表格列出了标记为通用聊天应用的全部 ${N} 款应用。`,
+    metaDescription: `9款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。`,
+    twitterDescription: `想和本地 AI 模型聊天，该选哪款应用？9款适用于桌面、手机、浏览器和自建服务器的聊天应用，价格、平台和许可证均来自应用记录。`,
     audience: `想在自己的电脑、手机或服务器上与本地 AI 模型聊天的用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1607,7 +1691,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: 用来和本地模型聊天的浏览器侧边栏`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: 适合家用或团队服务器的自托管网页界面`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: 适合团队的 MIT 许可自托管聊天`, anchor: 'pick-librechat' },
-      { label: `8款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: 把网络中的电脑汇集起来的应用`, anchor: 'pick-ai-go' },
+      { label: `9款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款聊天应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1622,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `8款本地 AI 聊天应用按聊天场景和可接受的设置工作来挑选，价格、平台和许可证均取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `9款本地 AI 聊天应用按聊天场景和可接受的设置工作来挑选，价格、平台和许可证均取自各应用的目录记录。` },
           { type: 'plain-terms', text: `聊天应用就是你和模型对话的窗口。“本地”是指模型运行在你自己的电脑、手机或服务器上，或应用连接到你自己托管的模型。许多应用也提供托管模型，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1631,6 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `浏览器：${reviewLink('page-assist', 'zh')}，适用于 Chrome、Firefox 和 Edge 的聊天侧边栏。`,
           `自建服务器：在浏览器中使用${reviewLink('open-webui', 'zh')}或${reviewLink('librechat', 'zh')}，适合个人或团队。`,
           `针对单一设备（Mac、iPhone、Android）的清单更深入；这份清单按需求来选。`,
+          `多台电脑分担工作：${reviewLink('ai-go', 'zh')}（Mac、Windows、Linux）。`,
         ],
       },
       whichApp: {
@@ -1644,6 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**边读网页边在浏览器里聊：**${reviewLink('page-assist', 'zh')}。`,
           `**面向家用服务器或团队的网页界面：**${reviewLink('open-webui', 'zh')}，想要 MIT 许可证则选${reviewLink('librechat', 'zh')}。`,
           `**只关心一种设备：**请看 [Mac](/zh/power-local-llm/best-local-llm-apps-mac)、[iPhone](/zh/power-local-llm/best-local-llm-apps-iphone) 和 [Android](/zh/power-local-llm/best-local-llm-apps-android) 的清单。下方表格还列出了${reviewLink('private-mind', 'zh')}和${reviewLink('pocketpal-ai', 'zh')}等手机应用。`,
+          `**家中或小团队有不止一台电脑：** ${reviewLink('ai-go', 'zh')}。`,
           `**更细分的清单：**[开源应用](/zh/power-local-llm/best-local-ai-chat-apps-open-source)、[可离线使用的应用](/zh/power-local-llm/best-local-ai-chat-apps-offline)和 [Linux](/zh/power-local-llm/best-local-ai-chat-apps-for-linux) 各有一份单独的清单，附有各自的推荐。`,
         ],
       },
@@ -1719,9 +1806,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你不想运行服务器，可以略过：需要你自己托管，[README](https://github.com/danny-avila/LibreChat) 附带用于部署的 Docker Compose 配置。请预留 Docker 部署和定期更新的工作。`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: 把网络中的电脑汇集起来的应用`,
+        content: [
+          `**据[官网](https://go.backend.ai)介绍，AI:GO 是 Lablup 推出的免费应用，可运行本地模型，并能汇集网络中的多台电脑。** 它整合了模型下载、聊天、文档和智能体，无需账户，提供 Mac 和 Windows 安装程序，以及 Linux 的 AppImage、deb 和 rpm 包。`,
+          `${factsLine('ai-go', 'zh', LABELS.zh)}`,
+          `如果你要求源代码公开（发布版本采用 Apache-2.0，但源代码未公开），或使用 Intel Mac，请跳过。开发者称最低需要 8 GB 内存。添加云端模型后，你的提示和附带文本会发送给该服务。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐应用对比`,
+        title: `9款推荐应用对比`,
         content: `横向阅读可了解一款应用，纵向阅读可比较某一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1804,8 +1900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地 AI 聊天应用：桌面、手机和浏览器的8款推荐`,
-      description: `8款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。`,
+      headline: `最佳本地 AI 聊天应用：桌面、手机和浏览器的9款推荐`,
+      description: `9款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1825,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地 AI 聊天应用：桌面、手机和浏览器的8款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地 AI 聊天应用：桌面、手机和浏览器的9款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -1837,11 +1933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Mejores apps de chat con IA local: 8 opciones para PC, móvil y navegador`,
-    seoTitle: `Mejores apps de chat con IA local: 8 opciones y precios`,
-    intro: `Ocho apps cubren la mayoría de las formas de chatear con una IA local en tu equipo, tu móvil o tu servidor: ${reviewLink('jan', 'es')}, ${reviewLink('msty', 'es')}, ${reviewLink('cherry-studio', 'es')}, ${reviewLink('ensu', 'es')}, ${reviewLink('chatbox', 'es')}, ${reviewLink('page-assist', 'es')}, ${reviewLink('open-webui', 'es')} y ${reviewLink('librechat', 'es')}. Esta lista te dice cuál elegir según lo que necesites primero: un inicio gratuito en el escritorio, más funciones, una app para el móvil, una barra lateral del navegador o una interfaz web para tu propio servidor. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final lista las ${N} apps etiquetadas como apps de chat generales.`,
-    metaDescription: `Ocho apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.`,
-    twitterDescription: `¿Qué app elegir para chatear con una IA local? Ocho apps de chat para PC, móvil, navegador y tu propio servidor, con precio, plataformas y licencia tomados de los registros.`,
+    title: `Mejores apps de chat con IA local: 9 opciones para PC, móvil y navegador`,
+    seoTitle: `Mejores apps de chat con IA local: 9 opciones y precios`,
+    intro: `Nueve apps cubren la mayoría de las formas de chatear con una IA local en tu equipo, tu móvil o tu servidor: ${reviewLink('ai-go', 'es')}, ${reviewLink('jan', 'es')}, ${reviewLink('msty', 'es')}, ${reviewLink('cherry-studio', 'es')}, ${reviewLink('ensu', 'es')}, ${reviewLink('chatbox', 'es')}, ${reviewLink('page-assist', 'es')}, ${reviewLink('open-webui', 'es')} y ${reviewLink('librechat', 'es')}. Esta lista te dice cuál elegir según lo que necesites primero: un inicio gratuito en el escritorio, más funciones, una app para el móvil, una barra lateral del navegador o una interfaz web para tu propio servidor. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final lista las ${N} apps etiquetadas como apps de chat generales.`,
+    metaDescription: `Nueve apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.`,
+    twitterDescription: `¿Qué app elegir para chatear con una IA local? Nueve apps de chat para PC, móvil, navegador y tu propio servidor, con precio, plataformas y licencia tomados de los registros.`,
     audience: `Personas que buscan una app para chatear con una IA local en su propio equipo, móvil o servidor`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1882,7 +1978,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: Barra lateral del navegador para chatear con un modelo local`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: Interfaz web autoalojada para un servidor doméstico o de equipo`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: Chat autoalojado con licencia MIT para equipos`, anchor: 'pick-librechat' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: Una app que agrupa los ordenadores de tu red`, anchor: 'pick-ai-go' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de chat del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1897,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de chat con IA local, elegidas según dónde chateas y cuánta configuración aceptas; el precio, las plataformas y la licencia se leen del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de chat con IA local, elegidas según dónde chateas y cuánta configuración aceptas; el precio, las plataformas y la licencia se leen del registro de cada app.` },
           { type: 'plain-terms', text: `Una app de chat es la ventana donde hablas con un modelo. «Local» significa que el modelo se ejecuta en tu propio equipo, móvil o servidor, o que la app se conecta a uno que tú alojas. Muchas también ofrecen modelos alojados, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1906,6 +2003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Navegador: ${reviewLink('page-assist', 'es')}, una barra lateral de chat para Chrome, Firefox y Edge.`,
           `Tu propio servidor: ${reviewLink('open-webui', 'es')} o ${reviewLink('librechat', 'es')} en un navegador, para una persona o un equipo.`,
           `Las listas para un solo dispositivo (Mac, iPhone, Android) profundizan más; esta lista elige según la necesidad.`,
+          `Varios ordenadores que se reparten el trabajo: ${reviewLink('ai-go', 'es')} (Mac, Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -1919,6 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Chatear en el navegador mientras lees una página:** ${reviewLink('page-assist', 'es')}.`,
           `**Una interfaz web para tu servidor doméstico o tu equipo:** ${reviewLink('open-webui', 'es')}, o ${reviewLink('librechat', 'es')} si quieres una licencia MIT.`,
           `**Solo un dispositivo:** consulta las listas de [Mac](/es/power-local-llm/best-local-llm-apps-mac), [iPhone](/es/power-local-llm/best-local-llm-apps-iphone) y [Android](/es/power-local-llm/best-local-llm-apps-android). La tabla de abajo también incluye apps para móvil como ${reviewLink('private-mind', 'es')} y ${reviewLink('pocketpal-ai', 'es')}.`,
+          `**Más de un ordenador en casa o en un equipo pequeño:** ${reviewLink('ai-go', 'es')}.`,
           `**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para las [apps de código abierto](/es/power-local-llm/best-local-ai-chat-apps-open-source), las [apps sin conexión](/es/power-local-llm/best-local-ai-chat-apps-offline) y [Linux](/es/power-local-llm/best-local-ai-chat-apps-for-linux).`,
         ],
       },
@@ -1994,9 +2093,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si no quieres mantener un servidor: la alojas tú mismo, y el [README](https://github.com/danny-avila/LibreChat) incluye configuraciones de Docker Compose para instalarla. Cuenta con una instalación con Docker y actualizaciones periódicas.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: Una app que agrupa los ordenadores de tu red`,
+        content: [
+          `**AI:GO es una app gratuita de Lablup que, según [su web](https://go.backend.ai), ejecuta modelos locales y puede agrupar los ordenadores de tu red.** Reúne descarga de modelos, chat, documentos y agentes, no pide cuenta y ofrece instaladores para Mac y Windows y archivos AppImage, deb y rpm para Linux.`,
+          `${factsLine('ai-go', 'es', LABELS.es)}`,
+          `Descártala si exiges código fuente publicado, porque las versiones son Apache-2.0 pero el código no está publicado, o si tienes un Mac con Intel. El desarrollador indica 8 GB de memoria como mínimo. Un modelo en la nube que añadas recibe tu petición y el texto adjunto.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2079,8 +2187,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de chat con IA local: 8 opciones para PC, móvil y navegador`,
-      description: `Ocho apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.`,
+      headline: `Mejores apps de chat con IA local: 9 opciones para PC, móvil y navegador`,
+      description: `Nueve apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2100,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de chat con IA local: 8 opciones para PC, móvil y navegador`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de chat con IA local: 9 opciones para PC, móvil y navegador`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -2112,11 +2220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `Melhores apps de chat com IA local: 8 opções para computador, celular e navegador`,
-    seoTitle: `Melhores apps de chat com IA local: 8 opções para usar`,
-    intro: `Oito apps cobrem a maioria das formas de conversar com uma IA local no seu computador, celular ou servidor: ${reviewLink('jan', 'pt')}, ${reviewLink('msty', 'pt')}, ${reviewLink('cherry-studio', 'pt')}, ${reviewLink('ensu', 'pt')}, ${reviewLink('chatbox', 'pt')}, ${reviewLink('page-assist', 'pt')}, ${reviewLink('open-webui', 'pt')} e ${reviewLink('librechat', 'pt')}. Esta lista diz qual escolher conforme o que você precisa primeiro: um começo gratuito no desktop, mais recursos, um app de celular, uma barra lateral no navegador ou uma interface web para o seu próprio servidor. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os ${N} apps marcados como apps de chat gerais.`,
-    metaDescription: `Oito apps de chat com IA local para escolher: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI e LibreChat. Plataformas, licença e preço.`,
-    twitterDescription: `Qual app escolher para conversar com uma IA local? Oito apps de chat para computador, celular, navegador e seu próprio servidor, com preço, plataformas e licença dos registros.`,
+    title: `Melhores apps de chat com IA local: 9 opções para computador, celular e navegador`,
+    seoTitle: `Melhores apps de chat com IA local: 9 opções para usar`,
+    intro: `Nove apps cobrem a maioria das formas de conversar com uma IA local no seu computador, celular ou servidor: ${reviewLink('ai-go', 'pt')}, ${reviewLink('jan', 'pt')}, ${reviewLink('msty', 'pt')}, ${reviewLink('cherry-studio', 'pt')}, ${reviewLink('ensu', 'pt')}, ${reviewLink('chatbox', 'pt')}, ${reviewLink('page-assist', 'pt')}, ${reviewLink('open-webui', 'pt')} e ${reviewLink('librechat', 'pt')}. Esta lista diz qual escolher conforme o que você precisa primeiro: um começo gratuito no desktop, mais recursos, um app de celular, uma barra lateral no navegador ou uma interface web para o seu próprio servidor. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final lista os ${N} apps marcados como apps de chat gerais.`,
+    metaDescription: `Nove apps de chat com IA local para escolher: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI e LibreChat. Plataformas, licença e preço.`,
+    twitterDescription: `Qual app escolher para conversar com uma IA local? Nove apps de chat para computador, celular, navegador e seu próprio servidor, com preço, plataformas e licença dos registros.`,
     audience: `Pessoas que procuram um app para conversar com uma IA local no próprio computador, celular ou servidor`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2157,7 +2265,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: Barra lateral do navegador para conversar com um modelo local`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: Interface web auto-hospedada para servidor doméstico ou de equipe`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: Chat auto-hospedado com licença MIT para equipes`, anchor: 'pick-librechat' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: Um app que junta os computadores da sua rede`, anchor: 'pick-ai-go' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de chat do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2172,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de chat com IA local, escolhidos conforme onde você conversa e quanta configuração aceita; preço, plataformas e licença vêm do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de chat com IA local, escolhidos conforme onde você conversa e quanta configuração aceita; preço, plataformas e licença vêm do registro de cada app.` },
           { type: 'plain-terms', text: `Um app de chat é a janela em que você conversa com um modelo. “Local” significa que o modelo roda no seu próprio computador, celular ou servidor, ou que o app se conecta a um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2181,6 +2290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Navegador: ${reviewLink('page-assist', 'pt')}, uma barra lateral de chat para Chrome, Firefox e Edge.`,
           `Seu próprio servidor: ${reviewLink('open-webui', 'pt')} ou ${reviewLink('librechat', 'pt')} no navegador, para uma pessoa ou uma equipe.`,
           `As listas para um único dispositivo (Mac, iPhone, Android) aprofundam mais; esta lista escolhe por necessidade.`,
+          `Vários computadores dividindo o trabalho: ${reviewLink('ai-go', 'pt')} (Mac, Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -2194,6 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Conversar no navegador enquanto você lê uma página:** ${reviewLink('page-assist', 'pt')}.`,
           `**Uma interface web para o seu servidor doméstico ou a sua equipe:** ${reviewLink('open-webui', 'pt')}, ou ${reviewLink('librechat', 'pt')} se você quer licença MIT.`,
           `**Só um dispositivo:** veja as listas de [Mac](/pt/power-local-llm/best-local-llm-apps-mac), [iPhone](/pt/power-local-llm/best-local-llm-apps-iphone) e [Android](/pt/power-local-llm/best-local-llm-apps-android). A tabela abaixo também lista apps de celular como ${reviewLink('private-mind', 'pt')} e ${reviewLink('pocketpal-ai', 'pt')}.`,
+          `**Mais de um computador em casa ou em uma equipe pequena:** ${reviewLink('ai-go', 'pt')}.`,
           `**Uma lista mais específica:** existe uma lista separada, com opções próprias, para os [apps de código aberto](/pt/power-local-llm/best-local-ai-chat-apps-open-source), os [apps offline](/pt/power-local-llm/best-local-ai-chat-apps-offline) e o [Linux](/pt/power-local-llm/best-local-ai-chat-apps-for-linux).`,
         ],
       },
@@ -2269,9 +2380,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você não quer manter um servidor: você o hospeda por conta própria, e o [README](https://github.com/danny-avila/LibreChat) traz configurações de Docker Compose para a instalação. Conte com uma instalação via Docker e atualizações regulares.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: Um app que junta os computadores da sua rede`,
+        content: [
+          `**AI:GO é um app gratuito da Lablup que, segundo [o site dele](https://go.backend.ai), executa modelos locais e pode agrupar os computadores da sua rede.** Reúne download de modelos, chat, documentos e agentes, não exige conta e oferece instaladores para Mac e Windows e arquivos AppImage, deb e rpm para Linux.`,
+          `${factsLine('ai-go', 'pt', LABELS.pt)}`,
+          `Dispense se você exige código-fonte publicado, pois as versões são Apache-2.0 mas o código não é publicado, ou se tem um Mac com Intel. O desenvolvedor indica 8 GB de memória como mínimo. Um modelo na nuvem adicionado recebe seu pedido e o texto anexado.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar uma informação. Clique no nome para abrir a análise do PromptQuorum. Todas as informações vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2354,8 +2474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de chat com IA local: 8 opções para computador, celular e navegador`,
-      description: `Oito apps de chat com IA local para escolher: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI e LibreChat. Plataformas, licença e preço.`,
+      headline: `Melhores apps de chat com IA local: 9 opções para computador, celular e navegador`,
+      description: `Nove apps de chat com IA local para escolher: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI e LibreChat. Plataformas, licença e preço.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2375,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de chat com IA local: 8 opções para computador, celular e navegador`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de chat com IA local: 9 opções para computador, celular e navegador`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -2387,11 +2507,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 8 خيارات لسطح المكتب والهاتف والمتصفح`,
-    seoTitle: `أفضل تطبيقات دردشة الذكاء الاصطناعي المحلي: 8 خيارات`,
-    intro: `تغطي ثمانية تطبيقات معظم طرق الدردشة مع نموذج ذكاء اصطناعي محلي على حاسوبك أو هاتفك أو خادمك: ${reviewLink('jan', 'ar')} و${reviewLink('msty', 'ar')} و${reviewLink('cherry-studio', 'ar')} و${reviewLink('ensu', 'ar')} و${reviewLink('chatbox', 'ar')} و${reviewLink('page-assist', 'ar')} و${reviewLink('open-webui', 'ar')} و${reviewLink('librechat', 'ar')}. تخبرك هذه القائمة بما تختاره بحسب حاجتك الأولى: بداية مجانية على سطح المكتب، أو مزايا أكثر، أو تطبيق للهاتف، أو شريط جانبي في المتصفح، أو واجهة ويب لخادمك الخاص. تأتي الأسعار والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة كتطبيقات دردشة عامة.`,
-    metaDescription: `ثمانية تطبيقات دردشة بالذكاء الاصطناعي المحلي: Jan وMsty وCherry Studio وEnsu وChatbox وPage Assist وOpen WebUI وLibreChat، مع المنصة والرخصة والسعر.`,
-    twitterDescription: `أي تطبيق تختار للدردشة مع نموذج ذكاء اصطناعي محلي؟ ثمانية تطبيقات لسطح المكتب والهاتف والمتصفح وخادمك الخاص، مع السعر والمنصات والرخصة من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 9 خيارات لسطح المكتب والهاتف والمتصفح`,
+    seoTitle: `أفضل تطبيقات دردشة الذكاء الاصطناعي المحلي: 9 خيارات`,
+    intro: `تغطي 9 تطبيقات معظم طرق الدردشة مع نموذج ذكاء اصطناعي محلي على حاسوبك أو هاتفك أو خادمك: ${reviewLink('ai-go', 'ar')} و${reviewLink('jan', 'ar')} و${reviewLink('msty', 'ar')} و${reviewLink('cherry-studio', 'ar')} و${reviewLink('ensu', 'ar')} و${reviewLink('chatbox', 'ar')} و${reviewLink('page-assist', 'ar')} و${reviewLink('open-webui', 'ar')} و${reviewLink('librechat', 'ar')}. تخبرك هذه القائمة بما تختاره بحسب حاجتك الأولى: بداية مجانية على سطح المكتب، أو مزايا أكثر، أو تطبيق للهاتف، أو شريط جانبي في المتصفح، أو واجهة ويب لخادمك الخاص. تأتي الأسعار والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة كتطبيقات دردشة عامة.`,
+    metaDescription: `9 تطبيقات دردشة بالذكاء الاصطناعي المحلي: Jan وMsty وCherry Studio وEnsu وChatbox وPage Assist وOpen WebUI وLibreChat، مع المنصة والرخصة والسعر.`,
+    twitterDescription: `أي تطبيق تختار للدردشة مع نموذج ذكاء اصطناعي محلي؟ 9 تطبيقات لسطح المكتب والهاتف والمتصفح وخادمك الخاص، مع السعر والمنصات والرخصة من سجلات التطبيقات.`,
     audience: `من يبحثون عن تطبيق للدردشة مع نموذج ذكاء اصطناعي محلي على حاسوبهم أو هاتفهم أو خادمهم`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2432,7 +2552,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: شريط جانبي في المتصفح للدردشة مع نموذج محلي`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: واجهة ويب ذاتية الاستضافة لخادم منزلي أو خادم فريق`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: دردشة ذاتية الاستضافة برخصة MIT للفرق`, anchor: 'pick-librechat' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: تطبيق يجمع حواسيب شبكتك`, anchor: 'pick-ai-go' },
+      { label: `مقارنة الخيارات 9`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الدردشة الـ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2447,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات دردشة بالذكاء الاصطناعي المحلي اختيرت بحسب مكان الدردشة وقدر الإعداد المقبول، وتُقرأ الأسعار والمنصات والرخصة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `9 تطبيقات دردشة بالذكاء الاصطناعي المحلي اختيرت بحسب مكان الدردشة وقدر الإعداد المقبول، وتُقرأ الأسعار والمنصات والرخصة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `تطبيق الدردشة هو النافذة التي تتحدث منها مع النموذج. يعني «المحلي» أن النموذج يعمل على حاسوبك أو هاتفك أو خادمك، أو أن التطبيق يتصل بنموذج تستضيفه أنت. كثير منها يوفّر أيضًا نماذج مستضافة، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2456,6 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `المتصفح: ${reviewLink('page-assist', 'ar')}، شريط دردشة جانبي لمتصفحات Chrome وFirefox وEdge.`,
           `خادمك الخاص: ${reviewLink('open-webui', 'ar')} أو ${reviewLink('librechat', 'ar')} في المتصفح، لشخص واحد أو لفريق.`,
           `القوائم الخاصة بجهاز واحد (Mac وiPhone وAndroid) أعمق؛ أما هذه القائمة فتختار بحسب الحاجة.`,
+          `عدة حواسيب تتقاسم العمل: ${reviewLink('ai-go', 'ar')} (Mac وWindows وLinux).`,
         ],
       },
       whichApp: {
@@ -2469,6 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**الدردشة في المتصفح أثناء قراءة صفحة:** ${reviewLink('page-assist', 'ar')}.`,
           `**واجهة ويب لخادمك المنزلي أو لفريقك:** ${reviewLink('open-webui', 'ar')}، أو ${reviewLink('librechat', 'ar')} إن أردت رخصة MIT.`,
           `**جهاز واحد فقط:** راجع قوائم [Mac](/ar/power-local-llm/best-local-llm-apps-mac) و[iPhone](/ar/power-local-llm/best-local-llm-apps-iphone) و[Android](/ar/power-local-llm/best-local-llm-apps-android). ويسرد الجدول أدناه أيضًا تطبيقات هاتف مثل ${reviewLink('private-mind', 'ar')} و${reviewLink('pocketpal-ai', 'ar')}.`,
+          `**أكثر من حاسوب في المنزل أو في فريق صغير:** ${reviewLink('ai-go', 'ar')}.`,
           `**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [التطبيقات مفتوحة المصدر](/ar/power-local-llm/best-local-ai-chat-apps-open-source) و[التطبيقات التي تعمل دون اتصال](/ar/power-local-llm/best-local-ai-chat-apps-offline) و[Linux](/ar/power-local-llm/best-local-ai-chat-apps-for-linux).`,
         ],
       },
@@ -2544,9 +2667,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن لم ترد تشغيل خادم: تستضيفه بنفسك، ويضم [README](https://github.com/danny-avila/LibreChat) إعدادات Docker Compose للتثبيت. خطّط لإعداد Docker وتحديثات منتظمة.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: تطبيق يجمع حواسيب شبكتك`,
+        content: [
+          `**AI:GO تطبيق مجاني من Lablup يشغّل النماذج المحلية ويمكنه جمع حواسيب شبكتك، بحسب [موقعه](https://go.backend.ai).** يضم تنزيل النماذج والمحادثة والمستندات والوكلاء، دون حساب، مع برنامجي تثبيت لـ Mac وWindows وملفات AppImage وdeb وrpm لنظام Linux.`,
+          `${factsLine('ai-go', 'ar', LABELS.ar)}`,
+          `تجاوزه إن اشترطت نشر الشيفرة المصدرية، فالإصدارات برخصة Apache-2.0 لكن الشيفرة غير منشورة، أو إن كان جهازك Mac بمعالج Intel. يذكر المطوّر 8 GB من الذاكرة حدًا أدنى. وإذا أضفت نموذجًا سحابيًا استقبل طلبك والنص المرفق.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات 9`,
         content: `اقرأ السطر لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2629,8 +2761,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 8 خيارات لسطح المكتب والهاتف والمتصفح`,
-      description: `ثمانية تطبيقات دردشة بالذكاء الاصطناعي المحلي: Jan وMsty وCherry Studio وEnsu وChatbox وPage Assist وOpen WebUI وLibreChat، مع المنصة والرخصة والسعر.`,
+      headline: `أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 9 خيارات لسطح المكتب والهاتف والمتصفح`,
+      description: `9 تطبيقات دردشة بالذكاء الاصطناعي المحلي: Jan وMsty وCherry Studio وEnsu وChatbox وPage Assist وOpen WebUI وLibreChat، مع المنصة والرخصة والسعر.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2650,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 8 خيارات لسطح المكتب والهاتف والمتصفح`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 9 خيارات لسطح المكتب والهاتف والمتصفح`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },
@@ -2662,11 +2794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Easiest Desktop Apps',
-    title: `로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드`,
-    seoTitle: `로컬 AI 채팅 앱 추천 8선: 데스크톱·폰·브라우저`,
-    intro: `내 컴퓨터, 스마트폰, 서버에서 로컬 AI와 채팅하는 방법은 다음 8개 앱으로 대부분 해결됩니다: ${reviewLink('jan', 'ko')}, ${reviewLink('msty', 'ko')}, ${reviewLink('cherry-studio', 'ko')}, ${reviewLink('ensu', 'ko')}, ${reviewLink('chatbox', 'ko')}, ${reviewLink('page-assist', 'ko')}, ${reviewLink('open-webui', 'ko')}, ${reviewLink('librechat', 'ko')}. 이 목록은 무료 데스크톱 앱, 더 많은 기능, 스마트폰 앱, 브라우저 사이드바, 자체 서버용 웹 화면 중 무엇이 가장 필요한지에 따라 고르는 방법을 안내합니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 일반 채팅 앱 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
-    metaDescription: `로컬 AI 채팅 앱 8종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격`,
-    twitterDescription: `로컬 AI와 채팅하려면 어떤 앱을 골라야 할까요? 데스크톱, 스마트폰, 브라우저, 자체 서버용 채팅 앱 8종을 앱 기록의 가격·플랫폼·라이선스와 함께 정리했습니다.`,
+    title: `로컬 AI 채팅 앱 추천 9선: 데스크톱·스마트폰·브라우저별 선택 가이드`,
+    seoTitle: `로컬 AI 채팅 앱 추천 9선: 데스크톱·폰·브라우저`,
+    intro: `내 컴퓨터, 스마트폰, 서버에서 로컬 AI와 채팅하는 방법은 다음 9개 앱으로 대부분 해결됩니다: ${reviewLink('ai-go', 'ko')}, ${reviewLink('jan', 'ko')}, ${reviewLink('msty', 'ko')}, ${reviewLink('cherry-studio', 'ko')}, ${reviewLink('ensu', 'ko')}, ${reviewLink('chatbox', 'ko')}, ${reviewLink('page-assist', 'ko')}, ${reviewLink('open-webui', 'ko')}, ${reviewLink('librechat', 'ko')}. 이 목록은 무료 데스크톱 앱, 더 많은 기능, 스마트폰 앱, 브라우저 사이드바, 자체 서버용 웹 화면 중 무엇이 가장 필요한지에 따라 고르는 방법을 안내합니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 일반 채팅 앱 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
+    metaDescription: `로컬 AI 채팅 앱 9종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격`,
+    twitterDescription: `로컬 AI와 채팅하려면 어떤 앱을 골라야 할까요? 데스크톱, 스마트폰, 브라우저, 자체 서버용 채팅 앱 9종을 앱 기록의 가격·플랫폼·라이선스와 함께 정리했습니다.`,
     audience: `자신의 컴퓨터, 스마트폰, 서버에서 로컬 AI와 채팅할 앱을 찾는 사람`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2707,7 +2839,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('page-assist').name}: 로컬 모델과 채팅하는 브라우저 사이드바`, anchor: 'pick-page-assist' },
       { label: `${toolOf('open-webui').name}: 집이나 팀 서버를 위한 자체 호스팅 웹 화면`, anchor: 'pick-open-webui' },
       { label: `${toolOf('librechat').name}: 팀을 위한 MIT 라이선스 자체 호스팅 채팅`, anchor: 'pick-librechat' },
-      { label: `추천 8선 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('ai-go').name}: 네트워크의 컴퓨터를 묶어 쓰는 앱`, anchor: 'pick-ai-go' },
+      { label: `추천 9선 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 채팅 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2722,7 +2855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `로컬 AI 채팅 앱 8종을 채팅하는 장소와 감수할 설정 작업량에 따라 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.` },
+          { type: 'one-sentence', text: `로컬 AI 채팅 앱 9종을 채팅하는 장소와 감수할 설정 작업량에 따라 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.` },
           { type: 'plain-terms', text: `채팅 앱은 모델과 대화하는 창입니다. "로컬"은 모델이 내 컴퓨터, 스마트폰, 서버에서 실행되거나, 앱이 직접 운영하는 모델에 연결된다는 뜻입니다. 호스팅 모델도 제공하는 앱이 많으므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2731,6 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `브라우저: ${reviewLink('page-assist', 'ko')}, Chrome·Firefox·Edge용 채팅 사이드바입니다.`,
           `자체 서버: 브라우저에서 쓰는 ${reviewLink('open-webui', 'ko')} 또는 ${reviewLink('librechat', 'ko')}으로, 한 명 또는 팀이 사용할 수 있습니다.`,
           `기기 하나(Mac, iPhone, Android)에 맞춘 목록은 더 자세하고, 이 목록은 필요에 따라 고릅니다.`,
+          `여러 컴퓨터가 작업 분담: ${reviewLink('ai-go', 'ko')}(Mac, Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -2744,6 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**웹페이지를 읽으면서 브라우저에서 채팅:** ${reviewLink('page-assist', 'ko')}.`,
           `**집 서버나 팀을 위한 웹 화면:** ${reviewLink('open-webui', 'ko')}, MIT 라이선스를 원하면 ${reviewLink('librechat', 'ko')}.`,
           `**기기 하나만 쓴다면:** [Mac](/ko/power-local-llm/best-local-llm-apps-mac), [iPhone](/ko/power-local-llm/best-local-llm-apps-iphone), [Android](/ko/power-local-llm/best-local-llm-apps-android) 목록을 보십시오. 아래 표에는 ${reviewLink('private-mind', 'ko')}, ${reviewLink('pocketpal-ai', 'ko')} 같은 스마트폰 앱도 있습니다.`,
+          `**집이나 소규모 팀에 컴퓨터가 두 대 이상일 때:** ${reviewLink('ai-go', 'ko')}.`,
           `**더 좁힌 목록:** [오픈소스 앱](/ko/power-local-llm/best-local-ai-chat-apps-open-source), [오프라인 앱](/ko/power-local-llm/best-local-ai-chat-apps-offline), [Linux](/ko/power-local-llm/best-local-ai-chat-apps-for-linux)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
@@ -2819,9 +2954,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `서버를 운영하고 싶지 않다면 건너뛰십시오. 직접 호스팅해야 하며, [README](https://github.com/danny-avila/LibreChat)에는 설치용 Docker Compose 구성이 포함되어 있습니다. Docker 설정과 정기 업데이트를 감안하십시오.`,
         ],
       },
+      pick_ai_go: {
+        id: 'pick-ai-go',
+        title: `${toolOf('ai-go').name}: 네트워크의 컴퓨터를 묶어 쓰는 앱`,
+        content: [
+          `**AI:GO는 [공식 사이트](https://go.backend.ai)에 따르면 로컬 모델을 실행하고 네트워크의 컴퓨터를 묶어 쓸 수 있는 Lablup의 무료 앱입니다.** 모델 다운로드, 채팅, 문서, 에이전트를 한곳에 모았고 계정이 필요 없으며, Mac·Windows 설치 프로그램과 Linux용 AppImage, deb, rpm을 제공합니다.`,
+          `${factsLine('ai-go', 'ko', LABELS.ko)}`,
+          `공개된 소스 코드가 필요하거나(빌드는 Apache-2.0이지만 소스는 공개되지 않습니다) Intel Mac을 쓴다면 적합하지 않습니다. 개발사는 최소 8 GB 메모리를 제시합니다. 클라우드 모델을 추가하면 입력과 첨부 텍스트가 해당 서비스로 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8선 비교`,
+        title: `추천 9선 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2904,8 +3048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드`,
-      description: `로컬 AI 채팅 앱 8종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격`,
+      headline: `로컬 AI 채팅 앱 추천 9선: 데스크톱·스마트폰·브라우저별 선택 가이드`,
+      description: `로컬 AI 채팅 앱 9종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-chat-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2925,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-chat-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 채팅 앱 추천 9선: 데스크톱·스마트폰·브라우저별 선택 가이드`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-chat-apps' },
       ],
     },
   },

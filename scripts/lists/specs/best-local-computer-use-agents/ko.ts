@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 컴퓨터·브라우저 에이전트 추천 9선: 클릭, 입력, 양식 작성',
-  seoTitle: '로컬 AI 컴퓨터·브라우저 에이전트 추천 9선: 클릭·입력',
-  metaDescription: '브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 9개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.',
-  twitterDescription: '어떤 로컬 AI 에이전트가 내 컴퓨터나 브라우저를 조작할 수 있을까요? 브라우저, 데스크톱, Android용 9개를 플랫폼, 라이선스, 가격은 앱 기록에서, 확인 단계 메모는 개발사 문서에서 정리했습니다.',
-  intro: '9개 앱이 로컬 AI 에이전트에게 브라우저, 컴퓨터, 스마트폰을 맡기는 주요 방식을 다룹니다. {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika}, {app:openadapt}입니다. 이 목록은 사용자를 대신해 클릭하고 입력하고 양식을 채우는 에이전트를 다루며, 여러 단계의 작업을 처리하는 범용 에이전트는 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents), MCP 서버와 스킬은 [MCP 목록](/power-local-llm/best-local-mcp-servers)을 참고하십시오. 플랫폼, 라이선스, 가격, 마지막 업데이트는 디렉터리의 앱 기록에서 가져오며, 마지막 표는 컴퓨터·브라우저 에이전트 태그가 붙은 앱 {N}개를 모두 보여 줍니다.',
+  title: '로컬 AI 컴퓨터·브라우저 에이전트 추천 10선: 클릭, 입력, 양식 작성',
+  seoTitle: '로컬 AI 컴퓨터·브라우저 에이전트 추천 10선: 클릭·입력',
+  metaDescription: '브라우저, 데스크톱, Android에서 클릭하고 입력하고 양식을 채우는 로컬 AI 에이전트 10개. Nanobrowser, Skyvern, Peekaboo 등을 가격과 라이선스로 비교합니다.',
+  twitterDescription: '어떤 로컬 AI 에이전트가 내 컴퓨터나 브라우저를 조작할 수 있을까요? 브라우저, 데스크톱, Android용 10개를 플랫폼, 라이선스, 가격은 앱 기록에서, 확인 단계 메모는 개발사 문서에서 정리했습니다.',
+  intro: '10개 앱이 로컬 AI 에이전트에게 브라우저, 컴퓨터, 스마트폰을 맡기는 주요 방식을 다룹니다. {app:penguinharness}, {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika}, {app:openadapt}입니다. 이 목록은 사용자를 대신해 클릭하고 입력하고 양식을 채우는 에이전트를 다루며, 여러 단계의 작업을 처리하는 범용 에이전트는 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents), MCP 서버와 스킬은 [MCP 목록](/power-local-llm/best-local-mcp-servers)을 참고하십시오. 플랫폼, 라이선스, 가격, 마지막 업데이트는 디렉터리의 앱 기록에서 가져오며, 마지막 표는 컴퓨터·브라우저 에이전트 태그가 붙은 앱 {N}개를 모두 보여 줍니다.',
   audience: '브라우저, 컴퓨터, Android 스마트폰에서 AI 에이전트가 클릭하고 입력하고 양식을 채우게 하려는 분, 그리고 각 에이전트가 무엇에 접근할 수 있는지 알고 싶은 분',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI 컴퓨터·브라우저 에이전트',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 요약',
-    one: '무엇을 조작하는지(브라우저, 데스크톱, 스마트폰)와 행동 전에 묻는 방식을 기준으로 고른 에이전트 9개이며, 플랫폼, 라이선스, 가격은 각 앱의 기록에서 가져왔습니다.',
+    one: '무엇을 조작하는지(브라우저, 데스크톱, 스마트폰)와 행동 전에 묻는 방식을 기준으로 고른 에이전트 10개이며, 플랫폼, 라이선스, 가격은 각 앱의 기록에서 가져왔습니다.',
     plain: '컴퓨터·브라우저 에이전트는 페이지나 화면을 보고, 무엇을 할지 정한 뒤, 스크린샷이나 페이지 구조를 바탕으로 사용자를 대신해 클릭하고 입력합니다. 여기서 "로컬"은 에이전트 프로그램이 내 기기에서 실행된다는 뜻이며, 에이전트가 질문하는 모델은 로컬일 수도 있고 호스팅일 수도 있으므로 "실행 방식" 열과 각 항목의 설명을 확인하십시오. 클릭할 수 있는 에이전트는 엉뚱한 곳을 클릭할 수도 있으므로, 묻지 않고 무엇을 할 수 있는지가 에이전트 선택만큼 중요합니다.',
     items: [
       '브라우저, 무료: {app:nanobrowser}(Chrome, Edge). 개발자용: {app:browser-use}(Python 라이브러리), {app:skyvern}(자체 호스팅 서버).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '안전: 별도 프로필이나 계정을 사용하고, 작업에 필요한 권한만 부여하고, 확인 단계를 켜 두십시오. 각 문서에 따르면 {app:mika}, {app:cua}, {app:local-operator}는 기본 설정에서 묻지 않고 행동할 수 있습니다.',
       '내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: {app:voik}(비공개 소스, 7일 후 유료).',
       '범용 작업 에이전트와 MCP 서버는 별도 목록이 있습니다. [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)과 [MCP 목록](/power-local-llm/best-local-mcp-servers)을 참고하십시오.',
+      '원하는 모델로 나만의 에이전트 만들기: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**이미 쓰고 있는 코딩 에이전트가 Windows·Linux 데스크톱 앱을 조작하게 하려면:** {app:cua}. {app:usecomputer}와 {app:deskdive}는 표에 있는 명령줄 옵션입니다.',
       '**Android 스마트폰:** {app:mika}. **같은 입력 작업을 반복:** {app:openadapt}.',
       '**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** {app:voik}.',
+      '**브라우저와 데스크톱을 제어하는 자체 에이전트:** {app:penguinharness}.',
       '**Mac을 쓸 때:** [Mac](/power-local-llm/best-local-computer-use-agents-for-mac)용으로는 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik는 Apple silicon의 macOS 14 이상용 비공개 소스 음성 에이전트로, 요청하면 앱을 열고 클릭하고 입력합니다.** [웹사이트](https://voik.app/)에 따르면 Voik 요금제, 본인의 클라우드 키, 또는 Ollama 같은 호환 프로그램의 로컬 모델을 사용할 수 있고, 전송·삭제·게시 전에 묻도록 설계되었습니다.',
       skip: '무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다.',
     },
+    {
+      slug: 'penguinharness',
+      role: '자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대',
+      bestFor: '나만의 에이전트 만들고 실행',
+      why: '**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.',
+      skip: '공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고, 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 10개 비교',
     text: '행을 읽으면 앱 하나를, 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

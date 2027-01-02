@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de chat con IA local: 8 opciones para PC, móvil y navegador',
-  seoTitle: 'Mejores apps de chat con IA local: 8 opciones y precios',
-  metaDescription: 'Ocho apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.',
-  twitterDescription: '¿Qué app elegir para chatear con una IA local? Ocho apps de chat para PC, móvil, navegador y tu propio servidor, con precio, plataformas y licencia tomados de los registros.',
-  intro: 'Ocho apps cubren la mayoría de las formas de chatear con una IA local en tu equipo, tu móvil o tu servidor: {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} y {app:librechat}. Esta lista te dice cuál elegir según lo que necesites primero: un inicio gratuito en el escritorio, más funciones, una app para el móvil, una barra lateral del navegador o una interfaz web para tu propio servidor. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final lista las {N} apps etiquetadas como apps de chat generales.',
+  title: 'Mejores apps de chat con IA local: 9 opciones para PC, móvil y navegador',
+  seoTitle: 'Mejores apps de chat con IA local: 9 opciones y precios',
+  metaDescription: 'Nueve apps de chat con IA local para elegir: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI y LibreChat. Plataformas, licencia y precio.',
+  twitterDescription: '¿Qué app elegir para chatear con una IA local? Nueve apps de chat para PC, móvil, navegador y tu propio servidor, con precio, plataformas y licencia tomados de los registros.',
+  intro: 'Nueve apps cubren la mayoría de las formas de chatear con una IA local en tu equipo, tu móvil o tu servidor: {app:ai-go}, {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} y {app:librechat}. Esta lista te dice cuál elegir según lo que necesites primero: un inicio gratuito en el escritorio, más funciones, una app para el móvil, una barra lateral del navegador o una interfaz web para tu propio servidor. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final lista las {N} apps etiquetadas como apps de chat generales.',
   audience: 'Personas que buscan una app para chatear con una IA local en su propio equipo, móvil o servidor',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de chat con IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de chat con IA local, elegidas según dónde chateas y cuánta configuración aceptas; el precio, las plataformas y la licencia se leen del registro de cada app.',
+    one: 'Nueve apps de chat con IA local, elegidas según dónde chateas y cuánta configuración aceptas; el precio, las plataformas y la licencia se leen del registro de cada app.',
     plain: 'Una app de chat es la ventana donde hablas con un modelo. «Local» significa que el modelo se ejecuta en tu propio equipo, móvil o servidor, o que la app se conecta a uno que tú alojas. Muchas también ofrecen modelos alojados, así que revisa la columna «Ejecución».',
     items: [
       'Escritorio en Mac, Windows o Linux: {app:jan} para empezar, {app:msty} para modelos locales y en la nube lado a lado, {app:cherry-studio} para agentes y herramientas.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Navegador: {app:page-assist}, una barra lateral de chat para Chrome, Firefox y Edge.',
       'Tu propio servidor: {app:open-webui} o {app:librechat} en un navegador, para una persona o un equipo.',
       'Las listas para un solo dispositivo (Mac, iPhone, Android) profundizan más; esta lista elige según la necesidad.',
+      'Varios ordenadores que se reparten el trabajo: {app:ai-go} (Mac, Windows, Linux).',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Chatear en el navegador mientras lees una página:** {app:page-assist}.',
       '**Una interfaz web para tu servidor doméstico o tu equipo:** {app:open-webui}, o {app:librechat} si quieres una licencia MIT.',
       '**Solo un dispositivo:** consulta las listas de [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) y [Android](/power-local-llm/best-local-llm-apps-android). La tabla de abajo también incluye apps para móvil como {app:private-mind} y {app:pocketpal-ai}.',
+      '**Más de un ordenador en casa o en un equipo pequeño:** {app:ai-go}.',
       '**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para las [apps de código abierto](/power-local-llm/best-local-ai-chat-apps-open-source), las [apps sin conexión](/power-local-llm/best-local-ai-chat-apps-offline) y [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**LibreChat es una plataforma de chat gratuita con licencia MIT que alojas tú mismo con Docker y abres en el navegador.** Se conecta a servidores locales como Ollama y a proveedores alojados, y añade agentes, herramientas MCP, chat con archivos y opciones de inicio de sesión para varios usuarios. Puedes usarla solo para ti o dar cuentas a un equipo.',
       skip: 'Descártala si no quieres mantener un servidor: la alojas tú mismo, y el [README](https://github.com/danny-avila/LibreChat) incluye configuraciones de Docker Compose para instalarla. Cuenta con una instalación con Docker y actualizaciones periódicas.',
     },
+    {
+      slug: 'ai-go',
+      role: 'Una app que agrupa los ordenadores de tu red',
+      bestFor: 'Varios ordenadores, un modelo',
+      why: '**AI:GO es una app gratuita de Lablup que, según [su web](https://go.backend.ai), ejecuta modelos locales y puede agrupar los ordenadores de tu red.** Reúne descarga de modelos, chat, documentos y agentes, no pide cuenta y ofrece instaladores para Mac y Windows y archivos AppImage, deb y rpm para Linux.',
+      skip: 'Descártala si exiges código fuente publicado, porque las versiones son Apache-2.0 pero el código no está publicado, o si tienes un Mac con Intel. El desarrollador indica 8 GB de memoria como mínimo. Un modelo en la nube que añadas recibe tu petición y el texto adjunto.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

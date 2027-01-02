@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 AI 회의록 앱 추천 9선: Windows PC 통화에 맞는 선택',
-  seoTitle: 'Windows용 로컬 AI 회의록 앱 추천 9선: 설치·가격',
-  metaDescription: '통화를 녹음해 내 PC에서 회의록을 만드는 Windows용 앱 9종. Yogurt, AutoDoc, Meetily 등을 설치 방식, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Windows PC에서는 어떤 회의록 앱을 골라야 할까요? 통화를 녹음하고 내 PC에서 메모를 작성하는 앱 9종을 설치 방식, 개발사가 밝힌 통화 앱, 가격 기준으로 정리했습니다. 정보는 앱 기록에 기반합니다.',
-  intro: '9개 앱이 Windows PC의 통화를 대화록과 메모로 바꾸는 주요 방법을 대부분 다룹니다. {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes}, {app:wafflenote}입니다. 이 목록은 통화를 녹음하고 메모를 돌려받는 회의용입니다. 음성으로 타이핑하려면 [Windows용 음성 입력 목록](/power-local-llm/best-offline-dictation-apps-for-windows)을, 녹음 파일을 텍스트로 바꾸려면 [Windows용 음성 받아쓰기 목록](/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 회의록 태그가 붙은 Windows 지원 앱 {N}개를 모두 실었습니다.',
+  title: 'Windows용 로컬 AI 회의록 앱 추천 13선: Windows PC 통화에 맞는 선택',
+  seoTitle: 'Windows용 로컬 AI 회의록 앱 추천 13선: 설치·가격',
+  metaDescription: '통화를 녹음해 내 PC에서 회의록을 만드는 Windows용 앱 13종. Yogurt, AutoDoc, Meetily 등을 설치 방식, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Windows PC에서는 어떤 회의록 앱을 골라야 할까요? 통화를 녹음하고 내 PC에서 메모를 작성하는 앱 13종을 설치 방식, 개발사가 밝힌 통화 앱, 가격 기준으로 정리했습니다. 정보는 앱 기록에 기반합니다.',
+  intro: '13개 앱이 Windows PC의 통화를 대화록과 메모로 바꾸는 주요 방법을 대부분 다룹니다. {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes}, {app:wafflenote}입니다. 이 목록은 통화를 녹음하고 메모를 돌려받는 회의용입니다. 음성으로 타이핑하려면 [Windows용 음성 입력 목록](/power-local-llm/best-offline-dictation-apps-for-windows)을, 녹음 파일을 텍스트로 바꾸려면 [Windows용 음성 받아쓰기 목록](/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 회의록 태그가 붙은 Windows 지원 앱 {N}개를 모두 실었습니다.',
   audience: '통화와 회의를 녹음하고, 오디오를 클라우드 메모 서비스에 보내지 않고 대화록과 요약을 얻고 싶은 Windows 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Windows용 로컬 AI 회의록 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows용 회의록 앱 9개를 설치 방식, 하드웨어 요건, 개발사가 밝힌 통화 앱, 가격으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
+    one: 'Windows용 회의록 앱 13개를 설치 방식, 하드웨어 요건, 개발사가 밝힌 통화 앱, 가격으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
     plain: '회의록 앱은 통화를 녹음하고 대화록을 만든 뒤 메모나 할 일이 담긴 요약을 만듭니다. “로컬”은 웹 서비스가 아니라 내 PC에서 그 작업을 처리한다는 뜻이고, “봇 없음”은 녹음용 봇이 통화에 들어오지 않는다는 뜻일 뿐입니다. 온라인 엔진을 선택할 수 있는 앱도 있으므로 실행 방식 열을 확인하십시오.',
     items: [
       '무료이면서 오픈소스: {app:yogurt}(MIT)와 {app:autodoc}(AGPL-3.0, 화면도 녹화). 유료 등급이 있는 무료 에디션: {app:meetily}.',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       'Microsoft Store 등록: {app:clearminutes}. 단계마다 로컬 또는 클라우드 선택: {app:wafflenote}.',
       '음성 타이핑과 녹음 파일 받아쓰기는 다른 용도이며 각각 별도 목록이 있습니다. [Windows용 음성 입력 목록](/power-local-llm/best-offline-dictation-apps-for-windows)과 [Windows용 음성 받아쓰기 목록](/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오.',
       'Mac·Windows·Android에서 화자별 자막: {app:huiyi}(무료, Apache-2.0).',
+      '설치 프로그램 없이 Windows에서 녹음 전사: {app:fully-local-transcribe}.',
+      '음성과 대조하는 일본어 회의록: {app:kea-voice}(Mac, Windows).',
+      '용어 목록을 쓰는 무료 오픈소스 전사: {app:local-transcriber}.',
+      'Windows와 Linux의 무료 회의 전사: {app:voiceflow}.',
     ],
   },
   which: {
@@ -45,6 +49,10 @@ export const copy: ListCopy = {
       '**관리자 권한 없이 Microsoft Store에서 설치:** {app:clearminutes}. **Slack, Discord, WhatsApp, Telegram 통화를 지원하고 단계마다 로컬 또는 클라우드 선택:** {app:wafflenote}.',
       '**함께 볼 만한 앱:** 초기 버전의 Windows 전용 오픈소스 앱 {app:phorminx}, Whisper와 Ollama로 메모를 만드는 {app:note67}, 회의를 Markdown 파일로 저장하는 {app:minutes}. [오픈소스 목록](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)에서 비교합니다.',
       '**무료 화자별 실시간 자막:** {app:huiyi}.',
+      '**소프트웨어를 설치할 수 없는 Windows PC:** {app:fully-local-transcribe}의 압축을 풀어 폴더에서 실행합니다.',
+      '**일본어 회의록이 필요한 회의:** {app:kea-voice}. 개인 사용은 회의당 45분까지 무료입니다.',
+      '**이름과 전문 용어가 많은 녹음을 무료로:** {app:local-transcriber}.',
+      '**Windows나 Linux에서 무료 회의 전사:** {app:voiceflow}. 요약은 연결한 모델이 작성합니다.',
       '**다른 기기:** [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)과 [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)의 회의록 앱 목록입니다.',
     ],
   },
@@ -112,9 +120,37 @@ export const copy: ListCopy = {
       why: '**HuiYi는 Apache-2.0 라이선스의 무료 회의 도우미로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 봇 없이 마이크와 컴퓨터 소리를 녹음하고 음성 인식과 화자 분리를 기본적으로 기기에서 실행합니다.** 실시간 자막을 보여 주고, 연결한 AI 서비스(로컬 Ollama 서버도 가능)로 회의록을 작성합니다. README는 x64용 Windows 10·11을 명시하며, 관리자 권한이 필요 없는 설치 파일과 휴대용 zip을 제공합니다.',
       skip: 'iPhone이나 Linux 앱이 필요하거나([README](https://github.com/LingyiChen-AI/huiyi)에 없음) Mac에서 보안 경고를 원하지 않는다면 맞지 않습니다. 개발사에 따르면 Mac 빌드는 공증되지 않았습니다. 원격 인식, 번역, AI 회의록은 음성이나 글을 선택한 서비스로 보내므로 설정도 확인하십시오.',
     },
+    {
+      slug: 'fully-local-transcribe',
+      role: '압축을 풀고 바로 쓰는 Windows 파일 전사',
+      bestFor: '설치 없는 Windows 파일 전사',
+      why: '**Fully Local Transcribe는 [공식 사이트](https://fullylocaltranscribe.com)에 따르면 녹음하거나 파일을 열어 PC에서 전사하는 Windows 앱입니다.** 개발사는 압축을 풀어 실행하는 ZIP, 화자 분리를 갖춘 Whisper large-v3-turbo, 10개 언어, TXT·Word·SRT·VTT 등의 내보내기를 설명하며, 요약은 로컬 Gemma 모델이 작성합니다.',
+      skip: 'Mac이나 Linux를 쓰거나 녹음 중 언어가 바뀐다면 적합하지 않습니다. 파일당 한 언어만 감지합니다. 먼저 라이선스 조건을 읽으십시오. 일본어 페이지와 영어 페이지가 다르며, 일본어 페이지는 개인 무료 사용에서 화자 분리와 AI 요약을 2주로 제한합니다. 소스는 공개되지 않습니다.',
+    },
+    {
+      slug: 'kea-voice',
+      role: '음성과 대조해 확인하는 일본어 회의록',
+      bestFor: '일본어 회의록, Mac과 Windows',
+      why: '**Kea Voice는 [제품 페이지](https://www.elysai.io/keavoice)에 따르면 회의를 녹음하거나 오디오·비디오 파일을 받아 컴퓨터에서 전사하는 Mac·Windows 앱입니다.** 통화에 봇이 참여하지 않습니다. 음성과 대조해 확인할 수 있는 일본어 회의록을 작성하며 TXT, SRT, PDF로 내보냅니다.',
+      skip: '다른 언어의 회의록, Intel Mac이나 Linux용 앱, 무료 업무 사용이 필요하다면 적합하지 않습니다. 개인 사용은 회의당 45분까지 무료이고, 기업은 30일 체험 후 라이선스가 필요하며, 개발사는 회의록 작성에 16 GB 메모리를 제시합니다. 소스는 공개되지 않습니다.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '이름 용어집을 지원하는 무료 오픈소스 전사',
+      bestFor: '무료, 이름 용어집',
+      why: '**Local Transcriber는 [개발사](https://koiyal.com/tools/local-transcriber)에 따르면 녹음을 컴퓨터에서 전사하고 요약하는 AGPL-3.0 무료 앱입니다.** 앱에서 녹음하고 faster-whisper를 사용하며, 이름과 용어 목록을 등록할 수 있고 화자 표시를 추가합니다. 개발사는 화자 표시를 실험적 기능으로 표기합니다.',
+      skip: '서명된 Mac 앱이나 Intel Mac 버전이 필요하다면 적합하지 않습니다. Mac 다운로드는 서명되지 않았고 Apple silicon용입니다. 개발사는 Linux 빌드를 테스트 빌드라고 하며, 아주 긴 녹음을 로컬 모델로 요약하면 중간 부분이 잘리므로 전사문도 확인하십시오.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Windows와 Linux의 무료 회의 전사',
+      bestFor: '무료, MIT, Windows·Linux',
+      why: '**VoiceFlow는 [README](https://github.com/infiniV/VoiceFlow)에 따르면 마이크와 통화 소리를 따로 녹음해 컴퓨터에서 전사하는 MIT 라이선스 무료 앱입니다.** 계정이 필요 없습니다. 받아쓰기 앱이기도 하며, 로컬 Ollama 서버처럼 사용자가 연결한 AI 서비스로 회의 요약을 작성할 수 있습니다.',
+      skip: '모델 연결 없이 요약하거나 완성된 Mac 앱이 필요하다면 적합하지 않습니다. 개발사는 macOS를 실험적이라 하고 Windows와 Hyprland 환경의 Linux를 작동 대상으로 표시합니다. 설치 파일은 서명되지 않았으며, 클라우드 요약 서비스를 쓰면 전사문이 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 13개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {

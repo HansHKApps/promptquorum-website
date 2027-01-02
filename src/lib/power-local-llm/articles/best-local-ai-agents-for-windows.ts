@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Voice control, own model or key"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Building and running your own agents"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Sprachsteuerung, eigenes Modell oder Schlüssel"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Eigene Agenten bauen und ausführen"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Commande vocale, votre modèle ou clé"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Créer et exécuter vos propres agents"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "音声操作、自分のモデルやキー"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "自分のエージェントを作って実行"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "语音控制，自带模型或密钥"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "搭建并运行自己的智能体"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Control por voz, modelo o clave propios"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Crear y ejecutar tus agentes"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "Controle por voz, modelo ou chave próprios"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "Criar e rodar seus agentes"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "التحكم بالصوت بنموذج أو مفتاح خاص"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "بناء وكلائك وتشغيلهم"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "voik",
       "bestFor": "음성 제어, 내 모델이나 키"
+    },
+    {
+      "slug": "penguinharness",
+      "bestFor": "나만의 에이전트 만들고 실행"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC`,
-    seoTitle: `Best Local AI Agents for Windows: 9 Picks for a PC`,
-    intro: `Nine apps cover the main ways to let a local AI agent do multi-step tasks on Windows: ${reviewLink('voik', 'en')}, ${reviewLink('atomic-agent', 'en')}, ${reviewLink('zeraix', 'en')}, ${reviewLink('aiden', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('local-operator', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('cowork-os', 'en')} and ${reviewLink('kruvo', 'en')}. This list is for agents that carry out a task on your PC; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged autonomous agents.`,
-    metaDescription: `Nine local AI agents for Windows that do multi-step tasks: Atomic Agent, Zeraix, Aiden, Local, Abu and more. Installer, signing, price, licence per app.`,
-    twitterDescription: `Which local AI agent should you pick on Windows? Nine agents compared by installer, signing, price, licence and the approval and sandbox behaviour the makers document.`,
+    title: `Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC`,
+    seoTitle: `Best Local AI Agents for Windows: 10 Picks for a PC`,
+    intro: `Ten apps cover the main ways to let a local AI agent do multi-step tasks on Windows: ${reviewLink('penguinharness', 'en')}, ${reviewLink('voik', 'en')}, ${reviewLink('atomic-agent', 'en')}, ${reviewLink('zeraix', 'en')}, ${reviewLink('aiden', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('local-operator', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('cowork-os', 'en')} and ${reviewLink('kruvo', 'en')}. This list is for agents that carry out a task on your PC; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged autonomous agents.`,
+    metaDescription: `Ten local AI agents for Windows that do multi-step tasks: Atomic Agent, Zeraix, Aiden, Local, Abu and more. Installer, signing, price, licence per app.`,
+    twitterDescription: `Which local AI agent should you pick on Windows? Ten agents compared by installer, signing, price, licence and the approval and sandbox behaviour the makers document.`,
     audience: `Windows users who want an agent that carries out multi-step tasks on their own PC, and want to know the installer, signing and permissions of each one`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: MIT Desktop Agent With Four Access Profiles`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: Closed-Source Desktop Agent With EXE and MSI Installers`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Voice Agent With a Mac App and an Unsigned Windows Beta`, anchor: 'pick-voik' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`, anchor: 'pick-penguinharness' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by Windows Version, Installer, Permissions and Where the Model Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows Agent Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine local AI agents for Windows are picked by installer, signing, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten local AI agents for Windows are picked by installer, signing, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. “Local” means the app runs on your own PC and can use a model you host. Many also offer hosted models, so check the Runs column.` },
         ],
         items: [
@@ -570,6 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `A desktop agent with four access profiles: ${reviewLink('cowork-os', 'en')}. A closed-source agent with .exe and .msi installers: ${reviewLink('kruvo', 'en')}.`,
           `Operating apps by voice with your own Ollama model or cloud key: ${reviewLink('voik', 'en')} (closed source, paid after 7 days).`,
           `Before you connect real files or accounts, read each app’s approval and sandbox settings; coding agents, browser agents and phone assistants are separate jobs with their own lists.`,
+          `Building your own agents on a model you choose: ${reviewLink('penguinharness', 'en')}.`,
         ],
       },
       whichApp: {
@@ -583,6 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Windows limits the maker states:** ${reviewLink('abu', 'en')} says Windows has no OS-enforced sandbox, and ${reviewLink('local-by-base-compute', 'en')} says its Mail, Calendar, Notes and Reminders connectors are not on Windows yet.`,
           `**Open models on your own PC with no account:** ${reviewLink('local-by-base-compute', 'en')} and ${reviewLink('zeraix', 'en')}, whose makers say the local core needs no account. **Approval profiles you can tune:** ${reviewLink('cowork-os', 'en')} and ${reviewLink('local-operator', 'en')}.`,
           `**You want to speak a task and choose the model yourself, including a local Ollama model:** ${reviewLink('voik', 'en')}.`,
+          `**Your own agents with browser and desktop control:** ${reviewLink('penguinharness', 'en')}.`,
           `**Another job or device:** [Mac](/power-local-llm/best-local-ai-agents-for-mac) and [open-source](/power-local-llm/best-local-ai-agents-open-source) agent lists, [computer-use agents](/power-local-llm/best-local-computer-use-agents), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -667,9 +706,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia. On Windows it is a beta: according to the maker it is not signed, and the microphone, live AI services and ordinary Windows 10 and 11 PCs are not tested yet. The founder describes Voik as a voice agent for the Mac.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`,
+        content: [
+          `**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.`,
+          `${factsLine('penguinharness', 'en', LABELS.en)}`,
+          `Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy, and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -753,8 +801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC`,
-      description: `Nine local AI agents for Windows that do multi-step tasks: Atomic Agent, Zeraix, Aiden, Local, Abu and more. Installer, signing, price, licence per app.`,
+      headline: `Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC`,
+      description: `Ten local AI agents for Windows that do multi-step tasks: Atomic Agent, Zeraix, Aiden, Local, Abu and more. Installer, signing, price, licence per app.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -774,7 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Agents for Windows: 9 Picks for Multi-Step Tasks on Your PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -786,11 +834,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste lokale KI-Agenten für Windows: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC`,
-    seoTitle: `Beste lokale KI-Agenten für Windows: 9 Empfehlungen`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten unter Windows mehrstufige Aufgaben erledigen zu lassen: ${reviewLink('voik', 'de')}, ${reviewLink('atomic-agent', 'de')}, ${reviewLink('zeraix', 'de')}, ${reviewLink('aiden', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('local-operator', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('cowork-os', 'de')} und ${reviewLink('kruvo', 'de')}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem PC ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle ${N} Windows-Apps mit dem Tag autonome Agenten.`,
-    metaDescription: `Neun lokale KI-Agenten für Windows, die mehrstufige Aufgaben erledigen: Atomic Agent, Zeraix, Aiden, Local, Abu u. a. Installer, Signierung, Preis, Lizenz.`,
-    twitterDescription: `Welcher lokale KI-Agent passt zu Windows? Neun Agenten im Vergleich nach Installer, Signierung, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.`,
+    title: `Beste lokale KI-Agenten für Windows: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC`,
+    seoTitle: `Beste lokale KI-Agenten für Windows: 10 Empfehlungen`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten unter Windows mehrstufige Aufgaben erledigen zu lassen: ${reviewLink('penguinharness', 'de')}, ${reviewLink('voik', 'de')}, ${reviewLink('atomic-agent', 'de')}, ${reviewLink('zeraix', 'de')}, ${reviewLink('aiden', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('local-operator', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('cowork-os', 'de')} und ${reviewLink('kruvo', 'de')}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem PC ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/de/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle ${N} Windows-Apps mit dem Tag autonome Agenten.`,
+    metaDescription: `Zehn lokale KI-Agenten für Windows, die mehrstufige Aufgaben erledigen: Atomic Agent, Zeraix, Aiden, Local, Abu u. a. Installer, Signierung, Preis, Lizenz.`,
+    twitterDescription: `Welcher lokale KI-Agent passt zu Windows? Zehn Agenten im Vergleich nach Installer, Signierung, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.`,
     audience: `Windows-Nutzer, die einen Agenten für mehrstufige Aufgaben auf dem eigenen PC suchen und wissen möchten, welchen Installer, welche Signierung und welche Berechtigungen jeder bietet`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -833,7 +881,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: MIT-Desktop-Agent mit vier Zugriffsprofilen`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: Closed-Source-Desktop-Agent mit EXE- und MSI-Installern`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Sprachagent mit Mac-App und unsignierter Windows-Beta`, anchor: 'pick-voik' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`, anchor: 'pick-penguinharness' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Windows-Version, Installer, Berechtigungen und Ausführungsort des Modells wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-Agenten-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -848,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun lokale KI-Agenten für Windows, nach Installer, Signierung, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn lokale KI-Agenten für Windows, nach Installer, Signierung, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und macht weiter, bis die Aufgabe erledigt ist; ein Chatfenster tut das nicht. „Lokal“ heißt, dass die App auf Ihrem eigenen PC läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -858,6 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ein Desktop-Agent mit vier Zugriffsprofilen: ${reviewLink('cowork-os', 'de')}. Ein Closed-Source-Agent mit .exe- und .msi-Installern: ${reviewLink('kruvo', 'de')}.`,
           `Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: ${reviewLink('voik', 'de')} (Closed Source, nach 7 Tagen kostenpflichtig).`,
           `Lesen Sie vor dem Anbinden echter Dateien oder Konten die Freigabe- und Sandbox-Einstellungen jeder App; Coding-Agenten, Browser-Agenten und Smartphone-Assistenten sind eigene Aufgaben mit eigenen Listen.`,
+          `Eigene Agenten mit einem Modell Ihrer Wahl bauen: ${reviewLink('penguinharness', 'de')}.`,
         ],
       },
       whichApp: {
@@ -871,6 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Windows-Grenzen, die der Hersteller nennt:** ${reviewLink('abu', 'de')} sagt, dass Windows keine vom Betriebssystem erzwungene Sandbox hat, und ${reviewLink('local-by-base-compute', 'de')} sagt, dass die Anbindungen für Mail, Kalender, Notizen und Erinnerungen unter Windows noch nicht vorhanden sind.`,
           `**Offene Modelle auf dem eigenen PC ohne Konto:** ${reviewLink('local-by-base-compute', 'de')} und ${reviewLink('zeraix', 'de')}, deren Hersteller sagen, dass der lokale Kern kein Konto braucht. **Abstimmbare Freigabeprofile:** ${reviewLink('cowork-os', 'de')} und ${reviewLink('local-operator', 'de')}.`,
           `**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** ${reviewLink('voik', 'de')}.`,
+          `**Eigene Agenten mit Browser- und Desktop-Steuerung:** ${reviewLink('penguinharness', 'de')}.`,
           `**Eine andere Aufgabe oder ein anderes Gerät:** die Listen für [Mac](/de/power-local-llm/best-local-ai-agents-for-mac) und [Open Source](/de/power-local-llm/best-local-ai-agents-open-source), [Computer-Use-Agenten](/de/power-local-llm/best-local-computer-use-agents), [Terminal-Coding-Agenten](/de/power-local-llm/best-local-terminal-coding-agents) und [persönliche Assistenten](/de/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -955,9 +1006,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten. Unter Windows ist es eine Beta: Laut Anbieter ist sie nicht signiert, und Mikrofon, echte KI-Dienste und normale PCs mit Windows 10 und 11 sind noch nicht getestet. Der Gründer beschreibt Voik als Sprachagenten für den Mac.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`,
+        content: [
+          `**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.`,
+          `${factsLine('penguinharness', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand keine Datenschutzerklärung, und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu vergleichen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1041,8 +1101,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Agenten für Windows: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC`,
-      description: `Neun lokale KI-Agenten für Windows, die mehrstufige Aufgaben erledigen: Atomic Agent, Zeraix, Aiden, Local, Abu u. a. Installer, Signierung, Preis, Lizenz.`,
+      headline: `Beste lokale KI-Agenten für Windows: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC`,
+      description: `Zehn lokale KI-Agenten für Windows, die mehrstufige Aufgaben erledigen: Atomic Agent, Zeraix, Aiden, Local, Abu u. a. Installer, Signierung, Preis, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1062,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten für Windows: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten für Windows: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -1074,11 +1134,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs agents IA locaux pour Windows : 9 choix pour des tâches en plusieurs étapes sur votre PC`,
-    seoTitle: `Meilleurs agents IA locaux pour Windows : 9 choix`,
-    intro: `Neuf applications couvrent les principales façons de confier des tâches en plusieurs étapes à un agent IA local sous Windows : ${reviewLink('voik', 'fr')}, ${reviewLink('atomic-agent', 'fr')}, ${reviewLink('zeraix', 'fr')}, ${reviewLink('aiden', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('local-operator', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('cowork-os', 'fr')} et ${reviewLink('kruvo', 'fr')}. Cette liste concerne les agents qui exécutent une tâche sur votre PC ; pour tous les appareils, voir la [liste des agents IA locaux](/fr/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les ${N} applications Windows classées agents autonomes.`,
-    metaDescription: `Neuf agents IA locaux pour Windows qui mènent des tâches en plusieurs étapes : Atomic Agent, Zeraix, Aiden, Local. Installeur, signature, prix, licence.`,
-    twitterDescription: `Quel agent IA local choisir sous Windows ? Neuf agents comparés selon l’installeur, la signature, le prix, la licence et les autorisations et bacs à sable décrits par les éditeurs.`,
+    title: `Meilleurs agents IA locaux pour Windows : 10 choix pour des tâches en plusieurs étapes sur votre PC`,
+    seoTitle: `Meilleurs agents IA locaux pour Windows : 10 choix`,
+    intro: `Dix applications couvrent les principales façons de confier des tâches en plusieurs étapes à un agent IA local sous Windows : ${reviewLink('penguinharness', 'fr')}, ${reviewLink('voik', 'fr')}, ${reviewLink('atomic-agent', 'fr')}, ${reviewLink('zeraix', 'fr')}, ${reviewLink('aiden', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('local-operator', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('cowork-os', 'fr')} et ${reviewLink('kruvo', 'fr')}. Cette liste concerne les agents qui exécutent une tâche sur votre PC ; pour tous les appareils, voir la [liste des agents IA locaux](/fr/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les ${N} applications Windows classées agents autonomes.`,
+    metaDescription: `Dix agents IA locaux pour Windows qui mènent des tâches en plusieurs étapes : Atomic Agent, Zeraix, Aiden, Local. Installeur, signature, prix, licence.`,
+    twitterDescription: `Quel agent IA local choisir sous Windows ? Dix agents comparés selon l’installeur, la signature, le prix, la licence et les autorisations et bacs à sable décrits par les éditeurs.`,
     audience: `Utilisateurs de Windows qui cherchent un agent pour des tâches en plusieurs étapes sur leur propre PC et veulent connaître l’installeur, la signature et les autorisations de chacun`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1121,7 +1181,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: Agent de bureau MIT avec quatre profils d’accès`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: Agent de bureau à code fermé avec installeurs EXE et MSI`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Agent vocal avec appli Mac et bêta Windows non signée`, anchor: 'pick-voik' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`, anchor: 'pick-penguinharness' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la version de Windows, l’installeur, les autorisations et le lieu d’exécution du modèle`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications d’agents pour Windows du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1136,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf agents IA locaux pour Windows, choisis selon l’installeur, la signature, le prix et ce qu’ils peuvent faire seuls ; plateformes, prix et licence viennent de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix agents IA locaux pour Windows, choisis selon l’installeur, la signature, le prix et ce qu’ils peuvent faire seuls ; plateformes, prix et licence viennent de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Un agent IA local reçoit un objectif, planifie les étapes, utilise des outils comme des fichiers, un shell ou un navigateur et continue jusqu’à la fin du travail, ce qu’une fenêtre de discussion ne fait pas. « Local » signifie que l’application tourne sur votre propre PC et peut utiliser un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1146,6 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un agent de bureau avec quatre profils d’accès : ${reviewLink('cowork-os', 'fr')}. Un agent à code fermé avec installeurs .exe et .msi : ${reviewLink('kruvo', 'fr')}.`,
           `Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : ${reviewLink('voik', 'fr')} (code fermé, payant après 7 jours).`,
           `Avant de connecter de vrais fichiers ou comptes, lisez les réglages d’autorisation et de bac à sable de chaque application ; agents de code, agents de navigateur et assistants pour téléphone sont d’autres usages, avec leurs propres listes.`,
+          `Créer vos agents sur le modèle de votre choix : ${reviewLink('penguinharness', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1159,6 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Des limites Windows indiquées par l’éditeur :** ${reviewLink('abu', 'fr')} dit que Windows n’a pas de bac à sable imposé par le système, et ${reviewLink('local-by-base-compute', 'fr')} dit que ses connecteurs Mail, Calendrier, Notes et Rappels ne sont pas encore disponibles sous Windows.`,
           `**Des modèles ouverts sur votre PC sans compte :** ${reviewLink('local-by-base-compute', 'fr')} et ${reviewLink('zeraix', 'fr')}, dont les éditeurs disent que le cœur local n’exige pas de compte. **Des profils d’autorisation réglables :** ${reviewLink('cowork-os', 'fr')} et ${reviewLink('local-operator', 'fr')}.`,
           `**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** ${reviewLink('voik', 'fr')}.`,
+          `**Vos propres agents avec pilotage du navigateur et du bureau :** ${reviewLink('penguinharness', 'fr')}.`,
           `**Un autre usage ou un autre appareil :** les listes [Mac](/fr/power-local-llm/best-local-ai-agents-for-mac) et [open source](/fr/power-local-llm/best-local-ai-agents-open-source), les [agents de contrôle d’ordinateur](/fr/power-local-llm/best-local-computer-use-agents), les [agents de code en terminal](/fr/power-local-llm/best-local-terminal-coding-agents) et les [assistants personnels](/fr/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -1243,9 +1306,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie. Sous Windows, c’est une bêta : selon l’éditeur, elle n’est pas signée, et le micro, les services d’IA réels et les PC Windows 10 et 11 ordinaires ne sont pas encore testés. Le fondateur présente Voik comme un agent vocal pour Mac.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`,
+        content: [
+          `**PenguinHarness est un atelier gratuit sous Apache-2.0 qui, selon [son éditeur](https://github.com/Prism-Shadow/penguin-harness), exécute des agents IA avec plugins, serveurs MCP, mémoire modifiable et tâches planifiées.** Les agents peuvent piloter un navigateur et des programmes de bureau. Il existe en application de bureau pour Mac, Windows et Linux, en application web et en ligne de commande, avec des modèles cloud ou votre propre serveur.`,
+          `${factsLine('penguinharness', 'fr', LABELS.fr)}`,
+          `Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité, et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1329,8 +1401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs agents IA locaux pour Windows : 9 choix pour des tâches en plusieurs étapes sur votre PC`,
-      description: `Neuf agents IA locaux pour Windows qui mènent des tâches en plusieurs étapes : Atomic Agent, Zeraix, Aiden, Local. Installeur, signature, prix, licence.`,
+      headline: `Meilleurs agents IA locaux pour Windows : 10 choix pour des tâches en plusieurs étapes sur votre PC`,
+      description: `Dix agents IA locaux pour Windows qui mènent des tâches en plusieurs étapes : Atomic Agent, Zeraix, Aiden, Local. Installeur, signature, prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1350,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs agents IA locaux pour Windows : 9 choix pour des tâches en plusieurs étapes sur votre PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs agents IA locaux pour Windows : 10 choix pour des tâches en plusieurs étapes sur votre PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -1362,11 +1434,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows向けローカルAIエージェントおすすめ9選：PC上で複数ステップの作業を任せる`,
-    seoTitle: `Windows向けローカルAIエージェントおすすめ9選と選び方`,
-    intro: `WindowsでローカルAIエージェントに複数ステップの作業を任せる主な方法を、アプリ9つで整理しました：${reviewLink('voik', 'ja')}、${reviewLink('atomic-agent', 'ja')}、${reviewLink('zeraix', 'ja')}、${reviewLink('aiden', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('local-operator', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('cowork-os', 'ja')}、${reviewLink('kruvo', 'ja')}。このリストは自分のPCで作業を実行するエージェントが対象です。すべての機器向けは[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、最後の表には自律エージェントのタグが付いたWindowsアプリ${N}件がすべて載っています。`,
-    metaDescription: `Windowsで複数ステップの作業を任せられるローカルAIエージェント9つを紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。`,
-    twitterDescription: `WindowsにはどのローカルAIエージェントが合うでしょうか。インストーラー、署名、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで9つを比較します。`,
+    title: `Windows向けローカルAIエージェントおすすめ10選：PC上で複数ステップの作業を任せる`,
+    seoTitle: `Windows向けローカルAIエージェントおすすめ10選と選び方`,
+    intro: `WindowsでローカルAIエージェントに複数ステップの作業を任せる主な方法を、アプリ10個で整理しました：${reviewLink('penguinharness', 'ja')}、${reviewLink('voik', 'ja')}、${reviewLink('atomic-agent', 'ja')}、${reviewLink('zeraix', 'ja')}、${reviewLink('aiden', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('local-operator', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('cowork-os', 'ja')}、${reviewLink('kruvo', 'ja')}。このリストは自分のPCで作業を実行するエージェントが対象です。すべての機器向けは[ローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、最後の表には自律エージェントのタグが付いたWindowsアプリ${N}件がすべて載っています。`,
+    metaDescription: `Windowsで複数ステップの作業を任せられるローカルAIエージェント10個を紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。`,
+    twitterDescription: `WindowsにはどのローカルAIエージェントが合うでしょうか。インストーラー、署名、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで10個を比較します。`,
     audience: `自分のPCで複数ステップの作業をこなすエージェントを探していて、各アプリのインストーラー、署名、権限を知りたいWindowsユーザー`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1409,7 +1481,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: 4つのアクセスプロファイルのあるMITデスクトップエージェント`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: EXEとMSIのインストーラーがあるクローズドソースのデスクトップエージェント`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Mac版と未署名のWindowsベータがある音声エージェント`, anchor: 'pick-voik' },
-      { label: `9つのおすすめの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`, anchor: 'pick-penguinharness' },
+      { label: `10個のおすすめの比較`, anchor: 'picks-table' },
       { label: `Windowsのバージョン、インストーラー、権限、モデルの動作場所で選びます`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向けエージェントアプリ全${N}件`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1424,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows向けローカルAIエージェント9つを、インストーラー、署名、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取っています。` },
+          { type: 'one-sentence', text: `Windows向けローカルAIエージェント10個を、インストーラー、署名、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取っています。` },
           { type: 'plain-terms', text: `ローカルAIエージェントは、目標を受け取って手順を計画し、ファイル、シェル、ブラウザーなどのツールを使い、作業が終わるまで進め続けます。チャット画面にはこれができません。「ローカル」とは、アプリが自分のPC上で動き、自分でホストするモデルも使えるという意味です。ホスト型モデルも使えるアプリが多いため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1434,6 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `4つのアクセスプロファイルのあるデスクトップエージェント：${reviewLink('cowork-os', 'ja')}。.exeと.msiのインストーラーがあるクローズドソースのエージェント：${reviewLink('kruvo', 'ja')}。`,
           `自分のOllamaモデルやクラウドキーで、音声でアプリを操作：${reviewLink('voik', 'ja')}（クローズドソース、7日後は有料）。`,
           `実際のファイルやアカウントをつなぐ前に、各アプリの承認とサンドボックスの設定を読んでください。コーディングエージェント、ブラウザーエージェント、スマートフォン向けアシスタントは別の用途で、それぞれ専用のリストがあります。`,
+          `選んだモデルで自分のエージェントを作る：${reviewLink('penguinharness', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1447,6 +1521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**開発元が示すWindowsでの制限：** ${reviewLink('abu', 'ja')}はWindowsにOSが強制するサンドボックスがないと説明し、${reviewLink('local-by-base-compute', 'ja')}はメール、カレンダー、メモ、リマインダーのコネクターがまだWindowsにないと説明しています。`,
           `**アカウントなしで自分のPCでオープンモデルを動かす：** 開発元がローカルのコアにアカウントは不要と説明する${reviewLink('local-by-base-compute', 'ja')}と${reviewLink('zeraix', 'ja')}。**調整できる承認プロファイル：** ${reviewLink('cowork-os', 'ja')}と${reviewLink('local-operator', 'ja')}。`,
           `**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**${reviewLink('voik', 'ja')}。`,
+          `**ブラウザーやデスクトップも操作する自作エージェント：** ${reviewLink('penguinharness', 'ja')}。`,
           `**別の用途や別の機器：** [Mac](/ja/power-local-llm/best-local-ai-agents-for-mac)向けと[オープンソース](/ja/power-local-llm/best-local-ai-agents-open-source)のエージェントのリスト、[コンピューター操作エージェント](/ja/power-local-llm/best-local-computer-use-agents)、[ターミナルのコーディングエージェント](/ja/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/ja/power-local-llm/best-local-ai-personal-assistants)。`,
         ],
       },
@@ -1531,9 +1606,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。Windows版はベータです。開発元によると未署名で、マイク、実際のAIサービス、一般的なWindows 10・11のPCでは未テストです。創業者はVoikをMac向けの音声エージェントと説明しています。`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`,
+        content: [
+          `**PenguinHarnessは、[開発元](https://github.com/Prism-Shadow/penguin-harness)によると、プラグイン、MCPサーバー、編集可能なメモリー、定期タスクを備えたAIエージェントを動かすApache-2.0の無料ツールです。** エージェントはブラウザーやデスクトップのプログラムを操作できます。Mac・Windows・Linuxのデスクトップアプリ、Webアプリ、コマンドラインがあり、クラウドモデルか自分のサーバーを使います。`,
+          `${factsLine('penguinharness', 'ja', LABELS.ja)}`,
+          `公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumはプライバシーポリシーを確認できず、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つのおすすめの比較`,
+        title: `10個のおすすめの比較`,
         content: `行を横に読むとアプリ1つを、列を縦に読むと項目1つを比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録から取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1617,8 +1701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルAIエージェントおすすめ9選：PC上で複数ステップの作業を任せる`,
-      description: `Windowsで複数ステップの作業を任せられるローカルAIエージェント9つを紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。`,
+      headline: `Windows向けローカルAIエージェントおすすめ10選：PC上で複数ステップの作業を任せる`,
+      description: `Windowsで複数ステップの作業を任せられるローカルAIエージェント10個を紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1638,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAIエージェントおすすめ9選：PC上で複数ステップの作業を任せる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAIエージェントおすすめ10選：PC上で複数ステップの作業を任せる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -1650,11 +1734,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows 本地 AI 智能体推荐：9 款可在电脑上完成多步骤任务的应用`,
-    seoTitle: `Windows 本地 AI 智能体推荐：9 款应用与选择方法`,
-    intro: `用 9 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：${reviewLink('voik', 'zh')}、${reviewLink('atomic-agent', 'zh')}、${reviewLink('zeraix', 'zh')}、${reviewLink('aiden', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('local-operator', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('cowork-os', 'zh')}、${reviewLink('kruvo', 'zh')}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/zh/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 ${N} 款 Windows 应用。`,
-    metaDescription: `介绍 9 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。`,
-    twitterDescription: `Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 9 款应用。`,
+    title: `Windows 本地 AI 智能体推荐：10 款可在电脑上完成多步骤任务的应用`,
+    seoTitle: `Windows 本地 AI 智能体推荐：10 款应用与选择方法`,
+    intro: `用 10 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：${reviewLink('penguinharness', 'zh')}、${reviewLink('voik', 'zh')}、${reviewLink('atomic-agent', 'zh')}、${reviewLink('zeraix', 'zh')}、${reviewLink('aiden', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('local-operator', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('cowork-os', 'zh')}、${reviewLink('kruvo', 'zh')}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/zh/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 ${N} 款 Windows 应用。`,
+    metaDescription: `介绍 10 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。`,
+    twitterDescription: `Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 10 款应用。`,
     audience: `想在自己的电脑上找一款能完成多步骤任务的智能体，并想了解每款应用的安装程序、签名和权限的 Windows 用户`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1697,7 +1781,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: 带四种访问配置的 MIT 许可证桌面智能体`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: 提供 EXE 和 MSI 安装程序的闭源桌面智能体`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: 提供 Mac 版和未签名 Windows 测试版的语音智能体`, anchor: 'pick-voik' },
-      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`, anchor: 'pick-penguinharness' },
+      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按 Windows 版本、安装程序、权限和模型运行位置来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Windows 智能体应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1712,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按安装程序、签名、价格和可自主行动的范围挑选了 9 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按安装程序、签名、价格和可自主行动的范围挑选了 10 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。` },
           { type: 'plain-terms', text: `本地 AI 智能体接收一个目标，规划步骤，使用文件、命令行或浏览器等工具，并一直做到任务完成，聊天窗口做不到这一点。“本地”指应用在你自己的电脑上运行，并且可以使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1722,6 +1807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `带四种访问配置的桌面智能体：${reviewLink('cowork-os', 'zh')}。带 .exe 和 .msi 安装程序的闭源智能体：${reviewLink('kruvo', 'zh')}。`,
           `用自己的 Ollama 模型或云端密钥语音操作应用：${reviewLink('voik', 'zh')}（闭源，7 天后收费）。`,
           `在连接真实文件或账号之前，请阅读每款应用的授权与沙盒设置；编程智能体、浏览器智能体和手机助手是另外的用途，各有专门的清单。`,
+          `用自选模型搭建自己的智能体：${reviewLink('penguinharness', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1735,6 +1821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**开发者注明的 Windows 限制：**${reviewLink('abu', 'zh')} 称 Windows 没有由操作系统强制执行的沙盒，${reviewLink('local-by-base-compute', 'zh')} 称其邮件、日历、备忘录和提醒事项连接器暂时还没有 Windows 版。`,
           `**在自己的电脑上无需账号运行开源模型：**${reviewLink('local-by-base-compute', 'zh')} 和 ${reviewLink('zeraix', 'zh')}，其开发者称本地核心不需要账号。**可调整的授权配置：**${reviewLink('cowork-os', 'zh')} 和 ${reviewLink('local-operator', 'zh')}。`,
           `**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**${reviewLink('voik', 'zh')}。`,
+          `**能控制浏览器和桌面的自建智能体：** ${reviewLink('penguinharness', 'zh')}。`,
           `**其他用途或其他设备：**[Mac](/zh/power-local-llm/best-local-ai-agents-for-mac) 和[开源](/zh/power-local-llm/best-local-ai-agents-open-source)智能体清单、[电脑操作智能体](/zh/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/zh/power-local-llm/best-local-terminal-coding-agents)和[个人助手](/zh/power-local-llm/best-local-ai-personal-assistants)。`,
         ],
       },
@@ -1819,9 +1906,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。Windows 版为测试版：开发者称未签名，麦克风、实际 AI 服务和普通的 Windows 10、11 电脑尚未测试。创始人将 Voik 描述为面向 Mac 的语音智能体。`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`,
+        content: [
+          `**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。`,
+          `${factsLine('penguinharness', 'zh', LABELS.zh)}`,
+          `如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未找到隐私政策，安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9 款推荐应用对比`,
+        title: `10 款推荐应用对比`,
         content: `横向读一行可以比较一款应用，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 评测。所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1905,8 +2001,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 AI 智能体推荐：9 款可在电脑上完成多步骤任务的应用`,
-      description: `介绍 9 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。`,
+      headline: `Windows 本地 AI 智能体推荐：10 款可在电脑上完成多步骤任务的应用`,
+      description: `介绍 10 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1926,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 智能体推荐：9 款可在电脑上完成多步骤任务的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 智能体推荐：10 款可在电脑上完成多步骤任务的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -1938,11 +2034,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores agentes de IA local para Windows: 9 opciones para tareas de varios pasos en tu PC`,
-    seoTitle: `Mejores agentes de IA local para Windows: 9 opciones`,
-    intro: `Nueve apps cubren las principales formas de dejar que un agente de IA local haga tareas de varios pasos en Windows: ${reviewLink('voik', 'es')}, ${reviewLink('atomic-agent', 'es')}, ${reviewLink('zeraix', 'es')}, ${reviewLink('aiden', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('local-operator', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('cowork-os', 'es')} y ${reviewLink('kruvo', 'es')}. Esta lista es para agentes que realizan una tarea en tu PC; para todos los dispositivos consulta la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents). El precio, las plataformas, la licencia y la última actualización vienen del registro de cada app, y la tabla final lista las ${N} apps de Windows etiquetadas como agentes autónomos.`,
-    metaDescription: `Nueve agentes de IA local para Windows que hacen tareas de varios pasos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, firma, precio y licencia.`,
-    twitterDescription: `¿Qué agente de IA local elegir en Windows? Nueve agentes comparados por instalador, firma, precio, licencia y los permisos y el sandbox que documentan los creadores.`,
+    title: `Mejores agentes de IA local para Windows: 10 opciones para tareas de varios pasos en tu PC`,
+    seoTitle: `Mejores agentes de IA local para Windows: 10 opciones`,
+    intro: `Diez apps cubren las principales formas de dejar que un agente de IA local haga tareas de varios pasos en Windows: ${reviewLink('penguinharness', 'es')}, ${reviewLink('voik', 'es')}, ${reviewLink('atomic-agent', 'es')}, ${reviewLink('zeraix', 'es')}, ${reviewLink('aiden', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('local-operator', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('cowork-os', 'es')} y ${reviewLink('kruvo', 'es')}. Esta lista es para agentes que realizan una tarea en tu PC; para todos los dispositivos consulta la [lista de agentes de IA local](/es/power-local-llm/best-local-ai-agents). El precio, las plataformas, la licencia y la última actualización vienen del registro de cada app, y la tabla final lista las ${N} apps de Windows etiquetadas como agentes autónomos.`,
+    metaDescription: `Diez agentes de IA local para Windows que hacen tareas de varios pasos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, firma, precio y licencia.`,
+    twitterDescription: `¿Qué agente de IA local elegir en Windows? Diez agentes comparados por instalador, firma, precio, licencia y los permisos y el sandbox que documentan los creadores.`,
     audience: `Usuarios de Windows que buscan un agente para tareas de varios pasos en su propio PC y quieren saber el instalador, la firma y los permisos de cada uno`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1985,7 +2081,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: Agente de escritorio MIT con cuatro perfiles de acceso`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: Agente de escritorio de código cerrado con instaladores EXE y MSI`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Agente de voz con app para Mac y beta sin firmar para Windows`, anchor: 'pick-voik' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`, anchor: 'pick-penguinharness' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elige por versión de Windows, instalador, permisos y dónde se ejecuta el modelo`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de agentes para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2000,7 +2097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve agentes de IA local para Windows elegidos por instalador, firma, precio y cuánto pueden hacer por su cuenta; las plataformas, el precio y la licencia vienen del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez agentes de IA local para Windows elegidos por instalador, firma, precio y cuánto pueden hacer por su cuenta; las plataformas, el precio y la licencia vienen del registro de cada app.` },
           { type: 'plain-terms', text: `Un agente de IA local recibe un objetivo, planifica los pasos, usa herramientas como archivos, un shell o un navegador y sigue hasta terminar el trabajo, algo que una ventana de chat no hace. «Local» significa que la app se ejecuta en tu propio PC y puede usar un modelo que alojes tú. Muchos ofrecen también modelos alojados, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2010,6 +2107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un agente de escritorio con cuatro perfiles de acceso: ${reviewLink('cowork-os', 'es')}. Un agente de código cerrado con instaladores .exe y .msi: ${reviewLink('kruvo', 'es')}.`,
           `Manejar apps por voz con tu modelo de Ollama o tu clave: ${reviewLink('voik', 'es')} (código cerrado, de pago tras 7 días).`,
           `Antes de conectar archivos o cuentas reales, lee los ajustes de aprobación y de sandbox de cada app; los agentes de programación, los de navegador y los asistentes de móvil son tareas distintas con sus propias listas.`,
+          `Crear tus propios agentes con el modelo que elijas: ${reviewLink('penguinharness', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2023,6 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Límites de Windows que indica el creador:** ${reviewLink('abu', 'es')} dice que Windows no tiene un sandbox impuesto por el sistema operativo, y ${reviewLink('local-by-base-compute', 'es')} dice que sus conectores de Correo, Calendario, Notas y Recordatorios aún no están en Windows.`,
           `**Modelos abiertos en tu PC sin cuenta:** ${reviewLink('local-by-base-compute', 'es')} y ${reviewLink('zeraix', 'es')}, cuyos creadores dicen que el núcleo local no necesita cuenta. **Perfiles de aprobación ajustables:** ${reviewLink('cowork-os', 'es')} y ${reviewLink('local-operator', 'es')}.`,
           `**Quieres decir la tarea en voz alta y elegir el modelo, incluido uno local de Ollama:** ${reviewLink('voik', 'es')}.`,
+          `**Agentes propios con control del navegador y del escritorio:** ${reviewLink('penguinharness', 'es')}.`,
           `**Otra tarea u otro dispositivo:** las listas de [Mac](/es/power-local-llm/best-local-ai-agents-for-mac) y de [código abierto](/es/power-local-llm/best-local-ai-agents-open-source), los [agentes de control del ordenador](/es/power-local-llm/best-local-computer-use-agents), los [agentes de programación en terminal](/es/power-local-llm/best-local-terminal-coding-agents) y los [asistentes personales](/es/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2107,9 +2206,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres software gratis o de código abierto: con tu IA es de pago tras 7 días gratis. El fabricante dice que es una versión temprana que puede equivocarse y pasar por alto un botón arriesgado, y no se ofrece en algunos países, entre ellos China y Rusia. En Windows es una beta: según el fabricante no está firmada, y aún no se han probado el micrófono, los servicios de IA reales ni los PC normales con Windows 10 y 11. El fundador describe Voik como un agente de voz para Mac.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`,
+        content: [
+          `**PenguinHarness es un banco de trabajo gratuito bajo Apache-2.0 que, según [su desarrollador](https://github.com/Prism-Shadow/penguin-harness), ejecuta agentes de IA con plugins, servidores MCP, memoria editable y tareas programadas.** Los agentes pueden manejar un navegador y programas de escritorio. Se ofrece como app de escritorio para Mac, Windows y Linux, app web y línea de comandos, con modelos en la nube o tu propio servidor.`,
+          `${factsLine('penguinharness', 'es', LABELS.es)}`,
+          `Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad, y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos vienen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2193,8 +2301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores agentes de IA local para Windows: 9 opciones para tareas de varios pasos en tu PC`,
-      description: `Nueve agentes de IA local para Windows que hacen tareas de varios pasos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, firma, precio y licencia.`,
+      headline: `Mejores agentes de IA local para Windows: 10 opciones para tareas de varios pasos en tu PC`,
+      description: `Diez agentes de IA local para Windows que hacen tareas de varios pasos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, firma, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2214,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local para Windows: 9 opciones para tareas de varios pasos en tu PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local para Windows: 10 opciones para tareas de varios pasos en tu PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -2226,11 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores agentes de IA local para Windows: 9 opções para tarefas de vários passos no seu PC`,
-    seoTitle: `Melhores agentes de IA local para Windows: 9 escolhas`,
-    intro: `Nove apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos no Windows: ${reviewLink('voik', 'pt')}, ${reviewLink('atomic-agent', 'pt')}, ${reviewLink('zeraix', 'pt')}, ${reviewLink('aiden', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('local-operator', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('cowork-os', 'pt')} e ${reviewLink('kruvo', 'pt')}. Esta lista é para agentes que realizam uma tarefa no seu PC; para todos os dispositivos, veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final lista os ${N} apps de Windows marcados como agentes autônomos.`,
-    metaDescription: `Nove agentes de IA local para Windows que fazem tarefas de vários passos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, assinatura, preço e licença.`,
-    twitterDescription: `Qual agente de IA local escolher no Windows? Nove agentes comparados por instalador, assinatura, preço, licença e as permissões e o sandbox que os criadores documentam.`,
+    title: `Melhores agentes de IA local para Windows: 10 opções para tarefas de vários passos no seu PC`,
+    seoTitle: `Melhores agentes de IA local para Windows: 10 escolhas`,
+    intro: `Dez apps cobrem as principais formas de deixar um agente de IA local fazer tarefas de vários passos no Windows: ${reviewLink('penguinharness', 'pt')}, ${reviewLink('voik', 'pt')}, ${reviewLink('atomic-agent', 'pt')}, ${reviewLink('zeraix', 'pt')}, ${reviewLink('aiden', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('local-operator', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('cowork-os', 'pt')} e ${reviewLink('kruvo', 'pt')}. Esta lista é para agentes que realizam uma tarefa no seu PC; para todos os dispositivos, veja a [lista de agentes de IA local](/pt/power-local-llm/best-local-ai-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final lista os ${N} apps de Windows marcados como agentes autônomos.`,
+    metaDescription: `Dez agentes de IA local para Windows que fazem tarefas de vários passos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, assinatura, preço e licença.`,
+    twitterDescription: `Qual agente de IA local escolher no Windows? Dez agentes comparados por instalador, assinatura, preço, licença e as permissões e o sandbox que os criadores documentam.`,
     audience: `Usuários de Windows que procuram um agente para tarefas de vários passos no próprio PC e querem saber o instalador, a assinatura e as permissões de cada um`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2273,7 +2381,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: Agente de desktop MIT com quatro perfis de acesso`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: Agente de desktop de código fechado com instaladores EXE e MSI`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Agente de voz com app para Mac e beta não assinada para Windows`, anchor: 'pick-voik' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`, anchor: 'pick-penguinharness' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolha por versão do Windows, instalador, permissões e onde o modelo roda`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de agentes para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2288,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove agentes de IA local para Windows escolhidos por instalador, assinatura, preço e quanto podem fazer sozinhos; plataformas, preço e licença vêm do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez agentes de IA local para Windows escolhidos por instalador, assinatura, preço e quanto podem fazer sozinhos; plataformas, preço e licença vêm do registro de cada app.` },
           { type: 'plain-terms', text: `Um agente de IA local recebe um objetivo, planeja os passos, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. “Local” significa que o app roda no seu próprio PC e pode usar um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2298,6 +2407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Um agente de desktop com quatro perfis de acesso: ${reviewLink('cowork-os', 'pt')}. Um agente de código fechado com instaladores .exe e .msi: ${reviewLink('kruvo', 'pt')}.`,
           `Operar apps por voz com seu modelo do Ollama ou sua chave: ${reviewLink('voik', 'pt')} (código fechado, pago após 7 dias).`,
           `Antes de conectar arquivos ou contas reais, leia as configurações de aprovação e de sandbox de cada app; agentes de programação, agentes de navegador e assistentes de celular são tarefas distintas, com listas próprias.`,
+          `Criar seus próprios agentes com o modelo que você escolher: ${reviewLink('penguinharness', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2311,6 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Limites do Windows que o criador informa:** ${reviewLink('abu', 'pt')} diz que o Windows não tem um sandbox imposto pelo sistema operacional, e ${reviewLink('local-by-base-compute', 'pt')} diz que seus conectores de Mail, Calendário, Notas e Lembretes ainda não estão no Windows.`,
           `**Modelos abertos no seu PC sem conta:** ${reviewLink('local-by-base-compute', 'pt')} e ${reviewLink('zeraix', 'pt')}, cujos criadores dizem que o núcleo local não precisa de conta. **Perfis de aprovação ajustáveis:** ${reviewLink('cowork-os', 'pt')} e ${reviewLink('local-operator', 'pt')}.`,
           `**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** ${reviewLink('voik', 'pt')}.`,
+          `**Agentes próprios com controle de navegador e desktop:** ${reviewLink('penguinharness', 'pt')}.`,
           `**Outra tarefa ou outro dispositivo:** as listas de [Mac](/pt/power-local-llm/best-local-ai-agents-for-mac) e de [código aberto](/pt/power-local-llm/best-local-ai-agents-open-source), os [agentes de controle do computador](/pt/power-local-llm/best-local-computer-use-agents), os [agentes de programação no terminal](/pt/power-local-llm/best-local-terminal-coding-agents) e os [assistentes pessoais](/pt/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2395,9 +2506,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia. No Windows é uma beta: segundo o fabricante, não é assinada, e o microfone, os serviços de IA reais e PCs comuns com Windows 10 e 11 ainda não foram testados. O fundador descreve o Voik como um agente de voz para Mac.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`,
+        content: [
+          `**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.`,
+          `${factsLine('penguinharness', 'pt', LABELS.pt)}`,
+          `Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2481,8 +2601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores agentes de IA local para Windows: 9 opções para tarefas de vários passos no seu PC`,
-      description: `Nove agentes de IA local para Windows que fazem tarefas de vários passos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, assinatura, preço e licença.`,
+      headline: `Melhores agentes de IA local para Windows: 10 opções para tarefas de vários passos no seu PC`,
+      description: `Dez agentes de IA local para Windows que fazem tarefas de vários passos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, assinatura, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2502,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local para Windows: 9 opções para tarefas de vários passos no seu PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local para Windows: 10 opções para tarefas de vários passos no seu PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -2514,11 +2634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات للمهام متعددة الخطوات على جهازك`,
-    seoTitle: `أفضل وكلاء الذكاء الاصطناعي المحلي لـ Windows: 9 خيارات`,
-    intro: `تغطي تسعة تطبيقات الطرق الرئيسية لجعل وكيل ذكاء اصطناعي محلي ينفّذ مهامّ متعددة الخطوات على Windows: ${reviewLink('voik', 'ar')}، ${reviewLink('atomic-agent', 'ar')} و${reviewLink('zeraix', 'ar')} و${reviewLink('aiden', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('local-operator', 'ar')} و${reviewLink('abu', 'ar')} و${reviewLink('cowork-os', 'ar')} و${reviewLink('kruvo', 'ar')}. هذه القائمة للوكلاء الذين ينفّذون مهمة على جهازك؛ وللاطلاع على كل الأجهزة راجع [قائمة وكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-ai-agents). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات Windows البالغ عددها ${N} والموسومة بالوكلاء المستقلين.`,
-    metaDescription: `تسعة وكلاء ذكاء اصطناعي محليين لنظام Windows ينفذون مهامّ متعددة الخطوات: Atomic Agent وZeraix وAiden وLocal وAbu. المثبّت والتوقيع والسعر والرخصة.`,
-    twitterDescription: `أي وكيل ذكاء اصطناعي محلي تختار على Windows؟ تسعة وكلاء مقارَنون بحسب المثبّت والتوقيع والسعر والرخصة وما يوثّقه المطوّرون من أذونات وعزل (sandbox).`,
+    title: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات للمهام متعددة الخطوات على جهازك`,
+    seoTitle: `أفضل وكلاء ذكاء اصطناعي محلي لـ Windows: 10 خيارات`,
+    intro: `تغطي 10 تطبيقات الطرق الرئيسية لجعل وكيل ذكاء اصطناعي محلي ينفّذ مهامّ متعددة الخطوات على Windows: ${reviewLink('penguinharness', 'ar')} و${reviewLink('voik', 'ar')}، ${reviewLink('atomic-agent', 'ar')} و${reviewLink('zeraix', 'ar')} و${reviewLink('aiden', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('local-operator', 'ar')} و${reviewLink('abu', 'ar')} و${reviewLink('cowork-os', 'ar')} و${reviewLink('kruvo', 'ar')}. هذه القائمة للوكلاء الذين ينفّذون مهمة على جهازك؛ وللاطلاع على كل الأجهزة راجع [قائمة وكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-ai-agents). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات Windows البالغ عددها ${N} والموسومة بالوكلاء المستقلين.`,
+    metaDescription: `10 وكلاء ذكاء اصطناعي محليين لنظام Windows ينفذون مهامّ متعددة الخطوات: Atomic Agent وZeraix وAiden وLocal وAbu. المثبّت والتوقيع والسعر والرخصة.`,
+    twitterDescription: `أي وكيل ذكاء اصطناعي محلي تختار على Windows؟ 10 وكلاء مقارَنون بحسب المثبّت والتوقيع والسعر والرخصة وما يوثّقه المطوّرون من أذونات وعزل (sandbox).`,
     audience: `مستخدمو Windows الذين يريدون وكيلًا ينفّذ مهامّ متعددة الخطوات على جهازهم، ويريدون معرفة المثبّت والتوقيع والأذونات لكل وكيل`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2561,7 +2681,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: وكيل مكتبي برخصة MIT بأربعة ملفات وصول`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: وكيل مكتبي مغلق المصدر بمثبّتي EXE وMSI`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: وكيل صوتي بتطبيق Mac ونسخة Windows تجريبية غير موقّعة`, anchor: 'pick-voik' },
-      { label: `مقارنة الاختيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`, anchor: 'pick-penguinharness' },
+      { label: `مقارنة الاختيارات 10`, anchor: 'picks-table' },
       { label: `اختر بحسب إصدار Windows والمثبّت والأذونات ومكان تشغيل النموذج`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات وكلاء Windows الـ ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2576,7 +2697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة وكلاء ذكاء اصطناعي محليين لنظام Windows اخترناهم بحسب المثبّت والتوقيع والسعر ومقدار ما يُسمح لهم بفعله بأنفسهم؛ والمنصات والسعر والرخصة مأخوذة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `10 وكلاء ذكاء اصطناعي محليين لنظام Windows اخترناهم بحسب المثبّت والتوقيع والسعر ومقدار ما يُسمح لهم بفعله بأنفسهم؛ والمنصات والسعر والرخصة مأخوذة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `يتلقى وكيل الذكاء الاصطناعي المحلي هدفًا، ويخطّط الخطوات، ويستخدم أدوات مثل الملفات أو سطر الأوامر أو المتصفح، ويواصل حتى تنتهي المهمة، وهو ما لا تفعله نافذة الدردشة. «المحلي» يعني أن التطبيق يعمل على جهازك ويمكنه استخدام نموذج تستضيفه بنفسك. وكثير منها يقدّم أيضًا نماذج مستضافة، لذا راجع عمود «التشغيل».` },
         ],
         items: [
@@ -2586,6 +2707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `وكيل مكتبي بأربعة ملفات وصول: ${reviewLink('cowork-os', 'ar')}. وكيل مغلق المصدر بمثبّتي .exe و.msi: ${reviewLink('kruvo', 'ar')}.`,
           `تشغيل التطبيقات بالصوت بنموذج Ollama أو مفتاحك: ${reviewLink('voik', 'ar')} (مغلق المصدر، مدفوع بعد 7 أيام).`,
           `قبل ربط ملفات أو حسابات حقيقية، اقرأ إعدادات الموافقة والعزل (sandbox) في كل تطبيق؛ فوكلاء البرمجة ووكلاء المتصفح ومساعدو الهاتف مهام منفصلة لكل منها قائمتها.`,
+          `بناء وكلائك على نموذج تختاره: ${reviewLink('penguinharness', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2599,6 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**قيود Windows التي يذكرها المطوّر:** يقول ${reviewLink('abu', 'ar')} إن Windows ليس فيه عزل (sandbox) يفرضه نظام التشغيل، ويقول ${reviewLink('local-by-base-compute', 'ar')} إن موصّلاته للبريد والتقويم والملاحظات والتذكيرات لم تتوفر على Windows بعد.`,
           `**نماذج مفتوحة على جهازك دون حساب:** ${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('zeraix', 'ar')}، اللذان يقول مطوّراهما إن النواة المحلية لا تحتاج حسابًا. **ملفات موافقة يمكن ضبطها:** ${reviewLink('cowork-os', 'ar')} و${reviewLink('local-operator', 'ar')}.`,
           `**تريد نطق المهمة واختيار النموذج بنفسك، بما فيه نموذج Ollama محلي:** ${reviewLink('voik', 'ar')}.`,
+          `**وكلاؤك الخاصون مع التحكم في المتصفح وسطح المكتب:** ${reviewLink('penguinharness', 'ar')}.`,
           `**مهمة أخرى أو جهاز آخر:** قائمتا وكلاء [Mac](/ar/power-local-llm/best-local-ai-agents-for-mac) و[المفتوحة المصدر](/ar/power-local-llm/best-local-ai-agents-open-source)، و[وكلاء التحكم بالحاسوب](/ar/power-local-llm/best-local-computer-use-agents)، و[وكلاء البرمجة في الطرفية](/ar/power-local-llm/best-local-terminal-coding-agents)، و[المساعدون الشخصيون](/ar/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2683,9 +2806,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت برنامجاً مجانياً أو مفتوح المصدر: مع ذكائك الخاص يصبح مدفوعاً بعد 7 أيام مجانية. يقول المطوّر إنه إصدار مبكر قد يخطئ ويفوته زر خطِر، ولا يُقدَّم في بعض الدول منها الصين وروسيا. وعلى Windows هو نسخة تجريبية: يقول المطوّر إنها غير موقّعة، ولم يُختبر بعد الميكروفون وخدمات الذكاء الاصطناعي الفعلية وحواسيب Windows 10 و11 العادية. ويصف المؤسس Voik بأنه وكيل صوتي لنظام Mac.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`,
+        content: [
+          `**PenguinHarness منصة مجانية برخصة Apache-2.0 تشغّل وكلاء ذكاء اصطناعي مع إضافات وخوادم MCP وذاكرة قابلة للتعديل ومهام مجدولة، بحسب [مطوّرها](https://github.com/Prism-Shadow/penguin-harness).** يستطيع الوكلاء تشغيل المتصفح وبرامج سطح المكتب. وتتوفر تطبيقًا لسطح المكتب على Mac وWindows وLinux وتطبيق ويب وسطر أوامر، مع نماذج سحابية أو خادمك الخاص.`,
+          `${factsLine('penguinharness', 'ar', LABELS.ar)}`,
+          `تجاوزها إن احتجت إلى سياسة خصوصية منشورة أو إصدار مستقر: لم يجد PromptQuorum سياسة خصوصية، وتقول سياسة الأمان إن المشروع قبل الإصدار 1.0. يمكن للوكلاء تنفيذ الأوامر، فتحقق أولًا من بيئة العزل ووضع الأذونات. النموذج السحابي يستقبل طلباتك والملفات التي يقرؤها الوكيل.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الاختيارات التسعة`,
+        title: `مقارنة الاختيارات 10`,
         content: `اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. يفتح النقر على الاسم مراجعة PromptQuorum. كل المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2769,8 +2901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات للمهام متعددة الخطوات على جهازك`,
-      description: `تسعة وكلاء ذكاء اصطناعي محليين لنظام Windows ينفذون مهامّ متعددة الخطوات: Atomic Agent وZeraix وAiden وLocal وAbu. المثبّت والتوقيع والسعر والرخصة.`,
+      headline: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات للمهام متعددة الخطوات على جهازك`,
+      description: `10 وكلاء ذكاء اصطناعي محليين لنظام Windows ينفذون مهامّ متعددة الخطوات: Atomic Agent وZeraix وAiden وLocal وAbu. المثبّت والتوقيع والسعر والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2790,7 +2922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Windows: 9 خيارات للمهام متعددة الخطوات على جهازك`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات للمهام متعددة الخطوات على جهازك`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },
@@ -2802,11 +2934,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows용 로컬 AI 에이전트 추천 9선: PC에서 여러 단계 작업을 맡기는 방법`,
-    seoTitle: `Windows용 로컬 AI 에이전트 추천 9선: 설치와 서명별 선택`,
-    intro: `Windows에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 9개로 정리했습니다: ${reviewLink('voik', 'ko')}, ${reviewLink('atomic-agent', 'ko')}, ${reviewLink('zeraix', 'ko')}, ${reviewLink('aiden', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('local-operator', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('cowork-os', 'ko')}, ${reviewLink('kruvo', 'ko')}. 이 목록은 내 PC에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Windows 앱 ${N}개가 모두 나와 있습니다.`,
-    metaDescription: `Windows에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 9개를 소개합니다. Atomic Agent, Zeraix, Aiden 등을 설치 프로그램, 서명, 가격, 라이선스로 비교합니다.`,
-    twitterDescription: `Windows에는 어떤 로컬 AI 에이전트가 맞을까요? 설치 프로그램, 서명, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 9개를 비교합니다.`,
+    title: `Windows용 로컬 AI 에이전트 추천 10선: PC에서 여러 단계 작업을 맡기는 방법`,
+    seoTitle: `Windows용 로컬 AI 에이전트 추천 10선: 설치와 서명별 선택`,
+    intro: `Windows에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 10개로 정리했습니다: ${reviewLink('penguinharness', 'ko')}, ${reviewLink('voik', 'ko')}, ${reviewLink('atomic-agent', 'ko')}, ${reviewLink('zeraix', 'ko')}, ${reviewLink('aiden', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('local-operator', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('cowork-os', 'ko')}, ${reviewLink('kruvo', 'ko')}. 이 목록은 내 PC에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Windows 앱 ${N}개가 모두 나와 있습니다.`,
+    metaDescription: `Windows에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 10개 소개. Atomic Agent, Zeraix, Aiden 등을 설치 프로그램, 서명, 가격, 라이선스로 비교합니다.`,
+    twitterDescription: `Windows에는 어떤 로컬 AI 에이전트가 맞을까요? 설치 프로그램, 서명, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 10개를 비교합니다.`,
     audience: `자기 PC에서 여러 단계 작업을 해내는 에이전트를 찾고, 각 앱의 설치 프로그램, 서명, 권한을 알고 싶은 Windows 사용자`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2849,7 +2981,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cowork-os').name}: 액세스 프로필 4개가 있는 MIT 데스크톱 에이전트`, anchor: 'pick-cowork-os' },
       { label: `${toolOf('kruvo').name}: EXE와 MSI 설치 프로그램이 있는 비공개 소스 데스크톱 에이전트`, anchor: 'pick-kruvo' },
       { label: `${toolOf('voik').name}: Mac 앱과 서명되지 않은 Windows 베타가 있는 음성 에이전트`, anchor: 'pick-voik' },
-      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`, anchor: 'pick-penguinharness' },
+      { label: `추천 앱 10개 비교`, anchor: 'picks-table' },
       { label: `Windows 버전, 설치 프로그램, 권한, 모델이 실행되는 곳으로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows 에이전트 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2864,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows용 로컬 AI 에이전트 9개를 설치 프로그램, 서명, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Windows용 로컬 AI 에이전트 10개를 설치 프로그램, 서명, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 사용하며, 작업이 끝날 때까지 계속 진행합니다. 채팅 창은 이렇게 하지 못합니다. “로컬”은 앱이 내 PC에서 실행되고 직접 호스팅하는 모델도 쓸 수 있다는 뜻입니다. 호스팅 모델을 함께 제공하는 앱이 많으므로 ‘실행 방식’ 열을 확인하십시오.` },
         ],
         items: [
@@ -2874,6 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `액세스 프로필 4개가 있는 데스크톱 에이전트: ${reviewLink('cowork-os', 'ko')}. .exe와 .msi 설치 프로그램이 있는 비공개 소스 에이전트: ${reviewLink('kruvo', 'ko')}.`,
           `내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: ${reviewLink('voik', 'ko')}(비공개 소스, 7일 후 유료).`,
           `실제 파일이나 계정을 연결하기 전에 각 앱의 승인과 샌드박스 설정을 읽으십시오. 코딩 에이전트, 브라우저 에이전트, 휴대폰 어시스턴트는 별도 용도이며 각각 전용 목록이 있습니다.`,
+          `원하는 모델로 나만의 에이전트 만들기: ${reviewLink('penguinharness', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2887,6 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**개발사가 밝힌 Windows 제한:** ${reviewLink('abu', 'ko')}는 Windows에 운영체제가 강제하는 샌드박스가 없다고 밝히고, ${reviewLink('local-by-base-compute', 'ko')}는 메일, 캘린더, 메모, 미리 알림 커넥터가 아직 Windows에 없다고 밝힙니다.`,
           `**계정 없이 내 PC에서 오픈 모델 실행:** 개발사가 로컬 핵심 기능에 계정이 필요 없다고 밝힌 ${reviewLink('local-by-base-compute', 'ko')}와 ${reviewLink('zeraix', 'ko')}. **조정할 수 있는 승인 프로필:** ${reviewLink('cowork-os', 'ko')}와 ${reviewLink('local-operator', 'ko')}.`,
           `**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** ${reviewLink('voik', 'ko')}.`,
+          `**브라우저와 데스크톱을 제어하는 자체 에이전트:** ${reviewLink('penguinharness', 'ko')}.`,
           `**다른 용도나 다른 기기:** [Mac](/ko/power-local-llm/best-local-ai-agents-for-mac)용과 [오픈소스](/ko/power-local-llm/best-local-ai-agents-open-source) 에이전트 목록, [컴퓨터 제어 에이전트](/ko/power-local-llm/best-local-computer-use-agents), [터미널 코딩 에이전트](/ko/power-local-llm/best-local-terminal-coding-agents), [개인 어시스턴트](/ko/power-local-llm/best-local-ai-personal-assistants).`,
         ],
       },
@@ -2971,9 +3106,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다. Windows 버전은 베타입니다. 제작사에 따르면 서명되지 않았고, 마이크, 실제 AI 서비스, 일반 Windows 10·11 PC에서는 아직 테스트되지 않았습니다. 창업자는 Voik를 Mac용 음성 에이전트라고 설명합니다.`,
         ],
       },
+      pick_penguinharness: {
+        id: 'pick-penguinharness',
+        title: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`,
+        content: [
+          `**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.`,
+          `${factsLine('penguinharness', 'ko', LABELS.ko)}`,
+          `공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고, 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 9개 비교`,
+        title: `추천 앱 10개 비교`,
         content: `한 행을 가로로 읽으면 앱 하나를, 한 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3057,8 +3201,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 AI 에이전트 추천 9선: PC에서 여러 단계 작업을 맡기는 방법`,
-      description: `Windows에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 9개를 소개합니다. Atomic Agent, Zeraix, Aiden 등을 설치 프로그램, 서명, 가격, 라이선스로 비교합니다.`,
+      headline: `Windows용 로컬 AI 에이전트 추천 10선: PC에서 여러 단계 작업을 맡기는 방법`,
+      description: `Windows에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 10개 소개. Atomic Agent, Zeraix, Aiden 등을 설치 프로그램, 서명, 가격, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3078,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 에이전트 추천 9선: PC에서 여러 단계 작업을 맡기는 방법`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 에이전트 추천 10선: PC에서 여러 단계 작업을 맡기는 방법`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents-for-windows' },
       ],
     },
   },

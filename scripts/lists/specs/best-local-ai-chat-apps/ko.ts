@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드',
-  seoTitle: '로컬 AI 채팅 앱 추천 8선: 데스크톱·폰·브라우저',
-  metaDescription: '로컬 AI 채팅 앱 8종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격',
-  twitterDescription: '로컬 AI와 채팅하려면 어떤 앱을 골라야 할까요? 데스크톱, 스마트폰, 브라우저, 자체 서버용 채팅 앱 8종을 앱 기록의 가격·플랫폼·라이선스와 함께 정리했습니다.',
-  intro: '내 컴퓨터, 스마트폰, 서버에서 로컬 AI와 채팅하는 방법은 다음 8개 앱으로 대부분 해결됩니다: {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui}, {app:librechat}. 이 목록은 무료 데스크톱 앱, 더 많은 기능, 스마트폰 앱, 브라우저 사이드바, 자체 서버용 웹 화면 중 무엇이 가장 필요한지에 따라 고르는 방법을 안내합니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 일반 채팅 앱 태그가 붙은 앱 {N}개가 모두 나옵니다.',
+  title: '로컬 AI 채팅 앱 추천 9선: 데스크톱·스마트폰·브라우저별 선택 가이드',
+  seoTitle: '로컬 AI 채팅 앱 추천 9선: 데스크톱·폰·브라우저',
+  metaDescription: '로컬 AI 채팅 앱 9종 비교: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI, LibreChat의 플랫폼·라이선스·가격',
+  twitterDescription: '로컬 AI와 채팅하려면 어떤 앱을 골라야 할까요? 데스크톱, 스마트폰, 브라우저, 자체 서버용 채팅 앱 9종을 앱 기록의 가격·플랫폼·라이선스와 함께 정리했습니다.',
+  intro: '내 컴퓨터, 스마트폰, 서버에서 로컬 AI와 채팅하는 방법은 다음 9개 앱으로 대부분 해결됩니다: {app:ai-go}, {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui}, {app:librechat}. 이 목록은 무료 데스크톱 앱, 더 많은 기능, 스마트폰 앱, 브라우저 사이드바, 자체 서버용 웹 화면 중 무엇이 가장 필요한지에 따라 고르는 방법을 안내합니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 일반 채팅 앱 태그가 붙은 앱 {N}개가 모두 나옵니다.',
   audience: '자신의 컴퓨터, 스마트폰, 서버에서 로컬 AI와 채팅할 앱을 찾는 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 채팅 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 채팅 앱 8종을 채팅하는 장소와 감수할 설정 작업량에 따라 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
+    one: '로컬 AI 채팅 앱 9종을 채팅하는 장소와 감수할 설정 작업량에 따라 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 읽어 왔습니다.',
     plain: '채팅 앱은 모델과 대화하는 창입니다. "로컬"은 모델이 내 컴퓨터, 스마트폰, 서버에서 실행되거나, 앱이 직접 운영하는 모델에 연결된다는 뜻입니다. 호스팅 모델도 제공하는 앱이 많으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Mac, Windows, Linux 데스크톱: 시작은 {app:jan}, 로컬과 클라우드 모델을 나란히 쓰려면 {app:msty}, 에이전트와 도구는 {app:cherry-studio}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '브라우저: {app:page-assist}, Chrome·Firefox·Edge용 채팅 사이드바입니다.',
       '자체 서버: 브라우저에서 쓰는 {app:open-webui} 또는 {app:librechat}으로, 한 명 또는 팀이 사용할 수 있습니다.',
       '기기 하나(Mac, iPhone, Android)에 맞춘 목록은 더 자세하고, 이 목록은 필요에 따라 고릅니다.',
+      '여러 컴퓨터가 작업 분담: {app:ai-go}(Mac, Windows, Linux).',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**웹페이지를 읽으면서 브라우저에서 채팅:** {app:page-assist}.',
       '**집 서버나 팀을 위한 웹 화면:** {app:open-webui}, MIT 라이선스를 원하면 {app:librechat}.',
       '**기기 하나만 쓴다면:** [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone), [Android](/power-local-llm/best-local-llm-apps-android) 목록을 보십시오. 아래 표에는 {app:private-mind}, {app:pocketpal-ai} 같은 스마트폰 앱도 있습니다.',
+      '**집이나 소규모 팀에 컴퓨터가 두 대 이상일 때:** {app:ai-go}.',
       '**더 좁힌 목록:** [오픈소스 앱](/power-local-llm/best-local-ai-chat-apps-open-source), [오프라인 앱](/power-local-llm/best-local-ai-chat-apps-offline), [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**LibreChat은 Docker로 직접 호스팅하고 브라우저에서 여는 무료 MIT 라이선스 채팅 플랫폼입니다.** Ollama 같은 로컬 서버와 호스팅 제공업체에 연결되며, 에이전트, MCP 도구, 파일 채팅, 여러 사용자를 위한 로그인 옵션을 더합니다. 혼자 쓰거나 팀에 계정을 줄 수 있습니다.',
       skip: '서버를 운영하고 싶지 않다면 건너뛰십시오. 직접 호스팅해야 하며, [README](https://github.com/danny-avila/LibreChat)에는 설치용 Docker Compose 구성이 포함되어 있습니다. Docker 설정과 정기 업데이트를 감안하십시오.',
     },
+    {
+      slug: 'ai-go',
+      role: '네트워크의 컴퓨터를 묶어 쓰는 앱',
+      bestFor: '여러 컴퓨터, 하나의 모델',
+      why: '**AI:GO는 [공식 사이트](https://go.backend.ai)에 따르면 로컬 모델을 실행하고 네트워크의 컴퓨터를 묶어 쓸 수 있는 Lablup의 무료 앱입니다.** 모델 다운로드, 채팅, 문서, 에이전트를 한곳에 모았고 계정이 필요 없으며, Mac·Windows 설치 프로그램과 Linux용 AppImage, deb, rpm을 제공합니다.',
+      skip: '공개된 소스 코드가 필요하거나(빌드는 Apache-2.0이지만 소스는 공개되지 않습니다) Intel Mac을 쓴다면 적합하지 않습니다. 개발사는 최소 8 GB 메모리를 제시합니다. 클라우드 모델을 추가하면 입력과 첨부 텍스트가 해당 서비스로 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 8선 비교',
+    title: '추천 9선 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

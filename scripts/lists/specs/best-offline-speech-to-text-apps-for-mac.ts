@@ -12,11 +12,11 @@ import { copy as ko } from './best-offline-speech-to-text-apps-for-mac/ko'
 // Own picks for the Mac (install route, Apple silicon vs Intel, App Store vs download, app-audio capture, developer engines); dictation lives in best-offline-dictation-apps-for-mac.
 // Table: every reviewed speech-to-text app whose record lists macOS (long on purpose; see the report for proposed excludes).
 export const en: ListCopy = {
-  title: 'Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions',
-  seoTitle: 'Best Offline Speech-to-Text Apps for Mac: 10 Picks',
-  metaDescription: 'Ten speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.',
-  twitterDescription: 'Which speech-to-text app should you pick on a Mac? Ten apps for files, subtitles and live captions, by chip and need, with price and licence from the app records.',
-  intro: 'Ten apps cover most ways to turn a recording into text on a Mac: {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} and {app:whisper-cpp}. This is the Mac edition of the [offline speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps), with picks chosen for how apps install and run on macOS. Price, platforms, licence and last update come from each app’s directory record, and the long table at the end lists all {N} reviewed apps whose record lists macOS.',
+  title: 'Best Offline Speech-to-Text Apps for Mac: 12 Picks for Files, Subtitles and Live Captions',
+  seoTitle: 'Best Offline Speech-to-Text Apps for Mac: 12 Picks',
+  metaDescription: 'Twelve speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.',
+  twitterDescription: 'Which speech-to-text app should you pick on a Mac? Twelve apps for files, subtitles and live captions, by chip and need, with price and licence from the app records.',
+  intro: 'Twelve apps cover most ways to turn a recording into text on a Mac: {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} and {app:whisper-cpp}. This is the Mac edition of the [offline speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps), with picks chosen for how apps install and run on macOS. Price, platforms, licence and last update come from each app’s directory record, and the long table at the end lists all {N} reviewed apps whose record lists macOS.',
   audience: 'Mac users who want to turn interviews, lectures, calls and videos into text, or to caption the audio their Mac plays, without uploading it to a transcription service',
   readTime: '7 min read',
   primaryTerm: 'offline speech-to-text apps for Mac',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten speech-to-text apps are picked for the Mac by chip and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Twelve speech-to-text apps are picked for the Mac by chip and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'Speech-to-text turns spoken audio into written text. “Local” means the app does the work on your own Mac instead of sending the audio to a web service. Some apps also offer optional online engines or translation services, so check the Runs column.',
     items: [
       '{app:vibe-transcribe}: free direct download for files and system audio. {app:macparakeet}: free, Apple silicon only, for files, links and meetings.',
@@ -44,6 +44,8 @@ export const en: ListCopy = {
       'Typing by voice into other Mac apps is a different job with its own list: [offline dictation apps for Mac](/power-local-llm/best-offline-dictation-apps-for-mac).',
       'Files and live captions with speaker labels: {app:huiyi}.',
       'Files from the terminal or a script: {app:ostt} (Linux, macOS).',
+      'Japanese minutes checked against the audio: {app:kea-voice} (Mac and Windows).',
+      'Free, open-source transcripts with a term list: {app:local-transcriber}.',
     ],
   },
   which: {
@@ -58,6 +60,8 @@ export const en: ListCopy = {
       '**Scripts and local servers on Apple silicon:** {app:mlx-audio} for Python, {app:whisper-cpp} for the command line and an HTTP server.',
       '**Recordings with speaker names, in a window:** {app:huiyi}.',
       '**Transcribe files from the terminal on Linux or a Mac:** {app:ostt}.',
+      '**Meetings that need minutes in Japanese:** {app:kea-voice}, free for personal use up to 45 minutes per meeting.',
+      '**Recordings full of names and specialist terms, free:** {app:local-transcriber}.',
     ],
   },
   picks: [
@@ -131,9 +135,23 @@ export const en: ListCopy = {
       why: '**OSTT is a free, MIT-licensed command-line tool that, according to its [README](https://github.com/kristoferlund/ostt), transcribes audio files with local Parakeet, Whisper, Moonshine or Voxtral models.** It reads WAV, MP3, M4A and other formats without ffmpeg, can retry a recording with another model and prints JSON for scripts. On a Mac it uses the GPU through Metal, and release 0.0.40 has files for Apple silicon and Intel.',
       skip: 'Skip it if you want a window with buttons, a phone app or Windows: it is used from the terminal on Linux and macOS. With a cloud model selected, the audio is sent to that provider.',
     },
+    {
+      slug: 'kea-voice',
+      role: 'Japanese Minutes You Can Check Against the Audio',
+      bestFor: 'Japanese minutes, Mac and Windows',
+      why: '**Kea Voice is a Mac and Windows app that, according to [its product page](https://www.elysai.io/keavoice), records meetings or takes audio and video files and transcribes them on your computer.** No bot joins the call. It writes minutes in Japanese that you can check against the audio, and exports TXT, SRT and PDF.',
+      skip: 'Skip it if you need minutes in another language, an Intel Mac or Linux app, or free business use. Personal use is free up to 45 minutes per meeting, companies need a licence after a 30-day trial, and the maker names 16 GB of memory for minutes. It is closed source.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Free Open-Source Transcripts With a Glossary for Names',
+      bestFor: 'Free, with a name glossary',
+      why: '**Local Transcriber is a free, AGPL-3.0 app that, according to [its maker](https://koiyal.com/tools/local-transcriber), transcribes and summarizes recordings on your computer.** It records in the app, uses faster-whisper, takes a glossary of names and terms and adds speaker labels, which the maker marks as experimental.',
+      skip: 'Skip it if you want a signed Mac app or an Intel Mac build: the Mac download is unsigned and for Apple silicon. The maker calls the Linux build a test build, and says local-model summaries of very long recordings trim the middle, so read the transcript too.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 12 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -154,7 +172,7 @@ export const en: ListCopy = {
     title: 'How We Chose',
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review. A licence named here covers the app itself; the speech models an app downloads carry their own licences.',
-      'The ten picks were chosen for the Mac and follow each maker’s website, README or App Store listing, linked in the pick. PromptQuorum did not run or benchmark these apps on a Mac for this list, so it makes no claim about accuracy or speed.',
+      'The twelve picks were chosen for the Mac and follow each maker’s website, README or App Store listing, linked in the pick. PromptQuorum did not run or benchmark these apps on a Mac for this list, so it makes no claim about accuracy or speed.',
       'An app is only listed with its own PromptQuorum review, and only made a pick when its record shows a dated update. Apps with no dated update are shown without a date, never as “no update”.',
     ],
   },

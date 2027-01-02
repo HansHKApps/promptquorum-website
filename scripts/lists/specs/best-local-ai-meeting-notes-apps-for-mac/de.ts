@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 11 Empfehlungen für Gespräche und Zusammenfassungen',
-  seoTitle: 'Beste KI-Apps für Meeting-Notizen auf dem Mac: 11 Tipps',
-  metaDescription: 'Elf Mac-Apps nehmen Gespräche ohne Bot auf und schreiben Transkript und Zusammenfassung: talat, Biscotti, Humla u. a. macOS-Version, Preisart, Lizenz.',
-  twitterDescription: 'Welche Meeting-Notizen-App gehört auf den Mac? Elf Apps, die Gespräche ohne Bot aufnehmen, nach macOS-Version, Kalender, Menüleiste und Preisart, mit Angaben aus den App-Einträgen.',
-  intro: 'Elf Apps decken die wichtigsten Wege ab, auf dem Mac ein Gespräch aufzunehmen und ein Transkript samt Notizen zu erhalten: {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes} und {app:prokoll}. Diese Liste ist für den Mac ausgewählt: welche macOS-Version und welchen Chip die App braucht, wie sie den Ton eines Gesprächs erfasst und ob sie Kalenderanbindung oder ein Menüleisten-Symbol bietet, so wie die Hersteller es beschreiben. Für alle Geräte gibt es die [Liste für Meeting-Notizen auf allen Geräten](/power-local-llm/best-local-ai-meeting-notes-apps), zum Tippen per Sprache die [Diktier-Liste für den Mac](/power-local-llm/best-offline-dictation-apps-for-mac) und zum Umwandeln einer Aufnahme in Text die [Speech-to-Text-Liste für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). Preisart, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} geprüften Meeting-Notizen-Apps auf, deren Eintrag den Mac nennt.',
+  title: 'Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 14 Empfehlungen für Gespräche und Zusammenfassungen',
+  seoTitle: 'Beste KI-Apps für Meeting-Notizen auf dem Mac: 14 Tipps',
+  metaDescription: 'Vierzehn Mac-Apps nehmen Gespräche ohne Bot auf und schreiben Transkript und Zusammenfassung: talat, Biscotti, Humla u. a. macOS-Version, Preisart, Lizenz.',
+  twitterDescription: 'Welche Meeting-Notizen-App gehört auf den Mac? Vierzehn Apps, die Gespräche ohne Bot aufnehmen, nach macOS-Version, Kalender, Menüleiste und Preisart, mit Angaben aus den App-Einträgen.',
+  intro: 'Vierzehn Apps decken die wichtigsten Wege ab, auf dem Mac ein Gespräch aufzunehmen und ein Transkript samt Notizen zu erhalten: {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes} und {app:prokoll}. Diese Liste ist für den Mac ausgewählt: welche macOS-Version und welchen Chip die App braucht, wie sie den Ton eines Gesprächs erfasst und ob sie Kalenderanbindung oder ein Menüleisten-Symbol bietet, so wie die Hersteller es beschreiben. Für alle Geräte gibt es die [Liste für Meeting-Notizen auf allen Geräten](/power-local-llm/best-local-ai-meeting-notes-apps), zum Tippen per Sprache die [Diktier-Liste für den Mac](/power-local-llm/best-offline-dictation-apps-for-mac) und zum Umwandeln einer Aufnahme in Text die [Speech-to-Text-Liste für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). Preisart, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} geprüften Meeting-Notizen-Apps auf, deren Eintrag den Mac nennt.',
   audience: 'Mac-Nutzer, die Gespräche, Interviews und Vorlesungen aufnehmen und ein Transkript samt Notizen erhalten möchten, ohne dass ein Aufnahme-Bot dem Gespräch beitritt',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokale KI-Apps für Meeting-Notizen auf dem Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Elf Mac-Apps für Meeting-Notizen, nach macOS-Version, Gesprächserfassung, Kalender, Menüleiste und Preisart ausgewählt; Plattformen, Preisart und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Vierzehn Mac-Apps für Meeting-Notizen, nach macOS-Version, Gesprächserfassung, Kalender, Menüleiste und Preisart ausgewählt; Plattformen, Preisart und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine Meeting-Notizen-App nimmt ein Gespräch auf, schreibt ein Transkript und danach eine Zusammenfassung mit Beschlüssen oder Aufgaben. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Mac erledigt statt in einem Webdienst, und „ohne Bot“ heißt nur, dass kein Aufnahmedienst dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Funktionen; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kalendererinnerungen und eine Lifetime-Option: {app:talat}. Kostenlos mit kalenderbasierter Sprecherzuordnung: {app:biscotti}.',
@@ -35,6 +35,9 @@ export const copy: ListCopy = {
       'Ein Recorder auf dem Telefon ist eine iPhone-Aufgabe und hat eine eigene Liste: siehe die [Liste für Meeting-Notizen auf dem iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone).',
       'Tippen per Sprache und reine Aufnahmen sind andere Aufgaben und haben eigene Listen: siehe die [Diktier-Liste für den Mac](/power-local-llm/best-offline-dictation-apps-for-mac) und die [Speech-to-Text-Liste für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
       'Untertitel mit Sprechernamen auf Mac, Windows und Android: {app:huiyi} (kostenlos, Apache-2.0).',
+      'Japanische Protokolle mit Abgleich am Ton: {app:kea-voice} (Mac und Windows).',
+      'Kostenlose, quelloffene Transkripte mit Begriffsliste: {app:local-transcriber}.',
+      'Recorder in der Menüleiste mit lokalem Modus, den Sie einschalten: {app:oats} (MIT).',
     ],
   },
   which: {
@@ -50,6 +53,9 @@ export const copy: ListCopy = {
       '**Einmal zahlen:** {app:dicta-actnow} und {app:aloe-scribe} verkaufen nach einer kostenlosen Testphase eine Einmal-Lizenz, und {app:talat} nennt eine Lifetime-Option neben Monats- und Jahrestarif.',
       '**Zusammenfassungen, die nach Angaben der Hersteller standardmäßig auf dem Mac bleiben:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe} und {app:humla} im Modus auf dem Gerät; laut seiner Website schreibt eine Neuinstallation von {app:meeting-transcriber} keine Zusammenfassung, bis Sie ein lokales Modell oder einen Cloud-Dienst wählen.',
       '**Kostenlose Live-Untertitel mit Sprechernamen, auch auf Intel-Macs:** {app:huiyi}.',
+      '**Meetings, die ein Protokoll auf Japanisch brauchen:** {app:kea-voice}, privat kostenlos bis 45 Minuten je Meeting.',
+      '**Aufnahmen voller Namen und Fachbegriffe, kostenlos:** {app:local-transcriber}.',
+      '**Quelloffener Recorder in der Menüleiste auf Apple Silicon:** {app:oats} mit gewähltem lokalem Modus.',
     ],
   },
   picks: [
@@ -130,15 +136,36 @@ export const copy: ListCopy = {
       why: '**HuiYi ist ein kostenloser Meeting-Assistent unter Apache-2.0, der laut [README](https://github.com/LingyiChen-AI/huiyi) Mikrofon und Computerton ohne Bot aufnimmt und Spracherkennung und Sprechertrennung standardmäßig auf dem Gerät ausführt.** Er zeigt Live-Untertitel und schreibt Notizen über einen von Ihnen angebundenen KI-Dienst, auch einen lokalen Ollama-Server. Die README nennt macOS ab 14.2 auf Apple Silicon und Intel und sagt, für die Gesprächsaufnahme sei kein virtueller Audiotreiber nötig.',
       skip: 'Verzichten Sie darauf, wenn Sie eine iPhone- oder Linux-App brauchen, die die [README](https://github.com/LingyiChen-AI/huiyi) nicht nennt, oder auf dem Mac keine Sicherheitsabfrage wollen: Laut Hersteller ist die Mac-Version nicht notarisiert. Prüfen Sie auch die Einstellungen, denn Cloud-Erkennung, Übersetzung und KI-Notizen senden Audio oder Text an den gewählten Dienst.',
     },
+    {
+      slug: 'kea-voice',
+      role: 'Japanische Protokolle, am Ton überprüfbar',
+      bestFor: 'Japanische Protokolle, Mac und Windows',
+      why: '**Kea Voice ist eine App für Mac und Windows, die laut [Produktseite](https://www.elysai.io/keavoice) Meetings aufnimmt oder Audio- und Videodateien annimmt und sie auf Ihrem Computer transkribiert.** Kein Bot tritt dem Gespräch bei. Sie schreibt Protokolle auf Japanisch, die sich am Ton prüfen lassen, und exportiert TXT, SRT und PDF.',
+      skip: 'Verzichten Sie darauf, wenn Sie Protokolle in einer anderen Sprache, eine App für Intel-Macs oder Linux oder eine kostenlose gewerbliche Nutzung brauchen. Die private Nutzung ist bis 45 Minuten je Meeting kostenlos, Unternehmen benötigen nach 30 Testtagen eine Lizenz, und für Protokolle nennt der Hersteller 16 GB Arbeitsspeicher. Der Quellcode ist nicht offen.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Kostenlose Open-Source-Transkripte mit Namensglossar',
+      bestFor: 'Kostenlos, mit Namensglossar',
+      why: '**Local Transcriber ist eine kostenlose App unter AGPL-3.0, die laut [Hersteller](https://koiyal.com/tools/local-transcriber) Aufnahmen auf Ihrem Computer transkribiert und zusammenfasst.** Sie nimmt in der App auf, nutzt faster-whisper, verwendet ein Glossar für Namen und Fachbegriffe und ergänzt Sprecherkennzeichnungen, die der Hersteller als experimentell bezeichnet.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine signierte Mac-App oder eine Version für Intel-Macs wollen: Der Mac-Download ist unsigniert und für Apple Silicon. Den Linux-Build nennt der Hersteller einen Testbuild, und Zusammenfassungen sehr langer Aufnahmen durch ein lokales Modell kürzen den Mittelteil; lesen Sie daher auch das Transkript.',
+    },
+    {
+      slug: 'oats',
+      role: 'Open-Source-Recorder in der Menüleiste mit lokalem Modus',
+      bestFor: 'Menüleiste, lokaler Modus',
+      why: '**OATS ist eine kostenlose App für die Menüleiste unter MIT-Lizenz, die laut [README](https://github.com/ariso-ai/oats) Meetings ohne Bot aufnimmt und ein Transkript mit Sprechernamen, eine Zusammenfassung und Aufgaben liefert.** Im lokalen Modus laufen Aufnahme, Transkription, Sprechererkennung und Notizen offline.',
+      skip: 'Verzichten Sie darauf, wenn Sie den Modus nicht selbst wählen möchten: Voreingestellt ist die Cloud von Ariso, die Ihren Ton empfängt. Der lokale Modus ist laut README nicht mehrsprachig, die Mac-App braucht Apple Silicon und macOS 14 oder neuer, und die Windows-Version ist eine Vorabversion.',
+    },
   ],
   table: {
-    title: 'Vergleich der 11 Empfehlungen',
+    title: 'Vergleich der 14 Empfehlungen',
     text: 'Lesen Sie eine Zeile quer, um eine App zu vergleichen, oder eine Spalte nach unten, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'Nach macOS-Version, Gesprächserfassung und Ort der Verarbeitung wählen',
     items: [
-      '**Prüfen Sie zuerst macOS und den Chip.** Die Hersteller nennen bei allen elf Empfehlungen Apple Silicon, und nur HuiYi nennt zusätzlich Intel-Macs: Aloe Scribe und Humla nennen macOS 13, Meeting Transcriber, Muesli, OpenOats und HuiYi macOS 14.2, talat, Biscotti, Dicta und Prokoll macOS 15. Das Apple-Menü, „Über diesen Mac“, zeigt Ihre Angaben.',
+      '**Prüfen Sie zuerst macOS und den Chip.** Die Hersteller nennen bei allen vierzehn Empfehlungen Apple Silicon, und nur HuiYi nennt zusätzlich Intel-Macs: Aloe Scribe und Humla nennen macOS 13, Meeting Transcriber, Muesli, OpenOats und HuiYi macOS 14.2, talat, Biscotti, Dicta und Prokoll macOS 15. Das Apple-Menü, „Über diesen Mac“, zeigt Ihre Angaben.',
       '**Rechnen Sie mit einer Berechtigungsabfrage für den Systemton.** Die andere Seite eines Gesprächs ohne Bot zu erfassen, braucht eine macOS-Berechtigung: Meeting Transcriber fragt nach Mikrofon und Systemaudioaufnahme, Muesli nach Bildschirm- und Systemaudioaufnahme, Biscotti nach Mikrofon, Systemton und Kalenderzugriff. Erteilen Sie sie unter Systemeinstellungen, Datenschutz & Sicherheit.',
       '**Trennen Sie die vier Aufgaben.** Erfassung, Transkription, Zusammenfassung und Speicherung können an verschiedenen Orten laufen: Meeting Transcriber transkribiert auf dem Mac und sendet das Transkript nur dann an einen Cloud-Dienst, wenn Sie einen für die Zusammenfassung wählen, Humla und Muesli nennen optionale gehostete Engines, und ein Assistent, den Sie über MCP verbinden, was Biscotti und Dicta beschreiben, sendet das Gelesene an seinen eigenen Anbieter. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid.',
       '**Testen Sie mit ausgeschaltetem WLAN vor dem ersten echten Gespräch.** Laden Sie die Modelle, solange Sie online sind, schalten Sie das WLAN aus, nehmen Sie eine kurze Probe auf und prüfen Sie, ob Transkript und Zusammenfassung trotzdem erscheinen; Biscotti und talat sagen, dass ihre Apps offline funktionieren, und Aloe Scribe und Dicta sagen, dass sie nur für wenige genannte Aufgaben wie Modell-Downloads und Update-Prüfungen online gehen.',
@@ -173,7 +200,7 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welche ist die beste lokale KI-App für Meeting-Notizen auf dem Mac?', a: 'Das hängt von Ihrer macOS-Version ab und davon, was Sie rund um die Aufnahme brauchen. talat passt zu Menschen, die Kalendererinnerungen und eine Lifetime-Option wollen, Biscotti ist eine kostenlose App mit kalenderbasierter Sprecherzuordnung, und Meeting Transcriber und OpenOats bieten ein Menüleisten-Symbol. Humla ist die Open-Source-Option mit Offline-Modus, Muesli ergänzt Diktat, und Dicta und Aloe Scribe verkaufen eine Einmal-Lizenz; die Empfehlungen oben nennen jeweils den Grund.' },
-      { q: 'Laufen diese Apps für Meeting-Notizen auf einem Intel-Mac?', a: 'Laut README läuft HuiYi auf Intel-Macs und Apple Silicon; die anderen zehn Empfehlungen nennen keine Intel-Unterstützung: Meeting Transcriber sagt, dass Intel-Macs nicht unterstützt werden, weil die Transkription auf der Neural Engine läuft, und Humla führt Intel als noch nicht unterstützt auf. Die macOS-Mindestversionen reichen von macOS 13 bei Aloe Scribe und Humla bis macOS 15 bei talat, Biscotti, Dicta und Prokoll.' },
+      { q: 'Laufen diese Apps für Meeting-Notizen auf einem Intel-Mac?', a: 'Laut README läuft HuiYi auf Intel-Macs und Apple Silicon; die anderen dreizehn Empfehlungen nennen keine Intel-Unterstützung: Meeting Transcriber sagt, dass Intel-Macs nicht unterstützt werden, weil die Transkription auf der Neural Engine läuft, und Humla führt Intel als noch nicht unterstützt auf. Die macOS-Mindestversionen reichen von macOS 13 bei Aloe Scribe und Humla bis macOS 15 bei talat, Biscotti, Dicta und Prokoll.' },
       { q: 'Wie nehmen diese Apps ein Gespräch ohne Bot auf?', a: 'Sie erfassen den eigenen Ton des Macs, statt dem Meeting als Teilnehmer beizutreten. Meeting Transcriber nennt die mit macOS 14.2 eingeführte Schnittstelle zur Audio-Erfassung, und talat, Humla, Aloe Scribe und OpenOats beschreiben, dass sie Mikrofon und Gesprächston als getrennte Streams, Kanäle oder Spuren aufnehmen. Das braucht eine macOS-Berechtigung, und weil kein Recorder im Gespräch erscheint, sollten Sie die Teilnehmer informieren.' },
       { q: 'Welche dieser Mac-Apps sind kostenlos oder ein Einmalkauf?', a: 'Meeting Transcriber, Biscotti, Humla, Muesli und OpenOats sind laut ihren Websites kostenlos. Dicta und Aloe Scribe verkaufen nach einer kostenlosen Testphase eine Einmal-Lizenz, und talat nennt eine Lifetime-Option neben Monats- und Jahrestarif; die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig. HuiYi ist ebenfalls als kostenlos geführt.' },
       { q: 'Funktionieren diese Apps für Meeting-Notizen ohne Internet?', a: 'Meist nach einem Download: Die Apps laden Sprach- und KI-Modelle bei der ersten Nutzung. Biscotti und talat sagen, dass ihre Apps offline funktionieren, und Aloe Scribe und Dicta sagen, dass sie nur für wenige genannte Aufgaben wie das Laden von Modellen und die Update-Prüfung online gehen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; schalten Sie nach dem Download das WLAN aus und nehmen Sie eine kurze Probe auf, um Ihre eigene Einrichtung zu prüfen.' },

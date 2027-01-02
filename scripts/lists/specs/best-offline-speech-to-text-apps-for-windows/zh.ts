@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 最佳离线语音转文字应用：10款文件转写与实时字幕工具推荐',
-  seoTitle: 'Windows 离线语音转文字应用：10款文件与实时字幕工具推荐',
-  metaDescription: '为 Windows 电脑挑选的 10 款离线语音转文字应用：Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispy 等，对比安装方式、显卡支持和实时字幕。',
-  twitterDescription: 'Windows 上该装哪款语音转文字应用？10 款适合文件、字幕和实时字幕的工具，价格与许可证来自应用记录。',
-  intro: '十款应用覆盖了在 Windows 电脑上把音频转成文字的主要方式：{app:huiyi}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp} 和 {app:faster-whisper}。这份榜单告诉你，转写文件、生成字幕文件、显示实时字幕或写自己的脚本时该装哪一款，以及各开发方对安装方式和显卡的说明。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了全部 {N} 款标有语音转文字、且支持 Windows 的应用。',
+  title: 'Windows 最佳离线语音转文字应用：14款文件转写与实时字幕工具推荐',
+  seoTitle: 'Windows 离线语音转文字应用：14款文件与实时字幕工具推荐',
+  metaDescription: '为 Windows 电脑挑选的 14 款离线语音转文字应用：Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispy 等，对比安装方式、显卡支持和实时字幕。',
+  twitterDescription: 'Windows 上该装哪款语音转文字应用？14 款适合文件、字幕和实时字幕的工具，价格与许可证来自应用记录。',
+  intro: '14款应用覆盖了在 Windows 电脑上把音频转成文字的主要方式：{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp} 和 {app:faster-whisper}。这份榜单告诉你，转写文件、生成字幕文件、显示实时字幕或写自己的脚本时该装哪一款，以及各开发方对安装方式和显卡的说明。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了全部 {N} 款标有语音转文字、且支持 Windows 的应用。',
   audience: '拥有 Windows 电脑、想把录音、视频和实时音频转成文字，又不想把音频上传到转写服务的人',
   readTime: '阅读约7分钟',
   primaryTerm: 'Windows 离线语音转文字',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装方式、开发方提到的显卡和输出格式，为 Windows 电脑挑选的十款语音转文字应用，价格、平台和许可证取自各应用的目录记录。',
+    one: '按安装方式、开发方提到的显卡和输出格式，为 Windows 电脑挑选的14款语音转文字应用，价格、平台和许可证取自各应用的目录记录。',
     plain: '语音转文字是把口语转成书面文字。“本地”指应用在你自己的电脑上完成处理，而不是把音频发给网络服务。有些应用也提供在线引擎，因此请查看“运行方式”一列。',
     items: [
       '带 Windows 安装程序的免费全能应用：{app:vibe-transcribe}。',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       '整个文件夹批量转写并生成 SRT，每天免费 3 个文件：{app:transcribeit}。',
       '语音输入（用声音打字）和会议纪要是另外的用途，各有专门的榜单。',
       '带说话人的文件转写与实时字幕：{app:huiyi}。',
+      'Windows 上搭配语音命令的文件转写：{app:braina}。',
+      '在 Windows 上无需安装程序即可处理录音：{app:fully-local-transcribe}。',
+      '可对照音频核查的日语纪要：{app:kea-voice}（Mac 和 Windows）。',
+      '带术语列表的免费开源转写：{app:local-transcriber}。',
     ],
   },
   which: {
@@ -47,6 +51,10 @@ export const copy: ListCopy = {
       '**想用图形界面把一文件夹访谈或课程录音转成文字和 SRT：**{app:transcribeit}，每天免费 3 个文件。',
       '**Windows on ARM 电脑：**先看下载列表。Subtitle Edit 列出了 ARM64 压缩包，而 Vibe、OpenASR、AudioScript 和 Whispy 写的是 x64。',
       '**带说话人姓名的录音转写（图形界面）：**{app:huiyi}。',
+      '**在同时用语音操控的 Windows 电脑上处理音频文件：** {app:braina}。',
+      '**无法安装软件的 Windows 电脑：** {app:fully-local-transcribe}，解压后从文件夹启动。',
+      '**需要日语纪要的会议：** {app:kea-voice}，个人使用每场 45 分钟以内免费。',
+      '**人名和专业术语多的录音，免费处理：** {app:local-transcriber}。',
     ],
   },
   picks: [
@@ -120,9 +128,37 @@ export const copy: ListCopy = {
       why: '**HuiYi 是一款免费的 Apache-2.0 应用，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，可导入音频和视频文件，用 SenseVoice 或 Whisper 在设备上转写，也能为会议提供实时字幕。** 它区分说话人，可导出文本、Word、Markdown 以及 SRT 或 VTT 字幕。README 列出 Windows 10 或 11、安装程序以及 1 至 8 个处理器线程用于识别，未提及显卡。',
       skip: '如果只需要省事的纯文本转写，请跳过，Vibe 更直接。开发者称 Mac 版本未经公证；选择 Soniox 或云端引擎时，音频会发送给该服务。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows 语音助手内置的文件转写',
+      bestFor: '音频文件加语音控制',
+      why: '**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源软件，可转写音频和视频文件，也支持语音命令和听写。** 开发者称音频文件转写可离线运行，使用处理器或显卡。',
+      skip: '如果你想要开源软件或免费的视频转写，请跳过：开发者称视频文件需要付费的 Pro 版本。条款规定，未购买商业许可只能用于非商业用途。PromptQuorum 无法确认 Mac 版包含其中哪些功能。',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: '解压即用的 Windows 文件转写',
+      bestFor: 'Windows 文件转写，无需安装',
+      why: '**据[官网](https://fullylocaltranscribe.com)介绍，Fully Local Transcribe 是一款 Windows 应用，可录音或打开文件，并在电脑上完成转写。** 开发者称其为解压即可启动的 ZIP 包，使用带说话人分离的 Whisper large-v3-turbo，支持十种语言，可导出 TXT、Word、SRT、VTT 等格式，摘要由本地 Gemma 模型生成。',
+      skip: '如果你使用 Mac 或 Linux，或录音中会切换语言，请跳过：每个文件只识别一种语言。请先阅读许可条款：日文页面与英文页面不同，日文页面将个人免费使用中的说话人分离和 AI 摘要限制为两周。软件不开源。',
+    },
+    {
+      slug: 'kea-voice',
+      role: '可对照音频核查的日语会议纪要',
+      bestFor: '日语纪要，支持 Mac 与 Windows',
+      why: '**据[产品页面](https://www.elysai.io/keavoice)介绍，Kea Voice 是一款 Mac 和 Windows 应用，可录制会议或导入音视频文件，并在你的电脑上转写。** 无机器人加入通话。它生成可对照音频核查的日语纪要，可导出 TXT、SRT 和 PDF。',
+      skip: '如果你需要其他语言的纪要、Intel Mac 或 Linux 版本，或免费的商业使用，请跳过。个人使用每场会议 45 分钟以内免费，公司在 30 天试用后需购买许可，开发者称生成纪要需要 16 GB 内存。软件不开源。',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '带人名术语表的免费开源转写',
+      bestFor: '免费，支持术语表',
+      why: '**据[开发者](https://koiyal.com/tools/local-transcriber)介绍，Local Transcriber 是一款 AGPL-3.0 免费应用，在你的电脑上转写并总结录音。** 它可在应用内录音，使用 faster-whisper，支持人名和术语表，并添加说话人标签（开发者标注为实验性功能）。',
+      skip: '如果你需要已签名的 Mac 应用或 Intel Mac 版本，请跳过：Mac 下载包未签名，面向 Apple silicon。开发者称 Linux 版为测试版，并说明本地模型总结超长录音时会裁掉中间部分，因此也请阅读转写原文。',
+    },
   ],
   table: {
-    title: '10款推荐应用对比',
+    title: '14款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -143,7 +179,7 @@ export const copy: ListCopy = {
     title: '我们如何挑选',
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只保存一次，即各应用的目录记录。本页从那里读取，因此不会与该应用的评测相矛盾。这里提到的许可证针对应用本身；应用下载的语音模型有各自的许可证。',
-      '十款推荐是从表格中的 {N} 款应用里，按 Windows 上的实际需求选出的：安装方式、开发方提到的显卡，以及输出内容。每款推荐的 Windows 细节来自开发方的 README、发布页或网站，并在其说明中给出链接。PromptQuorum 没有为这份榜单运行或测量这些应用，因此不对准确率或速度作任何说明。',
+      '14款推荐是从表格中的 {N} 款应用里，按 Windows 上的实际需求选出的：安装方式、开发方提到的显卡，以及输出内容。每款推荐的 Windows 细节来自开发方的 README、发布页或网站，并在其说明中给出链接。PromptQuorum 没有为这份榜单运行或测量这些应用，因此不对准确率或速度作任何说明。',
       '应用只有在拥有 PromptQuorum 评测时才会列出。没有带日期更新的应用显示为无日期，绝不会写成“没有更新”。',
     ],
   },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores agentes de IA local: 9 opções para tarefas em várias etapas e automação',
-  seoTitle: 'Melhores agentes de IA local: 9 opções para tarefas',
-  metaDescription: 'Nove agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.',
-  twitterDescription: 'Qual agente de IA local escolher? Nove apps para tarefas em várias etapas no seu computador ou servidor, com plataformas, preço, licença e o comportamento de aprovação e sandbox que os criadores documentam.',
-  intro: 'Nove apps cobrem a maioria das formas de deixar um agente de IA local fazer tarefas em várias etapas no seu próprio computador ou servidor: {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} e {app:deerflow}. Esta lista diz qual escolher, onde ele roda e quanto pode fazer sozinho. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps com a etiqueta de agentes autônomos.',
+  title: 'Melhores agentes de IA local: 10 opções para tarefas em várias etapas e automação',
+  seoTitle: 'Melhores agentes de IA local: 10 opções para tarefas',
+  metaDescription: 'Dez agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.',
+  twitterDescription: 'Qual agente de IA local escolher? Dez apps para tarefas em várias etapas no seu computador ou servidor, com plataformas, preço, licença e o comportamento de aprovação e sandbox que os criadores documentam.',
+  intro: 'Dez apps cobrem a maioria das formas de deixar um agente de IA local fazer tarefas em várias etapas no seu próprio computador ou servidor: {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} e {app:deerflow}. Esta lista diz qual escolher, onde ele roda e quanto pode fazer sozinho. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps com a etiqueta de agentes autônomos.',
   audience: 'Pessoas que querem um agente que faça tarefas em várias etapas no próprio computador ou servidor e querem saber a que cada um pode ter acesso',
   readTime: '9 min de leitura',
   primaryTerm: 'agentes de IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove agentes de IA local escolhidos por onde rodam e quanto podem fazer sozinhos; preço, plataformas e licença são lidos do registro de cada app.',
+    one: 'Dez agentes de IA local escolhidos por onde rodam e quanto podem fazer sozinhos; preço, plataformas e licença são lidos do registro de cada app.',
     plain: 'Um agente de IA local recebe um objetivo, planeja as etapas, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. “Local” significa que o app roda no seu próprio computador ou servidor e pode usar um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna “Execução”.',
     items: [
       'Agentes de desktop que perguntam primeiro: {app:kruvo} (Windows, macOS, Linux) e {app:abu} (Mac, Windows).',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Antes de conectar arquivos ou contas reais, leia os ajustes de aprovação e de sandbox de cada app.',
       'Operar apps por voz com seu modelo do Ollama ou sua chave: {app:voik} (código fechado, pago após 7 dias).',
       'Agentes de código, agentes de navegador e assistentes pessoais são outros trabalhos; o guia de código e a lista de assistentes cobrem esses casos.',
+      'Criar seus próprios agentes com o modelo que você escolher: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Documentos prontos a partir de um servidor Linux:** {app:capka}. **Trabalhos longos de pesquisa e redação divididos entre subagentes:** {app:deerflow}.',
       '**E-mail, notas ou um assistente para a casa:** veja a [lista de assistentes pessoais](/power-local-llm/best-local-ai-personal-assistants). Agentes que escrevem código num terminal estão em [Assistentes de código, agentes e ferramentas de fluxo de trabalho locais comparados](/power-local-llm/local-llm-code-development-compared); agentes que controlam o navegador são outro trabalho.',
       '**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** {app:voik}.',
+      '**Agentes próprios com controle de navegador e desktop:** {app:penguinharness}.',
       '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) e [agentes de código aberto](/power-local-llm/best-local-ai-agents-open-source).',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**O Voik é um agente de voz de código fechado para macOS 14 ou superior em Apple silicon que abre apps, clica e digita quando você pede.** O [site](https://voik.app/) diz que você pode usar um plano do Voik, sua chave na nuvem ou um modelo local pelo Ollama ou programa compatível, e que ele foi feito para perguntar antes de enviar, apagar ou publicar.',
       skip: 'Deixe de lado se quiser software grátis ou de código aberto: com sua IA é pago após 7 dias grátis. Segundo o fabricante, é uma versão inicial que pode errar e deixar passar um botão arriscado, e não é oferecido em alguns países, entre eles China e Rússia.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Bancada aberta de agentes para modelos próprios ou na nuvem',
+      bestFor: 'Criar e rodar seus agentes',
+      why: '**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.',
+      skip: 'Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
       { q: 'Como devo lidar com as chaves de API de um agente de IA local?', a: 'Onde o provedor permitir, use uma chave separada com limite de gastos para cada agente e nunca cole uma chave que também proteja outros serviços. O README do Agenvoy diz que as chaves ficam no chaveiro do sistema operacional, e a política de privacidade do Kruvo diz que as chaves de modelo ficam num armazenamento local no seu computador; são afirmações dos fabricantes, que a PromptQuorum não verificou. Um modelo hospedado ainda recebe o texto, e às vezes capturas de tela, que você envia a ele.' },
       { q: 'Posso rodar um agente de IA local no meu próprio servidor e de que hardware ele precisa?', a: 'Sim: Agent Zero e DeerFlow rodam no Docker, o Capka precisa de um servidor Linux com Docker e o Agenvoy roda como um único binário no macOS ou Linux. A maioria das opções não indica um mínimo fixo, porque o modelo escolhido é que decide; a documentação do DeerFlow e do Capka informa tamanhos de servidor. Se você conectar um modelo hospedado com sua própria chave, o trabalho do modelo passa para esse provedor.' },
       { q: 'Um agente de IA local envia meus dados para algum lugar?', a: 'Pode enviar. A coluna “Execução” mostra Local ou Híbrido; entre as opções, só o Local by Base Compute aparece como Local, e mesmo ele oferece modelos opcionais na nuvem e uma busca na web que passa por um terceiro. Um agente híbrido pode usar um modelo hospedado, que recebe o texto enviado, e busca na web, canais de chat e contas conectadas enviam dados a esses serviços; leia a seção de dados da análise do app antes de conectar arquivos reais.' },
-      { q: 'Agentes de IA local custam dinheiro, e a PromptQuorum ganha com estes links?', a: 'Oito das nove opções mostram um preço gratuito ou grátis para começar nos dados abaixo de cada opção. Segundo o criador do Kruvo, o app local é gratuito; segundo o criador do Local by Base Compute, não há conta nem custo por token; as outras seis têm licenças de código aberto (MIT, Apache-2.0 ou AGPL-3.0). Um modelo hospedado é cobrado por uso, um servidor tem custo, e Kruvo e Eigent oferecem planos pagos, enquanto segundo o README do Abu a edição Enterprise exige uma licença. A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão. O Voik é de código fechado e, com sua IA, é pago após 7 dias grátis.' },
+      { q: 'Agentes de IA local custam dinheiro, e a PromptQuorum ganha com estes links?', a: 'Nove das dez opções mostram um preço gratuito ou grátis para começar nos dados abaixo de cada opção. Segundo o criador do Kruvo, o app local é gratuito; segundo o criador do Local by Base Compute, não há conta nem custo por token; as outras sete têm licenças de código aberto (MIT, Apache-2.0 ou AGPL-3.0). Um modelo hospedado é cobrado por uso, um servidor tem custo, e Kruvo e Eigent oferecem planos pagos, enquanto segundo o README do Abu a edição Enterprise exige uma licença. A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão. O Voik é de código fechado e, com sua IA, é pago após 7 dias grátis.' },
     ],
   },
   sources: {

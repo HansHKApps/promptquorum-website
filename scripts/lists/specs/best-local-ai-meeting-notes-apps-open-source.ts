@@ -14,11 +14,11 @@ import { copy as ko } from './best-local-ai-meeting-notes-apps-open-source/ko'
 // Each licence was read on the maker's own repository (sidebar label and README) on 2026-12-26; apps with a source-available or non-commercial licence are never picks.
 // Meetily and Anarlog (open source, freemium) are in the parent list and in the table through the include list, not in this list's picks.
 export const en: ListCopy = {
-  title: 'Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named',
-  seoTitle: 'Best Open-Source Local AI Meeting Notes Apps: 9 Picks',
-  metaDescription: 'Nine open-source meeting notes apps that record on your computer, with the licence read from each repository: Yogurt, Note67, AutoDoc, Minutes and more.',
-  twitterDescription: 'Which open-source meeting notes app should you pick? Nine apps by system and licence family (MIT, Apache-2.0 or AGPL-3.0), each licence read from the maker’s own repository.',
-  intro: 'Nine apps publish their code under a standard open-source licence and record meetings on your own computer: {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} and {app:phorminx}. This list is about the licence and the form each app takes, so every pick names the licence its maker’s repository states, the systems it lists and where the notes end up; for one device use the [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) or [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) list. Price, platforms, licence label and last update come from each app’s directory record, and the table at the end lists all {N} open-source meeting notes apps in the directory.',
+  title: 'Best Open-Source Local AI Meeting Notes Apps: 12 Picks With the Licence Named',
+  seoTitle: 'Best Open-Source Local AI Meeting Notes Apps: 12 Picks',
+  metaDescription: 'Twelve open-source meeting notes apps that record on your computer, with the licence read from each repository: Yogurt, Note67, AutoDoc, Minutes and more.',
+  twitterDescription: 'Which open-source meeting notes app should you pick? Twelve apps by system and licence family (MIT, Apache-2.0 or AGPL-3.0), each licence read from the maker’s own repository.',
+  intro: 'Twelve apps publish their code under a standard open-source licence and record meetings on your own computer: {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} and {app:phorminx}. This list is about the licence and the form each app takes, so every pick names the licence its maker’s repository states, the systems it lists and where the notes end up; for one device use the [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) or [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) list. Price, platforms, licence label and last update come from each app’s directory record, and the table at the end lists all {N} open-source meeting notes apps in the directory.',
   audience: 'People who want to record meetings and get a transcript and a summary from an app whose code is published under an open-source licence, and want to know which licence, system and storage format each app has',
   readTime: '8 min read',
   primaryTerm: 'open-source local AI meeting notes apps',
@@ -37,7 +37,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine open-source meeting notes apps are picked by system, licence family and how the notes are saved, with each licence read from the maker’s own repository and price, platforms and update date from the app records.',
+    one: 'Twelve open-source meeting notes apps are picked by system, licence family and how the notes are saved, with each licence read from the maker’s own repository and price, platforms and update date from the app records.',
     plain: '“Open source” means the maker publishes the code under a standard licence. MIT is permissive, while AGPL-3.0 is copyleft and asks for the complete source of a modified version, including one that users reach over a network. A licence says nothing about whether the code was audited or where the work runs, and the models an app downloads carry their own licences. Apache-2.0 is also permissive and adds a patent grant.',
     items: [
       'MIT on Mac, Windows and Linux: {app:yogurt}. MIT on Apple silicon Macs: {app:openoats} and {app:muesli}.',
@@ -46,6 +46,9 @@ export const en: ListCopy = {
       'A Windows-only app in alpha: {app:phorminx} (MIT).',
       'Other devices and jobs: the [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) and [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) meeting notes lists, and the [dictation list](/power-local-llm/best-offline-dictation-apps) for typing by voice.',
       'Captions with speaker names on Mac, Windows and Android: {app:huiyi} (free, Apache-2.0).',
+      'Free, open-source transcripts with a term list: {app:local-transcriber}.',
+      'Menu bar recorder with a Local mode you switch on: {app:oats} (MIT).',
+      'Free meeting transcripts on Windows and Linux: {app:voiceflow}.',
     ],
   },
   which: {
@@ -59,6 +62,9 @@ export const en: ListCopy = {
       '**A Windows-only app, in alpha:** {app:phorminx} (MIT).',
       '**Open source with a paid option:** {app:meetily} and {app:anarlog} are open-source apps whose records list a freemium price; the [parent list](/power-local-llm/best-local-ai-meeting-notes-apps) compares them.',
       '**Mac, Windows and Android under Apache-2.0:** {app:huiyi}.',
+      '**Recordings full of names and specialist terms, free:** {app:local-transcriber}.',
+      '**Open-source menu bar recorder on Apple silicon:** {app:oats}, with Local mode selected.',
+      '**Free meeting transcripts on Windows or Linux:** {app:voiceflow}, with a summary through a model you connect.',
       '**Another device or job:** the [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) and [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) lists, the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps) for recordings and the [dictation list](/power-local-llm/best-offline-dictation-apps) for typing by voice.',
     ],
   },
@@ -126,9 +132,30 @@ export const en: ListCopy = {
       why: '**HuiYi is a free, Apache-2.0 meeting assistant that, according to its [README](https://github.com/LingyiChen-AI/huiyi), captures your microphone and the computer’s sound with no bot and runs speech recognition and speaker separation on the device by default.** It shows live captions and writes notes through an AI service you connect, which can be a local Ollama server. Its [repository](https://github.com/LingyiChen-AI/huiyi) names the Apache-2.0 licence and lists macOS, Windows and Android.',
       skip: 'Skip it if you want an iPhone or Linux app, which the [README](https://github.com/LingyiChen-AI/huiyi) does not list, or no security prompt on a Mac: the maker says the Mac build is not notarised. Check the settings too, because remote recognition, translation and AI notes send audio or text to the service you choose.',
     },
+    {
+      slug: 'local-transcriber',
+      role: 'Free Open-Source Transcripts With a Glossary for Names',
+      bestFor: 'Free, with a name glossary',
+      why: '**Local Transcriber is a free, AGPL-3.0 app that, according to [its maker](https://koiyal.com/tools/local-transcriber), transcribes and summarizes recordings on your computer.** It records in the app, uses faster-whisper, takes a glossary of names and terms and adds speaker labels, which the maker marks as experimental.',
+      skip: 'Skip it if you want a signed Mac app or an Intel Mac build: the Mac download is unsigned and for Apple silicon. The maker calls the Linux build a test build, and says local-model summaries of very long recordings trim the middle, so read the transcript too.',
+    },
+    {
+      slug: 'oats',
+      role: 'Open-Source Menu Bar Recorder With a Local Mode',
+      bestFor: 'Menu bar, local mode',
+      why: '**OATS is a free, MIT-licensed menu bar app that, according to its [README](https://github.com/ariso-ai/oats), records meetings without a bot and returns a transcript with speaker names, a summary and action items.** In its Local mode, recording, transcription, speaker labels and notes run offline.',
+      skip: 'Skip it unless you are ready to choose the mode yourself: the default backend is Ariso’s cloud, which receives your audio. Local mode is not multi-language according to the README, the Mac app needs Apple silicon and macOS 14 or newer, and the Windows version is a release preview.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Free Meeting Transcripts on Windows and Linux',
+      bestFor: 'Free, MIT, Windows and Linux',
+      why: '**VoiceFlow is a free, MIT-licensed app that, according to its [README](https://github.com/infiniV/VoiceFlow), records your microphone and the call sound apart and transcribes on your computer.** No account is needed. It is also a dictation app, and it can write a meeting summary through an AI service you connect, such as a local Ollama server.',
+      skip: 'Skip it if you want summaries without connecting a model, or a finished Mac app: the maker calls macOS experimental and marks Windows and Linux with Hyprland as working. The installers are unsigned, and a cloud summary service receives the transcript.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 12 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

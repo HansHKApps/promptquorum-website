@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-agents-for-mac/ko'
 // Autonomous task agents only; picks chosen for the Mac: chip (Apple silicon vs Intel), macOS sandbox, install route (Mac App Store, DMG, Homebrew-style command), price model.
 // Each pick was read on the maker's own page, README or release notes on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac',
-  seoTitle: 'Best Local AI Agents for Mac: 9 Picks to Run on a Mac',
-  metaDescription: 'Nine local AI agents for the Mac that do multi-step tasks: Abu, Grux AI, Local, Coil, Cogitae and more. Chip, install route, price and licence per app.',
-  twitterDescription: 'Which local AI agent should you pick on a Mac? Nine agents compared by chip, install route, price, licence and the approval and sandbox behaviour the makers document.',
-  intro: 'Nine apps cover the main ways to let a local AI agent do multi-step tasks on a Mac: {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy} and {app:zeraix}. This list is for agents that carry out a task on your Mac; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged autonomous agents.',
+  title: 'Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac',
+  seoTitle: 'Best Local AI Agents for Mac: 10 Picks to Run on a Mac',
+  metaDescription: 'Ten local AI agents for the Mac that do multi-step tasks: Abu, Grux AI, Local, Coil, Cogitae and more. Chip, install route, price and licence per app.',
+  twitterDescription: 'Which local AI agent should you pick on a Mac? Ten agents compared by chip, install route, price, licence and the approval and sandbox behaviour the makers document.',
+  intro: 'Ten apps cover the main ways to let a local AI agent do multi-step tasks on a Mac: {app:penguinharness}, {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy} and {app:zeraix}. This list is for agents that carry out a task on your Mac; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged autonomous agents.',
   audience: 'Mac users who want an agent that carries out multi-step tasks on their own Mac, and want to know the chip, install route and permissions of each one',
   readTime: '9 min read',
   primaryTerm: 'local ai agents for mac',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine local AI agents for the Mac are picked by chip, install route, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.',
+    one: 'Ten local AI agents for the Mac are picked by chip, install route, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.',
     plain: 'A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. “Local” means the app runs on your own Mac and can use a model you host. Many also offer hosted models, so check the Runs column.',
     items: [
       'Open source with a macOS sandbox: {app:abu}. A free MIT app with an undo for shell commands: {app:grux-ai}.',
@@ -44,6 +44,7 @@ export const en: ListCopy = {
       'A terminal agent with a macOS sandbox: {app:agenvoy}. A workspace that runs GGUF models on Apple silicon: {app:zeraix}.',
       'Operating apps by voice with your own Ollama model or cloud key: {app:voik} (closed source, paid after 7 days).',
       'Before you connect real files or accounts, read each app’s approval and sandbox settings; coding agents, browser agents and phone assistants are separate jobs with their own lists.',
+      'Building your own agents on a model you choose: {app:penguinharness}.',
     ],
   },
   which: {
@@ -56,6 +57,7 @@ export const en: ListCopy = {
       '**The Mac App Store and a one-time price:** {app:coil}. **A free version, a trial and a paid licence for scheduled agents:** {app:cogitae}.',
       '**A team of agents working on your files, a browser and a terminal:** {app:eigent}. **A free open-source workspace that downloads and runs GGUF models on Apple silicon, with sub-agents:** {app:zeraix}.',
       '**You want to speak a task and choose the model yourself, including a local Ollama model:** {app:voik}.',
+      '**Your own agents with browser and desktop control:** {app:penguinharness}.',
       '**Another job or device:** [Windows](/power-local-llm/best-local-ai-agents-for-windows) and [open-source](/power-local-llm/best-local-ai-agents-open-source) agent lists, [computer-use agents](/power-local-llm/best-local-computer-use-agents), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -123,9 +125,16 @@ export const en: ListCopy = {
       why: '**Voik is a closed-source voice agent for macOS 14 or later on Apple silicon that opens apps, clicks and types when you ask.** Its [website](https://voik.app/) says you can use a Voik plan, your own cloud key or a local model through Ollama or a compatible program, and that it is built to ask before it sends, deletes or publishes.',
       skip: 'Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Open Agent Workbench for Your Own or Cloud Models',
+      bestFor: 'Building and running your own agents',
+      why: '**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.',
+      skip: 'Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy, and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'オープンソースのローカルAI議事録アプリのおすすめ9選：ライセンスを明記',
-  seoTitle: 'オープンソースのローカルAI議事録アプリのおすすめ9選',
-  metaDescription: '会議を録音してPC上で議事録を作るオープンソースのアプリ9選。Yogurt、Note67、AutoDoc、Minutesなどを、各リポジトリで確認したライセンスとともに紹介します。',
-  twitterDescription: 'どのオープンソースの議事録アプリを選ぶ？対応システムとライセンス系統（MIT、Apache-2.0またはAGPL-3.0）で選んだ9つのアプリを、開発元のリポジトリで確認したライセンスとともに紹介します。',
-  intro: '標準的なオープンソースライセンスでコードを公開し、自分のコンピューター上で会議を録音するアプリが9つあります。{app:huiyi}、{app:yogurt}、{app:note67}、{app:autodoc}、{app:minutes}、{app:stenoai}、{app:openoats}、{app:muesli}、{app:phorminx}です。このリストはライセンスとアプリの形に注目しているため、各おすすめに開発元のリポジトリが示すライセンス、挙げているシステム、メモの保存先を記載しています。端末ごとに選ぶ場合は[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)のリストをご覧ください。価格、プラットフォーム、ライセンス表記、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはディレクトリにあるオープンソースの議事録アプリ{N}個すべてを掲載しています。',
+  title: 'オープンソースのローカルAI議事録アプリのおすすめ12選：ライセンスを明記',
+  seoTitle: 'オープンソースのローカルAI議事録アプリのおすすめ12選',
+  metaDescription: '会議を録音してPC上で議事録を作るオープンソースのアプリ12選。Yogurt、Note67、AutoDoc、Minutesなどを、各リポジトリで確認したライセンスとともに紹介します。',
+  twitterDescription: 'どのオープンソースの議事録アプリを選ぶ？対応システムとライセンス系統（MIT、Apache-2.0またはAGPL-3.0）で選んだ12個のアプリを、開発元のリポジトリで確認したライセンスとともに紹介します。',
+  intro: '標準的なオープンソースライセンスでコードを公開し、自分のコンピューター上で会議を録音するアプリが12個あります。{app:local-transcriber}、{app:oats}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:note67}、{app:autodoc}、{app:minutes}、{app:stenoai}、{app:openoats}、{app:muesli}、{app:phorminx}です。このリストはライセンスとアプリの形に注目しているため、各おすすめに開発元のリポジトリが示すライセンス、挙げているシステム、メモの保存先を記載しています。端末ごとに選ぶ場合は[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)のリストをご覧ください。価格、プラットフォーム、ライセンス表記、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはディレクトリにあるオープンソースの議事録アプリ{N}個すべてを掲載しています。',
   audience: '会議を録音して文字起こしと要約を得たいと考え、コードがオープンソースライセンスで公開されているアプリを選び、各アプリのライセンス、対応システム、保存形式を知りたい人',
   readTime: '8分で読める',
   primaryTerm: 'オープンソースのローカルAI議事録アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'オープンソースの議事録アプリ9つを、システム、ライセンス系統、メモの保存形式で選びました。各ライセンスは開発元のリポジトリで確認し、価格、プラットフォーム、更新日はアプリの記録に基づきます。',
+    one: 'オープンソースの議事録アプリ12個を、システム、ライセンス系統、メモの保存形式で選びました。各ライセンスは開発元のリポジトリで確認し、価格、プラットフォーム、更新日はアプリの記録に基づきます。',
     plain: '「オープンソース」とは、開発元が標準的なライセンスでコードを公開していることです。MITは寛容型で、AGPL-3.0はコピーレフト型であり、改変版のソースコード全体（ネットワーク経由で利用される版を含む）の公開を求めます。ライセンスはコードが監査されたかどうかも処理が動く場所も示さず、アプリがダウンロードするモデルには別のライセンスがあります。Apache-2.0も寛容型で、特許の許諾が加わります。',
     items: [
       'Mac、Windows、LinuxでMIT：{app:yogurt}。Apple siliconのMacでMIT：{app:openoats} と {app:muesli}。',
@@ -33,6 +33,9 @@ export const copy: ListCopy = {
       'Windows専用でアルファ版：{app:phorminx}（MIT）。',
       'ほかの端末と用途：[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)の議事録リストと、音声入力向けの[音声入力リスト](/power-local-llm/best-offline-dictation-apps)。',
       'Mac・Windows・Androidで話者名付き字幕：{app:huiyi}（無料、Apache-2.0）。',
+      '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
+      '切り替えて使うローカルモードを持つメニューバー録音：{app:oats}（MIT）。',
+      'WindowsとLinuxで無料の会議文字起こし：{app:voiceflow}。',
     ],
   },
   which: {
@@ -46,6 +49,9 @@ export const copy: ListCopy = {
       '**Windows専用でアルファ版：**{app:phorminx}（MIT）。',
       '**有料オプションがあるオープンソース：**{app:meetily} と {app:anarlog} はオープンソースのアプリで、記録の価格はフリーミアムです。[総合リスト](/power-local-llm/best-local-ai-meeting-notes-apps)で比較しています。',
       '**Apache-2.0でMac・Windows・Android：**{app:huiyi}。',
+      '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
+      '**Apple siliconで使うオープンソースのメニューバー録音：** {app:oats}でローカルモードを選びます。',
+      '**WindowsやLinuxで無料の会議文字起こし：** {app:voiceflow}。要約は接続したモデルが作成します。',
       '**ほかの端末や用途：**[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)のリスト、録音ファイル向けの[音声文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)、音声入力向けの[音声入力リスト](/power-local-llm/best-offline-dictation-apps)。',
     ],
   },
@@ -113,9 +119,30 @@ export const copy: ListCopy = {
       why: '**HuiYiはApache-2.0の無料会議アシスタントです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、ボットなしでマイクとパソコンの音を取り込み、音声認識と話者分離は標準で端末上で実行します。** ライブ字幕を表示し、接続したAIサービス（ローカルのOllamaサーバーも可）でメモを作成します。[リポジトリ](https://github.com/LingyiChen-AI/huiyi)はApache-2.0ライセンスを明記し、macOS、Windows、Androidを挙げています。',
       skip: 'iPhoneやLinux版が必要な場合（[README](https://github.com/LingyiChen-AI/huiyi)に記載はありません）や、Macでセキュリティ確認を避けたい場合は向きません。開発元によればMac版は公証されていません。クラウド認識、翻訳、AIメモは音声や文章を選んだサービスに送るため、設定も確認してください。',
     },
+    {
+      slug: 'local-transcriber',
+      role: '固有名詞の用語集が使える無料のオープンソース文字起こし',
+      bestFor: '無料、用語集に対応',
+      why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
+      skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
+    },
+    {
+      slug: 'oats',
+      role: 'ローカルモードを備えたメニューバーのオープンソース録音アプリ',
+      bestFor: 'メニューバー、ローカルモード',
+      why: '**OATSは、[README](https://github.com/ariso-ai/oats)によると、ボットなしで会議を録音し、話者名付きの文字起こし・要約・タスクを返すMITライセンスの無料メニューバーアプリです。** ローカルモードでは、録音、文字起こし、話者ラベル、ノート作成がオフラインで動作します。',
+      skip: 'モードを自分で選ぶ手間を避けたい場合は見送ってください。既定の接続先はArisoのクラウドで、音声が送られます。READMEによると、ローカルモードは多言語に対応せず、Mac版はApple siliconとmacOS 14以降が必要で、Windows版はプレビュー版です。',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'WindowsとLinuxで使える無料の会議文字起こし',
+      bestFor: '無料、MIT、Windows・Linux',
+      why: '**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、マイクと通話音声を別々に録音し、手元のコンピューターで文字起こしするMITライセンスの無料アプリです。** アカウントは不要です。音声入力アプリでもあり、ローカルのOllamaサーバーなど接続したAIサービスで要約も作成できます。',
+      skip: 'モデルを接続せずに要約したい場合や、完成度の高いMacアプリを求める場合は見送ってください。開発元はmacOSを実験的とし、WindowsとHyprland環境のLinuxを動作確認済みとしています。インストーラーは署名がなく、クラウドの要約サービスを使うと文字起こしが送られます。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '12個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録に基づきます。',
   },
   how: {

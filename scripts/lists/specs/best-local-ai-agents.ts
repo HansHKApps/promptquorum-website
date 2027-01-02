@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-ai-agents/ko'
 // List #4 (wave 1): local AI agents. Question answered: "which local AI agent app should I pick to let AI do multi-step tasks on my own computer or server?"
 // Autonomous task agents only. Personal assistants (mail, notes), terminal coding agents, browser and computer-control agents and MCP servers are separate lists.
 export const en: ListCopy = {
-  title: 'Best Local AI Agents: 9 Picks for Multi-Step Tasks and Automation',
-  seoTitle: 'Best Local AI Agents: 9 Picks for Tasks and Automation',
-  metaDescription: 'Nine local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.',
-  twitterDescription: 'Which local AI agent should you pick? Nine apps for multi-step tasks on your computer or server, with platforms, price, licence and the approval and sandbox behaviour the makers document.',
-  intro: 'Nine apps cover most ways to let a local AI agent do multi-step tasks on your own computer or server: {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} and {app:deerflow}. This list tells you which one to pick, where it runs and how much it may do on its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged autonomous agents.',
+  title: 'Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation',
+  seoTitle: 'Best Local AI Agents: 10 Picks for Tasks and Automation',
+  metaDescription: 'Ten local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.',
+  twitterDescription: 'Which local AI agent should you pick? Ten apps for multi-step tasks on your computer or server, with platforms, price, licence and the approval and sandbox behaviour the makers document.',
+  intro: 'Ten apps cover most ways to let a local AI agent do multi-step tasks on your own computer or server: {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} and {app:deerflow}. This list tells you which one to pick, where it runs and how much it may do on its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged autonomous agents.',
   audience: 'People who want an agent that carries out multi-step tasks on their own computer or server, and want to know what each one may touch',
   readTime: '9 min read',
   primaryTerm: 'local ai agents',
@@ -33,7 +33,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine local AI agents are picked by where they run and how much they may do on their own, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten local AI agents are picked by where they run and how much they may do on their own, with price, platforms and licence read from each app’s directory record.',
     plain: 'A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. “Local” means the app runs on your own computer or server and can use a model you host. Many also offer hosted models, so check the Runs column.',
     items: [
       'Desktop agents that ask first: {app:kruvo} (Windows, macOS, Linux) and {app:abu} (Mac, Windows).',
@@ -42,6 +42,7 @@ export const en: ListCopy = {
       'Before you connect real files or accounts, read each app’s approval and sandbox settings.',
       'Operating apps by voice with your own Ollama model or cloud key: {app:voik} (closed source, paid after 7 days).',
       'Coding agents, browser agents and personal assistants are separate jobs; the code guide and the assistants list cover them.',
+      'Building your own agents on a model you choose: {app:penguinharness}.',
     ],
   },
   which: {
@@ -55,6 +56,7 @@ export const en: ListCopy = {
       '**Finished documents from a Linux server:** {app:capka}. **Long research and writing jobs split among sub-agents:** {app:deerflow}.',
       '**Mail, notes or a home assistant:** see the [personal assistants list](/power-local-llm/best-local-ai-personal-assistants). Agents that write code in a terminal are covered in [Local Coding Assistants, Agents & Workflow Tools Compared](/power-local-llm/local-llm-code-development-compared); browser-control agents are a separate job.',
       '**You want to speak a task and choose the model yourself, including a local Ollama model:** {app:voik}.',
+      '**Your own agents with browser and desktop control:** {app:penguinharness}.',
       '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) and [open-source agents](/power-local-llm/best-local-ai-agents-open-source).',
     ],
   },
@@ -122,9 +124,16 @@ export const en: ListCopy = {
       why: '**Voik is a closed-source voice agent for macOS 14 or later on Apple silicon that opens apps, clicks and types when you ask.** Its [website](https://voik.app/) says you can use a Voik plan, your own cloud key or a local model through Ollama or a compatible program, and that it is built to ask before it sends, deletes or publishes.',
       skip: 'Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Open Agent Workbench for Your Own or Cloud Models',
+      bestFor: 'Building and running your own agents',
+      why: '**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.',
+      skip: 'Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy, and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -170,7 +179,7 @@ export const en: ListCopy = {
       { q: 'How should I handle API keys for a local AI agent?', a: 'Where the provider allows it, use a separate key with a spending limit for each agent, and never paste a key that also protects other services. Agenvoy’s README says keys sit in the operating system keychain, and Kruvo’s privacy policy says model keys stay in a local store on your computer; these are the makers’ statements, and PromptQuorum has not checked them. A hosted model still receives the text, and sometimes screenshots, that you send it.' },
       { q: 'Can I run a local AI agent on my own server, and what hardware does it need?', a: 'Yes: Agent Zero and DeerFlow run in Docker, Capka needs a Linux server with Docker, and Agenvoy runs as one binary on macOS or Linux. Most picks state no fixed minimum because the model you choose decides it, and DeerFlow’s and Capka’s documentation list server sizes. If you connect a hosted model with your own key, the model work moves to that provider.' },
       { q: 'Does a local AI agent send my data anywhere?', a: 'It can. The Runs column shows Local or Hybrid; among the picks only Local by Base Compute is listed as Local, and even it offers optional cloud models and a web search that goes through a third party. A hybrid agent can use a hosted model, which receives the text you send it, and web search, chat channels and connected accounts send data to those services, so read the data section of an app’s review before you connect real files.' },
-      { q: 'Do local AI agents cost money, and does PromptQuorum earn from these links?', a: 'Eight of the nine picks show a free or free-to-start price in the facts under each pick. Kruvo’s maker says the local app is free, Local by Base Compute’s maker says it has no account and no per-token cost, and the other six carry open-source licences (MIT, Apache-2.0 or AGPL-3.0). A hosted model bills by use, a server costs money, and Kruvo and Eigent offer paid plans, while Abu’s README says its Enterprise edition requires a licence. PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission. Voik is closed source and, with your own AI, is paid after 7 free days.' },
+      { q: 'Do local AI agents cost money, and does PromptQuorum earn from these links?', a: 'Nine of the ten picks show a free or free-to-start price in the facts under each pick. Kruvo’s maker says the local app is free, Local by Base Compute’s maker says it has no account and no per-token cost, and the other seven carry open-source licences (MIT, Apache-2.0 or AGPL-3.0). A hosted model bills by use, a server costs money, and Kruvo and Eigent offer paid plans, while Abu’s README says its Enterprise edition requires a licence. PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission. Voik is closed source and, with your own AI, is paid after 7 free days.' },
     ],
   },
   sources: {

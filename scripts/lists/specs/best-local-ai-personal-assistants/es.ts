@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores asistentes personales de IA local: 9 opciones para correo, notas y tareas diarias',
+  title: 'Mejores asistentes personales de IA local: 10 opciones para correo, notas y tareas diarias',
   seoTitle: 'Mejores asistentes de IA local para correo, notas y tareas',
-  metaDescription: 'Nueve asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.',
-  twitterDescription: '¿Qué asistente personal de IA local elegir? Nueve apps para correo, notas, tareas, móvil y hogar, con precio, plataformas y licencia tomados de los registros de las apps.',
-  intro: 'Nueve apps cubren casi todas las formas de tener un asistente personal que funcione en tu propio ordenador, móvil o servidor: {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater} y {app:akatheon}. Esta lista te dice cuál elegir para tu correo, tus notas, tus archivos o tu casa. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como asistentes personales.',
+  metaDescription: 'Diez asistentes personales de IA local para correo, notas y tareas: Rowboat, Khoj, Sentient OS, QwenPaw y más. Plataformas, precio y licencia.',
+  twitterDescription: '¿Qué asistente personal de IA local elegir? Diez apps para correo, notas, tareas, móvil y hogar, con precio, plataformas y licencia tomados de los registros de las apps.',
+  intro: 'Diez apps cubren casi todas las formas de tener un asistente personal que funcione en tu propio ordenador, móvil o servidor: {app:braina}, {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater} y {app:akatheon}. Esta lista te dice cuál elegir para tu correo, tus notas, tus archivos o tu casa. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como asistentes personales.',
   audience: 'Personas que quieren un asistente para su correo, calendario, notas, archivos o tareas diarias que funcione en su propio ordenador, móvil o servidor',
   readTime: '8 min de lectura',
   primaryTerm: 'asistentes personales de IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve asistentes personales de IA local elegidos por la tarea y el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
+    one: 'Diez asistentes personales de IA local elegidos por la tarea y el lugar donde funcionan; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
     plain: 'Un asistente personal lee tu correo, tus notas, tus archivos o tu calendario y hace tareas por ti, algo que una simple ventana de chat no hace. «Local» significa que la app funciona en tu propio ordenador, móvil o servidor y puede usar un modelo que tú alojas. Muchas ofrecen también modelos alojados, así que revisa la columna «Ejecución».',
     items: [
       'Correo y reuniones en el ordenador: {app:rowboat} (Mac, Windows, Linux). Notas y documentos: {app:khoj}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'En tu propio ordenador o servidor: {app:qwenpaw} para apps de chat, {app:nekoni} para una app de iPhone, {app:tater} para el hogar.',
       'Móvil Android: {app:jenny}.',
       'Las simples ventanas de chat y los agentes autónomos son otros trabajos; la guía de apps de chat cubre el primero.',
+      'Órdenes de voz y macros en Windows: {app:braina}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Un móvil Android:** {app:jenny}. **Ayuda por voz y para el hogar desde tu propio servidor:** {app:tater}.',
       '**Una memoria para varios agentes de código, con tareas y revisiones programadas:** {app:akatheon}.',
       '**Solo charlar con un modelo, sin tareas:** usa una app de chat, mira [Apps de chat y asistentes locales, comparados](/power-local-llm/local-llm-chat-assistants-compared). Los agentes que trabajan solos durante horas o escriben código son otro trabajo.',
+      '**Controlar un PC con Windows por voz:** {app:braina}.',
       '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac) y [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows).',
     ],
   },
@@ -111,9 +113,16 @@ export const copy: ListCopy = {
       why: '**Akatheon da a Claude Code, Codex, Cursor y otros agentes una memoria común en archivos de tu equipo, y su app para Mac añade notas, tareas y agentes programados.** El chat de la app puede usar un modelo local con Ollama o LM Studio, o tu propia clave de OpenRouter. Es de pago: 1 $ la primera semana y después un plan Pro.',
       skip: 'Descártalo si quieres una app gratuita o de código abierto. El programa es cerrado y exige cuenta, los agentes conectados siguen enviando las preguntas a sus proveedores de IA y, según las [condiciones de cliente](https://www.akatheon.com/legal/customer-terms), en un equipo individual se envían cifras de uso al fabricante por defecto; se pueden desactivar.',
     },
+    {
+      slug: 'braina',
+      role: 'Órdenes de voz y preguntas sobre documentos en Windows',
+      bestFor: 'Controlar un PC por voz',
+      why: '**Braina es un asistente de código cerrado que, según [su web](https://www.brainasoft.com/braina/), abre archivos, crea recordatorios y automatiza pulsaciones por voz, y responde preguntas sobre tus documentos.** Puede usar modelos locales en formato GGUF u Ollama, o modelos en la nube.',
+      skip: 'Descártalo si quieres código abierto o uso laboral sin licencia: las condiciones solo permiten uso no comercial sin una licencia comercial. Los modelos en la nube reciben tus peticiones, y según el desarrollador la memoria persistente requiere conexión a internet.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

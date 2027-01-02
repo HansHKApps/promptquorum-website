@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地 AI 聊天应用：桌面、手机和浏览器的8款推荐',
-  seoTitle: '本地 AI 聊天应用推荐：8款桌面、手机与浏览器之选',
-  metaDescription: '8款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。',
-  twitterDescription: '想和本地 AI 模型聊天，该选哪款应用？8款适用于桌面、手机、浏览器和自建服务器的聊天应用，价格、平台和许可证均来自应用记录。',
-  intro: '下面8款应用基本涵盖了在自己的电脑、手机或服务器上与本地 AI 模型聊天的主要方式：{app:jan}、{app:msty}、{app:cherry-studio}、{app:ensu}、{app:chatbox}、{app:page-assist}、{app:open-webui} 和 {app:librechat}。这份清单按你最看重的需求来选：免费的桌面入门、更多功能、手机应用、浏览器侧边栏，或自建服务器的网页界面。价格、平台、许可证和最近更新均取自各应用的目录记录，文末表格列出了标记为通用聊天应用的全部 {N} 款应用。',
+  title: '最佳本地 AI 聊天应用：桌面、手机和浏览器的9款推荐',
+  seoTitle: '本地 AI 聊天应用推荐：9款桌面、手机与浏览器之选',
+  metaDescription: '9款本地 AI 聊天应用怎么选：Jan、Msty、Cherry Studio、Ensu、Chatbox、Page Assist、Open WebUI 和 LibreChat，对比平台、许可证与价格。',
+  twitterDescription: '想和本地 AI 模型聊天，该选哪款应用？9款适用于桌面、手机、浏览器和自建服务器的聊天应用，价格、平台和许可证均来自应用记录。',
+  intro: '下面9款应用基本涵盖了在自己的电脑、手机或服务器上与本地 AI 模型聊天的主要方式：{app:ai-go}、{app:jan}、{app:msty}、{app:cherry-studio}、{app:ensu}、{app:chatbox}、{app:page-assist}、{app:open-webui} 和 {app:librechat}。这份清单按你最看重的需求来选：免费的桌面入门、更多功能、手机应用、浏览器侧边栏，或自建服务器的网页界面。价格、平台、许可证和最近更新均取自各应用的目录记录，文末表格列出了标记为通用聊天应用的全部 {N} 款应用。',
   audience: '想在自己的电脑、手机或服务器上与本地 AI 模型聊天的用户',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 聊天应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款本地 AI 聊天应用按聊天场景和可接受的设置工作来挑选，价格、平台和许可证均取自各应用的目录记录。',
+    one: '9款本地 AI 聊天应用按聊天场景和可接受的设置工作来挑选，价格、平台和许可证均取自各应用的目录记录。',
     plain: '聊天应用就是你和模型对话的窗口。“本地”是指模型运行在你自己的电脑、手机或服务器上，或应用连接到你自己托管的模型。许多应用也提供托管模型，请查看“运行方式”一列。',
     items: [
       'Mac、Windows 或 Linux 桌面：入门用{app:jan}，想并排比较本地和云端模型用{app:msty}，需要智能体和工具用{app:cherry-studio}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '浏览器：{app:page-assist}，适用于 Chrome、Firefox 和 Edge 的聊天侧边栏。',
       '自建服务器：在浏览器中使用{app:open-webui}或{app:librechat}，适合个人或团队。',
       '针对单一设备（Mac、iPhone、Android）的清单更深入；这份清单按需求来选。',
+      '多台电脑分担工作：{app:ai-go}（Mac、Windows、Linux）。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**边读网页边在浏览器里聊：**{app:page-assist}。',
       '**面向家用服务器或团队的网页界面：**{app:open-webui}，想要 MIT 许可证则选{app:librechat}。',
       '**只关心一种设备：**请看 [Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone) 和 [Android](/power-local-llm/best-local-llm-apps-android) 的清单。下方表格还列出了{app:private-mind}和{app:pocketpal-ai}等手机应用。',
+      '**家中或小团队有不止一台电脑：** {app:ai-go}。',
       '**更细分的清单：**[开源应用](/power-local-llm/best-local-ai-chat-apps-open-source)、[可离线使用的应用](/power-local-llm/best-local-ai-chat-apps-offline)和 [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux) 各有一份单独的清单，附有各自的推荐。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**LibreChat 是一个免费的 MIT 许可聊天平台，你用 Docker 自己托管，并在浏览器中打开。** 它能连接 Ollama 这类本地服务器和托管服务商，并增加了智能体、MCP 工具、文件聊天和面向多用户的登录选项。你可以自己用，也可以给团队开通账号。',
       skip: '如果你不想运行服务器，可以略过：需要你自己托管，[README](https://github.com/danny-avila/LibreChat) 附带用于部署的 Docker Compose 配置。请预留 Docker 部署和定期更新的工作。',
     },
+    {
+      slug: 'ai-go',
+      role: '把网络中的电脑汇集起来的应用',
+      bestFor: '多台电脑，一个模型',
+      why: '**据[官网](https://go.backend.ai)介绍，AI:GO 是 Lablup 推出的免费应用，可运行本地模型，并能汇集网络中的多台电脑。** 它整合了模型下载、聊天、文档和智能体，无需账户，提供 Mac 和 Windows 安装程序，以及 Linux 的 AppImage、deb 和 rpm 包。',
+      skip: '如果你要求源代码公开（发布版本采用 Apache-2.0，但源代码未公开），或使用 Intel Mac，请跳过。开发者称最低需要 8 GB 内存。添加云端模型后，你的提示和附带文本会发送给该服务。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向阅读可了解一款应用，纵向阅读可比较某一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {

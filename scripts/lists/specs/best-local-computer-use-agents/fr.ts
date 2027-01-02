@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs agents d’IA locale pour ordinateur et navigateur : 9 choix pour cliquer, saisir et remplir des formulaires',
+  title: 'Meilleurs agents d’IA locale pour ordinateur et navigateur : 10 choix pour cliquer, saisir et remplir des formulaires',
   seoTitle: 'Meilleurs agents IA locaux pour ordinateur et navigateur',
-  metaDescription: '9 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Licence, prix.',
-  twitterDescription: 'Quel agent d’IA locale peut piloter votre ordinateur ou votre navigateur ? Neuf choix pour le navigateur, le bureau et Android, avec plateformes, licence et prix tirés des fiches, et notes sur les validations tirées de la documentation des éditeurs.',
-  intro: 'Neuf applications couvrent les principales façons de laisser un agent d’IA locale piloter un navigateur, un ordinateur ou un téléphone : {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} et {app:openadapt}. Cette liste concerne les agents qui cliquent, saisissent et remplissent des formulaires à votre place ; pour les agents qui exécutent des tâches en plusieurs étapes en général, voir la [liste des agents d’IA locale](/power-local-llm/best-local-ai-agents), et pour les serveurs MCP et les skills la [liste MCP](/power-local-llm/best-local-mcp-servers). Les plateformes, la licence, le prix et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final recense les {N} applications classées agents d’ordinateur et de navigateur.',
+  metaDescription: '10 agents d’IA locale qui cliquent, saisissent et remplissent des formulaires (navigateur, bureau, Android) : Nanobrowser, Skyvern, Peekaboo. Prix.',
+  twitterDescription: 'Quel agent d’IA locale peut piloter votre ordinateur ou votre navigateur ? Dix choix pour le navigateur, le bureau et Android, avec plateformes, licence et prix tirés des fiches, et notes sur les validations tirées de la documentation des éditeurs.',
+  intro: 'Dix applications couvrent les principales façons de laisser un agent d’IA locale piloter un navigateur, un ordinateur ou un téléphone : {app:penguinharness}, {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} et {app:openadapt}. Cette liste concerne les agents qui cliquent, saisissent et remplissent des formulaires à votre place ; pour les agents qui exécutent des tâches en plusieurs étapes en général, voir la [liste des agents d’IA locale](/power-local-llm/best-local-ai-agents), et pour les serveurs MCP et les skills la [liste MCP](/power-local-llm/best-local-mcp-servers). Les plateformes, la licence, le prix et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final recense les {N} applications classées agents d’ordinateur et de navigateur.',
   audience: 'Les personnes qui veulent qu’un agent d’IA clique, saisisse et remplisse des formulaires dans leur navigateur, sur leur ordinateur ou sur un téléphone Android, et qui veulent savoir ce que chacun peut toucher',
   readTime: '9 min de lecture',
   primaryTerm: 'agents d’IA locale pour ordinateur et navigateur',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf agents choisis selon ce qu’ils pilotent (un navigateur, un bureau ou un téléphone) et la façon dont ils demandent avant d’agir, avec plateformes, licence et prix lus dans la fiche de chaque application.',
+    one: 'Dix agents choisis selon ce qu’ils pilotent (un navigateur, un bureau ou un téléphone) et la façon dont ils demandent avant d’agir, avec plateformes, licence et prix lus dans la fiche de chaque application.',
     plain: 'Un agent d’ordinateur ou de navigateur regarde une page ou un écran, décide quoi faire, puis clique et saisit à votre place, à partir de captures d’écran ou de la structure de la page. « Local » signifie ici que le logiciel de l’agent tourne sur votre propre appareil, alors que le modèle qu’il interroge peut être local ou hébergé ; vérifiez donc la colonne Exécution et la ligne de chaque choix. Un agent qui peut cliquer peut aussi cliquer au mauvais endroit : ce qu’il peut faire sans demander compte autant que le choix de l’agent.',
     items: [
       'Navigateur, gratuit : {app:nanobrowser} (Chrome et Edge). Pour les développeurs : {app:browser-use} (bibliothèque Python) et {app:skyvern} (serveur auto-hébergé).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Sécurité : utilisez un profil ou un compte séparé, n’accordez que les autorisations nécessaires à la tâche et gardez une étape de validation activée ; {app:mika}, {app:cua} et {app:local-operator} peuvent agir sans demander par défaut, d’après leur documentation.',
       'Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : {app:voik} (code fermé, payant après 7 jours).',
       'Les agents de tâches générales et les serveurs MCP ont leurs propres listes : voir la [liste des agents d’IA locale](/power-local-llm/best-local-ai-agents) et la [liste MCP](/power-local-llm/best-local-mcp-servers).',
+      'Créer vos agents sur le modèle de votre choix : {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Des applications de bureau Windows ou Linux, pilotées par un agent de code que vous utilisez déjà :** {app:cua} ; {app:usecomputer} et {app:deskdive} sont des options en ligne de commande dans le tableau.',
       '**Un téléphone Android :** {app:mika}. **La même saisie encore et encore :** {app:openadapt}.',
       '**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** {app:voik}.',
+      '**Vos propres agents avec pilotage du navigateur et du bureau :** {app:penguinharness}.',
       '**Sur Mac :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-computer-use-agents-for-mac).',
     ],
   },
@@ -60,7 +62,7 @@ export const copy: ListCopy = {
       slug: 'browser-use',
       role: 'Bibliothèque Python open source pour développeurs qui automatisent des sites',
       bestFor: 'Développeurs, Python, votre Chrome',
-      why: '**Browser Use est une bibliothèque Python sous licence MIT, avec un outil en ligne de commande, où un modèle pilote un vrai navigateur pour mener à bien une tâche web.** D’après son [README](https://github.com/browser-use/browser-use), elle peut utiliser un Chromium local neuf, et sa [documentation du navigateur](https://docs.browser-use.com/customize/browser/real-browser) décrit l’usage de votre propre Chrome ouvert avec ses connexions. Un modèle local Ollama fonctionne [par un point d’accès compatible OpenAI](https://docs.browser-use.com/customize/agent/supported-models), mais la configuration par défaut utilise le navigateur cloud et le modèle hébergé de l’éditeur, facturés séparément.',
+      why: '**Browser Use est une bibliothèque Python sous licence MIT, avec un outil en ligne de commande, où un modèle pilote un vrai navigateur pour mener à bien une tâche web.** D’après son [README](https://github.com/browser-use/browser-use), elle peut utiliser un Chromium local dix, et sa [documentation du navigateur](https://docs.browser-use.com/customize/browser/real-browser) décrit l’usage de votre propre Chrome ouvert avec ses connexions. Un modèle local Ollama fonctionne [par un point d’accès compatible OpenAI](https://docs.browser-use.com/customize/agent/supported-models), mais la configuration par défaut utilise le navigateur cloud et le modèle hébergé de l’éditeur, facturés séparément.',
       skip: 'Passez votre chemin si vous voulez une application toute prête : elle exige Python 3.11 ou plus récent et un terminal, et le README conseille de figer une version exacte car les versions se succèdent vite. Le README indique que ses limites de domaines et le masquage des secrets ne sont pas un bac à sable, la documentation du navigateur avertit que le code écrit par le modèle peut lire les cookies d’un Chrome que vous lui donnez, et avec la configuration hébergée le cloud de l’éditeur exécute l’agent et le navigateur ; lisez donc d’abord ses conditions et sa politique de confidentialité.',
     },
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik est un agent vocal propriétaire pour macOS 14 ou plus récent sur Apple silicon qui ouvre des applications, clique et tape à la demande.** Son [site](https://voik.app/) indique que vous pouvez utiliser un forfait Voik, votre clé cloud ou un modèle local via Ollama ou un programme compatible, et qu’il est conçu pour demander avant d’envoyer, supprimer ou publier.',
       skip: 'À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Atelier d’agents ouvert, pour vos modèles ou le cloud',
+      bestFor: 'Créer et exécuter vos propres agents',
+      why: '**PenguinHarness est un atelier gratuit sous Apache-2.0 qui, selon [son éditeur](https://github.com/Prism-Shadow/penguin-harness), exécute des agents IA avec plugins, serveurs MCP, mémoire modifiable et tâches planifiées.** Les agents peuvent piloter un navigateur et des programmes de bureau. Il existe en application de bureau pour Mac, Windows et Linux, en application web et en ligne de commande, avec des modèles cloud ou votre propre serveur.',
+      skip: 'Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité, et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

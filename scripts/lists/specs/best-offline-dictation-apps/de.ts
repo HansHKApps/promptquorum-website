@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Diktier-Apps: 10 Empfehlungen für Mac, Windows, Linux und Smartphone',
+  title: 'Beste Offline-Diktier-Apps: 13 Empfehlungen für Mac, Windows, Linux und Smartphone',
   seoTitle: 'Beste Diktier-Apps offline für Mac, Windows und Smartphone',
-  metaDescription: 'Zehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche Diktier-App passt zu Ihnen? Zehn Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Zehn Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Diktat auf.',
+  metaDescription: 'Dreizehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche Diktier-App passt zu Ihnen? Dreizehn Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Dreizehn Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Diktat auf.',
   audience: 'Menschen, die in jede App auf Computer oder Smartphone diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Gerät läuft',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Diktier-Apps',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Zehn Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Dreizehn Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Desktop-App für die meisten: {app:handy} (Windows, macOS, Linux).',
@@ -34,6 +34,9 @@ export const copy: ListCopy = {
       'Kostenlos diktieren mit Sprachbefehlen unter Windows oder Mac: {app:heynixi}.',
       'Aufnahmen und Videodateien sind eine andere Aufgabe und haben eine eigene Liste: siehe die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).',
       'Skriptfähiges Diktat per Taste aus dem Terminal: {app:ostt} (Linux, macOS).',
+      'Kostenpflichtiges Diktat mit Sprachbefehlen unter Windows: {app:braina}.',
+      'Kostenloses Diktat mit Nachweis, wohin jeder Text ging: {app:voiceflow} (Windows und Linux).',
+      'Kostenpflichtiges Mac-Diktat mit Wiedergabe: {app:vocaldi}.',
     ],
   },
   which: {
@@ -48,6 +51,9 @@ export const copy: ListCopy = {
       '**Dieselbe App auf Computer und Smartphone:** {app:hex}, deren Android-Version eine Vorschau ist.',
       '**Kostenloses Diktieren plus Sprachbefehle unter Windows oder Mac, in der Beta:** {app:heynixi}.',
       '**Im Terminal diktieren und den Text an eigene Befehle weitergeben:** {app:ostt}.',
+      '**Windows, Diktat und Sprachsteuerung zusammen, kostenpflichtig:** {app:braina}.',
+      '**Lange Diktate unter Windows oder Hyprland, kostenlos:** {app:voiceflow}.',
+      '**Mac, ein misslungenes Diktat noch einmal abspielen:** {app:vocaldi}.',
       '**Nur ein bestimmtes Gerät:** Für [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) und [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -122,16 +128,37 @@ export const copy: ListCopy = {
       why: '**OSTT ist ein kostenloses Werkzeug unter MIT-Lizenz, das laut [README](https://github.com/kristoferlund/ostt) nach einem Tastenkürzel aufnimmt, mit einem Modell auf Ihrem Rechner transkribiert und den Text in die genutzte App einfügt.** Auf Wunsch geht der Text vorher in eine Datei, einen Shell-Befehl oder an einen KI-Agenten. Es läuft unter Linux und macOS.',
       skip: 'Verzichten Sie darauf, wenn Sie weder das Terminal nutzen noch selbst ein globales Tastenkürzel einrichten wollen oder Windows oder ein Handy brauchen. Mit Cloud-Modell oder Cloud-Agent gehen Audio oder Text dorthin.',
     },
+    {
+      slug: 'braina',
+      role: 'Diktat und Sprachbefehle in einem Windows-Programm',
+      bestFor: 'Diktat plus Sprachbefehle',
+      why: '**Braina ist ein Programm mit geschlossenem Quellcode, das laut [Website des Herstellers](https://www.brainasoft.com/braina/) Gesprochenes in etwa 90 Sprachen in andere Programme schreibt und auch Sprachbefehle und Tastaturmakros ausführt.** Der Hersteller bewirbt das Diktat online und offline.',
+      skip: 'Verzichten Sie darauf, wenn Sie kostenlos diktieren möchten, denn das Diktat gehört zu den zeitlich befristeten Bezahltarifen. Prüfen Sie vor vertraulichen Diktaten, welche Spracherkennung gewählt ist, denn die Bedingungen nennen Systeme von Drittanbietern. Den Funktionsumfang der Mac-Version konnte PromptQuorum nicht bestätigen.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Kostenloses Diktat, das zeigt, wohin Ihr Text ging',
+      bestFor: 'Kostenlos, lange Diktate',
+      why: '**VoiceFlow ist eine kostenlose Diktier-App unter MIT-Lizenz für Windows und Linux, deren Spracherkennung laut [README](https://github.com/infiniV/VoiceFlow) auf Ihrem Computer läuft.** Sie halten Strg und die Windows- oder Super-Taste, sprechen und lassen los; jedes Diktat wird schon beim Sprechen gespeichert und zeigt an, ob es auf dem Computer blieb.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine fertige Mac-App, die der Hersteller experimentell nennt, oder ein signiertes Installationsprogramm wollen. Mehrere Linux-Desktops sind nur durch automatische Tests abgedeckt. Das Umformulieren ist anfangs aus, und ein dafür verbundener Cloud-Dienst erhält Ihren Text.',
+    },
+    {
+      slug: 'vocaldi',
+      role: 'Mac-Diktat zum Nachhören und erneuten Transkribieren',
+      bestFor: 'Diktat nachhören, Einmalkauf',
+      why: '**Vocaldi ist eine Menüleisten-App für den Mac, die laut [Website des Herstellers](https://vocaldi.com) Gesprochenes mit einem Parakeet-Modell auf dem Mac an der Cursorposition einfügt.** Der Verlauf kann die Originalaufnahme abspielen und erneut transkribieren; nach einer Testphase gibt es eine Einmal-Lizenz.',
+      skip: 'Verzichten Sie darauf, wenn Sie Open Source oder eine fertige Version 1.0 wollen: Die App hat geschlossenen Quellcode und wird als kostenpflichtige Beta verkauft. Sie braucht Apple Silicon und macOS 14 oder neuer. Laut Datenschutzerklärung ist das Aufbewahren der Originalaufnahmen voreingestellt; prüfen Sie diese Einstellung.',
+    },
   ],
   table: {
-    title: 'Vergleich der 10 Empfehlungen',
+    title: 'Vergleich der 13 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'Nach Gerät, Preis und Ausführungsort wählen',
     items: [
       '**Beginnen Sie mit Ihrem Gerät.** Die meisten Empfehlungen sind Desktop-Apps, die Sie per Tastenkombination auslösen; Smartphone-Apps arbeiten als Tastatur oder Spracheingabe-Dienst, und Smartphones decken unter den Empfehlungen Blitztext, FUTO Voice Input und Hex ab.',
-      '**Entscheiden Sie, wie Sie zahlen möchten.** Die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig; die beiden Empfehlungen mit Preis, VoiceInk und SpeechPulse, sind Einmalkäufe und keine Abos.',
+      '**Entscheiden Sie, wie Sie zahlen möchten.** Die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig; die drei Empfehlungen mit Preis, VoiceInk, SpeechPulse und Vocaldi, sind Einmalkäufe und keine Abos.',
       '**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid. Hybride Apps können zusätzlich Online-Dienste nutzen.',
       '**Planen Sie den ersten Modell-Download ein.** Lokale Apps laden ein Sprachmodell meist einmalig herunter; tun Sie das online und testen Sie ein Diktat danach ohne Netzwerk.',
       '**Lesen Sie Sprachzahl und Update-Datum mit Bedacht.** Eine Sprachzahl ist die Angabe des Herstellers und kein Qualitätswert, und eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Kachel und, bei den Empfehlungen, auch auf dieser Seite.',

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 10가지',
-  seoTitle: 'Mac 오프라인 받아쓰기 앱 추천: 음성으로 입력하는 10가지',
-  metaDescription: 'Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 10개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.',
-  twitterDescription: 'Mac에서는 어떤 받아쓰기 앱을 골라야 할까요? 내 Mac에서 음성을 어떤 앱에든 입력해 주는 앱 10개를 칩, macOS 버전, 가격별로 소개하며, 정보는 앱 기록에서 가져왔습니다.',
-  intro: 'Mac에서 음성으로 글자를 입력하는 주요 방법은 {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper}, {app:heynixi}의 10개 앱으로 다룰 수 있습니다. 이 목록은 받아쓰기, 즉 Mac의 어떤 앱에든 말해서 입력하는 용도를 다루며, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Mac을 지원하고 받아쓰기 태그가 붙은 앱 {N}개를 모두 실었습니다.',
+  title: 'Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 11가지',
+  seoTitle: 'Mac 오프라인 받아쓰기 앱 추천: 음성으로 입력하는 11가지',
+  metaDescription: 'Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 11개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.',
+  twitterDescription: 'Mac에서는 어떤 받아쓰기 앱을 골라야 할까요? 내 Mac에서 음성을 어떤 앱에든 입력해 주는 앱 11개를 칩, macOS 버전, 가격별로 소개하며, 정보는 앱 기록에서 가져왔습니다.',
+  intro: 'Mac에서 음성으로 글자를 입력하는 주요 방법은 {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper}, {app:heynixi}의 11개 앱으로 다룰 수 있습니다. 이 목록은 받아쓰기, 즉 Mac의 어떤 앱에든 말해서 입력하는 용도를 다루며, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Mac을 지원하고 받아쓰기 태그가 붙은 앱 {N}개를 모두 실었습니다.',
   audience: '어떤 앱에든 음성으로 입력하고 싶으며, 자신의 Mac에서 실행되는 음성 모델을 선호하는 Mac 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Mac 오프라인 받아쓰기 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '칩, macOS 버전, 가격, 부가 기능별로 고른 Mac용 받아쓰기 앱 10개이며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '칩, macOS 버전, 가격, 부가 기능별로 고른 Mac용 받아쓰기 앱 11개이며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 Mac에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Apple 실리콘 Mac용 무료 메뉴 막대 앱: {app:vocamac}. Windows와 Linux에서도 쓰는 무료 앱: {app:handy}.',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       'Mac에서 음성 명령이 있는 무료 받아쓰기: {app:heynixi}.',
       '녹음과 동영상 파일은 다른 작업이며 별도 목록이 있습니다. [Mac용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을 참고하십시오.',
       '터미널의 스크립트형 단축키 받아쓰기: {app:ostt}(Linux, macOS).',
+      '다시 듣기를 지원하는 유료 Mac 받아쓰기: {app:vocaldi}.',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Mac에서 음성 명령이 있는 무료 받아쓰기(베타):** {app:heynixi}.',
       '**터미널에서 받아쓰고 내 명령으로 넘기기:** {app:ostt}.',
       '**독일어 받아쓰기와 Mac 로컬 모드:** {app:sprich}. **다른 기기:** [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows), [Android](/power-local-llm/best-offline-dictation-apps-for-android) 받아쓰기 목록.',
+      '**Mac에서 잘못 입력된 받아쓰기 다시 듣기:** {app:vocaldi}.',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OSTT는 MIT 라이선스의 무료 도구로, [README](https://github.com/kristoferlund/ostt)에 따르면 단축키를 누르면 녹음하고 내 컴퓨터의 모델로 받아 적어 사용 중인 앱에 붙여 넣습니다.** 전달 전에 글을 파일, 셸 명령, AI 에이전트로 보낼 수도 있습니다. 0.0.40에는 Apple 실리콘과 Intel용 파일이 있으며, [ostt.ai/macos](https://ostt.ai/macos)에서 macOS 15 이상용 메뉴 막대 앱(베타)도 제공합니다.',
       skip: '터미널을 쓰거나 전역 단축키를 직접 설정하고 싶지 않거나 Windows·휴대전화가 필요하면 맞지 않습니다. 클라우드 모델이나 에이전트를 추가하면 음성이나 글이 그곳으로 전송됩니다.',
     },
+    {
+      slug: 'vocaldi',
+      role: '다시 듣고 다시 전사하는 Mac 받아쓰기',
+      bestFor: '받아쓰기 다시 듣기, 일회 결제',
+      why: '**Vocaldi는 [공식 사이트](https://vocaldi.com)에 따르면 Mac의 Parakeet 모델로 음성을 커서 위치에 입력하는 메뉴 막대 앱입니다.** 기록에서 원본 녹음을 재생하고 다시 전사할 수 있으며, 무료 체험 후 일회성 라이선스로 판매됩니다.',
+      skip: '오픈소스나 완성된 1.0 버전을 원한다면 적합하지 않습니다. 비공개 소스이며 유료 베타로 판매됩니다. Apple silicon과 macOS 14 이상이 필요합니다. 개인정보 처리방침에 따르면 원본 녹음 보관이 기본으로 켜져 있으므로 설정을 확인하십시오.',
+    },
   ],
   table: {
-    title: '추천 앱 10개 비교',
+    title: '추천 앱 11개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'オフラインで使える音声入力アプリおすすめ10選｜Mac・Windows・Linux・スマホ',
-  seoTitle: 'オフライン音声入力アプリおすすめ10選｜Mac・Win・スマホ',
-  metaDescription: '話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ10個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える10個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '自分の端末で声から文字を入力する方法は、ほとんどが次の10個のアプリでカバーできます。{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex}、{app:heynixi}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた{N}個のアプリをすべて載せています。',
+  title: 'オフラインで使える音声入力アプリおすすめ13選｜Mac・Windows・Linux・スマホ',
+  seoTitle: 'オフライン音声入力アプリおすすめ13選｜Mac・Win・スマホ',
+  metaDescription: '話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ13個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える13個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '自分の端末で声から文字を入力する方法は、ほとんどが次の13個のアプリでカバーできます。{app:braina}、{app:voiceflow}、{app:vocaldi}、{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex}、{app:heynixi}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた{N}個のアプリをすべて載せています。',
   audience: 'パソコンやスマートフォンの任意のアプリに音声で入力したく、音声モデルを自分の端末で動かしたい人',
   readTime: '7分で読める',
   primaryTerm: 'オフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ10個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ13個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどの人向けの無料デスクトップアプリ：{app:handy}（Windows、macOS、Linux）。',
@@ -34,6 +34,9 @@ export const copy: ListCopy = {
       'WindowsまたはMacで使える、音声コマンド付きの無料の音声入力：{app:heynixi}。',
       '録音や動画ファイルの文字起こしは別の用途で、専用のリストがあります。[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を参照してください。',
       '端末から使うスクリプト可能な音声入力：{app:ostt}（Linux、macOS）。',
+      'Windowsの音声コマンド付き有料音声入力：{app:braina}。',
+      '各テキストの行き先を記録する無料の音声入力：{app:voiceflow}（WindowsとLinux）。',
+      '聞き直せる有料のMac音声入力：{app:vocaldi}。',
     ],
   },
   which: {
@@ -48,6 +51,9 @@ export const copy: ListCopy = {
       '**パソコンとスマートフォンで同じアプリ：**{app:hex}。ただしAndroid版はプレビューです。',
       '**WindowsまたはMacで、音声コマンド付きの無料の音声入力（ベータ版）：** {app:heynixi}。',
       '**端末で音声入力し、自分のコマンドに渡す：**{app:ostt}。',
+      '**Windowsで音声入力と音声操作をまとめて（有料）：** {app:braina}。',
+      '**WindowsやHyprlandで長文を無料で音声入力：** {app:voiceflow}。',
+      '**Macで、うまく入力できなかった発話を聞き直す：** {app:vocaldi}。',
       '**特定の端末だけ：**[Android](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -122,16 +128,37 @@ export const copy: ListCopy = {
       why: '**OSTTはMITライセンスの無料ツールです。[README](https://github.com/kristoferlund/ostt)によれば、ショートカットで録音し、手元のモデルで文字起こしして、使用中のアプリに貼り付けます。** 出力の前に、ファイル、シェルコマンド、AIエージェントに文章を渡すこともできます。LinuxとmacOSで動きます。',
       skip: '端末を使いたくない、グローバルショートカットを自分で設定したくない、またはWindowsやスマホが必要な場合は向きません。クラウドのモデルやエージェントを加えると、音声や文章はそこに送られます。',
     },
+    {
+      slug: 'braina',
+      role: '音声入力と音声コマンドをまとめたWindowsソフト',
+      bestFor: '音声入力と音声コマンド',
+      why: '**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、約90言語で話した内容を他のプログラムに入力し、音声コマンドやキーボードマクロも実行するソース非公開のソフトです。** 開発元はオンラインとオフラインの両方の音声入力をうたっています。',
+      skip: '無料で音声入力したい場合は見送ってください。音声入力は期間制の有料プランの機能です。利用規約は第三者の音声認識システムに触れているため、機密の内容を話す前に選択中のエンジンを確認してください。Mac版の機能はPromptQuorumでは確認できませんでした。',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'テキストの行き先がわかる無料の音声入力',
+      bestFor: '無料、長い音声入力',
+      why: '**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、音声認識が手元のコンピューターで動くWindows・Linux向けのMITライセンス無料音声入力アプリです。** CtrlとWindows（Super）キーを押しながら話して離します。話している間も保存され、各入力がコンピューター内にとどまったかが表示されます。',
+      skip: '完成度の高いMacアプリ（開発元は実験的としています）や署名済みインストーラーが必要な場合は見送ってください。一部のLinuxデスクトップは自動テストのみの対応です。書き換え機能は初期状態でオフで、クラウドサービスを接続するとテキストが送られます。',
+    },
+    {
+      slug: 'vocaldi',
+      role: '聞き直して再文字起こしできるMacの音声入力',
+      bestFor: '聞き直し対応、買い切り',
+      why: '**Vocaldiは、[公式サイト](https://vocaldi.com)によると、Mac上のParakeetモデルで話した内容をカーソル位置に入力するMacのメニューバーアプリです。** 履歴から元の録音を再生して文字起こしし直せます。無料試用後は買い切りライセンスです。',
+      skip: 'オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。',
+    },
   ],
   table: {
-    title: '10個の候補の比較',
+    title: '13個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
     title: '端末、価格、処理の場所で選ぶ',
     items: [
       '**まず端末で選びます。** 候補の多くはショートカットで起動するデスクトップアプリで、スマートフォンのアプリはキーボードまたは音声入力サービスとして動きます。候補のうちスマートフォンに対応するのはBlitztext、FUTO Voice Input、Hexです。',
-      '**支払い方法を決めます。** 「価格」の列には無料、フリーミアム、有料が表示されます。価格のある2つの候補、VoiceInkとSpeechPulseは、サブスクリプションではなく買い切りです。',
+      '**支払い方法を決めます。** 「価格」の列には無料、フリーミアム、有料が表示されます。価格のある3つの候補、VoiceInk、SpeechPulse、Vocaldiは、サブスクリプションではなく買い切りです。',
       '**処理がどこで行われるかを確認します。** 「動作環境」の列にローカルかハイブリッドかが出ます。ハイブリッドのアプリは、オンラインサービスも使えます。',
       '**最初のモデルのダウンロードを見込みます。** ローカルのアプリは音声モデルを一度ダウンロードするのが一般的なので、オンラインのうちに済ませ、そのあとネットワークを切って一度試してください。',
       '**言語数と更新日は慎重に読みます。** 言語数は提供元の主張であり品質の点数ではありません。3か月以上更新のないアプリには、ディレクトリのタイルと、候補についてはこのページに警告が付きます。',

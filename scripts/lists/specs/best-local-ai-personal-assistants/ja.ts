@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIアシスタントおすすめ9選：メール・メモ・日常タスクを任せられるアプリ',
-  seoTitle: 'ローカルAIアシスタントおすすめ9選｜メール・メモ・タスク',
-  metaDescription: 'メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント9つを紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。',
-  twitterDescription: 'どのローカルAIアシスタントを選ぶべきか。メール、メモ、タスク、スマートフォン、自宅向けの9つのアプリを紹介します。価格、対応環境、ライセンスはアプリ記録に基づきます。',
-  intro: '自分のパソコン、スマートフォン、サーバーで動くパーソナルアシスタントは、ほとんどが次の9つのアプリでカバーできます。{app:rowboat}、{app:khoj}、{app:sentient-os}、{app:taskuary}、{app:qwenpaw}、{app:nekoni}、{app:jenny}、{app:tater}、{app:akatheon}です。このリストは、メール、メモ、ファイル、自宅のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはパーソナルアシスタントのタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAIアシスタントおすすめ10選：メール・メモ・日常タスクを任せられるアプリ',
+  seoTitle: 'ローカルAIアシスタントおすすめ10選｜メール・メモ・タスク',
+  metaDescription: 'メール、予定、メモ、日常タスクを任せられるローカルAIアシスタント10個を紹介します。Rowboat、Khoj、Sentient OS、QwenPawなどを対応OS・価格・ライセンスで比較します。',
+  twitterDescription: 'どのローカルAIアシスタントを選ぶべきか。メール、メモ、タスク、スマートフォン、自宅向けの10個のアプリを紹介します。価格、対応環境、ライセンスはアプリ記録に基づきます。',
+  intro: '自分のパソコン、スマートフォン、サーバーで動くパーソナルアシスタントは、ほとんどが次の10個のアプリでカバーできます。{app:braina}、{app:rowboat}、{app:khoj}、{app:sentient-os}、{app:taskuary}、{app:qwenpaw}、{app:nekoni}、{app:jenny}、{app:tater}、{app:akatheon}です。このリストは、メール、メモ、ファイル、自宅のそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはパーソナルアシスタントのタグが付いた{N}個のアプリをすべて載せています。',
   audience: '自分のパソコン、スマートフォン、サーバーで動かして、メール、予定、メモ、ファイル、日常のタスクを任せたい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAIアシスタント',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '任せたい作業と動かす場所で選んだ9つのローカルAIパーソナルアシスタントです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '任せたい作業と動かす場所で選んだ10個のローカルAIパーソナルアシスタントです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'パーソナルアシスタントは、メール、ノート、ファイル、予定を読み取り、あなたに代わって作業をするアプリで、単なるチャット画面とは異なります。「ローカル」とは、アプリが自分のパソコン、スマートフォン、サーバーの上で動き、自分でホストするモデルを使えることを指します。ホスト型のモデルを選べるアプリも多いため、「動作環境」の列を確認してください。',
     items: [
       'パソコンでメールと会議：{app:rowboat}（Mac、Windows、Linux）。ノートと文書：{app:khoj}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '自分のパソコンやサーバーで：チャットアプリ向けは{app:qwenpaw}、iPhoneアプリ向けは{app:nekoni}、自宅向けは{app:tater}。',
       'Androidスマートフォン：{app:jenny}。',
       '単なるチャット画面と自律型エージェントは別の用途です。前者はチャットアプリのガイドで扱っています。',
+      'Windowsの音声コマンドとマクロ：{app:braina}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Androidスマートフォン：**{app:jenny}。**自分のサーバーで音声とスマートホームを手伝う：**{app:tater}。',
       '**複数のコーディングエージェントで記憶を共有し、ToDoと定期確認も使う：**{app:akatheon}。',
       '**モデルと会話するだけでタスクは不要：**チャットアプリを使います。[ローカルチャットアプリとAIアシスタント比較](/power-local-llm/local-llm-chat-assistants-compared)を参照してください。何時間も単独で動くエージェントやコードを書くエージェントは別の用途です。',
+      '**Windows PCを声で操作：** {app:braina}。',
       '**特定の端末だけ：**[Android](/power-local-llm/best-local-ai-personal-assistants-for-android)、[iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone)、[Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac)、[Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -111,9 +113,16 @@ export const copy: ListCopy = {
       why: '**Akatheonは、Claude CodeやCodex、Cursorなどに手元のファイルで保存する共通の記憶を持たせ、MacアプリではメモやToDo、定期実行のエージェントも使えます。** アプリ内チャットはOllamaやLM Studioのローカルモデル、または自分のOpenRouterキーを利用できます。有料で、最初の1週間は1ドル、その後はProプランです。',
       skip: '無料またはオープンソースのアプリを求める場合は向きません。本体は非公開でアカウントが必要です。接続したエージェントは引き続き自社のAIプロバイダーに質問を送ります。[顧客規約](https://www.akatheon.com/legal/customer-terms)によれば、個人利用の端末では利用回数が初期設定で開発元に送られ、停止できます。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows PCの音声コマンドと文書への質問',
+      bestFor: 'PCを声で操作',
+      why: '**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、声でファイルを開き、リマインダーを設定し、キー操作を自動化し、手元の文書への質問に答えるソース非公開のアシスタントです。** GGUF形式やOllama形式のローカルモデル、またはクラウドモデルを使えます。',
+      skip: 'オープンソースや、ライセンスなしの業務利用を求める場合は見送ってください。商用ライセンスがなければ非商用利用に限られます。クラウドモデルには入力内容が送られ、開発元によると永続メモリーにはインターネット接続が必要です。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳 Windows 离线语音输入应用：在电脑上用声音打字的9款推荐',
-  seoTitle: 'Windows 离线语音输入应用推荐：9款听写应用',
-  metaDescription: '9款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。',
-  twitterDescription: 'Windows 电脑该装哪款语音输入应用？9款能把语音输入其他应用的应用，按安装方式、价格和许可证对比。',
-  intro: '在 Windows 电脑上用声音打字，主要有9款应用可选：{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher} 和 {app:heynixi}。本列表只讲 Windows 上的语音输入，也就是对着光标所在的应用直接说话；要把录音或视频文件转成文字，请看 [Windows 转写列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)，其他设备请看 [全设备语音输入列表](/power-local-llm/best-offline-dictation-apps)。末尾的表格列出了目录中记录了 Windows 平台、且有评测的全部 {N} 款语音输入应用。',
+  title: '最佳 Windows 离线语音输入应用：在电脑上用声音打字的11款推荐',
+  seoTitle: 'Windows 离线语音输入应用推荐：11款听写应用',
+  metaDescription: '11款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。',
+  twitterDescription: 'Windows 电脑该装哪款语音输入应用？11款能把语音输入其他应用的应用，按安装方式、价格和许可证对比。',
+  intro: '在 Windows 电脑上用声音打字，主要有11款应用可选：{app:braina}、{app:voiceflow}、{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher} 和 {app:heynixi}。本列表只讲 Windows 上的语音输入，也就是对着光标所在的应用直接说话；要把录音或视频文件转成文字，请看 [Windows 转写列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)，其他设备请看 [全设备语音输入列表](/power-local-llm/best-offline-dictation-apps)。末尾的表格列出了目录中记录了 Windows 平台、且有评测的全部 {N} 款语音输入应用。',
   audience: '使用 Windows 电脑、想对任意应用语音输入，并且希望语音模型运行在自己电脑上的人',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 离线语音输入应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '为 Windows 电脑按安装方式和收费模式挑选的9款语音输入应用，每款都对照了开发者自己的 Windows 页面。',
+    one: '为 Windows 电脑按安装方式和收费模式挑选的11款语音输入应用，每款都对照了开发者自己的 Windows 页面。',
     plain: '语音输入就是你说话，文字直接输入光标所在的应用。这里的“离线”是指语音模型一次性下载后在你自己的电脑上运行；有些应用也能用在线服务，所以请查看“运行方式”一列。',
     items: [
       '大多数电脑可免费使用：{app:handy}。没有独立显卡：{app:murmure}。仅限 Windows：{app:audiobud} 和 {app:writher}。',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       '免费开源并带词汇表：{app:amical}。',
       '在 Windows 上带语音命令的免费语音输入：{app:heynixi}。',
       '录音和视频文件有单独的列表，请看 [Windows 转写列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。',
+      'Windows 上带语音命令的付费听写：{app:braina}。',
+      '记录每段文本去向的免费听写：{app:voiceflow}（Windows 和 Linux）。',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**免费并可自建人名和术语表：**{app:amical} 或 {app:audiobud}。',
       '**语音输入加上通过本地模型服务器做笔记和提醒：**{app:writher}。',
       '**在 Windows 上带语音命令的免费语音输入（测试版）：**{app:heynixi}。',
+      '**Windows 上听写与语音控制合一（付费）：** {app:braina}。',
+      '**在 Windows 或 Hyprland 上免费长段听写：** {app:voiceflow}。',
       '**其他设备或其他任务：**语音输入在 [Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) 和 [Android](/power-local-llm/best-offline-dictation-apps-for-android) 上各有列表，录音转写见 [转写列表](/power-local-llm/best-offline-speech-to-text-apps)。',
     ],
   },
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**HeyNixi 是一款适用于 Windows 和 Mac 的免费测试版语音助手：按下右 Alt 键说话即可听写，还能打开应用、设置计时器和查找文件。**据[开发者网站](https://heynixi.app)，语音识别和内置 AI 都在你的电脑上运行，听写免费且不限字数，主要功能在设置完成后可离线使用。[版本说明](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)称，Windows 版智能体可使用电脑上的模型、你自己的 AI 服务器、ChatGPT 或 Claude。',
       skip: '如果你想要开源软件或已签名的安装程序，就不要选它：它是闭源软件，附有[许可协议](https://heynixi.app/eula)，开发者确认测试版安装程序没有代码签名，因此 Windows 可能弹出 SmartScreen 警告。[隐私页面](https://heynixi.app/privacy)称，应用每天都会进行一次检查，发送版本和系统信息，不含用户 ID。',
     },
+    {
+      slug: 'braina',
+      role: '听写与语音命令合一的 Windows 软件',
+      bestFor: '听写加语音命令',
+      why: '**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源软件，可用约 90 种语言把语音输入到其他程序中，还能执行语音命令和键盘宏。** 开发者宣传其支持在线和离线听写。',
+      skip: '如果你想免费听写，请跳过：听写功能属于限期的付费版本。由于条款提到第三方语音识别系统，口述私密内容前请确认所选引擎。PromptQuorum 无法确认 Mac 版的功能。',
+    },
+    {
+      slug: 'voiceflow',
+      role: '会显示文本去向的免费听写',
+      bestFor: '免费，适合长段听写',
+      why: '**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款面向 Windows 和 Linux 的 MIT 许可免费听写应用，语音识别在你的电脑上运行。** 按住 Ctrl 加 Windows（Super）键说话，松开即可；说话时内容就会保存，每次听写都会显示文本是否留在本机。',
+      skip: '如果你需要成熟的 Mac 应用（开发者称其为实验性）或已签名的安装包，请跳过。部分 Linux 桌面仅经过自动化测试。改写功能默认关闭；若为此连接云服务，你的文本会发送给它。',
+    },
   ],
   table: {
-    title: '9款推荐对比',
+    title: '11款推荐对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。信息和表格来自目录记录，而不是 PromptQuorum 的测试。',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
       '**先想好怎么安装。** 推荐的应用分别使用普通下载（{app:handy}、{app:amical}）、winget 命令（{app:murmure}）、Microsoft Store 页面（{app:talk-dat}）、带签名的安装程序或 MSI（{app:audiobud}、{app:weesper-neon-flow}）和 zip（{app:writher}）。',
       '**到开发者页面核对你的 Windows 版本。** [Murmure 的 README](https://github.com/Kieirra/murmure) 写的是 Windows 10 或更高版本，[SpeechPulse](https://speechpulse.com/download/) 写的是 Windows 10 64 位（1809 或更高版本）或 Windows 11，[Weesper Neon Flow](https://weesperneonflow.ai) 写的是 Windows 10 build 19041 或更高版本，或 Windows 11，[Talk DAT!](https://www.talkdat.app/download.html) 写的是 Windows 10 和 11。',
       '**决定怎么付费。** “价格”一列显示免费、免费增值或付费；SpeechPulse 在购买页面被描述为一次性购买，而 Weesper Neon Flow 和 Talk DAT! 据各自网站还提供月付或终身方案。',
-      '**确认处理发生在哪里。** “运行方式”一列显示本地或混合，混合型应用也可以使用在线服务；这9款推荐都记录为本地，其中一些仍提供可选的在线功能。',
+      '**确认处理发生在哪里。** “运行方式”一列显示本地或混合，混合型应用也可以使用在线服务；这11款推荐中有10款记录为本地，Braina 记录为混合，其中一些仍提供可选的在线功能。',
       '**为第一次下载模型留出时间。** 大多数本地应用会在第一次语音输入前获取语音模型，请联网时下载，再断网试一次。',
       '**在你真正使用的应用里试试快捷键。** 按住说话和点按切换的快捷键因应用而异，以管理员身份运行的应用可能会拦截粘贴的文字，所以请先在自己的编辑器、浏览器和聊天应用里试一试。',
     ],
