@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: Installer für einen KI-Heimserver`,
         content: [
-          `**ODS, das Projekt mit dem früheren Namen DreamServer, richtet Inferenz, Dashboard und Chat auf eigener Hardware ein.** Sprache, Agenten, Dokumentensuche und Bilderzeugung sind laut [repository](https://github.com/Osmantic/ODS) optionale Erweiterungen.`,
+          `**ODS, das Projekt mit dem früheren Namen DreamServer, richtet Inferenz, Dashboard und Chat auf eigener Hardware ein.** Sprache, Agenten, Dokumentensuche und Bilderzeugung sind laut [Repository](https://github.com/Osmantic/ODS) optionale Erweiterungen.`,
           `${factsLine('dreamserver', 'de', LABELS.de)}`,
           `Der Einzeiler lädt einen Entwicklungszweig, den das Projekt als unsigniert und veränderlich beschreibt. Prüfen Sie das Skript und halten Sie den Stack aktuell. Die meisten Dienste laufen in Docker.`,
         ],
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Easy Diffusion richtet Stable Diffusion mit Browser-Oberfläche ein, ohne dass vorher Python installiert sein muss.** Es bietet Text-zu-Bild, Bild-zu-Bild und Inpainting auf dem eigenen Rechner mit Warteschlange und Plugins, laut [Projektseite](https://easydiffusion.github.io/).`,
           `${factsLine('easy-diffusion', 'de', LABELS.de)}`,
-          `Der Ein-Klick-Weg ist vor allem für Windows gedacht. Die [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) enthält Nutzungsbeschränkungen aus CreativeML Open RAIL-M; lesen Sie sie vor kommerzieller Nutzung.`,
+          `Der Ein-Klick-Weg ist vor allem für Windows gedacht. Die [Lizenz](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) enthält Nutzungsbeschränkungen aus CreativeML Open RAIL-M; lesen Sie sie vor kommerzieller Nutzung.`,
         ],
       },
       pick_echobird: {
@@ -830,14 +830,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**EchoBird installiert und repariert KI-Coding-Agenten, wechselt deren Modell oder Konto und kann ein lokales Modell betreiben.** Es erscheint laut [Repository](https://github.com/edison7009/EchoBird) für Windows, macOS und Linux.`,
           `${factsLine('echobird', 'de', LABELS.de)}`,
-          `Der Desktop-Quellcode ist seit Version 6.4.9 nicht mehr vollständig öffentlich ([NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), und die App kann Kontoanmeldungen und API-Schlüssel speichern.`,
+          `Der Desktop-Quellcode ist seit Version 6.4.9 nicht mehr vollständig öffentlich ([NOTICE-Datei](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), und die App kann Kontoanmeldungen und API-Schlüssel speichern.`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Windows-Studio für Bild, Video und Audio`,
         content: [
-          `**IA Locale Facile Studio installiert ComfyUI und die gewählten Modelle in einen Ordner und vereint Bild, Video, Audio und Chat in einem Fenster.** Laut [repository](https://github.com/gm59110-blip/ia-locale-facile-studio) gibt es eine zeitlich unbegrenzte Gratisversion und eine kostenpflichtige Premium-Lizenz.`,
+          `**IA Locale Facile Studio installiert ComfyUI und die gewählten Modelle in einen Ordner und vereint Bild, Video, Audio und Chat in einem Fenster.** Laut [Repository](https://github.com/gm59110-blip/ia-locale-facile-studio) gibt es eine zeitlich unbegrenzte Gratisversion und eine kostenpflichtige Premium-Lizenz.`,
           `${factsLine('ia-locale-facile-studio', 'de', LABELS.de)}`,
           `Der Quellcode ist geschlossen, es läuft nur unter Windows und unterstützt keine AMD-Grafikkarten. Die Gratisversion fragt laut Hersteller beim Start und alle sechs Stunden dessen Lizenzserver ab.`,
         ],
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: Installateur de serveur d’IA domestique`,
         content: [
-          `**ODS, anciennement DreamServer, installe l’inférence, un tableau de bord et le chat sur votre matériel.** La voix, les agents, la recherche documentaire et les images sont des modules facultatifs, selon le [repository](https://github.com/Osmantic/ODS).`,
+          `**ODS, anciennement DreamServer, installe l’inférence, un tableau de bord et le chat sur votre matériel.** La voix, les agents, la recherche documentaire et les images sont des modules facultatifs, selon le [dépôt](https://github.com/Osmantic/ODS).`,
           `${factsLine('dreamserver', 'fr', LABELS.fr)}`,
           `La commande d’installation tire une branche que le projet décrit comme non signée et changeante : inspectez le script et maintenez la pile à jour. La plupart des services tournent dans Docker.`,
         ],
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Easy Diffusion installe Stable Diffusion avec une interface web, sans Python préalable.** Il propose texte vers image, image vers image et retouche sur votre ordinateur, avec file d’attente et extensions, selon [son site](https://easydiffusion.github.io/).`,
           `${factsLine('easy-diffusion', 'fr', LABELS.fr)}`,
-          `Le parcours en un clic vise d’abord Windows. La [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) reprend des restrictions d’usage CreativeML Open RAIL-M ; lisez-la avant un usage commercial.`,
+          `Le parcours en un clic vise d’abord Windows. La [licence](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) reprend des restrictions d’usage CreativeML Open RAIL-M ; lisez-la avant un usage commercial.`,
         ],
       },
       pick_echobird: {
@@ -1094,14 +1094,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**EchoBird installe et répare des agents de codage, change leur modèle ou leur compte et peut exécuter un modèle local.** Il existe pour Windows, macOS et Linux, selon son [dépôt](https://github.com/edison7009/EchoBird).`,
           `${factsLine('echobird', 'fr', LABELS.fr)}`,
-          `Le code de bureau n’est plus entièrement public depuis la version 6.4.9 ([NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), et l’appli peut conserver des identifiants et des clés API.`,
+          `Le code de bureau n’est plus entièrement public depuis la version 6.4.9 ([fichier NOTICE](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), et l’appli peut conserver des identifiants et des clés API.`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Studio Windows image, vidéo et audio`,
         content: [
-          `**IA Locale Facile Studio installe ComfyUI et les modèles choisis dans un dossier et réunit image, vidéo, audio et chat dans une fenêtre.** Selon son [repository](https://github.com/gm59110-blip/ia-locale-facile-studio), une édition gratuite sans limite de temps côtoie une licence Premium payante.`,
+          `**IA Locale Facile Studio installe ComfyUI et les modèles choisis dans un dossier et réunit image, vidéo, audio et chat dans une fenêtre.** Selon son [dépôt](https://github.com/gm59110-blip/ia-locale-facile-studio), une édition gratuite sans limite de temps côtoie une licence Premium payante.`,
           `${factsLine('ia-locale-facile-studio', 'fr', LABELS.fr)}`,
           `Le code est fermé, le logiciel ne tourne que sous Windows et ne prend pas en charge les cartes AMD. Selon l’éditeur, l’édition gratuite contacte son serveur de licences au démarrage puis toutes les six heures.`,
         ],
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: 家庭用AIサーバーの導入ツール`,
         content: [
-          `**ODS（旧DreamServer）は、推論、管理画面、チャットを自分の機器に構築します。** [repository](https://github.com/Osmantic/ODS)によると、音声、エージェント、文書検索、画像生成は追加機能です。`,
+          `**ODS（旧DreamServer）は、推論、管理画面、チャットを自分の機器に構築します。** [リポジトリ](https://github.com/Osmantic/ODS)によると、音声、エージェント、文書検索、画像生成は追加機能です。`,
           `${factsLine('dreamserver', 'ja', LABELS.ja)}`,
           `1行インストーラーは、プロジェクトが未署名で変化中と説明する開発ブランチを取得します。スクリプトを確認し、更新を続けてください。多くのサービスはDocker上で動きます。`,
         ],
@@ -1349,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Easy Diffusionは、事前のPython導入なしでStable Diffusionとブラウザー画面を用意します。** [公式サイト](https://easydiffusion.github.io/)によると、テキストから画像、画像から画像、修正を自分のPCで行え、待ち行列とプラグインもあります。`,
           `${factsLine('easy-diffusion', 'ja', LABELS.ja)}`,
-          `ワンクリック導入はWindows優先です。[license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE)にはCreativeML Open RAIL-M由来の利用制限があるため、商用利用の前に確認してください。`,
+          `ワンクリック導入はWindows優先です。[ライセンス](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE)にはCreativeML Open RAIL-M由来の利用制限があるため、商用利用の前に確認してください。`,
         ],
       },
       pick_echobird: {
@@ -1358,14 +1358,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**EchoBirdはコーディングエージェントの導入と修復、モデルやアカウントの切り替え、ローカルモデルの実行ができます。** [リポジトリ](https://github.com/edison7009/EchoBird)によると、Windows・macOS・Linux版があります。`,
           `${factsLine('echobird', 'ja', LABELS.ja)}`,
-          `デスクトップ版のソースはバージョン6.4.9以降、全面公開されていません（[NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)）。アカウントのログイン情報やAPIキーを保持することがあります。`,
+          `デスクトップ版のソースはバージョン6.4.9以降、全面公開されていません（[NOTICEファイル](https://github.com/edison7009/EchoBird/blob/main/NOTICE)）。アカウントのログイン情報やAPIキーを保持することがあります。`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Windows向け画像・動画・音声スタジオ`,
         content: [
-          `**IA Locale Facile StudioはComfyUIと選んだモデルを1つのフォルダーに入れ、画像、動画、音声、チャットを1画面にまとめます。** [repository](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、期限なしの無料版と有料のPremiumがあります。`,
+          `**IA Locale Facile StudioはComfyUIと選んだモデルを1つのフォルダーに入れ、画像、動画、音声、チャットを1画面にまとめます。** [リポジトリ](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、期限なしの無料版と有料のPremiumがあります。`,
           `${factsLine('ia-locale-facile-studio', 'ja', LABELS.ja)}`,
           `ソースは非公開で、Windows専用、AMDのグラフィックカードには非対応です。開発元によれば、無料版は起動時と6時間ごとにライセンスサーバーへ接続します。`,
         ],
@@ -1593,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: 家用 AI 服务器安装器`,
         content: [
-          `**ODS（原名 DreamServer）在自己的硬件上部署推理、控制面板和聊天。** 据 [repository](https://github.com/Osmantic/ODS)，语音、代理、文档检索和图像生成是可选扩展。`,
+          `**ODS（原名 DreamServer）在自己的硬件上部署推理、控制面板和聊天。** 据 [仓库](https://github.com/Osmantic/ODS)，语音、代理、文档检索和图像生成是可选扩展。`,
           `${factsLine('dreamserver', 'zh', LABELS.zh)}`,
           `一行安装命令拉取的是项目称为未签名且持续变动的分支，请先检查脚本并保持更新。大部分服务运行在 Docker 中。`,
         ],
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Easy Diffusion 无需预装 Python，即可装好带浏览器界面的 Stable Diffusion。** 据[项目网站](https://easydiffusion.github.io/)，支持在本机做文生图、图生图和局部重绘，并有任务队列和插件。`,
           `${factsLine('easy-diffusion', 'zh', LABELS.zh)}`,
-          `一键体验以 Windows 为主。其 [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) 附带 CreativeML Open RAIL-M 使用限制，商用前请阅读。`,
+          `一键体验以 Windows 为主。其 [许可证](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) 附带 CreativeML Open RAIL-M 使用限制，商用前请阅读。`,
         ],
       },
       pick_echobird: {
@@ -1622,14 +1622,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**EchoBird 可安装和修复编程代理、切换其模型或账户，并运行本地模型。** 据其[仓库](https://github.com/edison7009/EchoBird)，提供 Windows、macOS 和 Linux 版。`,
           `${factsLine('echobird', 'zh', LABELS.zh)}`,
-          `自 6.4.9 版之后桌面端源码未完整公开（[NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)），应用还可能保存账户登录信息和 API 密钥。`,
+          `自 6.4.9 版之后桌面端源码未完整公开（[NOTICE 文件](https://github.com/edison7009/EchoBird/blob/main/NOTICE)），应用还可能保存账户登录信息和 API 密钥。`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Windows 图像视频音频工作室`,
         content: [
-          `**IA Locale Facile Studio 把 ComfyUI 和你选的模型装进一个文件夹，在一个窗口里做图像、视频、音频和聊天。** 据其 [repository](https://github.com/gm59110-blip/ia-locale-facile-studio)，有不限时间的免费版和付费 Premium 许可。`,
+          `**IA Locale Facile Studio 把 ComfyUI 和你选的模型装进一个文件夹，在一个窗口里做图像、视频、音频和聊天。** 据其 [仓库](https://github.com/gm59110-blip/ia-locale-facile-studio)，有不限时间的免费版和付费 Premium 许可。`,
           `${factsLine('ia-locale-facile-studio', 'zh', LABELS.zh)}`,
           `软件闭源，仅支持 Windows，且不支持 AMD 显卡。开发者称免费版在启动时及每六小时会连接其许可服务器。`,
         ],
@@ -1857,7 +1857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: Instalador de servidor de IA en casa`,
         content: [
-          `**ODS, antes llamado DreamServer, instala inferencia, panel y chat en tu propio hardware.** Voz, agentes, búsqueda en documentos e imágenes son extras opcionales, según el [repository](https://github.com/Osmantic/ODS).`,
+          `**ODS, antes llamado DreamServer, instala inferencia, panel y chat en tu propio hardware.** Voz, agentes, búsqueda en documentos e imágenes son extras opcionales, según el [repositorio](https://github.com/Osmantic/ODS).`,
           `${factsLine('dreamserver', 'es', LABELS.es)}`,
           `El instalador de una línea descarga una rama que el proyecto describe como sin firmar y cambiante: revisa el script y mantén actualizada la pila. La mayoría de servicios corren en Docker.`,
         ],
@@ -1877,7 +1877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Easy Diffusion instala Stable Diffusion con interfaz web sin necesidad de tener Python.** Ofrece texto a imagen, imagen a imagen e inpainting en tu equipo, con cola de tareas y complementos, según [su web](https://easydiffusion.github.io/).`,
           `${factsLine('easy-diffusion', 'es', LABELS.es)}`,
-          `La instalación de un clic está pensada ante todo para Windows. La [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) incluye restricciones de uso de CreativeML Open RAIL-M; léela antes de un uso comercial.`,
+          `La instalación de un clic está pensada ante todo para Windows. La [licencia](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) incluye restricciones de uso de CreativeML Open RAIL-M; léela antes de un uso comercial.`,
         ],
       },
       pick_echobird: {
@@ -1886,14 +1886,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**EchoBird instala y repara agentes de programación, cambia su modelo o cuenta y puede ejecutar un modelo local.** Existe para Windows, macOS y Linux, según su [repositorio](https://github.com/edison7009/EchoBird).`,
           `${factsLine('echobird', 'es', LABELS.es)}`,
-          `El código de escritorio no es totalmente público desde la versión 6.4.9 ([NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), y la app puede guardar inicios de sesión y claves API.`,
+          `El código de escritorio no es totalmente público desde la versión 6.4.9 ([archivo NOTICE](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), y la app puede guardar inicios de sesión y claves API.`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Estudio Windows de imagen, vídeo y audio`,
         content: [
-          `**IA Locale Facile Studio instala ComfyUI y los modelos que elijas en una carpeta y reúne imagen, vídeo, audio y chat en una ventana.** Según su [repository](https://github.com/gm59110-blip/ia-locale-facile-studio), hay una edición gratuita sin límite de tiempo y una licencia Premium de pago.`,
+          `**IA Locale Facile Studio instala ComfyUI y los modelos que elijas en una carpeta y reúne imagen, vídeo, audio y chat en una ventana.** Según su [repositorio](https://github.com/gm59110-blip/ia-locale-facile-studio), hay una edición gratuita sin límite de tiempo y una licencia Premium de pago.`,
           `${factsLine('ia-locale-facile-studio', 'es', LABELS.es)}`,
           `El código es cerrado, solo funciona en Windows y no admite tarjetas AMD. Según el fabricante, la edición gratuita consulta su servidor de licencias al arrancar y cada seis horas.`,
         ],
@@ -2121,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: Instalador de servidor de IA em casa`,
         content: [
-          `**O ODS, antes chamado DreamServer, instala inferência, painel e chat no seu hardware.** Voz, agentes, busca em documentos e imagens são extras opcionais, segundo o [repository](https://github.com/Osmantic/ODS).`,
+          `**O ODS, antes chamado DreamServer, instala inferência, painel e chat no seu hardware.** Voz, agentes, busca em documentos e imagens são extras opcionais, segundo o [repositório](https://github.com/Osmantic/ODS).`,
           `${factsLine('dreamserver', 'pt', LABELS.pt)}`,
           `O instalador de uma linha baixa um ramo que o projeto descreve como não assinado e em mudança: confira o script e mantenha a pilha atualizada. A maioria dos serviços roda em Docker.`,
         ],
@@ -2141,7 +2141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Easy Diffusion instala o Stable Diffusion com interface no navegador sem exigir Python antes.** Oferece texto para imagem, imagem para imagem e inpainting no seu computador, com fila e plugins, segundo [o site](https://easydiffusion.github.io/).`,
           `${factsLine('easy-diffusion', 'pt', LABELS.pt)}`,
-          `A instalação em um clique foca primeiro no Windows. A [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) traz restrições de uso da CreativeML Open RAIL-M; leia antes de usar comercialmente.`,
+          `A instalação em um clique foca primeiro no Windows. A [licença](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) traz restrições de uso da CreativeML Open RAIL-M; leia antes de usar comercialmente.`,
         ],
       },
       pick_echobird: {
@@ -2150,14 +2150,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O EchoBird instala e repara agentes de programação, troca o modelo ou a conta deles e pode rodar um modelo local.** Há versões para Windows, macOS e Linux, segundo o [repositório](https://github.com/edison7009/EchoBird).`,
           `${factsLine('echobird', 'pt', LABELS.pt)}`,
-          `O código do app de desktop não é totalmente público desde a versão 6.4.9 ([NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), e o app pode guardar logins e chaves de API.`,
+          `O código do app de desktop não é totalmente público desde a versão 6.4.9 ([arquivo NOTICE](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), e o app pode guardar logins e chaves de API.`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Estúdio Windows de imagem, vídeo e áudio`,
         content: [
-          `**O IA Locale Facile Studio instala o ComfyUI e os modelos escolhidos em uma pasta e reúne imagem, vídeo, áudio e chat em uma janela.** Segundo o [repository](https://github.com/gm59110-blip/ia-locale-facile-studio), há uma edição grátis sem limite de tempo e uma licença Premium paga.`,
+          `**O IA Locale Facile Studio instala o ComfyUI e os modelos escolhidos em uma pasta e reúne imagem, vídeo, áudio e chat em uma janela.** Segundo o [repositório](https://github.com/gm59110-blip/ia-locale-facile-studio), há uma edição grátis sem limite de tempo e uma licença Premium paga.`,
           `${factsLine('ia-locale-facile-studio', 'pt', LABELS.pt)}`,
           `O código é fechado, só roda no Windows e não suporta placas AMD. Segundo o fabricante, a edição grátis consulta o servidor de licenças ao abrir e a cada seis horas.`,
         ],
@@ -2385,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: مثبّت خادم ذكاء منزلي`,
         content: [
-          `**يجهّز ODS، المعروف سابقاً بـ DreamServer، الاستدلال ولوحة التحكم والدردشة على عتادك.** والصوت والوكلاء والبحث في المستندات وتوليد الصور إضافات اختيارية وفق [repository](https://github.com/Osmantic/ODS).`,
+          `**يجهّز ODS، المعروف سابقاً بـ DreamServer، الاستدلال ولوحة التحكم والدردشة على عتادك.** والصوت والوكلاء والبحث في المستندات وتوليد الصور إضافات اختيارية وفق [المستودع](https://github.com/Osmantic/ODS).`,
           `${factsLine('dreamserver', 'ar', LABELS.ar)}`,
           `يسحب أمر التثبيت فرعاً يصفه المشروع بأنه غير موقّع ومتغيّر، فافحص السكربت وحدّث النظام باستمرار. تعمل معظم الخدمات داخل Docker.`,
         ],
@@ -2405,7 +2405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**يجهّز Easy Diffusion برنامج Stable Diffusion بواجهة متصفح دون تثبيت Python مسبقاً.** ويقدّم التحويل من نص إلى صورة ومن صورة إلى صورة والترميم على حاسوبك مع طابور مهام وإضافات، وفق [موقعه](https://easydiffusion.github.io/).`,
           `${factsLine('easy-diffusion', 'ar', LABELS.ar)}`,
-          `تجربة النقرة الواحدة موجّهة لويندوز أولاً. وتتضمن [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) قيود استخدام من CreativeML Open RAIL-M فاقرأها قبل الاستخدام التجاري.`,
+          `تجربة النقرة الواحدة موجّهة لويندوز أولاً. وتتضمن [الترخيص](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE) قيود استخدام من CreativeML Open RAIL-M فاقرأها قبل الاستخدام التجاري.`,
         ],
       },
       pick_echobird: {
@@ -2414,14 +2414,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**يثبّت EchoBird وكلاء البرمجة ويصلحهم ويبدّل نموذجهم أو حسابهم ويستطيع تشغيل نموذج محلي.** ويتوفر لويندوز وmacOS ولينكس وفق [مستودعه](https://github.com/edison7009/EchoBird).`,
           `${factsLine('echobird', 'ar', LABELS.ar)}`,
-          `لم يعد مصدر تطبيق سطح المكتب منشوراً بالكامل منذ الإصدار 6.4.9 ([NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE))، وقد يحتفظ التطبيق ببيانات الدخول ومفاتيح API.`,
+          `لم يعد مصدر تطبيق سطح المكتب منشوراً بالكامل منذ الإصدار 6.4.9 ([ملف NOTICE](https://github.com/edison7009/EchoBird/blob/main/NOTICE))، وقد يحتفظ التطبيق ببيانات الدخول ومفاتيح API.`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: استوديو ويندوز للصور والفيديو والصوت`,
         content: [
-          `**يثبّت IA Locale Facile Studio ‏ComfyUI والنماذج المختارة في مجلد واحد ويجمع الصور والفيديو والصوت والدردشة في نافذة.** ووفق [repository](https://github.com/gm59110-blip/ia-locale-facile-studio) يوجد إصدار مجاني بلا حد زمني وترخيص Premium مدفوع.`,
+          `**يثبّت IA Locale Facile Studio ‏ComfyUI والنماذج المختارة في مجلد واحد ويجمع الصور والفيديو والصوت والدردشة في نافذة.** ووفق [المستودع](https://github.com/gm59110-blip/ia-locale-facile-studio) يوجد إصدار مجاني بلا حد زمني وترخيص Premium مدفوع.`,
           `${factsLine('ia-locale-facile-studio', 'ar', LABELS.ar)}`,
           `مصدره مغلق ويعمل على ويندوز فقط ولا يدعم بطاقات AMD. ويقول المطوّر إن الإصدار المجاني يتصل بخادم التراخيص عند التشغيل وكل ست ساعات.`,
         ],
@@ -2649,7 +2649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-dreamserver',
         title: `${toolOf('dreamserver').name}: 가정용 AI 서버 설치 도구`,
         content: [
-          `**ODS(옛 이름 DreamServer)는 자신의 하드웨어에 추론, 대시보드, 채팅을 설치합니다.** [repository](https://github.com/Osmantic/ODS)에 따르면 음성, 에이전트, 문서 검색, 이미지 생성은 선택 확장 기능입니다.`,
+          `**ODS(옛 이름 DreamServer)는 자신의 하드웨어에 추론, 대시보드, 채팅을 설치합니다.** [저장소](https://github.com/Osmantic/ODS)에 따르면 음성, 에이전트, 문서 검색, 이미지 생성은 선택 확장 기능입니다.`,
           `${factsLine('dreamserver', 'ko', LABELS.ko)}`,
           `한 줄 설치 명령은 프로젝트가 서명되지 않고 계속 바뀐다고 설명하는 브랜치를 가져옵니다. 스크립트를 먼저 확인하고 최신으로 유지하십시오. 대부분의 서비스는 Docker에서 실행됩니다.`,
         ],
@@ -2669,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Easy Diffusion은 Python을 미리 설치하지 않아도 브라우저 화면이 있는 Stable Diffusion을 설치합니다.** [공식 사이트](https://easydiffusion.github.io/)에 따르면 텍스트·이미지 기반 생성과 인페인팅을 내 컴퓨터에서 하며 작업 대기열과 플러그인이 있습니다.`,
           `${factsLine('easy-diffusion', 'ko', LABELS.ko)}`,
-          `원클릭 경험은 Windows 중심입니다. [license](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE)에는 CreativeML Open RAIL-M의 사용 제한이 있으니 상업적 이용 전에 읽으십시오.`,
+          `원클릭 경험은 Windows 중심입니다. [라이선스](https://github.com/easydiffusion/easydiffusion/blob/main/LICENSE)에는 CreativeML Open RAIL-M의 사용 제한이 있으니 상업적 이용 전에 읽으십시오.`,
         ],
       },
       pick_echobird: {
@@ -2678,14 +2678,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**EchoBird는 코딩 에이전트를 설치·복구하고 모델이나 계정을 전환하며 로컬 모델도 실행합니다.** [저장소](https://github.com/edison7009/EchoBird)에 따르면 Windows, macOS, Linux용이 있습니다.`,
           `${factsLine('echobird', 'ko', LABELS.ko)}`,
-          `6.4.9 버전 이후 데스크톱 소스는 전체 공개되지 않았고([NOTICE file](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), 계정 로그인 정보와 API 키를 보관할 수 있습니다.`,
+          `6.4.9 버전 이후 데스크톱 소스는 전체 공개되지 않았고([NOTICE 파일](https://github.com/edison7009/EchoBird/blob/main/NOTICE)), 계정 로그인 정보와 API 키를 보관할 수 있습니다.`,
         ],
       },
       pick_ia_locale_facile_studio: {
         id: 'pick-ia-locale-facile-studio',
         title: `${toolOf('ia-locale-facile-studio').name}: Windows 이미지·영상·오디오 스튜디오`,
         content: [
-          `**IA Locale Facile Studio는 ComfyUI와 선택한 모델을 한 폴더에 설치하고 이미지, 영상, 오디오, 채팅을 한 창에 모읍니다.** [repository](https://github.com/gm59110-blip/ia-locale-facile-studio)에 따르면 기간 제한 없는 무료판과 유료 Premium이 있습니다.`,
+          `**IA Locale Facile Studio는 ComfyUI와 선택한 모델을 한 폴더에 설치하고 이미지, 영상, 오디오, 채팅을 한 창에 모읍니다.** [저장소](https://github.com/gm59110-blip/ia-locale-facile-studio)에 따르면 기간 제한 없는 무료판과 유료 Premium이 있습니다.`,
           `${factsLine('ia-locale-facile-studio', 'ko', LABELS.ko)}`,
           `소스가 비공개이고 Windows 전용이며 AMD 그래픽 카드를 지원하지 않습니다. 제작자에 따르면 무료판은 시작할 때와 6시간마다 라이선스 서버에 접속합니다.`,
         ],
