@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 10선',
-  seoTitle: '오프라인 받아쓰기 앱 추천 10선: Mac·Windows·스마트폰',
-  metaDescription: '내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 10개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 10개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 10개 앱으로 해결됩니다. {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex}, {app:heynixi}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 13선',
+  seoTitle: '오프라인 받아쓰기 앱 추천 13선: Mac·Windows·스마트폰',
+  metaDescription: '내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 13개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 13개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 13개 앱으로 해결됩니다. {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex}, {app:heynixi}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
   audience: '컴퓨터나 스마트폰의 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 기기에서 실행되기를 원하는 사람',
   readTime: '7분 읽기',
   primaryTerm: '오프라인 받아쓰기 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 받아쓰기 앱 10개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 받아쓰기 앱 13개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 데스크톱 앱: {app:handy}(Windows, macOS, Linux).',
@@ -34,6 +34,9 @@ export const copy: ListCopy = {
       'Windows 또는 Mac에서 음성 명령이 있는 무료 받아쓰기: {app:heynixi}.',
       '녹음과 영상 파일은 다른 용도이며 별도의 목록이 있습니다. [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.',
       '터미널의 스크립트형 단축키 받아쓰기: {app:ostt}(Linux, macOS).',
+      'Windows의 음성 명령 포함 유료 받아쓰기: {app:braina}.',
+      '텍스트의 이동 경로를 기록하는 무료 받아쓰기: {app:voiceflow}(Windows, Linux).',
+      '다시 듣기를 지원하는 유료 Mac 받아쓰기: {app:vocaldi}.',
     ],
   },
   which: {
@@ -48,6 +51,9 @@ export const copy: ListCopy = {
       '**컴퓨터와 스마트폰에서 같은 앱:** {app:hex}. 다만 Android 버전은 미리보기입니다.',
       '**Windows 또는 Mac에서 음성 명령이 있는 무료 받아쓰기(베타):** {app:heynixi}.',
       '**터미널에서 받아쓰고 내 명령으로 넘기기:** {app:ostt}.',
+      '**Windows에서 받아쓰기와 음성 제어를 함께(유료):** {app:braina}.',
+      '**Windows나 Hyprland에서 긴 받아쓰기를 무료로:** {app:voiceflow}.',
+      '**Mac에서 잘못 입력된 받아쓰기 다시 듣기:** {app:vocaldi}.',
       '**한 가지 기기만 쓸 때:** [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -122,16 +128,37 @@ export const copy: ListCopy = {
       why: '**OSTT는 MIT 라이선스의 무료 도구로, [README](https://github.com/kristoferlund/ostt)에 따르면 단축키를 누르면 녹음하고 내 컴퓨터의 모델로 받아 적어 사용 중인 앱에 붙여 넣습니다.** 전달 전에 글을 파일, 셸 명령, AI 에이전트로 보낼 수도 있습니다. Linux와 macOS에서 작동합니다.',
       skip: '터미널을 쓰거나 전역 단축키를 직접 설정하고 싶지 않거나 Windows·휴대전화가 필요하면 맞지 않습니다. 클라우드 모델이나 에이전트를 추가하면 음성이나 글이 그곳으로 전송됩니다.',
     },
+    {
+      slug: 'braina',
+      role: '받아쓰기와 음성 명령을 담은 Windows 프로그램',
+      bestFor: '받아쓰기와 음성 명령',
+      why: '**Braina는 [공식 사이트](https://www.brainasoft.com/braina/)에 따르면 약 90개 언어의 음성을 다른 프로그램에 입력하고 음성 명령과 키보드 매크로도 실행하는 비공개 소스 프로그램입니다.** 개발사는 온라인과 오프라인 받아쓰기를 모두 내세웁니다.',
+      skip: '무료 받아쓰기를 원한다면 적합하지 않습니다. 받아쓰기는 기간제 유료 요금제 기능입니다. 약관에 타사 음성 인식 시스템이 언급되어 있으므로 민감한 내용을 말하기 전에 선택된 엔진을 확인하십시오. Mac 버전의 기능은 PromptQuorum이 확인하지 못했습니다.',
+    },
+    {
+      slug: 'voiceflow',
+      role: '텍스트가 어디로 갔는지 보여 주는 무료 받아쓰기',
+      bestFor: '무료, 긴 받아쓰기',
+      why: '**VoiceFlow는 [README](https://github.com/infiniV/VoiceFlow)에 따르면 음성 인식이 컴퓨터에서 실행되는 Windows·Linux용 MIT 라이선스 무료 받아쓰기 앱입니다.** Ctrl과 Windows(Super) 키를 누른 채 말하고 놓으면 됩니다. 말하는 동안 저장되며 각 받아쓰기가 컴퓨터에 남았는지 표시합니다.',
+      skip: '개발사가 실험적이라고 하는 Mac 버전의 완성도나 서명된 설치 파일이 필요하다면 적합하지 않습니다. 일부 Linux 데스크톱은 자동 테스트만 거쳤습니다. 다시 쓰기 기능은 처음에 꺼져 있으며, 이를 위해 클라우드 서비스를 연결하면 텍스트가 전송됩니다.',
+    },
+    {
+      slug: 'vocaldi',
+      role: '다시 듣고 다시 전사하는 Mac 받아쓰기',
+      bestFor: '받아쓰기 다시 듣기, 일회 결제',
+      why: '**Vocaldi는 [공식 사이트](https://vocaldi.com)에 따르면 Mac의 Parakeet 모델로 음성을 커서 위치에 입력하는 메뉴 막대 앱입니다.** 기록에서 원본 녹음을 재생하고 다시 전사할 수 있으며, 무료 체험 후 일회성 라이선스로 판매됩니다.',
+      skip: '오픈소스나 완성된 1.0 버전을 원한다면 적합하지 않습니다. 비공개 소스이며 유료 베타로 판매됩니다. Apple silicon과 macOS 14 이상이 필요합니다. 개인정보 처리방침에 따르면 원본 녹음 보관이 기본으로 켜져 있으므로 설정을 확인하십시오.',
+    },
   ],
   table: {
-    title: '추천 10개 비교',
+    title: '추천 13개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '기기, 가격, 작동 위치로 고릅니다',
     items: [
       '**기기부터 확인하십시오.** 추천 대부분은 단축키로 실행하는 데스크톱 앱이며, 스마트폰에서는 키보드나 음성 입력 서비스로 동작합니다. 추천 중 스마트폰을 지원하는 것은 Blitztext, FUTO Voice Input, Hex입니다.',
-      '**결제 방식을 정하십시오.** "가격" 열에는 무료, 부분 무료, 유료가 표시되며, 가격이 있는 추천 2개인 VoiceInk와 SpeechPulse는 구독이 아니라 1회 결제입니다.',
+      '**결제 방식을 정하십시오.** "가격" 열에는 무료, 부분 무료, 유료가 표시되며, 가격이 있는 추천 3개인 VoiceInk, SpeechPulse, Vocaldi는 구독이 아니라 1회 결제입니다.',
       '**작업이 어디서 이루어지는지 확인하십시오.** "실행 방식" 열에 로컬 또는 하이브리드가 표시됩니다. 하이브리드 앱은 온라인 서비스도 사용할 수 있습니다.',
       '**처음 모델을 내려받는 시간을 계산에 넣으십시오.** 로컬 앱은 보통 음성 모델을 한 번 내려받으므로 온라인일 때 받아 두고, 그다음 네트워크를 끈 채 한 번 받아쓰기를 시험해 보십시오.',
       '**언어 수와 업데이트 날짜는 신중하게 읽으십시오.** 언어 수는 제작사의 주장이지 품질 점수가 아니며, 3개월 넘게 업데이트가 없는 앱은 디렉터리 타일에 경고가 붙고 추천 앱은 이 페이지에도 경고가 붙습니다.',

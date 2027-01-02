@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けオフライン文字起こしアプリおすすめ10選：ファイルとライブ字幕',
-  seoTitle: 'Windows向けオフライン文字起こしアプリおすすめ10選',
-  metaDescription: 'Windowsで使えるオフライン文字起こしアプリ10個を紹介します。Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispyなどを導入方法、GPU、ライブ字幕で比べます。',
-  twitterDescription: 'Windowsにどの文字起こしアプリを入れるべきか。ファイル、字幕、ライブ字幕向けの10個を紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: 'Windowsパソコンで音声をテキストにする方法は、ほとんどが次の10個のアプリでカバーできます。{app:huiyi}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp}、{app:faster-whisper}です。このリストは、ファイル、字幕ファイル、ライブ字幕、自作スクリプトのそれぞれにどれを入れるべきかと、各提供元がインストールやグラフィックスカードについて述べている内容を示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはWindowsを挙げている音声認識タグのアプリ{N}個をすべて載せています。',
+  title: 'Windows向けオフライン文字起こしアプリおすすめ14選：ファイルとライブ字幕',
+  seoTitle: 'Windows向けオフライン文字起こしアプリおすすめ14選',
+  metaDescription: 'Windowsで使えるオフライン文字起こしアプリ14個を紹介します。Vibe、Buzz、Subtitle Edit、OpenASR、AudioScript、Whispyなどを導入方法、GPU、ライブ字幕で比べます。',
+  twitterDescription: 'Windowsにどの文字起こしアプリを入れるべきか。ファイル、字幕、ライブ字幕向けの14個を紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: 'Windowsパソコンで音声をテキストにする方法は、ほとんどが次の14個のアプリでカバーできます。{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:subtitle-edit}、{app:openasr}、{app:audioscript}、{app:whispy}、{app:whisper-cpp}、{app:faster-whisper}です。このリストは、ファイル、字幕ファイル、ライブ字幕、自作スクリプトのそれぞれにどれを入れるべきかと、各提供元がインストールやグラフィックスカードについて述べている内容を示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはWindowsを挙げている音声認識タグのアプリ{N}個をすべて載せています。',
   audience: '音声を文字起こしサービスにアップロードせずに、録音、動画、ライブの音声をテキストにしたいWindowsパソコンのユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Windows オフライン 文字起こし',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'インストール方法、提供元が挙げるグラフィックスカード、出力形式を基準にWindows向けに選んだ10個の音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'インストール方法、提供元が挙げるグラフィックスカード、出力形式を基準にWindows向けに選んだ14個の音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のパソコンの上でアプリが処理することを指します。オンラインのエンジンも使えるアプリがあるため、「動作環境」の列を確認してください。',
     items: [
       'Windowsのインストーラー付きで無料の万能型：{app:vibe-transcribe}。',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       '録音フォルダーをSRT付きで処理（1日3ファイルまで無料）：{app:transcribeit}。',
       '音声入力（声で文字を打つ）や会議メモは別の用途で、それぞれ専用のリストがあります。',
       '話者付きのファイル文字起こしとライブ字幕：{app:huiyi}。',
+      'Windowsで音声コマンドと一緒に使うファイル文字起こし：{app:braina}。',
+      'インストーラーなしでWindowsの録音を文字起こし：{app:fully-local-transcribe}。',
+      '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
+      '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
     ],
   },
   which: {
@@ -47,6 +51,10 @@ export const copy: ListCopy = {
       '**インタビューや講義のフォルダーを、画面操作でテキストとSRTにする：**{app:transcribeit}。1日3ファイルまで無料。',
       '**Windows on ARMのパソコン：**先にダウンロード一覧を確認してください。Subtitle EditはARM64のzipを挙げ、Vibe、OpenASR、AudioScript、Whispyはx64と記載しています。',
       '**話者名付きで録音を文字にする画面操作アプリ：**{app:huiyi}。',
+      '**音声でも操作するWindows PCで音声ファイルを文字起こし：** {app:braina}。',
+      '**ソフトをインストールできないWindows PC：** {app:fully-local-transcribe}をフォルダーに展開して起動します。',
+      '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
+      '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
     ],
   },
   picks: [
@@ -120,9 +128,37 @@ export const copy: ListCopy = {
       why: '**HuiYiはApache-2.0の無料アプリです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、音声や動画のファイルを読み込み、SenseVoiceかWhisperを使って端末上で文字起こしし、会議のライブ字幕も表示します。** 話者を区別し、テキスト、Word、Markdown、SRT・VTT字幕で書き出せます。READMEはWindows 10・11、セットアップファイル、認識に使うCPUスレッド1〜8本を記載し、グラフィックスカードは挙げていません。',
       skip: '手軽に文字起こしだけしたい場合はVibeのほうが簡単です。開発元によればMac版は公証されておらず、Sonioxやクラウドのエンジンを選ぶと音声はそのサービスに送られます。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows向け音声アシスタントに備わるファイル文字起こし',
+      bestFor: '音声ファイルと音声操作',
+      why: '**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、音声・動画ファイルを文字起こしでき、音声コマンドや音声入力にも対応するソース非公開のソフトです。** 開発元は、音声ファイルの文字起こしはオフラインで動き、CPUまたはGPUで処理されるとしています。',
+      skip: 'オープンソースや無料の動画文字起こしを求める場合は見送ってください。開発元によると、動画ファイルには有料のProプランが必要です。利用規約上、商用ライセンスがなければ非商用利用に限られます。Mac版にこれらのどの機能が含まれるかは、PromptQuorumでは確認できませんでした。',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: '展開して起動するWindowsのファイル文字起こし',
+      bestFor: 'インストール不要のWindows版',
+      why: '**Fully Local Transcribeは、[公式サイト](https://fullylocaltranscribe.com)によると、録音するかファイルを開いてPC上で文字起こしするWindowsアプリです。** 開発元は、ZIPを展開して起動する方式、話者分離付きのWhisper large-v3-turbo、10言語、TXT・Word・SRT・VTTなどへの書き出しを説明しており、要約はローカルのGemmaモデルが作成します。',
+      skip: 'MacやLinuxを使う場合や、録音中に言語が切り替わる場合は見送ってください。言語の判定はファイルごとに1つです。まずライセンス条件をお読みください。日本語ページと英語ページで内容が異なり、日本語ページでは個人の無料利用における話者分離とAI要約は2週間に限られます。ソースコードは非公開です。',
+    },
+    {
+      slug: 'kea-voice',
+      role: '音声で確かめられる日本語の議事録',
+      bestFor: '日本語議事録、MacとWindows',
+      why: '**Kea Voiceは、[製品ページ](https://www.elysai.io/keavoice)によると、会議の録音や音声・動画ファイルの読み込みを行い、手元のコンピューターで文字起こしするMacとWindows向けアプリです。** 通話にボットは参加しません。音声と照らし合わせて確認できる日本語の議事録を作成し、TXT・SRT・PDFで書き出せます。',
+      skip: '日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には16 GBのメモリが挙げられています。ソースコードは非公開です。',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '固有名詞の用語集が使える無料のオープンソース文字起こし',
+      bestFor: '無料、用語集に対応',
+      why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
+      skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
+    },
   ],
   table: {
-    title: '10個の候補の比較',
+    title: '14個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -143,7 +179,7 @@ export const copy: ListCopy = {
     title: '選定方法',
     content: [
       '価格、ライセンス、対応プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1回だけ保存されています。このページはそこから読み取るため、アプリのレビューと食い違うことはありません。ここに記すライセンスはアプリ本体のものです。アプリがダウンロードする音声モデルには、それぞれ別のライセンスがあります。',
-      '10個の候補は、表の{N}個のアプリの中から、インストール方法、提供元が挙げるグラフィックスカード、出力形式というWindows向けの基準で選びました。各候補のWindowsに関する情報は、提供元のREADME、リリースページ、ウェブサイトに基づき、その行にリンクしています。PromptQuorumはこのリストのためにこれらのアプリを実行も測定もしていないため、精度や速度については何も述べていません。',
+      '14個の候補は、表の{N}個のアプリの中から、インストール方法、提供元が挙げるグラフィックスカード、出力形式というWindows向けの基準で選びました。各候補のWindowsに関する情報は、提供元のREADME、リリースページ、ウェブサイトに基づき、その行にリンクしています。PromptQuorumはこのリストのためにこれらのアプリを実行も測定もしていないため、精度や速度については何も述べていません。',
       'アプリは、PromptQuorumのレビューがある場合にのみ掲載します。日付のある更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },

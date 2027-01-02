@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs agents IA locaux pour Windows : 9 choix pour des tâches en plusieurs étapes sur votre PC',
-  seoTitle: 'Meilleurs agents IA locaux pour Windows : 9 choix',
-  metaDescription: 'Neuf agents IA locaux pour Windows qui mènent des tâches en plusieurs étapes : Atomic Agent, Zeraix, Aiden, Local. Installeur, signature, prix, licence.',
-  twitterDescription: 'Quel agent IA local choisir sous Windows ? Neuf agents comparés selon l’installeur, la signature, le prix, la licence et les autorisations et bacs à sable décrits par les éditeurs.',
-  intro: 'Neuf applications couvrent les principales façons de confier des tâches en plusieurs étapes à un agent IA local sous Windows : {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} et {app:kruvo}. Cette liste concerne les agents qui exécutent une tâche sur votre PC ; pour tous les appareils, voir la [liste des agents IA locaux](/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applications Windows classées agents autonomes.',
+  title: 'Meilleurs agents IA locaux pour Windows : 10 choix pour des tâches en plusieurs étapes sur votre PC',
+  seoTitle: 'Meilleurs agents IA locaux pour Windows : 10 choix',
+  metaDescription: 'Dix agents IA locaux pour Windows qui mènent des tâches en plusieurs étapes : Atomic Agent, Zeraix, Aiden, Local. Installeur, signature, prix, licence.',
+  twitterDescription: 'Quel agent IA local choisir sous Windows ? Dix agents comparés selon l’installeur, la signature, le prix, la licence et les autorisations et bacs à sable décrits par les éditeurs.',
+  intro: 'Dix applications couvrent les principales façons de confier des tâches en plusieurs étapes à un agent IA local sous Windows : {app:penguinharness}, {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} et {app:kruvo}. Cette liste concerne les agents qui exécutent une tâche sur votre PC ; pour tous les appareils, voir la [liste des agents IA locaux](/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applications Windows classées agents autonomes.',
   audience: 'Utilisateurs de Windows qui cherchent un agent pour des tâches en plusieurs étapes sur leur propre PC et veulent connaître l’installeur, la signature et les autorisations de chacun',
   readTime: '9 min de lecture',
   primaryTerm: 'agents IA locaux pour Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf agents IA locaux pour Windows, choisis selon l’installeur, la signature, le prix et ce qu’ils peuvent faire seuls ; plateformes, prix et licence viennent de la fiche de chaque application.',
+    one: 'Dix agents IA locaux pour Windows, choisis selon l’installeur, la signature, le prix et ce qu’ils peuvent faire seuls ; plateformes, prix et licence viennent de la fiche de chaque application.',
     plain: 'Un agent IA local reçoit un objectif, planifie les étapes, utilise des outils comme des fichiers, un shell ou un navigateur et continue jusqu’à la fin du travail, ce qu’une fenêtre de discussion ne fait pas. « Local » signifie que l’application tourne sur votre propre PC et peut utiliser un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Un téléchargement Windows signé, en aperçu développeur : {app:atomic-agent}. Un espace de travail Apache-2.0 gratuit pour Windows 10 et 11 : {app:zeraix}.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Un agent de bureau avec quatre profils d’accès : {app:cowork-os}. Un agent à code fermé avec installeurs .exe et .msi : {app:kruvo}.',
       'Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : {app:voik} (code fermé, payant après 7 jours).',
       'Avant de connecter de vrais fichiers ou comptes, lisez les réglages d’autorisation et de bac à sable de chaque application ; agents de code, agents de navigateur et assistants pour téléphone sont d’autres usages, avec leurs propres listes.',
+      'Créer vos agents sur le modèle de votre choix : {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Des limites Windows indiquées par l’éditeur :** {app:abu} dit que Windows n’a pas de bac à sable imposé par le système, et {app:local-by-base-compute} dit que ses connecteurs Mail, Calendrier, Notes et Rappels ne sont pas encore disponibles sous Windows.',
       '**Des modèles ouverts sur votre PC sans compte :** {app:local-by-base-compute} et {app:zeraix}, dont les éditeurs disent que le cœur local n’exige pas de compte. **Des profils d’autorisation réglables :** {app:cowork-os} et {app:local-operator}.',
       '**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** {app:voik}.',
+      '**Vos propres agents avec pilotage du navigateur et du bureau :** {app:penguinharness}.',
       '**Un autre usage ou un autre appareil :** les listes [Mac](/power-local-llm/best-local-ai-agents-for-mac) et [open source](/power-local-llm/best-local-ai-agents-open-source), les [agents de contrôle d’ordinateur](/power-local-llm/best-local-computer-use-agents), les [agents de code en terminal](/power-local-llm/best-local-terminal-coding-agents) et les [assistants personnels](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik est un agent vocal propriétaire pour macOS 14 ou plus récent sur Apple silicon qui ouvre des applications, clique et tape à la demande.** Son [site](https://voik.app/) indique que vous pouvez utiliser un forfait Voik, votre clé cloud ou un modèle local via Ollama ou un programme compatible, et qu’il est conçu pour demander avant d’envoyer, supprimer ou publier.',
       skip: 'À écarter si vous voulez un logiciel gratuit ou open source : avec votre IA, il est payant après 7 jours gratuits. Selon l’éditeur, c’est une version récente qui peut se tromper et manquer un bouton risqué, et il n’est pas proposé dans certains pays, dont la Chine et la Russie. Sous Windows, c’est une bêta : selon l’éditeur, elle n’est pas signée, et le micro, les services d’IA réels et les PC Windows 10 et 11 ordinaires ne sont pas encore testés. Le fondateur présente Voik comme un agent vocal pour Mac.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Atelier d’agents ouvert, pour vos modèles ou le cloud',
+      bestFor: 'Créer et exécuter vos propres agents',
+      why: '**PenguinHarness est un atelier gratuit sous Apache-2.0 qui, selon [son éditeur](https://github.com/Prism-Shadow/penguin-harness), exécute des agents IA avec plugins, serveurs MCP, mémoire modifiable et tâches planifiées.** Les agents peuvent piloter un navigateur et des programmes de bureau. Il existe en application de bureau pour Mac, Windows et Linux, en application web et en ligne de commande, avec des modèles cloud ou votre propre serveur.',
+      skip: 'Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité sur le site ni dans le dépôt de l’éditeur (consultés le 2 janvier 2027), et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

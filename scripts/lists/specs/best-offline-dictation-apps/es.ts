@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de dictado por voz sin conexión: 10 opciones para Mac, Windows, Linux y móvil',
+  title: 'Mejores apps de dictado por voz sin conexión: 13 opciones para Mac, Windows, Linux y móvil',
   seoTitle: 'Mejores apps de dictado por voz sin conexión (Mac y móvil)',
-  metaDescription: 'Diez apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.',
-  twitterDescription: '¿Qué app de dictado por voz elegir? Diez apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.',
-  intro: 'Diez apps cubren las principales formas de escribir con la voz en tu propio dispositivo: {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como dictado.',
+  metaDescription: 'Trece apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.',
+  twitterDescription: '¿Qué app de dictado por voz elegir? Trece apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.',
+  intro: 'Trece apps cubren las principales formas de escribir con la voz en tu propio dispositivo: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como dictado.',
   audience: 'Personas que quieren dictar en cualquier app del ordenador o del teléfono y prefieren un modelo de voz que se ejecute en su propio dispositivo',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de dictado por voz sin conexión',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Diez apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
+    one: 'Trece apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
     plain: 'Dictar es hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio ordenador o teléfono en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna «Ejecución».',
     items: [
       'App de escritorio gratuita para la mayoría: {app:handy} (Windows, macOS, Linux).',
@@ -34,6 +34,9 @@ export const copy: ListCopy = {
       'Dictado gratis con comandos de voz en Windows o Mac: {app:heynixi}.',
       'Las grabaciones y los archivos de video son otra tarea y tienen su propia lista: consulta la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps).',
       'Dictado programable con atajo desde el terminal: {app:ostt} (Linux, macOS).',
+      'Dictado de pago con órdenes de voz en Windows: {app:braina}.',
+      'Dictado gratuito que anota adónde va cada texto: {app:voiceflow} (Windows y Linux).',
+      'Dictado de pago en Mac con reproducción: {app:vocaldi}.',
     ],
   },
   which: {
@@ -48,6 +51,9 @@ export const copy: ListCopy = {
       '**La misma app en ordenador y teléfono:** {app:hex}, cuya versión para Android es un avance.',
       '**Dictado gratis y comandos de voz en Windows o Mac, en beta:** {app:heynixi}.',
       '**Dictar desde el terminal y pasar el texto a tus comandos:** {app:ostt}.',
+      '**Windows, dictado y control por voz juntos, de pago:** {app:braina}.',
+      '**Dictados largos en Windows o Hyprland, gratis:** {app:voiceflow}.',
+      '**Mac, volver a escuchar un dictado que salió mal:** {app:vocaldi}.',
       '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) y [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
@@ -122,16 +128,37 @@ export const copy: ListCopy = {
       why: '**OSTT es una herramienta gratuita con licencia MIT que, según su [README](https://github.com/kristoferlund/ostt), graba al pulsar un atajo, transcribe con un modelo en tu equipo y pega el texto en la app que usabas.** También puedes enviar el texto a un archivo, un comando del shell o un agente de IA antes de entregarlo. Funciona en Linux y macOS.',
       skip: 'Descártala si no quieres usar el terminal ni configurar tú el atajo global, o si necesitas Windows o un móvil. Con un modelo o agente en la nube, tu audio o texto se envía allí.',
     },
+    {
+      slug: 'braina',
+      role: 'Dictado y órdenes de voz en un solo programa de Windows',
+      bestFor: 'Dictado y órdenes de voz',
+      why: '**Braina es un programa de código cerrado que, según [su web](https://www.brainasoft.com/braina/), escribe tu voz en otros programas en unos 90 idiomas y además ejecuta órdenes de voz y macros de teclado.** El desarrollador anuncia dictado con y sin conexión.',
+      skip: 'Descártalo si quieres dictar gratis, porque el dictado está en los planes de pago con duración limitada. Antes de dictar texto privado, comprueba qué motor de voz está seleccionado, ya que las condiciones mencionan sistemas de terceros. PromptQuorum no pudo confirmar las funciones de la versión para Mac.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Dictado gratuito que muestra adónde fue tu texto',
+      bestFor: 'Gratis, dictados largos',
+      why: '**VoiceFlow es una app de dictado gratuita con licencia MIT para Windows y Linux cuyo reconocimiento de voz, según su [README](https://github.com/infiniV/VoiceFlow), se ejecuta en tu ordenador.** Mantienes Ctrl y la tecla Windows o Super, hablas y sueltas; cada dictado se guarda mientras hablas e indica si se quedó en el ordenador.',
+      skip: 'Descártala si quieres una app de Mac terminada, que el desarrollador califica de experimental, o un instalador firmado. Varios escritorios Linux solo están cubiertos por pruebas automáticas. La reescritura está desactivada al principio, y un servicio en la nube que conectes para ella recibe tu texto.',
+    },
+    {
+      slug: 'vocaldi',
+      role: 'Dictado en Mac que puedes volver a escuchar y transcribir',
+      bestFor: 'Reescuchar un dictado, pago único',
+      why: '**Vocaldi es una app de la barra de menús para Mac que, según [su web](https://vocaldi.com), escribe tu voz donde está el cursor con un modelo Parakeet en el propio Mac.** Su historial puede reproducir la grabación original y transcribirla de nuevo, y se vende con licencia de pago único tras una prueba gratuita.',
+      skip: 'Descártala si quieres código abierto o una versión 1.0 terminada: es de código cerrado y se vende como beta de pago. Exige Apple silicon y macOS 14 o posterior. La política de privacidad dice que conservar las grabaciones originales viene activado, así que revisa ese ajuste.',
+    },
   ],
   table: {
-    title: 'Comparación de las 10 opciones',
+    title: 'Comparación de las 13 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
     title: 'Elige según el dispositivo, el precio y dónde se ejecuta',
     items: [
       '**Empieza por tu dispositivo.** La mayoría de las opciones son apps de escritorio que se activan con un atajo; en el teléfono funcionan como teclado o como servicio de entrada de voz, y las opciones que cubren teléfonos son Blitztext, FUTO Voice Input y Hex.',
-      '**Decide cómo quieres pagar.** La columna «Precio» muestra gratis, freemium o de pago; las dos opciones con precio, VoiceInk y SpeechPulse, son compras únicas y no suscripciones.',
+      '**Decide cómo quieres pagar.** La columna «Precio» muestra gratis, freemium o de pago; las tres opciones con precio, VoiceInk, SpeechPulse y Vocaldi, son compras únicas y no suscripciones.',
       '**Comprueba dónde se hace el trabajo.** La columna «Ejecución» muestra Local o Híbrido. Las apps híbridas también pueden usar servicios en línea.',
       '**Cuenta con la primera descarga del modelo.** Las apps locales suelen descargar un modelo de voz una sola vez; hazlo con conexión y prueba un dictado sin red.',
       '**Lee con cuidado el número de idiomas y la fecha de actualización.** El número de idiomas es una afirmación del desarrollador, no una nota de calidad, y una app sin actualizaciones desde hace más de tres meses lleva un aviso en su ficha y, si es una de las opciones, también en esta página.',

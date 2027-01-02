@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 智能体推荐 9 款：适合多步骤任务与自动化',
-  seoTitle: '本地 AI 智能体推荐：9 款多步骤任务与自动化',
-  metaDescription: '9 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。',
-  twitterDescription: '该选哪款本地 AI 智能体？9 款可在你自己的电脑或服务器上完成多步骤任务的应用，附平台、价格、许可证，以及开发方文档中的审批和沙盒行为说明。',
-  intro: '要让本地 AI 智能体在你自己的电脑或服务器上完成多步骤任务，下面 9 款应用基本涵盖了常见做法：{app:voik}、{app:kruvo}、{app:abu}、{app:eigent}、{app:local-by-base-compute}、{app:agenvoy}、{app:agent-zero}、{app:capka} 和 {app:deerflow}。这份清单告诉你该选哪一款、它在哪里运行，以及它能自己做多少事。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“自主智能体”标签的 {N} 款应用。',
+  title: '本地 AI 智能体推荐 10 款：适合多步骤任务与自动化',
+  seoTitle: '本地 AI 智能体推荐：10 款多步骤任务与自动化',
+  metaDescription: '10 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。',
+  twitterDescription: '该选哪款本地 AI 智能体？10 款可在你自己的电脑或服务器上完成多步骤任务的应用，附平台、价格、许可证，以及开发方文档中的审批和沙盒行为说明。',
+  intro: '要让本地 AI 智能体在你自己的电脑或服务器上完成多步骤任务，下面 10 款应用基本涵盖了常见做法：{app:penguinharness}、{app:voik}、{app:kruvo}、{app:abu}、{app:eigent}、{app:local-by-base-compute}、{app:agenvoy}、{app:agent-zero}、{app:capka} 和 {app:deerflow}。这份清单告诉你该选哪一款、它在哪里运行，以及它能自己做多少事。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“自主智能体”标签的 {N} 款应用。',
   audience: '想找一个能在自己的电脑或服务器上完成多步骤任务的智能体，并想知道每款应用能接触哪些内容的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地 AI 智能体',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9 款本地 AI 智能体按运行位置和能自己做多少事来挑选，价格、平台和许可证均来自各应用的目录记录。',
+    one: '10 款本地 AI 智能体按运行位置和能自己做多少事来挑选，价格、平台和许可证均来自各应用的目录记录。',
     plain: '本地 AI 智能体会接收一个目标，规划步骤，使用文件、命令行或浏览器等工具，一直做到任务完成，这是普通聊天窗口做不到的。“本地”指应用运行在你自己的电脑或服务器上，并能使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。',
     items: [
       '会先询问的桌面智能体：{app:kruvo}（Windows、macOS、Linux）和 {app:abu}（Mac、Windows）。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '连接真实文件或账户之前，请先读各应用的审批和沙盒设置。',
       '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '编程智能体、浏览器智能体和个人助手是另外的用途，代码指南和助手清单已分别介绍。',
+      '用自选模型搭建自己的智能体：{app:penguinharness}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**从 Linux 服务器取回做好的文档：**{app:capka}。**把长篇调研和写作拆给子智能体：**{app:deerflow}。',
       '**邮件、笔记或家庭助手：**请看[个人助手清单](/power-local-llm/best-local-ai-personal-assistants)。在终端里写代码的智能体见[本地编程助手、智能体与工作流工具对比](/power-local-llm/local-llm-code-development-compared)；操控浏览器的智能体是另一类用途。',
       '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
+      '**能控制浏览器和桌面的自建智能体：** {app:penguinharness}。',
       '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/power-local-llm/best-local-ai-agents-for-windows) 和[开源智能体](/power-local-llm/best-local-ai-agents-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。',
       skip: '如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。',
     },
+    {
+      slug: 'penguinharness',
+      role: '支持自有模型或云端模型的开放智能体工作台',
+      bestFor: '搭建并运行自己的智能体',
+      why: '**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。',
+      skip: '如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。',
+    },
   ],
   table: {
-    title: '9 款推荐中有 8 款应用对比',
+    title: '10 款推荐应用对比',
     text: '横向读一行可了解一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
       { q: '本地 AI 智能体的 API 密钥该怎么处理？', a: '在服务商允许的情况下，为每个智能体使用单独的、设有支出上限的密钥，也不要粘贴同时保护其他服务的密钥。Agenvoy 的 README 称密钥保存在操作系统的钥匙串中，Kruvo 的隐私政策称模型密钥保存在你电脑上的本地存储里；这些是厂商的说法，PromptQuorum 没有核实。托管模型仍会收到你发送的文本，有时还包括截图。' },
       { q: '我能在自己的服务器上运行本地 AI 智能体吗？需要什么硬件？', a: '可以：Agent Zero 和 DeerFlow 在 Docker 中运行，Capka 需要带 Docker 的 Linux 服务器，Agenvoy 在 macOS 或 Linux 上以单个二进制文件运行。多数推荐没有给出固定的最低要求，因为这取决于你选的模型；DeerFlow 和 Capka 的文档列出了服务器规格。如果你用自己的密钥连接托管模型，模型的运算就转移到那家服务商。' },
       { q: '本地 AI 智能体会把我的数据发到别处吗？', a: '有可能。“运行方式”一列显示本地或混合；在这些推荐中，只有 Local by Base Compute 被列为本地，而它也提供可选的云端模型，网页搜索也经由第三方。混合型智能体可以使用会收到所发文本的托管模型，网页搜索、聊天渠道和已连接的账户也会把数据发给相应服务；连接真实文件之前，请先读应用评测中的数据部分。' },
-      { q: '本地 AI 智能体要花钱吗？PromptQuorum 会从这些链接赚钱吗？', a: '9 款推荐中有 8 款在各自下方的信息中都显示为免费或可免费起步。Kruvo 的开发方称本地应用免费，Local by Base Compute 的开发方称无需账户、不按 token 收费，其余 6 款采用开源许可证（MIT、Apache-2.0 或 AGPL-3.0）。托管模型按用量计费，服务器也有成本，Kruvo 和 Eigent 提供付费方案，Abu 的 README 称其 Enterprise 版需要许可。截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。Voik 为闭源软件，自带 AI 时免费 7 天后收费。' },
+      { q: '本地 AI 智能体要花钱吗？PromptQuorum 会从这些链接赚钱吗？', a: '10 款推荐中有 9 款在各自下方的信息中都显示为免费或可免费起步。Kruvo 的开发方称本地应用免费，Local by Base Compute 的开发方称无需账户、不按 token 收费，其余 7 款采用开源许可证（MIT、Apache-2.0 或 AGPL-3.0）。托管模型按用量计费，服务器也有成本，Kruvo 和 Eigent 提供付费方案，Abu 的 README 称其 Enterprise 版需要许可。截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。Voik 为闭源软件，自带 AI 时免费 7 天后收费。' },
     ],
   },
   sources: {

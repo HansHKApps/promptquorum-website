@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地 AI 个人助手：9款适合邮件、笔记和日常任务的应用推荐',
-  seoTitle: '最佳本地 AI 助手：邮件、笔记、日常任务9款推荐',
-  metaDescription: '9款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。',
-  twitterDescription: '该选哪款本地 AI 个人助手？9款应用覆盖邮件、笔记、任务、手机和家庭场景，价格、平台与许可证来自应用记录。',
-  intro: '想在自己的电脑、手机或服务器上运行个人助手，大多数需求都能由这9款应用覆盖：{app:rowboat}、{app:khoj}、{app:sentient-os}、{app:taskuary}、{app:qwenpaw}、{app:nekoni}、{app:jenny}、{app:tater} 和 {app:akatheon}。本列表告诉你，邮件、笔记、文件或家庭场景分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带个人助手标签的 {N} 款应用。',
+  title: '最佳本地 AI 个人助手：10款适合邮件、笔记和日常任务的应用推荐',
+  seoTitle: '最佳本地 AI 助手：邮件、笔记、日常任务10款推荐',
+  metaDescription: '10款本地 AI 个人助手，可处理邮件、日历、笔记和日常任务：Rowboat、Khoj、Sentient OS、QwenPaw 等，按平台、价格和许可证对比。',
+  twitterDescription: '该选哪款本地 AI 个人助手？10款应用覆盖邮件、笔记、任务、手机和家庭场景，价格、平台与许可证来自应用记录。',
+  intro: '想在自己的电脑、手机或服务器上运行个人助手，大多数需求都能由这10款应用覆盖：{app:braina}、{app:rowboat}、{app:khoj}、{app:sentient-os}、{app:taskuary}、{app:qwenpaw}、{app:nekoni}、{app:jenny}、{app:tater} 和 {app:akatheon}。本列表告诉你，邮件、笔记、文件或家庭场景分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带个人助手标签的 {N} 款应用。',
   audience: '想让助手处理邮件、日历、笔记、文件或日常任务，并且希望它运行在自己的电脑、手机或服务器上的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 个人助手',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9款本地 AI 个人助手，按任务和运行位置挑选，价格、平台和许可证均来自各应用的目录记录。',
+    one: '10款本地 AI 个人助手，按任务和运行位置挑选，价格、平台和许可证均来自各应用的目录记录。',
     plain: '个人助手会读取你的邮件、笔记、文件或日历并替你完成任务，普通聊天窗口则不会。“本地”指应用运行在你自己的电脑、手机或服务器上，并且可以使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。',
     items: [
       '电脑上的邮件和会议：{app:rowboat}（Mac、Windows、Linux）。笔记和文档：{app:khoj}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '运行在你自己的电脑或服务器上：聊天应用用 {app:qwenpaw}，iPhone 应用用 {app:nekoni}，家庭场景用 {app:tater}。',
       'Android 手机：{app:jenny}。',
       '普通聊天窗口和自主代理是另外的用途；前者见聊天应用指南。',
+      'Windows 上的语音命令和宏：{app:braina}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Android 手机：**{app:jenny}。**在自己的服务器上提供语音和智能家居帮助：**{app:tater}。',
       '**让多个编程智能体共用记忆，并带待办和定时检查：**{app:akatheon}。',
       '**只想和模型聊天、不需要任务：**用聊天应用，见[本地聊天应用与助手对比](/power-local-llm/local-llm-chat-assistants-compared)。连续数小时独自工作或编写代码的代理是另一类用途。',
+      '**用语音控制 Windows 电脑：** {app:braina}。',
       '**只看某一种设备：**[安卓](/power-local-llm/best-local-ai-personal-assistants-for-android)、[iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone)、[Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac) 和 [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -111,9 +113,16 @@ export const copy: ListCopy = {
       why: '**Akatheon 让 Claude Code、Codex、Cursor 等智能体共用一份以文件形式存在您电脑上的记忆，其 Mac 应用还提供笔记、待办和定时运行的智能体。** 应用内聊天可通过 Ollama 或 LM Studio 使用本地模型，也可用您自己的 OpenRouter 密钥。它需付费：首周 1 美元，之后为 Pro 方案。',
       skip: '如果您想要免费或开源应用，请略过它。主程序闭源且需要账号，所连接的智能体仍会把问题发给各自的 AI 服务商；根据[客户条款](https://www.akatheon.com/legal/customer-terms)，个人设备默认向厂商发送使用次数，可关闭。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows 电脑上的语音命令与文档问答',
+      bestFor: '用语音控制电脑',
+      why: '**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源助手，可用语音打开文件、设置提醒、自动执行按键，并回答有关你文档的问题。** 它可使用 GGUF 或 Ollama 格式的本地模型，也可使用云端模型。',
+      skip: '如果你想要开源软件，或无需许可即可用于工作，请跳过：未购买商业许可只能用于非商业用途。云端模型会接收你的提问，开发者称持久记忆需要联网。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

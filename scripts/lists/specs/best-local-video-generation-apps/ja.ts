@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカル動画生成AIアプリおすすめ8選：Windows・Mac・Linux向け',
-  seoTitle: 'ローカル動画生成AIアプリおすすめ8選｜PC・Mac対応',
-  metaDescription: '自分のパソコンで動画を生成できるローカルAIアプリ8つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。',
-  twitterDescription: '自分のパソコンで動画クリップを生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの8つを、プラットフォーム、ライセンス、各開発元が示すハードウェア要件とともに紹介します。',
-  intro: '自分のパソコンでテキストや画像から動画クリップを生成する主な方法は、次の8つのアプリでカバーできます。{app:amuse}、{app:ltx-desktop}、{app:phosphene}、{app:phasyn-studio}、{app:mold}、{app:guaardvark}、{app:mix-studio}、{app:iv-studio}です。このリストでは、OSとグラフィックボードやチップに応じて、どれを選ぶべきかを説明します。最低要件は当サイト独自には示さず、各開発元が自ら示すハードウェア要件を引用します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には動画生成のタグが付いたアプリ{N}個がすべて載っています。',
+  title: 'ローカル動画生成AIアプリおすすめ9選：Windows・Mac・Linux向け',
+  seoTitle: 'ローカル動画生成AIアプリおすすめ9選｜PC・Mac対応',
+  metaDescription: '自分のパソコンで動画を生成できるローカルAIアプリ9つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。',
+  twitterDescription: '自分のパソコンで動画クリップを生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの9つを、プラットフォーム、ライセンス、各開発元が示すハードウェア要件とともに紹介します。',
+  intro: '自分のパソコンでテキストや画像から動画クリップを生成する主な方法は、次の9つのアプリでカバーできます。{app:ia-locale-facile-studio}、{app:amuse}、{app:ltx-desktop}、{app:phosphene}、{app:phasyn-studio}、{app:mold}、{app:guaardvark}、{app:mix-studio}、{app:iv-studio}です。このリストでは、OSとグラフィックボードやチップに応じて、どれを選ぶべきかを説明します。最低要件は当サイト独自には示さず、各開発元が自ら示すハードウェア要件を引用します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には動画生成のタグが付いたアプリ{N}個がすべて載っています。',
   audience: '自分のWindows PC、Mac、Linuxパソコンで、テキストや静止画から短い動画クリップを生成したく、グラフィックボードやチップと許容できるセットアップの手間に合うアプリを探している方',
   readTime: '9分で読める',
   primaryTerm: 'ローカル動画生成AIアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '動画生成アプリ8つを、OSとグラフィックハードウェアに応じて選びました。価格・プラットフォーム・ライセンスは各アプリのディレクトリ記録から、ハードウェアの数値は各開発元のページから取っています。',
+    one: '動画生成アプリ9つを、OSとグラフィックハードウェアに応じて選びました。価格・プラットフォーム・ライセンスは各アプリのディレクトリ記録から、ハードウェアの数値は各開発元のページから取っています。',
     plain: 'ローカルでの動画生成とは、パソコン上のアプリが、一度ダウンロードした動画モデルを使って、テキストのプロンプトや静止画から短いクリップを作ることです。アプリとモデルは別のもので、モデルにはそれぞれライセンスがあり、商用利用や、クリップを使える地域が制限されることもあります。「ローカル」とは処理が自分のグラフィックボードやチップで動くことを指します。表にはオンラインの動画モデルを呼び出すアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'Windows：{app:amuse}。Apple siliconのMac：{app:phosphene}。LTXモデルをWindows・Linux・Macで：{app:ltx-desktop}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'ComfyUIの上のシンプルな操作：{app:mix-studio}。キャラクターを繰り返し登場させる映画スタジオ：{app:iv-studio}。',
       '動画は多くのグラフィックメモリとディスク容量を必要とするため、このリストは各開発元の要件を引用し、独自の最低要件は作りません。',
       'PromptQuorumはこれらのアプリを実行も比較もしていないため、動画の品質や速度については何も述べません。',
+      'Windowsでノード接続なし：{app:ia-locale-facile-studio}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**動画全体を作るAIコーディングアシスタント：**{app:openmontage}。READMEにはオンライン事業者のキーと、GPUを持つ人向けの任意のローカル動画設定が記載されています。**クラウドのモデルが中心で、ローカルエンジンは任意：**{app:open-generative-ai}。READMEには、Wan2GPのインストールを操作してローカル動画を作れるデスクトップアプリが説明されています。',
       '**AnimateDiff：**{app:animatediff}は古い解説でおなじみの名前ですが、ディレクトリ記録では3か月以上更新がないため、表に警告が付いています。何ができるかは[AnimateDiffガイド](/power-local-llm/animatediff-video-generation-guide)で説明しています。',
       '**アプリではなくモデル（Wan、LTX、HunyuanVideo）：**ローカルの動画モデルとクラウドサービスを比較した[Invideo対ローカルAI動画](/power-local-llm/local-ai-video-generation-vs-cloud)を参照してください。',
+      '**NVIDIAまたはIntel Arcを搭載し、ノードをつなぎたくないWindows PC：** {app:ia-locale-facile-studio}。',
       '**特定の端末だけ：**[Windows](/power-local-llm/best-local-video-generation-apps-for-windows)には、独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -105,15 +107,22 @@ export const copy: ListCopy = {
       why: '**IV Studioは、READMEによると、ショットをまたいでキャラクター、顔、声を一貫させ、画像、音楽、エディターを加えられる、無料のデスクトップ映画スタジオです。**Windows 10/11とLinuxで、自分のComfyUIを通して動き、ピッカーに7つの動画モデルがあり、その一部は自分のPCで、残りは自分のオンラインアカウント経由で動きます。強いカードがなければ、自分のRunPodまたはModalアカウントのGPUでレンダリングもできます。',
       skip: 'すべてを自分のパソコンで完結させたい方やMacを使う方には向きません。READMEによるとMacではクラウドでレンダリングします。推奨はVRAM 24GBのNVIDIAカード（16GBでも動作）、ComfyUI 0.33以降、システムRAM 64GBで、IV StudioでMiniMax H3を使うにはMiniMaxの使用制限を含む条件への同意が必要だと書かれています。',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'ノードなしで画像と動画を作るWindows向けスタジオ',
+      bestFor: 'ノード接続不要、Windows',
+      why: '**IA Locale Facile Studioは、[README](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、ComfyUIエンジンとモデルを専用フォルダーに導入し、ノードをつなぐ必要がないWindowsアプリです。** 画像、Wan 2.2の短い動画、音声、チャットに対応し、無料版と買い切りのPremiumライセンスがあります。',
+      skip: 'AMD製グラフィックボード、Mac、Linuxの場合や、オープンソースが必須の場合は見送ってください。開発元はVRAM 6 GB、RAM 16 GB、ディスク40 GBを最低条件としています。非常に新しく1人で開発されており、無料版はライセンスサーバーに接続します。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録によるものです。',
   },
   how: {
     title: '選び方',
     items: [
-      '**まずパソコンから決めます。**AmuseはWindowsのみ、PhospheneはApple siliconのMacのみ、Phasyn StudioはLinuxのみです。他の候補は複数のOSを挙げていますが、OSによってできることが少ないビルドもあります。例として、Moldの公開Windows版はCPUとリモートホストのみ、MacのIV Studioはクラウドでレンダリングします。',
+      '**まずパソコンから決めます。**AmuseとIA Locale Facile StudioはWindowsのみ、PhospheneはApple siliconのMacのみ、Phasyn StudioはLinuxのみです。他の候補は複数のOSを挙げていますが、OSによってできることが少ないビルドもあります。例として、Moldの公開Windows版はCPUとリモートホストのみ、MacのIV Studioはクラウドでレンダリングします。',
       '**開発元が示すハードウェアの数値を、自分のカードやチップと比べます。**数値は大きく異なります。Amuseの公式サイトは動画にビデオメモリ16GB以上を推奨し、GuaardvarkのREADMEは既定のWan 2.2モデルを6GBからとし、LTX DesktopのREADMEはWindowsとLinuxでVRAM 24GB以上としています。PromptQuorumに独自の最低要件はありません。',
       '**ディスク容量を見込みます。**動画モデルは大きなダウンロードです。LTX DesktopのREADMEは空きディスク100GB以上、Phasyn StudioのREADMEは動画の重み約200GBを求めています。',
       '**許容できるセットアップの手間を決めます。**Amuse、LTX Desktop、Phospheneはインストーラーから、Phasyn StudioとGuaardvarkはスクリプトから始めます。Mix StudioとIV StudioはどちらもComfyUIを通して動き、Moldはアプリに加えてコマンドラインも備えます。',

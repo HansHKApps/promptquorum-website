@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '音声・動画向けオフライン文字起こしアプリおすすめ11選',
-  seoTitle: 'オフライン文字起こしアプリおすすめ11選｜音声・動画対応',
-  metaDescription: '音声や動画を自分の端末で文字起こしできる11個のアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの文字起こしアプリを選ぶべきか。自分の端末で動く11個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '録音を自分の端末でテキストに変える方法は、ほとんどが次の11個のアプリでカバーできます。{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx}、{app:whisper-cpp}です。このリストは、パソコン、スマートフォン、自作コードのそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声認識タグの付いた{N}個のアプリをすべて載せています。',
+  title: '音声・動画向けオフライン文字起こしアプリおすすめ15選',
+  seoTitle: 'オフライン文字起こしアプリおすすめ15選｜音声・動画対応',
+  metaDescription: '音声や動画を自分の端末で文字起こしできる15個のアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの文字起こしアプリを選ぶべきか。自分の端末で動く15個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '録音を自分の端末でテキストに変える方法は、ほとんどが次の15個のアプリでカバーできます。{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx}、{app:whisper-cpp}です。このリストは、パソコン、スマートフォン、自作コードのそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声認識タグの付いた{N}個のアプリをすべて載せています。',
   audience: '音声を文字起こしサービスにアップロードせずに、インタビュー、講義、通話、動画をテキストにしたい人',
   readTime: '7分で読める',
   primaryTerm: 'オフライン文字起こしアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ11個の音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ15個の音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどの人向けの無料デスクトップアプリ：{app:vibe-transcribe}（Windows、macOS、Linux）。',
@@ -34,6 +34,10 @@ export const copy: ListCopy = {
       '音声入力（声で文字を打つ）や会議メモは別の用途で、それぞれ専用のリストがあります。',
       '話者付きのファイル文字起こしとライブ字幕：{app:huiyi}。',
       '端末やスクリプトからファイルを処理：{app:ostt}（Linux、macOS）。',
+      'Windowsで音声コマンドと一緒に使うファイル文字起こし：{app:braina}。',
+      'インストーラーなしでWindowsの録音を文字起こし：{app:fully-local-transcribe}。',
+      '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
+      '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
     ],
   },
   which: {
@@ -49,6 +53,10 @@ export const copy: ListCopy = {
       '**インタビューや講義のフォルダーを、画面操作でテキストとSRTにする：**{app:transcribeit}。1日3ファイルまで無料。',
       '**話者名付きで録音を文字にする画面操作アプリ：**{app:huiyi}。',
       '**LinuxやMacの端末でファイルを文字起こし：**{app:ostt}。',
+      '**音声でも操作するWindows PCで音声ファイルを文字起こし：** {app:braina}。',
+      '**ソフトをインストールできないWindows PC：** {app:fully-local-transcribe}をフォルダーに展開して起動します。',
+      '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
+      '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
       '**特定の端末だけ：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac)、[Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -130,9 +138,37 @@ export const copy: ListCopy = {
       why: '**OSTTはMITライセンスの無料コマンドラインツールです。[README](https://github.com/kristoferlund/ostt)によれば、ローカルのParakeet、Whisper、Moonshine、Voxtralモデルで音声ファイルを文字起こしします。** ffmpegなしでWAV、MP3、M4Aなどを読み込み、別のモデルで再認識でき、スクリプト向けにJSONを出力します。LinuxとmacOSで動きます。',
       skip: 'ボタンのある画面、スマホアプリ、Windowsが必要な場合は向きません。LinuxとmacOSの端末で使うツールです。クラウドモデルを選ぶと音声はその事業者に送られます。',
     },
+    {
+      slug: 'braina',
+      role: 'Windows向け音声アシスタントに備わるファイル文字起こし',
+      bestFor: '音声ファイルと音声操作',
+      why: '**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、音声・動画ファイルを文字起こしでき、音声コマンドや音声入力にも対応するソース非公開のソフトです。** 開発元は、音声ファイルの文字起こしはオフラインで動き、CPUまたはGPUで処理されるとしています。',
+      skip: 'オープンソースや無料の動画文字起こしを求める場合は見送ってください。開発元によると、動画ファイルには有料のProプランが必要です。利用規約上、商用ライセンスがなければ非商用利用に限られます。Mac版にこれらのどの機能が含まれるかは、PromptQuorumでは確認できませんでした。',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: '展開して起動するWindowsのファイル文字起こし',
+      bestFor: 'インストール不要のWindows版',
+      why: '**Fully Local Transcribeは、[公式サイト](https://fullylocaltranscribe.com)によると、録音するかファイルを開いてPC上で文字起こしするWindowsアプリです。** 開発元は、ZIPを展開して起動する方式、話者分離付きのWhisper large-v3-turbo、10言語、TXT・Word・SRT・VTTなどへの書き出しを説明しており、要約はローカルのGemmaモデルが作成します。',
+      skip: 'MacやLinuxを使う場合や、録音中に言語が切り替わる場合は見送ってください。言語の判定はファイルごとに1つです。まずライセンス条件をお読みください。日本語ページと英語ページで内容が異なり、日本語ページでは個人の無料利用における話者分離とAI要約は2週間に限られます。ソースコードは非公開です。',
+    },
+    {
+      slug: 'kea-voice',
+      role: '音声で確かめられる日本語の議事録',
+      bestFor: '日本語議事録、MacとWindows',
+      why: '**Kea Voiceは、[製品ページ](https://www.elysai.io/keavoice)によると、会議の録音や音声・動画ファイルの読み込みを行い、手元のコンピューターで文字起こしするMacとWindows向けアプリです。** 通話にボットは参加しません。音声と照らし合わせて確認できる日本語の議事録を作成し、TXT・SRT・PDFで書き出せます。',
+      skip: '日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には16 GBのメモリが挙げられています。ソースコードは非公開です。',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '固有名詞の用語集が使える無料のオープンソース文字起こし',
+      bestFor: '無料、用語集に対応',
+      why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
+      skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
+    },
   ],
   table: {
-    title: '11個の候補の比較',
+    title: '15個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

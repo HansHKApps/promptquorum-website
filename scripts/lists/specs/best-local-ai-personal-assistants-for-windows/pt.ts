@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores assistentes pessoais de IA local para Windows: 8 opções para PCs, GPUs e aprovações',
-  seoTitle: 'Melhores assistentes de IA local para Windows: 8 opções',
-  metaDescription: 'Oito assistentes pessoais de IA local para Windows: Row-Bot, Local by Base Compute, Enconvo e mais. Instalador, GPU, preço e licença de cada um.',
-  twitterDescription: 'Qual assistente pessoal de IA local escolher em um PC com Windows? Oito apps por instalador, versão de 64 bits, nota sobre a GPU e controles de aprovação, com dados dos registros dos apps.',
-  intro: 'Oito apps cobrem as principais formas de ter um assistente pessoal em um PC com Windows: {app:row-bot}, {app:local-by-base-compute}, {app:enconvo}, {app:mercury-agent}, {app:lobsterai}, {app:isair-jarvis}, {app:openhuman} e {app:locul}. Esta lista é para assistentes que agem sobre o seu próprio e-mail, arquivos, apps de mensagens ou computador e que foram escolhidos para Windows (instalador, versão de 64 bits, bandeja ou atalho, notas sobre a GPU quando o desenvolvedor as dá); para janelas de chat simples veja a [lista de apps de IA local para Windows](/power-local-llm/best-local-ai-apps-for-windows) e, para todos os dispositivos, a [lista principal](/power-local-llm/best-local-ai-personal-assistants). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim lista {N} apps de Windows com análise do PromptQuorum marcados como assistentes pessoais.',
+  title: 'Melhores assistentes pessoais de IA local para Windows: 9 opções para PCs, GPUs e aprovações',
+  seoTitle: 'Melhores assistentes de IA local para Windows: 9 opções',
+  metaDescription: 'Nove assistentes pessoais de IA local para Windows: Row-Bot, Local by Base Compute, Enconvo e mais. Instalador, GPU, preço e licença de cada um.',
+  twitterDescription: 'Qual assistente pessoal de IA local escolher em um PC com Windows? Nove apps por instalador, versão de 64 bits, nota sobre a GPU e controles de aprovação, com dados dos registros dos apps.',
+  intro: 'Nove apps cobrem as principais formas de ter um assistente pessoal em um PC com Windows: {app:braina}, {app:row-bot}, {app:local-by-base-compute}, {app:enconvo}, {app:mercury-agent}, {app:lobsterai}, {app:isair-jarvis}, {app:openhuman} e {app:locul}. Esta lista é para assistentes que agem sobre o seu próprio e-mail, arquivos, apps de mensagens ou computador e que foram escolhidos para Windows (instalador, versão de 64 bits, bandeja ou atalho, notas sobre a GPU quando o desenvolvedor as dá); para janelas de chat simples veja a [lista de apps de IA local para Windows](/power-local-llm/best-local-ai-apps-for-windows) e, para todos os dispositivos, a [lista principal](/power-local-llm/best-local-ai-personal-assistants). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim lista {N} apps de Windows com análise do PromptQuorum marcados como assistentes pessoais.',
   audience: 'Usuários de Windows que querem um assistente para o e-mail, os arquivos, os apps de mensagens ou o computador e preferem um modelo que possa rodar no próprio PC',
   readTime: '8 min de leitura',
   primaryTerm: 'assistentes pessoais de IA local para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito assistentes para Windows escolhidos por instalador, versão de 64 bits, notas sobre a GPU e controles de aprovação; plataformas, preço e licença vêm do registro de cada app.',
+    one: 'Nove assistentes para Windows escolhidos por instalador, versão de 64 bits, notas sobre a GPU e controles de aprovação; plataformas, preço e licença vêm do registro de cada app.',
     plain: 'Um assistente pessoal lê seu e-mail, seus arquivos, seus apps de mensagens ou seu computador e faz tarefas por você, o que uma simples janela de chat não faz. “Local” significa que o app pode usar um modelo que roda no seu próprio PC; a maioria também oferece modelos hospedados, então confira a coluna Execução. Os dados de instalador, 64 bits e GPU vêm das páginas dos desenvolvedores, não de testes do PromptQuorum.',
     items: [
       'Gratuito e de código aberto com instalador por usuário: {app:row-bot}. Modos de permissão e escopos de pastas: {app:mercury-agent}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Arquivos do Office e apps de mensagens como WeChat ou DingTalk: {app:lobsterai}. Voz com teclas de segurar para gravar: {app:isair-jarvis}.',
       'Muitas conexões de apps e MCP em um beta inicial: {app:openhuman}. Bots agendados com memória compartilhada: {app:locul}.',
       'Janelas de chat simples e agentes que trabalham sozinhos por horas são outras tarefas: veja a [lista de apps de IA local para Windows](/power-local-llm/best-local-ai-apps-for-windows) e a [lista de agentes para Windows](/power-local-llm/best-local-ai-agents-for-windows).',
+      'Comandos de voz e macros no Windows: {app:braina}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Arquivos do Office e apps de mensagens como WeChat, DingTalk ou Feishu:** {app:lobsterai}. **Voz com teclas de segurar para gravar e menu na bandeja:** {app:isair-jarvis}.',
       '**Bots que rodam em horários agendados com memória compartilhada:** {app:locul}. **Muitas conexões de apps e servidores MCP, em beta inicial:** {app:openhuman}.',
       '**Um conector de e-mail com os ajustes Ler, Agir, Perguntar ou Nunca:** {app:local-by-base-compute}. **Uma lista de tarefas montada a partir de seus e-mails e conversas:** veja a [lista principal](/power-local-llm/best-local-ai-personal-assistants).',
+      '**Controlar um PC com Windows por voz:** {app:braina}.',
       '**Agentes que trabalham sozinhos por horas ou controlam a sua tela:** veja a [lista de agentes para Windows](/power-local-llm/best-local-ai-agents-for-windows) e a [lista de agentes de uso do computador](/power-local-llm/best-local-computer-use-agents).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O Locul é um app de desktop para bots de IA que rodam em horários agendados e compartilham uma memória construída a partir das suas notas.** [O site do desenvolvedor](https://locul.ai) diz que ele roda no Windows, cita modelos abertos no seu próprio computador via Ollama, LM Studio, llama.cpp, vLLM ou Jan, um modo somente local que mantém os bots em um modelo local e bots que deixam rascunhos para você revisar e perguntam antes de usar um site.',
       skip: 'Deixe de lado se você quer um app gratuito ou de código aberto: [o site](https://locul.ai) descreve um teste gratuito de 7 dias, depois do qual o Locul pausa se você não assinar o Pro, e o registro o classifica como proprietário. O site não dá detalhes do instalador de Windows nem dos processadores compatíveis e diz que os bots rodam enquanto o computador está ligado.',
     },
+    {
+      slug: 'braina',
+      role: 'Comandos de voz e perguntas sobre documentos no Windows',
+      bestFor: 'Controlar um PC por voz',
+      why: '**Braina é um assistente de código fechado que, segundo [o site dele](https://www.brainasoft.com/braina/), abre arquivos, cria lembretes e automatiza teclas por voz, e responde perguntas sobre seus documentos.** Pode usar modelos locais em formato GGUF ou Ollama, ou modelos na nuvem.',
+      skip: 'Dispense se você quer código aberto ou uso profissional sem licença: os termos permitem apenas uso não comercial sem uma licença comercial. Modelos na nuvem recebem seus pedidos, e segundo o desenvolvedor a memória persistente precisa de internet.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Um clique no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -114,7 +123,7 @@ export const copy: ListCopy = {
       '**Confira se o seu PC usa uma versão de 64 bits do Windows.** Row-Bot, Enconvo, Local by Base Compute, Mercury Agent, LobsterAI e Jarvis (isair) citam versões de 64 bits ou x64, OpenHuman e Locul não dizem quais processadores aceitam, e nenhuma página de desenvolvedor dessas opções cita Windows on Arm; veja em Configurações, Sistema, Sobre antes de instalar.',
       '**Confira como ele é instalado.** Nenhuma das páginas de desenvolvedores linkadas nas opções cita a Microsoft Store ou o winget: Row-Bot, Mercury Agent e LobsterAI oferecem um instalador, OpenHuman um .msi, um .exe ou um comando do PowerShell, e Jarvis (isair) um zip com o Jarvis.exe; instale apenas pela página do desenvolvedor.',
       '**Decida como quer iniciá-lo.** O Row-Bot roda em uma janela nativa com ícone na bandeja, o Jarvis (isair) tem um menu na bandeja e uma combinação de teclas para gravar, e o Enconvo inicia skills por um atalho ou por um agendamento; confira se uma tecla não conflita com um atalho que você já usa.',
-      '**Considere os dados de GPU e chip só onde o desenvolvedor os dá.** O Local by Base Compute cita GPUs NVIDIA e chips AMD Ryzen AI, e o Row-Bot pode baixar um modelo que caiba na sua placa de vídeo; as demais opções não dão dados de GPU ou NPU nas páginas linkadas aqui, então o modelo que você escolher decide quanta memória é necessária.',
+      '**Considere os dados de GPU e chip só onde o desenvolvedor os dá.** O Local by Base Compute cita GPUs NVIDIA e chips AMD Ryzen AI, e o Row-Bot pode baixar um modelo que caiba na sua placa de vídeo, e segundo a Braina a transcrição de arquivos roda no processador ou na placa de vídeo; as demais opções não dão dados de GPU ou NPU nas páginas linkadas aqui, então o modelo que você escolher decide quanta memória é necessária.',
       '**Veja o que ele pode fazer e como pergunta antes.** O Row-Bot espera Aprovar ou Negar nas ações arriscadas, o Mercury Agent começa no modo Ask Me e oferece Allow All, e o Local by Base Compute permite ajustar cada conector em Ler, Agir, Sempre, Perguntar ou Nunca; comece com uma caixa de e-mail ou uma pasta e mantenha as aprovações ligadas.',
       '**Confira onde o modelo roda e depois leia a data de atualização.** A coluna Execução mostra Local ou Híbrido, e um app híbrido pode enviar o seu texto a um modelo hospedado; um app sem atualização há mais de três meses traz um aviso no cartão e, nas opções, também nesta página.',
     ],
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
       { q: 'Qual é o melhor assistente pessoal de IA local para Windows?', a: 'Depende do seu PC e de quanto controle você quer sobre as ações do assistente. O Row-Bot é a escolha gratuita e de código aberto, com instalador por usuário e avisos de aprovação, o Local by Base Compute cita GPUs NVIDIA e chips AMD Ryzen AI, e o Enconvo é um app nativo de Windows com plano gratuito. As opções acima dão o motivo de cada uma.' },
       { q: 'O Windows já não tem um assistente integrado?', a: 'Tem: a [página de suporte da Microsoft](https://support.microsoft.com/pt-br/microsoft-copilot/getting-started-with-copilot-on-windows) descreve o Copilot como um aplicativo para Windows que você pode baixar da Microsoft Store se ele ainda não estiver no seu PC. Esta lista trata de apps separados, dos quais os desenvolvedores descrevem extras como a escolha de modelos locais, seus próprios arquivos ou apps de mensagens; o PromptQuorum não os comparou com o Copilot.' },
       { q: 'Esses assistentes rodam no Windows on Arm ou em uma versão mais antiga do Windows?', a: 'Row-Bot, Enconvo, Local by Base Compute, Mercury Agent, LobsterAI e Jarvis (isair) citam versões de 64 bits ou x64, Row-Bot e LobsterAI listam Windows 10 e 11, e [o site do Enconvo](https://enconvo.com) lista Windows 10 versão 2004 ou posterior. OpenHuman e Locul não dizem quais processadores aceitam, e nenhuma página de desenvolvedor dessas opções cita Windows on Arm: consulte a página de cada desenvolvedor antes de instalar em um PC com Arm.' },
-      { q: 'Preciso de uma GPU ou de uma NPU para esses assistentes?', a: 'Os desenvolvedores dizem pouco: o Local by Base Compute cita GPUs NVIDIA e chips AMD Ryzen AI, e o Row-Bot pode baixar um modelo que caiba na sua placa de vídeo. As demais opções não dão dados de GPU ou NPU nas páginas linkadas aqui; um app que envia texto a um modelo hospedado não roda esse modelo no seu PC, e a memória que um modelo local exige depende do modelo que você escolher.' },
+      { q: 'Preciso de uma GPU ou de uma NPU para esses assistentes?', a: 'Os desenvolvedores dizem pouco: o Local by Base Compute cita GPUs NVIDIA e chips AMD Ryzen AI, e o Row-Bot pode baixar um modelo que caiba na sua placa de vídeo. Segundo a Braina, a transcrição de arquivos roda no processador ou na placa de vídeo. As demais opções não dão dados de GPU ou NPU nas páginas linkadas aqui; um app que envia texto a um modelo hospedado não roda esse modelo no seu PC, e a memória que um modelo local exige depende do modelo que você escolher.' },
       { q: 'Quais desses assistentes de Windows são gratuitos?', a: 'Row-Bot, Mercury Agent e OpenHuman constam como gratuitos, o Jarvis (isair) é gratuito apenas para uso pessoal sob uma licença não comercial, o Enconvo tem um plano gratuito com limites ao lado de licenças pagas, e o LobsterAI consta como freemium. O Local by Base Compute consta como gratuito, mas a página dele não informa preço, e o Locul descreve um teste gratuito de 7 dias e depois planos Pro pagos; confira a coluna Preço e cada análise antes de confiar em um preço.' },
       { q: 'Esses assistentes se instalam sem direitos de administrador e os instaladores são assinados?', a: 'O [README do Row-Bot](https://github.com/siddsachar/row-bot) descreve uma instalação por usuário sem direitos de administrador, e [o site do Mercury Agent](https://mercuryagent.sh) diz que o app de desktop ainda não é assinado, então o computador pergunta uma vez antes da primeira abertura. As páginas linkadas para as outras opções não descrevem nenhuma das duas coisas; leia cada aviso e instale apenas pela página do desenvolvedor.' },
       { q: 'Esses assistentes conseguem rodar um modelo no próprio PC e precisam de internet?', a: 'Vários citam caminhos locais: Row-Bot Ollama, LM Studio, vLLM e llama.cpp, Enconvo Ollama e LM Studio, Mercury Agent Ollama, LobsterAI Ollama e LM Studio, Jarvis (isair) Ollama ou um servidor compatível com OpenAI, OpenHuman Ollama e LM Studio, e Locul Ollama, LM Studio, llama.cpp, vLLM e Jan. Modelos locais costumam ser baixados uma vez, então você precisa de conexão primeiro; o desenvolvedor do Local by Base Compute diz que o app continua funcionando offline depois, enquanto busca na web, modelos na nuvem e servidores MCP remotos precisam de internet.' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 智能体推荐：9 款可在电脑上完成多步骤任务的应用',
-  seoTitle: 'Windows 本地 AI 智能体推荐：9 款应用与选择方法',
-  metaDescription: '介绍 9 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。',
-  twitterDescription: 'Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 9 款应用。',
-  intro: '用 9 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 {N} 款 Windows 应用。',
+  title: 'Windows 本地 AI 智能体推荐：10 款可在电脑上完成多步骤任务的应用',
+  seoTitle: 'Windows 本地 AI 智能体推荐：10 款应用与选择方法',
+  metaDescription: '介绍 10 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。',
+  twitterDescription: 'Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 10 款应用。',
+  intro: '用 10 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：{app:penguinharness}、{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 {N} 款 Windows 应用。',
   audience: '想在自己的电脑上找一款能完成多步骤任务的智能体，并想了解每款应用的安装程序、签名和权限的 Windows 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Windows 本地 AI 智能体',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装程序、签名、价格和可自主行动的范围挑选了 9 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。',
+    one: '按安装程序、签名、价格和可自主行动的范围挑选了 10 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。',
     plain: '本地 AI 智能体接收一个目标，规划步骤，使用文件、命令行或浏览器等工具，并一直做到任务完成，聊天窗口做不到这一点。“本地”指应用在你自己的电脑上运行，并且可以使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。',
     items: [
       '带已签名 Windows 下载的开发者预览版：{app:atomic-agent}。面向 Windows 10 和 11 的免费 Apache-2.0 工作区：{app:zeraix}。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '带四种访问配置的桌面智能体：{app:cowork-os}。带 .exe 和 .msi 安装程序的闭源智能体：{app:kruvo}。',
       '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '在连接真实文件或账号之前，请阅读每款应用的授权与沙盒设置；编程智能体、浏览器智能体和手机助手是另外的用途，各有专门的清单。',
+      '用自选模型搭建自己的智能体：{app:penguinharness}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**开发者注明的 Windows 限制：**{app:abu} 称 Windows 没有由操作系统强制执行的沙盒，{app:local-by-base-compute} 称其邮件、日历、备忘录和提醒事项连接器暂时还没有 Windows 版。',
       '**在自己的电脑上无需账号运行开源模型：**{app:local-by-base-compute} 和 {app:zeraix}，其开发者称本地核心不需要账号。**可调整的授权配置：**{app:cowork-os} 和 {app:local-operator}。',
       '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
+      '**能控制浏览器和桌面的自建智能体：** {app:penguinharness}。',
       '**其他用途或其他设备：**[Mac](/power-local-llm/best-local-ai-agents-for-mac) 和[开源](/power-local-llm/best-local-ai-agents-open-source)智能体清单、[电脑操作智能体](/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)和[个人助手](/power-local-llm/best-local-ai-personal-assistants)。',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。',
       skip: '如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。Windows 版为测试版：开发者称未签名，麦克风、实际 AI 服务和普通的 Windows 10、11 电脑尚未测试。创始人将 Voik 描述为面向 Mac 的语音智能体。',
     },
+    {
+      slug: 'penguinharness',
+      role: '支持自有模型或云端模型的开放智能体工作台',
+      bestFor: '搭建并运行自己的智能体',
+      why: '**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。',
+      skip: '如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。',
+    },
   ],
   table: {
-    title: '9 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向读一行可以比较一款应用，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 评测。所有信息都来自目录记录。',
   },
   how: {

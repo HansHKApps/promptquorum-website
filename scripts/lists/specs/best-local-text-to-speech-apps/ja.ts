@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選',
-  seoTitle: 'ローカル音声合成アプリおすすめ8選｜テキスト読み上げ',
-  metaDescription: 'パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ8つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。',
-  twitterDescription: 'どのローカル音声合成アプリを選ぶべきか。自分のパソコンやスマートフォンでテキストを読み上げる8つのアプリを、端末と用途別に、価格とライセンス付きで紹介します。',
-  intro: '自分の端末でテキストを読み上げさせる主な方法は、次の8つのアプリでほぼカバーできます。{app:parrot}、{app:univocal}、{app:sandbook}、{app:localtext2voice}、{app:ebook2audiobook}、{app:tts-webui}、{app:piper-tts}、{app:mlx-audio}です。このリストでは、パソコンやスマートフォン、そして読み上げショートカット、書籍リーダー、音声ファイル、自作コード向けの音声エンジンのどれが必要かに応じて、どれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表には音声合成タグの付いた{N}個のアプリすべてを載せています。',
+  title: 'ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ9選',
+  seoTitle: 'ローカル音声合成アプリおすすめ9選｜テキスト読み上げ',
+  metaDescription: 'パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ9つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。',
+  twitterDescription: 'どのローカル音声合成アプリを選ぶべきか。自分のパソコンやスマートフォンでテキストを読み上げる9つのアプリを、端末と用途別に、価格とライセンス付きで紹介します。',
+  intro: '自分の端末でテキストを読み上げさせる主な方法は、次の9つのアプリでほぼカバーできます。{app:vocaldi}、{app:parrot}、{app:univocal}、{app:sandbook}、{app:localtext2voice}、{app:ebook2audiobook}、{app:tts-webui}、{app:piper-tts}、{app:mlx-audio}です。このリストでは、パソコンやスマートフォン、そして読み上げショートカット、書籍リーダー、音声ファイル、自作コード向けの音声エンジンのどれが必要かに応じて、どれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表には音声合成タグの付いた{N}個のアプリすべてを載せています。',
   audience: 'オンラインの音声サービスにテキストを送らずに、自分のパソコンやスマートフォンでテキストを読み上げさせたい人、文書や電子書籍を音声にしたい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカル音声合成アプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ8つの音声合成アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ9つの音声合成アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声合成（テキスト読み上げ、TTS）は、書かれたテキストを話し声の音声にします。「ローカル」とは、テキストをウェブサービスへ送らず、アプリが自分のパソコンやスマートフォンで音声を作ることです。ただし、音声モデルを最初に一度ダウンロードするアプリや、任意のオンラインエンジンを使えるアプリもあるため、「動作環境」の列を確認してください。アプリと音声モデルは別物で、モデルごとにライセンスがあります。',
     items: [
       'デスクトップで選択テキストを読み上げ：{app:parrot}（無料）。Macで音声入力も使う：{app:univocal}（有料、買い切り価格）。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '長い文章から音声ファイル：Windowsなら{app:localtext2voice}、Windows、Mac、Linuxの電子書籍なら{app:ebook2audiobook}。',
       '自作コードや、多数のモデルを一つの画面で：{app:piper-tts}、{app:mlx-audio}、{app:tts-webui}。',
       'PromptQuorumはこれらのアプリを実行も計測もしていないため、このリストは音声の品質や速度については何も述べていません。',
+      'Macの読み上げショートカット（買い切り）：{app:vocaldi}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**自作スクリプトやサーバー向けの音声エンジン：**{app:piper-tts}（コマンドライン、Python、HTTP）または{app:mlx-audio}（Apple siliconのMac、OpenAI互換サーバー）。表には{app:coqui-tts}も載っています。',
       '**特定のマシンや環境向けのエンジン：**より絞り込んだガイド、[Mac向けのおすすめローカルTTSエンジン](/power-local-llm/best-local-tts-mac)、[NVIDIAグラフィックスカード向け](/power-local-llm/best-local-tts-nvidia-gpu)、[Raspberry Pi向け](/power-local-llm/best-local-tts-raspberry-pi)、[Ollama向け](/power-local-llm/best-tts-for-ollama)が、そのハードウェア向けのエンジンを比較しています。',
       '**逆方向、音声からテキストへ：**[オフライン文字起こしアプリおすすめ](/power-local-llm/best-offline-speech-to-text-apps)。',
+      '**Macで選択した文章を読み上げ、音声入力も使う：** {app:vocaldi}。',
       '**さらに絞り込んだリスト：**[Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows)向けと[オープンソース](/power-local-llm/best-local-text-to-speech-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**MLX-Audioは、Apple siliconのMacで音声モデルを動かす、MITライセンスの無料Pythonライブラリです。** READMEによると、音声合成、音声認識、音声から音声への変換に対応し、pipでインストールでき、KokoroやQwen3-TTSなどのモデルを含み、ローカルサーバー経由でOpenAI互換のREST APIを提供します。',
       skip: 'Windows、Linux、Intel Macを使う場合や、すぐ使えるアプリが欲しい場合は見送ってください。Apple siliconのMacとPythonが必要で、一部の音声形式にはffmpegも必要です。',
     },
+    {
+      slug: 'vocaldi',
+      role: '選択した文章を読み上げるMacのショートカット',
+      bestFor: 'Macの読み上げと音声入力',
+      why: '**Vocaldiは、[公式サイト](https://vocaldi.com)によると、選択した文章やクリップボードをMac上のKokoroモデルで読み上げるメニューバーアプリです。** 別のショートカットで音声入力もできます。無料試用後、ライセンスは買い切りです。',
+      skip: '無料やオープンソースのアプリ、または音声ファイルの出力を求める場合は見送ってください（このリストのために読んだページにファイル出力の説明はありません）。Apple silicon搭載でmacOS 14以降のMac向け有料ベータで、ライセンスが対象とするのは1.xの更新のみです。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を読めば1つのアプリが分かり、列を読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取っています。',
   },
   how: {

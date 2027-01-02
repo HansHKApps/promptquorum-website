@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 9 款选择',
-  seoTitle: 'Windows 本地 AI 会议纪要应用推荐，9 款可选',
-  metaDescription: '9 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。',
-  twitterDescription: 'Windows 电脑上该选哪款会议纪要应用？9 款可录制通话、在本机生成纪要的应用，按安装方式、开发者列出的通话应用和价格整理，信息来自应用记录。',
-  intro: '9 款应用基本涵盖了在 Windows 电脑上把通话变成文字记录和纪要的主要方式：{app:huiyi}、{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes} 和 {app:wafflenote}。本列表针对会议，也就是录制通话并拿回纪要；如果想用语音打字，请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)，如果想把录音转成文字，请看 [Windows 语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有标记为会议纪要且支持 Windows 的 {N} 款应用。',
+  title: 'Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 13 款选择',
+  seoTitle: 'Windows 本地 AI 会议纪要应用推荐，13 款可选',
+  metaDescription: '13 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。',
+  twitterDescription: 'Windows 电脑上该选哪款会议纪要应用？13 款可录制通话、在本机生成纪要的应用，按安装方式、开发者列出的通话应用和价格整理，信息来自应用记录。',
+  intro: '13 款应用基本涵盖了在 Windows 电脑上把通话变成文字记录和纪要的主要方式：{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes} 和 {app:wafflenote}。本列表针对会议，也就是录制通话并拿回纪要；如果想用语音打字，请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)，如果想把录音转成文字，请看 [Windows 语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有标记为会议纪要且支持 Windows 的 {N} 款应用。',
   audience: '想录制通话和会议、获得文字记录与摘要，又不想把音频发送给云端纪要服务的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 本地 AI 会议纪要应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9 款 Windows 会议纪要应用按安装方式、硬件要求、开发者列出的通话应用和价格挑选，平台、价格和许可证来自每款应用的目录记录。',
+    one: '13 款 Windows 会议纪要应用按安装方式、硬件要求、开发者列出的通话应用和价格挑选，平台、价格和许可证来自每款应用的目录记录。',
     plain: '会议纪要应用会录下通话，写出文字记录，再生成包含笔记或待办事项的摘要。“本地”指应用在你自己的电脑上完成这些工作，而不是交给网络服务；“无机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，所以请看“运行方式”一列。',
     items: [
       '免费且开源：{app:yogurt}（MIT）和 {app:autodoc}（AGPL-3.0，还能录屏）。免费版加付费档：{app:meetily}。',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       '上架 Microsoft Store：{app:clearminutes}。每一步可选本地或云端：{app:wafflenote}。',
       '语音打字和录音转文字是另外的用途，各有专门的列表：请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)和 [Windows 语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。',
       '在 Mac、Windows 和安卓上获得带发言人的字幕：{app:huiyi}（免费，Apache-2.0）。',
+      '在 Windows 上无需安装程序即可处理录音：{app:fully-local-transcribe}。',
+      '可对照音频核查的日语纪要：{app:kea-voice}（Mac 和 Windows）。',
+      '带术语列表的免费开源转写：{app:local-transcriber}。',
+      'Windows 和 Linux 上的免费会议转写：{app:voiceflow}。',
     ],
   },
   which: {
@@ -45,6 +49,10 @@ export const copy: ListCopy = {
       '**无需管理员权限，从 Microsoft Store 安装：**{app:clearminutes}。**Slack、Discord、WhatsApp 或 Telegram 里的通话，每一步可选本地或云端：**{app:wafflenote}。',
       '**也值得一看：**{app:phorminx}，仅限 Windows、处于早期版本的开源应用；{app:note67}，用 Whisper 和 Ollama 生成笔记；{app:minutes}，把会议保存为 Markdown 文件。[开源列表](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)对它们做了比较。',
       '**免费的发言人实时字幕：**{app:huiyi}。',
+      '**无法安装软件的 Windows 电脑：** {app:fully-local-transcribe}，解压后从文件夹启动。',
+      '**需要日语纪要的会议：** {app:kea-voice}，个人使用每场 45 分钟以内免费。',
+      '**人名和专业术语多的录音，免费处理：** {app:local-transcriber}。',
+      '**在 Windows 或 Linux 上免费转写会议：** {app:voiceflow}，摘要由你连接的模型生成。',
       '**其他设备：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)和 [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 的会议纪要列表。',
     ],
   },
@@ -112,9 +120,37 @@ export const copy: ListCopy = {
       why: '**HuiYi 是一款免费的 Apache-2.0 会议助手，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，无需机器人即可录制麦克风和电脑声音，语音识别和说话人分离默认在设备上运行。** 它显示实时字幕，并通过你接入的 AI 服务生成纪要，也可以是本地 Ollama 服务器。README 列出 x64 版 Windows 10 或 11，提供无需管理员权限的安装程序和便携 zip。',
       skip: '如果你需要 iPhone 或 Linux 版（[README](https://github.com/LingyiChen-AI/huiyi) 未列出），或不想在 Mac 上遇到安全提示，请跳过：开发者称 Mac 版本未经公证。另请检查设置，因为远程识别、翻译和 AI 纪要会把音频或文字发送给所选服务。',
     },
+    {
+      slug: 'fully-local-transcribe',
+      role: '解压即用的 Windows 文件转写',
+      bestFor: 'Windows 文件转写，无需安装',
+      why: '**据[官网](https://fullylocaltranscribe.com)介绍，Fully Local Transcribe 是一款 Windows 应用，可录音或打开文件，并在电脑上完成转写。** 开发者称其为解压即可启动的 ZIP 包，使用带说话人分离的 Whisper large-v3-turbo，支持十种语言，可导出 TXT、Word、SRT、VTT 等格式，摘要由本地 Gemma 模型生成。',
+      skip: '如果你使用 Mac 或 Linux，或录音中会切换语言，请跳过：每个文件只识别一种语言。请先阅读许可条款：日文页面与英文页面不同，日文页面将个人免费使用中的说话人分离和 AI 摘要限制为两周。软件不开源。',
+    },
+    {
+      slug: 'kea-voice',
+      role: '可对照音频核查的日语会议纪要',
+      bestFor: '日语纪要，支持 Mac 与 Windows',
+      why: '**据[产品页面](https://www.elysai.io/keavoice)介绍，Kea Voice 是一款 Mac 和 Windows 应用，可录制会议或导入音视频文件，并在你的电脑上转写。** 无机器人加入通话。它生成可对照音频核查的日语纪要，可导出 TXT、SRT 和 PDF。',
+      skip: '如果你需要其他语言的纪要、Intel Mac 或 Linux 版本，或免费的商业使用，请跳过。个人使用每场会议 45 分钟以内免费，公司在 30 天试用后需购买许可，开发者称生成纪要需要 16 GB 内存。软件不开源。',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '带人名术语表的免费开源转写',
+      bestFor: '免费，支持术语表',
+      why: '**据[开发者](https://koiyal.com/tools/local-transcriber)介绍，Local Transcriber 是一款 AGPL-3.0 免费应用，在你的电脑上转写并总结录音。** 它可在应用内录音，使用 faster-whisper，支持人名和术语表，并添加说话人标签（开发者标注为实验性功能）。',
+      skip: '如果你需要已签名的 Mac 应用或 Intel Mac 版本，请跳过：Mac 下载包未签名，面向 Apple silicon。开发者称 Linux 版为测试版，并说明本地模型总结超长录音时会裁掉中间部分，因此也请阅读转写原文。',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Windows 与 Linux 上的免费会议转写',
+      bestFor: '免费，MIT，Windows 与 Linux',
+      why: '**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款 MIT 许可的免费应用，分别录制麦克风和通话声音，并在你的电脑上转写。** 无需账户。它同时也是听写应用，还可通过你连接的 AI 服务（例如本地 Ollama 服务器）生成会议摘要。',
+      skip: '如果你希望不连接模型就能生成摘要，或需要成熟的 Mac 应用，请跳过：开发者称 macOS 支持为实验性，并标注 Windows 和使用 Hyprland 的 Linux 可正常使用。安装包未签名；使用云端摘要服务时，转写文本会发送给该服务。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '13款推荐应用对比',
     text: '横向读一行可评估一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-meeting-notes-apps-for-windows/ko'
 // Meeting notes = record a call or a room, get a transcript and a summary. Typing by voice belongs to the Windows dictation list, plain recordings to the Windows speech-to-text list.
 // Picks chosen for Windows: installer route, Windows version and hardware, sound capture, call apps the maker names, price model; each read on the maker's own page on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC',
+  title: 'Best Local AI Meeting Notes Apps for Windows: 13 Picks for Calls on a Windows PC',
   seoTitle: 'Best Local AI Meeting Notes Apps for Windows PCs',
-  metaDescription: 'Nine meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.',
-  twitterDescription: 'Which meeting notes app should you pick on a Windows PC? Nine apps that record a call and write the notes on your own PC, by installer, call apps the maker names and price, with facts from the app records.',
-  intro: 'Nine apps cover the main ways to turn a call on a Windows PC into a transcript and notes: {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} and {app:wafflenote}. This list is for meetings, which means capturing a call and getting notes back; for typing by voice use the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows), and for turning recordings into text the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged meeting notes.',
+  metaDescription: 'Thirteen meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.',
+  twitterDescription: 'Which meeting notes app should you pick on a Windows PC? Thirteen apps that record a call and write the notes on your own PC, by installer, call apps the maker names and price, with facts from the app records.',
+  intro: 'Thirteen apps cover the main ways to turn a call on a Windows PC into a transcript and notes: {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} and {app:wafflenote}. This list is for meetings, which means capturing a call and getting notes back; for typing by voice use the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows), and for turning recordings into text the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged meeting notes.',
   audience: 'Windows users who want to record calls and meetings and get a transcript and a summary without sending the audio to a cloud notetaker',
   readTime: '8 min read',
   primaryTerm: 'local AI meeting notes apps for Windows',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine meeting-notes apps for Windows are picked by installer, hardware needs, call apps the maker names and price, with platforms, price and licence read from each app’s directory record.',
+    one: 'Thirteen meeting-notes apps for Windows are picked by installer, hardware needs, call apps the maker names and price, with platforms, price and licence read from each app’s directory record.',
     plain: 'A meeting-notes app records a call, writes a transcript and then a summary with notes or action items. “Local” means the app does that work on your own PC instead of a web service, while “bot-free” only means that no recorder joins the call. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free, open source: {app:yogurt} (MIT) and {app:autodoc} (AGPL-3.0, records the screen too). Free edition with a paid tier: {app:meetily}.',
@@ -44,6 +44,10 @@ export const en: ListCopy = {
       'Microsoft Store listing: {app:clearminutes}. Local or cloud chosen for each step: {app:wafflenote}.',
       'Typing by voice and plain recordings are different jobs and have their own lists: see the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows) and the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
       'Captions with speaker names on Mac, Windows and Android: {app:huiyi} (free, Apache-2.0).',
+      'Recordings on Windows without an installer: {app:fully-local-transcribe}.',
+      'Japanese minutes checked against the audio: {app:kea-voice} (Mac and Windows).',
+      'Free, open-source transcripts with a term list: {app:local-transcriber}.',
+      'Free meeting transcripts on Windows and Linux: {app:voiceflow}.',
     ],
   },
   which: {
@@ -56,6 +60,10 @@ export const en: ListCopy = {
       '**Install from the Microsoft Store without admin rights:** {app:clearminutes}. **Calls in Slack, Discord, WhatsApp or Telegram, local or cloud for each step:** {app:wafflenote}.',
       '**Also worth a look:** {app:phorminx}, a Windows-only open-source app in early versions, {app:note67} for Whisper and Ollama notes, and {app:minutes} for meetings saved as Markdown files; the [open-source list](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) compares them.',
       '**Free live captions with speaker names:** {app:huiyi}.',
+      '**Windows PC where you cannot install software:** {app:fully-local-transcribe}, unzipped and started from a folder.',
+      '**Meetings that need minutes in Japanese:** {app:kea-voice}, free for personal use up to 45 minutes per meeting.',
+      '**Recordings full of names and specialist terms, free:** {app:local-transcriber}.',
+      '**Free meeting transcripts on Windows or Linux:** {app:voiceflow}, with a summary through a model you connect.',
       '**Another device:** the [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) and [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) meeting notes lists.',
     ],
   },
@@ -123,9 +131,37 @@ export const en: ListCopy = {
       why: '**HuiYi is a free, Apache-2.0 meeting assistant that, according to its [README](https://github.com/LingyiChen-AI/huiyi), captures your microphone and the computer’s sound with no bot and runs speech recognition and speaker separation on the device by default.** It shows live captions and writes notes through an AI service you connect, which can be a local Ollama server. The README lists Windows 10 or 11 on x64, with a setup file that needs no administrator rights and a portable zip.',
       skip: 'Skip it if you want an iPhone or Linux app, which the [README](https://github.com/LingyiChen-AI/huiyi) does not list, or no security prompt on a Mac: the maker says the Mac build is not notarised. Check the settings too, because remote recognition, translation and AI notes send audio or text to the service you choose.',
     },
+    {
+      slug: 'fully-local-transcribe',
+      role: 'Unzip-and-Run File Transcription on Windows',
+      bestFor: 'Windows files, no installer',
+      why: '**Fully Local Transcribe is a Windows app that, according to [its site](https://fullylocaltranscribe.com), records or opens a file and transcribes it on the PC.** The maker describes a ZIP you unzip and start, Whisper large-v3-turbo with speaker separation, ten languages and export to TXT, Word, SRT, VTT and more, with summaries by a local Gemma model.',
+      skip: 'Skip it if you use a Mac or Linux, or if your recordings switch between languages, because one language is detected per file. Read the licence terms first: the Japanese and English pages differ, and the Japanese pages limit free private use of speaker separation and AI summaries to two weeks. It is closed source.',
+    },
+    {
+      slug: 'kea-voice',
+      role: 'Japanese Minutes You Can Check Against the Audio',
+      bestFor: 'Japanese minutes, Mac and Windows',
+      why: '**Kea Voice is a Mac and Windows app that, according to [its product page](https://www.elysai.io/keavoice), records meetings or takes audio and video files and transcribes them on your computer.** No bot joins the call. It writes minutes in Japanese that you can check against the audio, and exports TXT, SRT and PDF.',
+      skip: 'Skip it if you need minutes in another language, an Intel Mac or Linux app, or free business use. Personal use is free up to 45 minutes per meeting, companies need a licence after a 30-day trial, and the maker names 16 GB of memory for minutes. It is closed source.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Free Open-Source Transcripts With a Glossary for Names',
+      bestFor: 'Free, with a name glossary',
+      why: '**Local Transcriber is a free, AGPL-3.0 app that, according to [its maker](https://koiyal.com/tools/local-transcriber), transcribes and summarizes recordings on your computer.** It records in the app, uses faster-whisper, takes a glossary of names and terms and adds speaker labels, which the maker marks as experimental.',
+      skip: 'Skip it if you want a signed Mac app or an Intel Mac build: the Mac download is unsigned and for Apple silicon. The maker calls the Linux build a test build, and says local-model summaries of very long recordings trim the middle, so read the transcript too.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Free Meeting Transcripts on Windows and Linux',
+      bestFor: 'Free, MIT, Windows and Linux',
+      why: '**VoiceFlow is a free, MIT-licensed app that, according to its [README](https://github.com/infiniV/VoiceFlow), records your microphone and the call sound apart and transcribes on your computer.** No account is needed. It is also a dictation app, and it can write a meeting summary through an AI service you connect, such as a local Ollama server.',
+      skip: 'Skip it if you want summaries without connecting a model, or a finished Mac app: the maker calls macOS experimental and marks Windows and Linux with Hyprland as working. The installers are unsigned, and a cloud summary service receives the transcript.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 13 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

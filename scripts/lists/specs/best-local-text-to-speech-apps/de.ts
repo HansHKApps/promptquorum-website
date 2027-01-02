@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale Text-to-Speech-Apps: 8 Empfehlungen zum Vorlesen',
-  seoTitle: 'Beste lokale Text-to-Speech-Apps zum Vorlesen: 8 Tipps',
-  metaDescription: 'Acht lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.',
-  twitterDescription: 'Welche lokale Text-to-Speech-App passt zu Ihnen? Acht Apps, die Text auf Ihrem Computer oder Smartphone vorlesen, nach Gerät und Aufgabe, mit Preis und Lizenz.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, sich Text auf dem eigenen Gerät vorlesen zu lassen: {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} und {app:mlx-audio}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer oder Ihr Smartphone wählen sollten und ob Sie ein Vorlese-Tastenkürzel, einen Buchleser, Audiodateien oder eine Sprach-Engine für eigenen Code brauchen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Text-to-Speech auf.',
+  title: 'Beste lokale Text-to-Speech-Apps: 9 Empfehlungen zum Vorlesen',
+  seoTitle: 'Beste lokale Text-to-Speech-Apps zum Vorlesen: 9 Tipps',
+  metaDescription: 'Neun lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.',
+  twitterDescription: 'Welche lokale Text-to-Speech-App passt zu Ihnen? Neun Apps, die Text auf Ihrem Computer oder Smartphone vorlesen, nach Gerät und Aufgabe, mit Preis und Lizenz.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, sich Text auf dem eigenen Gerät vorlesen zu lassen: {app:vocaldi}, {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} und {app:mlx-audio}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer oder Ihr Smartphone wählen sollten und ob Sie ein Vorlese-Tastenkürzel, einen Buchleser, Audiodateien oder eine Sprach-Engine für eigenen Code brauchen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Text-to-Speech auf.',
   audience: 'Menschen, die sich Text auf dem eigenen Computer oder Smartphone vorlesen lassen oder Dokumente und E-Books in Audio umwandeln möchten, ohne den Text an einen Online-Sprachdienst zu schicken',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale Text-to-Speech-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Text-to-Speech-Apps, nach Gerät und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Text-to-Speech-Apps, nach Gerät und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Text-to-Speech (Sprachausgabe) wandelt geschriebenen Text in gesprochenes Audio um. „Lokal“ heißt, dass die App die Stimme auf Ihrem eigenen Computer oder Smartphone erzeugt, statt den Text an einen Webdienst zu schicken; manche Apps laden aber einmalig ein Stimmmodell herunter oder bieten optionale Online-Engines, prüfen Sie daher die Spalte „Ausführung“. App und Stimmmodell sind zwei verschiedene Dinge, und jedes Modell hat eine eigene Lizenz.',
     items: [
       'Markierten Text am Desktop vorlesen: {app:parrot} (kostenlos). Auf dem Mac, mit Diktat: {app:univocal} (kostenpflichtig, Einmalpreis).',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Audiodateien aus langen Texten: {app:localtext2voice} unter Windows, {app:ebook2audiobook} für E-Books unter Windows, Mac und Linux.',
       'Für eigenen Code oder viele Modelle in einer Oberfläche: {app:piper-tts}, {app:mlx-audio} und {app:tts-webui}.',
       'PromptQuorum hat diese Apps weder ausgeführt noch gemessen; die Liste sagt daher nichts über Stimmqualität oder Geschwindigkeit.',
+      'Vorlese-Kurzbefehl am Mac, einmal bezahlt: {app:vocaldi}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Eine Sprach-Engine für eigene Skripte oder einen Server:** {app:piper-tts} (Kommandozeile, Python, HTTP) oder {app:mlx-audio} (Mac mit Apple Silicon, OpenAI-kompatibler Server); die Tabelle führt außerdem {app:coqui-tts} auf.',
       '**Eine Engine für einen bestimmten Rechner oder Aufbau:** Die engeren Ratgeber [Beste lokale TTS-Engine für den Mac](/power-local-llm/best-local-tts-mac), [für eine NVIDIA-Grafikkarte](/power-local-llm/best-local-tts-nvidia-gpu), [für den Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) und [für Ollama](/power-local-llm/best-tts-for-ollama) vergleichen Engines für diese Hardware.',
       '**Die Gegenrichtung, Sprache zu Text:** [Beste Offline-Speech-to-Text-Apps](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**Markierten Text am Mac vorlesen lassen, mit Diktat:** {app:vocaldi}.',
       '**Eine engere Liste:** Für [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) und für [Open-Source-Apps](/power-local-llm/best-local-text-to-speech-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**MLX-Audio ist eine kostenlose Python-Bibliothek unter MIT-Lizenz, die Sprachmodelle auf Macs mit Apple Silicon ausführt.** Laut README deckt sie Text-to-Speech, Speech-to-Text und Speech-to-Speech ab, wird per pip installiert, enthält Modelle wie Kokoro und Qwen3-TTS und bietet über einen lokalen Server eine OpenAI-kompatible REST-API.',
       skip: 'Verzichten Sie darauf, wenn Sie Windows, Linux oder einen Intel-Mac nutzen oder eine fertige App wollen: Sie braucht einen Mac mit Apple Silicon und Python, für manche Audioformate zusätzlich ffmpeg.',
     },
+    {
+      slug: 'vocaldi',
+      role: 'Mac-Kurzbefehl, der markierten Text vorliest',
+      bestFor: 'Vorlesen und Diktieren am Mac',
+      why: '**Vocaldi ist eine Menüleisten-App für den Mac, die laut [Website des Herstellers](https://vocaldi.com) markierten Text oder die Zwischenablage mit dem Kokoro-Modell auf dem Mac vorliest.** Ein zweiter Kurzbefehl diktiert, und nach einer Testphase wird die Lizenz einmalig gekauft.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose oder quelloffene App oder Audiodateien als Ausgabe wollen; Letzteres beschreiben die für diese Liste gelesenen Seiten nicht. Es ist eine kostenpflichtige Beta für Macs mit Apple Silicon und macOS 14 oder neuer, und die Lizenz deckt nur 1.x-Updates ab.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

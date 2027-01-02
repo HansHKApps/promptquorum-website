@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Open-Source-KI-Apps für lokale Meeting-Notizen: 9 Empfehlungen mit genannter Lizenz',
-  seoTitle: 'Beste Open-Source-Apps für lokale Meeting-Notizen: 9 Tipps',
-  metaDescription: 'Neun Open-Source-Apps für Meeting-Notizen, die auf Ihrem Rechner aufnehmen, mit Lizenz aus dem Repository: Yogurt, Note67, AutoDoc, Minutes und mehr.',
-  twitterDescription: 'Welche Open-Source-App für Meeting-Notizen passt zu Ihnen? Neun Apps nach System und Lizenzfamilie (MIT, Apache-2.0 oder AGPL-3.0), jede Lizenz im Repository des Herstellers gelesen.',
-  intro: 'Neun Apps veröffentlichen ihren Code unter einer gängigen Open-Source-Lizenz und nehmen Meetings auf Ihrem eigenen Rechner auf: {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} und {app:phorminx}. Diese Liste dreht sich um die Lizenz und die Form der jeweiligen App; jede Empfehlung nennt daher die Lizenz aus dem Repository des Herstellers, die genannten Systeme und den Ort, an dem die Notizen landen, und für ein einzelnes Gerät gibt es die Listen für [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) und [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Preis, Plattformen, Lizenzangabe und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Open-Source-Apps für Meeting-Notizen im Verzeichnis auf.',
+  title: 'Beste Open-Source-KI-Apps für lokale Meeting-Notizen: 12 Empfehlungen mit genannter Lizenz',
+  seoTitle: 'Beste Open-Source-Apps für lokale Meeting-Notizen: 12 Apps',
+  metaDescription: 'Zwölf Open-Source-Apps für Meeting-Notizen, die auf Ihrem Rechner aufnehmen, mit Lizenz aus dem Repository: Yogurt, Note67, AutoDoc, Minutes und mehr.',
+  twitterDescription: 'Welche Open-Source-App für Meeting-Notizen passt zu Ihnen? Zwölf Apps nach System und Lizenzfamilie (MIT, Apache-2.0 oder AGPL-3.0), jede Lizenz im Repository des Herstellers gelesen.',
+  intro: 'Zwölf Apps veröffentlichen ihren Code unter einer gängigen Open-Source-Lizenz und nehmen Meetings auf Ihrem eigenen Rechner auf: {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} und {app:phorminx}. Diese Liste dreht sich um die Lizenz und die Form der jeweiligen App; jede Empfehlung nennt daher die Lizenz aus dem Repository des Herstellers, die genannten Systeme und den Ort, an dem die Notizen landen, und für ein einzelnes Gerät gibt es die Listen für [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) und [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Preis, Plattformen, Lizenzangabe und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Open-Source-Apps für Meeting-Notizen im Verzeichnis auf.',
   audience: 'Menschen, die Meetings aufnehmen und ein Transkript samt Zusammenfassung von einer App erhalten möchten, deren Code unter einer Open-Source-Lizenz veröffentlicht ist, und die wissen wollen, welche Lizenz, welches System und welches Speicherformat jede App hat',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'Open-Source-KI-Apps für lokale Meeting-Notizen',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun Open-Source-Apps für Meeting-Notizen, nach System, Lizenzfamilie und Speicherform ausgewählt; jede Lizenz stammt aus dem Repository des Herstellers, Preis, Plattformen und Update-Datum aus den App-Einträgen.',
+    one: 'Zwölf Open-Source-Apps für Meeting-Notizen, nach System, Lizenzfamilie und Speicherform ausgewählt; jede Lizenz stammt aus dem Repository des Herstellers, Preis, Plattformen und Update-Datum aus den App-Einträgen.',
     plain: '„Open Source“ heißt, dass der Hersteller den Code unter einer gängigen Lizenz veröffentlicht. MIT ist permissiv; AGPL-3.0 ist Copyleft und verlangt den vollständigen Quellcode einer geänderten Version, auch wenn Nutzer sie über ein Netzwerk erreichen. Eine Lizenz sagt nichts darüber, ob der Code geprüft wurde oder wo die Arbeit läuft, und die Modelle, die eine App herunterlädt, haben eigene Lizenzen. Apache-2.0 ist ebenfalls permissiv und enthält eine Patentklausel.',
     items: [
       'MIT auf Mac, Windows und Linux: {app:yogurt}. MIT auf Apple-Silicon-Macs: {app:openoats} und {app:muesli}.',
@@ -33,6 +33,9 @@ export const copy: ListCopy = {
       'Eine reine Windows-App in der Alpha-Phase: {app:phorminx} (MIT).',
       'Andere Geräte und Aufgaben: die Listen für Meeting-Notizen unter [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), auf dem [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) und auf dem [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) sowie die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps) zum Tippen per Sprache.',
       'Untertitel mit Sprechernamen auf Mac, Windows und Android: {app:huiyi} (kostenlos, Apache-2.0).',
+      'Kostenlose, quelloffene Transkripte mit Begriffsliste: {app:local-transcriber}.',
+      'Recorder in der Menüleiste mit lokalem Modus, den Sie einschalten: {app:oats} (MIT).',
+      'Kostenlose Meeting-Transkripte unter Windows und Linux: {app:voiceflow}.',
     ],
   },
   which: {
@@ -46,6 +49,9 @@ export const copy: ListCopy = {
       '**Eine reine Windows-App, in der Alpha-Phase:** {app:phorminx} (MIT).',
       '**Open Source mit Bezahloption:** {app:meetily} und {app:anarlog} sind Open-Source-Apps, deren Einträge einen Freemium-Preis nennen; die [übergeordnete Liste](/power-local-llm/best-local-ai-meeting-notes-apps) vergleicht sie.',
       '**Mac, Windows und Android unter Apache-2.0:** {app:huiyi}.',
+      '**Aufnahmen voller Namen und Fachbegriffe, kostenlos:** {app:local-transcriber}.',
+      '**Quelloffener Recorder in der Menüleiste auf Apple Silicon:** {app:oats} mit gewähltem lokalem Modus.',
+      '**Kostenlose Meeting-Transkripte unter Windows oder Linux:** {app:voiceflow}, Zusammenfassung über ein Modell, das Sie verbinden.',
       '**Ein anderes Gerät oder eine andere Aufgabe:** die Listen für [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) und [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) für Aufnahmen und die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps) zum Tippen per Sprache.',
     ],
   },
@@ -113,9 +119,30 @@ export const copy: ListCopy = {
       why: '**HuiYi ist ein kostenloser Meeting-Assistent unter Apache-2.0, der laut [README](https://github.com/LingyiChen-AI/huiyi) Mikrofon und Computerton ohne Bot aufnimmt und Spracherkennung und Sprechertrennung standardmäßig auf dem Gerät ausführt.** Er zeigt Live-Untertitel und schreibt Notizen über einen von Ihnen angebundenen KI-Dienst, auch einen lokalen Ollama-Server. Das [Repository](https://github.com/LingyiChen-AI/huiyi) nennt die Apache-2.0-Lizenz und führt macOS, Windows und Android auf.',
       skip: 'Verzichten Sie darauf, wenn Sie eine iPhone- oder Linux-App brauchen, die die [README](https://github.com/LingyiChen-AI/huiyi) nicht nennt, oder auf dem Mac keine Sicherheitsabfrage wollen: Laut Hersteller ist die Mac-Version nicht notarisiert. Prüfen Sie auch die Einstellungen, denn Cloud-Erkennung, Übersetzung und KI-Notizen senden Audio oder Text an den gewählten Dienst.',
     },
+    {
+      slug: 'local-transcriber',
+      role: 'Kostenlose Open-Source-Transkripte mit Namensglossar',
+      bestFor: 'Kostenlos, mit Namensglossar',
+      why: '**Local Transcriber ist eine kostenlose App unter AGPL-3.0, die laut [Hersteller](https://koiyal.com/tools/local-transcriber) Aufnahmen auf Ihrem Computer transkribiert und zusammenfasst.** Sie nimmt in der App auf, nutzt faster-whisper, verwendet ein Glossar für Namen und Fachbegriffe und ergänzt Sprecherkennzeichnungen, die der Hersteller als experimentell bezeichnet.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine signierte Mac-App oder eine Version für Intel-Macs wollen: Der Mac-Download ist unsigniert und für Apple Silicon. Den Linux-Build nennt der Hersteller einen Testbuild, und Zusammenfassungen sehr langer Aufnahmen durch ein lokales Modell kürzen den Mittelteil; lesen Sie daher auch das Transkript.',
+    },
+    {
+      slug: 'oats',
+      role: 'Open-Source-Recorder in der Menüleiste mit lokalem Modus',
+      bestFor: 'Menüleiste, lokaler Modus',
+      why: '**OATS ist eine kostenlose App für die Menüleiste unter MIT-Lizenz, die laut [README](https://github.com/ariso-ai/oats) Meetings ohne Bot aufnimmt und ein Transkript mit Sprechernamen, eine Zusammenfassung und Aufgaben liefert.** Im lokalen Modus laufen Aufnahme, Transkription, Sprechererkennung und Notizen offline.',
+      skip: 'Verzichten Sie darauf, wenn Sie den Modus nicht selbst wählen möchten: Voreingestellt ist die Cloud von Ariso, die Ihren Ton empfängt. Der lokale Modus ist laut README nicht mehrsprachig, die Mac-App braucht Apple Silicon und macOS 14 oder neuer, und die Windows-Version ist eine Vorabversion.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Kostenlose Meeting-Transkripte unter Windows und Linux',
+      bestFor: 'Kostenlos, MIT, Windows und Linux',
+      why: '**VoiceFlow ist eine kostenlose App unter MIT-Lizenz, die laut [README](https://github.com/infiniV/VoiceFlow) Mikrofon und Gesprächston getrennt aufnimmt und auf Ihrem Computer transkribiert.** Ein Konto ist nicht nötig. Sie ist auch eine Diktier-App und kann eine Zusammenfassung über einen KI-Dienst schreiben, den Sie verbinden, etwa einen lokalen Ollama-Server.',
+      skip: 'Verzichten Sie darauf, wenn Sie Zusammenfassungen ohne verbundenes Modell oder eine fertige Mac-App wollen: Der Hersteller nennt macOS experimentell und führt Windows und Linux mit Hyprland als funktionierend. Die Installationsdateien sind unsigniert, und ein Cloud-Dienst für Zusammenfassungen erhält das Transkript.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 12 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -123,7 +150,7 @@ export const copy: ListCopy = {
     items: [
       '**Beginnen Sie mit Ihrem System.** Yogurt nennt Mac, Windows und Linux; Note67 und AutoDoc nennen Mac und Windows; OpenOats und Muesli nennen nur Apple-Silicon-Macs; Phorminx nennt nur Windows. Die README von StenoAI nennt die Windows- und Linux-Versionen Alpha. Die README von HuiYi nennt Mac, Windows und Android.',
       '**Wissen Sie, was die Lizenzfamilie verlangt.** Laut [choosealicense.com](https://choosealicense.com/licenses/mit/) ist die MIT-Lizenz permissiv und verlangt nur, den Urheberrechts- und Lizenzhinweis beizubehalten, während [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) Copyleft ist, den vollständigen Quellcode einer geänderten Version verlangt und Netzwerknutzung als Verbreitung behandelt. Lesen Sie den Lizenztext, bevor Sie eine App ändern oder anderen anbieten; das ist keine Rechtsberatung. [choosealicense.com](https://choosealicense.com/licenses/apache-2.0/) beschreibt Apache-2.0 ebenfalls als permissiv, mit ausdrücklicher Patenterlaubnis der Beitragenden und der Pflicht, Änderungen anzugeben.',
-      '**Prüfen Sie, wo die Arbeit läuft.** Open Source sagt nichts darüber, wo verarbeitet wird. OpenOats, Muesli, Minutes und StenoAI beschreiben optionale Cloud-Engines für Transkripte oder Zusammenfassungen; lesen Sie daher jede Empfehlung und die Spalte „Ausführung“.',
+      '**Prüfen Sie, wo die Arbeit läuft.** Open Source sagt nichts darüber, wo verarbeitet wird. OpenOats, Muesli, Minutes und StenoAI beschreiben optionale Cloud-Engines für Transkripte oder Zusammenfassungen; lesen Sie daher jede Empfehlung und die Spalte „Ausführung“. Bei OATS ist laut README sogar die Cloud von Ariso voreingestellt; sie empfängt Ihre Audiodaten.',
       '**Entscheiden Sie, wie die Notizen gespeichert werden sollen.** OpenOats und Minutes schreiben jedes Meeting als Markdown-Datei, Minutes lässt sie außerdem von KI-Assistenten über MCP durchsuchen, und Muesli bringt ein Kommandozeilenwerkzeug mit.',
       '**Rechnen Sie bei Alpha-Versionen mit Ecken und Kanten.** Phorminx und die Windows- und Linux-Versionen von StenoAI sind laut ihren READMEs Alpha, und ein unsignierter Installer lässt Windows SmartScreen warnen; laden Sie daher nur von der Seite des Herstellers herunter.',
       '**Planen Sie Speicherplatz, Arbeitsspeicher und das Update-Datum ein.** AutoDoc nennt rund 10 GB freien Speicher für den ersten Start und Yogurt 8 GB Arbeitsspeicher. Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Kachel und, bei den Empfehlungen, auch auf dieser Seite.',
@@ -145,7 +172,7 @@ export const copy: ListCopy = {
     title: 'Häufige Fehler',
     items: [
       '**„Der Code ist sichtbar“ mit „Open Source“ verwechseln.** Manche Lizenzen veröffentlichen den Quellcode, fügen aber Bedingungen hinzu; öffnen Sie daher die Lizenzseite des Herstellers, bevor Sie sich auf eine Angabe verlassen. Die Tabelle zeigt die Angabe aus dem Verzeichniseintrag.',
-      '**„Open Source“ mit „geprüft“ oder „privat“ gleichsetzen.** Eine Lizenz sagt, was Sie mit dem Code tun dürfen, nicht, dass ihn jemand geprüft hat, und nicht, wo die Arbeit läuft: OpenOats, Muesli, Minutes und StenoAI beschreiben optionale Cloud-Engines. Installieren Sie von der offiziellen Seite des Herstellers und lesen Sie, worauf eine App zugreifen kann; das ist eine allgemeine Information, keine Sicherheitsgarantie.',
+      '**„Open Source“ mit „geprüft“ oder „privat“ gleichsetzen.** Eine Lizenz sagt, was Sie mit dem Code tun dürfen, nicht, dass ihn jemand geprüft hat, und nicht, wo die Arbeit läuft: OpenOats, Muesli, Minutes und StenoAI beschreiben optionale Cloud-Engines. Bei OATS ist laut README sogar die Cloud von Ariso voreingestellt; sie empfängt Ihre Audiodaten. Installieren Sie von der offiziellen Seite des Herstellers und lesen Sie, worauf eine App zugreifen kann; das ist eine allgemeine Information, keine Sicherheitsgarantie.',
       '**App-Lizenz und Modelllizenz verwechseln.** Die Lizenz einer App gilt für die App. Die Modelle, die sie herunterlädt oder aufruft, haben eigene Bedingungen, und laut README von Phorminx behalten heruntergeladene Modelle ihre eigenen; prüfen Sie daher auch die Seite des Modells.',
       '**Die Copyleft-Bedingungen überspringen.** AGPL-3.0, das Note67 und AutoDoc nutzen, verlangt den vollständigen Quellcode einer geänderten Version, auch wenn Nutzer sie über ein Netzwerk erreichen. Lesen Sie den Lizenztext, wenn Sie eine App ändern oder anderen anbieten wollen; das ist keine Rechtsberatung.',
       '**Eine Alpha-Version installieren, ohne die Warnung zu lesen.** Phorminx und die Windows-Version von StenoAI sind Alpha, und laut ihren READMEs lassen unsignierte Installer SmartScreen warnen. Laden Sie nur von der Seite des Herstellers herunter und lesen Sie den Hinweis der README zur Warnung.',
@@ -158,7 +185,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Welche ist die beste Open-Source-App für lokale KI-Meeting-Notizen?', a: 'Das hängt von Ihrem System und Ihrer Lizenzfamilie ab. Yogurt (MIT) nennt Mac, Windows und Linux, Note67 und AutoDoc (AGPL-3.0) decken Mac und Windows ab, Minutes (MIT) speichert Meetings als Markdown-Dateien, und OpenOats und Muesli (MIT) sind Apps für Apple-Silicon-Macs. Die Empfehlungen oben nennen jeweils den Grund.' },
       { q: 'Welche Lizenzen nutzen diese Apps?', a: 'Laut ihren Repositories nutzen Yogurt, Minutes, StenoAI, OpenOats, Muesli und Phorminx MIT, und Note67 und AutoDoc nutzen AGPL-3.0. MIT ist permissiv, während AGPL-3.0 Copyleft ist und laut [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/) den vollständigen Quellcode einer geänderten Version verlangt. Die Modelle, die eine App herunterlädt, haben eigene Lizenzen. HuiYi nutzt Apache-2.0; diese Lizenz ist permissiv und enthält eine Patentklausel.' },
-      { q: 'Ist Open Source dasselbe wie privat?', a: 'Nein. Eine Lizenz betrifft den Code, nicht den Ort, an dem die Arbeit läuft. OpenOats, Muesli, Minutes und StenoAI beschreiben optionale Cloud-Engines, und Yogurt und AutoDoc nennen Netzwerknutzung für Modell-Downloads, Updates oder Kalender; prüfen Sie daher jede Empfehlung und die Spalte „Ausführung“.' },
+      { q: 'Ist Open Source dasselbe wie privat?', a: 'Nein. Eine Lizenz betrifft den Code, nicht den Ort, an dem die Arbeit läuft. OpenOats, Muesli, Minutes und StenoAI beschreiben optionale Cloud-Engines, und Yogurt und AutoDoc nennen Netzwerknutzung für Modell-Downloads, Updates oder Kalender; prüfen Sie daher jede Empfehlung und die Spalte „Ausführung“. Bei OATS ist laut README sogar die Cloud von Ariso voreingestellt; sie empfängt Ihre Audiodaten.' },
       { q: 'Welche dieser Apps nennen Zoom, Teams und Google Meet?', a: 'Laut ihren Herstellern erkennt Yogurt Anrufe in Zoom, Teams und Google Meet, und auch AutoDoc, StenoAI, OpenOats und Muesli nennen diese drei, mehrere zusätzlich Slack oder Webex. Die README von Minutes nennt Teams und Zoom für die automatische Anrufaufnahme unter macOS, und Note67 und Phorminx nennen keine Anruf-Apps; testen Sie daher ein Gespräch, bevor Sie sich darauf verlassen.' },
       { q: 'Brauche ich Ollama für die Zusammenfassungen?', a: 'Nicht für jede App. Note67 schreibt Zusammenfassungen über Ollama, Phorminx nennt ein lokales Ollama-Modell, AutoDoc lädt beim ersten Start lokale Modelle herunter, und OpenOats, Muesli und StenoAI führen Ollama unter ihren Optionen für Zusammenfassungen auf. Yogurt nennt ein lokales Modell mit offenen Gewichten, und Ollama richten Sie auf dessen eigener Website ein.' },
       { q: 'Muss ich Personen sagen, dass ich aufnehme?', a: 'Oft ja, aber das hängt davon ab, wo Sie und die Teilnehmer sich befinden: Die Regeln für die Aufnahme von Gesprächen unterscheiden sich je nach Land, und manche verlangen das Einverständnis aller. Eine App ohne Bot zeigt niemandem, dass sie aufnimmt; informieren Sie daher die Teilnehmer und holen Sie die Einwilligung ein, wo das Gesetz sie verlangt. PromptQuorum gibt keine Rechtsberatung; prüfen Sie die für Sie geltenden Regeln.' },

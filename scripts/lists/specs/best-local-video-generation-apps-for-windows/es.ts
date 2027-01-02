@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps locales de generación de vídeo con IA para Windows: 8 opciones según GPU y VRAM',
-  seoTitle: 'Mejores apps de vídeo IA local para Windows: 8 opciones',
-  metaDescription: 'Ocho apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.',
-  twitterDescription: '¿Qué app elegir para generar vídeo en un PC con Windows? Ocho opciones según la tarjeta gráfica, la VRAM y la forma de instalar, con los límites de los creadores y datos de las fichas.',
-  intro: 'Ocho apps cubren las formas principales de generar clips de vídeo en un PC con Windows: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} y {app:friedrichai}. Esta lista te dice cuál elegir según tu tarjeta gráfica, su VRAM y cómo quieras instalar, y cita los límites que da cada creador en lugar de un mínimo propio; para otros sistemas tienes la [lista para todos los sistemas](/power-local-llm/best-local-video-generation-apps). El precio, las plataformas, la licencia y la última actualización salen de la ficha de cada app en el directorio, y la tabla final reúne las {N} apps de Windows con reseña para generar vídeo, incluidas las que llaman a modelos en línea.',
+  title: 'Mejores apps locales de generación de vídeo con IA para Windows: 9 opciones según GPU y VRAM',
+  seoTitle: 'Mejores apps de vídeo IA local para Windows: 9 opciones',
+  metaDescription: 'Nueve apps locales de vídeo con IA para Windows: Amuse, ComfyUI, LTX Desktop, Mix Studio y más, con las cifras de GPU y VRAM que da cada creador.',
+  twitterDescription: '¿Qué app elegir para generar vídeo en un PC con Windows? Nueve opciones según la tarjeta gráfica, la VRAM y la forma de instalar, con los límites de los creadores y datos de las fichas.',
+  intro: 'Nueve apps cubren las formas principales de generar clips de vídeo en un PC con Windows: {app:ia-locale-facile-studio}, {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} y {app:friedrichai}. Esta lista te dice cuál elegir según tu tarjeta gráfica, su VRAM y cómo quieras instalar, y cita los límites que da cada creador en lugar de un mínimo propio; para otros sistemas tienes la [lista para todos los sistemas](/power-local-llm/best-local-video-generation-apps). El precio, las plataformas, la licencia y la última actualización salen de la ficha de cada app en el directorio, y la tabla final reúne las {N} apps de Windows con reseña para generar vídeo, incluidas las que llaman a modelos en línea.',
   audience: 'Usuarios de un PC con Windows que quieren generar clips de vídeo cortos a partir de texto o de imágenes fijas y necesitan una app que encaje con su tarjeta gráfica, su VRAM y su forma de instalar',
   readTime: '9 min de lectura',
   primaryTerm: 'generador de vídeo con IA local para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de generación de vídeo elegidas por tarjeta gráfica, VRAM y forma de instalar, con el precio, las plataformas y la licencia leídos de la ficha de cada app y los límites tomados de las páginas de los creadores.',
+    one: 'Nueve apps de generación de vídeo elegidas por tarjeta gráfica, VRAM y forma de instalar, con el precio, las plataformas y la licencia leídos de la ficha de cada app y los límites tomados de las páginas de los creadores.',
     plain: 'Generar vídeo en local significa que una app de tu PC convierte un texto o una imagen fija en un clip corto con un modelo de vídeo que descargas una vez. Los modelos de vídeo se cargan, cuando es posible, en la memoria propia de la tarjeta gráfica (VRAM), así que la VRAM decide en gran parte qué modelos ofrece una app, y los creadores dan sus propias cifras. «Local» significa que el trabajo se ejecuta en tu propio hardware; algunas apps ofrecen además opciones en línea, así que revisa la columna «Ejecución».',
     items: [
       'Nativa de Windows con varias marcas de GPU: {app:amuse}. Grafos de nodos: {app:comfyui}. Interfaz más sencilla sobre ComfyUI: {app:mix-studio}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Un instalador que configura ComfyUI: {app:locally-uncensored}. Un estudio de cine: {app:iv-studio}.',
       'Un estudio que funciona en Windows 11 mediante WSL2 o Docker Desktop: {app:guaardvark}. Una app de Steam con un complemento de vídeo: {app:friedrichai}.',
       'PromptQuorum no ejecutó ni midió estas apps, así que la lista no dice nada sobre la calidad del vídeo ni la velocidad.',
+      'Windows sin conectar nodos: {app:ia-locale-facile-studio}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Un estudio de cine dirigido desde tu propio ComfyUI o una GPU en la nube:** {app:iv-studio}, cuyo README dice que MiniMax H3 y LTX 2.5 funcionan gratis en tu PC y que los demás modelos de vídeo funcionan en línea. Revisa la licencia H3 de MiniMax para tu país antes de usar H3.',
       '**Un estudio completo mediante WSL2:** {app:guaardvark}, que según su guía de instalación funciona en Windows 11 dentro de WSL2 o mediante Docker Desktop. **Una app de Steam con un complemento de vídeo:** {app:friedrichai}, cuya ficha de la tienda describe la generación de vídeo como experimental y exigente con el hardware.',
       '**Modelos de vídeo en línea dirigidos desde un PC:** {app:arcreel} gestiona proveedores de modelos en línea y {app:cozyclay} prepara planos en 3D como referencia para un modelo de vídeo, según sus README; ninguna es un generador local y ninguna es una opción recomendada. **Imágenes fijas, edición o música:** la [lista de imágenes](/power-local-llm/best-local-image-generation-apps), la [lista de edición de vídeo para Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) y la [lista de música y audio para Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows).',
+      '**PC con Windows y tarjeta NVIDIA o Intel Arc, sin conectar nodos:** {app:ia-locale-facile-studio}.',
     ],
   },
   picks: [
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**FriedrichAI es una app de asistente para Windows que se vende en Steam, con un complemento gratuito llamado FriedrichAI Video Generation.** Según su [página de Steam](https://store.steampowered.com/app/4111530), funciona en Windows 10 y 11, indica una NVIDIA RTX 3080 con 10 GB de VRAM o más como mínimo recomendado para la app y califica de experimentales y exigentes con el hardware la generación de vídeo, la imagen a vídeo y los flujos de morphing. Para vídeo la página recomienda 12 GB de VRAM o más, y 16 GB o más para clips más largos o más pesados.',
       skip: 'Descártala si quieres software de código abierto o una app base gratuita: es una app de pago de Steam con licencia propietaria. La página de Steam dice que la propia app funciona con el Wi-Fi apagado pero no dice si el complemento de vídeo también, y marca como beta la compatibilidad con GPU AMD.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Estudio para Windows de imagen y vídeo sin nodos',
+      bestFor: 'Sin conectar nodos, Windows',
+      why: '**IA Locale Facile Studio es una app para Windows que, según su [README](https://github.com/gm59110-blip/ia-locale-facile-studio), instala el motor ComfyUI y los modelos en su propia carpeta y no requiere conectar nodos.** Cubre imágenes, clips cortos de vídeo con Wan 2.2, audio y chat, con una edición gratuita y una licencia Premium de pago único.',
+      skip: 'Descártala si tienes una tarjeta AMD, un Mac o Linux, o si exiges código abierto. El desarrollador indica como mínimo 6 GB de memoria de vídeo, 16 GB de RAM y 40 GB de disco. La app es muy nueva, la hace una sola persona y la edición gratuita contacta con un servidor de licencias.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en el nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de las fichas del directorio.',
   },
   how: {

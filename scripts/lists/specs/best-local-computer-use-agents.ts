@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-computer-use-agents/ko'
 // Agents that act on a screen or a web page. General multi-step task agents, personal assistants, MCP servers and terminal coding agents are separate lists.
 // Picks cover a browser extension, a Python library, a self-hosted server, three desktop options, an Android phone and a record-and-replay tool; the all-apps table is the `computer-browser-agents` tag only.
 export const en: ListCopy = {
-  title: 'Best Local AI Computer and Browser Agents: 9 Picks for Clicking, Typing and Forms',
-  seoTitle: 'Best Local AI Computer and Browser Agents: 9 Picks',
-  metaDescription: 'Nine local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.',
-  twitterDescription: 'Which local AI agent can control your computer or browser? Nine picks for the browser, the desktop and Android, with platforms, licence and price from the app records and approval notes from the makers’ own documentation.',
-  intro: 'Nine apps cover the main ways to let a local AI agent control a browser, a computer or a phone: {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} and {app:openadapt}. This list is for agents that click, type and fill forms for you; for agents that carry out multi-step tasks in general see the [local AI agents list](/power-local-llm/best-local-ai-agents), and for MCP servers and skills the [MCP list](/power-local-llm/best-local-mcp-servers). Platforms, licence, price and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged computer and browser agents.',
+  title: 'Best Local AI Computer and Browser Agents: 10 Picks for Clicking, Typing and Forms',
+  seoTitle: 'Best Local AI Computer and Browser Agents: 10 Picks',
+  metaDescription: 'Ten local AI agents that click, type and fill forms in a browser, on a desktop or on Android: Nanobrowser, Skyvern, Peekaboo and more. Licence, price.',
+  twitterDescription: 'Which local AI agent can control your computer or browser? Ten picks for the browser, the desktop and Android, with platforms, licence and price from the app records and approval notes from the makers’ own documentation.',
+  intro: 'Ten apps cover the main ways to let a local AI agent control a browser, a computer or a phone: {app:penguinharness}, {app:voik}, {app:nanobrowser}, {app:browser-use}, {app:skyvern}, {app:local-operator}, {app:peekaboo}, {app:cua}, {app:mika} and {app:openadapt}. This list is for agents that click, type and fill forms for you; for agents that carry out multi-step tasks in general see the [local AI agents list](/power-local-llm/best-local-ai-agents), and for MCP servers and skills the [MCP list](/power-local-llm/best-local-mcp-servers). Platforms, licence, price and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged computer and browser agents.',
   audience: 'People who want an AI agent to click, type and fill forms in their browser, on their computer or on an Android phone, and who want to know what each one can touch',
   readTime: '9 min read',
   primaryTerm: 'local ai computer and browser agents',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine agents are picked by what they control (a browser, a desktop or a phone) and by how they ask before acting, with platforms, licence and price read from each app’s directory record.',
+    one: 'Ten agents are picked by what they control (a browser, a desktop or a phone) and by how they ask before acting, with platforms, licence and price read from each app’s directory record.',
     plain: 'A computer or browser agent looks at a page or a screen, decides what to do and then clicks and types for you, working from screenshots or from the page structure. “Local” here means the agent software runs on your own device, while the model it asks may be local or hosted, so check the Runs column and each pick’s line. An agent that can click can also click the wrong thing, so what it may do without asking matters as much as which one you choose.',
     items: [
       'Browser, free: {app:nanobrowser} (Chrome and Edge). For developers: {app:browser-use} (Python library) and {app:skyvern} (self-hosted server).',
@@ -44,6 +44,7 @@ export const en: ListCopy = {
       'Safety: use a separate profile or account, grant only the permissions the task needs and keep an approval step on; {app:mika}, {app:cua} and {app:local-operator} can act without asking by default, per their documentation.',
       'Operating apps by voice with your own Ollama model or cloud key: {app:voik} (closed source, paid after 7 days).',
       'General task agents and MCP servers have their own lists: see the [local AI agents list](/power-local-llm/best-local-ai-agents) and the [MCP list](/power-local-llm/best-local-mcp-servers).',
+      'Building your own agents on a model you choose: {app:penguinharness}.',
     ],
   },
   which: {
@@ -56,6 +57,7 @@ export const en: ListCopy = {
       '**Windows or Linux desktop apps, driven by a coding agent you already use:** {app:cua}; {app:usecomputer} and {app:deskdive} are command-line options in the table.',
       '**An Android phone:** {app:mika}. **The same data entry over and over:** {app:openadapt}.',
       '**You want to speak a task and choose the model yourself, including a local Ollama model:** {app:voik}.',
+      '**Your own agents with browser and desktop control:** {app:penguinharness}.',
       '**On a Mac:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-computer-use-agents-for-mac).',
     ],
   },
@@ -123,9 +125,16 @@ export const en: ListCopy = {
       why: '**Voik is a closed-source voice agent for macOS 14 or later on Apple silicon that opens apps, clicks and types when you ask.** Its [website](https://voik.app/) says you can use a Voik plan, your own cloud key or a local model through Ollama or a compatible program, and that it is built to ask before it sends, deletes or publishes.',
       skip: 'Skip it if you want free or open-source software: with your own AI it is paid after 7 free days. The maker says it is an early version that can make mistakes and miss a risky button, and it is not offered in some countries, including China and Russia.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Open Agent Workbench for Your Own or Cloud Models',
+      bestFor: 'Building and running your own agents',
+      why: '**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.',
+      skip: 'Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy on the maker’s site or repository (read on 2 January 2027), and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

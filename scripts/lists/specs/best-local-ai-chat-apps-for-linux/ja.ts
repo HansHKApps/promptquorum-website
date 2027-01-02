@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux向けローカルAIチャットアプリおすすめ9選：Flatpak、AppImage、Dockerで選ぶ',
-  seoTitle: 'Linux向けローカルAIチャットアプリおすすめ9選',
-  metaDescription: 'Linux向けローカルAIチャットアプリ9本。Jan、Alpaca、Newelle、Chatbox、GreenCube、PyGPTなどを、各提供元の導入方法つきで紹介。',
-  twitterDescription: 'LinuxでローカルAIとチャットするならどのアプリ？導入方法（Flatpak、.deb、AppImage、Snap、pip、Docker）で選んだ9本を、価格・プラットフォーム・ライセンスとともに紹介します。',
-  intro: 'LinuxのデスクトップやホームサーバーでローカルAIモデルとチャットする主な方法は、{app:jan}、{app:alpaca}、{app:newelle}、{app:cherry-studio}、{app:deepchat}、{app:chatbox}、{app:greencube}、{app:pygpt}、{app:open-webui}の9本でカバーできます。このリストはLinuxのチャットアプリが対象のため、各アプリについて、提供元が公開している導入方法（Flatpak、.deb、.rpm、AppImage、Snap、pip、Docker）と、ドライバーやサンドボックスに関する提供元の説明を載せています。用途別に1本ずつ選ぶなら[Linux向け全用途リスト](/power-local-llm/best-local-ai-apps-for-linux)、全OS向けなら[チャットアプリのリスト](/power-local-llm/best-local-ai-chat-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には記録にLinuxが載っているチャットアプリ全{N}本を並べています。',
+  title: 'Linux向けローカルAIチャットアプリおすすめ10選：Flatpak、AppImage、Dockerで選ぶ',
+  seoTitle: 'Linux向けローカルAIチャットアプリおすすめ10選',
+  metaDescription: 'Linux向けローカルAIチャットアプリ10本。Jan、Alpaca、Newelle、Chatbox、GreenCube、PyGPTなどを、各提供元の導入方法つきで紹介。',
+  twitterDescription: 'LinuxでローカルAIとチャットするならどのアプリ？導入方法（Flatpak、.deb、AppImage、Snap、pip、Docker）で選んだ10本を、価格・プラットフォーム・ライセンスとともに紹介します。',
+  intro: 'LinuxのデスクトップやホームサーバーでローカルAIモデルとチャットする主な方法は、{app:ai-go}、{app:jan}、{app:alpaca}、{app:newelle}、{app:cherry-studio}、{app:deepchat}、{app:chatbox}、{app:greencube}、{app:pygpt}、{app:open-webui}の10本でカバーできます。このリストはLinuxのチャットアプリが対象のため、各アプリについて、提供元が公開している導入方法（Flatpak、.deb、.rpm、AppImage、Snap、pip、Docker）と、ドライバーやサンドボックスに関する提供元の説明を載せています。用途別に1本ずつ選ぶなら[Linux向け全用途リスト](/power-local-llm/best-local-ai-apps-for-linux)、全OS向けなら[チャットアプリのリスト](/power-local-llm/best-local-ai-chat-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には記録にLinuxが載っているチャットアプリ全{N}本を並べています。',
   audience: 'ローカルAIモデルとチャットしたいLinuxユーザーで、導入方法（Flatpak、.deb、AppImage、Snap、pip、Docker）を重視する方',
   readTime: '8分で読める',
   primaryTerm: 'Linux向けローカルAIチャットアプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Linux向けのローカルAIチャットアプリ9本を、導入方法とエンジンで選びました。パッケージ形式は各提供元の説明、価格・プラットフォーム・ライセンスはアプリ記録によります。',
+    one: 'Linux向けのローカルAIチャットアプリ10本を、導入方法とエンジンで選びました。パッケージ形式は各提供元の説明、価格・プラットフォーム・ライセンスはアプリ記録によります。',
     plain: 'チャットアプリは、モデルと会話するための画面です。Linuxでは、Flatpak、.debや.rpmのパッケージ、AppImage、Snap、pipのパッケージ、Dockerイメージのいずれかで届くため、各アプリの導入の行が重要です。「ローカル」とは、モデルが自分のパソコンやサーバーで動くことを指します。ホスト型モデルにもつなげるアプリがあるので、「動作環境」列も確認してください。',
     items: [
       'モデルを自分で実行するアプリ：{app:jan}。FlatpakのOllamaクライアント：{app:alpaca}。音声、ドキュメント、ツール付きのチャット：{app:newelle}。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'サーバー用のWebチャットページ：{app:open-webui}（Docker、pip、デスクトップアプリ）。',
       'GPUやサンドボックスの注意点はアプリごとに異なります。各提供元の説明を引用しており、このページで最小要件は設定しません。',
       'ライセンス別・動作場所別のチャットアプリには専用のリストがあり、次のセクションからリンクしています。',
+      '複数のコンピューターで処理を分担：{app:ai-go}（Mac、Windows、Linux）。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**独自エンジンを持つMITライセンスの無料アプリをAppImageか.debで入れたい場合：**{app:greencube}。',
       '**Snap、AppImage、pipでの導入：**{app:pygpt}。',
       '**ホームサーバーやチーム向けのチャットページ（Dockerまたはpip）：**{app:open-webui}。',
+      '**自宅や少人数チームに2台以上ある場合：** {app:ai-go}。',
       '**ライセンス別・動作場所別のチャットアプリ：**[オープンソースのチャットアプリ](/power-local-llm/best-local-ai-chat-apps-open-source)と[オフラインのチャットアプリ](/power-local-llm/best-local-ai-chat-apps-offline)のリスト。**ほかのOS：**[Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone)、[Android](/power-local-llm/best-local-llm-apps-android)のリスト。',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Open WebUIは、ブラウザで開く無料のチャット画面で、提供元のドキュメントは、本番運用にはLinuxを推奨プラットフォームとしています。** [クイックスタート](https://docs.openwebui.com/getting-started/quick-start/)には、Docker、Python 3.11または3.12でのpipインストール、HelmによるKubernetesが載っています。別の[デスクトップアプリ](https://github.com/open-webui/desktop)には、x64とARM64のLinux向けに.deb、AppImage、Snap、Flatpakのパッケージが挙げられています。',
       skip: '一般的なオープンソースライセンスや、AMD GPU向けのイメージが必要な場合は見送ってください。[ライセンスのページ](https://docs.openwebui.com/license/)によると、v0.6.6以降はブランド表示に関する条項があるため、OSI承認のオープンソースではありません。またクイックスタートにはROCmイメージがないとあり、AMDの場合はGPU推論にOllamaのROCmイメージを使います。',
     },
+    {
+      slug: 'ai-go',
+      role: 'ネットワーク内のコンピューターをまとめて使うアプリ',
+      bestFor: '複数台で1つのモデル',
+      why: '**AI:GOは、[公式サイト](https://go.backend.ai)によると、ローカルモデルを実行し、ネットワーク内のコンピューターをまとめて使えるLablupの無料アプリです。** モデルのダウンロード、チャット、文書、エージェントを1つにまとめ、アカウントは不要です。MacとWindowsのインストーラー、Linux向けのAppImage・deb・rpmがあります。',
+      skip: '公開されたソースコードが必須の場合（ビルドはApache-2.0ですがソースは非公開です）や、Intel Macの場合は見送ってください。開発元は最低8 GBのメモリを挙げています。クラウドモデルを追加すると、入力内容と添付テキストがそのサービスに送られます。',
+    },
   ],
   table: {
-    title: '9つの推奨アプリの比較',
+    title: '10個の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録によります。',
   },
   how: {
@@ -159,9 +168,9 @@ export const copy: ListCopy = {
       { q: 'これらのチャットアプリのうち、Flatpakで入れられるのはどれですか？', a: 'AlpacaとNewelleは、各READMEによるとFlathubから導入します。JanのLinuxガイドも、FlathubのFlatpakを推奨の方法としています。Open WebUIのデスクトップアプリも、Linux向けパッケージの一つにFlatpakを挙げています。Cherry Studio、DeepChat、Chatboxは、AppImage、.deb、.rpmのファイルを案内しています。' },
       { q: 'これらのチャットアプリを使うのにOllamaは必要ですか？', a: 'アプリによります。Janは独自のエンジンでモデルを実行し、NewelleはLlama.cppまたはOllamaでローカルモデルを動かせます。DeepChatはOllamaのダウンロードを管理し、AlpacaのREADMEはOllamaクライアントだと述べています。ChatboxとOpen WebUIは主にOllamaなどのサーバーやキーにつなぎます。Ollama自体は[Linux向け全用途リスト](/power-local-llm/best-local-ai-apps-for-linux)で扱っています。' },
       { q: 'これらのチャットアプリにGPUや特別なドライバーは必要ですか？', a: 'アプリによって異なり、提供元の書き方もさまざまです。Janのガイドは、NVIDIAドライバーと同梱のCUDA 13エンジン、Vulkanへのフォールバックを挙げています。Open WebUIのドキュメントは、NVIDIA Container Toolkitが必要なCUDAイメージを説明し、ROCmイメージはないとしています。このリストのために読んだほかのページにはドライバーの手順がなく、このページで最小要件は設定しません。' },
-      { q: 'これらのチャットアプリはWaylandとX11で動きますか？', a: 'このリストのために読んだ提供元のページには、9本のどれについてもWaylandやX11への対応を述べたものはなく、このページでもどちらとも断定しません。グローバルショートカットなどの機能に頼る前に、各プロジェクトのドキュメントやIssueトラッカーで、お使いのデスクトップセッションを確認してください。' },
+      { q: 'これらのチャットアプリはWaylandとX11で動きますか？', a: 'このリストのために読んだ提供元のページには、10本のどれについてもWaylandやX11への対応を述べたものはなく、このページでもどちらとも断定しません。グローバルショートカットなどの機能に頼る前に、各プロジェクトのドキュメントやIssueトラッカーで、お使いのデスクトップセッションを確認してください。' },
       { q: 'これらのチャットアプリはLinuxでどう更新しますか？', a: '導入方法によります。JanのFlatpakはFlathub経由で更新され、AppImageにはアップデーターがあり、.debは新しいファイルが必要です。PyGPTのREADMEは、Snapについてsudo snap refreshを案内しています。選んだ方法の更新手順は、提供元のページで確認してください。' },
-      { q: 'これらのLinux向けチャットアプリは無料ですか？', a: '9本とも、ディレクトリの記録では無料です。表には各ライセンスを示しています。Open WebUIは、ライセンスページでv0.6.6以降のライセンスはOSI承認のオープンソースではないと述べています。また、アプリがダウンロードするモデルには別のライセンスがあります。ホスト型サービスなど任意の有料部分は、各レビューで確認してください。' },
+      { q: 'これらのLinux向けチャットアプリは無料ですか？', a: '10本とも、ディレクトリの記録では無料です。表には各ライセンスを示しています。Open WebUIは、ライセンスページでv0.6.6以降のライセンスはOSI承認のオープンソースではないと述べています。また、アプリがダウンロードするモデルには別のライセンスがあります。ホスト型サービスなど任意の有料部分は、各レビューで確認してください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリとアフィリエイト関係になく、ここにあるリンクで手数料を得ることもありません。' },
     ],
   },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Chat-Apps: 8 Empfehlungen für Desktop, Smartphone und Browser',
-  seoTitle: 'Lokale KI-Chat-Apps: 8 Empfehlungen für PC und Handy',
-  metaDescription: 'Acht lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.',
-  twitterDescription: 'Welche App passt zum Chatten mit einer lokalen KI? Acht Chat-Apps für Desktop, Smartphone, Browser und den eigenen Server, mit Preis, Plattformen und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die meisten Wege ab, mit einer lokalen KI auf dem eigenen Computer, Smartphone oder Server zu chatten: {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} und {app:librechat}. Diese Liste sagt Ihnen, welche Sie je nach Bedarf wählen sollten: ein kostenloser Einstieg am Desktop, mehr Funktionen, eine Smartphone-App, eine Browser-Seitenleiste oder eine Weboberfläche für den eigenen Server. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Allgemeine Chat-Apps“ auf.',
+  title: 'Beste lokale KI-Chat-Apps: 9 Empfehlungen für Desktop, Smartphone und Browser',
+  seoTitle: 'Lokale KI-Chat-Apps: 9 Empfehlungen für PC und Handy',
+  metaDescription: 'Neun lokale KI-Chat-Apps im Überblick: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI und LibreChat. Plattformen, Lizenz und Preis.',
+  twitterDescription: 'Welche App passt zum Chatten mit einer lokalen KI? Neun Chat-Apps für Desktop, Smartphone, Browser und den eigenen Server, mit Preis, Plattformen und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Apps decken die meisten Wege ab, mit einer lokalen KI auf dem eigenen Computer, Smartphone oder Server zu chatten: {app:ai-go}, {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} und {app:librechat}. Diese Liste sagt Ihnen, welche Sie je nach Bedarf wählen sollten: ein kostenloser Einstieg am Desktop, mehr Funktionen, eine Smartphone-App, eine Browser-Seitenleiste oder eine Weboberfläche für den eigenen Server. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Allgemeine Chat-Apps“ auf.',
   audience: 'Menschen, die eine App zum Chatten mit einer lokalen KI auf dem eigenen Computer, Smartphone oder Server suchen',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Chat-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht lokale KI-Chat-Apps, ausgewählt danach, wo Sie chatten und wie viel Einrichtung Sie wollen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun lokale KI-Chat-Apps, ausgewählt danach, wo Sie chatten und wie viel Einrichtung Sie wollen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine Chat-App ist das Fenster, in dem Sie mit einem Modell sprechen. „Lokal“ heißt, dass das Modell auf Ihrem eigenen Computer, Smartphone oder Server läuft oder die App sich mit einem Modell verbindet, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle an; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Desktop unter macOS, Windows oder Linux: {app:jan} zum Einstieg, {app:msty} für lokale und Cloud-Modelle nebeneinander, {app:cherry-studio} für Agenten und Werkzeuge.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Browser: {app:page-assist}, eine Chat-Seitenleiste für Chrome, Firefox und Edge.',
       'Eigener Server: {app:open-webui} oder {app:librechat} im Browser, für eine Person oder ein Team.',
       'Listen für ein einzelnes Gerät (Mac, iPhone, Android) gehen tiefer; diese Liste wählt nach Bedarf.',
+      'Mehrere Computer teilen sich die Arbeit: {app:ai-go} (Mac, Windows, Linux).',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Im Browser chatten, während Sie eine Seite lesen:** {app:page-assist}.',
       '**Eine Weboberfläche für Ihren Heimserver oder Ihr Team:** {app:open-webui}, oder {app:librechat}, wenn Sie eine MIT-Lizenz wollen.',
       '**Nur ein einzelnes Gerät:** siehe die Listen für [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) und [Android](/power-local-llm/best-local-llm-apps-android). Die Tabelle unten führt außerdem Smartphone-Apps wie {app:private-mind} und {app:pocketpal-ai} auf.',
+      '**Mehr als ein Computer zu Hause oder im kleinen Team:** {app:ai-go}.',
       '**Eine engere Liste:** Für [Open-Source-Apps](/power-local-llm/best-local-ai-chat-apps-open-source), [Offline-Apps](/power-local-llm/best-local-ai-chat-apps-offline) und [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**LibreChat ist eine kostenlose Chat-Plattform unter MIT-Lizenz, die Sie selbst mit Docker hosten und im Browser öffnen.** Sie verbindet sich mit lokalen Servern wie Ollama und mit gehosteten Anbietern und ergänzt Agenten, MCP-Werkzeuge, Datei-Chat und Anmeldeoptionen für mehrere Nutzer. Sie können sie für sich allein betreiben oder einem Team Konten geben.',
       skip: 'Verzichten Sie darauf, wenn Sie keinen Server betreiben möchten: Sie hosten sie selbst, und die [README](https://github.com/danny-avila/LibreChat) liefert Docker-Compose-Stacks für die Einrichtung mit. Planen Sie eine Docker-Einrichtung und regelmäßige Updates ein.',
     },
+    {
+      slug: 'ai-go',
+      role: 'Eine App, die die Computer in Ihrem Netzwerk bündelt',
+      bestFor: 'Mehrere Computer, ein Modell',
+      why: '**AI:GO ist eine kostenlose App von Lablup, die laut [Website des Herstellers](https://go.backend.ai) lokale Modelle ausführt und die Computer in Ihrem Netzwerk zusammenschalten kann.** Sie verbindet Modell-Downloads, Chat, Dokumente und Agenten, braucht kein Konto und bietet Installationsprogramme für Mac und Windows sowie AppImage, deb und rpm für Linux.',
+      skip: 'Verzichten Sie darauf, wenn Sie veröffentlichten Quellcode verlangen, denn die Builds stehen unter Apache-2.0, der Quellcode ist aber nicht veröffentlicht, oder wenn Sie einen Intel-Mac haben. Der Hersteller nennt 8 GB Arbeitsspeicher als Minimum. Ein hinzugefügtes Cloud-Modell erhält Ihre Eingabe und angehängten Text.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

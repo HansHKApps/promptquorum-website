@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地AI电脑与浏览器智能体推荐：点击、输入和填表的9款精选',
-  seoTitle: '本地AI电脑与浏览器智能体推荐：9款能点击和输入的工具',
-  metaDescription: '9款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。',
-  twitterDescription: '哪款本地AI智能体可以操控你的电脑或浏览器？9款适用于浏览器、桌面和安卓的精选，附平台、许可证和价格（来自应用记录），以及来自各开发者文档的确认说明。',
-  intro: '9款应用涵盖了让本地AI智能体操控浏览器、电脑或手机的主要方式：{app:voik}、{app:nanobrowser}、{app:browser-use}、{app:skyvern}、{app:local-operator}、{app:peekaboo}、{app:cua}、{app:mika} 和 {app:openadapt}。这份清单针对替你点击、输入和填写表单的智能体；若想了解一般的多步骤任务智能体，请看[本地AI智能体清单](/power-local-llm/best-local-ai-agents)，MCP 服务器和技能请看[MCP清单](/power-local-llm/best-local-mcp-servers)。平台、许可证、价格和最近更新都来自各应用的目录记录，文末的表格列出了带有电脑与浏览器智能体标签的全部 {N} 款应用。',
+  title: '本地AI电脑与浏览器智能体推荐：点击、输入和填表的10款精选',
+  seoTitle: '本地AI电脑与浏览器智能体推荐：10款能点击和输入的工具',
+  metaDescription: '10款能在浏览器、桌面或安卓上点击、输入并填写表单的本地AI智能体：Nanobrowser、Skyvern、Peekaboo 等。含平台、许可证和价格信息。',
+  twitterDescription: '哪款本地AI智能体可以操控你的电脑或浏览器？10款适用于浏览器、桌面和安卓的精选，附平台、许可证和价格（来自应用记录），以及来自各开发者文档的确认说明。',
+  intro: '10款应用涵盖了让本地AI智能体操控浏览器、电脑或手机的主要方式：{app:penguinharness}、{app:voik}、{app:nanobrowser}、{app:browser-use}、{app:skyvern}、{app:local-operator}、{app:peekaboo}、{app:cua}、{app:mika} 和 {app:openadapt}。这份清单针对替你点击、输入和填写表单的智能体；若想了解一般的多步骤任务智能体，请看[本地AI智能体清单](/power-local-llm/best-local-ai-agents)，MCP 服务器和技能请看[MCP清单](/power-local-llm/best-local-mcp-servers)。平台、许可证、价格和最近更新都来自各应用的目录记录，文末的表格列出了带有电脑与浏览器智能体标签的全部 {N} 款应用。',
   audience: '想让AI智能体在浏览器、电脑或安卓手机上替自己点击、输入和填写表单，并想弄清每款智能体能接触哪些内容的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地AI电脑与浏览器智能体',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9款智能体按它们操控的对象（浏览器、桌面或手机）以及行动前如何询问来挑选，平台、许可证和价格读取自各应用的目录记录。',
+    one: '10款智能体按它们操控的对象（浏览器、桌面或手机）以及行动前如何询问来挑选，平台、许可证和价格读取自各应用的目录记录。',
     plain: '电脑或浏览器智能体会查看页面或屏幕，判断该做什么，然后根据截图或页面结构替你点击和输入。这里的“本地”是指智能体软件运行在你自己的设备上，而它调用的模型可以是本地的，也可以是托管的，所以请查看“运行方式”一列和每款推荐的说明。能点击的智能体也可能点错，因此它不询问就能做什么，和你选哪一款同样重要。',
     items: [
       '浏览器，免费：{app:nanobrowser}（Chrome 和 Edge）。面向开发者：{app:browser-use}（Python 库）和 {app:skyvern}（自托管服务器）。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '安全：使用单独的配置文件或账号，只授予任务所需的权限，并保持确认步骤开启；根据文档，{app:mika}、{app:cua} 和 {app:local-operator} 默认可能在不询问的情况下执行操作。',
       '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '一般的任务智能体和 MCP 服务器有各自的清单：见[本地AI智能体清单](/power-local-llm/best-local-ai-agents)和[MCP清单](/power-local-llm/best-local-mcp-servers)。',
+      '用自选模型搭建自己的智能体：{app:penguinharness}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**由你已在用的编程智能体驱动 Windows 或 Linux 桌面应用：**{app:cua}；{app:usecomputer} 和 {app:deskdive} 是表中的命令行选项。',
       '**安卓手机：**{app:mika}。**反复做同样的数据录入：**{app:openadapt}。',
       '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
+      '**能控制浏览器和桌面的自建智能体：** {app:penguinharness}。',
       '**用 Mac 的话：**[Mac](/power-local-llm/best-local-computer-use-agents-for-mac) 有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik 是一款闭源语音智能体，适用于 Apple 芯片上的 macOS 14 或更新版本，能按要求打开应用、点击和输入。**其[官网](https://voik.app/)称可使用 Voik 套餐、自己的云端密钥，或通过 Ollama 等兼容程序运行的本地模型，并按设计在发送、删除或发布前询问。',
       skip: '如果你要免费或开源软件，请跳过：自带 AI 时免费 7 天后收费。开发者称它是早期版本，可能出错或漏掉有风险的按钮；中国、俄罗斯等部分国家和地区不提供。',
     },
+    {
+      slug: 'penguinharness',
+      role: '支持自有模型或云端模型的开放智能体工作台',
+      bestFor: '搭建并运行自己的智能体',
+      why: '**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。',
+      skip: '如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向读一行可以了解一款应用，纵向读一列可以比较某一项信息。点击名称即可打开其 PromptQuorum 评测。所有信息都来自目录记录。',
   },
   how: {

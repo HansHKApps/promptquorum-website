@@ -13,11 +13,11 @@ import { copy as ko } from './best-offline-speech-to-text-apps-for-windows/ko'
 // Windows: how each one installs, which graphics cards its maker names, what it outputs, and live captions of audio the PC plays.
 // TranscribeIt pick added 2027-01-01 (softorbits.net product page, maker roundup and winget description read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions',
-  seoTitle: 'Best Offline Speech-to-Text Apps for Windows: 10 Picks',
-  metaDescription: 'Ten offline speech-to-text apps for a Windows PC: Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy and more. Installers, GPUs, live captions.',
-  twitterDescription: 'Which speech-to-text app should you install on Windows? Ten picks for files, subtitles and live captions, with price and licence from the app records.',
-  intro: 'Ten apps cover the main ways to turn audio into text on a Windows PC: {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} and {app:faster-whisper}. This list tells you which one to install for files, subtitle files, live captions or your own scripts, and what each maker says about installing it and using your graphics card. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged speech-to-text that name Windows.',
+  title: 'Best Offline Speech-to-Text Apps for Windows: 14 Picks for Files and Live Captions',
+  seoTitle: 'Best Offline Speech-to-Text Apps for Windows: 14 Picks',
+  metaDescription: 'Fourteen offline speech-to-text apps for a Windows PC: Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy and more. Installers, GPUs, live captions.',
+  twitterDescription: 'Which speech-to-text app should you install on Windows? Fourteen picks for files, subtitles and live captions, with price and licence from the app records.',
+  intro: 'Fourteen apps cover the main ways to turn audio into text on a Windows PC: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} and {app:faster-whisper}. This list tells you which one to install for files, subtitle files, live captions or your own scripts, and what each maker says about installing it and using your graphics card. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged speech-to-text that name Windows.',
   audience: 'People with a Windows PC who want to turn recordings, videos and live audio into text without uploading the audio to a transcription service',
   readTime: '7 min read',
   primaryTerm: 'offline speech to text windows',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten speech-to-text apps are picked for a Windows PC by how they install, which graphics cards their makers name and what they output, with price, platforms and licence read from each app’s directory record.',
+    one: 'Fourteen speech-to-text apps are picked for a Windows PC by how they install, which graphics cards their makers name and what they output, with price, platforms and licence read from each app’s directory record.',
     plain: 'Speech-to-text turns spoken audio into written text. “Local” means the app does the work on your own PC instead of sending the audio to a web service. Some apps also offer online engines, so check the Runs column.',
     items: [
       'Free all-round app with a Windows installer: {app:vibe-transcribe}.',
@@ -45,6 +45,10 @@ export const en: ListCopy = {
       'Folders of recordings with SRT files, three free a day: {app:transcribeit}.',
       'Typing by voice and meeting notes are different jobs and have their own lists.',
       'Files and live captions with speaker labels: {app:huiyi}.',
+      'File transcription next to voice commands on Windows: {app:braina}.',
+      'Recordings on Windows without an installer: {app:fully-local-transcribe}.',
+      'Japanese minutes checked against the audio: {app:kea-voice} (Mac and Windows).',
+      'Free, open-source transcripts with a term list: {app:local-transcriber}.',
     ],
   },
   which: {
@@ -59,6 +63,10 @@ export const en: ListCopy = {
       '**A folder of interviews or lectures turned into text and SRT files, in a window:** {app:transcribeit}, free for three files a day.',
       '**A Windows on ARM PC:** read the download list first. Subtitle Edit lists an ARM64 zip, while Vibe, OpenASR, AudioScript and Whispy name x64.',
       '**Recordings with speaker names, in a window:** {app:huiyi}.',
+      '**Audio files on a Windows PC that you also control by voice:** {app:braina}.',
+      '**Windows PC where you cannot install software:** {app:fully-local-transcribe}, unzipped and started from a folder.',
+      '**Meetings that need minutes in Japanese:** {app:kea-voice}, free for personal use up to 45 minutes per meeting.',
+      '**Recordings full of names and specialist terms, free:** {app:local-transcriber}.',
     ],
   },
   picks: [
@@ -132,9 +140,37 @@ export const en: ListCopy = {
       why: '**HuiYi is a free, Apache-2.0 app that, according to its [README](https://github.com/LingyiChen-AI/huiyi), imports audio and video files and transcribes them on the device with SenseVoice or Whisper, and also captions meetings live.** It labels speakers and exports text, Word, Markdown and SRT or VTT subtitle files. The README lists Windows 10 or 11, a setup file and 1 to 8 processor threads for recognition, and names no graphics card.',
       skip: 'Skip it if you only need a plain transcript with the least setup; Vibe is the more direct choice. The maker says the Mac build is not notarised, and with a Soniox or cloud engine selected the audio is sent to that service.',
     },
+    {
+      slug: 'braina',
+      role: 'File Transcription Inside a Windows Voice Assistant',
+      bestFor: 'Audio files, plus voice control',
+      why: '**Braina is a closed-source program that, according to [its site](https://www.brainasoft.com/braina/), transcribes audio and video files and also takes voice commands and dictation.** The maker says audio file transcription works offline and runs on the processor or the graphics card.',
+      skip: 'Skip it if you want open source or free video transcription: the maker says video files need the paid Pro plan. Its terms allow non-commercial use only unless you buy a commercial licence. PromptQuorum could not confirm which of these features the Mac version includes.',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: 'Unzip-and-Run File Transcription on Windows',
+      bestFor: 'Windows files, no installer',
+      why: '**Fully Local Transcribe is a Windows app that, according to [its site](https://fullylocaltranscribe.com), records or opens a file and transcribes it on the PC.** The maker describes a ZIP you unzip and start, Whisper large-v3-turbo with speaker separation, ten languages and export to TXT, Word, SRT, VTT and more, with summaries by a local Gemma model.',
+      skip: 'Skip it if you use a Mac or Linux, or if your recordings switch between languages, because one language is detected per file. Read the licence terms first: the Japanese and English pages differ, and the Japanese pages limit free private use of speaker separation and AI summaries to two weeks. It is closed source.',
+    },
+    {
+      slug: 'kea-voice',
+      role: 'Japanese Minutes You Can Check Against the Audio',
+      bestFor: 'Japanese minutes, Mac and Windows',
+      why: '**Kea Voice is a Mac and Windows app that, according to [its product page](https://www.elysai.io/keavoice), records meetings or takes audio and video files and transcribes them on your computer.** No bot joins the call. It writes minutes in Japanese that you can check against the audio, and exports TXT, SRT and PDF.',
+      skip: 'Skip it if you need minutes in another language, an Intel Mac or Linux app, or free business use. Personal use is free up to 45 minutes per meeting, companies need a licence after a 30-day trial, and the maker names 16 GB of memory for minutes. It is closed source.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Free Open-Source Transcripts With a Glossary for Names',
+      bestFor: 'Free, with a name glossary',
+      why: '**Local Transcriber is a free, AGPL-3.0 app that, according to [its maker](https://koiyal.com/tools/local-transcriber), transcribes and summarizes recordings on your computer.** It records in the app, uses faster-whisper, takes a glossary of names and terms and adds speaker labels, which the maker marks as experimental.',
+      skip: 'Skip it if you want a signed Mac app or an Intel Mac build: the Mac download is unsigned and for Apple silicon. The maker calls the Linux build a test build, and says local-model summaries of very long recordings trim the middle, so read the transcript too.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 14 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -155,7 +191,7 @@ export const en: ListCopy = {
     title: 'How We Chose',
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review. A licence named here covers the app itself; the speech models an app downloads carry their own licences.',
-      'The ten picks were chosen from the {N} apps in the table for Windows needs: how each one installs, which graphics cards its maker names and what it outputs. Each pick’s Windows details come from the maker’s README, release page or website, linked in its line. PromptQuorum did not run these apps for this list, so it makes no claim about accuracy or speed.',
+      'The fourteen picks were chosen from the {N} apps in the table for Windows needs: how each one installs, which graphics cards its maker names and what it outputs. Each pick’s Windows details come from the maker’s README, release page or website, linked in its line. PromptQuorum did not run these apps for this list, so it makes no claim about accuracy or speed.',
       'An app is only listed with its own PromptQuorum review. Apps with no dated update are shown without a date, never as “no update”.',
     ],
   },

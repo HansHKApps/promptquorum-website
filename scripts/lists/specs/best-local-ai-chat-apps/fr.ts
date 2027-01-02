@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de chat IA locale : 8 choix pour ordinateur, téléphone et navigateur',
-  seoTitle: 'Meilleures applis de chat IA locale : 8 choix à comparer',
-  metaDescription: 'Huit applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.',
-  twitterDescription: 'Quelle application choisir pour discuter avec une IA locale ? Huit applis de chat pour ordinateur, téléphone, navigateur et serveur personnel, avec prix, plateformes et licence issus des fiches.',
-  intro: 'Huit applications couvrent la plupart des façons de discuter avec une IA locale sur votre ordinateur, votre téléphone ou votre serveur : {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} et {app:librechat}. Cette liste vous dit laquelle choisir selon votre besoin : un départ gratuit sur ordinateur, plus de fonctions, une appli pour téléphone, une barre latérale de navigateur ou une interface web pour votre propre serveur. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application ; le tableau final présente les {N} applications classées comme applis de chat généralistes.',
+  title: 'Meilleures applications de chat IA locale : 9 choix pour ordinateur, téléphone et navigateur',
+  seoTitle: 'Meilleures applis de chat IA locale : 9 choix à comparer',
+  metaDescription: 'Neuf applications de chat IA locale à choisir : Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI et LibreChat. Plateformes, licence, prix.',
+  twitterDescription: 'Quelle application choisir pour discuter avec une IA locale ? Neuf applis de chat pour ordinateur, téléphone, navigateur et serveur personnel, avec prix, plateformes et licence issus des fiches.',
+  intro: 'Neuf applications couvrent la plupart des façons de discuter avec une IA locale sur votre ordinateur, votre téléphone ou votre serveur : {app:ai-go}, {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} et {app:librechat}. Cette liste vous dit laquelle choisir selon votre besoin : un départ gratuit sur ordinateur, plus de fonctions, une appli pour téléphone, une barre latérale de navigateur ou une interface web pour votre propre serveur. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application ; le tableau final présente les {N} applications classées comme applis de chat généralistes.',
   audience: 'Les personnes qui cherchent une application pour discuter avec une IA locale sur leur ordinateur, leur téléphone ou leur serveur',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de chat IA locale',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applis de chat IA locale, choisies selon l’endroit où vous discutez et le temps de configuration accepté ; prix, plateformes et licence sont lus dans la fiche de chaque application.',
+    one: 'Neuf applis de chat IA locale, choisies selon l’endroit où vous discutez et le temps de configuration accepté ; prix, plateformes et licence sont lus dans la fiche de chaque application.',
     plain: 'Une appli de chat est la fenêtre où vous parlez à un modèle. « Local » signifie que le modèle tourne sur votre ordinateur, votre téléphone ou votre serveur, ou que l’appli se connecte à un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés : vérifiez la colonne « Exécution ».',
     items: [
       'Ordinateur sous Mac, Windows ou Linux : {app:jan} pour débuter, {app:msty} pour des modèles locaux et cloud côte à côte, {app:cherry-studio} pour les agents et les outils.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Navigateur : {app:page-assist}, une barre latérale de chat pour Chrome, Firefox et Edge.',
       'Votre propre serveur : {app:open-webui} ou {app:librechat} dans un navigateur, pour une personne ou une équipe.',
       'Les listes par appareil (Mac, iPhone, Android) vont plus loin ; cette liste choisit selon le besoin.',
+      'Plusieurs ordinateurs se partagent le travail : {app:ai-go} (Mac, Windows, Linux).',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Discuter dans votre navigateur pendant que vous lisez une page :** {app:page-assist}.',
       '**Une interface web pour votre serveur personnel ou votre équipe :** {app:open-webui}, ou {app:librechat} si vous voulez une licence MIT.',
       '**Un seul appareil :** consultez les listes pour [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) et [Android](/power-local-llm/best-local-llm-apps-android). Le tableau ci-dessous présente aussi des applis pour téléphone comme {app:private-mind} et {app:pocketpal-ai}.',
+      '**Plus d’un ordinateur à la maison ou dans une petite équipe :** {app:ai-go}.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour les [applis open source](/power-local-llm/best-local-ai-chat-apps-open-source), les [applis hors ligne](/power-local-llm/best-local-ai-chat-apps-offline) et [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**LibreChat est une plateforme de chat gratuite sous licence MIT que vous hébergez vous-même avec Docker et ouvrez dans un navigateur.** Elle se connecte à des serveurs locaux comme Ollama et à des fournisseurs hébergés, et ajoute des agents, des outils MCP, le chat avec des fichiers et des options de connexion pour plusieurs utilisateurs. Vous pouvez la faire tourner pour vous seul ou ouvrir des comptes à une équipe.',
       skip: 'Passez votre chemin si vous ne voulez pas gérer de serveur : vous l’hébergez vous-même, et le [README](https://github.com/danny-avila/LibreChat) fournit des piles Docker Compose pour l’installation. Prévoyez une installation Docker et des mises à jour régulières.',
     },
+    {
+      slug: 'ai-go',
+      role: 'Une application qui réunit les ordinateurs de votre réseau',
+      bestFor: 'Plusieurs ordinateurs, un modèle',
+      why: '**AI:GO est une application gratuite de Lablup qui, selon [le site de l’éditeur](https://go.backend.ai), exécute des modèles locaux et peut mettre en commun les ordinateurs de votre réseau.** Elle réunit téléchargement de modèles, chat, documents et agents, sans compte, avec des installateurs Mac et Windows et des fichiers AppImage, deb et rpm pour Linux.',
+      skip: 'Passez votre chemin si vous exigez un code source publié, car les versions sont sous Apache-2.0 mais le code n’est pas publié, ou si vous avez un Mac Intel. L’éditeur indique 8 Go de mémoire au minimum. Un modèle cloud ajouté reçoit votre requête et le texte joint.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour évaluer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 개인 비서 추천 9선: 메일·메모·일상 업무용',
-  seoTitle: '로컬 AI 개인 비서 앱 추천 9선: 메일·메모·작업',
-  metaDescription: '메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 9개를 소개합니다. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 로컬 AI 개인 비서를 고를까요? 메일, 메모, 작업, 휴대폰, 집에 맞는 앱 9개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
-  intro: '내 컴퓨터, 휴대폰, 서버에서 돌아가는 개인 비서는 대부분 다음 9개 앱으로 해결됩니다. {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater}, {app:akatheon}입니다. 이 목록은 메일, 메모, 파일, 집 중 무엇을 맡기느냐에 따라 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 개인 비서 태그가 붙은 앱 {N}개가 모두 나옵니다.',
+  title: '로컬 AI 개인 비서 추천 10선: 메일·메모·일상 업무용',
+  seoTitle: '로컬 AI 개인 비서 앱 추천 10선: 메일·메모·작업',
+  metaDescription: '메일, 일정, 메모, 일상 업무를 맡길 수 있는 로컬 AI 개인 비서 10개 소개. Rowboat, Khoj, Sentient OS, QwenPaw 등을 플랫폼, 가격, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 로컬 AI 개인 비서를 고를까요? 메일, 메모, 작업, 휴대폰, 집에 맞는 앱 10개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
+  intro: '내 컴퓨터, 휴대폰, 서버에서 돌아가는 개인 비서는 대부분 다음 10개 앱으로 해결됩니다. {app:braina}, {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater}, {app:akatheon}입니다. 이 목록은 메일, 메모, 파일, 집 중 무엇을 맡기느냐에 따라 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 개인 비서 태그가 붙은 앱 {N}개가 모두 나옵니다.',
   audience: '메일, 일정, 메모, 파일, 일상 업무를 처리해 주는 비서를 자신의 컴퓨터, 휴대폰, 서버에서 쓰고 싶은 분',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 개인 비서',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 개인 비서 9개를 맡기는 일과 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '로컬 AI 개인 비서 10개를 맡기는 일과 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '개인 비서는 내 메일, 메모, 파일, 일정을 읽고 대신 작업을 처리하지만, 일반 채팅 창은 그렇게 하지 않습니다. “로컬”은 앱이 내 컴퓨터, 휴대폰, 서버에서 실행되며 직접 호스팅한 모델을 쓸 수 있다는 뜻입니다. 호스팅 모델도 함께 제공하는 앱이 많으니 실행 방식 열을 확인하십시오.',
     items: [
       '컴퓨터의 메일과 회의: {app:rowboat} (Mac, Windows, Linux). 메모와 문서: {app:khoj}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '내 컴퓨터나 서버: 채팅 앱에는 {app:qwenpaw}, iPhone 앱에는 {app:nekoni}, 집에는 {app:tater}.',
       'Android 휴대폰: {app:jenny}.',
       '일반 채팅 창과 자율 에이전트는 다른 용도이며, 앞의 것은 채팅 가이드에서 다룹니다.',
+      'Windows의 음성 명령과 매크로: {app:braina}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Android 휴대폰:** {app:jenny}. **내 서버에서 음성과 스마트홈을 돕는 비서:** {app:tater}.',
       '**여러 코딩 에이전트의 기억을 공유하고 할 일과 예약 점검까지:** {app:akatheon}.',
       '**작업 없이 모델과 대화만 할 때:** 채팅 앱을 쓰십시오. [로컬 채팅 앱·AI 어시스턴트 비교](/power-local-llm/local-llm-chat-assistants-compared)를 참고하십시오. 몇 시간씩 혼자 일하거나 코드를 쓰는 에이전트는 다른 용도입니다.',
+      '**Windows PC를 음성으로 제어:** {app:braina}.',
       '**한 가지 기기만 쓸 때:** [Android](/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac), [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -111,9 +113,16 @@ export const copy: ListCopy = {
       why: '**Akatheon은 Claude Code, Codex, Cursor 등에 내 컴퓨터의 파일로 저장되는 공유 기억을 제공하며, Mac 앱에는 메모, 할 일, 일정 실행 에이전트가 더해집니다.** 앱의 채팅은 Ollama나 LM Studio의 로컬 모델 또는 본인의 OpenRouter 키를 쓸 수 있습니다. 유료로, 첫 주 1달러 이후 Pro 요금제입니다.',
       skip: '무료 또는 오픈 소스 앱을 원하면 건너뛰십시오. 본체는 비공개이고 계정이 필요하며, 연결한 에이전트는 계속 각자의 AI 제공업체에 질문을 보냅니다. [고객 약관](https://www.akatheon.com/legal/customer-terms)에 따르면 개인용 기기에서는 사용 횟수가 기본으로 제조사에 전송되며 끌 수 있습니다.',
     },
+    {
+      slug: 'braina',
+      role: 'Windows PC의 음성 명령과 문서 질의',
+      bestFor: '음성으로 PC 제어',
+      why: '**Braina는 [공식 사이트](https://www.brainasoft.com/braina/)에 따르면 음성으로 파일을 열고 알림을 설정하며 키 입력을 자동화하고 문서에 관한 질문에 답하는 비공개 소스 비서입니다.** GGUF나 Ollama 형식의 로컬 모델 또는 클라우드 모델을 사용할 수 있습니다.',
+      skip: '오픈소스나 라이선스 없는 업무 사용을 원한다면 적합하지 않습니다. 상업용 라이선스가 없으면 비상업적 용도로만 쓸 수 있습니다. 클라우드 모델에는 입력 내용이 전송되며, 개발사에 따르면 지속 메모리는 인터넷 연결이 필요합니다.',
+    },
   ],
   table: {
-    title: '추천 9선 비교',
+    title: '추천 10선 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

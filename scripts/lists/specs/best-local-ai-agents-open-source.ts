@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-agents-open-source/ko'
 // Autonomous task agents only; picks chosen by licence family and governance: permissive (MIT, Apache-2.0), copyleft (GPL-3.0, AGPL-3.0), foundation incubation, open core, written-permission or commercial routes, verifiable releases.
 // Each licence was read from the LICENSE file in the maker's repository and each pick from the maker's README on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Open-Source Local AI Agents: 8 Picks and What Each Licence Means',
-  seoTitle: 'Best Open-Source Local AI Agents: 8 Picks by Licence',
-  metaDescription: 'Eight open-source local AI agents compared by licence: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent and more. Licence, price and install per app.',
-  twitterDescription: 'Which open-source local AI agent should you pick? Eight agents compared by licence, price, install route and the approval and sandbox behaviour the makers document.',
-  intro: 'Eight apps show what open source means for a local AI agent that carries out a task on your computer: {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} and {app:agenvoy}. Each pick names the licence read from its repository and what that licence does and does not give you; for every device and licence see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} open-source agent apps tagged autonomous agents.',
+  title: 'Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means',
+  seoTitle: 'Best Open-Source Local AI Agents: 9 Picks by Licence',
+  metaDescription: 'Nine open-source local AI agents compared by licence: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent and more. Licence, price and install per app.',
+  twitterDescription: 'Which open-source local AI agent should you pick? Nine agents compared by licence, price, install route and the approval and sandbox behaviour the makers document.',
+  intro: 'Nine apps show what open source means for a local AI agent that carries out a task on your computer: {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} and {app:agenvoy}. Each pick names the licence read from its repository and what that licence does and does not give you; for every device and licence see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} open-source agent apps tagged autonomous agents.',
   audience: 'People who want a local AI agent whose source code they can read, and who want to know what each licence allows and which parts stay under other terms',
   readTime: '9 min read',
   primaryTerm: 'open source local ai agents',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight open-source local AI agents are picked by licence family, governance and how you can verify a release, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine open-source local AI agents are picked by licence family, governance and how you can verify a release, with price, platforms and licence read from each app’s directory record.',
     plain: 'A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. Open source means the code is published under a licence you can read, and the licence decides what you may do with it. It does not tell you whether the agent is safe or whether it sends data anywhere, so check the Runs column and each app’s notes.',
     items: [
       'Apache-2.0 under foundation incubation: {app:apache-maka}. MIT with three permission modes: {app:mercury-agent}.',
@@ -43,6 +43,7 @@ export const en: ListCopy = {
       'Apache-2.0 with a paid Enterprise edition: {app:abu}. GPL-3.0 desktop agent in early beta: {app:openhuman}.',
       'AGPL-3.0 with a written-permission route: {app:lexora}. AGPL-3.0 or commercial licence in one Go binary: {app:agenvoy}.',
       'Open source does not mean audited or private: read the licence, the permission settings and the data notes before you connect real files or accounts.',
+      'Building your own agents on a model you choose: {app:penguinharness}.',
     ],
   },
   which: {
@@ -54,6 +55,7 @@ export const en: ListCopy = {
       '**Copyleft terms:** {app:openhuman} is GPL-3.0, and {app:lexora} and {app:agenvoy} are AGPL-3.0, whose READMEs say a modified version that users reach over a network has to offer them its source.',
       '**A route to other terms:** {app:lexora} says a closed-source derivative needs prior written permission, and {app:agenvoy} says a commercial licence is available for use that cannot meet the AGPL.',
       '**Releases you can verify:** {app:atomic-agent} documents signed checksums and build attestations, and {app:apache-maka} says its official releases are signed source archives. **A paid edition next to the open code:** {app:abu}.',
+      '**Your own agents with browser and desktop control:** {app:penguinharness}.',
       '**Another job or another device:** the [Mac](/power-local-llm/best-local-ai-agents-for-mac) and [Windows](/power-local-llm/best-local-ai-agents-for-windows) agent lists, [computer-use agents](/power-local-llm/best-local-computer-use-agents), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**Agenvoy is an agent in a single Go binary with a terminal interface, a web dashboard, schedules, memory and an MCP server and client.** Its [README](https://github.com/pardnchiu/Agenvoy) says it is dual-licensed under AGPL-3.0 or a commercial licence, runs commands in an OS-native sandbox with the network off unless you approve it for that call, and works with Ollama or LM Studio.',
       skip: 'Skip it if you want a native Windows app: the README lists macOS and Linux and says to run it inside WSL on Windows. It is AGPL-3.0, so a derivative or a network service built on it has to be released under the same licence unless you take the commercial licence, as the README describes.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Open Agent Workbench for Your Own or Cloud Models',
+      bestFor: 'Building and running your own agents',
+      why: '**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.',
+      skip: 'Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy on the maker’s site or repository (read on 2 January 2027), and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -160,7 +169,7 @@ export const en: ListCopy = {
       { q: 'Which of these agents use permissive licences and which use copyleft?', a: 'The LICENSE files in the repositories name MIT for Mercury Agent, Agent Zero and Atomic Agent, Apache-2.0 for Apache Maka and Abu, GPL-3.0 for OpenHuman and AGPL-3.0 for Lexora and Agenvoy. MIT and Apache-2.0 are permissive, while GPL-3.0 and AGPL-3.0 are copyleft licences, and the licence text decides what you may do.' },
       { q: 'Can I use these open-source agents commercially?', a: 'The READMEs differ. Abu’s says Apache 2.0 covers commercial use with copyright notices retained and that its Enterprise edition requires a licence, Lexora’s says commercial use needs no separate licence if you comply with the AGPL, and Agenvoy’s says a commercial licence is available for use that cannot meet the AGPL. For the others read the LICENSE file; PromptQuorum is not a law firm and this is not legal advice.' },
       { q: 'Which of these open-source agents run the model on my own computer?', a: 'Several can. According to the makers, Atomic Agent runs models through llama.cpp, Apache Maka, Mercury Agent and Agenvoy list Ollama and LM Studio, OpenHuman lists Ollama, LM Studio and MLX, Agent Zero offers a local-model option, and Lexora offers a local models plugin. The Runs column shows Local or Hybrid, and a hybrid agent can also use hosted models.' },
-      { q: 'Is open source the same as free?', a: 'No, a licence says what you may do with the code and the price is separate. The records list seven of these picks as free and Abu as freemium, its README says an Enterprise edition requires a licence, and Lexora’s README says model credits are not included and providers charge separately.' },
+      { q: 'Is open source the same as free?', a: 'No, a licence says what you may do with the code and the price is separate. The records list eight of these picks as free and Abu as freemium, its README says an Enterprise edition requires a licence, and Lexora’s README says model credits are not included and providers charge separately.' },
       { q: 'Which of these agents have verifiable downloads?', a: 'Atomic Agent’s README documents a signed checksum file, a GitHub build-provenance attestation for each file, a notarized macOS binary and Authenticode-signed Windows binaries. Apache Maka’s README says its official releases are signed source archives and its installers are convenience builds, and the other READMEs read for this list do not describe a verification step.' },
       { q: 'Where are agents for Mac or Windows, or ones that write code or browse the web?', a: 'They have their own lists: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents), [computer-use agents](/power-local-llm/best-local-computer-use-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },

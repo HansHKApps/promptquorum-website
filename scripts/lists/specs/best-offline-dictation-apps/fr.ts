@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de dictée vocale hors ligne : 10 choix pour Mac, Windows, Linux et mobile',
+  title: 'Meilleures applications de dictée vocale hors ligne : 13 choix pour Mac, Windows, Linux et mobile',
   seoTitle: 'Meilleures applications de dictée vocale hors ligne',
-  metaDescription: 'Dix applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.',
-  twitterDescription: 'Quelle application de dictée vocale choisir ? Dix applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
-  intro: 'Dix applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées dictée.',
+  metaDescription: 'Treize applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.',
+  twitterDescription: 'Quelle application de dictée vocale choisir ? Treize applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
+  intro: 'Treize applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées dictée.',
   audience: 'Les personnes qui veulent dicter dans n’importe quelle appli sur ordinateur ou téléphone et préfèrent un modèle vocal qui tourne sur leur propre appareil',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de dictée vocale hors ligne',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Dix applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
+    one: 'Treize applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
     plain: 'Dicter, c’est parler et voir le texte saisi dans l’application que vous utilisez. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer votre voix à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».',
     items: [
       'Application de bureau gratuite pour la plupart : {app:handy} (Windows, macOS, Linux).',
@@ -34,6 +34,9 @@ export const copy: ListCopy = {
       'Dictée gratuite avec commandes vocales sous Windows ou Mac : {app:heynixi}.',
       'Les enregistrements et les fichiers vidéo sont un autre usage et ont leur propre liste : voir la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps).',
       'Dictée scriptable par raccourci depuis le terminal : {app:ostt} (Linux, macOS).',
+      'Dictée payante avec commandes vocales sous Windows : {app:braina}.',
+      'Dictée gratuite qui consigne où va chaque texte : {app:voiceflow} (Windows et Linux).',
+      'Dictée payante sur Mac avec réécoute : {app:vocaldi}.',
     ],
   },
   which: {
@@ -48,6 +51,9 @@ export const copy: ListCopy = {
       '**La même application sur ordinateur et téléphone :** {app:hex}, dont la version Android est un aperçu.',
       '**Dictée gratuite et commandes vocales sous Windows ou Mac, en bêta :** {app:heynixi}.',
       '**Dicter depuis le terminal et envoyer le texte à vos commandes :** {app:ostt}.',
+      '**Windows, dictée et commande vocale ensemble, payant :** {app:braina}.',
+      '**Longues dictées sous Windows ou Hyprland, gratuitement :** {app:voiceflow}.',
+      '**Mac, réécouter une dictée mal transcrite :** {app:vocaldi}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) et [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
@@ -122,16 +128,37 @@ export const copy: ListCopy = {
       why: '**OSTT est un outil gratuit sous licence MIT qui, selon son [README](https://github.com/kristoferlund/ostt), enregistre après un raccourci, transcrit avec un modèle sur votre machine et colle le texte dans l’application utilisée.** Vous pouvez aussi envoyer le texte vers un fichier, une commande shell ou un agent IA avant livraison. Il fonctionne sous Linux et macOS.',
       skip: 'Passez votre chemin si vous ne voulez ni terminal ni raccourci global à configurer, ou s’il vous faut Windows ou un téléphone. Avec un modèle ou un agent cloud, l’audio ou le texte y est envoyé.',
     },
+    {
+      slug: 'braina',
+      role: 'Dictée et commandes vocales dans un seul programme Windows',
+      bestFor: 'Dictée et commandes vocales',
+      why: '**Braina est un programme à code fermé qui, selon [le site de l’éditeur](https://www.brainasoft.com/braina/), saisit votre parole dans d’autres programmes dans environ 90 langues et exécute aussi des commandes vocales et des macros clavier.** L’éditeur présente la dictée en ligne et hors ligne.',
+      skip: 'Passez votre chemin si vous voulez dicter gratuitement, car la dictée fait partie des offres payantes à durée limitée. Avant de dicter un texte privé, vérifiez le moteur vocal sélectionné, les conditions mentionnant des systèmes tiers. PromptQuorum n’a pas pu confirmer les fonctions de la version Mac.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Dictée gratuite qui indique où est allé votre texte',
+      bestFor: 'Gratuit, longues dictées',
+      why: '**VoiceFlow est une application de dictée gratuite sous licence MIT pour Windows et Linux dont la reconnaissance vocale, selon son [README](https://github.com/infiniV/VoiceFlow), s’exécute sur votre ordinateur.** Vous maintenez Ctrl et la touche Windows ou Super, parlez puis relâchez ; chaque dictée est enregistrée pendant que vous parlez et indique si elle est restée sur l’ordinateur.',
+      skip: 'Passez votre chemin si vous voulez une application Mac aboutie, que l’éditeur dit expérimentale, ou un installateur signé. Plusieurs bureaux Linux ne sont couverts que par des tests automatiques. La reformulation est désactivée au départ, et un service cloud connecté pour cela reçoit votre texte.',
+    },
+    {
+      slug: 'vocaldi',
+      role: 'Dictée sur Mac à réécouter et retranscrire',
+      bestFor: 'Réécouter une dictée, achat unique',
+      why: '**Vocaldi est une application de la barre des menus du Mac qui, selon [le site de l’éditeur](https://vocaldi.com), insère votre parole à l’emplacement du curseur avec un modèle Parakeet exécuté sur le Mac.** Son historique peut rejouer l’enregistrement d’origine et le retranscrire ; une licence à paiement unique suit un essai gratuit.',
+      skip: 'Passez votre chemin si vous voulez un logiciel libre ou une version 1.0 aboutie : le code est fermé et l’application est vendue en bêta payante. Elle exige Apple Silicon et macOS 14 ou plus récent. Selon la politique de confidentialité, la conservation des enregistrements d’origine est activée par défaut ; vérifiez ce réglage.',
+    },
   ],
   table: {
-    title: 'Comparaison des 10 choix',
+    title: 'Comparaison des 13 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
     title: 'Choisir selon l’appareil, le prix et le lieu d’exécution',
     items: [
       '**Commencez par votre appareil.** La plupart des choix sont des applications de bureau que l’on déclenche par un raccourci ; sur téléphone, elles fonctionnent comme un clavier ou un service de saisie vocale, et les choix qui couvrent les téléphones sont Blitztext, FUTO Voice Input et Hex.',
-      '**Décidez comment vous voulez payer.** La colonne « Prix » indique gratuit, freemium ou payant ; les deux choix payants, VoiceInk et SpeechPulse, sont des achats uniques et non des abonnements.',
+      '**Décidez comment vous voulez payer.** La colonne « Prix » indique gratuit, freemium ou payant ; les trois choix payants, VoiceInk, SpeechPulse et Vocaldi, sont des achats uniques et non des abonnements.',
       '**Vérifiez où le travail s’effectue.** La colonne « Exécution » indique Local ou Hybride. Les applications hybrides peuvent aussi utiliser des services en ligne.',
       '**Prévoyez le premier téléchargement du modèle.** Les applications locales téléchargent en général un modèle vocal une fois : faites-le en ligne, puis testez une dictée sans réseau.',
       '**Lisez le nombre de langues et la date de mise à jour avec prudence.** Le nombre de langues est une indication du fabricant, pas une note de qualité, et une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa tuile et, pour les choix, sur cette page.',

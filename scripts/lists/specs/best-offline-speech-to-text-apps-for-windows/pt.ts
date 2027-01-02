@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de transcrição offline para Windows: 10 opções para arquivos e legendas ao vivo',
+  title: 'Melhores apps de transcrição offline para Windows: 14 opções para arquivos e legendas ao vivo',
   seoTitle: 'Melhores apps de transcrição offline para Windows',
-  metaDescription: 'Dez apps de transcrição offline para PC com Windows: Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy e mais. Instaladores, GPU e legendas ao vivo.',
-  twitterDescription: 'Qual app de voz para texto instalar no Windows? Dez opções para arquivos, legendas e legendas ao vivo, com preço e licença tirados dos registros.',
-  intro: 'Dez apps cobrem as principais formas de transformar áudio em texto em um PC com Windows: {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} e {app:faster-whisper}. Esta lista diz qual você deve instalar para arquivos, arquivos de legenda, legendas ao vivo ou seus próprios scripts, e o que cada desenvolvedor informa sobre a instalação e a placa de vídeo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps marcados como voz para texto que citam o Windows.',
+  metaDescription: 'Catorze apps de transcrição offline para PC com Windows: Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy e mais. Instalação, GPU e legendas.',
+  twitterDescription: 'Qual app de voz para texto instalar no Windows? Catorze opções para arquivos, legendas e legendas ao vivo, com preço e licença tirados dos registros.',
+  intro: 'Catorze apps cobrem as principais formas de transformar áudio em texto em um PC com Windows: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} e {app:faster-whisper}. Esta lista diz qual você deve instalar para arquivos, arquivos de legenda, legendas ao vivo ou seus próprios scripts, e o que cada desenvolvedor informa sobre a instalação e a placa de vídeo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps marcados como voz para texto que citam o Windows.',
   audience: 'Pessoas com um PC com Windows que querem transformar gravações, vídeos e áudio ao vivo em texto sem enviar o áudio para um serviço de transcrição',
   readTime: '7 min de leitura',
   primaryTerm: 'transcrição offline Windows',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Dez apps de voz para texto escolhidos para um PC com Windows conforme a instalação, as placas de vídeo que os desenvolvedores citam e o que produzem, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Catorze apps de voz para texto escolhidos para um PC com Windows conforme a instalação, as placas de vídeo que os desenvolvedores citam e o que produzem, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Voz para texto transforma fala em texto escrito. “Local” significa que o app faz o trabalho no seu próprio PC em vez de enviar o áudio a um serviço web. Alguns apps também oferecem mecanismos online, então confira a coluna “Execução”.',
     items: [
       'App gratuito e versátil com instalador para Windows: {app:vibe-transcribe}.',
@@ -33,6 +33,10 @@ export const copy: ListCopy = {
       'Pastas de gravações com arquivos SRT, três grátis por dia: {app:transcribeit}.',
       'Ditado (digitar com a voz) e anotações de reunião são outras tarefas e têm listas próprias.',
       'Arquivos e legendas ao vivo com falantes: {app:huiyi}.',
+      'Transcrição de arquivos junto com comandos de voz no Windows: {app:braina}.',
+      'Gravações no Windows sem instalador: {app:fully-local-transcribe}.',
+      'Atas em japonês conferidas com o áudio: {app:kea-voice} (Mac e Windows).',
+      'Transcrições gratuitas e abertas com lista de termos: {app:local-transcriber}.',
     ],
   },
   which: {
@@ -47,6 +51,10 @@ export const copy: ListCopy = {
       '**Uma pasta de entrevistas ou aulas transformada em texto e arquivos SRT, com interface gráfica:** {app:transcribeit}, grátis para três arquivos por dia.',
       '**Um PC com Windows em ARM:** leia primeiro a lista de downloads. O Subtitle Edit oferece um zip ARM64, enquanto Vibe, OpenASR, AudioScript e Whispy indicam x64.',
       '**Gravações com nomes de quem fala, em uma janela:** {app:huiyi}.',
+      '**Arquivos de áudio em um PC com Windows que você também controla por voz:** {app:braina}.',
+      '**PC com Windows em que você não pode instalar programas:** {app:fully-local-transcribe}, descompactado e aberto de uma pasta.',
+      '**Reuniões que precisam de ata em japonês:** {app:kea-voice}, gratuito para uso pessoal até 45 minutos por reunião.',
+      '**Gravações cheias de nomes e termos técnicos, de graça:** {app:local-transcriber}.',
     ],
   },
   picks: [
@@ -120,9 +128,37 @@ export const copy: ListCopy = {
       why: '**O HuiYi é um app gratuito sob Apache-2.0 que, segundo o [README](https://github.com/LingyiChen-AI/huiyi), importa arquivos de áudio e vídeo e os transcreve no aparelho com SenseVoice ou Whisper, além de legendar reuniões ao vivo.** Identifica quem fala e exporta texto, Word, Markdown e legendas SRT ou VTT. O README indica Windows 10 ou 11, um instalador e de 1 a 8 threads de processador para o reconhecimento, sem citar placa de vídeo.',
       skip: 'Pule se você só precisa de uma transcrição simples com pouca configuração; o Vibe é mais direto. O desenvolvedor informa que a versão para Mac não é notarizada e, com Soniox ou um motor na nuvem, o áudio é enviado a esse serviço.',
     },
+    {
+      slug: 'braina',
+      role: 'Transcrição de arquivos em um assistente de voz para Windows',
+      bestFor: 'Arquivos de áudio e controle por voz',
+      why: '**Braina é um programa de código fechado que, segundo [o site dele](https://www.brainasoft.com/braina/), transcreve arquivos de áudio e vídeo e também aceita comandos de voz e ditado.** O desenvolvedor afirma que a transcrição de áudio funciona offline, no processador ou na placa de vídeo.',
+      skip: 'Dispense se você quer código aberto ou transcrição de vídeo gratuita: segundo o desenvolvedor, vídeos exigem o plano pago Pro. Os termos permitem apenas uso não comercial sem uma licença comercial. A PromptQuorum não conseguiu confirmar quais desses recursos a versão para Mac inclui.',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: 'Transcrição de arquivos no Windows: descompactar e abrir',
+      bestFor: 'Arquivos no Windows, sem instalador',
+      why: '**Fully Local Transcribe é um app para Windows que, segundo [o site dele](https://fullylocaltranscribe.com), grava ou abre um arquivo e o transcreve no PC.** O desenvolvedor descreve um ZIP que você descompacta e abre, Whisper large-v3-turbo com separação de falantes, dez idiomas e exportação para TXT, Word, SRT, VTT e outros, com resumos por um modelo Gemma local.',
+      skip: 'Dispense se você usa Mac ou Linux, ou se suas gravações trocam de idioma, pois é detectado um idioma por arquivo. Leia antes os termos de licença: as páginas japonesas e inglesas diferem, e as japonesas limitam a duas semanas a separação de falantes e os resumos de IA no uso pessoal gratuito. O código é fechado.',
+    },
+    {
+      slug: 'kea-voice',
+      role: 'Atas em japonês que você confere com o áudio',
+      bestFor: 'Atas em japonês, Mac e Windows',
+      why: '**Kea Voice é um app para Mac e Windows que, segundo [a página do produto](https://www.elysai.io/keavoice), grava reuniões ou recebe arquivos de áudio e vídeo e os transcreve no seu computador.** Nenhum bot entra na chamada. Ele escreve atas em japonês que você pode conferir com o áudio e exporta TXT, SRT e PDF.',
+      skip: 'Dispense se você precisa de atas em outro idioma, de um app para Mac com Intel ou Linux, ou de uso empresarial gratuito. O uso pessoal é gratuito até 45 minutos por reunião, empresas precisam de licença após 30 dias de teste, e o desenvolvedor indica 16 GB de memória para as atas. O código é fechado.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Transcrições gratuitas e de código aberto com glossário de nomes',
+      bestFor: 'Grátis, com glossário de nomes',
+      why: '**Local Transcriber é um app gratuito sob AGPL-3.0 que, segundo [o desenvolvedor](https://koiyal.com/tools/local-transcriber), transcreve e resume gravações no seu computador.** Ele grava no próprio app, usa faster-whisper, aceita um glossário de nomes e termos e adiciona rótulos de falantes, que o desenvolvedor marca como experimentais.',
+      skip: 'Dispense se você quer um app de Mac assinado ou uma versão para Mac com Intel: o download para Mac não é assinado e é para Apple silicon. O desenvolvedor chama a versão Linux de versão de teste, e os resumos de gravações muito longas por um modelo local cortam o meio; leia também a transcrição.',
+    },
   ],
   table: {
-    title: 'Comparação das 10 opções',
+    title: 'Comparação das 14 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clique no nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -143,7 +179,7 @@ export const copy: ListCopy = {
     title: 'Como escolhemos',
     content: [
       'Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma só vez, no registro de cada app. Esta página os lê de lá, por isso não pode contradizer a análise do app. Uma licença citada aqui vale para o app em si; os modelos de voz que um app baixa têm licenças próprias.',
-      'As dez opções foram escolhidas entre os {N} apps da tabela por critérios do Windows: como se instalam, quais placas de vídeo o desenvolvedor cita e o que produzem. Os detalhes de Windows de cada opção vêm do README, da página de versões ou do site do desenvolvedor, linkados na sua linha. O PromptQuorum não executou nem mediu esses apps para esta lista, então não afirma nada sobre precisão ou velocidade.',
+      'As catorze opções foram escolhidas entre os {N} apps da tabela por critérios do Windows: como se instalam, quais placas de vídeo o desenvolvedor cita e o que produzem. Os detalhes de Windows de cada opção vêm do README, da página de versões ou do site do desenvolvedor, linkados na sua linha. O PromptQuorum não executou nem mediu esses apps para esta lista, então não afirma nada sobre precisão ou velocidade.',
       'Um app só aparece com a sua própria análise do PromptQuorum. Apps sem atualização datada são mostrados sem data, nunca como “sem atualização”.',
     ],
   },

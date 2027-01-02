@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けオフライン音声入力アプリおすすめ10選：どのMacアプリにも声で入力できる',
-  seoTitle: 'Mac向けオフライン音声入力アプリおすすめ10選と選び方',
-  metaDescription: 'Macでどのアプリにも声で文字入力できるオフライン対応アプリ10本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。',
-  twitterDescription: 'Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる10本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Macで声を使って文字入力する主な方法は、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper}、{app:heynixi}の10個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた{N}本をすべて掲載しています。',
+  title: 'Mac向けオフライン音声入力アプリおすすめ11選：どのMacアプリにも声で入力できる',
+  seoTitle: 'Mac向けオフライン音声入力アプリおすすめ11選と選び方',
+  metaDescription: 'Macでどのアプリにも声で文字入力できるオフライン対応アプリ11本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。',
+  twitterDescription: 'Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる11本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Macで声を使って文字入力する主な方法は、{app:vocaldi}、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper}、{app:heynixi}の11個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた{N}本をすべて掲載しています。',
   audience: 'どのアプリにも音声で入力したく、自分のMac上で動く音声モデルを使いたいMacユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Mac向けオフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'チップ、macOSのバージョン、価格、付加機能別に選んだ10個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'チップ、macOSのバージョン、価格、付加機能別に選んだ11個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のMacの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'Appleシリコン搭載Mac向けの無料メニューバーアプリ：{app:vocamac}。WindowsとLinuxでも使える無料アプリ：{app:handy}。',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       'Macで使える、音声コマンド付きの無料の音声入力：{app:heynixi}。',
       '録音や動画ファイルは別の用途で、専用のリストがあります。[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。',
       '端末から使うスクリプト可能な音声入力：{app:ostt}（Linux、macOS）。',
+      '聞き直せる有料のMac音声入力：{app:vocaldi}。',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Macで、音声コマンド付きの無料の音声入力（ベータ版）：** {app:heynixi}。',
       '**端末で音声入力し、自分のコマンドに渡す：**{app:ostt}。',
       '**ドイツ語の音声入力とMacのローカルモード：**{app:sprich}。**ほかの端末：**[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)、[Android](/power-local-llm/best-offline-dictation-apps-for-android)向けの音声入力リスト。',
+      '**Macで、うまく入力できなかった発話を聞き直す：** {app:vocaldi}。',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OSTTはMITライセンスの無料ツールです。[README](https://github.com/kristoferlund/ostt)によれば、ショートカットで録音し、手元のモデルで文字起こしして、使用中のアプリに貼り付けます。** 出力の前に、ファイル、シェルコマンド、AIエージェントに文章を渡すこともできます。0.0.40にはApple SiliconとIntel向けのファイルがあり、[ostt.ai/macos](https://ostt.ai/macos)ではmacOS 15以降向けのメニューバーアプリ（ベータ版）も公開されています。',
       skip: '端末を使いたくない、グローバルショートカットを自分で設定したくない、またはWindowsやスマホが必要な場合は向きません。クラウドのモデルやエージェントを加えると、音声や文章はそこに送られます。',
     },
+    {
+      slug: 'vocaldi',
+      role: '聞き直して再文字起こしできるMacの音声入力',
+      bestFor: '聞き直し対応、買い切り',
+      why: '**Vocaldiは、[公式サイト](https://vocaldi.com)によると、Mac上のParakeetモデルで話した内容をカーソル位置に入力するMacのメニューバーアプリです。** 履歴から元の録音を再生して文字起こしし直せます。無料試用後は買い切りライセンスです。',
+      skip: 'オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。',
+    },
   ],
   table: {
-    title: '10個の推奨アプリの比較',
+    title: '11個の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。',
   },
   how: {

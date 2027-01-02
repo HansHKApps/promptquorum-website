@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '开源本地 AI 智能体推荐：8 款应用与各许可证的含义',
-  seoTitle: '开源本地 AI 智能体推荐：8 款应用与许可证对比',
-  metaDescription: '按许可证对比 8 款开源本地 AI 智能体：Apache Maka、Mercury Agent、Agent Zero、Atomic Agent 等，列出各应用的许可证、价格和安装方式。',
-  twitterDescription: '该选哪款开源本地 AI 智能体？按许可证、价格、安装方式，以及开发者公开的授权和沙盒机制对比 8 款应用。',
-  intro: '开源对于在你的电脑上完成任务的本地 AI 智能体意味着什么，这 8 款应用可以说明：{app:apache-maka}、{app:mercury-agent}、{app:agent-zero}、{app:atomic-agent}、{app:abu}、{app:openhuman}、{app:lexora} 和 {app:agenvoy}。每个推荐都写明了在其仓库中读到的许可证，以及它允许和不允许什么；涵盖所有设备和许可证的列表见[本地 AI 智能体列表](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新都来自每款应用的目录记录，最后的表格列出了带有自主智能体标签的全部 {N} 款开源智能体应用。',
+  title: '开源本地 AI 智能体推荐：9 款应用与各许可证的含义',
+  seoTitle: '开源本地 AI 智能体推荐：9 款应用与许可证对比',
+  metaDescription: '按许可证对比 9 款开源本地 AI 智能体：Apache Maka、Mercury Agent、Agent Zero、Atomic Agent 等，列出各应用的许可证、价格和安装方式。',
+  twitterDescription: '该选哪款开源本地 AI 智能体？按许可证、价格、安装方式，以及开发者公开的授权和沙盒机制对比 9 款应用。',
+  intro: '开源对于在你的电脑上完成任务的本地 AI 智能体意味着什么，这 9 款应用可以说明：{app:penguinharness}、{app:apache-maka}、{app:mercury-agent}、{app:agent-zero}、{app:atomic-agent}、{app:abu}、{app:openhuman}、{app:lexora} 和 {app:agenvoy}。每个推荐都写明了在其仓库中读到的许可证，以及它允许和不允许什么；涵盖所有设备和许可证的列表见[本地 AI 智能体列表](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新都来自每款应用的目录记录，最后的表格列出了带有自主智能体标签的全部 {N} 款开源智能体应用。',
   audience: '想找一款可以阅读源代码的本地 AI 智能体，并想了解各许可证允许什么、哪些部分适用其他条件的人',
   readTime: '阅读约9分钟',
   primaryTerm: '开源本地 AI 智能体',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款开源本地 AI 智能体按许可证类别、治理方式和能否验证发布版本来挑选，价格、平台和许可证都读自每款应用的目录记录。',
+    one: '这 9 款开源本地 AI 智能体按许可证类别、治理方式和能否验证发布版本来挑选，价格、平台和许可证都读自每款应用的目录记录。',
     plain: '本地 AI 智能体接收一个目标，规划步骤，使用文件、shell 或浏览器等工具，并一直做到任务完成，聊天窗口做不到这一点。开源是指代码按你可以阅读的许可证公开，你能用代码做什么由许可证决定。许可证不会告诉你智能体是否安全，也不会告诉你它是否向别处发送数据；请查看“运行方式”一列和每款应用的说明。',
     items: [
       '在基金会孵化的 Apache-2.0：{app:apache-maka}。有三种权限模式的 MIT：{app:mercury-agent}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '带付费 Enterprise 版的 Apache-2.0：{app:abu}。处于早期测试阶段的 GPL-3.0 桌面智能体：{app:openhuman}。',
       '有书面许可途径的 AGPL-3.0：{app:lexora}。单个 Go 二进制文件、AGPL-3.0 或商业许可证：{app:agenvoy}。',
       '开源不等于已审计，也不等于私密：连接真实文件或账号之前，请先读许可证、权限设置和数据说明。',
+      '用自选模型搭建自己的智能体：{app:penguinharness}。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**著佐权条款：**{app:openhuman} 是 GPL-3.0，{app:lexora} 和 {app:agenvoy} 是 AGPL-3.0；两者的 README 都称，用户通过网络使用的修改版必须向这些用户提供源代码。',
       '**通向其他条款的途径：**{app:lexora} 称闭源衍生版需要事先取得书面许可，{app:agenvoy} 称对无法满足 AGPL 的用途提供商业许可证。',
       '**可验证的发布版本：**{app:atomic-agent} 记载了签名校验和与构建证明，{app:apache-maka} 称其正式发布版是已签名的源代码归档。**开源代码旁的付费版本：**{app:abu}。',
+      '**能控制浏览器和桌面的自建智能体：** {app:penguinharness}。',
       '**其他用途或其他设备：**[Mac](/power-local-llm/best-local-ai-agents-for-mac) 和 [Windows](/power-local-llm/best-local-ai-agents-for-windows) 的智能体列表、[电脑操控智能体](/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)和[个人助理](/power-local-llm/best-local-ai-personal-assistants)。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Agenvoy 是单个 Go 二进制文件的智能体，带终端界面、网页仪表板、计划任务、记忆，以及 MCP 服务器和客户端。** 它的 [README](https://github.com/pardnchiu/Agenvoy) 称它采用 AGPL-3.0 或商业许可证的双重许可，命令在操作系统沙盒中运行，网络默认关闭，直到你为该次调用批准，并可配合 Ollama 或 LM Studio 使用。',
       skip: '如果你想要原生 Windows 应用，就不要选它：README 列出的是 macOS 和 Linux，并称在 Windows 上要在 WSL 中运行。它是 AGPL-3.0，因此基于它的衍生版或网络服务必须以同一许可证发布，除非你购买商业许可证，README 对此有说明。',
     },
+    {
+      slug: 'penguinharness',
+      role: '支持自有模型或云端模型的开放智能体工作台',
+      bestFor: '搭建并运行自己的智能体',
+      why: '**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。',
+      skip: '如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向读一行可以比较一款应用，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -149,7 +158,7 @@ export const copy: ListCopy = {
       { q: '这些智能体中，哪些是宽松许可证，哪些是著佐权许可证？', a: '各仓库的 LICENSE 文件显示：Mercury Agent、Agent Zero 和 Atomic Agent 是 MIT，Apache Maka 和 Abu 是 Apache-2.0，OpenHuman 是 GPL-3.0，Lexora 和 Agenvoy 是 AGPL-3.0。MIT 和 Apache-2.0 是宽松许可证，GPL-3.0 和 AGPL-3.0 是著佐权许可证，你能做什么以许可证文本为准。' },
       { q: '我可以商用这些开源智能体吗？', a: '各个 README 的说法不同。Abu 的称 Apache 2.0 在保留版权声明的前提下允许商用，Enterprise 版需要授权；Lexora 的称只要遵守 AGPL，商用无需另行授权；Agenvoy 的称对无法满足 AGPL 的用途提供商业许可证。其他应用请读 LICENSE 文件；PromptQuorum 不是律师事务所，这也不是法律建议。' },
       { q: '这些开源智能体中，哪些可以在我自己的电脑上运行模型？', a: '有好几款可以。据开发者称，Atomic Agent 通过 llama.cpp 运行模型，Apache Maka、Mercury Agent 和 Agenvoy 列出了 Ollama 和 LM Studio，OpenHuman 列出了 Ollama、LM Studio 和 MLX，Agent Zero 提供本地模型选项，Lexora 提供本地模型插件。“运行方式”一列显示本地或混合，混合型智能体也可以使用托管模型。' },
-      { q: '开源和免费是一回事吗？', a: '不是，许可证说明你可以用代码做什么，价格是另一回事。记录把其中 7 款列为免费，Abu 列为免费增值，其 README 称 Enterprise 版需要授权；Lexora 的 README 称不含模型额度，提供方另行收费。' },
+      { q: '开源和免费是一回事吗？', a: '不是，许可证说明你可以用代码做什么，价格是另一回事。记录把其中 8 款列为免费，Abu 列为免费增值，其 README 称 Enterprise 版需要授权；Lexora 的 README 称不含模型额度，提供方另行收费。' },
       { q: '这些智能体中，哪些的下载可以验证？', a: 'Atomic Agent 的 README 记载了已签名的校验和文件、每个文件的 GitHub 构建证明、经过公证的 macOS 二进制文件和带 Authenticode 签名的 Windows 二进制文件。Apache Maka 的 README 称其正式发布版是已签名的源代码归档，安装程序是便利构建；为这份列表读的其他 README 没有描述验证步骤。' },
       { q: '适用于 Mac 或 Windows 的智能体，或者写代码、浏览网页的智能体在哪里？', a: '它们各有自己的列表：[Mac](/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/power-local-llm/best-local-ai-agents-for-windows)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)、[电脑操控智能体](/power-local-llm/best-local-computer-use-agents)和[个人助理](/power-local-llm/best-local-ai-personal-assistants)。' },
       { q: 'PromptQuorum 会从这些链接中获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会产生佣金。' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de transcrição offline: 11 opções para áudio e vídeo',
+  title: 'Melhores apps de transcrição offline: 15 opções para áudio e vídeo',
   seoTitle: 'Melhores apps de transcrição offline para áudio e vídeo',
-  metaDescription: 'Onze apps que transcrevem áudio e vídeo no seu próprio dispositivo: Vibe, Buzz, OpenASR, Aiko, WhisperX e mais. Compare preço, plataformas e licença.',
-  twitterDescription: 'Qual app de transcrição escolher? Onze apps que transcrevem no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
-  intro: 'Onze apps cobrem a maioria das formas de transformar uma gravação em texto no seu próprio dispositivo: {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} e {app:whisper-cpp}. Esta lista diz qual escolher para o seu computador, o seu celular ou o seu próprio código. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como voz para texto.',
+  metaDescription: 'Quinze apps que transcrevem áudio e vídeo no seu próprio dispositivo: Vibe, Buzz, OpenASR, Aiko, WhisperX e mais. Compare preço, plataformas e licença.',
+  twitterDescription: 'Qual app de transcrição escolher? Quinze apps que transcrevem no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
+  intro: 'Quinze apps cobrem a maioria das formas de transformar uma gravação em texto no seu próprio dispositivo: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} e {app:whisper-cpp}. Esta lista diz qual escolher para o seu computador, o seu celular ou o seu próprio código. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como voz para texto.',
   audience: 'Pessoas que querem transformar entrevistas, aulas, ligações e vídeos em texto sem enviar o áudio para um serviço de transcrição',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de transcrição offline',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Onze apps de voz para texto escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
+    one: 'Quinze apps de voz para texto escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
     plain: 'Voz para texto transforma áudio falado em texto escrito. “Local” significa que o app faz o trabalho no seu próprio computador ou celular, em vez de enviar o áudio para um serviço na web. Alguns apps também oferecem motores online opcionais, então confira a coluna “Execução”.',
     items: [
       'App de desktop gratuito para a maioria: {app:vibe-transcribe} (Windows, macOS, Linux).',
@@ -34,6 +34,10 @@ export const copy: ListCopy = {
       'Ditado (digitar com a voz) e notas de reunião são tarefas diferentes e têm listas próprias.',
       'Arquivos e legendas ao vivo com falantes: {app:huiyi}.',
       'Arquivos pelo terminal ou por script: {app:ostt} (Linux, macOS).',
+      'Transcrição de arquivos junto com comandos de voz no Windows: {app:braina}.',
+      'Gravações no Windows sem instalador: {app:fully-local-transcribe}.',
+      'Atas em japonês conferidas com o áudio: {app:kea-voice} (Mac e Windows).',
+      'Transcrições gratuitas e abertas com lista de termos: {app:local-transcriber}.',
     ],
   },
   which: {
@@ -49,6 +53,10 @@ export const copy: ListCopy = {
       '**Uma pasta de entrevistas ou aulas transformada em texto e arquivos SRT, com interface gráfica:** {app:transcribeit}, grátis para três arquivos por dia.',
       '**Gravações com nomes de quem fala, em uma janela:** {app:huiyi}.',
       '**Transcrever arquivos pelo terminal no Linux ou no Mac:** {app:ostt}.',
+      '**Arquivos de áudio em um PC com Windows que você também controla por voz:** {app:braina}.',
+      '**PC com Windows em que você não pode instalar programas:** {app:fully-local-transcribe}, descompactado e aberto de uma pasta.',
+      '**Reuniões que precisam de ata em japonês:** {app:kea-voice}, gratuito para uso pessoal até 45 minutos por reunião.',
+      '**Gravações cheias de nomes e termos técnicos, de graça:** {app:local-transcriber}.',
       '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) e [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
@@ -130,9 +138,37 @@ export const copy: ListCopy = {
       why: '**O OSTT é uma ferramenta de linha de comando gratuita sob licença MIT que, segundo o [README](https://github.com/kristoferlund/ostt), transcreve arquivos de áudio com modelos locais Parakeet, Whisper, Moonshine ou Voxtral.** Lê WAV, MP3, M4A e outros formatos sem ffmpeg, refaz uma transcrição com outro modelo e gera JSON para scripts. Funciona no Linux e no macOS.',
       skip: 'Pule se você quer uma janela com botões, um app de celular ou Windows: ele é usado no terminal do Linux e do macOS. Com um modelo na nuvem, o áudio vai para esse provedor.',
     },
+    {
+      slug: 'braina',
+      role: 'Transcrição de arquivos em um assistente de voz para Windows',
+      bestFor: 'Arquivos de áudio e controle por voz',
+      why: '**Braina é um programa de código fechado que, segundo [o site dele](https://www.brainasoft.com/braina/), transcreve arquivos de áudio e vídeo e também aceita comandos de voz e ditado.** O desenvolvedor afirma que a transcrição de áudio funciona offline, no processador ou na placa de vídeo.',
+      skip: 'Dispense se você quer código aberto ou transcrição de vídeo gratuita: segundo o desenvolvedor, vídeos exigem o plano pago Pro. Os termos permitem apenas uso não comercial sem uma licença comercial. A PromptQuorum não conseguiu confirmar quais desses recursos a versão para Mac inclui.',
+    },
+    {
+      slug: 'fully-local-transcribe',
+      role: 'Transcrição de arquivos no Windows: descompactar e abrir',
+      bestFor: 'Arquivos no Windows, sem instalador',
+      why: '**Fully Local Transcribe é um app para Windows que, segundo [o site dele](https://fullylocaltranscribe.com), grava ou abre um arquivo e o transcreve no PC.** O desenvolvedor descreve um ZIP que você descompacta e abre, Whisper large-v3-turbo com separação de falantes, dez idiomas e exportação para TXT, Word, SRT, VTT e outros, com resumos por um modelo Gemma local.',
+      skip: 'Dispense se você usa Mac ou Linux, ou se suas gravações trocam de idioma, pois é detectado um idioma por arquivo. Leia antes os termos de licença: as páginas japonesas e inglesas diferem, e as japonesas limitam a duas semanas a separação de falantes e os resumos de IA no uso pessoal gratuito. O código é fechado.',
+    },
+    {
+      slug: 'kea-voice',
+      role: 'Atas em japonês que você confere com o áudio',
+      bestFor: 'Atas em japonês, Mac e Windows',
+      why: '**Kea Voice é um app para Mac e Windows que, segundo [a página do produto](https://www.elysai.io/keavoice), grava reuniões ou recebe arquivos de áudio e vídeo e os transcreve no seu computador.** Nenhum bot entra na chamada. Ele escreve atas em japonês que você pode conferir com o áudio e exporta TXT, SRT e PDF.',
+      skip: 'Dispense se você precisa de atas em outro idioma, de um app para Mac com Intel ou Linux, ou de uso empresarial gratuito. O uso pessoal é gratuito até 45 minutos por reunião, empresas precisam de licença após 30 dias de teste, e o desenvolvedor indica 16 GB de memória para as atas. O código é fechado.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: 'Transcrições gratuitas e de código aberto com glossário de nomes',
+      bestFor: 'Grátis, com glossário de nomes',
+      why: '**Local Transcriber é um app gratuito sob AGPL-3.0 que, segundo [o desenvolvedor](https://koiyal.com/tools/local-transcriber), transcreve e resume gravações no seu computador.** Ele grava no próprio app, usa faster-whisper, aceita um glossário de nomes e termos e adiciona rótulos de falantes, que o desenvolvedor marca como experimentais.',
+      skip: 'Dispense se você quer um app de Mac assinado ou uma versão para Mac com Intel: o download para Mac não é assinado e é para Apple silicon. O desenvolvedor chama a versão Linux de versão de teste, e os resumos de gravações muito longas por um modelo local cortam o meio; leia também a transcrição.',
+    },
   ],
   table: {
-    title: 'Comparação das 11 opções',
+    title: 'Comparação das 15 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

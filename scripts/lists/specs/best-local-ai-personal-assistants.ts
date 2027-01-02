@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-ai-personal-assistants/ko'
 // List #3 (wave 1): personal assistants. Question answered: "which local AI assistant should I pick to handle my mail, notes, files or daily tasks?"
 // Plain chat windows (the chat-apps guide) and autonomous or coding agents are different jobs; this list is for assistants that act on your own data.
 export const en: ListCopy = {
-  title: 'Best Local AI Personal Assistants: 9 Picks for Mail, Notes and Daily Tasks',
+  title: 'Best Local AI Personal Assistants: 10 Picks for Mail, Notes and Daily Tasks',
   seoTitle: 'Best Local AI Assistants for Mail, Notes and Daily Tasks',
-  metaDescription: 'Nine local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.',
-  twitterDescription: 'Which local AI personal assistant should you pick? Nine apps for mail, notes, tasks, phone and home, with price, platforms and licence from the app records.',
-  intro: 'Nine apps cover most ways to get a personal assistant that runs on your own computer, phone or server: {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater} and {app:akatheon}. This list tells you which one to pick for your mail, notes, files or home. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged personal assistants.',
+  metaDescription: 'Ten local AI personal assistants for mail, calendar, notes and daily tasks: Rowboat, Khoj, Sentient OS, QwenPaw and more. Platforms, price, licence.',
+  twitterDescription: 'Which local AI personal assistant should you pick? Ten apps for mail, notes, tasks, phone and home, with price, platforms and licence from the app records.',
+  intro: 'Ten apps cover most ways to get a personal assistant that runs on your own computer, phone or server: {app:braina}, {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater} and {app:akatheon}. This list tells you which one to pick for your mail, notes, files or home. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged personal assistants.',
   audience: 'People who want an assistant for their mail, calendar, notes, files or daily tasks that runs on their own computer, phone or server',
   readTime: '8 min read',
   primaryTerm: 'local ai personal assistants',
@@ -33,7 +33,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine local AI personal assistants are picked by the job they handle and where they run, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten local AI personal assistants are picked by the job they handle and where they run, with price, platforms and licence read from each app’s directory record.',
     plain: 'A personal assistant reads your mail, notes, files or calendar and does tasks for you, which a plain chat window does not. “Local” means the app runs on your own computer, phone or server and can use a model you host. Many also offer hosted models, so check the Runs column.',
     items: [
       'Mail and meetings on a computer: {app:rowboat} (Mac, Windows, Linux). Notes and documents: {app:khoj}.',
@@ -41,6 +41,7 @@ export const en: ListCopy = {
       'Your own computer or server: {app:qwenpaw} for chat apps, {app:nekoni} for an iPhone app, {app:tater} for the home.',
       'Android phone: {app:jenny}.',
       'Plain chat windows and autonomous agents are different jobs; the chat guide covers the first.',
+      'Voice commands and macros on Windows: {app:braina}.',
     ],
   },
   which: {
@@ -54,6 +55,7 @@ export const en: ListCopy = {
       '**An Android phone:** {app:jenny}. **Voice and smart-home help from your own server:** {app:tater}.',
       '**One memory for several coding agents, plus to-dos and scheduled checks:** {app:akatheon}.',
       '**Only chatting with a model, no tasks:** use a chat app, see [Local Chat Apps & Assistants Compared](/power-local-llm/local-llm-chat-assistants-compared). Agents that work alone for hours or write code are a different job.',
+      '**Controlling a Windows PC by voice:** {app:braina}.',
       '**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac) and [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows).',
     ],
   },
@@ -121,9 +123,16 @@ export const en: ListCopy = {
       why: '**Akatheon gives Claude Code, Codex, Cursor and other agents one memory kept in files on your computer, and its Mac app adds notes, to-dos and agents that run on a schedule.** The app’s chat can use a local model through Ollama or LM Studio, or your own OpenRouter key. It is paid: $1 for the first week, then a Pro plan.',
       skip: 'Skip it if you want a free or open-source app. The program is closed and needs an account, the agents you connect still send questions to their own AI providers, and the [Customer Terms](https://www.akatheon.com/legal/customer-terms) say usage counts go to the maker by default on a single-person machine and can be turned off.',
     },
+    {
+      slug: 'braina',
+      role: 'Voice Commands and Document Chat on a Windows PC',
+      bestFor: 'Voice control of a PC',
+      why: '**Braina is a closed-source assistant that, according to [its site](https://www.brainasoft.com/braina/), opens files, sets reminders and automates keystrokes by voice and answers questions about your documents.** It can use local models in GGUF or Ollama format, or cloud models.',
+      skip: 'Skip it if you want open source or work use without a licence: the terms allow non-commercial use only unless you buy a commercial licence. Cloud models receive your prompts, and the maker says persistent memory needs an internet connection.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

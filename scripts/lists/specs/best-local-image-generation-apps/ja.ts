@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカル画像生成AIアプリおすすめ8選：Windows・Mac・Linux向け',
-  seoTitle: 'ローカル画像生成AIアプリおすすめ8選｜PC・Mac対応',
-  metaDescription: '自分のパソコンで画像を生成できるローカルAIアプリ8つ。Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBearなどをプラットフォームとライセンスで比較します。',
-  twitterDescription: '自分のパソコンで画像を生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの8つを、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。',
-  intro: '自分のパソコンでAIによる画像生成を行う主な方法は、次の8つのアプリでカバーできます。{app:amuse}、{app:easy-diffusion}、{app:stability-matrix}、{app:comfyui}、{app:invoke-ai}、{app:krita-ai-diffusion}、{app:diffusionbear}、{app:radiant-canvas}です。このリストでは、OS、グラフィックボードやチップ、許容できるセットアップの手間に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には画像生成のタグが付いたアプリ{N}個がすべて載っています。',
+  title: 'ローカル画像生成AIアプリおすすめ9選：Windows・Mac・Linux向け',
+  seoTitle: 'ローカル画像生成AIアプリおすすめ9選｜PC・Mac対応',
+  metaDescription: '自分のパソコンで画像を生成できるローカルAIアプリ9つ。Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBearなどをプラットフォームとライセンスで比較します。',
+  twitterDescription: '自分のパソコンで画像を生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの9つを、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。',
+  intro: '自分のパソコンでAIによる画像生成を行う主な方法は、次の9つのアプリでカバーできます。{app:ia-locale-facile-studio}、{app:amuse}、{app:easy-diffusion}、{app:stability-matrix}、{app:comfyui}、{app:invoke-ai}、{app:krita-ai-diffusion}、{app:diffusionbear}、{app:radiant-canvas}です。このリストでは、OS、グラフィックボードやチップ、許容できるセットアップの手間に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には画像生成のタグが付いたアプリ{N}個がすべて載っています。',
   audience: '自分のWindows PC、Mac、Linuxパソコンで画像を生成したく、ハードウェアと許容できるセットアップの手間に合うアプリを探している方',
   readTime: '9分で読める',
   primaryTerm: 'ローカル画像生成AIアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '画像生成アプリ8つを、OSとセットアップの手間で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: '画像生成アプリ9つを、OSとセットアップの手間で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'ローカルの画像生成とは、自分のパソコン上のアプリが、一度ダウンロードした画像モデルを使って、文章の指示（プロンプト）から画像を作ることです。アプリとモデルは別のもので、各モデルには独自のライセンスがあり、商用利用が制限されることがあります。「ローカル」とは作業が自分のグラフィックボードやチップで行われるという意味で、一部のアプリにはオプションのオンライン機能もあるため、「動作環境」の列を確認してください。',
     items: [
       'Windows：NVIDIA、AMD、Intelのカードなら{app:amuse}。どのシステムでもワンクリックで始めるなら{app:easy-diffusion}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'より細かく制御する：ノードのグラフなら{app:comfyui}、キャンバスなら{app:invoke-ai}、Krita内なら{app:krita-ai-diffusion}。{app:stability-matrix}は複数のインターフェースを入れて切り替えられます。',
       'アプリとモデルは別です。画像モデルにはそれぞれ独自のライセンスがあるので、画像を共有したり販売したりする前に読んでください。',
       'PromptQuorumはこれらのアプリを実行も比較もしていないため、このリストは画像の品質や速度について何も述べていません。',
+      'Windowsでノード接続なし：{app:ia-locale-facile-studio}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**iPhone、iPad、Android：**表に{app:conjure}、{app:genva}、{app:localpix}、{app:sdai}が載っています。',
       '**AUTOMATIC1111、Fooocus、DiffusionBee：**{app:automatic1111-webui}、{app:fooocus}、{app:diffusionbee}は今でもよく知られた名前ですが、ディレクトリ記録では3か月以上更新がないため、表には警告が付いています。{app:stability-matrix}は、AUTOMATIC1111とFooocusをインストールできるインターフェースとして挙げています。',
       '**アプリではなくモデルを探す場合（FLUX、Stable Diffusion 3.5、Qwen-Image）：**モデルファミリーをライセンスとビデオメモリで比較した[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。',
+      '**NVIDIAまたはIntel Arcを搭載し、ノードをつなぎたくないWindows PC：** {app:ia-locale-facile-studio}。',
       '**特定の端末だけ：**[Mac](/power-local-llm/best-local-image-generation-apps-for-mac)には、独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -104,20 +106,27 @@ export const copy: ListCopy = {
       why: '**Radiant Canvasは、Apple siliconのMac上で画像を作成・編集するMac App Storeのアプリで、無料枠とオプションのPRO枠があります。** ページにはFLUX.2 Klein、Qwen Image Edit、Z-Imageなどの画像モデル、モデル比較、アップスケール、ノードベースのStudioが載っており、モデルをダウンロードした後は作成も編集もMac上で行われるとされています。PROは月額、年額、買い切りで販売されています。',
       skip: 'Windows、Linux、IntelのMac、macOS 26.2より前のMacの方や、オープンソースのコードが欲しい方には向きません。クローズドソースです。ページによると、手動の設定、ネガティブプロンプト、LoRAまたはLoKrアダプターはPRO枠にあり、モデルのライセンスはモデルごとに異なり、ダウンロードの前に表示されます。',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'ノードなしで画像と動画を作るWindows向けスタジオ',
+      bestFor: 'ノード接続不要、Windows',
+      why: '**IA Locale Facile Studioは、[README](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、ComfyUIエンジンとモデルを専用フォルダーに導入し、ノードをつなぐ必要がないWindowsアプリです。** 画像、Wan 2.2の短い動画、音声、チャットに対応し、無料版と買い切りのPremiumライセンスがあります。',
+      skip: 'AMD製グラフィックボード、Mac、Linuxの場合や、オープンソースが必須の場合は見送ってください。開発元はVRAM 6 GB、RAM 16 GB、ディスク40 GBを最低条件としています。非常に新しく1人で開発されており、無料版はライセンスサーバーに接続します。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。',
   },
   how: {
     title: '選び方',
     items: [
-      '**まずパソコンで選ぶ。** AmuseはWindows専用、DiffusionBearとRadiant CanvasはApple siliconのMac専用で、他の候補はWindows、Mac、Linuxを挙げています。「プラットフォーム」の列を確認してください。',
+      '**まずパソコンで選ぶ。** AmuseとIA Locale Facile StudioはWindows専用、DiffusionBearとRadiant CanvasはApple siliconのMac専用で、他の候補はWindows、Mac、Linuxを挙げています。「プラットフォーム」の列を確認してください。',
       '**モデルをグラフィックメモリに合わせる。** 必要なビデオメモリやユニファイドメモリを決めるのはアプリではなくモデルです。InvokeのREADMEはモデルファミリーごとの最小値を挙げ、Amuseの公式サイトは小さめの画像モデルと動画で異なる数値を示しています。',
       '**セットアップの手間をどこまで許せるか決める。** Amuse、Easy Diffusion、2つのMacアプリはインストーラーまたはApp Storeから始まり、Stability Matrixは他のインターフェースを代わりに入れてくれます。ComfyUIとInvokeにはノードのワークフローとレイヤー付きキャンバスがあります。',
       '**アプリのライセンスとモデルのライセンスを分けて考える。** アプリがMIT、Apache-2.0、GPLでも、読み込むモデルは非商用や売上上限付きのことがあります。画像を共有・販売する前にモデルのライセンスを読んでください。',
       '**作業がどこで行われるか確認する。**「動作環境」の列にはローカルまたはハイブリッドと出ます。Krita AI Diffusionは有料のInterstice.cloudを使えます。InvokeのREADMEはホスト型プロバイダーを追加できるとしており、ComfyUIのREADMEには任意の有料APIノードが記載されています。',
-      '**更新日を確認する。** 3か月以上更新のないアプリには、ディレクトリのタイルに、候補の場合はこのページにも警告が付きます。記録によると、ここにある8つの候補はいずれも作成時点で3か月以内に更新されています。',
+      '**更新日を確認する。** 3か月以上更新のないアプリには、ディレクトリのタイルに、候補の場合はこのページにも警告が付きます。記録によると、ここにある9つの候補はいずれも作成時点で3か月以内に更新されています。',
     ],
   },
   all: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカル動画生成AIアプリおすすめ8選：GPUとVRAMで選ぶ',
-  seoTitle: 'Windows向けローカル動画生成AIアプリ8選と選び方',
-  metaDescription: 'Windows PCで動画を作れるローカル動画生成AIアプリ8本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。',
-  twitterDescription: 'Windows PCで動画を生成するならどのアプリがよいか。グラフィックスカード、VRAM、インストール方法で選んだ8本を、各開発元が示す条件とアプリ記録の情報つきで紹介します。',
-  intro: 'Windows PCで動画クリップを生成する主な方法は、{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark}、{app:friedrichai}の8本でカバーできます。このリストは、お使いのグラフィックスカード、そのVRAM、インストール方法に合うアプリを選べるようにするもので、独自の最低要件は設けず、各開発元が示す条件をそのまま引用します。ほかのOSは[全システム向けリスト](/power-local-llm/best-local-video-generation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはオンラインモデルを呼び出すものも含め、レビュー済みのWindows向け動画生成アプリ全{N}本を並べています。',
+  title: 'Windows向けローカル動画生成AIアプリおすすめ9選：GPUとVRAMで選ぶ',
+  seoTitle: 'Windows向けローカル動画生成AIアプリ9選と選び方',
+  metaDescription: 'Windows PCで動画を作れるローカル動画生成AIアプリ9本を紹介します。Amuse、ComfyUI、LTX Desktopなどを、GPUとVRAMの条件つきで比較します。',
+  twitterDescription: 'Windows PCで動画を生成するならどのアプリがよいか。グラフィックスカード、VRAM、インストール方法で選んだ9本を、各開発元が示す条件とアプリ記録の情報つきで紹介します。',
+  intro: 'Windows PCで動画クリップを生成する主な方法は、{app:ia-locale-facile-studio}、{app:amuse}、{app:comfyui}、{app:ltx-desktop}、{app:mix-studio}、{app:locally-uncensored}、{app:iv-studio}、{app:guaardvark}、{app:friedrichai}の9本でカバーできます。このリストは、お使いのグラフィックスカード、そのVRAM、インストール方法に合うアプリを選べるようにするもので、独自の最低要件は設けず、各開発元が示す条件をそのまま引用します。ほかのOSは[全システム向けリスト](/power-local-llm/best-local-video-generation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはオンラインモデルを呼び出すものも含め、レビュー済みのWindows向け動画生成アプリ全{N}本を並べています。',
   audience: 'テキストや静止画から短い動画クリップを生成したいWindows PCユーザーで、グラフィックスカード、VRAM、インストール方法に合うアプリを探している方',
   readTime: '9分で読める',
   primaryTerm: 'Windows ローカル 動画生成AI アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'グラフィックスカード、VRAM、インストール方法で選んだ動画生成アプリ8本です。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から、各種条件は開発元のページから取得しています。',
+    one: 'グラフィックスカード、VRAM、インストール方法で選んだ動画生成アプリ9本です。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から、各種条件は開発元のページから取得しています。',
     plain: 'ローカル動画生成とは、PC上のアプリが、一度ダウンロードした動画モデルを使って、テキストや静止画から短いクリップを作ることです。動画モデルは、可能であればグラフィックスカード自身のメモリ（VRAM）に読み込まれるため、VRAMの容量がアプリで使えるモデルを大きく左右し、開発元がそれぞれ独自の数値を示しています。「ローカル」は処理が自分のハードウェアで動くという意味で、オンラインの選択肢を持つアプリもあるため、「動作環境」列を確認してください。',
     items: [
       '複数のGPUメーカーに対応するWindows専用アプリ：{app:amuse}。ノードグラフ：{app:comfyui}。ComfyUI上の簡単な画面：{app:mix-studio}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'ComfyUIをまとめて設定するインストーラー：{app:locally-uncensored}。映像制作スタジオ：{app:iv-studio}。',
       'Windows 11でWSL2またはDocker Desktop経由で動くスタジオ：{app:guaardvark}。動画アドオンつきのSteamアプリ：{app:friedrichai}。',
       'PromptQuorumはこれらのアプリを実行も計測もしていないため、動画の品質や速度については何も述べていません。',
+      'Windowsでノード接続なし：{app:ia-locale-facile-studio}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**自分のComfyUIまたはクラウドGPUで動かす映像制作スタジオ：**{app:iv-studio}。READMEによれば、MiniMax H3とLTX 2.5はPC上で無料で動き、ほかの動画モデルはオンラインで動きます。H3を使う前に、MiniMaxのH3ライセンスがお住まいの国で使えるか確認してください。',
       '**WSL2経由の総合スタジオ：**{app:guaardvark}。インストールガイドによれば、Windows 11のWSL2内またはDocker Desktop経由で動きます。**動画アドオンつきのSteamアプリ：**{app:friedrichai}。ストアのページは動画生成を実験的でハードウェアへの負荷が大きいものとしています。',
       '**PCから操作するオンラインの動画モデル：**READMEによれば、{app:arcreel}はオンラインのモデル提供元を管理し、{app:cozyclay}は動画モデルへの参照用に3Dでカットを組み立てます。どちらもローカル生成ツールではなく、おすすめには含めていません。**静止画、カット編集、音楽が目的の場合：**[画像生成リスト](/power-local-llm/best-local-image-generation-apps)、[Windows向け動画編集リスト](/power-local-llm/best-local-ai-video-editing-apps-for-windows)、[Windows向け音楽・音声リスト](/power-local-llm/best-local-ai-music-audio-apps-for-windows)をご覧ください。',
+      '**NVIDIAまたはIntel Arcを搭載し、ノードをつなぎたくないWindows PC：** {app:ia-locale-facile-studio}。',
     ],
   },
   picks: [
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**FriedrichAIは、Steamで販売されているWindows向けのアシスタントアプリで、FriedrichAI Video Generationという無料のアドオンがあります。** [Steamのページ](https://store.steampowered.com/app/4111530)によれば、Windows 10と11で動き、アプリの推奨最小構成としてVRAM 10 GB以上のNVIDIA RTX 3080を挙げ、動画生成、画像から動画、モーフのワークフローを実験的でハードウェアへの負荷が大きいものとしています。動画についてはVRAM 12 GB以上を推奨し、長いクリップや重いクリップには16 GB以上を推奨しています。',
       skip: 'オープンソースのソフトウェアや無料の本体アプリを求める場合は向きません。独自ライセンスの有料のSteamアプリです。Steamのページは、アプリ本体はWi-Fiをオフにしても動くと述べていますが、動画アドオンも同様かどうかは述べておらず、AMD GPUへの対応はベータとしています。',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'ノードなしで画像と動画を作るWindows向けスタジオ',
+      bestFor: 'ノード接続不要、Windows',
+      why: '**IA Locale Facile Studioは、[README](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、ComfyUIエンジンとモデルを専用フォルダーに導入し、ノードをつなぐ必要がないWindowsアプリです。** 画像、Wan 2.2の短い動画、音声、チャットに対応し、無料版と買い切りのPremiumライセンスがあります。',
+      skip: 'AMD製グラフィックボード、Mac、Linuxの場合や、オープンソースが必須の場合は見送ってください。開発元はVRAM 6 GB、RAM 16 GB、ディスク40 GBを最低条件としています。非常に新しく1人で開発されており、無料版はライセンスサーバーに接続します。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。',
   },
   how: {

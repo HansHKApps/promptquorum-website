@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Agenten: 9 Empfehlungen für mehrstufige Aufgaben und Automatisierung',
-  seoTitle: 'Beste lokale KI-Agenten: 9 Empfehlungen für Aufgaben',
-  metaDescription: 'Neun lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.',
-  twitterDescription: 'Welchen lokalen KI-Agenten sollten Sie wählen? Neun Apps für mehrstufige Aufgaben auf Ihrem Computer oder Server, mit Plattformen, Preis, Lizenz sowie dem Freigabe- und Sandbox-Verhalten laut Herstellerdokumentation.',
-  intro: 'Neun Apps decken die meisten Wege ab, einen lokalen KI-Agenten mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigen zu lassen: {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} und {app:deerflow}. Diese Liste sagt Ihnen, welchen Agenten Sie wählen sollten, wo er läuft und wie viel er allein tun darf. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Autonome Agenten“ auf.',
+  title: 'Beste lokale KI-Agenten: 10 Empfehlungen für mehrstufige Aufgaben und Automatisierung',
+  seoTitle: 'Beste lokale KI-Agenten: 10 Empfehlungen für Aufgaben',
+  metaDescription: 'Zehn lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.',
+  twitterDescription: 'Welchen lokalen KI-Agenten sollten Sie wählen? Zehn Apps für mehrstufige Aufgaben auf Ihrem Computer oder Server, mit Plattformen, Preis, Lizenz sowie dem Freigabe- und Sandbox-Verhalten laut Herstellerdokumentation.',
+  intro: 'Zehn Apps decken die meisten Wege ab, einen lokalen KI-Agenten mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigen zu lassen: {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} und {app:deerflow}. Diese Liste sagt Ihnen, welchen Agenten Sie wählen sollten, wo er läuft und wie viel er allein tun darf. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Autonome Agenten“ auf.',
   audience: 'Menschen, die einen Agenten suchen, der mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigt, und wissen wollen, worauf er zugreifen darf',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokale KI-Agenten',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun lokale KI-Agenten, ausgewählt danach, wo sie laufen und wie viel sie allein tun dürfen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale KI-Agenten, ausgewählt danach, wo sie laufen und wie viel sie allein tun dürfen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und arbeitet weiter, bis die Aufgabe erledigt ist, was ein Chatfenster nicht tut. „Lokal“ heißt, dass die App auf Ihrem eigenen Computer oder Server läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle an; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Desktop-Agenten, die zuerst nachfragen: {app:kruvo} (Windows, macOS, Linux) und {app:abu} (Mac, Windows).',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Bevor Sie echte Dateien oder Konten anbinden, lesen Sie die Freigabe- und Sandbox-Einstellungen jeder App.',
       'Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: {app:voik} (Closed Source, nach 7 Tagen kostenpflichtig).',
       'Coding-Agenten, Browser-Agenten und persönliche Assistenten sind andere Aufgaben; der Code-Leitfaden und die Assistenten-Liste decken sie ab.',
+      'Eigene Agenten mit einem Modell Ihrer Wahl bauen: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Fertige Dokumente von einem Linux-Server:** {app:capka}. **Lange Recherche- und Schreibaufgaben, aufgeteilt auf Unteragenten:** {app:deerflow}.',
       '**Mail, Notizen oder ein Heim-Assistent:** siehe die [Liste der persönlichen Assistenten](/power-local-llm/best-local-ai-personal-assistants). Agenten, die im Terminal Code schreiben, behandelt [Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich](/power-local-llm/local-llm-code-development-compared); Agenten, die den Browser steuern, sind eine andere Aufgabe.',
       '**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** {app:voik}.',
+      '**Eigene Agenten mit Browser- und Desktop-Steuerung:** {app:penguinharness}.',
       '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) und [Open-Source-Agenten](/power-local-llm/best-local-ai-agents-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik ist ein proprietärer Sprachagent für macOS 14 oder neuer auf Apple Silicon, der auf Zuruf Apps öffnet, klickt und tippt.** Laut [Website](https://voik.app/) nutzen Sie einen Voik-Tarif, einen eigenen Cloud-Schlüssel oder ein lokales Modell über Ollama oder ein kompatibles Programm, und er soll vor dem Senden, Löschen oder Veröffentlichen nachfragen.',
       skip: 'Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Offene Agenten-Werkbank für eigene oder Cloud-Modelle',
+      bestFor: 'Eigene Agenten bauen und ausführen',
+      why: '**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand auf der Website und im Repository des Herstellers keine Datenschutzerklärung (gelesen am 2. Januar 2027), und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
       { q: 'Wie gehe ich mit API-Schlüsseln für einen lokalen KI-Agenten um?', a: 'Nutzen Sie, wo der Anbieter es erlaubt, für jeden Agenten einen eigenen Schlüssel mit Ausgabenlimit, und fügen Sie nie einen Schlüssel ein, der auch andere Dienste schützt. Laut README von Agenvoy liegen die Schlüssel im Schlüsselbund des Betriebssystems, und laut Datenschutzerklärung von Kruvo bleiben Modellschlüssel in einem lokalen Speicher auf Ihrem Computer; das sind Aussagen der Hersteller, die PromptQuorum nicht geprüft hat. Ein gehostetes Modell erhält trotzdem den Text, und manchmal Screenshots, die Sie ihm senden.' },
       { q: 'Kann ich einen lokalen KI-Agenten auf meinem eigenen Server betreiben, und welche Hardware braucht er?', a: 'Ja: Agent Zero und DeerFlow laufen in Docker, Capka braucht einen Linux-Server mit Docker, und Agenvoy läuft als einzelne Binärdatei unter macOS oder Linux. Die meisten Empfehlungen nennen kein festes Minimum, weil das gewählte Modell es bestimmt; die Dokumentation von DeerFlow und Capka nennt Servergrößen. Binden Sie mit eigenem Schlüssel ein gehostetes Modell an, verlagert sich die Modellarbeit zu diesem Anbieter.' },
       { q: 'Schickt ein lokaler KI-Agent meine Daten irgendwohin?', a: 'Das kann vorkommen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; unter den Empfehlungen ist nur Local by Base Compute als Lokal geführt, und auch diese App bietet optionale Cloud-Modelle und eine Websuche über einen Dritten. Ein hybrider Agent kann ein gehostetes Modell nutzen, das den gesendeten Text erhält, und Websuche, Chat-Kanäle und verbundene Konten senden Daten an diese Dienste; lesen Sie daher den Datenabschnitt der Rezension, bevor Sie echte Dateien anbinden.' },
-      { q: 'Kosten lokale KI-Agenten Geld, und verdient PromptQuorum an diesen Links?', a: 'Acht der neun Empfehlungen zeigen in den Angaben unter jeder Empfehlung einen kostenlosen oder kostenlos startbaren Preis. Laut Hersteller von Kruvo ist die lokale App kostenlos, laut Hersteller von Local by Base Compute gibt es kein Konto und keine Kosten pro Token, und die übrigen sechs stehen unter Open-Source-Lizenzen (MIT, Apache-2.0 oder AGPL-3.0). Ein gehostetes Modell wird nach Nutzung abgerechnet, ein Server kostet Geld, und Kruvo und Eigent bieten bezahlte Tarife an, während laut Abus README die Enterprise-Edition eine Lizenz erfordert. PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision. Voik ist Closed Source und ist mit eigener KI nach 7 Gratistagen kostenpflichtig.' },
+      { q: 'Kosten lokale KI-Agenten Geld, und verdient PromptQuorum an diesen Links?', a: 'Neun der zehn Empfehlungen zeigen in den Angaben unter jeder Empfehlung einen kostenlosen oder kostenlos startbaren Preis. Laut Hersteller von Kruvo ist die lokale App kostenlos, laut Hersteller von Local by Base Compute gibt es kein Konto und keine Kosten pro Token, und die übrigen sieben stehen unter Open-Source-Lizenzen (MIT, Apache-2.0 oder AGPL-3.0). Ein gehostetes Modell wird nach Nutzung abgerechnet, ein Server kostet Geld, und Kruvo und Eigent bieten bezahlte Tarife an, während laut Abus README die Enterprise-Edition eine Lizenz erfordert. PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision. Voik ist Closed Source und ist mit eigener KI nach 7 Gratistagen kostenpflichtig.' },
     ],
   },
   sources: {

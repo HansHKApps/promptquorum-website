@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 회의록 앱 추천 11선: 통화 녹음과 요약',
-  seoTitle: 'Mac용 로컬 AI 회의록 앱 추천 11선: 통화와 요약',
-  metaDescription: '봇 없이 통화를 녹음하고 전사와 요약을 만드는 Mac 앱 11개를 소개합니다. talat, Biscotti, Humla 등을 macOS 버전, 가격 유형, 라이선스로 정리했습니다.',
-  twitterDescription: 'Mac에는 어떤 회의록 앱을 설치해야 할까요? 봇 없이 통화를 녹음하는 앱 11개를 macOS 버전, 캘린더, 메뉴 막대, 가격 유형별로 정리했으며, 정보는 앱 기록에 근거합니다.',
-  intro: 'Mac에서 통화를 녹음하고 전사와 회의록을 얻는 주요 방법은 다음 11개 앱으로 대부분 다룰 수 있습니다. {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes}, {app:prokoll}입니다. 이 목록은 Mac을 기준으로 골랐습니다. 개발사의 설명에 따라 각 앱에 필요한 macOS 버전과 칩, 통화 음성을 가져오는 방식, 캘린더 연동이나 메뉴 막대 아이콘 여부를 봅니다. 모든 기기는 [모든 기기용 회의록 앱 목록](/power-local-llm/best-local-ai-meeting-notes-apps)에서, 음성으로 글을 입력하려면 [Mac용 음성 입력 앱 목록](/power-local-llm/best-offline-dictation-apps-for-mac)에서, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 앱 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)에서 확인하십시오. 가격 유형, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록에 Mac이 있는 리뷰된 회의록 앱 {N}개가 모두 실려 있습니다.',
+  title: 'Mac용 로컬 AI 회의록 앱 추천 14선: 통화 녹음과 요약',
+  seoTitle: 'Mac용 로컬 AI 회의록 앱 추천 14선: 통화와 요약',
+  metaDescription: '봇 없이 통화를 녹음하고 전사와 요약을 만드는 Mac 앱 14개를 소개합니다. talat, Biscotti, Humla 등을 macOS 버전, 가격 유형, 라이선스로 정리했습니다.',
+  twitterDescription: 'Mac에는 어떤 회의록 앱을 설치해야 할까요? 봇 없이 통화를 녹음하는 앱 14개를 macOS 버전, 캘린더, 메뉴 막대, 가격 유형별로 정리했으며, 정보는 앱 기록에 근거합니다.',
+  intro: 'Mac에서 통화를 녹음하고 전사와 회의록을 얻는 주요 방법은 다음 14개 앱으로 대부분 다룰 수 있습니다. {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes}, {app:prokoll}입니다. 이 목록은 Mac을 기준으로 골랐습니다. 개발사의 설명에 따라 각 앱에 필요한 macOS 버전과 칩, 통화 음성을 가져오는 방식, 캘린더 연동이나 메뉴 막대 아이콘 여부를 봅니다. 모든 기기는 [모든 기기용 회의록 앱 목록](/power-local-llm/best-local-ai-meeting-notes-apps)에서, 음성으로 글을 입력하려면 [Mac용 음성 입력 앱 목록](/power-local-llm/best-offline-dictation-apps-for-mac)에서, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 앱 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)에서 확인하십시오. 가격 유형, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록에 Mac이 있는 리뷰된 회의록 앱 {N}개가 모두 실려 있습니다.',
   audience: '녹음 봇이 통화에 참여하지 않게 하면서 통화, 인터뷰, 강의를 녹음해 전사와 회의록을 얻으려는 Mac 사용자',
   readTime: '9분 읽기',
   primaryTerm: 'Mac용 로컬 AI 회의록 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 회의록 앱 11개를 macOS 버전, 통화 가져오기 방식, 캘린더, 메뉴 막대, 가격 유형으로 골랐으며, 플랫폼, 가격 유형, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
+    one: 'Mac용 회의록 앱 14개를 macOS 버전, 통화 가져오기 방식, 캘린더, 메뉴 막대, 가격 유형으로 골랐으며, 플랫폼, 가격 유형, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
     plain: '회의록 앱은 통화를 녹음해 전사를 만들고, 결정 사항이나 할 일이 담긴 요약을 만듭니다. "로컬"은 앱이 이 작업을 웹 서비스가 아니라 사용자의 Mac에서 처리한다는 뜻이고, "봇 없음"은 녹음 봇이 통화에 참여하지 않는다는 뜻일 뿐입니다. 일부 앱은 선택 사항인 온라인 기능도 제공하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '캘린더 알림과 평생 라이선스 옵션: {app:talat}. 무료이며 캘린더로 화자를 맞춤: {app:biscotti}.',
@@ -35,6 +35,9 @@ export const copy: ListCopy = {
       '휴대전화에서의 녹음은 iPhone의 영역이며 전용 목록이 있습니다. [iPhone용 회의록 앱 목록](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)을 확인하십시오.',
       '음성 입력과 단순 녹음은 다른 용도이며 각각 전용 목록이 있습니다. [Mac용 음성 입력 앱 목록](/power-local-llm/best-offline-dictation-apps-for-mac)과 [Mac용 음성 텍스트 변환 앱 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을 확인하십시오.',
       'Mac·Windows·Android에서 화자별 자막: {app:huiyi}(무료, Apache-2.0).',
+      '음성과 대조하는 일본어 회의록: {app:kea-voice}(Mac, Windows).',
+      '용어 목록을 쓰는 무료 오픈소스 전사: {app:local-transcriber}.',
+      '로컬 모드를 켜서 쓰는 메뉴 막대 녹음: {app:oats}(MIT).',
     ],
   },
   which: {
@@ -50,6 +53,9 @@ export const copy: ListCopy = {
       '**한 번만 결제:** {app:dicta-actnow}와 {app:aloe-scribe}는 무료 체험 뒤에 한 번 결제하는 라이선스를 판매하고, {app:talat}은 월간 및 연간 요금제와 함께 평생 라이선스 옵션을 명시합니다.',
       '**개발사에 따르면 기본적으로 요약이 Mac 안에 머무는 앱:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe}, 그리고 기기 내 모드의 {app:humla}. {app:meeting-transcriber}는 공식 사이트에 따르면 새로 설치하면 로컬 모델이나 클라우드 서비스를 고르기 전까지 요약을 만들지 않습니다.',
       '**Intel Mac에서도 쓰는 무료 화자별 실시간 자막:** {app:huiyi}.',
+      '**일본어 회의록이 필요한 회의:** {app:kea-voice}. 개인 사용은 회의당 45분까지 무료입니다.',
+      '**이름과 전문 용어가 많은 녹음을 무료로:** {app:local-transcriber}.',
+      '**Apple silicon의 오픈소스 메뉴 막대 녹음:** {app:oats}에서 로컬 모드를 선택합니다.',
     ],
   },
   picks: [
@@ -130,15 +136,36 @@ export const copy: ListCopy = {
       why: '**HuiYi는 Apache-2.0 라이선스의 무료 회의 도우미로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 봇 없이 마이크와 컴퓨터 소리를 녹음하고 음성 인식과 화자 분리를 기본적으로 기기에서 실행합니다.** 실시간 자막을 보여 주고, 연결한 AI 서비스(로컬 Ollama 서버도 가능)로 회의록을 작성합니다. README는 Apple 실리콘과 Intel의 macOS 14.2 이상을 명시하며, 통화 녹음에 가상 오디오 드라이버가 필요 없다고 설명합니다.',
       skip: 'iPhone이나 Linux 앱이 필요하거나([README](https://github.com/LingyiChen-AI/huiyi)에 없음) Mac에서 보안 경고를 원하지 않는다면 맞지 않습니다. 개발사에 따르면 Mac 빌드는 공증되지 않았습니다. 원격 인식, 번역, AI 회의록은 음성이나 글을 선택한 서비스로 보내므로 설정도 확인하십시오.',
     },
+    {
+      slug: 'kea-voice',
+      role: '음성과 대조해 확인하는 일본어 회의록',
+      bestFor: '일본어 회의록, Mac과 Windows',
+      why: '**Kea Voice는 [제품 페이지](https://www.elysai.io/keavoice)에 따르면 회의를 녹음하거나 오디오·비디오 파일을 받아 컴퓨터에서 전사하는 Mac·Windows 앱입니다.** 통화에 봇이 참여하지 않습니다. 음성과 대조해 확인할 수 있는 일본어 회의록을 작성하며 TXT, SRT, PDF로 내보냅니다.',
+      skip: '다른 언어의 회의록, Intel Mac이나 Linux용 앱, 무료 업무 사용이 필요하다면 적합하지 않습니다. 개인 사용은 회의당 45분까지 무료이고, 기업은 30일 체험 후 라이선스가 필요하며, 개발사는 회의록 작성에 16 GB 메모리를 제시합니다. 소스는 공개되지 않습니다.',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '이름 용어집을 지원하는 무료 오픈소스 전사',
+      bestFor: '무료, 이름 용어집',
+      why: '**Local Transcriber는 [개발사](https://koiyal.com/tools/local-transcriber)에 따르면 녹음을 컴퓨터에서 전사하고 요약하는 AGPL-3.0 무료 앱입니다.** 앱에서 녹음하고 faster-whisper를 사용하며, 이름과 용어 목록을 등록할 수 있고 화자 표시를 추가합니다. 개발사는 화자 표시를 실험적 기능으로 표기합니다.',
+      skip: '서명된 Mac 앱이나 Intel Mac 버전이 필요하다면 적합하지 않습니다. Mac 다운로드는 서명되지 않았고 Apple silicon용입니다. 개발사는 Linux 빌드를 테스트 빌드라고 하며, 아주 긴 녹음을 로컬 모델로 요약하면 중간 부분이 잘리므로 전사문도 확인하십시오.',
+    },
+    {
+      slug: 'oats',
+      role: '로컬 모드를 갖춘 오픈소스 메뉴 막대 녹음 앱',
+      bestFor: '메뉴 막대, 로컬 모드',
+      why: '**OATS는 [README](https://github.com/ariso-ai/oats)에 따르면 봇 없이 회의를 녹음하고 화자 이름이 있는 전사문, 요약, 할 일을 제공하는 MIT 라이선스 무료 메뉴 막대 앱입니다.** 로컬 모드에서는 녹음, 전사, 화자 표시, 노트가 오프라인으로 동작합니다.',
+      skip: '모드를 직접 선택하고 싶지 않다면 적합하지 않습니다. 기본 백엔드는 Ariso의 클라우드이며 음성이 전송됩니다. README에 따르면 로컬 모드는 다국어를 지원하지 않고, Mac 앱은 Apple silicon과 macOS 14 이상이 필요하며, Windows 버전은 프리뷰입니다.',
+    },
   ],
   table: {
-    title: '추천 11개 비교',
+    title: '추천 14개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: 'macOS 버전, 통화 가져오기 방식, 처리가 이루어지는 위치로 고릅니다',
     items: [
-      '**먼저 macOS와 칩을 확인합니다.** 개발사는 추천 11개 모두에 Apple 실리콘을 명시했으며 Intel Mac도 언급한 앱은 HuiYi뿐입니다. Aloe Scribe와 Humla는 macOS 13, Meeting Transcriber, Muesli, OpenOats, HuiYi는 macOS 14.2, talat, Biscotti, Dicta, Prokoll은 macOS 15를 명시합니다. Apple 메뉴의 "이 Mac에 관하여"에서 확인할 수 있습니다.',
+      '**먼저 macOS와 칩을 확인합니다.** 개발사는 추천 14개 모두에 Apple 실리콘을 명시했으며 Intel Mac도 언급한 앱은 HuiYi뿐입니다. Aloe Scribe와 Humla는 macOS 13, Meeting Transcriber, Muesli, OpenOats, HuiYi는 macOS 14.2, talat, Biscotti, Dicta, Prokoll은 macOS 15를 명시합니다. Apple 메뉴의 "이 Mac에 관하여"에서 확인할 수 있습니다.',
       '**시스템 오디오 권한 안내가 나타날 것을 예상합니다.** 봇 없이 통화 상대의 음성을 가져오려면 macOS 권한이 필요합니다. Meeting Transcriber는 마이크와 시스템 오디오 녹음, Muesli는 화면 및 시스템 오디오 녹음, Biscotti는 마이크, 시스템 오디오, 캘린더 접근을 요청합니다. "시스템 설정"의 "개인정보 보호 및 보안"에서 허용하십시오.',
       '**네 가지 작업을 나누어 봅니다.** 가져오기, 전사, 요약, 저장은 각각 다른 곳에서 실행될 수 있습니다. Meeting Transcriber는 Mac에서 전사하고 요약용 클라우드 서비스를 고른 경우에만 받아쓰기 내용을 보내며, Humla와 Muesli는 선택 사항인 호스팅 엔진을 명시하며, Biscotti와 Dicta가 설명하는 MCP로 연결한 어시스턴트는 읽은 내용을 자체 제공업체에 보냅니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다.',
       '**첫 실제 통화 전에 Wi-Fi를 끄고 테스트합니다.** 온라인일 때 모델을 내려받고 Wi-Fi를 끈 뒤 짧게 녹음해 전사와 요약이 여전히 나오는지 확인하십시오. Biscotti와 talat은 오프라인으로 동작한다고 밝히고, Aloe Scribe와 Dicta는 모델 다운로드와 업데이트 확인 같은 몇 가지 명시된 작업 때만 온라인에 연결된다고 밝힙니다.',
@@ -173,7 +200,7 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Mac용 로컬 AI 회의록 앱으로는 무엇이 가장 좋습니까?', a: '사용하는 macOS 버전과 녹음 외에 필요한 것에 따라 다릅니다. talat은 캘린더 알림과 평생 라이선스 옵션을 원하는 사람에게, Biscotti는 캘린더로 화자를 맞추는 무료 앱입니다. Meeting Transcriber와 OpenOats는 메뉴 막대 아이콘을 제공합니다. Humla는 오프라인 모드가 있는 오픈소스, Muesli는 음성 입력도 지원하며, Dicta와 Aloe Scribe는 한 번 결제하는 라이선스를 판매합니다. 각각의 이유는 위의 추천 항목에 있습니다.' },
-      { q: '이 회의록 앱들은 Intel Mac에서 작동합니까?', a: 'README에 따르면 HuiYi는 Apple 실리콘뿐 아니라 Intel Mac에서도 작동합니다. 나머지 추천 10개는 Intel 지원을 명시하지 않습니다. Meeting Transcriber는 전사가 Neural Engine에서 실행되므로 Intel Mac을 지원하지 않는다고 밝히고, Humla는 Intel을 아직 지원하지 않는다고 밝힙니다. macOS 최소 버전은 Aloe Scribe와 Humla의 macOS 13부터 talat, Biscotti, Dicta, Prokoll의 macOS 15까지 다양합니다.' },
+      { q: '이 회의록 앱들은 Intel Mac에서 작동합니까?', a: 'README에 따르면 HuiYi는 Apple 실리콘뿐 아니라 Intel Mac에서도 작동합니다. 나머지 추천 13개는 Intel 지원을 명시하지 않습니다. Meeting Transcriber는 전사가 Neural Engine에서 실행되므로 Intel Mac을 지원하지 않는다고 밝히고, Humla는 Intel을 아직 지원하지 않는다고 밝힙니다. macOS 최소 버전은 Aloe Scribe와 Humla의 macOS 13부터 talat, Biscotti, Dicta, Prokoll의 macOS 15까지 다양합니다.' },
       { q: '이 앱들은 어떻게 봇 없이 통화를 녹음합니까?', a: '회의에 참가자로 들어가는 대신 Mac 자체의 음성을 가져옵니다. Meeting Transcriber는 macOS 14.2와 함께 제공된 오디오 캡처 인터페이스를 언급하고, talat, Humla, Aloe Scribe, OpenOats는 마이크와 통화 음성을 별도의 스트림, 채널, 트랙으로 녹음한다고 설명합니다. 이를 위해 macOS 권한이 필요하며, 통화에 녹음하는 존재가 나타나지 않으므로 참가자에게 알려야 합니다.' },
       { q: '이 Mac 앱 중 무료이거나 한 번 결제하는 것은 무엇입니까?', a: 'Meeting Transcriber, Biscotti, Humla, Muesli, OpenOats는 각 사이트에 따르면 무료입니다. Dicta와 Aloe Scribe는 무료 체험 뒤에 한 번 결제하는 라이선스를 판매하고, talat은 월간 및 연간 요금제와 함께 평생 라이선스 옵션을 명시합니다. "가격" 열에는 무료, 프리미엄, 유료가 표시됩니다. HuiYi도 무료로 표시되어 있습니다.' },
       { q: '이 회의록 앱들은 인터넷 없이 작동합니까?', a: '대개 다운로드 이후에는 그렇습니다. 앱은 처음 사용할 때 음성 모델과 AI 모델을 가져옵니다. Biscotti와 talat은 오프라인으로 동작한다고 밝히고, Aloe Scribe와 Dicta는 모델 다운로드와 업데이트 확인 같은 몇 가지 명시된 작업 때만 온라인에 연결된다고 밝힙니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다. 직접 확인하려면 다운로드 후 Wi-Fi를 끄고 짧게 녹음해 보십시오.' },

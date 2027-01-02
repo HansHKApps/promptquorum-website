@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windowsで使えるオフライン音声入力アプリおすすめ9選｜PCで声から文字を入力',
-  seoTitle: 'Windows向けオフライン音声入力アプリおすすめ9選',
-  metaDescription: 'Windowsの任意のアプリに声で入力できる音声入力アプリ9つを紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。',
-  twitterDescription: 'WindowsのPCにはどの音声入力アプリを入れるべきか。声を別のアプリに入力する9つのアプリを、入手方法、価格、ライセンス別に紹介します。',
-  intro: 'WindowsのPCで声から文字を入力する方法は、ほとんどが次の9つのアプリでカバーできます。{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher}、{app:heynixi}です。このリストはWindowsでの「音声入力」、つまりカーソルのあるアプリにそのまま話しかけて入力するためのものです。録音や動画ファイルをテキストにしたい場合は[Windows向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。末尾の表には、記録にWindowsと書かれたレビュー済みの音声入力アプリ{N}個をすべて載せています。',
+  title: 'Windowsで使えるオフライン音声入力アプリおすすめ11選｜PCで声から文字を入力',
+  seoTitle: 'Windows向けオフライン音声入力アプリおすすめ11選',
+  metaDescription: 'Windowsの任意のアプリに声で入力できる音声入力アプリ11個を紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。',
+  twitterDescription: 'WindowsのPCにはどの音声入力アプリを入れるべきか。声を別のアプリに入力する11個のアプリを、入手方法、価格、ライセンス別に紹介します。',
+  intro: 'WindowsのPCで声から文字を入力する方法は、ほとんどが次の11個のアプリでカバーできます。{app:braina}、{app:voiceflow}、{app:handy}、{app:murmure}、{app:audiobud}、{app:talk-dat}、{app:speechpulse}、{app:weesper-neon-flow}、{app:amical}、{app:writher}、{app:heynixi}です。このリストはWindowsでの「音声入力」、つまりカーソルのあるアプリにそのまま話しかけて入力するためのものです。録音や動画ファイルをテキストにしたい場合は[Windows向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。末尾の表には、記録にWindowsと書かれたレビュー済みの音声入力アプリ{N}個をすべて載せています。',
   audience: 'WindowsのPCで任意のアプリに音声で入力したく、音声モデルを自分のパソコンで動かしたい人',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けオフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'WindowsのPC向けに、入手方法と料金体系で選んだ9つの音声入力アプリです。いずれも提供元自身のWindows向けページで確認しています。',
+    one: 'WindowsのPC向けに、入手方法と料金体系で選んだ11個の音声入力アプリです。いずれも提供元自身のWindows向けページで確認しています。',
     plain: '音声入力とは、話した内容がカーソルのあるアプリにそのまま入力される使い方です。ここでの「オフライン」は、モデルを一度ダウンロードしたあと、音声モデルが自分のPC上で動くという意味です。オンラインのサービスも使えるアプリがあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどのPCに無料で：{app:handy}。グラフィックボードなし：{app:murmure}。Windows専用：{app:audiobud}と{app:writher}。',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       '無料のオープンソースで単語リスト付き：{app:amical}。',
       'Windowsで使える、音声コマンド付きの無料の音声入力：{app:heynixi}。',
       '録音や動画ファイルには専用のリストがあります。[Windows向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)を参照してください。',
+      'Windowsの音声コマンド付き有料音声入力：{app:braina}。',
+      '各テキストの行き先を記録する無料の音声入力：{app:voiceflow}（WindowsとLinux）。',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**名前や専門用語を自分で登録できる無料アプリ：**{app:amical}または{app:audiobud}。',
       '**音声入力に加え、ローカルのモデルサーバーでメモやリマインダーを使う：**{app:writher}。',
       '**Windowsで、音声コマンド付きの無料の音声入力（ベータ版）：** {app:heynixi}。',
+      '**Windowsで音声入力と音声操作をまとめて（有料）：** {app:braina}。',
+      '**WindowsやHyprlandで長文を無料で音声入力：** {app:voiceflow}。',
       '**ほかの端末や用途：**音声入力には[Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Android](/power-local-llm/best-offline-dictation-apps-for-android)それぞれのリストがあり、録音は[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)にあります。',
     ],
   },
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**HeyNixiは、WindowsとMacに対応した無料のベータ版音声アシスタントです。右Altキーを押して話すと音声入力でき、アプリを開く、タイマーを設定する、ファイルを探すといった操作もできます。**[提供元のサイト](https://heynixi.app)によると、音声認識と内蔵AIはお使いのコンピューター上で動作し、音声入力は無料で語数の上限がなく、主な機能はセットアップ後にオフラインで使えます。[リリースノート](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)には、Windows版のエージェントはPC上のモデル、自分のAIサーバー、ChatGPTまたはClaudeを使えると書かれています。',
       skip: 'オープンソースや署名付きインストーラーを求める人には向きません。クローズドソースで[使用許諾契約](https://heynixi.app/eula)があり、提供元はベータ版インストーラーにコード署名がないことを認めているため、WindowsでSmartScreenの警告が表示される場合があります。[プライバシーページ](https://heynixi.app/privacy)によると、1日1回のチェックインが常に行われ、バージョンとシステムが送信されます（IDは含まれません）。',
     },
+    {
+      slug: 'braina',
+      role: '音声入力と音声コマンドをまとめたWindowsソフト',
+      bestFor: '音声入力と音声コマンド',
+      why: '**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、約90言語で話した内容を他のプログラムに入力し、音声コマンドやキーボードマクロも実行するソース非公開のソフトです。** 開発元はオンラインとオフラインの両方の音声入力をうたっています。',
+      skip: '無料で音声入力したい場合は見送ってください。音声入力は期間制の有料プランの機能です。利用規約は第三者の音声認識システムに触れているため、機密の内容を話す前に選択中のエンジンを確認してください。Mac版の機能はPromptQuorumでは確認できませんでした。',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'テキストの行き先がわかる無料の音声入力',
+      bestFor: '無料、長い音声入力',
+      why: '**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、音声認識が手元のコンピューターで動くWindows・Linux向けのMITライセンス無料音声入力アプリです。** CtrlとWindows（Super）キーを押しながら話して離します。話している間も保存され、各入力がコンピューター内にとどまったかが表示されます。',
+      skip: '完成度の高いMacアプリ（開発元は実験的としています）や署名済みインストーラーが必要な場合は見送ってください。一部のLinuxデスクトップは自動テストのみの対応です。書き換え機能は初期状態でオフで、クラウドサービスを接続するとテキストが送られます。',
+    },
   ],
   table: {
-    title: '9つのおすすめの比較',
+    title: '11個のおすすめの比較',
     text: '1行を横に読むとアプリごとの比較、1列を縦に読むと項目ごとの比較ができます。名前をクリックするとPromptQuorumのレビューが開きます。情報と表はディレクトリの記録に基づくもので、PromptQuorumのテスト結果ではありません。',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
       '**まず、どう入手したいかを決めます。** 通常のダウンロード（{app:handy}、{app:amical}）、wingetのコマンド（{app:murmure}）、Microsoft Storeの掲載（{app:talk-dat}）、署名付きインストーラーまたはMSI（{app:audiobud}、{app:weesper-neon-flow}）、zip（{app:writher}）のいずれかです。',
       '**お使いのWindowsのバージョンを提供元のページで確認します。** [MurmureのREADME](https://github.com/Kieirra/murmure)はWindows 10以降、[SpeechPulse](https://speechpulse.com/download/)はWindows 10 64ビット（バージョン1809以降）またはWindows 11、[Weesper Neon Flow](https://weesperneonflow.ai)はWindows 10 ビルド19041以降またはWindows 11、[Talk DAT!](https://www.talkdat.app/download.html)はWindows 10と11としています。',
       '**支払い方法を決めます。** 「価格」の列には無料、フリーミアム、有料が表示されます。SpeechPulseは購入ページで1回限りの購入と説明され、Weesper Neon FlowとTalk DAT!は各サイトによると月額や買い切りのプランもあります。',
-      '**処理がどこで行われるかを確認します。** 「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのアプリはオンラインのサービスも使えます。9つの候補はいずれもローカルと記録されていますが、任意のオンライン機能を持つものもあります。',
+      '**処理がどこで行われるかを確認します。** 「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのアプリはオンラインのサービスも使えます。11個の候補のうち10個はローカル、Brainaはハイブリッドと記録されています。ローカルでも任意のオンライン機能を持つものがあります。',
       '**最初のモデルのダウンロードを見込んでおきます。** ローカルのアプリの多くは最初の音声入力の前に音声モデルを取得します。オンラインのうちにダウンロードし、そのあとネットワークを切って一度試してください。',
       '**普段使うアプリでショートカットを試します。** 押している間だけ話す方式と切り替え方式はアプリごとに違い、管理者として実行しているアプリには貼り付けがブロックされることがあります。まず自分のエディター、ブラウザー、チャットアプリで試してください。',
     ],

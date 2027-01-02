@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的10款推荐',
-  seoTitle: '最佳离线语音输入应用：适用于电脑和手机的10款推荐',
-  metaDescription: '10款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。',
-  twitterDescription: '该选哪款语音输入（听写）应用？10款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。',
-  intro: '在自己的设备上用语音打字，大多数方式都能由这10款应用覆盖：{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex} 和 {app:heynixi}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 {N} 款应用。',
+  title: '最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的13款推荐',
+  seoTitle: '最佳离线语音输入应用：适用于电脑和手机的13款推荐',
+  metaDescription: '13款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。',
+  twitterDescription: '该选哪款语音输入（听写）应用？13款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。',
+  intro: '在自己的设备上用语音打字，大多数方式都能由这13款应用覆盖：{app:braina}、{app:voiceflow}、{app:vocaldi}、{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex} 和 {app:heynixi}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 {N} 款应用。',
   audience: '想在电脑或手机上对任意应用语音输入，并且希望语音模型运行在自己设备上的人',
   readTime: '阅读约7分钟',
   primaryTerm: '离线语音输入应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑选的10款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑选的13款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。',
     plain: '听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的电脑或手机上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。',
     items: [
       '适合大多数人的免费桌面应用：{app:handy}（Windows、macOS、Linux）。',
@@ -34,6 +34,9 @@ export const copy: ListCopy = {
       '在 Windows 或 Mac 上带语音命令的免费语音输入：{app:heynixi}。',
       '录音和视频文件是另一类任务，有单独的列表：请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。',
       '终端里可脚本化的快捷键听写：{app:ostt}（Linux、macOS）。',
+      'Windows 上带语音命令的付费听写：{app:braina}。',
+      '记录每段文本去向的免费听写：{app:voiceflow}（Windows 和 Linux）。',
+      '支持回放的 Mac 付费听写：{app:vocaldi}。',
     ],
   },
   which: {
@@ -48,6 +51,9 @@ export const copy: ListCopy = {
       '**电脑和手机用同一个应用：**{app:hex}，其安卓版是预览版。',
       '**在 Windows 或 Mac 上带语音命令的免费语音输入（测试版）：**{app:heynixi}。',
       '**在终端听写并把文字交给自己的命令：**{app:ostt}。',
+      '**Windows 上听写与语音控制合一（付费）：** {app:braina}。',
+      '**在 Windows 或 Hyprland 上免费长段听写：** {app:voiceflow}。',
+      '**在 Mac 上回放出错的听写：** {app:vocaldi}。',
       '**只看某一种设备：**[安卓](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac) 和 [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -122,16 +128,37 @@ export const copy: ListCopy = {
       why: '**OSTT 是一款免费的 MIT 许可工具，据其 [README](https://github.com/kristoferlund/ostt) 称，按快捷键开始录音，用本机模型转写，并把文字粘贴到当前应用。** 也可以在输出前把文字交给文件、shell 命令或 AI 代理。支持 Linux 和 macOS。',
       skip: '如果你不想用终端或自己设置全局快捷键，或需要 Windows 或手机版，请跳过。接入云端模型或云端代理后，音频或文字会发送到那里。',
     },
+    {
+      slug: 'braina',
+      role: '听写与语音命令合一的 Windows 软件',
+      bestFor: '听写加语音命令',
+      why: '**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源软件，可用约 90 种语言把语音输入到其他程序中，还能执行语音命令和键盘宏。** 开发者宣传其支持在线和离线听写。',
+      skip: '如果你想免费听写，请跳过：听写功能属于限期的付费版本。由于条款提到第三方语音识别系统，口述私密内容前请确认所选引擎。PromptQuorum 无法确认 Mac 版的功能。',
+    },
+    {
+      slug: 'voiceflow',
+      role: '会显示文本去向的免费听写',
+      bestFor: '免费，适合长段听写',
+      why: '**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款面向 Windows 和 Linux 的 MIT 许可免费听写应用，语音识别在你的电脑上运行。** 按住 Ctrl 加 Windows（Super）键说话，松开即可；说话时内容就会保存，每次听写都会显示文本是否留在本机。',
+      skip: '如果你需要成熟的 Mac 应用（开发者称其为实验性）或已签名的安装包，请跳过。部分 Linux 桌面仅经过自动化测试。改写功能默认关闭；若为此连接云服务，你的文本会发送给它。',
+    },
+    {
+      slug: 'vocaldi',
+      role: '可回放并重新转写的 Mac 听写',
+      bestFor: '可回放听写，一次性购买',
+      why: '**据[官网](https://vocaldi.com)介绍，Vocaldi 是一款 Mac 菜单栏应用，用本机的 Parakeet 模型把语音输入到光标处。** 历史记录可播放原始录音并重新转写；免费试用后以一次性许可出售。',
+      skip: '如果你想要开源软件或成熟的 1.0 版本，请跳过：它闭源，并以付费测试版出售。需要 Apple silicon 和 macOS 14 或更高版本。隐私政策称默认保留原始录音，请检查该设置。',
+    },
   ],
   table: {
-    title: '10款推荐应用对比',
+    title: '13款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '按设备、价格和处理位置来选',
     items: [
       '**先看你的设备。** 大多数推荐是用快捷键触发的桌面应用；手机上的应用以键盘或语音输入服务的形式工作，推荐中覆盖手机的是 Blitztext、FUTO Voice Input 和 Hex。',
-      '**想好怎么付费。** “价格”一列显示免费、免费增值或付费；有价格的两款推荐，VoiceInk 和 SpeechPulse，都是一次性买断而不是订阅。',
+      '**想好怎么付费。** “价格”一列显示免费、免费增值或付费；有价格的三款推荐，VoiceInk、SpeechPulse 和 Vocaldi，都是一次性买断而不是订阅。',
       '**确认处理发生在哪里。** “运行方式”一列显示本地或混合。混合型应用也可能使用在线服务。',
       '**为首次下载模型留出时间。** 本地应用通常只需下载一次语音模型，请在联网时完成，然后断网试听写一次。',
       '**谨慎看待语言数量和更新日期。** 语言数量是开发者的说法，不是质量评分；超过三个月没有更新的应用，其目录卡片上会带有警告，推荐的应用在本页也会带有警告。',

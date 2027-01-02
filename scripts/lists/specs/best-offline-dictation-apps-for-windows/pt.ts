@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de ditado por voz offline para Windows: 9 opções para digitar com a voz no PC',
+  title: 'Melhores apps de ditado por voz offline para Windows: 11 opções para digitar com a voz no PC',
   seoTitle: 'Melhores apps de ditado por voz offline para Windows',
-  metaDescription: 'Nove apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.',
-  twitterDescription: 'Qual app de ditado instalar em um PC com Windows? Nove opções que digitam a sua voz em outros apps, por instalação, preço e licença.',
-  intro: 'Nove apps cobrem as principais formas de digitar com a voz em um PC com Windows: {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} e {app:heynixi}. Esta lista trata só do ditado no Windows, ou seja, falar no app em que está o cursor; para gravações e arquivos de vídeo, use a [lista de transcrição para Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), e para outros dispositivos a [lista de ditado para todos os dispositivos](/power-local-llm/best-offline-dictation-apps). A tabela no fim reúne os {N} apps de ditado com análise cujo registro cita o Windows.',
+  metaDescription: 'Onze apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.',
+  twitterDescription: 'Qual app de ditado instalar em um PC com Windows? Onze opções que digitam a sua voz em outros apps, por instalação, preço e licença.',
+  intro: 'Onze apps cobrem as principais formas de digitar com a voz em um PC com Windows: {app:braina}, {app:voiceflow}, {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} e {app:heynixi}. Esta lista trata só do ditado no Windows, ou seja, falar no app em que está o cursor; para gravações e arquivos de vídeo, use a [lista de transcrição para Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), e para outros dispositivos a [lista de ditado para todos os dispositivos](/power-local-llm/best-offline-dictation-apps). A tabela no fim reúne os {N} apps de ditado com análise cujo registro cita o Windows.',
   audience: 'Pessoas com um PC com Windows que querem digitar com a voz em qualquer app e preferem um modelo de voz que rode no próprio computador',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de ditado por voz offline para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de ditado para um PC com Windows, escolhidos por forma de instalação e modelo de preço, cada um conferido na página do Windows do próprio desenvolvedor.',
+    one: 'Onze apps de ditado para um PC com Windows, escolhidos por forma de instalação e modelo de preço, cada um conferido na página do Windows do próprio desenvolvedor.',
     plain: 'Ditar é falar e ver o texto digitado no app em que está o cursor. “Offline” significa aqui que o modelo de voz roda no seu próprio PC depois de um download único; alguns apps também podem usar serviços online, então confira a coluna “Execução”.',
     items: [
       'Grátis para a maioria dos PCs: {app:handy}. Sem placa de vídeo: {app:murmure}. Só para Windows: {app:audiobud} e {app:writher}.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Grátis e de código aberto, com lista de vocabulário: {app:amical}.',
       'Ditado grátis com comandos de voz no Windows: {app:heynixi}.',
       'Gravações e arquivos de vídeo têm uma lista própria: veja a [lista de transcrição para Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Ditado pago com comandos de voz no Windows: {app:braina}.',
+      'Ditado gratuito que registra para onde vai cada texto: {app:voiceflow} (Windows e Linux).',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**Um app gratuito com a sua própria lista de nomes e termos:** {app:amical} ou {app:audiobud}.',
       '**Ditado mais anotações e lembretes por meio de um servidor de modelos local:** {app:writher}.',
       '**Ditado grátis e comandos de voz no Windows, em beta:** {app:heynixi}.',
+      '**Windows, ditado e controle por voz juntos, pago:** {app:braina}.',
+      '**Ditados longos no Windows ou no Hyprland, de graça:** {app:voiceflow}.',
       '**Outro dispositivo ou outra tarefa:** o ditado tem listas próprias para [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) e [Android](/power-local-llm/best-offline-dictation-apps-for-android), e as gravações estão na [lista de transcrição](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**O HeyNixi é um assistente de voz gratuito em beta para Windows e Mac: você pressiona Alt direito e fala para ditar, e ele também pode abrir apps, definir timers e procurar arquivos.** Segundo [o site do desenvolvedor](https://heynixi.app), o reconhecimento de voz e a IA integrada rodam no seu computador, o ditado é grátis e sem limite de palavras, e os recursos principais funcionam offline após a configuração. As [notas da versão](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) dizem que o agente do Windows pode usar um modelo no PC, o seu próprio servidor de IA, o ChatGPT ou o Claude.',
       skip: 'Descarte se você quer código aberto ou um instalador assinado: o app é de código fechado, com um [contrato de licença](https://heynixi.app/eula), e o desenvolvedor confirma que o instalador beta não é assinado, então o Windows pode exibir um aviso do SmartScreen. A [página de privacidade](https://heynixi.app/privacy) diz que uma verificação diária sempre roda e envia a versão e o sistema, sem identificador.',
     },
+    {
+      slug: 'braina',
+      role: 'Ditado e comandos de voz em um só programa para Windows',
+      bestFor: 'Ditado e comandos de voz',
+      why: '**Braina é um programa de código fechado que, segundo [o site dele](https://www.brainasoft.com/braina/), digita sua fala em outros programas em cerca de 90 idiomas e também executa comandos de voz e macros de teclado.** O desenvolvedor anuncia ditado online e offline.',
+      skip: 'Dispense se você quer ditar de graça, porque o ditado está nos planos pagos com prazo limitado. Antes de ditar textos privados, confira qual mecanismo de voz está selecionado, pois os termos citam sistemas de terceiros. A PromptQuorum não conseguiu confirmar os recursos da versão para Mac.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Ditado gratuito que mostra para onde foi seu texto',
+      bestFor: 'Grátis, ditados longos',
+      why: '**VoiceFlow é um app de ditado gratuito com licença MIT para Windows e Linux cujo reconhecimento de voz, segundo o [README](https://github.com/infiniV/VoiceFlow), roda no seu computador.** Você segura Ctrl e a tecla Windows ou Super, fala e solta; cada ditado é salvo enquanto você fala e informa se ficou no computador.',
+      skip: 'Dispense se você quer um app de Mac finalizado, que o desenvolvedor chama de experimental, ou um instalador assinado. Vários ambientes Linux são cobertos apenas por testes automáticos. A reescrita começa desligada, e um serviço na nuvem conectado para ela recebe seu texto.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 11 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Um clique no nome abre a análise da PromptQuorum. Os dados e a tabela vêm dos registros do diretório, não de testes da PromptQuorum.',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
       '**Comece pela forma como você quer instalar o app.** As opções usam um download comum ({app:handy}, {app:amical}), um comando winget ({app:murmure}), uma página na Microsoft Store ({app:talk-dat}), um instalador assinado ou MSI ({app:audiobud}, {app:weesper-neon-flow}) ou um zip ({app:writher}).',
       '**Confira a sua versão do Windows na página do desenvolvedor.** O [README do Murmure](https://github.com/Kieirra/murmure) cita Windows 10 ou posterior, o [SpeechPulse](https://speechpulse.com/download/) lista Windows 10 de 64 bits versão 1809 ou posterior, ou Windows 11, o [Weesper Neon Flow](https://weesperneonflow.ai) lista Windows 10 build 19041 ou posterior, ou Windows 11, e o [Talk DAT!](https://www.talkdat.app/download.html) lista Windows 10 e 11.',
       '**Decida como você quer pagar.** A coluna “Preço” mostra grátis, freemium ou pago; o SpeechPulse é descrito como compra única na página de compra, enquanto o Weesper Neon Flow e o Talk DAT! também oferecem planos mensais ou vitalícios, segundo os sites.',
-      '**Confira onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online; as nove opções constam como Local, e algumas ainda oferecem partes online opcionais.',
+      '**Confira onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online; dez das onze opções constam como Local e o Braina como Híbrido, e algumas ainda oferecem partes online opcionais.',
       '**Conte com o primeiro download do modelo.** A maioria dos apps locais baixa um modelo de voz antes do primeiro ditado: faça isso com internet e depois teste um ditado sem rede.',
       '**Teste o atalho nos apps que você realmente usa.** Os atalhos de segurar ou de alternar variam de app para app, e apps executados como administrador podem bloquear o texto colado; teste primeiro o seu editor, o navegador e o app de chat.',
     ],

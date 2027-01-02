@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de texto a voz locales: 8 opciones para leer en voz alta',
-  seoTitle: 'Mejores apps de texto a voz locales: 8 opciones para leer',
-  metaDescription: 'Ocho apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.',
-  twitterDescription: '¿Qué app de texto a voz local elegir? Ocho apps que leen texto en voz alta en tu ordenador o teléfono, por dispositivo y uso, con precio y licencia.',
-  intro: 'Ocho apps cubren las formas principales de que un texto se lea en voz alta en tu propio dispositivo: {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} y {app:mlx-audio}. Esta lista te dice cuál elegir para tu PC o tu teléfono, según necesites un atajo de lectura, un lector de libros, archivos de audio o un motor de voz para tu propio código. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las {N} apps etiquetadas como texto a voz.',
+  title: 'Mejores apps de texto a voz locales: 9 opciones para leer en voz alta',
+  seoTitle: 'Mejores apps de texto a voz locales: 9 opciones para leer',
+  metaDescription: 'Nueve apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.',
+  twitterDescription: '¿Qué app de texto a voz local elegir? Nueve apps que leen texto en voz alta en tu ordenador o teléfono, por dispositivo y uso, con precio y licencia.',
+  intro: 'Nueve apps cubren las formas principales de que un texto se lea en voz alta en tu propio dispositivo: {app:vocaldi}, {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} y {app:mlx-audio}. Esta lista te dice cuál elegir para tu PC o tu teléfono, según necesites un atajo de lectura, un lector de libros, archivos de audio o un motor de voz para tu propio código. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las {N} apps etiquetadas como texto a voz.',
   audience: 'Personas que quieren escuchar un texto en voz alta en su propio ordenador o teléfono, o convertir documentos y libros electrónicos en audio, sin enviar el texto a un servicio de voz en línea',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de texto a voz locales',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de texto a voz elegidas por dispositivo y uso, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
+    one: 'Nueve apps de texto a voz elegidas por dispositivo y uso, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
     plain: 'El texto a voz (text to speech) convierte un texto escrito en audio hablado. «Local» significa que la app genera la voz en tu propio ordenador o teléfono en lugar de enviar el texto a un servicio web, aunque algunas descargan un modelo de voz una vez u ofrecen motores en línea opcionales, así que revisa la columna Ejecución. La app y el modelo de voz son cosas distintas, y cada modelo tiene su propia licencia.',
     items: [
       'Leer el texto seleccionado en un escritorio: {app:parrot} (gratis). En Mac, con dictado: {app:univocal} (de pago, pago único).',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Archivos de audio a partir de textos largos: {app:localtext2voice} en Windows, {app:ebook2audiobook} para libros electrónicos en Windows, Mac y Linux.',
       'Para tu propio código o muchos modelos en una sola interfaz: {app:piper-tts}, {app:mlx-audio} y {app:tts-webui}.',
       'PromptQuorum no ejecutó ni midió estas apps, así que la lista no dice nada sobre la calidad de las voces ni la velocidad.',
+      'Atajo de lectura en voz alta en Mac, de pago único: {app:vocaldi}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Un motor de voz para tus propios scripts o un servidor:** {app:piper-tts} (línea de comandos, Python, HTTP) o {app:mlx-audio} (Mac con Apple silicon, servidor compatible con OpenAI); la tabla también lista {app:coqui-tts}.',
       '**Un motor para una máquina o configuración concreta:** las guías más específicas [Mejor motor TTS local para Mac](/power-local-llm/best-local-tts-mac), [para una GPU NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu), [para Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) y [para Ollama](/power-local-llm/best-tts-for-ollama) comparan motores para ese hardware.',
       '**La dirección contraria, de voz a texto:** [Mejores apps de voz a texto sin conexión](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**Texto seleccionado leído en voz alta en Mac, con dictado incluido:** {app:vocaldi}.',
       '**Una lista más específica:** hay una lista aparte, con sus propias opciones, para [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) y para [apps de código abierto](/power-local-llm/best-local-text-to-speech-apps-open-source).',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**MLX-Audio es una biblioteca de Python gratuita con licencia MIT que ejecuta modelos de voz en Mac con Apple silicon.** Según su README, abarca texto a voz, voz a texto y voz a voz, se instala con pip, incluye modelos como Kokoro y Qwen3-TTS y ofrece una API REST compatible con OpenAI mediante un servidor local.',
       skip: 'Descártala si usas Windows, Linux o un Mac con Intel, o si quieres una app lista para usar: necesita un Mac con Apple silicon y Python, y ffmpeg para algunos formatos de audio.',
     },
+    {
+      slug: 'vocaldi',
+      role: 'Atajo de Mac que lee en voz alta el texto seleccionado',
+      bestFor: 'Lectura en voz alta y dictado en Mac',
+      why: '**Vocaldi es una app de la barra de menús para Mac que, según [su web](https://vocaldi.com), lee en voz alta el texto seleccionado o el portapapeles con el modelo Kokoro en el Mac.** Un segundo atajo sirve para dictar, y la licencia se compra una vez tras una prueba gratuita.',
+      skip: 'Descártala si quieres una app gratuita o de código abierto, o archivos de audio como salida, que las páginas leídas para esta lista no describen. Es una beta de pago para Mac con Apple silicon y macOS 14 o posterior, y la licencia solo cubre las actualizaciones 1.x.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

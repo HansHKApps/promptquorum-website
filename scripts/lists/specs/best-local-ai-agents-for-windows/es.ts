@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores agentes de IA local para Windows: 9 opciones para tareas de varios pasos en tu PC',
-  seoTitle: 'Mejores agentes de IA local para Windows: 9 opciones',
-  metaDescription: 'Nueve agentes de IA local para Windows que hacen tareas de varios pasos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, firma, precio y licencia.',
-  twitterDescription: '¿Qué agente de IA local elegir en Windows? Nueve agentes comparados por instalador, firma, precio, licencia y los permisos y el sandbox que documentan los creadores.',
-  intro: 'Nueve apps cubren las principales formas de dejar que un agente de IA local haga tareas de varios pasos en Windows: {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} y {app:kruvo}. Esta lista es para agentes que realizan una tarea en tu PC; para todos los dispositivos consulta la [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). El precio, las plataformas, la licencia y la última actualización vienen del registro de cada app, y la tabla final lista las {N} apps de Windows etiquetadas como agentes autónomos.',
+  title: 'Mejores agentes de IA local para Windows: 10 opciones para tareas de varios pasos en tu PC',
+  seoTitle: 'Mejores agentes de IA local para Windows: 10 opciones',
+  metaDescription: 'Diez agentes de IA local para Windows que hacen tareas de varios pasos: Atomic Agent, Zeraix, Aiden, Local, Abu. Instalador, firma, precio y licencia.',
+  twitterDescription: '¿Qué agente de IA local elegir en Windows? Diez agentes comparados por instalador, firma, precio, licencia y los permisos y el sandbox que documentan los creadores.',
+  intro: 'Diez apps cubren las principales formas de dejar que un agente de IA local haga tareas de varios pasos en Windows: {app:penguinharness}, {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} y {app:kruvo}. Esta lista es para agentes que realizan una tarea en tu PC; para todos los dispositivos consulta la [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). El precio, las plataformas, la licencia y la última actualización vienen del registro de cada app, y la tabla final lista las {N} apps de Windows etiquetadas como agentes autónomos.',
   audience: 'Usuarios de Windows que buscan un agente para tareas de varios pasos en su propio PC y quieren saber el instalador, la firma y los permisos de cada uno',
   readTime: '9 min de lectura',
   primaryTerm: 'agentes de IA local para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve agentes de IA local para Windows elegidos por instalador, firma, precio y cuánto pueden hacer por su cuenta; las plataformas, el precio y la licencia vienen del registro de cada app.',
+    one: 'Diez agentes de IA local para Windows elegidos por instalador, firma, precio y cuánto pueden hacer por su cuenta; las plataformas, el precio y la licencia vienen del registro de cada app.',
     plain: 'Un agente de IA local recibe un objetivo, planifica los pasos, usa herramientas como archivos, un shell o un navegador y sigue hasta terminar el trabajo, algo que una ventana de chat no hace. «Local» significa que la app se ejecuta en tu propio PC y puede usar un modelo que alojes tú. Muchos ofrecen también modelos alojados, así que revisa la columna «Ejecución».',
     items: [
       'Una descarga de Windows firmada en vista previa para desarrolladores: {app:atomic-agent}. Un espacio de trabajo Apache-2.0 gratuito para Windows 10 y 11: {app:zeraix}.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Un agente de escritorio con cuatro perfiles de acceso: {app:cowork-os}. Un agente de código cerrado con instaladores .exe y .msi: {app:kruvo}.',
       'Manejar apps por voz con tu modelo de Ollama o tu clave: {app:voik} (código cerrado, de pago tras 7 días).',
       'Antes de conectar archivos o cuentas reales, lee los ajustes de aprobación y de sandbox de cada app; los agentes de programación, los de navegador y los asistentes de móvil son tareas distintas con sus propias listas.',
+      'Crear tus propios agentes con el modelo que elijas: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Límites de Windows que indica el creador:** {app:abu} dice que Windows no tiene un sandbox impuesto por el sistema operativo, y {app:local-by-base-compute} dice que sus conectores de Correo, Calendario, Notas y Recordatorios aún no están en Windows.',
       '**Modelos abiertos en tu PC sin cuenta:** {app:local-by-base-compute} y {app:zeraix}, cuyos creadores dicen que el núcleo local no necesita cuenta. **Perfiles de aprobación ajustables:** {app:cowork-os} y {app:local-operator}.',
       '**Quieres decir la tarea en voz alta y elegir el modelo, incluido uno local de Ollama:** {app:voik}.',
+      '**Agentes propios con control del navegador y del escritorio:** {app:penguinharness}.',
       '**Otra tarea u otro dispositivo:** las listas de [Mac](/power-local-llm/best-local-ai-agents-for-mac) y de [código abierto](/power-local-llm/best-local-ai-agents-open-source), los [agentes de control del ordenador](/power-local-llm/best-local-computer-use-agents), los [agentes de programación en terminal](/power-local-llm/best-local-terminal-coding-agents) y los [asistentes personales](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik es un agente de voz de código cerrado para macOS 14 o posterior en Apple silicon que abre apps, hace clic y escribe cuando se lo pides.** Su [web](https://voik.app/) dice que puedes usar un plan de Voik, tu clave en la nube o un modelo local con Ollama o un programa compatible, y que está diseñado para preguntar antes de enviar, borrar o publicar.',
       skip: 'Descártalo si quieres software gratis o de código abierto: con tu IA es de pago tras 7 días gratis. El fabricante dice que es una versión temprana que puede equivocarse y pasar por alto un botón arriesgado, y no se ofrece en algunos países, entre ellos China y Rusia. En Windows es una beta: según el fabricante no está firmada, y aún no se han probado el micrófono, los servicios de IA reales ni los PC normales con Windows 10 y 11. El fundador describe Voik como un agente de voz para Mac.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Banco de trabajo abierto para agentes con modelos propios o en la nube',
+      bestFor: 'Crear y ejecutar tus agentes',
+      why: '**PenguinHarness es un banco de trabajo gratuito bajo Apache-2.0 que, según [su desarrollador](https://github.com/Prism-Shadow/penguin-harness), ejecuta agentes de IA con plugins, servidores MCP, memoria editable y tareas programadas.** Los agentes pueden manejar un navegador y programas de escritorio. Se ofrece como app de escritorio para Mac, Windows y Linux, app web y línea de comandos, con modelos en la nube o tu propio servidor.',
+      skip: 'Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad en la web ni en el repositorio del fabricante (consultados el 2 de enero de 2027), y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos vienen de los registros del directorio.',
   },
   how: {

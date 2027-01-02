@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 图像生成应用推荐 8 款：适合 Windows、Mac 和 Linux',
-  seoTitle: '本地 AI 图像生成应用推荐：8 款 PC 与 Mac 之选',
-  metaDescription: '8 款能在你自己的电脑上生成图像的本地 AI 应用：Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBear 等，按平台和许可证对比，适用于 Windows、Mac、Linux。',
-  twitterDescription: '想在自己的电脑上生成图像，该选哪款应用？8 款适合 Windows、Mac 和 Linux 的应用，附来自应用记录的平台、许可证和最近更新。',
-  intro: '想在自己的电脑上用 AI 生成图像，下面 8 款应用涵盖了主要做法：{app:amuse}、{app:easy-diffusion}、{app:stability-matrix}、{app:comfyui}、{app:invoke-ai}、{app:krita-ai-diffusion}、{app:diffusionbear} 和 {app:radiant-canvas}。这份清单会根据你的操作系统、显卡或芯片，以及你愿意花多少精力配置，告诉你该选哪一款。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“图像生成”标签的 {N} 款应用。',
+  title: '本地 AI 图像生成应用推荐 9 款：适合 Windows、Mac 和 Linux',
+  seoTitle: '本地 AI 图像生成应用推荐：9 款 PC 与 Mac 之选',
+  metaDescription: '9 款能在你自己的电脑上生成图像的本地 AI 应用：Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBear 等，按平台和许可证对比，适用于 Windows、Mac、Linux。',
+  twitterDescription: '想在自己的电脑上生成图像，该选哪款应用？9 款适合 Windows、Mac 和 Linux 的应用，附来自应用记录的平台、许可证和最近更新。',
+  intro: '想在自己的电脑上用 AI 生成图像，下面 9 款应用涵盖了主要做法：{app:ia-locale-facile-studio}、{app:amuse}、{app:easy-diffusion}、{app:stability-matrix}、{app:comfyui}、{app:invoke-ai}、{app:krita-ai-diffusion}、{app:diffusionbear} 和 {app:radiant-canvas}。这份清单会根据你的操作系统、显卡或芯片，以及你愿意花多少精力配置，告诉你该选哪一款。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“图像生成”标签的 {N} 款应用。',
   audience: '想在自己的 Windows 电脑、Mac 或 Linux 电脑上生成图像，需要一款适合自己硬件、配置难度也能接受的应用的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地 AI 图像生成应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款图像生成应用按操作系统和配置难度挑选，价格、平台和许可证均来自各应用的目录记录。',
+    one: '9 款图像生成应用按操作系统和配置难度挑选，价格、平台和许可证均来自各应用的目录记录。',
     plain: '本地图像生成是指：你电脑上的应用借助一次性下载的图像模型，把文字提示变成图片。应用和模型是两回事，每个模型都有自己的许可证，可能限制商业使用。“本地”是指工作在你自己的显卡或芯片上完成；少数应用还提供可选的在线功能，请查看“运行方式”一列。',
     items: [
       'Windows：NVIDIA、AMD 和 Intel 显卡用 {app:amuse}。任何系统一键开始：{app:easy-diffusion}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '更多控制：节点图用 {app:comfyui}，画布用 {app:invoke-ai}，在 Krita 内用 {app:krita-ai-diffusion}；{app:stability-matrix} 可安装并切换多个界面。',
       '应用和模型是分开的：每个图像模型都有自己的许可证，分享或出售图片之前请先阅读。',
       'PromptQuorum 没有运行或对比过这些应用，所以这份清单不涉及图像质量或速度。',
+      'Windows 上无需连接节点：{app:ia-locale-facile-studio}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**iPhone、iPad 或 Android：**表格中列出了 {app:conjure}、{app:genva}、{app:localpix} 和 {app:sdai}。',
       '**AUTOMATIC1111、Fooocus 或 DiffusionBee：**{app:automatic1111-webui}、{app:fooocus} 和 {app:diffusionbee} 仍是人们熟悉的名字，但目录记录显示它们已超过三个月没有更新，因此表格中带有警告。{app:stability-matrix} 把 AUTOMATIC1111 和 Fooocus 列在它可安装的界面中。',
       '**要找模型而不是应用（FLUX、Stable Diffusion 3.5、Qwen-Image）：**请看按许可证和显存对比各模型系列的[本地 AI 图像生成与云端对比](/power-local-llm/local-ai-image-generation-vs-cloud)。',
+      '**配备 NVIDIA 或 Intel Arc 显卡、不想连节点的 Windows 电脑：** {app:ia-locale-facile-studio}。',
       '**只看某一种设备：**[Mac](/power-local-llm/best-local-image-generation-apps-for-mac) 有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -104,20 +106,27 @@ export const copy: ListCopy = {
       why: '**Radiant Canvas 是一款 Mac App Store 应用，可在搭载 Apple 芯片的 Mac 上生成和编辑图像，提供免费层级和可选的 PRO 层级。** 其页面列出了 FLUX.2 Klein、Qwen Image Edit、Z-Image 等图像模型，以及模型对比、放大和基于节点的 Studio，并称模型下载完成后，创作和编辑都在 Mac 上进行。PRO 提供按月、按年或一次性购买。',
       skip: '如果你用 Windows、Linux、Intel Mac 或低于 macOS 26.2 的 Mac，或者想要开源代码，就不要选它：它是闭源的。据其页面，手动控制、负面提示和 LoRA 或 LoKr 适配器属于 PRO 层级，各模型的许可证不同，会在每次下载前显示。',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: '无需节点的 Windows 图像与视频工作室',
+      bestFor: '无需连接节点，Windows',
+      why: '**据其 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)，IA Locale Facile Studio 是一款 Windows 应用，把 ComfyUI 引擎和模型安装到自己的文件夹中，无需连接节点。** 支持图像、Wan 2.2 短视频、音频和聊天，提供免费版和一次性购买的 Premium 许可。',
+      skip: '如果你使用 AMD 显卡、Mac 或 Linux，或要求开源，请跳过。开发者称最低需要 6 GB 显存、16 GB 内存和 40 GB 磁盘空间。应用非常新，由一人开发，免费版会连接许可服务器。',
+    },
   ],
   table: {
-    title: '8 款推荐对比',
+    title: '9 款推荐对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开其 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
     title: '如何选择',
     items: [
-      '**先看你的电脑。** Amuse 只支持 Windows，DiffusionBear 和 Radiant Canvas 只支持搭载 Apple 芯片的 Mac，其余推荐都列出了 Windows、Mac 和 Linux；请查看“平台”一列。',
+      '**先看你的电脑。** Amuse 和 IA Locale Facile Studio 只支持 Windows，DiffusionBear 和 Radiant Canvas 只支持搭载 Apple 芯片的 Mac，其余推荐都列出了 Windows、Mac 和 Linux；请查看“平台”一列。',
       '**让模型与你的显存相匹配。** 需要多少显存或统一内存由模型而不是应用决定：Invoke 的 README 按模型系列列出最低要求，Amuse 的官网则对较小的图像模型和视频给出不同的数值。',
       '**想好你能接受多少配置工作。** Amuse、Easy Diffusion 和两款 Mac 应用从安装程序或 App Store 开始，Stability Matrix 替你安装其他界面，ComfyUI 和 Invoke 则增加了节点工作流和带图层的画布。',
       '**把应用许可证和模型许可证分开看。** 应用可能是 MIT、Apache-2.0 或 GPL，而你加载的模型可能是非商业的，或设有营收上限；分享或出售图片之前，请先阅读模型的许可证。',
       '**确认工作在哪里完成。**“运行方式”一列显示本地或混合：Krita AI Diffusion 可使用付费的 Interstice.cloud，Invoke 的 README 说可以添加托管服务商，ComfyUI 的 README 提到了可选的付费 API 节点。',
-      '**查看更新日期。** 超过三个月没有更新的应用，会在目录卡片上带有警告，若是推荐项，本页也会显示；据目录记录，撰写本页时这 8 款推荐都在三个月内有更新。',
+      '**查看更新日期。** 超过三个月没有更新的应用，会在目录卡片上带有警告，若是推荐项，本页也会显示；据目录记录，撰写本页时这 9 款推荐都在三个月内有更新。',
     ],
   },
   all: {

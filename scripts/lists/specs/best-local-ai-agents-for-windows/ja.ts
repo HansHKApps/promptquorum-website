@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAIエージェントおすすめ9選：PC上で複数ステップの作業を任せる',
-  seoTitle: 'Windows向けローカルAIエージェントおすすめ9選と選び方',
-  metaDescription: 'Windowsで複数ステップの作業を任せられるローカルAIエージェント9つを紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。',
-  twitterDescription: 'WindowsにはどのローカルAIエージェントが合うでしょうか。インストーラー、署名、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで9つを比較します。',
-  intro: 'WindowsでローカルAIエージェントに複数ステップの作業を任せる主な方法を、アプリ9つで整理しました：{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。このリストは自分のPCで作業を実行するエージェントが対象です。すべての機器向けは[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、最後の表には自律エージェントのタグが付いたWindowsアプリ{N}件がすべて載っています。',
+  title: 'Windows向けローカルAIエージェントおすすめ10選：PC上で複数ステップの作業を任せる',
+  seoTitle: 'Windows向けローカルAIエージェントおすすめ10選と選び方',
+  metaDescription: 'Windowsで複数ステップの作業を任せられるローカルAIエージェント10個を紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。',
+  twitterDescription: 'WindowsにはどのローカルAIエージェントが合うでしょうか。インストーラー、署名、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで10個を比較します。',
+  intro: 'WindowsでローカルAIエージェントに複数ステップの作業を任せる主な方法を、アプリ10個で整理しました：{app:penguinharness}、{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。このリストは自分のPCで作業を実行するエージェントが対象です。すべての機器向けは[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、最後の表には自律エージェントのタグが付いたWindowsアプリ{N}件がすべて載っています。',
   audience: '自分のPCで複数ステップの作業をこなすエージェントを探していて、各アプリのインストーラー、署名、権限を知りたいWindowsユーザー',
   readTime: '9分で読める',
   primaryTerm: 'Windows向けローカルAIエージェント',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けローカルAIエージェント9つを、インストーラー、署名、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'Windows向けローカルAIエージェント10個を、インストーラー、署名、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: 'ローカルAIエージェントは、目標を受け取って手順を計画し、ファイル、シェル、ブラウザーなどのツールを使い、作業が終わるまで進め続けます。チャット画面にはこれができません。「ローカル」とは、アプリが自分のPC上で動き、自分でホストするモデルも使えるという意味です。ホスト型モデルも使えるアプリが多いため、「動作環境」の列を確認してください。',
     items: [
       '署名済みのWindows用ダウンロードがある開発者プレビュー：{app:atomic-agent}。Windows 10と11向けの無料のApache-2.0ワークスペース：{app:zeraix}。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '4つのアクセスプロファイルのあるデスクトップエージェント：{app:cowork-os}。.exeと.msiのインストーラーがあるクローズドソースのエージェント：{app:kruvo}。',
       '自分のOllamaモデルやクラウドキーで、音声でアプリを操作：{app:voik}（クローズドソース、7日後は有料）。',
       '実際のファイルやアカウントをつなぐ前に、各アプリの承認とサンドボックスの設定を読んでください。コーディングエージェント、ブラウザーエージェント、スマートフォン向けアシスタントは別の用途で、それぞれ専用のリストがあります。',
+      '選んだモデルで自分のエージェントを作る：{app:penguinharness}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**開発元が示すWindowsでの制限：** {app:abu}はWindowsにOSが強制するサンドボックスがないと説明し、{app:local-by-base-compute}はメール、カレンダー、メモ、リマインダーのコネクターがまだWindowsにないと説明しています。',
       '**アカウントなしで自分のPCでオープンモデルを動かす：** 開発元がローカルのコアにアカウントは不要と説明する{app:local-by-base-compute}と{app:zeraix}。**調整できる承認プロファイル：** {app:cowork-os}と{app:local-operator}。',
       '**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**{app:voik}。',
+      '**ブラウザーやデスクトップも操作する自作エージェント：** {app:penguinharness}。',
       '**別の用途や別の機器：** [Mac](/power-local-llm/best-local-ai-agents-for-mac)向けと[オープンソース](/power-local-llm/best-local-ai-agents-open-source)のエージェントのリスト、[コンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ターミナルのコーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/power-local-llm/best-local-ai-personal-assistants)。',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voikは、Apple siliconのmacOS 14以降向けのクローズドソース音声エージェントで、頼むとアプリを開き、クリックと入力を行います。**[公式サイト](https://voik.app/)によると、Voikのプラン、自分のクラウドキー、またはOllamaなどの互換プログラムのローカルモデルを使え、送信・削除・公開の前に確認する設計です。',
       skip: '無料やオープンソースを求める場合は不向きです。自分のAIを使う場合、7日間の無料期間後は有料です。開発元は初期版で誤操作や危険なボタンの見落としがあり得るとしており、中国やロシアなど一部の国では提供されません。Windows版はベータです。開発元によると未署名で、マイク、実際のAIサービス、一般的なWindows 10・11のPCでは未テストです。創業者はVoikをMac向けの音声エージェントと説明しています。',
     },
+    {
+      slug: 'penguinharness',
+      role: '自前モデルにもクラウドにも対応するオープンなエージェント作業環境',
+      bestFor: '自分のエージェントを作って実行',
+      why: '**PenguinHarnessは、[開発元](https://github.com/Prism-Shadow/penguin-harness)によると、プラグイン、MCPサーバー、編集可能なメモリー、定期タスクを備えたAIエージェントを動かすApache-2.0の無料ツールです。** エージェントはブラウザーやデスクトップのプログラムを操作できます。Mac・Windows・Linuxのデスクトップアプリ、Webアプリ、コマンドラインがあり、クラウドモデルか自分のサーバーを使います。',
+      skip: '公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumは開発元のサイトとリポジトリでプライバシーポリシーを確認できず（2027年1月2日閲覧）、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。',
+    },
   ],
   table: {
-    title: '9つのおすすめの比較',
+    title: '10個のおすすめの比較',
     text: '行を横に読むとアプリ1つを、列を縦に読むと項目1つを比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録から取っています。',
   },
   how: {

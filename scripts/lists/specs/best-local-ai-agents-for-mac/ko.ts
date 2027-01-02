@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 에이전트 추천 9선: Mac에서 여러 단계 작업을 맡기는 방법',
-  seoTitle: 'Mac용 로컬 AI 에이전트 추천 9선: 칩과 설치 방법별 선택',
-  metaDescription: 'Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 9개를 소개합니다. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Mac에는 어떤 로컬 AI 에이전트가 맞을까요? 칩, 설치 방법, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 9개를 비교합니다.',
-  intro: 'Mac에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 9개로 정리했습니다: {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy}, {app:zeraix}. 이 목록은 내 Mac에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Mac 앱 {N}개가 모두 나와 있습니다.',
+  title: 'Mac용 로컬 AI 에이전트 추천 10선: Mac에서 여러 단계 작업을 맡기는 방법',
+  seoTitle: 'Mac용 로컬 AI 에이전트 추천 10선: 칩과 설치 방법별 선택',
+  metaDescription: 'Mac에서 여러 단계 작업을 맡길 수 있는 로컬 AI 에이전트 10개 소개. Abu, Grux AI, Local, Coil, Cogitae 등을 칩, 설치 방법, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Mac에는 어떤 로컬 AI 에이전트가 맞을까요? 칩, 설치 방법, 가격, 라이선스, 개발사가 공개한 승인과 샌드박스 방식으로 10개를 비교합니다.',
+  intro: 'Mac에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 주된 방법을 앱 10개로 정리했습니다: {app:penguinharness}, {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy}, {app:zeraix}. 이 목록은 내 Mac에서 작업을 실행하는 에이전트를 다루며, 모든 기기를 아우르는 목록은 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 자율 에이전트 태그가 붙은 Mac 앱 {N}개가 모두 나와 있습니다.',
   audience: '자기 Mac에서 여러 단계 작업을 해내는 에이전트를 찾고, 각 앱의 칩 요건, 설치 방법, 권한을 알고 싶은 Mac 사용자',
   readTime: '9분 읽기',
   primaryTerm: 'Mac용 로컬 AI 에이전트',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 로컬 AI 에이전트 9개를 칩, 설치 방법, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 로컬 AI 에이전트 10개를 칩, 설치 방법, 가격, 스스로 할 수 있는 범위로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 사용하며, 작업이 끝날 때까지 계속 진행합니다. 채팅 창은 이렇게 하지 못합니다. “로컬”은 앱이 내 Mac에서 실행되고 직접 호스팅하는 모델도 쓸 수 있다는 뜻입니다. 호스팅 모델을 함께 제공하는 앱이 많으므로 ‘실행 방식’ 열을 확인하십시오.',
     items: [
       'macOS 샌드박스가 있는 오픈소스: {app:abu}. 셸 명령을 되돌릴 수 있는 무료 MIT 앱: {app:grux-ai}.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'macOS 샌드박스가 있는 터미널 에이전트: {app:agenvoy}. Apple silicon에서 GGUF 모델을 실행하는 작업 공간: {app:zeraix}.',
       '내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: {app:voik}(비공개 소스, 7일 후 유료).',
       '실제 파일이나 계정을 연결하기 전에 각 앱의 승인과 샌드박스 설정을 읽으십시오. 코딩 에이전트, 브라우저 에이전트, 휴대폰 어시스턴트는 별도 용도이며 각각 전용 목록이 있습니다.',
+      '원하는 모델로 나만의 에이전트 만들기: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Mac App Store와 한 번 결제하는 가격:** {app:coil}. **예약 에이전트를 위한 무료 버전, 체험, 유료 라이선스:** {app:cogitae}.',
       '**파일, 브라우저, 터미널에서 일하는 에이전트 팀:** {app:eigent}. **Apple silicon에서 GGUF 모델을 내려받아 실행하며 하위 에이전트를 갖춘 무료 오픈소스 작업 공간:** {app:zeraix}.',
       '**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** {app:voik}.',
+      '**브라우저와 데스크톱을 제어하는 자체 에이전트:** {app:penguinharness}.',
       '**다른 용도나 다른 기기:** [Windows](/power-local-llm/best-local-ai-agents-for-windows)와 [오픈소스](/power-local-llm/best-local-ai-agents-open-source) 목록, [컴퓨터 제어 에이전트](/power-local-llm/best-local-computer-use-agents), [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [개인 어시스턴트](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik는 Apple silicon의 macOS 14 이상용 비공개 소스 음성 에이전트로, 요청하면 앱을 열고 클릭하고 입력합니다.** [웹사이트](https://voik.app/)에 따르면 Voik 요금제, 본인의 클라우드 키, 또는 Ollama 같은 호환 프로그램의 로컬 모델을 사용할 수 있고, 전송·삭제·게시 전에 묻도록 설계되었습니다.',
       skip: '무료 또는 오픈 소스를 원하면 맞지 않습니다. 본인 AI를 쓰면 7일 무료 후 유료입니다. 제작사는 초기 버전이라 실수하거나 위험한 버튼을 놓칠 수 있다고 밝히며, 중국과 러시아 등 일부 국가에서는 제공되지 않습니다.',
     },
+    {
+      slug: 'penguinharness',
+      role: '자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대',
+      bestFor: '나만의 에이전트 만들고 실행',
+      why: '**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.',
+      skip: '공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 제작사 사이트와 저장소에서 개인정보 처리방침을 찾지 못했고(2027년 1월 2일 확인), 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 앱 9개 비교',
+    title: '추천 앱 10개 비교',
     text: '한 행을 가로로 읽으면 앱 하나를, 한 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

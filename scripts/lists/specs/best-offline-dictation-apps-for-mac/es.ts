@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de dictado sin conexión para Mac: 10 opciones para escribir con la voz en cualquier app del Mac',
-  seoTitle: 'Mejores apps de dictado sin conexión para Mac: 10 opciones',
-  metaDescription: 'Diez apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.',
-  twitterDescription: '¿Qué app de dictado elegir en un Mac? Diez apps que escriben tu voz en cualquier app de tu propio Mac, según el chip, la versión de macOS y el precio, con datos tomados de los registros de las apps.',
-  intro: 'Diez apps cubren las principales formas de escribir con la voz en un Mac: {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app de tu Mac; para convertir grabaciones en texto, usa la [lista de voz a texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), y para otros dispositivos la [lista de dictado para todos los dispositivos](/power-local-llm/best-offline-dictation-apps). El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio; la tabla final reúne las {N} apps para Mac etiquetadas como dictado.',
+  title: 'Mejores apps de dictado sin conexión para Mac: 11 opciones para escribir con la voz en cualquier app del Mac',
+  seoTitle: 'Mejores apps de dictado sin conexión para Mac: 11 opciones',
+  metaDescription: 'Once apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.',
+  twitterDescription: '¿Qué app de dictado elegir en un Mac? Once apps que escriben tu voz en cualquier app de tu propio Mac, según el chip, la versión de macOS y el precio, con datos tomados de los registros de las apps.',
+  intro: 'Once apps cubren las principales formas de escribir con la voz en un Mac: {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app de tu Mac; para convertir grabaciones en texto, usa la [lista de voz a texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), y para otros dispositivos la [lista de dictado para todos los dispositivos](/power-local-llm/best-offline-dictation-apps). El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio; la tabla final reúne las {N} apps para Mac etiquetadas como dictado.',
   audience: 'Usuarios de Mac que quieren dictar en cualquier app y prefieren un modelo de voz que se ejecute en su propio Mac',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de dictado sin conexión para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Diez apps de dictado para Mac elegidas por chip, versión de macOS, precio y extras, con plataformas, precio y licencia leídos del registro de cada app en el directorio.',
+    one: 'Once apps de dictado para Mac elegidas por chip, versión de macOS, precio y extras, con plataformas, precio y licencia leídos del registro de cada app en el directorio.',
     plain: 'Dictar significa hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio Mac en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna Ejecución.',
     items: [
       'App gratuita de la barra de menús para Mac con Apple silicon: {app:vocamac}. App gratuita que también funciona en Windows y Linux: {app:handy}.',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       'Dictado gratis con comandos de voz en Mac: {app:heynixi}.',
       'Las grabaciones y los archivos de vídeo son otra tarea y tienen su propia lista: consulta la [lista de voz a texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
       'Dictado programable con atajo desde el terminal: {app:ostt} (Linux, macOS).',
+      'Dictado de pago en Mac con reproducción: {app:vocaldi}.',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Dictado gratis y comandos de voz en Mac, en beta:** {app:heynixi}.',
       '**Dictar desde el terminal y pasar el texto a tus comandos:** {app:ostt}.',
       '**Dictado en alemán con un modo local en Mac:** {app:sprich}. **Otro dispositivo:** las listas de dictado para [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) y [Android](/power-local-llm/best-offline-dictation-apps-for-android).',
+      '**Mac, volver a escuchar un dictado que salió mal:** {app:vocaldi}.',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**OSTT es una herramienta gratuita con licencia MIT que, según su [README](https://github.com/kristoferlund/ostt), graba al pulsar un atajo, transcribe con un modelo en tu equipo y pega el texto en la app que usabas.** También puedes enviar el texto a un archivo, un comando del shell o un agente de IA antes de entregarlo. La versión 0.0.40 tiene archivos para Apple silicon e Intel, y en [ostt.ai/macos](https://ostt.ai/macos) se ofrece una app de barra de menús aparte, en beta, para macOS 15 o posterior.',
       skip: 'Descártala si no quieres usar el terminal ni configurar tú el atajo global, o si necesitas Windows o un móvil. Con un modelo o agente en la nube, tu audio o texto se envía allí.',
     },
+    {
+      slug: 'vocaldi',
+      role: 'Dictado en Mac que puedes volver a escuchar y transcribir',
+      bestFor: 'Reescuchar un dictado, pago único',
+      why: '**Vocaldi es una app de la barra de menús para Mac que, según [su web](https://vocaldi.com), escribe tu voz donde está el cursor con un modelo Parakeet en el propio Mac.** Su historial puede reproducir la grabación original y transcribirla de nuevo, y se vende con licencia de pago único tras una prueba gratuita.',
+      skip: 'Descártala si quieres código abierto o una versión 1.0 terminada: es de código cerrado y se vende como beta de pago. Exige Apple silicon y macOS 14 o posterior. La política de privacidad dice que conservar las grabaciones originales viene activado, así que revisa ese ajuste.',
+    },
   ],
   table: {
-    title: 'Comparación de las 10 opciones',
+    title: 'Comparación de las 11 opciones',
     text: 'Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.',
   },
   how: {

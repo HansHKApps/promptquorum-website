@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Agenten für Windows: 9 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC',
-  seoTitle: 'Beste lokale KI-Agenten für Windows: 9 Empfehlungen',
-  metaDescription: 'Neun lokale KI-Agenten für Windows, die mehrstufige Aufgaben erledigen: Atomic Agent, Zeraix, Aiden, Local, Abu u. a. Installer, Signierung, Preis, Lizenz.',
-  twitterDescription: 'Welcher lokale KI-Agent passt zu Windows? Neun Agenten im Vergleich nach Installer, Signierung, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.',
-  intro: 'Neun Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten unter Windows mehrstufige Aufgaben erledigen zu lassen: {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} und {app:kruvo}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem PC ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle {N} Windows-Apps mit dem Tag autonome Agenten.',
+  title: 'Beste lokale KI-Agenten für Windows: 10 Empfehlungen für mehrstufige Aufgaben auf Ihrem PC',
+  seoTitle: 'Beste lokale KI-Agenten für Windows: 10 Empfehlungen',
+  metaDescription: 'Zehn lokale KI-Agenten für Windows, die mehrstufige Aufgaben erledigen: Atomic Agent, Zeraix, Aiden, Local, Abu u. a. Installer, Signierung, Preis, Lizenz.',
+  twitterDescription: 'Welcher lokale KI-Agent passt zu Windows? Zehn Agenten im Vergleich nach Installer, Signierung, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.',
+  intro: 'Zehn Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten unter Windows mehrstufige Aufgaben erledigen zu lassen: {app:penguinharness}, {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} und {app:kruvo}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem PC ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle {N} Windows-Apps mit dem Tag autonome Agenten.',
   audience: 'Windows-Nutzer, die einen Agenten für mehrstufige Aufgaben auf dem eigenen PC suchen und wissen möchten, welchen Installer, welche Signierung und welche Berechtigungen jeder bietet',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokale KI-Agenten für Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun lokale KI-Agenten für Windows, nach Installer, Signierung, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale KI-Agenten für Windows, nach Installer, Signierung, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und macht weiter, bis die Aufgabe erledigt ist; ein Chatfenster tut das nicht. „Lokal“ heißt, dass die App auf Ihrem eigenen PC läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Ein signierter Windows-Download als Entwicklervorschau: {app:atomic-agent}. Ein kostenloser Apache-2.0-Arbeitsbereich für Windows 10 und 11: {app:zeraix}.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Ein Desktop-Agent mit vier Zugriffsprofilen: {app:cowork-os}. Ein Closed-Source-Agent mit .exe- und .msi-Installern: {app:kruvo}.',
       'Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: {app:voik} (Closed Source, nach 7 Tagen kostenpflichtig).',
       'Lesen Sie vor dem Anbinden echter Dateien oder Konten die Freigabe- und Sandbox-Einstellungen jeder App; Coding-Agenten, Browser-Agenten und Smartphone-Assistenten sind eigene Aufgaben mit eigenen Listen.',
+      'Eigene Agenten mit einem Modell Ihrer Wahl bauen: {app:penguinharness}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Windows-Grenzen, die der Hersteller nennt:** {app:abu} sagt, dass Windows keine vom Betriebssystem erzwungene Sandbox hat, und {app:local-by-base-compute} sagt, dass die Anbindungen für Mail, Kalender, Notizen und Erinnerungen unter Windows noch nicht vorhanden sind.',
       '**Offene Modelle auf dem eigenen PC ohne Konto:** {app:local-by-base-compute} und {app:zeraix}, deren Hersteller sagen, dass der lokale Kern kein Konto braucht. **Abstimmbare Freigabeprofile:** {app:cowork-os} und {app:local-operator}.',
       '**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** {app:voik}.',
+      '**Eigene Agenten mit Browser- und Desktop-Steuerung:** {app:penguinharness}.',
       '**Eine andere Aufgabe oder ein anderes Gerät:** die Listen für [Mac](/power-local-llm/best-local-ai-agents-for-mac) und [Open Source](/power-local-llm/best-local-ai-agents-open-source), [Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents), [Terminal-Coding-Agenten](/power-local-llm/best-local-terminal-coding-agents) und [persönliche Assistenten](/power-local-llm/best-local-ai-personal-assistants).',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Voik ist ein proprietärer Sprachagent für macOS 14 oder neuer auf Apple Silicon, der auf Zuruf Apps öffnet, klickt und tippt.** Laut [Website](https://voik.app/) nutzen Sie einen Voik-Tarif, einen eigenen Cloud-Schlüssel oder ein lokales Modell über Ollama oder ein kompatibles Programm, und er soll vor dem Senden, Löschen oder Veröffentlichen nachfragen.',
       skip: 'Nichts für Sie, wenn Sie kostenlose oder quelloffene Software wollen: Mit eigener KI ist er nach 7 Gratistagen kostenpflichtig. Laut Anbieter ist es eine frühe Version, die Fehler machen und eine riskante Schaltfläche übersehen kann, und er wird in einigen Ländern, darunter China und Russland, nicht angeboten. Unter Windows ist es eine Beta: Laut Anbieter ist sie nicht signiert, und Mikrofon, echte KI-Dienste und normale PCs mit Windows 10 und 11 sind noch nicht getestet. Der Gründer beschreibt Voik als Sprachagenten für den Mac.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Offene Agenten-Werkbank für eigene oder Cloud-Modelle',
+      bestFor: 'Eigene Agenten bauen und ausführen',
+      why: '**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand auf der Website und im Repository des Herstellers keine Datenschutzerklärung (gelesen am 2. Januar 2027), und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu vergleichen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
