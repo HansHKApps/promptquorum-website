@@ -2383,6 +2383,7 @@ const HUB_THEMES: Array<{
       'best-local-ai-writing-apps-for-mac',
       'best-local-ai-writing-apps',
       'local-ai-camera-smart-home-compared',
+      'best-local-ai-smart-home-apps',
       'best-local-ai-security-camera-apps',
       'local-ai-photo-editing-upscaling-compared',
       'diffusionbee-review',
