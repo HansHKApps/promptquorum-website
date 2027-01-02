@@ -6291,6 +6291,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "boki-review",
+        "title": "BOKI Review: Local Bookkeeping Where AI Prepares Drafts for Your Approval",
+        "url": "/power-local-llm/boki-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/oats-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
-        "url": "/power-local-llm/refto-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 606,
+    "totalCount": 607,
     "capped": true
   },
   "Piper TTS": {
@@ -42784,7 +42784,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 221,
+    "totalCount": 222,
     "capped": true
   },
   "DeerFlow": {
@@ -51392,7 +51392,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1134,
+    "totalCount": 1135,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57670,6 +57670,20 @@
         "slug": "rechly-review",
         "title": "Rechly Desktop Review: Offline Invoicing With E-Invoice Export and Local AI",
         "url": "/power-local-llm/rechly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "BOKI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "boki-review",
+        "title": "BOKI Review: Local Bookkeeping Where AI Prepares Drafts for Your Approval",
+        "url": "/power-local-llm/boki-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }

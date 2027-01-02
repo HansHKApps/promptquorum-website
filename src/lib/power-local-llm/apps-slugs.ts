@@ -1229,6 +1229,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'open-accountant': 'open-accountant',
   'ofintech-desk': 'ofintech-desk',
   'rechly': 'rechly',
+  'boki': 'boki',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

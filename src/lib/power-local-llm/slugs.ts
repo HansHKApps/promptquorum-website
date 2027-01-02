@@ -1718,4 +1718,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'open-accountant-review': 'open-accountant-review',
   'ofintech-desk-review': 'ofintech-desk-review',
   'rechly-review': 'rechly-review',
+  'boki-review': 'boki-review',
 }
