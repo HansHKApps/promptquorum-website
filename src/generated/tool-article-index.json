@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 952,
+    "totalCount": 953,
     "capped": true
   },
   "llama.cpp": {
@@ -20129,6 +20129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agency-orchestrator-review",
+        "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
+        "url": "/power-local-llm/agency-orchestrator-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -20182,17 +20190,9 @@
         "url": "/power-local-llm/inboxly-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-transcriber-review",
-        "title": "Local Transcriber Review: Free Open Source With a Glossary",
-        "url": "/power-local-llm/local-transcriber-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 633,
+    "totalCount": 634,
     "capped": true
   },
   "Qdrant": {
@@ -42706,7 +42706,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 216,
+    "totalCount": 217,
     "capped": true
   },
   "DeerFlow": {
@@ -51227,6 +51227,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agency-orchestrator-review",
+        "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
+        "url": "/power-local-llm/agency-orchestrator-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/braina-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "caretaky-review",
-        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
-        "url": "/power-local-llm/caretaky-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1094,
+    "totalCount": 1095,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56011,6 +56011,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Agency Orchestrator": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "agency-orchestrator-review",
+        "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
+        "url": "/power-local-llm/agency-orchestrator-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }
