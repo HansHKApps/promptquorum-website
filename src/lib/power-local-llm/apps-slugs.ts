@@ -1192,6 +1192,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'ai-playground': 'ai-playground',
   'fastsurfer': 'fastsurfer',
   'mcpjam': 'mcpjam',
+  'reef': 'reef',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

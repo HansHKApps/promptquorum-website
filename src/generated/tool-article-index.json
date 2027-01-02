@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 953,
+    "totalCount": 954,
     "capped": true
   },
   "llama.cpp": {
@@ -598,7 +598,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 46,
+    "totalCount": 47,
     "capped": true
   },
   "ExLlamaV2": {
@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 117,
+    "totalCount": 118,
     "capped": true
   },
   "MaxKB": {
@@ -42706,7 +42706,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 216,
+    "totalCount": 217,
     "capped": true
   },
   "DeerFlow": {
@@ -51275,6 +51275,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "reef-review",
+        "title": "Reef Review: Agents That Learn From Feedback, With or Without a GPU",
+        "url": "/power-local-llm/reef-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ai-go-review",
-        "title": "AI:GO Review: Split Big Models Across Your Macs",
-        "url": "/power-local-llm/ai-go-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1097,
+    "totalCount": 1098,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56056,6 +56056,20 @@
         "slug": "mcpjam-review",
         "title": "MCPJam Inspector Review: Test One MCP Server the Way Many Clients See It",
         "url": "/power-local-llm/mcpjam-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Reef": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "reef-review",
+        "title": "Reef Review: Agents That Learn From Feedback, With or Without a GPU",
+        "url": "/power-local-llm/reef-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
