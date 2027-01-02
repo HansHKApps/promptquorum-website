@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-video-generation-apps/ko'
 // Still images live on best-local-image-generation-apps; editing and cutting clips is a different job (local-ai-video-editing-compared); the model-versus-cloud
 // decision lives on local-ai-video-generation-vs-cloud (hold group: linked one way only, never edited). Hardware is quoted only as each maker's own stated requirement.
 export const en: ListCopy = {
-  title: 'Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux',
-  seoTitle: 'Best Local AI Video Generator Apps: 9 Picks for PC and Mac',
-  metaDescription: 'Nine local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.',
-  twitterDescription: 'Which app should you pick to generate video clips on your own computer? Nine picks for Windows, Mac and Linux, with platforms, licence and the makers’ stated hardware needs.',
-  intro: 'Nine apps cover the main ways to generate video clips from text or images on your own computer: {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} and {app:iv-studio}. This list tells you which one to pick for your operating system and your graphics card or chip, and it quotes each maker’s own hardware requirements instead of a minimum of its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged video generation.',
+  title: 'Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux',
+  seoTitle: 'Best Local AI Video Generator Apps: 11 for PC and Mac',
+  metaDescription: 'Eleven local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.',
+  twitterDescription: 'Which app should you pick to generate video clips on your own computer? Eleven picks for Windows, Mac and Linux, with platforms, licence and the makers’ stated hardware needs.',
+  intro: 'Eleven apps cover the main ways to generate video clips from text or images on your own computer: {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} and {app:iv-studio}. This list tells you which one to pick for your operating system and your graphics card or chip, and it quotes each maker’s own hardware requirements instead of a minimum of its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged video generation.',
   audience: 'People who want to generate short video clips from text or still images on their own Windows PC, Mac or Linux computer and need an app that fits their graphics card or chip and the amount of setup they accept',
   readTime: '9 min read',
   primaryTerm: 'best local ai video generator',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine video generation apps are picked by operating system and graphics hardware, with price, platforms and licence read from each app’s directory record and hardware figures taken from the makers’ own pages.',
+    one: 'Eleven video generation apps are picked by operating system and graphics hardware, with price, platforms and licence read from each app’s directory record and hardware figures taken from the makers’ own pages.',
     plain: 'Local video generation means an app on your computer turns a text prompt or a still image into a short clip with a video model that you download once. The app and the model are two different things, and each model carries its own licence, which can limit commercial use or even where a clip may be used. “Local” means the work runs on your own graphics card or chip; some apps in the table call online video models instead, so check the Runs column.',
     items: [
       'Windows: {app:amuse}. Mac with Apple silicon: {app:phosphene}. LTX models on Windows, Linux or Mac: {app:ltx-desktop}.',
@@ -43,6 +43,8 @@ export const en: ListCopy = {
       'Video asks for a lot of graphics memory and disk space, so this list quotes the makers’ own requirements and invents no minimum.',
       'PromptQuorum did not run or benchmark these apps, so the list says nothing about video quality or speed.',
       'Windows with no node wiring: {app:ia-locale-facile-studio}.',
+      'One browser interface for images and video across many graphics cards: {app:sdnext}.',
+      'Intel Core Ultra or Arc PC: {app:ai-playground}.',
     ],
   },
   which: {
@@ -59,6 +61,8 @@ export const en: ListCopy = {
       '**A model rather than an app (Wan, LTX, HunyuanVideo):** see [Invideo vs Local AI Video](/power-local-llm/local-ai-video-generation-vs-cloud), which compares local video models with a cloud service.',
       '**Windows PC with an NVIDIA or Intel Arc card and no wish to wire nodes:** {app:ia-locale-facile-studio}.',
       '**One device only:** a separate list with its own picks exists for [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
+      '**NVIDIA, AMD, Intel or Apple graphics and one browser interface for images and video:** {app:sdnext}.',
+      '**Intel Core Ultra or Arc PC with images, video and chat in one app:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -125,9 +129,23 @@ export const en: ListCopy = {
       why: '**IA Locale Facile Studio is a Windows app that, according to [its README](https://github.com/gm59110-blip/ia-locale-facile-studio), installs the ComfyUI engine and models into its own folder and needs no node wiring.** It covers images, short Wan 2.2 video clips, audio and chat, with a free edition and a one-time Premium licence.',
       skip: 'Skip it if you have an AMD graphics card, a Mac or Linux, or if you require open source. The maker names 6 GB of video memory, 16 GB of RAM and 40 GB of disk as the minimum. The app is very new, made by one person, and the free edition contacts a licence server.',
     },
+    {
+      slug: 'sdnext',
+      role: 'Browser Interface for Images and Video Across Many GPU Types',
+      bestFor: 'One web interface on NVIDIA, AMD, Intel or Apple',
+      why: '**SD.Next is a free, open-source web interface that creates and edits images and video with diffusion models on your own hardware.** According to its [repository](https://github.com/vladmandic/sdnext) it covers NVIDIA, AMD, Intel and Apple hardware, added a Vulkan backend in December 2026 and includes inpainting, ControlNet and LoRA. A launcher installs it on Windows; the licence file is Apache-2.0.',
+      skip: 'Skip it if you want a very simple app: it is a full web interface, and on Linux and macOS you clone the repository and run a script. The documentation names no minimum video memory, the Windows launcher needs 6 GB or more of free disk space before any models, and each model carries its own licence.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel’s Installer for Local Images, Video and Chat',
+      bestFor: 'Intel Core Ultra or Arc PCs',
+      why: '**AI Playground is Intel’s free, MIT-licensed desktop app that creates images and video and runs chat on your own PC.** According to its [README](https://github.com/intel/AI-Playground) it installs from a Windows installer, with an experimental Linux package, and offers image models such as SDXL, Flux.1 and Z-Image and video models such as LTX and Wan.',
+      skip: 'Skip it if you do not have supported Intel hardware: the README names a Core Series 3 chip with 12 GB of memory for Essentials mode, and a Core Ultra processor or an Arc card with at least 8 GB of video memory for Studio mode. It is beta software, recommends 82 GB or more of disk space, has optional cloud models you add with your own keys, and each model carries its own licence.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -192,6 +210,8 @@ export const en: ListCopy = {
       '[IV Studio README](https://github.com/hollisorg/iv-studio): platforms, hardware, cloud rendering and MiniMax terms.',
       'The READMEs of [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) and [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): online providers, provider keys and optional local engines.',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README and project site: platforms, hardware, install method and licence.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README and project site: platforms, hardware, install method and licence.',
     ],
   },
   related: {
@@ -228,7 +248,7 @@ export const spec: ListSpec = {
   theme: 'Image & Video Generation',
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
-  roundup: { cats: ['video-generation'] },
+  roundup: { cats: ['video-generation'], include: ['ai-playground'] },
   guideSlug: 'local-llm-images-video-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

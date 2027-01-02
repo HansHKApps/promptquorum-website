@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Apple’s built-in model"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Testing a Metal preview"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Apples eingebautes Modell"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Metal-Vorschau testen"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Modèle intégré d’Apple"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Tester un aperçu Metal"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Appleの内蔵モデル"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Metalプレビューの試用"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "苹果的内置模型"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "试用 Metal 预览版"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Modelo integrado de Apple"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Probar la vista previa"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Modelo integrado da Apple"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Testar a prévia de Metal"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "نموذج Apple المدمج"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "تجربة معاينة Metal"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "apfel",
       "bestFor": "Apple의 내장 모델"
+    },
+    {
+      "slug": "zinc",
+      "bestFor": "Metal 프리뷰 시험"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon`,
-    seoTitle: `Best Local LLM Inference Engines for Mac: 8 Picks`,
-    intro: `Eight engines cover the main ways to run and serve a model on a Mac: ${reviewLink('ollama', 'en')}, ${reviewLink('mlx-lm', 'en')}, ${reviewLink('llama-cpp', 'en')}, ${reviewLink('mlx-serve', 'en')}, ${reviewLink('swiftlm', 'en')}, ${reviewLink('vllm-mlx', 'en')}, ${reviewLink('exo', 'en')} and ${reviewLink('apfel', 'en')}. This list is for choosing an engine, the program that loads a model and answers requests, on one operating system; for other computers see the [list for every device](/power-local-llm/best-local-inference-engines), and to compare engines, runtimes and gateways by kind use the [run and serve guide](/power-local-llm/local-llm-run-serve-compared). Platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged inference engines.`,
-    metaDescription: `Eight local inference engines for Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM and more. Chip, macOS, install route and licence from app records.`,
-    twitterDescription: `Which local inference engine should you pick on a Mac? Eight engines by chip, macOS version, install route and model format, with facts from the maker pages and the app records.`,
+    title: `Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon`,
+    seoTitle: `Best Local LLM Inference Engines for Mac: 9 Picks`,
+    intro: `Nine engines cover the main ways to run and serve a model on a Mac: ${reviewLink('ollama', 'en')}, ${reviewLink('mlx-lm', 'en')}, ${reviewLink('llama-cpp', 'en')}, ${reviewLink('mlx-serve', 'en')}, ${reviewLink('swiftlm', 'en')}, ${reviewLink('vllm-mlx', 'en')}, ${reviewLink('exo', 'en')} and ${reviewLink('apfel', 'en')}. This list is for choosing an engine, the program that loads a model and answers requests, on one operating system; for other computers see the [list for every device](/power-local-llm/best-local-inference-engines), and to compare engines, runtimes and gateways by kind use the [run and serve guide](/power-local-llm/local-llm-run-serve-compared). Platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged inference engines. ${reviewLink('zinc', 'en')} is also listed, as a preview rather than a finished Mac release.`,
+    metaDescription: `Nine local inference engines for Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM and more. Chip, macOS, install route and licence from app records.`,
+    twitterDescription: `Which local inference engine should you pick on a Mac? Nine engines by chip, macOS version, install route and model format, with facts from the maker pages and the app records.`,
     audience: `Mac users and developers who want to run and serve language models on their own Mac and need to know which engine fits their chip, macOS version and install preference`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: Several Requests at Once on One Mac`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: Pool Several Macs Into One`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: Apple’s Built-In On-Device Model From the Terminal`, anchor: 'pick-apfel' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Metal Preview on Apple Silicon`, anchor: 'pick-zinc' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Chip, macOS Version, Install Route and Model Format`, anchor: 'how-to-choose' },
       { label: `All ${N} Mac Inference Engines in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight Mac inference engines are picked by chip, macOS version, install route and model format, with platforms, licence and last update read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine Mac inference engines are picked by chip, macOS version, install route and model format, with platforms, licence and last update read from each app’s directory record.` },
           { type: 'plain-terms', text: `An inference engine is the program that loads a model and computes the answers; apps and agents then talk to it, often through an OpenAI-compatible API. “Local” means the engine does that work on your own Mac. Check the Runs column in the table, because a few apps in the directory can also use online services.` },
         ],
         items: [
@@ -532,6 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Several requests at once on one Mac: ${reviewLink('vllm-mlx', 'en')}. Several Macs working as one: ${reviewLink('exo', 'en')}.`,
           `Apple’s built-in on-device model from Terminal: ${reviewLink('apfel', 'en')}.`,
           `Comparing engines, runtimes and gateways by kind is a different job: see the [run and serve guide](/power-local-llm/local-llm-run-serve-compared).`,
+          `A Metal preview with API and browser chat: ${reviewLink('zinc', 'en')}.`,
         ],
       },
       whichApp: {
@@ -544,6 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A menu-bar app that serves MLX and GGUF models:** ${reviewLink('mlx-serve', 'en')}. **One Swift binary, no Python:** ${reviewLink('swiftlm', 'en')}.`,
           `**Several requests at once on one Mac:** ${reviewLink('vllm-mlx', 'en')}. **Several Macs working as one:** ${reviewLink('exo', 'en')}.`,
           `**Apple’s built-in on-device model from Terminal:** ${reviewLink('apfel', 'en')}.`,
+          `**Trying a Metal preview:** ${reviewLink('zinc', 'en')}.`,
           `**A chat window instead of an engine:** the [Mac app list](/power-local-llm/best-local-llm-apps-mac) and the [chat apps list](/power-local-llm/best-local-ai-chat-apps). **Another computer:** the [Windows engines list](/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -619,9 +658,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want to choose models or work with long prompts: the model is fixed, and the site lists a context window that depends on your macOS version and Mac. Its default port is the same as Ollama’s, so stop one of them or change the port before you start the other.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Metal Preview on Apple Silicon`,
+        content: [
+          `**ZINC is an MIT-licensed engine with a command line, an OpenAI-compatible API and a browser chat, but on a Mac it is a preview: the ready-made 0.7.0 release is for Linux.** Its [install guide](https://zolotukhin.ai/zinc/docs/getting-started/) describes building from source or unsigned Metal archives, which need native ARM64 and macOS 15 or later.`,
+          `${factsLine('zinc', 'en', LABELS.en)}`,
+          `Skip it if you want a finished Mac release: the preview archives are unsigned and not notarized. In the 0.7.0 source the server also listens on all network interfaces, and we found no host setting or API key option, so block the port on networks you do not trust.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one engine, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -630,10 +678,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choose by Chip, macOS Version, Install Route and Model Format`,
         items: [
-          `**Check your chip and macOS version first.** The makers state their own limits: Ollama’s docs list macOS Sonoma (v14), SwiftLM lists macOS 14.0, exo lists macOS Sequoia 15.1, and mlx-serve’s Mac app and apfel list macOS 26; the MLX-based picks and apfel name Apple silicon.`,
-          `**Choose how you want to install it.** Ollama, mlx-serve and exo offer a DMG, llama.cpp, mlx-serve, apfel and exo list Homebrew, MLX-LM and vllm-mlx install with pip, and SwiftLM offers a pre-built binary.`,
-          `**Choose the model format.** MLX-LM, SwiftLM and vllm-mlx work with MLX-format models from the Hugging Face Hub, llama.cpp reads GGUF files, mlx-serve’s site lists both, and Ollama downloads models from its own library.`,
-          `**Check where the server listens.** According to their documentation, mlx-serve and SwiftLM bind to 127.0.0.1 and MLX-LM to localhost, MLX-LM’s server is not recommended for production, and apfel and Ollama use the same default port.`,
+          `**Check your chip and macOS version first.** The makers state their own limits: Ollama’s docs list macOS Sonoma (v14), SwiftLM lists macOS 14.0, exo lists macOS Sequoia 15.1, and mlx-serve’s Mac app and apfel list macOS 26; the MLX-based picks and apfel name Apple silicon. ZINC’s Mac preview needs Apple silicon and macOS 15 or later.`,
+          `**Choose how you want to install it.** Ollama, mlx-serve and exo offer a DMG, llama.cpp, mlx-serve, apfel and exo list Homebrew, MLX-LM and vllm-mlx install with pip, and SwiftLM offers a pre-built binary. ZINC on a Mac is a source build or an unsigned preview archive.`,
+          `**Choose the model format.** MLX-LM, SwiftLM and vllm-mlx work with MLX-format models from the Hugging Face Hub, llama.cpp reads GGUF files, mlx-serve’s site lists both, and Ollama downloads models from its own library. ZINC loads GGUF files.`,
+          `**Check where the server listens.** According to their documentation, mlx-serve and SwiftLM bind to 127.0.0.1 and MLX-LM to localhost, MLX-LM’s server is not recommended for production, and apfel and Ollama use the same default port. In ZINC’s 0.7.0 source the server listens on all network interfaces, and we found no host setting or API key option.`,
           `**Read the Runs column and the update date with care.** Runs shows Local or Hybrid, an engine with no update for more than three months carries a warning on its tile and, for the picks, on this page, and the licence of each model you download is separate from the licence of the engine.`,
         ],
       },
@@ -669,10 +717,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local inference engine for Mac?`, a: `It depends on your Mac and on how you want to install the engine. Ollama is the app with a model library, MLX-LM is Apple’s MLX package for Python, and llama.cpp installs with Homebrew and runs GGUF files. The picks above give the reason for each, and PromptQuorum did not benchmark any of them.` },
-          { q: `Do these engines need an Apple silicon Mac?`, a: `Most of them do. According to the makers, MLX-LM, SwiftLM, vllm-mlx, exo and apfel name Apple silicon and the mlx-serve app lists an M1 to M5 chip, while [Ollama’s macOS documentation](https://docs.ollama.com/macos) lists CPU only on Intel Macs. Check each maker page for your chip before you install.` },
+          { q: `Do these engines need an Apple silicon Mac?`, a: `Most of them do. According to the makers, MLX-LM, SwiftLM, vllm-mlx, exo and apfel name Apple silicon and the mlx-serve app lists an M1 to M5 chip, while [Ollama’s macOS documentation](https://docs.ollama.com/macos) lists CPU only on Intel Macs. Check each maker page for your chip before you install. ZINC’s Mac preview needs Apple silicon and macOS 15 or later.` },
           { q: `Should I use MLX models or GGUF files on a Mac?`, a: `It depends on the engine. MLX-LM, SwiftLM and vllm-mlx are built around MLX-format models, llama.cpp reads GGUF files, and [mlx-serve’s site](https://mlxserve.com) lists both. The model format is a property of the engine you pick, so choose the engine first and then download a model it accepts.` },
           { q: `Does Ollama use MLX on a Mac?`, a: `Ollama’s blog post “Ollama is now powered by MLX on Apple Silicon in preview”, dated March 30, 2026, describes a preview aimed at Macs with more than 32 GB of unified memory. [The post](https://ollama.com/blog/mlx) is about a preview, so check Ollama’s blog and release notes for what is on by default for the model you pull.` },
-          { q: `Which of these engines have an OpenAI-compatible API?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo and apfel document one, while MLX-LM’s server documentation describes its API as similar to the OpenAI chat API. That lets many chat apps and coding tools use a local model by changing the address; see the [code assistants list](/power-local-llm/best-local-ai-code-assistants) for apps that accept one.` },
+          { q: `Which of these engines have an OpenAI-compatible API?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo and apfel document one, while MLX-LM’s server documentation describes its API as similar to the OpenAI chat API. That lets many chat apps and coding tools use a local model by changing the address; see the [code assistants list](/power-local-llm/best-local-ai-code-assistants) for apps that accept one. ZINC documents one too.` },
           { q: `How much memory does a Mac need for these engines?`, a: `The maker pages do not give one number, because it depends on the model and its quantization. [MLX-LM’s README](https://github.com/ml-explore/mlx-lm) describes a warning when a model needs more memory than is available, and [mlx-serve’s site](https://mlxserve.com) gives a minimum for its largest model. PromptQuorum did not measure memory use.` },
           { q: `How do I start a local server on a Mac?`, a: `Each pick has its own command: \`apfel --serve\`, \`mlx_lm.server --model <model>\`, \`llama serve -hf <model>\` or the Ollama app, which serves on \`http://localhost:11434\`. Read the pick’s maker page for the model and flags, and check the listening address before using any server on a shared network.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
@@ -684,8 +732,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Each engine’s official website, README or documentation, linked from its pick and from its PromptQuorum review.`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
-          `Maker pages for the eight picks: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) and [apfel](https://apfel.franzai.com).`,
+          `Maker pages for the nine picks: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) and [apfel](https://apfel.franzai.com).`,
           `[Ollama blog: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): the post mentioned in the FAQ.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -706,8 +755,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon`,
-      description: `Eight local inference engines for Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM and more. Chip, macOS, install route and licence from app records.`,
+      headline: `Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon`,
+      description: `Nine local inference engines for Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM and more. Chip, macOS, install route and licence from app records.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -727,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon`, item: 'https://www.promptquorum.com/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon`, item: 'https://www.promptquorum.com/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -739,11 +788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Beste lokale LLM-Inferenz-Engines für den Mac: 8 Empfehlungen für Apple Silicon`,
-    seoTitle: `Beste lokale LLM-Inferenz-Engines für den Mac: 8 Tipps`,
-    intro: `Acht Engines decken die wichtigsten Wege ab, ein Modell auf dem Mac auszuführen und bereitzustellen: ${reviewLink('ollama', 'de')}, ${reviewLink('mlx-lm', 'de')}, ${reviewLink('llama-cpp', 'de')}, ${reviewLink('mlx-serve', 'de')}, ${reviewLink('swiftlm', 'de')}, ${reviewLink('vllm-mlx', 'de')}, ${reviewLink('exo', 'de')} und ${reviewLink('apfel', 'de')}. Diese Liste hilft bei der Wahl einer Engine, also des Programms, das ein Modell lädt und Anfragen beantwortet, für ein einzelnes Betriebssystem; für andere Computer gibt es die [Liste für alle Geräte](/de/power-local-llm/best-local-inference-engines), und Engines, Runtimes und Gateways nach Art vergleichen Sie im [Leitfaden zum Ausführen und Bereitstellen](/de/power-local-llm/local-llm-run-serve-compared). Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag Inferenz-Engine auf.`,
-    metaDescription: `Acht Engines für lokale Inferenz auf dem Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM u. a. Chip, macOS, Installation und Lizenz aus den Einträgen.`,
-    twitterDescription: `Welche Engine für lokale Inferenz passt auf Ihren Mac? Acht Engines nach Chip, macOS-Version, Installationsweg und Modellformat, mit Angaben von den Herstellerseiten und aus den App-Einträgen.`,
+    title: `Beste lokale LLM-Inferenz-Engines für den Mac: 9 Empfehlungen für Apple Silicon`,
+    seoTitle: `Beste lokale LLM-Inferenz-Engines für den Mac: 9 Tipps`,
+    intro: `Neun Engines decken die wichtigsten Wege ab, ein Modell auf dem Mac auszuführen und bereitzustellen: ${reviewLink('ollama', 'de')}, ${reviewLink('mlx-lm', 'de')}, ${reviewLink('llama-cpp', 'de')}, ${reviewLink('mlx-serve', 'de')}, ${reviewLink('swiftlm', 'de')}, ${reviewLink('vllm-mlx', 'de')}, ${reviewLink('exo', 'de')} und ${reviewLink('apfel', 'de')}. Diese Liste hilft bei der Wahl einer Engine, also des Programms, das ein Modell lädt und Anfragen beantwortet, für ein einzelnes Betriebssystem; für andere Computer gibt es die [Liste für alle Geräte](/de/power-local-llm/best-local-inference-engines), und Engines, Runtimes und Gateways nach Art vergleichen Sie im [Leitfaden zum Ausführen und Bereitstellen](/de/power-local-llm/local-llm-run-serve-compared). Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag Inferenz-Engine auf. ${reviewLink('zinc', 'de')} steht ebenfalls auf der Liste, allerdings als Vorschau und nicht als fertige Mac-Version.`,
+    metaDescription: `Neun Engines für lokale Inferenz auf dem Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM u. a. Chip, macOS, Installation und Lizenz aus den Einträgen.`,
+    twitterDescription: `Welche Engine für lokale Inferenz passt auf Ihren Mac? Neun Engines nach Chip, macOS-Version, Installationsweg und Modellformat, mit Angaben von den Herstellerseiten und aus den App-Einträgen.`,
     audience: `Mac-Nutzer und Entwickler, die Sprachmodelle auf dem eigenen Mac ausführen und bereitstellen möchten und wissen wollen, welche Engine zu Chip, macOS-Version und Installationswunsch passt`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -785,7 +834,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: Mehrere Anfragen gleichzeitig auf einem Mac`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: Mehrere Macs zu einem zusammenschließen`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: Das in macOS eingebaute Modell von Apple im Terminal`, anchor: 'pick-apfel' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Metal-Vorschau auf Apple Silicon`, anchor: 'pick-zinc' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Chip, macOS-Version, Installationsweg und Modellformat wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Inferenz-Engines für den Mac im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -800,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Inferenz-Engines für den Mac, nach Chip, macOS-Version, Installationsweg und Modellformat ausgewählt; Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Inferenz-Engines für den Mac, nach Chip, macOS-Version, Installationsweg und Modellformat ausgewählt; Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Eine Inferenz-Engine ist das Programm, das ein Modell lädt und die Antworten berechnet; Apps und Agenten sprechen sie dann an, oft über eine OpenAI-kompatible API. „Lokal“ heißt, dass die Engine diese Arbeit auf Ihrem eigenen Mac erledigt. Prüfen Sie die Spalte „Ausführung“ in der Tabelle, denn einige Apps im Verzeichnis können auch Online-Dienste nutzen.` },
         ],
         items: [
@@ -809,6 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mehrere Anfragen gleichzeitig auf einem Mac: ${reviewLink('vllm-mlx', 'de')}. Mehrere Macs als einer: ${reviewLink('exo', 'de')}.`,
           `Das in macOS eingebaute Modell von Apple im Terminal: ${reviewLink('apfel', 'de')}.`,
           `Engines, Runtimes und Gateways nach Art zu vergleichen ist eine andere Aufgabe: siehe den [Leitfaden zum Ausführen und Bereitstellen](/de/power-local-llm/local-llm-run-serve-compared).`,
+          `Eine Metal-Vorschau mit API und Browser-Chat: ${reviewLink('zinc', 'de')}.`,
         ],
       },
       whichApp: {
@@ -821,6 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Eine Menüleisten-App, die MLX- und GGUF-Modelle bereitstellt:** ${reviewLink('mlx-serve', 'de')}. **Ein Swift-Programm ohne Python:** ${reviewLink('swiftlm', 'de')}.`,
           `**Mehrere Anfragen gleichzeitig auf einem Mac:** ${reviewLink('vllm-mlx', 'de')}. **Mehrere Macs als einer:** ${reviewLink('exo', 'de')}.`,
           `**Das in macOS eingebaute Modell von Apple im Terminal:** ${reviewLink('apfel', 'de')}.`,
+          `**Eine Metal-Vorschau ausprobieren:** ${reviewLink('zinc', 'de')}.`,
           `**Ein Chat-Fenster statt einer Engine:** die [Mac-App-Liste](/de/power-local-llm/best-local-llm-apps-mac) und die [Liste der Chat-Apps](/de/power-local-llm/best-local-ai-chat-apps). **Ein anderer Computer:** die [Engine-Liste für Windows](/de/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -896,9 +948,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Modelle wählen oder mit langen Prompts arbeiten wollen: Das Modell ist fest, und die Website nennt ein Kontextfenster, das von macOS-Version und Mac abhängt. Der Standard-Port ist derselbe wie bei Ollama; beenden Sie daher eines von beiden oder ändern Sie den Port, bevor Sie das andere starten.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Metal-Vorschau auf Apple Silicon`,
+        content: [
+          `**ZINC ist eine Engine unter MIT-Lizenz mit Kommandozeile, OpenAI-kompatibler API und Browser-Chat, auf dem Mac aber eine Vorschau: Das fertige Release 0.7.0 gilt für Linux.** Die [Installationsanleitung](https://zolotukhin.ai/zinc/docs/getting-started/) beschreibt den Bau aus dem Quellcode oder unsignierte Metal-Archive, die natives ARM64 und macOS 15 oder neuer brauchen.`,
+          `${factsLine('zinc', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine fertige Mac-Version wollen: Die Vorschau-Archive sind weder signiert noch notarisiert. Laut Quellcode von 0.7.0 lauscht der Server zudem auf allen Netzwerkschnittstellen, und wir haben keine Host-Einstellung und keinen API-Schlüssel gefunden; sperren Sie den Port in fremden Netzen.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine Engine zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -907,10 +968,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Nach Chip, macOS-Version, Installationsweg und Modellformat wählen`,
         items: [
-          `**Prüfen Sie zuerst Chip und macOS-Version.** Die Hersteller nennen ihre Grenzen selbst: Die Dokumentation von Ollama nennt macOS Sonoma (v14), SwiftLM macOS 14.0, exo macOS Sequoia 15.1, und die Mac-App von mlx-serve sowie apfel nennen macOS 26; die MLX-basierten Empfehlungen und apfel nennen Apple Silicon.`,
-          `**Entscheiden Sie, wie Sie installieren möchten.** Ollama, mlx-serve und exo bieten ein DMG, llama.cpp, mlx-serve, apfel und exo nennen Homebrew, MLX-LM und vllm-mlx werden mit pip installiert, und SwiftLM bietet ein vorkompiliertes Programm.`,
-          `**Wählen Sie das Modellformat.** MLX-LM, SwiftLM und vllm-mlx arbeiten mit Modellen im MLX-Format vom Hugging Face Hub, llama.cpp liest GGUF-Dateien, die Website von mlx-serve nennt beides, und Ollama lädt Modelle aus der eigenen Bibliothek.`,
-          `**Prüfen Sie, wo der Server lauscht.** Laut Dokumentation binden mlx-serve und SwiftLM an 127.0.0.1 und MLX-LM an localhost, der Server von MLX-LM wird nicht für den Produktivbetrieb empfohlen, und apfel und Ollama nutzen denselben Standard-Port.`,
+          `**Prüfen Sie zuerst Chip und macOS-Version.** Die Hersteller nennen ihre Grenzen selbst: Die Dokumentation von Ollama nennt macOS Sonoma (v14), SwiftLM macOS 14.0, exo macOS Sequoia 15.1, und die Mac-App von mlx-serve sowie apfel nennen macOS 26; die MLX-basierten Empfehlungen und apfel nennen Apple Silicon. Die Mac-Vorschau von ZINC braucht Apple Silicon und macOS 15 oder neuer.`,
+          `**Entscheiden Sie, wie Sie installieren möchten.** Ollama, mlx-serve und exo bieten ein DMG, llama.cpp, mlx-serve, apfel und exo nennen Homebrew, MLX-LM und vllm-mlx werden mit pip installiert, und SwiftLM bietet ein vorkompiliertes Programm. ZINC gibt es für den Mac als Bau aus dem Quellcode oder als unsigniertes Vorschau-Archiv.`,
+          `**Wählen Sie das Modellformat.** MLX-LM, SwiftLM und vllm-mlx arbeiten mit Modellen im MLX-Format vom Hugging Face Hub, llama.cpp liest GGUF-Dateien, die Website von mlx-serve nennt beides, und Ollama lädt Modelle aus der eigenen Bibliothek. ZINC lädt GGUF-Dateien.`,
+          `**Prüfen Sie, wo der Server lauscht.** Laut Dokumentation binden mlx-serve und SwiftLM an 127.0.0.1 und MLX-LM an localhost, der Server von MLX-LM wird nicht für den Produktivbetrieb empfohlen, und apfel und Ollama nutzen denselben Standard-Port. Im Quellcode von ZINC 0.7.0 lauscht der Server auf allen Netzwerkschnittstellen, und wir haben keine Host-Einstellung und keinen API-Schlüssel gefunden.`,
           `**Lesen Sie die Spalte „Ausführung“ und das Update-Datum mit Bedacht.** Die Spalte zeigt Lokal oder Hybrid, eine Engine ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Kachel und, bei den Empfehlungen, auch auf dieser Seite, und die Lizenz jedes heruntergeladenen Modells ist von der Lizenz der Engine getrennt.`,
         ],
       },
@@ -946,10 +1007,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche ist die beste Engine für lokale Inferenz auf dem Mac?`, a: `Das hängt von Ihrem Mac und davon ab, wie Sie die Engine installieren möchten. Ollama ist die App mit Modellbibliothek, MLX-LM das MLX-Paket von Apple für Python, und llama.cpp lässt sich mit Homebrew installieren und führt GGUF-Dateien aus. Die Empfehlungen oben nennen jeweils den Grund; PromptQuorum hat keine davon gemessen.` },
-          { q: `Brauchen diese Engines einen Mac mit Apple Silicon?`, a: `Die meisten schon. Laut den Herstellern nennen MLX-LM, SwiftLM, vllm-mlx, exo und apfel Apple Silicon, und die Mac-App von mlx-serve nennt einen Chip von M1 bis M5, während die [macOS-Dokumentation von Ollama](https://docs.ollama.com/macos) auf Intel-Macs nur die CPU nennt. Prüfen Sie vor der Installation die Herstellerseite zu Ihrem Chip.` },
+          { q: `Brauchen diese Engines einen Mac mit Apple Silicon?`, a: `Die meisten schon. Laut den Herstellern nennen MLX-LM, SwiftLM, vllm-mlx, exo und apfel Apple Silicon, und die Mac-App von mlx-serve nennt einen Chip von M1 bis M5, während die [macOS-Dokumentation von Ollama](https://docs.ollama.com/macos) auf Intel-Macs nur die CPU nennt. Prüfen Sie vor der Installation die Herstellerseite zu Ihrem Chip. Die Mac-Vorschau von ZINC braucht Apple Silicon und macOS 15 oder neuer.` },
           { q: `Sollte ich auf dem Mac MLX-Modelle oder GGUF-Dateien nutzen?`, a: `Das hängt von der Engine ab. MLX-LM, SwiftLM und vllm-mlx sind auf Modelle im MLX-Format ausgelegt, llama.cpp liest GGUF-Dateien, und die [Website von mlx-serve](https://mlxserve.com) nennt beides. Das Modellformat ist eine Eigenschaft der gewählten Engine; wählen Sie also zuerst die Engine und laden Sie dann ein Modell, das sie akzeptiert.` },
           { q: `Nutzt Ollama auf dem Mac MLX?`, a: `Der Blogbeitrag von Ollama „Ollama is now powered by MLX on Apple Silicon in preview“ vom 30. März 2026 beschreibt eine Vorschau für Macs mit mehr als 32 GB Unified Memory. [Der Beitrag](https://ollama.com/blog/mlx) handelt von einer Vorschau; prüfen Sie daher im Blog und in den Release Notes von Ollama, was für das geladene Modell standardmäßig aktiv ist.` },
-          { q: `Welche dieser Engines haben eine OpenAI-kompatible API?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo und apfel dokumentieren eine, während die Server-Dokumentation von MLX-LM ihre API als der OpenAI-Chat-API ähnlich beschreibt. So können viele Chat-Apps und Coding-Werkzeuge ein lokales Modell nutzen, indem Sie nur die Adresse ändern; Apps, die eine solche Adresse akzeptieren, finden Sie in der [Liste der Code-Assistenten](/de/power-local-llm/best-local-ai-code-assistants).` },
+          { q: `Welche dieser Engines haben eine OpenAI-kompatible API?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo und apfel dokumentieren eine, während die Server-Dokumentation von MLX-LM ihre API als der OpenAI-Chat-API ähnlich beschreibt. So können viele Chat-Apps und Coding-Werkzeuge ein lokales Modell nutzen, indem Sie nur die Adresse ändern; Apps, die eine solche Adresse akzeptieren, finden Sie in der [Liste der Code-Assistenten](/de/power-local-llm/best-local-ai-code-assistants). Auch ZINC dokumentiert eine.` },
           { q: `Wie viel Speicher braucht ein Mac für diese Engines?`, a: `Die Herstellerseiten nennen keine einzelne Zahl, weil sie vom Modell und seiner Quantisierung abhängt. Die [README von MLX-LM](https://github.com/ml-explore/mlx-lm) beschreibt eine Warnung, wenn ein Modell mehr Speicher braucht als vorhanden ist, und die [Website von mlx-serve](https://mlxserve.com) nennt einen Mindestwert für ihr größtes Modell. PromptQuorum hat den Speicherbedarf nicht gemessen.` },
           { q: `Wie starte ich einen lokalen Server auf dem Mac?`, a: `Jede Empfehlung hat ihren eigenen Befehl: \`apfel --serve\`, \`mlx_lm.server --model <Modell>\`, \`llama serve -hf <Modell>\` oder die Ollama-App, die unter \`http://localhost:11434\` antwortet. Lesen Sie auf der Herstellerseite nach Modell und Optionen, und prüfen Sie die Lauschadresse, bevor Sie einen Server in einem gemeinsam genutzten Netzwerk verwenden.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
@@ -961,8 +1022,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Website, README oder Dokumentation jeder Engine, verlinkt bei der Empfehlung und in der jeweiligen PromptQuorum-Rezension.`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
-          `Herstellerseiten der acht Empfehlungen: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) und [apfel](https://apfel.franzai.com).`,
+          `Herstellerseiten der neun Empfehlungen: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) und [apfel](https://apfel.franzai.com).`,
           `[Ollama-Blog: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): der Beitrag, der in den FAQ erwähnt wird.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -983,8 +1045,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale LLM-Inferenz-Engines für den Mac: 8 Empfehlungen für Apple Silicon`,
-      description: `Acht Engines für lokale Inferenz auf dem Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM u. a. Chip, macOS, Installation und Lizenz aus den Einträgen.`,
+      headline: `Beste lokale LLM-Inferenz-Engines für den Mac: 9 Empfehlungen für Apple Silicon`,
+      description: `Neun Engines für lokale Inferenz auf dem Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM u. a. Chip, macOS, Installation und Lizenz aus den Einträgen.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1004,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale LLM-Inferenz-Engines für den Mac: 8 Empfehlungen für Apple Silicon`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale LLM-Inferenz-Engines für den Mac: 9 Empfehlungen für Apple Silicon`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -1016,11 +1078,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Meilleurs moteurs d’inférence LLM en local pour Mac : 8 choix pour Apple Silicon`,
-    seoTitle: `Meilleurs moteurs d’inférence LLM pour Mac : 8 choix`,
-    intro: `Huit moteurs couvrent les principales façons d’exécuter et de servir un modèle sur un Mac : ${reviewLink('ollama', 'fr')}, ${reviewLink('mlx-lm', 'fr')}, ${reviewLink('llama-cpp', 'fr')}, ${reviewLink('mlx-serve', 'fr')}, ${reviewLink('swiftlm', 'fr')}, ${reviewLink('vllm-mlx', 'fr')}, ${reviewLink('exo', 'fr')} et ${reviewLink('apfel', 'fr')}. Cette liste sert à choisir un moteur, c’est-à-dire le programme qui charge un modèle et répond aux requêtes, sur un seul système d’exploitation ; pour les autres ordinateurs, voyez la [liste pour tous les appareils](/fr/power-local-llm/best-local-inference-engines), et pour comparer moteurs, environnements d’exécution et passerelles par type, le [guide pour exécuter et servir](/fr/power-local-llm/local-llm-run-serve-compared). Les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications Mac classées comme moteurs d’inférence.`,
-    metaDescription: `Huit moteurs d’inférence locale pour Mac : Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM et d’autres. Puce, macOS, installation et licence des fiches.`,
-    twitterDescription: `Quel moteur d’inférence local choisir sur un Mac ? Huit moteurs selon la puce, la version de macOS, le mode d’installation et le format de modèle, avec les informations des sites des éditeurs et des fiches du répertoire.`,
+    title: `Meilleurs moteurs d’inférence LLM en local pour Mac : 9 choix pour Apple Silicon`,
+    seoTitle: `Meilleurs moteurs d’inférence LLM pour Mac : 9 choix`,
+    intro: `Neuf moteurs couvrent les principales façons d’exécuter et de servir un modèle sur un Mac : ${reviewLink('ollama', 'fr')}, ${reviewLink('mlx-lm', 'fr')}, ${reviewLink('llama-cpp', 'fr')}, ${reviewLink('mlx-serve', 'fr')}, ${reviewLink('swiftlm', 'fr')}, ${reviewLink('vllm-mlx', 'fr')}, ${reviewLink('exo', 'fr')} et ${reviewLink('apfel', 'fr')}. Cette liste sert à choisir un moteur, c’est-à-dire le programme qui charge un modèle et répond aux requêtes, sur un seul système d’exploitation ; pour les autres ordinateurs, voyez la [liste pour tous les appareils](/fr/power-local-llm/best-local-inference-engines), et pour comparer moteurs, environnements d’exécution et passerelles par type, le [guide pour exécuter et servir](/fr/power-local-llm/local-llm-run-serve-compared). Les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications Mac classées comme moteurs d’inférence. ${reviewLink('zinc', 'fr')} figure aussi dans la liste, comme aperçu et non comme version Mac finale.`,
+    metaDescription: `Neuf moteurs d’inférence locale pour Mac : Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM et d’autres. Puce, macOS, installation et licence des fiches.`,
+    twitterDescription: `Quel moteur d’inférence local choisir sur un Mac ? Neuf moteurs selon la puce, la version de macOS, le mode d’installation et le format de modèle, avec les informations des sites des éditeurs et des fiches du répertoire.`,
     audience: `Utilisateurs de Mac et développeurs qui veulent exécuter et servir des modèles de langage sur leur propre Mac et ont besoin de savoir quel moteur convient à leur puce, à leur version de macOS et à leur mode d’installation`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1062,7 +1124,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: Plusieurs requêtes à la fois sur un Mac`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: Réunir plusieurs Mac en un seul`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: Le modèle intégré d’Apple depuis le Terminal`, anchor: 'pick-apfel' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Aperçu Metal sur Apple silicon`, anchor: 'pick-zinc' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la puce, macOS, l’installation et le format de modèle`, anchor: 'how-to-choose' },
       { label: `Les ${N} moteurs d’inférence pour Mac du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1077,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit moteurs d’inférence pour Mac, choisis selon la puce, la version de macOS, le mode d’installation et le format de modèle, avec plateformes, licence et dernière mise à jour lues dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf moteurs d’inférence pour Mac, choisis selon la puce, la version de macOS, le mode d’installation et le format de modèle, avec plateformes, licence et dernière mise à jour lues dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Un moteur d’inférence est le programme qui charge un modèle et calcule les réponses ; les applications et les agents s’y connectent ensuite, souvent par une API compatible OpenAI. « Local » signifie que le moteur fait ce travail sur votre propre Mac. Vérifiez la colonne Exécution du tableau, car quelques applications du répertoire peuvent aussi utiliser des services en ligne.` },
         ],
         items: [
@@ -1086,6 +1149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Plusieurs requêtes à la fois sur un Mac : ${reviewLink('vllm-mlx', 'fr')}. Plusieurs Mac qui fonctionnent comme un seul : ${reviewLink('exo', 'fr')}.`,
           `Le modèle intégré d’Apple depuis le Terminal : ${reviewLink('apfel', 'fr')}.`,
           `Comparer moteurs, environnements d’exécution et passerelles par type est une autre tâche : voyez le [guide pour exécuter et servir](/fr/power-local-llm/local-llm-run-serve-compared).`,
+          `Un aperçu Metal avec API et chat web : ${reviewLink('zinc', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1098,6 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Une app de la barre des menus qui sert des modèles MLX et GGUF :** ${reviewLink('mlx-serve', 'fr')}. **Un programme Swift sans Python :** ${reviewLink('swiftlm', 'fr')}.`,
           `**Plusieurs requêtes à la fois sur un Mac :** ${reviewLink('vllm-mlx', 'fr')}. **Plusieurs Mac qui fonctionnent comme un seul :** ${reviewLink('exo', 'fr')}.`,
           `**Le modèle intégré d’Apple depuis le Terminal :** ${reviewLink('apfel', 'fr')}.`,
+          `**Essayer un aperçu Metal :** ${reviewLink('zinc', 'fr')}.`,
           `**Une fenêtre de discussion plutôt qu’un moteur :** la [liste des apps pour Mac](/fr/power-local-llm/best-local-llm-apps-mac) et la [liste des apps de discussion](/fr/power-local-llm/best-local-ai-chat-apps). **Un autre ordinateur :** la [liste des moteurs pour Windows](/fr/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -1173,9 +1238,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez choisir vos modèles ou travailler avec de longs prompts : le modèle est fixe, et le site indique une fenêtre de contexte qui dépend de la version de macOS et du Mac. Son port par défaut est le même que celui d’Ollama ; arrêtez donc l’un des deux ou changez le port avant de lancer l’autre.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Aperçu Metal sur Apple silicon`,
+        content: [
+          `**ZINC est un moteur sous licence MIT avec ligne de commande, API compatible OpenAI et chat web, mais sur Mac c’est un aperçu : la version prête 0.7.0 vise Linux.** Son [guide d’installation](https://zolotukhin.ai/zinc/docs/getting-started/) décrit la compilation depuis les sources ou des archives Metal non signées, qui exigent ARM64 natif et macOS 15 ou plus.`,
+          `${factsLine('zinc', 'fr', LABELS.fr)}`,
+          `Passez si vous voulez une version Mac finale : les archives d’aperçu ne sont ni signées ni notarisées. Dans le code de la 0.7.0, le serveur écoute aussi sur toutes les interfaces réseau et nous n’avons trouvé ni réglage d’hôte ni clé d’API ; bloquez le port sur un réseau peu sûr.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour comparer un moteur, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1184,10 +1258,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choisir selon la puce, macOS, l’installation et le format de modèle`,
         items: [
-          `**Vérifiez d’abord votre puce et la version de macOS.** Les éditeurs indiquent eux-mêmes leurs limites : la documentation d’Ollama cite macOS Sonoma (v14), SwiftLM macOS 14.0, exo macOS Sequoia 15.1, et l’app Mac de mlx-serve ainsi qu’apfel citent macOS 26 ; les choix reposant sur MLX et apfel citent Apple Silicon.`,
-          `**Choisissez le mode d’installation.** Ollama, mlx-serve et exo proposent un DMG, llama.cpp, mlx-serve, apfel et exo citent Homebrew, MLX-LM et vllm-mlx s’installent avec pip, et SwiftLM propose un programme précompilé.`,
-          `**Choisissez le format de modèle.** MLX-LM, SwiftLM et vllm-mlx travaillent avec des modèles au format MLX du Hugging Face Hub, llama.cpp lit des fichiers GGUF, le site de mlx-serve cite les deux, et Ollama télécharge les modèles de sa propre bibliothèque.`,
-          `**Vérifiez où le serveur écoute.** Selon leur documentation, mlx-serve et SwiftLM écoutent sur 127.0.0.1 et MLX-LM sur localhost, le serveur de MLX-LM n’est pas recommandé en production, et apfel et Ollama utilisent le même port par défaut.`,
+          `**Vérifiez d’abord votre puce et la version de macOS.** Les éditeurs indiquent eux-mêmes leurs limites : la documentation d’Ollama cite macOS Sonoma (v14), SwiftLM macOS 14.0, exo macOS Sequoia 15.1, et l’app Mac de mlx-serve ainsi qu’apfel citent macOS 26 ; les choix reposant sur MLX et apfel citent Apple Silicon. L’aperçu Mac de ZINC exige Apple silicon et macOS 15 ou plus.`,
+          `**Choisissez le mode d’installation.** Ollama, mlx-serve et exo proposent un DMG, llama.cpp, mlx-serve, apfel et exo citent Homebrew, MLX-LM et vllm-mlx s’installent avec pip, et SwiftLM propose un programme précompilé. Sur Mac, ZINC se compile depuis les sources ou s’obtient sous forme d’archive d’aperçu non signée.`,
+          `**Choisissez le format de modèle.** MLX-LM, SwiftLM et vllm-mlx travaillent avec des modèles au format MLX du Hugging Face Hub, llama.cpp lit des fichiers GGUF, le site de mlx-serve cite les deux, et Ollama télécharge les modèles de sa propre bibliothèque. ZINC charge des fichiers GGUF.`,
+          `**Vérifiez où le serveur écoute.** Selon leur documentation, mlx-serve et SwiftLM écoutent sur 127.0.0.1 et MLX-LM sur localhost, le serveur de MLX-LM n’est pas recommandé en production, et apfel et Ollama utilisent le même port par défaut. Dans le code source de ZINC 0.7.0, le serveur écoute sur toutes les interfaces réseau et nous n’avons trouvé ni réglage d’hôte ni clé d’API.`,
           `**Lisez avec prudence la colonne Exécution et la date de mise à jour.** Elle indique Local ou Hybride, un moteur sans mise à jour depuis plus de trois mois porte un avertissement sur sa carte et, pour les choix, sur cette page, et la licence de chaque modèle téléchargé est distincte de celle du moteur.`,
         ],
       },
@@ -1223,10 +1297,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quel est le meilleur moteur d’inférence local sur Mac ?`, a: `Cela dépend de votre Mac et de la façon dont vous voulez installer le moteur. Ollama est l’app avec une bibliothèque de modèles, MLX-LM le paquet MLX d’Apple pour Python, et llama.cpp s’installe avec Homebrew et exécute des fichiers GGUF. Les choix ci-dessus donnent la raison de chacun ; PromptQuorum n’en a mesuré aucun.` },
-          { q: `Ces moteurs exigent-ils un Mac Apple Silicon ?`, a: `La plupart, oui. Selon les éditeurs, MLX-LM, SwiftLM, vllm-mlx, exo et apfel citent Apple Silicon et l’app Mac de mlx-serve indique une puce M1 à M5, tandis que la [documentation macOS d’Ollama](https://docs.ollama.com/macos) n’indique que le processeur sur les Mac Intel. Consultez la page de l’éditeur pour votre puce avant d’installer.` },
+          { q: `Ces moteurs exigent-ils un Mac Apple Silicon ?`, a: `La plupart, oui. Selon les éditeurs, MLX-LM, SwiftLM, vllm-mlx, exo et apfel citent Apple Silicon et l’app Mac de mlx-serve indique une puce M1 à M5, tandis que la [documentation macOS d’Ollama](https://docs.ollama.com/macos) n’indique que le processeur sur les Mac Intel. Consultez la page de l’éditeur pour votre puce avant d’installer. L’aperçu Mac de ZINC exige Apple silicon et macOS 15 ou plus.` },
           { q: `Faut-il utiliser des modèles MLX ou des fichiers GGUF sur un Mac ?`, a: `Cela dépend du moteur. MLX-LM, SwiftLM et vllm-mlx sont conçus autour de modèles au format MLX, llama.cpp lit des fichiers GGUF, et le [site de mlx-serve](https://mlxserve.com) cite les deux. Le format de modèle est une propriété du moteur choisi : choisissez donc d’abord le moteur, puis téléchargez un modèle qu’il accepte.` },
           { q: `Ollama utilise-t-il MLX sur un Mac ?`, a: `L’article du blog d’Ollama « Ollama is now powered by MLX on Apple Silicon in preview », daté du 30 mars 2026, décrit un aperçu destiné aux Mac avec plus de 32 Go de mémoire unifiée. [L’article](https://ollama.com/blog/mlx) porte sur un aperçu ; consultez donc le blog et les notes de version d’Ollama pour savoir ce qui est activé par défaut pour le modèle que vous téléchargez.` },
-          { q: `Lesquels de ces moteurs ont une API compatible OpenAI ?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo et apfel en documentent une, tandis que la documentation du serveur de MLX-LM décrit son API comme proche de l’API de discussion d’OpenAI. Beaucoup d’apps de discussion et d’outils de code peuvent ainsi utiliser un modèle local en changeant l’adresse ; la [liste des assistants de code](/fr/power-local-llm/best-local-ai-code-assistants) recense des apps qui en acceptent une.` },
+          { q: `Lesquels de ces moteurs ont une API compatible OpenAI ?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo et apfel en documentent une, tandis que la documentation du serveur de MLX-LM décrit son API comme proche de l’API de discussion d’OpenAI. Beaucoup d’apps de discussion et d’outils de code peuvent ainsi utiliser un modèle local en changeant l’adresse ; la [liste des assistants de code](/fr/power-local-llm/best-local-ai-code-assistants) recense des apps qui en acceptent une. ZINC en documente une aussi.` },
           { q: `De combien de mémoire un Mac a-t-il besoin pour ces moteurs ?`, a: `Les pages des éditeurs ne donnent pas un seul chiffre, car il dépend du modèle et de sa quantification. Le [README de MLX-LM](https://github.com/ml-explore/mlx-lm) décrit un avertissement quand un modèle demande plus de mémoire que disponible, et le [site de mlx-serve](https://mlxserve.com) donne un minimum pour son plus gros modèle. PromptQuorum n’a pas mesuré l’usage de la mémoire.` },
           { q: `Comment démarrer un serveur local sur un Mac ?`, a: `Chaque choix a sa propre commande : \`apfel --serve\`, \`mlx_lm.server --model <modèle>\`, \`llama serve -hf <modèle>\` ou l’app Ollama, qui répond sur \`http://localhost:11434\`. Lisez la page de l’éditeur pour le modèle et les options, et vérifiez l’adresse d’écoute avant d’utiliser un serveur sur un réseau partagé.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
@@ -1238,8 +1312,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Site, README ou documentation officiels de chaque moteur, liés dans le choix et dans son avis PromptQuorum.`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que lit cette page.`,
-          `Pages des éditeurs pour les huit choix : [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) et [apfel](https://apfel.franzai.com).`,
+          `Pages des éditeurs pour les neuf choix : [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) et [apfel](https://apfel.franzai.com).`,
           `[Blog d’Ollama : Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx) : l’article cité dans la FAQ.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -1260,8 +1335,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs moteurs d’inférence LLM en local pour Mac : 8 choix pour Apple Silicon`,
-      description: `Huit moteurs d’inférence locale pour Mac : Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM et d’autres. Puce, macOS, installation et licence des fiches.`,
+      headline: `Meilleurs moteurs d’inférence LLM en local pour Mac : 9 choix pour Apple Silicon`,
+      description: `Neuf moteurs d’inférence locale pour Mac : Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM et d’autres. Puce, macOS, installation et licence des fiches.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1281,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs moteurs d’inférence LLM en local pour Mac : 8 choix pour Apple Silicon`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs moteurs d’inférence LLM en local pour Mac : 9 choix pour Apple Silicon`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -1293,11 +1368,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Mac向けローカルLLM推論エンジンのおすすめ8選：Apple Siliconでの選び方`,
-    seoTitle: `Mac向けローカルLLM推論エンジンのおすすめ8選と選び方`,
-    intro: `Macでモデルを実行して提供する主な方法は、${reviewLink('ollama', 'ja')}、${reviewLink('mlx-lm', 'ja')}、${reviewLink('llama-cpp', 'ja')}、${reviewLink('mlx-serve', 'ja')}、${reviewLink('swiftlm', 'ja')}、${reviewLink('vllm-mlx', 'ja')}、${reviewLink('exo', 'ja')}、${reviewLink('apfel', 'ja')}の8つのエンジンで押さえられます。このリストは、モデルを読み込んでリクエストに応答するプログラムである推論エンジンを、1つのOSに絞って選ぶためのものです。ほかのパソコンについては[全デバイス向けのリスト](/ja/power-local-llm/best-local-inference-engines)を、エンジン・ランタイム・ゲートウェイを種類別に比べるには[実行と提供のガイド](/ja/power-local-llm/local-llm-run-serve-compared)をご覧ください。プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には推論エンジンに分類されたMac対応アプリ${N}件をすべて載せています。`,
-    metaDescription: `Mac向けのローカル推論エンジン8つ：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLMなど。チップ、macOS、導入方法、ライセンスを各社ページとアプリ記録から整理しました。`,
-    twitterDescription: `Macではどのローカル推論エンジンを選ぶべきでしょうか。チップ、macOSのバージョン、導入方法、モデル形式別に8つのエンジンを、開発元のページとアプリ記録の情報とともに紹介します。`,
+    title: `Mac向けローカルLLM推論エンジンのおすすめ9選：Apple Siliconでの選び方`,
+    seoTitle: `Mac向けローカルLLM推論エンジンのおすすめ9選と選び方`,
+    intro: `Macでモデルを実行して提供する主な方法は、${reviewLink('ollama', 'ja')}、${reviewLink('mlx-lm', 'ja')}、${reviewLink('llama-cpp', 'ja')}、${reviewLink('mlx-serve', 'ja')}、${reviewLink('swiftlm', 'ja')}、${reviewLink('vllm-mlx', 'ja')}、${reviewLink('exo', 'ja')}、${reviewLink('apfel', 'ja')}の9つのエンジンで押さえられます。このリストは、モデルを読み込んでリクエストに応答するプログラムである推論エンジンを、1つのOSに絞って選ぶためのものです。ほかのパソコンについては[全デバイス向けのリスト](/ja/power-local-llm/best-local-inference-engines)を、エンジン・ランタイム・ゲートウェイを種類別に比べるには[実行と提供のガイド](/ja/power-local-llm/local-llm-run-serve-compared)をご覧ください。プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には推論エンジンに分類されたMac対応アプリ${N}件をすべて載せています。Mac向けの完成版ではなくプレビューとして、${reviewLink('zinc', 'ja')}も載せています。`,
+    metaDescription: `Mac向けのローカル推論エンジン9つ：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLMなど。チップ、macOS、導入方法、ライセンスを各社ページとアプリ記録から整理しました。`,
+    twitterDescription: `Macではどのローカル推論エンジンを選ぶべきでしょうか。チップ、macOSのバージョン、導入方法、モデル形式別に9つのエンジンを、開発元のページとアプリ記録の情報とともに紹介します。`,
     audience: `自分のMacで言語モデルを実行・提供したく、チップやmacOSのバージョン、導入方法の好みに合うエンジンを知りたいMacユーザーと開発者`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1339,7 +1414,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: 1台のMacで同時に複数のリクエストを処理`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: 複数のMacを1台にまとめる`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: macOS内蔵のAppleのモデルをターミナルから使う`, anchor: 'pick-apfel' },
-      { label: `8つのおすすめの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Apple silicon向けMetalプレビュー`, anchor: 'pick-zinc' },
+      { label: `9つのおすすめの比較`, anchor: 'picks-table' },
       { label: `チップ、macOS、導入方法、モデル形式で選びます`, anchor: 'how-to-choose' },
       { label: `ディレクトリのMac向け推論エンジン全${N}アプリ`, anchor: 'all-apps' },
       { label: `選び方の方法`, anchor: 'how-we-chose' },
@@ -1354,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac向けの推論エンジン8つを、チップ、macOSのバージョン、導入方法、モデル形式で選びました。プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しています。` },
+          { type: 'one-sentence', text: `Mac向けの推論エンジン9つを、チップ、macOSのバージョン、導入方法、モデル形式で選びました。プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しています。` },
           { type: 'plain-terms', text: `推論エンジンとは、モデルを読み込んで回答を計算するプログラムのことで、アプリやエージェントはOpenAI互換APIなどを通じてこれに接続します。「ローカル」とは、その処理を自分のMacで行うという意味です。ディレクトリには一部オンラインサービスも使えるアプリがあるため、表の「動作環境」列を確認してください。` },
         ],
         items: [
@@ -1363,6 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `1台のMacで同時に複数のリクエスト：${reviewLink('vllm-mlx', 'ja')}。複数のMacを1台のように使う：${reviewLink('exo', 'ja')}。`,
           `macOSに内蔵のAppleのモデルをターミナルから使う：${reviewLink('apfel', 'ja')}。`,
           `エンジン・ランタイム・ゲートウェイを種類別に比べるのは別の作業です。[実行と提供のガイド](/ja/power-local-llm/local-llm-run-serve-compared)をご覧ください。`,
+          `APIとブラウザチャットを備えたMetalプレビュー：${reviewLink('zinc', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1375,6 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**MLXとGGUFのモデルを提供するメニューバーアプリ：**${reviewLink('mlx-serve', 'ja')}。**Pythonなしの単一のSwiftプログラム：**${reviewLink('swiftlm', 'ja')}。`,
           `**1台のMacで同時に複数のリクエスト：**${reviewLink('vllm-mlx', 'ja')}。**複数のMacを1台のように使う：**${reviewLink('exo', 'ja')}。`,
           `**macOSに内蔵のAppleのモデルをターミナルから：**${reviewLink('apfel', 'ja')}。`,
+          `**Metalプレビューを試す：** ${reviewLink('zinc', 'ja')}。`,
           `**エンジンではなくチャット画面が欲しい場合：**[Mac向けアプリのリスト](/ja/power-local-llm/best-local-llm-apps-mac)と[チャットアプリのリスト](/ja/power-local-llm/best-local-ai-chat-apps)。**別のパソコン：**[Windows向けエンジンのリスト](/ja/power-local-llm/best-local-inference-engines-for-windows)。`,
         ],
       },
@@ -1450,9 +1528,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `モデルを選びたい場合や長いプロンプトを扱いたい場合は見送ってください。モデルは固定で、コンテキストウィンドウはmacOSのバージョンとMacによって異なるとサイトに書かれています。標準のポートはOllamaと同じなので、どちらか一方を止めるかポートを変えてからもう一方を起動してください。`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Apple silicon向けMetalプレビュー`,
+        content: [
+          `**ZINCはコマンドライン、OpenAI互換API、ブラウザチャットを備えたMITライセンスのエンジンですが、Macではプレビューです。完成版の0.7.0はLinux向けです。** [インストールガイド](https://zolotukhin.ai/zinc/docs/getting-started/)は、ソースからのビルドか、ネイティブARM64とmacOS 15以降が必要な未署名のMetalアーカイブを案内しています。`,
+          `${factsLine('zinc', 'ja', LABELS.ja)}`,
+          `Macの完成版が必要な場合は見送ってください。プレビューのアーカイブは署名も公証もされていません。0.7.0のソースではサーバーがすべてのネットワークインターフェースで待ち受け、ホスト設定やAPIキーの項目は見つかりませんでした。信頼できないネットワークではポートを遮断してください。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つのおすすめの比較`,
+        title: `9つのおすすめの比較`,
         content: `行を横に読むと1つのエンジンを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取得しています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1461,10 +1548,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `チップ、macOS、導入方法、モデル形式で選びます`,
         items: [
-          `**まずチップとmacOSのバージョンを確認します。**制限は開発元が自ら示しています。Ollamaのドキュメントはv14のmacOS Sonoma、SwiftLMはmacOS 14.0、exoはmacOS Sequoia 15.1、mlx-serveのMacアプリとapfelはmacOS 26を挙げ、MLXベースのおすすめとapfelはApple Siliconを挙げています。`,
-          `**導入方法を決めます。**Ollama、mlx-serve、exoはDMGを、llama.cpp、mlx-serve、apfel、exoはHomebrewを挙げ、MLX-LMとvllm-mlxはpipで導入し、SwiftLMは事前ビルド版を提供しています。`,
-          `**モデル形式を決めます。**MLX-LM、SwiftLM、vllm-mlxはHugging Face HubのMLX形式のモデルを使い、llama.cppはGGUFファイルを読み込みます。mlx-serveのサイトは両方を挙げ、Ollamaは独自のライブラリからモデルをダウンロードします。`,
-          `**サーバーの待ち受け先を確認します。**ドキュメントによれば、mlx-serveとSwiftLMは127.0.0.1に、MLX-LMはlocalhostに結びつきます。MLX-LMのサーバーは本番環境では推奨されておらず、apfelとOllamaは同じ標準ポートを使います。`,
+          `**まずチップとmacOSのバージョンを確認します。**制限は開発元が自ら示しています。Ollamaのドキュメントはv14のmacOS Sonoma、SwiftLMはmacOS 14.0、exoはmacOS Sequoia 15.1、mlx-serveのMacアプリとapfelはmacOS 26を挙げ、MLXベースのおすすめとapfelはApple Siliconを挙げています。ZINCのMac向けプレビューには、Apple siliconとmacOS 15以降が必要です。`,
+          `**導入方法を決めます。**Ollama、mlx-serve、exoはDMGを、llama.cpp、mlx-serve、apfel、exoはHomebrewを挙げ、MLX-LMとvllm-mlxはpipで導入し、SwiftLMは事前ビルド版を提供しています。MacではZINCをソースからビルドするか、未署名のプレビューアーカイブを使います。`,
+          `**モデル形式を決めます。**MLX-LM、SwiftLM、vllm-mlxはHugging Face HubのMLX形式のモデルを使い、llama.cppはGGUFファイルを読み込みます。mlx-serveのサイトは両方を挙げ、Ollamaは独自のライブラリからモデルをダウンロードします。ZINCはGGUFファイルを読み込みます。`,
+          `**サーバーの待ち受け先を確認します。**ドキュメントによれば、mlx-serveとSwiftLMは127.0.0.1に、MLX-LMはlocalhostに結びつきます。MLX-LMのサーバーは本番環境では推奨されておらず、apfelとOllamaは同じ標準ポートを使います。ZINC 0.7.0のソースではサーバーがすべてのネットワークインターフェースで待ち受け、ホスト設定やAPIキーの項目は見つかりませんでした。`,
           `**「動作環境」列と更新日は慎重に読みます。**この列にはローカルまたはハイブリッドと表示されます。3か月以上更新のないエンジンにはタイルと、おすすめの場合はこのページにも警告が付きます。ダウンロードするモデルのライセンスは、エンジンのライセンスとは別です。`,
         ],
       },
@@ -1500,10 +1587,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `Mac向けのおすすめローカル推論エンジンは？`, a: `お使いのMacと導入方法の好みによります。Ollamaはモデルライブラリ付きのアプリ、MLX-LMはAppleのMLXをPythonで使えるパッケージ、llama.cppはHomebrewで入れてGGUFファイルを動かせるエンジンです。上のおすすめにそれぞれの理由を書いています。PromptQuorumはどれも計測していません。` },
-          { q: `これらのエンジンにはApple SiliconのMacが必要ですか？`, a: `ほとんどはそうです。開発元によれば、MLX-LM、SwiftLM、vllm-mlx、exo、apfelはApple Siliconを挙げ、mlx-serveのMacアプリはM1からM5のチップを挙げています。一方、[OllamaのmacOS向けドキュメント](https://docs.ollama.com/macos)はIntel MacではCPUのみとしています。導入前に、お使いのチップについて各開発元のページを確認してください。` },
+          { q: `これらのエンジンにはApple SiliconのMacが必要ですか？`, a: `ほとんどはそうです。開発元によれば、MLX-LM、SwiftLM、vllm-mlx、exo、apfelはApple Siliconを挙げ、mlx-serveのMacアプリはM1からM5のチップを挙げています。一方、[OllamaのmacOS向けドキュメント](https://docs.ollama.com/macos)はIntel MacではCPUのみとしています。導入前に、お使いのチップについて各開発元のページを確認してください。ZINCのMac向けプレビューには、Apple siliconとmacOS 15以降が必要です。` },
           { q: `MacではMLXモデルとGGUFファイルのどちらを使うべきですか？`, a: `エンジンによります。MLX-LM、SwiftLM、vllm-mlxはMLX形式のモデルを前提とし、llama.cppはGGUFファイルを読み込み、[mlx-serveのサイト](https://mlxserve.com)は両方を挙げています。モデル形式は選んだエンジンの性質なので、先にエンジンを選び、そのエンジンが受け付けるモデルをダウンロードしてください。` },
           { q: `OllamaはMacでMLXを使いますか？`, a: `Ollamaのブログ記事「Ollama is now powered by MLX on Apple Silicon in preview」（2026年3月30日付）は、32GBを超えるユニファイドメモリを持つMac向けのプレビューを説明しています。[この記事](https://ollama.com/blog/mlx)はプレビューについてのものなので、取得するモデルで標準で何が有効かは、Ollamaのブログとリリースノートで確認してください。` },
-          { q: `どのエンジンにOpenAI互換APIがありますか？`, a: `Ollama、llama.cpp、mlx-serve、SwiftLM、vllm-mlx、exo、apfelがドキュメントに記載しており、MLX-LMのサーバーのドキュメントはそのAPIをOpenAIのチャットAPIに似たものと説明しています。これにより、多くのチャットアプリやコーディングツールがアドレスを変えるだけでローカルモデルを使えます。対応するアプリは[コードアシスタントのリスト](/ja/power-local-llm/best-local-ai-code-assistants)をご覧ください。` },
+          { q: `どのエンジンにOpenAI互換APIがありますか？`, a: `Ollama、llama.cpp、mlx-serve、SwiftLM、vllm-mlx、exo、apfelがドキュメントに記載しており、MLX-LMのサーバーのドキュメントはそのAPIをOpenAIのチャットAPIに似たものと説明しています。これにより、多くのチャットアプリやコーディングツールがアドレスを変えるだけでローカルモデルを使えます。対応するアプリは[コードアシスタントのリスト](/ja/power-local-llm/best-local-ai-code-assistants)をご覧ください。ZINCもドキュメントに記載しています。` },
           { q: `これらのエンジンにはMacのメモリがどのくらい必要ですか？`, a: `必要量はモデルとその量子化によって変わるため、開発元のページに単一の数字はありません。[MLX-LMのREADME](https://github.com/ml-explore/mlx-lm)にはモデルが利用可能なメモリより多くを必要とする場合の警告が書かれ、[mlx-serveのサイト](https://mlxserve.com)には最大のモデルの最小要件が示されています。PromptQuorumはメモリ使用量を計測していません。` },
           { q: `Macでローカルサーバーを起動するには？`, a: `おすすめごとにコマンドが異なります。\`apfel --serve\`、\`mlx_lm.server --model <モデル>\`、\`llama serve -hf <モデル>\`、または\`http://localhost:11434\`で応答するOllamaアプリです。モデルとオプションは開発元のページで確認し、共有ネットワークでサーバーを使う前に待ち受けアドレスを確認してください。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ますか？`, a: `本ページ公開時点で、PromptQuorumはここに載せたアプリとアフィリエイト関係になく、ここにあるどのリンクも手数料を生みません。` },
@@ -1515,8 +1602,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `各エンジンの公式サイト、README、ドキュメント。おすすめの項目とPromptQuorumのレビューからリンクしています。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み込む記録。`,
-          `8つのおすすめの開発元ページ：[Ollama](https://docs.ollama.com/macos)、[MLX-LM](https://github.com/ml-explore/mlx-lm)、[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)、[mlx-serve](https://mlxserve.com)、[SwiftLM](https://github.com/SharpAI/SwiftLM)、[vllm-mlx](https://github.com/waybarrios/vllm-mlx)、[exo](https://github.com/exo-explore/exo)、[apfel](https://apfel.franzai.com)。`,
+          `9つのおすすめの開発元ページ：[Ollama](https://docs.ollama.com/macos)、[MLX-LM](https://github.com/ml-explore/mlx-lm)、[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)、[mlx-serve](https://mlxserve.com)、[SwiftLM](https://github.com/SharpAI/SwiftLM)、[vllm-mlx](https://github.com/waybarrios/vllm-mlx)、[exo](https://github.com/exo-explore/exo)、[apfel](https://apfel.franzai.com)。`,
           `[Ollamaブログ：Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx)：FAQで触れた記事。`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -1537,8 +1625,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けローカルLLM推論エンジンのおすすめ8選：Apple Siliconでの選び方`,
-      description: `Mac向けのローカル推論エンジン8つ：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLMなど。チップ、macOS、導入方法、ライセンスを各社ページとアプリ記録から整理しました。`,
+      headline: `Mac向けローカルLLM推論エンジンのおすすめ9選：Apple Siliconでの選び方`,
+      description: `Mac向けのローカル推論エンジン9つ：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLMなど。チップ、macOS、導入方法、ライセンスを各社ページとアプリ記録から整理しました。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1558,7 +1646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けローカルLLM推論エンジンのおすすめ8選：Apple Siliconでの選び方`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けローカルLLM推論エンジンのおすすめ9選：Apple Siliconでの選び方`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -1570,11 +1658,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 8 款选择`,
-    seoTitle: `Mac 本地大模型推理引擎推荐：8 款精选与选择依据`,
-    intro: `在 Mac 上运行并提供模型服务，主要有 8 种引擎可选：${reviewLink('ollama', 'zh')}、${reviewLink('mlx-lm', 'zh')}、${reviewLink('llama-cpp', 'zh')}、${reviewLink('mlx-serve', 'zh')}、${reviewLink('swiftlm', 'zh')}、${reviewLink('vllm-mlx', 'zh')}、${reviewLink('exo', 'zh')} 和 ${reviewLink('apfel', 'zh')}。本列表帮你在单一操作系统上选出推理引擎，也就是加载模型并响应请求的程序；其他电脑请看[适用于所有设备的列表](/zh/power-local-llm/best-local-inference-engines)，想按类型比较引擎、运行时和网关，请看[运行与服务指南](/zh/power-local-llm/local-llm-run-serve-compared)。平台、许可证和最近更新均来自各应用的目录记录，文末表格列出所有标记为推理引擎且支持 Mac 的 ${N} 个应用。`,
-    metaDescription: `Mac 上的 8 款本地推理引擎：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLM 等。芯片、macOS 版本、安装方式和许可证信息来自厂商页面与应用记录。`,
-    twitterDescription: `在 Mac 上该选哪款本地推理引擎？按芯片、macOS 版本、安装方式和模型格式挑选的 8 款引擎，信息来自厂商页面和应用记录。`,
+    title: `Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 9 款选择`,
+    seoTitle: `Mac 本地大模型推理引擎推荐：9 款精选与选择依据`,
+    intro: `在 Mac 上运行并提供模型服务，主要有 9 种引擎可选：${reviewLink('ollama', 'zh')}、${reviewLink('mlx-lm', 'zh')}、${reviewLink('llama-cpp', 'zh')}、${reviewLink('mlx-serve', 'zh')}、${reviewLink('swiftlm', 'zh')}、${reviewLink('vllm-mlx', 'zh')}、${reviewLink('exo', 'zh')} 和 ${reviewLink('apfel', 'zh')}。本列表帮你在单一操作系统上选出推理引擎，也就是加载模型并响应请求的程序；其他电脑请看[适用于所有设备的列表](/zh/power-local-llm/best-local-inference-engines)，想按类型比较引擎、运行时和网关，请看[运行与服务指南](/zh/power-local-llm/local-llm-run-serve-compared)。平台、许可证和最近更新均来自各应用的目录记录，文末表格列出所有标记为推理引擎且支持 Mac 的 ${N} 个应用。${reviewLink('zinc', 'zh')} 也在列表中，但它只是预览版，并非正式的 Mac 版本。`,
+    metaDescription: `Mac 上的 9 款本地推理引擎：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLM 等。芯片、macOS 版本、安装方式和许可证信息来自厂商页面与应用记录。`,
+    twitterDescription: `在 Mac 上该选哪款本地推理引擎？按芯片、macOS 版本、安装方式和模型格式挑选的 9 款引擎，信息来自厂商页面和应用记录。`,
     audience: `想在自己的 Mac 上运行并提供语言模型服务，需要知道哪款引擎适合自己芯片、macOS 版本和安装习惯的 Mac 用户与开发者`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1616,7 +1704,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: 在一台 Mac 上同时处理多个请求`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: 把多台 Mac 合成一台`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: 在终端使用 macOS 内置的苹果模型`, anchor: 'pick-apfel' },
-      { label: `8款推荐的对比`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Apple silicon 上的 Metal 预览版`, anchor: 'pick-zinc' },
+      { label: `9款推荐的对比`, anchor: 'picks-table' },
       { label: `按芯片、macOS 版本、安装方式和模型格式来选`, anchor: 'how-to-choose' },
       { label: `目录中的全部 ${N} 个 Mac 推理引擎`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1631,7 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `8 款 Mac 推理引擎按芯片、macOS 版本、安装方式和模型格式挑选，平台、许可证和最近更新来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `9 款 Mac 推理引擎按芯片、macOS 版本、安装方式和模型格式挑选，平台、许可证和最近更新来自各应用的目录记录。` },
           { type: 'plain-terms', text: `推理引擎是加载模型并计算回答的程序，应用和智能体再通过兼容 OpenAI 的 API 等方式连接它。“本地”指引擎在你自己的 Mac 上完成这项工作。目录里有少数应用也可使用在线服务，请查看表格中的“运行方式”列。` },
         ],
         items: [
@@ -1640,6 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `在一台 Mac 上同时处理多个请求：${reviewLink('vllm-mlx', 'zh')}。把多台 Mac 当一台用：${reviewLink('exo', 'zh')}。`,
           `在终端使用 macOS 内置的苹果模型：${reviewLink('apfel', 'zh')}。`,
           `按类型比较引擎、运行时和网关是另一回事：请看[运行与服务指南](/zh/power-local-llm/local-llm-run-serve-compared)。`,
+          `带 API 和网页聊天的 Metal 预览版：${reviewLink('zinc', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1652,6 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**同时提供 MLX 和 GGUF 模型服务的菜单栏应用：**${reviewLink('mlx-serve', 'zh')}。**无需 Python 的单个 Swift 程序：**${reviewLink('swiftlm', 'zh')}。`,
           `**在一台 Mac 上同时处理多个请求：**${reviewLink('vllm-mlx', 'zh')}。**把多台 Mac 当一台用：**${reviewLink('exo', 'zh')}。`,
           `**在终端使用 macOS 内置的苹果模型：**${reviewLink('apfel', 'zh')}。`,
+          `**试用 Metal 预览版：**${reviewLink('zinc', 'zh')}。`,
           `**想要聊天窗口而不是引擎：**请看 [Mac 应用列表](/zh/power-local-llm/best-local-llm-apps-mac)和[聊天应用列表](/zh/power-local-llm/best-local-ai-chat-apps)。**其他电脑：**[Windows 引擎列表](/zh/power-local-llm/best-local-inference-engines-for-windows)。`,
         ],
       },
@@ -1727,9 +1818,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想自己选模型，或要处理很长的提示词，请跳过：模型是固定的，网站列出的上下文窗口取决于 macOS 版本和 Mac。它的默认端口与 Ollama 相同，所以请先停掉其中一个，或改端口后再启动另一个。`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Apple silicon 上的 Metal 预览版`,
+        content: [
+          `**ZINC 是采用 MIT 许可、带命令行、OpenAI 兼容 API 和网页聊天的引擎，但在 Mac 上只是预览版：现成的 0.7.0 版本面向 Linux。** 其[安装指南](https://zolotukhin.ai/zinc/docs/getting-started/)介绍从源码编译或使用未签名的 Metal 压缩包，需要原生 ARM64 和 macOS 15 或更高版本。`,
+          `${factsLine('zinc', 'zh', LABELS.zh)}`,
+          `如果需要正式的 Mac 版本，请跳过：预览压缩包既未签名也未经公证。0.7.0 源码中服务器同样监听所有网络接口，我们没有找到主机设置或 API 密钥选项，在不受信任的网络中请封锁端口。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐的对比`,
+        title: `9款推荐的对比`,
         content: `横向读一行可以比较一款引擎，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1738,10 +1838,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `按芯片、macOS 版本、安装方式和模型格式来选`,
         items: [
-          `**先确认芯片和 macOS 版本。** 厂商自己写明了限制：Ollama 文档列出 macOS Sonoma（v14），SwiftLM 列出 macOS 14.0，exo 列出 macOS Sequoia 15.1，mlx-serve 的 Mac 应用和 apfel 列出 macOS 26；基于 MLX 的几款和 apfel 写明的是 Apple Silicon。`,
-          `**决定怎么安装。** Ollama、mlx-serve 和 exo 提供 DMG，llama.cpp、mlx-serve、apfel 和 exo 列出 Homebrew，MLX-LM 和 vllm-mlx 用 pip 安装，SwiftLM 提供预编译程序。`,
-          `**选定模型格式。** MLX-LM、SwiftLM 和 vllm-mlx 使用 Hugging Face Hub 上 MLX 格式的模型，llama.cpp 读取 GGUF 文件，mlx-serve 的网站两种都列出，Ollama 则从自己的模型库下载模型。`,
-          `**检查服务器监听在哪里。** 据其文档，mlx-serve 和 SwiftLM 绑定到 127.0.0.1，MLX-LM 绑定到 localhost，MLX-LM 的服务器不建议用于生产环境，apfel 和 Ollama 使用相同的默认端口。`,
+          `**先确认芯片和 macOS 版本。** 厂商自己写明了限制：Ollama 文档列出 macOS Sonoma（v14），SwiftLM 列出 macOS 14.0，exo 列出 macOS Sequoia 15.1，mlx-serve 的 Mac 应用和 apfel 列出 macOS 26；基于 MLX 的几款和 apfel 写明的是 Apple Silicon。ZINC 的 Mac 预览版需要 Apple silicon 和 macOS 15 或更高版本。`,
+          `**决定怎么安装。** Ollama、mlx-serve 和 exo 提供 DMG，llama.cpp、mlx-serve、apfel 和 exo 列出 Homebrew，MLX-LM 和 vllm-mlx 用 pip 安装，SwiftLM 提供预编译程序。Mac 上的 ZINC 需从源码编译，或使用未签名的预览压缩包。`,
+          `**选定模型格式。** MLX-LM、SwiftLM 和 vllm-mlx 使用 Hugging Face Hub 上 MLX 格式的模型，llama.cpp 读取 GGUF 文件，mlx-serve 的网站两种都列出，Ollama 则从自己的模型库下载模型。ZINC 加载 GGUF 文件。`,
+          `**检查服务器监听在哪里。** 据其文档，mlx-serve 和 SwiftLM 绑定到 127.0.0.1，MLX-LM 绑定到 localhost，MLX-LM 的服务器不建议用于生产环境，apfel 和 Ollama 使用相同的默认端口。在 ZINC 0.7.0 源码中服务器监听所有网络接口，我们没有找到主机设置或 API 密钥选项。`,
           `**谨慎对待“运行方式”列和更新日期。** 该列显示本地或混合；超过三个月没有更新的引擎，其卡片上会有警告，作为推荐时本页也会有；你下载的每个模型的许可证与引擎的许可证是分开的。`,
         ],
       },
@@ -1777,10 +1877,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `Mac 上最好的本地推理引擎是哪一款？`, a: `这取决于你的 Mac 和你想怎么安装引擎。Ollama 是带模型库的应用，MLX-LM 是苹果 MLX 的 Python 包，llama.cpp 可用 Homebrew 安装并运行 GGUF 文件。上面的推荐给出了各自的理由；PromptQuorum 没有测试其中任何一款。` },
-          { q: `这些引擎都需要 Apple Silicon 的 Mac 吗？`, a: `大多数需要。据厂商说明，MLX-LM、SwiftLM、vllm-mlx、exo 和 apfel 写明的是 Apple Silicon，mlx-serve 的 Mac 应用列出 M1 到 M5 芯片，而 [Ollama 的 macOS 文档](https://docs.ollama.com/macos)对 Intel 版 Mac 只列出 CPU。安装前请对照各厂商页面确认你的芯片。` },
+          { q: `这些引擎都需要 Apple Silicon 的 Mac 吗？`, a: `大多数需要。据厂商说明，MLX-LM、SwiftLM、vllm-mlx、exo 和 apfel 写明的是 Apple Silicon，mlx-serve 的 Mac 应用列出 M1 到 M5 芯片，而 [Ollama 的 macOS 文档](https://docs.ollama.com/macos)对 Intel 版 Mac 只列出 CPU。安装前请对照各厂商页面确认你的芯片。ZINC 的 Mac 预览版需要 Apple silicon 和 macOS 15 或更高版本。` },
           { q: `在 Mac 上应该用 MLX 模型还是 GGUF 文件？`, a: `取决于引擎。MLX-LM、SwiftLM 和 vllm-mlx 围绕 MLX 格式的模型设计，llama.cpp 读取 GGUF 文件，[mlx-serve 的网站](https://mlxserve.com)两种都列出。模型格式由你选的引擎决定，所以先选引擎，再下载它支持的模型。` },
           { q: `Ollama 在 Mac 上会使用 MLX 吗？`, a: `Ollama 博客文章 “Ollama is now powered by MLX on Apple Silicon in preview”（2026 年 3 月 30 日）介绍了一个面向统一内存超过 32 GB 的 Mac 的预览版。[这篇文章](https://ollama.com/blog/mlx)讲的是预览版，所以请查看 Ollama 的博客和发布说明，了解你下载的模型默认启用了什么。` },
-          { q: `这些引擎中哪些有兼容 OpenAI 的 API？`, a: `Ollama、llama.cpp、mlx-serve、SwiftLM、vllm-mlx、exo 和 apfel 的文档都写明了，MLX-LM 的服务器文档则称其 API 与 OpenAI 聊天 API 相似。这样许多聊天应用和编程工具只需改地址就能使用本地模型；接受这类地址的应用见[代码助手列表](/zh/power-local-llm/best-local-ai-code-assistants)。` },
+          { q: `这些引擎中哪些有兼容 OpenAI 的 API？`, a: `Ollama、llama.cpp、mlx-serve、SwiftLM、vllm-mlx、exo 和 apfel 的文档都写明了，MLX-LM 的服务器文档则称其 API 与 OpenAI 聊天 API 相似。这样许多聊天应用和编程工具只需改地址就能使用本地模型；接受这类地址的应用见[代码助手列表](/zh/power-local-llm/best-local-ai-code-assistants)。ZINC 的文档同样提供此类 API。` },
           { q: `这些引擎需要 Mac 有多少内存？`, a: `厂商页面没有给出单一数字，因为它取决于模型及其量化方式。[MLX-LM 的 README](https://github.com/ml-explore/mlx-lm) 介绍了模型所需内存超过可用内存时的警告，[mlx-serve 的网站](https://mlxserve.com)给出了其最大模型的最低要求。PromptQuorum 没有测量内存占用。` },
           { q: `怎样在 Mac 上启动本地服务器？`, a: `每一款有各自的命令：\`apfel --serve\`、\`mlx_lm.server --model <模型>\`、\`llama serve -hf <模型>\`，或在 \`http://localhost:11434\` 响应的 Ollama 应用。模型和选项请看厂商页面，在共享网络中使用任何服务器之前，请先检查监听地址。` },
           { q: `PromptQuorum 会从这些链接获利吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会产生佣金。` },
@@ -1792,8 +1892,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `各引擎的官方网站、README 或文档，已在对应推荐和 PromptQuorum 评测中给出链接。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页读取的记录。`,
-          `8 款推荐的厂商页面：[Ollama](https://docs.ollama.com/macos)、[MLX-LM](https://github.com/ml-explore/mlx-lm)、[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)、[mlx-serve](https://mlxserve.com)、[SwiftLM](https://github.com/SharpAI/SwiftLM)、[vllm-mlx](https://github.com/waybarrios/vllm-mlx)、[exo](https://github.com/exo-explore/exo) 和 [apfel](https://apfel.franzai.com)。`,
+          `9 款推荐的厂商页面：[Ollama](https://docs.ollama.com/macos)、[MLX-LM](https://github.com/ml-explore/mlx-lm)、[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md)、[mlx-serve](https://mlxserve.com)、[SwiftLM](https://github.com/SharpAI/SwiftLM)、[vllm-mlx](https://github.com/waybarrios/vllm-mlx)、[exo](https://github.com/exo-explore/exo) 和 [apfel](https://apfel.franzai.com)。`,
           `[Ollama 博客：Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx)：常见问题中提到的文章。`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -1814,8 +1915,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 8 款选择`,
-      description: `Mac 上的 8 款本地推理引擎：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLM 等。芯片、macOS 版本、安装方式和许可证信息来自厂商页面与应用记录。`,
+      headline: `Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 9 款选择`,
+      description: `Mac 上的 9 款本地推理引擎：Ollama、MLX-LM、llama.cpp、mlx-serve、SwiftLM 等。芯片、macOS 版本、安装方式和许可证信息来自厂商页面与应用记录。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1835,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 8 款选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 本地大模型推理引擎推荐：适合 Apple Silicon 的 9 款选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -1847,11 +1948,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Mejores motores de inferencia de LLM locales para Mac: 8 opciones para Apple Silicon`,
-    seoTitle: `Mejores motores de inferencia de LLM para Mac: 8 opciones`,
-    intro: `Ocho motores cubren las formas principales de ejecutar y servir un modelo en un Mac: ${reviewLink('ollama', 'es')}, ${reviewLink('mlx-lm', 'es')}, ${reviewLink('llama-cpp', 'es')}, ${reviewLink('mlx-serve', 'es')}, ${reviewLink('swiftlm', 'es')}, ${reviewLink('vllm-mlx', 'es')}, ${reviewLink('exo', 'es')} y ${reviewLink('apfel', 'es')}. Esta lista sirve para elegir un motor, es decir, el programa que carga un modelo y responde a las peticiones, en un solo sistema operativo; para otros equipos consulta la [lista para todos los dispositivos](/es/power-local-llm/best-local-inference-engines), y para comparar motores, entornos de ejecución y pasarelas por tipo, la [guía para ejecutar y servir](/es/power-local-llm/local-llm-run-serve-compared). Las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las ${N} apps para Mac etiquetadas como motores de inferencia.`,
-    metaDescription: `Ocho motores de inferencia local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM y más. Chip, macOS, instalación y licencia según los registros.`,
-    twitterDescription: `¿Qué motor de inferencia local elegir en un Mac? Ocho motores según el chip, la versión de macOS, la forma de instalarlos y el formato de modelo, con datos de las páginas de los fabricantes y de los registros de apps.`,
+    title: `Mejores motores de inferencia de LLM locales para Mac: 9 opciones para Apple Silicon`,
+    seoTitle: `Mejores motores de inferencia de LLM para Mac: 9 opciones`,
+    intro: `Nueve motores cubren las formas principales de ejecutar y servir un modelo en un Mac: ${reviewLink('ollama', 'es')}, ${reviewLink('mlx-lm', 'es')}, ${reviewLink('llama-cpp', 'es')}, ${reviewLink('mlx-serve', 'es')}, ${reviewLink('swiftlm', 'es')}, ${reviewLink('vllm-mlx', 'es')}, ${reviewLink('exo', 'es')} y ${reviewLink('apfel', 'es')}. Esta lista sirve para elegir un motor, es decir, el programa que carga un modelo y responde a las peticiones, en un solo sistema operativo; para otros equipos consulta la [lista para todos los dispositivos](/es/power-local-llm/best-local-inference-engines), y para comparar motores, entornos de ejecución y pasarelas por tipo, la [guía para ejecutar y servir](/es/power-local-llm/local-llm-run-serve-compared). Las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las ${N} apps para Mac etiquetadas como motores de inferencia. ${reviewLink('zinc', 'es')} también aparece, como vista previa y no como versión final para Mac.`,
+    metaDescription: `Nueve motores de inferencia local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM y más. Chip, macOS, instalación y licencia según los registros.`,
+    twitterDescription: `¿Qué motor de inferencia local elegir en un Mac? Nueve motores según el chip, la versión de macOS, la forma de instalarlos y el formato de modelo, con datos de las páginas de los fabricantes y de los registros de apps.`,
     audience: `Usuarios de Mac y desarrolladores que quieren ejecutar y servir modelos de lenguaje en su propio Mac y necesitan saber qué motor encaja con su chip, su versión de macOS y su forma preferida de instalar`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1893,7 +1994,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: Varias peticiones a la vez en un Mac`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: Unir varios Mac en uno solo`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: El modelo integrado de Apple desde el Terminal`, anchor: 'pick-apfel' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Vista previa de Metal en Apple silicon`, anchor: 'pick-zinc' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según el chip, la versión de macOS, la instalación y el formato de modelo`, anchor: 'how-to-choose' },
       { label: `Los ${N} motores de inferencia para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1908,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho motores de inferencia para Mac elegidos según el chip, la versión de macOS, la forma de instalar y el formato de modelo, con plataformas, licencia y última actualización leídas del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve motores de inferencia para Mac elegidos según el chip, la versión de macOS, la forma de instalar y el formato de modelo, con plataformas, licencia y última actualización leídas del registro de cada app.` },
           { type: 'plain-terms', text: `Un motor de inferencia es el programa que carga un modelo y calcula las respuestas; las apps y los agentes se conectan después a él, a menudo mediante una API compatible con OpenAI. «Local» significa que el motor hace ese trabajo en tu propio Mac. Revisa la columna Ejecución de la tabla, porque algunas apps del directorio también pueden usar servicios en línea.` },
         ],
         items: [
@@ -1917,6 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Varias peticiones a la vez en un Mac: ${reviewLink('vllm-mlx', 'es')}. Varios Mac funcionando como uno: ${reviewLink('exo', 'es')}.`,
           `El modelo integrado de Apple desde el Terminal: ${reviewLink('apfel', 'es')}.`,
           `Comparar motores, entornos de ejecución y pasarelas por tipo es otra tarea: consulta la [guía para ejecutar y servir](/es/power-local-llm/local-llm-run-serve-compared).`,
+          `Una vista previa de Metal con API y chat web: ${reviewLink('zinc', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1929,6 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Una app de la barra de menús que sirve modelos MLX y GGUF:** ${reviewLink('mlx-serve', 'es')}. **Un único programa en Swift, sin Python:** ${reviewLink('swiftlm', 'es')}.`,
           `**Varias peticiones a la vez en un Mac:** ${reviewLink('vllm-mlx', 'es')}. **Varios Mac funcionando como uno:** ${reviewLink('exo', 'es')}.`,
           `**El modelo integrado de Apple desde el Terminal:** ${reviewLink('apfel', 'es')}.`,
+          `**Probar una vista previa de Metal:** ${reviewLink('zinc', 'es')}.`,
           `**Una ventana de chat en lugar de un motor:** la [lista de apps para Mac](/es/power-local-llm/best-local-llm-apps-mac) y la [lista de apps de chat](/es/power-local-llm/best-local-ai-chat-apps). **Otro equipo:** la [lista de motores para Windows](/es/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -2004,9 +2108,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres elegir modelos o trabajar con prompts largos: el modelo es fijo, y el sitio indica una ventana de contexto que depende de la versión de macOS y del Mac. Su puerto por defecto es el mismo que el de Ollama, así que detén uno de los dos o cambia el puerto antes de iniciar el otro.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Vista previa de Metal en Apple silicon`,
+        content: [
+          `**ZINC es un motor con licencia MIT con línea de comandos, API compatible con OpenAI y chat web, pero en Mac es una vista previa: la versión lista 0.7.0 es para Linux.** Su [guía de instalación](https://zolotukhin.ai/zinc/docs/getting-started/) describe la compilación desde el código o archivos Metal sin firmar, que requieren ARM64 nativo y macOS 15 o posterior.`,
+          `${factsLine('zinc', 'es', LABELS.es)}`,
+          `Descártalo si quieres una versión final para Mac: los archivos de la vista previa no están firmados ni notarizados. En el código de la 0.7.0 el servidor además escucha en todas las interfaces de red y no encontramos ajuste de host ni clave de API; bloquea el puerto en redes poco fiables.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para comparar un motor o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos provienen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2015,10 +2128,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Elige según el chip, la versión de macOS, la instalación y el formato de modelo`,
         items: [
-          `**Comprueba primero tu chip y la versión de macOS.** Los fabricantes indican sus propios límites: la documentación de Ollama menciona macOS Sonoma (v14), SwiftLM macOS 14.0, exo macOS Sequoia 15.1, y la app de Mac de mlx-serve y apfel macOS 26; las opciones basadas en MLX y apfel mencionan Apple Silicon.`,
-          `**Decide cómo quieres instalarlo.** Ollama, mlx-serve y exo ofrecen un DMG, llama.cpp, mlx-serve, apfel y exo mencionan Homebrew, MLX-LM y vllm-mlx se instalan con pip, y SwiftLM ofrece un programa precompilado.`,
-          `**Elige el formato de modelo.** MLX-LM, SwiftLM y vllm-mlx trabajan con modelos en formato MLX de Hugging Face Hub, llama.cpp lee archivos GGUF, el sitio de mlx-serve menciona ambos, y Ollama descarga los modelos de su propia biblioteca.`,
-          `**Comprueba dónde escucha el servidor.** Según su documentación, mlx-serve y SwiftLM se enlazan a 127.0.0.1 y MLX-LM a localhost, el servidor de MLX-LM no se recomienda para producción, y apfel y Ollama usan el mismo puerto por defecto.`,
+          `**Comprueba primero tu chip y la versión de macOS.** Los fabricantes indican sus propios límites: la documentación de Ollama menciona macOS Sonoma (v14), SwiftLM macOS 14.0, exo macOS Sequoia 15.1, y la app de Mac de mlx-serve y apfel macOS 26; las opciones basadas en MLX y apfel mencionan Apple Silicon. La vista previa de ZINC para Mac requiere Apple silicon y macOS 15 o posterior.`,
+          `**Decide cómo quieres instalarlo.** Ollama, mlx-serve y exo ofrecen un DMG, llama.cpp, mlx-serve, apfel y exo mencionan Homebrew, MLX-LM y vllm-mlx se instalan con pip, y SwiftLM ofrece un programa precompilado. En Mac, ZINC se compila desde el código o se obtiene como archivo de vista previa sin firmar.`,
+          `**Elige el formato de modelo.** MLX-LM, SwiftLM y vllm-mlx trabajan con modelos en formato MLX de Hugging Face Hub, llama.cpp lee archivos GGUF, el sitio de mlx-serve menciona ambos, y Ollama descarga los modelos de su propia biblioteca. ZINC carga archivos GGUF.`,
+          `**Comprueba dónde escucha el servidor.** Según su documentación, mlx-serve y SwiftLM se enlazan a 127.0.0.1 y MLX-LM a localhost, el servidor de MLX-LM no se recomienda para producción, y apfel y Ollama usan el mismo puerto por defecto. En el código de ZINC 0.7.0 el servidor escucha en todas las interfaces de red, y no encontramos ajuste de host ni clave de API.`,
           `**Lee con cuidado la columna Ejecución y la fecha de actualización.** La columna indica Local o Híbrido, un motor sin actualización desde hace más de tres meses lleva una advertencia en su ficha y, en las opciones, en esta página, y la licencia de cada modelo que descargas es independiente de la del motor.`,
         ],
       },
@@ -2054,10 +2167,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es el mejor motor de inferencia local para Mac?`, a: `Depende de tu Mac y de cómo quieras instalar el motor. Ollama es la app con biblioteca de modelos, MLX-LM es el paquete MLX de Apple para Python, y llama.cpp se instala con Homebrew y ejecuta archivos GGUF. Las opciones de arriba dan el motivo de cada una; PromptQuorum no midió ninguna.` },
-          { q: `¿Estos motores necesitan un Mac con Apple Silicon?`, a: `La mayoría sí. Según los fabricantes, MLX-LM, SwiftLM, vllm-mlx, exo y apfel mencionan Apple Silicon y la app de Mac de mlx-serve indica un chip de M1 a M5, mientras que la [documentación de macOS de Ollama](https://docs.ollama.com/macos) indica solo CPU en los Mac con Intel. Comprueba la página de cada fabricante para tu chip antes de instalar.` },
+          { q: `¿Estos motores necesitan un Mac con Apple Silicon?`, a: `La mayoría sí. Según los fabricantes, MLX-LM, SwiftLM, vllm-mlx, exo y apfel mencionan Apple Silicon y la app de Mac de mlx-serve indica un chip de M1 a M5, mientras que la [documentación de macOS de Ollama](https://docs.ollama.com/macos) indica solo CPU en los Mac con Intel. Comprueba la página de cada fabricante para tu chip antes de instalar. La vista previa de ZINC para Mac requiere Apple silicon y macOS 15 o posterior.` },
           { q: `¿Debo usar modelos MLX o archivos GGUF en un Mac?`, a: `Depende del motor. MLX-LM, SwiftLM y vllm-mlx están pensados para modelos en formato MLX, llama.cpp lee archivos GGUF, y el [sitio de mlx-serve](https://mlxserve.com) menciona ambos. El formato de modelo es una propiedad del motor que elijas, así que elige primero el motor y descarga después un modelo que acepte.` },
           { q: `¿Ollama usa MLX en un Mac?`, a: `La entrada del blog de Ollama «Ollama is now powered by MLX on Apple Silicon in preview», del 30 de marzo de 2026, describe una versión preliminar pensada para Mac con más de 32 GB de memoria unificada. [La entrada](https://ollama.com/blog/mlx) trata de una versión preliminar, así que consulta el blog y las notas de versión de Ollama para saber qué está activado por defecto en el modelo que descargues.` },
-          { q: `¿Cuáles de estos motores tienen una API compatible con OpenAI?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo y apfel documentan una, mientras que la documentación del servidor de MLX-LM describe su API como similar a la API de chat de OpenAI. Así, muchas apps de chat y herramientas de programación pueden usar un modelo local cambiando la dirección; en la [lista de asistentes de código](/es/power-local-llm/best-local-ai-code-assistants) hay apps que aceptan una.` },
+          { q: `¿Cuáles de estos motores tienen una API compatible con OpenAI?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo y apfel documentan una, mientras que la documentación del servidor de MLX-LM describe su API como similar a la API de chat de OpenAI. Así, muchas apps de chat y herramientas de programación pueden usar un modelo local cambiando la dirección; en la [lista de asistentes de código](/es/power-local-llm/best-local-ai-code-assistants) hay apps que aceptan una. ZINC también documenta una.` },
           { q: `¿Cuánta memoria necesita un Mac para estos motores?`, a: `Las páginas de los fabricantes no dan una cifra única, porque depende del modelo y de su cuantización. El [README de MLX-LM](https://github.com/ml-explore/mlx-lm) describe una advertencia cuando un modelo necesita más memoria de la disponible, y el [sitio de mlx-serve](https://mlxserve.com) da un mínimo para su modelo más grande. PromptQuorum no midió el uso de memoria.` },
           { q: `¿Cómo inicio un servidor local en un Mac?`, a: `Cada opción tiene su propio comando: \`apfel --serve\`, \`mlx_lm.server --model <modelo>\`, \`llama serve -hf <modelo>\` o la app de Ollama, que responde en \`http://localhost:11434\`. Lee la página del fabricante para el modelo y las opciones, y comprueba la dirección de escucha antes de usar un servidor en una red compartida.` },
           { q: `¿PromptQuorum gana dinero con estos enlaces?`, a: `PromptQuorum no tiene, en el momento de escribir esto, ninguna relación de afiliación con las apps de esta página, y ningún enlace de aquí genera comisión.` },
@@ -2069,8 +2182,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Sitio web, README o documentación oficial de cada motor, enlazados desde su opción y desde su reseña de PromptQuorum.`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
-          `Páginas de los fabricantes de las ocho opciones: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) y [apfel](https://apfel.franzai.com).`,
+          `Páginas de los fabricantes de las nueve opciones: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) y [apfel](https://apfel.franzai.com).`,
           `[Blog de Ollama: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): la entrada mencionada en las preguntas frecuentes.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -2091,8 +2205,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores motores de inferencia de LLM locales para Mac: 8 opciones para Apple Silicon`,
-      description: `Ocho motores de inferencia local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM y más. Chip, macOS, instalación y licencia según los registros.`,
+      headline: `Mejores motores de inferencia de LLM locales para Mac: 9 opciones para Apple Silicon`,
+      description: `Nueve motores de inferencia local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM y más. Chip, macOS, instalación y licencia según los registros.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2112,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores motores de inferencia de LLM locales para Mac: 8 opciones para Apple Silicon`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores motores de inferencia de LLM locales para Mac: 9 opciones para Apple Silicon`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -2124,11 +2238,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Melhores motores de inferência de LLM locais para Mac: 8 opções para Apple Silicon`,
-    seoTitle: `Melhores motores de inferência de LLM para Mac: 8 opções`,
-    intro: `Oito motores cobrem as principais formas de executar e servir um modelo em um Mac: ${reviewLink('ollama', 'pt')}, ${reviewLink('mlx-lm', 'pt')}, ${reviewLink('llama-cpp', 'pt')}, ${reviewLink('mlx-serve', 'pt')}, ${reviewLink('swiftlm', 'pt')}, ${reviewLink('vllm-mlx', 'pt')}, ${reviewLink('exo', 'pt')} e ${reviewLink('apfel', 'pt')}. Esta lista serve para escolher um motor, ou seja, o programa que carrega um modelo e responde às requisições, em um único sistema operacional; para outros computadores, veja a [lista para todos os dispositivos](/pt/power-local-llm/best-local-inference-engines), e para comparar motores, ambientes de execução e gateways por tipo, o [guia para executar e servir](/pt/power-local-llm/local-llm-run-serve-compared). Plataformas, licença e última atualização vêm do registro de cada app, e a tabela no fim reúne os ${N} apps para Mac marcados como motores de inferência.`,
-    metaDescription: `Oito motores de inferência local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM e mais. Chip, macOS, instalação e licença a partir dos registros.`,
-    twitterDescription: `Qual motor de inferência local escolher em um Mac? Oito motores por chip, versão do macOS, forma de instalação e formato de modelo, com dados das páginas dos fabricantes e dos registros dos apps.`,
+    title: `Melhores motores de inferência de LLM locais para Mac: 9 opções para Apple Silicon`,
+    seoTitle: `Melhores motores de inferência de LLM para Mac: 9 opções`,
+    intro: `Nove motores cobrem as principais formas de executar e servir um modelo em um Mac: ${reviewLink('ollama', 'pt')}, ${reviewLink('mlx-lm', 'pt')}, ${reviewLink('llama-cpp', 'pt')}, ${reviewLink('mlx-serve', 'pt')}, ${reviewLink('swiftlm', 'pt')}, ${reviewLink('vllm-mlx', 'pt')}, ${reviewLink('exo', 'pt')} e ${reviewLink('apfel', 'pt')}. Esta lista serve para escolher um motor, ou seja, o programa que carrega um modelo e responde às requisições, em um único sistema operacional; para outros computadores, veja a [lista para todos os dispositivos](/pt/power-local-llm/best-local-inference-engines), e para comparar motores, ambientes de execução e gateways por tipo, o [guia para executar e servir](/pt/power-local-llm/local-llm-run-serve-compared). Plataformas, licença e última atualização vêm do registro de cada app, e a tabela no fim reúne os ${N} apps para Mac marcados como motores de inferência. ${reviewLink('zinc', 'pt')} também aparece, como prévia e não como versão final para Mac.`,
+    metaDescription: `Nove motores de inferência local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM e mais. Chip, macOS, instalação e licença a partir dos registros.`,
+    twitterDescription: `Qual motor de inferência local escolher em um Mac? Nove motores por chip, versão do macOS, forma de instalação e formato de modelo, com dados das páginas dos fabricantes e dos registros dos apps.`,
     audience: `Usuários de Mac e desenvolvedores que querem executar e servir modelos de linguagem no próprio Mac e precisam saber qual motor combina com o chip, a versão do macOS e a forma de instalação preferida`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2170,7 +2284,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: Várias requisições ao mesmo tempo em um Mac`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: Juntar vários Macs em um só`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: O modelo integrado da Apple pelo Terminal`, anchor: 'pick-apfel' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Prévia de Metal no Apple silicon`, anchor: 'pick-zinc' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha por chip, versão do macOS, instalação e formato de modelo`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} motores de inferência para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2185,7 +2300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito motores de inferência para Mac escolhidos por chip, versão do macOS, forma de instalação e formato de modelo, com plataformas, licença e última atualização lidas do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove motores de inferência para Mac escolhidos por chip, versão do macOS, forma de instalação e formato de modelo, com plataformas, licença e última atualização lidas do registro de cada app.` },
           { type: 'plain-terms', text: `Um motor de inferência é o programa que carrega um modelo e calcula as respostas; apps e agentes se conectam a ele depois, muitas vezes por uma API compatível com a da OpenAI. “Local” significa que o motor faz esse trabalho no seu próprio Mac. Confira a coluna Execução da tabela, porque alguns apps do diretório também podem usar serviços online.` },
         ],
         items: [
@@ -2194,6 +2309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Várias requisições ao mesmo tempo em um Mac: ${reviewLink('vllm-mlx', 'pt')}. Vários Macs funcionando como um só: ${reviewLink('exo', 'pt')}.`,
           `O modelo integrado da Apple pelo Terminal: ${reviewLink('apfel', 'pt')}.`,
           `Comparar motores, ambientes de execução e gateways por tipo é outra tarefa: veja o [guia para executar e servir](/pt/power-local-llm/local-llm-run-serve-compared).`,
+          `Uma prévia de Metal com API e chat web: ${reviewLink('zinc', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2206,6 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um app da barra de menus que serve modelos MLX e GGUF:** ${reviewLink('mlx-serve', 'pt')}. **Um único programa em Swift, sem Python:** ${reviewLink('swiftlm', 'pt')}.`,
           `**Várias requisições ao mesmo tempo em um Mac:** ${reviewLink('vllm-mlx', 'pt')}. **Vários Macs funcionando como um só:** ${reviewLink('exo', 'pt')}.`,
           `**O modelo integrado da Apple pelo Terminal:** ${reviewLink('apfel', 'pt')}.`,
+          `**Experimentar uma prévia de Metal:** ${reviewLink('zinc', 'pt')}.`,
           `**Uma janela de chat em vez de um motor:** a [lista de apps para Mac](/pt/power-local-llm/best-local-llm-apps-mac) e a [lista de apps de chat](/pt/power-local-llm/best-local-ai-chat-apps). **Outro computador:** a [lista de motores para Windows](/pt/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -2281,9 +2398,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você quer escolher modelos ou trabalhar com prompts longos: o modelo é fixo, e o site indica uma janela de contexto que depende da versão do macOS e do Mac. A porta padrão é a mesma do Ollama, então pare um dos dois ou mude a porta antes de iniciar o outro.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Prévia de Metal no Apple silicon`,
+        content: [
+          `**ZINC é um motor sob licença MIT com linha de comando, API compatível com OpenAI e chat web, mas no Mac é uma prévia: a versão pronta 0.7.0 é para Linux.** O [guia de instalação](https://zolotukhin.ai/zinc/docs/getting-started/) descreve a compilação a partir do código ou arquivos Metal sem assinatura, que exigem ARM64 nativo e macOS 15 ou mais novo.`,
+          `${factsLine('zinc', 'pt', LABELS.pt)}`,
+          `Deixe de lado se você quer uma versão final para Mac: os arquivos da prévia não são assinados nem notarizados. No código da 0.7.0 o servidor também escuta em todas as interfaces de rede e não encontramos ajuste de host nem chave de API; bloqueie a porta em redes não confiáveis.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para comparar um motor, ou uma coluna para comparar um dado. Clique no nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2292,10 +2418,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Escolha por chip, versão do macOS, instalação e formato de modelo`,
         items: [
-          `**Confira primeiro o chip e a versão do macOS.** Os fabricantes indicam seus próprios limites: a documentação do Ollama cita macOS Sonoma (v14), o SwiftLM macOS 14.0, o exo macOS Sequoia 15.1, e o app de Mac do mlx-serve e o apfel citam macOS 26; as opções baseadas em MLX e o apfel citam Apple Silicon.`,
-          `**Decida como quer instalar.** Ollama, mlx-serve e exo oferecem um DMG, llama.cpp, mlx-serve, apfel e exo citam Homebrew, MLX-LM e vllm-mlx se instalam com pip, e o SwiftLM oferece um programa pré-compilado.`,
-          `**Escolha o formato de modelo.** MLX-LM, SwiftLM e vllm-mlx trabalham com modelos no formato MLX do Hugging Face Hub, o llama.cpp lê arquivos GGUF, o site do mlx-serve cita os dois, e o Ollama baixa modelos da própria biblioteca.`,
-          `**Confira onde o servidor escuta.** Segundo a documentação, mlx-serve e SwiftLM se vinculam a 127.0.0.1 e o MLX-LM ao localhost, o servidor do MLX-LM não é recomendado para produção, e apfel e Ollama usam a mesma porta padrão.`,
+          `**Confira primeiro o chip e a versão do macOS.** Os fabricantes indicam seus próprios limites: a documentação do Ollama cita macOS Sonoma (v14), o SwiftLM macOS 14.0, o exo macOS Sequoia 15.1, e o app de Mac do mlx-serve e o apfel citam macOS 26; as opções baseadas em MLX e o apfel citam Apple Silicon. A prévia do ZINC para Mac exige Apple silicon e macOS 15 ou mais novo.`,
+          `**Decida como quer instalar.** Ollama, mlx-serve e exo oferecem um DMG, llama.cpp, mlx-serve, apfel e exo citam Homebrew, MLX-LM e vllm-mlx se instalam com pip, e o SwiftLM oferece um programa pré-compilado. No Mac, o ZINC é compilado a partir do código ou obtido como arquivo de prévia sem assinatura.`,
+          `**Escolha o formato de modelo.** MLX-LM, SwiftLM e vllm-mlx trabalham com modelos no formato MLX do Hugging Face Hub, o llama.cpp lê arquivos GGUF, o site do mlx-serve cita os dois, e o Ollama baixa modelos da própria biblioteca. O ZINC carrega arquivos GGUF.`,
+          `**Confira onde o servidor escuta.** Segundo a documentação, mlx-serve e SwiftLM se vinculam a 127.0.0.1 e o MLX-LM ao localhost, o servidor do MLX-LM não é recomendado para produção, e apfel e Ollama usam a mesma porta padrão. No código do ZINC 0.7.0 o servidor escuta em todas as interfaces de rede, e não encontramos ajuste de host nem chave de API.`,
           `**Leia com cuidado a coluna Execução e a data de atualização.** A coluna mostra Local ou Híbrido, um motor sem atualização há mais de três meses leva um aviso no card e, nas opções, também nesta página, e a licença de cada modelo baixado é separada da licença do motor.`,
         ],
       },
@@ -2331,10 +2457,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor motor de inferência local para Mac?`, a: `Depende do seu Mac e de como você quer instalar o motor. O Ollama é o app com biblioteca de modelos, o MLX-LM é o pacote MLX da Apple para Python, e o llama.cpp se instala com Homebrew e executa arquivos GGUF. As opções acima dão o motivo de cada uma; a PromptQuorum não mediu nenhuma delas.` },
-          { q: `Esses motores exigem um Mac com Apple Silicon?`, a: `A maioria, sim. Segundo os fabricantes, MLX-LM, SwiftLM, vllm-mlx, exo e apfel citam Apple Silicon e o app de Mac do mlx-serve indica um chip de M1 a M5, enquanto a [documentação do Ollama para macOS](https://docs.ollama.com/macos) indica só CPU nos Macs com Intel. Confira a página de cada fabricante para o seu chip antes de instalar.` },
+          { q: `Esses motores exigem um Mac com Apple Silicon?`, a: `A maioria, sim. Segundo os fabricantes, MLX-LM, SwiftLM, vllm-mlx, exo e apfel citam Apple Silicon e o app de Mac do mlx-serve indica um chip de M1 a M5, enquanto a [documentação do Ollama para macOS](https://docs.ollama.com/macos) indica só CPU nos Macs com Intel. Confira a página de cada fabricante para o seu chip antes de instalar. A prévia do ZINC para Mac exige Apple silicon e macOS 15 ou mais novo.` },
           { q: `No Mac, devo usar modelos MLX ou arquivos GGUF?`, a: `Depende do motor. MLX-LM, SwiftLM e vllm-mlx são feitos em torno de modelos no formato MLX, o llama.cpp lê arquivos GGUF, e o [site do mlx-serve](https://mlxserve.com) cita os dois. O formato do modelo é uma propriedade do motor escolhido; por isso, escolha primeiro o motor e depois baixe um modelo que ele aceite.` },
           { q: `O Ollama usa o MLX no Mac?`, a: `O post do blog do Ollama “Ollama is now powered by MLX on Apple Silicon in preview”, de 30 de março de 2026, descreve uma prévia voltada a Macs com mais de 32 GB de memória unificada. [O post](https://ollama.com/blog/mlx) trata de uma prévia; confira no blog e nas notas de versão do Ollama o que vem ativado por padrão no modelo que você baixar.` },
-          { q: `Quais desses motores têm uma API compatível com a da OpenAI?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo e apfel documentam uma, enquanto a documentação do servidor do MLX-LM descreve a API como parecida com a API de chat da OpenAI. Assim, muitos apps de chat e ferramentas de programação podem usar um modelo local só trocando o endereço; a [lista de assistentes de código](/pt/power-local-llm/best-local-ai-code-assistants) traz apps que aceitam um.` },
+          { q: `Quais desses motores têm uma API compatível com a da OpenAI?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo e apfel documentam uma, enquanto a documentação do servidor do MLX-LM descreve a API como parecida com a API de chat da OpenAI. Assim, muitos apps de chat e ferramentas de programação podem usar um modelo local só trocando o endereço; a [lista de assistentes de código](/pt/power-local-llm/best-local-ai-code-assistants) traz apps que aceitam um. O ZINC também documenta uma.` },
           { q: `De quanta memória um Mac precisa para esses motores?`, a: `As páginas dos fabricantes não trazem um número único, porque depende do modelo e da sua quantização. O [README do MLX-LM](https://github.com/ml-explore/mlx-lm) descreve um aviso quando um modelo precisa de mais memória do que a disponível, e o [site do mlx-serve](https://mlxserve.com) dá um mínimo para o maior modelo. A PromptQuorum não mediu o uso de memória.` },
           { q: `Como inicio um servidor local no Mac?`, a: `Cada opção tem seu próprio comando: \`apfel --serve\`, \`mlx_lm.server --model <modelo>\`, \`llama serve -hf <modelo>\` ou o app do Ollama, que responde em \`http://localhost:11434\`. Leia a página do fabricante para o modelo e as opções, e confira o endereço de escuta antes de usar um servidor em uma rede compartilhada.` },
           { q: `A PromptQuorum ganha dinheiro com esses links?`, a: `A PromptQuorum não tem, no momento da publicação, nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.` },
@@ -2346,8 +2472,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Site, README ou documentação oficial de cada motor, com link na opção e na análise da PromptQuorum.`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
-          `Páginas dos fabricantes das oito opções: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) e [apfel](https://apfel.franzai.com).`,
+          `Páginas dos fabricantes das nove opções: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo) e [apfel](https://apfel.franzai.com).`,
           `[Blog do Ollama: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): o post citado nas perguntas frequentes.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -2368,8 +2495,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores motores de inferência de LLM locais para Mac: 8 opções para Apple Silicon`,
-      description: `Oito motores de inferência local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM e mais. Chip, macOS, instalação e licença a partir dos registros.`,
+      headline: `Melhores motores de inferência de LLM locais para Mac: 9 opções para Apple Silicon`,
+      description: `Nove motores de inferência local para Mac: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM e mais. Chip, macOS, instalação e licença a partir dos registros.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2389,7 +2516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores motores de inferência de LLM locais para Mac: 8 opções para Apple Silicon`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores motores de inferência de LLM locais para Mac: 9 opções para Apple Silicon`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -2401,11 +2528,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon`,
-    seoTitle: `أفضل محركات استدلال النماذج اللغوية على ماك: 8 اختيارات`,
-    intro: `تغطي ثمانية محركات الطرق الرئيسية لتشغيل نموذج وتقديمه على جهاز ماك: ${reviewLink('ollama', 'ar')} و${reviewLink('mlx-lm', 'ar')} و${reviewLink('llama-cpp', 'ar')} و${reviewLink('mlx-serve', 'ar')} و${reviewLink('swiftlm', 'ar')} و${reviewLink('vllm-mlx', 'ar')} و${reviewLink('exo', 'ar')} و${reviewLink('apfel', 'ar')}. هذه القائمة لاختيار محرك، أي البرنامج الذي يحمّل النموذج ويرد على الطلبات، على نظام تشغيل واحد؛ وللأجهزة الأخرى راجع [القائمة الشاملة لكل الأجهزة](/ar/power-local-llm/best-local-inference-engines)، ولمقارنة المحركات وبيئات التشغيل والبوابات حسب النوع راجع [دليل التشغيل والتقديم](/ar/power-local-llm/local-llm-run-serve-compared). تأتي المنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات ماك الـ ${N} المصنفة محركات استدلال.`,
-    metaDescription: `ثمانية محركات استدلال محلية على ماك: Ollama وMLX-LM وllama.cpp وmlx-serve وSwiftLM وغيرها. الشريحة وmacOS وطريقة التثبيت والرخصة من السجلات.`,
-    twitterDescription: `أي محرك استدلال محلي تختار على ماك؟ ثمانية محركات حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع معلومات من صفحات الشركات المطورة وسجلات التطبيقات.`,
+    title: `أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 9 اختيارات لشرائح Apple Silicon`,
+    seoTitle: `أفضل محركات استدلال النماذج اللغوية على ماك: 9 اختيارات`,
+    intro: `تغطي تسعة محركات الطرق الرئيسية لتشغيل نموذج وتقديمه على جهاز ماك: ${reviewLink('ollama', 'ar')} و${reviewLink('mlx-lm', 'ar')} و${reviewLink('llama-cpp', 'ar')} و${reviewLink('mlx-serve', 'ar')} و${reviewLink('swiftlm', 'ar')} و${reviewLink('vllm-mlx', 'ar')} و${reviewLink('exo', 'ar')} و${reviewLink('apfel', 'ar')}. هذه القائمة لاختيار محرك، أي البرنامج الذي يحمّل النموذج ويرد على الطلبات، على نظام تشغيل واحد؛ وللأجهزة الأخرى راجع [القائمة الشاملة لكل الأجهزة](/ar/power-local-llm/best-local-inference-engines)، ولمقارنة المحركات وبيئات التشغيل والبوابات حسب النوع راجع [دليل التشغيل والتقديم](/ar/power-local-llm/local-llm-run-serve-compared). تأتي المنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات ماك الـ ${N} المصنفة محركات استدلال. ويرد ${reviewLink('zinc', 'ar')} أيضًا في القائمة بوصفه نسخة معاينة لا إصدارًا مكتملًا لنظام Mac.`,
+    metaDescription: `تسعة محركات استدلال محلية على ماك: Ollama وMLX-LM وllama.cpp وmlx-serve وSwiftLM وغيرها. الشريحة وmacOS وطريقة التثبيت والرخصة من السجلات.`,
+    twitterDescription: `أي محرك استدلال محلي تختار على ماك؟ تسعة محركات حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع معلومات من صفحات الشركات المطورة وسجلات التطبيقات.`,
     audience: `مستخدمو ماك والمطورون الذين يريدون تشغيل النماذج اللغوية وتقديمها على جهاز ماك الخاص بهم ويحتاجون إلى معرفة المحرك المناسب لشريحتهم وإصدار macOS وطريقة التثبيت التي يفضلونها`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2447,7 +2574,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: عدة طلبات في الوقت نفسه على جهاز ماك واحد`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: دمج عدة أجهزة ماك في جهاز واحد`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: نموذج Apple المدمج في macOS من الطرفية`, anchor: 'pick-apfel' },
-      { label: `مقارنة الاختيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: معاينة Metal على Apple silicon`, anchor: 'pick-zinc' },
+      { label: `مقارنة الاختيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج`, anchor: 'how-to-choose' },
       { label: `جميع محركات الاستدلال الـ ${N} لنظام ماك في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2462,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية محركات استدلال لنظام ماك مختارة حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع قراءة المنصات والرخصة وآخر تحديث من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `تسعة محركات استدلال لنظام ماك مختارة حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع قراءة المنصات والرخصة وآخر تحديث من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `محرك الاستدلال هو البرنامج الذي يحمّل النموذج ويحسب الإجابات، ثم تتصل به التطبيقات والوكلاء غالبًا عبر واجهة برمجية متوافقة مع OpenAI. تعني كلمة «محلي» أن المحرك يؤدي هذا العمل على جهاز ماك الخاص بك. راجع عمود «التشغيل» في الجدول، فبعض تطبيقات الدليل يمكنها أيضًا استخدام خدمات عبر الإنترنت.` },
         ],
         items: [
@@ -2471,6 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `عدة طلبات في الوقت نفسه على جهاز ماك واحد: ${reviewLink('vllm-mlx', 'ar')}. عدة أجهزة ماك تعمل كجهاز واحد: ${reviewLink('exo', 'ar')}.`,
           `نموذج Apple المدمج في macOS من الطرفية: ${reviewLink('apfel', 'ar')}.`,
           `مقارنة المحركات وبيئات التشغيل والبوابات حسب النوع مهمة مختلفة: راجع [دليل التشغيل والتقديم](/ar/power-local-llm/local-llm-run-serve-compared).`,
+          `معاينة Metal مع واجهة API ومحادثة في المتصفح: ${reviewLink('zinc', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2483,6 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تطبيق في شريط القوائم يقدّم نماذج MLX وGGUF:** ${reviewLink('mlx-serve', 'ar')}. **برنامج Swift واحد بلا Python:** ${reviewLink('swiftlm', 'ar')}.`,
           `**عدة طلبات في الوقت نفسه على جهاز ماك واحد:** ${reviewLink('vllm-mlx', 'ar')}. **عدة أجهزة ماك تعمل كجهاز واحد:** ${reviewLink('exo', 'ar')}.`,
           `**نموذج Apple المدمج في macOS من الطرفية:** ${reviewLink('apfel', 'ar')}.`,
+          `**تجربة معاينة Metal:** ${reviewLink('zinc', 'ar')}.`,
           `**نافذة محادثة بدل المحرك:** [قائمة تطبيقات ماك](/ar/power-local-llm/best-local-llm-apps-mac) و[قائمة تطبيقات المحادثة](/ar/power-local-llm/best-local-ai-chat-apps). **جهاز آخر:** [قائمة المحركات لنظام ويندوز](/ar/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -2558,9 +2688,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت اختيار النماذج أو العمل مع مطالبات طويلة: فالنموذج ثابت، ويذكر الموقع نافذة سياق تعتمد على إصدار macOS والجهاز. منفذه الافتراضي هو نفسه منفذ Ollama، فأوقف أحدهما أو غيّر المنفذ قبل تشغيل الآخر.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: معاينة Metal على Apple silicon`,
+        content: [
+          `**ZINC محرك بترخيص MIT مع سطر أوامر وواجهة API متوافقة مع OpenAI ومحادثة في المتصفح، لكنه على Mac نسخة معاينة: الإصدار الجاهز 0.7.0 مخصص لـ Linux.** يصف [دليل التثبيت](https://zolotukhin.ai/zinc/docs/getting-started/) البناء من المصدر أو أرشيفات Metal غير موقعة تتطلب ARM64 أصليًا و macOS 15 أو أحدث.`,
+          `${factsLine('zinc', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا كنت تريد إصدارًا مكتملًا لنظام Mac: أرشيفات المعاينة غير موقعة وغير موثقة لدى Apple. وفي شفرة 0.7.0 يستمع الخادم أيضًا على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API، فاحجب المنفذ على الشبكات غير الموثوقة.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الاختيارات الثمانية`,
+        title: `مقارنة الاختيارات التسعة`,
         content: `اقرأ صفًا لمقارنة محرك واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. تأتي كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2569,10 +2708,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `اختر حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج`,
         items: [
-          `**تحقق أولًا من الشريحة وإصدار macOS.** تذكر الجهات المطورة حدودها بنفسها: تذكر وثائق Ollama نظام macOS Sonoma (الإصدار 14)، وSwiftLM نظام macOS 14.0، وexo نظام macOS Sequoia 15.1، وتطبيق ماك من mlx-serve وapfel نظام macOS 26؛ وتذكر الخيارات المبنية على MLX وapfel شرائح Apple Silicon.`,
-          `**قرر كيف تريد التثبيت.** تقدّم Ollama وmlx-serve وexo ملف DMG، وتذكر llama.cpp وmlx-serve وapfel وexo أداة Homebrew، ويُثبَّت MLX-LM وvllm-mlx عبر pip، ويقدّم SwiftLM برنامجًا مبنيًا مسبقًا.`,
-          `**اختر صيغة النموذج.** يعمل MLX-LM وSwiftLM وvllm-mlx مع نماذج بصيغة MLX من Hugging Face Hub، ويقرأ llama.cpp ملفات GGUF، ويذكر موقع mlx-serve الصيغتين، وينزّل Ollama النماذج من مكتبته الخاصة.`,
-          `**تحقق من العنوان الذي يستمع إليه الخادم.** بحسب وثائقها، يرتبط mlx-serve وSwiftLM بالعنوان 127.0.0.1 ويرتبط MLX-LM بـ localhost، وخادم MLX-LM غير موصى به للإنتاج، ويستخدم apfel وOllama المنفذ الافتراضي نفسه.`,
+          `**تحقق أولًا من الشريحة وإصدار macOS.** تذكر الجهات المطورة حدودها بنفسها: تذكر وثائق Ollama نظام macOS Sonoma (الإصدار 14)، وSwiftLM نظام macOS 14.0، وexo نظام macOS Sequoia 15.1، وتطبيق ماك من mlx-serve وapfel نظام macOS 26؛ وتذكر الخيارات المبنية على MLX وapfel شرائح Apple Silicon. وتتطلب معاينة ZINC لنظام Mac شريحة Apple silicon و macOS 15 أو أحدث.`,
+          `**قرر كيف تريد التثبيت.** تقدّم Ollama وmlx-serve وexo ملف DMG، وتذكر llama.cpp وmlx-serve وapfel وexo أداة Homebrew، ويُثبَّت MLX-LM وvllm-mlx عبر pip، ويقدّم SwiftLM برنامجًا مبنيًا مسبقًا. وعلى Mac يُبنى ZINC من المصدر أو يؤخذ أرشيف معاينة غير موقع.`,
+          `**اختر صيغة النموذج.** يعمل MLX-LM وSwiftLM وvllm-mlx مع نماذج بصيغة MLX من Hugging Face Hub، ويقرأ llama.cpp ملفات GGUF، ويذكر موقع mlx-serve الصيغتين، وينزّل Ollama النماذج من مكتبته الخاصة. ويحمّل ZINC ملفات GGUF.`,
+          `**تحقق من العنوان الذي يستمع إليه الخادم.** بحسب وثائقها، يرتبط mlx-serve وSwiftLM بالعنوان 127.0.0.1 ويرتبط MLX-LM بـ localhost، وخادم MLX-LM غير موصى به للإنتاج، ويستخدم apfel وOllama المنفذ الافتراضي نفسه. وفي شفرة ZINC 0.7.0 يستمع الخادم على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API.`,
           `**اقرأ عمود «التشغيل» وتاريخ التحديث بحذر.** يعرض العمود محلي أو هجين، ويحمل المحرك الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته وعلى هذه الصفحة إن كان من الاختيارات، ورخصة كل نموذج تنزّله منفصلة عن رخصة المحرك.`,
         ],
       },
@@ -2608,10 +2747,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل محرك استدلال محلي على ماك؟`, a: `يعتمد ذلك على جهازك وعلى طريقة تثبيت المحرك التي تفضلها. Ollama هو التطبيق ذو مكتبة النماذج، وMLX-LM هو حزمة MLX من Apple للغة Python، وllama.cpp يُثبَّت عبر Homebrew ويشغّل ملفات GGUF. تذكر الاختيارات أعلاه سبب كل منها، ولم تقس PromptQuorum أداء أي منها.` },
-          { q: `هل تحتاج هذه المحركات إلى جهاز ماك بشريحة Apple Silicon؟`, a: `معظمها يحتاج إليها. بحسب الجهات المطورة، تذكر MLX-LM وSwiftLM وvllm-mlx وexo وapfel شرائح Apple Silicon، ويذكر تطبيق ماك من mlx-serve شريحة من M1 إلى M5، بينما تذكر [وثائق Ollama لنظام macOS](https://docs.ollama.com/macos) المعالج المركزي فقط على أجهزة Intel. راجع صفحة كل جهة مطورة لشريحتك قبل التثبيت.` },
+          { q: `هل تحتاج هذه المحركات إلى جهاز ماك بشريحة Apple Silicon؟`, a: `معظمها يحتاج إليها. بحسب الجهات المطورة، تذكر MLX-LM وSwiftLM وvllm-mlx وexo وapfel شرائح Apple Silicon، ويذكر تطبيق ماك من mlx-serve شريحة من M1 إلى M5، بينما تذكر [وثائق Ollama لنظام macOS](https://docs.ollama.com/macos) المعالج المركزي فقط على أجهزة Intel. راجع صفحة كل جهة مطورة لشريحتك قبل التثبيت. وتتطلب معاينة ZINC لنظام Mac شريحة Apple silicon و macOS 15 أو أحدث.` },
           { q: `هل أستخدم نماذج MLX أم ملفات GGUF على ماك؟`, a: `يعتمد ذلك على المحرك. تدور MLX-LM وSwiftLM وvllm-mlx حول نماذج بصيغة MLX، ويقرأ llama.cpp ملفات GGUF، ويذكر [موقع mlx-serve](https://mlxserve.com) الصيغتين. صيغة النموذج خاصية في المحرك الذي تختاره، فاختر المحرك أولًا ثم نزّل نموذجًا يقبله.` },
           { q: `هل يستخدم Ollama إطار MLX على ماك؟`, a: `تصف تدوينة Ollama «Ollama is now powered by MLX on Apple Silicon in preview» بتاريخ 30 مارس 2026 نسخة تجريبية موجهة لأجهزة ماك التي تزيد ذاكرتها الموحدة على 32 غيغابايت. [التدوينة](https://ollama.com/blog/mlx) عن نسخة تجريبية، فراجع مدونة Ollama وملاحظات إصداراتها لمعرفة ما هو مفعّل افتراضيًا للنموذج الذي تنزّله.` },
-          { q: `أي من هذه المحركات لديه واجهة برمجية متوافقة مع OpenAI؟`, a: `توثّق واجهة كهذه كل من Ollama وllama.cpp وmlx-serve وSwiftLM وvllm-mlx وexo وapfel، بينما تصف وثائق خادم MLX-LM واجهته بأنها تشبه واجهة المحادثة في OpenAI. وهذا يتيح لكثير من تطبيقات المحادثة وأدوات البرمجة استخدام نموذج محلي بتغيير العنوان فقط؛ وتجد التطبيقات التي تقبل مثل هذا العنوان في [قائمة مساعدي الشيفرة](/ar/power-local-llm/best-local-ai-code-assistants).` },
+          { q: `أي من هذه المحركات لديه واجهة برمجية متوافقة مع OpenAI؟`, a: `توثّق واجهة كهذه كل من Ollama وllama.cpp وmlx-serve وSwiftLM وvllm-mlx وexo وapfel، بينما تصف وثائق خادم MLX-LM واجهته بأنها تشبه واجهة المحادثة في OpenAI. وهذا يتيح لكثير من تطبيقات المحادثة وأدوات البرمجة استخدام نموذج محلي بتغيير العنوان فقط؛ وتجد التطبيقات التي تقبل مثل هذا العنوان في [قائمة مساعدي الشيفرة](/ar/power-local-llm/best-local-ai-code-assistants). ويوثق ZINC واجهة كهذه أيضًا.` },
           { q: `كم تحتاج ذاكرة جهاز ماك لتشغيل هذه المحركات؟`, a: `لا تذكر صفحات الجهات المطورة رقمًا واحدًا لأنه يعتمد على النموذج وكميّته. يصف [README الخاص بـ MLX-LM](https://github.com/ml-explore/mlx-lm) تحذيرًا عندما يحتاج النموذج إلى ذاكرة أكبر من المتاحة، ويذكر [موقع mlx-serve](https://mlxserve.com) حدًا أدنى لأكبر نموذج لديه. لم تقس PromptQuorum استهلاك الذاكرة.` },
           { q: `كيف أشغّل خادمًا محليًا على ماك؟`, a: `لكل اختيار أمره الخاص: \`apfel --serve\` أو \`mlx_lm.server --model <النموذج>\` أو \`llama serve -hf <النموذج>\` أو تطبيق Ollama الذي يستجيب على \`http://localhost:11434\`. اقرأ صفحة الجهة المطورة لمعرفة النموذج والخيارات، وتحقق من عنوان الاستماع قبل استخدام أي خادم على شبكة مشتركة.` },
           { q: `هل تكسب PromptQuorum مالًا من هذه الروابط؟`, a: `ليس لدى PromptQuorum وقت الكتابة أي علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة، ولا يدر أي رابط هنا عمولة.` },
@@ -2623,8 +2762,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `الموقع الرسمي أو README أو الوثائق لكل محرك، مرتبطة من اختياره ومن مراجعته في PromptQuorum.`,
           `[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/ar/directory): السجلات التي تقرأها هذه الصفحة.`,
-          `صفحات الجهات المطورة للاختيارات الثمانية: [Ollama](https://docs.ollama.com/macos) و[MLX-LM](https://github.com/ml-explore/mlx-lm) و[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) و[mlx-serve](https://mlxserve.com) و[SwiftLM](https://github.com/SharpAI/SwiftLM) و[vllm-mlx](https://github.com/waybarrios/vllm-mlx) و[exo](https://github.com/exo-explore/exo) و[apfel](https://apfel.franzai.com).`,
+          `صفحات الجهات المطورة للاختيارات التسعة: [Ollama](https://docs.ollama.com/macos) و[MLX-LM](https://github.com/ml-explore/mlx-lm) و[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) و[mlx-serve](https://mlxserve.com) و[SwiftLM](https://github.com/SharpAI/SwiftLM) و[vllm-mlx](https://github.com/waybarrios/vllm-mlx) و[exo](https://github.com/exo-explore/exo) و[apfel](https://apfel.franzai.com).`,
           `[مدونة Ollama: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): التدوينة المذكورة في الأسئلة الشائعة.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -2645,8 +2785,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon`,
-      description: `ثمانية محركات استدلال محلية على ماك: Ollama وMLX-LM وllama.cpp وmlx-serve وSwiftLM وغيرها. الشريحة وmacOS وطريقة التثبيت والرخصة من السجلات.`,
+      headline: `أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 9 اختيارات لشرائح Apple Silicon`,
+      description: `تسعة محركات استدلال محلية على ماك: Ollama وMLX-LM وllama.cpp وmlx-serve وSwiftLM وغيرها. الشريحة وmacOS وطريقة التثبيت والرخصة من السجلات.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2666,7 +2806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 9 اختيارات لشرائح Apple Silicon`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },
@@ -2678,11 +2818,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Overview & Reference',
-    title: `Mac용 로컬 LLM 추론 엔진 추천 8선: Apple 실리콘에서 고르는 법`,
-    seoTitle: `Mac용 로컬 LLM 추론 엔진 추천 8선과 선택 기준`,
-    intro: `Mac에서 모델을 실행하고 제공하는 주요 방법은 ${reviewLink('ollama', 'ko')}, ${reviewLink('mlx-lm', 'ko')}, ${reviewLink('llama-cpp', 'ko')}, ${reviewLink('mlx-serve', 'ko')}, ${reviewLink('swiftlm', 'ko')}, ${reviewLink('vllm-mlx', 'ko')}, ${reviewLink('exo', 'ko')}, ${reviewLink('apfel', 'ko')}, 이렇게 8개 엔진으로 정리됩니다. 이 목록은 모델을 불러와 요청에 응답하는 프로그램인 추론 엔진을 한 가지 운영체제에서 고르기 위한 것이며, 다른 컴퓨터는 [모든 기기용 목록](/ko/power-local-llm/best-local-inference-engines)을, 엔진, 런타임, 게이트웨이를 종류별로 비교하려면 [실행 및 제공 가이드](/ko/power-local-llm/local-llm-run-serve-compared)를 참고하십시오. 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 추론 엔진으로 분류된 Mac 앱 ${N}개 전체가 나옵니다.`,
-    metaDescription: `Mac용 로컬 추론 엔진 8가지: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM 등. 칩, macOS, 설치 방식, 라이선스를 앱 기록 기준으로 정리했습니다.`,
-    twitterDescription: `Mac에서 어떤 로컬 추론 엔진을 고를까요? 칩, macOS 버전, 설치 방식, 모델 형식별로 엔진 8개를 제조사 페이지와 앱 기록의 정보와 함께 소개합니다.`,
+    title: `Mac용 로컬 LLM 추론 엔진 추천 9선: Apple 실리콘에서 고르는 법`,
+    seoTitle: `Mac용 로컬 LLM 추론 엔진 추천 9선과 선택 기준`,
+    intro: `Mac에서 모델을 실행하고 제공하는 주요 방법은 ${reviewLink('ollama', 'ko')}, ${reviewLink('mlx-lm', 'ko')}, ${reviewLink('llama-cpp', 'ko')}, ${reviewLink('mlx-serve', 'ko')}, ${reviewLink('swiftlm', 'ko')}, ${reviewLink('vllm-mlx', 'ko')}, ${reviewLink('exo', 'ko')}, ${reviewLink('apfel', 'ko')}, 이렇게 9개 엔진으로 정리됩니다. 이 목록은 모델을 불러와 요청에 응답하는 프로그램인 추론 엔진을 한 가지 운영체제에서 고르기 위한 것이며, 다른 컴퓨터는 [모든 기기용 목록](/ko/power-local-llm/best-local-inference-engines)을, 엔진, 런타임, 게이트웨이를 종류별로 비교하려면 [실행 및 제공 가이드](/ko/power-local-llm/local-llm-run-serve-compared)를 참고하십시오. 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 추론 엔진으로 분류된 Mac 앱 ${N}개 전체가 나옵니다. 완성된 Mac 버전이 아닌 프리뷰로 ${reviewLink('zinc', 'ko')}도 목록에 있습니다.`,
+    metaDescription: `Mac용 로컬 추론 엔진 9가지: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM 등. 칩, macOS, 설치 방식, 라이선스를 앱 기록 기준으로 정리했습니다.`,
+    twitterDescription: `Mac에서 어떤 로컬 추론 엔진을 고를까요? 칩, macOS 버전, 설치 방식, 모델 형식별로 엔진 9개를 제조사 페이지와 앱 기록의 정보와 함께 소개합니다.`,
     audience: `자신의 Mac에서 언어 모델을 실행하고 제공하려는 Mac 사용자와 개발자 중에서, 칩과 macOS 버전, 설치 방식에 맞는 엔진을 알고 싶은 분`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2724,7 +2864,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('vllm-mlx').name}: Mac 한 대에서 여러 요청을 동시에`, anchor: 'pick-vllm-mlx' },
       { label: `${toolOf('exo').name}: 여러 Mac을 하나로 묶기`, anchor: 'pick-exo' },
       { label: `${toolOf('apfel').name}: 터미널에서 쓰는 Apple의 내장 온디바이스 모델`, anchor: 'pick-apfel' },
-      { label: `추천 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('zinc').name}: Apple silicon의 Metal 프리뷰`, anchor: 'pick-zinc' },
+      { label: `추천 9개 비교`, anchor: 'picks-table' },
       { label: `칩, macOS 버전, 설치 방식, 모델 형식으로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac용 추론 엔진 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2739,7 +2880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac용 추론 엔진 8개를 칩, macOS 버전, 설치 방식, 모델 형식별로 골랐으며, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Mac용 추론 엔진 9개를 칩, macOS 버전, 설치 방식, 모델 형식별로 골랐으며, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `추론 엔진은 모델을 불러와 답변을 계산하는 프로그램이며, 앱과 에이전트는 주로 OpenAI 호환 API를 통해 여기에 연결합니다. "로컬"은 엔진이 그 작업을 내 Mac에서 처리한다는 뜻입니다. 디렉터리에는 온라인 서비스도 쓸 수 있는 앱이 일부 있으므로 표의 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2748,6 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac 한 대에서 여러 요청을 동시에: ${reviewLink('vllm-mlx', 'ko')}. 여러 Mac을 하나처럼: ${reviewLink('exo', 'ko')}.`,
           `터미널에서 Apple의 내장 온디바이스 모델: ${reviewLink('apfel', 'ko')}.`,
           `엔진, 런타임, 게이트웨이를 종류별로 비교하는 것은 다른 용도입니다. [실행 및 제공 가이드](/ko/power-local-llm/local-llm-run-serve-compared)를 참고하십시오.`,
+          `API와 브라우저 채팅을 갖춘 Metal 프리뷰: ${reviewLink('zinc', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2760,6 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**MLX와 GGUF 모델을 제공하는 메뉴 막대 앱:** ${reviewLink('mlx-serve', 'ko')}. **Python 없는 Swift 바이너리 하나:** ${reviewLink('swiftlm', 'ko')}.`,
           `**Mac 한 대에서 여러 요청을 동시에:** ${reviewLink('vllm-mlx', 'ko')}. **여러 Mac을 하나처럼:** ${reviewLink('exo', 'ko')}.`,
           `**터미널에서 Apple의 내장 온디바이스 모델:** ${reviewLink('apfel', 'ko')}.`,
+          `**Metal 프리뷰 사용해 보기:** ${reviewLink('zinc', 'ko')}.`,
           `**엔진 대신 채팅 창:** [Mac 앱 목록](/ko/power-local-llm/best-local-llm-apps-mac)과 [채팅 앱 목록](/ko/power-local-llm/best-local-ai-chat-apps). **다른 컴퓨터:** [Windows용 엔진 목록](/ko/power-local-llm/best-local-inference-engines-for-windows).`,
         ],
       },
@@ -2835,9 +2978,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `모델을 직접 고르거나 긴 프롬프트를 다루려면 건너뛰십시오. 모델이 고정되어 있고, 사이트에는 macOS 버전과 Mac에 따라 달라지는 컨텍스트 창이 표기되어 있습니다. 기본 포트가 Ollama와 같으므로, 하나를 멈추거나 포트를 바꾼 뒤에 다른 하나를 시작하십시오.`,
         ],
       },
+      pick_zinc: {
+        id: 'pick-zinc',
+        title: `${toolOf('zinc').name}: Apple silicon의 Metal 프리뷰`,
+        content: [
+          `**ZINC는 명령줄, OpenAI 호환 API, 브라우저 채팅을 갖춘 MIT 라이선스 엔진이지만 Mac에서는 프리뷰입니다. 바로 쓸 수 있는 0.7.0 릴리스는 Linux용입니다.** [설치 가이드](https://zolotukhin.ai/zinc/docs/getting-started/)는 소스 빌드 또는 네이티브 ARM64와 macOS 15 이상이 필요한 서명 없는 Metal 압축 파일을 안내합니다.`,
+          `${factsLine('zinc', 'ko', LABELS.ko)}`,
+          `완성된 Mac 버전이 필요하면 건너뛰십시오. 프리뷰 압축 파일은 서명도 공증도 없습니다. 0.7.0 소스에서 서버는 모든 네트워크 인터페이스에서 수신하며 호스트 설정이나 API 키 옵션은 찾지 못했으므로, 신뢰할 수 없는 네트워크에서는 포트를 차단하십시오.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8개 비교`,
+        title: `추천 9개 비교`,
         content: `행을 따라 읽으면 엔진 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2846,10 +2998,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `칩, macOS 버전, 설치 방식, 모델 형식으로 고릅니다`,
         items: [
-          `**먼저 칩과 macOS 버전을 확인하십시오.** 제조사가 직접 한계를 밝히고 있습니다. Ollama 문서는 macOS Sonoma(v14), SwiftLM은 macOS 14.0, exo는 macOS Sequoia 15.1, mlx-serve의 Mac 앱과 apfel은 macOS 26을 표기하며, MLX 기반 엔진과 apfel은 Apple 실리콘을 명시합니다.`,
-          `**설치 방식을 정하십시오.** Ollama, mlx-serve, exo는 DMG를 제공하고, llama.cpp, mlx-serve, apfel, exo는 Homebrew를 표기하며, MLX-LM과 vllm-mlx는 pip로 설치하고, SwiftLM은 사전 빌드 바이너리를 제공합니다.`,
-          `**모델 형식을 정하십시오.** MLX-LM, SwiftLM, vllm-mlx는 Hugging Face Hub의 MLX 형식 모델과 쓰고, llama.cpp는 GGUF 파일을 읽으며, mlx-serve 사이트에는 둘 다 나오고, Ollama는 자체 라이브러리에서 모델을 받습니다.`,
-          `**서버가 어디에서 요청을 받는지 확인하십시오.** 문서에 따르면 mlx-serve와 SwiftLM은 127.0.0.1에, MLX-LM은 localhost에 바인딩되고, MLX-LM 서버는 프로덕션에 권장되지 않으며, apfel과 Ollama는 같은 기본 포트를 씁니다.`,
+          `**먼저 칩과 macOS 버전을 확인하십시오.** 제조사가 직접 한계를 밝히고 있습니다. Ollama 문서는 macOS Sonoma(v14), SwiftLM은 macOS 14.0, exo는 macOS Sequoia 15.1, mlx-serve의 Mac 앱과 apfel은 macOS 26을 표기하며, MLX 기반 엔진과 apfel은 Apple 실리콘을 명시합니다. ZINC의 Mac 프리뷰에는 Apple silicon과 macOS 15 이상이 필요합니다.`,
+          `**설치 방식을 정하십시오.** Ollama, mlx-serve, exo는 DMG를 제공하고, llama.cpp, mlx-serve, apfel, exo는 Homebrew를 표기하며, MLX-LM과 vllm-mlx는 pip로 설치하고, SwiftLM은 사전 빌드 바이너리를 제공합니다. Mac에서 ZINC는 소스로 빌드하거나 서명 없는 프리뷰 압축 파일을 사용합니다.`,
+          `**모델 형식을 정하십시오.** MLX-LM, SwiftLM, vllm-mlx는 Hugging Face Hub의 MLX 형식 모델과 쓰고, llama.cpp는 GGUF 파일을 읽으며, mlx-serve 사이트에는 둘 다 나오고, Ollama는 자체 라이브러리에서 모델을 받습니다. ZINC는 GGUF 파일을 불러옵니다.`,
+          `**서버가 어디에서 요청을 받는지 확인하십시오.** 문서에 따르면 mlx-serve와 SwiftLM은 127.0.0.1에, MLX-LM은 localhost에 바인딩되고, MLX-LM 서버는 프로덕션에 권장되지 않으며, apfel과 Ollama는 같은 기본 포트를 씁니다. ZINC 0.7.0 소스에서 서버는 모든 네트워크 인터페이스에서 수신하며, 호스트 설정이나 API 키 옵션은 찾지 못했습니다.`,
           `**"실행 방식" 열과 업데이트 날짜는 신중하게 읽으십시오.** 이 열에는 로컬 또는 하이브리드가 표시되고, 3개월 넘게 업데이트가 없는 엔진은 타일에, 추천 엔진이라면 이 페이지에도 경고가 붙으며, 내려받는 모델 각각의 라이선스는 엔진의 라이선스와 별개입니다.`,
         ],
       },
@@ -2885,10 +3037,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `Mac에서 가장 좋은 로컬 추론 엔진은 무엇입니까?`, a: `Mac과 엔진을 설치하는 방식에 따라 달라집니다. Ollama는 모델 라이브러리가 있는 앱이고, MLX-LM은 Apple의 MLX를 Python으로 쓰는 패키지이며, llama.cpp는 Homebrew로 설치해 GGUF 파일을 실행합니다. 위 추천에 각각의 이유가 있으며, PromptQuorum은 어느 것도 벤치마크하지 않았습니다.` },
-          { q: `이 엔진들은 Apple 실리콘 Mac이 필요합니까?`, a: `대부분 그렇습니다. 제조사에 따르면 MLX-LM, SwiftLM, vllm-mlx, exo, apfel은 Apple 실리콘을 명시하고 mlx-serve 앱은 M1에서 M5까지의 칩을 표기하며, [Ollama의 macOS 문서](https://docs.ollama.com/macos)는 Intel Mac에서 CPU만 지원한다고 되어 있습니다. 설치하기 전에 각 제조사 페이지에서 내 칩을 확인하십시오.` },
+          { q: `이 엔진들은 Apple 실리콘 Mac이 필요합니까?`, a: `대부분 그렇습니다. 제조사에 따르면 MLX-LM, SwiftLM, vllm-mlx, exo, apfel은 Apple 실리콘을 명시하고 mlx-serve 앱은 M1에서 M5까지의 칩을 표기하며, [Ollama의 macOS 문서](https://docs.ollama.com/macos)는 Intel Mac에서 CPU만 지원한다고 되어 있습니다. 설치하기 전에 각 제조사 페이지에서 내 칩을 확인하십시오. ZINC의 Mac 프리뷰에는 Apple silicon과 macOS 15 이상이 필요합니다.` },
           { q: `Mac에서는 MLX 모델과 GGUF 파일 중 무엇을 써야 합니까?`, a: `엔진에 따라 다릅니다. MLX-LM, SwiftLM, vllm-mlx는 MLX 형식 모델을 중심으로 만들어졌고, llama.cpp는 GGUF 파일을 읽으며, [mlx-serve 사이트](https://mlxserve.com)에는 둘 다 나옵니다. 모델 형식은 고르는 엔진의 속성이므로 엔진을 먼저 고른 뒤 그 엔진이 받는 모델을 내려받으십시오.` },
           { q: `Ollama는 Mac에서 MLX를 사용합니까?`, a: `2026년 3월 30일자 Ollama 블로그 글 "Ollama is now powered by MLX on Apple Silicon in preview"는 통합 메모리가 32GB를 넘는 Mac을 대상으로 한 프리뷰를 설명합니다. [이 글](https://ollama.com/blog/mlx)은 프리뷰에 대한 것이므로, 받는 모델에 기본으로 적용되는 내용은 Ollama 블로그와 릴리스 노트에서 확인하십시오.` },
-          { q: `이 엔진들 중 OpenAI 호환 API가 있는 것은 어느 것입니까?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo, apfel은 문서에 이를 명시하고, MLX-LM의 서버 문서는 API가 OpenAI 채팅 API와 비슷하다고 설명합니다. 덕분에 많은 채팅 앱과 코딩 도구가 주소만 바꿔 로컬 모델을 쓸 수 있으며, 이를 받아들이는 앱은 [코드 어시스턴트 목록](/ko/power-local-llm/best-local-ai-code-assistants)을 참고하십시오.` },
+          { q: `이 엔진들 중 OpenAI 호환 API가 있는 것은 어느 것입니까?`, a: `Ollama, llama.cpp, mlx-serve, SwiftLM, vllm-mlx, exo, apfel은 문서에 이를 명시하고, MLX-LM의 서버 문서는 API가 OpenAI 채팅 API와 비슷하다고 설명합니다. 덕분에 많은 채팅 앱과 코딩 도구가 주소만 바꿔 로컬 모델을 쓸 수 있으며, 이를 받아들이는 앱은 [코드 어시스턴트 목록](/ko/power-local-llm/best-local-ai-code-assistants)을 참고하십시오. ZINC 문서에도 이런 API가 있습니다.` },
           { q: `이 엔진들에는 Mac 메모리가 얼마나 필요합니까?`, a: `제조사 페이지에는 모델과 양자화에 따라 달라지므로 하나의 숫자가 나와 있지 않습니다. [MLX-LM의 README](https://github.com/ml-explore/mlx-lm)는 모델이 사용 가능한 메모리보다 많이 필요할 때의 경고를 설명하고, [mlx-serve 사이트](https://mlxserve.com)는 가장 큰 모델의 최소치를 제시합니다. PromptQuorum은 메모리 사용량을 측정하지 않았습니다.` },
           { q: `Mac에서 로컬 서버는 어떻게 시작합니까?`, a: `추천 엔진마다 명령이 다릅니다. \`apfel --serve\`, \`mlx_lm.server --model <모델>\`, \`llama serve -hf <모델>\`, 또는 \`http://localhost:11434\`에서 응답하는 Ollama 앱입니다. 모델과 플래그는 해당 제조사 페이지에서 읽고, 공유 네트워크에서 서버를 쓰기 전에 수신 주소를 확인하십시오.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
@@ -2900,8 +3052,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `각 엔진의 공식 웹사이트, README, 문서. 추천 항목과 PromptQuorum 리뷰에서 링크합니다.`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽어 오는 기록입니다.`,
-          `추천 8개의 제조사 페이지: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo), [apfel](https://apfel.franzai.com).`,
+          `추천 9개의 제조사 페이지: [Ollama](https://docs.ollama.com/macos), [MLX-LM](https://github.com/ml-explore/mlx-lm), [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md), [mlx-serve](https://mlxserve.com), [SwiftLM](https://github.com/SharpAI/SwiftLM), [vllm-mlx](https://github.com/waybarrios/vllm-mlx), [exo](https://github.com/exo-explore/exo), [apfel](https://apfel.franzai.com).`,
           `[Ollama 블로그: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): 자주 묻는 질문에서 언급한 글입니다.`,
+          `ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).`,
         ],
       },
       relatedReading: {
@@ -2922,8 +3075,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac용 로컬 LLM 추론 엔진 추천 8선: Apple 실리콘에서 고르는 법`,
-      description: `Mac용 로컬 추론 엔진 8가지: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM 등. 칩, macOS, 설치 방식, 라이선스를 앱 기록 기준으로 정리했습니다.`,
+      headline: `Mac용 로컬 LLM 추론 엔진 추천 9선: Apple 실리콘에서 고르는 법`,
+      description: `Mac용 로컬 추론 엔진 9가지: Ollama, MLX-LM, llama.cpp, mlx-serve, SwiftLM 등. 칩, macOS, 설치 방식, 라이선스를 앱 기록 기준으로 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-inference-engines-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2943,7 +3096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 LLM 추론 엔진 추천 8선: Apple 실리콘에서 고르는 법`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-inference-engines-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 LLM 추론 엔진 추천 9선: Apple 실리콘에서 고르는 법`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-inference-engines-for-mac' },
       ],
     },
   },

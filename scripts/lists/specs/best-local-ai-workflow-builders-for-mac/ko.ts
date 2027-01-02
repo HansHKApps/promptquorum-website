@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 워크플로 빌더 추천: Mac에서 작업을 자동화하는 8가지',
-  seoTitle: 'Mac용 로컬 AI 워크플로 빌더 추천: 8가지 선택',
-  metaDescription: 'Mac에서 로컬 모델과 함께 쓸 수 있는 워크플로 빌더 8종: NodeTool, n8n, Dify, Langflow, Sim 등. 설치 방법, 칩, 가격, 라이선스를 앱별로 정리했습니다.',
-  twitterDescription: 'Mac에서는 어떤 워크플로 빌더를 골라야 할까요? 설치 방법(Mac 앱, Homebrew, Docker Desktop), 칩, macOS 조건에 따라 앱 8개를 정리하고 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: 'Mac에서 로컬 모델로 워크플로를 만드는 주요 방법은 {app:nodetool}, {app:sim}, {app:n8n}, {app:dify}, {app:langflow}, {app:dagu}, {app:loors}, {app:self-hosted-ai-starter-kit} 8개 앱으로 충분히 다룰 수 있습니다. 이 목록은 각 앱이 Mac에서 어떻게 설치되고 동작하는지에 초점을 맞춥니다. 모든 기기용은 [워크플로 빌더 목록](/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 워크플로 및 노드 빌더 태그가 붙은 Mac 앱 {N}개를 모두 실었습니다.',
+  title: 'Mac용 로컬 AI 워크플로 빌더 추천: Mac에서 작업을 자동화하는 10가지',
+  seoTitle: 'Mac용 로컬 AI 워크플로 빌더 추천: 10가지 선택',
+  metaDescription: 'Mac에서 로컬 모델과 함께 쓸 수 있는 워크플로 빌더 10종: NodeTool, n8n, Dify, Langflow, Sim 등. 설치 방법, 칩, 가격, 라이선스를 앱별로 정리했습니다.',
+  twitterDescription: 'Mac에서는 어떤 워크플로 빌더를 골라야 할까요? 설치 방법(Mac 앱, Homebrew, Docker Desktop), 칩, macOS 조건에 따라 앱 10개를 정리하고 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: 'Mac에서 로컬 모델로 워크플로를 만드는 주요 방법은 {app:synapseorch}, {app:agency-orchestrator}, {app:nodetool}, {app:sim}, {app:n8n}, {app:dify}, {app:langflow}, {app:dagu}, {app:loors}, {app:self-hosted-ai-starter-kit} 10개 앱으로 충분히 다룰 수 있습니다. 이 목록은 각 앱이 Mac에서 어떻게 설치되고 동작하는지에 초점을 맞춥니다. 모든 기기용은 [워크플로 빌더 목록](/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 워크플로 및 노드 빌더 태그가 붙은 Mac 앱 {N}개를 모두 실었습니다.',
   audience: '시각적 또는 코드 기반 워크플로와 자신의 Mac에서 실행되는 모델로 작업을 자동화하려 하고, 각 빌더의 설치 방법과 제한을 알고 싶은 Mac 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 로컬 AI 워크플로 빌더',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac에서의 설치 방법, 필요한 칩과 macOS, 모델에 연결하는 방식에 따라 워크플로 빌더 8개를 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac에서의 설치 방법, 필요한 칩과 macOS, 모델에 연결하는 방식에 따라 워크플로 빌더 10개를 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '워크플로 빌더는 트리거, 모델 호출, 동작 같은 단계를 코드 대신 편집기에서 연결합니다. “로컬”은 빌더를 자신의 Mac에서 실행하고, 모델 단계를 같은 Mac에서 실행되는 모델로 향하게 할 수 있다는 뜻입니다. 대부분 하이브리드라서 온라인 서비스도 호출할 수 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       'Docker 없이 쓰는 Mac 앱: {app:nodetool}, Langflow Desktop({app:langflow}), 아직 알파 단계인 {app:loors}.',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'Homebrew로 설치하는 YAML 워크플로: {app:dagu}.',
       'Ollama를 Mac에 두는 준비된 스택: {app:self-hosted-ai-starter-kit}.',
       '워크플로 빌더는 사용자가 정한 단계를 실행하고, 에이전트는 스스로 단계를 정하며 별도의 목록이 있습니다.',
+      '설명문에서 만드는 승인 단계 워크플로: {app:synapseorch}.',
+      '한 문장 과제로 AI 역할 팀 구성: {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -44,6 +46,8 @@ export const copy: ListCopy = {
       '**Ollama를 Mac에서 직접 실행하는 준비된 스택:** {app:self-hosted-ai-starter-kit}.',
       '**Intel Mac:** {app:nodetool}과 {app:sim}의 데스크톱 앱은 Intel 버전을 밝히고, {app:loors}는 Apple silicon만 밝힙니다.',
       '**스스로 단계를 정하는 에이전트:** [Mac용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-mac). **모델에 도구를 제공하는 서버:** [Mac용 MCP 서버 목록](/power-local-llm/best-local-mcp-servers-for-mac).',
+      '**승인을 기다리고 실행마다 지출 한도가 있는 워크플로:** {app:synapseorch}.',
+      '**시각 캔버스에서 여러 AI 역할이 하나의 작업 처리:** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -103,15 +107,29 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kit는 n8n, Ollama, Qdrant, PostgreSQL을 묶은 n8n의 무료 Docker Compose 템플릿입니다.** [README](https://github.com/n8n-io/self-hosted-ai-starter-kit)는 Apache-2.0 라이선스이며, M1 이상 칩의 Mac에서는 Docker에 GPU를 노출할 수 없으므로 Ollama를 Mac에서 실행하고 OLLAMA_HOST를 host.docker.internal의 11434 포트로 설정하라고 밝힙니다.',
       skip: '운영 환경이 필요하다면 맞지 않습니다. README에 따르면 이 키트는 운영 환경에 맞게 완전히 최적화되어 있지 않으며, 안에 든 n8n은 위에서 설명한 라이선스를 그대로 유지합니다.',
     },
+    {
+      slug: 'synapseorch',
+      role: '승인 단계를 갖춘 자체 호스팅 워크플로',
+      bestFor: '승인과 비용 한도가 있는 에이전트 워크플로',
+      why: '**SynapseOrch는 자체 호스팅 워크플로·에이전트 빌더이며, [README](https://github.com/synapseorch-ai/synapse-ai)에 따르면 일상어 설명을 단계로 바꾸고 승인할 지점을 표시한 뒤 승인한 경로대로 실행합니다.** 캔버스에 워크플로를 직접 그릴 수도 있고, 실행마다 지출 한도를 정하며 Ollama나 자체 모델 키를 쓸 수 있습니다. 엔진은 AGPL-3.0이며 자체 호스팅은 무료이고, 개발사는 무료 및 유료 요금제가 있는 호스팅 클라우드도 판매합니다.',
+      skip: '작은 로컬 모델만으로 설명문에서 워크플로를 만들고 싶다면 맞지 않습니다. README는 아직 잘 동작하지 않는다고 말합니다. Docker 명령은 모든 네트워크 인터페이스에 웹 포트를 공개하고 Docker 소켓을 마운트하므로, 복사하기 전에 두 줄을 확인하십시오.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '한 문장 과제로 구성하는 AI 역할 팀',
+      bestFor: '캔버스에서 쓰는 준비된 역할 팀',
+      why: '**Agency Orchestrator는 Apache-2.0 라이선스의 무료 도구이며, [README](https://github.com/jnMetaCode/agency-orchestrator)에 따르면 한 문장 과제를 AI 역할 워크플로로 바꾸고 시각 캔버스에서 진행을 보며 편집할 수 있습니다.** macOS, Windows, Linux용 데스크톱 설치 파일, npm 명령, Docker 이미지를 제공하며 Ollama나 호스팅 제공업체와 함께 씁니다. 중요한 단계는 승인을 기다리게 할 수 있습니다.',
+      skip: '작은 로컬 모델만 있거나 서명된 Windows 빌드가 필요하다면 맞지 않습니다. 개발사는 8B 안팎의 모델이 단일 호출보다 못할 수 있다고 밝히며, Windows 릴리스는 서명되지 않았습니다. Docker 이미지에는 로그인이 없으므로 신뢰할 수 있는 네트워크에서만 쓰십시오.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '설치 방법, 칩, 메모리, 모델 실행 위치로 고르십시오',
     items: [
-      '**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Mac 앱이나 터미널 스크립트로, Dagu는 Homebrew로 설치하고, n8n, Dify, AI Starter Kit는 Docker에서 실행하며 Mac에서는 보통 Docker Desktop을 뜻합니다.',
+      '**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Mac 앱이나 터미널 스크립트로, Dagu는 Homebrew로 설치하고, n8n, Dify, AI Starter Kit는 Docker에서 실행하며 Mac에서는 보통 Docker Desktop을 뜻합니다. 개발사에 따르면 Agency Orchestrator는 Mac용 DMG가 있고, SynapseOrch는 터미널 스크립트로 설치합니다.',
       '**칩과 macOS 버전을 확인하십시오.** 제한은 각 제작사가 직접 밝힙니다. Loors는 Apple silicon만, NodeTool과 Sim 데스크톱 앱은 Intel 버전을 밝히고, Langflow Desktop은 macOS 13 이상, NodeTool의 MLX 엔진은 Apple silicon의 macOS 14 이상이 필요합니다.',
       '**Docker Desktop용 메모리를 계획하십시오.** Dify 가이드는 Docker Desktop 가상 머신에 최소 8 GiB를, Sim 가이드도 최소 8 GiB를 요구하며, 옆에서 실행되는 모델이 쓰는 몫은 그 외의 부분입니다.',
       '**모델이 어디서 실행되는지 정하십시오.** AI Starter Kit의 README는 Mac의 Docker가 GPU를 쓸 수 없다고 밝히며 Ollama를 Mac에서 실행하라고 권하는데, 이는 컨테이너가 localhost 대신 host.docker.internal을 향하게 한다는 뜻입니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 빌더는 호스팅 모델과 온라인 서비스도 호출할 수 있습니다.',
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱의 리뷰와 어긋날 수 없습니다. 여기에 적힌 라이선스는 앱 자체에 해당하며, 앱이 연결하는 모델에는 각자의 라이선스가 있습니다.',
       '추천은 각 제작사의 웹사이트, README, 문서를 따르며 추천 항목에 링크했고, 그들이 밝히는 Mac 설치 방법, 칩, macOS 제한도 포함합니다. PromptQuorum은 이 목록을 위해 이 앱들을 실행하거나 벤치마크하지 않았으므로 워크플로가 얼마나 잘, 빠르게, 안정적으로 동작하는지는 주장하지 않습니다.',
-      '앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실리며 보관 처리된 프로젝트는 제외합니다. 추천 앱은 제작사 페이지에서 Mac 설치 방법과 직접 호스팅하는 모델을 쓰는 방법이 확인되어야 했으며, 둘 중 하나라도 없는 앱은 표에는 있지만 8개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
+      '앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실리며 보관 처리된 프로젝트는 제외합니다. 추천 앱은 제작사 페이지에서 Mac 설치 방법과 직접 호스팅하는 모델을 쓰는 방법이 확인되어야 했으며, 둘 중 하나라도 없는 앱은 표에는 있지만 10개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -146,10 +164,10 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Mac에서 가장 좋은 로컬 AI 워크플로 빌더는 무엇입니까?', a: '원하는 설치 방법에 따라 다릅니다. NodeTool은 Apple silicon과 Intel Mac에서 쓰는 무료 데스크톱 앱이고, n8n과 Dify는 Docker Desktop에서 실행하는 플랫폼이며, Langflow Desktop은 Python 사용자에게 맞고, Sim에는 에이전트 워크플로용 macOS 데스크톱 앱이 있으며, Dagu는 Homebrew로 설치합니다. 위 추천에서 각각의 이유를 설명했습니다.' },
-      { q: 'Mac에서 워크플로 빌더를 실행하려면 Docker가 필요합니까?', a: '모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Mac 앱이나 터미널 스크립트로, Dagu는 Homebrew로 설치하고, n8n, Dify, AI Starter Kit는 Docker에서 실행하며, Sim의 셀프호스팅에는 Node.js와 Docker가 필요합니다. Mac에서 Docker를 실행하는 일반적인 방법은 Docker Desktop입니다.' },
+      { q: 'Mac에서 워크플로 빌더를 실행하려면 Docker가 필요합니까?', a: '모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Mac 앱이나 터미널 스크립트로, Dagu는 Homebrew로 설치하고, n8n, Dify, AI Starter Kit는 Docker에서 실행하며, Sim의 셀프호스팅에는 Node.js와 Docker가 필요합니다. Mac에서 Docker를 실행하는 일반적인 방법은 Docker Desktop입니다. 개발사에 따르면 Agency Orchestrator는 Mac용 DMG가 있고, SynapseOrch는 터미널 스크립트로 설치합니다.' },
       { q: 'Docker 안의 워크플로가 내 Mac에서 실행 중인 Ollama를 쓸 수 있습니까?', a: '컨테이너가 아니라 Mac을 가리키게 하면 가능합니다. AI Starter Kit의 README는 M1 이상 칩의 Mac에서 Docker가 GPU를 쓸 수 없으므로 Ollama를 Mac에서 실행하고 OLLAMA_HOST를 host.docker.internal의 11434 포트로 설정하라고 밝힙니다. 사용하는 도구의 문서에서 같은 설정을 찾으십시오. PromptQuorum은 이 연결들을 테스트하지 않았습니다.' },
-      { q: '이 워크플로 빌더 중 Intel Mac에서 동작하는 것은 무엇입니까?', a: 'NodeTool의 설치 가이드는 Apple silicon과 Intel 빌드를 소개하고, Sim의 README는 macOS 데스크톱 앱을 두 가지 모두에 소개합니다. Loors 사이트는 Apple silicon만 밝힙니다. Docker 기반 추천 앱은 이 목록을 위해 읽은 페이지가 칩을 밝히지 않으므로 Mac에 대한 Docker의 요구 사항을 확인하십시오.' },
-      { q: '이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?', a: '제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), 엔터프라이즈 기능을 제외한 Apache-2.0(Sim), Apache-2.0(AI Starter Kit), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors, AI Starter Kit는 무료로, 나머지 넷은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다.' },
+      { q: '이 워크플로 빌더 중 Intel Mac에서 동작하는 것은 무엇입니까?', a: 'NodeTool의 설치 가이드는 Apple silicon과 Intel 빌드를 소개하고, Sim의 README는 macOS 데스크톱 앱을 두 가지 모두에 소개합니다. Loors 사이트는 Apple silicon만 밝힙니다. Docker 기반 추천 앱은 이 목록을 위해 읽은 페이지가 칩을 밝히지 않으므로 Mac에 대한 Docker의 요구 사항을 확인하십시오. Agency Orchestrator 릴리스에는 Apple silicon용과 Intel용 DMG가 있습니다.' },
+      { q: '이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?', a: '제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), 엔터프라이즈 기능을 제외한 Apache-2.0(Sim), Apache-2.0(AI Starter Kit), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors, AI Starter Kit는 무료로, 다른 넷은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다. 추가된 두 앱 중 SynapseOrch(AGPL-3.0)는 프리미엄, Agency Orchestrator(Apache-2.0)는 무료로 분류됩니다.' },
       { q: 'Mac에서 Docker Desktop에 메모리를 얼마나 줘야 합니까?', a: '제작사의 안내를 따르십시오. Dify 가이드는 Docker Desktop 가상 머신에 최소 가상 CPU 2개와 8 GiB를, Sim의 Docker 가이드는 최소 8 GiB를 요구합니다. 같은 Mac에서 Ollama가 제공하는 모델에는 별도의 메모리가 필요하며 그 양은 모델에 따라 다릅니다.' },
       { q: '이 워크플로 빌더들은 Mac App Store에 있습니까?', a: '이 목록을 위해 읽은 제작사 페이지는 DMG, 터미널 설치 스크립트, Homebrew, Docker를 설명하며 Mac App Store는 언급하지 않습니다. 스토어 정보는 바뀔 수 있으므로 각 추천에 링크된 제작사 페이지에서 현재 설치 방법을 확인하십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

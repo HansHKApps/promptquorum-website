@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps locais de geração de vídeo com IA: 9 opções para Windows, Mac e Linux',
-  seoTitle: 'Melhores apps locais de vídeo com IA: 9 opções para PC',
-  metaDescription: 'Nove apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.',
-  twitterDescription: 'Qual app escolher para gerar clipes de vídeo no seu próprio computador? Nove opções para Windows, Mac e Linux, com plataformas, licença e os requisitos de hardware informados pelos fabricantes.',
-  intro: 'Nove apps cobrem as principais formas de gerar clipes de vídeo a partir de texto ou imagens no seu próprio computador: {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} e {app:iv-studio}. Esta lista diz qual escolher conforme o seu sistema operacional e a sua placa de vídeo ou chip, e cita os requisitos de hardware informados por cada fabricante em vez de um mínimo próprio. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os {N} apps com a etiqueta de geração de vídeo.',
+  title: 'Melhores apps locais de geração de vídeo com IA: 11 opções para Windows, Mac e Linux',
+  seoTitle: 'Melhores apps locais de vídeo com IA: 11 opções para PC',
+  metaDescription: 'Onze apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.',
+  twitterDescription: 'Qual app escolher para gerar clipes de vídeo no seu próprio computador? Onze opções para Windows, Mac e Linux, com plataformas, licença e os requisitos de hardware informados pelos fabricantes.',
+  intro: 'Onze apps cobrem as principais formas de gerar clipes de vídeo a partir de texto ou imagens no seu próprio computador: {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} e {app:iv-studio}. Esta lista diz qual escolher conforme o seu sistema operacional e a sua placa de vídeo ou chip, e cita os requisitos de hardware informados por cada fabricante em vez de um mínimo próprio. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os {N} apps com a etiqueta de geração de vídeo.',
   audience: 'Pessoas que querem gerar clipes de vídeo curtos a partir de texto ou imagens estáticas no próprio PC com Windows, Mac ou Linux e precisam de um app que combine com a placa de vídeo ou o chip e com a quantidade de configuração que aceitam fazer',
   readTime: '9 min de leitura',
   primaryTerm: 'melhores apps locais de vídeo com IA',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de geração de vídeo escolhidos pelo sistema operacional e pelo hardware gráfico; preço, plataformas e licença vêm do registro de cada app, e os dados de hardware vêm das páginas dos fabricantes.',
+    one: 'Onze apps de geração de vídeo escolhidos pelo sistema operacional e pelo hardware gráfico; preço, plataformas e licença vêm do registro de cada app, e os dados de hardware vêm das páginas dos fabricantes.',
     plain: 'Gerar vídeo localmente significa que um app no seu computador transforma um prompt de texto ou uma imagem estática em um clipe curto, usando um modelo de vídeo que você baixa uma vez. O app e o modelo são coisas diferentes, e cada modelo tem a sua própria licença, que pode limitar o uso comercial ou até onde um clipe pode ser usado. “Local” significa que o trabalho roda na sua própria placa de vídeo ou chip; alguns apps da tabela chamam modelos de vídeo online, então confira a coluna Execução.',
     items: [
       'Windows: {app:amuse}. Mac com Apple silicon: {app:phosphene}. Modelos LTX no Windows, Linux ou Mac: {app:ltx-desktop}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'Vídeo exige muita memória gráfica e espaço em disco, por isso esta lista cita os requisitos dos fabricantes e não inventa nenhum mínimo.',
       'A PromptQuorum não executou nem comparou estes apps, então a lista não diz nada sobre qualidade ou velocidade do vídeo.',
       'Windows sem ligar nós: {app:ia-locale-facile-studio}.',
+      'Uma só interface no navegador para imagens e vídeo em muitas placas de vídeo: {app:sdnext}.',
+      'PC com Intel Core Ultra ou Arc: {app:ai-playground}.',
     ],
   },
   which: {
@@ -48,6 +50,8 @@ export const copy: ListCopy = {
       '**Um modelo em vez de um app (Wan, LTX, HunyuanVideo):** veja [Invideo versus vídeo com IA local](/power-local-llm/local-ai-video-generation-vs-cloud), que compara modelos de vídeo locais com um serviço na nuvem.',
       '**PC com Windows e placa NVIDIA ou Intel Arc, sem ligar nós:** {app:ia-locale-facile-studio}.',
       '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
+      '**Placa ou chip NVIDIA, AMD, Intel ou Apple e uma interface no navegador para imagens e vídeo:** {app:sdnext}.',
+      '**PC com Intel Core Ultra ou Arc, com imagens, vídeo e chat em um só app:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**IA Locale Facile Studio é um app para Windows que, segundo o [README](https://github.com/gm59110-blip/ia-locale-facile-studio), instala o motor ComfyUI e os modelos na própria pasta e não exige ligar nós.** Cobre imagens, vídeos curtos com Wan 2.2, áudio e chat, com uma edição gratuita e uma licença Premium de pagamento único.',
       skip: 'Dispense se você tem placa AMD, Mac ou Linux, ou se exige código aberto. O desenvolvedor indica no mínimo 6 GB de memória de vídeo, 16 GB de RAM e 40 GB de disco. O app é muito novo, feito por uma única pessoa, e a edição gratuita contata um servidor de licenças.',
     },
+    {
+      slug: 'sdnext',
+      role: 'Interface no navegador para imagens e vídeo em muitas GPUs',
+      bestFor: 'Uma interface web em NVIDIA, AMD, Intel ou Apple',
+      why: '**O SD.Next é uma interface web gratuita e de código aberto que cria e edita imagens e vídeo com modelos de difusão no seu próprio equipamento.** Segundo o [repositório](https://github.com/vladmandic/sdnext), ele cobre hardware NVIDIA, AMD, Intel e Apple, ganhou um backend Vulkan em dezembro de 2026 e inclui inpainting, ControlNet e LoRA. No Windows um inicializador faz a instalação; o arquivo de licença indica Apache-2.0.',
+      skip: 'Pule se você quer um app bem simples: é uma interface web completa, e no Linux e no macOS você clona o repositório e roda um script. A documentação não informa memória de vídeo mínima, o inicializador do Windows precisa de 6 GB ou mais de espaço livre antes dos modelos e cada modelo tem a própria licença.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'O instalador da Intel para imagem, vídeo e chat locais',
+      bestFor: 'PCs com Intel Core Ultra ou Arc',
+      why: '**O AI Playground é o app de desktop gratuito da Intel, sob licença MIT, que cria imagens e vídeo e roda chat no seu próprio PC.** Segundo o [README](https://github.com/intel/AI-Playground), ele é instalado por um instalador do Windows, com um pacote experimental para Linux, e oferece modelos de imagem como SDXL, Flux.1 e Z-Image e de vídeo como LTX e Wan.',
+      skip: 'Pule se você não tem hardware Intel compatível: o README cita um chip Core Series 3 com 12 GB de memória para o modo Essentials, e um processador Core Ultra ou uma placa Arc com pelo menos 8 GB de memória de vídeo para o modo Studio. É um software beta, recomenda 82 GB ou mais de disco, tem modelos em nuvem opcionais com suas próprias chaves e cada modelo tem a própria licença.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 11 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique no nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -181,6 +199,8 @@ export const copy: ListCopy = {
       '[README do IV Studio](https://github.com/hollisorg/iv-studio): plataformas, hardware, renderização na nuvem e termos da MiniMax.',
       'Os READMEs de [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) e [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): provedores online, chaves de provedor e motores locais opcionais.',
       '[Diretório de apps de IA local da PromptQuorum](/directory): os registros que esta página lê.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README e site do projeto: plataformas, hardware, instalação e licença.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README e site do projeto: plataformas, hardware, instalação e licença.',
     ],
   },
   related: {

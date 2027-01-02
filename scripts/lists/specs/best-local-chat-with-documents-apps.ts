@@ -12,11 +12,11 @@ import { spec as mac } from './best-local-chat-with-documents-apps-for-mac'
 // All-platform main page over the Windows, Mac and Android chat-with-documents lists: "which ready-made app lets me chat with my files?"
 // Install facts per pick come from those lists, read on the makers' own pages on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local Chat With Documents Apps: 12 Picks for Computer and Phone',
+  title: 'Best Local Chat With Documents Apps: 13 Picks for Computer and Phone',
   seoTitle: 'Best Local Chat With Documents Apps: PC, Mac, Phone',
-  metaDescription: 'Chat with your PDFs and files on your own device: 12 apps for Windows, Mac, Linux, iPhone and Android, compared by platform, price and where they run.',
-  twitterDescription: 'Twelve ready-made apps that answer questions about your own files, on Windows, Mac, Linux, iPhone and Android, with platform, price and licence for each.',
-  intro: 'Twelve ready-made apps let you ask questions about your own files on your own device: {app:anythingllm}, {app:erudi}, {app:qube}, {app:hilbertraum}, {app:dognugget}, {app:compunity}, {app:mortise}, {app:knovum}, {app:surfsense}, {app:private-mind}, {app:anythingllm-mobile} and {app:off-grid-ai}. This page covers every platform at once; each computer and Android also has its own list with install details: [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). If you want code libraries and servers to build on, see [local RAG frameworks](/power-local-llm/best-local-rag-frameworks). The table at the end lists all {N} apps in the directory that are tagged for document chat.',
+  metaDescription: 'Chat with your PDFs and files on your own device: 13 apps for Windows, Mac, Linux, iPhone and Android, compared by platform, price and where they run.',
+  twitterDescription: 'Thirteen ready-made apps that answer questions about your own files, on Windows, Mac, Linux, iPhone and Android, with platform, price and licence for each.',
+  intro: 'Thirteen ready-made apps let you ask questions about your own files on your own device: {app:anythingllm}, {app:erudi}, {app:qube}, {app:hilbertraum}, {app:dognugget}, {app:compunity}, {app:mortise}, {app:knovum}, {app:surfsense}, {app:private-mind}, {app:anythingllm-mobile} and {app:off-grid-ai}. This page covers every platform at once; each computer and Android also has its own list with install details: [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). If you want code libraries and servers to build on, see [local RAG frameworks](/power-local-llm/best-local-rag-frameworks). The table at the end lists all {N} apps in the directory that are tagged for document chat. {app:elephas} is a further pick, a paid app with page citations whose default mode uses the maker’s cloud.',
   audience: 'People who want to ask questions about their own files without writing code, on a computer or a phone',
   readTime: '9 min read',
   primaryTerm: 'local chat with documents apps',
@@ -35,13 +35,14 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Twelve apps that answer questions about your own files are picked by platform, file types, price and where the work runs.',
+    one: 'Thirteen apps that answer questions about your own files are picked by platform, file types, price and where the work runs.',
     plain: '“Chat with documents” means you give an app your files, it finds the passages that match your question and a model answers from them. “Local” means the model runs on your own computer or phone. Some apps can also call online models, and then the text you send leaves your device.',
     items: [
       'Computer, free and open source: {app:anythingllm}, {app:erudi}, {app:hilbertraum} and {app:surfsense}.',
       'Notes and research workspaces: {app:knovum} and {app:qube}. Paid or paid-tier apps: {app:dognugget}, {app:compunity} and {app:mortise}.',
       'Phone: {app:private-mind}, {app:anythingllm-mobile} and {app:off-grid-ai}; {app:mortise} also runs on iPhone and iPad.',
       'Check the platform, memory and file types of a pick before you install, because they differ between the apps.',
+      'Paid app with page citations; cloud AI by default, local AI by choice: {app:elephas}.',
     ],
   },
   which: {
@@ -52,6 +53,7 @@ export const en: ListCopy = {
       'Android phone: {app:private-mind}, {app:anythingllm-mobile} or {app:off-grid-ai}.',
       'iPhone or iPad: {app:private-mind}, {app:mortise} or {app:off-grid-ai}.',
       'Scanned PDFs and photos of pages: {app:hilbertraum}, {app:knovum} or {app:surfsense}, which list OCR or image reading.',
+      '**A paid app with page citations, on Mac or Windows:** {app:elephas}; switch it to Local AI, because the maker’s cloud is the default.',
     ],
   },
   picks: [
@@ -91,8 +93,15 @@ export const en: ListCopy = {
     { slug: 'off-grid-ai', role: 'One App for Phones and Computers', bestFor: 'Same app everywhere',
       why: '**Off Grid AI is a local AI app for Android, iPhone, Mac, Windows and Linux where you upload PDFs and text documents to a project’s knowledge base.** Its [README](https://github.com/alichherawalla/off-grid-mobile-ai) says the mobile app chunks and embeds documents on the device.',
       skip: 'Skip it if you want no paid tier, because [the maker’s site](https://getoffgridai.co) lists paid Pro options. Check in the app which document features your platform has.' },
+      {
+      slug: 'elephas',
+      role: 'Paid App With Page Citations, Cloud by Default',
+      bestFor: 'Cited answers, paid app',
+      why: '**Elephas is a closed-source, paid app for Mac and Windows that answers questions about your files and quotes the passage with its page, slide or sheet, according to [its maker](https://elephas.app).** Its [documentation](https://elephas.app/docs/ai-options/choose-a-local-model) describes a local AI mode with Qwen models that you select in settings.',
+      skip: 'The maker’s cloud AI is the default: in that mode your question and the relevant passages are sent to it, so select Local AI under Settings > AI before adding private files if they must stay on your computer. Skip it if you want a free or open-source app, or one that never needs the internet: sign-in and the plan check require a connection.',
+    },
   ],
-  table: { title: 'The 12 Picks Side by Side', text: 'Platforms, price, licence and last update, read from each app’s directory record.' },
+  table: { title: 'The 13 Picks Side by Side', text: 'Platforms, price, licence and last update, read from each app’s directory record.' },
   how: {
     title: 'How to Choose',
     items: [
@@ -107,7 +116,7 @@ export const en: ListCopy = {
     title: 'How We Chose',
     content: [
       'A pick needs its own PromptQuorum review, a way to add your own files, local model use and an upstream update within the last three months. Picks are editorial choices for different devices and file types, not a ranking by measurement. Price, licence, platforms and last update are read from each app’s directory record.',
-      'Install facts come from each maker’s website, README, documentation or App Store page, linked in the picks and read on 26 December 2026. PromptQuorum did not run or benchmark these apps for this list, so it makes no claim about answer quality or speed.',
+      'Install facts come from each maker’s website, README, documentation or App Store page, linked in the picks and read on 26 December 2026. PromptQuorum did not run or benchmark these apps for this list, so it makes no claim about answer quality or speed. Elephas pages were read on 2 January 2027.',
     ],
   },
   mistakes: {
@@ -122,8 +131,8 @@ export const en: ListCopy = {
   faq: {
     title: 'FAQ',
     faqs: [
-      { q: 'Can I chat with my PDFs without the internet?', a: 'Yes, with a local model. You need the internet to download the app and the model, and some apps also check for updates or a licence, so read the pick’s note.' },
-      { q: 'Which of these apps are free?', a: 'AnythingLLM, Erudi, HilbertRaum, Knovum, SurfSense, Private Mind and AnythingLLM Mobile are listed as free. Qube, Compunity and Off Grid AI have a paid tier, and DogNugget and Mortise are paid.' },
+      { q: 'Can I chat with my PDFs without the internet?', a: 'Yes, with a local model. You need the internet to download the app and the model, and some apps also check for updates or a licence, so read the pick’s note. Elephas needs a connection for sign-in and plan checks, and its default mode uses the maker’s cloud.' },
+      { q: 'Which of these apps are free?', a: 'AnythingLLM, Erudi, HilbertRaum, Knovum, SurfSense, Private Mind and AnythingLLM Mobile are listed as free. Qube, Compunity and Off Grid AI have a paid tier, and DogNugget and Mortise are paid. Elephas is a paid app.' },
       { q: 'Which apps work on Android or iPhone?', a: 'Private Mind and Off Grid AI run on Android and iPhone, AnythingLLM Mobile on Android, and Mortise on iPhone, iPad and Mac.' },
       { q: 'How much memory do I need?', a: 'HilbertRaum lists 8 GB as its minimum and Qube 16 GB. Larger models need more, and a phone runs smaller models than a computer.' },
       { q: 'What is the difference from a RAG framework?', a: 'These are finished apps with a window. A [RAG framework](/power-local-llm/best-local-rag-frameworks) is a library or server you build on. For three desktop apps with retrieval included, see [Local AI Apps With Built-In RAG](/power-local-llm/local-ai-app-with-built-in-rag).' },
@@ -133,8 +142,9 @@ export const en: ListCopy = {
   sources: {
     title: 'Sources',
     items: [
-      'Each app’s website, README, documentation or App Store page, linked in its pick, read on 26 December 2026.',
+      'Each app’s website, README, documentation or App Store page, linked in its pick, read on 26 December 2026. Elephas pages were read on 2 January 2027.',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

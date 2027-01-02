@@ -13,11 +13,11 @@ import { copy as ko } from './best-local-chat-with-documents-apps-for-mac/ko'
 // Picks checked on the maker's own page, README or store listing on 2026-12-26. Sidekick (last update 2026-09-30) is table-only: it crosses the 90-day line on 2026-12-29.
 // AI Notebook (last update 2026-10-14) is table-only for the same reason (90-day line on 2027-01-12).
 export const en: ListCopy = {
-  title: 'Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac',
-  seoTitle: 'Best Local Chat With Documents Apps for Mac: 9 Picks',
-  metaDescription: 'Nine Mac apps that answer questions about your PDFs and files on your Mac: AnythingLLM, Erudi, Mortise and more. Intel or Apple silicon, file types.',
-  twitterDescription: 'Which Mac app should you pick to chat with your own PDFs and files? Nine apps compared by Intel or Apple silicon, file types and price, with facts from the maker pages and app records.',
-  intro: 'Nine apps cover the main ways to ask questions about your own files on a Mac: {app:anythingllm}, {app:erudi}, {app:mortise}, {app:compunity}, {app:qube}, {app:knovum}, {app:hilbertraum} and {app:lyonesse}. This list is about Macs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged document chat. {app:dognugget} is the ninth, for small offices that want the page behind each answer.',
+  title: 'Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac',
+  seoTitle: 'Best Local Chat With Documents Apps for Mac: 10 Picks',
+  metaDescription: 'Ten Mac apps that answer questions about your PDFs and files on your Mac: AnythingLLM, Erudi, Mortise and more. Intel or Apple silicon, file types.',
+  twitterDescription: 'Which Mac app should you pick to chat with your own PDFs and files? Ten apps compared by Intel or Apple silicon, file types and price, with facts from the maker pages and app records.',
+  intro: 'Ten apps cover the main ways to ask questions about your own files on a Mac: {app:anythingllm}, {app:erudi}, {app:mortise}, {app:compunity}, {app:qube}, {app:knovum}, {app:hilbertraum} and {app:lyonesse}. This list is about Macs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged document chat. {app:dognugget} is the ninth, for small offices that want the page behind each answer. {app:elephas} is a further pick, a paid app with page citations whose default mode uses the maker’s cloud.',
   audience: 'Mac users who want to ask questions about their own PDFs and files and prefer a model that runs on the computer',
   readTime: '8 min read',
   primaryTerm: 'chat with documents apps for Mac',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine Mac apps are picked by chip support, file types, price and where the work runs, with platforms, price and licence read from each app’s directory record.',
+    one: 'Ten Mac apps are picked by chip support, file types, price and where the work runs, with platforms, price and licence read from each app’s directory record.',
     plain: 'Chatting with documents means you add a PDF or another file and ask questions that the app answers from its text. “Local” means the app does that work on your own Mac with a downloaded model instead of sending your files to a web service. Some apps also connect to cloud providers, so check the Runs column.',
     items: [
       'A free all-in-one app for Intel and Apple silicon Macs: {app:anythingllm}. Intel Macs are also listed by {app:qube} and {app:knovum}.',
@@ -44,6 +44,7 @@ export const en: ListCopy = {
       'Sources with page numbers from bundled models: {app:compunity}. Scanned PDFs and photos with OCR: {app:hilbertraum} and {app:knovum}.',
       'Transcripts and documents in one app, for macOS 26: {app:lyonesse}.',
       'Another device: see the [Windows list](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and the [Android list](/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+      'Paid app with page citations; cloud AI by default, local AI by choice: {app:elephas}.',
     ],
   },
   which: {
@@ -55,6 +56,7 @@ export const en: ListCopy = {
       '**Office files and spreadsheets:** {app:erudi} lists .docx, .xlsx and .csv, and {app:mortise} lists Word, PowerPoint, Excel and CSV files.',
       '**Scanned PDFs and photos:** {app:hilbertraum} and {app:knovum} list OCR; check any other app with one scanned file before you rely on it.',
       '**Transcripts and documents together:** {app:lyonesse}, which needs macOS 26 or later.',
+      '**A paid app with page citations, on Mac or Windows:** {app:elephas}; switch it to Local AI, because the maker’s cloud is the default.',
       '**General chat on a Mac, where documents are one feature among many:** the [Mac app list](/power-local-llm/best-local-llm-apps-mac).',
     ],
   },
@@ -122,18 +124,25 @@ export const en: ListCopy = {
       why: '**DogNugget is a closed-source app for property management, contractor and accounting offices that answers from your files and opens the page behind an answer.** [The maker’s site](https://dognugget.app/) lists macOS 14 or later with an Apple chip or Intel, says the AI runs on your computer and prices an office pack at $199 once for up to 10 computers.',
       skip: 'Skip it if you want a free or open-source app or a trial copy. [The setup docs](https://dognugget.app/docs) say the app checks its licence code online at first start and now and then, and an Intel Mac is slower.',
     },
+      {
+      slug: 'elephas',
+      role: 'Paid App With Page Citations, Cloud by Default',
+      bestFor: 'Cited answers, paid app',
+      why: '**Elephas is a closed-source, paid app that answers questions about your files on a Mac with Apple silicon and macOS 14 or later, quoting the passage with its page, slide or sheet, according to [its maker](https://elephas.app).** Its [documentation](https://elephas.app/docs/ai-options/choose-a-local-model) describes a local AI mode with Qwen models that you select in settings.',
+      skip: 'The maker’s cloud AI is the default: in that mode your question and the relevant passages are sent to it, so select Local AI under Settings > AI before adding private files if they must stay on your computer. Skip it if you want a free or open-source app, or one that never needs the internet: sign-in and the plan check require a connection.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
     title: 'Choose by Chip, File Type, Price and Where the Work Runs',
     items: [
-      '**Check your chip first.** The makers state their own limits: AnythingLLM, Qube, Knovum and DogNugget list Intel Macs, while Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26.',
+      '**Check your chip first.** The makers state their own limits: AnythingLLM, Qube, Knovum and DogNugget list Intel Macs, while Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26. Elephas lists Apple silicon with macOS 14 or later.',
       '**Match the app to your file types.** Erudi lists .pdf, .docx, .xlsx, .csv, .txt and .md files, Mortise lists PDF, Word, PowerPoint, Excel and CSV, and Qube lists PDFs, EPUBs and text.',
       '**Decide how you want to pay.** The Price column shows free, freemium or paid; Mortise is a one-time purchase according to its App Store page.',
-      '**Check where the work happens.** The Runs column shows Local or Hybrid; AnythingLLM and Knovum can also connect cloud providers, so look at the model you select before you rely on it.',
+      '**Check where the work happens.** The Runs column shows Local or Hybrid; AnythingLLM and Knovum can also connect cloud providers, so look at the model you select before you rely on it. Elephas uses the maker’s cloud by default, so select Local AI there.',
       '**Plan for the first model download and your memory.** Erudi recommends 16 GB of unified memory, Qube lists 16 GB as the minimum and HilbertRaum lists 8 GB, so check the page for your app.',
       '**Read the update date with care.** An app with no update for more than three months carries a warning on its tile and, for the picks, on this page.',
     ],
@@ -156,7 +165,7 @@ export const en: ListCopy = {
       '**Assuming every Mac app runs on an Intel Mac.** Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, so check the chip before you download.',
       '**Expecting a large model to run in little memory.** Erudi recommends 16 GB of unified memory and Qube lists 16 GB as the minimum, so check your Mac’s memory against the page of the app.',
       '**Assuming scanned PDFs work like text PDFs.** A scanned page is an image, and only some makers, such as Knovum and HilbertRaum, list OCR, so test one scanned file before you rely on an app for scans.',
-      '**Assuming “local” applies to every setting.** Check the Runs column and the model setting: AnythingLLM and Knovum can also connect cloud providers, and a cloud model receives the text you send it.',
+      '**Assuming “local” applies to every setting.** Check the Runs column and the model setting: AnythingLLM and Knovum can also connect cloud providers, and a cloud model receives the text you send it. Elephas uses the maker’s cloud by default, so select Local AI there.',
       '**Trusting an answer without opening the source file.** Even apps that cite a page can misread a table or a passage, so check important numbers and quotes against the original, and be careful with documents that contain other people’s personal data. This page is general information, not legal advice.',
       '**Skipping the maker’s steps for unsigned apps.** Several makers say their Mac builds are not signed or notarized, so download only from the maker’s own page or repository and follow its instructions to open the app.',
     ],
@@ -165,10 +174,10 @@ export const en: ListCopy = {
     title: 'Frequently Asked Questions',
     faqs: [
       { q: 'What is the best Mac app to chat with your documents locally?', a: 'It depends on your chip, your file types and how you want to pay. AnythingLLM is the free all-in-one pick for Intel and Apple silicon Macs, Erudi reads whole folders, Mortise is a one-time purchase, and Knovum and HilbertRaum list OCR. The picks above give the reason for each.' },
-      { q: 'Do these apps work without internet?', a: 'The makers of Erudi, Compunity and HilbertRaum say the app works offline once the models are downloaded. A model download, an update check or an optional cloud provider needs a connection, and the Runs column shows Local or Hybrid. To check your own setup, switch the network off after the download and ask one question.' },
-      { q: 'Which of these Mac apps are free?', a: 'AnythingLLM, Erudi, Knovum and HilbertRaum are listed as free. Compunity, Qube and Lyonesse are listed as freemium, and Mortise is a paid one-time purchase. Check each review for limits and optional paid parts. DogNugget is paid once per office pack.' },
-      { q: 'Which file types can I ask questions about?', a: 'It depends on the app. Erudi lists .pdf, .docx, .xlsx, .csv, .txt and .md, Mortise lists PDF, Word, PowerPoint, Excel and CSV, Qube lists PDFs, EPUBs and text, and Lyonesse lists PDF, Word, Excel, PowerPoint and images. Check the maker page linked in each pick for your own files.' },
-      { q: 'Which of them run on an Intel Mac?', a: 'AnythingLLM, Qube, Knovum and DogNugget list Intel Macs. Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26 or later. Check the maker page again before you download, because support can change.' },
+      { q: 'Do these apps work without internet?', a: 'The makers of Erudi, Compunity and HilbertRaum say the app works offline once the models are downloaded. A model download, an update check or an optional cloud provider needs a connection, and the Runs column shows Local or Hybrid. To check your own setup, switch the network off after the download and ask one question. Elephas needs a connection for sign-in and plan checks, and its default mode uses the maker’s cloud.' },
+      { q: 'Which of these Mac apps are free?', a: 'AnythingLLM, Erudi, Knovum and HilbertRaum are listed as free. Compunity, Qube and Lyonesse are listed as freemium, and Mortise is a paid one-time purchase. Check each review for limits and optional paid parts. DogNugget is paid once per office pack. Elephas is a paid app.' },
+      { q: 'Which file types can I ask questions about?', a: 'It depends on the app. Erudi lists .pdf, .docx, .xlsx, .csv, .txt and .md, Mortise lists PDF, Word, PowerPoint, Excel and CSV, Qube lists PDFs, EPUBs and text, and Lyonesse lists PDF, Word, Excel, PowerPoint and images. Check the maker page linked in each pick for your own files. Elephas lists PDF, Office files, Markdown, text, CSV, HTML, EPUB and images of text.' },
+      { q: 'Which of them run on an Intel Mac?', a: 'AnythingLLM, Qube, Knovum and DogNugget list Intel Macs. Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26 or later. Check the maker page again before you download, because support can change. Elephas lists Apple silicon with macOS 14 or later.' },
       { q: 'How much memory do I need?', a: 'It depends on the app and the model. Erudi recommends 16 GB of unified memory, Qube lists 16 GB as the minimum, and HilbertRaum lists 8 GB. The maker pages linked in each pick give the figures.' },
       { q: 'How is this different from the desktop apps on the parent page?', a: 'The parent page, [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag), compares AnythingLLM, LM Studio and Jan on desktops in general. This page lists apps that state a macOS build, and AnythingLLM is the one app on both.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
@@ -179,6 +188,7 @@ export const en: ListCopy = {
     items: [
       'Each app’s official website, README, docs or App Store page, linked from its pick and from its PromptQuorum review.',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

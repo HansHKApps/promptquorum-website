@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 MCP 服务器推荐：10 款适合桌面操作、记忆、代码和容器的选择',
-  seoTitle: 'Windows 最佳 MCP 服务器：10 款本地 AI 工具',
-  metaDescription: '为 Windows 精选 10 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。',
-  twitterDescription: 'Windows 上该选哪些 MCP 服务器？10 款分别适合桌面操作、记忆、笔记、代码、会议和容器，按安装方式、签名说明和各开发者列出的客户端挑选。',
-  intro: '下面 10 款工具覆盖了把 Windows 上的 AI 客户端连接到 Windows 应用、记忆、笔记、代码、会议和容器的主要方式：{app:caretaky}、{app:tabroost}、{app:deskdive}、{app:cua}、{app:engram}、{app:basic-memory}、{app:codanna}、{app:repomix}、{app:minutes} 和 {app:toolhive}。本列表只针对 Windows 安装，所以按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Windows 的全部 {N} 款应用。',
+  title: 'Windows 本地 MCP 服务器推荐：11 款适合桌面操作、记忆、代码和容器的选择',
+  seoTitle: 'Windows 最佳 MCP 服务器：11 款本地 AI 工具',
+  metaDescription: '为 Windows 精选 11 款 MCP 服务器：DeskDive、Cua、Engram、Basic Memory、Codanna 等。按安装方式、签名说明、支持的客户端和许可证对比。',
+  twitterDescription: 'Windows 上该选哪些 MCP 服务器？11 款分别适合桌面操作、记忆、笔记、代码、会议和容器，按安装方式、签名说明和各开发者列出的客户端挑选。',
+  intro: '下面 11 款工具覆盖了把 Windows 上的 AI 客户端连接到 Windows 应用、记忆、笔记、代码、会议和容器的主要方式：{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:deskdive}、{app:cua}、{app:engram}、{app:basic-memory}、{app:codanna}、{app:repomix}、{app:minutes} 和 {app:toolhive}。本列表只针对 Windows 安装，所以按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端来选；覆盖所有系统的选择见[全系统列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新都取自各应用的目录记录，文末表格列出了带 MCP 服务器与技能标签、支持 Windows 的全部 {N} 款应用。',
   audience: '在 Windows 上运行本地 AI 应用或编程智能体，并希望让它访问桌面应用、记忆、笔记、代码或会议的用户',
   readTime: '阅读约10分钟',
   primaryTerm: 'Windows MCP 服务器推荐',
@@ -35,7 +35,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 10 款 MCP 服务器按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '这 11 款 MCP 服务器按安装方式、各开发者给出的签名和安全说明，以及各开发者列出的客户端为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: 'MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。在 Windows 上，这类服务器可能来自 PowerShell 脚本、安装程序、带 exe 的 zip、uv 或 npm，Windows 可能要求添加防火墙规则，或阻止未签名的启动器。服务器按你给它的权限运行，所以它能访问什么，比名字更重要。',
     items: [
       'Windows 应用：{app:deskdive} 和 {app:cua} 让智能体看见并操作应用；{app:minutes} 记录会议和语音备忘。',
@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '容器：{app:toolhive} 把每个服务器放进各自的容器运行，需要容器运行环境。',
       '先确认安装方式和签名说明：DeskDive 和 Engram 的开发者说，其 Windows 版本的正式签名还在筹备中，Basic Memory 则说明了 Smart App Control 的一种情况。',
       '每个服务器都按你给它的权限运行；连接之前先看清它能访问什么。',
+      '无需 API 密钥的网页搜索：{app:wigolo}。',
     ],
   },
   which: {
@@ -57,6 +58,7 @@ export const copy: ListCopy = {
       '**代码搜索和调用图：**{app:codanna}（其 README 称 Windows 支持为实验性）。**把代码仓库打包成一个文件交给模型：**{app:repomix}（用 npx 或 npm 安装）。',
       '**把会议和语音备忘存成 Markdown 文件：**{app:minutes}。**把服务器分别放进独立的容器：**{app:toolhive}（需要 Docker Desktop、Podman Desktop 或 Rancher Desktop）。',
       '**其他系统或其他条件：**[Mac 版](/power-local-llm/best-local-mcp-servers-for-mac)、[Linux 版](/power-local-llm/best-local-mcp-servers-for-linux)和[无需联网也能用的服务器](/power-local-llm/best-local-mcp-servers-offline)列表。',
+      '**为智能体提供实时网页搜索与页面抓取：**{app:wigolo}。',
     ],
   },
   picks: [
@@ -130,15 +132,22 @@ export const copy: ListCopy = {
       why: '**Tabroost 是标签页休眠工具，其 Windows 辅助程序同时是 MCP 服务器，AI 客户端可在启动模型或渲染前申请可用内存。** [开发者的 AI 工具页面](https://ohteq.com/tabroost/ai-tools/)列出五个工具和一行 Claude Code 配置；卸载的标签页点击即恢复。',
       skip: '如果缺的是显存或你不用 Windows，可以跳过：Tabroost 不释放显存，辅助程序仅限 Windows，压缩已加载标签页需付费，源代码未公开。',
     },
+    {
+      slug: 'wigolo',
+      role: '无需 API 密钥的智能体网页搜索与抓取',
+      bestFor: '为 AI 智能体提供实时网页搜索',
+      why: '**Wigolo 是一款免费的 AGPL-3.0 MCP 服务器，无需 API 密钥，即可让 AI 智能体从你自己的电脑进行网页搜索、抓取和爬取。**据其 [README](https://github.com/KnockOutEZ/wigolo#readme) 介绍，结果排序、嵌入和缓存保留在你的电脑上，经 Ollama 使用本地模型是可选项，在 Node.js 22 或更高版本上用 `npx wigolo init` 安装。',
+      skip: '如果需要离线工作，可以跳过：你的查询会发送给公共搜索引擎和目标网站。项目自称为由一名开发者维护的公开测试版，并请企业和商业用户购买商业许可证或赞助项目。',
+    },
   ],
   table: {
-    title: '10 款推荐应用对比',
+    title: '11 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
     title: '按安装方式、签名说明、客户端和访问范围来选',
     items: [
-      '**先确认安装方式。** 本页的安装途径有 PowerShell 脚本（DeskDive、Cua、Codanna）、安装程序（ToolHive、Minutes）、带 exe 的 zip（Engram、DeskDive）、`uv tool install`（Basic Memory）以及 npx 或 npm（Repomix）；npm 和 npx 的途径要用到 Node.js。',
+      '**先确认安装方式。** 本页的安装途径有 PowerShell 脚本（DeskDive、Cua、Codanna）、安装程序（ToolHive、Minutes）、带 exe 的 zip（Engram、DeskDive）、`uv tool install`（Basic Memory）以及 npx 或 npm（Repomix、Wigolo）；npm 和 npx 的途径要用到 Node.js。',
       '**运行单行 PowerShell 命令之前先读一读。** 像 `irm https://… | iex` 这样的命令会下载脚本并立即运行；请先打开脚本，或在开发者提供时（如 DeskDive 和 Engram）使用发布版压缩包及其校验和。',
       '**留意签名和安全说明。** DeskDive 说其 Windows 版本的正式签名还在筹备中，Engram 说其二进制文件没有签名且一些杀毒软件曾发出警告，Basic Memory 则说明了 Smart App Control 的一种情况；请保持保护开启，并向管理员咨询。',
       '**先选客户端，再选服务器。** 开发者会列出其工具可配合使用的客户端，如 Claude Desktop、Claude Code、Cursor、Codex、VS Code 或 LM Studio；ToolHive 的对照表说明 Claude Desktop 无法自动配置，Cua 的客户端指南没有提到它，所以请确认你的客户端在开发者的列表中。',
@@ -184,7 +193,7 @@ export const copy: ListCopy = {
       },
       {
         q: '安装它们需要 Node.js、Python 或 Go 吗？',
-        a: '不是每一款都需要。DeskDive、Cua 和 Codanna 提供 PowerShell 脚本，Engram 提供预编译的 zip，ToolHive 和 Minutes 提供 Windows 下载。Basic Memory 需要通过 uv 使用 Python，Repomix 使用 npx 或 npm，Engram 只有用 `go install` 时才需要 Go。',
+        a: '不是每一款都需要。DeskDive、Cua 和 Codanna 提供 PowerShell 脚本，Engram 提供预编译的 zip，ToolHive 和 Minutes 提供 Windows 下载。Basic Memory 需要通过 uv 使用 Python，Repomix 使用 npx 或 npm，Engram 只有用 `go install` 时才需要 Go。Wigolo 的 `npx` 方式需要 Node.js 22 或更高版本。',
       },
       {
         q: '运行它们需要 WSL 吗？',
@@ -196,7 +205,7 @@ export const copy: ListCopy = {
       },
       {
         q: '这些服务器能在 ARM 版 Windows 上运行吗？',
-        a: '视情况而定。Engram 提供 arm64 的 zip，ToolHive、DeskDive 和 Minutes 列出的是 x64 版本，其余推荐所读的页面没有提到芯片。安装之前，请在系统信息中确认你的处理器，并查看开发者页面。',
+        a: '视情况而定。Engram 提供 arm64 的 zip，ToolHive、DeskDive 和 Minutes 列出的是 x64 版本，其余推荐所读的页面没有提到芯片。安装之前，请在系统信息中确认你的处理器，并查看开发者页面。Wigolo 是例外，其[发布页面](https://github.com/KnockOutEZ/wigolo/releases)提供 Windows x64 文件。',
       },
       {
         q: 'MCP 服务器会把我的数据发送到互联网吗？',

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカル画像生成AIアプリおすすめ9選：Windows・Mac・Linux向け',
-  seoTitle: 'ローカル画像生成AIアプリおすすめ9選｜PC・Mac対応',
-  metaDescription: '自分のパソコンで画像を生成できるローカルAIアプリ9つ。Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBearなどをプラットフォームとライセンスで比較します。',
-  twitterDescription: '自分のパソコンで画像を生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの9つを、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。',
-  intro: '自分のパソコンでAIによる画像生成を行う主な方法は、次の9つのアプリでカバーできます。{app:ia-locale-facile-studio}、{app:amuse}、{app:easy-diffusion}、{app:stability-matrix}、{app:comfyui}、{app:invoke-ai}、{app:krita-ai-diffusion}、{app:diffusionbear}、{app:radiant-canvas}です。このリストでは、OS、グラフィックボードやチップ、許容できるセットアップの手間に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には画像生成のタグが付いたアプリ{N}個がすべて載っています。',
+  title: 'ローカル画像生成AIアプリおすすめ11選：Windows・Mac・Linux向け',
+  seoTitle: 'ローカル画像生成AIアプリおすすめ11選｜PC・Mac対応',
+  metaDescription: '自分のパソコンで画像を生成できるローカルAIアプリ11つ。Amuse、Easy Diffusion、ComfyUI、Invoke、DiffusionBearなどをプラットフォームとライセンスで比較します。',
+  twitterDescription: '自分のパソコンで画像を生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの11つを、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。',
+  intro: '自分のパソコンでAIによる画像生成を行う主な方法は、次の11つのアプリでカバーできます。{app:sdnext}、{app:ai-playground}、{app:ia-locale-facile-studio}、{app:amuse}、{app:easy-diffusion}、{app:stability-matrix}、{app:comfyui}、{app:invoke-ai}、{app:krita-ai-diffusion}、{app:diffusionbear}、{app:radiant-canvas}です。このリストでは、OS、グラフィックボードやチップ、許容できるセットアップの手間に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には画像生成のタグが付いたアプリ{N}個がすべて載っています。',
   audience: '自分のWindows PC、Mac、Linuxパソコンで画像を生成したく、ハードウェアと許容できるセットアップの手間に合うアプリを探している方',
   readTime: '9分で読める',
   primaryTerm: 'ローカル画像生成AIアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '画像生成アプリ9つを、OSとセットアップの手間で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: '画像生成アプリ11つを、OSとセットアップの手間で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'ローカルの画像生成とは、自分のパソコン上のアプリが、一度ダウンロードした画像モデルを使って、文章の指示（プロンプト）から画像を作ることです。アプリとモデルは別のもので、各モデルには独自のライセンスがあり、商用利用が制限されることがあります。「ローカル」とは作業が自分のグラフィックボードやチップで行われるという意味で、一部のアプリにはオプションのオンライン機能もあるため、「動作環境」の列を確認してください。',
     items: [
       'Windows：NVIDIA、AMD、Intelのカードなら{app:amuse}。どのシステムでもワンクリックで始めるなら{app:easy-diffusion}。',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'アプリとモデルは別です。画像モデルにはそれぞれ独自のライセンスがあるので、画像を共有したり販売したりする前に読んでください。',
       'PromptQuorumはこれらのアプリを実行も比較もしていないため、このリストは画像の品質や速度について何も述べていません。',
       'Windowsでノード接続なし：{app:ia-locale-facile-studio}。',
+      '幅広いグラフィックスで画像と動画を扱う1つのブラウザ画面：{app:sdnext}。',
+      'Intel Core UltraまたはArc搭載PC：{app:ai-playground}。',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**アプリではなくモデルを探す場合（FLUX、Stable Diffusion 3.5、Qwen-Image）：**モデルファミリーをライセンスとビデオメモリで比較した[ローカルAI画像生成とクラウドの比較](/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。',
       '**NVIDIAまたはIntel Arcを搭載し、ノードをつなぎたくないWindows PC：** {app:ia-locale-facile-studio}。',
       '**特定の端末だけ：**[Mac](/power-local-llm/best-local-image-generation-apps-for-mac)には、独自のおすすめを載せた別リストがあります。',
+      '**NVIDIA、AMD、Intel、Appleのいずれかで、画像と動画をブラウザの1画面で扱いたい：**{app:sdnext}。',
+      '**Intel Core UltraまたはArc搭載PCで、画像・動画・チャットを1つのアプリにまとめたい：**{app:ai-playground}。',
     ],
   },
   picks: [
@@ -113,20 +117,34 @@ export const copy: ListCopy = {
       why: '**IA Locale Facile Studioは、[README](https://github.com/gm59110-blip/ia-locale-facile-studio)によると、ComfyUIエンジンとモデルを専用フォルダーに導入し、ノードをつなぐ必要がないWindowsアプリです。** 画像、Wan 2.2の短い動画、音声、チャットに対応し、無料版と買い切りのPremiumライセンスがあります。',
       skip: 'AMD製グラフィックボード、Mac、Linuxの場合や、オープンソースが必須の場合は見送ってください。開発元はVRAM 6 GB、RAM 16 GB、ディスク40 GBを最低条件としています。非常に新しく1人で開発されており、無料版はライセンスサーバーに接続します。',
     },
+    {
+      slug: 'sdnext',
+      role: '幅広いGPUで使える画像・動画のブラウザ画面',
+      bestFor: 'NVIDIA・AMD・Intel・Appleで1つのWeb画面',
+      why: '**SD.Nextは、拡散モデルを使って手元の環境で画像と動画を生成・編集できる、無料のオープンソースWebインターフェースです。**[リポジトリ](https://github.com/vladmandic/sdnext)によると、NVIDIA、AMD、Intel、Appleのハードウェアに対応し、2026年12月にVulkanバックエンドを追加しており、インペインティング、ControlNet、LoRAも使えます。Windowsではランチャーが導入を行います。ライセンスファイルはApache-2.0です。',
+      skip: 'ごく簡単なアプリを求める場合は向きません。機能の多いWeb画面で、LinuxとmacOSではリポジトリを複製してスクリプトを実行します。ドキュメントに最低限のVRAMの記載はなく、Windowsランチャーはモデルを除いて6 GB以上の空き容量が必要で、モデルごとにライセンスが異なります。',
+    },
+    {
+      slug: 'ai-playground',
+      role: '画像・動画・チャットをローカルで使うIntel製インストーラー',
+      bestFor: 'Intel Core UltraまたはArc搭載PC',
+      why: '**AI Playgroundは、画像と動画の生成とチャットを自分のPCで実行できる、IntelのMITライセンスの無料デスクトップアプリです。**[README](https://github.com/intel/AI-Playground)によると、Windows用インストーラーで導入でき、Linux用パッケージは実験的な扱いです。画像はSDXL、Flux.1、Z-Imageなど、動画はLTXやWanなどのモデルを使えます。',
+      skip: '対応するIntelのハードウェアがない場合は向きません。READMEはEssentialsモードに12 GBメモリーのCore Series 3、StudioモードにCore Ultraプロセッサーか8 GB以上のVRAMを持つArcカードを挙げています。ベータ版で、空き容量は82 GB以上が推奨され、自分のAPIキーで追加するクラウドモデルもあり、モデルごとにライセンスが異なります。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '11つの候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。',
   },
   how: {
     title: '選び方',
     items: [
-      '**まずパソコンで選ぶ。** AmuseとIA Locale Facile StudioはWindows専用、DiffusionBearとRadiant CanvasはApple siliconのMac専用で、他の候補はWindows、Mac、Linuxを挙げています。「プラットフォーム」の列を確認してください。',
+      '**まずパソコンで選ぶ。** AmuseとIA Locale Facile StudioはWindows専用、DiffusionBearとRadiant CanvasはApple siliconのMac専用で、AI PlaygroundはWindowsとLinux向けで、他の候補はWindows、Mac、Linuxを挙げています。「プラットフォーム」の列を確認してください。',
       '**モデルをグラフィックメモリに合わせる。** 必要なビデオメモリやユニファイドメモリを決めるのはアプリではなくモデルです。InvokeのREADMEはモデルファミリーごとの最小値を挙げ、Amuseの公式サイトは小さめの画像モデルと動画で異なる数値を示しています。',
       '**セットアップの手間をどこまで許せるか決める。** Amuse、Easy Diffusion、2つのMacアプリはインストーラーまたはApp Storeから始まり、Stability Matrixは他のインターフェースを代わりに入れてくれます。ComfyUIとInvokeにはノードのワークフローとレイヤー付きキャンバスがあります。',
       '**アプリのライセンスとモデルのライセンスを分けて考える。** アプリがMIT、Apache-2.0、GPLでも、読み込むモデルは非商用や売上上限付きのことがあります。画像を共有・販売する前にモデルのライセンスを読んでください。',
       '**作業がどこで行われるか確認する。**「動作環境」の列にはローカルまたはハイブリッドと出ます。Krita AI Diffusionは有料のInterstice.cloudを使えます。InvokeのREADMEはホスト型プロバイダーを追加できるとしており、ComfyUIのREADMEには任意の有料APIノードが記載されています。',
-      '**更新日を確認する。** 3か月以上更新のないアプリには、ディレクトリのタイルに、候補の場合はこのページにも警告が付きます。記録によると、ここにある9つの候補はいずれも作成時点で3か月以内に更新されています。',
+      '**更新日を確認する。** 3か月以上更新のないアプリには、ディレクトリのタイルに、候補の場合はこのページにも警告が付きます。記録によると、ここにある11つの候補はいずれも作成時点で3か月以内に更新されています。',
     ],
   },
   all: {
@@ -178,6 +196,8 @@ export const copy: ListCopy = {
       '[DiffusionBearのウェブサイト](https://www.diffusionbear.com)：Apple siliconの要件、ライセンス、モデルの重み。',
       '[Radiant Canvasのページ](https://radiantbeargames.com/radiant-canvas)：要件、プラン、モデルのライセンス。',
       '[PromptQuorumローカルAIアプリディレクトリ](/directory)：このページが読み取っている記録。',
+      '[SD.Next README](https://github.com/vladmandic/sdnext)：READMEとプロジェクトサイト：対応OS、ハードウェア、導入方法、ライセンス。',
+      '[AI Playground README](https://github.com/intel/AI-Playground)：READMEとプロジェクトサイト：対応OS、ハードウェア、導入方法、ライセンス。',
     ],
   },
   related: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 터미널 코딩 에이전트 추천: PowerShell과 WSL에서 쓸 8가지',
-  seoTitle: 'Windows용 터미널 코딩 에이전트 추천: 써볼 만한 8가지',
-  metaDescription: 'Windows에서 로컬 모델과 쓸 수 있는 터미널 코딩 에이전트 8가지를 소개합니다. PowerShell 직접 실행과 WSL은 개발사 설명대로 정리했습니다.',
-  twitterDescription: '직접 실행할까요, WSL을 쓸까요? Windows용 터미널 코딩 에이전트 8가지를 PowerShell, WSL, 샌드박스에 대한 개발사 설명과 가격, 플랫폼, 라이선스로 정리했습니다.',
-  intro: '자신의 PC에서 실행되는 모델로 Windows 명령줄에서 코딩 에이전트를 실행하는 주요 방법은 여덟 가지로 나뉩니다. {app:codex-cli}, {app:mercury-cli}, {app:oh-my-pi}, {app:crush}, {app:github-copilot-cli-local}, {app:devo}, {app:gptme}, {app:codewhale}입니다. 이 목록은 Windows 전용이므로 각 추천에서 개발사가 직접 설치, WSL, 또는 둘 다 중 무엇을 설명하는지 밝힙니다. 모든 기기를 다룬 내용은 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이 분류의 Windows 앱 {N}개가 모두 들어 있습니다.',
+  title: 'Windows용 로컬 터미널 코딩 에이전트 추천: PowerShell과 WSL에서 쓸 9가지',
+  seoTitle: 'Windows용 터미널 코딩 에이전트 추천: 써볼 만한 9가지',
+  metaDescription: 'Windows에서 로컬 모델과 쓸 수 있는 터미널 코딩 에이전트 9가지를 소개합니다. PowerShell 직접 실행과 WSL은 개발사 설명대로 정리했습니다.',
+  twitterDescription: '직접 실행할까요, WSL을 쓸까요? Windows용 터미널 코딩 에이전트 9가지를 PowerShell, WSL, 샌드박스에 대한 개발사 설명과 가격, 플랫폼, 라이선스로 정리했습니다.',
+  intro: '자신의 PC에서 실행되는 모델로 Windows 명령줄에서 코딩 에이전트를 실행하는 주요 방법은 아홉 가지로 나뉩니다. {app:codex-cli}, {app:mercury-cli}, {app:oh-my-pi}, {app:crush}, {app:github-copilot-cli-local}, {app:devo}, {app:gptme}, {app:codewhale}입니다. 이 목록은 Windows 전용이므로 각 추천에서 개발사가 직접 설치, WSL, 또는 둘 다 중 무엇을 설명하는지 밝힙니다. 모든 기기를 다룬 내용은 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이 분류의 Windows 앱 {N}개가 모두 들어 있습니다. MCP 도구와 llama.cpp로 바로 연결되는 방법이 필요하다면 {app:fast-agent}도 추천합니다.',
   audience: '자신의 PC에서 실행되는 모델과 함께 쓸 명령줄 코딩 에이전트를 찾는 Windows 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Windows용 터미널 코딩 에이전트',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows용 터미널 코딩 에이전트 8가지를 직접 실행 또는 WSL 지원, 설치 방법, 샌드박스 기준으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Windows용 터미널 코딩 에이전트 9가지를 직접 실행 또는 WSL 지원, 설치 방법, 샌드박스 기준으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '터미널 코딩 에이전트는 PowerShell, Windows 터미널 등 명령줄 앱에서 실행하는 프로그램으로, AI 모델의 도움을 받아 프로젝트를 읽고 파일을 수정하고 명령을 실행합니다. "로컬"은 모델이 자신의 PC에서, 예를 들어 Ollama로 실행된다는 뜻입니다. 이 에이전트 대부분은 호스팅 모델도 쓸 수 있으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Windows 샌드박스가 기본이고 WSL은 대안: {app:codex-cli}. x64와 Arm64 직접 실행 빌드: {app:mercury-cli}. WSL 연결 없이 쓰는 단일 직접 실행 바이너리: {app:oh-my-pi}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'PowerShell 설치 프로그램과 Git for Windows: {app:devo}. Windows에서는 데스크톱 앱, 명령줄은 WSL 또는 Docker: {app:gptme}.',
       'winget으로 설치하는 터미널 앱이며 Windows에는 아직 OS 샌드박스 없음: {app:codewhale}.',
       '에이전트는 파일을 수정하고 명령을 실행합니다. 버전 관리 중인 프로젝트 폴더에서 시작하고 각 도구의 승인 모드를 읽어 보십시오.',
+      'MCP 도구와 명령 하나로 llama.cpp 연결: {app:fast-agent}.',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**개발사가 PowerShell과 WSL을 모두 언급:** {app:crush}. **winget 설치와 Ollama를 통한 로컬 모델:** {app:github-copilot-cli-local}.',
       '**PowerShell 설치 프로그램과 Git for Windows:** {app:devo}. **Windows에서는 데스크톱 앱, 명령줄은 WSL 또는 Docker:** {app:gptme}.',
       '**winget으로 설치하는 터미널 앱:** {app:codewhale}. README에 따르면 Windows에는 아직 OS 샌드박스가 없습니다.',
+      '**MCP 도구와 실행 중인 llama.cpp 서버:** {app:fast-agent}.',
       '**다른 컴퓨터 또는 오픈소스 라이선스만:** [Mac 목록](/power-local-llm/best-local-terminal-coding-agents-for-mac)과 [오픈소스 목록](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**Windows의 에디터 플러그인 또는 범용 에이전트:** [Windows용 코드 어시스턴트 목록](/power-local-llm/best-local-ai-code-assistants-for-windows)과 [Windows용 에이전트 목록](/power-local-llm/best-local-ai-agents-for-windows).',
     ],
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Codewhale는 Rust로 작성된 MIT 라이선스 에이전트이며, [README](https://github.com/codewhale-hq/Codewhale#readme)는 Windows에서 터미널 앱을 winget으로 설치하라고 안내하고 Windows x64와 arm64용 사전 빌드 바이너리를 제공한다고 밝힙니다.** README는 데스크톱 앱에는 Windows 다운로드가 없고, 로컬 런타임은 Ollama, vLLM, SGLang으로 쓸 수 있다고 설명합니다.',
       skip: 'Windows에서 명령을 OS 샌드박스 안에서 실행하고 싶다면 건너뛰십시오. README는 Windows에는 아직 OS 샌드박스가 없고 Full Access 모드는 프롬프트를 건너뛴다고 설명합니다. 또한 집계된 원격 측정이 기본으로 켜져 있으며 설정으로 끌 수 있다고 밝힙니다.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'MCP와 llama.cpp 연결을 갖춘 Apache-2.0 에이전트',
+      bestFor: 'MCP 도구, llama.cpp 사용자',
+      why: '**fast-agent는 Python으로 작성된 무료 Apache-2.0 터미널 에이전트이며, [명령 참조 문서](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/go_command.md)에는 bash 또는 PowerShell(`pwsh`)을 통한 로컬 셸이 설명되어 있습니다.** [llama.cpp 가이드](https://fast-agent.ai/models/providers/llamacpp/)에 따르면 `fast-agent local`은 설정 파일 없이 실행 중인 llama.cpp 서버에 연결합니다.',
+      skip: '네이티브 Windows에서 Code Mode를 쓰려면 건너뛰십시오. [설정 참조 문서](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)에 따르면 이 모드는 로컬 POSIX 환경만 지원하며 네이티브 Windows는 지원하지 않아 직접 도구로 전환됩니다. Python 3.12 이상과 uv도 필요합니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '한 앱을 비교하려면 행을 가로로, 한 항목을 비교하려면 열을 세로로 읽으십시오. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -115,7 +124,7 @@ export const copy: ListCopy = {
       '**사전 요구 사항을 확인하십시오.** GitHub Copilot CLI는 PowerShell v6 이상을, Mercury CLI는 따로 설치한 Git을, Devo는 Git for Windows와 한 번만 나타나는 샌드박스 설정의 승인을 요구합니다.',
       '**되돌릴 수 있는 설치 방법을 고르십시오.** 개발사들은 winget, npm, PowerShell 스크립트, 설치 파일을 안내합니다. winget으로 설치하면 winget 자체로 도구를 업데이트하고 제거할 수 있습니다.',
       '**에이전트와 모델을 구분하십시오.** 에이전트는 명령줄에서 실행하는 프로그램이고, 모델은 Ollama, llama.cpp, LM Studio 또는 호스팅 서비스로 실행되며 생각을 담당합니다. 에이전트는 WSL에서, 모델 서버는 Windows에서 실행한다면 둘이 서로 어떻게 연결되는지 확인하십시오. PromptQuorum은 모델을 비교하지 않았습니다.',
-      '**샌드박스와 승인 모드를 읽으십시오.** Codex CLI는 Windows 샌드박스를 문서화하고, Devo는 샌드박스 설정의 승인을 요구하며, Codewhale의 README는 Windows에는 아직 OS 샌드박스가 없다고 설명합니다. 다른 개발사는 승인 또는 권한 모드를 설명하므로 각각 무엇을 제어하는지 읽어 보십시오.',
+      '**샌드박스와 승인 모드를 읽으십시오.** Codex CLI는 Windows 샌드박스를 문서화하고, Devo는 샌드박스 설정의 승인을 요구하며, Codewhale의 README는 Windows에는 아직 OS 샌드박스가 없다고 설명합니다. 다른 개발사는 승인 또는 권한 모드를 설명하므로 각각 무엇을 제어하는지 읽어 보십시오. 반면 fast-agent의 설정 참조 문서는 로컬 셸 접근이 켜져 있으면 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행된다고 설명합니다.',
       '**라이선스와 업데이트 날짜를 보십시오.** 라이선스는 MIT와 Apache-2.0부터 FSL-1.1-MIT까지 다양하고, GitHub Copilot CLI는 독점 소프트웨어로 기록되어 있으며, 3개월 넘게 업데이트가 없는 앱은 디렉터리 카드에 경고가 표시됩니다.',
     ],
   },
@@ -128,7 +137,7 @@ export const copy: ListCopy = {
     content: [
       '가격, 라이선스, 플랫폼, 작업이 실행되는 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장되며, 표는 거기서 읽어 옵니다. 여기서 언급하는 라이선스는 에이전트 자체에 해당하며, 함께 실행하는 모델에는 각자의 라이선스가 있습니다.',
       '추천 내용은 각 개발사의 README, 사이트, 문서를 따르며 링크는 각 추천에 있습니다. 직접 실행 또는 WSL, 설치 방법, 샌드박스 동작도 개발사가 밝힌 내용 그대로입니다. PromptQuorum은 이 목록을 위해 이 에이전트들을 직접 실행하거나 측정하지 않았으므로 답변 품질, 속도, 특정 모델과의 궁합에 대해서는 아무것도 주장하지 않습니다.',
-      '앱은 PromptQuorum에 자체 리뷰가 있을 때만 목록에 올립니다. 추천 8가지는 이 목록을 작성하기 전 3개월 안에 날짜가 확인된 업데이트가 있는, 리뷰가 있고 보관 처리되지 않은 앱에서 골랐습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 "업데이트 없음"으로 표시하지 않습니다.',
+      '앱은 PromptQuorum에 자체 리뷰가 있을 때만 목록에 올립니다. 추천 9가지는 이 목록을 작성하기 전 3개월 안에 날짜가 확인된 업데이트가 있는, 리뷰가 있고 보관 처리되지 않은 앱에서 골랐습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 "업데이트 없음"으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -147,11 +156,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows에서 가장 좋은 터미널 코딩 에이전트는 무엇입니까?', a: 'PowerShell에서 직접 쓸지 WSL 안에서 쓸지에 따라 다릅니다. Codex CLI는 Windows 샌드박스를 기본으로 문서화하고 WSL을 대안으로 안내하며, Mercury CLI와 Oh My Pi는 직접 실행 빌드를 명시하고, gptme의 명령줄은 WSL 또는 Docker에서 실행됩니다. PromptQuorum은 측정하지 않았으므로 단 하나의 승자는 없습니다.' },
       { q: '터미널 코딩 에이전트를 직접 실행해야 합니까, WSL에서 실행해야 합니까?', a: '개발사의 설명을 따르십시오. OpenAI의 Codex 문서는 기본적으로 Windows 샌드박스를 쓰고, Linux 전용 도구나 기존 WSL2 작업 흐름에는 WSL을 고르라고 안내합니다. Oh My Pi는 README에서 WSL 연결이 필요 없다고 하고, Crush는 PowerShell과 WSL을 언급하며, gptme의 시작 페이지는 Windows의 명령줄을 WSL 또는 Docker에서 쓴다고 설명합니다.' },
-      { q: 'Windows에 터미널 코딩 에이전트를 어떻게 설치합니까?', a: '개발사들은 Crush, GitHub Copilot CLI, Codewhale에 winget을, Codex CLI, Mercury CLI, Oh My Pi, Devo에 PowerShell 설치 스크립트를, 그중 여럿에 npm을, gptme 데스크톱 앱에 설치 파일을 안내합니다. 정확한 명령은 각 추천에 링크된 README에서 확인하십시오.' },
+      { q: 'Windows에 터미널 코딩 에이전트를 어떻게 설치합니까?', a: '개발사들은 Crush, GitHub Copilot CLI, Codewhale에 winget을, Codex CLI, Mercury CLI, Oh My Pi, Devo에 PowerShell 설치 스크립트를, 그중 여럿에 npm을, gptme 데스크톱 앱에 설치 파일을 안내합니다. 정확한 명령은 각 추천에 링크된 README에서 확인하십시오. fast-agent는 uv로 설치합니다.' },
       { q: 'WSL의 에이전트가 Windows에서 실행되는 Ollama를 쓸 수 있습니까?', a: 'Microsoft의 [WSL 네트워킹 페이지](https://learn.microsoft.com/en-us/windows/wsl/networking)는 기본 NAT 모드에서는 Linux에서 Windows 앱에 호스트의 IP 주소로 접근하며, Windows 11 22H2 이상에서는 미러 모드(mirrored)를 켤 수 있고 그 뒤에는 양쪽이 localhost를 쓸 수 있다고 설명합니다. 에이전트를 서버로 향하게 하기 전에 그 페이지의 단계를 읽으십시오.' },
-      { q: 'Windows에서 에이전트 명령을 위한 샌드박스가 있습니까?', a: '에이전트에 따라 다릅니다. OpenAI는 Codex용 Windows 샌드박스를 문서화하고, Devo는 한 번만 나타나는 샌드박스 설정의 승인을 요구하며, Codewhale의 README는 Windows에는 아직 OS 샌드박스가 없다고 설명합니다. 나머지 추천은 개발사가 승인 또는 권한 모드를 설명하므로 사용하기 전에 각각 읽어 보십시오.' },
-      { q: 'Windows에서 로컬 모델로 터미널 코딩 에이전트를 실행할 수 있습니까?', a: '예. 개발사 페이지와 Ollama의 Codex 페이지에 따르면 여덟 가지 모두 로컬 모델을 가리키도록 설정할 수 있습니다. Codex CLI는 `--oss` 플래그, Mercury CLI는 `/localsetup`, GitHub Copilot CLI는 Ollama가 제공하는 모델, gptme는 `-m local/<model>`을 씁니다. PC가 담을 수 있는 모델 크기는 메모리와 그래픽 카드에 달려 있으며 PromptQuorum은 속도를 측정하지 않았습니다.' },
-      { q: 'OpenCode와 Aider는 어디에 있습니까?', a: '둘 다 PromptQuorum에 자체 리뷰가 있습니다. OpenCode와 [Aider](/power-local-llm/aider-review)이며, 표에 마지막 업데이트 날짜와 함께 한 행으로 나오며, OpenCode 리뷰는 해당 행에서 열 수 있습니다. 8가지 추천은 선별한 목록이며 이 분류의 모든 에이전트를 줄 세운 순위가 아닙니다.' },
+      { q: 'Windows에서 에이전트 명령을 위한 샌드박스가 있습니까?', a: '에이전트에 따라 다릅니다. OpenAI는 Codex용 Windows 샌드박스를 문서화하고, Devo는 한 번만 나타나는 샌드박스 설정의 승인을 요구하며, Codewhale의 README는 Windows에는 아직 OS 샌드박스가 없다고 설명합니다. 나머지 추천은 개발사가 승인 또는 권한 모드를 설명하므로 사용하기 전에 각각 읽어 보십시오. 반면 fast-agent의 설정 참조 문서는 로컬 셸 접근이 켜져 있으면 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행된다고 설명합니다.' },
+      { q: 'Windows에서 로컬 모델로 터미널 코딩 에이전트를 실행할 수 있습니까?', a: '예. 개발사 페이지와 Ollama의 Codex 페이지에 따르면 아홉 가지 모두 로컬 모델을 가리키도록 설정할 수 있습니다. Codex CLI는 `--oss` 플래그, Mercury CLI는 `/localsetup`, GitHub Copilot CLI는 Ollama가 제공하는 모델, gptme는 `-m local/<model>`을 씁니다. PC가 담을 수 있는 모델 크기는 메모리와 그래픽 카드에 달려 있으며 PromptQuorum은 속도를 측정하지 않았습니다.' },
+      { q: 'OpenCode와 Aider는 어디에 있습니까?', a: '둘 다 PromptQuorum에 자체 리뷰가 있습니다. OpenCode와 [Aider](/power-local-llm/aider-review)이며, 표에 마지막 업데이트 날짜와 함께 한 행으로 나오며, OpenCode 리뷰는 해당 행에서 열 수 있습니다. 9가지 추천은 선별한 목록이며 이 분류의 모든 에이전트를 줄 세운 순위가 아닙니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
   },
@@ -161,6 +170,7 @@ export const copy: ListCopy = {
       '각 앱의 공식 웹사이트, README 또는 문서. 각 추천과 PromptQuorum 리뷰에서 링크됩니다.',
       '추천에서 인용한 1차 자료 페이지: [Codex CLI README](https://github.com/openai/codex#readme), [OpenAI: Windows 샌드박스](https://learn.chatgpt.com/docs/windows/windows-sandbox), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [Oh My Pi README](https://github.com/can1357/oh-my-pi#readme), [Crush README](https://github.com/charmbracelet/crush#readme), [Crush 사용 지표](https://next-docs.charm.land/crush/advanced/metrics.html), [GitHub Copilot CLI README](https://github.com/github/copilot-cli#readme), [GitHub: Copilot CLI에 모델 추가](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models), [Devo README](https://github.com/7df-lab/devo#readme), [gptme 시작하기](https://gptme.org/docs/getting-started.html), [gptme README](https://github.com/gptme/gptme#readme), [Codewhale README](https://github.com/codewhale-hq/Codewhale#readme), [Microsoft: WSL 네트워킹](https://learn.microsoft.com/en-us/windows/wsl/networking).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽어 오는 기록입니다.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
     ],
   },
   related: {

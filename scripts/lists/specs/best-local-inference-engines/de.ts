@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale LLM-Inferenz-Engines: 8 Empfehlungen nach Hardware und Bedarf',
-  seoTitle: 'Beste lokale LLM-Inferenz-Engines: 8 Tipps nach Hardware',
-  metaDescription: 'Acht Engines für lokale Inferenz nach Hardware: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM u. a. Plattformen und Lizenz aus den App-Einträgen.',
-  twitterDescription: 'Welche Engine für lokale Inferenz passt zu Ihnen? Acht Engines, die Modelle auf Ihrer eigenen Hardware ausführen und bereitstellen, nach CPU, GPU, Apple Silicon, Ryzen AI, Intel und Smartphone, mit Plattformen und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Engines decken die wichtigsten Wege ab, ein Modell auf der eigenen Hardware auszuführen und bereitzustellen: {app:llama-cpp}, {app:ollama}, {app:vllm}, {app:mlx-lm}, {app:fastflowlm}, {app:openvino-model-server}, {app:litert-lm} und {app:exo}. Diese Liste hilft bei der Wahl einer Engine, also des Programms, das ein Modell lädt und Anfragen beantwortet; Engines, Runtimes und Gateways nach Art vergleichen Sie im [Leitfaden zum Ausführen und Bereitstellen](/power-local-llm/local-llm-run-serve-compared). Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Inferenz-Engines auf.',
+  title: 'Beste lokale LLM-Inferenz-Engines: 9 Empfehlungen nach Hardware und Bedarf',
+  seoTitle: 'Beste lokale LLM-Inferenz-Engines: 9 Tipps nach Hardware',
+  metaDescription: 'Neun Engines für lokale Inferenz nach Hardware: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM u. a. Plattformen und Lizenz aus den App-Einträgen.',
+  twitterDescription: 'Welche Engine für lokale Inferenz passt zu Ihnen? Neun Engines, die Modelle auf Ihrer eigenen Hardware ausführen und bereitstellen, nach CPU, GPU, Apple Silicon, Ryzen AI, Intel und Smartphone, mit Plattformen und Lizenz aus den App-Einträgen.',
+  intro: 'Neun Engines decken die wichtigsten Wege ab, ein Modell auf der eigenen Hardware auszuführen und bereitzustellen: {app:llama-cpp}, {app:ollama}, {app:vllm}, {app:mlx-lm}, {app:fastflowlm}, {app:openvino-model-server}, {app:litert-lm} und {app:exo}. Diese Liste hilft bei der Wahl einer Engine, also des Programms, das ein Modell lädt und Anfragen beantwortet; Engines, Runtimes und Gateways nach Art vergleichen Sie im [Leitfaden zum Ausführen und Bereitstellen](/power-local-llm/local-llm-run-serve-compared). Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Inferenz-Engines auf. {app:zinc} ist ebenfalls eine Empfehlung, für AMD-Radeon-Karten unter Linux.',
   audience: 'Entwickler und fortgeschrittene Nutzer, die einen Modellserver auf dem eigenen Computer, Server oder Smartphone betreiben und wissen möchten, welche Engine zu ihrer Hardware passt',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale LLM-Inferenz-Engines',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Inferenz-Engines, nach Hardware und Bedarf ausgewählt; Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Inferenz-Engines, nach Hardware und Bedarf ausgewählt; Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine Inferenz-Engine ist das Programm, das ein Modell lädt und die Antworten berechnet; Apps und Agenten sprechen sie dann an, oft über eine OpenAI-kompatible API. „Lokal“ heißt, dass die Engine diese Arbeit auf Ihrem eigenen Computer, Server oder Smartphone erledigt. Prüfen Sie die Spalte „Ausführung“ in der Tabelle, denn einige Apps im Verzeichnis können zusätzlich Online-Dienste nutzen.',
     items: [
       'Allround und Ein-Befehl-Start: {app:llama-cpp} (Windows, macOS, Linux) und {app:ollama} (Modellbibliothek, OpenAI-kompatible API).',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Apple Silicon: {app:mlx-lm}. AMD-Ryzen-AI-NPU: {app:fastflowlm}. Intel-CPU, -GPU oder -NPU: {app:openvino-model-server}.',
       'Smartphones und Edge-Geräte: {app:litert-lm}. Mehrere Computer als einer: {app:exo}.',
       'Engines, Runtimes und Gateways nach Art zu vergleichen ist eine andere Aufgabe: siehe den [Leitfaden zum Ausführen und Bereitstellen](/power-local-llm/local-llm-run-serve-compared).',
+      'AMD-Radeon-Karte unter Linux, ein Programm mit API und Browser-Chat: {app:zinc}.',
     ],
   },
   which: {
@@ -47,6 +48,7 @@ export const copy: ListCopy = {
       '**Smartphone, Raspberry Pi oder anderes Edge-Gerät:** {app:litert-lm} oder {app:mlc-llm}.',
       '**Mehrere Computer als einer:** {app:exo}.',
       '**Eine API im OpenAI-Format vor mehreren Backends:** {app:localai}.',
+      '**AMD-Radeon-Karte (RDNA4) unter Linux:** {app:zinc}.',
       '**Nur ein Betriebssystem:** Für [Mac](/power-local-llm/best-local-inference-engines-for-mac) und [Windows](/power-local-llm/best-local-inference-engines-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -107,9 +109,16 @@ export const copy: ListCopy = {
       why: '**exo ist ein kostenloses Framework unter Apache-2.0 von exo labs, das mehrere Geräte im selben Netzwerk verbindet, damit ein Modell über alle hinweg laufen kann.** Die [README](https://github.com/exo-explore/exo) beschreibt automatische Geräteerkennung, eine macOS-App für Macs mit Apple Silicon, vorerst den Betrieb auf der CPU unter Linux und Kompatibilität mit der OpenAI-Chat-Completions-API.',
       skip: 'Verzichten Sie darauf, wenn Sie nur einen Computer haben oder Windows nutzen: Die README beschreibt die macOS-App und den Betrieb aus dem Quellcode unter macOS oder Linux und sagt, dass die GPU-Unterstützung für Linux-Plattformen in Entwicklung ist.',
     },
+      {
+      slug: 'zinc',
+      role: 'Ein Programm für AMD Radeon unter Linux',
+      bestFor: 'AMD Radeon unter Linux',
+      why: '**ZINC ist eine kostenlose Engine unter MIT-Lizenz, die Kommandozeile, OpenAI-kompatible API und Browser-Chat in einem Zig-Programm vereint und vor allem für AMD-Radeon-Karten unter Linux gedacht ist.** Die [README](https://github.com/zolotukhin/zinc#readme) nennt HIP/ROCm für AMD RDNA4, Vulkan für Intel Arc und eine Metal-Vorschau für Apple Silicon; die [Hardware-Anleitung](https://zolotukhin.ai/zinc/docs/hardware-requirements/) führt die geprüften Karten auf.',
+      skip: 'Verzichten Sie in nicht vertrauenswürdigen Netzen darauf, sofern Sie den Port nicht sperren: Im Quellcode von 0.7.0 lauscht der Server auf allen Netzwerkschnittstellen, und wir haben keine Host-Einstellung und keinen API-Schlüssel gefunden. Für Karten unter 16 GB nennt die Dokumentation keine getesteten Katalogmodelle.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine Engine zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -117,8 +126,8 @@ export const copy: ListCopy = {
     items: [
       '**Beginnen Sie mit Ihrer Hardware.** Für eine NVIDIA- oder AMD-GPU, einen Mac mit Apple Silicon, einen Ryzen-AI- oder Intel-Chip, ein Smartphone und eine Gruppe von Computern gibt es jeweils eine passende Engine; llama.cpp und Ollama sind die beiden Empfehlungen, die unter Windows, macOS und Linux laufen.',
       '**Entscheiden Sie, wie viele Personen oder Programme die Engine ansprechen.** Ein Nutzer auf einem Rechner ist die Aufgabe von llama.cpp oder Ollama, und viele gleichzeitige Anfragen von GPUs aus zu bedienen, dafür ist vLLM gebaut.',
-      '**Prüfen Sie die API.** Sieben der acht Empfehlungen dokumentieren eine OpenAI-kompatible API, sodass sich viele Clients für die OpenAI-API durch Ändern der Adresse darauf richten lassen; die Server-Dokumentation von MLX-LM beschreibt ihre API als ähnlich der OpenAI-Chat-API, prüfen Sie die Details also zuerst.',
-      '**Prüfen Sie, wo der Server lauscht.** Laut Dokumentation lauscht OpenVINO Model Server standardmäßig auf allen Netzwerkschnittstellen und FastFlowLM auf der lokalen Adresse, während bei LiteRT-LM Dokumentation und Quelltext unterschiedliche Standard-Hosts nennen; prüfen Sie daher Adresse und Schlüsselpflicht, bevor Sie einen davon in einem gemeinsamen Netzwerk nutzen.',
+      '**Prüfen Sie die API.** Acht der neun Empfehlungen dokumentieren eine OpenAI-kompatible API, sodass sich viele Clients für die OpenAI-API durch Ändern der Adresse darauf richten lassen; die Server-Dokumentation von MLX-LM beschreibt ihre API als ähnlich der OpenAI-Chat-API, prüfen Sie die Details also zuerst.',
+      '**Prüfen Sie, wo der Server lauscht.** Laut Dokumentation lauscht OpenVINO Model Server standardmäßig auf allen Netzwerkschnittstellen und FastFlowLM auf der lokalen Adresse, während bei LiteRT-LM Dokumentation und Quelltext unterschiedliche Standard-Hosts nennen; prüfen Sie daher Adresse und Schlüsselpflicht, bevor Sie einen davon in einem gemeinsamen Netzwerk nutzen. Im Quellcode von ZINC 0.7.0 lauscht der Server auf allen Netzwerkschnittstellen, und wir haben keine Host-Einstellung und keinen API-Schlüssel gefunden.',
       '**Lesen Sie die Spalte „Ausführung“ und das Update-Datum mit Bedacht.** „Ausführung“ zeigt Lokal oder Hybrid, eine Engine ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Kachel und, bei den Empfehlungen, auch auf dieser Seite, und die Lizenz jedes heruntergeladenen Modells ist von der Lizenz der Engine getrennt.',
     ],
   },
@@ -138,7 +147,7 @@ export const copy: ListCopy = {
     title: 'Häufige Fehler',
     items: [
       '**Eine Engine wegen eines Geschwindigkeitsversprechens wählen.** PromptQuorum hat keine dieser Engines gemessen, und die Ergebnisse hängen von Modell, Quantisierung und Hardware ab; probieren Sie daher Ihr eigenes Modell aus, bevor Sie sich festlegen.',
-      '**Einen Modellserver unbemerkt im Netzwerk freigeben.** Laut Dokumentation lauscht OpenVINO Model Server standardmäßig auf allen Netzwerkschnittstellen und braucht keinen Schlüssel, solange Sie keinen setzen; prüfen Sie die Lauschadresse jedes Servers, bevor Sie ihn in einem gemeinsamen Netzwerk nutzen.',
+      '**Einen Modellserver unbemerkt im Netzwerk freigeben.** Laut Dokumentation lauscht OpenVINO Model Server standardmäßig auf allen Netzwerkschnittstellen und braucht keinen Schlüssel, solange Sie keinen setzen; prüfen Sie die Lauschadresse jedes Servers, bevor Sie ihn in einem gemeinsamen Netzwerk nutzen. Im Quellcode von ZINC 0.7.0 lauscht der Server auf allen Netzwerkschnittstellen, und wir haben keine Host-Einstellung und keinen API-Schlüssel gefunden.',
       '**Eine GPU-Server-Engine für einen einzelnen Nutzer verwenden.** Die vLLM-README beschreibt das Bedienen mit kontinuierlichem Batching eingehender Anfragen, und der Installationsleitfaden für GPUs nennt Linux; auf einem einzelnen Mac oder Windows-PC passen llama.cpp, Ollama oder MLX-LM einfacher.',
       '**Annehmen, eine Modelldatei laufe in jeder Engine.** Die LiteRT-LM-README beschreibt den Betrieb einer einzelnen .litertlm-Datei und erwähnt GGUF nicht; prüfen Sie daher das Format, das eine Engine akzeptiert, bevor Sie ein Modell herunterladen.',
       '**Die Modelllizenz überspringen.** Die Engines auf dieser Liste stehen unter freien Lizenzen wie MIT oder Apache-2.0, aber jedes heruntergeladene Modell hat eine eigene Lizenz, die von der der Engine abweichen kann.',
@@ -152,7 +161,7 @@ export const copy: ListCopy = {
       { q: 'Welche Inferenz-Engine ist die beste für einen Mac mit Apple Silicon?', a: 'MLX-LM ist ein Python-Paket für Apple Silicon auf Basis von Apples MLX-Framework, und auch Ollama und llama.cpp laufen auf dem Mac. Um mehrere Macs zu einem Cluster zusammenzuschalten, hat exo eine macOS-App. Die Tabelle führt weitere Engines für Apple Silicon auf, etwa {app:mlx-serve} und {app:swiftlm}.' },
       { q: 'Welche Inferenz-Engine ist die beste für NVIDIA- oder AMD-GPUs?', a: 'Für viele Nutzer gleichzeitig vLLM, dessen [README](https://github.com/vllm-project/vllm) NVIDIA- und AMD-GPUs nennt und dessen [Installationsleitfaden für GPUs](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/) Linux nennt. Die [README](https://github.com/NVIDIA/TensorRT-LLM) von TensorRT-LLM beschreibt Inferenz auf NVIDIA-GPUs, und der Build-Leitfaden von llama.cpp behandelt CUDA für NVIDIA- und HIP für AMD-GPUs. PromptQuorum hat keine davon gemessen.' },
       { q: 'Welche Inferenz-Engines laufen nur auf einer CPU?', a: 'Mehrere Empfehlungen nennen die CPU-Nutzung auf ihren eigenen Seiten: Der [Build-Leitfaden](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) von llama.cpp hat einen CPU-Build, die [README](https://github.com/openvinotoolkit/model_server) von OpenVINO Model Server nennt Intel-CPUs, die [Übersicht](https://developers.google.com/edge/litert-lm/overview) von LiteRT-LM nennt ein CPU-Backend, und die [README](https://github.com/exo-explore/exo) von exo sagt, dass es vorerst unter Linux auf der CPU läuft. PromptQuorum hat keine davon gemessen, deshalb macht diese Seite keine Aussage zur Geschwindigkeit auf der CPU.' },
-      { q: 'Was ist eine OpenAI-kompatible API, und welche Empfehlungen haben eine?', a: 'Es ist eine lokale Webadresse, die Anfragen im selben Format wie die OpenAI-API annimmt, sodass viele Apps und Agenten ein lokales Modell durch Ändern der Adresse nutzen können. llama.cpp, Ollama, vLLM, FastFlowLM, OpenVINO Model Server, LiteRT-LM und exo dokumentieren eine, während die Server-Dokumentation von MLX-LM ihre API als ähnlich der OpenAI-Chat-API beschreibt.' },
+      { q: 'Was ist eine OpenAI-kompatible API, und welche Empfehlungen haben eine?', a: 'Es ist eine lokale Webadresse, die Anfragen im selben Format wie die OpenAI-API annimmt, sodass viele Apps und Agenten ein lokales Modell durch Ändern der Adresse nutzen können. llama.cpp, Ollama, vLLM, FastFlowLM, OpenVINO Model Server, LiteRT-LM und exo dokumentieren eine, während die Server-Dokumentation von MLX-LM ihre API als ähnlich der OpenAI-Chat-API beschreibt. Auch ZINC dokumentiert eine.' },
       { q: 'Welche Inferenz-Engine läuft auf einem Smartphone oder Raspberry Pi?', a: 'Die [Übersicht](https://developers.google.com/edge/litert-lm/overview) von LiteRT-LM nennt Android, iOS, das Web, Desktops und den Raspberry Pi. Die [README](https://github.com/mlc-ai/mlc-llm) von MLC LLM nennt iOS, iPadOS und Android, und die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS oder Android nennt.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },
     ],
@@ -162,7 +171,8 @@ export const copy: ListCopy = {
     items: [
       'Website, README oder Dokumentation jeder Engine, verlinkt in der jeweiligen PromptQuorum-Rezension.',
       '[PromptQuorum-Verzeichnis lokaler KI-Apps](/directory): die Einträge, die diese Seite liest.',
-      'Seiten der Hersteller zu den acht Empfehlungen: [llama.cpp](https://github.com/ggml-org/llama.cpp), [Ollama](https://docs.ollama.com/api/openai-compatibility), [vLLM](https://github.com/vllm-project/vllm), [MLX-LM](https://github.com/ml-explore/mlx-lm), [FastFlowLM](https://fastflowlm.com/docs/), [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server), [LiteRT-LM](https://developers.google.com/edge/litert-lm/overview) und [exo](https://github.com/exo-explore/exo).',
+      'Seiten der Hersteller zu den neun Empfehlungen: [llama.cpp](https://github.com/ggml-org/llama.cpp), [Ollama](https://docs.ollama.com/api/openai-compatibility), [vLLM](https://github.com/vllm-project/vllm), [MLX-LM](https://github.com/ml-explore/mlx-lm), [FastFlowLM](https://fastflowlm.com/docs/), [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server), [LiteRT-LM](https://developers.google.com/edge/litert-lm/overview) und [exo](https://github.com/exo-explore/exo).',
+      'ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).',
     ],
   },
   related: {
@@ -170,7 +180,7 @@ export const copy: ListCopy = {
     items: [
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Inferenz-Engines, Runtimes und Gateways im Vergleich](/power-local-llm/local-llm-run-serve-compared): der Leitfaden, der Engines, Runtimes und Gateways nach Art vergleicht, mit einer Tabelle aus denselben Einträgen.',
-      '[Lokale KI-Engines im Vergleich](/local-llms/local-ai-engines-compared): ein ausführlicherer Vergleich von acht Engines nach Hardware, Modellgröße und Anwendung.',
+      '[Lokale KI-Engines im Vergleich](/local-llms/local-ai-engines-compared): ein ausführlicherer Vergleich von neun Engines nach Hardware, Modellgröße und Anwendung.',
       '[llama.cpp vs. Ollama vs. vLLM](/local-llms/llamacpp-vs-ollama-vs-vllm): ein direkter Vergleich dreier weit verbreiteter Engines.',
       '[MLX vs. Ollama vs. llama.cpp auf dem Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): welche Engine für Apple Silicon passt.',
       '[Beste lokale LLM-Inferenz-Engines für den Mac](/power-local-llm/best-local-inference-engines-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.',

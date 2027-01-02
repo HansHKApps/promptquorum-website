@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAIワークフロー作成ツールおすすめ8選：PCでタスクを自動化する',
-  seoTitle: 'Windows向けローカルAIワークフロー作成ツールおすすめ8選',
-  metaDescription: 'Windowsでローカルモデルと使えるワークフロー作成ツール8本：NodeTool、Dagu、Langflow、Kestra、n8nなど。導入方法、価格、ライセンスを整理しました。',
-  twitterDescription: 'Windowsではどのワークフロー作成ツールを選ぶべきでしょうか。導入方法（インストーラー、Scoop、Java JAR、WSL 2上のDocker Desktop）で8本を比べ、価格とライセンスはアプリ記録から載せています。',
-  intro: 'Windows PCでローカルモデルを使ってワークフローを作る主な方法は、{app:nodetool}、{app:dagu}、{app:langflow}、{app:loors}、{app:kestra}、{app:n8n}、{app:dify}、{app:activepieces}の8本でほぼ網羅できます。このリストは、各ツールがWindowsでどう導入され、どう動くかに絞っています。すべての環境向けは[ワークフロー作成ツールのリスト](/power-local-llm/best-local-ai-workflow-builders)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはワークフロー／ノードビルダーのタグが付いたWindows向けアプリ{N}本をすべて載せています。',
+  title: 'Windows向けローカルAIワークフロー作成ツールおすすめ10選：PCでタスクを自動化する',
+  seoTitle: 'Windows向けローカルAIワークフローツールおすすめ10選',
+  metaDescription: 'Windowsでローカルモデルと使えるワークフロー作成ツール10本：NodeTool、Dagu、Langflow、Kestra、n8nなど。導入方法、価格、ライセンスを整理しました。',
+  twitterDescription: 'Windowsではどのワークフロー作成ツールを選ぶべきでしょうか。導入方法（インストーラー、Scoop、Java JAR、WSL 2上のDocker Desktop）で10本を比べ、価格とライセンスはアプリ記録から載せています。',
+  intro: 'Windows PCでローカルモデルを使ってワークフローを作る主な方法は、{app:synapseorch}、{app:agency-orchestrator}、{app:nodetool}、{app:dagu}、{app:langflow}、{app:loors}、{app:kestra}、{app:n8n}、{app:dify}、{app:activepieces}の10本でほぼ網羅できます。このリストは、各ツールがWindowsでどう導入され、どう動くかに絞っています。すべての環境向けは[ワークフロー作成ツールのリスト](/power-local-llm/best-local-ai-workflow-builders)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはワークフロー／ノードビルダーのタグが付いたWindows向けアプリ{N}本をすべて載せています。',
   audience: 'ビジュアルまたはコード中心のワークフローと自分のPCで動くモデルでタスクを自動化したく、各ツールの導入方法と制限を知りたいWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルAIワークフロー作成ツール',
@@ -23,13 +23,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windowsでの導入方法、Docker、WSL 2、Javaの要否、モデルへの接続方法で8本を選び、価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'Windowsでの導入方法、Docker、WSL 2、Javaの要否、モデルへの接続方法で10本を選び、価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: 'ワークフロー作成ツールは、トリガー、モデル呼び出し、アクションといったステップを、コードではなくエディタでつなぎます。「ローカル」とは、ツールを自分のPCで動かし、モデルのステップを同じPCで動くモデルに向けられるという意味です。多くはハイブリッドでオンラインサービスも呼び出せるため、「動作環境」の列を確認してください。',
     items: [
       'Dockerなしで使えるWindowsアプリ：{app:nodetool}、Langflow Desktop（{app:langflow}）、まだアルファ版の{app:loors}。',
       'パッケージから入れるプログラム：インストーラー、PowerShell、Scoopで入る{app:dagu}と、Java JARの{app:kestra}。',
       'Docker DesktopまたはWSL 2で動かすプラットフォーム：アプリ間の自動化は{app:n8n}、ドキュメントを扱うAIアプリは{app:dify}、オープンソースの自動化は{app:activepieces}。',
       'ワークフロー作成ツールは自分で決めたステップを実行し、エージェントは自分でステップを決めるため別のリストがあります。',
+      '説明文から作る承認ステップ付きワークフロー：{app:synapseorch}。',
+      '1文の依頼からAIロールのチームを作る：{app:agency-orchestrator}。',
     ],
   },
   which: {
@@ -41,6 +43,8 @@ export const copy: ListCopy = {
       '**WSL 2上のDocker Desktopで構わず、業務アプリ間の自動化が欲しいなら：**{app:n8n}。**ドキュメントとエージェントを持つAIアプリ：**{app:dify}。**オープンソースの自動化：**{app:activepieces}。',
       '**NVIDIAのグラフィックスカードがあり、アプリ内で画像や動画を生成したいなら：**{app:nodetool}は、ガイドがその作業にグラフィックスカードが必要だと述べています。ほかの推奨ツールはOllamaなど別のサーバーでモデルを動かします。',
       '**自分でステップを決めるエージェント：**[Windows向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-windows)。**モデルにツールを提供するサーバー：**[Windows向けMCPサーバーのリスト](/power-local-llm/best-local-mcp-servers-for-windows)。',
+      '**承認を待ち、実行ごとの支出上限があるワークフロー：**{app:synapseorch}。',
+      '**複数のAIロールがキャンバス上で1つの作業を進める：**{app:agency-orchestrator}。',
     ],
   },
   picks: [
@@ -100,15 +104,29 @@ export const copy: ListCopy = {
       why: '**Activepiecesはワークフロー自動化ツールで、コミュニティ版はMITライセンスのオープンソースです。**[Docker Composeガイド](https://www.activepieces.com/docs/install/options/docker-compose)は、WindowsではWSL 2を使ってその中でインストールコマンドを実行し、Docker Compose v2と2 vCPU以上、4 GB以上のRAMが必要だと述べ、[AIプロバイダーのガイド](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)は、OpenAI Compatibleプロバイダーが、OllamaやLM Studioなど自分でホストするモデルで使えると述べています。',
       skip: 'Windowsのネイティブなインストーラーが欲しい場合は向きません。文書化された方法はWSL 2内のDockerです。[README](https://github.com/activepieces/activepieces)は、エンタープライズ機能が別の商用ライセンスの下にあるとも述べています。',
     },
+    {
+      slug: 'synapseorch',
+      role: '承認ステップ付きのセルフホスト型ワークフロー',
+      bestFor: '承認とコスト上限のあるエージェント作業',
+      why: '**SynapseOrchはセルフホスト型のワークフロー・エージェント作成ツールで、[README](https://github.com/synapseorch-ai/synapse-ai)によれば、普段の言葉の説明を手順に変え、承認する箇所を示し、承認した経路どおりに実行します。** キャンバス上でワークフローを描くこともでき、実行ごとに支出の上限を設定し、Ollamaや自分のモデルのAPIキーを使えます。エンジンはAGPL-3.0でセルフホストは無料、開発元は無料と有料プランのあるクラウド版も販売しています。',
+      skip: '小さなローカルモデルだけで、説明文からワークフローを組み立てたい場合は向きません。READMEは、それはまだうまくいかないと述べています。Dockerのコマンドはすべてのネットワークインターフェースにwebポートを公開し、Dockerソケットをマウントするため、コピーする前にこの2行を確認してください。',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '1文の依頼から作るAIロールのチーム',
+      bestFor: 'キャンバスで使える役割チーム',
+      why: '**Agency OrchestratorはApache-2.0の無料ツールで、[README](https://github.com/jnMetaCode/agency-orchestrator)によれば、1文の依頼をAIロールのワークフローに変え、ビジュアルキャンバス上で進行を追って編集できます。** macOS、Windows、Linux向けのデスクトップインストーラー、npmコマンド、Dockerイメージがあり、Ollamaやホスト型の提供元と連携します。重要な手順はあなたの承認を待たせることができます。',
+      skip: '小さなローカルモデルしかない場合や、署名付きのWindows版が必要な場合は向きません。開発元は、8B前後のモデルは1回の呼び出しより劣ることがあると報告しており、Windows版は未署名です。Dockerイメージにはログインがないため、信頼できるネットワーク内で使ってください。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '10個の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によります。',
   },
   how: {
     title: '導入方法、WSL 2、メモリ、モデルの動作場所で選ぶ',
     items: [
-      '**まず導入方法を見てください。**NodeTool、Langflow Desktop、LoorsはWindowsアプリとして、Daguはインストーラー、PowerShell、Scoopで導入し、KestraはJARまたはDockerで動き、n8n、Dify、ActivepiecesはDockerで動きます。Windowsでは通常、Docker DesktopかWSL 2を指します。',
+      '**まず導入方法を見てください。**NodeTool、Langflow Desktop、LoorsはWindowsアプリとして、Daguはインストーラー、PowerShell、Scoopで導入し、KestraはJARまたはDockerで動き、n8n、Dify、ActivepiecesはDockerで動きます。Windowsでは通常、Docker DesktopかWSL 2を指します。開発元によれば、Agency OrchestratorにはWindows用のセットアップEXE（未署名）があり、SynapseOrchはPowerShellのコマンドでインストールします。',
       '**導入にPCが何を求めるかを確認してください。**制限は各開発元が自ら示しています。LoorsはWindows 10/11のx64、Langflow DesktopはMicrosoft C++ Build Toolsが必要になる場合があり、KestraのJARにはJavaランタイムが必要で、ActivepiecesはWSL 2内のDocker Compose v2を求めます。',
       '**Docker用のメモリを見積もってください。**Difyのガイドは4 GiB以上のRAM、Activepiecesは4 GB以上のRAM、Kestraの各ページは2 vCPU以上と4 GiB以上を求めており、隣で動かすモデルの分はそれとは別です。',
       '**モデルをどこで動かすかを決めてください。**n8nとLangflowのOllamaのページはlocalhostのアドレスを示しますが、Dockerコンテナの中のlocalhostはコンテナ自身です。Docker外のWindowsで動くモデルには、コンテナから届くアドレスが必要です。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのツールはホスト型モデルやオンラインサービスも呼び出せます。',
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
     content: [
       '価格、ライセンス、プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に一度だけ保存されます。このページはそこから読み込むため、アプリのレビューと食い違うことはありません。ここに書かれたライセンスはアプリ自体のもので、アプリが接続するモデルには別のライセンスがあります。',
       '推奨は各開発元のウェブサイト、README、ドキュメントに基づき、推奨の中でリンクしています。Windowsでの導入方法や、開発元が示す要件も含みます。PromptQuorumはこのリストのためにこれらのアプリを実行も計測もしていないため、ワークフローの出来、速度、安定性については何も主張しません。',
-      'アプリはPromptQuorum独自のレビューがある場合のみ掲載し、アーカイブされたプロジェクトは除きます。推奨の8本には、開発元のページでWindowsでの導入方法と、自分でホストするモデルを使う方法の両方が確認できることを条件にしました。どちらかが欠けるアプリは表にはありますが8本には入っていません。日付のある更新が確認できないアプリは日付なしで表示し、「更新なし」とは表示しません。',
+      'アプリはPromptQuorum独自のレビューがある場合のみ掲載し、アーカイブされたプロジェクトは除きます。推奨の10本には、開発元のページでWindowsでの導入方法と、自分でホストするモデルを使う方法の両方が確認できることを条件にしました。どちらかが欠けるアプリは表にはありますが10本には入っていません。日付のある更新が確認できないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },
   mistakes: {
@@ -143,10 +161,10 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'Windowsで最も使いやすいローカルAIワークフロー作成ツールはどれですか。', a: '導入方法の好みで変わります。NodeToolとLangflow DesktopはWindowsに入れて使うアプリ、Daguはインストーラー、PowerShell、Scoopで導入でき、KestraはJava JARまたはDockerで動き、n8n、Dify、ActivepiecesはDocker DesktopまたはWSL 2上で動かします。それぞれの理由は上の推奨で説明しています。' },
-      { q: 'Windowsでワークフロー作成ツールを動かすにはDockerやWSL 2が必要ですか。', a: 'すべてに必要なわけではありません。開発元によれば、NodeTool、Langflow Desktop、LoorsはWindowsアプリとして入り、Daguにはインストーラー、PowerShell、Scoopの方法があり、KestraにはスタンドアロンJARがあります。一方、DifyはWSL 2上のDocker Desktop、ActivepiecesはWSL 2を挙げ、n8nはDockerで動きます。' },
+      { q: 'Windowsでワークフロー作成ツールを動かすにはDockerやWSL 2が必要ですか。', a: 'すべてに必要なわけではありません。開発元によれば、NodeTool、Langflow Desktop、LoorsはWindowsアプリとして入り、Daguにはインストーラー、PowerShell、Scoopの方法があり、KestraにはスタンドアロンJARがあります。一方、DifyはWSL 2上のDocker Desktop、ActivepiecesはWSL 2を挙げ、n8nはDockerで動きます。開発元によれば、Agency OrchestratorにはWindows用のセットアップEXE（未署名）があり、SynapseOrchはPowerShellのコマンドでインストールします。' },
       { q: 'Docker内のワークフローから、自分のPCで動くOllamaを使えますか。', a: 'コンテナからPCに届く場合に限ります。コンテナの中でlocalhostはコンテナ自身なので、n8nの既定のhttp://localhost:11434のようなアドレスは、WindowsのOllamaを指しません。コンテナから届くアドレスを使い、ツールのドキュメントで設定を探してください。PromptQuorumはこれらの接続をテストしていません。' },
       { q: 'NVIDIA GPUなしで動くのはどのツールですか。', a: 'このリストのために読んだページでは、ワークフロー作成ツール自体にGPU要件は示されていません。ただしNodeToolのガイドは、ご自身のマシンでの画像・動画生成にはグラフィックスカードが必要だと述べ、GPUの表はWindowsでNVIDIAカードにはCUDAビルド、AMDカードにはCPUを挙げています。モデルの速度は接続するOllamaなどのモデルサーバーによって変わり、PromptQuorumは計測していません。' },
-      { q: 'このうち無料でオープンソースのものはどれですか。', a: '開発元が示すライセンスは、AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、Apache 2.0（Kestra）、コミュニティ版のMIT（Activepieces）、Sustainable Use Licenseのフェアコード（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loorsは無料、残りの5本はフリーミアムに分類されています。ライセンスの詳細は[オープンソース向けリスト](/power-local-llm/best-local-ai-workflow-builders-open-source)で扱います。' },
+      { q: 'このうち無料でオープンソースのものはどれですか。', a: '開発元が示すライセンスは、AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、Apache 2.0（Kestra）、コミュニティ版のMIT（Activepieces）、Sustainable Use Licenseのフェアコード（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loorsは無料、ほかに5本はフリーミアムに分類されています。ライセンスの詳細は[オープンソース向けリスト](/power-local-llm/best-local-ai-workflow-builders-open-source)で扱います。追加した2つのうち、SynapseOrch（AGPL-3.0）はフリーミアム、Agency Orchestrator（Apache-2.0）は無料に分類されています。' },
       { q: 'WindowsでDockerにどのくらいメモリを割り当てるべきですか。', a: '開発元の案内に従ってください。Difyのガイドは、CPU2コア以上とRAM 4 GiB以上を、Activepiecesは2 vCPU以上と4 GB以上のRAMを求めています。同じPCでOllamaが提供するモデルには別にメモリが必要で、必要量はモデルによります。' },
       { q: 'n8nにWindows用のインストーラーはありますか。', a: 'このリストのために読んだページは、n8nのWindowsでの利用をDocker Desktop経由と説明しており、npmガイドは3.0以降がnpmで公開されないと述べています。方法は変わる場合があるため、開発元のインストールページで最新の手順を確認してください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリと提携関係になく、ここにあるリンクから手数料は発生しません。' },

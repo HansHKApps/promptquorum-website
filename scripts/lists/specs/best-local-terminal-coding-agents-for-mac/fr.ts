@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs agents de codage locaux en terminal pour Mac : 8 choix pour la ligne de commande sous macOS',
-  seoTitle: 'Meilleurs agents de codage en terminal pour Mac : 8 choix',
-  metaDescription: 'Huit agents de codage en terminal pour Mac avec modèles locaux : Mercury CLI, Nanocoder, Codex CLI, Codewhale, etc. Installation et licence par outil.',
-  twitterDescription: 'Quel agent de codage en terminal choisir sur Mac ? Huit choix selon l’installation, la puce et le bac à sable, avec prix, plateformes et licence issus des fiches.',
-  intro: 'Huit agents couvrent les principales façons de lancer un agent de codage depuis le Terminal d’un Mac avec un modèle sur votre propre machine : {app:mercury-cli}, {app:nanocoder}, {app:codex-cli}, {app:oh-my-pi}, {app:codewhale}, {app:autohand-code}, {app:devo} et {app:crush}. Cette liste vise le Mac : elle regarde la méthode d’installation, les limites de puce et le bac à sable décrit par chaque éditeur ; pour tous les appareils, voyez la [liste des agents de codage en terminal](/power-local-llm/best-local-terminal-coding-agents). Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les {N} applications Mac de la catégorie.',
+  title: 'Meilleurs agents de codage locaux en terminal pour Mac : 10 choix pour la ligne de commande sous macOS',
+  seoTitle: 'Meilleurs agents de codage en terminal pour Mac : 10 choix',
+  metaDescription: 'Dix agents de codage en terminal pour Mac avec modèles locaux : Mercury CLI, Nanocoder, Codex CLI, Codewhale, etc. Installation et licence par outil.',
+  twitterDescription: 'Quel agent de codage en terminal choisir sur Mac ? Dix choix selon l’installation, la puce et le bac à sable, avec prix, plateformes et licence issus des fiches.',
+  intro: 'Dix agents couvrent les principales façons de lancer un agent de codage depuis le Terminal d’un Mac avec un modèle sur votre propre machine : {app:mercury-cli}, {app:nanocoder}, {app:codex-cli}, {app:oh-my-pi}, {app:codewhale}, {app:autohand-code}, {app:devo} et {app:crush}. Cette liste vise le Mac : elle regarde la méthode d’installation, les limites de puce et le bac à sable décrit par chaque éditeur ; pour tous les appareils, voyez la [liste des agents de codage en terminal](/power-local-llm/best-local-terminal-coding-agents). Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les {N} applications Mac de la catégorie. {app:fast-agent} est un autre choix, pour les outils MCP et un accès direct à llama.cpp. {app:fx} est aussi retenu, pour un petit binaire natif capable d’utiliser Ollama.',
   audience: 'Utilisateurs de Mac qui veulent un agent de codage en ligne de commande capable de travailler avec un modèle exécuté sur leur propre Mac',
   readTime: '8 min de lecture',
   primaryTerm: 'agents de codage en terminal pour Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit agents de codage en terminal pour Mac, choisis selon l’installation, les limites de puce et le bac à sable ; plateformes, prix et licence viennent de la fiche de chaque application.',
+    one: 'Dix agents de codage en terminal pour Mac, choisis selon l’installation, les limites de puce et le bac à sable ; plateformes, prix et licence viennent de la fiche de chaque application.',
     plain: 'Un agent de codage en terminal est un programme que vous lancez dans le Terminal ou une autre application en ligne de commande : il lit votre projet, modifie des fichiers et exécute des commandes, piloté par un modèle d’IA. « Local » signifie que le modèle tourne sur votre propre Mac, par exemple via Ollama ; la plupart de ces agents peuvent aussi utiliser des modèles hébergés, vérifiez donc la colonne « Exécution ».',
     items: [
       'Versions Apple silicon et Intel avec installation Homebrew : {app:mercury-cli}. Un agent MIT gratuit via Homebrew ou npm : {app:nanocoder}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'Commandes dans un bac à sable macOS : {app:codewhale}. Une voie MLX guidée pour Apple silicon : {app:autohand-code}.',
       'Un fork de Pi installable avec Homebrew : {app:oh-my-pi}. Terminal et bureau avec espace de travail Python : {app:devo}. Une application terminal de Charm : {app:crush}.',
       'Les agents modifient des fichiers et lancent des commandes : démarrez dans un dossier de projet sous gestion de versions et lisez les modes d’approbation de chaque outil.',
+      'Outils MCP et connexion à llama.cpp en une commande : {app:fast-agent}.',
+      'Un petit binaire natif capable d’utiliser Ollama : {app:fx}.',
     ],
   },
   which: {
@@ -42,6 +44,8 @@ export const copy: ListCopy = {
       '**Vous utilisez déjà Codex d’OpenAI :** {app:codex-cli}, avec son cask Homebrew et son mode local `--oss`.',
       '**Commandes dans un bac à sable macOS :** {app:codewhale}. **Une voie MLX guidée pour Apple silicon :** {app:autohand-code}.',
       '**Un fork de Pi riche en outils intégrés :** {app:oh-my-pi}. **Un agent terminal et bureau avec espace de travail Python :** {app:devo}. **Une application terminal de Charm :** {app:crush}.',
+      '**Outils MCP et un serveur llama.cpp déjà lancé :** {app:fast-agent}.',
+      '**Un petit agent natif sans environnement à installer :** {app:fx}.',
       '**Un autre ordinateur, ou seulement des licences open source :** la [liste Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) et la [liste open source](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**Plugins d’éditeur ou agents généralistes sur Mac :** la [liste des assistants de code pour Mac](/power-local-llm/best-local-ai-code-assistants-for-mac) et la [liste des agents pour Mac](/power-local-llm/best-local-ai-agents-for-mac).',
     ],
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**Crush est un agent de codage en terminal de Charm qui s’installe sur Mac avec `brew install charmbracelet/tap/crush`, npm ou Go.** Son [README](https://github.com/charmbracelet/crush#readme) indique qu’il fonctionne avec des modèles locaux et avec des fournisseurs compatibles OpenAI ou Anthropic, et cite les modes d’autorisation Ask, Yolo et Sysadmin.',
       skip: 'Passez votre chemin si vous voulez une licence open source classique ou aucune métrique d’usage : Crush utilise la licence FSL-1.1-MIT, qui a ses propres conditions, et la [page des métriques](https://next-docs.charm.land/crush/advanced/metrics.html) de Charm décrit des métriques d’usage pseudonymes que l’on peut désactiver.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'Agent Apache-2.0 avec MCP et accès à llama.cpp',
+      bestFor: 'Outils MCP, utilisateurs de llama.cpp',
+      why: '**fast-agent est un agent de terminal et client MCP gratuit sous Apache-2.0 qui s’installe sur Mac avec `uv` et se connecte à un serveur llama.cpp en une commande.** Le [guide d’installation](https://fast-agent.ai/getting_started/installation/) demande Python 3.12 ou plus, et le [guide llama.cpp](https://fast-agent.ai/models/providers/llamacpp/) décrit `fast-agent local`.',
+      skip: 'Passez si vous ne voulez pas d’un outil Python ou si vous attendez une barrière d’autorisation documentée : le [guide d’installation](https://fast-agent.ai/getting_started/installation/) demande Python 3.12 ou plus et uv, et la [référence de configuration](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) indique que, avec un accès shell local, les opérations de fichiers du bac à sable de Code Mode s’exécutent sans demande d’autorisation.',
+    },
+      {
+      slug: 'fx',
+      role: 'Petit agent natif de Vercel Labs',
+      bestFor: 'Petit binaire, utilisateurs d’Ollama',
+      why: '**fx est un agent de code gratuit de Vercel Labs sous Apache-2.0, en un seul binaire natif, avec un script d’installation pour macOS.** Son [README](https://github.com/vercel-labs/fx#readme) cite macOS en x86_64 et arm64, et le [guide de connexion](https://fx.sh/docs/configure-fx/custom-model-connections) montre comment le relier à Ollama.',
+      skip: 'Passez si vous avez besoin d’une version stable ou voulez approuver chaque action : le projet qualifie fx d’expérimental, et son mode `auto` par défaut exécute les tâches courantes sans demander et fait vérifier les autres actions par un modèle. La [page des autorisations](https://fx.sh/docs/configure-fx/permissions) décrit le mode `ask`.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer un critère. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -114,7 +132,7 @@ export const copy: ListCopy = {
       '**Vérifiez d’abord les limites de puce.** Mercury CLI et Codewhale annoncent des versions Apple silicon et Intel, et Autohand Code CLI indique une voie MLX pour Apple silicon ; pour les autres choix, lisez la page de l’éditeur avant d’installer afin de connaître les limites de puce ou de macOS.',
       '**Choisissez une installation réversible.** Les éditeurs citent Homebrew, npm, des scripts d’installation et des images disque ; avec Homebrew, vous mettez à jour et supprimez l’outil avec brew lui-même.',
       '**Séparez l’agent du modèle.** L’agent est le programme dans le Terminal ; le modèle réfléchit et tourne via Ollama, llama.cpp, LM Studio, MLX ou un service hébergé, si bien qu’un même agent peut se comporter différemment selon le modèle. PromptQuorum ne les a pas comparés.',
-      '**Lisez les modes de bac à sable et d’approbation.** Le README de Codewhale indique que, dans trois de ses modes, les commandes s’exécutent sur Mac dans un bac à sable Seatbelt et que Full Access le désactive ; les autres éditeurs décrivent des modes d’approbation ou d’autorisation, lisez donc ce que chacun contrôle.',
+      '**Lisez les modes de bac à sable et d’approbation.** Le README de Codewhale indique que, dans trois de ses modes, les commandes s’exécutent sur Mac dans un bac à sable Seatbelt et que Full Access le désactive ; les autres éditeurs décrivent des modes d’approbation ou d’autorisation, lisez donc ce que chacun contrôle. La référence de configuration de fast-agent indique en revanche qu’avec un accès shell local, les opérations de fichiers du bac à sable de Code Mode s’exécutent sans demande d’autorisation. fx utilise par défaut un mode auto qui exécute les tâches courantes sans demander.',
       '**Vérifiez où le travail s’exécute.** La colonne « Exécution » indique Local ou Hybride. Les agents hybrides peuvent aussi envoyer des requêtes à des modèles hébergés, et Codewhale et Crush documentent une télémétrie ou des métriques d’usage désactivables ; consultez donc les réglages de fournisseur et de confidentialité avant de commencer.',
       '**Regardez la licence et la date de mise à jour.** Les licences vont de MIT et Apache-2.0 à FSL-1.1-MIT, et une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire.',
     ],
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       'Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont stockés une seule fois, dans la fiche de chaque application, et le tableau les lit à cet endroit. Une licence citée ici couvre l’agent lui-même ; les modèles que vous exécutez avec lui ont leurs propres licences.',
       'Les choix suivent le README, le site ou la documentation de chaque éditeur, liés dans les choix, y compris les méthodes d’installation, les limites de puce et le comportement du bac à sable qu’ils indiquent. PromptQuorum n’a ni exécuté ni mesuré ces agents pour cette liste et ne se prononce donc ni sur la qualité des réponses, ni sur la vitesse, ni sur la façon dont un agent fonctionne avec un modèle donné.',
-      'Une application n’est listée qu’avec son propre avis PromptQuorum. Les huit choix ont été retenus parmi des applications couvertes par un avis, non archivées, avec une mise à jour datée dans les trois mois précédant la rédaction de cette liste ; les applications sans mise à jour datée apparaissent sans date, jamais comme « sans mise à jour ».',
+      'Une application n’est listée qu’avec son propre avis PromptQuorum. Les dix choix ont été retenus parmi des applications couvertes par un avis, non archivées, avec une mise à jour datée dans les trois mois précédant la rédaction de cette liste ; les applications sans mise à jour datée apparaissent sans date, jamais comme « sans mise à jour ».',
     ],
   },
   mistakes: {
@@ -146,11 +164,11 @@ export const copy: ListCopy = {
     title: 'Questions fréquentes',
     faqs: [
       { q: 'Quel est le meilleur agent de codage en terminal pour Mac ?', a: 'Cela dépend de votre méthode d’installation et du degré de restriction voulu pour l’agent. Mercury CLI annonce des versions Apple silicon et Intel, Nanocoder est l’agent MIT gratuit via Homebrew, Codex CLI est un cask Homebrew et Codewhale exécute les commandes dans un bac à sable macOS. PromptQuorum ne les a pas mesurés : il n’y a donc pas de vainqueur unique.' },
-      { q: 'Comment installer un agent de codage en terminal sur Mac ?', a: 'Les éditeurs citent Homebrew pour Mercury CLI, Nanocoder, Oh My Pi, Autohand Code CLI et Crush, un cask Homebrew pour Codex CLI, et des scripts d’installation ou npm pour les autres. Codewhale propose en plus une application de bureau signée sous forme d’image disque. La commande exacte figure dans le README lié à chaque choix.' },
-      { q: 'Ces agents fonctionnent-ils sur les Mac Apple silicon et Intel ?', a: 'Cela dépend de l’agent. Le README de Mercury CLI cite les deux puces, Codewhale propose son application de bureau pour les deux, et Autohand Code CLI indique une voie MLX pour Apple silicon. Les pages lues pour les autres choix ne nomment aucune puce ; consultez donc la page de l’éditeur pour votre Mac.' },
-      { q: 'Puis-je utiliser un agent de codage en terminal avec un modèle local sur Mac ?', a: 'Oui : d’après les pages des éditeurs et la page d’Ollama sur Codex, chacun des huit peut être dirigé vers un modèle local : Codex CLI avec l’option `--oss`, Mercury CLI avec `/localsetup` ou son moteur intégré, Autohand Code CLI avec Ollama, llama.cpp ou MLX. La taille de modèle que votre Mac peut contenir dépend de sa mémoire, et PromptQuorum n’a pas mesuré la vitesse.' },
-      { q: 'Existe-t-il un bac à sable pour les commandes des agents sous macOS ?', a: 'Le README de Codewhale indique que ses modes Ask, Accept Edits et Auto-Review exécutent les commandes dans un bac à sable Seatbelt sur Mac, et que Full Access le désactive. Le README de Devo précise que l’exécution du shell suit un profil de bac à sable configuré. Pour les autres choix, les éditeurs décrivent des modes d’approbation ou d’autorisation ; lisez-les avant l’emploi.' },
-      { q: 'Où sont OpenCode et Aider ?', a: 'Les deux ont leur propre avis PromptQuorum, OpenCode et [Aider](/power-local-llm/aider-review), et une ligne dans le tableau avec la date de leur dernière mise à jour ; l’avis sur OpenCode s’ouvre depuis sa ligne. Les huit choix sont une sélection, pas un classement de tous les agents de la catégorie.' },
+      { q: 'Comment installer un agent de codage en terminal sur Mac ?', a: 'Les éditeurs citent Homebrew pour Mercury CLI, Nanocoder, Oh My Pi, Autohand Code CLI et Crush, un cask Homebrew pour Codex CLI, et des scripts d’installation ou npm pour les autres. Codewhale propose en plus une application de bureau signée sous forme d’image disque. La commande exacte figure dans le README lié à chaque choix. fast-agent s’installe avec uv et fx avec un script d’installation curl.' },
+      { q: 'Ces agents fonctionnent-ils sur les Mac Apple silicon et Intel ?', a: 'Cela dépend de l’agent. Le README de Mercury CLI cite les deux puces, Codewhale propose son application de bureau pour les deux, et Autohand Code CLI indique une voie MLX pour Apple silicon. Les pages lues pour les autres choix ne nomment aucune puce ; consultez donc la page de l’éditeur pour votre Mac. Le README de fx cite macOS en x86_64 et arm64.' },
+      { q: 'Puis-je utiliser un agent de codage en terminal avec un modèle local sur Mac ?', a: 'Oui : d’après les pages des éditeurs et la page d’Ollama sur Codex, chacun des dix peut être dirigé vers un modèle local : Codex CLI avec l’option `--oss`, Mercury CLI avec `/localsetup` ou son moteur intégré, Autohand Code CLI avec Ollama, llama.cpp ou MLX. La taille de modèle que votre Mac peut contenir dépend de sa mémoire, et PromptQuorum n’a pas mesuré la vitesse.' },
+      { q: 'Existe-t-il un bac à sable pour les commandes des agents sous macOS ?', a: 'Le README de Codewhale indique que ses modes Ask, Accept Edits et Auto-Review exécutent les commandes dans un bac à sable Seatbelt sur Mac, et que Full Access le désactive. Le README de Devo précise que l’exécution du shell suit un profil de bac à sable configuré. Pour les autres choix, les éditeurs décrivent des modes d’approbation ou d’autorisation ; lisez-les avant l’emploi. La référence de configuration de fast-agent indique en revanche qu’avec un accès shell local, les opérations de fichiers du bac à sable de Code Mode s’exécutent sans demande d’autorisation. fx utilise par défaut un mode auto qui exécute les tâches courantes sans demander.' },
+      { q: 'Où sont OpenCode et Aider ?', a: 'Les deux ont leur propre avis PromptQuorum, OpenCode et [Aider](/power-local-llm/aider-review), et une ligne dans le tableau avec la date de leur dernière mise à jour ; l’avis sur OpenCode s’ouvre depuis sa ligne. Les dix choix sont une sélection, pas un classement de tous les agents de la catégorie.' },
       { q: 'Quelle différence entre un agent de terminal et un plugin d’éditeur ?', a: 'Un agent de terminal travaille depuis une fenêtre de ligne de commande sur votre dossier de projet : il lit des fichiers, les modifie et lance des commandes. Un plugin d’éditeur vit dans VS Code, JetBrains ou un autre éditeur et ajoute complétion, chat ou panneau d’agent ; pour ce côté, voyez la [liste des assistants de code locaux pour Mac](/power-local-llm/best-local-ai-code-assistants-for-mac).' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.' },
     ],
@@ -161,6 +179,8 @@ export const copy: ListCopy = {
       'Site officiel, README ou documentation de chaque application, liés depuis son choix et depuis son avis PromptQuorum.',
       'Pages primaires citées dans les choix : [README de Mercury CLI](https://github.com/Whq02/MercuryCLI#readme), [site de Mercury CLI](https://mercury-cli.ai), [guide d’installation de Nanocoder](https://github.com/Nano-Collective/nanocoder/blob/main/docs/getting-started/installation.md), [README de Nanocoder](https://github.com/Nano-Collective/nanocoder#readme), [README de Codex CLI](https://github.com/openai/codex#readme), [Ollama : Codex](https://docs.ollama.com/integrations/codex), [README d’Oh My Pi](https://github.com/can1357/oh-my-pi#readme), [README de Codewhale](https://github.com/codewhale-hq/Codewhale#readme), [README d’Autohand Code CLI](https://github.com/autohandai/code-cli#readme), [README de Devo](https://github.com/7df-lab/devo#readme), [README de Crush](https://github.com/charmbracelet/crush#readme), [métriques d’usage de Crush](https://next-docs.charm.land/crush/advanced/metrics.html).',
       '[Répertoire PromptQuorum des applications d’IA locale](/directory) : les fiches que cette page lit.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

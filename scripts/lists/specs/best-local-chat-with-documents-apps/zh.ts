@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-chat-with-documents-apps-for-mac/zh'
 
 export const copy: ListCopy = {
-  title: '本地文档对话应用推荐：适合电脑和手机的 12 款',
-  seoTitle: '本地文档对话应用推荐：电脑、Mac与手机可用的12款',
-  metaDescription: '在自己的设备上向 PDF 和文件提问：12 款应用支持 Windows、Mac、Linux、iPhone 和 Android，按系统、价格和运行位置对比，并说明文件格式与注意事项，方便快速挑选。',
-  twitterDescription: '12 款开箱即用的应用，可就你自己的文件回答问题，支持 Windows、Mac、Linux、iPhone 和 Android，附系统、价格与许可证。',
-  intro: '这 12 款现成应用让你在自己的设备上就文件提问：{app:anythingllm}、{app:erudi}、{app:qube}、{app:hilbertraum}、{app:dognugget}、{app:compunity}、{app:mortise}、{app:knovum}、{app:surfsense}、{app:private-mind}、{app:anythingllm-mobile} 和 {app:off-grid-ai}。本页覆盖所有平台；安装细节见 [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和 [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) 的单独清单。若需要用于开发的库和服务器，请看[本地 RAG 框架](/power-local-llm/best-local-rag-frameworks)。文末表格列出目录中标记为文档对话的全部 {N} 款应用。',
+  title: '本地文档对话应用推荐：适合电脑和手机的 13 款',
+  seoTitle: '本地文档对话应用推荐：电脑、Mac与手机可用的13款',
+  metaDescription: '在自己的设备上向 PDF 和文件提问：13 款应用支持 Windows、Mac、Linux、iPhone 和 Android，按系统、价格和运行位置对比，并说明文件格式与注意事项，方便快速挑选。',
+  twitterDescription: '13 款开箱即用的应用，可就你自己的文件回答问题，支持 Windows、Mac、Linux、iPhone 和 Android，附系统、价格与许可证。',
+  intro: '这 13 款现成应用让你在自己的设备上就文件提问：{app:anythingllm}、{app:erudi}、{app:qube}、{app:hilbertraum}、{app:dognugget}、{app:compunity}、{app:mortise}、{app:knovum}、{app:surfsense}、{app:private-mind}、{app:anythingllm-mobile} 和 {app:off-grid-ai}。本页覆盖所有平台；安装细节见 [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和 [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) 的单独清单。若需要用于开发的库和服务器，请看[本地 RAG 框架](/power-local-llm/best-local-rag-frameworks)。文末表格列出目录中标记为文档对话的全部 {N} 款应用。{app:elephas} 也在推荐之列：这是一款带页码引用的付费应用，默认模式使用厂商的云端。',
   audience: '希望在电脑或手机上不写代码就能向自己文件提问的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地文档对话应用',
@@ -25,13 +25,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '12 款能回答你自己文件问题的应用，按平台、文件格式、价格和运行位置挑选。',
+    one: '13 款能回答你自己文件问题的应用，按平台、文件格式、价格和运行位置挑选。',
     plain: '“与文档对话”是指你把文件交给应用，它找出与问题相关的段落，再由模型据此回答。“本地”表示模型在你的电脑或手机上运行。有些应用也能调用在线模型，此时发送的文字会离开设备。',
     items: [
       '电脑端免费开源：{app:anythingllm}、{app:erudi}、{app:hilbertraum} 和 {app:surfsense}。',
       '笔记与研究工作区：{app:knovum} 和 {app:qube}。付费或含付费档：{app:dognugget}、{app:compunity} 和 {app:mortise}。',
       '手机端：{app:private-mind}、{app:anythingllm-mobile} 和 {app:off-grid-ai}；{app:mortise} 也支持 iPhone 和 iPad。',
       '安装前请核对平台、内存和文件格式，各应用并不相同。',
+      '带页码引用的付费应用；默认云端 AI，可改用本地 AI：{app:elephas}。',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       'Android 手机：{app:private-mind}、{app:anythingllm-mobile} 或 {app:off-grid-ai}。',
       'iPhone 或 iPad：{app:private-mind}、{app:mortise} 或 {app:off-grid-ai}。',
       '扫描版 PDF 和页面照片：标明支持 OCR 或图片识别的 {app:hilbertraum}、{app:knovum} 或 {app:surfsense}。',
+      '**Mac 或 Windows 上带页码引用的付费应用：**{app:elephas}；默认是厂商云端，请切换到 Local AI。',
     ],
   },
   picks: [
@@ -81,8 +83,15 @@ export const copy: ListCopy = {
     { slug: 'off-grid-ai', role: '手机和电脑通用的应用', bestFor: '各设备同一应用',
       why: '**Off Grid AI 是支持 Android、iPhone、Mac、Windows、Linux 的本地 AI 应用，可把 PDF 和文本上传到项目知识库。**[README](https://github.com/alichherawalla/off-grid-mobile-ai) 称移动端在设备上完成分块和嵌入。',
       skip: '不想看到付费档的用户不适合（[官网](https://getoffgridai.co)列有 Pro 选项）。请在应用中确认你所用平台的文档功能。' },
+      {
+      slug: 'elephas',
+      role: '带页码引用的付费应用，默认走云端',
+      bestFor: '带引用的回答、付费应用',
+      why: '**Elephas 是面向 Mac 和 Windows 的闭源付费应用，据[厂商](https://elephas.app)介绍，它回答有关你文件的问题，并引用原文段落及其页码、幻灯片或工作表。** 其[文档](https://elephas.app/docs/ai-options/choose-a-local-model)介绍了可在设置中选择的本地 AI 模式，使用 Qwen 模型。',
+      skip: '默认使用厂商的云端 AI：该模式下你的问题和相关段落会发送到云端。如果私密文件必须留在电脑上，请在添加之前于 Settings > AI 中选择 Local AI。如果想要免费或开源应用，或完全不需要联网的应用，请跳过：登录和套餐验证需要网络连接。',
+    },
   ],
-  table: { title: '12 款应用对比', text: '平台、价格、许可证和最后更新日期，取自各应用的目录记录。' },
+  table: { title: '13 款应用对比', text: '平台、价格、许可证和最后更新日期，取自各应用的目录记录。' },
   how: {
     title: '如何挑选',
     items: [
@@ -97,7 +106,7 @@ export const copy: ListCopy = {
     title: '挑选方法',
     content: [
       '入选应用须有 PromptQuorum 单独评测、可添加自己的文件、可使用本地模型，并在最近三个月内有开发方更新。这是按设备和文件类型做出的编辑推荐，并非实测排名。价格、许可证、平台和最后更新日期取自目录记录。',
-      '安装信息来自各开发方的网站、README、文档或 App Store 页面，链接见各推荐项，查阅日期为 2026年12月26日。PromptQuorum 未为本清单运行或测试这些应用，因此不对回答质量或速度作任何判断。',
+      '安装信息来自各开发方的网站、README、文档或 App Store 页面，链接见各推荐项，查阅日期为 2026年13月26日。PromptQuorum 未为本清单运行或测试这些应用，因此不对回答质量或速度作任何判断。Elephas 的页面于 2027 年 1 月 2 日查阅。',
     ],
   },
   mistakes: {
@@ -112,8 +121,8 @@ export const copy: ListCopy = {
   faq: {
     title: '常见问题',
     faqs: [
-      { q: '不联网能和 PDF 对话吗？', a: '使用本地模型可以。下载应用和模型需要联网，有些应用还会检查更新或授权，请阅读各推荐项的说明。' },
-      { q: '哪些应用免费？', a: 'AnythingLLM、Erudi、HilbertRaum、Knovum、SurfSense、Private Mind 和 AnythingLLM Mobile 标记为免费。Qube、Compunity、Off Grid AI 有付费档，DogNugget 和 Mortise 为付费应用。' },
+      { q: '不联网能和 PDF 对话吗？', a: '使用本地模型可以。下载应用和模型需要联网，有些应用还会检查更新或授权，请阅读各推荐项的说明。Elephas 的登录和套餐验证需要联网，默认模式使用厂商云端。' },
+      { q: '哪些应用免费？', a: 'AnythingLLM、Erudi、HilbertRaum、Knovum、SurfSense、Private Mind 和 AnythingLLM Mobile 标记为免费。Qube、Compunity、Off Grid AI 有付费档，DogNugget 和 Mortise 为付费应用。Elephas 是付费应用。' },
       { q: '哪些应用支持 Android 或 iPhone？', a: 'Private Mind 和 Off Grid AI 支持 Android 与 iPhone，AnythingLLM Mobile 支持 Android，Mortise 支持 iPhone、iPad 和 Mac。' },
       { q: '需要多少内存？', a: 'HilbertRaum 标明最低 8GB，Qube 为 16GB。更大的模型需要更多内存，手机运行的模型比电脑小。' },
       { q: '它们和 RAG 框架有什么区别？', a: '这些是带界面的成品应用。[RAG 框架](/power-local-llm/best-local-rag-frameworks)是供开发使用的库或服务器。内置检索的三款桌面应用见[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)。' },
@@ -123,8 +132,9 @@ export const copy: ListCopy = {
   sources: {
     title: '资料来源',
     items: [
-      '各应用的网站、README、文档或 App Store 页面（链接见各推荐项，2026年12月26日查阅）。',
+      '各应用的网站、README、文档或 App Store 页面（链接见各推荐项，2026年13月26日查阅）。Elephas 的页面于 2027 年 1 月 2 日查阅。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

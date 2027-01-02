@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルOCRアプリおすすめ8選：スクリーンショット・スキャン・PDFを文字に',
-  seoTitle: 'Windows向けローカルOCRアプリおすすめ8選と選び方',
-  metaDescription: 'WindowsでスクリーンショットやPDFを文字にするローカルOCRアプリ8本。Text Grab、Snow Shot、eSearch、OCRmyPDFなどを導入方法とライセンスで紹介します。',
-  twitterDescription: 'Windows PCで使うOCRアプリはどれがよいか。スクリーンショット、スキャン、PDFを自分のPC上で文字にする8本を、Windowsのバージョン、プロセッサ、導入方法別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Windows PCでスクリーンショット、スキャン、PDFから文字を取り出す主な方法は、{app:text-grab}、{app:snow-shot}、{app:esearch}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:paddleocr}、{app:mineru}の8つのアプリでカバーできます。このリストはWindowsだけが対象で、より広い選択肢は[全端末向けOCRリスト](/power-local-llm/best-local-ocr-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や文書から文字を読み取るレビュー済みのWindowsアプリ{N}本をすべて掲載しています。',
+  title: 'Windows向けローカルOCRアプリおすすめ9選：スクリーンショット・スキャン・PDFを文字に',
+  seoTitle: 'Windows向けローカルOCRアプリおすすめ9選と選び方',
+  metaDescription: 'WindowsでスクリーンショットやPDFを文字にするローカルOCRアプリ9本。Text Grab、Snow Shot、eSearch、OCRmyPDFなどを導入方法とライセンスで紹介します。',
+  twitterDescription: 'Windows PCで使うOCRアプリはどれがよいか。スクリーンショット、スキャン、PDFを自分のPC上で文字にする9本を、Windowsのバージョン、プロセッサ、導入方法別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Windows PCでスクリーンショット、スキャン、PDFから文字を取り出す主な方法は、{app:text-grab}、{app:snow-shot}、{app:esearch}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:paddleocr}、{app:mineru}の9つのアプリでカバーできます。このリストはWindowsだけが対象で、より広い選択肢は[全端末向けOCRリスト](/power-local-llm/best-local-ocr-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や文書から文字を読み取るレビュー済みのWindowsアプリ{N}本をすべて掲載しています。歴史的な手稿の翻刻には{app:escriptorium}も候補です。',
   audience: 'スクリーンショット、スキャンしたページ、PDFを、自分のPC上で動くソフトで文字に変えたいWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルOCRアプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けOCRアプリ8つを、何から始めるか（画面、スキャンしたPDF、自分のコード）、Windowsのバージョン、プロセッサ、導入方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: 'Windows向けOCRアプリ9つを、何から始めるか（画面、スキャンしたPDF、自分のコード）、Windowsのバージョン、プロセッサ、導入方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'OCR（光学文字認識）とは、スクリーンショット、スキャン、写真の中の文字の画像を、検索やコピーのできる文字データに変えることです。「ローカル」とは、ページをウェブサービスに送るのではなく、自分のPC上でアプリが処理するという意味です。一部のアプリにはオプションのオンライン機能もあるため、「動作環境」の列を確認してください。',
     items: [
       '画面上の文字：{app:text-grab}、{app:snow-shot}、{app:esearch}。画面の文字を翻訳もしたい場合：{app:click-n-translate}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '自分のコードで扱う：文書には{app:docling}と{app:mineru}、画像とPDFには{app:paddleocr}。',
       'まずWindowsのバージョンとプロセッサを確認してください。{app:snow-shot}はx64とARM64、{app:click-n-translate}はx64、{app:esearch}はWindows 10と11を挙げ、Windows 7と8には触れていません。',
       'PromptQuorumはこれらのアプリを実行も計測もしていないため、このリストは精度や速度については何も述べていません。',
+      '歴史的な手稿をブラウザで翻刻し、モデルを学習：{app:escriptorium}。',
     ],
   },
   which: {
@@ -41,9 +42,10 @@ export const copy: ListCopy = {
       '**Windows OCR APIでWindowsの画面の文字を読む：**{app:text-grab}。**x64とARM64向けの、ローカルOCRを備えたスクリーンショット・録画ツール：**{app:snow-shot}。**Windows 10と11向けの、オフラインOCRエンジンを備えたスクリーンショットツール：**{app:esearch}。',
       '**画面の文字を翻訳もしたい場合：**{app:click-n-translate}（x64のWindows 10と11を挙げています）。Windows自体にも、PowerToysのText Extractorと、Windows 11ではSnipping Toolのテキスト アクションがあります。FAQをご覧ください。',
       '**スキャンしたPDFをコマンドラインから：**{app:ocrmypdf}（TesseractとGhostscriptが必要。WSLやDockerでも動作）。{app:stirling-pdf}はWindowsを挙げていますが、[デスクトップのツールがどこで動くかについてのドキュメント](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)はOCRを、通常はStirling Cloudまたはサーバーが必要なツールに挙げています。「動作環境」の列を確認してください。',
+      '**歴史的な手稿の翻刻と独自モデルの学習：** {app:escriptorium}。',
       '**PDFやOffice文書をMarkdownやJSONにして自分のコードで使う：**{app:docling}と{app:mineru}（Windowsで対応ハードウェアのGPUアクセラレーションを挙げています）。{app:paddleocr}は画像とPDFを読み、{app:rapidocr}と{app:marker}もほかのライブラリです。[ローカルPDFパーサー比較](/power-local-llm/local-pdf-parsers-compared)で並べて比較しています。',
       '**古いWindowsやWindows on ARM：**ここで使った情報源でARM64を挙げているのは{app:snow-shot}と{app:docling}だけで、{app:esearch}はWindows 7と8は非対応と述べているため、各開発元のページを確認してください。',
-      '**ほかの端末や用途：**[Mac向けOCRリスト](/power-local-llm/best-local-ocr-apps-for-mac)、読み取った内容を検索するなら[ローカルAI検索アプリおすすめ8選](/power-local-llm/best-local-ai-search-apps)、PDFに質問するなら[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/power-local-llm/best-local-chat-with-documents-apps-for-windows)、次の段階として[オフライン翻訳アプリおすすめ8選](/power-local-llm/best-offline-translation-apps)。',
+      '**ほかの端末や用途：**[Mac向けOCRリスト](/power-local-llm/best-local-ocr-apps-for-mac)、読み取った内容を検索するなら[ローカルAI検索アプリおすすめ9選](/power-local-llm/best-local-ai-search-apps)、PDFに質問するなら[Windows向けローカルAIドキュメントチャットアプリおすすめ10選](/power-local-llm/best-local-chat-with-documents-apps-for-windows)、次の段階として[オフライン翻訳アプリおすすめ9選](/power-local-llm/best-offline-translation-apps)。',
     ],
   },
   picks: [
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**MinerUは、PDF、Officeファイル、画像をMarkdownなどの形式に変換し、スキャン向けのOCRも備えた文書パーサーです。**[README](https://github.com/opendatalab/MinerU)によると、Windowsでは対応するIntel、AMD、NVIDIAのハードウェアでGPUアクセラレーションが使え、基本パッケージはローカルのCPU推論に対応し、Python 3.11から3.14が必要で、uvで導入でき、必要なモデルは初回の利用時にダウンロードされます。',
       skip: 'シンプルなApache-2.0ライセンスが必要な場合や、ウィンドウのあるアプリが欲しい場合は向きません。READMEにはライセンスが追加条件付きのApache 2.0に基づくと書かれているため、商用利用の前に条件を読んでください。NVIDIA CUDAによる高速化には、CUDAと、CUDA対応のPyTorchを別にインストールする必要があります。',
     },
+      {
+      slug: 'escriptorium',
+      role: '歴史的手稿向けのWebプラットフォーム',
+      bestFor: '手稿のプロジェクト',
+      why: '**eScriptoriumは歴史的な手稿を翻刻する無料のMITライセンスのWebプラットフォームです。WindowsではWSL経由で動作し、ネイティブのWindowsアプリではありません。** [README](https://gitlab.com/scripta/escriptorium)はWSLを使うWindowsを挙げ、[プロジェクトページ](https://escriptorium.eu/about/)はブラウザでの領域分割、翻刻、Krakenモデルの学習を説明しています。',
+      skip: '数枚のスキャンを一度だけ読み取りたい場合は見送ってください。複数サービスのDocker構成で、[Dockerガイド](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)の初期設定は仮の秘密鍵とadmin/adminアカウントなので、変更が必要です。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**手元にあるものから始めてください。**見えている画面、スキャンしたPDF、画像のフォルダ、報告書の山では必要なアプリが異なり、上の各行はそこから出発しています。',
       '**Windowsのバージョンとプロセッサを確認してください。**開発元が条件を示しています。Text GrabはWindows 10以降、eSearchはWindows 10と11でWindows 7と8は非対象、Click’n’Translateはx64のWindows 10と11、Snow Shotはx64とARM64を挙げ、OCRmyPDFは64ビットのソフトウェアにだけ対応します。',
-      '**無理なく使える導入方法を選んでください。**Text GrabはMicrosoft Store、GitHub、Scoop、Chocolatey、Snow ShotとClick’n’Translateはインストーラーかポータブルを、eSearchはwingetかインストーラー、OCRmyPDFはwingetかChocolateyに手動のGhostscript、またはWSLかDocker、Doclingはpip、MinerUはuv、PaddleOCRは専用のインストールドキュメントを挙げています。',
+      '**無理なく使える導入方法を選んでください。**Text GrabはMicrosoft Store、GitHub、Scoop、Chocolatey、Snow ShotとClick’n’Translateはインストーラーかポータブルを、eSearchはwingetかインストーラー、OCRmyPDFはwingetかChocolateyに手動のGhostscript、またはWSLかDocker、Doclingはpip、MinerUはuv、PaddleOCRは専用のインストールドキュメントを挙げています。eScriptoriumはWSL経由で動作し、GitLabリポジトリから導入します。',
       '**処理がどこで行われるかを確認してください。**「動作環境」の列にはローカルまたはハイブリッドと表示されます。ハイブリッドのアプリはオンラインサービスも使えます。翻訳、表認識、オンラインのOCRエンジンなど、オプションのオンライン機能を持つ候補もいくつかあります。',
       '**言語とモデルを確認してください。**Text GrabのREADMEによると、WindowsのOCRの言語はWindowsにインストールされた言語パックに左右され、OCRmyPDFはオプションで言語を指定し、MinerUはモデルを初回の利用時にダウンロードします。頼る前に、自分のページ数枚で試してください。',
       '**更新日を確認してください。**3か月以上更新のないアプリには、ディレクトリのタイルと表に警告が表示されます。',
@@ -151,7 +160,7 @@ export const copy: ListCopy = {
       { q: 'どのアプリがWindowsのOCRエンジンを使いますか？', a: 'READMEによると、Text Grabはほとんどのユーザーの既定のキャプチャ方法としてWindows OCR APIを使い、代替としてTesseractを提供しています。Click’n’TranslateはOCRエンジンの1つとしてWindows OCRを挙げています。eSearchのREADMEはPaddleOCRに基づくオフラインエンジンを説明し、OCRmyPDFの紹介のページはTesseractを使うと述べています。' },
       { q: 'どのOCRアプリがWindows on ARMで動きますか？', a: 'Snow ShotのREADMEはx64とARM64のWindowsを挙げ、Doclingのインストールガイドはarm64を挙げています。Click’n’Translateのサイトはx64を挙げてARMには触れておらず、OCRmyPDFのインストールのページもARMに触れていません。ほかのアプリは各開発元のページで確認してください。' },
       { q: 'Windowsでスキャンしたpdfを検索可能にするには？', a: 'OCRmyPDFはコマンドラインからスキャンしたPDFにテキストレイヤーを加え、インストールのページはネイティブのWindowsにTesseract、Ghostscript、uv、またはWSLかDockerを挙げています。Doclingは検索可能なPDFではなくMarkdown、HTML、JSONを返し、Text GrabのREADMEはフォルダ内の画像とPDFをスキャンできると述べています。' },
-      { q: 'これらのWindows向けOCRアプリはどこで入手できますか？', a: 'アプリによって異なります。Text GrabはMicrosoft Store、GitHub Releases、Scoop、Chocolatey、Snow ShotとClick’n’Translateはインストーラーかポータブルを、eSearchはwingetか開発元のサイトのインストーラー、OCRmyPDFはwingetかChocolateyにGhostscript、Doclingはpip、MinerUはuv、PaddleOCRは専用のインストールドキュメントを挙げています。ストアの掲載内容やパッケージ名は変わるため、各候補のリンク先にある開発元のページで最新の導入方法を確認してください。' },
+      { q: 'これらのWindows向けOCRアプリはどこで入手できますか？', a: 'アプリによって異なります。Text GrabはMicrosoft Store、GitHub Releases、Scoop、Chocolatey、Snow ShotとClick’n’Translateはインストーラーかポータブルを、eSearchはwingetか開発元のサイトのインストーラー、OCRmyPDFはwingetかChocolateyにGhostscript、Doclingはpip、MinerUはuv、PaddleOCRは専用のインストールドキュメントを挙げています。ストアの掲載内容やパッケージ名は変わるため、各候補のリンク先にある開発元のページで最新の導入方法を確認してください。eScriptoriumはWSL経由で動作し、GitLabリポジトリから導入します。' },
       { q: '一部のアプリをインストールするときにWindowsが警告するのはなぜですか？', a: '[Click’n’Translateのサイト](https://translate.clickn.dev/en/)によると、Windows版は自己署名証明書を使うため、初回起動時にSmartScreenの警告が出ることがあります。サイトはこれをウイルス対策ソフトの検出ではなく評価に関する警告と呼び、信頼できるファイルについてだけ「詳細情報」から「実行」を選ぶよう案内しています。eSearchのREADMEによると、ほとんどのWindowsユーザーはインストール後に依存ライブラリのダウンロードを求められます。開発元のページからだけダウンロードし、続行する前に各確認画面を読んでください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリと提携関係になく、ここにあるリンクで手数料を得ることもありません。' },
     ],
@@ -170,6 +179,7 @@ export const copy: ListCopy = {
       'Stirling PDF：[デスクトップのツールがどこで動くかについてのドキュメント](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)。',
       '[MicrosoftのPowerToys Text Extractorのページ](https://learn.microsoft.com/ja-jp/windows/powertoys/text-extractor)と[MicrosoftのSnipping Toolのページ](https://support.microsoft.com/ja-jp/windows/apps/use-snipping-tool-to-capture-screenshots)：FAQで触れた標準ツール。',
       '[PromptQuorumローカルAIアプリディレクトリ](/directory)：このページが読み取る記録。',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {
@@ -177,11 +187,11 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリ別に探せます。',
       '[ローカルPDFパーサー比較](/power-local-llm/local-pdf-parsers-compared)：Docling、Marker、MinerUなどのPDFパーサーを、形式、OCR、ライセンスで比較するガイドです。',
-      '[ローカルOCRアプリおすすめ8選](/power-local-llm/best-local-ocr-apps)：Mac、Windows、サーバー、コード、スマートフォン向けの候補を載せた親リストです。',
-      '[Mac向けローカルOCRアプリおすすめ8選](/power-local-llm/best-local-ocr-apps-for-mac)：Mac向けの姉妹リストです。',
-      '[ローカルAI検索アプリおすすめ8選](/power-local-llm/best-local-ai-search-apps)と[Windows向けローカルAIドキュメントチャットアプリおすすめ8選](/power-local-llm/best-local-chat-with-documents-apps-for-windows)：ファイルを読み取れるようにした後に、その文字を活用する方法です。',
-      '[オフライン翻訳アプリおすすめ8選](/power-local-llm/best-offline-translation-apps)と[動画の字幕作成・吹き替えアプリおすすめ8選](/power-local-llm/best-local-subtitle-dubbing-apps)：読み取った文字の翻訳と、ページではなく動画や音声を扱う場合の隣のリストです。',
-      '[Windows向けローカルAIアプリおすすめ8選](/power-local-llm/best-local-ai-apps-for-windows)：Windows PC上のほかのローカルAIアプリを扱う端末別リストです。',
+      '[ローカルOCRアプリおすすめ9選](/power-local-llm/best-local-ocr-apps)：Mac、Windows、サーバー、コード、スマートフォン向けの候補を載せた親リストです。',
+      '[Mac向けローカルOCRアプリおすすめ9選](/power-local-llm/best-local-ocr-apps-for-mac)：Mac向けの姉妹リストです。',
+      '[ローカルAI検索アプリおすすめ9選](/power-local-llm/best-local-ai-search-apps)と[Windows向けローカルAIドキュメントチャットアプリおすすめ10選](/power-local-llm/best-local-chat-with-documents-apps-for-windows)：ファイルを読み取れるようにした後に、その文字を活用する方法です。',
+      '[オフライン翻訳アプリおすすめ9選](/power-local-llm/best-offline-translation-apps)と[動画の字幕作成・吹き替えアプリおすすめ9選](/power-local-llm/best-local-subtitle-dubbing-apps)：読み取った文字の翻訳と、ページではなく動画や音声を扱う場合の隣のリストです。',
+      '[Windows向けローカルAIアプリおすすめ9選](/power-local-llm/best-local-ai-apps-for-windows)：Windows PC上のほかのローカルAIアプリを扱う端末別リストです。',
     ],
   },
   breadcrumbHome: 'ホーム',

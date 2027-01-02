@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل وكلاء البرمجة المحليين في الطرفية لجهاز Mac: 8 خيارات لسطر الأوامر في macOS',
-  seoTitle: 'أفضل وكلاء البرمجة في الطرفية لجهاز Mac: 8 خيارات',
-  metaDescription: 'ثمانية وكلاء برمجة في الطرفية لجهاز Mac مع نماذج محلية: Mercury CLI وNanocoder وCodex CLI وCodewhale وغيرها، مع طريقة التثبيت والترخيص لكل تطبيق.',
-  twitterDescription: 'أي وكيل برمجة في الطرفية تختار على جهاز Mac؟ ثمانية خيارات حسب طريقة التثبيت والشريحة وبيئة العزل، مع السعر والمنصات والترخيص من سجلات التطبيقات.',
-  intro: 'ثمانية وكلاء تغطي الطرق الرئيسية لتشغيل وكيل برمجة من الطرفية على جهاز Mac مع نموذج على جهازك: {app:mercury-cli} و{app:nanocoder} و{app:codex-cli} و{app:oh-my-pi} و{app:codewhale} و{app:autohand-code} و{app:devo} و{app:crush}. هذه القائمة خاصة بجهاز Mac، لذا تنظر في طريقة التثبيت وحدود الشريحة وبيئة العزل التي تصفها كل جهة مطوِّرة؛ وللأجهزة كلها راجع [قائمة وكلاء البرمجة في الطرفية](/power-local-llm/best-local-terminal-coding-agents). يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات Mac الـ{N} في هذه الفئة.',
+  title: 'أفضل وكلاء البرمجة المحليين في الطرفية لجهاز Mac: 10 خيارات لسطر الأوامر في macOS',
+  seoTitle: 'أفضل وكلاء البرمجة في الطرفية لجهاز Mac: 10 خيارات',
+  metaDescription: 'عشرة وكلاء برمجة في الطرفية لجهاز Mac مع نماذج محلية: Mercury CLI وNanocoder وCodex CLI وCodewhale وغيرها، مع طريقة التثبيت والترخيص لكل تطبيق.',
+  twitterDescription: 'أي وكيل برمجة في الطرفية تختار على جهاز Mac؟ عشرة خيارات حسب طريقة التثبيت والشريحة وبيئة العزل، مع السعر والمنصات والترخيص من سجلات التطبيقات.',
+  intro: 'عشرة وكلاء تغطي الطرق الرئيسية لتشغيل وكيل برمجة من الطرفية على جهاز Mac مع نموذج على جهازك: {app:mercury-cli} و{app:nanocoder} و{app:codex-cli} و{app:oh-my-pi} و{app:codewhale} و{app:autohand-code} و{app:devo} و{app:crush}. هذه القائمة خاصة بجهاز Mac، لذا تنظر في طريقة التثبيت وحدود الشريحة وبيئة العزل التي تصفها كل جهة مطوِّرة؛ وللأجهزة كلها راجع [قائمة وكلاء البرمجة في الطرفية](/power-local-llm/best-local-terminal-coding-agents). يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات Mac الـ{N} في هذه الفئة. ويُعد {app:fast-agent} خيارًا إضافيًا لأدوات MCP ولطريق قصير إلى llama.cpp. ويأتي {app:fx} أيضًا ضمن الخيارات، بوصفه ملفًا تنفيذيًا أصليًا صغيرًا يستطيع استخدام Ollama.',
   audience: 'مستخدمو Mac الذين يريدون وكيل برمجة لسطر الأوامر يعمل مع نموذج يعمل على جهاز Mac نفسه',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'وكلاء البرمجة في الطرفية لجهاز Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية وكلاء برمجة في الطرفية لجهاز Mac، اختيروا حسب طريقة التثبيت وحدود الشريحة وبيئة العزل، وتأتي المنصات والسعر والترخيص من سجل كل تطبيق.',
+    one: 'عشرة وكلاء برمجة في الطرفية لجهاز Mac، اختيروا حسب طريقة التثبيت وحدود الشريحة وبيئة العزل، وتأتي المنصات والسعر والترخيص من سجل كل تطبيق.',
     plain: 'وكيل البرمجة في الطرفية برنامج تشغّله في تطبيق Terminal أو أي تطبيق لسطر الأوامر: يقرأ مشروعك ويعدّل الملفات وينفّذ الأوامر بمساعدة نموذج ذكاء اصطناعي. «محلي» يعني أن النموذج يعمل على جهاز Mac نفسه، مثلًا عبر Ollama؛ ويمكن لمعظم هؤلاء الوكلاء استخدام نماذج مستضافة أيضًا، فراجع عمود «التشغيل».',
     items: [
       'نسخ لشريحتي Apple silicon وIntel مع تثبيت عبر Homebrew: {app:mercury-cli}. وكيل MIT مجاني عبر Homebrew أو npm: {app:nanocoder}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'أوامر داخل بيئة عزل في macOS: {app:codewhale}. مسار MLX موجَّه لشريحة Apple silicon: {app:autohand-code}.',
       'فرع من Pi يُثبَّت عبر Homebrew: {app:oh-my-pi}. طرفية وسطح مكتب مع مساحة عمل Python: {app:devo}. تطبيق طرفية من Charm: {app:crush}.',
       'الوكلاء يعدّلون الملفات وينفّذون الأوامر: ابدأ في مجلد مشروع خاضع لإدارة الإصدارات واقرأ أوضاع الموافقة في كل أداة.',
+      'أدوات MCP واتصال بخادم llama.cpp بأمر واحد: {app:fast-agent}.',
+      'ملف تنفيذي أصلي صغير يستطيع استخدام Ollama: {app:fx}.',
     ],
   },
   which: {
@@ -42,6 +44,8 @@ export const copy: ListCopy = {
       '**تستخدم Codex من OpenAI بالفعل:** {app:codex-cli} مع cask في Homebrew ووضع `--oss` المحلي.',
       '**أوامر داخل بيئة عزل في macOS:** {app:codewhale}. **مسار MLX موجَّه لشريحة Apple silicon:** {app:autohand-code}.',
       '**فرع من Pi غني بالأدوات المدمجة:** {app:oh-my-pi}. **وكيل للطرفية وسطح المكتب مع مساحة عمل Python:** {app:devo}. **تطبيق طرفية من Charm:** {app:crush}.',
+      '**أدوات MCP وخادم llama.cpp قيد التشغيل:** {app:fast-agent}.',
+      '**وكيل أصلي صغير دون بيئة تشغيل تحتاج إلى تثبيت:** {app:fx}.',
       '**جهاز آخر أو تراخيص مفتوحة المصدر فقط:** [قائمة Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) و[قائمة المصادر المفتوحة](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**إضافات المحررات أو الوكلاء العامون على Mac:** [قائمة مساعدي الأكواد لجهاز Mac](/power-local-llm/best-local-ai-code-assistants-for-mac) و[قائمة الوكلاء لجهاز Mac](/power-local-llm/best-local-ai-agents-for-mac).',
     ],
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**Crush وكيل برمجة في الطرفية من Charm يُثبَّت على Mac بالأمر `brew install charmbracelet/tap/crush` أو npm أو Go.** يقول [ملف README](https://github.com/charmbracelet/crush#readme) إنه يعمل مع نماذج محلية ومع مزوّدين متوافقين مع OpenAI أو Anthropic، ويذكر أوضاع الأذونات Ask وYolo وSysadmin.',
       skip: 'تجنّبه إن احتجت ترخيصًا مفتوح المصدر معتادًا أو لم تُرد مقاييس الاستخدام: يستخدم Crush ترخيص FSL-1.1-MIT بشروطه الخاصة، وتصف [صفحة المقاييس](https://next-docs.charm.land/crush/advanced/metrics.html) لدى Charm مقاييس استخدام بمعرّف مستعار يمكنك إيقافها.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'وكيل بترخيص Apache-2.0 يدعم MCP ويتصل بـ llama.cpp',
+      bestFor: 'أدوات MCP ومستخدمو llama.cpp',
+      why: '**fast-agent وكيل طرفية وعميل MCP مجاني بترخيص Apache-2.0 يُثبَّت على Mac عبر `uv` ويتصل بخادم llama.cpp بأمر واحد.** يتطلب [دليل التثبيت](https://fast-agent.ai/getting_started/installation/) Python 3.12 أو أحدث، ويصف [دليل llama.cpp](https://fast-agent.ai/models/providers/llamacpp/) الأمر `fast-agent local`.',
+      skip: 'تجاوزه إذا كنت لا تريد أداة Python أو تريد حاجز أذونات موثقًا: يتطلب [دليل التثبيت](https://fast-agent.ai/getting_started/installation/) Python 3.12 أو أحدث و uv، ويذكر [مرجع الإعدادات](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة.',
+    },
+      {
+      slug: 'fx',
+      role: 'وكيل أصلي صغير من Vercel Labs',
+      bestFor: 'ملف صغير ومستخدمو Ollama',
+      why: '**fx وكيل برمجة مجاني من Vercel Labs بترخيص Apache-2.0 في ملف أصلي واحد، مع نص تثبيت لنظام macOS.** يذكر [ملف README](https://github.com/vercel-labs/fx#readme) نظام macOS على x86_64 و arm64، ويعرض [دليل الاتصال](https://fx.sh/docs/configure-fx/custom-model-connections) كيفية ربطه بـ Ollama.',
+      skip: 'تجاوزه إذا كنت تحتاج إلى إصدار مستقر أو تريد الموافقة على كل إجراء: يصف المشروع fx بأنه تجريبي، ووضع `auto` الافتراضي ينفذ الأعمال المعتادة دون سؤال ويجعل نموذجًا يفحص الإجراءات الأخرى. وتصف [صفحة الأذونات](https://fx.sh/docs/configure-fx/permissions) وضع `ask`.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات العشرة',
     text: 'اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. جميع المعلومات من سجلات الدليل.',
   },
   how: {
@@ -114,7 +132,7 @@ export const copy: ListCopy = {
       '**افحص حدود الشريحة أولًا.** يذكر Mercury CLI وCodewhale نسخًا لشريحتي Apple silicon وIntel، ويذكر Autohand Code CLI مسار MLX لشريحة Apple silicon؛ وفي بقية الخيارات اقرأ صفحة الجهة المطوِّرة قبل التثبيت بحثًا عن حدود الشريحة أو إصدار macOS.',
       '**اختر طريقة تثبيت يمكنك التراجع عنها.** تذكر الجهات المطوِّرة Homebrew وnpm وسكربتات التثبيت وصور الأقراص؛ ومع Homebrew تحدّث الأداة وتزيلها عبر brew نفسه.',
       '**افصل الوكيل عن النموذج.** الوكيل هو البرنامج في الطرفية، أما النموذج فهو من «يفكّر» ويعمل عبر Ollama أو llama.cpp أو LM Studio أو MLX أو خدمة مستضافة، لذا قد يتصرف الوكيل نفسه بشكل مختلف مع نماذج مختلفة. لم تقارن PromptQuorum بينها.',
-      '**اقرأ أوضاع بيئة العزل والموافقة.** يقول README الخاص بـCodewhale إن الأوامر تعمل في ثلاثة من أوضاعه داخل بيئة عزل Seatbelt على macOS وإن Full Access يعطّلها؛ وتصف الجهات الأخرى أوضاع موافقة أو أذونات، فاقرأ ما يتحكم به كل وضع.',
+      '**اقرأ أوضاع بيئة العزل والموافقة.** يقول README الخاص بـCodewhale إن الأوامر تعمل في ثلاثة من أوضاعه داخل بيئة عزل Seatbelt على macOS وإن Full Access يعطّلها؛ وتصف الجهات الأخرى أوضاع موافقة أو أذونات، فاقرأ ما يتحكم به كل وضع. أما مرجع إعدادات fast-agent فيذكر أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة. ويستخدم fx افتراضيًا وضع auto الذي ينفذ الأعمال المعتادة دون سؤال.',
       '**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محلي أو هجين. يمكن للوكلاء الهجينة إرسال الطلبات إلى نماذج مستضافة أيضًا، ويوثّق Codewhale وCrush قياسًا عن بُعد أو مقاييس استخدام يمكن إيقافها؛ فراجع إعدادات المزوّد والخصوصية قبل البدء.',
       '**انظر إلى الترخيص وتاريخ التحديث.** تتراوح التراخيص بين MIT وApache-2.0 وFSL-1.1-MIT، ويحمل التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته في الدليل.',
     ],
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       'يُخزَّن السعر والترخيص والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق، ويقرأها الجدول من هناك. الترخيص المذكور هنا يخص الوكيل نفسه؛ أما النماذج التي تشغّلها معه فلها تراخيصها الخاصة.',
       'تتبع الخيارات ملف README أو موقع كل جهة مطوِّرة أو وثائقها، وروابطها في الخيارات، بما فيها طرق التثبيت وحدود الشريحة وسلوك بيئة العزل التي تذكرها. لم تشغّل PromptQuorum هؤلاء الوكلاء ولم تقِس أداءهم لهذه القائمة، فلا تدّعي شيئًا عن جودة الإجابات أو السرعة أو مدى عمل وكيل ما مع نموذج معيّن.',
-      'لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة في PromptQuorum. اختيرت الخيارات الثمانية من تطبيقات مراجَعة وغير مؤرشفة لها تحديث مؤرَّخ خلال الأشهر الثلاثة السابقة لكتابة هذه القائمة؛ وتظهر التطبيقات بلا تحديث مؤرَّخ دون تاريخ، ولا توصف أبدًا بأنها «بلا تحديث».',
+      'لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة في PromptQuorum. اختيرت الخيارات العشرة من تطبيقات مراجَعة وغير مؤرشفة لها تحديث مؤرَّخ خلال الأشهر الثلاثة السابقة لكتابة هذه القائمة؛ وتظهر التطبيقات بلا تحديث مؤرَّخ دون تاريخ، ولا توصف أبدًا بأنها «بلا تحديث».',
     ],
   },
   mistakes: {
@@ -146,11 +164,11 @@ export const copy: ListCopy = {
     title: 'الأسئلة الشائعة',
     faqs: [
       { q: 'ما أفضل وكيل برمجة في الطرفية لجهاز Mac؟', a: 'يتوقف ذلك على طريقة التثبيت وعلى مدى رغبتك في تقييد الوكيل. يذكر Mercury CLI نسخًا لشريحتي Apple silicon وIntel، وNanocoder وكيل MIT المجاني عبر Homebrew، وCodex CLI صيغة cask في Homebrew، ويشغّل Codewhale الأوامر داخل بيئة عزل في macOS. لم تقِس PromptQuorum أداءها، فلا يوجد فائز وحيد.' },
-      { q: 'كيف أثبّت وكيل برمجة في الطرفية على جهاز Mac؟', a: 'تذكر الجهات المطوِّرة Homebrew لكل من Mercury CLI وNanocoder وOh My Pi وAutohand Code CLI وCrush، وcask في Homebrew لـCodex CLI، وسكربتات التثبيت أو npm لبقية الخيارات. ويقدّم Codewhale أيضًا تطبيق سطح مكتب موقَّعًا بصيغة صورة قرص. الأمر الدقيق موجود في README المرتبط بكل خيار.' },
-      { q: 'هل يعمل هؤلاء الوكلاء على أجهزة Mac بشريحة Apple silicon وIntel؟', a: 'يتوقف ذلك على الوكيل. يذكر README الخاص بـMercury CLI الشريحتين، ويقدّم Codewhale تطبيق سطح المكتب لكلتيهما، ويذكر Autohand Code CLI مسار MLX لشريحة Apple silicon. أما الصفحات التي قُرئت لبقية الخيارات فلا تسمّي شريحة، فراجع صفحة الجهة المطوِّرة لجهازك.' },
-      { q: 'هل أستطيع تشغيل وكيل برمجة في الطرفية بنموذج محلي على Mac؟', a: 'نعم، فبحسب صفحات الجهات المطوِّرة وصفحة Ollama عن Codex يمكن توجيه كل واحد من الثمانية إلى نموذج محلي: Codex CLI بالخيار `--oss`، وMercury CLI بالأمر `/localsetup` أو محركه المدمج، وAutohand Code CLI مع Ollama أو llama.cpp أو MLX. وحجم النموذج الذي يتسع له جهازك يتوقف على ذاكرته، ولم تقِس PromptQuorum السرعة.' },
-      { q: 'هل توجد بيئة عزل لأوامر الوكلاء في macOS؟', a: 'يقول README الخاص بـCodewhale إن أوضاع Ask وAccept Edits وAuto-Review تشغّل الأوامر داخل بيئة عزل Seatbelt على macOS وإن Full Access يعطّلها. ويقول README الخاص بـDevo إن تنفيذ الصدفة يتبع ملف تعريف عزل مُهيَّأ. وفي بقية الخيارات تصف الجهات المطوِّرة أوضاع موافقة أو أذونات، فاقرأها قبل الاستخدام.' },
-      { q: 'أين OpenCode وAider؟', a: 'لكل منهما مراجعة خاصة في PromptQuorum، OpenCode و[Aider](/power-local-llm/aider-review)، وصف في الجدول مع تاريخ آخر تحديث؛ وتُفتح مراجعة OpenCode من صفّها. الخيارات الثمانية انتقاء وليست ترتيبًا لكل وكلاء هذه الفئة.' },
+      { q: 'كيف أثبّت وكيل برمجة في الطرفية على جهاز Mac؟', a: 'تذكر الجهات المطوِّرة Homebrew لكل من Mercury CLI وNanocoder وOh My Pi وAutohand Code CLI وCrush، وcask في Homebrew لـCodex CLI، وسكربتات التثبيت أو npm لبقية الخيارات. ويقدّم Codewhale أيضًا تطبيق سطح مكتب موقَّعًا بصيغة صورة قرص. الأمر الدقيق موجود في README المرتبط بكل خيار. يُثبَّت fast-agent عبر uv، و fx بنص تثبيت عبر curl.' },
+      { q: 'هل يعمل هؤلاء الوكلاء على أجهزة Mac بشريحة Apple silicon وIntel؟', a: 'يتوقف ذلك على الوكيل. يذكر README الخاص بـMercury CLI الشريحتين، ويقدّم Codewhale تطبيق سطح المكتب لكلتيهما، ويذكر Autohand Code CLI مسار MLX لشريحة Apple silicon. أما الصفحات التي قُرئت لبقية الخيارات فلا تسمّي شريحة، فراجع صفحة الجهة المطوِّرة لجهازك. ويذكر ملف README الخاص بـ fx نظام macOS على x86_64 و arm64.' },
+      { q: 'هل أستطيع تشغيل وكيل برمجة في الطرفية بنموذج محلي على Mac؟', a: 'نعم، فبحسب صفحات الجهات المطوِّرة وصفحة Ollama عن Codex يمكن توجيه كل واحد من العشرة إلى نموذج محلي: Codex CLI بالخيار `--oss`، وMercury CLI بالأمر `/localsetup` أو محركه المدمج، وAutohand Code CLI مع Ollama أو llama.cpp أو MLX. وحجم النموذج الذي يتسع له جهازك يتوقف على ذاكرته، ولم تقِس PromptQuorum السرعة.' },
+      { q: 'هل توجد بيئة عزل لأوامر الوكلاء في macOS؟', a: 'يقول README الخاص بـCodewhale إن أوضاع Ask وAccept Edits وAuto-Review تشغّل الأوامر داخل بيئة عزل Seatbelt على macOS وإن Full Access يعطّلها. ويقول README الخاص بـDevo إن تنفيذ الصدفة يتبع ملف تعريف عزل مُهيَّأ. وفي بقية الخيارات تصف الجهات المطوِّرة أوضاع موافقة أو أذونات، فاقرأها قبل الاستخدام. أما مرجع إعدادات fast-agent فيذكر أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة. ويستخدم fx افتراضيًا وضع auto الذي ينفذ الأعمال المعتادة دون سؤال.' },
+      { q: 'أين OpenCode وAider؟', a: 'لكل منهما مراجعة خاصة في PromptQuorum، OpenCode و[Aider](/power-local-llm/aider-review)، وصف في الجدول مع تاريخ آخر تحديث؛ وتُفتح مراجعة OpenCode من صفّها. الخيارات العشرة انتقاء وليست ترتيبًا لكل وكلاء هذه الفئة.' },
       { q: 'ما الفرق بين وكيل الطرفية وإضافة المحرر؟', a: 'وكيل الطرفية يعمل من نافذة سطر أوامر على مجلد مشروعك: يقرأ الملفات ويعدّلها وينفّذ الأوامر. أما إضافة المحرر فتعيش داخل VS Code أو JetBrains أو محرر آخر وتضيف الإكمال أو الدردشة أو لوحة وكيل؛ ولهذا الجانب راجع [قائمة مساعدي الأكواد المحليين لجهاز Mac](/power-local-llm/best-local-ai-code-assistants-for-mac).' },
       { q: 'هل تربح PromptQuorum من هذه الروابط؟', a: 'لا تربطها بتطبيقات هذه الصفحة أي علاقة تسويق بالعمولة وقت الكتابة، ولا يدرّ أي رابط هنا عمولة.' },
     ],
@@ -161,6 +179,8 @@ export const copy: ListCopy = {
       'الموقع الرسمي لكل تطبيق أو ملف README أو وثائقه، مرتبطة من خياره ومن مراجعته في PromptQuorum.',
       'الصفحات الأولية المستشهد بها في الخيارات: [README لـMercury CLI](https://github.com/Whq02/MercuryCLI#readme)، [موقع Mercury CLI](https://mercury-cli.ai)، [دليل تثبيت Nanocoder](https://github.com/Nano-Collective/nanocoder/blob/main/docs/getting-started/installation.md)، [README لـNanocoder](https://github.com/Nano-Collective/nanocoder#readme)، [README لـCodex CLI](https://github.com/openai/codex#readme)، [Ollama: Codex](https://docs.ollama.com/integrations/codex)، [README لـOh My Pi](https://github.com/can1357/oh-my-pi#readme)، [README لـCodewhale](https://github.com/codewhale-hq/Codewhale#readme)، [README لـAutohand Code CLI](https://github.com/autohandai/code-cli#readme)، [README لـDevo](https://github.com/7df-lab/devo#readme)، [README لـCrush](https://github.com/charmbracelet/crush#readme)، [مقاييس استخدام Crush](https://next-docs.charm.land/crush/advanced/metrics.html).',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرؤها هذه الصفحة.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Android phone scans"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "Manuscript projects"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Scans mit dem Android-Smartphone"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "Handschriftenprojekte"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Scans avec un smartphone Android"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "Projets sur manuscrits"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Androidスマートフォンでのスキャン"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "手稿のプロジェクト"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Android 手机扫描"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "手稿项目"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Escaneos con un móvil Android"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "Proyectos con manuscritos"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Digitalizações com um celular Android"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "Projetos com manuscritos"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "المسح بهاتف أندرويد"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "مشاريع المخطوطات"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "scanly",
       "bestFor": "Android 휴대폰 스캔"
+    },
+    {
+      "slug": "escriptorium",
+      "bestFor": "필사본 프로젝트"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs`,
+    title: `Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs`,
     seoTitle: `Best Local OCR Apps for Scans, Screenshots and PDFs`,
-    intro: `Eight apps cover most ways to turn scans, screenshots and PDFs into text on your own computer or phone: ${reviewLink('trex', 'en')}, ${reviewLink('text-grab', 'en')}, ${reviewLink('ocrmypdf', 'en')}, ${reviewLink('stirling-pdf', 'en')}, ${reviewLink('paperless-ngx', 'en')}, ${reviewLink('docling', 'en')}, ${reviewLink('paddleocr', 'en')} and ${reviewLink('scanly', 'en')}. This list tells you which one to pick for your device, your documents and the form of text you need back. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} reviewed apps that read text from images and documents.`,
-    metaDescription: `Eight local OCR apps for scans, screenshots and PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling and more, by platform and licence.`,
-    twitterDescription: `Which OCR app should you pick to turn scans, screenshots and PDFs into text on your own computer? Eight picks with platforms, licence and last update from the app records.`,
+    intro: `Nine apps cover most ways to turn scans, screenshots and PDFs into text on your own computer or phone: ${reviewLink('trex', 'en')}, ${reviewLink('text-grab', 'en')}, ${reviewLink('ocrmypdf', 'en')}, ${reviewLink('stirling-pdf', 'en')}, ${reviewLink('paperless-ngx', 'en')}, ${reviewLink('docling', 'en')}, ${reviewLink('paddleocr', 'en')} and ${reviewLink('scanly', 'en')}. This list tells you which one to pick for your device, your documents and the form of text you need back. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} reviewed apps that read text from images and documents. ${reviewLink('escriptorium', 'en')} is also a pick, for transcribing historical manuscripts.`,
+    metaDescription: `Nine local OCR apps for scans, screenshots and PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling and more, by platform and licence.`,
+    twitterDescription: `Which OCR app should you pick to turn scans, screenshots and PDFs into text on your own computer? Nine picks with platforms, licence and last update from the app records.`,
     audience: `People who want to turn scanned pages, photos of documents, screenshots and PDFs into searchable or editable text with software that runs on their own computer or phone`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: PDF to Markdown or JSON for Your Own Code`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: OCR Toolkit for Developers`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: Android Scanner With Offline Text Recognition`, anchor: 'pick-scanly' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: Web Platform for Historical Manuscripts`, anchor: 'pick-escriptorium' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} OCR and Document-Reading Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight OCR apps are picked by what you start from (screen, scanned PDF, archive, code, phone), with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine OCR apps are picked by what you start from (screen, scanned PDF, archive, code, phone), with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `OCR (optical character recognition) turns the picture of text in a scan, photo or screenshot into text that a computer can search and copy. “Local” means the app does this on your own computer or phone instead of sending the page to a web service. Some apps also offer optional online features, so check the Runs column.` },
         ],
         items: [
@@ -532,6 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `A searchable archive of your paper documents: ${reviewLink('paperless-ngx', 'en')}, run on your own server.`,
           `For your own code: ${reviewLink('docling', 'en')} (PDF to Markdown or JSON) or ${reviewLink('paddleocr', 'en')}. On an Android phone: ${reviewLink('scanly', 'en')}.`,
           `PromptQuorum did not run or benchmark these apps, so the list says nothing about accuracy or speed.`,
+          `Historical manuscripts, transcribed and trained in the browser: ${reviewLink('escriptorium', 'en')}.`,
         ],
       },
       whichApp: {
@@ -546,6 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**An OCR toolkit or library for images and PDFs:** ${reviewLink('paddleocr', 'en')}. ${reviewLink('rapidocr', 'en')} is an offline library and command-line tool for images, and ${reviewLink('kraken', 'en')} is an OCR engine for historical and non-Latin scripts on Linux and macOS.`,
           `**Scanning with an Android phone:** ${reviewLink('scanly', 'en')}.`,
           `**A vision model instead of an OCR app:** ${reviewLink('ollama-vision-models', 'en')} covers vision models you run through Ollama. PromptQuorum did not compare how well they read text.`,
+          `**Transcribing historical manuscripts and training your own models:** ${reviewLink('escriptorium', 'en')}.`,
           `**One device only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ocr-apps-for-mac) and [Windows](/power-local-llm/best-local-ocr-apps-for-windows).`,
         ],
       },
@@ -621,9 +660,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you use an iPhone or a computer, or if everything must stay on the phone: its AI Scan and Audio to Text features need a sign-in and a hosted service, according to the README.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: Web Platform for Historical Manuscripts`,
+        content: [
+          `**eScriptorium is a free, MIT-licensed web platform for transcribing historical manuscripts and training Kraken models on your own corrections, according to its [project page](https://escriptorium.eu/about/).** You segment pages, correct the text in the browser and export ALTO or PAGE XML from your own installation.`,
+          `${factsLine('escriptorium', 'en', LABELS.en)}`,
+          `Skip it for a few one-off scans: it is a multi-service Docker setup, and the [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) starts from a placeholder secret and an admin/admin account that you should change.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -671,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local OCR app?`, a: `There is no single best one; it depends on what you start from. TRex (Mac) and Text Grab (Windows) copy text from your screen, OCRmyPDF makes scanned PDFs searchable from the command line, Paperless-ngx archives scans on a server and Scanly scans on Android. Developers can use Docling or PaddleOCR.` },
-          { q: `Which of these OCR apps are free?`, a: `OCRmyPDF, Paperless-ngx, Docling and PaddleOCR are listed as free. Text Grab, Stirling PDF and Scanly are freemium. TRex has a free open-source version on GitHub and a paid Mac App Store version, according to the maker. Check each review for limits and optional paid parts.` },
+          { q: `Which of these OCR apps are free?`, a: `OCRmyPDF, Paperless-ngx, Docling and PaddleOCR are listed as free. Text Grab, Stirling PDF and Scanly are freemium. TRex has a free open-source version on GitHub and a paid Mac App Store version, according to the maker. Check each review for limits and optional paid parts. eScriptorium is free too.` },
           { q: `How do I make a scanned PDF searchable?`, a: `OCRmyPDF adds a text layer to scanned PDFs from the command line and writes PDF/A by default. Stirling PDF lists OCR among its PDF tools and works from a desktop app, a browser page or a server. Paperless-ngx runs OCR on the scans you add to its archive.` },
           { q: `How do I copy text from a screenshot or an image?`, a: `On a Mac use TRex, on Windows use Text Grab; both copy text from your screen. eSearch (Windows, macOS, Linux) and Snow Shot (Windows, macOS) are screenshot tools with OCR, and both are Hybrid in the table.` },
           { q: `Which OCR apps work on a phone?`, a: `Scanly is the Android pick on this page; its offline text recognition runs on the phone, while its AI features need a sign-in and a hosted service. The table lists every tagged app that shows Android or iOS under Platforms.` },
@@ -693,6 +741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR: [GitHub README](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly: [GitHub README](https://github.com/Azyrn/Scanly).`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -712,8 +761,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs`,
-      description: `Eight local OCR apps for scans, screenshots and PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling and more, by platform and licence.`,
+      headline: `Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs`,
+      description: `Nine local OCR apps for scans, screenshots and PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling and more, by platform and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ocr-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -733,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -745,11 +794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Beste lokale OCR-Apps: 8 Empfehlungen für Scans, Screenshots und PDFs`,
+    title: `Beste lokale OCR-Apps: 9 Empfehlungen für Scans, Screenshots und PDFs`,
     seoTitle: `Beste lokale OCR-Apps für Scans, Screenshots und PDFs`,
-    intro: `Acht Apps decken die meisten Wege ab, Scans, Screenshots und PDFs auf dem eigenen Computer oder Smartphone in Text umzuwandeln: ${reviewLink('trex', 'de')}, ${reviewLink('text-grab', 'de')}, ${reviewLink('ocrmypdf', 'de')}, ${reviewLink('stirling-pdf', 'de')}, ${reviewLink('paperless-ngx', 'de')}, ${reviewLink('docling', 'de')}, ${reviewLink('paddleocr', 'de')} und ${reviewLink('scanly', 'de')}. Diese Liste sagt Ihnen, welche Sie je nach Gerät, Dokumenten und gewünschter Textform wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit Rezension auf, die Text aus Bildern und Dokumenten lesen.`,
-    metaDescription: `Acht lokale OCR-Apps für Scans, Screenshots und PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling u. a. im Vergleich nach Plattform.`,
-    twitterDescription: `Welche OCR-App eignet sich, um Scans, Screenshots und PDFs auf dem eigenen Computer in Text umzuwandeln? Acht Empfehlungen mit Plattformen, Lizenz und letztem Update aus den App-Einträgen.`,
+    intro: `Neun Apps decken die meisten Wege ab, Scans, Screenshots und PDFs auf dem eigenen Computer oder Smartphone in Text umzuwandeln: ${reviewLink('trex', 'de')}, ${reviewLink('text-grab', 'de')}, ${reviewLink('ocrmypdf', 'de')}, ${reviewLink('stirling-pdf', 'de')}, ${reviewLink('paperless-ngx', 'de')}, ${reviewLink('docling', 'de')}, ${reviewLink('paddleocr', 'de')} und ${reviewLink('scanly', 'de')}. Diese Liste sagt Ihnen, welche Sie je nach Gerät, Dokumenten und gewünschter Textform wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit Rezension auf, die Text aus Bildern und Dokumenten lesen. ${reviewLink('escriptorium', 'de')} ist ebenfalls eine Empfehlung, für die Transkription historischer Handschriften.`,
+    metaDescription: `Neun lokale OCR-Apps für Scans, Screenshots und PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling u. a. im Vergleich nach Plattform.`,
+    twitterDescription: `Welche OCR-App eignet sich, um Scans, Screenshots und PDFs auf dem eigenen Computer in Text umzuwandeln? Neun Empfehlungen mit Plattformen, Lizenz und letztem Update aus den App-Einträgen.`,
     audience: `Menschen, die gescannte Seiten, Fotos von Dokumenten, Screenshots und PDFs mit Software, die auf dem eigenen Computer oder Smartphone läuft, in durchsuchbaren oder bearbeitbaren Text umwandeln möchten`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -791,7 +840,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: PDF zu Markdown oder JSON für eigenen Code`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: OCR-Toolkit für Entwickler`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: Android-Scanner mit Texterkennung auf dem Gerät`, anchor: 'pick-scanly' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: Webplattform für historische Handschriften`, anchor: 'pick-escriptorium' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} OCR- und Dokumenten-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -806,7 +856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht OCR-Apps, ausgewählt danach, womit Sie starten (Bildschirm, gescanntes PDF, Archiv, Code, Smartphone); Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun OCR-Apps, ausgewählt danach, womit Sie starten (Bildschirm, gescanntes PDF, Archiv, Code, Smartphone); Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `OCR (Texterkennung) macht aus dem Bild eines Textes in einem Scan, Foto oder Screenshot Text, den ein Computer durchsuchen und kopieren kann. „Lokal“ bedeutet, dass die App das auf Ihrem eigenen Computer oder Smartphone erledigt, statt die Seite an einen Webdienst zu schicken. Einige Apps bieten zusätzlich optionale Online-Funktionen, prüfen Sie also die Spalte „Ausführung“.` },
         ],
         items: [
@@ -815,6 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ein durchsuchbares Archiv Ihrer Papierdokumente: ${reviewLink('paperless-ngx', 'de')}, betrieben auf Ihrem eigenen Server.`,
           `Für eigenen Code: ${reviewLink('docling', 'de')} (PDF zu Markdown oder JSON) oder ${reviewLink('paddleocr', 'de')}. Auf einem Android-Smartphone: ${reviewLink('scanly', 'de')}.`,
           `PromptQuorum hat diese Apps weder ausgeführt noch verglichen; die Liste sagt daher nichts über Genauigkeit oder Geschwindigkeit.`,
+          `Historische Handschriften im Browser transkribieren und Modelle trainieren: ${reviewLink('escriptorium', 'de')}.`,
         ],
       },
       whichApp: {
@@ -829,6 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ein OCR-Toolkit oder eine Bibliothek für Bilder und PDFs:** ${reviewLink('paddleocr', 'de')}. ${reviewLink('rapidocr', 'de')} ist eine Offline-Bibliothek mit Kommandozeilenwerkzeug für Bilder, und ${reviewLink('kraken', 'de')} ist eine OCR-Engine für historische und nichtlateinische Schriften unter Linux und macOS.`,
           `**Scannen mit einem Android-Smartphone:** ${reviewLink('scanly', 'de')}.`,
           `**Ein Vision-Modell statt einer OCR-App:** ${reviewLink('ollama-vision-models', 'de')} behandelt Vision-Modelle, die Sie über Ollama ausführen. PromptQuorum hat nicht verglichen, wie gut sie Text lesen.`,
+          `**Historische Handschriften transkribieren und eigene Modelle trainieren:** ${reviewLink('escriptorium', 'de')}.`,
           `**Nur ein bestimmtes Gerät:** Für [Mac](/de/power-local-llm/best-local-ocr-apps-for-mac) und [Windows](/de/power-local-llm/best-local-ocr-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
@@ -904,9 +956,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie ein iPhone oder einen Computer nutzen oder alles auf dem Smartphone bleiben muss: Die Funktionen KI-Scan und Audio-zu-Text brauchen laut README eine Anmeldung und einen gehosteten Dienst.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: Webplattform für historische Handschriften`,
+        content: [
+          `**eScriptorium ist laut [Projektseite](https://escriptorium.eu/about/) eine kostenlose Webplattform unter MIT-Lizenz, um historische Handschriften zu transkribieren und Kraken-Modelle mit eigenen Korrekturen zu trainieren.** Sie segmentieren Seiten, korrigieren den Text im Browser und exportieren ALTO- oder PAGE-XML aus Ihrer eigenen Installation.`,
+          `${factsLine('escriptorium', 'de', LABELS.de)}`,
+          `Verzichten Sie für ein paar einzelne Scans darauf: Es ist ein Docker-Aufbau mit mehreren Diensten, und die [Docker-Anleitung](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) beginnt mit einem Platzhalter-Schlüssel und dem Konto admin/admin, die Sie ändern sollten.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -954,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Was ist die beste lokale OCR-App?`, a: `Die eine beste gibt es nicht; es hängt davon ab, womit Sie starten. TRex (Mac) und Text Grab (Windows) kopieren Text vom Bildschirm, OCRmyPDF macht gescannte PDFs über die Kommandozeile durchsuchbar, Paperless-ngx legt Scans auf einem Server ab, und Scanly scannt unter Android. Entwickler können Docling oder PaddleOCR nutzen.` },
-          { q: `Welche dieser OCR-Apps sind kostenlos?`, a: `OCRmyPDF, Paperless-ngx, Docling und PaddleOCR sind als kostenlos geführt. Text Grab, Stirling PDF und Scanly sind Freemium. TRex hat laut Hersteller eine kostenlose Open-Source-Version auf GitHub und eine kostenpflichtige Version im Mac App Store. Prüfen Sie in der jeweiligen Rezension Grenzen und optionale kostenpflichtige Teile.` },
+          { q: `Welche dieser OCR-Apps sind kostenlos?`, a: `OCRmyPDF, Paperless-ngx, Docling und PaddleOCR sind als kostenlos geführt. Text Grab, Stirling PDF und Scanly sind Freemium. TRex hat laut Hersteller eine kostenlose Open-Source-Version auf GitHub und eine kostenpflichtige Version im Mac App Store. Prüfen Sie in der jeweiligen Rezension Grenzen und optionale kostenpflichtige Teile. Auch eScriptorium ist kostenlos.` },
           { q: `Wie mache ich ein gescanntes PDF durchsuchbar?`, a: `OCRmyPDF fügt gescannten PDFs über die Kommandozeile eine Textebene hinzu und schreibt standardmäßig PDF/A. Stirling PDF nennt OCR unter seinen PDF-Werkzeugen und arbeitet als Desktop-App, auf einer Browserseite oder als Server. Paperless-ngx führt OCR für die Scans aus, die Sie seinem Archiv hinzufügen.` },
           { q: `Wie kopiere ich Text aus einem Screenshot oder Bild?`, a: `Auf dem Mac nutzen Sie TRex, unter Windows Text Grab; beide kopieren Text von Ihrem Bildschirm. eSearch (Windows, macOS, Linux) und Snow Shot (Windows, macOS) sind Screenshot-Werkzeuge mit OCR und stehen in der Tabelle beide als Hybrid.` },
           { q: `Welche OCR-Apps laufen auf dem Smartphone?`, a: `Scanly ist die Android-Empfehlung auf dieser Seite; die Offline-Texterkennung läuft auf dem Smartphone, während die KI-Funktionen eine Anmeldung und einen gehosteten Dienst brauchen. Die Tabelle führt jede passende App auf, die unter Plattformen Android oder iOS zeigt.` },
@@ -976,6 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR: [GitHub-README](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly: [GitHub-README](https://github.com/Azyrn/Scanly).`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -995,8 +1057,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale OCR-Apps: 8 Empfehlungen für Scans, Screenshots und PDFs`,
-      description: `Acht lokale OCR-Apps für Scans, Screenshots und PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling u. a. im Vergleich nach Plattform.`,
+      headline: `Beste lokale OCR-Apps: 9 Empfehlungen für Scans, Screenshots und PDFs`,
+      description: `Neun lokale OCR-Apps für Scans, Screenshots und PDFs: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling u. a. im Vergleich nach Plattform.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ocr-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1016,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale OCR-Apps: 8 Empfehlungen für Scans, Screenshots und PDFs`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale OCR-Apps: 9 Empfehlungen für Scans, Screenshots und PDFs`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -1028,11 +1090,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Meilleures applications OCR locales : 8 choix pour scans, captures d’écran et PDF`,
+    title: `Meilleures applications OCR locales : 9 choix pour scans, captures d’écran et PDF`,
     seoTitle: `Meilleures applications OCR locales : scans, écran, PDF`,
-    intro: `Huit applications couvrent la plupart des façons de transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ou smartphone : ${reviewLink('trex', 'fr')}, ${reviewLink('text-grab', 'fr')}, ${reviewLink('ocrmypdf', 'fr')}, ${reviewLink('stirling-pdf', 'fr')}, ${reviewLink('paperless-ngx', 'fr')}, ${reviewLink('docling', 'fr')}, ${reviewLink('paddleocr', 'fr')} et ${reviewLink('scanly', 'fr')}. Cette liste vous dit laquelle choisir selon votre appareil, vos documents et la forme de texte que vous voulez obtenir. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} applications avec avis qui lisent du texte dans des images et des documents.`,
-    metaDescription: `Huit applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.`,
-    twitterDescription: `Quelle application OCR choisir pour transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ? Huit choix avec plateformes, licence et dernière mise à jour tirés des fiches.`,
+    intro: `Neuf applications couvrent la plupart des façons de transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ou smartphone : ${reviewLink('trex', 'fr')}, ${reviewLink('text-grab', 'fr')}, ${reviewLink('ocrmypdf', 'fr')}, ${reviewLink('stirling-pdf', 'fr')}, ${reviewLink('paperless-ngx', 'fr')}, ${reviewLink('docling', 'fr')}, ${reviewLink('paddleocr', 'fr')} et ${reviewLink('scanly', 'fr')}. Cette liste vous dit laquelle choisir selon votre appareil, vos documents et la forme de texte que vous voulez obtenir. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} applications avec avis qui lisent du texte dans des images et des documents. ${reviewLink('escriptorium', 'fr')} est aussi retenu, pour transcrire des manuscrits anciens.`,
+    metaDescription: `Neuf applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.`,
+    twitterDescription: `Quelle application OCR choisir pour transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ? Neuf choix avec plateformes, licence et dernière mise à jour tirés des fiches.`,
     audience: `Les personnes qui veulent transformer pages numérisées, photos de documents, captures d’écran et PDF en texte consultable ou modifiable avec un logiciel qui s’exécute sur leur propre ordinateur ou smartphone`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1074,7 +1136,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: Du PDF vers Markdown ou JSON pour votre propre code`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: Boîte à outils OCR pour développeurs`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: Scanner Android avec reconnaissance de texte sur l’appareil`, anchor: 'pick-scanly' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: Plateforme web pour manuscrits anciens`, anchor: 'pick-escriptorium' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications OCR et de lecture de documents du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1089,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications OCR choisies selon votre point de départ (écran, PDF numérisé, archive, code, smartphone), avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applications OCR choisies selon votre point de départ (écran, PDF numérisé, archive, code, smartphone), avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `L’OCR (reconnaissance optique de caractères) transforme l’image d’un texte, dans un scan, une photo ou une capture d’écran, en texte qu’un ordinateur peut rechercher et copier. « Local » signifie que l’application s’en charge sur votre propre ordinateur ou smartphone au lieu d’envoyer la page à un service web. Certaines applications proposent aussi des fonctions en ligne facultatives : consultez la colonne Exécution.` },
         ],
         items: [
@@ -1098,6 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Une archive consultable de vos documents papier : ${reviewLink('paperless-ngx', 'fr')}, exécuté sur votre propre serveur.`,
           `Pour votre propre code : ${reviewLink('docling', 'fr')} (du PDF vers Markdown ou JSON) ou ${reviewLink('paddleocr', 'fr')}. Sur un smartphone Android : ${reviewLink('scanly', 'fr')}.`,
           `PromptQuorum n’a ni exécuté ni évalué ces applications ; la liste ne dit donc rien de leur précision ni de leur vitesse.`,
+          `Manuscrits anciens transcrits et modèles entraînés dans le navigateur : ${reviewLink('escriptorium', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1112,6 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Une boîte à outils ou une bibliothèque OCR pour images et PDF :** ${reviewLink('paddleocr', 'fr')}. ${reviewLink('rapidocr', 'fr')} est une bibliothèque hors ligne avec outil en ligne de commande pour les images, et ${reviewLink('kraken', 'fr')} est un moteur OCR pour les écritures historiques et non latines sous Linux et macOS.`,
           `**Numériser avec un smartphone Android :** ${reviewLink('scanly', 'fr')}.`,
           `**Un modèle de vision plutôt qu’une application OCR :** ${reviewLink('ollama-vision-models', 'fr')} regroupe des modèles de vision que vous exécutez avec Ollama. PromptQuorum n’a pas comparé leur qualité de lecture du texte.`,
+          `**Transcrire des manuscrits anciens et entraîner ses propres modèles :** ${reviewLink('escriptorium', 'fr')}.`,
           `**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-ocr-apps-for-mac) et [Windows](/fr/power-local-llm/best-local-ocr-apps-for-windows).`,
         ],
       },
@@ -1187,9 +1252,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous utilisez un iPhone ou un ordinateur, ou si tout doit rester sur le smartphone : ses fonctions Scan IA et Audio vers texte demandent une connexion et un service hébergé, selon le README.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: Plateforme web pour manuscrits anciens`,
+        content: [
+          `**eScriptorium est, selon la [page du projet](https://escriptorium.eu/about/), une plateforme web gratuite sous licence MIT pour transcrire des manuscrits anciens et entraîner des modèles Kraken à partir de vos corrections.** Vous segmentez les pages, corrigez le texte dans le navigateur et exportez en ALTO ou PAGE XML depuis votre propre installation.`,
+          `${factsLine('escriptorium', 'fr', LABELS.fr)}`,
+          `Passez pour quelques numérisations isolées : c’est une installation Docker à plusieurs services, et le [guide Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) part d’une clé factice et d’un compte admin/admin qu’il faut changer.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1237,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure application OCR locale ?`, a: `Il n’y en a pas une seule : cela dépend de votre point de départ. TRex (Mac) et Text Grab (Windows) copient le texte de votre écran, OCRmyPDF rend les PDF numérisés consultables en ligne de commande, Paperless-ngx archive les scans sur un serveur et Scanly numérise sur Android. Les développeurs peuvent utiliser Docling ou PaddleOCR.` },
-          { q: `Lesquelles de ces applications OCR sont gratuites ?`, a: `OCRmyPDF, Paperless-ngx, Docling et PaddleOCR sont classés comme gratuits. Text Grab, Stirling PDF et Scanly sont en freemium. Selon le fabricant, TRex a une version open source gratuite sur GitHub et une version payante sur le Mac App Store. Consultez chaque avis pour les limites et les parties payantes facultatives.` },
+          { q: `Lesquelles de ces applications OCR sont gratuites ?`, a: `OCRmyPDF, Paperless-ngx, Docling et PaddleOCR sont classés comme gratuits. Text Grab, Stirling PDF et Scanly sont en freemium. Selon le fabricant, TRex a une version open source gratuite sur GitHub et une version payante sur le Mac App Store. Consultez chaque avis pour les limites et les parties payantes facultatives. eScriptorium est aussi gratuit.` },
           { q: `Comment rendre un PDF numérisé consultable ?`, a: `OCRmyPDF ajoute une couche de texte aux PDF numérisés en ligne de commande et écrit du PDF/A par défaut. Stirling PDF cite l’OCR parmi ses outils PDF et fonctionne en application de bureau, sur une page de navigateur ou en serveur. Paperless-ngx applique l’OCR aux scans que vous ajoutez à son archive.` },
           { q: `Comment copier le texte d’une capture d’écran ou d’une image ?`, a: `Sur Mac, utilisez TRex ; sous Windows, Text Grab : tous deux copient le texte de votre écran. eSearch (Windows, macOS, Linux) et Snow Shot (Windows, macOS) sont des outils de capture avec OCR, tous deux classés Hybride dans le tableau.` },
           { q: `Quelles applications OCR fonctionnent sur un smartphone ?`, a: `Scanly est le choix Android de cette page ; sa reconnaissance de texte hors ligne s’exécute sur le smartphone, alors que ses fonctions d’IA demandent une connexion et un service hébergé. Le tableau liste toutes les applications concernées qui affichent Android ou iOS dans Plateformes.` },
@@ -1259,6 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR : [README GitHub](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly : [README GitHub](https://github.com/Azyrn/Scanly).`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que cette page lit.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -1278,8 +1353,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications OCR locales : 8 choix pour scans, captures d’écran et PDF`,
-      description: `Huit applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.`,
+      headline: `Meilleures applications OCR locales : 9 choix pour scans, captures d’écran et PDF`,
+      description: `Neuf applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ocr-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1299,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications OCR locales : 8 choix pour scans, captures d’écran et PDF`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications OCR locales : 9 choix pour scans, captures d’écran et PDF`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -1311,11 +1386,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `ローカルOCRアプリおすすめ8選：スキャン・スクリーンショット・PDF向け`,
-    seoTitle: `ローカルOCRアプリおすすめ8選｜スキャン・PDF対応`,
-    intro: `スキャン、スクリーンショット、PDFを自分のパソコンやスマートフォンで文字に変える主な方法は、次の8つのアプリでカバーできます。${reviewLink('trex', 'ja')}、${reviewLink('text-grab', 'ja')}、${reviewLink('ocrmypdf', 'ja')}、${reviewLink('stirling-pdf', 'ja')}、${reviewLink('paperless-ngx', 'ja')}、${reviewLink('docling', 'ja')}、${reviewLink('paddleocr', 'ja')}、${reviewLink('scanly', 'ja')}です。このリストでは、お使いの端末、扱う書類、必要な文字データの形に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や書類から文字を読み取るレビュー済みアプリ${N}個がすべて載っています。`,
-    metaDescription: `スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ8つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。`,
-    twitterDescription: `スキャン、スクリーンショット、PDFを自分のパソコンで文字に変えるなら、どのOCRアプリを選ぶべきでしょうか。8つの候補を、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。`,
+    title: `ローカルOCRアプリおすすめ9選：スキャン・スクリーンショット・PDF向け`,
+    seoTitle: `ローカルOCRアプリおすすめ9選｜スキャン・PDF対応`,
+    intro: `スキャン、スクリーンショット、PDFを自分のパソコンやスマートフォンで文字に変える主な方法は、次の9つのアプリでカバーできます。${reviewLink('trex', 'ja')}、${reviewLink('text-grab', 'ja')}、${reviewLink('ocrmypdf', 'ja')}、${reviewLink('stirling-pdf', 'ja')}、${reviewLink('paperless-ngx', 'ja')}、${reviewLink('docling', 'ja')}、${reviewLink('paddleocr', 'ja')}、${reviewLink('scanly', 'ja')}です。このリストでは、お使いの端末、扱う書類、必要な文字データの形に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や書類から文字を読み取るレビュー済みアプリ${N}個がすべて載っています。歴史的な手稿の翻刻には${reviewLink('escriptorium', 'ja')}も候補です。`,
+    metaDescription: `スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ9つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。`,
+    twitterDescription: `スキャン、スクリーンショット、PDFを自分のパソコンで文字に変えるなら、どのOCRアプリを選ぶべきでしょうか。9つの候補を、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。`,
     audience: `スキャンしたページ、書類の写真、スクリーンショット、PDFを、自分のパソコンやスマートフォンで動くソフトで、検索や編集のできる文字に変えたい方`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1357,7 +1432,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: 自分のコード向けにPDFをMarkdownやJSONへ`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: 開発者向けのOCRツールキット`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: 端末上で文字認識を行うAndroidスキャナー`, anchor: 'pick-scanly' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: 歴史的手稿向けのWebプラットフォーム`, anchor: 'pick-escriptorium' },
+      { label: `9つの候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるOCR・書類読み取りアプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1372,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `OCRアプリ8つを、何から始めるか（画面、スキャンしたPDF、保管庫、コード、スマートフォン）で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。` },
+          { type: 'one-sentence', text: `OCRアプリ9つを、何から始めるか（画面、スキャンしたPDF、保管庫、コード、スマートフォン）で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。` },
           { type: 'plain-terms', text: `OCR（光学文字認識）とは、スキャン、写真、スクリーンショットの中にある文字の画像を、コンピューターが検索やコピーできる文字データに変えることです。「ローカル」とは、ページをウェブサービスに送るのではなく、自分のパソコンやスマートフォン上でアプリが処理するという意味です。一部のアプリにはオプションのオンライン機能もあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1381,6 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `紙の書類の検索できる保管庫：自分のサーバーで動かす${reviewLink('paperless-ngx', 'ja')}。`,
           `自分のコードで使う：${reviewLink('docling', 'ja')}（PDFからMarkdownやJSONへ）または${reviewLink('paddleocr', 'ja')}。Androidスマートフォンなら${reviewLink('scanly', 'ja')}。`,
           `PromptQuorumはこれらのアプリを実行も比較もしていないため、このリストは精度や速度について何も述べていません。`,
+          `歴史的な手稿をブラウザで翻刻し、モデルを学習：${reviewLink('escriptorium', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1395,6 +1472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**画像やPDFのOCRツールキットやライブラリ：**${reviewLink('paddleocr', 'ja')}。${reviewLink('rapidocr', 'ja')}は画像向けのオフラインライブラリでコマンドラインツールも備え、${reviewLink('kraken', 'ja')}はLinuxとmacOSで使える、歴史的な文字や非ラテン文字向けのOCRエンジンです。`,
           `**Androidスマートフォンでスキャン：**${reviewLink('scanly', 'ja')}。`,
           `**OCRアプリではなくビジョンモデル：**${reviewLink('ollama-vision-models', 'ja')}は、Ollamaで動かすビジョンモデルを扱います。文字をどれだけ読めるかはPromptQuorumでは比較していません。`,
+          `**歴史的な手稿の翻刻と独自モデルの学習：** ${reviewLink('escriptorium', 'ja')}。`,
           `**特定の端末だけ：**[Mac](/ja/power-local-llm/best-local-ocr-apps-for-mac)と[Windows](/ja/power-local-llm/best-local-ocr-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
@@ -1470,9 +1548,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `iPhoneやパソコンをお使いの場合や、すべてをスマートフォンの中にとどめたい場合は見送ってください。READMEによると、AIスキャンと音声の文字起こしにはサインインとホスト型サービスが必要です。`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: 歴史的手稿向けのWebプラットフォーム`,
+        content: [
+          `**eScriptoriumは、[プロジェクトページ](https://escriptorium.eu/about/)によると、歴史的な手稿を翻刻し、自分の修正でKrakenモデルを学習できる無料のMITライセンスのWebプラットフォームです。** ページを領域分割し、ブラウザで本文を修正して、自分の環境からALTOやPAGE XMLで書き出します。`,
+          `${factsLine('escriptorium', 'ja', LABELS.ja)}`,
+          `数枚のスキャンを一度だけ読み取りたい場合は見送ってください。複数サービスのDocker構成で、[Dockerガイド](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)の初期設定は仮の秘密鍵とadmin/adminアカウントなので、変更が必要です。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `9つの候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックすると、PromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1520,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `ローカルで使える最良のOCRアプリはどれですか。`, a: `唯一の最良はなく、何から始めるかで変わります。TRex（Mac）とText Grab（Windows）は画面の文字をコピーし、OCRmyPDFはコマンドラインでスキャンしたPDFを検索できるようにし、Paperless-ngxはスキャンをサーバーに保管し、ScanlyはAndroidでスキャンします。開発者にはDoclingやPaddleOCRが向いています。` },
-          { q: `これらのOCRアプリのうち、無料なのはどれですか。`, a: `OCRmyPDF、Paperless-ngx、Docling、PaddleOCRは無料と記録されています。Text Grab、Stirling PDF、Scanlyはフリーミアムです。TRexは、開発元によるとGitHubに無料のオープンソース版があり、Mac App Storeには有料版があります。制限やオプションの有料部分は、各レビューで確認してください。` },
+          { q: `これらのOCRアプリのうち、無料なのはどれですか。`, a: `OCRmyPDF、Paperless-ngx、Docling、PaddleOCRは無料と記録されています。Text Grab、Stirling PDF、Scanlyはフリーミアムです。TRexは、開発元によるとGitHubに無料のオープンソース版があり、Mac App Storeには有料版があります。制限やオプションの有料部分は、各レビューで確認してください。eScriptoriumも無料です。` },
           { q: `スキャンしたPDFを検索できるようにするには、どうすればよいですか。`, a: `OCRmyPDFは、コマンドラインでスキャンしたPDFにテキスト層を追加し、標準でPDF/Aを書き出します。Stirling PDFはPDFツールの一つとしてOCRを挙げており、デスクトップアプリ、ブラウザのページ、サーバーで使えます。Paperless-ngxは、保管庫に追加したスキャンにOCRをかけます。` },
           { q: `スクリーンショットや画像から文字をコピーするには、どうすればよいですか。`, a: `MacならTRex、WindowsならText Grabを使うと、画面の文字をコピーできます。eSearch（Windows、macOS、Linux）とSnow Shot（Windows、macOS）はOCR付きのスクリーンショットツールで、どちらも表ではハイブリッドです。` },
           { q: `スマートフォンで使えるOCRアプリはどれですか。`, a: `このページのAndroid向けはScanlyです。オフラインの文字認識はスマートフォン上で動き、AI機能にはサインインとホスト型サービスが必要です。表には、プラットフォームにAndroidまたはiOSが表示されるタグ付きアプリがすべて載っています。` },
@@ -1542,6 +1629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR：[GitHubのREADME](https://github.com/PaddlePaddle/PaddleOCR)。`,
           `Scanly：[GitHubのREADME](https://github.com/Azyrn/Scanly)。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み込む記録。`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -1561,8 +1649,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルOCRアプリおすすめ8選：スキャン・スクリーンショット・PDF向け`,
-      description: `スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ8つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。`,
+      headline: `ローカルOCRアプリおすすめ9選：スキャン・スクリーンショット・PDF向け`,
+      description: `スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ9つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ocr-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1582,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルOCRアプリおすすめ8選：スキャン・スクリーンショット・PDF向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルOCRアプリおすすめ9選：スキャン・スクリーンショット・PDF向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -1594,11 +1682,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `本地 OCR 应用推荐：8 款适合扫描件、截图和 PDF 的选择`,
+    title: `本地 OCR 应用推荐：9 款适合扫描件、截图和 PDF 的选择`,
     seoTitle: `本地 OCR 应用推荐：扫描件、截图、PDF 适用`,
-    intro: `8 款应用覆盖了在自己的电脑或手机上把扫描件、截图和 PDF 转成文字的主要方式：${reviewLink('trex', 'zh')}、${reviewLink('text-grab', 'zh')}、${reviewLink('ocrmypdf', 'zh')}、${reviewLink('stirling-pdf', 'zh')}、${reviewLink('paperless-ngx', 'zh')}、${reviewLink('docling', 'zh')}、${reviewLink('paddleocr', 'zh')} 和 ${reviewLink('scanly', 'zh')}。本列表会根据你的设备、手头的文档以及想要的文字形式，告诉你该选哪一款。价格、平台、许可证和最近更新来自每款应用的目录记录，文末的表格列出了全部 ${N} 款能从图片和文档中读取文字、并已有评测的应用。`,
-    metaDescription: `8 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。`,
-    twitterDescription: `想在自己的电脑上把扫描件、截图和 PDF 转成文字，该选哪款 OCR 应用？8 款推荐，附带来自应用记录的平台、许可证和最近更新。`,
+    intro: `9 款应用覆盖了在自己的电脑或手机上把扫描件、截图和 PDF 转成文字的主要方式：${reviewLink('trex', 'zh')}、${reviewLink('text-grab', 'zh')}、${reviewLink('ocrmypdf', 'zh')}、${reviewLink('stirling-pdf', 'zh')}、${reviewLink('paperless-ngx', 'zh')}、${reviewLink('docling', 'zh')}、${reviewLink('paddleocr', 'zh')} 和 ${reviewLink('scanly', 'zh')}。本列表会根据你的设备、手头的文档以及想要的文字形式，告诉你该选哪一款。价格、平台、许可证和最近更新来自每款应用的目录记录，文末的表格列出了全部 ${N} 款能从图片和文档中读取文字、并已有评测的应用。${reviewLink('escriptorium', 'zh')} 也在推荐之列，用于转写历史手稿。`,
+    metaDescription: `9 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。`,
+    twitterDescription: `想在自己的电脑上把扫描件、截图和 PDF 转成文字，该选哪款 OCR 应用？9 款推荐，附带来自应用记录的平台、许可证和最近更新。`,
     audience: `想用在自己电脑或手机上运行的软件，把扫描页、文档照片、截图和 PDF 转成可搜索、可编辑文字的人`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1640,7 +1728,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: 把 PDF 转成 Markdown 或 JSON，供自己的代码使用`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: 面向开发者的 OCR 工具包`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: 在设备上识别文字的 Android 扫描应用`, anchor: 'pick-scanly' },
-      { label: `8 款推荐对比`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: 面向历史手稿的网页平台`, anchor: 'pick-escriptorium' },
+      { label: `9 款推荐对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 OCR 与文档读取应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1655,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `8 款 OCR 应用按你手上有什么（屏幕、扫描的 PDF、档案、代码、手机）来选，价格、平台和许可证来自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `9 款 OCR 应用按你手上有什么（屏幕、扫描的 PDF、档案、代码、手机）来选，价格、平台和许可证来自每款应用的目录记录。` },
           { type: 'plain-terms', text: `OCR（光学字符识别）把扫描件、照片或截图里文字的图像转成计算机可以搜索和复制的文字。“本地”是指应用在你自己的电脑或手机上完成这件事，而不是把页面发送给网络服务。部分应用还提供可选的在线功能，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1664,6 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `可搜索的纸质文档档案：在自己的服务器上运行 ${reviewLink('paperless-ngx', 'zh')}。`,
           `用在自己的代码里：${reviewLink('docling', 'zh')}（PDF 转 Markdown 或 JSON）或 ${reviewLink('paddleocr', 'zh')}。Android 手机用 ${reviewLink('scanly', 'zh')}。`,
           `PromptQuorum 没有运行或测评过这些应用，所以本列表不对准确率或速度作任何说明。`,
+          `在浏览器中转写历史手稿并训练模型：${reviewLink('escriptorium', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1678,6 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**面向图片和 PDF 的 OCR 工具包或库：**${reviewLink('paddleocr', 'zh')}。${reviewLink('rapidocr', 'zh')} 是面向图片的离线库，带命令行工具；${reviewLink('kraken', 'zh')} 是面向历史文字和非拉丁文字的 OCR 引擎，可在 Linux 和 macOS 上使用。`,
           `**用 Android 手机扫描：**${reviewLink('scanly', 'zh')}。`,
           `**用视觉模型代替 OCR 应用：**${reviewLink('ollama-vision-models', 'zh')} 涵盖通过 Ollama 运行的视觉模型。PromptQuorum 没有比较它们读取文字的效果。`,
+          `**转写历史手稿并训练自己的模型：**${reviewLink('escriptorium', 'zh')}。`,
           `**只看某一种设备：**[Mac](/zh/power-local-llm/best-local-ocr-apps-for-mac) 和 [Windows](/zh/power-local-llm/best-local-ocr-apps-for-windows) 各有一份单独的列表，有各自的推荐。`,
         ],
       },
@@ -1753,9 +1844,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `使用 iPhone 或电脑，或者一切都必须留在手机上的话就别选它：根据 README，它的 AI 扫描和音频转文字功能需要登录并使用托管服务。`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: 面向历史手稿的网页平台`,
+        content: [
+          `**据[项目页面](https://escriptorium.eu/about/)介绍，eScriptorium 是免费、采用 MIT 许可的网页平台，用于转写历史手稿，并用你的校对结果训练 Kraken 模型。** 你在浏览器中分割版面、校对文字，并从自己的部署中导出 ALTO 或 PAGE XML。`,
+          `${factsLine('escriptorium', 'zh', LABELS.zh)}`,
+          `如果只是处理几张零散扫描件，请跳过：它是包含多个服务的 Docker 部署，[Docker 指南](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)默认使用占位密钥和 admin/admin 账户，应当修改。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐对比`,
+        title: `9 款推荐对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开它的 PromptQuorum 评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1803,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `最好的本地 OCR 应用是哪一款？`, a: `没有唯一的最佳选择，这取决于你手上有什么。TRex（Mac）和 Text Grab（Windows）复制屏幕上的文字，OCRmyPDF 通过命令行让扫描的 PDF 可搜索，Paperless-ngx 把扫描件归档到服务器，Scanly 在 Android 上扫描。开发者可以用 Docling 或 PaddleOCR。` },
-          { q: `这些 OCR 应用里哪些是免费的？`, a: `OCRmyPDF、Paperless-ngx、Docling 和 PaddleOCR 记录为免费。Text Grab、Stirling PDF 和 Scanly 是免费增值模式。根据开发者说明，TRex 在 GitHub 上有免费的开源版本，在 Mac App Store 有付费版本。请在各自的评测里查看限制和可选的付费部分。` },
+          { q: `这些 OCR 应用里哪些是免费的？`, a: `OCRmyPDF、Paperless-ngx、Docling 和 PaddleOCR 记录为免费。Text Grab、Stirling PDF 和 Scanly 是免费增值模式。根据开发者说明，TRex 在 GitHub 上有免费的开源版本，在 Mac App Store 有付费版本。请在各自的评测里查看限制和可选的付费部分。eScriptorium 同样免费。` },
           { q: `怎样让扫描的 PDF 可以搜索？`, a: `OCRmyPDF 通过命令行给扫描的 PDF 添加文字层，默认输出 PDF/A。Stirling PDF 在其 PDF 工具中列出了 OCR，可作为桌面应用、浏览器页面或服务器使用。Paperless-ngx 会对你添加到档案库的扫描件执行 OCR。` },
           { q: `怎样复制截图或图片里的文字？`, a: `Mac 上用 TRex，Windows 上用 Text Grab，两者都能复制屏幕上的文字。eSearch（Windows、macOS、Linux）和 Snow Shot（Windows、macOS）是带 OCR 的截图工具，在表格中都标为混合。` },
           { q: `哪些 OCR 应用能在手机上用？`, a: `Scanly 是本页的 Android 推荐；它的离线文字识别在手机上运行，而 AI 功能需要登录并使用托管服务。表格列出了所有在“平台”中显示 Android 或 iOS 的相关应用。` },
@@ -1825,6 +1925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR：[GitHub README](https://github.com/PaddlePaddle/PaddleOCR)。`,
           `Scanly：[GitHub README](https://github.com/Azyrn/Scanly)。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页读取的记录。`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -1844,8 +1945,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `本地 OCR 应用推荐：8 款适合扫描件、截图和 PDF 的选择`,
-      description: `8 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。`,
+      headline: `本地 OCR 应用推荐：9 款适合扫描件、截图和 PDF 的选择`,
+      description: `9 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ocr-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1865,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `本地 OCR 应用推荐：8 款适合扫描件、截图和 PDF 的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `本地 OCR 应用推荐：9 款适合扫描件、截图和 PDF 的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -1877,11 +1978,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mejores apps de OCR locales: 8 opciones para escaneos, capturas y PDF`,
+    title: `Mejores apps de OCR locales: 9 opciones para escaneos, capturas y PDF`,
     seoTitle: `Mejores apps de OCR local para escaneos, capturas y PDF`,
-    intro: `Ocho apps cubren la mayoría de las formas de convertir escaneos, capturas de pantalla y PDF en texto en tu propio ordenador o móvil: ${reviewLink('trex', 'es')}, ${reviewLink('text-grab', 'es')}, ${reviewLink('ocrmypdf', 'es')}, ${reviewLink('stirling-pdf', 'es')}, ${reviewLink('paperless-ngx', 'es')}, ${reviewLink('docling', 'es')}, ${reviewLink('paddleocr', 'es')} y ${reviewLink('scanly', 'es')}. Esta lista te dice cuál elegir según tu dispositivo, tus documentos y la forma de texto que necesitas. Precio, plataformas, licencia y última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con reseña que leen texto en imágenes y documentos.`,
-    metaDescription: `Ocho apps de OCR locales para escaneos, capturas de pantalla y PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling y más, por plataforma.`,
-    twitterDescription: `¿Qué app de OCR elegir para convertir escaneos, capturas y PDF en texto en tu propio ordenador? Ocho opciones con plataformas, licencia y última actualización tomadas de los registros.`,
+    intro: `Nueve apps cubren la mayoría de las formas de convertir escaneos, capturas de pantalla y PDF en texto en tu propio ordenador o móvil: ${reviewLink('trex', 'es')}, ${reviewLink('text-grab', 'es')}, ${reviewLink('ocrmypdf', 'es')}, ${reviewLink('stirling-pdf', 'es')}, ${reviewLink('paperless-ngx', 'es')}, ${reviewLink('docling', 'es')}, ${reviewLink('paddleocr', 'es')} y ${reviewLink('scanly', 'es')}. Esta lista te dice cuál elegir según tu dispositivo, tus documentos y la forma de texto que necesitas. Precio, plataformas, licencia y última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con reseña que leen texto en imágenes y documentos. ${reviewLink('escriptorium', 'es')} también es una opción, para transcribir manuscritos históricos.`,
+    metaDescription: `Nueve apps de OCR locales para escaneos, capturas de pantalla y PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling y más, por plataforma.`,
+    twitterDescription: `¿Qué app de OCR elegir para convertir escaneos, capturas y PDF en texto en tu propio ordenador? Nueve opciones con plataformas, licencia y última actualización tomadas de los registros.`,
     audience: `Personas que quieren convertir páginas escaneadas, fotos de documentos, capturas de pantalla y PDF en texto con el que buscar o que puedan editar, con software que se ejecuta en su propio ordenador o móvil`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1923,7 +2024,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: De PDF a Markdown o JSON para tu propio código`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: Kit de OCR para desarrolladores`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: Escáner para Android con reconocimiento de texto en el dispositivo`, anchor: 'pick-scanly' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: Plataforma web para manuscritos históricos`, anchor: 'pick-escriptorium' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de OCR y lectura de documentos del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1938,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de OCR elegidas según tu punto de partida (pantalla, PDF escaneado, archivo, código, móvil), con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de OCR elegidas según tu punto de partida (pantalla, PDF escaneado, archivo, código, móvil), con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `El OCR (reconocimiento óptico de caracteres) convierte la imagen de un texto, en un escaneo, una foto o una captura de pantalla, en texto que un ordenador puede buscar y copiar. «Local» significa que la app lo hace en tu propio ordenador o móvil en lugar de enviar la página a un servicio web. Algunas apps también ofrecen funciones en línea opcionales, así que mira la columna Ejecución.` },
         ],
         items: [
@@ -1947,6 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un archivo con búsqueda de tus documentos en papel: ${reviewLink('paperless-ngx', 'es')}, ejecutado en tu propio servidor.`,
           `Para tu propio código: ${reviewLink('docling', 'es')} (de PDF a Markdown o JSON) o ${reviewLink('paddleocr', 'es')}. En un móvil Android: ${reviewLink('scanly', 'es')}.`,
           `PromptQuorum no ejecutó ni comparó estas apps, así que la lista no dice nada sobre precisión o velocidad.`,
+          `Manuscritos históricos transcritos y modelos entrenados en el navegador: ${reviewLink('escriptorium', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1961,6 +2064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un kit de OCR o una biblioteca para imágenes y PDF:** ${reviewLink('paddleocr', 'es')}. ${reviewLink('rapidocr', 'es')} es una biblioteca sin conexión con herramienta de línea de comandos para imágenes, y ${reviewLink('kraken', 'es')} es un motor de OCR para escrituras históricas y no latinas en Linux y macOS.`,
           `**Escanear con un móvil Android:** ${reviewLink('scanly', 'es')}.`,
           `**Un modelo de visión en lugar de una app de OCR:** ${reviewLink('ollama-vision-models', 'es')} reúne modelos de visión que ejecutas con Ollama. PromptQuorum no comparó lo bien que leen el texto.`,
+          `**Transcribir manuscritos históricos y entrenar tus propios modelos:** ${reviewLink('escriptorium', 'es')}.`,
           `**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-ocr-apps-for-mac) y [Windows](/es/power-local-llm/best-local-ocr-apps-for-windows).`,
         ],
       },
@@ -2036,9 +2140,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si usas un iPhone o un ordenador, o si todo debe quedarse en el móvil: sus funciones Escaneo con IA y Audio a texto requieren iniciar sesión y un servicio alojado, según el README.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: Plataforma web para manuscritos históricos`,
+        content: [
+          `**eScriptorium es, según la [página del proyecto](https://escriptorium.eu/about/), una plataforma web gratuita con licencia MIT para transcribir manuscritos históricos y entrenar modelos Kraken con tus correcciones.** Segmentas las páginas, corriges el texto en el navegador y exportas ALTO o PAGE XML desde tu propia instalación.`,
+          `${factsLine('escriptorium', 'es', LABELS.es)}`,
+          `Descártala para unos pocos escaneos sueltos: es una instalación Docker con varios servicios, y la [guía de Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) parte de una clave de ejemplo y una cuenta admin/admin que conviene cambiar.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en el nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2086,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor app de OCR local?`, a: `No hay una sola mejor; depende de tu punto de partida. TRex (Mac) y Text Grab (Windows) copian el texto de tu pantalla, OCRmyPDF hace buscables los PDF escaneados desde la línea de comandos, Paperless-ngx archiva escaneos en un servidor y Scanly escanea en Android. Los desarrolladores pueden usar Docling o PaddleOCR.` },
-          { q: `¿Cuáles de estas apps de OCR son gratuitas?`, a: `OCRmyPDF, Paperless-ngx, Docling y PaddleOCR figuran como gratuitas. Text Grab, Stirling PDF y Scanly son freemium. Según el fabricante, TRex tiene una versión gratuita de código abierto en GitHub y una versión de pago en la Mac App Store. Mira cada reseña para ver los límites y las partes de pago opcionales.` },
+          { q: `¿Cuáles de estas apps de OCR son gratuitas?`, a: `OCRmyPDF, Paperless-ngx, Docling y PaddleOCR figuran como gratuitas. Text Grab, Stirling PDF y Scanly son freemium. Según el fabricante, TRex tiene una versión gratuita de código abierto en GitHub y una versión de pago en la Mac App Store. Mira cada reseña para ver los límites y las partes de pago opcionales. eScriptorium también es gratuito.` },
           { q: `¿Cómo hago buscable un PDF escaneado?`, a: `OCRmyPDF añade una capa de texto a los PDF escaneados desde la línea de comandos y escribe PDF/A por defecto. Stirling PDF incluye el OCR entre sus herramientas de PDF y funciona como app de escritorio, página del navegador o servidor. Paperless-ngx aplica OCR a los escaneos que añades a su archivo.` },
           { q: `¿Cómo copio el texto de una captura de pantalla o una imagen?`, a: `En Mac usa TRex y en Windows Text Grab; ambas copian el texto de tu pantalla. eSearch (Windows, macOS, Linux) y Snow Shot (Windows, macOS) son herramientas de capturas con OCR, y las dos figuran como Híbrido en la tabla.` },
           { q: `¿Qué apps de OCR funcionan en un móvil?`, a: `Scanly es la opción para Android de esta página; su reconocimiento de texto sin conexión se ejecuta en el móvil, mientras que sus funciones de IA requieren iniciar sesión y un servicio alojado. La tabla lista todas las apps etiquetadas que muestran Android o iOS en Plataformas.` },
@@ -2108,6 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR: [README de GitHub](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly: [README de GitHub](https://github.com/Azyrn/Scanly).`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -2127,8 +2241,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de OCR locales: 8 opciones para escaneos, capturas y PDF`,
-      description: `Ocho apps de OCR locales para escaneos, capturas de pantalla y PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling y más, por plataforma.`,
+      headline: `Mejores apps de OCR locales: 9 opciones para escaneos, capturas y PDF`,
+      description: `Nueve apps de OCR locales para escaneos, capturas de pantalla y PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling y más, por plataforma.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ocr-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2148,7 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de OCR locales: 8 opciones para escaneos, capturas y PDF`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de OCR locales: 9 opciones para escaneos, capturas y PDF`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -2160,11 +2274,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Melhores apps de OCR locais: 8 opções para digitalizações, capturas de tela e PDF`,
+    title: `Melhores apps de OCR locais: 9 opções para digitalizações, capturas de tela e PDF`,
     seoTitle: `Melhores apps de OCR local para digitalizações e PDF`,
-    intro: `Oito apps cobrem a maioria dos jeitos de transformar digitalizações, capturas de tela e PDF em texto no seu próprio computador ou celular: ${reviewLink('trex', 'pt')}, ${reviewLink('text-grab', 'pt')}, ${reviewLink('ocrmypdf', 'pt')}, ${reviewLink('stirling-pdf', 'pt')}, ${reviewLink('paperless-ngx', 'pt')}, ${reviewLink('docling', 'pt')}, ${reviewLink('paddleocr', 'pt')} e ${reviewLink('scanly', 'pt')}. Esta lista diz qual escolher conforme o seu dispositivo, os seus documentos e a forma de texto de que você precisa. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps com análise que leem texto em imagens e documentos.`,
-    metaDescription: `Oito apps de OCR locais para digitalizações, capturas de tela e PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling e outros.`,
-    twitterDescription: `Qual app de OCR escolher para transformar digitalizações, capturas de tela e PDF em texto no seu próprio computador? Oito opções com plataformas, licença e última atualização vindas dos registros.`,
+    intro: `Nove apps cobrem a maioria dos jeitos de transformar digitalizações, capturas de tela e PDF em texto no seu próprio computador ou celular: ${reviewLink('trex', 'pt')}, ${reviewLink('text-grab', 'pt')}, ${reviewLink('ocrmypdf', 'pt')}, ${reviewLink('stirling-pdf', 'pt')}, ${reviewLink('paperless-ngx', 'pt')}, ${reviewLink('docling', 'pt')}, ${reviewLink('paddleocr', 'pt')} e ${reviewLink('scanly', 'pt')}. Esta lista diz qual escolher conforme o seu dispositivo, os seus documentos e a forma de texto de que você precisa. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps com análise que leem texto em imagens e documentos. ${reviewLink('escriptorium', 'pt')} também é uma opção, para transcrever manuscritos históricos.`,
+    metaDescription: `Nove apps de OCR locais para digitalizações, capturas de tela e PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling e outros.`,
+    twitterDescription: `Qual app de OCR escolher para transformar digitalizações, capturas de tela e PDF em texto no seu próprio computador? Nove opções com plataformas, licença e última atualização vindas dos registros.`,
     audience: `Pessoas que querem transformar páginas digitalizadas, fotos de documentos, capturas de tela e PDF em texto pesquisável ou editável, com um software que roda no próprio computador ou celular`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2206,7 +2320,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: De PDF para Markdown ou JSON para o seu próprio código`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: Kit de OCR para desenvolvedores`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: Scanner para Android com reconhecimento de texto no aparelho`, anchor: 'pick-scanly' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: Plataforma web para manuscritos históricos`, anchor: 'pick-escriptorium' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de OCR e leitura de documentos do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2221,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de OCR escolhidos pelo ponto de partida (tela, PDF digitalizado, arquivo, código, celular), com preço, plataformas e licença vindos do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de OCR escolhidos pelo ponto de partida (tela, PDF digitalizado, arquivo, código, celular), com preço, plataformas e licença vindos do registro de cada app.` },
           { type: 'plain-terms', text: `OCR (reconhecimento óptico de caracteres) transforma a imagem de um texto, em uma digitalização, foto ou captura de tela, em texto que um computador consegue pesquisar e copiar. “Local” significa que o app faz isso no seu próprio computador ou celular, em vez de enviar a página para um serviço web. Alguns apps também oferecem funções online opcionais, então confira a coluna Execução.` },
         ],
         items: [
@@ -2230,6 +2345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Um arquivo com busca dos seus documentos em papel: ${reviewLink('paperless-ngx', 'pt')}, rodando no seu próprio servidor.`,
           `Para o seu próprio código: ${reviewLink('docling', 'pt')} (de PDF para Markdown ou JSON) ou ${reviewLink('paddleocr', 'pt')}. Em um celular Android: ${reviewLink('scanly', 'pt')}.`,
           `A PromptQuorum não executou nem comparou esses apps, então a lista não diz nada sobre precisão ou velocidade.`,
+          `Manuscritos históricos transcritos e modelos treinados no navegador: ${reviewLink('escriptorium', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2244,6 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um kit de OCR ou uma biblioteca para imagens e PDF:** ${reviewLink('paddleocr', 'pt')}. ${reviewLink('rapidocr', 'pt')} é uma biblioteca offline com ferramenta de linha de comando para imagens, e ${reviewLink('kraken', 'pt')} é um mecanismo de OCR para escritas históricas e não latinas no Linux e no macOS.`,
           `**Digitalizar com um celular Android:** ${reviewLink('scanly', 'pt')}.`,
           `**Um modelo de visão em vez de um app de OCR:** ${reviewLink('ollama-vision-models', 'pt')} reúne modelos de visão que você executa com o Ollama. A PromptQuorum não comparou o quanto eles leem bem o texto.`,
+          `**Transcrever manuscritos históricos e treinar seus próprios modelos:** ${reviewLink('escriptorium', 'pt')}.`,
           `**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-ocr-apps-for-mac) e [Windows](/pt/power-local-llm/best-local-ocr-apps-for-windows).`,
         ],
       },
@@ -2319,9 +2436,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você usa iPhone ou computador, ou se tudo precisa ficar no celular: as funções Digitalização com IA e Áudio para texto exigem login e um serviço hospedado, segundo o README.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: Plataforma web para manuscritos históricos`,
+        content: [
+          `**O eScriptorium é, segundo a [página do projeto](https://escriptorium.eu/about/), uma plataforma web gratuita sob licença MIT para transcrever manuscritos históricos e treinar modelos Kraken com suas correções.** Você segmenta as páginas, corrige o texto no navegador e exporta ALTO ou PAGE XML da sua própria instalação.`,
+          `${factsLine('escriptorium', 'pt', LABELS.pt)}`,
+          `Deixe de lado para algumas digitalizações avulsas: é uma instalação Docker com vários serviços, e o [guia do Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) parte de uma chave de exemplo e de uma conta admin/admin que você deve trocar.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar uma informação. Clique no nome para abrir a análise da PromptQuorum. Todas as informações vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2369,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor app de OCR local?`, a: `Não existe um único melhor; depende do seu ponto de partida. TRex (Mac) e Text Grab (Windows) copiam o texto da sua tela, o OCRmyPDF torna PDF digitalizados pesquisáveis pela linha de comando, o Paperless-ngx arquiva digitalizações em um servidor e o Scanly digitaliza no Android. Desenvolvedores podem usar Docling ou PaddleOCR.` },
-          { q: `Quais desses apps de OCR são gratuitos?`, a: `OCRmyPDF, Paperless-ngx, Docling e PaddleOCR estão listados como gratuitos. Text Grab, Stirling PDF e Scanly são freemium. Segundo o fabricante, o TRex tem uma versão gratuita e de código aberto no GitHub e uma versão paga na Mac App Store. Veja em cada análise os limites e as partes pagas opcionais.` },
+          { q: `Quais desses apps de OCR são gratuitos?`, a: `OCRmyPDF, Paperless-ngx, Docling e PaddleOCR estão listados como gratuitos. Text Grab, Stirling PDF e Scanly são freemium. Segundo o fabricante, o TRex tem uma versão gratuita e de código aberto no GitHub e uma versão paga na Mac App Store. Veja em cada análise os limites e as partes pagas opcionais. O eScriptorium também é gratuito.` },
           { q: `Como torno um PDF digitalizado pesquisável?`, a: `O OCRmyPDF adiciona uma camada de texto a PDF digitalizados pela linha de comando e grava PDF/A por padrão. O Stirling PDF lista o OCR entre as suas ferramentas de PDF e funciona como app de computador, página do navegador ou servidor. O Paperless-ngx aplica OCR às digitalizações que você adiciona ao seu arquivo.` },
           { q: `Como copio o texto de uma captura de tela ou de uma imagem?`, a: `No Mac use o TRex, no Windows o Text Grab; os dois copiam o texto da sua tela. eSearch (Windows, macOS, Linux) e Snow Shot (Windows, macOS) são ferramentas de captura com OCR, e os dois aparecem como Híbrido na tabela.` },
           { q: `Quais apps de OCR funcionam no celular?`, a: `O Scanly é a opção para Android desta página; o reconhecimento de texto offline roda no celular, enquanto as funções de IA exigem login e um serviço hospedado. A tabela lista todos os apps etiquetados que mostram Android ou iOS em Plataformas.` },
@@ -2391,6 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR: [README do GitHub](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly: [README do GitHub](https://github.com/Azyrn/Scanly).`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -2410,8 +2537,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de OCR locais: 8 opções para digitalizações, capturas de tela e PDF`,
-      description: `Oito apps de OCR locais para digitalizações, capturas de tela e PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling e outros.`,
+      headline: `Melhores apps de OCR locais: 9 opções para digitalizações, capturas de tela e PDF`,
+      description: `Nove apps de OCR locais para digitalizações, capturas de tela e PDF: TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling e outros.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ocr-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2431,7 +2558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de OCR locais: 8 opções para digitalizações, capturas de tela e PDF`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de OCR locais: 9 opções para digitalizações, capturas de tela e PDF`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -2443,11 +2570,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `أفضل تطبيقات OCR المحلية: 8 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF`,
+    title: `أفضل تطبيقات OCR المحلية: 9 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF`,
     seoTitle: `أفضل تطبيقات OCR المحلية للمسح الضوئي وPDF`,
-    intro: `تغطي ثمانية تطبيقات معظم الطرق لتحويل الصفحات الممسوحة ولقطات الشاشة وملفات PDF إلى نص على حاسوبك أو هاتفك: ${reviewLink('trex', 'ar')} و${reviewLink('text-grab', 'ar')} و${reviewLink('ocrmypdf', 'ar')} و${reviewLink('stirling-pdf', 'ar')} و${reviewLink('paperless-ngx', 'ar')} و${reviewLink('docling', 'ar')} و${reviewLink('paddleocr', 'ar')} و${reviewLink('scanly', 'ar')}. تخبرك هذه القائمة بأيّها تختار بحسب جهازك ومستنداتك وشكل النص الذي تريده. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات الـ${N} التي لها مراجعة وتقرأ النص من الصور والمستندات.`,
-    metaDescription: `ثمانية تطبيقات OCR محلية لتحويل المسوحات ولقطات الشاشة وملفات PDF إلى نص: TRex وText Grab وOCRmyPDF وStirling PDF وPaperless-ngx وغيرها.`,
-    twitterDescription: `أي تطبيق OCR تختار لتحويل الصفحات الممسوحة ولقطات الشاشة وملفات PDF إلى نص على حاسوبك؟ ثمانية خيارات مع المنصات والرخصة وآخر تحديث من سجلات التطبيقات.`,
+    intro: `تغطي تسعة تطبيقات معظم الطرق لتحويل الصفحات الممسوحة ولقطات الشاشة وملفات PDF إلى نص على حاسوبك أو هاتفك: ${reviewLink('trex', 'ar')} و${reviewLink('text-grab', 'ar')} و${reviewLink('ocrmypdf', 'ar')} و${reviewLink('stirling-pdf', 'ar')} و${reviewLink('paperless-ngx', 'ar')} و${reviewLink('docling', 'ar')} و${reviewLink('paddleocr', 'ar')} و${reviewLink('scanly', 'ar')}. تخبرك هذه القائمة بأيّها تختار بحسب جهازك ومستنداتك وشكل النص الذي تريده. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات الـ${N} التي لها مراجعة وتقرأ النص من الصور والمستندات. ويأتي ${reviewLink('escriptorium', 'ar')} أيضًا ضمن الخيارات لنسخ المخطوطات التاريخية.`,
+    metaDescription: `تسعة تطبيقات OCR محلية لتحويل المسوحات ولقطات الشاشة وملفات PDF إلى نص: TRex وText Grab وOCRmyPDF وStirling PDF وPaperless-ngx وغيرها.`,
+    twitterDescription: `أي تطبيق OCR تختار لتحويل الصفحات الممسوحة ولقطات الشاشة وملفات PDF إلى نص على حاسوبك؟ تسعة خيارات مع المنصات والرخصة وآخر تحديث من سجلات التطبيقات.`,
     audience: `من يريدون تحويل الصفحات الممسوحة وصور المستندات ولقطات الشاشة وملفات PDF إلى نص قابل للبحث أو التعديل، باستخدام برنامج يعمل على حاسوبهم أو هاتفهم`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2489,7 +2616,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: من PDF إلى Markdown أو JSON لشيفرتك البرمجية`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: أداة OCR للمطورين`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: ماسح ضوئي لأندرويد مع تعرّف على النص داخل الجهاز`, anchor: 'pick-scanly' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: منصة ويب للمخطوطات التاريخية`, anchor: 'pick-escriptorium' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات OCR وقراءة المستندات الـ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2504,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات OCR تُختار بحسب نقطة البداية (الشاشة، ملف PDF ممسوح، أرشيف، شيفرة، هاتف)، مع السعر والمنصات والرخصة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات OCR تُختار بحسب نقطة البداية (الشاشة، ملف PDF ممسوح، أرشيف، شيفرة، هاتف)، مع السعر والمنصات والرخصة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `يحوّل OCR (التعرف الضوئي على الحروف) صورة النص في مسح ضوئي أو صورة أو لقطة شاشة إلى نص يستطيع الحاسوب البحث فيه ونسخه. تعني كلمة «محلي» أن التطبيق ينفذ ذلك على حاسوبك أو هاتفك بدل إرسال الصفحة إلى خدمة ويب. تقدم بعض التطبيقات أيضًا ميزات اختيارية عبر الإنترنت، فراجع عمود التشغيل.` },
         ],
         items: [
@@ -2513,6 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `أرشيف قابل للبحث لمستنداتك الورقية: ${reviewLink('paperless-ngx', 'ar')}، يعمل على خادمك الخاص.`,
           `لشيفرتك البرمجية: ${reviewLink('docling', 'ar')} (من PDF إلى Markdown أو JSON) أو ${reviewLink('paddleocr', 'ar')}. وعلى هاتف أندرويد: ${reviewLink('scanly', 'ar')}.`,
           `لم تشغّل PromptQuorum هذه التطبيقات ولم تقارنها، لذا لا تقول القائمة شيئًا عن الدقة أو السرعة.`,
+          `نسخ المخطوطات التاريخية وتدريب النماذج في المتصفح: ${reviewLink('escriptorium', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2527,6 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**أداة OCR أو مكتبة للصور وملفات PDF:** ${reviewLink('paddleocr', 'ar')}. و${reviewLink('rapidocr', 'ar')} مكتبة تعمل دون اتصال مع أداة سطر أوامر للصور، و${reviewLink('kraken', 'ar')} محرك OCR للخطوط التاريخية وغير اللاتينية على لينكس وmacOS.`,
           `**المسح بهاتف أندرويد:** ${reviewLink('scanly', 'ar')}.`,
           `**نموذج رؤية بدل تطبيق OCR:** يغطي ${reviewLink('ollama-vision-models', 'ar')} نماذج رؤية تشغّلها عبر Ollama. ولم تقارن PromptQuorum مدى جودة قراءتها للنص.`,
+          `**نسخ المخطوطات التاريخية وتدريب نماذجك الخاصة:** ${reviewLink('escriptorium', 'ar')}.`,
           `**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-ocr-apps-for-mac) و[Windows](/ar/power-local-llm/best-local-ocr-apps-for-windows).`,
         ],
       },
@@ -2602,9 +2732,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كنت تستخدم آيفون أو حاسوبًا، أو إن كان يجب أن يبقى كل شيء على الهاتف: وفق README، تتطلب ميزتا المسح بالذكاء الاصطناعي وتحويل الصوت إلى نص تسجيل الدخول وخدمة مستضافة.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: منصة ويب للمخطوطات التاريخية`,
+        content: [
+          `**eScriptorium، وفق [صفحة المشروع](https://escriptorium.eu/about/)، منصة ويب مجانية بترخيص MIT لنسخ المخطوطات التاريخية وتدريب نماذج Kraken على تصحيحاتك.** تقسّم الصفحات وتصحح النص في المتصفح وتصدّر ALTO أو PAGE XML من تثبيتك الخاص.`,
+          `${factsLine('escriptorium', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا كانت لديك بضع صور ممسوحة لمرة واحدة: فهو إعداد Docker بعدة خدمات، ويبدأ [دليل Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) بمفتاح تجريبي وحساب admin/admin ينبغي تغييرهما.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لمقارنة تطبيق واحد، أو العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2652,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل تطبيق OCR محلي؟`, a: `لا يوجد تطبيق واحد هو الأفضل؛ فالأمر يعتمد على نقطة البداية. ينسخ TRex (ماك) وText Grab (ويندوز) النص من شاشتك، ويجعل OCRmyPDF ملفات PDF الممسوحة قابلة للبحث من سطر الأوامر، ويؤرشف Paperless-ngx المسوحات على خادم، ويمسح Scanly على أندرويد. ويمكن للمطورين استخدام Docling أو PaddleOCR.` },
-          { q: `أي من تطبيقات OCR هذه مجاني؟`, a: `OCRmyPDF وPaperless-ngx وDocling وPaddleOCR مصنَّفة مجانية. أما Text Grab وStirling PDF وScanly فبنموذج فريميوم. ووفق الشركة المطوّرة، لدى TRex نسخة مجانية مفتوحة المصدر على GitHub ونسخة مدفوعة في Mac App Store. راجع كل مراجعة لمعرفة الحدود والأجزاء المدفوعة الاختيارية.` },
+          { q: `أي من تطبيقات OCR هذه مجاني؟`, a: `OCRmyPDF وPaperless-ngx وDocling وPaddleOCR مصنَّفة مجانية. أما Text Grab وStirling PDF وScanly فبنموذج فريميوم. ووفق الشركة المطوّرة، لدى TRex نسخة مجانية مفتوحة المصدر على GitHub ونسخة مدفوعة في Mac App Store. راجع كل مراجعة لمعرفة الحدود والأجزاء المدفوعة الاختيارية. و eScriptorium مجاني أيضًا.` },
           { q: `كيف أجعل ملف PDF ممسوحًا قابلًا للبحث؟`, a: `يضيف OCRmyPDF طبقة نص إلى ملفات PDF الممسوحة من سطر الأوامر ويكتب PDF/A افتراضيًا. ويذكر Stirling PDF أن OCR بين أدوات PDF لديه، ويعمل كتطبيق مكتبي أو صفحة متصفح أو خادم. أما Paperless-ngx فيطبّق OCR على المسوحات التي تضيفها إلى أرشيفه.` },
           { q: `كيف أنسخ النص من لقطة شاشة أو صورة؟`, a: `استخدم TRex على ماك وText Grab على ويندوز؛ وكلاهما ينسخ النص من شاشتك. وeSearch (ويندوز وmacOS ولينكس) وSnow Shot (ويندوز وmacOS) أداتا لقطات شاشة مزوّدتان بـOCR، وكلتاهما «هجين» في الجدول.` },
           { q: `أي تطبيقات OCR تعمل على الهاتف؟`, a: `Scanly هو خيار أندرويد في هذه الصفحة؛ يعمل تعرفه على النص دون اتصال على الهاتف، بينما تتطلب ميزات الذكاء الاصطناعي تسجيل الدخول وخدمة مستضافة. ويسرد الجدول كل تطبيق موسوم يعرض أندرويد أو iOS ضمن المنصات.` },
@@ -2674,6 +2813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR: [README على GitHub](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly: [README على GitHub](https://github.com/Azyrn/Scanly).`,
           `[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/ar/directory): السجلات التي تقرؤها هذه الصفحة.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -2693,8 +2833,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات OCR المحلية: 8 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF`,
-      description: `ثمانية تطبيقات OCR محلية لتحويل المسوحات ولقطات الشاشة وملفات PDF إلى نص: TRex وText Grab وOCRmyPDF وStirling PDF وPaperless-ngx وغيرها.`,
+      headline: `أفضل تطبيقات OCR المحلية: 9 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF`,
+      description: `تسعة تطبيقات OCR محلية لتحويل المسوحات ولقطات الشاشة وملفات PDF إلى نص: TRex وText Grab وOCRmyPDF وStirling PDF وPaperless-ngx وغيرها.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ocr-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2714,7 +2854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات OCR المحلية: 8 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات OCR المحلية: 9 خيارات للمسح الضوئي ولقطات الشاشة وملفات PDF`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },
@@ -2726,11 +2866,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용`,
-    seoTitle: `로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용`,
-    intro: `8개 앱이 내 컴퓨터나 휴대폰에서 스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 대부분의 방법을 다룹니다. ${reviewLink('trex', 'ko')}, ${reviewLink('text-grab', 'ko')}, ${reviewLink('ocrmypdf', 'ko')}, ${reviewLink('stirling-pdf', 'ko')}, ${reviewLink('paperless-ngx', 'ko')}, ${reviewLink('docling', 'ko')}, ${reviewLink('paddleocr', 'ko')}, ${reviewLink('scanly', 'ko')}입니다. 이 목록은 기기, 문서, 필요한 텍스트 형태에 따라 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이미지와 문서에서 텍스트를 읽는 리뷰 완료 앱 ${N}개가 모두 담겨 있습니다.`,
-    metaDescription: `스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 8가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.`,
-    twitterDescription: `스캔 문서, 스크린샷, PDF를 내 컴퓨터에서 텍스트로 바꾸려면 어떤 OCR 앱을 골라야 할까요? 앱 기록에서 가져온 플랫폼, 라이선스, 마지막 업데이트와 함께 8가지를 소개합니다.`,
+    title: `로컬 OCR 앱 추천 9선: 스캔, 스크린샷, PDF용`,
+    seoTitle: `로컬 OCR 앱 추천 9선: 스캔, 스크린샷, PDF용`,
+    intro: `9개 앱이 내 컴퓨터나 휴대폰에서 스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 대부분의 방법을 다룹니다. ${reviewLink('trex', 'ko')}, ${reviewLink('text-grab', 'ko')}, ${reviewLink('ocrmypdf', 'ko')}, ${reviewLink('stirling-pdf', 'ko')}, ${reviewLink('paperless-ngx', 'ko')}, ${reviewLink('docling', 'ko')}, ${reviewLink('paddleocr', 'ko')}, ${reviewLink('scanly', 'ko')}입니다. 이 목록은 기기, 문서, 필요한 텍스트 형태에 따라 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이미지와 문서에서 텍스트를 읽는 리뷰 완료 앱 ${N}개가 모두 담겨 있습니다. 역사 필사본 전사에는 ${reviewLink('escriptorium', 'ko')}도 추천합니다.`,
+    metaDescription: `스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 9가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.`,
+    twitterDescription: `스캔 문서, 스크린샷, PDF를 내 컴퓨터에서 텍스트로 바꾸려면 어떤 OCR 앱을 골라야 할까요? 앱 기록에서 가져온 플랫폼, 라이선스, 마지막 업데이트와 함께 9가지를 소개합니다.`,
     audience: `스캔한 페이지, 문서 사진, 스크린샷, PDF를 자신의 컴퓨터나 휴대폰에서 실행되는 소프트웨어로 검색하거나 편집할 수 있는 텍스트로 바꾸고 싶은 분`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2772,7 +2912,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('docling').name}: 직접 만든 코드용으로 PDF를 Markdown이나 JSON으로`, anchor: 'pick-docling' },
       { label: `${toolOf('paddleocr').name}: 개발자용 OCR 툴킷`, anchor: 'pick-paddleocr' },
       { label: `${toolOf('scanly').name}: 기기에서 글자를 인식하는 Android 스캐너`, anchor: 'pick-scanly' },
-      { label: `추천 8선 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('escriptorium').name}: 역사 필사본용 웹 플랫폼`, anchor: 'pick-escriptorium' },
+      { label: `추천 9선 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 OCR 및 문서 읽기 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2787,7 +2928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `OCR 앱 8개를 시작점(화면, 스캔한 PDF, 보관함, 코드, 휴대폰)에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `OCR 앱 9개를 시작점(화면, 스캔한 PDF, 보관함, 코드, 휴대폰)에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `OCR(광학 문자 인식)은 스캔, 사진, 스크린샷에 있는 글자의 이미지를 컴퓨터가 검색하고 복사할 수 있는 텍스트로 바꾸는 기술입니다. "로컬"은 페이지를 웹 서비스로 보내지 않고 내 컴퓨터나 휴대폰에서 앱이 처리한다는 뜻입니다. 일부 앱은 선택 사항인 온라인 기능도 제공하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2796,6 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `종이 문서를 검색할 수 있는 보관함: 내 서버에서 실행하는 ${reviewLink('paperless-ngx', 'ko')}.`,
           `직접 만든 코드용: ${reviewLink('docling', 'ko')}(PDF를 Markdown이나 JSON으로) 또는 ${reviewLink('paddleocr', 'ko')}. Android 휴대폰은 ${reviewLink('scanly', 'ko')}.`,
           `PromptQuorum은 이 앱들을 실행하거나 비교하지 않았으므로, 이 목록은 정확도나 속도에 대해 아무것도 말하지 않습니다.`,
+          `브라우저에서 역사 필사본을 전사하고 모델 학습: ${reviewLink('escriptorium', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2810,6 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**이미지와 PDF용 OCR 툴킷이나 라이브러리:** ${reviewLink('paddleocr', 'ko')}. ${reviewLink('rapidocr', 'ko')}는 이미지용 오프라인 라이브러리이자 명령줄 도구이고, ${reviewLink('kraken', 'ko')}은 Linux와 macOS에서 쓰는 역사적 문자와 비라틴 문자용 OCR 엔진입니다.`,
           `**Android 휴대폰으로 스캔:** ${reviewLink('scanly', 'ko')}.`,
           `**OCR 앱 대신 비전 모델:** ${reviewLink('ollama-vision-models', 'ko')}는 Ollama로 실행하는 비전 모델을 다룹니다. 글자를 얼마나 잘 읽는지는 PromptQuorum이 비교하지 않았습니다.`,
+          `**역사 필사본 전사와 자체 모델 학습:** ${reviewLink('escriptorium', 'ko')}.`,
           `**한 가지 기기만 쓸 때:** [Mac](/ko/power-local-llm/best-local-ocr-apps-for-mac), [Windows](/ko/power-local-llm/best-local-ocr-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
@@ -2885,9 +3028,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `iPhone이나 컴퓨터를 쓰거나 모든 것이 휴대폰 안에 있어야 한다면 건너뛰십시오. README에 따르면 AI 스캔과 음성 텍스트 변환 기능은 로그인과 호스팅 서비스가 필요합니다.`,
         ],
       },
+      pick_escriptorium: {
+        id: 'pick-escriptorium',
+        title: `${toolOf('escriptorium').name}: 역사 필사본용 웹 플랫폼`,
+        content: [
+          `**eScriptorium은 [프로젝트 페이지](https://escriptorium.eu/about/)에 따르면 역사 필사본을 전사하고 교정 결과로 Kraken 모델을 학습시키는 무료 MIT 라이선스 웹 플랫폼입니다.** 페이지를 영역 분할하고 브라우저에서 본문을 교정한 뒤, 직접 설치한 환경에서 ALTO나 PAGE XML로 내보냅니다.`,
+          `${factsLine('escriptorium', 'ko', LABELS.ko)}`,
+          `스캔 몇 장을 한 번만 읽으려면 건너뛰십시오. 여러 서비스로 구성된 Docker 설치이며, [Docker 가이드](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)는 임시 비밀 키와 admin/admin 계정으로 시작하므로 바꿔야 합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8선 비교`,
+        title: `추천 9선 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2935,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `가장 좋은 로컬 OCR 앱은 무엇입니까?`, a: `하나뿐인 최고의 앱은 없으며, 무엇으로 시작하는지에 따라 달라집니다. TRex(Mac)와 Text Grab(Windows)은 화면의 글자를 복사하고, OCRmyPDF는 명령줄에서 스캔한 PDF를 검색 가능하게 만들며, Paperless-ngx는 스캔본을 서버에 보관하고, Scanly는 Android에서 스캔합니다. 개발자는 Docling이나 PaddleOCR를 쓸 수 있습니다.` },
-          { q: `이 OCR 앱 중 무료인 것은 무엇입니까?`, a: `OCRmyPDF, Paperless-ngx, Docling, PaddleOCR는 무료로 기록되어 있습니다. Text Grab, Stirling PDF, Scanly는 프리미엄입니다. 제작사에 따르면 TRex는 GitHub에 무료 오픈소스 버전이 있고 Mac App Store에는 유료 버전이 있습니다. 제한과 선택 사항인 유료 부분은 각 리뷰에서 확인하십시오.` },
+          { q: `이 OCR 앱 중 무료인 것은 무엇입니까?`, a: `OCRmyPDF, Paperless-ngx, Docling, PaddleOCR는 무료로 기록되어 있습니다. Text Grab, Stirling PDF, Scanly는 프리미엄입니다. 제작사에 따르면 TRex는 GitHub에 무료 오픈소스 버전이 있고 Mac App Store에는 유료 버전이 있습니다. 제한과 선택 사항인 유료 부분은 각 리뷰에서 확인하십시오. eScriptorium도 무료입니다.` },
           { q: `스캔한 PDF를 검색 가능하게 만들려면 어떻게 합니까?`, a: `OCRmyPDF는 명령줄에서 스캔한 PDF에 텍스트 레이어를 더하고 기본으로 PDF/A를 만듭니다. Stirling PDF는 PDF 도구 중 하나로 OCR을 꼽으며 데스크톱 앱, 브라우저 페이지, 서버로 쓸 수 있습니다. Paperless-ngx는 보관함에 추가한 스캔본에 OCR을 적용합니다.` },
           { q: `스크린샷이나 이미지에서 글자를 복사하려면 어떻게 합니까?`, a: `Mac에서는 TRex, Windows에서는 Text Grab을 쓰십시오. 둘 다 화면의 글자를 복사합니다. eSearch(Windows, macOS, Linux)와 Snow Shot(Windows, macOS)은 OCR이 있는 스크린샷 도구이며, 표에서 둘 다 하이브리드입니다.` },
           { q: `휴대폰에서 쓸 수 있는 OCR 앱은 무엇입니까?`, a: `이 페이지의 Android 후보는 Scanly입니다. 오프라인 글자 인식은 휴대폰에서 실행되고, AI 기능은 로그인과 호스팅 서비스가 필요합니다. 표에는 플랫폼에 Android나 iOS가 표시된 태그 앱이 모두 나와 있습니다.` },
@@ -2957,6 +3109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `PaddleOCR: [GitHub README](https://github.com/PaddlePaddle/PaddleOCR).`,
           `Scanly: [GitHub README](https://github.com/Azyrn/Scanly).`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽는 기록.`,
+          `eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).`,
         ],
       },
       relatedReading: {
@@ -2976,8 +3129,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용`,
-      description: `스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 8가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.`,
+      headline: `로컬 OCR 앱 추천 9선: 스캔, 스크린샷, PDF용`,
+      description: `스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 9가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ocr-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2997,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ocr-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 OCR 앱 추천 9선: 스캔, 스크린샷, PDF용`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ocr-apps' },
       ],
     },
   },

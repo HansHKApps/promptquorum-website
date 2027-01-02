@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳 Mac 本地终端编程智能体：8款适合 macOS 命令行的推荐',
-  seoTitle: 'Mac 终端编程智能体推荐：8 款可连接本地模型的选择',
-  metaDescription: 'Mac 上可用的 8 款终端编程智能体：Mercury CLI、Nanocoder、Codex CLI、Codewhale 等，按安装方式、沙箱和许可证对比，均可连接本地模型。',
-  twitterDescription: 'Mac 上该选哪款终端编程智能体？按安装方式、芯片和沙箱精选 8 款，价格、平台和许可证均来自应用记录。',
-  intro: '在 Mac 的终端里用自己机器上的模型运行编程智能体，主要有 8 种方式：{app:mercury-cli}、{app:nanocoder}、{app:codex-cli}、{app:oh-my-pi}、{app:codewhale}、{app:autohand-code}、{app:devo} 和 {app:crush}。本页只针对 Mac，重点看安装方式、芯片限制和各厂商说明的沙箱；全平台请看[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出该类别下全部 {N} 款 Mac 应用。',
+  title: '最佳 Mac 本地终端编程智能体：10款适合 macOS 命令行的推荐',
+  seoTitle: 'Mac 终端编程智能体推荐：10 款可连接本地模型的选择',
+  metaDescription: 'Mac 上可用的 10 款终端编程智能体：Mercury CLI、Nanocoder、Codex CLI、Codewhale 等，按安装方式、沙箱和许可证对比，均可连接本地模型。',
+  twitterDescription: 'Mac 上该选哪款终端编程智能体？按安装方式、芯片和沙箱精选 10 款，价格、平台和许可证均来自应用记录。',
+  intro: '在 Mac 的终端里用自己机器上的模型运行编程智能体，主要有 10 种方式：{app:mercury-cli}、{app:nanocoder}、{app:codex-cli}、{app:oh-my-pi}、{app:codewhale}、{app:autohand-code}、{app:devo} 和 {app:crush}。本页只针对 Mac，重点看安装方式、芯片限制和各厂商说明的沙箱；全平台请看[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出该类别下全部 {N} 款 Mac 应用。如果需要 MCP 工具和连接 llama.cpp 的捷径，{app:fast-agent} 也是推荐之一。{app:fx} 也在推荐之列，它是一个可以使用 Ollama 的小型原生二进制程序。',
   audience: '想在命令行使用编程智能体、并让它能配合自己 Mac 上运行的模型的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 终端编程智能体',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装方式、芯片限制和沙箱精选 8 款 Mac 终端编程智能体，平台、价格和许可证来自各应用的目录记录。',
+    one: '按安装方式、芯片限制和沙箱精选 10 款 Mac 终端编程智能体，平台、价格和许可证来自各应用的目录记录。',
     plain: '终端编程智能体是在终端或其他命令行应用中运行的程序：它读取你的项目、修改文件并执行命令，由 AI 模型驱动。“本地”指模型运行在你自己的 Mac 上，例如通过 Ollama；这些智能体大多也能使用云端模型，请查看“运行方式”一列。',
     items: [
       'Apple silicon 和 Intel 版本，Homebrew 安装：{app:mercury-cli}。用 Homebrew 或 npm 安装的免费 MIT 智能体：{app:nanocoder}。',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       '命令在 macOS 沙箱中运行：{app:codewhale}。面向 Apple silicon 的 MLX 引导路径：{app:autohand-code}。',
       '可用 Homebrew 安装的 Pi 分支：{app:oh-my-pi}。终端加桌面、带 Python 工作区：{app:devo}。Charm 的终端应用：{app:crush}。',
       '智能体会修改文件并执行命令：请在受版本控制的项目文件夹中开始，并先阅读各工具的审批模式。',
+      'MCP 工具，以及一条命令连接 llama.cpp：{app:fast-agent}。',
+      '可以使用 Ollama 的小型原生二进制：{app:fx}。',
     ],
   },
   which: {
@@ -42,6 +44,8 @@ export const copy: ListCopy = {
       '**已在使用 OpenAI 的 Codex：**{app:codex-cli}，有 Homebrew cask 和 `--oss` 本地模式。',
       '**命令在 macOS 沙箱中运行：**{app:codewhale}。**面向 Apple silicon 的 MLX 引导路径：**{app:autohand-code}。',
       '**内置工具丰富的 Pi 分支：**{app:oh-my-pi}。**终端加桌面、带 Python 工作区：**{app:devo}。**Charm 的终端应用：**{app:crush}。',
+      '**MCP 工具加正在运行的 llama.cpp 服务器：**{app:fast-agent}。',
+      '**无需安装运行时的小型原生智能体：**{app:fx}。',
       '**换电脑，或只要开源许可证：**[Windows 榜单](/power-local-llm/best-local-terminal-coding-agents-for-windows)和[开源榜单](/power-local-llm/best-local-terminal-coding-agents-open-source)。',
       '**Mac 上的编辑器插件或通用智能体：**[Mac 代码助手榜单](/power-local-llm/best-local-ai-code-assistants-for-mac)和[Mac 智能体榜单](/power-local-llm/best-local-ai-agents-for-mac)。',
     ],
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**Crush 是 Charm 的终端编程智能体，在 Mac 上可用 `brew install charmbracelet/tap/crush`、npm 或 Go 安装。**其 [README](https://github.com/charmbracelet/crush#readme) 说明它可配合本地模型以及兼容 OpenAI 或 Anthropic 的提供方使用，并列出 Ask、Yolo 和 Sysadmin 权限模式。',
       skip: '如果需要常见的开源许可证，或不想要使用指标，就不太适合：Crush 采用条款自成一体的 FSL-1.1-MIT 许可证，Charm 的[指标页面](https://next-docs.charm.land/crush/advanced/metrics.html)介绍了可以关闭的匿名化使用指标。',
     },
+      {
+      slug: 'fast-agent',
+      role: '支持 MCP、可连接 llama.cpp 的 Apache-2.0 智能体',
+      bestFor: 'MCP 工具、llama.cpp 用户',
+      why: '**fast-agent 是免费、采用 Apache-2.0 许可的终端智能体兼 MCP 客户端，在 Mac 上用 `uv` 安装，一条命令连接正在运行的 llama.cpp 服务器。** [安装指南](https://fast-agent.ai/getting_started/installation/)要求 Python 3.12 或更高版本，[llama.cpp 指南](https://fast-agent.ai/models/providers/llamacpp/)介绍了 `fast-agent local`。',
+      skip: '如果不想用 Python 工具，或需要有文档说明的权限拦截，请跳过：[安装指南](https://fast-agent.ai/getting_started/installation/)要求 Python 3.12 或更高版本和 uv；[配置参考](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs 的小型原生智能体',
+      bestFor: '小体积二进制、Ollama 用户',
+      why: '**fx 是 Vercel Labs 推出的免费编程智能体，采用 Apache-2.0 许可，单一原生二进制，提供 macOS 安装脚本。** [README](https://github.com/vercel-labs/fx#readme) 列出 x86_64 和 arm64 的 macOS，[连接指南](https://fx.sh/docs/configure-fx/custom-model-connections)说明如何连接 Ollama。',
+      skip: '如果需要稳定版本，或想亲自批准每一步操作，请跳过：项目将 fx 标注为实验性质，默认的 `auto` 模式对常规操作不询问直接执行，其他操作交由模型检查。[权限页面](https://fx.sh/docs/configure-fx/permissions)介绍了 `ask` 模式。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可比较一个应用，纵向阅读一列可比较同一项信息。点击名称可打开其 PromptQuorum 点评。所有信息均来自目录记录。',
   },
   how: {
@@ -114,7 +132,7 @@ export const copy: ListCopy = {
       '**先看芯片限制。**Mercury CLI 和 Codewhale 列出 Apple silicon 和 Intel 版本，Autohand Code CLI 列出面向 Apple silicon 的 MLX 路径；其余推荐请在安装前阅读厂商页面，确认芯片或 macOS 限制。',
       '**选一个可以撤销的安装方式。**厂商列出 Homebrew、npm、安装脚本和磁盘映像；用 Homebrew 安装的话，更新和删除都可以交给 brew。',
       '**把智能体和模型分开看。**智能体是终端里的程序，真正“思考”的是模型，它通过 Ollama、llama.cpp、LM Studio、MLX 或云端服务运行，同一个智能体配不同模型表现可能不同。PromptQuorum 没有对此做过比较。',
-      '**阅读沙箱和审批模式。**据 Codewhale 的 README，在三种模式下命令于 macOS 的 Seatbelt 沙箱中运行，Full Access 会关闭沙箱；其他厂商介绍的是审批或权限模式，请阅读各模式控制什么。',
+      '**阅读沙箱和审批模式。**据 Codewhale 的 README，在三种模式下命令于 macOS 的 Seatbelt 沙箱中运行，Full Access 会关闭沙箱；其他厂商介绍的是审批或权限模式，请阅读各模式控制什么。而 fast-agent 的配置参考说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。fx 默认使用 auto 模式，常规操作不询问直接执行。',
       '**确认工作在哪里进行。**“运行方式”一列显示本地或混合。混合型智能体也可能把提示词发给云端模型，Codewhale 和 Crush 记录了可关闭的遥测或使用指标，开始前请检查提供方和隐私设置。',
       '**留意许可证和更新日期。**许可证从 MIT、Apache-2.0 到 FSL-1.1-MIT 不等，超过三个月没有更新的应用，其目录卡片会显示警告。',
     ],
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次，表格从那里读取。这里提到的许可证针对智能体本身；你配合它运行的模型有各自的许可证。',
       '推荐依据各厂商的 README、网站或文档，并在推荐中附上链接，包括它们说明的安装方式、芯片限制和沙箱行为。PromptQuorum 没有为本榜单运行或测量这些智能体，因此不对回答质量、速度或某个智能体配合特定模型的效果作任何判断。',
-      '只有拥有 PromptQuorum 点评的应用才会列出。8 款推荐选自已点评、未归档、且在本榜单撰写前三个月内有带日期更新的应用；没有带日期更新的应用只显示为无日期，绝不标成“没有更新”。',
+      '只有拥有 PromptQuorum 点评的应用才会列出。10 款推荐选自已点评、未归档、且在本榜单撰写前三个月内有带日期更新的应用；没有带日期更新的应用只显示为无日期，绝不标成“没有更新”。',
     ],
   },
   mistakes: {
@@ -146,11 +164,11 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: 'Mac 上最好的终端编程智能体是哪一款？', a: '取决于你的安装方式，以及想把智能体限制到什么程度。Mercury CLI 列出 Apple silicon 和 Intel 版本，Nanocoder 是可用 Homebrew 安装的免费 MIT 智能体，Codex CLI 是 Homebrew cask，Codewhale 在 macOS 沙箱中运行命令。PromptQuorum 没有做过测量，所以没有唯一的赢家。' },
-      { q: '如何在 Mac 上安装终端编程智能体？', a: '厂商给出的方式：Mercury CLI、Nanocoder、Oh My Pi、Autohand Code CLI 和 Crush 可用 Homebrew，Codex CLI 是 Homebrew cask，其余多为安装脚本或 npm。Codewhale 还提供已签名的桌面应用磁盘映像。具体命令请看各推荐中链接的 README。' },
-      { q: '这些智能体能在 Apple silicon 和 Intel 的 Mac 上运行吗？', a: '因智能体而异。Mercury CLI 的 README 列出两种芯片，Codewhale 的桌面应用同时提供两种版本，Autohand Code CLI 列出面向 Apple silicon 的 MLX 路径。为其余推荐阅读的页面没有写明芯片，请在厂商页面中确认你的 Mac。' },
-      { q: '在 Mac 上能用本地模型运行终端编程智能体吗？', a: '可以。根据厂商的页面和 Ollama 的 Codex 页面，8 款都能指向本地模型：Codex CLI 用 `--oss` 参数，Mercury CLI 用 `/localsetup` 或内置引擎，Autohand Code CLI 用 Ollama、llama.cpp 或 MLX。你的 Mac 能装下多大的模型取决于内存，PromptQuorum 没有测量速度。' },
-      { q: 'macOS 上有针对智能体命令的沙箱吗？', a: 'Codewhale 的 README 说明，Ask、Accept Edits 和 Auto-Review 模式在 Mac 上用 Seatbelt 沙箱运行命令，Full Access 会关闭它。Devo 的 README 说明 shell 执行遵循已配置的沙箱配置文件。其余推荐中，厂商介绍的是审批或权限模式，请在使用前阅读。' },
-      { q: 'OpenCode 和 Aider 在哪里？', a: '两者都有 PromptQuorum 自己的点评（OpenCode 和 [Aider](/power-local-llm/aider-review)），表格中也有一行并带有最近更新日期，OpenCode 的点评可从其所在行打开。这 8 款只是精选，并不是对该类别所有智能体的排名。' },
+      { q: '如何在 Mac 上安装终端编程智能体？', a: '厂商给出的方式：Mercury CLI、Nanocoder、Oh My Pi、Autohand Code CLI 和 Crush 可用 Homebrew，Codex CLI 是 Homebrew cask，其余多为安装脚本或 npm。Codewhale 还提供已签名的桌面应用磁盘映像。具体命令请看各推荐中链接的 README。fast-agent 用 uv 安装，fx 用 curl 安装脚本安装。' },
+      { q: '这些智能体能在 Apple silicon 和 Intel 的 Mac 上运行吗？', a: '因智能体而异。Mercury CLI 的 README 列出两种芯片，Codewhale 的桌面应用同时提供两种版本，Autohand Code CLI 列出面向 Apple silicon 的 MLX 路径。为其余推荐阅读的页面没有写明芯片，请在厂商页面中确认你的 Mac。fx 的 README 列出 x86_64 和 arm64 的 macOS。' },
+      { q: '在 Mac 上能用本地模型运行终端编程智能体吗？', a: '可以。根据厂商的页面和 Ollama 的 Codex 页面，10 款都能指向本地模型：Codex CLI 用 `--oss` 参数，Mercury CLI 用 `/localsetup` 或内置引擎，Autohand Code CLI 用 Ollama、llama.cpp 或 MLX。你的 Mac 能装下多大的模型取决于内存，PromptQuorum 没有测量速度。' },
+      { q: 'macOS 上有针对智能体命令的沙箱吗？', a: 'Codewhale 的 README 说明，Ask、Accept Edits 和 Auto-Review 模式在 Mac 上用 Seatbelt 沙箱运行命令，Full Access 会关闭它。Devo 的 README 说明 shell 执行遵循已配置的沙箱配置文件。其余推荐中，厂商介绍的是审批或权限模式，请在使用前阅读。而 fast-agent 的配置参考说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。fx 默认使用 auto 模式，常规操作不询问直接执行。' },
+      { q: 'OpenCode 和 Aider 在哪里？', a: '两者都有 PromptQuorum 自己的点评（OpenCode 和 [Aider](/power-local-llm/aider-review)），表格中也有一行并带有最近更新日期，OpenCode 的点评可从其所在行打开。这 10 款只是精选，并不是对该类别所有智能体的排名。' },
       { q: '终端智能体和编辑器插件有什么区别？', a: '终端智能体从命令行窗口作用于你的项目文件夹：读取文件、修改文件并执行命令。编辑器插件则运行在 VS Code、JetBrains 或其他编辑器内部，提供补全、聊天或智能体面板；这方面请看[Mac 本地代码助手榜单](/power-local-llm/best-local-ai-code-assistants-for-mac)。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟推广关系，这里的任何链接都不会产生佣金。' },
     ],
@@ -161,6 +179,8 @@ export const copy: ListCopy = {
       '各应用的官方网站、README 或文档，链接见各推荐及其 PromptQuorum 点评。',
       '推荐中引用的一手页面：[Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme)、[Mercury CLI 网站](https://mercury-cli.ai)、[Nanocoder 安装指南](https://github.com/Nano-Collective/nanocoder/blob/main/docs/getting-started/installation.md)、[Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme)、[Codex CLI README](https://github.com/openai/codex#readme)、[Ollama：Codex](https://docs.ollama.com/integrations/codex)、[Oh My Pi README](https://github.com/can1357/oh-my-pi#readme)、[Codewhale README](https://github.com/codewhale-hq/Codewhale#readme)、[Autohand Code CLI README](https://github.com/autohandai/code-cli#readme)、[Devo README](https://github.com/7df-lab/devo#readme)、[Crush README](https://github.com/charmbracelet/crush#readme)、[Crush 使用指标](https://next-docs.charm.land/crush/advanced/metrics.html)。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

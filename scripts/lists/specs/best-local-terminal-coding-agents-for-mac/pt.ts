@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores agentes de programação locais para o terminal no Mac: 8 opções para a linha de comando no macOS',
+  title: 'Melhores agentes de programação locais para o terminal no Mac: 10 opções para a linha de comando no macOS',
   seoTitle: 'Melhores agentes de programação para terminal no Mac',
-  metaDescription: 'Oito agentes de programação para o terminal do Mac com modelos locais: Mercury CLI, Nanocoder, Codex CLI, Codewhale e mais. Instalação e licença por app.',
-  twitterDescription: 'Qual agente de programação para o terminal escolher no Mac? Oito opções por instalação, chip e sandbox, com preço, plataformas e licença dos registros dos apps.',
-  intro: 'Oito agentes cobrem as principais formas de usar um agente de programação no Terminal do Mac com um modelo no seu próprio computador: {app:mercury-cli}, {app:nanocoder}, {app:codex-cli}, {app:oh-my-pi}, {app:codewhale}, {app:autohand-code}, {app:devo} e {app:crush}. Esta lista é só para Mac, então olha a forma de instalar, os limites de chip e o sandbox descrito por cada fabricante; para todos os dispositivos, veja a [lista de agentes de programação para o terminal](/power-local-llm/best-local-terminal-coding-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no fim reúne os {N} apps para Mac da categoria.',
+  metaDescription: 'Dez agentes de programação para o terminal do Mac com modelos locais: Mercury CLI, Nanocoder, Codex CLI, Codewhale e mais. Instalação e licença por app.',
+  twitterDescription: 'Qual agente de programação para o terminal escolher no Mac? Dez opções por instalação, chip e sandbox, com preço, plataformas e licença dos registros dos apps.',
+  intro: 'Dez agentes cobrem as principais formas de usar um agente de programação no Terminal do Mac com um modelo no seu próprio computador: {app:mercury-cli}, {app:nanocoder}, {app:codex-cli}, {app:oh-my-pi}, {app:codewhale}, {app:autohand-code}, {app:devo} e {app:crush}. Esta lista é só para Mac, então olha a forma de instalar, os limites de chip e o sandbox descrito por cada fabricante; para todos os dispositivos, veja a [lista de agentes de programação para o terminal](/power-local-llm/best-local-terminal-coding-agents). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no fim reúne os {N} apps para Mac da categoria. {app:fast-agent} é mais uma opção, para ferramentas MCP e um caminho curto até o llama.cpp. {app:fx} também é uma opção, como binário nativo pequeno que pode usar o Ollama.',
   audience: 'Usuários de Mac que querem um agente de programação para a linha de comando capaz de trabalhar com um modelo rodando no próprio Mac',
   readTime: '8 min de leitura',
   primaryTerm: 'agentes de programação para o terminal no Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito agentes de programação para o terminal do Mac, escolhidos por instalação, limites de chip e sandbox; plataformas, preço e licença vêm do registro de cada app.',
+    one: 'Dez agentes de programação para o terminal do Mac, escolhidos por instalação, limites de chip e sandbox; plataformas, preço e licença vêm do registro de cada app.',
     plain: 'Um agente de programação para o terminal é um programa que você roda no Terminal ou em outro app de linha de comando: ele lê seu projeto, edita arquivos e executa comandos com ajuda de um modelo de IA. “Local” significa que o modelo roda no seu próprio Mac, por exemplo com o Ollama; a maioria desses agentes também pode usar modelos hospedados, então confira a coluna “Execução”.',
     items: [
       'Versões para Apple silicon e Intel com instalação via Homebrew: {app:mercury-cli}. Um agente MIT gratuito via Homebrew ou npm: {app:nanocoder}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'Comandos em um sandbox do macOS: {app:codewhale}. Um caminho MLX guiado para Apple silicon: {app:autohand-code}.',
       'Um fork do Pi instalável com Homebrew: {app:oh-my-pi}. Terminal e desktop com espaço de trabalho em Python: {app:devo}. Um app de terminal da Charm: {app:crush}.',
       'Agentes editam arquivos e executam comandos: comece em uma pasta de projeto sob controle de versão e leia os modos de aprovação de cada ferramenta.',
+      'Ferramentas MCP e conexão ao llama.cpp com um comando: {app:fast-agent}.',
+      'Um binário nativo pequeno que pode usar o Ollama: {app:fx}.',
     ],
   },
   which: {
@@ -42,6 +44,8 @@ export const copy: ListCopy = {
       '**Você já usa o Codex da OpenAI:** {app:codex-cli}, com o cask do Homebrew e o modo local `--oss`.',
       '**Comandos dentro de um sandbox do macOS:** {app:codewhale}. **Um caminho MLX guiado para Apple silicon:** {app:autohand-code}.',
       '**Um fork do Pi com muitas ferramentas embutidas:** {app:oh-my-pi}. **Um agente de terminal e desktop com espaço de trabalho em Python:** {app:devo}. **Um app de terminal da Charm:** {app:crush}.',
+      '**Ferramentas MCP e um servidor llama.cpp em execução:** {app:fast-agent}.',
+      '**Um agente nativo pequeno sem ambiente para instalar:** {app:fx}.',
       '**Outro computador ou só licenças de código aberto:** a [lista para Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) e a [lista de código aberto](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**Plugins de editor ou agentes gerais no Mac:** a [lista de assistentes de código para Mac](/power-local-llm/best-local-ai-code-assistants-for-mac) e a [lista de agentes para Mac](/power-local-llm/best-local-ai-agents-for-mac).',
     ],
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**O Crush é um agente de programação para o terminal da Charm que se instala no Mac com `brew install charmbracelet/tap/crush`, npm ou Go.** O [README](https://github.com/charmbracelet/crush#readme) diz que ele funciona com modelos locais e com provedores compatíveis com OpenAI ou Anthropic, e cita os modos de permissão Ask, Yolo e Sysadmin.',
       skip: 'Evite se precisar de uma licença de código aberto convencional ou não quiser métricas de uso: o Crush usa a licença FSL-1.1-MIT, com condições próprias, e a [página de métricas](https://next-docs.charm.land/crush/advanced/metrics.html) da Charm descreve métricas de uso pseudônimas que você pode desativar.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'Agente Apache-2.0 com MCP e conexão ao llama.cpp',
+      bestFor: 'Ferramentas MCP, usuários do llama.cpp',
+      why: '**O fast-agent é um agente de terminal e cliente MCP gratuito sob Apache-2.0, instalado no Mac com `uv`, que se conecta a um servidor llama.cpp com um comando.** O [guia de instalação](https://fast-agent.ai/getting_started/installation/) pede Python 3.12 ou mais novo, e o [guia de llama.cpp](https://fast-agent.ai/models/providers/llamacpp/) descreve o `fast-agent local`.',
+      skip: 'Deixe de lado se você não quer uma ferramenta em Python ou espera uma barreira de permissão documentada: o [guia de instalação](https://fast-agent.ai/getting_started/installation/) pede Python 3.12 ou mais novo e uv, e a [referência de configuração](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) diz que, com acesso local ao shell, as operações de arquivo do sandbox do Code Mode rodam sem pedir permissão.',
+    },
+      {
+      slug: 'fx',
+      role: 'Agente nativo e pequeno da Vercel Labs',
+      bestFor: 'Binário pequeno, usuários do Ollama',
+      why: '**O fx é um agente de programação gratuito da Vercel Labs sob Apache-2.0 em um único binário nativo, com script de instalação para macOS.** O [README](https://github.com/vercel-labs/fx#readme) lista macOS em x86_64 e arm64, e o [guia de conexão](https://fx.sh/docs/configure-fx/custom-model-connections) mostra como apontá-lo para o Ollama.',
+      skip: 'Deixe de lado se você precisa de uma versão estável ou quer aprovar cada ação: o projeto marca o fx como experimental, e o modo `auto` padrão executa o trabalho de rotina sem perguntar e faz um modelo verificar as outras ações. A [página de permissões](https://fx.sh/docs/configure-fx/permissions) descreve o modo `ask`.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -114,7 +132,7 @@ export const copy: ListCopy = {
       '**Confira primeiro os limites de chip.** O Mercury CLI e o Codewhale listam versões para Apple silicon e Intel, e o Autohand Code CLI lista um caminho MLX para Apple silicon; nas demais opções, leia a página do fabricante antes de instalar para ver se há limites de chip ou de macOS.',
       '**Escolha uma instalação que você possa desfazer.** Os fabricantes listam Homebrew, npm, scripts de instalação e imagens de disco; com o Homebrew, você atualiza e remove a ferramenta pelo próprio brew.',
       '**Separe o agente do modelo.** O agente é o programa no Terminal; o modelo é quem pensa e roda com Ollama, llama.cpp, LM Studio, MLX ou um serviço hospedado, então o mesmo agente pode se comportar de forma diferente com modelos diferentes. O PromptQuorum não os comparou.',
-      '**Leia os modos de sandbox e aprovação.** O README do Codewhale diz que, em três de seus modos, os comandos rodam em um sandbox Seatbelt no macOS e que o Full Access o desativa; os demais fabricantes descrevem modos de aprovação ou permissão, então leia o que cada um controla.',
+      '**Leia os modos de sandbox e aprovação.** O README do Codewhale diz que, em três de seus modos, os comandos rodam em um sandbox Seatbelt no macOS e que o Full Access o desativa; os demais fabricantes descrevem modos de aprovação ou permissão, então leia o que cada um controla. Já a referência de configuração do fast-agent diz que, com acesso local ao shell, as operações de arquivo do sandbox do Code Mode rodam sem pedir permissão. O fx usa por padrão um modo auto que executa o trabalho de rotina sem perguntar.',
       '**Veja onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido. Agentes híbridos também podem enviar prompts a modelos hospedados, e Codewhale e Crush documentam telemetria ou métricas de uso que dá para desativar; confira as configurações de provedor e privacidade antes de começar.',
       '**Observe a licença e a data de atualização.** As licenças vão de MIT e Apache-2.0 a FSL-1.1-MIT, e um app sem atualização há mais de três meses leva um aviso no cartão do diretório.',
     ],
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       'Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma só vez, no registro de cada app, e a tabela os lê de lá. Uma licença citada aqui vale para o agente em si; os modelos que você roda com ele têm licenças próprias.',
       'As opções seguem o README, o site ou a documentação de cada fabricante, linkados nas opções, incluindo as formas de instalação, os limites de chip e o comportamento do sandbox que eles descrevem. O PromptQuorum não executou nem mediu esses agentes para esta lista, então não afirma nada sobre qualidade das respostas, velocidade ou o quanto um agente funciona bem com um modelo específico.',
-      'Um app só entra com sua própria análise do PromptQuorum. As oito opções foram escolhidas entre apps analisados, não arquivados e com atualização datada nos três meses anteriores à redação desta lista; apps sem atualização datada aparecem sem data, nunca como “sem atualização”.',
+      'Um app só entra com sua própria análise do PromptQuorum. As dez opções foram escolhidas entre apps analisados, não arquivados e com atualização datada nos três meses anteriores à redação desta lista; apps sem atualização datada aparecem sem data, nunca como “sem atualização”.',
     ],
   },
   mistakes: {
@@ -146,11 +164,11 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor agente de programação para o terminal no Mac?', a: 'Depende de como você quer instalar e do quanto quer limitar o agente. O Mercury CLI lista versões para Apple silicon e Intel, o Nanocoder é o agente MIT gratuito via Homebrew, o Codex CLI é um cask do Homebrew e o Codewhale roda os comandos em um sandbox do macOS. O PromptQuorum não os mediu, então não há um único vencedor.' },
-      { q: 'Como instalo um agente de programação para o terminal no Mac?', a: 'Os fabricantes citam Homebrew para Mercury CLI, Nanocoder, Oh My Pi, Autohand Code CLI e Crush, um cask do Homebrew para o Codex CLI, e scripts de instalação ou npm para os demais. O Codewhale oferece ainda um app de desktop assinado como imagem de disco. O comando exato está no README linkado em cada opção.' },
-      { q: 'Esses agentes funcionam em Macs com Apple silicon e Intel?', a: 'Depende do agente. O README do Mercury CLI lista os dois chips, o Codewhale oferece o app de desktop para ambos e o Autohand Code CLI lista um caminho MLX para Apple silicon. As páginas lidas para as demais opções não citam nenhum chip; confira a página do fabricante para o seu Mac.' },
-      { q: 'Posso usar um agente de programação para o terminal com um modelo local no Mac?', a: 'Sim: segundo as páginas dos fabricantes e a página do Ollama sobre o Codex, cada um dos oito pode apontar para um modelo local: o Codex CLI com a opção `--oss`, o Mercury CLI com `/localsetup` ou o motor embutido, e o Autohand Code CLI com Ollama, llama.cpp ou MLX. O tamanho de modelo que cabe no seu Mac depende da memória, e o PromptQuorum não mediu a velocidade.' },
-      { q: 'Existe um sandbox para os comandos dos agentes no macOS?', a: 'O README do Codewhale diz que os modos Ask, Accept Edits e Auto-Review executam os comandos em um sandbox Seatbelt no macOS e que o Full Access o desativa. O README do Devo diz que a execução do shell segue um perfil de sandbox configurado. Nas demais opções, os fabricantes descrevem modos de aprovação ou permissão; leia-os antes de usar.' },
-      { q: 'Onde estão o OpenCode e o Aider?', a: 'Os dois têm análise própria no PromptQuorum, OpenCode e [Aider](/power-local-llm/aider-review), e uma linha na tabela com a data da última atualização; a análise do OpenCode abre a partir da linha dele. As oito opções são uma seleção, não um ranking de todos os agentes da categoria.' },
+      { q: 'Como instalo um agente de programação para o terminal no Mac?', a: 'Os fabricantes citam Homebrew para Mercury CLI, Nanocoder, Oh My Pi, Autohand Code CLI e Crush, um cask do Homebrew para o Codex CLI, e scripts de instalação ou npm para os demais. O Codewhale oferece ainda um app de desktop assinado como imagem de disco. O comando exato está no README linkado em cada opção. O fast-agent é instalado com uv e o fx com um script de instalação curl.' },
+      { q: 'Esses agentes funcionam em Macs com Apple silicon e Intel?', a: 'Depende do agente. O README do Mercury CLI lista os dois chips, o Codewhale oferece o app de desktop para ambos e o Autohand Code CLI lista um caminho MLX para Apple silicon. As páginas lidas para as demais opções não citam nenhum chip; confira a página do fabricante para o seu Mac. O README do fx lista macOS em x86_64 e arm64.' },
+      { q: 'Posso usar um agente de programação para o terminal com um modelo local no Mac?', a: 'Sim: segundo as páginas dos fabricantes e a página do Ollama sobre o Codex, cada um dos dez pode apontar para um modelo local: o Codex CLI com a opção `--oss`, o Mercury CLI com `/localsetup` ou o motor embutido, e o Autohand Code CLI com Ollama, llama.cpp ou MLX. O tamanho de modelo que cabe no seu Mac depende da memória, e o PromptQuorum não mediu a velocidade.' },
+      { q: 'Existe um sandbox para os comandos dos agentes no macOS?', a: 'O README do Codewhale diz que os modos Ask, Accept Edits e Auto-Review executam os comandos em um sandbox Seatbelt no macOS e que o Full Access o desativa. O README do Devo diz que a execução do shell segue um perfil de sandbox configurado. Nas demais opções, os fabricantes descrevem modos de aprovação ou permissão; leia-os antes de usar. Já a referência de configuração do fast-agent diz que, com acesso local ao shell, as operações de arquivo do sandbox do Code Mode rodam sem pedir permissão. O fx usa por padrão um modo auto que executa o trabalho de rotina sem perguntar.' },
+      { q: 'Onde estão o OpenCode e o Aider?', a: 'Os dois têm análise própria no PromptQuorum, OpenCode e [Aider](/power-local-llm/aider-review), e uma linha na tabela com a data da última atualização; a análise do OpenCode abre a partir da linha dele. As dez opções são uma seleção, não um ranking de todos os agentes da categoria.' },
       { q: 'Qual é a diferença entre um agente de terminal e um plugin de editor?', a: 'Um agente de terminal trabalha a partir de uma janela de linha de comando sobre a pasta do seu projeto: lê arquivos, edita e executa comandos. Um plugin de editor fica dentro do VS Code, do JetBrains ou de outro editor e acrescenta autocompletar, chat ou um painel de agente; para esse lado, veja a [lista de assistentes de código locais para Mac](/power-local-llm/best-local-ai-code-assistants-for-mac).' },
       { q: 'O PromptQuorum ganha dinheiro com esses links?', a: 'O PromptQuorum não tem relação de afiliado com os apps desta página no momento da redação, e nenhum link aqui gera comissão.' },
     ],
@@ -161,6 +179,8 @@ export const copy: ListCopy = {
       'O site oficial, o README ou a documentação de cada app, linkados na opção e na análise do PromptQuorum.',
       'Páginas primárias citadas nas opções: [README do Mercury CLI](https://github.com/Whq02/MercuryCLI#readme), [site do Mercury CLI](https://mercury-cli.ai), [guia de instalação do Nanocoder](https://github.com/Nano-Collective/nanocoder/blob/main/docs/getting-started/installation.md), [README do Nanocoder](https://github.com/Nano-Collective/nanocoder#readme), [README do Codex CLI](https://github.com/openai/codex#readme), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [README do Oh My Pi](https://github.com/can1357/oh-my-pi#readme), [README do Codewhale](https://github.com/codewhale-hq/Codewhale#readme), [README do Autohand Code CLI](https://github.com/autohandai/code-cli#readme), [README do Devo](https://github.com/7df-lab/devo#readme), [README do Crush](https://github.com/charmbracelet/crush#readme), [métricas de uso do Crush](https://next-docs.charm.land/crush/advanced/metrics.html).',
       '[Diretório de apps de IA local do PromptQuorum](/directory): os registros que esta página lê.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs outils de workflow IA locale open source : 8 choix et leurs licences',
-  seoTitle: 'Outils de workflow IA locale open source : 8 choix',
-  metaDescription: 'Huit outils de workflow open source pour un modèle local : Langflow, Kestra, Activepieces, NodeTool, Sim et plus. Licence, volet entreprise, installation.',
-  twitterDescription: 'Quels outils de workflow sont open source ? Huit choix avec la licence indiquée par l’éditeur (MIT, Apache 2.0, AGPL, GPL), les parties soumises à d’autres conditions et la raison de l’absence de n8n.',
-  intro: 'Huit applications associent une licence open source à un moyen d’utiliser un modèle que vous faites tourner vous-même : {app:langflow}, {app:kestra}, {app:activepieces}, {app:nodetool}, {app:sim}, {app:dagu}, {app:windmill} et {app:self-hosted-ai-starter-kit}. Cette liste porte sur les licences : chaque choix nomme la licence indiquée par son éditeur et chaque partie soumise à d’autres conditions ; pour tous les appareils, voir la [liste des outils de workflow](/power-local-llm/best-local-ai-workflow-builders). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les {N} outils de workflow du répertoire sous licence open source.',
+  title: 'Meilleurs outils de workflow IA locale open source : 10 choix et leurs licences',
+  seoTitle: 'Outils de workflow IA locale open source : 10 choix',
+  metaDescription: 'Dix outils de workflow open source pour un modèle local : Langflow, Kestra, Activepieces, NodeTool, Sim et plus. Licence, volet entreprise, installation.',
+  twitterDescription: 'Quels outils de workflow sont open source ? Dix choix avec la licence indiquée par l’éditeur (MIT, Apache 2.0, AGPL, GPL), les parties soumises à d’autres conditions et la raison de l’absence de n8n.',
+  intro: 'Dix applications associent une licence open source à un moyen d’utiliser un modèle que vous faites tourner vous-même : {app:synapseorch}, {app:agency-orchestrator}, {app:langflow}, {app:kestra}, {app:activepieces}, {app:nodetool}, {app:sim}, {app:dagu}, {app:windmill} et {app:self-hosted-ai-starter-kit}. Cette liste porte sur les licences : chaque choix nomme la licence indiquée par son éditeur et chaque partie soumise à d’autres conditions ; pour tous les appareils, voir la [liste des outils de workflow](/power-local-llm/best-local-ai-workflow-builders). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les {N} outils de workflow du répertoire sous licence open source.',
   audience: 'Lecteurs qui veulent un outil de workflow dont la licence se lit et dont le code peut, pour l’essentiel, être réutilisé ou modifié, et qui veulent savoir quels outils connus n’en font pas partie',
   readTime: '8 min de lecture',
   primaryTerm: 'outils de workflow IA locale open source',
@@ -13,23 +13,25 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Commencez par Langflow (MIT), Kestra (Apache 2.0) ou Activepieces (MIT en édition communautaire) pour les licences permissives, et par NodeTool (AGPL-3.0), Dagu (GPL-3.0 ou ultérieure) ou Windmill (AGPLv3, mais la revente exige une licence commerciale) pour le copyleft. n8n et Dify sont absents, car leurs éditeurs décrivent d’autres conditions.**',
   quickAnswer: {
     question: 'Quel est le meilleur outil de workflow IA locale open source ?',
-    answer: 'Cela dépend de la licence dont vous avez besoin. Langflow, Kestra, Activepieces (édition communautaire), Sim et le Self-hosted AI Starter Kit utilisent MIT ou Apache 2.0, et NodeTool, Dagu et Windmill relèvent du copyleft sous AGPL ou GPL.',
+    answer: 'Cela dépend de la licence dont vous avez besoin. Langflow, Kestra, Activepieces (édition communautaire), Sim et le Self-hosted AI Starter Kit utilisent MIT ou Apache 2.0, et NodeTool, Dagu et Windmill relèvent du copyleft sous AGPL ou GPL. SynapseOrch est sous AGPL-3.0 et Agency Orchestrator sous Apache-2.0.',
     bullets: [
       'MIT : Langflow (gratuit) et l’édition communautaire d’Activepieces (freemium, fonctions entreprise sous une licence distincte).',
-      'Apache 2.0 : Kestra (freemium, une Enterprise Edition existe), Sim (freemium, dossier entreprise sous sa propre licence) et le Self-hosted AI Starter Kit (gratuit, mais il lance n8n).',
-      'Copyleft : NodeTool (gratuit, AGPL-3.0), Dagu (freemium, GPL-3.0 ou ultérieure) et Windmill (freemium, AGPLv3 pour la version compilée sans fonctions entreprise).',
+      'Apache 2.0 : Kestra (freemium, une Enterprise Edition existe), Sim (freemium, dossier entreprise sous sa propre licence) et le Self-hosted AI Starter Kit (gratuit, mais il lance n8n). Agency Orchestrator (gratuit) est sous Apache-2.0.',
+      'Copyleft : NodeTool (gratuit, AGPL-3.0), Dagu (freemium, GPL-3.0 ou ultérieure) et Windmill (freemium, AGPLv3 pour la version compilée sans fonctions entreprise). SynapseOrch (freemium) est sous AGPL-3.0.',
       'Non comptés comme open source : n8n (fair-code), Dify (Apache 2.0 avec conditions supplémentaires) et Loors (source disponible).',
     ],
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit outils de workflow dont les éditeurs indiquent une licence open source et un moyen d’utiliser un modèle que vous faites tourner, avec la famille de licence, la partie entreprise et le prix issus de la page de l’éditeur et de la fiche de l’application.',
+    one: 'Dix outils de workflow dont les éditeurs indiquent une licence open source et un moyen d’utiliser un modèle que vous faites tourner, avec la famille de licence, la partie entreprise et le prix issus de la page de l’éditeur et de la fiche de l’application.',
     plain: 'Open source suit ici l’[Open Source Definition](https://opensource.org/osd), qui exige entre autres la libre redistribution et un code source fourni. Une licence qui limite l’usage commercial ou l’hébergement, comme le fair-code ou la source disponible, n’est pas comptée ; Windmill reste sur la liste, car son README cite AGPLv3 pour son build open source, mais restreint la revente ou la mise à disposition de son édition communautaire comme service géré. « Local » signifie que vous faites tourner l’outil sur votre propre machine et pouvez diriger son étape de modèle vers un modèle qui y tourne ; la plupart sont hybrides et peuvent aussi appeler des services en ligne.',
     items: [
       'Licences permissives (MIT, Apache 2.0) : {app:langflow}, {app:kestra}, {app:activepieces}, {app:sim} et {app:self-hosted-ai-starter-kit}.',
       'Licences copyleft (AGPL, GPL) : {app:nodetool}, {app:dagu} et {app:windmill}.',
       'Open core : {app:kestra}, {app:activepieces}, {app:sim}, {app:dagu} et {app:windmill} citent aussi une édition entreprise, des fonctions entreprise ou une licence auto-hébergée sous des conditions distinctes.',
       'Absents de la liste : {app:n8n} (fair-code), {app:dify} (Apache 2.0 avec conditions supplémentaires) et {app:loors} (source disponible) ; ils figurent dans les listes Mac et Windows.',
+      'Des workflows créés à partir d’une description, avec étapes de validation : {app:synapseorch}.',
+      'Une équipe de rôles IA à partir d’une phrase : {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -41,6 +43,8 @@ export const copy: ListCopy = {
       '**Vous voulez des automatisations entre applications sans les conditions fair-code de n8n :** {app:activepieces}, {app:windmill} et {app:kestra} ; l’[avis sur n8n](/power-local-llm/n8n-review) couvre les conditions de n8n lui-même.',
       '**Vous voulez une pile locale prête à essayer :** {app:self-hosted-ai-starter-kit}, un modèle Docker Compose sous Apache 2.0 qui lance n8n, Ollama, Qdrant et PostgreSQL ; le n8n inclus garde sa propre licence.',
       '**Des agents ou des applications entières plutôt que des workflows :** la [liste des agents IA locaux open source](/power-local-llm/best-local-ai-agents-open-source) et la [liste des applications d’IA locale gratuites et open source](/power-local-llm/best-free-open-source-local-ai-apps).',
+      '**Un workflow qui attend votre validation, avec un plafond de dépense par exécution :** {app:synapseorch}.',
+      '**Plusieurs rôles IA sur une même tâche, sur un canevas :** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -100,9 +104,23 @@ export const copy: ListCopy = {
       why: '**Le Self-hosted AI Starter Kit est un modèle Docker Compose gratuit et open source de n8n qui regroupe n8n, Ollama, Qdrant et PostgreSQL.** Son [README](https://github.com/n8n-io/self-hosted-ai-starter-kit) indique que le projet est sous Apache License 2.0 et donne des profils Docker Compose distincts pour les GPU NVIDIA, pour le CPU seul et, sous Linux, pour les GPU AMD.',
       skip: 'Renoncez-y si chaque partie de la pile doit être open source : le kit lance n8n, dont le [README](https://github.com/n8n-io/n8n) appelle la licence fair-code. Le README du kit indique aussi qu’il n’est pas entièrement optimisé pour les environnements de production.',
     },
+    {
+      slug: 'synapseorch',
+      role: 'Workflows auto-hébergés avec étapes de validation',
+      bestFor: 'Workflows d’agents validés avec plafond de coût',
+      why: '**SynapseOrch est un outil auto-hébergé de création de workflows et d’agents qui, d’après son [README](https://github.com/synapseorch-ai/synapse-ai), transforme une description en étapes, marque les points de validation et suit le parcours approuvé.** Vous pouvez aussi dessiner un workflow sur un canevas, fixer un plafond de dépense par exécution et utiliser Ollama ou vos propres clés de modèle. Le moteur est sous AGPL-3.0 et gratuit à auto-héberger, et l’éditeur vend aussi un cloud hébergé avec offres gratuite et payantes.',
+      skip: 'À éviter si vous voulez construire à partir d’une description avec un petit modèle local seulement : le README indique que cela ne fonctionne pas encore bien. Sa commande Docker publie le port web sur toutes les interfaces réseau et monte le socket Docker ; relisez ces deux lignes avant de la copier.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: 'Des équipes de rôles IA à partir d’une phrase',
+      bestFor: 'Équipes de rôles prêtes sur un canevas',
+      why: '**Agency Orchestrator est un outil gratuit sous Apache-2.0 qui, d’après son [README](https://github.com/jnMetaCode/agency-orchestrator), transforme une tâche décrite en une phrase en un workflow de rôles IA que vous suivez et modifiez sur un canevas.** Il propose des installeurs de bureau pour macOS, Windows et Linux, une commande npm et une image Docker, et fonctionne avec Ollama ou des fournisseurs hébergés. Les étapes clés peuvent attendre votre validation.',
+      skip: 'À éviter si vous n’avez qu’un petit modèle local ou s’il vous faut des versions Windows signées : l’éditeur indique que des modèles autour de 8B peuvent faire moins bien qu’un appel unique, et les versions Windows ne sont pas signées. L’image Docker n’a pas de connexion par identifiant ; gardez-la sur un réseau de confiance.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -118,14 +136,14 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'Les {N} outils de workflow open source du répertoire',
-    text: 'Ce tableau recense les applications dotées d’un avis PromptQuorum dans la catégorie des outils de workflow et à nœuds dont la fiche indique le prix gratuit et une licence open source simple, plus {app:sim}, {app:dagu}, {app:kestra}, {app:activepieces} et {app:windmill}, dont les fiches indiquent un prix freemium ou un complément entreprise. Il contient aussi {app:archon}, qui exécute des agents de code via des workflows YAML ; utilisez les colonnes Plateformes, Exécution et « Idéale pour » pour affiner. Il exclut {app:comfyui}, un éditeur de nœuds pour la génération d’images, et {app:lonelynathan}, qui lance n8n, ainsi que les applications dont la fiche cite des conditions supplémentaires, du fair-code ou de la source disponible, comme {app:n8n}, {app:dify} et {app:loors}. Le tableau retient une application lorsque sa fiche indique le prix gratuit et une étiquette de licence open source simple, ou lorsqu’elle est citée plus haut comme ajout. Ce sont les fiches, et non des tests de PromptQuorum, qui donnent plateforme et licence, et le tableau se remplit seul depuis le répertoire, si bien que les nouvelles applications apparaissent sans modification manuelle.',
+    text: 'Ce tableau recense les applications dotées d’un avis PromptQuorum dans la catégorie des outils de workflow et à nœuds dont la fiche indique le prix gratuit et une licence open source simple, plus {app:sim}, {app:dagu}, {app:kestra}, {app:activepieces} et {app:windmill}, dont les fiches indiquent un prix freemium ou un complément entreprise. Il contient aussi {app:archon}, qui exécute des agents de code via des workflows YAML ; utilisez les colonnes Plateformes, Exécution et « Idéale pour » pour affiner. Il exclut {app:comfyui}, un éditeur de nœuds pour la génération d’images, et {app:lonelynathan}, qui lance n8n, ainsi que les applications dont la fiche cite des conditions supplémentaires, du fair-code ou de la source disponible, comme {app:n8n}, {app:dify} et {app:loors}. Le tableau retient une application lorsque sa fiche indique le prix gratuit et une étiquette de licence open source simple, ou lorsqu’elle est citée plus haut comme ajout. Ce sont les fiches, et non des tests de PromptQuorum, qui donnent plateforme et licence, et le tableau se remplit seul depuis le répertoire, si bien que les nouvelles applications apparaissent sans modification manuelle. SynapseOrch est aussi ajouté à la main : sa fiche indique un prix freemium en raison du cloud hébergé.',
   },
   method: {
     title: 'Comment nous avons choisi',
     content: [
       'Le prix, la licence, les plateformes, le lieu d’exécution et la date de la dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire l’avis de l’application. Une licence citée ici couvre l’application elle-même ; les modèles auxquels une application se connecte ont leurs propres licences.',
       'La licence et les parties entreprise de chaque choix suivent le README ou la documentation de l’éditeur, liés dans les choix et lus pour cette liste. PromptQuorum n’a ni exécuté ni mesuré ces applications pour cette liste, et n’affirme donc rien sur la qualité d’exécution d’un workflow, sa vitesse ou sa fiabilité, ni ne donne de conseil juridique sur une licence.',
-      'Une application n’est listée qu’avec son propre avis PromptQuorum, et les projets archivés sont écartés. Un choix devait indiquer sur une page de l’éditeur une licence open source pour sa version communautaire et un moyen d’utiliser un modèle que vous hébergez, ce qui explique que des applications sous fair-code, source disponible ou conditions supplémentaires soient dans le répertoire mais pas parmi les huit. Les applications sans mise à jour datée sont affichées sans date, jamais comme « aucune mise à jour ».',
+      'Une application n’est listée qu’avec son propre avis PromptQuorum, et les projets archivés sont écartés. Un choix devait indiquer sur une page de l’éditeur une licence open source pour sa version communautaire et un moyen d’utiliser un modèle que vous hébergez, ce qui explique que des applications sous fair-code, source disponible ou conditions supplémentaires soient dans le répertoire mais pas parmi les dix. Les applications sans mise à jour datée sont affichées sans date, jamais comme « aucune mise à jour ».',
     ],
   },
   mistakes: {
@@ -142,13 +160,13 @@ export const copy: ListCopy = {
   faq: {
     title: 'Questions fréquentes',
     faqs: [
-      { q: 'Quel est le meilleur outil de workflow IA locale open source ?', a: 'Cela dépend de la licence dont vous avez besoin. Langflow (MIT), Kestra (Apache 2.0), l’édition communautaire d’Activepieces (MIT) et Sim (Apache 2.0 hors de son dossier entreprise) sont permissifs, tandis que NodeTool (AGPL-3.0), Dagu (GPL-3.0 ou ultérieure) et Windmill (AGPLv3) relèvent du copyleft. Les choix ci-dessus donnent la raison de chacun.' },
+      { q: 'Quel est le meilleur outil de workflow IA locale open source ?', a: 'Cela dépend de la licence dont vous avez besoin. Langflow (MIT), Kestra (Apache 2.0), l’édition communautaire d’Activepieces (MIT) et Sim (Apache 2.0 hors de son dossier entreprise) sont permissifs, tandis que NodeTool (AGPL-3.0), Dagu (GPL-3.0 ou ultérieure) et Windmill (AGPLv3) relèvent du copyleft. Les choix ci-dessus donnent la raison de chacun. SynapseOrch est sous AGPL-3.0 et Agency Orchestrator sous Apache-2.0.' },
       { q: 'n8n est-il open source ?', a: 'Le README de n8n appelle sa licence fair-code, distribuée sous la Sustainable Use License et la n8n Enterprise License, et cite « Source Available » parmi ses caractéristiques. Cette liste ne compte pas n8n comme open source au sens de l’[Open Source Definition](https://opensource.org/osd) ; l’[avis sur n8n](/power-local-llm/n8n-review) couvre ses conditions, et lisez le texte de la licence avant de décider, car ce n’est pas un conseil juridique.' },
       { q: 'Quelles alternatives open source à n8n pour un modèle local ?', a: 'Activepieces (édition communautaire MIT), Kestra (Apache 2.0) et Windmill (AGPLv3) sont des plateformes d’automatisation dont les éditeurs décrivent un moyen d’utiliser un modèle que vous hébergez : Activepieces via un fournisseur compatible OpenAI, Kestra via des tâches d’IA qui peuvent appeler Ollama et Windmill via une URL de base Custom AI. Le bon choix dépend de ce que vous voulez, éditeur visuel, YAML ou scripts, et PromptQuorum n’a pas comparé leurs fonctions à celles de n8n.' },
       { q: 'Le Self-hosted AI Starter Kit est-il open source ?', a: 'Le README du kit indique que le projet est sous Apache License 2.0, mais le n8n qu’il lance a sa propre licence fair-code, si bien que la pile n’est pas entièrement open source. Ollama, Qdrant et PostgreSQL ont leurs propres licences, que cette page n’a pas vérifiées.' },
       { q: 'Quelle différence entre MIT, Apache 2.0 et AGPL pour un outil de workflow ?', a: 'MIT et Apache 2.0 sont des licences permissives qui permettent de réutiliser et de modifier le code sous peu de conditions, alors que GPL et AGPL sont des licences copyleft qui posent des conditions à la distribution de versions modifiées, et l’AGPL les étend à l’offre d’une version modifiée via un réseau. Ce sont des informations générales, pas un conseil juridique ; lisez le texte de chaque licence ou consultez un juriste avant de bâtir un produit dessus.' },
       { q: 'Les outils de workflow open source gardent-ils mes données sur mon ordinateur ?', a: 'Pas d’eux-mêmes. Une licence dit ce que vous pouvez faire du code, pas où vont les données : l’assistant de chat de Sim exige une clé de Sim Cloud, et toute étape qui appelle un service en ligne y envoie des données. Vérifiez chaque étape et la colonne Exécution avant de compter sur un flux qui reste sur la machine.' },
-      { q: 'Lesquels de ces outils open source fonctionnent sur un Mac ou un PC Windows ?', a: 'Selon les fiches du répertoire, NodeTool, Dagu, Kestra et Windmill indiquent Mac, Windows et Linux, Sim indique Mac et Linux, et Langflow, Activepieces et le Starter Kit indiquent des plateformes web ou auto-hébergées. La [liste Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac) et la [liste Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) donnent les modes d’installation décrits par les éditeurs, dont Langflow Desktop.' },
+      { q: 'Lesquels de ces outils open source fonctionnent sur un Mac ou un PC Windows ?', a: 'Selon les fiches du répertoire, NodeTool, Dagu, Kestra et Windmill indiquent Mac, Windows et Linux, Sim indique Mac et Linux, et Langflow, Activepieces et le Starter Kit indiquent des plateformes web ou auto-hébergées. La [liste Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac) et la [liste Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) donnent les modes d’installation décrits par les éditeurs, dont Langflow Desktop. SynapseOrch et Agency Orchestrator citent Mac, Windows et Linux.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.' },
     ],
   },

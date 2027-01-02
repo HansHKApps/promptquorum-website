@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "Small office files, page check"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "Cited answers, paid app"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "Büroakten mit Seitenprüfung"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "Belegte Antworten, Bezahl-App"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "Dossiers de petit bureau"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "Réponses sourcées, appli payante"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "小規模事務所の書類確認"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "出典付きの回答、有料アプリ"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "小型事务所文件核对"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "带引用的回答、付费应用"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "Archivos de oficinas pequeñas"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "Respuestas con citas, de pago"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "Arquivos de pequenos escritórios"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "Respostas com citações, pago"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "ملفات المكاتب الصغيرة"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "إجابات موثقة، تطبيق مدفوع"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dognugget",
       "bestFor": "소규모 사무실 서류"
+    },
+    {
+      "slug": "elephas",
+      "bestFor": "출처 있는 답변, 유료 앱"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac`,
-    seoTitle: `Best Local Chat With Documents Apps for Mac: 9 Picks`,
-    intro: `Nine apps cover the main ways to ask questions about your own files on a Mac: ${reviewLink('anythingllm', 'en')}, ${reviewLink('erudi', 'en')}, ${reviewLink('mortise', 'en')}, ${reviewLink('compunity', 'en')}, ${reviewLink('qube', 'en')}, ${reviewLink('knovum', 'en')}, ${reviewLink('hilbertraum', 'en')} and ${reviewLink('lyonesse', 'en')}. This list is about Macs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged document chat. ${reviewLink('dognugget', 'en')} is the ninth, for small offices that want the page behind each answer.`,
-    metaDescription: `Nine Mac apps that answer questions about your PDFs and files on your Mac: AnythingLLM, Erudi, Mortise and more. Intel or Apple silicon, file types.`,
-    twitterDescription: `Which Mac app should you pick to chat with your own PDFs and files? Nine apps compared by Intel or Apple silicon, file types and price, with facts from the maker pages and app records.`,
+    title: `Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac`,
+    seoTitle: `Best Local Chat With Documents Apps for Mac: 10 Picks`,
+    intro: `Ten apps cover the main ways to ask questions about your own files on a Mac: ${reviewLink('anythingllm', 'en')}, ${reviewLink('erudi', 'en')}, ${reviewLink('mortise', 'en')}, ${reviewLink('compunity', 'en')}, ${reviewLink('qube', 'en')}, ${reviewLink('knovum', 'en')}, ${reviewLink('hilbertraum', 'en')} and ${reviewLink('lyonesse', 'en')}. This list is about Macs; for the same idea on other devices, see [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag) and the [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) lists. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged document chat. ${reviewLink('dognugget', 'en')} is the ninth, for small offices that want the page behind each answer. ${reviewLink('elephas', 'en')} is a further pick, a paid app with page citations whose default mode uses the maker’s cloud.`,
+    metaDescription: `Ten Mac apps that answer questions about your PDFs and files on your Mac: AnythingLLM, Erudi, Mortise and more. Intel or Apple silicon, file types.`,
+    twitterDescription: `Which Mac app should you pick to chat with your own PDFs and files? Ten apps compared by Intel or Apple silicon, file types and price, with facts from the maker pages and app records.`,
     audience: `Mac users who want to ask questions about their own PDFs and files and prefer a model that runs on the computer`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +581,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: Portable App With OCR for Scanned PDFs`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: Transcription App With Document Questions for macOS 26`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: Office App That Opens the Page Behind an Answer`, anchor: 'pick-dognugget' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: Paid App With Page Citations, Cloud by Default`, anchor: 'pick-elephas' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by Chip, File Type, Price and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Mac Chat-With-Documents Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine Mac apps are picked by chip support, file types, price and where the work runs, with platforms, price and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten Mac apps are picked by chip support, file types, price and where the work runs, with platforms, price and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Chatting with documents means you add a PDF or another file and ask questions that the app answers from its text. “Local” means the app does that work on your own Mac with a downloaded model instead of sending your files to a web service. Some apps also connect to cloud providers, so check the Runs column.` },
         ],
         items: [
@@ -569,6 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Sources with page numbers from bundled models: ${reviewLink('compunity', 'en')}. Scanned PDFs and photos with OCR: ${reviewLink('hilbertraum', 'en')} and ${reviewLink('knovum', 'en')}.`,
           `Transcripts and documents in one app, for macOS 26: ${reviewLink('lyonesse', 'en')}.`,
           `Another device: see the [Windows list](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and the [Android list](/power-local-llm/best-local-chat-with-documents-apps-for-android).`,
+          `Paid app with page citations; cloud AI by default, local AI by choice: ${reviewLink('elephas', 'en')}.`,
         ],
       },
       whichApp: {
@@ -581,6 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Office files and spreadsheets:** ${reviewLink('erudi', 'en')} lists .docx, .xlsx and .csv, and ${reviewLink('mortise', 'en')} lists Word, PowerPoint, Excel and CSV files.`,
           `**Scanned PDFs and photos:** ${reviewLink('hilbertraum', 'en')} and ${reviewLink('knovum', 'en')} list OCR; check any other app with one scanned file before you rely on it.`,
           `**Transcripts and documents together:** ${reviewLink('lyonesse', 'en')}, which needs macOS 26 or later.`,
+          `**A paid app with page citations, on Mac or Windows:** ${reviewLink('elephas', 'en')}; switch it to Local AI, because the maker’s cloud is the default.`,
           `**General chat on a Mac, where documents are one feature among many:** the [Mac app list](/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -665,9 +704,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a free or open-source app or a trial copy. [The setup docs](https://dognugget.app/docs) say the app checks its licence code online at first start and now and then, and an Intel Mac is slower.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: Paid App With Page Citations, Cloud by Default`,
+        content: [
+          `**Elephas is a closed-source, paid app that answers questions about your files on a Mac with Apple silicon and macOS 14 or later, quoting the passage with its page, slide or sheet, according to [its maker](https://elephas.app).** Its [documentation](https://elephas.app/docs/ai-options/choose-a-local-model) describes a local AI mode with Qwen models that you select in settings.`,
+          `${factsLine('elephas', 'en', LABELS.en)}`,
+          `The maker’s cloud AI is the default: in that mode your question and the relevant passages are sent to it, so select Local AI under Settings > AI before adding private files if they must stay on your computer. Skip it if you want a free or open-source app, or one that never needs the internet: sign-in and the plan check require a connection.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -676,10 +724,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choose by Chip, File Type, Price and Where the Work Runs`,
         items: [
-          `**Check your chip first.** The makers state their own limits: AnythingLLM, Qube, Knovum and DogNugget list Intel Macs, while Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26.`,
+          `**Check your chip first.** The makers state their own limits: AnythingLLM, Qube, Knovum and DogNugget list Intel Macs, while Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26. Elephas lists Apple silicon with macOS 14 or later.`,
           `**Match the app to your file types.** Erudi lists .pdf, .docx, .xlsx, .csv, .txt and .md files, Mortise lists PDF, Word, PowerPoint, Excel and CSV, and Qube lists PDFs, EPUBs and text.`,
           `**Decide how you want to pay.** The Price column shows free, freemium or paid; Mortise is a one-time purchase according to its App Store page.`,
-          `**Check where the work happens.** The Runs column shows Local or Hybrid; AnythingLLM and Knovum can also connect cloud providers, so look at the model you select before you rely on it.`,
+          `**Check where the work happens.** The Runs column shows Local or Hybrid; AnythingLLM and Knovum can also connect cloud providers, so look at the model you select before you rely on it. Elephas uses the maker’s cloud by default, so select Local AI there.`,
           `**Plan for the first model download and your memory.** Erudi recommends 16 GB of unified memory, Qube lists 16 GB as the minimum and HilbertRaum lists 8 GB, so check the page for your app.`,
           `**Read the update date with care.** An app with no update for more than three months carries a warning on its tile and, for the picks, on this page.`,
         ],
@@ -706,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Assuming every Mac app runs on an Intel Mac.** Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, so check the chip before you download.`,
           `**Expecting a large model to run in little memory.** Erudi recommends 16 GB of unified memory and Qube lists 16 GB as the minimum, so check your Mac’s memory against the page of the app.`,
           `**Assuming scanned PDFs work like text PDFs.** A scanned page is an image, and only some makers, such as Knovum and HilbertRaum, list OCR, so test one scanned file before you rely on an app for scans.`,
-          `**Assuming “local” applies to every setting.** Check the Runs column and the model setting: AnythingLLM and Knovum can also connect cloud providers, and a cloud model receives the text you send it.`,
+          `**Assuming “local” applies to every setting.** Check the Runs column and the model setting: AnythingLLM and Knovum can also connect cloud providers, and a cloud model receives the text you send it. Elephas uses the maker’s cloud by default, so select Local AI there.`,
           `**Trusting an answer without opening the source file.** Even apps that cite a page can misread a table or a passage, so check important numbers and quotes against the original, and be careful with documents that contain other people’s personal data. This page is general information, not legal advice.`,
           `**Skipping the maker’s steps for unsigned apps.** Several makers say their Mac builds are not signed or notarized, so download only from the maker’s own page or repository and follow its instructions to open the app.`,
         ],
@@ -716,10 +764,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best Mac app to chat with your documents locally?`, a: `It depends on your chip, your file types and how you want to pay. AnythingLLM is the free all-in-one pick for Intel and Apple silicon Macs, Erudi reads whole folders, Mortise is a one-time purchase, and Knovum and HilbertRaum list OCR. The picks above give the reason for each.` },
-          { q: `Do these apps work without internet?`, a: `The makers of Erudi, Compunity and HilbertRaum say the app works offline once the models are downloaded. A model download, an update check or an optional cloud provider needs a connection, and the Runs column shows Local or Hybrid. To check your own setup, switch the network off after the download and ask one question.` },
-          { q: `Which of these Mac apps are free?`, a: `AnythingLLM, Erudi, Knovum and HilbertRaum are listed as free. Compunity, Qube and Lyonesse are listed as freemium, and Mortise is a paid one-time purchase. Check each review for limits and optional paid parts. DogNugget is paid once per office pack.` },
-          { q: `Which file types can I ask questions about?`, a: `It depends on the app. Erudi lists .pdf, .docx, .xlsx, .csv, .txt and .md, Mortise lists PDF, Word, PowerPoint, Excel and CSV, Qube lists PDFs, EPUBs and text, and Lyonesse lists PDF, Word, Excel, PowerPoint and images. Check the maker page linked in each pick for your own files.` },
-          { q: `Which of them run on an Intel Mac?`, a: `AnythingLLM, Qube, Knovum and DogNugget list Intel Macs. Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26 or later. Check the maker page again before you download, because support can change.` },
+          { q: `Do these apps work without internet?`, a: `The makers of Erudi, Compunity and HilbertRaum say the app works offline once the models are downloaded. A model download, an update check or an optional cloud provider needs a connection, and the Runs column shows Local or Hybrid. To check your own setup, switch the network off after the download and ask one question. Elephas needs a connection for sign-in and plan checks, and its default mode uses the maker’s cloud.` },
+          { q: `Which of these Mac apps are free?`, a: `AnythingLLM, Erudi, Knovum and HilbertRaum are listed as free. Compunity, Qube and Lyonesse are listed as freemium, and Mortise is a paid one-time purchase. Check each review for limits and optional paid parts. DogNugget is paid once per office pack. Elephas is a paid app.` },
+          { q: `Which file types can I ask questions about?`, a: `It depends on the app. Erudi lists .pdf, .docx, .xlsx, .csv, .txt and .md, Mortise lists PDF, Word, PowerPoint, Excel and CSV, Qube lists PDFs, EPUBs and text, and Lyonesse lists PDF, Word, Excel, PowerPoint and images. Check the maker page linked in each pick for your own files. Elephas lists PDF, Office files, Markdown, text, CSV, HTML, EPUB and images of text.` },
+          { q: `Which of them run on an Intel Mac?`, a: `AnythingLLM, Qube, Knovum and DogNugget list Intel Macs. Erudi, Compunity, Mortise and HilbertRaum list Apple silicon only, and Lyonesse needs macOS 26 or later. Check the maker page again before you download, because support can change. Elephas lists Apple silicon with macOS 14 or later.` },
           { q: `How much memory do I need?`, a: `It depends on the app and the model. Erudi recommends 16 GB of unified memory, Qube lists 16 GB as the minimum, and HilbertRaum lists 8 GB. The maker pages linked in each pick give the figures.` },
           { q: `How is this different from the desktop apps on the parent page?`, a: `The parent page, [local AI apps with built-in RAG](/power-local-llm/local-ai-app-with-built-in-rag), compares AnythingLLM, LM Studio and Jan on desktops in general. This page lists apps that state a macOS build, and AnythingLLM is the one app on both.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
@@ -731,6 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Each app’s official website, README, docs or App Store page, linked from its pick and from its PromptQuorum review.`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -751,8 +800,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac`,
-      description: `Nine Mac apps that answer questions about your PDFs and files on your Mac: AnythingLLM, Erudi, Mortise and more. Intel or Apple silicon, file types.`,
+      headline: `Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac`,
+      description: `Ten Mac apps that answer questions about your PDFs and files on your Mac: AnythingLLM, Erudi, Mortise and more. Intel or Apple silicon, file types.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -772,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac`, item: 'https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac`, item: 'https://www.promptquorum.com/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -784,11 +833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 9 Empfehlungen, um eigene Dateien auf dem Mac zu befragen`,
-    seoTitle: `Mit PDFs chatten auf dem Mac: 9 lokale Apps im Vergleich`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, auf dem Mac Fragen zu eigenen Dateien zu stellen: ${reviewLink('anythingllm', 'de')}, ${reviewLink('erudi', 'de')}, ${reviewLink('mortise', 'de')}, ${reviewLink('compunity', 'de')}, ${reviewLink('qube', 'de')}, ${reviewLink('knovum', 'de')}, ${reviewLink('hilbertraum', 'de')} und ${reviewLink('lyonesse', 'de')}. Diese Liste gilt für den Mac; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows) und [Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle ${N} Mac-Apps mit dem Tag Dokumenten-Chat. Als neunte kommt ${reviewLink('dognugget', 'de')} hinzu, für kleine Büros, die die Seite zur Antwort sehen wollen.`,
-    metaDescription: `Neun Mac-Apps, die Fragen zu Ihren PDFs und Dateien auf dem Mac beantworten: AnythingLLM, Erudi, Mortise u. a. Intel oder Apple Silicon, Dateitypen.`,
-    twitterDescription: `Welche Mac-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Neun Apps im Vergleich nach Intel oder Apple Silicon, Dateitypen und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.`,
+    title: `Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 10 Empfehlungen, um eigene Dateien auf dem Mac zu befragen`,
+    seoTitle: `Mit PDFs chatten auf dem Mac: 10 lokale Apps im Vergleich`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, auf dem Mac Fragen zu eigenen Dateien zu stellen: ${reviewLink('anythingllm', 'de')}, ${reviewLink('erudi', 'de')}, ${reviewLink('mortise', 'de')}, ${reviewLink('compunity', 'de')}, ${reviewLink('qube', 'de')}, ${reviewLink('knovum', 'de')}, ${reviewLink('hilbertraum', 'de')} und ${reviewLink('lyonesse', 'de')}. Diese Liste gilt für den Mac; dieselbe Idee auf anderen Geräten finden Sie unter [lokale KI-Apps mit eingebautem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag) sowie in den Listen für [Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows) und [Android](/de/power-local-llm/best-local-chat-with-documents-apps-for-android). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende zeigt alle ${N} Mac-Apps mit dem Tag Dokumenten-Chat. Als neunte kommt ${reviewLink('dognugget', 'de')} hinzu, für kleine Büros, die die Seite zur Antwort sehen wollen. ${reviewLink('elephas', 'de')} ist eine weitere Empfehlung: eine kostenpflichtige App mit Seitenangaben, deren Standardmodus die Cloud des Herstellers nutzt.`,
+    metaDescription: `Zehn Mac-Apps, die Fragen zu Ihren PDFs und Dateien auf dem Mac beantworten: AnythingLLM, Erudi, Mortise u. a. Intel oder Apple Silicon, Dateitypen.`,
+    twitterDescription: `Welche Mac-App eignet sich, um mit eigenen PDFs und Dateien zu chatten? Zehn Apps im Vergleich nach Intel oder Apple Silicon, Dateitypen und Preis, mit Angaben von den Herstellerseiten und aus den App-Einträgen.`,
     audience: `Mac-Nutzer, die Fragen zu eigenen PDFs und Dateien stellen möchten und ein Modell bevorzugen, das auf dem Rechner läuft`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -831,7 +880,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: Portable App mit OCR für gescannte PDFs`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: Transkriptions-App mit Dokumentfragen für macOS 26`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: Büro-App, die die Seite zur Antwort öffnet`, anchor: 'pick-dognugget' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: Kostenpflichtige App mit Seitenangaben, Cloud als Standard`, anchor: 'pick-elephas' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Chip, Dateityp, Preis und Ausführungsort wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Mac-Apps zum Chatten mit Dokumenten im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -846,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun Mac-Apps sind nach Chip-Unterstützung, Dateitypen, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn Mac-Apps sind nach Chip-Unterstützung, Dateitypen, Preis und Ausführungsort ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Mit Dokumenten chatten heißt: Sie fügen ein PDF oder eine andere Datei hinzu und stellen Fragen, die die App aus dem Text beantwortet. „Lokal“ bedeutet, dass die App diese Arbeit mit einem heruntergeladenen Modell auf Ihrem eigenen Mac erledigt, statt Ihre Dateien an einen Webdienst zu senden. Manche Apps binden zusätzlich Cloud-Anbieter an, prüfen Sie also die Spalte „Ausführung“.` },
         ],
         items: [
@@ -855,6 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Quellen mit Seitenzahlen aus mitgelieferten Modellen: ${reviewLink('compunity', 'de')}. Gescannte PDFs und Fotos mit OCR: ${reviewLink('hilbertraum', 'de')} und ${reviewLink('knovum', 'de')}.`,
           `Mitschriften und Dokumente in einer App, für macOS 26: ${reviewLink('lyonesse', 'de')}.`,
           `Ein anderes Gerät: siehe die [Windows-Liste](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows) und die [Android-Liste](/de/power-local-llm/best-local-chat-with-documents-apps-for-android).`,
+          `Kostenpflichtige App mit Seitenangaben; Cloud-KI als Standard, lokale KI wählbar: ${reviewLink('elephas', 'de')}.`,
         ],
       },
       whichApp: {
@@ -867,6 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Office-Dateien und Tabellen:** ${reviewLink('erudi', 'de')} nennt .docx, .xlsx und .csv, und ${reviewLink('mortise', 'de')} nennt Word-, PowerPoint-, Excel- und CSV-Dateien.`,
           `**Gescannte PDFs und Fotos:** ${reviewLink('hilbertraum', 'de')} und ${reviewLink('knovum', 'de')} nennen OCR; testen Sie jede andere App mit einer gescannten Datei, bevor Sie sich darauf verlassen.`,
           `**Mitschriften und Dokumente zusammen:** ${reviewLink('lyonesse', 'de')}, das macOS 26 oder neuer braucht.`,
+          `**Eine kostenpflichtige App mit Seitenangaben, für Mac oder Windows:** ${reviewLink('elephas', 'de')}; stellen Sie auf Local AI um, denn Standard ist die Cloud des Herstellers.`,
           `**Allgemeiner Chat auf dem Mac, bei dem Dokumente nur eine von vielen Funktionen sind:** die [Mac-App-Liste](/de/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -951,9 +1003,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Überspringen Sie sie, wenn Sie eine kostenlose oder quelloffene App oder eine Testversion suchen. Laut [Anleitung](https://dognugget.app/docs) prüft die App ihren Lizenzcode beim ersten Start und gelegentlich online, und ein Intel-Mac ist langsamer.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: Kostenpflichtige App mit Seitenangaben, Cloud als Standard`,
+        content: [
+          `**Elephas ist eine kostenpflichtige Closed-Source-App, die auf Macs mit Apple Silicon ab macOS 14 Fragen zu Ihren Dateien beantwortet und laut [Hersteller](https://elephas.app) die Textstelle mit Seite, Folie oder Tabellenblatt zitiert.** Die [Dokumentation](https://elephas.app/docs/ai-options/choose-a-local-model) beschreibt einen lokalen KI-Modus mit Qwen-Modellen, den Sie in den Einstellungen wählen.`,
+          `${factsLine('elephas', 'de', LABELS.de)}`,
+          `Standard ist die Cloud-KI des Herstellers: In diesem Modus werden Ihre Frage und die passenden Textstellen dorthin gesendet. Wählen Sie unter Settings > AI zuerst Local AI, wenn private Dateien auf Ihrem Rechner bleiben sollen. Verzichten Sie darauf, wenn Sie eine kostenlose oder quelloffene App wollen oder eine, die nie Internet braucht: Anmeldung und Tarifprüfung erfordern eine Verbindung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -962,10 +1023,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Nach Chip, Dateityp, Preis und Ausführungsort wählen`,
         items: [
-          `**Prüfen Sie zuerst Ihren Chip.** Die Hersteller nennen ihre Grenzen selbst: AnythingLLM, Qube, Knovum und DogNugget nennen Intel-Macs, Erudi, Compunity, Mortise und HilbertRaum nur Apple Silicon, und Lyonesse braucht macOS 26.`,
+          `**Prüfen Sie zuerst Ihren Chip.** Die Hersteller nennen ihre Grenzen selbst: AnythingLLM, Qube, Knovum und DogNugget nennen Intel-Macs, Erudi, Compunity, Mortise und HilbertRaum nur Apple Silicon, und Lyonesse braucht macOS 26. Elephas nennt Apple Silicon ab macOS 14.`,
           `**Passen Sie die App an Ihre Dateitypen an.** Erudi nennt .pdf-, .docx-, .xlsx-, .csv-, .txt- und .md-Dateien, Mortise nennt PDF, Word, PowerPoint, Excel und CSV, und Qube nennt PDFs, EPUBs und Text.`,
           `**Entscheiden Sie, wie Sie zahlen möchten.** Die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig; Mortise ist laut App-Store-Seite ein Einmalkauf.`,
-          `**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; AnythingLLM und Knovum können auch Cloud-Anbieter anbinden, achten Sie also auf das gewählte Modell, bevor Sie sich darauf verlassen.`,
+          `**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; AnythingLLM und Knovum können auch Cloud-Anbieter anbinden, achten Sie also auf das gewählte Modell, bevor Sie sich darauf verlassen. Elephas nutzt standardmäßig die Cloud des Herstellers; wählen Sie dort Local AI.`,
           `**Planen Sie den ersten Modell-Download und Ihren Arbeitsspeicher ein.** Erudi empfiehlt 16 GB Unified Memory, Qube nennt 16 GB als Minimum und HilbertRaum 8 GB; prüfen Sie die Seite Ihrer App.`,
           `**Lesen Sie das Update-Datum sorgfältig.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Kachel und, bei den Empfehlungen, auf dieser Seite.`,
         ],
@@ -992,7 +1053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Annehmen, dass jede Mac-App auf einem Intel-Mac läuft.** Erudi, Compunity, Mortise und HilbertRaum nennen nur Apple Silicon; prüfen Sie den Chip vor dem Download.`,
           `**Erwarten, dass ein großes Modell mit wenig Speicher läuft.** Erudi empfiehlt 16 GB Unified Memory und Qube nennt 16 GB als Minimum; vergleichen Sie den Speicher Ihres Macs mit der Seite der App.`,
           `**Gescannte PDFs wie Text-PDFs behandeln.** Eine gescannte Seite ist ein Bild, und nur einige Hersteller, etwa Knovum und HilbertRaum, nennen OCR; testen Sie eine gescannte Datei, bevor Sie sich für Scans auf eine App verlassen.`,
-          `**Annehmen, dass „lokal“ für jede Einstellung gilt.** Prüfen Sie die Spalte „Ausführung“ und die Modelleinstellung: AnythingLLM und Knovum können auch Cloud-Anbieter anbinden, und ein Cloud-Modell erhält den Text, den Sie ihm senden.`,
+          `**Annehmen, dass „lokal“ für jede Einstellung gilt.** Prüfen Sie die Spalte „Ausführung“ und die Modelleinstellung: AnythingLLM und Knovum können auch Cloud-Anbieter anbinden, und ein Cloud-Modell erhält den Text, den Sie ihm senden. Elephas nutzt standardmäßig die Cloud des Herstellers; wählen Sie dort Local AI.`,
           `**Einer Antwort vertrauen, ohne die Quelldatei zu öffnen.** Auch Apps, die eine Seite zitieren, können eine Tabelle oder eine Passage falsch lesen; prüfen Sie wichtige Zahlen und Zitate am Original und gehen Sie vorsichtig mit Dokumenten um, die personenbezogene Daten anderer enthalten. Diese Seite ist eine allgemeine Information, keine Rechtsberatung.`,
           `**Die Schritte des Herstellers für nicht signierte Apps überspringen.** Mehrere Hersteller sagen, dass ihre Mac-Builds nicht signiert oder notarisiert sind; laden Sie nur von der eigenen Seite oder dem Repository des Herstellers und folgen Sie dessen Anleitung zum Öffnen der App.`,
         ],
@@ -1002,10 +1063,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welche Mac-App eignet sich am besten, um lokal mit Dokumenten zu chatten?`, a: `Das hängt von Ihrem Chip, Ihren Dateitypen und der gewünschten Zahlungsart ab. AnythingLLM ist die kostenlose Komplettlösung für Intel- und Apple-Silicon-Macs, Erudi liest ganze Ordner, Mortise ist ein Einmalkauf, und Knovum und HilbertRaum nennen OCR. Die Empfehlungen oben nennen jeweils den Grund.` },
-          { q: `Funktionieren diese Apps ohne Internet?`, a: `Die Hersteller von Erudi, Compunity und HilbertRaum sagen, dass die App offline funktioniert, sobald die Modelle heruntergeladen sind. Ein Modell-Download, eine Update-Prüfung oder ein optionaler Cloud-Anbieter braucht eine Verbindung, und die Spalte „Ausführung“ zeigt Lokal oder Hybrid. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und stellen Sie eine Frage.` },
-          { q: `Welche dieser Mac-Apps sind kostenlos?`, a: `AnythingLLM, Erudi, Knovum und HilbertRaum sind als kostenlos geführt. Compunity, Qube und Lyonesse sind als Freemium geführt, und Mortise ist ein kostenpflichtiger Einmalkauf. Grenzen und optionale kostenpflichtige Teile stehen in der jeweiligen Rezension. DogNugget wird einmalig pro Büropaket bezahlt.` },
-          { q: `Zu welchen Dateitypen kann ich Fragen stellen?`, a: `Das hängt von der App ab. Erudi nennt .pdf, .docx, .xlsx, .csv, .txt und .md, Mortise nennt PDF, Word, PowerPoint, Excel und CSV, Qube nennt PDFs, EPUBs und Text, und Lyonesse nennt PDF, Word, Excel, PowerPoint und Bilder. Prüfen Sie für Ihre eigenen Dateien die Herstellerseite, die in jeder Empfehlung verlinkt ist.` },
-          { q: `Welche davon laufen auf einem Intel-Mac?`, a: `AnythingLLM, Qube, Knovum und DogNugget nennen Intel-Macs. Erudi, Compunity, Mortise und HilbertRaum nennen nur Apple Silicon, und Lyonesse braucht macOS 26 oder neuer. Prüfen Sie die Herstellerseite vor dem Download erneut, denn die Unterstützung kann sich ändern.` },
+          { q: `Funktionieren diese Apps ohne Internet?`, a: `Die Hersteller von Erudi, Compunity und HilbertRaum sagen, dass die App offline funktioniert, sobald die Modelle heruntergeladen sind. Ein Modell-Download, eine Update-Prüfung oder ein optionaler Cloud-Anbieter braucht eine Verbindung, und die Spalte „Ausführung“ zeigt Lokal oder Hybrid. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und stellen Sie eine Frage. Elephas braucht für Anmeldung und Tarifprüfung eine Verbindung, und sein Standardmodus nutzt die Cloud des Herstellers.` },
+          { q: `Welche dieser Mac-Apps sind kostenlos?`, a: `AnythingLLM, Erudi, Knovum und HilbertRaum sind als kostenlos geführt. Compunity, Qube und Lyonesse sind als Freemium geführt, und Mortise ist ein kostenpflichtiger Einmalkauf. Grenzen und optionale kostenpflichtige Teile stehen in der jeweiligen Rezension. DogNugget wird einmalig pro Büropaket bezahlt. Elephas ist eine kostenpflichtige App.` },
+          { q: `Zu welchen Dateitypen kann ich Fragen stellen?`, a: `Das hängt von der App ab. Erudi nennt .pdf, .docx, .xlsx, .csv, .txt und .md, Mortise nennt PDF, Word, PowerPoint, Excel und CSV, Qube nennt PDFs, EPUBs und Text, und Lyonesse nennt PDF, Word, Excel, PowerPoint und Bilder. Prüfen Sie für Ihre eigenen Dateien die Herstellerseite, die in jeder Empfehlung verlinkt ist. Elephas nennt PDF, Office-Dateien, Markdown, Text, CSV, HTML, EPUB und Bilder mit Text.` },
+          { q: `Welche davon laufen auf einem Intel-Mac?`, a: `AnythingLLM, Qube, Knovum und DogNugget nennen Intel-Macs. Erudi, Compunity, Mortise und HilbertRaum nennen nur Apple Silicon, und Lyonesse braucht macOS 26 oder neuer. Prüfen Sie die Herstellerseite vor dem Download erneut, denn die Unterstützung kann sich ändern. Elephas nennt Apple Silicon ab macOS 14.` },
           { q: `Wie viel Arbeitsspeicher brauche ich?`, a: `Das hängt von der App und dem Modell ab. Erudi empfiehlt 16 GB Unified Memory, Qube nennt 16 GB als Minimum und HilbertRaum 8 GB. Die Zahlen stehen auf den Herstellerseiten, die in jeder Empfehlung verlinkt sind.` },
           { q: `Wie unterscheidet sich das von den Desktop-Apps auf der übergeordneten Seite?`, a: `Die übergeordnete Seite, [lokale KI-Apps mit eingebautem RAG](/de/power-local-llm/local-ai-app-with-built-in-rag), vergleicht AnythingLLM, LM Studio und Jan auf Desktops allgemein. Diese Seite listet Apps, die einen macOS-Build nennen, und AnythingLLM ist die eine App auf beiden Seiten.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Erstellung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
@@ -1017,6 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Website, README, Dokumentation oder App-Store-Seite jeder App, verlinkt in der jeweiligen Empfehlung und in ihrer PromptQuorum-Rezension.`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -1037,8 +1099,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 9 Empfehlungen, um eigene Dateien auf dem Mac zu befragen`,
-      description: `Neun Mac-Apps, die Fragen zu Ihren PDFs und Dateien auf dem Mac beantworten: AnythingLLM, Erudi, Mortise u. a. Intel oder Apple Silicon, Dateitypen.`,
+      headline: `Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 10 Empfehlungen, um eigene Dateien auf dem Mac zu befragen`,
+      description: `Zehn Mac-Apps, die Fragen zu Ihren PDFs und Dateien auf dem Mac beantworten: AnythingLLM, Erudi, Mortise u. a. Intel oder Apple Silicon, Dateitypen.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1058,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 9 Empfehlungen, um eigene Dateien auf dem Mac zu befragen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale Apps zum Chatten mit Dokumenten für den Mac: 10 Empfehlungen, um eigene Dateien auf dem Mac zu befragen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -1070,11 +1132,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Meilleures applis locales pour discuter avec ses documents sur Mac : 9 choix pour interroger ses fichiers sur un Mac`,
-    seoTitle: `Discuter avec ses PDF sur Mac : 9 applis locales`,
-    intro: `Neuf applis couvrent les principales façons d’interroger ses propres fichiers sur un Mac : ${reviewLink('anythingllm', 'fr')}, ${reviewLink('erudi', 'fr')}, ${reviewLink('mortise', 'fr')}, ${reviewLink('compunity', 'fr')}, ${reviewLink('qube', 'fr')}, ${reviewLink('knovum', 'fr')}, ${reviewLink('hilbertraum', 'fr')} et ${reviewLink('lyonesse', 'fr')}. Cette liste concerne le Mac ; pour la même idée sur d’autres appareils, voir les [applis d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag) et les listes [Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) et [Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les ${N} applis Mac étiquetées discussion avec les documents. ${reviewLink('dognugget', 'fr')} est la neuvième, pour les petits bureaux qui veulent voir la page de la réponse.`,
-    metaDescription: `Neuf applis Mac qui répondent à vos questions sur vos PDF et fichiers : AnythingLLM, Erudi, Mortise et plus. Intel ou Apple silicon, formats.`,
-    twitterDescription: `Quelle appli Mac choisir pour discuter avec vos PDF et fichiers ? Neuf applis comparées selon Intel ou Apple silicon, formats et prix, avec des informations tirées des pages des éditeurs et des fiches d’applications.`,
+    title: `Meilleures applis locales pour discuter avec ses documents sur Mac : 10 choix pour interroger ses fichiers sur un Mac`,
+    seoTitle: `Discuter avec ses PDF sur Mac : 10 applis locales`,
+    intro: `Dix applis couvrent les principales façons d’interroger ses propres fichiers sur un Mac : ${reviewLink('anythingllm', 'fr')}, ${reviewLink('erudi', 'fr')}, ${reviewLink('mortise', 'fr')}, ${reviewLink('compunity', 'fr')}, ${reviewLink('qube', 'fr')}, ${reviewLink('knovum', 'fr')}, ${reviewLink('hilbertraum', 'fr')} et ${reviewLink('lyonesse', 'fr')}. Cette liste concerne le Mac ; pour la même idée sur d’autres appareils, voir les [applis d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag) et les listes [Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) et [Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final liste les ${N} applis Mac étiquetées discussion avec les documents. ${reviewLink('dognugget', 'fr')} est la neuvième, pour les petits bureaux qui veulent voir la page de la réponse. ${reviewLink('elephas', 'fr')} est un choix supplémentaire : une application payante avec citations de page, dont le mode par défaut utilise le cloud de l’éditeur.`,
+    metaDescription: `Dix applis Mac qui répondent à vos questions sur vos PDF et fichiers : AnythingLLM, Erudi, Mortise et plus. Intel ou Apple silicon, formats.`,
+    twitterDescription: `Quelle appli Mac choisir pour discuter avec vos PDF et fichiers ? Dix applis comparées selon Intel ou Apple silicon, formats et prix, avec des informations tirées des pages des éditeurs et des fiches d’applications.`,
     audience: `Utilisateurs de Mac qui veulent interroger leurs propres PDF et fichiers et préfèrent un modèle qui tourne sur l’ordinateur`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1117,7 +1179,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: Appli portable avec OCR pour les PDF numérisés`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: Appli de transcription avec questions sur les documents pour macOS 26`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: Application de bureau qui ouvre la page de la réponse`, anchor: 'pick-dognugget' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: Application payante à citations de page, cloud par défaut`, anchor: 'pick-elephas' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la puce, le type de fichier, le prix et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applis Mac pour discuter avec ses documents du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1132,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applis Mac sont choisies selon la prise en charge des puces, les types de fichiers, le prix et le lieu d’exécution ; plateformes, prix et licence sont lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix applis Mac sont choisies selon la prise en charge des puces, les types de fichiers, le prix et le lieu d’exécution ; plateformes, prix et licence sont lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Discuter avec ses documents, c’est ajouter un PDF ou un autre fichier et poser des questions auxquelles l’appli répond à partir du texte. « Local » signifie que l’appli fait ce travail sur votre propre Mac avec un modèle téléchargé, au lieu d’envoyer vos fichiers à un service web. Certaines applis se connectent aussi à des fournisseurs cloud : consultez donc la colonne Exécution.` },
         ],
         items: [
@@ -1141,6 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Des sources avec numéros de page à partir de modèles fournis : ${reviewLink('compunity', 'fr')}. PDF numérisés et photos avec OCR : ${reviewLink('hilbertraum', 'fr')} et ${reviewLink('knovum', 'fr')}.`,
           `Transcriptions et documents dans une seule appli, pour macOS 26 : ${reviewLink('lyonesse', 'fr')}.`,
           `Un autre appareil : voir la [liste Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) et la [liste Android](/fr/power-local-llm/best-local-chat-with-documents-apps-for-android).`,
+          `Application payante avec citations de page ; IA cloud par défaut, IA locale au choix : ${reviewLink('elephas', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1153,6 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Fichiers Office et tableurs :** ${reviewLink('erudi', 'fr')} indique .docx, .xlsx et .csv, et ${reviewLink('mortise', 'fr')} indique les fichiers Word, PowerPoint, Excel et CSV.`,
           `**PDF numérisés et photos :** ${reviewLink('hilbertraum', 'fr')} et ${reviewLink('knovum', 'fr')} indiquent l’OCR ; testez toute autre appli avec un fichier numérisé avant de vous y fier.`,
           `**Transcriptions et documents ensemble :** ${reviewLink('lyonesse', 'fr')}, qui demande macOS 26 ou plus récent.`,
+          `**Une application payante avec citations de page, sur Mac ou Windows :** ${reviewLink('elephas', 'fr')} ; passez en Local AI, car le cloud de l’éditeur est le mode par défaut.`,
           `**Discussion générale sur Mac, où les documents ne sont qu’une fonction parmi d’autres :** la [liste des applis Mac](/fr/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -1237,9 +1302,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une application gratuite ou ouverte, ou une version d’essai. Selon la [notice](https://dognugget.app/docs), l’application vérifie son code de licence en ligne au premier lancement puis de temps à autre, et un Mac Intel est plus lent.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: Application payante à citations de page, cloud par défaut`,
+        content: [
+          `**Elephas est une application payante et propriétaire qui répond aux questions sur vos fichiers sur un Mac Apple silicon sous macOS 14 ou plus et, selon [son éditeur](https://elephas.app), cite le passage avec sa page, sa diapositive ou sa feuille.** Sa [documentation](https://elephas.app/docs/ai-options/choose-a-local-model) décrit un mode d’IA locale avec des modèles Qwen à sélectionner dans les réglages.`,
+          `${factsLine('elephas', 'fr', LABELS.fr)}`,
+          `L’IA cloud de l’éditeur est le mode par défaut : votre question et les passages pertinents y sont alors envoyés. Sélectionnez Local AI dans Settings > AI avant d’ajouter des fichiers privés s’ils doivent rester sur votre ordinateur. Passez si vous voulez une application gratuite ou open source, ou qui n’a jamais besoin d’Internet : la connexion au compte et la vérification de l’abonnement l’exigent.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une appli, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1248,10 +1322,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choisir selon la puce, le type de fichier, le prix et le lieu d’exécution`,
         items: [
-          `**Vérifiez d’abord votre puce.** Les éditeurs indiquent eux-mêmes leurs limites : AnythingLLM, Qube, Knovum et DogNugget indiquent les Mac Intel, Erudi, Compunity, Mortise et HilbertRaum seulement Apple silicon, et Lyonesse demande macOS 26.`,
+          `**Vérifiez d’abord votre puce.** Les éditeurs indiquent eux-mêmes leurs limites : AnythingLLM, Qube, Knovum et DogNugget indiquent les Mac Intel, Erudi, Compunity, Mortise et HilbertRaum seulement Apple silicon, et Lyonesse demande macOS 26. Elephas cite Apple silicon sous macOS 14 ou plus.`,
           `**Faites correspondre l’appli à vos types de fichiers.** Erudi indique les fichiers .pdf, .docx, .xlsx, .csv, .txt et .md, Mortise indique PDF, Word, PowerPoint, Excel et CSV, et Qube indique les PDF, EPUB et le texte.`,
           `**Décidez comment vous voulez payer.** La colonne Prix affiche gratuit, freemium ou payant ; Mortise est un achat unique selon sa page App Store.`,
-          `**Vérifiez où le travail s’effectue.** La colonne Exécution affiche Local ou Hybride ; AnythingLLM et Knovum peuvent aussi connecter des fournisseurs cloud, regardez donc le modèle choisi avant de vous y fier.`,
+          `**Vérifiez où le travail s’effectue.** La colonne Exécution affiche Local ou Hybride ; AnythingLLM et Knovum peuvent aussi connecter des fournisseurs cloud, regardez donc le modèle choisi avant de vous y fier. Elephas utilise par défaut le cloud de l’éditeur : sélectionnez-y Local AI.`,
           `**Prévoyez le premier téléchargement de modèle et votre mémoire.** Erudi recommande 16 Go de mémoire unifiée, Qube indique 16 Go au minimum et HilbertRaum 8 Go ; consultez la page de votre appli.`,
           `**Lisez la date de mise à jour avec attention.** Une appli sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette et, pour les choix, sur cette page.`,
         ],
@@ -1278,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Croire que toute appli Mac fonctionne sur un Mac Intel.** Erudi, Compunity, Mortise et HilbertRaum n’indiquent qu’Apple silicon ; vérifiez la puce avant de télécharger.`,
           `**S’attendre à ce qu’un gros modèle tourne avec peu de mémoire.** Erudi recommande 16 Go de mémoire unifiée et Qube indique 16 Go au minimum ; comparez la mémoire de votre Mac à la page de l’appli.`,
           `**Traiter un PDF numérisé comme un PDF texte.** Une page numérisée est une image, et seuls certains éditeurs, comme Knovum et HilbertRaum, indiquent l’OCR ; testez un fichier numérisé avant de vous fier à une appli pour les numérisations.`,
-          `**Croire que « local » vaut pour tous les réglages.** Vérifiez la colonne Exécution et le réglage du modèle : AnythingLLM et Knovum peuvent aussi connecter des fournisseurs cloud, et un modèle cloud reçoit le texte que vous lui envoyez.`,
+          `**Croire que « local » vaut pour tous les réglages.** Vérifiez la colonne Exécution et le réglage du modèle : AnythingLLM et Knovum peuvent aussi connecter des fournisseurs cloud, et un modèle cloud reçoit le texte que vous lui envoyez. Elephas utilise par défaut le cloud de l’éditeur : sélectionnez-y Local AI.`,
           `**Se fier à une réponse sans ouvrir le fichier source.** Même les applis qui citent une page peuvent mal lire un tableau ou un passage ; vérifiez les chiffres et citations importants dans l’original, et soyez prudent avec les documents qui contiennent des données personnelles d’autrui. Cette page est une information générale, pas un conseil juridique.`,
           `**Ignorer les étapes de l’éditeur pour les applis non signées.** Plusieurs éditeurs disent que leurs versions Mac ne sont ni signées ni notarisées ; téléchargez uniquement depuis la page ou le dépôt de l’éditeur et suivez ses instructions pour ouvrir l’appli.`,
         ],
@@ -1288,10 +1362,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quelle est la meilleure appli Mac pour discuter localement avec ses documents ?`, a: `Cela dépend de votre puce, de vos types de fichiers et de votre façon de payer. AnythingLLM est le choix gratuit tout-en-un pour les Mac Intel et Apple silicon, Erudi lit des dossiers entiers, Mortise est un achat unique, et Knovum et HilbertRaum indiquent l’OCR. Les choix ci-dessus donnent la raison de chacun.` },
-          { q: `Ces applis fonctionnent-elles sans internet ?`, a: `Les éditeurs d’Erudi, de Compunity et de HilbertRaum disent que l’appli fonctionne hors ligne une fois les modèles téléchargés. Un téléchargement de modèle, une vérification de mise à jour ou un fournisseur cloud facultatif demande une connexion, et la colonne Exécution affiche Local ou Hybride. Pour vérifier votre propre configuration, coupez le réseau après le téléchargement et posez une question.` },
-          { q: `Lesquelles de ces applis Mac sont gratuites ?`, a: `AnythingLLM, Erudi, Knovum et HilbertRaum sont classées gratuites. Compunity, Qube et Lyonesse sont classées freemium, et Mortise est un achat unique payant. Consultez chaque avis pour les limites et les options payantes. DogNugget se paie une fois par pack bureau.` },
-          { q: `Sur quels types de fichiers puis-je poser des questions ?`, a: `Cela dépend de l’appli. Erudi indique .pdf, .docx, .xlsx, .csv, .txt et .md, Mortise indique PDF, Word, PowerPoint, Excel et CSV, Qube indique les PDF, EPUB et le texte, et Lyonesse indique PDF, Word, Excel, PowerPoint et images. Consultez la page d’éditeur liée dans chaque choix pour vos propres fichiers.` },
-          { q: `Lesquelles fonctionnent sur un Mac Intel ?`, a: `AnythingLLM, Qube, Knovum et DogNugget indiquent les Mac Intel. Erudi, Compunity, Mortise et HilbertRaum n’indiquent qu’Apple silicon, et Lyonesse demande macOS 26 ou plus récent. Vérifiez à nouveau la page de l’éditeur avant de télécharger, car la prise en charge peut changer.` },
+          { q: `Ces applis fonctionnent-elles sans internet ?`, a: `Les éditeurs d’Erudi, de Compunity et de HilbertRaum disent que l’appli fonctionne hors ligne une fois les modèles téléchargés. Un téléchargement de modèle, une vérification de mise à jour ou un fournisseur cloud facultatif demande une connexion, et la colonne Exécution affiche Local ou Hybride. Pour vérifier votre propre configuration, coupez le réseau après le téléchargement et posez une question. Elephas exige une connexion pour le compte et la vérification de l’abonnement, et son mode par défaut utilise le cloud de l’éditeur.` },
+          { q: `Lesquelles de ces applis Mac sont gratuites ?`, a: `AnythingLLM, Erudi, Knovum et HilbertRaum sont classées gratuites. Compunity, Qube et Lyonesse sont classées freemium, et Mortise est un achat unique payant. Consultez chaque avis pour les limites et les options payantes. DogNugget se paie une fois par pack bureau. Elephas est une application payante.` },
+          { q: `Sur quels types de fichiers puis-je poser des questions ?`, a: `Cela dépend de l’appli. Erudi indique .pdf, .docx, .xlsx, .csv, .txt et .md, Mortise indique PDF, Word, PowerPoint, Excel et CSV, Qube indique les PDF, EPUB et le texte, et Lyonesse indique PDF, Word, Excel, PowerPoint et images. Consultez la page d’éditeur liée dans chaque choix pour vos propres fichiers. Elephas cite les PDF, fichiers Office, Markdown, texte, CSV, HTML, EPUB et les images de texte.` },
+          { q: `Lesquelles fonctionnent sur un Mac Intel ?`, a: `AnythingLLM, Qube, Knovum et DogNugget indiquent les Mac Intel. Erudi, Compunity, Mortise et HilbertRaum n’indiquent qu’Apple silicon, et Lyonesse demande macOS 26 ou plus récent. Vérifiez à nouveau la page de l’éditeur avant de télécharger, car la prise en charge peut changer. Elephas cite Apple silicon sous macOS 14 ou plus.` },
           { q: `De combien de mémoire ai-je besoin ?`, a: `Cela dépend de l’appli et du modèle. Erudi recommande 16 Go de mémoire unifiée, Qube indique 16 Go au minimum et HilbertRaum 8 Go. Les chiffres figurent sur les pages d’éditeur liées dans chaque choix.` },
           { q: `En quoi est-ce différent des applis de bureau de la page parente ?`, a: `La page parente, [applis d’IA locale avec RAG intégré](/fr/power-local-llm/local-ai-app-with-built-in-rag), compare AnythingLLM, LM Studio et Jan sur ordinateur en général. Cette page liste des applis qui indiquent une version macOS, et AnythingLLM est la seule appli présente sur les deux.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applis de cette page, et aucun lien ici ne rapporte de commission.` },
@@ -1303,6 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Site officiel, README, documentation ou page App Store de chaque appli, liés depuis son choix et depuis son avis PromptQuorum.`,
           `[Répertoire PromptQuorum des applis d’IA locale](/fr/directory) : les fiches que cette page lit.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -1323,8 +1398,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applis locales pour discuter avec ses documents sur Mac : 9 choix pour interroger ses fichiers sur un Mac`,
-      description: `Neuf applis Mac qui répondent à vos questions sur vos PDF et fichiers : AnythingLLM, Erudi, Mortise et plus. Intel ou Apple silicon, formats.`,
+      headline: `Meilleures applis locales pour discuter avec ses documents sur Mac : 10 choix pour interroger ses fichiers sur un Mac`,
+      description: `Dix applis Mac qui répondent à vos questions sur vos PDF et fichiers : AnythingLLM, Erudi, Mortise et plus. Intel ou Apple silicon, formats.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1344,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applis locales pour discuter avec ses documents sur Mac : 9 choix pour interroger ses fichiers sur un Mac`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applis locales pour discuter avec ses documents sur Mac : 10 choix pour interroger ses fichiers sur un Mac`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -1356,11 +1431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mac向けローカルAIドキュメントチャットアプリおすすめ9選：Macで自分のPDFやファイルに質問`,
-    seoTitle: `MacでPDFとチャット：ローカルAIアプリおすすめ9選`,
-    intro: `Macで自分のファイルに質問する主な方法を、9本のアプリでカバーします：${reviewLink('anythingllm', 'ja')}、${reviewLink('erudi', 'ja')}、${reviewLink('mortise', 'ja')}、${reviewLink('compunity', 'ja')}、${reviewLink('qube', 'ja')}、${reviewLink('knovum', 'ja')}、${reviewLink('hilbertraum', 'ja')}、${reviewLink('lyonesse', 'ja')}。このリストはMac向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/ja/power-local-llm/local-ai-app-with-built-in-rag)と、[Windows](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)・[Android](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたMacアプリ全${N}本を載せています。9本目は、回答の根拠ページを確認したい小規模事務所向けの${reviewLink('dognugget', 'ja')}です。`,
-    metaDescription: `Mac上で自分のPDFやファイルに質問できるアプリ9本：AnythingLLM、Erudi、Mortiseなど。IntelかApple silicon、対応ファイル形式を比較します。`,
-    twitterDescription: `自分のPDFやファイルとチャットするMacアプリはどれがよいでしょうか。IntelかApple silicon、ファイル形式、価格で比べた9本を、開発元のページとアプリ記録の情報でまとめました。`,
+    title: `Mac向けローカルAIドキュメントチャットアプリおすすめ10選：Macで自分のPDFやファイルに質問`,
+    seoTitle: `MacでPDFとチャット：ローカルAIアプリおすすめ10選`,
+    intro: `Macで自分のファイルに質問する主な方法を、10本のアプリでカバーします：${reviewLink('anythingllm', 'ja')}、${reviewLink('erudi', 'ja')}、${reviewLink('mortise', 'ja')}、${reviewLink('compunity', 'ja')}、${reviewLink('qube', 'ja')}、${reviewLink('knovum', 'ja')}、${reviewLink('hilbertraum', 'ja')}、${reviewLink('lyonesse', 'ja')}。このリストはMac向けです。ほかのデバイスで同じ使い方をしたい場合は、[RAG内蔵のローカルAIアプリ](/ja/power-local-llm/local-ai-app-with-built-in-rag)と、[Windows](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)・[Android](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)のリストをご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはドキュメントチャットのタグが付いたMacアプリ全${N}本を載せています。10本目は、回答の根拠ページを確認したい小規模事務所向けの${reviewLink('dognugget', 'ja')}です。${reviewLink('elephas', 'ja')}も候補です。ページ引用付きの有料アプリで、初期設定では開発元のクラウドを使います。`,
+    metaDescription: `Mac上で自分のPDFやファイルに質問できるアプリ10本：AnythingLLM、Erudi、Mortiseなど。IntelかApple silicon、対応ファイル形式を比較します。`,
+    twitterDescription: `自分のPDFやファイルとチャットするMacアプリはどれがよいでしょうか。IntelかApple silicon、ファイル形式、価格で比べた10本を、開発元のページとアプリ記録の情報でまとめました。`,
     audience: `自分のPDFやファイルに質問したく、パソコン上で動くモデルを好むMacユーザー`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1403,7 +1478,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: スキャンしたPDF向けのOCRを備えたポータブルアプリ`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: macOS 26向けのドキュメント質問付き文字起こしアプリ`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: 回答の根拠ページを開く事務所向けアプリ`, anchor: 'pick-dognugget' },
-      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: ページ引用付きの有料アプリ（初期設定はクラウド）`, anchor: 'pick-elephas' },
+      { label: `10つの推奨アプリの比較`, anchor: 'picks-table' },
       { label: `チップ、ファイル形式、価格、動作場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向けドキュメントチャットアプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1418,7 +1494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Macアプリ9本を、対応チップ、ファイル形式、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `Macアプリ10本を、対応チップ、ファイル形式、価格、動作場所で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `ドキュメントとチャットするとは、PDFなどのファイルを追加し、その本文からアプリが答える質問をすることです。「ローカル」とは、ファイルをWebサービスに送る代わりに、ダウンロードしたモデルで自分のMac上でその処理を行うという意味です。クラウドプロバイダーにも接続できるアプリがあるため、動作環境の列を確認してください。` },
         ],
         items: [
@@ -1427,6 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `同梱モデルでページ番号付きの出典：${reviewLink('compunity', 'ja')}。OCRでスキャンしたPDFや写真：${reviewLink('hilbertraum', 'ja')}と${reviewLink('knovum', 'ja')}。`,
           `文字起こしとドキュメントを1つのアプリで、macOS 26向け：${reviewLink('lyonesse', 'ja')}。`,
           `別のデバイス：[Windowsのリスト](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)と[Androidのリスト](/ja/power-local-llm/best-local-chat-with-documents-apps-for-android)をご覧ください。`,
+          `ページ引用付きの有料アプリ。初期設定はクラウドAIで、ローカルAIに切り替え可能：${reviewLink('elephas', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1439,6 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Officeファイルと表計算：**${reviewLink('erudi', 'ja')}は.docx、.xlsx、.csvを挙げ、${reviewLink('mortise', 'ja')}はWord、PowerPoint、Excel、CSVファイルを挙げています。`,
           `**スキャンしたPDFや写真：**${reviewLink('hilbertraum', 'ja')}と${reviewLink('knovum', 'ja')}がOCRを挙げています。ほかのアプリは、頼る前にスキャンしたファイルを1つ試してください。`,
           `**文字起こしとドキュメントを一緒に：**${reviewLink('lyonesse', 'ja')}。macOS 26以降が必要です。`,
+          `**MacまたはWindowsで、ページ引用付きの有料アプリ：** ${reviewLink('elephas', 'ja')}。初期設定は開発元のクラウドなので、Local AIに切り替えてください。`,
           `**ドキュメントが多くの機能のひとつにすぎないMacの一般的なチャット：**[Macアプリのリスト](/ja/power-local-llm/best-local-llm-apps-mac)。`,
         ],
       },
@@ -1523,9 +1601,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料やオープンソースのアプリ、試用版を求める場合は避けてください。[設定ドキュメント](https://dognugget.app/docs)によると初回起動時とその後ときどきライセンスコードをオンラインで確認し、Intel Macは低速です。`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: ページ引用付きの有料アプリ（初期設定はクラウド）`,
+        content: [
+          `**Elephasは、macOS 14以降のApple silicon搭載Macで使えるクローズドソースの有料アプリです。[開発元](https://elephas.app)によると、ファイルへの質問に答え、該当箇所をページ、スライド、シート付きで引用します。** [ドキュメント](https://elephas.app/docs/ai-options/choose-a-local-model)には、設定で選ぶQwenモデルのローカルAIモードが説明されています。`,
+          `${factsLine('elephas', 'ja', LABELS.ja)}`,
+          `初期設定は開発元のクラウドAIで、このモードでは質問と関連する箇所が送信されます。非公開のファイルを端末内にとどめたい場合は、追加する前にSettings > AIでLocal AIを選んでください。無料やオープンソースのアプリ、あるいはインターネットが一切不要なアプリを求める場合は見送ってください。サインインとプランの確認には接続が必要です。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの推奨アプリの比較`,
+        title: `10つの推奨アプリの比較`,
         content: `行を読めばアプリ1本を評価でき、列を読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1534,10 +1621,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `チップ、ファイル形式、価格、動作場所で選ぶ`,
         items: [
-          `**まずチップを確認してください。**開発元が自ら条件を示しています。AnythingLLM、Qube、Knovum、DogNuggetはIntel Macを挙げ、Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみ、LyonesseはmacOS 26が必要です。`,
+          `**まずチップを確認してください。**開発元が自ら条件を示しています。AnythingLLM、Qube、Knovum、DogNuggetはIntel Macを挙げ、Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみ、LyonesseはmacOS 26が必要です。ElephasはmacOS 14以降のApple siliconを挙げています。`,
           `**アプリをファイル形式に合わせてください。**Erudiは.pdf、.docx、.xlsx、.csv、.txt、.md、MortiseはPDF、Word、PowerPoint、Excel、CSV、QubeはPDF、EPUB、テキストを挙げています。`,
           `**支払い方法を決めてください。**価格の列には無料、フリーミアム、有料が表示されます。MortiseはApp Storeのページによれば買い切りです。`,
-          `**処理がどこで行われるかを確認してください。**動作環境の列にはローカルまたはハイブリッドが表示されます。AnythingLLMとKnovumはクラウドプロバイダーにも接続できるため、頼る前に選んだモデルを確認してください。`,
+          `**処理がどこで行われるかを確認してください。**動作環境の列にはローカルまたはハイブリッドが表示されます。AnythingLLMとKnovumはクラウドプロバイダーにも接続できるため、頼る前に選んだモデルを確認してください。Elephasは初期設定で開発元のクラウドを使うため、Local AIを選んでください。`,
           `**最初のモデルのダウンロードとメモリを見込んでください。**Erudiは16 GBのユニファイドメモリを推奨し、Qubeは最小16 GB、HilbertRaumは8 GBを挙げているため、お使いのアプリのページを確認してください。`,
           `**更新日は慎重に読んでください。**3か月以上更新のないアプリにはタイルに警告が付き、推奨アプリならこのページにも付きます。`,
         ],
@@ -1564,7 +1651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**すべてのMacアプリがIntel Macで動くと思い込むこと。**Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみを挙げているため、ダウンロード前にチップを確認してください。`,
           `**大きなモデルが少ないメモリで動くと期待すること。**Erudiは16 GBのユニファイドメモリを推奨し、Qubeは最小16 GBを挙げています。Macのメモリをアプリのページと照らし合わせてください。`,
           `**スキャンしたPDFをテキストのPDFと同じように扱うこと。**スキャンしたページは画像であり、OCRを挙げているのはKnovumやHilbertRaumなど一部の開発元だけです。スキャン用途に頼る前に、スキャンしたファイルを1つ試してください。`,
-          `**「ローカル」がすべての設定に当てはまると思い込むこと。**動作環境の列とモデルの設定を確認してください。AnythingLLMとKnovumはクラウドプロバイダーにも接続でき、クラウドのモデルは送ったテキストを受け取ります。`,
+          `**「ローカル」がすべての設定に当てはまると思い込むこと。**動作環境の列とモデルの設定を確認してください。AnythingLLMとKnovumはクラウドプロバイダーにも接続でき、クラウドのモデルは送ったテキストを受け取ります。Elephasは初期設定で開発元のクラウドを使うため、Local AIを選んでください。`,
           `**元のファイルを開かずに回答を信じること。**ページを引用するアプリでも、表や文章を読み違えることがあります。重要な数字や引用は原本で確認し、他人の個人情報を含む文書の扱いには注意してください。このページは一般的な情報であり、法的助言ではありません。`,
           `**署名されていないアプリで開発元の手順を飛ばすこと。**複数の開発元が、Mac版のビルドは署名・公証されていないと説明しています。開発元自身のページかリポジトリからだけダウンロードし、アプリを開く手順に従ってください。`,
         ],
@@ -1574,10 +1661,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `ドキュメントとローカルでチャットするのに最適なMacアプリは何ですか。`, a: `お使いのチップ、ファイル形式、支払い方法によって変わります。AnythingLLMはIntelとApple siliconの両方で使える無料のオールインワン、Erudiはフォルダ全体を読み込み、Mortiseは買い切り、KnovumとHilbertRaumはOCRを挙げています。上の推奨に各アプリの理由があります。` },
-          { q: `これらのアプリはインターネットなしで動きますか。`, a: `Erudi、Compunity、HilbertRaumの開発元は、モデルをダウンロードした後はオフラインで動作すると説明しています。モデルのダウンロード、更新確認、任意のクラウドプロバイダーには接続が必要で、動作環境の列にはローカルまたはハイブリッドが表示されます。ご自身の環境を確認するには、ダウンロード後にネットワークを切って質問を1つしてみてください。` },
-          { q: `これらのMacアプリのうち無料はどれですか。`, a: `AnythingLLM、Erudi、Knovum、HilbertRaumは無料として記録されています。Compunity、Qube、Lyonesseはフリーミアム、Mortiseは有料の買い切りです。制限や任意の有料部分は各レビューで確認してください。DogNuggetは事務所パックごとの買い切りです。` },
-          { q: `どのファイル形式について質問できますか。`, a: `アプリによって異なります。Erudiは.pdf、.docx、.xlsx、.csv、.txt、.md、MortiseはPDF、Word、PowerPoint、Excel、CSV、QubeはPDF、EPUB、テキスト、LyonesseはPDF、Word、Excel、PowerPoint、画像を挙げています。ご自身のファイルについては、各推奨項目にリンクした開発元のページで確認してください。` },
-          { q: `Intel Macで動くのはどれですか。`, a: `AnythingLLM、Qube、Knovum、DogNuggetはIntel Macを挙げています。Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみで、LyonesseはmacOS 26以降が必要です。対応状況は変わることがあるため、ダウンロード前に開発元のページをもう一度確認してください。` },
+          { q: `これらのアプリはインターネットなしで動きますか。`, a: `Erudi、Compunity、HilbertRaumの開発元は、モデルをダウンロードした後はオフラインで動作すると説明しています。モデルのダウンロード、更新確認、任意のクラウドプロバイダーには接続が必要で、動作環境の列にはローカルまたはハイブリッドが表示されます。ご自身の環境を確認するには、ダウンロード後にネットワークを切って質問を1つしてみてください。Elephasはサインインとプラン確認に接続が必要で、初期設定では開発元のクラウドを使います。` },
+          { q: `これらのMacアプリのうち無料はどれですか。`, a: `AnythingLLM、Erudi、Knovum、HilbertRaumは無料として記録されています。Compunity、Qube、Lyonesseはフリーミアム、Mortiseは有料の買い切りです。制限や任意の有料部分は各レビューで確認してください。DogNuggetは事務所パックごとの買い切りです。Elephasは有料アプリです。` },
+          { q: `どのファイル形式について質問できますか。`, a: `アプリによって異なります。Erudiは.pdf、.docx、.xlsx、.csv、.txt、.md、MortiseはPDF、Word、PowerPoint、Excel、CSV、QubeはPDF、EPUB、テキスト、LyonesseはPDF、Word、Excel、PowerPoint、画像を挙げています。ご自身のファイルについては、各推奨項目にリンクした開発元のページで確認してください。ElephasはPDF、Officeファイル、Markdown、テキスト、CSV、HTML、EPUB、文字を含む画像を挙げています。` },
+          { q: `Intel Macで動くのはどれですか。`, a: `AnythingLLM、Qube、Knovum、DogNuggetはIntel Macを挙げています。Erudi、Compunity、Mortise、HilbertRaumはApple siliconのみで、LyonesseはmacOS 26以降が必要です。対応状況は変わることがあるため、ダウンロード前に開発元のページをもう一度確認してください。ElephasはmacOS 14以降のApple siliconを挙げています。` },
           { q: `どのくらいのメモリが必要ですか。`, a: `アプリとモデルによって異なります。Erudiは16 GBのユニファイドメモリを推奨し、Qubeは最小16 GB、HilbertRaumは8 GBを挙げています。数値は各推奨項目にリンクした開発元のページに載っています。` },
           { q: `親ページのデスクトップアプリとは何が違いますか。`, a: `親ページの[RAG内蔵のローカルAIアプリ](/ja/power-local-llm/local-ai-app-with-built-in-rag)は、デスクトップ全般でAnythingLLM、LM Studio、Janを比べています。このページはmacOS版が示されているアプリを載せており、両方に登場するのはAnythingLLMだけです。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクから手数料は発生しません。` },
@@ -1589,6 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `各アプリの公式Webサイト、README、ドキュメント、App Storeのページ。推奨項目とPromptQuorumのレビューからリンクしています。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み取る記録です。`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -1609,8 +1697,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けローカルAIドキュメントチャットアプリおすすめ9選：Macで自分のPDFやファイルに質問`,
-      description: `Mac上で自分のPDFやファイルに質問できるアプリ9本：AnythingLLM、Erudi、Mortiseなど。IntelかApple silicon、対応ファイル形式を比較します。`,
+      headline: `Mac向けローカルAIドキュメントチャットアプリおすすめ10選：Macで自分のPDFやファイルに質問`,
+      description: `Mac上で自分のPDFやファイルに質問できるアプリ10本：AnythingLLM、Erudi、Mortiseなど。IntelかApple silicon、対応ファイル形式を比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1630,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAIドキュメントチャットアプリおすすめ9選：Macで自分のPDFやファイルに質問`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAIドキュメントチャットアプリおすすめ10選：Macで自分のPDFやファイルに質問`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -1642,11 +1730,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mac 本地 AI 文档对话应用推荐：9 款可在 Mac 上向自己的 PDF 和文件提问的应用`,
-    seoTitle: `Mac 本地 PDF 对话应用推荐：9 款文档问答 App`,
-    intro: `9 款应用涵盖了在 Mac 上向自己的文件提问的主要方式：${reviewLink('anythingllm', 'zh')}、${reviewLink('erudi', 'zh')}、${reviewLink('mortise', 'zh')}、${reviewLink('compunity', 'zh')}、${reviewLink('qube', 'zh')}、${reviewLink('knovum', 'zh')}、${reviewLink('hilbertraum', 'zh')} 和 ${reviewLink('lyonesse', 'zh')}。本列表针对 Mac；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/zh/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Windows](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows) 和[安卓](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 ${N} 款 Mac 应用。第九款是 ${reviewLink('dognugget', 'zh')}，适合想查看答案依据页面的小型事务所。`,
-    metaDescription: `Mac 上可向自己的 PDF 和文件提问的 9 款应用：AnythingLLM、Erudi、Mortise 等。对比 Intel 或 Apple 芯片支持、文件类型和价格，信息来自开发者页面。`,
-    twitterDescription: `想和自己的 PDF 与文件对话，该选哪款 Mac 应用？我们按 Intel 或 Apple 芯片、文件类型和价格对比了 9 款应用，信息来自开发者页面和应用记录。`,
+    title: `Mac 本地 AI 文档对话应用推荐：10 款可在 Mac 上向自己的 PDF 和文件提问的应用`,
+    seoTitle: `Mac 本地 PDF 对话应用推荐：10 款文档问答 App`,
+    intro: `10 款应用涵盖了在 Mac 上向自己的文件提问的主要方式：${reviewLink('anythingllm', 'zh')}、${reviewLink('erudi', 'zh')}、${reviewLink('mortise', 'zh')}、${reviewLink('compunity', 'zh')}、${reviewLink('qube', 'zh')}、${reviewLink('knovum', 'zh')}、${reviewLink('hilbertraum', 'zh')} 和 ${reviewLink('lyonesse', 'zh')}。本列表针对 Mac；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/zh/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Windows](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows) 和[安卓](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 ${N} 款 Mac 应用。第十款是 ${reviewLink('dognugget', 'zh')}，适合想查看答案依据页面的小型事务所。${reviewLink('elephas', 'zh')} 也在推荐之列：这是一款带页码引用的付费应用，默认模式使用厂商的云端。`,
+    metaDescription: `Mac 上可向自己的 PDF 和文件提问的 10 款应用：AnythingLLM、Erudi、Mortise 等。对比 Intel 或 Apple 芯片支持、文件类型和价格，信息来自开发者页面。`,
+    twitterDescription: `想和自己的 PDF 与文件对话，该选哪款 Mac 应用？我们按 Intel 或 Apple 芯片、文件类型和价格对比了 10 款应用，信息来自开发者页面和应用记录。`,
     audience: `想向自己的 PDF 和文件提问、并倾向于在电脑上运行模型的 Mac 用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1689,7 +1777,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: 支持扫描 PDF 的 OCR 的便携应用`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: 适用于 macOS 26、带文档提问的转写应用`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: 打开答案依据页面的办公应用`, anchor: 'pick-dognugget' },
-      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: 带页码引用的付费应用，默认走云端`, anchor: 'pick-elephas' },
+      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按芯片、文件类型、价格和运行位置选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Mac 文档对话应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1704,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9 款 Mac 应用按芯片支持、文件类型、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `10 款 Mac 应用按芯片支持、文件类型、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。` },
           { type: 'plain-terms', text: `与文档对话，指的是添加 PDF 或其他文件后，向应用提问，应用根据文件文本回答。“本地”指应用用已下载的模型在你自己的 Mac 上完成这些工作，而不是把文件发送给网络服务。有些应用也能连接云服务商，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1713,6 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `内置模型并给出带页码的来源：${reviewLink('compunity', 'zh')}。用 OCR 处理扫描 PDF 和照片：${reviewLink('hilbertraum', 'zh')} 和 ${reviewLink('knovum', 'zh')}。`,
           `把转写和文档放在一个应用里，适用于 macOS 26：${reviewLink('lyonesse', 'zh')}。`,
           `其他设备：请看 [Windows 列表](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)和[安卓列表](/zh/power-local-llm/best-local-chat-with-documents-apps-for-android)。`,
+          `带页码引用的付费应用；默认云端 AI，可改用本地 AI：${reviewLink('elephas', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1725,6 +1815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Office 文件和表格：**${reviewLink('erudi', 'zh')} 列出 .docx、.xlsx 和 .csv，${reviewLink('mortise', 'zh')} 列出 Word、PowerPoint、Excel 和 CSV 文件。`,
           `**扫描的 PDF 和照片：**${reviewLink('hilbertraum', 'zh')} 和 ${reviewLink('knovum', 'zh')} 列出了 OCR；其他应用请先用一个扫描文件试过再依赖。`,
           `**转写和文档放在一起：**${reviewLink('lyonesse', 'zh')}，需要 macOS 26 或更高版本。`,
+          `**Mac 或 Windows 上带页码引用的付费应用：**${reviewLink('elephas', 'zh')}；默认是厂商云端，请切换到 Local AI。`,
           `**Mac 上的通用对话，文档只是众多功能之一：**请看 [Mac 应用列表](/zh/power-local-llm/best-local-llm-apps-mac)。`,
         ],
       },
@@ -1809,9 +1900,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要免费、开源应用或试用版，请跳过。[设置文档](https://dognugget.app/docs)称应用在首次启动时及之后不时在线核验授权码，Intel Mac 较慢。`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: 带页码引用的付费应用，默认走云端`,
+        content: [
+          `**Elephas 是一款闭源付费应用，运行于搭载 Apple silicon、macOS 14 或更高版本的 Mac；据[厂商](https://elephas.app)介绍，它回答有关你文件的问题，并引用原文段落及其页码、幻灯片或工作表。** 其[文档](https://elephas.app/docs/ai-options/choose-a-local-model)介绍了可在设置中选择的本地 AI 模式，使用 Qwen 模型。`,
+          `${factsLine('elephas', 'zh', LABELS.zh)}`,
+          `默认使用厂商的云端 AI：该模式下你的问题和相关段落会发送到云端。如果私密文件必须留在电脑上，请在添加之前于 Settings > AI 中选择 Local AI。如果想要免费或开源应用，或完全不需要联网的应用，请跳过：登录和套餐验证需要网络连接。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9 款推荐应用对比`,
+        title: `10 款推荐应用对比`,
         content: `横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1820,10 +1920,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `按芯片、文件类型、价格和运行位置选择`,
         items: [
-          `**先看你的芯片。**开发者自己写明了限制：AnythingLLM、Qube、Knovum 和 DogNugget 列出 Intel Mac，Erudi、Compunity、Mortise 和 HilbertRaum 只列出 Apple 芯片，Lyonesse 需要 macOS 26。`,
+          `**先看你的芯片。**开发者自己写明了限制：AnythingLLM、Qube、Knovum 和 DogNugget 列出 Intel Mac，Erudi、Compunity、Mortise 和 HilbertRaum 只列出 Apple 芯片，Lyonesse 需要 macOS 26。Elephas 列出的是 Apple silicon 和 macOS 14 或更高版本。`,
           `**让应用匹配你的文件类型。**Erudi 列出 .pdf、.docx、.xlsx、.csv、.txt 和 .md 文件，Mortise 列出 PDF、Word、PowerPoint、Excel 和 CSV，Qube 列出 PDF、EPUB 和文本。`,
           `**决定你想怎么付费。**“价格”一列显示免费、免费增值或付费；据 App Store 页面，Mortise 是一次性买断。`,
-          `**确认工作在哪里完成。**“运行方式”一列显示本地或混合；AnythingLLM 和 Knovum 也能连接云服务商，所以依赖之前请先看你选择的模型。`,
+          `**确认工作在哪里完成。**“运行方式”一列显示本地或混合；AnythingLLM 和 Knovum 也能连接云服务商，所以依赖之前请先看你选择的模型。Elephas 默认使用厂商云端，请改选 Local AI。`,
           `**为首次下载模型和你的内存做好准备。**Erudi 推荐 16 GB 统一内存，Qube 把 16 GB 列为最低要求，HilbertRaum 列出 8 GB，请查看你所选应用的页面。`,
           `**谨慎阅读更新日期。**超过三个月没有更新的应用，其卡片会带警告；若是推荐应用，本页也会显示警告。`,
         ],
@@ -1850,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**以为每款 Mac 应用都能在 Intel Mac 上运行。**Erudi、Compunity、Mortise 和 HilbertRaum 只列出 Apple 芯片，下载前请先确认芯片。`,
           `**指望大模型在很小的内存里运行。**Erudi 推荐 16 GB 统一内存，Qube 把 16 GB 列为最低要求；请把你 Mac 的内存与应用页面对照。`,
           `**把扫描的 PDF 当作文本 PDF。**扫描页是图片，只有部分开发者（如 Knovum 和 HilbertRaum）列出了 OCR；依赖某个应用处理扫描件之前，请先用一个扫描文件试一试。`,
-          `**以为“本地”适用于所有设置。**请查看“运行方式”一列和模型设置：AnythingLLM 和 Knovum 也能连接云服务商，云端模型会收到你发送的文本。`,
+          `**以为“本地”适用于所有设置。**请查看“运行方式”一列和模型设置：AnythingLLM 和 Knovum 也能连接云服务商，云端模型会收到你发送的文本。Elephas 默认使用厂商云端，请改选 Local AI。`,
           `**不打开源文件就相信回答。**即使是会引用页码的应用，也可能读错表格或段落，所以重要的数字和引文请对照原文核实，处理含有他人个人数据的文档时要格外小心。本页是一般性信息，不构成法律意见。`,
           `**跳过开发者对未签名应用的步骤。**多个开发者称其 Mac 版本未签名也未经公证；请只从开发者自己的页面或代码仓库下载，并按其说明打开应用。`,
         ],
@@ -1860,10 +1960,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `在 Mac 上本地与文档对话，哪款应用最好？`, a: `这取决于你的芯片、文件类型和付费方式。AnythingLLM 是同时支持 Intel 和 Apple 芯片的免费一体化选择，Erudi 能读取整个文件夹，Mortise 是一次性买断，Knovum 和 HilbertRaum 列出了 OCR。上面的推荐给出了各自的理由。` },
-          { q: `这些应用不联网也能用吗？`, a: `Erudi、Compunity 和 HilbertRaum 的开发者称，模型下载完成后应用可离线使用。下载模型、检查更新或使用可选的云服务商需要联网，“运行方式”一列显示本地或混合。想验证你自己的环境，请在下载后关闭网络并提一个问题。` },
-          { q: `这些 Mac 应用中哪些是免费的？`, a: `AnythingLLM、Erudi、Knovum 和 HilbertRaum 记录为免费。Compunity、Qube 和 Lyonesse 记录为免费增值，Mortise 是付费的一次性买断。限制和可选的付费部分请查看各应用的评测。DogNugget 按办公套装一次性付费。` },
-          { q: `我可以对哪些文件类型提问？`, a: `因应用而异。Erudi 列出 .pdf、.docx、.xlsx、.csv、.txt 和 .md，Mortise 列出 PDF、Word、PowerPoint、Excel 和 CSV，Qube 列出 PDF、EPUB 和文本，Lyonesse 列出 PDF、Word、Excel、PowerPoint 和图片。你自己的文件是否支持，请查看每条推荐中链接的开发者页面。` },
-          { q: `哪些能在 Intel Mac 上运行？`, a: `AnythingLLM、Qube、Knovum 和 DogNugget 列出了 Intel Mac。Erudi、Compunity、Mortise 和 HilbertRaum 只列出 Apple 芯片，Lyonesse 需要 macOS 26 或更高版本。下载前请再看一次开发者页面，因为支持情况可能变化。` },
+          { q: `这些应用不联网也能用吗？`, a: `Erudi、Compunity 和 HilbertRaum 的开发者称，模型下载完成后应用可离线使用。下载模型、检查更新或使用可选的云服务商需要联网，“运行方式”一列显示本地或混合。想验证你自己的环境，请在下载后关闭网络并提一个问题。Elephas 的登录和套餐验证需要联网，默认模式使用厂商云端。` },
+          { q: `这些 Mac 应用中哪些是免费的？`, a: `AnythingLLM、Erudi、Knovum 和 HilbertRaum 记录为免费。Compunity、Qube 和 Lyonesse 记录为免费增值，Mortise 是付费的一次性买断。限制和可选的付费部分请查看各应用的评测。DogNugget 按办公套装一次性付费。Elephas 是付费应用。` },
+          { q: `我可以对哪些文件类型提问？`, a: `因应用而异。Erudi 列出 .pdf、.docx、.xlsx、.csv、.txt 和 .md，Mortise 列出 PDF、Word、PowerPoint、Excel 和 CSV，Qube 列出 PDF、EPUB 和文本，Lyonesse 列出 PDF、Word、Excel、PowerPoint 和图片。你自己的文件是否支持，请查看每条推荐中链接的开发者页面。Elephas 列出 PDF、Office 文件、Markdown、纯文本、CSV、HTML、EPUB 和含文字的图片。` },
+          { q: `哪些能在 Intel Mac 上运行？`, a: `AnythingLLM、Qube、Knovum 和 DogNugget 列出了 Intel Mac。Erudi、Compunity、Mortise 和 HilbertRaum 只列出 Apple 芯片，Lyonesse 需要 macOS 26 或更高版本。下载前请再看一次开发者页面，因为支持情况可能变化。Elephas 列出的是 Apple silicon 和 macOS 14 或更高版本。` },
           { q: `我需要多少内存？`, a: `取决于应用和模型。Erudi 推荐 16 GB 统一内存，Qube 把 16 GB 列为最低要求，HilbertRaum 列出 8 GB。具体数字见每条推荐中链接的开发者页面。` },
           { q: `这与上级页面的桌面应用有什么不同？`, a: `上级页面[内置 RAG 的本地 AI 应用](/zh/power-local-llm/local-ai-app-with-built-in-rag)在一般桌面电脑上对比 AnythingLLM、LM Studio 和 Jan。本页列出写明有 macOS 版本的应用，而 AnythingLLM 是两页都出现的唯一应用。` },
           { q: `PromptQuorum 会从这些链接赚钱吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会带来佣金。` },
@@ -1875,6 +1975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `每款应用的官方网站、README、文档或 App Store 页面，已在其推荐和 PromptQuorum 评测中附上链接。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页读取的记录。`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -1895,8 +1996,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 本地 AI 文档对话应用推荐：9 款可在 Mac 上向自己的 PDF 和文件提问的应用`,
-      description: `Mac 上可向自己的 PDF 和文件提问的 9 款应用：AnythingLLM、Erudi、Mortise 等。对比 Intel 或 Apple 芯片支持、文件类型和价格，信息来自开发者页面。`,
+      headline: `Mac 本地 AI 文档对话应用推荐：10 款可在 Mac 上向自己的 PDF 和文件提问的应用`,
+      description: `Mac 上可向自己的 PDF 和文件提问的 10 款应用：AnythingLLM、Erudi、Mortise 等。对比 Intel 或 Apple 芯片支持、文件类型和价格，信息来自开发者页面。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1916,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 文档对话应用推荐：9 款可在 Mac 上向自己的 PDF 和文件提问的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 文档对话应用推荐：10 款可在 Mac 上向自己的 PDF 和文件提问的应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -1928,11 +2029,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mejores apps locales para chatear con documentos en Mac: 9 opciones para consultar tus archivos en el Mac`,
-    seoTitle: `Chatear con PDF en Mac: 9 apps locales para probar`,
-    intro: `Nueve apps cubren las principales formas de hacer preguntas sobre tus propios archivos en un Mac: ${reviewLink('anythingllm', 'es')}, ${reviewLink('erudi', 'es')}, ${reviewLink('mortise', 'es')}, ${reviewLink('compunity', 'es')}, ${reviewLink('qube', 'es')}, ${reviewLink('knovum', 'es')}, ${reviewLink('hilbertraum', 'es')} y ${reviewLink('lyonesse', 'es')}. Esta lista trata del Mac; para la misma idea en otros dispositivos, mira las [apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag) y las listas de [Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows) y [Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps de Mac con la etiqueta de chat con documentos. La novena es ${reviewLink('dognugget', 'es')}, para oficinas pequeñas que quieren ver la página de la respuesta.`,
-    metaDescription: `Nueve apps de Mac que responden preguntas sobre tus PDF y archivos en tu propio equipo: AnythingLLM, Erudi, Mortise y más. Intel o Apple silicon, formatos.`,
-    twitterDescription: `¿Qué app de Mac elegir para chatear con tus PDF y archivos? Nueve apps comparadas por Intel o Apple silicon, formatos y precio, con datos de las páginas de los desarrolladores y de los registros de las apps.`,
+    title: `Mejores apps locales para chatear con documentos en Mac: 10 opciones para consultar tus archivos en el Mac`,
+    seoTitle: `Chatear con PDF en Mac: 10 apps locales para probar`,
+    intro: `Diez apps cubren las principales formas de hacer preguntas sobre tus propios archivos en un Mac: ${reviewLink('anythingllm', 'es')}, ${reviewLink('erudi', 'es')}, ${reviewLink('mortise', 'es')}, ${reviewLink('compunity', 'es')}, ${reviewLink('qube', 'es')}, ${reviewLink('knovum', 'es')}, ${reviewLink('hilbertraum', 'es')} y ${reviewLink('lyonesse', 'es')}. Esta lista trata del Mac; para la misma idea en otros dispositivos, mira las [apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag) y las listas de [Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows) y [Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps de Mac con la etiqueta de chat con documentos. La novena es ${reviewLink('dognugget', 'es')}, para oficinas pequeñas que quieren ver la página de la respuesta. ${reviewLink('elephas', 'es')} es una opción más: una app de pago con citas de página cuyo modo predeterminado usa la nube del fabricante.`,
+    metaDescription: `Diez apps de Mac que responden preguntas sobre tus PDF y archivos en tu propio equipo: AnythingLLM, Erudi, Mortise y más. Intel o Apple silicon, formatos.`,
+    twitterDescription: `¿Qué app de Mac elegir para chatear con tus PDF y archivos? Diez apps comparadas por Intel o Apple silicon, formatos y precio, con datos de las páginas de los desarrolladores y de los registros de las apps.`,
     audience: `Usuarios de Mac que quieren hacer preguntas sobre sus propios PDF y archivos y prefieren un modelo que se ejecute en el equipo`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1975,7 +2076,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: App portátil con OCR para PDF escaneados`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: App de transcripción con preguntas sobre documentos para macOS 26`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: App de oficina que abre la página de la respuesta`, anchor: 'pick-dognugget' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: App de pago con citas de página, nube por defecto`, anchor: 'pick-elephas' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elige según el chip, el tipo de archivo, el precio y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de Mac para chatear con documentos del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1990,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de Mac elegidas por compatibilidad de chip, tipos de archivo, precio y dónde se ejecuta el trabajo, con plataformas, precio y licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez apps de Mac elegidas por compatibilidad de chip, tipos de archivo, precio y dónde se ejecuta el trabajo, con plataformas, precio y licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Chatear con documentos significa que añades un PDF u otro archivo y haces preguntas que la app responde a partir de su texto. «Local» significa que la app hace ese trabajo en tu propio Mac con un modelo descargado, en lugar de enviar tus archivos a un servicio web. Algunas apps también conectan con proveedores en la nube, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -1999,6 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Fuentes con número de página a partir de modelos incluidos: ${reviewLink('compunity', 'es')}. PDF escaneados y fotos con OCR: ${reviewLink('hilbertraum', 'es')} y ${reviewLink('knovum', 'es')}.`,
           `Transcripciones y documentos en una sola app, para macOS 26: ${reviewLink('lyonesse', 'es')}.`,
           `Otro dispositivo: mira la [lista de Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows) y la [lista de Android](/es/power-local-llm/best-local-chat-with-documents-apps-for-android).`,
+          `App de pago con citas de página; IA en la nube por defecto, IA local a elección: ${reviewLink('elephas', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2011,6 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Archivos de Office y hojas de cálculo:** ${reviewLink('erudi', 'es')} indica .docx, .xlsx y .csv, y ${reviewLink('mortise', 'es')} indica archivos de Word, PowerPoint, Excel y CSV.`,
           `**PDF escaneados y fotos:** ${reviewLink('hilbertraum', 'es')} y ${reviewLink('knovum', 'es')} indican OCR; prueba cualquier otra app con un archivo escaneado antes de depender de ella.`,
           `**Transcripciones y documentos juntos:** ${reviewLink('lyonesse', 'es')}, que necesita macOS 26 o posterior.`,
+          `**Una app de pago con citas de página, en Mac o Windows:** ${reviewLink('elephas', 'es')}; cámbiala a Local AI, porque la nube del fabricante es el modo predeterminado.`,
           `**Chat general en Mac, donde los documentos son una función entre muchas:** la [lista de apps para Mac](/es/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -2095,9 +2199,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres una app gratuita, de código abierto o una versión de prueba. La [guía](https://dognugget.app/docs) dice que comprueba su código de licencia en línea al primer arranque y de vez en cuando, y un Mac Intel es más lento.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: App de pago con citas de página, nube por defecto`,
+        content: [
+          `**Elephas es una app de pago y de código cerrado que responde preguntas sobre tus archivos en un Mac con Apple silicon y macOS 14 o posterior y, según [su fabricante](https://elephas.app), cita el pasaje con su página, diapositiva u hoja.** Su [documentación](https://elephas.app/docs/ai-options/choose-a-local-model) describe un modo de IA local con modelos Qwen que se elige en los ajustes.`,
+          `${factsLine('elephas', 'es', LABELS.es)}`,
+          `La IA en la nube del fabricante es el modo predeterminado: en él, tu pregunta y los pasajes relevantes se envían allí. Selecciona Local AI en Settings > AI antes de añadir archivos privados si deben quedarse en tu equipo. Descártala si quieres una app gratuita o de código abierto, o una que nunca necesite internet: el inicio de sesión y la comprobación del plan requieren conexión.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2106,10 +2219,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Elige según el chip, el tipo de archivo, el precio y dónde se ejecuta`,
         items: [
-          `**Comprueba primero tu chip.** Los desarrolladores indican sus propios límites: AnythingLLM, Qube, Knovum y DogNugget indican Mac Intel; Erudi, Compunity, Mortise y HilbertRaum, solo Apple silicon; y Lyonesse necesita macOS 26.`,
+          `**Comprueba primero tu chip.** Los desarrolladores indican sus propios límites: AnythingLLM, Qube, Knovum y DogNugget indican Mac Intel; Erudi, Compunity, Mortise y HilbertRaum, solo Apple silicon; y Lyonesse necesita macOS 26. Elephas indica Apple silicon con macOS 14 o posterior.`,
           `**Haz coincidir la app con tus tipos de archivo.** Erudi indica archivos .pdf, .docx, .xlsx, .csv, .txt y .md, Mortise indica PDF, Word, PowerPoint, Excel y CSV, y Qube indica PDF, EPUB y texto.`,
           `**Decide cómo quieres pagar.** La columna Precio muestra gratis, freemium o de pago; Mortise es de pago único según su página de la App Store.`,
-          `**Comprueba dónde se hace el trabajo.** La columna Ejecución muestra Local o Híbrido; AnythingLLM y Knovum también pueden conectar proveedores en la nube, así que mira el modelo que eliges antes de depender de él.`,
+          `**Comprueba dónde se hace el trabajo.** La columna Ejecución muestra Local o Híbrido; AnythingLLM y Knovum también pueden conectar proveedores en la nube, así que mira el modelo que eliges antes de depender de él. Elephas usa por defecto la nube del fabricante, así que selecciona Local AI.`,
           `**Prevé la primera descarga de modelo y tu memoria.** Erudi recomienda 16 GB de memoria unificada, Qube indica 16 GB como mínimo y HilbertRaum 8 GB; consulta la página de tu app.`,
           `**Lee con cuidado la fecha de actualización.** Una app sin actualización desde hace más de tres meses lleva una advertencia en su ficha y, en las opciones recomendadas, en esta página.`,
         ],
@@ -2136,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Suponer que toda app de Mac funciona en un Mac Intel.** Erudi, Compunity, Mortise y HilbertRaum indican solo Apple silicon; comprueba el chip antes de descargar.`,
           `**Esperar que un modelo grande funcione con poca memoria.** Erudi recomienda 16 GB de memoria unificada y Qube indica 16 GB como mínimo; compara la memoria de tu Mac con la página de la app.`,
           `**Tratar los PDF escaneados como PDF de texto.** Una página escaneada es una imagen, y solo algunos desarrolladores, como Knovum y HilbertRaum, indican OCR; prueba un archivo escaneado antes de depender de una app para escaneos.`,
-          `**Suponer que «local» vale para todos los ajustes.** Revisa la columna Ejecución y el ajuste del modelo: AnythingLLM y Knovum también pueden conectar proveedores en la nube, y un modelo en la nube recibe el texto que le envías.`,
+          `**Suponer que «local» vale para todos los ajustes.** Revisa la columna Ejecución y el ajuste del modelo: AnythingLLM y Knovum también pueden conectar proveedores en la nube, y un modelo en la nube recibe el texto que le envías. Elephas usa por defecto la nube del fabricante, así que selecciona Local AI.`,
           `**Fiarte de una respuesta sin abrir el archivo de origen.** Incluso las apps que citan una página pueden leer mal una tabla o un pasaje, así que comprueba las cifras y citas importantes en el original y ten cuidado con los documentos que contienen datos personales de otras personas. Esta página es información general, no asesoramiento jurídico.`,
           `**Saltarte los pasos del desarrollador en apps sin firmar.** Varios desarrolladores dicen que sus compilaciones de Mac no están firmadas ni notarizadas; descarga solo desde la página o el repositorio del desarrollador y sigue sus instrucciones para abrir la app.`,
         ],
@@ -2146,10 +2259,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor app de Mac para chatear con tus documentos en local?`, a: `Depende de tu chip, de tus tipos de archivo y de cómo quieras pagar. AnythingLLM es la opción gratuita todo en uno para Mac Intel y Apple silicon, Erudi lee carpetas enteras, Mortise es de pago único, y Knovum y HilbertRaum indican OCR. Las opciones de arriba dan el motivo de cada una.` },
-          { q: `¿Funcionan estas apps sin internet?`, a: `Los desarrolladores de Erudi, Compunity y HilbertRaum dicen que la app funciona sin conexión una vez descargados los modelos. Una descarga de modelo, una comprobación de actualizaciones o un proveedor en la nube opcional necesitan conexión, y la columna Ejecución muestra Local o Híbrido. Para comprobar tu propia configuración, apaga la red tras la descarga y haz una pregunta.` },
-          { q: `¿Cuáles de estas apps de Mac son gratuitas?`, a: `AnythingLLM, Erudi, Knovum y HilbertRaum figuran como gratuitas. Compunity, Qube y Lyonesse figuran como freemium, y Mortise es una compra única de pago. Consulta cada reseña para ver los límites y las partes opcionales de pago. DogNugget se paga una vez por paquete de oficina.` },
-          { q: `¿Sobre qué tipos de archivo puedo hacer preguntas?`, a: `Depende de la app. Erudi indica .pdf, .docx, .xlsx, .csv, .txt y .md, Mortise indica PDF, Word, PowerPoint, Excel y CSV, Qube indica PDF, EPUB y texto, y Lyonesse indica PDF, Word, Excel, PowerPoint e imágenes. Consulta la página del desarrollador enlazada en cada opción para tus propios archivos.` },
-          { q: `¿Cuáles funcionan en un Mac Intel?`, a: `AnythingLLM, Qube, Knovum y DogNugget indican Mac Intel. Erudi, Compunity, Mortise y HilbertRaum indican solo Apple silicon, y Lyonesse necesita macOS 26 o posterior. Vuelve a comprobar la página del desarrollador antes de descargar, porque la compatibilidad puede cambiar.` },
+          { q: `¿Funcionan estas apps sin internet?`, a: `Los desarrolladores de Erudi, Compunity y HilbertRaum dicen que la app funciona sin conexión una vez descargados los modelos. Una descarga de modelo, una comprobación de actualizaciones o un proveedor en la nube opcional necesitan conexión, y la columna Ejecución muestra Local o Híbrido. Para comprobar tu propia configuración, apaga la red tras la descarga y haz una pregunta. Elephas necesita conexión para iniciar sesión y comprobar el plan, y su modo predeterminado usa la nube del fabricante.` },
+          { q: `¿Cuáles de estas apps de Mac son gratuitas?`, a: `AnythingLLM, Erudi, Knovum y HilbertRaum figuran como gratuitas. Compunity, Qube y Lyonesse figuran como freemium, y Mortise es una compra única de pago. Consulta cada reseña para ver los límites y las partes opcionales de pago. DogNugget se paga una vez por paquete de oficina. Elephas es una app de pago.` },
+          { q: `¿Sobre qué tipos de archivo puedo hacer preguntas?`, a: `Depende de la app. Erudi indica .pdf, .docx, .xlsx, .csv, .txt y .md, Mortise indica PDF, Word, PowerPoint, Excel y CSV, Qube indica PDF, EPUB y texto, y Lyonesse indica PDF, Word, Excel, PowerPoint e imágenes. Consulta la página del desarrollador enlazada en cada opción para tus propios archivos. Elephas indica PDF, archivos de Office, Markdown, texto, CSV, HTML, EPUB e imágenes con texto.` },
+          { q: `¿Cuáles funcionan en un Mac Intel?`, a: `AnythingLLM, Qube, Knovum y DogNugget indican Mac Intel. Erudi, Compunity, Mortise y HilbertRaum indican solo Apple silicon, y Lyonesse necesita macOS 26 o posterior. Vuelve a comprobar la página del desarrollador antes de descargar, porque la compatibilidad puede cambiar. Elephas indica Apple silicon con macOS 14 o posterior.` },
           { q: `¿Cuánta memoria necesito?`, a: `Depende de la app y del modelo. Erudi recomienda 16 GB de memoria unificada, Qube indica 16 GB como mínimo y HilbertRaum 8 GB. Las cifras están en las páginas de los desarrolladores enlazadas en cada opción.` },
           { q: `¿En qué se diferencia de las apps de escritorio de la página principal?`, a: `La página principal, [apps de IA local con RAG integrado](/es/power-local-llm/local-ai-app-with-built-in-rag), compara AnythingLLM, LM Studio y Jan en ordenadores en general. Esta página lista apps que indican una versión para macOS, y AnythingLLM es la única app que aparece en ambas.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `En el momento de escribir esto, PromptQuorum no tiene ninguna relación de afiliación con las apps de esta página, y ningún enlace aquí genera comisión.` },
@@ -2161,6 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Sitio oficial, README, documentación o página de la App Store de cada app, enlazados desde su opción y desde su reseña de PromptQuorum.`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -2181,8 +2295,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps locales para chatear con documentos en Mac: 9 opciones para consultar tus archivos en el Mac`,
-      description: `Nueve apps de Mac que responden preguntas sobre tus PDF y archivos en tu propio equipo: AnythingLLM, Erudi, Mortise y más. Intel o Apple silicon, formatos.`,
+      headline: `Mejores apps locales para chatear con documentos en Mac: 10 opciones para consultar tus archivos en el Mac`,
+      description: `Diez apps de Mac que responden preguntas sobre tus PDF y archivos en tu propio equipo: AnythingLLM, Erudi, Mortise y más. Intel o Apple silicon, formatos.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2202,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps locales para chatear con documentos en Mac: 9 opciones para consultar tus archivos en el Mac`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps locales para chatear con documentos en Mac: 10 opciones para consultar tus archivos en el Mac`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -2214,11 +2328,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Melhores apps locais para conversar com documentos no Mac: 9 opções para consultar seus arquivos no Mac`,
-    seoTitle: `Conversar com PDF no Mac: 9 apps locais para testar`,
-    intro: `Nove apps cobrem as principais formas de fazer perguntas sobre seus próprios arquivos em um Mac: ${reviewLink('anythingllm', 'pt')}, ${reviewLink('erudi', 'pt')}, ${reviewLink('mortise', 'pt')}, ${reviewLink('compunity', 'pt')}, ${reviewLink('qube', 'pt')}, ${reviewLink('knovum', 'pt')}, ${reviewLink('hilbertraum', 'pt')} e ${reviewLink('lyonesse', 'pt')}. Esta lista trata do Mac; para a mesma ideia em outros dispositivos, veja os [apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag) e as listas de [Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows) e [Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os ${N} apps de Mac com a etiqueta de chat com documentos. O nono é o ${reviewLink('dognugget', 'pt')}, para pequenos escritórios que querem ver a página da resposta.`,
-    metaDescription: `Nove apps de Mac que respondem a perguntas sobre seus PDFs e arquivos no Mac: AnythingLLM, Erudi, Mortise e mais. Intel ou Apple silicon, formatos.`,
-    twitterDescription: `Qual app de Mac escolher para conversar com seus PDFs e arquivos? Nove apps comparados por Intel ou Apple silicon, formatos e preço, com dados das páginas dos desenvolvedores e dos registros dos apps.`,
+    title: `Melhores apps locais para conversar com documentos no Mac: 10 opções para consultar seus arquivos no Mac`,
+    seoTitle: `Conversar com PDF no Mac: 10 apps locais para testar`,
+    intro: `Dez apps cobrem as principais formas de fazer perguntas sobre seus próprios arquivos em um Mac: ${reviewLink('anythingllm', 'pt')}, ${reviewLink('erudi', 'pt')}, ${reviewLink('mortise', 'pt')}, ${reviewLink('compunity', 'pt')}, ${reviewLink('qube', 'pt')}, ${reviewLink('knovum', 'pt')}, ${reviewLink('hilbertraum', 'pt')} e ${reviewLink('lyonesse', 'pt')}. Esta lista trata do Mac; para a mesma ideia em outros dispositivos, veja os [apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag) e as listas de [Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows) e [Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os ${N} apps de Mac com a etiqueta de chat com documentos. O nono é o ${reviewLink('dognugget', 'pt')}, para pequenos escritórios que querem ver a página da resposta. ${reviewLink('elephas', 'pt')} é mais uma opção: um app pago com citações de página cujo modo padrão usa a nuvem do fabricante.`,
+    metaDescription: `Dez apps de Mac que respondem a perguntas sobre seus PDFs e arquivos no Mac: AnythingLLM, Erudi, Mortise e mais. Intel ou Apple silicon, formatos.`,
+    twitterDescription: `Qual app de Mac escolher para conversar com seus PDFs e arquivos? Dez apps comparados por Intel ou Apple silicon, formatos e preço, com dados das páginas dos desenvolvedores e dos registros dos apps.`,
     audience: `Usuários de Mac que querem fazer perguntas sobre seus próprios PDFs e arquivos e preferem um modelo que rode no computador`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2261,7 +2375,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: App portátil com OCR para PDFs escaneados`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: App de transcrição com perguntas sobre documentos para macOS 26`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: App de escritório que abre a página da resposta`, anchor: 'pick-dognugget' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: App pago com citações de página, nuvem por padrão`, anchor: 'pick-elephas' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo chip, pelo tipo de arquivo, pelo preço e pelo lugar onde o app roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de Mac para conversar com documentos do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2276,7 +2391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de Mac escolhidos por suporte a chips, tipos de arquivo, preço e onde o trabalho roda, com plataformas, preço e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez apps de Mac escolhidos por suporte a chips, tipos de arquivo, preço e onde o trabalho roda, com plataformas, preço e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Conversar com documentos significa adicionar um PDF ou outro arquivo e fazer perguntas que o app responde a partir do texto. “Local” significa que o app faz esse trabalho no seu próprio Mac com um modelo baixado, em vez de enviar seus arquivos a um serviço web. Alguns apps também se conectam a provedores na nuvem, então confira a coluna Execução.` },
         ],
         items: [
@@ -2285,6 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Fontes com número de página a partir de modelos incluídos: ${reviewLink('compunity', 'pt')}. PDFs escaneados e fotos com OCR: ${reviewLink('hilbertraum', 'pt')} e ${reviewLink('knovum', 'pt')}.`,
           `Transcrições e documentos em um só app, para macOS 26: ${reviewLink('lyonesse', 'pt')}.`,
           `Outro dispositivo: veja a [lista de Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows) e a [lista de Android](/pt/power-local-llm/best-local-chat-with-documents-apps-for-android).`,
+          `App pago com citações de página; IA na nuvem por padrão, IA local à escolha: ${reviewLink('elephas', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2297,6 +2413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Arquivos do Office e planilhas:** ${reviewLink('erudi', 'pt')} indica .docx, .xlsx e .csv, e ${reviewLink('mortise', 'pt')} indica arquivos de Word, PowerPoint, Excel e CSV.`,
           `**PDFs escaneados e fotos:** ${reviewLink('hilbertraum', 'pt')} e ${reviewLink('knovum', 'pt')} indicam OCR; teste qualquer outro app com um arquivo escaneado antes de depender dele.`,
           `**Transcrições e documentos juntos:** ${reviewLink('lyonesse', 'pt')}, que exige macOS 26 ou posterior.`,
+          `**Um app pago com citações de página, no Mac ou no Windows:** ${reviewLink('elephas', 'pt')}; mude para Local AI, porque a nuvem do fabricante é o padrão.`,
           `**Chat geral no Mac, em que documentos são um recurso entre muitos:** a [lista de apps para Mac](/pt/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -2381,9 +2498,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se quiser um app gratuito, de código aberto ou uma versão de teste. A [documentação](https://dognugget.app/docs) diz que o app verifica o código de licença online na primeira abertura e de vez em quando, e um Mac Intel é mais lento.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: App pago com citações de página, nuvem por padrão`,
+        content: [
+          `**O Elephas é um app pago e de código fechado que responde a perguntas sobre seus arquivos em um Mac com Apple silicon e macOS 14 ou mais novo e, segundo [o fabricante](https://elephas.app), cita o trecho com a página, o slide ou a planilha.** A [documentação](https://elephas.app/docs/ai-options/choose-a-local-model) descreve um modo de IA local com modelos Qwen, selecionado nas configurações.`,
+          `${factsLine('elephas', 'pt', LABELS.pt)}`,
+          `A IA na nuvem do fabricante é o padrão: nesse modo, sua pergunta e os trechos relevantes são enviados para lá. Selecione Local AI em Settings > AI antes de adicionar arquivos privados se eles precisam ficar no seu computador. Deixe de lado se você quer um app gratuito ou de código aberto, ou que nunca precise de internet: o login e a verificação do plano exigem conexão.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2392,10 +2518,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Escolha pelo chip, pelo tipo de arquivo, pelo preço e pelo lugar onde o app roda`,
         items: [
-          `**Confira primeiro o seu chip.** Os desenvolvedores indicam seus próprios limites: AnythingLLM, Qube, Knovum e DogNugget indicam Macs Intel; Erudi, Compunity, Mortise e HilbertRaum, só Apple silicon; e o Lyonesse exige macOS 26.`,
+          `**Confira primeiro o seu chip.** Os desenvolvedores indicam seus próprios limites: AnythingLLM, Qube, Knovum e DogNugget indicam Macs Intel; Erudi, Compunity, Mortise e HilbertRaum, só Apple silicon; e o Lyonesse exige macOS 26. O Elephas lista Apple silicon com macOS 14 ou mais novo.`,
           `**Combine o app com os seus tipos de arquivo.** O Erudi indica arquivos .pdf, .docx, .xlsx, .csv, .txt e .md, o Mortise indica PDF, Word, PowerPoint, Excel e CSV, e o Qube indica PDFs, EPUBs e texto.`,
           `**Decida como você quer pagar.** A coluna Preço mostra grátis, freemium ou pago; o Mortise é de compra única segundo a página da App Store.`,
-          `**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido; AnythingLLM e Knovum também podem conectar provedores na nuvem, então olhe o modelo que você escolhe antes de depender dele.`,
+          `**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido; AnythingLLM e Knovum também podem conectar provedores na nuvem, então olhe o modelo que você escolhe antes de depender dele. O Elephas usa por padrão a nuvem do fabricante, então selecione Local AI.`,
           `**Planeje o primeiro download de modelo e a sua memória.** O Erudi recomenda 16 GB de memória unificada, o Qube indica 16 GB como mínimo e o HilbertRaum 8 GB; consulte a página do seu app.`,
           `**Leia a data de atualização com cuidado.** Um app sem atualização há mais de três meses leva um aviso no seu cartão e, nas opções recomendadas, nesta página.`,
         ],
@@ -2422,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Supor que todo app de Mac roda em um Mac Intel.** Erudi, Compunity, Mortise e HilbertRaum indicam só Apple silicon; confira o chip antes de baixar.`,
           `**Esperar que um modelo grande rode com pouca memória.** O Erudi recomenda 16 GB de memória unificada e o Qube indica 16 GB como mínimo; compare a memória do seu Mac com a página do app.`,
           `**Tratar PDFs escaneados como PDFs de texto.** Uma página escaneada é uma imagem, e só alguns desenvolvedores, como Knovum e HilbertRaum, indicam OCR; teste um arquivo escaneado antes de depender de um app para escaneamentos.`,
-          `**Supor que “local” vale para todas as configurações.** Confira a coluna Execução e a configuração do modelo: AnythingLLM e Knovum também podem conectar provedores na nuvem, e um modelo na nuvem recebe o texto que você envia.`,
+          `**Supor que “local” vale para todas as configurações.** Confira a coluna Execução e a configuração do modelo: AnythingLLM e Knovum também podem conectar provedores na nuvem, e um modelo na nuvem recebe o texto que você envia. O Elephas usa por padrão a nuvem do fabricante, então selecione Local AI.`,
           `**Confiar em uma resposta sem abrir o arquivo de origem.** Mesmo apps que citam uma página podem ler mal uma tabela ou uma passagem, então confira números e citações importantes no original e tenha cuidado com documentos que contêm dados pessoais de outras pessoas. Esta página é informação geral, não aconselhamento jurídico.`,
           `**Pular os passos do desenvolvedor para apps não assinados.** Vários desenvolvedores dizem que suas versões de Mac não são assinadas nem notarizadas; baixe só da página ou do repositório do desenvolvedor e siga as instruções dele para abrir o app.`,
         ],
@@ -2432,10 +2558,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor app de Mac para conversar localmente com seus documentos?`, a: `Depende do seu chip, dos seus tipos de arquivo e de como você quer pagar. O AnythingLLM é a opção gratuita completa para Macs Intel e Apple silicon, o Erudi lê pastas inteiras, o Mortise é de compra única, e o Knovum e o HilbertRaum indicam OCR. As opções acima dão o motivo de cada uma.` },
-          { q: `Esses apps funcionam sem internet?`, a: `Os desenvolvedores de Erudi, Compunity e HilbertRaum dizem que o app funciona offline depois que os modelos são baixados. Um download de modelo, uma verificação de atualização ou um provedor na nuvem opcional exigem conexão, e a coluna Execução mostra Local ou Híbrido. Para conferir a sua própria configuração, desligue a rede depois do download e faça uma pergunta.` },
-          { q: `Quais destes apps de Mac são gratuitos?`, a: `AnythingLLM, Erudi, Knovum e HilbertRaum constam como gratuitos. Compunity, Qube e Lyonesse constam como freemium, e o Mortise é uma compra única paga. Consulte cada análise para ver os limites e as partes pagas opcionais. O DogNugget é pago uma vez por pacote de escritório.` },
-          { q: `Sobre quais tipos de arquivo posso fazer perguntas?`, a: `Depende do app. O Erudi indica .pdf, .docx, .xlsx, .csv, .txt e .md, o Mortise indica PDF, Word, PowerPoint, Excel e CSV, o Qube indica PDFs, EPUBs e texto, e o Lyonesse indica PDF, Word, Excel, PowerPoint e imagens. Consulte a página do desenvolvedor com link em cada opção para os seus próprios arquivos.` },
-          { q: `Quais deles rodam em um Mac Intel?`, a: `AnythingLLM, Qube, Knovum e DogNugget indicam Macs Intel. Erudi, Compunity, Mortise e HilbertRaum indicam só Apple silicon, e o Lyonesse exige macOS 26 ou posterior. Confira de novo a página do desenvolvedor antes de baixar, porque o suporte pode mudar.` },
+          { q: `Esses apps funcionam sem internet?`, a: `Os desenvolvedores de Erudi, Compunity e HilbertRaum dizem que o app funciona offline depois que os modelos são baixados. Um download de modelo, uma verificação de atualização ou um provedor na nuvem opcional exigem conexão, e a coluna Execução mostra Local ou Híbrido. Para conferir a sua própria configuração, desligue a rede depois do download e faça uma pergunta. O Elephas precisa de conexão para login e verificação do plano, e o modo padrão usa a nuvem do fabricante.` },
+          { q: `Quais destes apps de Mac são gratuitos?`, a: `AnythingLLM, Erudi, Knovum e HilbertRaum constam como gratuitos. Compunity, Qube e Lyonesse constam como freemium, e o Mortise é uma compra única paga. Consulte cada análise para ver os limites e as partes pagas opcionais. O DogNugget é pago uma vez por pacote de escritório. O Elephas é um app pago.` },
+          { q: `Sobre quais tipos de arquivo posso fazer perguntas?`, a: `Depende do app. O Erudi indica .pdf, .docx, .xlsx, .csv, .txt e .md, o Mortise indica PDF, Word, PowerPoint, Excel e CSV, o Qube indica PDFs, EPUBs e texto, e o Lyonesse indica PDF, Word, Excel, PowerPoint e imagens. Consulte a página do desenvolvedor com link em cada opção para os seus próprios arquivos. O Elephas lista PDF, arquivos do Office, Markdown, texto, CSV, HTML, EPUB e imagens com texto.` },
+          { q: `Quais deles rodam em um Mac Intel?`, a: `AnythingLLM, Qube, Knovum e DogNugget indicam Macs Intel. Erudi, Compunity, Mortise e HilbertRaum indicam só Apple silicon, e o Lyonesse exige macOS 26 ou posterior. Confira de novo a página do desenvolvedor antes de baixar, porque o suporte pode mudar. O Elephas lista Apple silicon com macOS 14 ou mais novo.` },
           { q: `De quanta memória eu preciso?`, a: `Depende do app e do modelo. O Erudi recomenda 16 GB de memória unificada, o Qube indica 16 GB como mínimo e o HilbertRaum 8 GB. Os números estão nas páginas dos desenvolvedores com link em cada opção.` },
           { q: `Como isto difere dos apps de desktop da página principal?`, a: `A página principal, [apps de IA local com RAG integrado](/pt/power-local-llm/local-ai-app-with-built-in-rag), compara AnythingLLM, LM Studio e Jan em desktops em geral. Esta página lista apps que indicam uma versão para macOS, e o AnythingLLM é o único app presente nas duas.` },
           { q: `A PromptQuorum ganha dinheiro com estes links?`, a: `No momento da redação, a PromptQuorum não tem nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.` },
@@ -2447,6 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `Site oficial, README, documentação ou página da App Store de cada app, com link na sua opção e na sua análise da PromptQuorum.`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -2467,8 +2594,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps locais para conversar com documentos no Mac: 9 opções para consultar seus arquivos no Mac`,
-      description: `Nove apps de Mac que respondem a perguntas sobre seus PDFs e arquivos no Mac: AnythingLLM, Erudi, Mortise e mais. Intel ou Apple silicon, formatos.`,
+      headline: `Melhores apps locais para conversar com documentos no Mac: 10 opções para consultar seus arquivos no Mac`,
+      description: `Dez apps de Mac que respondem a perguntas sobre seus PDFs e arquivos no Mac: AnythingLLM, Erudi, Mortise e mais. Intel ou Apple silicon, formatos.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2488,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps locais para conversar com documentos no Mac: 9 opções para consultar seus arquivos no Mac`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps locais para conversar com documentos no Mac: 10 opções para consultar seus arquivos no Mac`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -2500,11 +2627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 9 اختيارات للاستفسار عن ملفاتك على جهاز Mac`,
-    seoTitle: `الدردشة مع ملفات PDF على Mac: 9 تطبيقات محلية`,
-    intro: `تغطي تسعة تطبيقات أهم طرق طرح الأسئلة حول ملفاتك الخاصة على جهاز Mac: ${reviewLink('anythingllm', 'ar')} و${reviewLink('erudi', 'ar')} و${reviewLink('mortise', 'ar')} و${reviewLink('compunity', 'ar')} و${reviewLink('qube', 'ar')} و${reviewLink('knovum', 'ar')} و${reviewLink('hilbertraum', 'ar')} و${reviewLink('lyonesse', 'ar')}. هذه القائمة لأجهزة Mac؛ أما الفكرة نفسها على أجهزة أخرى فانظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag) وقائمتي [Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول الأخير جميع تطبيقات Mac الـ ${N} الموسومة بالدردشة مع المستندات. والتاسع هو ${reviewLink('dognugget', 'ar')} للمكاتب الصغيرة التي تريد رؤية الصفحة التي تسند الإجابة.`,
-    metaDescription: `تسعة تطبيقات Mac تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: AnythingLLM وErudi وMortise وغيرها. معالج Intel أو Apple silicon وأنواع الملفات.`,
-    twitterDescription: `أي تطبيق Mac تختار للدردشة مع ملفات PDF وملفاتك؟ تسعة تطبيقات مقارنة بمعالج Intel أو Apple silicon وأنواع الملفات والسعر، بمعلومات من صفحات المطورين وسجلات التطبيقات.`,
+    title: `أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 10 اختيارات للاستفسار عن ملفاتك على جهاز Mac`,
+    seoTitle: `الدردشة مع ملفات PDF على Mac: 10 تطبيقات محلية`,
+    intro: `تغطي عشرة تطبيقات أهم طرق طرح الأسئلة حول ملفاتك الخاصة على جهاز Mac: ${reviewLink('anythingllm', 'ar')} و${reviewLink('erudi', 'ar')} و${reviewLink('mortise', 'ar')} و${reviewLink('compunity', 'ar')} و${reviewLink('qube', 'ar')} و${reviewLink('knovum', 'ar')} و${reviewLink('hilbertraum', 'ar')} و${reviewLink('lyonesse', 'ar')}. هذه القائمة لأجهزة Mac؛ أما الفكرة نفسها على أجهزة أخرى فانظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag) وقائمتي [Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول الأخير جميع تطبيقات Mac الـ ${N} الموسومة بالدردشة مع المستندات. والتاسع هو ${reviewLink('dognugget', 'ar')} للمكاتب الصغيرة التي تريد رؤية الصفحة التي تسند الإجابة. ويأتي ${reviewLink('elephas', 'ar')} خيارًا إضافيًا: تطبيق مدفوع يذكر الصفحة المصدر، ويستخدم وضعه الافتراضي سحابة الشركة المطورة.`,
+    metaDescription: `عشرة تطبيقات Mac تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: AnythingLLM وErudi وMortise وغيرها. معالج Intel أو Apple silicon وأنواع الملفات.`,
+    twitterDescription: `أي تطبيق Mac تختار للدردشة مع ملفات PDF وملفاتك؟ عشرة تطبيقات مقارنة بمعالج Intel أو Apple silicon وأنواع الملفات والسعر، بمعلومات من صفحات المطورين وسجلات التطبيقات.`,
     audience: `مستخدمو Mac الراغبون في طرح أسئلة حول ملفات PDF وملفاتهم الخاصة ويفضلون نموذجًا يعمل على الحاسوب`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2547,7 +2674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: تطبيق محمول مع OCR لملفات PDF الممسوحة ضوئيًا`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: تطبيق تفريغ نصي مع أسئلة المستندات لنظام macOS 26`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: تطبيق مكتبي يفتح الصفحة التي تسند الإجابة`, anchor: 'pick-dognugget' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: تطبيق مدفوع يذكر الصفحة، والسحابة افتراضية`, anchor: 'pick-elephas' },
+      { label: `مقارنة الخيارات العشرة`, anchor: 'picks-table' },
       { label: `اختر حسب المعالج ونوع الملف والسعر ومكان التشغيل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات Mac للدردشة مع المستندات في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2562,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات Mac اختيرت بحسب دعم المعالج وأنواع الملفات والسعر ومكان التشغيل، مع قراءة المنصات والسعر والرخصة من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `عشرة تطبيقات Mac اختيرت بحسب دعم المعالج وأنواع الملفات والسعر ومكان التشغيل، مع قراءة المنصات والسعر والرخصة من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `الدردشة مع المستندات تعني أن تضيف ملف PDF أو ملفًا آخر وتطرح أسئلة يجيب عنها التطبيق من نصه. و«المحلي» يعني أن التطبيق ينجز هذا العمل على جهاز Mac الخاص بك بنموذج جرى تنزيله، بدل إرسال ملفاتك إلى خدمة ويب. وتتصل بعض التطبيقات أيضًا بمزودي سحابة، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2571,6 +2699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `مصادر بأرقام الصفحات من نماذج مرفقة: ${reviewLink('compunity', 'ar')}. ملفات PDF وصور ممسوحة ضوئيًا مع OCR: ${reviewLink('hilbertraum', 'ar')} و${reviewLink('knovum', 'ar')}.`,
           `التفريغ النصي والمستندات في تطبيق واحد، لنظام macOS 26: ${reviewLink('lyonesse', 'ar')}.`,
           `جهاز آخر: انظر [قائمة Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[قائمة أندرويد](/ar/power-local-llm/best-local-chat-with-documents-apps-for-android).`,
+          `تطبيق مدفوع يذكر الصفحة؛ الذكاء السحابي افتراضي والمحلي باختيارك: ${reviewLink('elephas', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2583,6 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ملفات Office والجداول:** يذكر ${reviewLink('erudi', 'ar')} الصيغ DOCX وXLSX وCSV، ويذكر ${reviewLink('mortise', 'ar')} ملفات Word وPowerPoint وExcel وCSV.`,
           `**ملفات PDF والصور الممسوحة ضوئيًا:** يذكر ${reviewLink('hilbertraum', 'ar')} و${reviewLink('knovum', 'ar')} وجود OCR؛ وجرّب أي تطبيق آخر بملف ممسوح ضوئيًا واحد قبل أن تعتمد عليه.`,
           `**التفريغ النصي والمستندات معًا:** ${reviewLink('lyonesse', 'ar')}، ويحتاج إلى macOS 26 أو أحدث.`,
+          `**تطبيق مدفوع يذكر الصفحة على Mac أو Windows:** ${reviewLink('elephas', 'ar')}؛ حوّله إلى Local AI لأن سحابة الشركة هي الوضع الافتراضي.`,
           `**دردشة عامة على Mac تكون فيها المستندات ميزة من ميزات كثيرة:** انظر [قائمة تطبيقات Mac](/ar/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -2667,9 +2797,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن أردت تطبيقًا مجانيًا أو مفتوح المصدر أو نسخة تجريبية. تذكر [الوثائق](https://dognugget.app/docs) أنه يتحقق من رمز الترخيص عبر الإنترنت عند أول تشغيل ومن حين لآخر، وأن Mac بمعالج Intel أبطأ.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: تطبيق مدفوع يذكر الصفحة، والسحابة افتراضية`,
+        content: [
+          `**Elephas تطبيق مدفوع مغلق المصدر يجيب عن أسئلة حول ملفاتك على Mac بشريحة Apple silicon ونظام macOS 14 أو أحدث، ووفق [الشركة المطورة](https://elephas.app) يقتبس المقطع مع رقم الصفحة أو الشريحة أو الورقة.** تصف [وثائقه](https://elephas.app/docs/ai-options/choose-a-local-model) وضع ذكاء محليًا بنماذج Qwen تختاره من الإعدادات.`,
+          `${factsLine('elephas', 'ar', LABELS.ar)}`,
+          `الوضع الافتراضي هو ذكاء الشركة السحابي: فيه يُرسل سؤالك والمقاطع ذات الصلة إليها، فاختر Local AI من Settings > AI قبل إضافة ملفات خاصة إن وجب أن تبقى على جهازك. تجاوزه إذا كنت تريد تطبيقًا مجانيًا أو مفتوح المصدر، أو تطبيقًا لا يحتاج إلى الإنترنت أبدًا: تسجيل الدخول والتحقق من الاشتراك يتطلبان اتصالًا.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات العشرة`,
         content: `اقرأ صفًا لتقييم تطبيق واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2678,10 +2817,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `اختر حسب المعالج ونوع الملف والسعر ومكان التشغيل`,
         items: [
-          `**تحقق أولًا من معالجك.** يذكر المطورون حدودهم بأنفسهم: يذكر AnythingLLM وQube وKnovum وDogNugget أجهزة Mac بمعالج Intel، ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26.`,
+          `**تحقق أولًا من معالجك.** يذكر المطورون حدودهم بأنفسهم: يذكر AnythingLLM وQube وKnovum وDogNugget أجهزة Mac بمعالج Intel، ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26. ويذكر Elephas شرائح Apple silicon مع macOS 14 أو أحدث.`,
           `**طابق التطبيق مع أنواع ملفاتك.** يذكر Erudi ملفات PDF وDOCX وXLSX وCSV وTXT وMD، ويذكر Mortise ملفات PDF وWord وPowerPoint وExcel وCSV، ويذكر Qube ملفات PDF وEPUB والنصوص.`,
           `**قرر كيف تريد أن تدفع.** يعرض عمود «السعر» مجانيًا أو freemium أو مدفوعًا؛ وMortise شراء لمرة واحدة بحسب صفحته في App Store.`,
-          `**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا؛ ويمكن لـ AnythingLLM وKnovum ربط مزودي سحابة أيضًا، فانظر إلى النموذج الذي تختاره قبل أن تعتمد عليه.`,
+          `**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا؛ ويمكن لـ AnythingLLM وKnovum ربط مزودي سحابة أيضًا، فانظر إلى النموذج الذي تختاره قبل أن تعتمد عليه. ويستخدم Elephas سحابة الشركة افتراضيًا، فاختر فيه Local AI.`,
           `**احسب حساب أول تنزيل للنموذج وذاكرة جهازك.** يوصي Erudi بذاكرة موحدة سعتها 16 GB، ويذكر Qube حدًا أدنى 16 GB، ويذكر HilbertRaum حدًا أدنى 8 GB؛ فراجع صفحة تطبيقك.`,
           `**اقرأ تاريخ التحديث بعناية.** التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر يحمل تحذيرًا على بطاقته، وفي الاختيارات الموصى بها يظهر التحذير في هذه الصفحة أيضًا.`,
         ],
@@ -2708,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**افتراض أن كل تطبيق Mac يعمل على جهاز بمعالج Intel.** يذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط؛ فتحقق من المعالج قبل التنزيل.`,
           `**توقع أن يعمل نموذج كبير بذاكرة صغيرة.** يوصي Erudi بذاكرة موحدة سعتها 16 GB ويذكر Qube حدًا أدنى 16 GB؛ فقارن ذاكرة جهازك بصفحة التطبيق.`,
           `**معاملة ملفات PDF الممسوحة ضوئيًا كملفات PDF نصية.** الصفحة الممسوحة صورة، ولا يذكر OCR إلا بعض المطورين، مثل Knovum وHilbertRaum؛ فجرّب ملفًا ممسوحًا واحدًا قبل أن تعتمد على تطبيق للمسوحات.`,
-          `**افتراض أن «المحلي» ينطبق على كل الإعدادات.** تحقق من عمود «التشغيل» وإعداد النموذج: يمكن لـ AnythingLLM وKnovum ربط مزودي سحابة أيضًا، ويتلقى النموذج السحابي النص الذي ترسله إليه.`,
+          `**افتراض أن «المحلي» ينطبق على كل الإعدادات.** تحقق من عمود «التشغيل» وإعداد النموذج: يمكن لـ AnythingLLM وKnovum ربط مزودي سحابة أيضًا، ويتلقى النموذج السحابي النص الذي ترسله إليه. ويستخدم Elephas سحابة الشركة افتراضيًا، فاختر فيه Local AI.`,
           `**تصديق إجابة دون فتح الملف المصدر.** حتى التطبيقات التي تُحيل إلى صفحة قد تقرأ جدولًا أو مقطعًا قراءة خاطئة؛ فراجع الأرقام والاقتباسات المهمة في الأصل، وتوخَّ الحذر مع المستندات التي تتضمن بيانات شخصية لآخرين. هذه الصفحة معلومات عامة وليست استشارة قانونية.`,
           `**تجاهل خطوات المطور للتطبيقات غير الموقَّعة.** يقول عدة مطورين إن إصدارات Mac لديهم غير موقَّعة ولا موثَّقة؛ فنزّل من صفحة المطور أو مستودعه فقط واتبع تعليماته لفتح التطبيق.`,
         ],
@@ -2718,10 +2857,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل تطبيق Mac للدردشة محليًا مع مستنداتك؟`, a: `يعتمد ذلك على معالجك وأنواع ملفاتك وطريقة الدفع التي تفضلها. AnythingLLM هو الخيار المجاني المتكامل لأجهزة Mac بمعالج Intel أو Apple silicon، وErudi يقرأ مجلدات كاملة، وMortise عملية شراء لمرة واحدة، وKnovum وHilbertRaum يذكران OCR. وتعرض الاختيارات أعلاه سبب كل منها.` },
-          { q: `هل تعمل هذه التطبيقات دون إنترنت؟`, a: `يقول مطورو Erudi وCompunity وHilbertRaum إن التطبيق يعمل دون اتصال بعد تنزيل النماذج. أما تنزيل نموذج أو التحقق من التحديثات أو استخدام مزود سحابة اختياري فيحتاج إلى اتصال، ويعرض عمود «التشغيل» محليًا أو هجينًا. وللتحقق من إعدادك أنت، أوقف الشبكة بعد التنزيل واطرح سؤالًا واحدًا.` },
-          { q: `أي من تطبيقات Mac هذه مجاني؟`, a: `AnythingLLM وErudi وKnovum وHilbertRaum مدرجة كمجانية. وCompunity وQube وLyonesse مدرجة كـ freemium، وMortise عملية شراء مدفوعة لمرة واحدة. راجع كل مراجعة لمعرفة القيود والأجزاء المدفوعة الاختيارية. أما DogNugget فيُدفع مرة واحدة لكل حزمة مكتب.` },
-          { q: `عن أي أنواع ملفات يمكنني طرح الأسئلة؟`, a: `يختلف ذلك بحسب التطبيق. يذكر Erudi الصيغ PDF وDOCX وXLSX وCSV وTXT وMD، ويذكر Mortise الصيغ PDF وWord وPowerPoint وExcel وCSV، ويذكر Qube الصيغ PDF وEPUB والنصوص، ويذكر Lyonesse الصيغ PDF وWord وExcel وPowerPoint والصور. تحقق من صفحة المطور المرتبطة في كل اختيار لمعرفة هل ملفاتك مشمولة.` },
-          { q: `أيها يعمل على جهاز Mac بمعالج Intel؟`, a: `يذكر AnythingLLM وQube وKnovum وDogNugget أجهزة Mac بمعالج Intel. ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26 أو أحدث. أعد مراجعة صفحة المطور قبل التنزيل لأن الدعم قد يتغير.` },
+          { q: `هل تعمل هذه التطبيقات دون إنترنت؟`, a: `يقول مطورو Erudi وCompunity وHilbertRaum إن التطبيق يعمل دون اتصال بعد تنزيل النماذج. أما تنزيل نموذج أو التحقق من التحديثات أو استخدام مزود سحابة اختياري فيحتاج إلى اتصال، ويعرض عمود «التشغيل» محليًا أو هجينًا. وللتحقق من إعدادك أنت، أوقف الشبكة بعد التنزيل واطرح سؤالًا واحدًا. ويحتاج Elephas إلى اتصال لتسجيل الدخول والتحقق من الاشتراك، ووضعه الافتراضي يستخدم سحابة الشركة.` },
+          { q: `أي من تطبيقات Mac هذه مجاني؟`, a: `AnythingLLM وErudi وKnovum وHilbertRaum مدرجة كمجانية. وCompunity وQube وLyonesse مدرجة كـ freemium، وMortise عملية شراء مدفوعة لمرة واحدة. راجع كل مراجعة لمعرفة القيود والأجزاء المدفوعة الاختيارية. أما DogNugget فيُدفع مرة واحدة لكل حزمة مكتب. أما Elephas فتطبيق مدفوع.` },
+          { q: `عن أي أنواع ملفات يمكنني طرح الأسئلة؟`, a: `يختلف ذلك بحسب التطبيق. يذكر Erudi الصيغ PDF وDOCX وXLSX وCSV وTXT وMD، ويذكر Mortise الصيغ PDF وWord وPowerPoint وExcel وCSV، ويذكر Qube الصيغ PDF وEPUB والنصوص، ويذكر Lyonesse الصيغ PDF وWord وExcel وPowerPoint والصور. تحقق من صفحة المطور المرتبطة في كل اختيار لمعرفة هل ملفاتك مشمولة. ويذكر Elephas ملفات PDF وملفات Office و Markdown والنص و CSV و HTML و EPUB وصور النصوص.` },
+          { q: `أيها يعمل على جهاز Mac بمعالج Intel؟`, a: `يذكر AnythingLLM وQube وKnovum وDogNugget أجهزة Mac بمعالج Intel. ويذكر Erudi وCompunity وMortise وHilbertRaum معالج Apple silicon فقط، ويحتاج Lyonesse إلى macOS 26 أو أحدث. أعد مراجعة صفحة المطور قبل التنزيل لأن الدعم قد يتغير. ويذكر Elephas شرائح Apple silicon مع macOS 14 أو أحدث.` },
           { q: `كم أحتاج من الذاكرة؟`, a: `يعتمد ذلك على التطبيق والنموذج. يوصي Erudi بذاكرة موحدة سعتها 16 GB، ويذكر Qube حدًا أدنى 16 GB، ويذكر HilbertRaum 8 GB. والأرقام موجودة في صفحات المطورين المرتبطة في كل اختيار.` },
           { q: `ما الفرق بينها وبين تطبيقات سطح المكتب في الصفحة الأم؟`, a: `تقارن الصفحة الأم، [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/ar/power-local-llm/local-ai-app-with-built-in-rag)، بين AnythingLLM وLM Studio وJan على أجهزة سطح المكتب عمومًا. أما هذه الصفحة فتعرض تطبيقات تذكر إصدارًا لنظام macOS، وAnythingLLM هو التطبيق الوحيد الظاهر في الصفحتين.` },
           { q: `هل تكسب PromptQuorum مالًا من هذه الروابط؟`, a: `ليس لدى PromptQuorum وقت الكتابة أي علاقة تابعة مع التطبيقات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.` },
@@ -2733,6 +2872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `الموقع الرسمي لكل تطبيق أو README أو الوثائق أو صفحة App Store، مرتبطة في الاختيار وفي مراجعته لدى PromptQuorum.`,
           `[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/ar/directory): السجلات التي تقرؤها هذه الصفحة.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -2753,8 +2893,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 9 اختيارات للاستفسار عن ملفاتك على جهاز Mac`,
-      description: `تسعة تطبيقات Mac تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: AnythingLLM وErudi وMortise وغيرها. معالج Intel أو Apple silicon وأنواع الملفات.`,
+      headline: `أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 10 اختيارات للاستفسار عن ملفاتك على جهاز Mac`,
+      description: `عشرة تطبيقات Mac تجيب عن أسئلتك حول ملفات PDF وملفاتك على جهازك: AnythingLLM وErudi وMortise وغيرها. معالج Intel أو Apple silicon وأنواع الملفات.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2774,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 9 اختيارات للاستفسار عن ملفاتك على جهاز Mac`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الدردشة المحلية مع المستندات على Mac: 10 اختيارات للاستفسار عن ملفاتك على جهاز Mac`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },
@@ -2786,11 +2926,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mac용 로컬 문서 채팅 앱 추천 9선: Mac에서 내 파일에 질문하기`,
-    seoTitle: `Mac용 로컬 문서 채팅 앱 9선: 내 파일에 질문하기`,
-    intro: `Mac에서 내 파일에 질문하는 주요 방법을 앱 9개로 정리했습니다: ${reviewLink('anythingllm', 'ko')}, ${reviewLink('erudi', 'ko')}, ${reviewLink('mortise', 'ko')}, ${reviewLink('compunity', 'ko')}, ${reviewLink('qube', 'ko')}, ${reviewLink('knovum', 'ko')}, ${reviewLink('hilbertraum', 'ko')}, ${reviewLink('lyonesse', 'ko')}. 이 목록은 Mac용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/ko/power-local-llm/local-ai-app-with-built-in-rag)과 [Windows](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Mac 앱 ${N}개가 모두 있습니다. 아홉 번째는 답변의 근거 페이지를 확인하려는 소규모 사무실용 ${reviewLink('dognugget', 'ko')}입니다.`,
-    metaDescription: `PDF와 내 파일에 대해 Mac에서 질문하는 앱 9개: AnythingLLM, Erudi, Mortise 등. Intel 또는 Apple 실리콘 지원, 파일 형식, 가격을 비교합니다.`,
-    twitterDescription: `내 PDF와 파일과 채팅하려면 어떤 Mac 앱이 좋을까요? Intel 또는 Apple 실리콘, 파일 형식, 가격으로 비교한 앱 9개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.`,
+    title: `Mac용 로컬 문서 채팅 앱 추천 10선: Mac에서 내 파일에 질문하기`,
+    seoTitle: `Mac용 로컬 문서 채팅 앱 10선: 내 파일에 질문하기`,
+    intro: `Mac에서 내 파일에 질문하는 주요 방법을 앱 10개로 정리했습니다: ${reviewLink('anythingllm', 'ko')}, ${reviewLink('erudi', 'ko')}, ${reviewLink('mortise', 'ko')}, ${reviewLink('compunity', 'ko')}, ${reviewLink('qube', 'ko')}, ${reviewLink('knovum', 'ko')}, ${reviewLink('hilbertraum', 'ko')}, ${reviewLink('lyonesse', 'ko')}. 이 목록은 Mac용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/ko/power-local-llm/local-ai-app-with-built-in-rag)과 [Windows](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Mac 앱 ${N}개가 모두 있습니다. 아홉 번째는 답변의 근거 페이지를 확인하려는 소규모 사무실용 ${reviewLink('dognugget', 'ko')}입니다. ${reviewLink('elephas', 'ko')}도 추천합니다. 페이지 인용을 제공하는 유료 앱이며, 기본 모드는 개발사의 클라우드를 사용합니다.`,
+    metaDescription: `PDF와 내 파일에 대해 Mac에서 질문하는 앱 10개: AnythingLLM, Erudi, Mortise 등. Intel 또는 Apple 실리콘 지원, 파일 형식, 가격을 비교합니다.`,
+    twitterDescription: `내 PDF와 파일과 채팅하려면 어떤 Mac 앱이 좋을까요? Intel 또는 Apple 실리콘, 파일 형식, 가격으로 비교한 앱 10개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.`,
     audience: `내 PDF와 파일에 대해 질문하고 싶고 컴퓨터에서 직접 실행되는 모델을 선호하는 Mac 사용자`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2833,7 +2973,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('hilbertraum').name}: 스캔한 PDF용 OCR을 갖춘 포터블 앱`, anchor: 'pick-hilbertraum' },
       { label: `${toolOf('lyonesse').name}: macOS 26용 문서 질문 기능이 있는 받아쓰기 앱`, anchor: 'pick-lyonesse' },
       { label: `${toolOf('dognugget').name}: 답변의 근거 페이지를 여는 사무용 앱`, anchor: 'pick-dognugget' },
-      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('elephas').name}: 페이지 인용 유료 앱, 기본값은 클라우드`, anchor: 'pick-elephas' },
+      { label: `추천 앱 10개 비교`, anchor: 'picks-table' },
       { label: `칩, 파일 형식, 가격, 실행 위치를 기준으로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac 문서 채팅 앱 전체 (${N}개)`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2848,7 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac 앱 9개를 칩 지원, 파일 형식, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Mac 앱 10개를 칩 지원, 파일 형식, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `문서와 채팅한다는 것은 PDF나 다른 파일을 추가하고, 앱이 그 텍스트를 바탕으로 답하는 질문을 하는 것입니다. “로컬”은 파일을 웹 서비스로 보내는 대신 내려받은 모델로 내 Mac에서 그 작업을 처리한다는 뜻입니다. 일부 앱은 클라우드 제공업체에도 연결하므로 실행 방식 열을 확인하십시오.` },
         ],
         items: [
@@ -2857,6 +2998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `내장 모델과 페이지 번호가 있는 출처: ${reviewLink('compunity', 'ko')}. OCR로 스캔한 PDF와 사진: ${reviewLink('hilbertraum', 'ko')}, ${reviewLink('knovum', 'ko')}.`,
           `받아쓰기와 문서를 한 앱에서, macOS 26용: ${reviewLink('lyonesse', 'ko')}.`,
           `다른 기기: [Windows 목록](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows)과 [안드로이드 목록](/ko/power-local-llm/best-local-chat-with-documents-apps-for-android)을 참고하십시오.`,
+          `페이지 인용을 제공하는 유료 앱. 기본은 클라우드 AI이며 로컬 AI를 선택할 수 있습니다: ${reviewLink('elephas', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2869,6 +3011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Office 파일과 스프레드시트:** ${reviewLink('erudi', 'ko')}는 .docx, .xlsx, .csv를 표기하고, ${reviewLink('mortise', 'ko')}는 Word, PowerPoint, Excel, CSV 파일을 표기합니다.`,
           `**스캔한 PDF와 사진:** ${reviewLink('hilbertraum', 'ko')}과 ${reviewLink('knovum', 'ko')}이 OCR을 표기합니다. 다른 앱은 의존하기 전에 스캔 파일 하나로 시험해 보십시오.`,
           `**받아쓰기와 문서를 함께:** ${reviewLink('lyonesse', 'ko')}. macOS 26 이상이 필요합니다.`,
+          `**Mac 또는 Windows에서 페이지 인용을 제공하는 유료 앱:** ${reviewLink('elephas', 'ko')}. 기본값이 개발사 클라우드이므로 Local AI로 바꾸십시오.`,
           `**문서가 여러 기능 중 하나인 Mac 일반 채팅:** [Mac 앱 목록](/ko/power-local-llm/best-local-llm-apps-mac).`,
         ],
       },
@@ -2953,9 +3096,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 또는 오픈소스 앱이나 체험판을 원하면 건너뛰십시오. [설치 문서](https://dognugget.app/docs)에 따르면 첫 실행 때와 이후 가끔 라이선스 코드를 온라인으로 확인하며, Intel Mac은 더 느립니다.`,
         ],
       },
+      pick_elephas: {
+        id: 'pick-elephas',
+        title: `${toolOf('elephas').name}: 페이지 인용 유료 앱, 기본값은 클라우드`,
+        content: [
+          `**Elephas는 macOS 14 이상의 Apple silicon Mac에서 쓰는 비공개 소스 유료 앱으로, [개발사](https://elephas.app)에 따르면 파일에 관한 질문에 답하고 해당 구절을 페이지, 슬라이드 또는 시트와 함께 인용합니다.** [문서](https://elephas.app/docs/ai-options/choose-a-local-model)에는 설정에서 선택하는 Qwen 모델 기반 로컬 AI 모드가 설명되어 있습니다.`,
+          `${factsLine('elephas', 'ko', LABELS.ko)}`,
+          `기본값은 개발사의 클라우드 AI이며, 이 모드에서는 질문과 관련 구절이 전송됩니다. 비공개 파일이 컴퓨터에 남아야 한다면 추가하기 전에 Settings > AI에서 Local AI를 선택하십시오. 무료나 오픈 소스 앱, 또는 인터넷이 전혀 필요 없는 앱을 원하면 건너뛰십시오. 로그인과 요금제 확인에는 연결이 필요합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 9개 비교`,
+        title: `추천 앱 10개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2964,10 +3116,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `칩, 파일 형식, 가격, 실행 위치를 기준으로 고르십시오`,
         items: [
-          `**칩을 먼저 확인하십시오.** 개발사가 직접 한계를 밝힙니다. AnythingLLM, Qube, Knovum, DogNugget은 Intel Mac을 표기하고, Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하며, Lyonesse는 macOS 26이 필요합니다.`,
+          `**칩을 먼저 확인하십시오.** 개발사가 직접 한계를 밝힙니다. AnythingLLM, Qube, Knovum, DogNugget은 Intel Mac을 표기하고, Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하며, Lyonesse는 macOS 26이 필요합니다. Elephas는 macOS 14 이상의 Apple silicon을 명시합니다.`,
           `**앱과 파일 형식을 맞춰 보십시오.** Erudi는 .pdf, .docx, .xlsx, .csv, .txt, .md 파일을, Mortise는 PDF, Word, PowerPoint, Excel, CSV를, Qube는 PDF, EPUB, 텍스트를 표기합니다.`,
           `**어떻게 결제할지 정하십시오.** 가격 열에는 무료, freemium, 유료가 표시됩니다. Mortise는 App Store 페이지에 따르면 한 번 결제하는 앱입니다.`,
-          `**작업이 어디서 이루어지는지 확인하십시오.** 실행 방식 열에는 로컬 또는 하이브리드가 표시되며, AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으므로 의존하기 전에 선택한 모델을 확인하십시오.`,
+          `**작업이 어디서 이루어지는지 확인하십시오.** 실행 방식 열에는 로컬 또는 하이브리드가 표시되며, AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으므로 의존하기 전에 선택한 모델을 확인하십시오. Elephas는 기본적으로 개발사 클라우드를 사용하므로 Local AI를 선택하십시오.`,
           `**첫 모델 내려받기와 메모리를 계획하십시오.** Erudi는 통합 메모리 16 GB를 권장하고, Qube는 최소 16 GB, HilbertRaum은 8 GB를 표기하므로 사용할 앱의 페이지를 확인하십시오.`,
           `**업데이트 날짜를 신중히 보십시오.** 3개월 넘게 업데이트가 없는 앱은 카드에 경고가 표시되며, 추천 앱이라면 이 페이지에도 표시됩니다.`,
         ],
@@ -2994,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**모든 Mac 앱이 Intel Mac에서 실행된다고 가정하는 것.** Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하므로, 내려받기 전에 칩을 확인하십시오.`,
           `**큰 모델이 적은 메모리에서도 실행될 것이라고 기대하는 것.** Erudi는 통합 메모리 16 GB를 권장하고 Qube는 최소 16 GB를 표기하므로, Mac의 메모리를 앱 페이지와 대조하십시오.`,
           `**스캔한 PDF를 텍스트 PDF처럼 가정하는 것.** 스캔한 페이지는 이미지이고 Knovum과 HilbertRaum처럼 OCR을 표기하는 개발사는 일부뿐이므로, 스캔용으로 쓰기 전에 스캔 파일 하나로 시험해 보십시오.`,
-          `**“로컬”이 모든 설정에 적용된다고 가정하는 것.** 실행 방식 열과 모델 설정을 확인하십시오. AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으며, 클라우드 모델은 보낸 텍스트를 받습니다.`,
+          `**“로컬”이 모든 설정에 적용된다고 가정하는 것.** 실행 방식 열과 모델 설정을 확인하십시오. AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으며, 클라우드 모델은 보낸 텍스트를 받습니다. Elephas는 기본적으로 개발사 클라우드를 사용하므로 Local AI를 선택하십시오.`,
           `**원본 파일을 열어 보지 않고 답변을 믿는 것.** 페이지를 인용하는 앱도 표나 구절을 잘못 읽을 수 있으므로 중요한 숫자와 인용은 원본과 대조하고, 다른 사람의 개인정보가 담긴 문서는 신중히 다루십시오. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.`,
           `**서명되지 않은 앱에서 개발사의 안내를 건너뛰는 것.** 여러 개발사가 자사 Mac 빌드는 서명되거나 공증되지 않았다고 밝힙니다. 개발사 자신의 페이지나 저장소에서만 내려받고 앱을 여는 안내를 따르십시오.`,
         ],
@@ -3004,10 +3156,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `문서와 로컬로 채팅하기에 가장 좋은 Mac 앱은 무엇입니까?`, a: `칩, 파일 형식, 결제 방식에 따라 다릅니다. AnythingLLM은 Intel과 Apple 실리콘 Mac에서 쓸 수 있는 무료 올인원 선택지이고, Erudi는 폴더 전체를 읽으며, Mortise는 한 번만 결제하는 앱이고, Knovum과 HilbertRaum은 OCR을 표기합니다. 위 추천 항목에 각각의 이유가 있습니다.` },
-          { q: `이 앱들은 인터넷 없이 동작합니까?`, a: `Erudi, Compunity, HilbertRaum의 개발사는 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다. 모델 내려받기, 업데이트 확인, 선택형 클라우드 제공업체에는 연결이 필요하며 실행 방식 열에는 로컬 또는 하이브리드가 표시됩니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 질문 하나를 해 보십시오.` },
-          { q: `이 Mac 앱 중 무료는 어느 것입니까?`, a: `AnythingLLM, Erudi, Knovum, HilbertRaum은 무료로 분류되어 있습니다. Compunity, Qube, Lyonesse는 freemium이고, Mortise는 유료로 한 번만 결제하는 앱입니다. 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오. DogNugget은 사무실 팩당 한 번 결제합니다.` },
-          { q: `어떤 파일 형식에 질문할 수 있습니까?`, a: `앱마다 다릅니다. Erudi는 .pdf, .docx, .xlsx, .csv, .txt, .md를, Mortise는 PDF, Word, PowerPoint, Excel, CSV를, Qube는 PDF, EPUB, 텍스트를, Lyonesse는 PDF, Word, Excel, PowerPoint, 이미지를 표기합니다. 내 파일이 해당되는지는 각 추천 항목의 개발사 페이지에서 확인하십시오.` },
-          { q: `Intel Mac에서 실행되는 앱은 어느 것입니까?`, a: `AnythingLLM, Qube, Knovum, DogNugget이 Intel Mac을 표기합니다. Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하고, Lyonesse는 macOS 26 이상이 필요합니다. 지원 여부는 바뀔 수 있으므로 내려받기 전에 개발사 페이지를 다시 확인하십시오.` },
+          { q: `이 앱들은 인터넷 없이 동작합니까?`, a: `Erudi, Compunity, HilbertRaum의 개발사는 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다. 모델 내려받기, 업데이트 확인, 선택형 클라우드 제공업체에는 연결이 필요하며 실행 방식 열에는 로컬 또는 하이브리드가 표시됩니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 질문 하나를 해 보십시오. Elephas는 로그인과 요금제 확인에 연결이 필요하며, 기본 모드는 개발사 클라우드를 사용합니다.` },
+          { q: `이 Mac 앱 중 무료는 어느 것입니까?`, a: `AnythingLLM, Erudi, Knovum, HilbertRaum은 무료로 분류되어 있습니다. Compunity, Qube, Lyonesse는 freemium이고, Mortise는 유료로 한 번만 결제하는 앱입니다. 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오. DogNugget은 사무실 팩당 한 번 결제합니다. Elephas는 유료 앱입니다.` },
+          { q: `어떤 파일 형식에 질문할 수 있습니까?`, a: `앱마다 다릅니다. Erudi는 .pdf, .docx, .xlsx, .csv, .txt, .md를, Mortise는 PDF, Word, PowerPoint, Excel, CSV를, Qube는 PDF, EPUB, 텍스트를, Lyonesse는 PDF, Word, Excel, PowerPoint, 이미지를 표기합니다. 내 파일이 해당되는지는 각 추천 항목의 개발사 페이지에서 확인하십시오. Elephas는 PDF, Office 파일, Markdown, 텍스트, CSV, HTML, EPUB, 글자가 있는 이미지를 명시합니다.` },
+          { q: `Intel Mac에서 실행되는 앱은 어느 것입니까?`, a: `AnythingLLM, Qube, Knovum, DogNugget이 Intel Mac을 표기합니다. Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하고, Lyonesse는 macOS 26 이상이 필요합니다. 지원 여부는 바뀔 수 있으므로 내려받기 전에 개발사 페이지를 다시 확인하십시오. Elephas는 macOS 14 이상의 Apple silicon을 명시합니다.` },
           { q: `메모리는 얼마나 필요합니까?`, a: `앱과 모델에 따라 다릅니다. Erudi는 통합 메모리 16 GB를 권장하고, Qube는 최소 16 GB, HilbertRaum은 8 GB를 표기합니다. 수치는 각 추천 항목에 링크된 개발사 페이지에 있습니다.` },
           { q: `상위 페이지의 데스크톱 앱과는 무엇이 다릅니까?`, a: `상위 페이지인 [내장 RAG가 있는 로컬 AI 앱](/ko/power-local-llm/local-ai-app-with-built-in-rag)은 데스크톱 전반에서 AnythingLLM, LM Studio, Jan을 비교합니다. 이 페이지는 macOS 빌드를 밝힌 앱을 다루며, 두 페이지에 모두 나오는 앱은 AnythingLLM뿐입니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
@@ -3019,6 +3171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `각 앱의 공식 웹사이트, README, 문서, App Store 페이지. 추천 항목과 PromptQuorum 리뷰에서 링크로 연결됩니다.`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽어 오는 기록입니다.`,
+          `Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).`,
         ],
       },
       relatedReading: {
@@ -3039,8 +3192,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac용 로컬 문서 채팅 앱 추천 9선: Mac에서 내 파일에 질문하기`,
-      description: `PDF와 내 파일에 대해 Mac에서 질문하는 앱 9개: AnythingLLM, Erudi, Mortise 등. Intel 또는 Apple 실리콘 지원, 파일 형식, 가격을 비교합니다.`,
+      headline: `Mac용 로컬 문서 채팅 앱 추천 10선: Mac에서 내 파일에 질문하기`,
+      description: `PDF와 내 파일에 대해 Mac에서 질문하는 앱 10개: AnythingLLM, Erudi, Mortise 등. Intel 또는 Apple 실리콘 지원, 파일 형식, 가격을 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3060,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 문서 채팅 앱 추천 9선: Mac에서 내 파일에 질문하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 문서 채팅 앱 추천 10선: Mac에서 내 파일에 질문하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-chat-with-documents-apps-for-mac' },
       ],
     },
   },

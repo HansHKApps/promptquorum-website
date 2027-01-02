@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-mcp-servers/ko'
 // List #5 (wave 1): MCP servers and skills. Question answered: "which MCP servers and skills should I pick to give my local AI tools and data access?"
 // The setup how-to (local-ai-agents-with-mcp), the concept page (mcp-vs-api-explained) and the spec news page are different jobs; this list is the choice between servers and skill tools.
 export const en: ListCopy = {
-  title: 'Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser',
-  seoTitle: 'Best MCP Servers and Skills for Local AI: 10 Picks',
-  metaDescription: 'Ten MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.',
-  twitterDescription: 'Which MCP servers and skills should you pick for local AI? Ten tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.',
-  intro: 'Ten tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} and {app:skillspector}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged MCP servers and skills.',
+  title: 'Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser',
+  seoTitle: 'Best MCP Servers and Skills for Local AI: 11 Picks',
+  metaDescription: 'Eleven MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.',
+  twitterDescription: 'Which MCP servers and skills should you pick for local AI? Eleven tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.',
+  intro: 'Eleven tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} and {app:skillspector}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged MCP servers and skills.',
   audience: 'People who run a local AI app or a coding agent and want to give it access to their files, notes, Mac data, code, browser or memory, and to check the skills it loads',
   readTime: '10 min read',
   primaryTerm: 'best mcp servers for local ai',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.',
+    one: 'Eleven MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.',
     plain: 'MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. A skill is a package of instructions, and sometimes code, that a coding agent loads. Both run with the access you give them, so what they can reach matters more than their name.',
     items: [
       'Data: {app:qmd} for notes and documents, {app:localmcp} for Mac Mail and Calendar, {app:basic-memory} for memory between sessions.',
@@ -43,6 +43,7 @@ export const en: ListCopy = {
       'Skills: {app:ecc} installs a toolkit into a coding agent, and {app:skillspector} scans a skill before you install it.',
       'Running servers: {app:toolhive} starts each server in its own container.',
       'Every server runs with the access you give it, so read what it can reach before you connect it.',
+      'Web search without an API key: {app:wigolo}.',
     ],
   },
   which: {
@@ -58,6 +59,7 @@ export const en: ListCopy = {
       '**Servers in separate containers:** {app:toolhive}. **Many servers behind one address:** {app:mcphub} or {app:agentgateway}.',
       '**Web search for a local model:** see the [web-search-mcp review](/power-local-llm/web-search-mcp-review); its [GitHub repository](https://github.com/mrkrsl/web-search-mcp) shows the last commit in August 2025, so check the project before you rely on it.',
       '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [offline use](/power-local-llm/best-local-mcp-servers-offline) and [Linux](/power-local-llm/best-local-mcp-servers-for-linux).',
+      '**Live web search and page fetching for your agent:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -131,9 +133,16 @@ export const en: ListCopy = {
       why: '**Tabroost is a tab suspender whose Windows helper is also an MCP server, so an AI client can ask for free RAM before it starts a model or a render.** The [maker’s AI tools page](https://ohteq.com/tabroost/ai-tools/) describes five tools and a one-line setup for Claude Code; idle tabs are unloaded and load again on click.',
       skip: 'Skip it if you are short of graphics memory or use no Windows PC: Tabroost does not free GPU memory, the helper is Windows only, trimming loaded tabs is paid and no source code is published.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Web Search and Fetch for Agents Without an API Key',
+      bestFor: 'Live web search for your AI agent',
+      why: '**Wigolo is a free, AGPL-3.0 MCP server that gives an AI agent web search, page fetching and crawling from your own computer, with no API key.** According to its [README](https://github.com/KnockOutEZ/wigolo#readme), search ranking, embeddings and the cache stay on your machine, a local model through Ollama is optional, and it installs with `npx wigolo init` on Node.js 22 or later.',
+      skip: 'Skip it if you need to work offline: your queries reach the public search engines and sites you target. The project calls itself a public beta maintained by one developer, and companies and commercial users are asked to take a commercial licence or sponsor it.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -178,7 +187,7 @@ export const en: ListCopy = {
       { q: 'What is the difference between a skill and an MCP server?', a: 'A skill is a package of instructions, and sometimes code, that a coding agent such as Claude Code or Codex loads to follow a procedure. An MCP server instead offers tools and data that the agent calls. Both run with the access you give them, which is why SkillSpector scans skills and ToolHive contains servers.' },
       { q: 'Are MCP servers safe to install?', a: 'Not automatically. A local MCP server runs with your account’s privileges, so a faulty or malicious one could read files or run commands. The official MCP security guidance recommends restricted access and a consent step before commands run, so install from the maker’s own page, read what the server can reach and give it the narrowest access that works.' },
       { q: 'Do MCP servers send my data anywhere?', a: 'A local server runs on your computer, but the AI client you connect receives what the server returns and may pass it to a hosted model. The Runs column shows Local or Hybrid, and a hybrid app can use cloud services for some features.' },
-      { q: 'Which MCP server gives a local model web search?', a: 'The directory lists web-search-mcp for that job: its [README](https://github.com/mrkrsl/web-search-mcp#readme) describes a locally hosted MCP server that offers web search and page-content extraction to local models and says it was developed and tested with LM Studio and LibreChat. Its repository shows the last commit in August 2025, so read its [review](/power-local-llm/web-search-mcp-review) and check the project before you rely on it. Browser MCP can also work in your signed-in browser.' },
+      { q: 'Which MCP server gives a local model web search?', a: 'The directory lists web-search-mcp for that job: its [README](https://github.com/mrkrsl/web-search-mcp#readme) describes a locally hosted MCP server that offers web search and page-content extraction to local models and says it was developed and tested with LM Studio and LibreChat. Its repository shows the last commit in August 2025, so read its [review](/power-local-llm/web-search-mcp-review) and check the project before you rely on it. Browser MCP can also work in your signed-in browser. Wigolo, one of the picks, also offers web search without an API key, according to its README.' },
       { q: 'Which servers work with a local model such as Ollama or LM Studio?', a: 'The model runs in the client you connect, not in the server, so choose a client that supports MCP and your local model. ToolHive lists LM Studio among the clients it can configure, and the [Ollama MCP setup guide](/power-local-llm/local-ai-agents-with-mcp) covers a client for Ollama. Some servers, such as SkillSpector, can also call a local model for their own analysis.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],

@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-mcp-servers-for-mac/ko'
 // Own picks for the Mac: macOS version and chip, install route (Mac App Store, disk image, Homebrew, npm), which clients each maker names, Apple apps only where the maker says so.
 // Each pick verified on the maker's own page or README on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps',
-  seoTitle: 'Best MCP Servers for Mac: 9 Picks for Local AI Tools',
-  metaDescription: 'Nine MCP servers for a Mac: LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram and more, by macOS version, install route, clients and licence.',
-  twitterDescription: 'Which MCP servers should you pick on a Mac? Nine tools for Mail, Notes, meetings, code, memory and app control, by macOS version, install route and the clients each maker names.',
-  intro: 'Nine tools cover the main ways to connect an AI client on a Mac to your Mac apps, notes, meetings, code and memory: {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix} and {app:toolhive}. This list is for Mac installs, so it goes by macOS version, chip, install route and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged MCP servers and skills.',
+  title: 'Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps',
+  seoTitle: 'Best MCP Servers for Mac: 10 Picks for Local AI Tools',
+  metaDescription: 'Ten MCP servers for a Mac: LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram and more, by macOS version, install route, clients and licence.',
+  twitterDescription: 'Which MCP servers should you pick on a Mac? Ten tools for Mail, Notes, meetings, code, memory and app control, by macOS version, install route and the clients each maker names.',
+  intro: 'Ten tools cover the main ways to connect an AI client on a Mac to your Mac apps, notes, meetings, code and memory: {app:wigolo}, {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix} and {app:toolhive}. This list is for Mac installs, so it goes by macOS version, chip, install route and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged MCP servers and skills.',
   audience: 'Mac users who run a local AI app or a coding agent and want to give it access to Mac apps, notes, meetings, code or memory',
   readTime: '9 min read',
   primaryTerm: 'best mcp servers for mac',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine MCP servers are picked for a Mac by macOS version, chip, install route and the clients each maker names, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten MCP servers are picked for a Mac by macOS version, chip, install route and the clients each maker names, with price, platforms and licence read from each app’s directory record.',
     plain: 'MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. On a Mac the same kind of server can come from the Mac App Store, a disk image, Homebrew or npm, and macOS asks you to approve access such as Screen Recording or Accessibility. A server runs with the access you give it, so what it can reach matters more than its name.',
     items: [
       'Mac apps: {app:localmcp} and {app:keeploop} reach Mail, Calendar, Notes and Contacts; {app:peekaboo} sees and clicks Mac apps.',
@@ -44,6 +44,7 @@ export const en: ListCopy = {
       'Containers: {app:toolhive} starts each server in its own container and needs a container runtime.',
       'Check your macOS version and chip first: the makers list macOS 15 or later for LocalMCP and Peekaboo, and Apple silicon with macOS 26 or later for Keeploop.',
       'Every server runs with the access you give it, so read what it can reach before you connect it.',
+      'Web search without an API key: {app:wigolo}.',
     ],
   },
   which: {
@@ -57,6 +58,7 @@ export const en: ListCopy = {
       '**Memory that lasts between agent sessions:** {app:engram}, installed with Homebrew. **A repository packed into one file for a model:** {app:repomix}.',
       '**Servers kept in separate containers:** {app:toolhive}, which needs Docker Desktop, Podman Desktop, Colima or Rancher Desktop. **A decision model on an Apple silicon Mac:** {app:verdict}, according to [the maker’s site](https://verdict.pymodel.com).',
       '**Another system or condition:** the lists for [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) and [servers that work without internet](/power-local-llm/best-local-mcp-servers-offline).',
+      '**Live web search and page fetching for your agent:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -123,9 +125,16 @@ export const en: ListCopy = {
       why: '**Caretaky is a Mac and Windows cleaner with its own MCP server, so an AI client can ask what is filling the disk.** The [maker’s LM Studio guide](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio) says no file data goes online when the model runs on your computer; the model needs tool calling and a context length of 16,384 or more.',
       skip: 'Skip it if you do not want to pay for the AI connection: on a Mac it needs Pro or the 7-day trial, and no source code is published. With “Let AI apps clean” on, the AI can also delete items, so leave it off until you trust the setup.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Web Search and Fetch for Agents Without an API Key',
+      bestFor: 'Live web search for your AI agent',
+      why: '**Wigolo is a free, AGPL-3.0 MCP server that gives an AI agent web search, page fetching and crawling from your own computer, with no API key.** According to its [README](https://github.com/KnockOutEZ/wigolo#readme), search ranking, embeddings and the cache stay on your machine, a local model through Ollama is optional, and it installs with `npx wigolo init` on Node.js 22 or later.',
+      skip: 'Skip it if you need to work offline: your queries reach the public search engines and sites you target. The project calls itself a public beta maintained by one developer, and companies and commercial users are asked to take a commercial licence or sponsor it.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -172,7 +181,7 @@ export const en: ListCopy = {
       { q: 'Do I need Node.js or Homebrew to install them?', a: 'Not for all of them. LocalMCP comes from the Mac App Store, and Keeploop and ToolHive install from a disk image. Engram, Minutes, Repomix and Peekaboo offer Homebrew, QMD installs with npm or Bun, and the npm and npx routes need Node.js, for which the QMD and Peekaboo pages name version 22 or later.' },
       { q: 'Which of these servers run only on a Mac?', a: 'The directory records list only Mac for LocalMCP, Keeploop and Peekaboo, and also for Verdict, which is not one of the picks. The other picks list more systems; see the [Windows list](/power-local-llm/best-local-mcp-servers-for-windows) and the [Linux list](/power-local-llm/best-local-mcp-servers-for-linux) for those, and check the maker’s page for your system.' },
       { q: 'Which macOS permissions do they ask for?', a: 'The pages read for this list name few. [Peekaboo’s README](https://github.com/openclaw/Peekaboo#readme) lists Screen Recording and Accessibility, and [LocalMCP’s App Store listing](https://apps.apple.com/us/app/localmcp/id6811374818) says Notes and iMessage need macOS Automation consent. Read every prompt before you allow it, and approve only an app you installed from the maker’s own page.' },
-      { q: 'Do these servers work on an Intel Mac?', a: 'It depends. Keeploop lists Apple silicon, Minutes names Apple silicon Macs, and ToolHive offers a DMG for Apple silicon or Intel; the pages read for the other picks name no chip. Check your chip under About This Mac and the maker’s page before you install. Caretaky lists both.' },
+      { q: 'Do these servers work on an Intel Mac?', a: 'It depends. Keeploop lists Apple silicon, Minutes names Apple silicon Macs, and ToolHive offers a DMG for Apple silicon or Intel; the pages read for the other picks name no chip. Check your chip under About This Mac and the maker’s page before you install. Caretaky lists both. One exception is Wigolo: its [releases page](https://github.com/KnockOutEZ/wigolo/releases) lists macOS files for Apple silicon and Intel.' },
       { q: 'Do MCP servers send my data online?', a: 'A server runs on your Mac, but the AI client you connect receives what the server returns and may pass it to a hosted model. The Runs column shows Local or Hybrid, and a hybrid app can use cloud services for some features, such as the optional summaries in Minutes or the connection service in Keeploop.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],

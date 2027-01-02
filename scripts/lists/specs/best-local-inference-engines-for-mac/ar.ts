@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 8 اختيارات لشرائح Apple Silicon',
-  seoTitle: 'أفضل محركات استدلال النماذج اللغوية على ماك: 8 اختيارات',
-  metaDescription: 'ثمانية محركات استدلال محلية على ماك: Ollama وMLX-LM وllama.cpp وmlx-serve وSwiftLM وغيرها. الشريحة وmacOS وطريقة التثبيت والرخصة من السجلات.',
-  twitterDescription: 'أي محرك استدلال محلي تختار على ماك؟ ثمانية محركات حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع معلومات من صفحات الشركات المطورة وسجلات التطبيقات.',
-  intro: 'تغطي ثمانية محركات الطرق الرئيسية لتشغيل نموذج وتقديمه على جهاز ماك: {app:ollama} و{app:mlx-lm} و{app:llama-cpp} و{app:mlx-serve} و{app:swiftlm} و{app:vllm-mlx} و{app:exo} و{app:apfel}. هذه القائمة لاختيار محرك، أي البرنامج الذي يحمّل النموذج ويرد على الطلبات، على نظام تشغيل واحد؛ وللأجهزة الأخرى راجع [القائمة الشاملة لكل الأجهزة](/power-local-llm/best-local-inference-engines)، ولمقارنة المحركات وبيئات التشغيل والبوابات حسب النوع راجع [دليل التشغيل والتقديم](/power-local-llm/local-llm-run-serve-compared). تأتي المنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات ماك الـ {N} المصنفة محركات استدلال.',
+  title: 'أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك: 9 اختيارات لشرائح Apple Silicon',
+  seoTitle: 'أفضل محركات استدلال النماذج اللغوية على ماك: 9 اختيارات',
+  metaDescription: 'تسعة محركات استدلال محلية على ماك: Ollama وMLX-LM وllama.cpp وmlx-serve وSwiftLM وغيرها. الشريحة وmacOS وطريقة التثبيت والرخصة من السجلات.',
+  twitterDescription: 'أي محرك استدلال محلي تختار على ماك؟ تسعة محركات حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع معلومات من صفحات الشركات المطورة وسجلات التطبيقات.',
+  intro: 'تغطي تسعة محركات الطرق الرئيسية لتشغيل نموذج وتقديمه على جهاز ماك: {app:ollama} و{app:mlx-lm} و{app:llama-cpp} و{app:mlx-serve} و{app:swiftlm} و{app:vllm-mlx} و{app:exo} و{app:apfel}. هذه القائمة لاختيار محرك، أي البرنامج الذي يحمّل النموذج ويرد على الطلبات، على نظام تشغيل واحد؛ وللأجهزة الأخرى راجع [القائمة الشاملة لكل الأجهزة](/power-local-llm/best-local-inference-engines)، ولمقارنة المحركات وبيئات التشغيل والبوابات حسب النوع راجع [دليل التشغيل والتقديم](/power-local-llm/local-llm-run-serve-compared). تأتي المنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات ماك الـ {N} المصنفة محركات استدلال. ويرد {app:zinc} أيضًا في القائمة بوصفه نسخة معاينة لا إصدارًا مكتملًا لنظام Mac.',
   audience: 'مستخدمو ماك والمطورون الذين يريدون تشغيل النماذج اللغوية وتقديمها على جهاز ماك الخاص بهم ويحتاجون إلى معرفة المحرك المناسب لشريحتهم وإصدار macOS وطريقة التثبيت التي يفضلونها',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'محركات استدلال النماذج اللغوية المحلية على ماك',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية محركات استدلال لنظام ماك مختارة حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع قراءة المنصات والرخصة وآخر تحديث من سجل كل تطبيق.',
+    one: 'تسعة محركات استدلال لنظام ماك مختارة حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج، مع قراءة المنصات والرخصة وآخر تحديث من سجل كل تطبيق.',
     plain: 'محرك الاستدلال هو البرنامج الذي يحمّل النموذج ويحسب الإجابات، ثم تتصل به التطبيقات والوكلاء غالبًا عبر واجهة برمجية متوافقة مع OpenAI. تعني كلمة «محلي» أن المحرك يؤدي هذا العمل على جهاز ماك الخاص بك. راجع عمود «التشغيل» في الجدول، فبعض تطبيقات الدليل يمكنها أيضًا استخدام خدمات عبر الإنترنت.',
     items: [
       'تطبيق مع مكتبة نماذج: {app:ollama}. MLX من Apple في Python: {app:mlx-lm}. ملفات GGUF وHomebrew: {app:llama-cpp}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'عدة طلبات في الوقت نفسه على جهاز ماك واحد: {app:vllm-mlx}. عدة أجهزة ماك تعمل كجهاز واحد: {app:exo}.',
       'نموذج Apple المدمج في macOS من الطرفية: {app:apfel}.',
       'مقارنة المحركات وبيئات التشغيل والبوابات حسب النوع مهمة مختلفة: راجع [دليل التشغيل والتقديم](/power-local-llm/local-llm-run-serve-compared).',
+      'معاينة Metal مع واجهة API ومحادثة في المتصفح: {app:zinc}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**تطبيق في شريط القوائم يقدّم نماذج MLX وGGUF:** {app:mlx-serve}. **برنامج Swift واحد بلا Python:** {app:swiftlm}.',
       '**عدة طلبات في الوقت نفسه على جهاز ماك واحد:** {app:vllm-mlx}. **عدة أجهزة ماك تعمل كجهاز واحد:** {app:exo}.',
       '**نموذج Apple المدمج في macOS من الطرفية:** {app:apfel}.',
+      '**تجربة معاينة Metal:** {app:zinc}.',
       '**نافذة محادثة بدل المحرك:** [قائمة تطبيقات ماك](/power-local-llm/best-local-llm-apps-mac) و[قائمة تطبيقات المحادثة](/power-local-llm/best-local-ai-chat-apps). **جهاز آخر:** [قائمة المحركات لنظام ويندوز](/power-local-llm/best-local-inference-engines-for-windows).',
     ],
   },
@@ -103,18 +105,25 @@ export const copy: ListCopy = {
       why: '**apfel أداة مجانية بسطر الأوامر وخادم محلي برخصة MIT لنموذج اللغة الذي تشحنه Apple مع macOS ويعمل على الجهاز.** بحسب [موقع الجهة المطورة](https://apfel.franzai.com) يتطلب Apple Silicon وmacOS Tahoe (26) أو أحدث وتفعيل Apple Intelligence، ويُثبَّت بالأمر `brew install apfel`، ويبدأ الأمر `apfel --serve` خادمًا متوافقًا مع OpenAI على العنوان 127.0.0.1 والمنفذ 11434. يقول الموقع إن النموذج ثابت وغير قابل للضبط.',
       skip: 'تجاوزه إذا أردت اختيار النماذج أو العمل مع مطالبات طويلة: فالنموذج ثابت، ويذكر الموقع نافذة سياق تعتمد على إصدار macOS والجهاز. منفذه الافتراضي هو نفسه منفذ Ollama، فأوقف أحدهما أو غيّر المنفذ قبل تشغيل الآخر.',
     },
+      {
+      slug: 'zinc',
+      role: 'معاينة Metal على Apple silicon',
+      bestFor: 'تجربة معاينة Metal',
+      why: '**ZINC محرك بترخيص MIT مع سطر أوامر وواجهة API متوافقة مع OpenAI ومحادثة في المتصفح، لكنه على Mac نسخة معاينة: الإصدار الجاهز 0.7.0 مخصص لـ Linux.** يصف [دليل التثبيت](https://zolotukhin.ai/zinc/docs/getting-started/) البناء من المصدر أو أرشيفات Metal غير موقعة تتطلب ARM64 أصليًا و macOS 15 أو أحدث.',
+      skip: 'تجاوزه إذا كنت تريد إصدارًا مكتملًا لنظام Mac: أرشيفات المعاينة غير موقعة وغير موثقة لدى Apple. وفي شفرة 0.7.0 يستمع الخادم أيضًا على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API، فاحجب المنفذ على الشبكات غير الموثوقة.',
+    },
   ],
   table: {
-    title: 'مقارنة الاختيارات الثمانية',
+    title: 'مقارنة الاختيارات التسعة',
     text: 'اقرأ صفًا لمقارنة محرك واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. تأتي كل المعلومات من سجلات الدليل.',
   },
   how: {
     title: 'اختر حسب الشريحة وإصدار macOS وطريقة التثبيت وصيغة النموذج',
     items: [
-      '**تحقق أولًا من الشريحة وإصدار macOS.** تذكر الجهات المطورة حدودها بنفسها: تذكر وثائق Ollama نظام macOS Sonoma (الإصدار 14)، وSwiftLM نظام macOS 14.0، وexo نظام macOS Sequoia 15.1، وتطبيق ماك من mlx-serve وapfel نظام macOS 26؛ وتذكر الخيارات المبنية على MLX وapfel شرائح Apple Silicon.',
-      '**قرر كيف تريد التثبيت.** تقدّم Ollama وmlx-serve وexo ملف DMG، وتذكر llama.cpp وmlx-serve وapfel وexo أداة Homebrew، ويُثبَّت MLX-LM وvllm-mlx عبر pip، ويقدّم SwiftLM برنامجًا مبنيًا مسبقًا.',
-      '**اختر صيغة النموذج.** يعمل MLX-LM وSwiftLM وvllm-mlx مع نماذج بصيغة MLX من Hugging Face Hub، ويقرأ llama.cpp ملفات GGUF، ويذكر موقع mlx-serve الصيغتين، وينزّل Ollama النماذج من مكتبته الخاصة.',
-      '**تحقق من العنوان الذي يستمع إليه الخادم.** بحسب وثائقها، يرتبط mlx-serve وSwiftLM بالعنوان 127.0.0.1 ويرتبط MLX-LM بـ localhost، وخادم MLX-LM غير موصى به للإنتاج، ويستخدم apfel وOllama المنفذ الافتراضي نفسه.',
+      '**تحقق أولًا من الشريحة وإصدار macOS.** تذكر الجهات المطورة حدودها بنفسها: تذكر وثائق Ollama نظام macOS Sonoma (الإصدار 14)، وSwiftLM نظام macOS 14.0، وexo نظام macOS Sequoia 15.1، وتطبيق ماك من mlx-serve وapfel نظام macOS 26؛ وتذكر الخيارات المبنية على MLX وapfel شرائح Apple Silicon. وتتطلب معاينة ZINC لنظام Mac شريحة Apple silicon و macOS 15 أو أحدث.',
+      '**قرر كيف تريد التثبيت.** تقدّم Ollama وmlx-serve وexo ملف DMG، وتذكر llama.cpp وmlx-serve وapfel وexo أداة Homebrew، ويُثبَّت MLX-LM وvllm-mlx عبر pip، ويقدّم SwiftLM برنامجًا مبنيًا مسبقًا. وعلى Mac يُبنى ZINC من المصدر أو يؤخذ أرشيف معاينة غير موقع.',
+      '**اختر صيغة النموذج.** يعمل MLX-LM وSwiftLM وvllm-mlx مع نماذج بصيغة MLX من Hugging Face Hub، ويقرأ llama.cpp ملفات GGUF، ويذكر موقع mlx-serve الصيغتين، وينزّل Ollama النماذج من مكتبته الخاصة. ويحمّل ZINC ملفات GGUF.',
+      '**تحقق من العنوان الذي يستمع إليه الخادم.** بحسب وثائقها، يرتبط mlx-serve وSwiftLM بالعنوان 127.0.0.1 ويرتبط MLX-LM بـ localhost، وخادم MLX-LM غير موصى به للإنتاج، ويستخدم apfel وOllama المنفذ الافتراضي نفسه. وفي شفرة ZINC 0.7.0 يستمع الخادم على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API.',
       '**اقرأ عمود «التشغيل» وتاريخ التحديث بحذر.** يعرض العمود محلي أو هجين، ويحمل المحرك الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته وعلى هذه الصفحة إن كان من الاختيارات، ورخصة كل نموذج تنزّله منفصلة عن رخصة المحرك.',
     ],
   },
@@ -145,10 +154,10 @@ export const copy: ListCopy = {
     title: 'الأسئلة الشائعة',
     faqs: [
       { q: 'ما أفضل محرك استدلال محلي على ماك؟', a: 'يعتمد ذلك على جهازك وعلى طريقة تثبيت المحرك التي تفضلها. Ollama هو التطبيق ذو مكتبة النماذج، وMLX-LM هو حزمة MLX من Apple للغة Python، وllama.cpp يُثبَّت عبر Homebrew ويشغّل ملفات GGUF. تذكر الاختيارات أعلاه سبب كل منها، ولم تقس PromptQuorum أداء أي منها.' },
-      { q: 'هل تحتاج هذه المحركات إلى جهاز ماك بشريحة Apple Silicon؟', a: 'معظمها يحتاج إليها. بحسب الجهات المطورة، تذكر MLX-LM وSwiftLM وvllm-mlx وexo وapfel شرائح Apple Silicon، ويذكر تطبيق ماك من mlx-serve شريحة من M1 إلى M5، بينما تذكر [وثائق Ollama لنظام macOS](https://docs.ollama.com/macos) المعالج المركزي فقط على أجهزة Intel. راجع صفحة كل جهة مطورة لشريحتك قبل التثبيت.' },
+      { q: 'هل تحتاج هذه المحركات إلى جهاز ماك بشريحة Apple Silicon؟', a: 'معظمها يحتاج إليها. بحسب الجهات المطورة، تذكر MLX-LM وSwiftLM وvllm-mlx وexo وapfel شرائح Apple Silicon، ويذكر تطبيق ماك من mlx-serve شريحة من M1 إلى M5، بينما تذكر [وثائق Ollama لنظام macOS](https://docs.ollama.com/macos) المعالج المركزي فقط على أجهزة Intel. راجع صفحة كل جهة مطورة لشريحتك قبل التثبيت. وتتطلب معاينة ZINC لنظام Mac شريحة Apple silicon و macOS 15 أو أحدث.' },
       { q: 'هل أستخدم نماذج MLX أم ملفات GGUF على ماك؟', a: 'يعتمد ذلك على المحرك. تدور MLX-LM وSwiftLM وvllm-mlx حول نماذج بصيغة MLX، ويقرأ llama.cpp ملفات GGUF، ويذكر [موقع mlx-serve](https://mlxserve.com) الصيغتين. صيغة النموذج خاصية في المحرك الذي تختاره، فاختر المحرك أولًا ثم نزّل نموذجًا يقبله.' },
       { q: 'هل يستخدم Ollama إطار MLX على ماك؟', a: 'تصف تدوينة Ollama «Ollama is now powered by MLX on Apple Silicon in preview» بتاريخ 30 مارس 2026 نسخة تجريبية موجهة لأجهزة ماك التي تزيد ذاكرتها الموحدة على 32 غيغابايت. [التدوينة](https://ollama.com/blog/mlx) عن نسخة تجريبية، فراجع مدونة Ollama وملاحظات إصداراتها لمعرفة ما هو مفعّل افتراضيًا للنموذج الذي تنزّله.' },
-      { q: 'أي من هذه المحركات لديه واجهة برمجية متوافقة مع OpenAI؟', a: 'توثّق واجهة كهذه كل من Ollama وllama.cpp وmlx-serve وSwiftLM وvllm-mlx وexo وapfel، بينما تصف وثائق خادم MLX-LM واجهته بأنها تشبه واجهة المحادثة في OpenAI. وهذا يتيح لكثير من تطبيقات المحادثة وأدوات البرمجة استخدام نموذج محلي بتغيير العنوان فقط؛ وتجد التطبيقات التي تقبل مثل هذا العنوان في [قائمة مساعدي الشيفرة](/power-local-llm/best-local-ai-code-assistants).' },
+      { q: 'أي من هذه المحركات لديه واجهة برمجية متوافقة مع OpenAI؟', a: 'توثّق واجهة كهذه كل من Ollama وllama.cpp وmlx-serve وSwiftLM وvllm-mlx وexo وapfel، بينما تصف وثائق خادم MLX-LM واجهته بأنها تشبه واجهة المحادثة في OpenAI. وهذا يتيح لكثير من تطبيقات المحادثة وأدوات البرمجة استخدام نموذج محلي بتغيير العنوان فقط؛ وتجد التطبيقات التي تقبل مثل هذا العنوان في [قائمة مساعدي الشيفرة](/power-local-llm/best-local-ai-code-assistants). ويوثق ZINC واجهة كهذه أيضًا.' },
       { q: 'كم تحتاج ذاكرة جهاز ماك لتشغيل هذه المحركات؟', a: 'لا تذكر صفحات الجهات المطورة رقمًا واحدًا لأنه يعتمد على النموذج وكميّته. يصف [README الخاص بـ MLX-LM](https://github.com/ml-explore/mlx-lm) تحذيرًا عندما يحتاج النموذج إلى ذاكرة أكبر من المتاحة، ويذكر [موقع mlx-serve](https://mlxserve.com) حدًا أدنى لأكبر نموذج لديه. لم تقس PromptQuorum استهلاك الذاكرة.' },
       { q: 'كيف أشغّل خادمًا محليًا على ماك؟', a: 'لكل اختيار أمره الخاص: `apfel --serve` أو `mlx_lm.server --model <النموذج>` أو `llama serve -hf <النموذج>` أو تطبيق Ollama الذي يستجيب على `http://localhost:11434`. اقرأ صفحة الجهة المطورة لمعرفة النموذج والخيارات، وتحقق من عنوان الاستماع قبل استخدام أي خادم على شبكة مشتركة.' },
       { q: 'هل تكسب PromptQuorum مالًا من هذه الروابط؟', a: 'ليس لدى PromptQuorum وقت الكتابة أي علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة، ولا يدر أي رابط هنا عمولة.' },
@@ -159,8 +168,9 @@ export const copy: ListCopy = {
     items: [
       'الموقع الرسمي أو README أو الوثائق لكل محرك، مرتبطة من اختياره ومن مراجعته في PromptQuorum.',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرأها هذه الصفحة.',
-      'صفحات الجهات المطورة للاختيارات الثمانية: [Ollama](https://docs.ollama.com/macos) و[MLX-LM](https://github.com/ml-explore/mlx-lm) و[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) و[mlx-serve](https://mlxserve.com) و[SwiftLM](https://github.com/SharpAI/SwiftLM) و[vllm-mlx](https://github.com/waybarrios/vllm-mlx) و[exo](https://github.com/exo-explore/exo) و[apfel](https://apfel.franzai.com).',
+      'صفحات الجهات المطورة للاختيارات التسعة: [Ollama](https://docs.ollama.com/macos) و[MLX-LM](https://github.com/ml-explore/mlx-lm) و[llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md) و[mlx-serve](https://mlxserve.com) و[SwiftLM](https://github.com/SharpAI/SwiftLM) و[vllm-mlx](https://github.com/waybarrios/vllm-mlx) و[exo](https://github.com/exo-explore/exo) و[apfel](https://apfel.franzai.com).',
       '[مدونة Ollama: Ollama is now powered by MLX on Apple Silicon in preview](https://ollama.com/blog/mlx): التدوينة المذكورة في الأسئلة الشائعة.',
+      'ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).',
     ],
   },
   related: {
@@ -171,7 +181,7 @@ export const copy: ListCopy = {
       '[أفضل محركات الاستدلال المحلية للنماذج اللغوية](/power-local-llm/best-local-inference-engines): القائمة الأم مع اختيارات لكل أنواع العتاد.',
       '[أفضل محركات الاستدلال المحلية للنماذج اللغوية على ويندوز](/power-local-llm/best-local-inference-engines-for-windows): القائمة الشقيقة لأجهزة ويندوز.',
       '[MLX وOllama وllama.cpp على ماك](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): مقارنة مباشرة بين ثلاثة محركات على Apple Silicon.',
-      '[Ollama على ماك بشريحة Apple Silicon: دليل الإعداد](/local-llms/ollama-on-mac-apple-silicon-setup-2026): الإعداد خطوة بخطوة لأكثر المحركات اختيارًا كبداية.',
+      '[Ollama على ماك بشريحة Apple Silicon: دليل الإعداد](/local-llms/ollama-on-mac-apple-silicon-setup): الإعداد خطوة بخطوة لأكثر المحركات اختيارًا كبداية.',
       '[أفضل تطبيقات النماذج اللغوية المحلية لنظام ماك](/power-local-llm/best-local-llm-apps-mac) و[أفضل تطبيقات محادثة الذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-chat-apps): القائمتان المجاورتان للتطبيقات ذات نافذة المحادثة؛ وتتناول هذه الصفحة المحرك الذي يعمل تحتها.',
       '[أفضل مساعدي الشيفرة المحليين بالذكاء الاصطناعي](/power-local-llm/best-local-ai-code-assistants): أدوات برمجة يمكنها استخدام محرك محلي عبر عنوان متوافق مع OpenAI.',
     ],

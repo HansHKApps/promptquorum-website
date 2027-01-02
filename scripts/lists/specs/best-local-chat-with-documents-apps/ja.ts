@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-chat-with-documents-apps-for-mac/ja'
 
 export const copy: ListCopy = {
-  title: 'ローカルで文書とチャットするアプリ：パソコンとスマホ向け12選',
-  seoTitle: '文書と話せるローカルAIアプリ：PC・Mac・スマホ12選',
-  metaDescription: 'PDFや手元のファイルに自分の端末で質問できる12アプリ。Windows、Mac、Linux、iPhone、Androidを対応OS、料金、動作場所で比較し、ファイル形式と注意点もまとめました。',
-  twitterDescription: '自分のファイルについて質問できる完成品アプリ12本を、Windows、Mac、Linux、iPhone、Android向けに対応OS、料金、ライセンス付きで紹介します。',
-  intro: '自分の端末でファイルに質問できる完成品アプリを12本紹介します：{app:anythingllm}、{app:erudi}、{app:qube}、{app:hilbertraum}、{app:dognugget}、{app:compunity}、{app:mortise}、{app:knovum}、{app:surfsense}、{app:private-mind}、{app:anythingllm-mobile}、{app:off-grid-ai}。このページは全プラットフォームを扱います。インストールの詳細は[Windows版](/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Mac版](/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Android版](/power-local-llm/best-local-chat-with-documents-apps-for-android)の各リストをご覧ください。開発の土台となるライブラリやサーバーは[ローカルRAGフレームワーク](/power-local-llm/best-local-rag-frameworks)にまとめています。末尾の表には、ディレクトリで文書チャットに分類された全{N}アプリを掲載しています。',
+  title: 'ローカルで文書とチャットするアプリ：パソコンとスマホ向け13選',
+  seoTitle: '文書と話せるローカルAIアプリ：PC・Mac・スマホ13選',
+  metaDescription: 'PDFや手元のファイルに自分の端末で質問できる13アプリ。Windows、Mac、Linux、iPhone、Androidを対応OS、料金、動作場所で比較し、ファイル形式と注意点もまとめました。',
+  twitterDescription: '自分のファイルについて質問できる完成品アプリ13本を、Windows、Mac、Linux、iPhone、Android向けに対応OS、料金、ライセンス付きで紹介します。',
+  intro: '自分の端末でファイルに質問できる完成品アプリを13本紹介します：{app:anythingllm}、{app:erudi}、{app:qube}、{app:hilbertraum}、{app:dognugget}、{app:compunity}、{app:mortise}、{app:knovum}、{app:surfsense}、{app:private-mind}、{app:anythingllm-mobile}、{app:off-grid-ai}。このページは全プラットフォームを扱います。インストールの詳細は[Windows版](/power-local-llm/best-local-chat-with-documents-apps-for-windows)、[Mac版](/power-local-llm/best-local-chat-with-documents-apps-for-mac)、[Android版](/power-local-llm/best-local-chat-with-documents-apps-for-android)の各リストをご覧ください。開発の土台となるライブラリやサーバーは[ローカルRAGフレームワーク](/power-local-llm/best-local-rag-frameworks)にまとめています。末尾の表には、ディレクトリで文書チャットに分類された全{N}アプリを掲載しています。{app:elephas}も候補です。ページ引用付きの有料アプリで、初期設定では開発元のクラウドを使います。',
   audience: 'プログラミングをせずに、パソコンやスマホで自分のファイルに質問したい方',
   readTime: '9分で読める',
   primaryTerm: 'ローカル文書チャットアプリ',
@@ -25,13 +25,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '自分のファイルへの質問に答える12アプリを、対応OS、ファイル形式、料金、動作場所で選びました。',
+    one: '自分のファイルへの質問に答える13アプリを、対応OS、ファイル形式、料金、動作場所で選びました。',
     plain: '「文書とチャット」とは、アプリにファイルを渡すと質問に合う箇所を探し、モデルがそこから答えることです。「ローカル」はモデルが手元のパソコンやスマホで動くことを指します。オンラインのモデルも呼び出せるアプリでは、送った文章が端末の外に出ます。',
     items: [
       'パソコン向けの無料オープンソース：{app:anythingllm}、{app:erudi}、{app:hilbertraum}、{app:surfsense}。',
       'ノート・調査向けの作業スペース：{app:knovum}と{app:qube}。有料または有料プランあり：{app:dognugget}、{app:compunity}、{app:mortise}。',
       'スマホ：{app:private-mind}、{app:anythingllm-mobile}、{app:off-grid-ai}。{app:mortise}はiPhoneとiPadにも対応します。',
       '対応OS、メモリ、ファイル形式はアプリごとに違うので、導入前に確認してください。',
+      'ページ引用付きの有料アプリ。初期設定はクラウドAIで、ローカルAIに切り替え可能：{app:elephas}。',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       'Androidスマホ：{app:private-mind}、{app:anythingllm-mobile}、{app:off-grid-ai}。',
       'iPhone・iPad：{app:private-mind}、{app:mortise}、{app:off-grid-ai}。',
       'スキャンしたPDFやページの写真：OCRや画像読み取りを掲げる{app:hilbertraum}、{app:knovum}、{app:surfsense}。',
+      '**MacまたはWindowsで、ページ引用付きの有料アプリ：** {app:elephas}。初期設定は開発元のクラウドなので、Local AIに切り替えてください。',
     ],
   },
   picks: [
@@ -81,8 +83,15 @@ export const copy: ListCopy = {
     { slug: 'off-grid-ai', role: 'スマホとパソコンに対応する1つのアプリ', bestFor: 'どの端末でも同じアプリ',
       why: '**Off Grid AIはAndroid、iPhone、Mac、Windows、Linux向けのローカルAIアプリで、PDFやテキストをプロジェクトのナレッジベースに登録できます。**[README](https://github.com/alichherawalla/off-grid-mobile-ai)によると、モバイル版は文書の分割と埋め込みを端末上で行います。',
       skip: '有料プランのないアプリを求める方には不向きです（[公式サイト](https://getoffgridai.co)にProの選択肢があります）。お使いのOSでの文書機能はアプリ内で確認してください。' },
+      {
+      slug: 'elephas',
+      role: 'ページ引用付きの有料アプリ（初期設定はクラウド）',
+      bestFor: '出典付きの回答、有料アプリ',
+      why: '**Elephasは、MacとWindows向けのクローズドソースの有料アプリです。[開発元](https://elephas.app)によると、ファイルへの質問に答え、該当箇所をページ、スライド、シート付きで引用します。** [ドキュメント](https://elephas.app/docs/ai-options/choose-a-local-model)には、設定で選ぶQwenモデルのローカルAIモードが説明されています。',
+      skip: '初期設定は開発元のクラウドAIで、このモードでは質問と関連する箇所が送信されます。非公開のファイルを端末内にとどめたい場合は、追加する前にSettings > AIでLocal AIを選んでください。無料やオープンソースのアプリ、あるいはインターネットが一切不要なアプリを求める場合は見送ってください。サインインとプランの確認には接続が必要です。',
+    },
   ],
-  table: { title: '12本の比較表', text: '対応OS、料金、ライセンス、最終更新を各アプリのディレクトリ記録から表示します。' },
+  table: { title: '13本の比較表', text: '対応OS、料金、ライセンス、最終更新を各アプリのディレクトリ記録から表示します。' },
   how: {
     title: '選び方',
     items: [
@@ -97,7 +106,7 @@ export const copy: ListCopy = {
     title: '選定方法',
     content: [
       '選定の条件は、PromptQuorumの個別レビューがあること、自分のファイルを追加できること、ローカルモデルを使えること、直近3か月以内に開発元の更新があることです。端末やファイル形式ごとの編集部の選択で、測定による順位ではありません。料金、ライセンス、対応OS、最終更新はディレクトリ記録から読み取ります。',
-      '導入に関する事実は、各開発元のサイト、README、ドキュメント、App Storeのページに基づき、各項目にリンクしています（2026年12月26日に確認）。PromptQuorumはこのリストのためにアプリを実行・測定していないため、回答品質や速度については主張しません。',
+      '導入に関する事実は、各開発元のサイト、README、ドキュメント、App Storeのページに基づき、各項目にリンクしています（2026年13月26日に確認）。PromptQuorumはこのリストのためにアプリを実行・測定していないため、回答品質や速度については主張しません。Elephasのページは2027年1月2日に確認しました。',
     ],
   },
   mistakes: {
@@ -112,8 +121,8 @@ export const copy: ListCopy = {
   faq: {
     title: 'よくある質問',
     faqs: [
-      { q: 'インターネットなしでPDFに質問できますか？', a: 'ローカルモデルを使えば可能です。アプリとモデルのダウンロードには接続が必要で、更新やライセンスを確認するアプリもあるため、各項目の注記をご確認ください。' },
-      { q: 'どのアプリが無料ですか？', a: 'AnythingLLM、Erudi、HilbertRaum、Knovum、SurfSense、Private Mind、AnythingLLM Mobileは無料と登録されています。Qube、Compunity、Off Grid AIは有料プランがあり、DogNuggetとMortiseは有料です。' },
+      { q: 'インターネットなしでPDFに質問できますか？', a: 'ローカルモデルを使えば可能です。アプリとモデルのダウンロードには接続が必要で、更新やライセンスを確認するアプリもあるため、各項目の注記をご確認ください。Elephasはサインインとプラン確認に接続が必要で、初期設定では開発元のクラウドを使います。' },
+      { q: 'どのアプリが無料ですか？', a: 'AnythingLLM、Erudi、HilbertRaum、Knovum、SurfSense、Private Mind、AnythingLLM Mobileは無料と登録されています。Qube、Compunity、Off Grid AIは有料プランがあり、DogNuggetとMortiseは有料です。Elephasは有料アプリです。' },
       { q: 'AndroidやiPhoneで使えるのは？', a: 'Private MindとOff Grid AIはAndroidとiPhone、AnythingLLM MobileはAndroid、MortiseはiPhone、iPad、Macに対応します。' },
       { q: 'メモリはどれくらい必要ですか？', a: 'HilbertRaumは最低8GB、Qubeは16GBとしています。大きいモデルはさらに必要で、スマホはパソコンより小さいモデルを動かします。' },
       { q: 'RAGフレームワークとの違いは？', a: 'こちらは画面のある完成品アプリです。[RAGフレームワーク](/power-local-llm/best-local-rag-frameworks)は開発の土台となるライブラリやサーバーです。検索機能を内蔵したデスクトップアプリ3本は[RAG内蔵のローカルAIアプリ](/power-local-llm/local-ai-app-with-built-in-rag)をご覧ください。' },
@@ -123,8 +132,9 @@ export const copy: ListCopy = {
   sources: {
     title: '情報源',
     items: [
-      '各アプリの公式サイト、README、ドキュメント、App Storeのページ（各項目にリンク、2026年12月26日に確認）。',
+      '各アプリの公式サイト、README、ドキュメント、App Storeのページ（各項目にリンク、2026年13月26日に確認）。Elephasのページは2027年1月2日に確認しました。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み取る記録です。',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

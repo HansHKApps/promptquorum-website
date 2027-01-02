@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지',
-  seoTitle: 'Mac용 로컬 AI 이미지 생성 앱 추천: 칩·macOS 기준 8가지',
-  metaDescription: 'Mac용 이미지 생성 앱 8개: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI 등. macOS 버전, 설치 방법, 라이선스를 앱별로 정리했습니다.',
-  twitterDescription: 'Mac에서 어떤 이미지 생성 앱을 고를까요? 칩, macOS 버전, 설치 방법으로 나눈 8개 앱을 개발사 정보와 앱 기록을 바탕으로 소개합니다.',
-  intro: 'Mac에서 로컬 AI로 이미지를 생성하는 주요 방법은 {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion}, {app:mold}의 8개 앱으로 정리됩니다. 이 목록은 Mac이 정하는 조건, 곧 칩, macOS 버전, 각 앱의 설치 방법을 기준으로 나눕니다. Windows와 Linux는 [모든 시스템용 이미지 생성 앱 목록](/power-local-llm/best-local-image-generation-apps)에서 더 넓게 다룹니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 이미지 생성 태그가 붙은 Mac용 앱 전체 {N}개를 실었습니다.',
+  title: 'Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 9가지',
+  seoTitle: 'Mac용 로컬 AI 이미지 생성 앱 추천: 칩·macOS 기준 9가지',
+  metaDescription: 'Mac용 이미지 생성 앱 9개: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI 등. macOS 버전, 설치 방법, 라이선스를 앱별로 정리했습니다.',
+  twitterDescription: 'Mac에서 어떤 이미지 생성 앱을 고를까요? 칩, macOS 버전, 설치 방법으로 나눈 9개 앱을 개발사 정보와 앱 기록을 바탕으로 소개합니다.',
+  intro: 'Mac에서 로컬 AI로 이미지를 생성하는 주요 방법은 {app:sdnext}, {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion}, {app:mold}의 9개 앱으로 정리됩니다. 이 목록은 Mac이 정하는 조건, 곧 칩, macOS 버전, 각 앱의 설치 방법을 기준으로 나눕니다. Windows와 Linux는 [모든 시스템용 이미지 생성 앱 목록](/power-local-llm/best-local-image-generation-apps)에서 더 넓게 다룹니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 이미지 생성 태그가 붙은 Mac용 앱 전체 {N}개를 실었습니다.',
   audience: '자신의 Mac에서 텍스트로 이미지를 생성하려 하며, 칩과 macOS 버전, 감당할 수 있는 설정의 번거로움에 맞는 앱이 필요한 Mac 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Mac 로컬 AI 이미지 생성',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 이미지 생성 앱 8개를 칩, macOS 버전, 설치 방법으로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 이미지 생성 앱 9개를 칩, macOS 버전, 설치 방법으로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 이미지 생성이란 Mac의 앱이 한 번 내려받은 이미지 모델로 텍스트를 이미지로 바꾸는 것입니다. 앱과 모델은 서로 다른 것이며, 모델마다 라이선스가 있습니다. "로컬"은 작업이 자신의 Mac에서 실행된다는 뜻이며, 일부 앱은 선택적인 온라인 기능도 제공하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '무료 오픈소스, Apple 실리콘: {app:diffusionbear}. 무료 단계가 있는 Mac App Store: {app:radiant-canvas}. 채팅과 이미지 생성을 한 앱에서: {app:nativ}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '더 세밀한 제어: 노드 그래프는 {app:comfyui}, 레이어가 있는 캔버스는 {app:invoke-ai}, Krita 안에서는 {app:krita-ai-diffusion}.',
       '스크립트나 터미널로 시작: ZIP으로 쓰는 {app:easy-diffusion}, 명령줄 도구와 Mac용 데스크톱 앱이 있는 {app:mold}.',
       'PromptQuorum은 이 앱들을 실행하거나 측정하지 않았으므로, 이 목록은 이미지 품질이나 속도에 대해 아무것도 말하지 않습니다.',
+      '스크립트로 실행하는 이미지·영상 브라우저 화면: {app:sdnext}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**스크립트나 터미널로 시작:** 시작 스크립트가 든 ZIP의 {app:easy-diffusion}, 또는 명령줄 도구인 {app:mold}. **하나의 런처에서 여러 화면:** {app:stability-matrix}. README에 Apple 실리콘용 다운로드가 있습니다.',
       '**표에 있는 다른 Mac 이미지 앱, 예를 들어 DiffusionBee(DiffusionBear와는 다른 프로젝트), AUTOMATIC1111, Fooocus:** {app:diffusionbee}, {app:automatic1111-webui}, {app:fooocus}는 지금도 Mac 버전을 밝히고 있으며, 표에는 각 앱의 마지막 업데이트와 3개월이 넘었을 때의 경고가 표시됩니다.',
       '**다른 시스템이나 다른 작업:** [모든 시스템용 이미지 생성 앱 목록](/power-local-llm/best-local-image-generation-apps), 이미 있는 사진을 고치려면 [Mac용 사진 편집·업스케일 앱](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac), 영상을 만들려면 [영상 생성 앱](/power-local-llm/best-local-video-generation-apps)이 있습니다.',
+      '**복제한 저장소에서 이미지·영상 브라우저 화면을 쓰려면:** {app:sdnext}.',
     ],
   },
   picks: [
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Mold는 Rust로 작성된 무료 MIT 라이선스 이미지·영상 생성 도구로, Apple 실리콘에서는 Metal을 사용합니다.** [개발사 페이지](https://utensils.io/mold)에 따르면 DMG로 받는 Mac 앱이 두 가지로, macOS 26 이상용 Mold Studio와 macOS 12 이상용 Mold Desktop이 있습니다. [README](https://github.com/utensils/mold)에는 명령줄 도구도 있고 지원 모델로 FLUX, Stable Diffusion, Z-Image, Qwen-Image가 나와 있습니다.',
       skip: '단계별 안내가 필요하거나 Intel Mac이라면 맞지 않습니다. Mac용 다운로드는 Apple 실리콘용 빌드이며, README에는 모델이 처음 사용할 때 자동으로 내려받아지고 하드웨어 요건은 모델 카탈로그를 참고하라고 적혀 있습니다. LAN, Tailscale, RunPod 같은 원격 호스트도 설명하므로, 이미지가 Mac 밖으로 나가면 안 된다면 설정하지 마십시오.',
     },
+    {
+      slug: 'sdnext',
+      role: '스크립트로 실행하는 이미지·영상 웹 인터페이스',
+      bestFor: 'Mac에서 브라우저 화면 사용',
+      why: '**SD.Next는 로컬 확산 모델로 이미지와 영상을 만들고 편집하는 무료 오픈 소스 웹 인터페이스이며, [저장소](https://github.com/vladmandic/sdnext)는 백엔드 중 하나로 Apple MPS를 적고 있습니다.** Mac에서는 저장소를 복제해 `./webui.sh`를 실행한 뒤 브라우저에서 사용합니다. 라이선스 파일은 Apache-2.0입니다.',
+      skip: '디스크 이미지나 App Store로 설치하는 Mac 앱을 원한다면 건너뛰십시오. 설치 방식이 개발자용입니다. 문서에는 최소 메모리가 명시되어 있지 않고, 모델마다 라이선스가 따로 있습니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       '[Easy Diffusion README](https://github.com/easydiffusion/easydiffusion): Mac용 다운로드, 하드웨어 목록, 사용 제한.',
       '[Mold 사이트](https://utensils.io/mold)와 [Mold README](https://github.com/utensils/mold): Mac 앱, Metal, 모델, 원격 호스트.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
     ],
   },
   related: {

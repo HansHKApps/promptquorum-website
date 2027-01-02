@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS',
-  seoTitle: 'Mejores generadores de imágenes con IA local para Mac: 8',
-  metaDescription: 'Ocho apps de imágenes para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI y más. Con versión de macOS, instalación y licencia de cada app.',
-  twitterDescription: '¿Qué app de generación de imágenes elegir en un Mac? Ocho apps ordenadas por chip, versión de macOS y forma de instalación, con datos de los desarrolladores y de los registros.',
-  intro: 'Ocho apps cubren las formas principales de generar imágenes con IA local en un Mac: {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion} y {app:mold}. Esta lista las ordena según lo que decide el Mac: el chip, la versión de macOS y cómo se instala cada app. Si usas Windows o Linux, la [lista de generadores de imágenes para todos los sistemas](/power-local-llm/best-local-image-generation-apps) tiene un abanico más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps para Mac con la etiqueta de generación de imágenes.',
+  title: 'Mejores apps de generación de imágenes con IA local para Mac: 9 opciones según chip y macOS',
+  seoTitle: 'Mejores generadores de imágenes con IA local para Mac: 9',
+  metaDescription: 'Nueve apps de imágenes para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI y más. Con versión de macOS, instalación y licencia de cada app.',
+  twitterDescription: '¿Qué app de generación de imágenes elegir en un Mac? Nueve apps ordenadas por chip, versión de macOS y forma de instalación, con datos de los desarrolladores y de los registros.',
+  intro: 'Nueve apps cubren las formas principales de generar imágenes con IA local en un Mac: {app:sdnext}, {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion} y {app:mold}. Esta lista las ordena según lo que decide el Mac: el chip, la versión de macOS y cómo se instala cada app. Si usas Windows o Linux, la [lista de generadores de imágenes para todos los sistemas](/power-local-llm/best-local-image-generation-apps) tiene un abanico más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps para Mac con la etiqueta de generación de imágenes.',
   audience: 'Usuarios de Mac que quieren generar imágenes a partir de texto en su propio Mac y necesitan una app que encaje con su chip, su versión de macOS y el esfuerzo de configuración que aceptan',
   readTime: '8 min de lectura',
   primaryTerm: 'generador de imágenes con IA local para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Ocho apps de generación de imágenes para Mac, elegidas según el chip, la versión de macOS y la forma de instalación; el precio, las plataformas y la licencia salen del registro de cada app.',
+    one: 'Nueve apps de generación de imágenes para Mac, elegidas según el chip, la versión de macOS y la forma de instalación; el precio, las plataformas y la licencia salen del registro de cada app.',
     plain: 'Generar imágenes en local significa que una app de tu Mac convierte un texto en una imagen con un modelo de imagen que descargas una vez. La app y el modelo son cosas distintas, y cada modelo tiene su propia licencia. «Local» significa que el trabajo se ejecuta en tu propio Mac; algunas apps también ofrecen funciones en línea opcionales, así que revisa la columna «Ejecución».',
     items: [
       'Gratis, de código abierto, Apple silicon: {app:diffusionbear}. La Mac App Store con nivel gratuito: {app:radiant-canvas}. Chat e imágenes en una app: {app:nativ}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Más control: {app:comfyui} para grafos de nodos, {app:invoke-ai} para un lienzo con capas y {app:krita-ai-diffusion} dentro de Krita.',
       'Inicio con script o terminal: {app:easy-diffusion} desde un ZIP y {app:mold} como herramienta de línea de comandos con apps de escritorio para Mac.',
       'PromptQuorum no ejecutó ni midió estas apps, así que la lista no dice nada sobre la calidad de imagen ni la velocidad.',
+      'Una interfaz de navegador para imágenes y vídeo, iniciada con un script: {app:sdnext}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Inicio con script o terminal:** {app:easy-diffusion} desde un ZIP con script de inicio, o {app:mold} como herramienta de línea de comandos. **Varias interfaces desde un solo lanzador:** {app:stability-matrix}, cuyo README indica una descarga para Apple silicon.',
       '**Otras apps de imágenes para Mac en la tabla, como DiffusionBee (un proyecto distinto de DiffusionBear), AUTOMATIC1111 y Fooocus:** {app:diffusionbee}, {app:automatic1111-webui} y {app:fooocus} siguen indicando una versión para Mac; la tabla muestra la última actualización de cada una y una advertencia si pasan más de tres meses.',
       '**Otro sistema u otra tarea:** la [lista de generadores de imágenes para todos los sistemas](/power-local-llm/best-local-image-generation-apps), la [edición de fotos y el escalado en Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) para cambiar una foto que ya tienes, y la [generación de vídeo](/power-local-llm/best-local-video-generation-apps) para imágenes en movimiento.',
+      '**Una interfaz de navegador para imágenes y vídeo desde un repositorio clonado:** {app:sdnext}.',
     ],
   },
   picks: [
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Mold es un generador de imágenes y vídeo gratuito, con licencia MIT y escrito en Rust, que usa Metal en Apple silicon.** Según [la página del desarrollador](https://utensils.io/mold), ofrece dos apps para Mac como descarga DMG, Mold Studio para macOS 26 o posterior y Mold Desktop para macOS 12 o posterior, y [su README](https://github.com/utensils/mold) añade una herramienta de línea de comandos y cita FLUX, Stable Diffusion, Z-Image y Qwen-Image entre los modelos admitidos.',
       skip: 'Descártala si quieres un tutorial paso a paso o tienes un Mac con Intel: las descargas para Mac son compilaciones para Apple silicon, y el README dice que los modelos se descargan solos en el primer uso y remite a su catálogo de modelos para las necesidades de hardware. También describe hosts remotos (LAN, Tailscale, RunPod); déjalos sin configurar si las imágenes deben quedarse en tu Mac.',
     },
+    {
+      slug: 'sdnext',
+      role: 'Interfaz web para imágenes y vídeo que se inicia con un script',
+      bestFor: 'Una interfaz de navegador en el Mac',
+      why: '**SD.Next es una interfaz web gratuita y de código abierto que crea y edita imágenes y vídeo con modelos de difusión locales; su [repositorio](https://github.com/vladmandic/sdnext) incluye Apple MPS entre sus backends.** En el Mac clonas el repositorio, ejecutas `./webui.sh` y trabajas en el navegador. El archivo de licencia indica Apache-2.0.',
+      skip: 'Descártala si quieres una app de Mac en imagen de disco o desde la App Store: la instalación es propia de desarrolladores. La documentación no indica una memoria mínima y cada modelo tiene su propia licencia.',
+    },
   ],
   table: {
-    title: 'Comparación de las 8 opciones',
+    title: 'Comparación de las 9 opciones',
     text: 'Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.',
   },
   how: {
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       '[README de Easy Diffusion](https://github.com/easydiffusion/easydiffusion): descarga para Mac, lista de hardware y restricciones de uso.',
       '[Sitio de Mold](https://utensils.io/mold) y [README de Mold](https://github.com/utensils/mold): apps para Mac, Metal, modelos y hosts remotos.',
       '[Directorio de apps de IA local de PromptQuorum](/directory): los registros que lee esta página.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README y web del proyecto: plataformas, hardware, instalación y licencia.',
     ],
   },
   related: {

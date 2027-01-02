@@ -1363,12 +1363,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**まず用途で選び、次にインストールの行を確認します。** 各行に最初に試すアプリと、その用途のリストへのリンクを載せています。`,
         items: [
           `**デスクトップのチャットと音声アシスタント：**${reviewLink('newelle', 'ja')}。ほかのチャットアプリは[ローカルAIチャットアプリおすすめ8選](/ja/power-local-llm/best-local-ai-chat-apps)。`,
-          `**他のアプリやターミナルにモデルを提供するサーバー：**${reviewLink('ollama', 'ja')}。ほかのエンジンは[ローカルLLM推論エンジンのおすすめ8選](/ja/power-local-llm/best-local-inference-engines)。`,
+          `**他のアプリやターミナルにモデルを提供するサーバー：**${reviewLink('ollama', 'ja')}。ほかのエンジンは[ローカルLLM推論エンジンのおすすめ9選](/ja/power-local-llm/best-local-inference-engines)。`,
           `**手元のドキュメントについての質問：**${reviewLink('anythingllm', 'ja')}。ファイルやノートの検索は[ローカルAI検索アプリおすすめ8選](/ja/power-local-llm/best-local-ai-search-apps)。`,
           `**録音の文字起こし：**${reviewLink('transcribe-offline', 'ja')}。ほかのアプリは[音声・動画向けオフライン文字起こしアプリおすすめ8選](/ja/power-local-llm/best-offline-speech-to-text-apps)。`,
           `**どのウィンドウにも入力できる音声入力：**${reviewLink('vocalinux', 'ja')}。ほかのアプリは[オフラインで使える音声入力アプリおすすめ8選](/ja/power-local-llm/best-offline-dictation-apps)。`,
           `**画像の生成：**${reviewLink('comfyui', 'ja')}。ほかのアプリは[ローカル画像生成AIアプリおすすめ8選](/ja/power-local-llm/best-local-image-generation-apps)。`,
-          `**ローカルモデルでのコーディング：**${reviewLink('zed', 'ja')}。ほかのアプリは[ローカルAIコードアシスタントおすすめ8選](/ja/power-local-llm/best-local-ai-code-assistants)、ターミナルでは[ローカルLLM対応のターミナル型コーディングエージェントおすすめ8選](/ja/power-local-llm/best-local-terminal-coding-agents)。`,
+          `**ローカルモデルでのコーディング：**${reviewLink('zed', 'ja')}。ほかのアプリは[ローカルAIコードアシスタントおすすめ8選](/ja/power-local-llm/best-local-ai-code-assistants)、ターミナルでは[ローカルLLM対応のターミナル型コーディングエージェントおすすめ10選](/ja/power-local-llm/best-local-terminal-coding-agents)。`,
           `**写真の整理：**${reviewLink('digikam', 'ja')}。ほかのアプリは[ローカルAIで写真を整理・検索するアプリおすすめ8選](/ja/power-local-llm/best-local-ai-photo-libraries)。`,
           `**そのほかの用途：**[テキスト読み上げ](/ja/power-local-llm/best-local-text-to-speech-apps)、[OCR](/ja/power-local-llm/best-local-ocr-apps)、[翻訳](/ja/power-local-llm/best-offline-translation-apps)、[字幕と吹き替え](/ja/power-local-llm/best-local-subtitle-dubbing-apps)にはそれぞれ別のリストがあります。各表の「プラットフォーム」列でLinuxに対応しているか確認してください。`,
         ],
@@ -2737,7 +2737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**먼저 용도로 고르고, 그다음 설치 안내를 읽으십시오.** 각 줄에는 가장 먼저 써 볼 앱과 해당 용도의 목록 링크가 있습니다.`,
         items: [
           `**데스크톱의 채팅과 음성 어시스턴트:** ${reviewLink('newelle', 'ko')}. 다른 채팅 앱은 [로컬 AI 채팅 앱 추천 8선](/ko/power-local-llm/best-local-ai-chat-apps)을 참고하십시오.`,
-          `**다른 앱과 터미널에 모델을 제공하는 서버:** ${reviewLink('ollama', 'ko')}. 다른 엔진은 [로컬 LLM 추론 엔진 추천 8선](/ko/power-local-llm/best-local-inference-engines)을 참고하십시오.`,
+          `**다른 앱과 터미널에 모델을 제공하는 서버:** ${reviewLink('ollama', 'ko')}. 다른 엔진은 [로컬 LLM 추론 엔진 추천 9선](/ko/power-local-llm/best-local-inference-engines)을 참고하십시오.`,
           `**내 문서에 대한 질문:** ${reviewLink('anythingllm', 'ko')}. 파일과 노트 검색은 [로컬 AI 검색 앱 추천 8선](/ko/power-local-llm/best-local-ai-search-apps)을 참고하십시오.`,
           `**녹음 변환:** ${reviewLink('transcribe-offline', 'ko')}. 다른 앱은 [오프라인 음성 텍스트 변환 앱 추천](/ko/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.`,
           `**모든 창에 입력하는 음성 입력:** ${reviewLink('vocalinux', 'ko')}. 다른 앱은 [오프라인 받아쓰기 앱 추천](/ko/power-local-llm/best-offline-dictation-apps)을 참고하십시오.`,

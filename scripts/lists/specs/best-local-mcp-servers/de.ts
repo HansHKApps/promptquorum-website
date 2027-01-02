@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste MCP-Server und Skills für lokale KI: 10 Empfehlungen für Dateien, Mail, Code und Browser',
-  seoTitle: 'Beste MCP-Server und Skills für lokale KI: 10 Tipps',
-  metaDescription: 'Zehn MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.',
-  twitterDescription: 'Welche MCP-Server und Skills passen zu lokaler KI? Zehn Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.',
-  intro: 'Zehn Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} und {app:skillspector}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „MCP-Server und Skills“ auf.',
+  title: 'Beste MCP-Server und Skills für lokale KI: 11 Empfehlungen für Dateien, Mail, Code und Browser',
+  seoTitle: 'Beste MCP-Server und Skills für lokale KI: 11 Tipps',
+  metaDescription: 'Elf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.',
+  twitterDescription: 'Welche MCP-Server und Skills passen zu lokaler KI? Elf Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.',
+  intro: 'Elf Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} und {app:skillspector}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „MCP-Server und Skills“ auf.',
   audience: 'Menschen, die eine lokale KI-App oder einen Coding-Agenten betreiben, ihm Zugriff auf Dateien, Notizen, Mac-Daten, Code, Browser oder ein Gedächtnis geben und die geladenen Skills prüfen möchten',
   readTime: '10 Min. Lesezeit',
   primaryTerm: 'beste MCP-Server für lokale KI',
@@ -25,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Zehn MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Elf MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzt; ein MCP-Server ist das Programm, das sie bereitstellt. Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent lädt. Beide laufen mit dem Zugriff, den Sie ihnen geben, deshalb zählt mehr, was sie erreichen können, als ihr Name.',
     items: [
       'Daten: {app:qmd} für Notizen und Dokumente, {app:localmcp} für Mail und Kalender auf dem Mac, {app:basic-memory} als Gedächtnis über Sitzungen hinweg.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Skills: {app:ecc} installiert ein Toolkit in einen Coding-Agenten, und {app:skillspector} prüft einen Skill vor der Installation.',
       'Server betreiben: {app:toolhive} startet jeden Server in einem eigenen Container.',
       'Jeder Server läuft mit dem Zugriff, den Sie ihm geben; lesen Sie, was er erreichen kann, bevor Sie ihn verbinden.',
+      'Websuche ohne API-Schlüssel: {app:wigolo}.',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Server in getrennten Containern:** {app:toolhive}. **Viele Server hinter einer Adresse:** {app:mcphub} oder {app:agentgateway}.',
       '**Websuche für ein lokales Modell:** siehe die [Rezension von web-search-mcp](/power-local-llm/web-search-mcp-review); das [GitHub-Repository](https://github.com/mrkrsl/web-search-mcp) zeigt den letzten Commit im August 2025, prüfen Sie das Projekt also, bevor Sie sich darauf verlassen.',
       '**Eine engere Liste:** Für den [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), den [Offline-Einsatz](/power-local-llm/best-local-mcp-servers-offline) und [Linux](/power-local-llm/best-local-mcp-servers-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
+      '**Aktuelle Websuche und Seitenabruf für Ihren Agenten:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**Tabroost entlädt ungenutzte Tabs, und sein Windows-Helfer ist zugleich ein MCP-Server: Ein KI-Client kann freien RAM anfordern, bevor er ein Modell oder ein Rendering startet.** Die [KI-Werkzeugseite des Herstellers](https://ohteq.com/tabroost/ai-tools/) beschreibt fünf Werkzeuge und eine Einrichtung für Claude Code mit einer Zeile; entladene Tabs laden beim Anklicken neu.',
       skip: 'Nichts für Sie, wenn Grafikspeicher fehlt oder Sie keinen Windows-PC nutzen: Tabroost gibt keinen GPU-Speicher frei, der Helfer läuft nur unter Windows, das Verkleinern geladener Tabs kostet Geld und Quellcode ist nicht veröffentlicht.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Websuche und Seitenabruf für Agenten ohne API-Schlüssel',
+      bestFor: 'Aktuelle Websuche für Ihren KI-Agenten',
+      why: '**Wigolo ist ein kostenloser MCP-Server unter AGPL-3.0, der einem KI-Agenten Websuche, Seitenabruf und Crawling vom eigenen Rechner aus ermöglicht, ohne API-Schlüssel.** Laut [README](https://github.com/KnockOutEZ/wigolo#readme) bleiben Ranking, Embeddings und Cache auf Ihrem Gerät, ein lokales Modell über Ollama ist optional, und die Installation läuft mit `npx wigolo init` ab Node.js 22.',
+      skip: 'Verzichten Sie darauf, wenn Sie offline arbeiten müssen: Ihre Anfragen erreichen die öffentlichen Suchmaschinen und Websites, die Sie ansprechen. Das Projekt bezeichnet sich als öffentliche Beta eines einzelnen Entwicklers und bittet Unternehmen und kommerzielle Nutzer, eine kommerzielle Lizenz zu nehmen oder es zu sponsern.',
+    },
   ],
   table: {
-    title: 'Vergleich der 10 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -168,7 +177,7 @@ export const copy: ListCopy = {
       { q: 'Was ist der Unterschied zwischen einem Skill und einem MCP-Server?', a: 'Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent wie Claude Code oder Codex lädt, um ein Vorgehen zu befolgen. Ein MCP-Server bietet dagegen Werkzeuge und Daten, die der Agent aufruft. Beide laufen mit dem Zugriff, den Sie ihnen geben; deshalb prüft SkillSpector Skills und kapselt ToolHive Server.' },
       { q: 'Ist die Installation von MCP-Servern sicher?', a: 'Nicht automatisch. Ein lokaler MCP-Server läuft mit den Rechten Ihres Kontos, ein fehlerhafter oder bösartiger könnte also Dateien lesen oder Befehle ausführen. Die offiziellen MCP-Sicherheitshinweise empfehlen eingeschränkten Zugriff und eine Zustimmung, bevor Befehle laufen; installieren Sie daher von der Seite des Herstellers, lesen Sie, was der Server erreichen kann, und geben Sie ihm den engsten Zugriff, der genügt.' },
       { q: 'Senden MCP-Server meine Daten irgendwohin?', a: 'Ein lokaler Server läuft auf Ihrem Computer, doch der verbundene KI-Client erhält, was der Server zurückgibt, und kann es an ein gehostetes Modell weiterreichen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine Hybrid-App kann für einzelne Funktionen Cloud-Dienste nutzen.' },
-      { q: 'Welcher MCP-Server gibt einem lokalen Modell Websuche?', a: 'Das Verzeichnis führt dafür web-search-mcp auf: Laut [README](https://github.com/mrkrsl/web-search-mcp#readme) ist es ein lokal betriebener MCP-Server, der lokalen Modellen Websuche und das Auslesen von Seiteninhalten bietet und mit LM Studio und LibreChat entwickelt und getestet wurde. Das Repository zeigt den letzten Commit im August 2025; lesen Sie die [Rezension](/power-local-llm/web-search-mcp-review) und prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Browser MCP kann außerdem in Ihrem angemeldeten Browser arbeiten.' },
+      { q: 'Welcher MCP-Server gibt einem lokalen Modell Websuche?', a: 'Das Verzeichnis führt dafür web-search-mcp auf: Laut [README](https://github.com/mrkrsl/web-search-mcp#readme) ist es ein lokal betriebener MCP-Server, der lokalen Modellen Websuche und das Auslesen von Seiteninhalten bietet und mit LM Studio und LibreChat entwickelt und getestet wurde. Das Repository zeigt den letzten Commit im August 2025; lesen Sie die [Rezension](/power-local-llm/web-search-mcp-review) und prüfen Sie das Projekt, bevor Sie sich darauf verlassen. Browser MCP kann außerdem in Ihrem angemeldeten Browser arbeiten. Wigolo, eine der Empfehlungen, bietet laut README ebenfalls Websuche ohne API-Schlüssel.' },
       { q: 'Welche Server funktionieren mit einem lokalen Modell wie Ollama oder LM Studio?', a: 'Das Modell läuft im verbundenen Client, nicht im Server; wählen Sie daher einen Client, der MCP und Ihr lokales Modell unterstützt. ToolHive nennt LM Studio unter den Clients, die es einrichten kann, und die [Anleitung zu Ollama und MCP](/power-local-llm/local-ai-agents-with-mcp) behandelt einen Client für Ollama. Einige Server wie SkillSpector können für ihre eigene Analyse zusätzlich ein lokales Modell aufrufen.' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum unterhält zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },
     ],

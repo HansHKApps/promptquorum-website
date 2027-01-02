@@ -174,6 +174,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "Open-source automations with a model you host"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "Approved agent workflows with cost limits"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "Ready-made role teams on a canvas"
     }
   ],
   "de": [
@@ -208,6 +216,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "Open-Source-Automatisierungen mit selbst betriebenem Modell"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "Freigegebene Agenten-Workflows mit Kostengrenze"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "Fertige Rollenteams auf der Arbeitsfläche"
     }
   ],
   "fr": [
@@ -242,6 +258,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "Automatisations open source avec un modèle que vous hébergez"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "Workflows d’agents validés avec plafond de coût"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "Équipes de rôles prêtes sur un canevas"
     }
   ],
   "ja": [
@@ -276,6 +300,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "自分でホストするモデルを使うオープンソースの自動化"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "承認とコスト上限のあるエージェント作業"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "キャンバスで使える役割チーム"
     }
   ],
   "zh": [
@@ -310,6 +342,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "使用自己托管的模型的开源自动化"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "需确认且可限制花费的智能体工作流"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "画布上的现成角色团队"
     }
   ],
   "es": [
@@ -344,6 +384,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "Automatizaciones de código abierto con un modelo que alojas tú"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "Flujos de agentes aprobados con límite de gasto"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "Equipos de roles listos en un lienzo"
     }
   ],
   "pt": [
@@ -378,6 +426,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "Automações de código aberto com um modelo que você hospeda"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "Workflows de agentes aprovados com limite de gasto"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "Equipes de papéis prontas numa tela"
     }
   ],
   "ar": [
@@ -412,6 +468,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "أتمتة مفتوحة المصدر مع نموذج تستضيفه بنفسك"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "سير عمل وكلاء معتمد بحدّ للتكلفة"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "فرق أدوار جاهزة على لوحة"
     }
   ],
   "ko": [
@@ -446,6 +510,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "activepieces",
       "bestFor": "직접 호스팅하는 모델을 쓰는 오픈소스 자동화"
+    },
+    {
+      "slug": "synapseorch",
+      "bestFor": "승인과 비용 한도가 있는 에이전트 워크플로"
+    },
+    {
+      "slug": "agency-orchestrator",
+      "bestFor": "캔버스에서 쓰는 준비된 역할 팀"
     }
   ]
 }
@@ -462,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC`,
-    seoTitle: `Best Local AI Workflow Builders for Windows: 8 Picks`,
-    intro: `Eight apps cover the main ways to build workflows with a local model on a Windows PC: ${reviewLink('nodetool', 'en')}, ${reviewLink('dagu', 'en')}, ${reviewLink('langflow', 'en')}, ${reviewLink('loors', 'en')}, ${reviewLink('kestra', 'en')}, ${reviewLink('n8n', 'en')}, ${reviewLink('dify', 'en')} and ${reviewLink('activepieces', 'en')}. This list is about how each one installs and runs on Windows; for every device see the [workflow builders list](/power-local-llm/best-local-ai-workflow-builders). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged workflow and node builders.`,
-    metaDescription: `Eight workflow builders for Windows with a local model: NodeTool, Dagu, Langflow, Kestra, n8n and more. Installer, WSL 2 or Docker route, price, licence.`,
-    twitterDescription: `Which workflow builder should you pick on Windows? Eight apps by install route (installer, Scoop, Java JAR, or Docker Desktop with WSL 2), with price and licence from the app records.`,
+    title: `Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC`,
+    seoTitle: `Best Local AI Workflow Builders for Windows: 10 Picks`,
+    intro: `Ten apps cover the main ways to build workflows with a local model on a Windows PC: ${reviewLink('synapseorch', 'en')}, ${reviewLink('agency-orchestrator', 'en')}, ${reviewLink('nodetool', 'en')}, ${reviewLink('dagu', 'en')}, ${reviewLink('langflow', 'en')}, ${reviewLink('loors', 'en')}, ${reviewLink('kestra', 'en')}, ${reviewLink('n8n', 'en')}, ${reviewLink('dify', 'en')} and ${reviewLink('activepieces', 'en')}. This list is about how each one installs and runs on Windows; for every device see the [workflow builders list](/power-local-llm/best-local-ai-workflow-builders). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Windows apps tagged workflow and node builders.`,
+    metaDescription: `Ten workflow builders for Windows with a local model: NodeTool, Dagu, Langflow, Kestra, n8n and more. Installer, WSL 2 or Docker route, price, licence.`,
+    twitterDescription: `Which workflow builder should you pick on Windows? Ten apps by install route (installer, Scoop, Java JAR, or Docker Desktop with WSL 2), with price and licence from the app records.`,
     audience: `Windows users who want to automate tasks with visual or code-first workflows and a model that runs on their own PC, and want to know the install route and limits of each builder`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -507,7 +579,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Automations between apps, run in Docker Desktop`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: AI apps and document Q&A in Docker Desktop with WSL 2`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: Open-source automations in WSL 2 with Docker Compose`, anchor: 'pick-activepieces' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: Self-Hosted Workflows With Sign-Off Steps`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: Teams of AI Roles From a One-Sentence Task`, anchor: 'pick-agency-orchestrator' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `Choose by Install Route, WSL 2, Memory and Where the Model Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows Workflow Builder Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -522,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight workflow builders are picked by how they install on Windows, whether they need Docker, WSL 2 or Java, and how they reach a model, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten workflow builders are picked by how they install on Windows, whether they need Docker, WSL 2 or Java, and how they reach a model, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A workflow builder chains steps, such as a trigger, a model call and an action, in an editor instead of in code. “Local” means you run the builder on your own PC and can point its model step at a model that also runs there. Most are hybrid and can also call online services, so check the Runs column.` },
         ],
         items: [
@@ -530,6 +604,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `A program you install from a package: ${reviewLink('dagu', 'en')} with an installer, PowerShell or Scoop, and ${reviewLink('kestra', 'en')} as a Java JAR.`,
           `Platforms you run in Docker Desktop or WSL 2: ${reviewLink('n8n', 'en')} for automations between apps, ${reviewLink('dify', 'en')} for AI apps with documents and ${reviewLink('activepieces', 'en')} for open-source automations.`,
           `A workflow builder runs the steps you define; an agent decides its own steps and has its own list.`,
+          `Workflows built from a description, with sign-off steps: ${reviewLink('synapseorch', 'en')}.`,
+          `A team of AI roles from a one-sentence task: ${reviewLink('agency-orchestrator', 'en')}.`,
         ],
       },
       whichApp: {
@@ -542,6 +618,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Docker Desktop with WSL 2 is fine and you want automations between business apps:** ${reviewLink('n8n', 'en')}. **AI apps with documents and agents:** ${reviewLink('dify', 'en')}. **Open-source automations:** ${reviewLink('activepieces', 'en')}.`,
           `**You have an NVIDIA graphics card and want image or video generation in the app:** ${reviewLink('nodetool', 'en')}, whose guide says that work needs a graphics card; the other picks run the model in a separate server such as Ollama.`,
           `**An agent that decides its own steps:** the [local AI agents list for Windows](/power-local-llm/best-local-ai-agents-for-windows). **Servers that give a model tools:** the [MCP servers list for Windows](/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**A workflow that waits for your approval and has a spending limit per run:** ${reviewLink('synapseorch', 'en')}.`,
+          `**Several AI roles working through one task on a visual canvas:** ${reviewLink('agency-orchestrator', 'en')}.`,
         ],
       },
       pick_nodetool: {
@@ -616,9 +694,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a native Windows installer, because the documented route is Docker inside WSL 2. Its [README](https://github.com/activepieces/activepieces) also says the enterprise features sit under a separate commercial licence.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: Self-Hosted Workflows With Sign-Off Steps`,
+        content: [
+          `**SynapseOrch is a self-hosted workflow and agent builder that, according to its [README](https://github.com/synapseorch-ai/synapse-ai), turns a plain description into steps, marks where you sign off and runs them on the path you approved.** You can also draw a workflow on a canvas, set a spending limit per run and use Ollama or your own model keys. The engine is AGPL-3.0 and free to self-host, and the maker also sells a hosted cloud with free and paid plans.`,
+          `${factsLine('synapseorch', 'en', LABELS.en)}`,
+          `Skip it if you want to build from a description with only a small local model: the README says that does not work well yet. Its Docker command publishes the web port on every network interface and mounts the Docker socket, so review both lines before you copy it.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: Teams of AI Roles From a One-Sentence Task`,
+        content: [
+          `**Agency Orchestrator is a free, Apache-2.0 tool that, according to its [README](https://github.com/jnMetaCode/agency-orchestrator), turns a one-sentence task into a workflow of AI roles that you can follow and edit on a visual canvas.** It offers desktop installers for macOS, Windows and Linux, an npm command and a Docker image, and works with Ollama or hosted providers. Key steps can wait for your sign-off.`,
+          `${factsLine('agency-orchestrator', 'en', LABELS.en)}`,
+          `Skip it if you only have a small local model or need signed Windows builds: the maker reports that models around 8B can do worse than a single call, and the Windows releases are unsigned. The Docker image has no login, so keep it on a trusted network.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -627,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choose by Install Route, WSL 2, Memory and Where the Model Runs`,
         items: [
-          `**Start with the install route.** NodeTool, Langflow Desktop and Loors install as Windows apps, Dagu installs with an installer, PowerShell or Scoop, Kestra runs as a JAR or in Docker, and n8n, Dify and Activepieces run in Docker, which on Windows usually means Docker Desktop or WSL 2.`,
+          `**Start with the install route.** NodeTool, Langflow Desktop and Loors install as Windows apps, Dagu installs with an installer, PowerShell or Scoop, Kestra runs as a JAR or in Docker, and n8n, Dify and Activepieces run in Docker, which on Windows usually means Docker Desktop or WSL 2. According to their makers, Agency Orchestrator has a Windows setup EXE, which is unsigned, and SynapseOrch installs with a PowerShell command.`,
           `**Check what the install needs from your PC.** The makers state their own limits: Loors lists Windows 10 and 11 on x64, Langflow Desktop may need the Microsoft C++ Build Tools, Kestra’s JAR needs a Java runtime, and Activepieces asks for Docker Compose v2 inside WSL 2.`,
           `**Plan the memory for Docker.** Dify’s guide lists at least 4 GiB of RAM, Activepieces asks for at least 4 GB of RAM and Kestra’s own pages ask for at least 2 vCPUs and 4 GiB, before the model you run next to it takes its share.`,
           `**Decide where the model runs.** The Ollama pages of n8n and Langflow give localhost addresses, and inside a Docker container localhost is the container, so a model that runs on Windows outside Docker needs an address the container can reach. The Runs column shows Local or Hybrid, and a Hybrid builder can also call hosted models and online services.`,
@@ -647,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review. A licence named here covers the app itself; the models an app connects to carry their own licences.`,
           `The picks follow each maker’s website, README or documentation, linked in the picks, including the Windows install route and the requirements they state. PromptQuorum did not run or benchmark these apps for this list, so it makes no claim about how well a workflow runs, how fast it is or how reliable it is.`,
-          `An app is only listed with its own PromptQuorum review, and archived projects are left out. A pick had to name a Windows install route on a maker page and a way to use a model you host, which is why apps without either are in the table but not among the eight. Apps with no dated update are shown without a date, never as “no update”.`,
+          `An app is only listed with its own PromptQuorum review, and archived projects are left out. A pick had to name a Windows install route on a maker page and a way to use a model you host, which is why apps without either are in the table but not among the ten. Apps with no dated update are shown without a date, never as “no update”.`,
         ],
       },
       commonMistakes: {
@@ -667,10 +763,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local AI workflow builder for Windows?`, a: `It depends on the install route you want. NodeTool and Langflow Desktop are apps you install on Windows, Dagu installs with an installer, PowerShell or Scoop, Kestra runs as a Java JAR or in Docker, and n8n, Dify and Activepieces run in Docker Desktop or WSL 2. The picks above give the reason for each.` },
-          { q: `Do I need Docker or WSL 2 to run a workflow builder on Windows?`, a: `Not for all of them. According to the makers, NodeTool, Langflow Desktop and Loors install as Windows apps, Dagu has an installer, PowerShell and Scoop routes and Kestra offers a standalone JAR, while Dify names Docker Desktop with WSL 2, Activepieces names WSL 2 and n8n runs in Docker.` },
+          { q: `Do I need Docker or WSL 2 to run a workflow builder on Windows?`, a: `Not for all of them. According to the makers, NodeTool, Langflow Desktop and Loors install as Windows apps, Dagu has an installer, PowerShell and Scoop routes and Kestra offers a standalone JAR, while Dify names Docker Desktop with WSL 2, Activepieces names WSL 2 and n8n runs in Docker. According to their makers, Agency Orchestrator has a Windows setup EXE, which is unsigned, and SynapseOrch installs with a PowerShell command.` },
           { q: `Can a workflow in Docker use the Ollama that runs on my PC?`, a: `Only if the container can reach the PC. Inside a container, localhost is the container itself, so an address such as the n8n default http://localhost:11434 does not point at Ollama on Windows; use an address the container can reach and check your builder’s documentation for the setting. PromptQuorum has not tested these connections.` },
           { q: `Which of these workflow builders run without an NVIDIA GPU?`, a: `The workflow builders themselves do not name a GPU requirement on the pages read for this list, except that NodeTool’s guide says image and video generation on your own machine need a graphics card, and its GPU table lists CUDA builds for NVIDIA cards and CPU for AMD cards on Windows. How fast a model runs depends on the model server you connect, such as Ollama, and PromptQuorum has not measured it.` },
-          { q: `Which of these builders are free and open source?`, a: `As the makers state them, the licences are AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 or later (Dagu), Apache 2.0 (Kestra), MIT for the community edition (Activepieces), fair-code under the Sustainable Use License (n8n), Apache 2.0 with additional conditions (Dify) and source-available FSL-1.1-MIT (Loors). NodeTool, Langflow and Loors are listed as free, the other five as freemium; the [open-source list](/power-local-llm/best-local-ai-workflow-builders-open-source) covers licences in detail.` },
+          { q: `Which of these builders are free and open source?`, a: `As the makers state them, the licences are AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 or later (Dagu), Apache 2.0 (Kestra), MIT for the community edition (Activepieces), fair-code under the Sustainable Use License (n8n), Apache 2.0 with additional conditions (Dify) and source-available FSL-1.1-MIT (Loors). NodeTool, Langflow and Loors are listed as free, five others as freemium; the [open-source list](/power-local-llm/best-local-ai-workflow-builders-open-source) covers licences in detail. Of the two further picks, SynapseOrch (AGPL-3.0) is listed as freemium and Agency Orchestrator (Apache-2.0) as free.` },
           { q: `How much memory should I give Docker on Windows?`, a: `Follow the maker: Dify’s guide lists at least 2 CPU cores and 4 GiB of RAM, and Activepieces asks for at least 2 vCPUs and 4 GB of RAM. A model served by Ollama on the same PC needs memory of its own, and how much depends on the model.` },
           { q: `Is there a Windows installer for n8n?`, a: `The pages read for this list describe n8n on Windows through Docker Desktop, and the npm guide says versions from 3.0 are not published to npm. Check the maker’s installation pages for the current route, because they can change.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
@@ -703,8 +799,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC`,
-      description: `Eight workflow builders for Windows with a local model: NodeTool, Dagu, Langflow, Kestra, n8n and more. Installer, WSL 2 or Docker route, price, licence.`,
+      headline: `Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC`,
+      description: `Ten workflow builders for Windows with a local model: NodeTool, Dagu, Langflow, Kestra, n8n and more. Installer, WSL 2 or Docker route, price, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -724,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -736,11 +832,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste lokale KI-Workflow-Builder für Windows: 8 Empfehlungen zum Automatisieren auf Ihrem PC`,
-    seoTitle: `Beste lokale KI-Workflow-Builder für Windows: 8 Tipps`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, auf einem Windows-PC Workflows mit einem lokalen Modell zu bauen: ${reviewLink('nodetool', 'de')}, ${reviewLink('dagu', 'de')}, ${reviewLink('langflow', 'de')}, ${reviewLink('loors', 'de')}, ${reviewLink('kestra', 'de')}, ${reviewLink('n8n', 'de')}, ${reviewLink('dify', 'de')} und ${reviewLink('activepieces', 'de')}. Diese Liste zeigt, wie jede App unter Windows installiert wird und läuft; für alle Geräte gibt es die [Liste der Workflow-Builder](/de/power-local-llm/best-local-ai-workflow-builders). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag Workflow- und Node-Builder auf.`,
-    metaDescription: `Acht Workflow-Builder für Windows mit lokalem Modell: NodeTool, Dagu, Langflow, Kestra, n8n u. a. Installer-, WSL-2- oder Docker-Weg, Preis und Lizenz.`,
-    twitterDescription: `Welcher Workflow-Builder passt auf Windows? Acht Apps nach Installationsweg (Installer, Scoop, Java-JAR oder Docker Desktop mit WSL 2), mit Preis und Lizenz aus den App-Einträgen.`,
+    title: `Beste lokale KI-Workflow-Builder für Windows: 10 Empfehlungen zum Automatisieren auf Ihrem PC`,
+    seoTitle: `Beste lokale KI-Workflow-Builder für Windows: 10 Tipps`,
+    intro: `Zehn Apps decken die wichtigsten Wege ab, auf einem Windows-PC Workflows mit einem lokalen Modell zu bauen: ${reviewLink('synapseorch', 'de')}, ${reviewLink('agency-orchestrator', 'de')}, ${reviewLink('nodetool', 'de')}, ${reviewLink('dagu', 'de')}, ${reviewLink('langflow', 'de')}, ${reviewLink('loors', 'de')}, ${reviewLink('kestra', 'de')}, ${reviewLink('n8n', 'de')}, ${reviewLink('dify', 'de')} und ${reviewLink('activepieces', 'de')}. Diese Liste zeigt, wie jede App unter Windows installiert wird und läuft; für alle Geräte gibt es die [Liste der Workflow-Builder](/de/power-local-llm/best-local-ai-workflow-builders). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Windows-Apps mit dem Tag Workflow- und Node-Builder auf.`,
+    metaDescription: `Zehn Workflow-Builder für Windows mit lokalem Modell: NodeTool, Dagu, Langflow, Kestra, n8n u. a. Installer-, WSL-2- oder Docker-Weg, Preis und Lizenz.`,
+    twitterDescription: `Welcher Workflow-Builder passt auf Windows? Zehn Apps nach Installationsweg (Installer, Scoop, Java-JAR oder Docker Desktop mit WSL 2), mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Windows-Nutzer, die Aufgaben mit visuellen oder codebasierten Workflows und einem Modell auf dem eigenen PC automatisieren möchten und Installationsweg und Grenzen jedes Builders kennen wollen`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -781,7 +877,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Automatisierungen zwischen Apps, betrieben in Docker Desktop`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: KI-Apps und Dokumenten-Fragen in Docker Desktop mit WSL 2`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: Open-Source-Automatisierungen in WSL 2 mit Docker Compose`, anchor: 'pick-activepieces' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: Selbst gehostete Workflows mit Freigabeschritten`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: KI-Rollen-Teams aus einem Satz`, anchor: 'pick-agency-orchestrator' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Installationsweg, WSL 2, Speicher und Ausführungsort des Modells wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-Apps für Workflows im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -796,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Workflow-Builder, nach Installationsweg unter Windows, nach Bedarf an Docker, WSL 2 oder Java und nach der Anbindung eines Modells ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn Workflow-Builder, nach Installationsweg unter Windows, nach Bedarf an Docker, WSL 2 oder Java und nach der Anbindung eines Modells ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Ein Workflow-Builder verkettet Schritte wie Auslöser, Modellaufruf und Aktion in einem Editor statt im Code. „Lokal“ heißt, dass Sie den Builder auf Ihrem eigenen PC betreiben und seinen Modellschritt auf ein Modell richten können, das ebenfalls dort läuft. Die meisten sind hybrid und können auch Online-Dienste aufrufen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -804,6 +902,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ein Programm aus einem Paket: ${reviewLink('dagu', 'de')} per Installer, PowerShell oder Scoop und ${reviewLink('kestra', 'de')} als Java-JAR.`,
           `Plattformen für Docker Desktop oder WSL 2: ${reviewLink('n8n', 'de')} für Automatisierungen zwischen Apps, ${reviewLink('dify', 'de')} für KI-Apps mit Dokumenten und ${reviewLink('activepieces', 'de')} für Open-Source-Automatisierungen.`,
           `Ein Workflow-Builder führt die Schritte aus, die Sie festlegen; ein Agent bestimmt seine Schritte selbst und hat eine eigene Liste.`,
+          `Workflows aus einer Beschreibung, mit Freigabeschritten: ${reviewLink('synapseorch', 'de')}.`,
+          `Ein Team aus KI-Rollen aus einem einzigen Satz: ${reviewLink('agency-orchestrator', 'de')}.`,
         ],
       },
       whichApp: {
@@ -816,6 +916,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Docker Desktop mit WSL 2 ist für Sie in Ordnung, und Sie wollen Automatisierungen zwischen Geschäftsanwendungen:** ${reviewLink('n8n', 'de')}. **KI-Apps mit Dokumenten und Agenten:** ${reviewLink('dify', 'de')}. **Open-Source-Automatisierungen:** ${reviewLink('activepieces', 'de')}.`,
           `**Sie haben eine NVIDIA-Grafikkarte und wollen Bild- oder Videoerzeugung in der App:** ${reviewLink('nodetool', 'de')}, dessen Anleitung dafür eine Grafikkarte nennt; die übrigen Empfehlungen führen das Modell in einem getrennten Server wie Ollama aus.`,
           `**Ein Agent, der seine Schritte selbst bestimmt:** die [Liste der KI-Agenten für Windows](/de/power-local-llm/best-local-ai-agents-for-windows). **Server, die einem Modell Werkzeuge geben:** die [Liste der MCP-Server für Windows](/de/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**Ein Workflow, der auf Ihre Freigabe wartet und je Lauf eine Kostengrenze hat:** ${reviewLink('synapseorch', 'de')}.`,
+          `**Mehrere KI-Rollen an einer Aufgabe auf einer Arbeitsfläche:** ${reviewLink('agency-orchestrator', 'de')}.`,
         ],
       },
       pick_nodetool: {
@@ -890,9 +992,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie einen nativen Windows-Installer möchten, denn der dokumentierte Weg ist Docker in WSL 2. Laut [README](https://github.com/activepieces/activepieces) stehen die Enterprise-Funktionen außerdem unter einer eigenen kommerziellen Lizenz.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: Selbst gehostete Workflows mit Freigabeschritten`,
+        content: [
+          `**SynapseOrch ist ein selbst gehosteter Workflow- und Agenten-Builder, der laut [README](https://github.com/synapseorch-ai/synapse-ai) aus einer Beschreibung in Alltagssprache Schritte macht, Ihre Freigabepunkte markiert und den genehmigten Ablauf ausführt.** Sie können Workflows auch auf einer Arbeitsfläche zeichnen, je Lauf eine Kostengrenze setzen und Ollama oder eigene Modellschlüssel nutzen. Die Engine steht unter AGPL-3.0 und lässt sich kostenlos selbst hosten; der Hersteller verkauft zusätzlich eine gehostete Cloud mit kostenlosem und bezahlten Tarifen.`,
+          `${factsLine('synapseorch', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie nur mit einem kleinen lokalen Modell aus einer Beschreibung bauen wollen: Laut README funktioniert das noch nicht gut. Der Docker-Befehl veröffentlicht den Web-Port auf allen Netzwerkschnittstellen und bindet den Docker-Socket ein; prüfen Sie beide Zeilen, bevor Sie ihn übernehmen.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: KI-Rollen-Teams aus einem Satz`,
+        content: [
+          `**Agency Orchestrator ist ein kostenloses Werkzeug unter Apache-2.0, das laut [README](https://github.com/jnMetaCode/agency-orchestrator) aus einer Aufgabe in einem Satz einen Workflow aus KI-Rollen macht, den Sie auf einer Arbeitsfläche verfolgen und bearbeiten.** Es gibt Desktop-Installer für macOS, Windows und Linux, einen npm-Befehl und ein Docker-Image, und es arbeitet mit Ollama oder gehosteten Anbietern. Wichtige Schritte können auf Ihre Freigabe warten.`,
+          `${factsLine('agency-orchestrator', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie nur ein kleines lokales Modell haben oder signierte Windows-Versionen brauchen: Laut Hersteller können Modelle um 8B schlechter abschneiden als ein einzelner Aufruf, und die Windows-Releases sind unsigniert. Das Docker-Image hat keine Anmeldung; betreiben Sie es nur in einem vertrauenswürdigen Netz.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile von links nach rechts, um eine App zu vergleichen, oder eine Spalte von oben nach unten, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -901,7 +1021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Nach Installationsweg, WSL 2, Speicher und Ausführungsort des Modells wählen`,
         items: [
-          `**Beginnen Sie mit dem Installationsweg.** NodeTool, Langflow Desktop und Loors werden als Windows-Apps installiert, Dagu per Installer, PowerShell oder Scoop, Kestra läuft als JAR oder in Docker, und n8n, Dify und Activepieces laufen in Docker, unter Windows meist mit Docker Desktop oder WSL 2.`,
+          `**Beginnen Sie mit dem Installationsweg.** NodeTool, Langflow Desktop und Loors werden als Windows-Apps installiert, Dagu per Installer, PowerShell oder Scoop, Kestra läuft als JAR oder in Docker, und n8n, Dify und Activepieces laufen in Docker, unter Windows meist mit Docker Desktop oder WSL 2. Laut Herstellern gibt es für Agency Orchestrator eine unsignierte Windows-Setup-EXE, und SynapseOrch wird mit einem PowerShell-Befehl installiert.`,
           `**Prüfen Sie, was die Installation von Ihrem PC verlangt.** Die Hersteller nennen ihre Grenzen selbst: Loors nennt Windows 10 und 11 auf x64, Langflow Desktop kann die Microsoft C++ Build Tools brauchen, das JAR von Kestra braucht eine Java-Laufzeit, und Activepieces verlangt Docker Compose v2 in WSL 2.`,
           `**Planen Sie den Speicher für Docker ein.** Die Dify-Anleitung nennt mindestens 4 GiB RAM, Activepieces mindestens 4 GB RAM, und die eigenen Seiten von Kestra nennen mindestens 2 vCPUs und 4 GiB, noch bevor das Modell daneben seinen Anteil beansprucht.`,
           `**Legen Sie fest, wo das Modell läuft.** Die Ollama-Seiten von n8n und Langflow nennen localhost-Adressen, und in einem Docker-Container ist localhost der Container; ein Modell, das unter Windows außerhalb von Docker läuft, braucht daher eine Adresse, die der Container erreicht. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Builder kann auch gehostete Modelle und Online-Dienste aufrufen.`,
@@ -921,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates sind einmal im Verzeichniseintrag jeder App gespeichert. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen. Eine hier genannte Lizenz gilt für die App selbst; die Modelle, mit denen eine App arbeitet, haben eigene Lizenzen.`,
           `Die Empfehlungen folgen der Website, der README oder der Dokumentation des jeweiligen Herstellers, die bei den Empfehlungen verlinkt sind, einschließlich der Angaben zu Installationsweg und Anforderungen unter Windows. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht daher keine Aussage dazu, wie gut, wie schnell oder wie zuverlässig ein Workflow läuft.`,
-          `Eine App wird nur mit eigener PromptQuorum-Rezension aufgeführt, archivierte Projekte bleiben außen vor. Eine Empfehlung musste auf einer Herstellerseite einen Installationsweg für Windows und eine Möglichkeit nennen, ein selbst betriebenes Modell zu nutzen; Apps ohne beides stehen daher in der Tabelle, aber nicht unter den acht. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
+          `Eine App wird nur mit eigener PromptQuorum-Rezension aufgeführt, archivierte Projekte bleiben außen vor. Eine Empfehlung musste auf einer Herstellerseite einen Installationsweg für Windows und eine Möglichkeit nennen, ein selbst betriebenes Modell zu nutzen; Apps ohne beides stehen daher in der Tabelle, aber nicht unter den zehn. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
         ],
       },
       commonMistakes: {
@@ -941,10 +1061,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welcher ist der beste lokale KI-Workflow-Builder für Windows?`, a: `Das hängt vom gewünschten Installationsweg ab. NodeTool und Langflow Desktop sind Apps, die Sie unter Windows installieren, Dagu wird per Installer, PowerShell oder Scoop eingerichtet, Kestra läuft als Java-JAR oder in Docker, und n8n, Dify und Activepieces laufen in Docker Desktop oder WSL 2. Die Empfehlungen oben nennen jeweils den Grund.` },
-          { q: `Brauche ich Docker oder WSL 2, um einen Workflow-Builder unter Windows zu betreiben?`, a: `Nicht für alle. Laut den Herstellern werden NodeTool, Langflow Desktop und Loors als Windows-Apps installiert, Dagu hat Installer-, PowerShell- und Scoop-Wege und Kestra bietet ein eigenständiges JAR, während Dify Docker Desktop mit WSL 2 nennt, Activepieces WSL 2 nennt und n8n in Docker läuft.` },
+          { q: `Brauche ich Docker oder WSL 2, um einen Workflow-Builder unter Windows zu betreiben?`, a: `Nicht für alle. Laut den Herstellern werden NodeTool, Langflow Desktop und Loors als Windows-Apps installiert, Dagu hat Installer-, PowerShell- und Scoop-Wege und Kestra bietet ein eigenständiges JAR, während Dify Docker Desktop mit WSL 2 nennt, Activepieces WSL 2 nennt und n8n in Docker läuft. Laut Herstellern gibt es für Agency Orchestrator eine unsignierte Windows-Setup-EXE, und SynapseOrch wird mit einem PowerShell-Befehl installiert.` },
           { q: `Kann ein Workflow in Docker das Ollama nutzen, das auf meinem PC läuft?`, a: `Nur wenn der Container den PC erreichen kann. In einem Container ist localhost der Container selbst, eine Adresse wie die Standardadresse http://localhost:11434 von n8n zeigt unter Windows daher nicht auf Ollama; nutzen Sie eine Adresse, die der Container erreicht, und suchen Sie die Einstellung in der Dokumentation Ihres Builders. PromptQuorum hat diese Verbindungen nicht getestet.` },
           { q: `Welche dieser Workflow-Builder laufen ohne NVIDIA-GPU?`, a: `Die Workflow-Builder selbst nennen auf den für diese Liste gelesenen Seiten keine GPU-Voraussetzung, außer dass die Anleitung von NodeTool sagt, dass Bild- und Videoerzeugung auf dem eigenen Rechner eine Grafikkarte brauchen, und ihre GPU-Tabelle CUDA-Builds für NVIDIA-Karten und CPU für AMD-Karten unter Windows aufführt. Wie schnell ein Modell läuft, hängt vom angebundenen Modellserver wie Ollama ab, und PromptQuorum hat das nicht gemessen.` },
-          { q: `Welche dieser Builder sind kostenlos und Open Source?`, a: `Wie die Hersteller sie angeben, lauten die Lizenzen AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 oder neuer (Dagu), Apache 2.0 (Kestra), MIT für die Community-Edition (Activepieces), Fair-Code unter der Sustainable Use License (n8n), Apache 2.0 mit zusätzlichen Bedingungen (Dify) und Source-available FSL-1.1-MIT (Loors). NodeTool, Langflow und Loors sind als kostenlos eingetragen, die anderen fünf als Freemium; die [Open-Source-Liste](/de/power-local-llm/best-local-ai-workflow-builders-open-source) behandelt die Lizenzen im Detail.` },
+          { q: `Welche dieser Builder sind kostenlos und Open Source?`, a: `Wie die Hersteller sie angeben, lauten die Lizenzen AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 oder neuer (Dagu), Apache 2.0 (Kestra), MIT für die Community-Edition (Activepieces), Fair-Code unter der Sustainable Use License (n8n), Apache 2.0 mit zusätzlichen Bedingungen (Dify) und Source-available FSL-1.1-MIT (Loors). NodeTool, Langflow und Loors sind als kostenlos eingetragen, fünf weitere als Freemium; die [Open-Source-Liste](/de/power-local-llm/best-local-ai-workflow-builders-open-source) behandelt die Lizenzen im Detail. Von den beiden weiteren Empfehlungen wird SynapseOrch (AGPL-3.0) als Freemium und Agency Orchestrator (Apache-2.0) als kostenlos geführt.` },
           { q: `Wie viel Speicher sollte ich Docker unter Windows geben?`, a: `Richten Sie sich nach dem Hersteller: Die Dify-Anleitung nennt mindestens 2 CPU-Kerne und 4 GiB RAM, Activepieces mindestens 2 vCPUs und 4 GB RAM. Ein Modell, das Ollama auf demselben PC bereitstellt, braucht eigenen Speicher, und wie viel, hängt vom Modell ab.` },
           { q: `Gibt es einen Windows-Installer für n8n?`, a: `Die für diese Liste gelesenen Seiten beschreiben n8n unter Windows über Docker Desktop, und die npm-Anleitung sagt, dass Versionen ab 3.0 nicht auf npm veröffentlicht werden. Prüfen Sie die Installationsseiten des Herstellers auf den aktuellen Weg, denn er kann sich ändern.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
@@ -977,8 +1097,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Workflow-Builder für Windows: 8 Empfehlungen zum Automatisieren auf Ihrem PC`,
-      description: `Acht Workflow-Builder für Windows mit lokalem Modell: NodeTool, Dagu, Langflow, Kestra, n8n u. a. Installer-, WSL-2- oder Docker-Weg, Preis und Lizenz.`,
+      headline: `Beste lokale KI-Workflow-Builder für Windows: 10 Empfehlungen zum Automatisieren auf Ihrem PC`,
+      description: `Zehn Workflow-Builder für Windows mit lokalem Modell: NodeTool, Dagu, Langflow, Kestra, n8n u. a. Installer-, WSL-2- oder Docker-Weg, Preis und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -998,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Workflow-Builder für Windows: 8 Empfehlungen zum Automatisieren auf Ihrem PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Workflow-Builder für Windows: 10 Empfehlungen zum Automatisieren auf Ihrem PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -1010,11 +1130,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs outils de workflow IA locale pour Windows : 8 choix pour automatiser des tâches sur votre PC`,
-    seoTitle: `Outils de workflow IA locale pour Windows : 8 choix`,
-    intro: `Huit applications couvrent les principales façons de créer des workflows avec un modèle local sur un PC Windows : ${reviewLink('nodetool', 'fr')}, ${reviewLink('dagu', 'fr')}, ${reviewLink('langflow', 'fr')}, ${reviewLink('loors', 'fr')}, ${reviewLink('kestra', 'fr')}, ${reviewLink('n8n', 'fr')}, ${reviewLink('dify', 'fr')} et ${reviewLink('activepieces', 'fr')}. Cette liste porte sur l’installation et le fonctionnement de chacune sous Windows ; pour tous les appareils, voyez la [liste des outils de workflow](/fr/power-local-llm/best-local-ai-workflow-builders). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} applications Windows étiquetées outils de workflow et de nœuds.`,
-    metaDescription: `Huit outils de workflow pour Windows avec un modèle local : NodeTool, Dagu, Langflow, Kestra, n8n, etc. Installeur, WSL 2 ou Docker, prix et licence.`,
-    twitterDescription: `Quel outil de workflow choisir sous Windows ? Huit applications selon le mode d’installation (installeur, Scoop, JAR Java ou Docker Desktop avec WSL 2), avec prix et licence tirés des fiches.`,
+    title: `Meilleurs outils de workflow IA locale pour Windows : 10 choix pour automatiser des tâches sur votre PC`,
+    seoTitle: `Outils de workflow IA locale pour Windows : 10 choix`,
+    intro: `Dix applications couvrent les principales façons de créer des workflows avec un modèle local sur un PC Windows : ${reviewLink('synapseorch', 'fr')}, ${reviewLink('agency-orchestrator', 'fr')}, ${reviewLink('nodetool', 'fr')}, ${reviewLink('dagu', 'fr')}, ${reviewLink('langflow', 'fr')}, ${reviewLink('loors', 'fr')}, ${reviewLink('kestra', 'fr')}, ${reviewLink('n8n', 'fr')}, ${reviewLink('dify', 'fr')} et ${reviewLink('activepieces', 'fr')}. Cette liste porte sur l’installation et le fonctionnement de chacune sous Windows ; pour tous les appareils, voyez la [liste des outils de workflow](/fr/power-local-llm/best-local-ai-workflow-builders). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les ${N} applications Windows étiquetées outils de workflow et de nœuds.`,
+    metaDescription: `Dix outils de workflow pour Windows avec un modèle local : NodeTool, Dagu, Langflow, Kestra, n8n, etc. Installeur, WSL 2 ou Docker, prix et licence.`,
+    twitterDescription: `Quel outil de workflow choisir sous Windows ? Dix applications selon le mode d’installation (installeur, Scoop, JAR Java ou Docker Desktop avec WSL 2), avec prix et licence tirés des fiches.`,
     audience: `Utilisateurs de Windows qui veulent automatiser des tâches avec des workflows visuels ou pilotés par le code et un modèle qui tourne sur leur propre PC, et connaître le mode d’installation et les limites de chaque outil`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1055,7 +1175,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Automatisations entre applications, exécutées dans Docker Desktop`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: Applications d’IA et questions sur documents dans Docker Desktop avec WSL 2`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: Automatisations open source dans WSL 2 avec Docker Compose`, anchor: 'pick-activepieces' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: Workflows auto-hébergés avec étapes de validation`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: Des équipes de rôles IA à partir d’une phrase`, anchor: 'pick-agency-orchestrator' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Choisir selon l’installation, WSL 2, la mémoire et le lieu d’exécution du modèle`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de workflow pour Windows du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1070,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit outils de workflow choisis selon leur installation sous Windows, le besoin de Docker, de WSL 2 ou de Java, et leur façon d’atteindre un modèle, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix outils de workflow choisis selon leur installation sous Windows, le besoin de Docker, de WSL 2 ou de Java, et leur façon d’atteindre un modèle, avec prix, plateformes et licence tirés de la fiche de chaque application.` },
           { type: 'plain-terms', text: `Un outil de workflow enchaîne des étapes, comme un déclencheur, un appel au modèle et une action, dans un éditeur plutôt que dans du code. « Local » signifie que vous exécutez l’outil sur votre propre PC et que vous pouvez orienter son étape de modèle vers un modèle qui y tourne aussi. La plupart sont hybrides et peuvent aussi appeler des services en ligne ; consultez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1078,6 +1200,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un programme installé depuis un paquet : ${reviewLink('dagu', 'fr')} par installeur, PowerShell ou Scoop, et ${reviewLink('kestra', 'fr')} en JAR Java.`,
           `Plateformes pour Docker Desktop ou WSL 2 : ${reviewLink('n8n', 'fr')} pour les automatisations entre applications, ${reviewLink('dify', 'fr')} pour les applications d’IA avec documents et ${reviewLink('activepieces', 'fr')} pour des automatisations open source.`,
           `Un outil de workflow exécute les étapes que vous définissez ; un agent décide lui-même de ses étapes et a sa propre liste.`,
+          `Des workflows créés à partir d’une description, avec étapes de validation : ${reviewLink('synapseorch', 'fr')}.`,
+          `Une équipe de rôles IA à partir d’une phrase : ${reviewLink('agency-orchestrator', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1090,6 +1214,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Docker Desktop avec WSL 2 vous convient et vous voulez des automatisations entre applications métier :** ${reviewLink('n8n', 'fr')}. **Des applications d’IA avec documents et agents :** ${reviewLink('dify', 'fr')}. **Des automatisations open source :** ${reviewLink('activepieces', 'fr')}.`,
           `**Vous avez une carte graphique NVIDIA et voulez générer des images ou des vidéos dans l’application :** ${reviewLink('nodetool', 'fr')}, dont le guide indique qu’il faut une carte graphique pour cela ; les autres choix exécutent le modèle dans un serveur séparé comme Ollama.`,
           `**Un agent qui décide de ses propres étapes :** la [liste des agents IA locaux pour Windows](/fr/power-local-llm/best-local-ai-agents-for-windows). **Des serveurs qui donnent des outils à un modèle :** la [liste des serveurs MCP pour Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**Un workflow qui attend votre validation, avec un plafond de dépense par exécution :** ${reviewLink('synapseorch', 'fr')}.`,
+          `**Plusieurs rôles IA sur une même tâche, sur un canevas :** ${reviewLink('agency-orchestrator', 'fr')}.`,
         ],
       },
       pick_nodetool: {
@@ -1164,9 +1290,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez un installeur Windows natif, car la voie documentée est Docker dans WSL 2. Son [README](https://github.com/activepieces/activepieces) précise aussi que les fonctions entreprise relèvent d’une licence commerciale distincte.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: Workflows auto-hébergés avec étapes de validation`,
+        content: [
+          `**SynapseOrch est un outil auto-hébergé de création de workflows et d’agents qui, d’après son [README](https://github.com/synapseorch-ai/synapse-ai), transforme une description en étapes, marque les points de validation et suit le parcours approuvé.** Vous pouvez aussi dessiner un workflow sur un canevas, fixer un plafond de dépense par exécution et utiliser Ollama ou vos propres clés de modèle. Le moteur est sous AGPL-3.0 et gratuit à auto-héberger, et l’éditeur vend aussi un cloud hébergé avec offres gratuite et payantes.`,
+          `${factsLine('synapseorch', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez construire à partir d’une description avec un petit modèle local seulement : le README indique que cela ne fonctionne pas encore bien. Sa commande Docker publie le port web sur toutes les interfaces réseau et monte le socket Docker ; relisez ces deux lignes avant de la copier.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: Des équipes de rôles IA à partir d’une phrase`,
+        content: [
+          `**Agency Orchestrator est un outil gratuit sous Apache-2.0 qui, d’après son [README](https://github.com/jnMetaCode/agency-orchestrator), transforme une tâche décrite en une phrase en un workflow de rôles IA que vous suivez et modifiez sur un canevas.** Il propose des installeurs de bureau pour macOS, Windows et Linux, une commande npm et une image Docker, et fonctionne avec Ollama ou des fournisseurs hébergés. Les étapes clés peuvent attendre votre validation.`,
+          `${factsLine('agency-orchestrator', 'fr', LABELS.fr)}`,
+          `À éviter si vous n’avez qu’un petit modèle local ou s’il vous faut des versions Windows signées : l’éditeur indique que des modèles autour de 8B peuvent faire moins bien qu’un appel unique, et les versions Windows ne sont pas signées. L’image Docker n’a pas de connexion par identifiant ; gardez-la sur un réseau de confiance.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne de gauche à droite pour comparer une application, ou une colonne de haut en bas pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1175,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choisir selon l’installation, WSL 2, la mémoire et le lieu d’exécution du modèle`,
         items: [
-          `**Commencez par le mode d’installation.** NodeTool, Langflow Desktop et Loors s’installent comme des applications Windows, Dagu par installeur, PowerShell ou Scoop, Kestra fonctionne en JAR ou dans Docker, et n8n, Dify et Activepieces tournent dans Docker, sous Windows le plus souvent Docker Desktop ou WSL 2.`,
+          `**Commencez par le mode d’installation.** NodeTool, Langflow Desktop et Loors s’installent comme des applications Windows, Dagu par installeur, PowerShell ou Scoop, Kestra fonctionne en JAR ou dans Docker, et n8n, Dify et Activepieces tournent dans Docker, sous Windows le plus souvent Docker Desktop ou WSL 2. D’après les éditeurs, Agency Orchestrator a un installeur EXE pour Windows, non signé, et SynapseOrch s’installe avec une commande PowerShell.`,
           `**Vérifiez ce que l’installation demande à votre PC.** Les développeurs indiquent eux-mêmes leurs limites : Loors cite Windows 10 et 11 en x64, Langflow Desktop peut demander les Microsoft C++ Build Tools, le JAR de Kestra demande un environnement Java et Activepieces demande Docker Compose v2 dans WSL 2.`,
           `**Prévoyez la mémoire pour Docker.** Le guide de Dify indique au moins 4 GiB de RAM, Activepieces au moins 4 Go de RAM et les pages de Kestra au moins 2 vCPU et 4 GiB, avant que le modèle exécuté à côté prenne sa part.`,
           `**Décidez où le modèle s’exécute.** Les pages Ollama de n8n et de Langflow donnent des adresses localhost, et dans un conteneur Docker localhost désigne le conteneur ; un modèle qui tourne sous Windows hors de Docker demande donc une adresse que le conteneur peut atteindre. La colonne « Exécution » indique Local ou Hybride, et un outil hybride peut aussi appeler des modèles hébergés et des services en ligne.`,
@@ -1195,7 +1339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application du répertoire. Cette page les lit à cet endroit et ne peut donc pas contredire l’avis de l’application. Une licence citée ici concerne l’application elle-même ; les modèles auxquels elle se connecte ont leurs propres licences.`,
           `Les choix suivent le site, le README ou la documentation de chaque développeur, liés dans les choix, y compris le mode d’installation sous Windows et les prérequis qu’ils indiquent. PromptQuorum n’a ni exécuté ni mesuré ces applications pour cette liste et n’affirme donc rien sur la qualité, la vitesse ou la fiabilité d’un workflow.`,
-          `Une application n’est listée que si elle a son propre avis PromptQuorum, et les projets archivés sont écartés. Un choix devait citer sur une page du développeur un mode d’installation sous Windows et un moyen d’utiliser un modèle que vous hébergez ; les applications sans l’un ou l’autre figurent dans le tableau mais pas parmi les huit. Les applications sans mise à jour datée s’affichent sans date, jamais comme « aucune mise à jour ».`,
+          `Une application n’est listée que si elle a son propre avis PromptQuorum, et les projets archivés sont écartés. Un choix devait citer sur une page du développeur un mode d’installation sous Windows et un moyen d’utiliser un modèle que vous hébergez ; les applications sans l’un ou l’autre figurent dans le tableau mais pas parmi les dix. Les applications sans mise à jour datée s’affichent sans date, jamais comme « aucune mise à jour ».`,
         ],
       },
       commonMistakes: {
@@ -1215,10 +1359,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quel est le meilleur outil de workflow IA locale pour Windows ?`, a: `Cela dépend du mode d’installation voulu. NodeTool et Langflow Desktop s’installent comme des applications Windows, Dagu s’installe par installeur, PowerShell ou Scoop, Kestra fonctionne en JAR Java ou dans Docker, et n8n, Dify et Activepieces tournent dans Docker Desktop ou WSL 2. Les choix ci-dessus donnent la raison de chacun.` },
-          { q: `Faut-il Docker ou WSL 2 pour utiliser un outil de workflow sous Windows ?`, a: `Pas pour tous. Selon les développeurs, NodeTool, Langflow Desktop et Loors s’installent comme des applications Windows, Dagu propose un installeur, PowerShell et Scoop, et Kestra offre un JAR autonome, tandis que Dify cite Docker Desktop avec WSL 2, qu’Activepieces cite WSL 2 et que n8n tourne dans Docker.` },
+          { q: `Faut-il Docker ou WSL 2 pour utiliser un outil de workflow sous Windows ?`, a: `Pas pour tous. Selon les développeurs, NodeTool, Langflow Desktop et Loors s’installent comme des applications Windows, Dagu propose un installeur, PowerShell et Scoop, et Kestra offre un JAR autonome, tandis que Dify cite Docker Desktop avec WSL 2, qu’Activepieces cite WSL 2 et que n8n tourne dans Docker. D’après les éditeurs, Agency Orchestrator a un installeur EXE pour Windows, non signé, et SynapseOrch s’installe avec une commande PowerShell.` },
           { q: `Un workflow dans Docker peut-il utiliser l’Ollama qui tourne sur mon PC ?`, a: `Seulement si le conteneur peut atteindre le PC. Dans un conteneur, localhost est le conteneur lui-même, donc une adresse comme celle par défaut de n8n, http://localhost:11434, ne pointe pas vers Ollama sous Windows ; utilisez une adresse que le conteneur peut atteindre et cherchez le réglage dans la documentation de votre outil. PromptQuorum n’a pas testé ces connexions.` },
           { q: `Lesquels de ces outils fonctionnent sans GPU NVIDIA ?`, a: `Les pages lues pour cette liste ne citent aucune exigence de GPU pour les outils de workflow eux-mêmes, sauf que le guide de NodeTool dit que la génération d’images et de vidéos sur votre propre machine demande une carte graphique, et que son tableau des GPU liste des versions CUDA pour les cartes NVIDIA et le processeur pour les cartes AMD sous Windows. La vitesse d’un modèle dépend du serveur de modèles connecté, comme Ollama, et PromptQuorum ne l’a pas mesurée.` },
-          { q: `Lesquels de ces outils sont gratuits et open source ?`, a: `Telles que les développeurs les indiquent, les licences sont AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 ou ultérieure (Dagu), Apache 2.0 (Kestra), MIT pour l’édition communautaire (Activepieces), fair-code sous la Sustainable Use License (n8n), Apache 2.0 avec conditions supplémentaires (Dify) et FSL-1.1-MIT à source disponible (Loors). NodeTool, Langflow et Loors sont classés gratuits, les cinq autres freemium ; la [liste open source](/fr/power-local-llm/best-local-ai-workflow-builders-open-source) détaille les licences.` },
+          { q: `Lesquels de ces outils sont gratuits et open source ?`, a: `Telles que les développeurs les indiquent, les licences sont AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 ou ultérieure (Dagu), Apache 2.0 (Kestra), MIT pour l’édition communautaire (Activepieces), fair-code sous la Sustainable Use License (n8n), Apache 2.0 avec conditions supplémentaires (Dify) et FSL-1.1-MIT à source disponible (Loors). NodeTool, Langflow et Loors sont classés gratuits, cinq autres freemium ; la [liste open source](/fr/power-local-llm/best-local-ai-workflow-builders-open-source) détaille les licences. Parmi les deux choix supplémentaires, SynapseOrch (AGPL-3.0) est classé freemium et Agency Orchestrator (Apache-2.0) gratuit.` },
           { q: `Quelle mémoire donner à Docker sous Windows ?`, a: `Suivez le développeur : le guide de Dify indique au moins 2 cœurs de processeur et 4 GiB de RAM, et Activepieces au moins 2 vCPU et 4 Go de RAM. Un modèle servi par Ollama sur le même PC a besoin de sa propre mémoire, dont la quantité dépend du modèle.` },
           { q: `Existe-t-il un installeur Windows pour n8n ?`, a: `Les pages lues pour cette liste décrivent n8n sous Windows via Docker Desktop, et le guide npm indique que les versions à partir de 3.0 ne sont pas publiées sur npm. Consultez les pages d’installation du développeur pour la voie actuelle, car elle peut changer.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `Au moment de la rédaction, PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.` },
@@ -1251,8 +1395,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs outils de workflow IA locale pour Windows : 8 choix pour automatiser des tâches sur votre PC`,
-      description: `Huit outils de workflow pour Windows avec un modèle local : NodeTool, Dagu, Langflow, Kestra, n8n, etc. Installeur, WSL 2 ou Docker, prix et licence.`,
+      headline: `Meilleurs outils de workflow IA locale pour Windows : 10 choix pour automatiser des tâches sur votre PC`,
+      description: `Dix outils de workflow pour Windows avec un modèle local : NodeTool, Dagu, Langflow, Kestra, n8n, etc. Installeur, WSL 2 ou Docker, prix et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1272,7 +1416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs outils de workflow IA locale pour Windows : 8 choix pour automatiser des tâches sur votre PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs outils de workflow IA locale pour Windows : 10 choix pour automatiser des tâches sur votre PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -1284,11 +1428,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows向けローカルAIワークフロー作成ツールおすすめ8選：PCでタスクを自動化する`,
-    seoTitle: `Windows向けローカルAIワークフロー作成ツールおすすめ8選`,
-    intro: `Windows PCでローカルモデルを使ってワークフローを作る主な方法は、${reviewLink('nodetool', 'ja')}、${reviewLink('dagu', 'ja')}、${reviewLink('langflow', 'ja')}、${reviewLink('loors', 'ja')}、${reviewLink('kestra', 'ja')}、${reviewLink('n8n', 'ja')}、${reviewLink('dify', 'ja')}、${reviewLink('activepieces', 'ja')}の8本でほぼ網羅できます。このリストは、各ツールがWindowsでどう導入され、どう動くかに絞っています。すべての環境向けは[ワークフロー作成ツールのリスト](/ja/power-local-llm/best-local-ai-workflow-builders)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはワークフロー／ノードビルダーのタグが付いたWindows向けアプリ${N}本をすべて載せています。`,
-    metaDescription: `Windowsでローカルモデルと使えるワークフロー作成ツール8本：NodeTool、Dagu、Langflow、Kestra、n8nなど。導入方法、価格、ライセンスを整理しました。`,
-    twitterDescription: `Windowsではどのワークフロー作成ツールを選ぶべきでしょうか。導入方法（インストーラー、Scoop、Java JAR、WSL 2上のDocker Desktop）で8本を比べ、価格とライセンスはアプリ記録から載せています。`,
+    title: `Windows向けローカルAIワークフロー作成ツールおすすめ10選：PCでタスクを自動化する`,
+    seoTitle: `Windows向けローカルAIワークフローツールおすすめ10選`,
+    intro: `Windows PCでローカルモデルを使ってワークフローを作る主な方法は、${reviewLink('synapseorch', 'ja')}、${reviewLink('agency-orchestrator', 'ja')}、${reviewLink('nodetool', 'ja')}、${reviewLink('dagu', 'ja')}、${reviewLink('langflow', 'ja')}、${reviewLink('loors', 'ja')}、${reviewLink('kestra', 'ja')}、${reviewLink('n8n', 'ja')}、${reviewLink('dify', 'ja')}、${reviewLink('activepieces', 'ja')}の10本でほぼ網羅できます。このリストは、各ツールがWindowsでどう導入され、どう動くかに絞っています。すべての環境向けは[ワークフロー作成ツールのリスト](/ja/power-local-llm/best-local-ai-workflow-builders)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはワークフロー／ノードビルダーのタグが付いたWindows向けアプリ${N}本をすべて載せています。`,
+    metaDescription: `Windowsでローカルモデルと使えるワークフロー作成ツール10本：NodeTool、Dagu、Langflow、Kestra、n8nなど。導入方法、価格、ライセンスを整理しました。`,
+    twitterDescription: `Windowsではどのワークフロー作成ツールを選ぶべきでしょうか。導入方法（インストーラー、Scoop、Java JAR、WSL 2上のDocker Desktop）で10本を比べ、価格とライセンスはアプリ記録から載せています。`,
     audience: `ビジュアルまたはコード中心のワークフローと自分のPCで動くモデルでタスクを自動化したく、各ツールの導入方法と制限を知りたいWindowsユーザー`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1329,7 +1473,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Docker Desktopで動かすアプリ間の自動化`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: WSL 2上のDocker Desktopで動かすAIアプリとドキュメントQ&A`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: WSL 2上のDocker Composeで動かすオープンソースの自動化`, anchor: 'pick-activepieces' },
-      { label: `8つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: 承認ステップ付きのセルフホスト型ワークフロー`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: 1文の依頼から作るAIロールのチーム`, anchor: 'pick-agency-orchestrator' },
+      { label: `10個の推奨アプリの比較`, anchor: 'picks-table' },
       { label: `導入方法、WSL 2、メモリ、モデルの動作場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向けワークフローアプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1344,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windowsでの導入方法、Docker、WSL 2、Javaの要否、モデルへの接続方法で8本を選び、価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取っています。` },
+          { type: 'one-sentence', text: `Windowsでの導入方法、Docker、WSL 2、Javaの要否、モデルへの接続方法で10本を選び、価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取っています。` },
           { type: 'plain-terms', text: `ワークフロー作成ツールは、トリガー、モデル呼び出し、アクションといったステップを、コードではなくエディタでつなぎます。「ローカル」とは、ツールを自分のPCで動かし、モデルのステップを同じPCで動くモデルに向けられるという意味です。多くはハイブリッドでオンラインサービスも呼び出せるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1352,6 +1498,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `パッケージから入れるプログラム：インストーラー、PowerShell、Scoopで入る${reviewLink('dagu', 'ja')}と、Java JARの${reviewLink('kestra', 'ja')}。`,
           `Docker DesktopまたはWSL 2で動かすプラットフォーム：アプリ間の自動化は${reviewLink('n8n', 'ja')}、ドキュメントを扱うAIアプリは${reviewLink('dify', 'ja')}、オープンソースの自動化は${reviewLink('activepieces', 'ja')}。`,
           `ワークフロー作成ツールは自分で決めたステップを実行し、エージェントは自分でステップを決めるため別のリストがあります。`,
+          `説明文から作る承認ステップ付きワークフロー：${reviewLink('synapseorch', 'ja')}。`,
+          `1文の依頼からAIロールのチームを作る：${reviewLink('agency-orchestrator', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1364,6 +1512,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**WSL 2上のDocker Desktopで構わず、業務アプリ間の自動化が欲しいなら：**${reviewLink('n8n', 'ja')}。**ドキュメントとエージェントを持つAIアプリ：**${reviewLink('dify', 'ja')}。**オープンソースの自動化：**${reviewLink('activepieces', 'ja')}。`,
           `**NVIDIAのグラフィックスカードがあり、アプリ内で画像や動画を生成したいなら：**${reviewLink('nodetool', 'ja')}は、ガイドがその作業にグラフィックスカードが必要だと述べています。ほかの推奨ツールはOllamaなど別のサーバーでモデルを動かします。`,
           `**自分でステップを決めるエージェント：**[Windows向けローカルAIエージェントのリスト](/ja/power-local-llm/best-local-ai-agents-for-windows)。**モデルにツールを提供するサーバー：**[Windows向けMCPサーバーのリスト](/ja/power-local-llm/best-local-mcp-servers-for-windows)。`,
+          `**承認を待ち、実行ごとの支出上限があるワークフロー：**${reviewLink('synapseorch', 'ja')}。`,
+          `**複数のAIロールがキャンバス上で1つの作業を進める：**${reviewLink('agency-orchestrator', 'ja')}。`,
         ],
       },
       pick_nodetool: {
@@ -1438,9 +1588,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windowsのネイティブなインストーラーが欲しい場合は向きません。文書化された方法はWSL 2内のDockerです。[README](https://github.com/activepieces/activepieces)は、エンタープライズ機能が別の商用ライセンスの下にあるとも述べています。`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: 承認ステップ付きのセルフホスト型ワークフロー`,
+        content: [
+          `**SynapseOrchはセルフホスト型のワークフロー・エージェント作成ツールで、[README](https://github.com/synapseorch-ai/synapse-ai)によれば、普段の言葉の説明を手順に変え、承認する箇所を示し、承認した経路どおりに実行します。** キャンバス上でワークフローを描くこともでき、実行ごとに支出の上限を設定し、Ollamaや自分のモデルのAPIキーを使えます。エンジンはAGPL-3.0でセルフホストは無料、開発元は無料と有料プランのあるクラウド版も販売しています。`,
+          `${factsLine('synapseorch', 'ja', LABELS.ja)}`,
+          `小さなローカルモデルだけで、説明文からワークフローを組み立てたい場合は向きません。READMEは、それはまだうまくいかないと述べています。Dockerのコマンドはすべてのネットワークインターフェースにwebポートを公開し、Dockerソケットをマウントするため、コピーする前にこの2行を確認してください。`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: 1文の依頼から作るAIロールのチーム`,
+        content: [
+          `**Agency OrchestratorはApache-2.0の無料ツールで、[README](https://github.com/jnMetaCode/agency-orchestrator)によれば、1文の依頼をAIロールのワークフローに変え、ビジュアルキャンバス上で進行を追って編集できます。** macOS、Windows、Linux向けのデスクトップインストーラー、npmコマンド、Dockerイメージがあり、Ollamaやホスト型の提供元と連携します。重要な手順はあなたの承認を待たせることができます。`,
+          `${factsLine('agency-orchestrator', 'ja', LABELS.ja)}`,
+          `小さなローカルモデルしかない場合や、署名付きのWindows版が必要な場合は向きません。開発元は、8B前後のモデルは1回の呼び出しより劣ることがあると報告しており、Windows版は未署名です。Dockerイメージにはログインがないため、信頼できるネットワーク内で使ってください。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨アプリの比較`,
+        title: `10個の推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によります。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1449,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `導入方法、WSL 2、メモリ、モデルの動作場所で選ぶ`,
         items: [
-          `**まず導入方法を見てください。**NodeTool、Langflow Desktop、LoorsはWindowsアプリとして、Daguはインストーラー、PowerShell、Scoopで導入し、KestraはJARまたはDockerで動き、n8n、Dify、ActivepiecesはDockerで動きます。Windowsでは通常、Docker DesktopかWSL 2を指します。`,
+          `**まず導入方法を見てください。**NodeTool、Langflow Desktop、LoorsはWindowsアプリとして、Daguはインストーラー、PowerShell、Scoopで導入し、KestraはJARまたはDockerで動き、n8n、Dify、ActivepiecesはDockerで動きます。Windowsでは通常、Docker DesktopかWSL 2を指します。開発元によれば、Agency OrchestratorにはWindows用のセットアップEXE（未署名）があり、SynapseOrchはPowerShellのコマンドでインストールします。`,
           `**導入にPCが何を求めるかを確認してください。**制限は各開発元が自ら示しています。LoorsはWindows 10/11のx64、Langflow DesktopはMicrosoft C++ Build Toolsが必要になる場合があり、KestraのJARにはJavaランタイムが必要で、ActivepiecesはWSL 2内のDocker Compose v2を求めます。`,
           `**Docker用のメモリを見積もってください。**Difyのガイドは4 GiB以上のRAM、Activepiecesは4 GB以上のRAM、Kestraの各ページは2 vCPU以上と4 GiB以上を求めており、隣で動かすモデルの分はそれとは別です。`,
           `**モデルをどこで動かすかを決めてください。**n8nとLangflowのOllamaのページはlocalhostのアドレスを示しますが、Dockerコンテナの中のlocalhostはコンテナ自身です。Docker外のWindowsで動くモデルには、コンテナから届くアドレスが必要です。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのツールはホスト型モデルやオンラインサービスも呼び出せます。`,
@@ -1469,7 +1637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `価格、ライセンス、プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に一度だけ保存されます。このページはそこから読み込むため、アプリのレビューと食い違うことはありません。ここに書かれたライセンスはアプリ自体のもので、アプリが接続するモデルには別のライセンスがあります。`,
           `推奨は各開発元のウェブサイト、README、ドキュメントに基づき、推奨の中でリンクしています。Windowsでの導入方法や、開発元が示す要件も含みます。PromptQuorumはこのリストのためにこれらのアプリを実行も計測もしていないため、ワークフローの出来、速度、安定性については何も主張しません。`,
-          `アプリはPromptQuorum独自のレビューがある場合のみ掲載し、アーカイブされたプロジェクトは除きます。推奨の8本には、開発元のページでWindowsでの導入方法と、自分でホストするモデルを使う方法の両方が確認できることを条件にしました。どちらかが欠けるアプリは表にはありますが8本には入っていません。日付のある更新が確認できないアプリは日付なしで表示し、「更新なし」とは表示しません。`,
+          `アプリはPromptQuorum独自のレビューがある場合のみ掲載し、アーカイブされたプロジェクトは除きます。推奨の10本には、開発元のページでWindowsでの導入方法と、自分でホストするモデルを使う方法の両方が確認できることを条件にしました。どちらかが欠けるアプリは表にはありますが10本には入っていません。日付のある更新が確認できないアプリは日付なしで表示し、「更新なし」とは表示しません。`,
         ],
       },
       commonMistakes: {
@@ -1489,10 +1657,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `Windowsで最も使いやすいローカルAIワークフロー作成ツールはどれですか。`, a: `導入方法の好みで変わります。NodeToolとLangflow DesktopはWindowsに入れて使うアプリ、Daguはインストーラー、PowerShell、Scoopで導入でき、KestraはJava JARまたはDockerで動き、n8n、Dify、ActivepiecesはDocker DesktopまたはWSL 2上で動かします。それぞれの理由は上の推奨で説明しています。` },
-          { q: `Windowsでワークフロー作成ツールを動かすにはDockerやWSL 2が必要ですか。`, a: `すべてに必要なわけではありません。開発元によれば、NodeTool、Langflow Desktop、LoorsはWindowsアプリとして入り、Daguにはインストーラー、PowerShell、Scoopの方法があり、KestraにはスタンドアロンJARがあります。一方、DifyはWSL 2上のDocker Desktop、ActivepiecesはWSL 2を挙げ、n8nはDockerで動きます。` },
+          { q: `Windowsでワークフロー作成ツールを動かすにはDockerやWSL 2が必要ですか。`, a: `すべてに必要なわけではありません。開発元によれば、NodeTool、Langflow Desktop、LoorsはWindowsアプリとして入り、Daguにはインストーラー、PowerShell、Scoopの方法があり、KestraにはスタンドアロンJARがあります。一方、DifyはWSL 2上のDocker Desktop、ActivepiecesはWSL 2を挙げ、n8nはDockerで動きます。開発元によれば、Agency OrchestratorにはWindows用のセットアップEXE（未署名）があり、SynapseOrchはPowerShellのコマンドでインストールします。` },
           { q: `Docker内のワークフローから、自分のPCで動くOllamaを使えますか。`, a: `コンテナからPCに届く場合に限ります。コンテナの中でlocalhostはコンテナ自身なので、n8nの既定のhttp://localhost:11434のようなアドレスは、WindowsのOllamaを指しません。コンテナから届くアドレスを使い、ツールのドキュメントで設定を探してください。PromptQuorumはこれらの接続をテストしていません。` },
           { q: `NVIDIA GPUなしで動くのはどのツールですか。`, a: `このリストのために読んだページでは、ワークフロー作成ツール自体にGPU要件は示されていません。ただしNodeToolのガイドは、ご自身のマシンでの画像・動画生成にはグラフィックスカードが必要だと述べ、GPUの表はWindowsでNVIDIAカードにはCUDAビルド、AMDカードにはCPUを挙げています。モデルの速度は接続するOllamaなどのモデルサーバーによって変わり、PromptQuorumは計測していません。` },
-          { q: `このうち無料でオープンソースのものはどれですか。`, a: `開発元が示すライセンスは、AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、Apache 2.0（Kestra）、コミュニティ版のMIT（Activepieces）、Sustainable Use Licenseのフェアコード（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loorsは無料、残りの5本はフリーミアムに分類されています。ライセンスの詳細は[オープンソース向けリスト](/ja/power-local-llm/best-local-ai-workflow-builders-open-source)で扱います。` },
+          { q: `このうち無料でオープンソースのものはどれですか。`, a: `開発元が示すライセンスは、AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、Apache 2.0（Kestra）、コミュニティ版のMIT（Activepieces）、Sustainable Use Licenseのフェアコード（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loorsは無料、ほかに5本はフリーミアムに分類されています。ライセンスの詳細は[オープンソース向けリスト](/ja/power-local-llm/best-local-ai-workflow-builders-open-source)で扱います。追加した2つのうち、SynapseOrch（AGPL-3.0）はフリーミアム、Agency Orchestrator（Apache-2.0）は無料に分類されています。` },
           { q: `WindowsでDockerにどのくらいメモリを割り当てるべきですか。`, a: `開発元の案内に従ってください。Difyのガイドは、CPU2コア以上とRAM 4 GiB以上を、Activepiecesは2 vCPU以上と4 GB以上のRAMを求めています。同じPCでOllamaが提供するモデルには別にメモリが必要で、必要量はモデルによります。` },
           { q: `n8nにWindows用のインストーラーはありますか。`, a: `このリストのために読んだページは、n8nのWindowsでの利用をDocker Desktop経由と説明しており、npmガイドは3.0以降がnpmで公開されないと述べています。方法は変わる場合があるため、開発元のインストールページで最新の手順を確認してください。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `執筆時点で、PromptQuorumはこのページのアプリと提携関係になく、ここにあるリンクから手数料は発生しません。` },
@@ -1525,8 +1693,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルAIワークフロー作成ツールおすすめ8選：PCでタスクを自動化する`,
-      description: `Windowsでローカルモデルと使えるワークフロー作成ツール8本：NodeTool、Dagu、Langflow、Kestra、n8nなど。導入方法、価格、ライセンスを整理しました。`,
+      headline: `Windows向けローカルAIワークフロー作成ツールおすすめ10選：PCでタスクを自動化する`,
+      description: `Windowsでローカルモデルと使えるワークフロー作成ツール10本：NodeTool、Dagu、Langflow、Kestra、n8nなど。導入方法、価格、ライセンスを整理しました。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1546,7 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAIワークフロー作成ツールおすすめ8選：PCでタスクを自動化する`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルAIワークフロー作成ツールおすすめ10選：PCでタスクを自動化する`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -1558,11 +1726,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows 本地 AI 工作流构建工具推荐：8 款在电脑上自动化任务的选择`,
-    seoTitle: `Windows 本地 AI 工作流构建工具推荐：8 款值得一试`,
-    intro: `在 Windows 电脑上用本地模型搭建工作流，主要方式可以用 8 款应用覆盖：${reviewLink('nodetool', 'zh')}、${reviewLink('dagu', 'zh')}、${reviewLink('langflow', 'zh')}、${reviewLink('loors', 'zh')}、${reviewLink('kestra', 'zh')}、${reviewLink('n8n', 'zh')}、${reviewLink('dify', 'zh')} 和 ${reviewLink('activepieces', 'zh')}。这份清单聚焦每款应用在 Windows 上如何安装和运行；如需适用于所有设备的版本，请看[工作流构建工具清单](/zh/power-local-llm/best-local-ai-workflow-builders)。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了带有工作流与节点构建工具标签的全部 ${N} 款 Windows 应用。`,
-    metaDescription: `8 款可在 Windows 上配合本地模型使用的工作流构建工具：NodeTool、Dagu、Langflow、Kestra、n8n 等。列出安装程序、WSL 2 或 Docker 的安装方式，以及价格和许可证。`,
-    twitterDescription: `Windows 上该选哪款工作流构建工具？按安装方式（安装程序、Scoop、Java JAR 或 WSL 2 上的 Docker Desktop）整理 8 款应用，价格和许可证来自应用记录。`,
+    title: `Windows 本地 AI 工作流构建工具推荐：10 款在电脑上自动化任务的选择`,
+    seoTitle: `Windows 本地 AI 工作流构建工具推荐：10 款值得一试`,
+    intro: `在 Windows 电脑上用本地模型搭建工作流，主要方式可以用 10 款应用覆盖：${reviewLink('synapseorch', 'zh')}、${reviewLink('agency-orchestrator', 'zh')}、${reviewLink('nodetool', 'zh')}、${reviewLink('dagu', 'zh')}、${reviewLink('langflow', 'zh')}、${reviewLink('loors', 'zh')}、${reviewLink('kestra', 'zh')}、${reviewLink('n8n', 'zh')}、${reviewLink('dify', 'zh')} 和 ${reviewLink('activepieces', 'zh')}。这份清单聚焦每款应用在 Windows 上如何安装和运行；如需适用于所有设备的版本，请看[工作流构建工具清单](/zh/power-local-llm/best-local-ai-workflow-builders)。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了带有工作流与节点构建工具标签的全部 ${N} 款 Windows 应用。`,
+    metaDescription: `10 款可在 Windows 上配合本地模型使用的工作流构建工具：NodeTool、Dagu、Langflow、Kestra、n8n 等。列出安装程序、WSL 2 或 Docker 的安装方式，以及价格和许可证。`,
+    twitterDescription: `Windows 上该选哪款工作流构建工具？按安装方式（安装程序、Scoop、Java JAR 或 WSL 2 上的 Docker Desktop）整理 10 款应用，价格和许可证来自应用记录。`,
     audience: `想用可视化或代码优先的工作流和本机运行的模型来自动化任务，并想了解每款工具安装方式与限制的 Windows 用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1603,7 +1771,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: 在 Docker Desktop 中运行的应用间自动化`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: WSL 2 上 Docker Desktop 中的 AI 应用与文档问答`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: 在 WSL 2 中用 Docker Compose 运行的开源自动化`, anchor: 'pick-activepieces' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: 带人工确认步骤的自托管工作流`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: 一句话任务生成 AI 角色团队`, anchor: 'pick-agency-orchestrator' },
+      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按安装方式、WSL 2、内存和模型运行位置选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Windows 工作流应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1618,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按在 Windows 上的安装方式、是否需要 Docker、WSL 2 或 Java，以及如何连接模型，挑出 8 款工作流构建工具，价格、平台和许可证来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按在 Windows 上的安装方式、是否需要 Docker、WSL 2 或 Java，以及如何连接模型，挑出 10 款工作流构建工具，价格、平台和许可证来自各应用的目录记录。` },
           { type: 'plain-terms', text: `工作流构建工具在编辑器里把触发器、模型调用和动作等步骤连接起来，而不是写代码。“本地”指你在自己的电脑上运行这个工具，并且可以把它的模型步骤指向同样在本机运行的模型。多数工具是混合式的，也能调用在线服务，因此请查看“运行方式”一列。` },
         ],
         items: [
@@ -1626,6 +1796,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `从软件包安装的程序：用安装程序、PowerShell 或 Scoop 安装的 ${reviewLink('dagu', 'zh')}，以及 Java JAR 形式的 ${reviewLink('kestra', 'zh')}。`,
           `在 Docker Desktop 或 WSL 2 中运行的平台：应用间自动化用 ${reviewLink('n8n', 'zh')}，带文档的 AI 应用用 ${reviewLink('dify', 'zh')}，开源自动化用 ${reviewLink('activepieces', 'zh')}。`,
           `工作流构建工具执行你定义的步骤，智能体则自己决定步骤，并有单独的清单。`,
+          `由描述生成、带确认步骤的工作流：${reviewLink('synapseorch', 'zh')}。`,
+          `一句话任务生成 AI 角色团队：${reviewLink('agency-orchestrator', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1638,6 +1810,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**能接受 WSL 2 上的 Docker Desktop，并想要业务应用之间的自动化：**${reviewLink('n8n', 'zh')}。**带文档和智能体的 AI 应用：**${reviewLink('dify', 'zh')}。**开源自动化：**${reviewLink('activepieces', 'zh')}。`,
           `**有 NVIDIA 显卡，并想在应用内生成图像或视频：**${reviewLink('nodetool', 'zh')} 的指南说明这项工作需要显卡；其余推荐在 Ollama 这类独立服务器中运行模型。`,
           `**自己决定步骤的智能体：**[Windows 本地 AI 智能体清单](/zh/power-local-llm/best-local-ai-agents-for-windows)。**为模型提供工具的服务器：**[Windows MCP 服务器清单](/zh/power-local-llm/best-local-mcp-servers-for-windows)。`,
+          `**会等你确认、每次运行可设花费上限的工作流：**${reviewLink('synapseorch', 'zh')}。`,
+          `**多个 AI 角色在可视化画布上完成同一任务：**${reviewLink('agency-orchestrator', 'zh')}。`,
         ],
       },
       pick_nodetool: {
@@ -1712,9 +1886,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果想要原生的 Windows 安装程序，就不适合，因为文档给出的方式是 WSL 2 中的 Docker。其 [README](https://github.com/activepieces/activepieces) 还说明企业功能适用单独的商业许可证。`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: 带人工确认步骤的自托管工作流`,
+        content: [
+          `**SynapseOrch 是一款自托管的工作流与智能体构建工具，其 [README](https://github.com/synapseorch-ai/synapse-ai) 称它把日常语言描述变成步骤，标出需要你确认的位置，并按你批准的路径运行。** 你也可以在画布上绘制工作流、为每次运行设定花费上限，并使用 Ollama 或自己的模型密钥。引擎采用 AGPL-3.0，可免费自托管；开发方还销售含免费与付费套餐的托管云服务。`,
+          `${factsLine('synapseorch', 'zh', LABELS.zh)}`,
+          `如果你只想用小型本地模型根据描述来构建，就不适合：README 称这一点目前效果还不好。它的 Docker 命令会在所有网络接口上发布 Web 端口并挂载 Docker 套接字，复制前请检查这两行。`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: 一句话任务生成 AI 角色团队`,
+        content: [
+          `**Agency Orchestrator 是一款采用 Apache-2.0 许可证的免费工具，其 [README](https://github.com/jnMetaCode/agency-orchestrator) 称它把一句话任务变成由 AI 角色组成的工作流，可在可视化画布上查看和编辑。** 它提供 macOS、Windows 和 Linux 的桌面安装包、npm 命令和 Docker 镜像，可配合 Ollama 或托管服务商使用。关键步骤可以等待你确认。`,
+          `${factsLine('agency-orchestrator', 'zh', LABELS.zh)}`,
+          `如果你只有小型本地模型，或需要已签名的 Windows 版本，就不适合：开发方称 8B 左右的模型效果可能不如单次调用，且 Windows 版本未签名。Docker 镜像没有登录功能，请只在可信网络中使用。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `10 款推荐应用对比`,
         content: `横向阅读一行可以比较一款应用，纵向阅读一列可以比较一项信息。点击名称可打开其 PromptQuorum 评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1723,7 +1915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `按安装方式、WSL 2、内存和模型运行位置选择`,
         items: [
-          `**先看安装方式。**NodeTool、Langflow Desktop 和 Loors 作为 Windows 应用安装，Dagu 用安装程序、PowerShell 或 Scoop 安装，Kestra 以 JAR 或在 Docker 中运行，n8n、Dify 和 Activepieces 在 Docker 中运行，在 Windows 上通常指 Docker Desktop 或 WSL 2。`,
+          `**先看安装方式。**NodeTool、Langflow Desktop 和 Loors 作为 Windows 应用安装，Dagu 用安装程序、PowerShell 或 Scoop 安装，Kestra 以 JAR 或在 Docker 中运行，n8n、Dify 和 Activepieces 在 Docker 中运行，在 Windows 上通常指 Docker Desktop 或 WSL 2。据开发方称，Agency Orchestrator 提供未签名的 Windows 安装 EXE，SynapseOrch 通过一条 PowerShell 命令安装。`,
           `**确认安装对电脑的要求。**各开发者自己说明了限制：Loors 写明 x64 的 Windows 10 和 11，Langflow Desktop 可能需要 Microsoft C++ Build Tools，Kestra 的 JAR 需要 Java 运行时，Activepieces 要求 WSL 2 内的 Docker Compose v2。`,
           `**为 Docker 规划内存。**Dify 的指南列出至少 4 GiB 内存，Activepieces 要求至少 4 GB 内存，Kestra 的页面要求至少 2 个 vCPU 和 4 GiB，这还不包括旁边运行的模型所占的部分。`,
           `**决定模型在哪里运行。**n8n 和 Langflow 的 Ollama 页面给出的是 localhost 地址，而在 Docker 容器里 localhost 指容器本身，因此在 Docker 之外的 Windows 上运行的模型需要容器能够访问到的地址。“运行方式”一列显示本地或混合，混合式工具也可以调用托管模型和在线服务。`,
@@ -1743,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次。本页从那里读取，因此不会与应用的评测相矛盾。这里写的许可证适用于应用本身，应用连接的模型有各自的许可证。`,
           `推荐依据各开发者的网站、README 或文档，并在推荐项中附了链接，包括他们说明的 Windows 安装方式和要求。PromptQuorum 没有为这份清单运行或基准测试这些应用，因此不对工作流运行得多好、多快或多稳定作任何说明。`,
-          `应用只有在拥有 PromptQuorum 自己的评测时才会列出，已归档的项目不收录。入选 8 款的应用，必须在开发者页面上同时说明 Windows 安装方式和使用自托管模型的方法；缺少其中之一的应用出现在表格里，但不在这 8 款之列。没有带日期更新的应用显示为无日期，绝不标为“无更新”。`,
+          `应用只有在拥有 PromptQuorum 自己的评测时才会列出，已归档的项目不收录。入选 10 款的应用，必须在开发者页面上同时说明 Windows 安装方式和使用自托管模型的方法；缺少其中之一的应用出现在表格里，但不在这 10 款之列。没有带日期更新的应用显示为无日期，绝不标为“无更新”。`,
         ],
       },
       commonMistakes: {
@@ -1763,10 +1955,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `Windows 上最好的本地 AI 工作流构建工具是什么？`, a: `取决于你想要的安装方式。NodeTool 和 Langflow Desktop 是装在 Windows 上的应用，Dagu 可用安装程序、PowerShell 或 Scoop 安装，Kestra 以 Java JAR 或在 Docker 中运行，n8n、Dify 和 Activepieces 则在 Docker Desktop 或 WSL 2 中运行。上面的推荐给出了每一款的理由。` },
-          { q: `在 Windows 上运行工作流构建工具需要 Docker 或 WSL 2 吗？`, a: `并非全部需要。据开发者介绍，NodeTool、Langflow Desktop 和 Loors 作为 Windows 应用安装，Dagu 有安装程序、PowerShell 和 Scoop 方式，Kestra 提供独立 JAR；而 Dify 提到 WSL 2 上的 Docker Desktop，Activepieces 提到 WSL 2，n8n 则在 Docker 中运行。` },
+          { q: `在 Windows 上运行工作流构建工具需要 Docker 或 WSL 2 吗？`, a: `并非全部需要。据开发者介绍，NodeTool、Langflow Desktop 和 Loors 作为 Windows 应用安装，Dagu 有安装程序、PowerShell 和 Scoop 方式，Kestra 提供独立 JAR；而 Dify 提到 WSL 2 上的 Docker Desktop，Activepieces 提到 WSL 2，n8n 则在 Docker 中运行。据开发方称，Agency Orchestrator 提供未签名的 Windows 安装 EXE，SynapseOrch 通过一条 PowerShell 命令安装。` },
           { q: `Docker 里的工作流能用我电脑上运行的 Ollama 吗？`, a: `只有容器能访问到这台电脑时才行。在容器里 localhost 是容器本身，所以像 n8n 默认的 http://localhost:11434 这样的地址并不指向 Windows 上的 Ollama；请使用容器能访问到的地址，并在所用工具的文档中查找对应设置。PromptQuorum 没有测试过这些连接。` },
           { q: `这些工作流构建工具中哪些不需要 NVIDIA GPU？`, a: `为这份清单阅读的页面没有给工作流构建工具本身列出 GPU 要求，只有 NodeTool 的指南说明在自己的电脑上生成图像和视频需要显卡，其 GPU 表在 Windows 上为 NVIDIA 显卡列出 CUDA 版本，为 AMD 显卡列出 CPU。模型运行速度取决于你连接的 Ollama 这类模型服务器，PromptQuorum 没有测量过。` },
-          { q: `这些构建工具中哪些既免费又开源？`, a: `按开发者的说明，许可证分别是 AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0 或更高版本（Dagu）、Apache 2.0（Kestra）、社区版为 MIT（Activepieces）、Sustainable Use License 下的 fair-code（n8n）、带附加条件的 Apache 2.0（Dify）和源码可用的 FSL-1.1-MIT（Loors）。NodeTool、Langflow 和 Loors 标为免费，其余五款标为免费增值；许可证的详细情况见[开源清单](/zh/power-local-llm/best-local-ai-workflow-builders-open-source)。` },
+          { q: `这些构建工具中哪些既免费又开源？`, a: `按开发者的说明，许可证分别是 AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0 或更高版本（Dagu）、Apache 2.0（Kestra）、社区版为 MIT（Activepieces）、Sustainable Use License 下的 fair-code（n8n）、带附加条件的 Apache 2.0（Dify）和源码可用的 FSL-1.1-MIT（Loors）。NodeTool、Langflow 和 Loors 标为免费，另有五款标为免费增值；许可证的详细情况见[开源清单](/zh/power-local-llm/best-local-ai-workflow-builders-open-source)。另外两款中，SynapseOrch（AGPL-3.0）标为免费增值，Agency Orchestrator（Apache-2.0）标为免费。` },
           { q: `在 Windows 上应该给 Docker 分配多少内存？`, a: `按开发者的要求：Dify 的指南列出至少 2 个 CPU 核心和 4 GiB 内存，Activepieces 要求至少 2 个 vCPU 和 4 GB 内存。同一台电脑上由 Ollama 提供的模型需要自己的内存，具体多少取决于模型。` },
           { q: `n8n 有 Windows 安装程序吗？`, a: `为这份清单阅读的页面把 n8n 在 Windows 上的使用描述为通过 Docker Desktop，npm 指南则说明 3.0 及以后的版本不发布到 npm。安装方式可能变化，请查看开发者的安装页面了解当前方式。` },
           { q: `PromptQuorum 会从这些链接赚钱吗？`, a: `撰写本文时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。` },
@@ -1799,8 +1991,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 AI 工作流构建工具推荐：8 款在电脑上自动化任务的选择`,
-      description: `8 款可在 Windows 上配合本地模型使用的工作流构建工具：NodeTool、Dagu、Langflow、Kestra、n8n 等。列出安装程序、WSL 2 或 Docker 的安装方式，以及价格和许可证。`,
+      headline: `Windows 本地 AI 工作流构建工具推荐：10 款在电脑上自动化任务的选择`,
+      description: `10 款可在 Windows 上配合本地模型使用的工作流构建工具：NodeTool、Dagu、Langflow、Kestra、n8n 等。列出安装程序、WSL 2 或 Docker 的安装方式，以及价格和许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1820,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 工作流构建工具推荐：8 款在电脑上自动化任务的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 AI 工作流构建工具推荐：10 款在电脑上自动化任务的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -1832,11 +2024,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores herramientas de flujos de trabajo con IA local para Windows: 8 opciones para automatizar tareas en tu PC`,
-    seoTitle: `Herramientas de flujos de IA local para Windows: 8 apps`,
-    intro: `Ocho apps cubren las principales formas de crear flujos de trabajo con un modelo local en un PC con Windows: ${reviewLink('nodetool', 'es')}, ${reviewLink('dagu', 'es')}, ${reviewLink('langflow', 'es')}, ${reviewLink('loors', 'es')}, ${reviewLink('kestra', 'es')}, ${reviewLink('n8n', 'es')}, ${reviewLink('dify', 'es')} y ${reviewLink('activepieces', 'es')}. Esta lista trata de cómo se instala y funciona cada una en Windows; para todos los dispositivos, mira la [lista de herramientas de flujos de trabajo](/es/power-local-llm/best-local-ai-workflow-builders). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps para Windows etiquetadas como constructores de flujos y de nodos.`,
-    metaDescription: `Ocho herramientas de flujos para Windows con un modelo local: NodeTool, Dagu, Langflow, Kestra, n8n y más. Instalador, WSL 2 o Docker, precio y licencia.`,
-    twitterDescription: `¿Qué herramienta de flujos elegir en Windows? Ocho apps según la forma de instalación (instalador, Scoop, JAR de Java o Docker Desktop con WSL 2), con precio y licencia de los registros de las apps.`,
+    title: `Mejores herramientas de flujos de trabajo con IA local para Windows: 10 opciones para automatizar tareas en tu PC`,
+    seoTitle: `Herramientas de flujos de IA local para Windows: 10 apps`,
+    intro: `Diez apps cubren las principales formas de crear flujos de trabajo con un modelo local en un PC con Windows: ${reviewLink('synapseorch', 'es')}, ${reviewLink('agency-orchestrator', 'es')}, ${reviewLink('nodetool', 'es')}, ${reviewLink('dagu', 'es')}, ${reviewLink('langflow', 'es')}, ${reviewLink('loors', 'es')}, ${reviewLink('kestra', 'es')}, ${reviewLink('n8n', 'es')}, ${reviewLink('dify', 'es')} y ${reviewLink('activepieces', 'es')}. Esta lista trata de cómo se instala y funciona cada una en Windows; para todos los dispositivos, mira la [lista de herramientas de flujos de trabajo](/es/power-local-llm/best-local-ai-workflow-builders). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps para Windows etiquetadas como constructores de flujos y de nodos.`,
+    metaDescription: `Diez herramientas de flujos para Windows con un modelo local: NodeTool, Dagu, Langflow, Kestra, n8n y más. Instalador, WSL 2 o Docker, precio y licencia.`,
+    twitterDescription: `¿Qué herramienta de flujos elegir en Windows? Diez apps según la forma de instalación (instalador, Scoop, JAR de Java o Docker Desktop con WSL 2), con precio y licencia de los registros de las apps.`,
     audience: `Usuarios de Windows que quieren automatizar tareas con flujos visuales o basados en código y un modelo que se ejecuta en su propio PC, y quieren conocer la instalación y los límites de cada herramienta`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1877,7 +2069,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Automatizaciones entre apps, ejecutadas en Docker Desktop`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: Apps de IA y preguntas sobre documentos en Docker Desktop con WSL 2`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: Automatizaciones de código abierto en WSL 2 con Docker Compose`, anchor: 'pick-activepieces' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: Flujos autoalojados con pasos de aprobación`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: Equipos de roles de IA a partir de una frase`, anchor: 'pick-agency-orchestrator' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Elige según la instalación, WSL 2, la memoria y dónde se ejecuta el modelo`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de flujos de trabajo para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1892,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho herramientas de flujos elegidas por cómo se instalan en Windows, si necesitan Docker, WSL 2 o Java y cómo llegan a un modelo, con precio, plataformas y licencia tomados del registro de cada app.` },
+          { type: 'one-sentence', text: `Diez herramientas de flujos elegidas por cómo se instalan en Windows, si necesitan Docker, WSL 2 o Java y cómo llegan a un modelo, con precio, plataformas y licencia tomados del registro de cada app.` },
           { type: 'plain-terms', text: `Una herramienta de flujos encadena pasos, como un disparador, una llamada al modelo y una acción, en un editor en lugar de en código. «Local» significa que ejecutas la herramienta en tu propio PC y puedes dirigir su paso de modelo a un modelo que también se ejecuta allí. La mayoría son híbridas y también pueden llamar a servicios en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1900,6 +2094,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Un programa que se instala desde un paquete: ${reviewLink('dagu', 'es')} con instalador, PowerShell o Scoop y ${reviewLink('kestra', 'es')} como JAR de Java.`,
           `Plataformas para Docker Desktop o WSL 2: ${reviewLink('n8n', 'es')} para automatizaciones entre apps, ${reviewLink('dify', 'es')} para apps de IA con documentos y ${reviewLink('activepieces', 'es')} para automatizaciones de código abierto.`,
           `Una herramienta de flujos ejecuta los pasos que defines; un agente decide sus propios pasos y tiene su propia lista.`,
+          `Flujos creados a partir de una descripción, con pasos de aprobación: ${reviewLink('synapseorch', 'es')}.`,
+          `Un equipo de roles de IA a partir de una frase: ${reviewLink('agency-orchestrator', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1912,6 +2108,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Te encaja Docker Desktop con WSL 2 y quieres automatizaciones entre aplicaciones de negocio:** ${reviewLink('n8n', 'es')}. **Apps de IA con documentos y agentes:** ${reviewLink('dify', 'es')}. **Automatizaciones de código abierto:** ${reviewLink('activepieces', 'es')}.`,
           `**Tienes una tarjeta gráfica NVIDIA y quieres generar imágenes o vídeo en la app:** ${reviewLink('nodetool', 'es')}, cuya guía dice que ese trabajo necesita una tarjeta gráfica; las demás opciones ejecutan el modelo en un servidor aparte como Ollama.`,
           `**Un agente que decide sus propios pasos:** la [lista de agentes de IA locales para Windows](/es/power-local-llm/best-local-ai-agents-for-windows). **Servidores que dan herramientas a un modelo:** la [lista de servidores MCP para Windows](/es/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**Un flujo que espera tu aprobación y tiene límite de gasto por ejecución:** ${reviewLink('synapseorch', 'es')}.`,
+          `**Varios roles de IA resolviendo una tarea en un lienzo visual:** ${reviewLink('agency-orchestrator', 'es')}.`,
         ],
       },
       pick_nodetool: {
@@ -1986,9 +2184,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres un instalador nativo de Windows, porque la vía documentada es Docker dentro de WSL 2. Su [README](https://github.com/activepieces/activepieces) dice además que las funciones de empresa tienen una licencia comercial aparte.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: Flujos autoalojados con pasos de aprobación`,
+        content: [
+          `**SynapseOrch es un creador autoalojado de flujos y agentes que, según su [README](https://github.com/synapseorch-ai/synapse-ai), convierte una descripción en pasos, marca dónde das tu aprobación y sigue el recorrido aprobado.** También puedes dibujar un flujo en un lienzo, fijar un límite de gasto por ejecución y usar Ollama o tus propias claves de modelo. El motor es AGPL-3.0 y gratuito para autoalojar, y el creador vende además una nube alojada con planes gratuitos y de pago.`,
+          `${factsLine('synapseorch', 'es', LABELS.es)}`,
+          `Descártalo si quieres crear a partir de una descripción solo con un modelo local pequeño: el README dice que todavía no funciona bien. Su comando de Docker publica el puerto web en todas las interfaces de red y monta el socket de Docker, así que revisa esas dos líneas antes de copiarlo.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: Equipos de roles de IA a partir de una frase`,
+        content: [
+          `**Agency Orchestrator es una herramienta gratuita con licencia Apache-2.0 que, según su [README](https://github.com/jnMetaCode/agency-orchestrator), convierte una tarea escrita en una frase en un flujo de roles de IA que puedes seguir y editar en un lienzo visual.** Ofrece instaladores de escritorio para macOS, Windows y Linux, un comando npm y una imagen Docker, y funciona con Ollama o proveedores alojados. Los pasos clave pueden esperar tu aprobación.`,
+          `${factsLine('agency-orchestrator', 'es', LABELS.es)}`,
+          `Descártalo si solo tienes un modelo local pequeño o necesitas versiones de Windows firmadas: el creador indica que modelos de unos 8B pueden rendir peor que una sola llamada, y las versiones para Windows no están firmadas. La imagen Docker no tiene inicio de sesión, así que mantenla en una red de confianza.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila de izquierda a derecha para comparar una app, o una columna de arriba abajo para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -1997,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Elige según la instalación, WSL 2, la memoria y dónde se ejecuta el modelo`,
         items: [
-          `**Empieza por la forma de instalación.** NodeTool, Langflow Desktop y Loors se instalan como apps de Windows, Dagu con instalador, PowerShell o Scoop, Kestra funciona como JAR o en Docker, y n8n, Dify y Activepieces se ejecutan en Docker, que en Windows suele ser Docker Desktop o WSL 2.`,
+          `**Empieza por la forma de instalación.** NodeTool, Langflow Desktop y Loors se instalan como apps de Windows, Dagu con instalador, PowerShell o Scoop, Kestra funciona como JAR o en Docker, y n8n, Dify y Activepieces se ejecutan en Docker, que en Windows suele ser Docker Desktop o WSL 2. Según sus creadores, Agency Orchestrator tiene un instalador EXE para Windows sin firmar y SynapseOrch se instala con un comando de PowerShell.`,
           `**Comprueba qué pide la instalación a tu PC.** Los desarrolladores indican sus propios límites: Loors cita Windows 10 y 11 en x64, Langflow Desktop puede necesitar las Microsoft C++ Build Tools, el JAR de Kestra necesita un entorno de Java y Activepieces pide Docker Compose v2 dentro de WSL 2.`,
           `**Planifica la memoria para Docker.** La guía de Dify indica al menos 4 GiB de RAM, Activepieces al menos 4 GB de RAM y las páginas de Kestra al menos 2 vCPU y 4 GiB, antes de que el modelo que corre al lado tome su parte.`,
           `**Decide dónde se ejecuta el modelo.** Las páginas de Ollama de n8n y Langflow dan direcciones localhost, y dentro de un contenedor Docker localhost es el contenedor; un modelo que corre en Windows fuera de Docker necesita, por tanto, una dirección que el contenedor alcance. La columna «Ejecución» muestra Local o Híbrido, y una herramienta híbrida también puede llamar a modelos alojados y servicios en línea.`,
@@ -2017,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `El precio, la licencia, las plataformas, dónde se ejecuta el trabajo y la fecha de la última actualización se guardan una sola vez, en el registro de cada app del directorio. Esta página los lee de ahí, así que no puede contradecir la reseña de la app. La licencia que se cita aquí es la de la app; los modelos a los que se conecta tienen sus propias licencias.`,
           `Las opciones siguen el sitio web, el README o la documentación de cada desarrollador, enlazados en las opciones, incluidas la forma de instalación en Windows y los requisitos que indican. PromptQuorum no ejecutó ni midió estas apps para esta lista, así que no afirma nada sobre qué tan bien, rápido o fiable funciona un flujo.`,
-          `Una app solo se lista si tiene su propia reseña de PromptQuorum, y los proyectos archivados quedan fuera. Una opción tenía que citar en una página del desarrollador una forma de instalación en Windows y una manera de usar un modelo que alojas tú; las apps sin alguna de las dos están en la tabla pero no entre las ocho. Las apps sin actualización fechada se muestran sin fecha, nunca como «sin actualización».`,
+          `Una app solo se lista si tiene su propia reseña de PromptQuorum, y los proyectos archivados quedan fuera. Una opción tenía que citar en una página del desarrollador una forma de instalación en Windows y una manera de usar un modelo que alojas tú; las apps sin alguna de las dos están en la tabla pero no entre las diez. Las apps sin actualización fechada se muestran sin fecha, nunca como «sin actualización».`,
         ],
       },
       commonMistakes: {
@@ -2037,10 +2253,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es la mejor herramienta de flujos de trabajo con IA local para Windows?`, a: `Depende de la forma de instalación que quieras. NodeTool y Langflow Desktop son apps que se instalan en Windows, Dagu se instala con instalador, PowerShell o Scoop, Kestra funciona como JAR de Java o en Docker, y n8n, Dify y Activepieces se ejecutan en Docker Desktop o WSL 2. Las opciones de arriba dan el motivo de cada una.` },
-          { q: `¿Necesito Docker o WSL 2 para ejecutar una herramienta de flujos en Windows?`, a: `No para todas. Según los desarrolladores, NodeTool, Langflow Desktop y Loors se instalan como apps de Windows, Dagu ofrece instalador, PowerShell y Scoop y Kestra ofrece un JAR independiente, mientras que Dify cita Docker Desktop con WSL 2, Activepieces cita WSL 2 y n8n se ejecuta en Docker.` },
+          { q: `¿Necesito Docker o WSL 2 para ejecutar una herramienta de flujos en Windows?`, a: `No para todas. Según los desarrolladores, NodeTool, Langflow Desktop y Loors se instalan como apps de Windows, Dagu ofrece instalador, PowerShell y Scoop y Kestra ofrece un JAR independiente, mientras que Dify cita Docker Desktop con WSL 2, Activepieces cita WSL 2 y n8n se ejecuta en Docker. Según sus creadores, Agency Orchestrator tiene un instalador EXE para Windows sin firmar y SynapseOrch se instala con un comando de PowerShell.` },
           { q: `¿Puede un flujo en Docker usar el Ollama que se ejecuta en mi PC?`, a: `Solo si el contenedor puede llegar al PC. Dentro de un contenedor, localhost es el propio contenedor, así que una dirección como la de n8n por defecto, http://localhost:11434, no apunta al Ollama de Windows; usa una dirección que el contenedor alcance y busca el ajuste en la documentación de tu herramienta. PromptQuorum no ha probado estas conexiones.` },
           { q: `¿Cuáles de estas herramientas funcionan sin una GPU NVIDIA?`, a: `Las páginas leídas para esta lista no citan ningún requisito de GPU para las propias herramientas de flujos, salvo que la guía de NodeTool dice que generar imágenes y vídeo en tu propio equipo necesita una tarjeta gráfica, y su tabla de GPU lista versiones CUDA para tarjetas NVIDIA y CPU para tarjetas AMD en Windows. La velocidad de un modelo depende del servidor de modelos que conectes, como Ollama, y PromptQuorum no la ha medido.` },
-          { q: `¿Cuáles de estas herramientas son gratuitas y de código abierto?`, a: `Tal como las indican los desarrolladores, las licencias son AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 o posterior (Dagu), Apache 2.0 (Kestra), MIT para la edición comunitaria (Activepieces), fair-code bajo la Sustainable Use License (n8n), Apache 2.0 con condiciones adicionales (Dify) y FSL-1.1-MIT de código disponible (Loors). NodeTool, Langflow y Loors figuran como gratuitas, las otras cinco como freemium; la [lista de código abierto](/es/power-local-llm/best-local-ai-workflow-builders-open-source) trata las licencias al detalle.` },
+          { q: `¿Cuáles de estas herramientas son gratuitas y de código abierto?`, a: `Tal como las indican los desarrolladores, las licencias son AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 o posterior (Dagu), Apache 2.0 (Kestra), MIT para la edición comunitaria (Activepieces), fair-code bajo la Sustainable Use License (n8n), Apache 2.0 con condiciones adicionales (Dify) y FSL-1.1-MIT de código disponible (Loors). NodeTool, Langflow y Loors figuran como gratuitas, otras cinco como freemium; la [lista de código abierto](/es/power-local-llm/best-local-ai-workflow-builders-open-source) trata las licencias al detalle. De las otras dos opciones, SynapseOrch (AGPL-3.0) figura como freemium y Agency Orchestrator (Apache-2.0) como gratuito.` },
           { q: `¿Cuánta memoria debo dar a Docker en Windows?`, a: `Sigue al desarrollador: la guía de Dify indica al menos 2 núcleos de CPU y 4 GiB de RAM, y Activepieces al menos 2 vCPU y 4 GB de RAM. Un modelo servido por Ollama en el mismo PC necesita memoria propia, y cuánta depende del modelo.` },
           { q: `¿Hay un instalador de Windows para n8n?`, a: `Las páginas leídas para esta lista describen n8n en Windows mediante Docker Desktop, y la guía de npm dice que las versiones desde la 3.0 no se publican en npm. Consulta las páginas de instalación del desarrollador para la vía actual, porque puede cambiar.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `En el momento de escribir esta página, PromptQuorum no tiene relación de afiliación con las apps de esta página, y ningún enlace aquí genera comisión.` },
@@ -2073,8 +2289,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores herramientas de flujos de trabajo con IA local para Windows: 8 opciones para automatizar tareas en tu PC`,
-      description: `Ocho herramientas de flujos para Windows con un modelo local: NodeTool, Dagu, Langflow, Kestra, n8n y más. Instalador, WSL 2 o Docker, precio y licencia.`,
+      headline: `Mejores herramientas de flujos de trabajo con IA local para Windows: 10 opciones para automatizar tareas en tu PC`,
+      description: `Diez herramientas de flujos para Windows con un modelo local: NodeTool, Dagu, Langflow, Kestra, n8n y más. Instalador, WSL 2 o Docker, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2094,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores herramientas de flujos de trabajo con IA local para Windows: 8 opciones para automatizar tareas en tu PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores herramientas de flujos de trabajo con IA local para Windows: 10 opciones para automatizar tareas en tu PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -2106,11 +2322,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores ferramentas de workflow com IA local para Windows: 8 opções para automatizar tarefas no seu PC`,
-    seoTitle: `Ferramentas de workflow com IA local para Windows: 8 apps`,
-    intro: `Oito apps cobrem as principais formas de criar workflows com um modelo local em um PC com Windows: ${reviewLink('nodetool', 'pt')}, ${reviewLink('dagu', 'pt')}, ${reviewLink('langflow', 'pt')}, ${reviewLink('loors', 'pt')}, ${reviewLink('kestra', 'pt')}, ${reviewLink('n8n', 'pt')}, ${reviewLink('dify', 'pt')} e ${reviewLink('activepieces', 'pt')}. Esta lista trata de como cada um é instalado e funciona no Windows; para todos os dispositivos, veja a [lista de ferramentas de workflow](/pt/power-local-llm/best-local-ai-workflow-builders). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps para Windows marcados como construtores de workflow e de nós.`,
-    metaDescription: `Oito ferramentas de workflow para Windows com um modelo local: NodeTool, Dagu, Langflow, Kestra, n8n e mais. Instalador, WSL 2 ou Docker, preço e licença.`,
-    twitterDescription: `Qual ferramenta de workflow escolher no Windows? Oito apps pelo jeito de instalar (instalador, Scoop, JAR de Java ou Docker Desktop com WSL 2), com preço e licença dos registros dos apps.`,
+    title: `Melhores ferramentas de workflow com IA local para Windows: 10 opções para automatizar tarefas no seu PC`,
+    seoTitle: `Ferramentas de workflow com IA local para Windows: 10 apps`,
+    intro: `Dez apps cobrem as principais formas de criar workflows com um modelo local em um PC com Windows: ${reviewLink('synapseorch', 'pt')}, ${reviewLink('agency-orchestrator', 'pt')}, ${reviewLink('nodetool', 'pt')}, ${reviewLink('dagu', 'pt')}, ${reviewLink('langflow', 'pt')}, ${reviewLink('loors', 'pt')}, ${reviewLink('kestra', 'pt')}, ${reviewLink('n8n', 'pt')}, ${reviewLink('dify', 'pt')} e ${reviewLink('activepieces', 'pt')}. Esta lista trata de como cada um é instalado e funciona no Windows; para todos os dispositivos, veja a [lista de ferramentas de workflow](/pt/power-local-llm/best-local-ai-workflow-builders). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps para Windows marcados como construtores de workflow e de nós.`,
+    metaDescription: `Dez ferramentas de workflow para Windows com um modelo local: NodeTool, Dagu, Langflow, Kestra, n8n e mais. Instalador, WSL 2 ou Docker, preço e licença.`,
+    twitterDescription: `Qual ferramenta de workflow escolher no Windows? Dez apps pelo jeito de instalar (instalador, Scoop, JAR de Java ou Docker Desktop com WSL 2), com preço e licença dos registros dos apps.`,
     audience: `Usuários de Windows que querem automatizar tarefas com workflows visuais ou baseados em código e um modelo que roda no próprio PC, e querem conhecer a instalação e os limites de cada ferramenta`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2151,7 +2367,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Automações entre apps, rodando no Docker Desktop`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: Apps de IA e perguntas sobre documentos no Docker Desktop com WSL 2`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: Automações de código aberto no WSL 2 com Docker Compose`, anchor: 'pick-activepieces' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: Workflows auto-hospedados com etapas de aprovação`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: Equipes de papéis de IA a partir de uma frase`, anchor: 'pick-agency-orchestrator' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Escolha pela instalação, pelo WSL 2, pela memória e pelo lugar onde o modelo roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de workflow para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2166,7 +2384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito ferramentas de workflow escolhidas pelo jeito de instalar no Windows, pela necessidade de Docker, WSL 2 ou Java e pela forma de chegar a um modelo, com preço, plataformas e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Dez ferramentas de workflow escolhidas pelo jeito de instalar no Windows, pela necessidade de Docker, WSL 2 ou Java e pela forma de chegar a um modelo, com preço, plataformas e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Uma ferramenta de workflow encadeia etapas, como um gatilho, uma chamada ao modelo e uma ação, em um editor em vez de em código. “Local” significa que você roda a ferramenta no seu próprio PC e pode apontar a etapa do modelo para um modelo que também roda lá. A maioria é híbrida e também pode chamar serviços online, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2174,6 +2392,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Um programa instalado a partir de um pacote: ${reviewLink('dagu', 'pt')} por instalador, PowerShell ou Scoop e ${reviewLink('kestra', 'pt')} como JAR de Java.`,
           `Plataformas para Docker Desktop ou WSL 2: ${reviewLink('n8n', 'pt')} para automações entre apps, ${reviewLink('dify', 'pt')} para apps de IA com documentos e ${reviewLink('activepieces', 'pt')} para automações de código aberto.`,
           `Uma ferramenta de workflow executa as etapas que você define; um agente decide as próprias etapas e tem uma lista própria.`,
+          `Workflows criados a partir de uma descrição, com etapas de aprovação: ${reviewLink('synapseorch', 'pt')}.`,
+          `Uma equipe de papéis de IA a partir de uma frase: ${reviewLink('agency-orchestrator', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2186,6 +2406,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**O Docker Desktop com WSL 2 serve para você e você quer automações entre aplicativos de negócios:** ${reviewLink('n8n', 'pt')}. **Apps de IA com documentos e agentes:** ${reviewLink('dify', 'pt')}. **Automações de código aberto:** ${reviewLink('activepieces', 'pt')}.`,
           `**Você tem uma placa de vídeo NVIDIA e quer gerar imagens ou vídeos no app:** o ${reviewLink('nodetool', 'pt')}, cujo guia diz que esse trabalho exige uma placa de vídeo; as outras opções rodam o modelo em um servidor separado, como o Ollama.`,
           `**Um agente que decide as próprias etapas:** a [lista de agentes de IA locais para Windows](/pt/power-local-llm/best-local-ai-agents-for-windows). **Servidores que dão ferramentas a um modelo:** a [lista de servidores MCP para Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**Um workflow que espera a sua aprovação e tem limite de gasto por execução:** ${reviewLink('synapseorch', 'pt')}.`,
+          `**Vários papéis de IA resolvendo uma tarefa numa tela visual:** ${reviewLink('agency-orchestrator', 'pt')}.`,
         ],
       },
       pick_nodetool: {
@@ -2260,9 +2482,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você quer um instalador nativo do Windows, pois o caminho documentado é o Docker dentro do WSL 2. O [README](https://github.com/activepieces/activepieces) também diz que os recursos corporativos ficam sob uma licença comercial separada.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: Workflows auto-hospedados com etapas de aprovação`,
+        content: [
+          `**O SynapseOrch é um construtor auto-hospedado de workflows e agentes que, segundo o [README](https://github.com/synapseorch-ai/synapse-ai), transforma uma descrição em etapas, marca onde você aprova e segue o caminho aprovado.** Também dá para desenhar um workflow numa tela, definir um limite de gasto por execução e usar o Ollama ou suas próprias chaves de modelo. O motor é AGPL-3.0 e gratuito para auto-hospedar, e o criador também vende uma nuvem hospedada com planos gratuito e pagos.`,
+          `${factsLine('synapseorch', 'pt', LABELS.pt)}`,
+          `Deixe de lado se você quer criar a partir de uma descrição só com um modelo local pequeno: o README diz que isso ainda não funciona bem. O comando Docker publica a porta web em todas as interfaces de rede e monta o socket do Docker, então revise as duas linhas antes de copiar.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: Equipes de papéis de IA a partir de uma frase`,
+        content: [
+          `**O Agency Orchestrator é uma ferramenta gratuita com licença Apache-2.0 que, segundo o [README](https://github.com/jnMetaCode/agency-orchestrator), transforma uma tarefa de uma frase em um workflow de papéis de IA que você acompanha e edita numa tela visual.** Oferece instaladores de desktop para macOS, Windows e Linux, um comando npm e uma imagem Docker, e funciona com o Ollama ou provedores hospedados. Etapas importantes podem aguardar a sua aprovação.`,
+          `${factsLine('agency-orchestrator', 'pt', LABELS.pt)}`,
+          `Deixe de lado se você só tem um modelo local pequeno ou precisa de versões assinadas para Windows: o criador relata que modelos em torno de 8B podem render menos que uma única chamada, e as versões para Windows não são assinadas. A imagem Docker não tem login, então mantenha-a numa rede confiável.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha da esquerda para a direita para comparar um app, ou uma coluna de cima para baixo para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2271,7 +2511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Escolha pela instalação, pelo WSL 2, pela memória e pelo lugar onde o modelo roda`,
         items: [
-          `**Comece pelo jeito de instalar.** NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu por instalador, PowerShell ou Scoop, o Kestra roda como JAR ou no Docker, e n8n, Dify e Activepieces rodam no Docker, que no Windows costuma ser o Docker Desktop ou o WSL 2.`,
+          `**Comece pelo jeito de instalar.** NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu por instalador, PowerShell ou Scoop, o Kestra roda como JAR ou no Docker, e n8n, Dify e Activepieces rodam no Docker, que no Windows costuma ser o Docker Desktop ou o WSL 2. Segundo os criadores, o Agency Orchestrator tem um instalador EXE para Windows, sem assinatura, e o SynapseOrch é instalado com um comando do PowerShell.`,
           `**Confira o que a instalação exige do seu PC.** Os desenvolvedores indicam os próprios limites: o Loors cita Windows 10 e 11 em x64, o Langflow Desktop pode precisar das Microsoft C++ Build Tools, o JAR do Kestra precisa de um ambiente Java e o Activepieces pede Docker Compose v2 dentro do WSL 2.`,
           `**Planeje a memória para o Docker.** O guia do Dify indica pelo menos 4 GiB de RAM, o Activepieces pelo menos 4 GB de RAM e as páginas do Kestra pelo menos 2 vCPUs e 4 GiB, antes de o modelo que roda ao lado tomar a sua parte.`,
           `**Decida onde o modelo roda.** As páginas do Ollama no n8n e no Langflow dão endereços localhost, e dentro de um contêiner Docker o localhost é o próprio contêiner; um modelo que roda no Windows fora do Docker precisa, portanto, de um endereço que o contêiner alcance. A coluna “Execução” mostra Local ou Híbrido, e uma ferramenta híbrida também pode chamar modelos hospedados e serviços online.`,
@@ -2291,7 +2531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma única vez, no registro de cada app no diretório. Esta página lê esses dados de lá e, por isso, não pode contradizer a análise do app. A licença citada aqui vale para o app em si; os modelos aos quais ele se conecta têm licenças próprias.`,
           `As opções seguem o site, o README ou a documentação de cada desenvolvedor, com links nas opções, incluindo o jeito de instalar no Windows e os requisitos que eles indicam. O PromptQuorum não executou nem mediu esses apps para esta lista e, por isso, não afirma nada sobre quão bem, quão rápido ou quão confiável um workflow roda.`,
-          `Um app só entra na lista com análise própria do PromptQuorum, e projetos arquivados ficam de fora. Uma opção precisava citar, em uma página do desenvolvedor, um jeito de instalar no Windows e uma forma de usar um modelo que você hospeda; apps sem um dos dois estão na tabela, mas não entre os oito. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.`,
+          `Um app só entra na lista com análise própria do PromptQuorum, e projetos arquivados ficam de fora. Uma opção precisava citar, em uma página do desenvolvedor, um jeito de instalar no Windows e uma forma de usar um modelo que você hospeda; apps sem um dos dois estão na tabela, mas não entre os dez. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.`,
         ],
       },
       commonMistakes: {
@@ -2311,10 +2551,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é a melhor ferramenta de workflow com IA local para Windows?`, a: `Depende do jeito de instalar que você quer. NodeTool e Langflow Desktop são apps que você instala no Windows, o Dagu é instalado por instalador, PowerShell ou Scoop, o Kestra roda como JAR de Java ou no Docker, e n8n, Dify e Activepieces rodam no Docker Desktop ou no WSL 2. As opções acima dão o motivo de cada uma.` },
-          { q: `Preciso de Docker ou WSL 2 para rodar uma ferramenta de workflow no Windows?`, a: `Não para todas. Segundo os desenvolvedores, NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu tem instalador, PowerShell e Scoop e o Kestra oferece um JAR independente, enquanto o Dify cita o Docker Desktop com WSL 2, o Activepieces cita o WSL 2 e o n8n roda no Docker.` },
+          { q: `Preciso de Docker ou WSL 2 para rodar uma ferramenta de workflow no Windows?`, a: `Não para todas. Segundo os desenvolvedores, NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu tem instalador, PowerShell e Scoop e o Kestra oferece um JAR independente, enquanto o Dify cita o Docker Desktop com WSL 2, o Activepieces cita o WSL 2 e o n8n roda no Docker. Segundo os criadores, o Agency Orchestrator tem um instalador EXE para Windows, sem assinatura, e o SynapseOrch é instalado com um comando do PowerShell.` },
           { q: `Um workflow no Docker pode usar o Ollama que roda no meu PC?`, a: `Só se o contêiner conseguir alcançar o PC. Dentro de um contêiner, localhost é o próprio contêiner, então um endereço como o padrão do n8n, http://localhost:11434, não aponta para o Ollama do Windows; use um endereço que o contêiner alcance e procure a configuração na documentação da sua ferramenta. O PromptQuorum não testou essas conexões.` },
           { q: `Quais dessas ferramentas rodam sem uma GPU NVIDIA?`, a: `As páginas lidas para esta lista não citam exigência de GPU para as ferramentas de workflow em si, exceto que o guia do NodeTool diz que gerar imagens e vídeos no seu próprio computador exige uma placa de vídeo, e que sua tabela de GPUs lista versões CUDA para placas NVIDIA e CPU para placas AMD no Windows. A velocidade de um modelo depende do servidor de modelos que você conecta, como o Ollama, e o PromptQuorum não a mediu.` },
-          { q: `Quais dessas ferramentas são gratuitas e de código aberto?`, a: `Como os desenvolvedores as indicam, as licenças são AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 ou posterior (Dagu), Apache 2.0 (Kestra), MIT para a edição da comunidade (Activepieces), fair-code sob a Sustainable Use License (n8n), Apache 2.0 com condições adicionais (Dify) e FSL-1.1-MIT de código disponível (Loors). NodeTool, Langflow e Loors constam como gratuitos, os outros cinco como freemium; a [lista de código aberto](/pt/power-local-llm/best-local-ai-workflow-builders-open-source) trata das licenças em detalhe.` },
+          { q: `Quais dessas ferramentas são gratuitas e de código aberto?`, a: `Como os desenvolvedores as indicam, as licenças são AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 ou posterior (Dagu), Apache 2.0 (Kestra), MIT para a edição da comunidade (Activepieces), fair-code sob a Sustainable Use License (n8n), Apache 2.0 com condições adicionais (Dify) e FSL-1.1-MIT de código disponível (Loors). NodeTool, Langflow e Loors constam como gratuitos, outros cinco como freemium; a [lista de código aberto](/pt/power-local-llm/best-local-ai-workflow-builders-open-source) trata das licenças em detalhe. Das outras duas opções, o SynapseOrch (AGPL-3.0) consta como freemium e o Agency Orchestrator (Apache-2.0) como gratuito.` },
           { q: `Quanta memória devo dar ao Docker no Windows?`, a: `Siga o desenvolvedor: o guia do Dify indica pelo menos 2 núcleos de CPU e 4 GiB de RAM, e o Activepieces pelo menos 2 vCPUs e 4 GB de RAM. Um modelo servido pelo Ollama no mesmo PC precisa de memória própria, e quanto depende do modelo.` },
           { q: `Existe um instalador do Windows para o n8n?`, a: `As páginas lidas para esta lista descrevem o n8n no Windows por meio do Docker Desktop, e o guia do npm diz que as versões a partir da 3.0 não são publicadas no npm. Consulte as páginas de instalação do desenvolvedor para o caminho atual, porque ele pode mudar.` },
           { q: `O PromptQuorum ganha dinheiro com esses links?`, a: `No momento em que esta página foi escrita, o PromptQuorum não tem relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.` },
@@ -2347,8 +2587,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores ferramentas de workflow com IA local para Windows: 8 opções para automatizar tarefas no seu PC`,
-      description: `Oito ferramentas de workflow para Windows com um modelo local: NodeTool, Dagu, Langflow, Kestra, n8n e mais. Instalador, WSL 2 ou Docker, preço e licença.`,
+      headline: `Melhores ferramentas de workflow com IA local para Windows: 10 opções para automatizar tarefas no seu PC`,
+      description: `Dez ferramentas de workflow para Windows com um modelo local: NodeTool, Dagu, Langflow, Kestra, n8n e mais. Instalador, WSL 2 ou Docker, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2368,7 +2608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores ferramentas de workflow com IA local para Windows: 8 opções para automatizar tarefas no seu PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores ferramentas de workflow com IA local para Windows: 10 opções para automatizar tarefas no seu PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -2380,11 +2620,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات لأتمتة المهام على جهازك`,
+    title: `أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات لأتمتة المهام على جهازك`,
     seoTitle: `أفضل أدوات سير عمل الذكاء الاصطناعي لنظام Windows`,
-    intro: `يمكن لثمانية تطبيقات أن تغطي معظم طرق بناء سير العمل على جهاز Windows مع نموذج محلي: ${reviewLink('nodetool', 'ar')} و${reviewLink('dagu', 'ar')} و${reviewLink('langflow', 'ar')} و${reviewLink('loors', 'ar')} و${reviewLink('kestra', 'ar')} و${reviewLink('n8n', 'ar')} و${reviewLink('dify', 'ar')} و${reviewLink('activepieces', 'ar')}. تركّز هذه القائمة على كيفية تثبيت كل تطبيق وعمله على Windows. للقائمة العامة لجميع الأجهزة راجع [قائمة أدوات سير العمل](/ar/power-local-llm/best-local-ai-workflow-builders). السعر والمنصات والرخصة وتاريخ آخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول الأخير ${N} تطبيقًا لنظام Windows يحمل وسم أدوات بناء سير العمل والعقد.`,
-    metaDescription: `ثمانية أدوات لبناء سير العمل على Windows مع نموذج محلي: NodeTool وDagu وLangflow وKestra وn8n وغيرها. طريقة التثبيت والسعر والرخصة لكل أداة.`,
-    twitterDescription: `أي أداة لبناء سير العمل تناسب Windows؟ ثمانية خيارات مرتبة حسب طريقة التثبيت (مثبّت أو Scoop أو ملف JAR بجافا أو Docker Desktop مع WSL 2)، مع السعر والرخصة من سجل كل تطبيق.`,
+    intro: `يمكن لعشرة تطبيقات أن تغطي معظم طرق بناء سير العمل على جهاز Windows مع نموذج محلي: ${reviewLink('synapseorch', 'ar')} و${reviewLink('agency-orchestrator', 'ar')} و${reviewLink('nodetool', 'ar')} و${reviewLink('dagu', 'ar')} و${reviewLink('langflow', 'ar')} و${reviewLink('loors', 'ar')} و${reviewLink('kestra', 'ar')} و${reviewLink('n8n', 'ar')} و${reviewLink('dify', 'ar')} و${reviewLink('activepieces', 'ar')}. تركّز هذه القائمة على كيفية تثبيت كل تطبيق وعمله على Windows. للقائمة العامة لجميع الأجهزة راجع [قائمة أدوات سير العمل](/ar/power-local-llm/best-local-ai-workflow-builders). السعر والمنصات والرخصة وتاريخ آخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول الأخير ${N} تطبيقًا لنظام Windows يحمل وسم أدوات بناء سير العمل والعقد.`,
+    metaDescription: `عشر أدوات لبناء سير العمل على Windows مع نموذج محلي: NodeTool وDagu وLangflow وKestra وn8n وغيرها. طريقة التثبيت والسعر والرخصة لكل أداة.`,
+    twitterDescription: `أي أداة لبناء سير العمل تناسب Windows؟ عشرة خيارات مرتبة حسب طريقة التثبيت (مثبّت أو Scoop أو ملف JAR بجافا أو Docker Desktop مع WSL 2)، مع السعر والرخصة من سجل كل تطبيق.`,
     audience: `مستخدمو Windows الذين يريدون أتمتة المهام بسير عمل مرئي أو برمجي ونماذج تعمل على جهازهم، ويريدون معرفة طريقة تثبيت كل أداة وحدودها`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2425,7 +2665,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: أتمتة بين التطبيقات تعمل في Docker Desktop`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: تطبيقات ذكاء اصطناعي وأسئلة عن المستندات في Docker Desktop مع WSL 2`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: أتمتة مفتوحة المصدر في WSL 2 مع Docker Compose`, anchor: 'pick-activepieces' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: سير عمل مستضاف ذاتيًا بخطوات اعتماد`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: فرق أدوار ذكاء اصطناعي من جملة واحدة`, anchor: 'pick-agency-orchestrator' },
+      { label: `مقارنة الخيارات العشرة`, anchor: 'picks-table' },
       { label: `اختر بحسب طريقة التثبيت وWSL 2 والذاكرة ومكان تشغيل النموذج`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات سير العمل لنظام Windows في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2440,7 +2682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `اخترنا ثماني أدوات لبناء سير العمل بحسب طريقة تثبيتها على Windows وحاجتها إلى Docker أو WSL 2 أو جافا وطريقة اتصالها بالنموذج، والسعر والمنصات والرخصة مأخوذة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `اخترنا عشر أدوات لبناء سير العمل بحسب طريقة تثبيتها على Windows وحاجتها إلى Docker أو WSL 2 أو جافا وطريقة اتصالها بالنموذج، والسعر والمنصات والرخصة مأخوذة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `أداة بناء سير العمل تربط خطوات مثل المُشغِّل واستدعاء النموذج والإجراء في محرر بدل كتابة الشيفرة. كلمة «محلي» تعني أنك تشغّل الأداة على جهازك الخاص ويمكنك توجيه خطوة النموذج إلى نموذج يعمل على الجهاز نفسه. معظم الأدوات هجينة وقد تستدعي خدمات عبر الإنترنت أيضًا، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2448,6 +2690,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `برنامج يُثبَّت من حزمة: ${reviewLink('dagu', 'ar')} بمثبّت أو PowerShell أو Scoop، و${reviewLink('kestra', 'ar')} كملف JAR بجافا.`,
           `منصات تعمل في Docker Desktop أو WSL 2: ${reviewLink('n8n', 'ar')} للأتمتة بين التطبيقات و${reviewLink('dify', 'ar')} لتطبيقات الذكاء الاصطناعي مع المستندات و${reviewLink('activepieces', 'ar')} للأتمتة المفتوحة المصدر.`,
           `أداة بناء سير العمل تنفّذ الخطوات التي تحددها أنت، أما الوكيل فيقرر خطواته بنفسه وله قوائم منفصلة.`,
+          `سير عمل يُبنى من وصف مع خطوات اعتماد: ${reviewLink('synapseorch', 'ar')}.`,
+          `فريق أدوار ذكاء اصطناعي من جملة واحدة: ${reviewLink('agency-orchestrator', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2460,6 +2704,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**إذا كان Docker Desktop مع WSL 2 مقبولًا وتريد أتمتة بين تطبيقات العمل:** ${reviewLink('n8n', 'ar')}. **تطبيقات ذكاء اصطناعي مع مستندات ووكلاء:** ${reviewLink('dify', 'ar')}. **أتمتة مفتوحة المصدر:** ${reviewLink('activepieces', 'ar')}.`,
           `**إذا كانت لديك بطاقة رسوميات NVIDIA وتريد توليد الصور أو الفيديو داخل التطبيق:** يذكر دليل ${reviewLink('nodetool', 'ar')} أن هذا العمل يحتاج إلى بطاقة رسوميات؛ أما بقية الخيارات فتشغّل النموذج في خادم منفصل مثل Ollama.`,
           `**وكلاء يقررون خطواتهم بأنفسهم:** [قائمة وكلاء الذكاء الاصطناعي المحلي لنظام Windows](/ar/power-local-llm/best-local-ai-agents-for-windows). **خوادم تمنح النموذج أدوات:** [قائمة خوادم MCP لنظام Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**سير عمل ينتظر موافقتك وله حدّ إنفاق لكل تشغيل:** ${reviewLink('synapseorch', 'ar')}.`,
+          `**عدة أدوار ذكاء اصطناعي تنجز مهمة واحدة على لوحة مرئية:** ${reviewLink('agency-orchestrator', 'ar')}.`,
         ],
       },
       pick_nodetool: {
@@ -2534,9 +2780,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `لا يناسب من يريد مثبّتًا أصليًا لنظام Windows، فالمسار الموثق هو Docker داخل WSL 2. ويذكر [ملف README](https://github.com/activepieces/activepieces) أيضًا أن ميزات المؤسسات تخضع لرخصة تجارية منفصلة.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: سير عمل مستضاف ذاتيًا بخطوات اعتماد`,
+        content: [
+          `**SynapseOrch أداة مستضافة ذاتيًا لبناء سير العمل والوكلاء، وبحسب [README](https://github.com/synapseorch-ai/synapse-ai) تحوّل وصفًا بلغة عادية إلى خطوات، وتحدّد مواضع اعتمادك، ثم تنفّذ المسار الذي وافقت عليه.** يمكنك أيضًا رسم سير العمل على لوحة، وضبط حدّ للإنفاق لكل تشغيل، واستخدام Ollama أو مفاتيح نماذجك. المحرك برخصة AGPL-3.0 ومجاني للاستضافة الذاتية، ويبيع المطوّر أيضًا خدمة سحابية مستضافة بخطط مجانية ومدفوعة.`,
+          `${factsLine('synapseorch', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت البناء من وصف مكتوب بنموذج محلي صغير فقط: يذكر README أن ذلك لا يعمل جيدًا بعد. ينشر أمر Docker الخاص به منفذ الويب على كل واجهات الشبكة ويربط مقبس Docker، فراجع السطرين قبل نسخه.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: فرق أدوار ذكاء اصطناعي من جملة واحدة`,
+        content: [
+          `**Agency Orchestrator أداة مجانية برخصة Apache-2.0، وبحسب [README](https://github.com/jnMetaCode/agency-orchestrator) تحوّل مهمة من جملة واحدة إلى سير عمل من أدوار ذكاء اصطناعي يمكنك متابعته وتحريره على لوحة مرئية.** توفّر مثبّتات مكتبية لأنظمة macOS وWindows وLinux وأمر npm وصورة Docker، وتعمل مع Ollama أو مزوّدين مستضافين. ويمكن للخطوات المهمة أن تنتظر اعتمادك.`,
+          `${factsLine('agency-orchestrator', 'ar', LABELS.ar)}`,
+          `تجاوزه إن لم يكن لديك سوى نموذج محلي صغير أو احتجت إلى نسخ Windows موقّعة: يذكر المطوّر أن النماذج بحجم 8B تقريبًا قد تعطي نتيجة أسوأ من استدعاء واحد، وإصدارات Windows غير موقّعة. صورة Docker بلا تسجيل دخول، فأبقِها ضمن شبكة موثوقة.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات العشرة`,
         content: `اقرأ الصف أفقيًا لتقارن تطبيقًا واحدًا، واقرأ العمود رأسيًا لتقارن ميزة واحدة. الاسم يفتح مراجعة PromptQuorum، وكل المعلومات من سجل التطبيق في الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2545,7 +2809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `اختر بحسب طريقة التثبيت وWSL 2 والذاكرة ومكان تشغيل النموذج`,
         items: [
-          `**ابدأ بطريقة التثبيت.** يُثبَّت NodeTool وLangflow Desktop وLoors كتطبيقات Windows، ويُثبَّت Dagu بمثبّت أو PowerShell أو Scoop، ويعمل Kestra كملف JAR أو في Docker، ويعمل n8n وDify وActivepieces في Docker، أي عادةً Docker Desktop أو WSL 2 على Windows.`,
+          `**ابدأ بطريقة التثبيت.** يُثبَّت NodeTool وLangflow Desktop وLoors كتطبيقات Windows، ويُثبَّت Dagu بمثبّت أو PowerShell أو Scoop، ويعمل Kestra كملف JAR أو في Docker، ويعمل n8n وDify وActivepieces في Docker، أي عادةً Docker Desktop أو WSL 2 على Windows. وبحسب المطوّرَين يتوفر لـ Agency Orchestrator مثبّت EXE غير موقّع لنظام Windows، ويُثبَّت SynapseOrch بأمر PowerShell.`,
           `**راجع ما يتطلبه التثبيت من جهازك.** القيود يذكرها كل صانع بنفسه: Loors لنظامَي Windows 10 و11 بمعمارية x64، وقد يحتاج Langflow Desktop إلى Microsoft C++ Build Tools، ويحتاج ملف JAR في Kestra إلى بيئة تشغيل جافا، ويطلب Activepieces وجود Docker Compose v2 داخل WSL 2.`,
           `**خطّط لذاكرة Docker.** يذكر دليل Dify 4 GiB من الذاكرة العشوائية على الأقل، ويطلب Activepieces 4 GB من الذاكرة على الأقل، وتطلب صفحات Kestra معالجين افتراضيين و4 GiB على الأقل، وما يستهلكه النموذج الذي يعمل بجانبها يُحسب بعد ذلك.`,
           `**حدد أين يعمل النموذج.** تعطي صفحتا Ollama في n8n وLangflow عناوين localhost، وداخل حاوية Docker يعني localhost الحاوية نفسها، فالنموذج الذي يعمل على Windows خارج Docker يحتاج إلى عنوان تصل إليه الحاوية. يعرض عمود «التشغيل» محليًا أو هجينًا، والأداة الهجينة قد تستدعي نماذج مستضافة وخدمات عبر الإنترنت أيضًا.`,
@@ -2565,7 +2829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `يُخزَّن السعر والرخصة والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق في الدليل، وتقرأ هذه الصفحة منه، فلا تتعارض مع مراجعة التطبيق. الرخصة المذكورة هنا للتطبيق نفسه، وللنماذج التي يتصل بها رخصها الخاصة.`,
           `تتبع الخيارات المواقع الرسمية للصانعين وملفات README والتوثيق، وروابطها مرفقة في كل اختيار، بما فيها طريقة التثبيت على Windows والمتطلبات التي يذكرونها. لم تشغّل PromptQuorum هذه التطبيقات أو تقِس أداءها لأجل هذه القائمة، لذلك لا نقدّم ادعاءات عن جودة سير العمل أو سرعته أو ثباته.`,
-          `لا يظهر في الجدول إلا ما له مراجعة في PromptQuorum، وتُستبعد المشاريع المؤرشفة. واشترطنا للخيارات الثمانية أن تؤكد صفحة الصانع طريقة تثبيت على Windows وطريقة لاستخدام نموذج تستضيفه بنفسك، والتطبيق الذي ينقصه أحدهما بقي في الجدول دون أن يدخل الثمانية. التطبيق الذي لا يحمل تحديثًا مؤرخًا يظهر بلا تاريخ ولا يُوصف بأنه «بلا تحديثات».`,
+          `لا يظهر في الجدول إلا ما له مراجعة في PromptQuorum، وتُستبعد المشاريع المؤرشفة. واشترطنا للخيارات العشرة أن تؤكد صفحة الصانع طريقة تثبيت على Windows وطريقة لاستخدام نموذج تستضيفه بنفسك، والتطبيق الذي ينقصه أحدهما بقي في الجدول دون أن يدخل العشرة. التطبيق الذي لا يحمل تحديثًا مؤرخًا يظهر بلا تاريخ ولا يُوصف بأنه «بلا تحديثات».`,
         ],
       },
       commonMistakes: {
@@ -2585,10 +2849,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل أداة لبناء سير العمل بالذكاء الاصطناعي المحلي على Windows؟`, a: `يعتمد ذلك على طريقة التثبيت التي تفضلها. NodeTool وLangflow Desktop تطبيقان يُثبَّتان على Windows، ويُثبَّت Dagu بمثبّت أو PowerShell أو Scoop، ويعمل Kestra كملف JAR بجافا أو في Docker، أما n8n وDify وActivepieces فتعمل في Docker Desktop أو WSL 2. وقد شرحنا سبب كل اختيار أعلاه.` },
-          { q: `هل أحتاج Docker أو WSL 2 لتشغيل أدوات سير العمل على Windows؟`, a: `ليس لكل الأدوات. بحسب الصانعين يُثبَّت NodeTool وLangflow Desktop وLoors كتطبيقات Windows، ولدى Dagu مسارات المثبّت وPowerShell وScoop، ويقدم Kestra ملف JAR مستقلًا، بينما يذكر Dify تطبيق Docker Desktop مع WSL 2، ويذكر Activepieces نظام WSL 2، ويعمل n8n في Docker.` },
+          { q: `هل أحتاج Docker أو WSL 2 لتشغيل أدوات سير العمل على Windows؟`, a: `ليس لكل الأدوات. بحسب الصانعين يُثبَّت NodeTool وLangflow Desktop وLoors كتطبيقات Windows، ولدى Dagu مسارات المثبّت وPowerShell وScoop، ويقدم Kestra ملف JAR مستقلًا، بينما يذكر Dify تطبيق Docker Desktop مع WSL 2، ويذكر Activepieces نظام WSL 2، ويعمل n8n في Docker. وبحسب المطوّرَين يتوفر لـ Agency Orchestrator مثبّت EXE غير موقّع لنظام Windows، ويُثبَّت SynapseOrch بأمر PowerShell.` },
           { q: `هل يستطيع سير عمل داخل Docker استخدام Ollama الذي يعمل على جهازي؟`, a: `فقط إذا كانت الحاوية قادرة على الوصول إلى الجهاز. داخل الحاوية يعني localhost الحاوية نفسها، فعنوان مثل العنوان الافتراضي في n8n وهو http://localhost:11434 لا يشير إلى Ollama على Windows؛ استخدم عنوانًا تصل إليه الحاوية وابحث عن الإعداد في توثيق الأداة التي تستخدمها. ولم تختبر PromptQuorum هذه الاتصالات.` },
           { q: `أي هذه الأدوات يعمل دون وحدة رسوميات NVIDIA؟`, a: `لا تذكر الصفحات التي قرأناها لهذه القائمة متطلب وحدة رسوميات لأدوات سير العمل نفسها، باستثناء أن دليل NodeTool يقول إن توليد الصور والفيديو على جهازك يحتاج إلى بطاقة رسوميات، وأن جدول وحدات الرسوميات فيه يسرد إصدارات CUDA لبطاقات NVIDIA والمعالج لبطاقات AMD على Windows. وسرعة النموذج تعتمد على خادم النماذج الذي تربطه مثل Ollama، ولم تقِسها PromptQuorum.` },
-          { q: `أي هذه الأدوات مجاني ومفتوح المصدر؟`, a: `كما يذكر الصانعون، الرخص هي AGPL-3.0 (NodeTool) وMIT (Langflow) وGPL-3.0 أو أحدث (Dagu) وApache 2.0 (Kestra) وMIT للنسخة المجتمعية (Activepieces) وfair-code بموجب Sustainable Use License (n8n) وApache 2.0 بشروط إضافية (Dify) وFSL-1.1-MIT بمصدر متاح (Loors). تُصنَّف NodeTool وLangflow وLoors كأدوات مجانية، والخمس الباقية كأدوات مجانية جزئيًا. وتفاصيل الرخص في [قائمة المصدر المفتوح](/ar/power-local-llm/best-local-ai-workflow-builders-open-source).` },
+          { q: `أي هذه الأدوات مجاني ومفتوح المصدر؟`, a: `كما يذكر الصانعون، الرخص هي AGPL-3.0 (NodeTool) وMIT (Langflow) وGPL-3.0 أو أحدث (Dagu) وApache 2.0 (Kestra) وMIT للنسخة المجتمعية (Activepieces) وfair-code بموجب Sustainable Use License (n8n) وApache 2.0 بشروط إضافية (Dify) وFSL-1.1-MIT بمصدر متاح (Loors). تُصنَّف NodeTool وLangflow وLoors كأدوات مجانية، وخمس أخرى كأدوات مجانية جزئيًا. وتفاصيل الرخص في [قائمة المصدر المفتوح](/ar/power-local-llm/best-local-ai-workflow-builders-open-source). ومن الخيارين الإضافيين يُدرج SynapseOrch (AGPL-3.0) بوصفه freemium وAgency Orchestrator (Apache-2.0) مجانيًا.` },
           { q: `كم من الذاكرة أخصص لـ Docker على Windows؟`, a: `اتبع إرشادات الصانع. يذكر دليل Dify نواتين على الأقل للمعالج و4 GiB من الذاكرة العشوائية، ويطلب Activepieces معالجين افتراضيين و4 GB من الذاكرة على الأقل. أما النموذج الذي يقدمه Ollama على الجهاز نفسه فيحتاج ذاكرة إضافية تختلف باختلاف النموذج.` },
           { q: `هل يوجد مثبّت لنظام Windows لـ n8n؟`, a: `تصف الصفحات التي قرأناها لهذه القائمة استخدام n8n على Windows عبر Docker Desktop، ويذكر دليل npm أن الإصدارات منذ 3.0 لا تُنشر على npm. راجع صفحات التثبيت لدى الصانع لمعرفة الطريقة الحالية لأنها قد تتغير.` },
           { q: `هل تكسب PromptQuorum من هذه الروابط؟`, a: `وقت كتابة هذه الصفحة ليس لدى PromptQuorum علاقة تسويق بالعمولة مع أي من التطبيقات المذكورة، ولا يولّد أي رابط هنا عمولة.` },
@@ -2621,8 +2885,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات لأتمتة المهام على جهازك`,
-      description: `ثمانية أدوات لبناء سير العمل على Windows مع نموذج محلي: NodeTool وDagu وLangflow وKestra وn8n وغيرها. طريقة التثبيت والسعر والرخصة لكل أداة.`,
+      headline: `أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات لأتمتة المهام على جهازك`,
+      description: `عشر أدوات لبناء سير العمل على Windows مع نموذج محلي: NodeTool وDagu وLangflow وKestra وn8n وغيرها. طريقة التثبيت والسعر والرخصة لكل أداة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2642,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows: 8 خيارات لأتمتة المهام على جهازك`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل أدوات سير العمل بالذكاء الاصطناعي المحلي لنظام Windows: 10 خيارات لأتمتة المهام على جهازك`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },
@@ -2654,11 +2918,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 8가지`,
-    seoTitle: `Windows용 로컬 AI 워크플로 빌더 추천: 8가지 선택`,
-    intro: `Windows PC에서 로컬 모델로 워크플로를 만드는 주요 방법은 ${reviewLink('nodetool', 'ko')}, ${reviewLink('dagu', 'ko')}, ${reviewLink('langflow', 'ko')}, ${reviewLink('loors', 'ko')}, ${reviewLink('kestra', 'ko')}, ${reviewLink('n8n', 'ko')}, ${reviewLink('dify', 'ko')}, ${reviewLink('activepieces', 'ko')} 8개 앱으로 충분히 다룰 수 있습니다. 이 목록은 각 앱이 Windows에서 어떻게 설치되고 동작하는지에 초점을 맞춥니다. 모든 기기용은 [워크플로 빌더 목록](/ko/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 워크플로 및 노드 빌더 태그가 붙은 Windows 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `Windows에서 로컬 모델과 쓸 수 있는 워크플로 빌더 8종: NodeTool, Dagu, Langflow, Kestra, n8n 등. 설치 방법과 가격, 라이선스를 정리했습니다.`,
-    twitterDescription: `Windows에서는 어떤 워크플로 빌더를 골라야 할까요? 설치 방법(설치 프로그램, Scoop, Java JAR, WSL 2의 Docker Desktop)에 따라 앱 8개를 정리하고 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 10가지`,
+    seoTitle: `Windows용 로컬 AI 워크플로 빌더 추천: 10가지 선택`,
+    intro: `Windows PC에서 로컬 모델로 워크플로를 만드는 주요 방법은 ${reviewLink('synapseorch', 'ko')}, ${reviewLink('agency-orchestrator', 'ko')}, ${reviewLink('nodetool', 'ko')}, ${reviewLink('dagu', 'ko')}, ${reviewLink('langflow', 'ko')}, ${reviewLink('loors', 'ko')}, ${reviewLink('kestra', 'ko')}, ${reviewLink('n8n', 'ko')}, ${reviewLink('dify', 'ko')}, ${reviewLink('activepieces', 'ko')} 10개 앱으로 충분히 다룰 수 있습니다. 이 목록은 각 앱이 Windows에서 어떻게 설치되고 동작하는지에 초점을 맞춥니다. 모든 기기용은 [워크플로 빌더 목록](/ko/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 워크플로 및 노드 빌더 태그가 붙은 Windows 앱 ${N}개를 모두 실었습니다.`,
+    metaDescription: `Windows에서 로컬 모델과 쓸 수 있는 워크플로 빌더 10종: NodeTool, Dagu, Langflow, Kestra, n8n 등. 설치 방법과 가격, 라이선스를 정리했습니다.`,
+    twitterDescription: `Windows에서는 어떤 워크플로 빌더를 골라야 할까요? 설치 방법(설치 프로그램, Scoop, Java JAR, WSL 2의 Docker Desktop)에 따라 앱 10개를 정리하고 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `시각적 또는 코드 기반 워크플로와 자신의 PC에서 실행되는 모델로 작업을 자동화하려 하고, 각 빌더의 설치 방법과 제한을 알고 싶은 Windows 사용자`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2699,7 +2963,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('n8n').name}: Docker Desktop에서 실행하는 앱 간 자동화`, anchor: 'pick-n8n' },
       { label: `${toolOf('dify').name}: WSL 2의 Docker Desktop에서 쓰는 AI 앱과 문서 질의응답`, anchor: 'pick-dify' },
       { label: `${toolOf('activepieces').name}: WSL 2에서 Docker Compose로 실행하는 오픈소스 자동화`, anchor: 'pick-activepieces' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('synapseorch').name}: 승인 단계를 갖춘 자체 호스팅 워크플로`, anchor: 'pick-synapseorch' },
+      { label: `${toolOf('agency-orchestrator').name}: 한 문장 과제로 구성하는 AI 역할 팀`, anchor: 'pick-agency-orchestrator' },
+      { label: `추천 앱 10개 비교`, anchor: 'picks-table' },
       { label: `설치 방법, WSL 2, 메모리, 모델 실행 위치로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 워크플로 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2714,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows에서의 설치 방법, Docker, WSL 2, Java 필요 여부, 모델에 연결하는 방식에 따라 워크플로 빌더 8개를 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Windows에서의 설치 방법, Docker, WSL 2, Java 필요 여부, 모델에 연결하는 방식에 따라 워크플로 빌더 10개를 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `워크플로 빌더는 트리거, 모델 호출, 동작 같은 단계를 코드 대신 편집기에서 연결합니다. “로컬”은 빌더를 자신의 PC에서 실행하고, 모델 단계를 같은 PC에서 실행되는 모델로 향하게 할 수 있다는 뜻입니다. 대부분 하이브리드라서 온라인 서비스도 호출할 수 있으므로 “실행 방식” 열을 확인하십시오.` },
         ],
         items: [
@@ -2722,6 +2988,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `패키지로 설치하는 프로그램: 설치 프로그램, PowerShell, Scoop으로 설치하는 ${reviewLink('dagu', 'ko')}와 Java JAR인 ${reviewLink('kestra', 'ko')}.`,
           `Docker Desktop이나 WSL 2에서 실행하는 플랫폼: 앱 간 자동화는 ${reviewLink('n8n', 'ko')}, 문서가 있는 AI 앱은 ${reviewLink('dify', 'ko')}, 오픈소스 자동화는 ${reviewLink('activepieces', 'ko')}.`,
           `워크플로 빌더는 사용자가 정한 단계를 실행하고, 에이전트는 스스로 단계를 정하며 별도의 목록이 있습니다.`,
+          `설명문에서 만드는 승인 단계 워크플로: ${reviewLink('synapseorch', 'ko')}.`,
+          `한 문장 과제로 AI 역할 팀 구성: ${reviewLink('agency-orchestrator', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2734,6 +3002,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**WSL 2의 Docker Desktop이 괜찮고 업무 앱 간 자동화를 원한다면:** ${reviewLink('n8n', 'ko')}. **문서와 에이전트가 있는 AI 앱:** ${reviewLink('dify', 'ko')}. **오픈소스 자동화:** ${reviewLink('activepieces', 'ko')}.`,
           `**NVIDIA 그래픽 카드가 있고 앱 안에서 이미지나 영상을 생성하려면:** ${reviewLink('nodetool', 'ko')}의 가이드는 그 작업에 그래픽 카드가 필요하다고 밝힙니다. 나머지 추천 앱은 Ollama 같은 별도 서버에서 모델을 실행합니다.`,
           `**스스로 단계를 정하는 에이전트:** [Windows용 로컬 AI 에이전트 목록](/ko/power-local-llm/best-local-ai-agents-for-windows). **모델에 도구를 제공하는 서버:** [Windows용 MCP 서버 목록](/ko/power-local-llm/best-local-mcp-servers-for-windows).`,
+          `**승인을 기다리고 실행마다 지출 한도가 있는 워크플로:** ${reviewLink('synapseorch', 'ko')}.`,
+          `**시각 캔버스에서 여러 AI 역할이 하나의 작업 처리:** ${reviewLink('agency-orchestrator', 'ko')}.`,
         ],
       },
       pick_nodetool: {
@@ -2808,9 +3078,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows 네이티브 설치 프로그램을 원한다면 맞지 않습니다. 문서에 있는 방법은 WSL 2 안의 Docker입니다. [README](https://github.com/activepieces/activepieces)는 엔터프라이즈 기능이 별도의 상용 라이선스에 속한다고도 밝힙니다.`,
         ],
       },
+      pick_synapseorch: {
+        id: 'pick-synapseorch',
+        title: `${toolOf('synapseorch').name}: 승인 단계를 갖춘 자체 호스팅 워크플로`,
+        content: [
+          `**SynapseOrch는 자체 호스팅 워크플로·에이전트 빌더이며, [README](https://github.com/synapseorch-ai/synapse-ai)에 따르면 일상어 설명을 단계로 바꾸고 승인할 지점을 표시한 뒤 승인한 경로대로 실행합니다.** 캔버스에 워크플로를 직접 그릴 수도 있고, 실행마다 지출 한도를 정하며 Ollama나 자체 모델 키를 쓸 수 있습니다. 엔진은 AGPL-3.0이며 자체 호스팅은 무료이고, 개발사는 무료 및 유료 요금제가 있는 호스팅 클라우드도 판매합니다.`,
+          `${factsLine('synapseorch', 'ko', LABELS.ko)}`,
+          `작은 로컬 모델만으로 설명문에서 워크플로를 만들고 싶다면 맞지 않습니다. README는 아직 잘 동작하지 않는다고 말합니다. Docker 명령은 모든 네트워크 인터페이스에 웹 포트를 공개하고 Docker 소켓을 마운트하므로, 복사하기 전에 두 줄을 확인하십시오.`,
+        ],
+      },
+      pick_agency_orchestrator: {
+        id: 'pick-agency-orchestrator',
+        title: `${toolOf('agency-orchestrator').name}: 한 문장 과제로 구성하는 AI 역할 팀`,
+        content: [
+          `**Agency Orchestrator는 Apache-2.0 라이선스의 무료 도구이며, [README](https://github.com/jnMetaCode/agency-orchestrator)에 따르면 한 문장 과제를 AI 역할 워크플로로 바꾸고 시각 캔버스에서 진행을 보며 편집할 수 있습니다.** macOS, Windows, Linux용 데스크톱 설치 파일, npm 명령, Docker 이미지를 제공하며 Ollama나 호스팅 제공업체와 함께 씁니다. 중요한 단계는 승인을 기다리게 할 수 있습니다.`,
+          `${factsLine('agency-orchestrator', 'ko', LABELS.ko)}`,
+          `작은 로컬 모델만 있거나 서명된 Windows 빌드가 필요하다면 맞지 않습니다. 개발사는 8B 안팎의 모델이 단일 호출보다 못할 수 있다고 밝히며, Windows 릴리스는 서명되지 않았습니다. Docker 이미지에는 로그인이 없으므로 신뢰할 수 있는 네트워크에서만 쓰십시오.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 10개 비교`,
         content: `행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2819,7 +3107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `설치 방법, WSL 2, 메모리, 모델 실행 위치로 고르십시오`,
         items: [
-          `**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Windows 앱으로, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하고, Kestra는 JAR 또는 Docker로 실행하며, n8n, Dify, Activepieces는 Docker에서 실행합니다. Windows에서는 보통 Docker Desktop이나 WSL 2를 뜻합니다.`,
+          `**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Windows 앱으로, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하고, Kestra는 JAR 또는 Docker로 실행하며, n8n, Dify, Activepieces는 Docker에서 실행합니다. Windows에서는 보통 Docker Desktop이나 WSL 2를 뜻합니다. 개발사에 따르면 Agency Orchestrator는 서명되지 않은 Windows 설치용 EXE가 있고, SynapseOrch는 PowerShell 명령으로 설치합니다.`,
           `**설치가 PC에 요구하는 조건을 확인하십시오.** 제한은 각 제작사가 직접 밝힙니다. Loors는 x64의 Windows 10/11, Langflow Desktop은 Microsoft C++ Build Tools가 필요할 수 있고, Kestra의 JAR에는 Java 런타임이 필요하며, Activepieces는 WSL 2 안의 Docker Compose v2를 요구합니다.`,
           `**Docker용 메모리를 계획하십시오.** Dify 가이드는 최소 4 GiB RAM을, Activepieces는 최소 4 GB RAM을, Kestra의 페이지는 최소 2 vCPU와 4 GiB를 요구하며, 옆에서 실행되는 모델이 쓰는 몫은 그 외의 부분입니다.`,
           `**모델이 어디서 실행되는지 정하십시오.** n8n과 Langflow의 Ollama 페이지는 localhost 주소를 제시하는데, Docker 컨테이너 안에서 localhost는 컨테이너 자신입니다. Docker 밖의 Windows에서 실행되는 모델에는 컨테이너가 닿을 수 있는 주소가 필요합니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 빌더는 호스팅 모델과 온라인 서비스도 호출할 수 있습니다.`,
@@ -2839,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱의 리뷰와 어긋날 수 없습니다. 여기에 적힌 라이선스는 앱 자체에 해당하며, 앱이 연결하는 모델에는 각자의 라이선스가 있습니다.`,
           `추천은 각 제작사의 웹사이트, README, 문서를 따르며 추천 항목에 링크했고, 그들이 밝히는 Windows 설치 방법과 요구 사항도 포함합니다. PromptQuorum은 이 목록을 위해 이 앱들을 실행하거나 벤치마크하지 않았으므로 워크플로가 얼마나 잘, 빠르게, 안정적으로 동작하는지는 주장하지 않습니다.`,
-          `앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실리며 보관 처리된 프로젝트는 제외합니다. 추천 앱은 제작사 페이지에서 Windows 설치 방법과 직접 호스팅하는 모델을 쓰는 방법이 확인되어야 했으며, 둘 중 하나라도 없는 앱은 표에는 있지만 8개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.`,
+          `앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실리며 보관 처리된 프로젝트는 제외합니다. 추천 앱은 제작사 페이지에서 Windows 설치 방법과 직접 호스팅하는 모델을 쓰는 방법이 확인되어야 했으며, 둘 중 하나라도 없는 앱은 표에는 있지만 10개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.`,
         ],
       },
       commonMistakes: {
@@ -2859,10 +3147,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `Windows에서 가장 좋은 로컬 AI 워크플로 빌더는 무엇입니까?`, a: `원하는 설치 방법에 따라 다릅니다. NodeTool과 Langflow Desktop은 Windows에 설치하는 앱이고, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하며, Kestra는 Java JAR 또는 Docker로 실행하고, n8n, Dify, Activepieces는 Docker Desktop이나 WSL 2에서 실행합니다. 위 추천에서 각각의 이유를 설명했습니다.` },
-          { q: `Windows에서 워크플로 빌더를 실행하려면 Docker나 WSL 2가 필요합니까?`, a: `모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Windows 앱으로 설치하고, Dagu에는 설치 프로그램, PowerShell, Scoop 방법이 있으며, Kestra에는 독립 실행형 JAR이 있습니다. 반면 Dify는 WSL 2의 Docker Desktop을, Activepieces는 WSL 2를 언급하고, n8n은 Docker에서 실행합니다.` },
+          { q: `Windows에서 워크플로 빌더를 실행하려면 Docker나 WSL 2가 필요합니까?`, a: `모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Windows 앱으로 설치하고, Dagu에는 설치 프로그램, PowerShell, Scoop 방법이 있으며, Kestra에는 독립 실행형 JAR이 있습니다. 반면 Dify는 WSL 2의 Docker Desktop을, Activepieces는 WSL 2를 언급하고, n8n은 Docker에서 실행합니다. 개발사에 따르면 Agency Orchestrator는 서명되지 않은 Windows 설치용 EXE가 있고, SynapseOrch는 PowerShell 명령으로 설치합니다.` },
           { q: `Docker 안의 워크플로가 내 PC에서 실행 중인 Ollama를 쓸 수 있습니까?`, a: `컨테이너가 PC에 닿을 수 있을 때만 가능합니다. 컨테이너 안에서 localhost는 컨테이너 자신이므로 n8n의 기본 주소 http://localhost:11434 같은 주소는 Windows의 Ollama를 가리키지 않습니다. 컨테이너가 닿을 수 있는 주소를 사용하고 도구의 문서에서 해당 설정을 찾으십시오. PromptQuorum은 이 연결들을 테스트하지 않았습니다.` },
           { q: `이 워크플로 빌더 중 NVIDIA GPU 없이 동작하는 것은 무엇입니까?`, a: `이 목록을 위해 읽은 페이지는 워크플로 빌더 자체의 GPU 요구 사항을 밝히지 않으며, NodeTool 가이드만 내 기기에서 이미지·영상을 생성하려면 그래픽 카드가 필요하다고 밝히고, GPU 표는 Windows에서 NVIDIA 카드에는 CUDA 빌드를, AMD 카드에는 CPU를 제시합니다. 모델의 속도는 연결하는 Ollama 같은 모델 서버에 달려 있으며 PromptQuorum은 측정하지 않았습니다.` },
-          { q: `이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?`, a: `제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), Apache 2.0(Kestra), 커뮤니티 에디션의 MIT(Activepieces), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors는 무료로, 나머지 다섯은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/ko/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다.` },
+          { q: `이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?`, a: `제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), Apache 2.0(Kestra), 커뮤니티 에디션의 MIT(Activepieces), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors는 무료로, 다른 다섯은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/ko/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다. 추가된 두 앱 중 SynapseOrch(AGPL-3.0)는 프리미엄, Agency Orchestrator(Apache-2.0)는 무료로 분류됩니다.` },
           { q: `Windows에서 Docker에 메모리를 얼마나 줘야 합니까?`, a: `제작사의 안내를 따르십시오. Dify 가이드는 최소 CPU 코어 2개와 RAM 4 GiB를, Activepieces는 최소 2 vCPU와 4 GB RAM을 요구합니다. 같은 PC에서 Ollama가 제공하는 모델에는 별도의 메모리가 필요하며 그 양은 모델에 따라 다릅니다.` },
           { q: `n8n에는 Windows 설치 프로그램이 있습니까?`, a: `이 목록을 위해 읽은 페이지는 Windows에서의 n8n을 Docker Desktop을 통한 방식으로 설명하며, npm 가이드는 3.0 이후 버전이 npm에 게시되지 않는다고 밝힙니다. 방법은 바뀔 수 있으므로 제작사의 설치 페이지에서 현재 방법을 확인하십시오.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
@@ -2895,8 +3183,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 8가지`,
-      description: `Windows에서 로컬 모델과 쓸 수 있는 워크플로 빌더 8종: NodeTool, Dagu, Langflow, Kestra, n8n 등. 설치 방법과 가격, 라이선스를 정리했습니다.`,
+      headline: `Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 10가지`,
+      description: `Windows에서 로컬 모델과 쓸 수 있는 워크플로 빌더 10종: NodeTool, Dagu, Langflow, Kestra, n8n 등. 설치 방법과 가격, 라이선스를 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-workflow-builders-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2916,7 +3204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 8가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-workflow-builders-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 10가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-workflow-builders-for-windows' },
       ],
     },
   },

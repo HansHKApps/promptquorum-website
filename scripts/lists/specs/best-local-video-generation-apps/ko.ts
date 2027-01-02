@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 영상 생성 앱 추천 9선: Windows, Mac, Linux용',
-  seoTitle: '로컬 AI 영상 생성 앱 추천 9선: PC와 Mac용',
-  metaDescription: '내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 9종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.',
-  twitterDescription: '내 컴퓨터에서 영상 클립을 만들려면 어떤 앱을 고를까요? Windows, Mac, Linux용 9종을 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건과 함께 정리했습니다.',
-  intro: '앱 9종이 텍스트나 이미지로 내 컴퓨터에서 영상 클립을 만드는 주요 방식을 다룹니다. {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio}, {app:iv-studio}입니다. 이 목록은 운영체제와 그래픽 카드나 칩에 따라 어떤 앱을 고를지 알려 드리며, 자체 최소 사양을 만들지 않고 각 제작사가 밝힌 하드웨어 요건을 그대로 옮깁니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 영상 생성 태그가 붙은 앱 {N}개가 모두 나옵니다.',
+  title: '로컬 AI 영상 생성 앱 추천 11선: Windows, Mac, Linux용',
+  seoTitle: '로컬 AI 영상 생성 앱 추천 11선: PC와 Mac용',
+  metaDescription: '내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 11종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.',
+  twitterDescription: '내 컴퓨터에서 영상 클립을 만들려면 어떤 앱을 고를까요? Windows, Mac, Linux용 11종을 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건과 함께 정리했습니다.',
+  intro: '앱 11종이 텍스트나 이미지로 내 컴퓨터에서 영상 클립을 만드는 주요 방식을 다룹니다. {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio}, {app:iv-studio}입니다. 이 목록은 운영체제와 그래픽 카드나 칩에 따라 어떤 앱을 고를지 알려 드리며, 자체 최소 사양을 만들지 않고 각 제작사가 밝힌 하드웨어 요건을 그대로 옮깁니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 영상 생성 태그가 붙은 앱 {N}개가 모두 나옵니다.',
   audience: '내 Windows PC, Mac, Linux 컴퓨터에서 텍스트나 정지 이미지로 짧은 영상 클립을 만들고 싶고, 내 그래픽 카드나 칩과 감수할 수 있는 설정의 양에 맞는 앱이 필요한 분',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI 영상 생성 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '영상 생성 앱 9종을 운영체제와 그래픽 하드웨어로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 오고 하드웨어 수치는 제작사의 페이지에서 가져왔습니다.',
+    one: '영상 생성 앱 11종을 운영체제와 그래픽 하드웨어로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 오고 하드웨어 수치는 제작사의 페이지에서 가져왔습니다.',
     plain: '로컬 영상 생성은 내 컴퓨터의 앱이 한 번 내려받은 영상 모델로 텍스트 프롬프트나 정지 이미지를 짧은 클립으로 바꾸는 것입니다. 앱과 모델은 서로 다른 것이며, 모델마다 고유한 라이선스가 있어 상업적 사용이나 클립을 쓸 수 있는 지역이 제한될 수 있습니다. “로컬”은 작업이 내 그래픽 카드나 칩에서 이루어진다는 뜻이고, 표의 일부 앱은 온라인 영상 모델을 호출하므로 실행 방식 열을 확인하십시오.',
     items: [
       'Windows: {app:amuse}. Apple silicon Mac: {app:phosphene}. Windows, Linux, Mac에서 LTX 모델: {app:ltx-desktop}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       '영상은 그래픽 메모리와 디스크 공간을 많이 쓰므로 이 목록은 제작사가 밝힌 요건을 옮길 뿐 자체 최소 사양을 만들지 않습니다.',
       'PromptQuorum은 이 앱들을 실행하거나 성능을 측정하지 않았으므로 이 목록은 영상 품질이나 속도에 대해 아무 말도 하지 않습니다.',
       'Windows에서 노드 연결 없이: {app:ia-locale-facile-studio}.',
+      '여러 그래픽 카드에서 이미지와 영상을 다루는 하나의 브라우저 화면: {app:sdnext}.',
+      'Intel Core Ultra 또는 Arc PC: {app:ai-playground}.',
     ],
   },
   which: {
@@ -48,6 +50,8 @@ export const copy: ListCopy = {
       '**앱이 아니라 모델(Wan, LTX, HunyuanVideo):** 로컬 영상 모델과 클라우드 서비스를 비교한 [Invideo 대 로컬 AI 영상](/power-local-llm/local-ai-video-generation-vs-cloud)을 보십시오.',
       '**NVIDIA나 Intel Arc 카드가 있고 노드를 연결하고 싶지 않은 Windows PC:** {app:ia-locale-facile-studio}.',
       '**한 가지 기기만 쓸 때:** [Windows](/power-local-llm/best-local-video-generation-apps-for-windows)에는 자체 추천을 담은 별도 목록이 있습니다.',
+      '**NVIDIA, AMD, Intel, Apple 그래픽에서 하나의 브라우저 화면으로 이미지와 영상을 만들려면:** {app:sdnext}.',
+      '**Intel Core Ultra 또는 Arc PC에서 이미지, 영상, 채팅을 한 앱으로:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**IA Locale Facile Studio는 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)에 따르면 ComfyUI 엔진과 모델을 자체 폴더에 설치하며 노드를 연결할 필요가 없는 Windows 앱입니다.** 이미지, Wan 2.2 짧은 영상, 오디오, 채팅을 지원하고 무료판과 일회성 Premium 라이선스가 있습니다.',
       skip: 'AMD 그래픽카드, Mac, Linux를 쓰거나 오픈소스가 필수라면 적합하지 않습니다. 개발사는 최소 VRAM 6 GB, RAM 16 GB, 디스크 40 GB를 제시합니다. 매우 새로운 앱으로 한 사람이 만들며, 무료판은 라이선스 서버에 접속합니다.',
     },
+    {
+      slug: 'sdnext',
+      role: '다양한 GPU에서 쓰는 이미지·영상 브라우저 인터페이스',
+      bestFor: 'NVIDIA·AMD·Intel·Apple에서 하나의 웹 화면',
+      why: '**SD.Next는 확산 모델로 내 하드웨어에서 이미지와 영상을 만들고 편집하는 무료 오픈 소스 웹 인터페이스입니다.** [저장소](https://github.com/vladmandic/sdnext)에 따르면 NVIDIA, AMD, Intel, Apple 하드웨어를 지원하고, 2026년 12월에 Vulkan 백엔드를 추가했으며, 인페인팅, ControlNet, LoRA를 제공합니다. Windows에서는 런처가 설치를 맡고, 라이선스 파일은 Apache-2.0입니다.',
+      skip: '아주 단순한 앱을 원한다면 건너뛰십시오. 기능이 많은 웹 인터페이스이며 Linux와 macOS에서는 저장소를 복제해 스크립트를 실행해야 합니다. 문서에는 최소 VRAM이 명시되어 있지 않고, Windows 런처는 모델을 제외하고 6 GB 이상의 디스크 여유 공간이 필요하며, 모델마다 라이선스가 따로 있습니다.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel의 로컬 이미지·영상·채팅 설치 프로그램',
+      bestFor: 'Intel Core Ultra 또는 Arc PC',
+      why: '**AI Playground는 내 PC에서 이미지와 영상을 만들고 채팅을 실행하는 Intel의 MIT 라이선스 무료 데스크톱 앱입니다.** [README](https://github.com/intel/AI-Playground)에 따르면 Windows 설치 프로그램으로 설치하며 Linux 패키지는 실험 단계이고, SDXL, Flux.1, Z-Image 같은 이미지 모델과 LTX, Wan 같은 영상 모델을 제공합니다.',
+      skip: '지원되는 Intel 하드웨어가 없다면 건너뛰십시오. README는 Essentials 모드에 12 GB 메모리의 Core Series 3 칩을, Studio 모드에 Core Ultra 프로세서 또는 VRAM 8 GB 이상의 Arc 카드를 적고 있습니다. 베타 소프트웨어이며 82 GB 이상의 디스크 공간을 권장하고, 자신의 키로 추가하는 선택형 클라우드 모델이 있으며, 모델마다 라이선스가 따로 있습니다.',
+    },
   ],
   table: {
-    title: '추천 9선 비교',
+    title: '추천 11선 비교',
     text: '한 앱을 비교하려면 행을, 한 항목을 비교하려면 열을 읽으십시오. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {
@@ -181,6 +199,8 @@ export const copy: ListCopy = {
       '[IV Studio README](https://github.com/hollisorg/iv-studio): 플랫폼, 하드웨어, 클라우드 렌더링, MiniMax 약관.',
       '[NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage), [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI)의 README: 온라인 제공업체, 제공업체 키, 선택적 로컬 엔진.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽어 오는 기록.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
     ],
   },
   related: {

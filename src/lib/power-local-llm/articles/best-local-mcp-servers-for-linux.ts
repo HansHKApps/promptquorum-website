@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "Checking skills"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "Live web search for your AI agent"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "Skills prüfen"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "Aktuelle Websuche für Ihren KI-Agenten"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "Vérifier les skills"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "Recherche web en direct pour votre agent IA"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "スキルの検査"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "AIエージェントに最新のWeb検索を持たせる"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "检查技能"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "为 AI 智能体提供实时网页搜索"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "Revisar skills"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "Búsqueda web actual para tu agente de IA"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "Verificar skills"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "Busca atual na web para o seu agente de IA"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "فحص المهارات"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "بحث مباشر في الويب لوكيلك الذكي"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "skillspector",
       "bestFor": "스킬 검사"
+    },
+    {
+      "slug": "wigolo",
+      "bestFor": "AI 에이전트를 위한 실시간 웹 검색"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines`,
-    seoTitle: `Best MCP Servers for Linux: 8 Picks for Local AI Tools`,
-    intro: `Eight tools cover the main ways to give a local AI tool access to code, documents, memory and skills on a Linux machine: ${reviewLink('codanna', 'en')}, ${reviewLink('toolhive', 'en')}, ${reviewLink('xerj', 'en')}, ${reviewLink('code-graph-rag', 'en')}, ${reviewLink('engram', 'en')}, ${reviewLink('agentmemory', 'en')}, ${reviewLink('repomix', 'en')} and ${reviewLink('skillspector', 'en')}. This list is for Linux, so each pick was read against its maker’s README or docs for how it installs and what it needs there; for the general choice by need, see the [list for every system](/power-local-llm/best-local-mcp-servers). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Linux apps tagged MCP servers and skills.`,
-    metaDescription: `Eight MCP servers for Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory and more. Install route, runtime needs, licence and last update for each tool.`,
-    twitterDescription: `Which MCP server should you pick on Linux? Eight tools for code, documents, memory, containers and skills, with install route, runtime limits, licence and facts from the app records.`,
+    title: `Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines`,
+    seoTitle: `Best MCP Servers for Linux: 9 Picks for Local AI Tools`,
+    intro: `Nine tools cover the main ways to give a local AI tool access to code, documents, memory and skills on a Linux machine: ${reviewLink('wigolo', 'en')}, ${reviewLink('codanna', 'en')}, ${reviewLink('toolhive', 'en')}, ${reviewLink('xerj', 'en')}, ${reviewLink('code-graph-rag', 'en')}, ${reviewLink('engram', 'en')}, ${reviewLink('agentmemory', 'en')}, ${reviewLink('repomix', 'en')} and ${reviewLink('skillspector', 'en')}. This list is for Linux, so each pick was read against its maker’s README or docs for how it installs and what it needs there; for the general choice by need, see the [list for every system](/power-local-llm/best-local-mcp-servers). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Linux apps tagged MCP servers and skills.`,
+    metaDescription: `Nine MCP servers for Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory and more. Install route, runtime needs, licence and last update for each tool.`,
+    twitterDescription: `Which MCP server should you pick on Linux? Nine tools for code, documents, memory, containers and skills, with install route, runtime limits, licence and facts from the app records.`,
     audience: `Linux users who run a local AI app or a coding agent and want to connect it to code, documents, memory or skills, on a desktop, a laptop or a headless machine`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Memory Daemon With Linux Paths and Sandbox Notes`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: Pack a Repository With a Sandbox Flag`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: Scan Skills Before They Reach Your Machine`, anchor: 'pick-skillspector' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: Web Search and Fetch for Agents Without an API Key`, anchor: 'pick-wigolo' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `How to Choose on Linux`, anchor: 'how-to-choose' },
       { label: `All ${N} Linux Apps Tagged MCP Servers and Skills`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight MCP servers and skill tools are picked for Linux by install route, runtime limits and what they reach, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine MCP servers and skill tools are picked for Linux by install route, runtime limits and what they reach, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. On Linux a server runs under your user account, so what it can read depends on that account and on any container around it. A skill is a package of instructions, and sometimes code, that a coding agent loads.` },
         ],
         items: [
@@ -532,6 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Memory: ${reviewLink('engram', 'en')} in one binary, ${reviewLink('agentmemory', 'en')} as a daemon with Docker and Flatpak notes.`,
           `Containers and skills: ${reviewLink('toolhive', 'en')} runs servers in containers, ${reviewLink('skillspector', 'en')} scans skills before you install them.`,
           `Every server runs with the access you give it, so read what it can reach before you connect it.`,
+          `Web search without an API key: ${reviewLink('wigolo', 'en')}.`,
         ],
       },
       whichApp: {
@@ -545,6 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A Flatpak or Snap client:** ${reviewLink('agentmemory', 'en')} documents a proxy setting for sandboxed clients that cannot reach the host’s localhost.`,
           `**Screen history on X11 or Wayland:** the [ScreenMind review](/power-local-llm/screenmind-review) covers an app whose README lists both; it says Linux hotkeys need root or the input group.`,
           `**Another system or condition:** the [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows) and [offline](/power-local-llm/best-local-mcp-servers-offline) lists; for Linux apps in general see [Best Local AI Apps for Linux](/power-local-llm/best-local-ai-apps-for-linux).`,
+          `**Live web search and page fetching for your agent:** ${reviewLink('wigolo', 'en')}.`,
         ],
       },
       pick_codanna: {
@@ -619,9 +658,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you expect a guarantee: the README calls it defense in depth, not a sandbox. The README says its HTTP transport ships without authentication and binds only to loopback, and that its default scan passes eligible file contents to a model endpoint; \`--no-llm\` limits it to static checks, and an Ollama provider lets the model step run on your own machine.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: Web Search and Fetch for Agents Without an API Key`,
+        content: [
+          `**Wigolo is a free, AGPL-3.0 MCP server that gives an AI agent web search, page fetching and crawling from your own computer, with no API key.** According to its [README](https://github.com/KnockOutEZ/wigolo#readme), search ranking, embeddings and the cache stay on your machine, a local model through Ollama is optional, and it installs with \`npx wigolo init\` on Node.js 22 or later.`,
+          `${factsLine('wigolo', 'en', LABELS.en)}`,
+          `Skip it if you need to work offline: your queries reach the public search engines and sites you target. The project calls itself a public beta maintained by one developer, and companies and commercial users are asked to take a commercial licence or sponsor it.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -630,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `How to Choose on Linux`,
         items: [
-          `**Pick an install route your system already supports.** The picks use a script or binary (Codanna, XERJ, Engram), a container runtime (ToolHive), Python tooling (Code-Graph-RAG, SkillSpector) or Node.js (AgentMemory, Repomix), so match the route to what is installed.`,
+          `**Pick an install route your system already supports.** The picks use a script or binary (Codanna, XERJ, Engram), a container runtime (ToolHive), Python tooling (Code-Graph-RAG, SkillSpector) or Node.js (AgentMemory, Repomix, Wigolo), so match the route to what is installed.`,
           `**Check the CPU architecture and runtime versions before you install.** The makers state limits: Codanna’s Cargo route needs glibc 2.38 or newer, Code-Graph-RAG needs Python 3.12 or newer, and ToolHive’s desktop app lists x86_64 while its command line also has an arm64 tarball.`,
           `**Decide where the server listens.** The MCP security guidance recommends the stdio transport for local servers because it limits access to the client that started them, and an authorization token for HTTP modes; XERJ, AgentMemory and SkillSpector describe loopback binds, so leave them there.`,
           `**Give each server the narrowest access that works.** The same guidance says local servers run with the privileges of the client and suggests restricted file, network and system access, for example with containers; start with one repository or one folder and keep approval prompts on for anything that changes data.`,
@@ -706,8 +754,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines`,
-      description: `Eight MCP servers for Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory and more. Install route, runtime needs, licence and last update for each tool.`,
+      headline: `Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines`,
+      description: `Nine MCP servers for Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory and more. Install route, runtime needs, licence and last update for each tool.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -727,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines`, item: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines`, item: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -739,11 +787,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste MCP-Server für Linux: 8 Empfehlungen für Terminal, Docker und Headless-Rechner`,
-    seoTitle: `Beste MCP-Server für Linux: 8 Empfehlungen für lokale KI`,
-    intro: `Acht Tools decken die wichtigsten Wege ab, einem lokalen KI-Tool unter Linux Zugriff auf Code, Dokumente, Gedächtnis und Skills zu geben: ${reviewLink('codanna', 'de')}, ${reviewLink('toolhive', 'de')}, ${reviewLink('xerj', 'de')}, ${reviewLink('code-graph-rag', 'de')}, ${reviewLink('engram', 'de')}, ${reviewLink('agentmemory', 'de')}, ${reviewLink('repomix', 'de')} und ${reviewLink('skillspector', 'de')}. Diese Liste gilt für Linux, daher wurde jede Empfehlung anhand von README oder Dokumentation des Herstellers daraufhin gelesen, wie sie dort installiert wird und was sie braucht; die allgemeine Auswahl nach Bedarf zeigt die [Liste für alle Systeme](/de/power-local-llm/best-local-mcp-servers). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die Tabelle am Ende führt alle ${N} Linux-Apps mit dem Tag MCP-Server und Skills auf.`,
-    metaDescription: `Acht MCP-Server für Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory u. a. Installationsweg, Laufzeit-Voraussetzungen, Lizenz und Update je Tool.`,
-    twitterDescription: `Welcher MCP-Server passt zu Linux? Acht Tools für Code, Dokumente, Gedächtnis, Container und Skills, mit Installationsweg, Laufzeitgrenzen, Lizenz und Angaben aus den App-Einträgen.`,
+    title: `Beste MCP-Server für Linux: 9 Empfehlungen für Terminal, Docker und Headless-Rechner`,
+    seoTitle: `Beste MCP-Server für Linux: 9 Empfehlungen für lokale KI`,
+    intro: `Neun Tools decken die wichtigsten Wege ab, einem lokalen KI-Tool unter Linux Zugriff auf Code, Dokumente, Gedächtnis und Skills zu geben: ${reviewLink('wigolo', 'de')}, ${reviewLink('codanna', 'de')}, ${reviewLink('toolhive', 'de')}, ${reviewLink('xerj', 'de')}, ${reviewLink('code-graph-rag', 'de')}, ${reviewLink('engram', 'de')}, ${reviewLink('agentmemory', 'de')}, ${reviewLink('repomix', 'de')} und ${reviewLink('skillspector', 'de')}. Diese Liste gilt für Linux, daher wurde jede Empfehlung anhand von README oder Dokumentation des Herstellers daraufhin gelesen, wie sie dort installiert wird und was sie braucht; die allgemeine Auswahl nach Bedarf zeigt die [Liste für alle Systeme](/de/power-local-llm/best-local-mcp-servers). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die Tabelle am Ende führt alle ${N} Linux-Apps mit dem Tag MCP-Server und Skills auf.`,
+    metaDescription: `Neun MCP-Server für Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory u. a. Installationsweg, Laufzeit-Voraussetzungen, Lizenz und Update je Tool.`,
+    twitterDescription: `Welcher MCP-Server passt zu Linux? Neun Tools für Code, Dokumente, Gedächtnis, Container und Skills, mit Installationsweg, Laufzeitgrenzen, Lizenz und Angaben aus den App-Einträgen.`,
     audience: `Linux-Nutzer, die eine lokale KI-App oder einen Coding-Agenten betreiben und ihn mit Code, Dokumenten, Gedächtnis oder Skills verbinden möchten, auf Desktop, Laptop oder Headless-Rechner`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -785,7 +833,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Gedächtnis-Daemon mit Linux-Pfaden und Hinweisen zu Sandboxes`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: Ein Repository packen, mit Sandbox-Schalter`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: Skills prüfen, bevor sie auf Ihren Rechner kommen`, anchor: 'pick-skillspector' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: Websuche und Seitenabruf für Agenten ohne API-Schlüssel`, anchor: 'pick-wigolo' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie unter Linux`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Linux-Apps mit dem Tag MCP-Server und Skills`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -800,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht MCP-Server und Skill-Tools, für Linux nach Installationsweg, Laufzeitgrenzen und Reichweite ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun MCP-Server und Skill-Tools, für Linux nach Installationsweg, Laufzeitgrenzen und Reichweite ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzen kann; ein MCP-Server ist das Programm, das sie bereitstellt. Unter Linux läuft ein Server unter Ihrem Benutzerkonto, was er lesen kann, hängt also von diesem Konto und von einem etwaigen Container darum ab. Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent lädt.` },
         ],
         items: [
@@ -809,6 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Gedächtnis: ${reviewLink('engram', 'de')} in einer Programmdatei, ${reviewLink('agentmemory', 'de')} als Daemon mit Hinweisen zu Docker und Flatpak.`,
           `Container und Skills: ${reviewLink('toolhive', 'de')} führt Server in Containern aus, ${reviewLink('skillspector', 'de')} prüft Skills vor der Installation.`,
           `Jeder Server läuft mit dem Zugriff, den Sie ihm geben; lesen Sie, was er erreichen kann, bevor Sie ihn verbinden.`,
+          `Websuche ohne API-Schlüssel: ${reviewLink('wigolo', 'de')}.`,
         ],
       },
       whichApp: {
@@ -822,6 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ein Flatpak- oder Snap-Client:** ${reviewLink('agentmemory', 'de')} dokumentiert eine Proxy-Einstellung für Clients in einer Sandbox, die das localhost des Hosts nicht erreichen.`,
           `**Bildschirmverlauf unter X11 oder Wayland:** Die [Rezension zu ScreenMind](/de/power-local-llm/screenmind-review) behandelt eine App, deren README beides nennt; laut README brauchen Tastenkürzel unter Linux Root-Rechte oder die Gruppe „input“.`,
           `**Ein anderes System oder eine andere Bedingung:** die Listen für [Mac](/de/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/de/power-local-llm/best-local-mcp-servers-for-windows) und [Offline-Betrieb](/de/power-local-llm/best-local-mcp-servers-offline); für Linux-Apps allgemein siehe [Beste lokale KI-Apps für Linux](/de/power-local-llm/best-local-ai-apps-for-linux).`,
+          `**Aktuelle Websuche und Seitenabruf für Ihren Agenten:** ${reviewLink('wigolo', 'de')}.`,
         ],
       },
       pick_codanna: {
@@ -896,9 +947,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine Garantie erwarten: Die README nennt ihn Defense in Depth, keine Sandbox. Laut README wird sein HTTP-Transport ohne Authentifizierung ausgeliefert und bindet nur an Loopback, und der Standard-Scan gibt geeignete Dateiinhalte an einen Modell-Endpunkt weiter; \`--no-llm\` beschränkt ihn auf statische Prüfungen, und mit einem Ollama-Anbieter kann der Modellschritt auf Ihrem eigenen Rechner laufen.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: Websuche und Seitenabruf für Agenten ohne API-Schlüssel`,
+        content: [
+          `**Wigolo ist ein kostenloser MCP-Server unter AGPL-3.0, der einem KI-Agenten Websuche, Seitenabruf und Crawling vom eigenen Rechner aus ermöglicht, ohne API-Schlüssel.** Laut [README](https://github.com/KnockOutEZ/wigolo#readme) bleiben Ranking, Embeddings und Cache auf Ihrem Gerät, ein lokales Modell über Ollama ist optional, und die Installation läuft mit \`npx wigolo init\` ab Node.js 22.`,
+          `${factsLine('wigolo', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie offline arbeiten müssen: Ihre Anfragen erreichen die öffentlichen Suchmaschinen und Websites, die Sie ansprechen. Das Projekt bezeichnet sich als öffentliche Beta eines einzelnen Entwicklers und bittet Unternehmen und kommerzielle Nutzer, eine kommerzielle Lizenz zu nehmen oder es zu sponsern.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -907,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `So wählen Sie unter Linux`,
         items: [
-          `**Wählen Sie einen Installationsweg, den Ihr System schon unterstützt.** Die Empfehlungen nutzen ein Skript oder eine Programmdatei (Codanna, XERJ, Engram), eine Container-Laufzeit (ToolHive), Python-Werkzeuge (Code-Graph-RAG, SkillSpector) oder Node.js (AgentMemory, Repomix); passen Sie den Weg an das an, was installiert ist.`,
+          `**Wählen Sie einen Installationsweg, den Ihr System schon unterstützt.** Die Empfehlungen nutzen ein Skript oder eine Programmdatei (Codanna, XERJ, Engram), eine Container-Laufzeit (ToolHive), Python-Werkzeuge (Code-Graph-RAG, SkillSpector) oder Node.js (AgentMemory, Repomix, Wigolo); passen Sie den Weg an das an, was installiert ist.`,
           `**Prüfen Sie CPU-Architektur und Laufzeit-Versionen vor der Installation.** Die Hersteller nennen Grenzen: Der Cargo-Weg von Codanna braucht glibc 2.38 oder neuer, Code-Graph-RAG braucht Python 3.12 oder neuer, und die Desktop-App von ToolHive nennt x86_64, während die Kommandozeile auch ein arm64-Tarball hat.`,
           `**Legen Sie fest, wo der Server lauscht.** Die MCP-Sicherheitshinweise empfehlen für lokale Server den stdio-Transport, weil er den Zugriff auf den Client beschränkt, der sie gestartet hat, und für HTTP-Modi ein Autorisierungs-Token; XERJ, AgentMemory und SkillSpector beschreiben Bindungen an Loopback, lassen Sie sie dort.`,
           `**Geben Sie jedem Server den engsten Zugriff, der funktioniert.** Dieselben Hinweise sagen, dass lokale Server mit den Rechten des Clients laufen, und empfehlen eingeschränkten Zugriff auf Dateien, Netzwerk und System, zum Beispiel mit Containern; beginnen Sie mit einem Repository oder einem Ordner und lassen Sie Rückfragen an, wenn etwas Daten ändert.`,
@@ -983,8 +1043,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste MCP-Server für Linux: 8 Empfehlungen für Terminal, Docker und Headless-Rechner`,
-      description: `Acht MCP-Server für Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory u. a. Installationsweg, Laufzeit-Voraussetzungen, Lizenz und Update je Tool.`,
+      headline: `Beste MCP-Server für Linux: 9 Empfehlungen für Terminal, Docker und Headless-Rechner`,
+      description: `Neun MCP-Server für Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory u. a. Installationsweg, Laufzeit-Voraussetzungen, Lizenz und Update je Tool.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1004,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste MCP-Server für Linux: 8 Empfehlungen für Terminal, Docker und Headless-Rechner`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Beste MCP-Server für Linux: 9 Empfehlungen für Terminal, Docker und Headless-Rechner`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -1016,11 +1076,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs serveurs MCP pour Linux : 8 choix pour le terminal, Docker et les machines sans écran`,
-    seoTitle: `Meilleurs serveurs MCP pour Linux : 8 choix d’IA locale`,
-    intro: `Huit outils couvrent les principales façons de donner à un outil d’IA locale, sous Linux, l’accès au code, aux documents, à la mémoire et aux skills : ${reviewLink('codanna', 'fr')}, ${reviewLink('toolhive', 'fr')}, ${reviewLink('xerj', 'fr')}, ${reviewLink('code-graph-rag', 'fr')}, ${reviewLink('engram', 'fr')}, ${reviewLink('agentmemory', 'fr')}, ${reviewLink('repomix', 'fr')} et ${reviewLink('skillspector', 'fr')}. Cette liste vaut pour Linux : chaque choix a été lu dans le README ou la documentation de son éditeur pour savoir comment il s’installe et ce qu’il exige, et la [liste pour tous les systèmes](/fr/power-local-llm/best-local-mcp-servers) traite le choix général selon le besoin. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications Linux classées serveurs MCP et skills.`,
-    metaDescription: `Huit serveurs MCP pour Linux : Codanna, ToolHive, XERJ, Engram, AgentMemory et d’autres. Installation, prérequis, licence et mise à jour pour chaque outil.`,
-    twitterDescription: `Quel serveur MCP choisir sous Linux ? Huit outils pour le code, les documents, la mémoire, les conteneurs et les skills, avec installation, prérequis, licence et informations des fiches.`,
+    title: `Meilleurs serveurs MCP pour Linux : 9 choix pour le terminal, Docker et les machines sans écran`,
+    seoTitle: `Meilleurs serveurs MCP pour Linux : 9 choix d’IA locale`,
+    intro: `Neuf outils couvrent les principales façons de donner à un outil d’IA locale, sous Linux, l’accès au code, aux documents, à la mémoire et aux skills : ${reviewLink('wigolo', 'fr')}, ${reviewLink('codanna', 'fr')}, ${reviewLink('toolhive', 'fr')}, ${reviewLink('xerj', 'fr')}, ${reviewLink('code-graph-rag', 'fr')}, ${reviewLink('engram', 'fr')}, ${reviewLink('agentmemory', 'fr')}, ${reviewLink('repomix', 'fr')} et ${reviewLink('skillspector', 'fr')}. Cette liste vaut pour Linux : chaque choix a été lu dans le README ou la documentation de son éditeur pour savoir comment il s’installe et ce qu’il exige, et la [liste pour tous les systèmes](/fr/power-local-llm/best-local-mcp-servers) traite le choix général selon le besoin. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications Linux classées serveurs MCP et skills.`,
+    metaDescription: `Neuf serveurs MCP pour Linux : Codanna, ToolHive, XERJ, Engram, AgentMemory et d’autres. Installation, prérequis, licence et mise à jour pour chaque outil.`,
+    twitterDescription: `Quel serveur MCP choisir sous Linux ? Neuf outils pour le code, les documents, la mémoire, les conteneurs et les skills, avec installation, prérequis, licence et informations des fiches.`,
     audience: `Les utilisateurs de Linux qui font tourner une application d’IA locale ou un agent de code et veulent le relier à du code, des documents, de la mémoire ou des skills, sur un poste, un portable ou une machine sans écran`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1062,7 +1122,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Démon de mémoire avec chemins Linux et notes sur les bacs à sable`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: Regrouper un dépôt, avec une option de bac à sable`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: Analyser les skills avant qu’ils n’arrivent sur votre machine`, anchor: 'pick-skillspector' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: Recherche web et lecture de pages pour agents, sans clé API`, anchor: 'pick-wigolo' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Comment choisir sous Linux`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications Linux classées serveurs MCP et skills`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1077,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit serveurs MCP et outils pour skills, choisis pour Linux selon la méthode d’installation, les prérequis et ce qu’ils atteignent ; prix, plateformes et licence viennent de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf serveurs MCP et outils pour skills, choisis pour Linux selon la méthode d’installation, les prérequis et ce qu’ils atteignent ; prix, plateformes et licence viennent de la fiche de chaque application.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) est un standard ouvert qui permet à une application d’IA d’utiliser des outils et des données externes, et un serveur MCP est le programme qui les propose. Sous Linux, un serveur tourne sous votre compte utilisateur : ce qu’il peut lire dépend donc de ce compte et d’un éventuel conteneur autour. Un skill est un paquet d’instructions, parfois de code, qu’un agent de code charge.` },
         ],
         items: [
@@ -1086,6 +1147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mémoire : ${reviewLink('engram', 'fr')} en un binaire, ${reviewLink('agentmemory', 'fr')} comme démon avec notes sur Docker et Flatpak.`,
           `Conteneurs et skills : ${reviewLink('toolhive', 'fr')} lance les serveurs dans des conteneurs, ${reviewLink('skillspector', 'fr')} analyse les skills avant leur installation.`,
           `Chaque serveur tourne avec l’accès que vous lui donnez : lisez ce qu’il peut atteindre avant de le connecter.`,
+          `Recherche web sans clé API : ${reviewLink('wigolo', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1099,6 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un client Flatpak ou Snap :** ${reviewLink('agentmemory', 'fr')} documente un réglage de proxy pour les clients en bac à sable qui n’atteignent pas le localhost de l’hôte.`,
           `**L’historique d’écran sous X11 ou Wayland :** l’[avis sur ScreenMind](/fr/power-local-llm/screenmind-review) présente une application dont le README mentionne les deux ; il indique que, sous Linux, les raccourcis clavier exigent les droits root ou le groupe input.`,
           `**Un autre système ou une autre condition :** les listes [Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows) et [hors ligne](/fr/power-local-llm/best-local-mcp-servers-offline) ; pour les applications Linux en général, voir [Meilleures applications d’IA locale pour Linux](/fr/power-local-llm/best-local-ai-apps-for-linux).`,
+          `**Recherche web en direct et lecture de pages pour votre agent :** ${reviewLink('wigolo', 'fr')}.`,
         ],
       },
       pick_codanna: {
@@ -1173,9 +1236,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous attendez une garantie : le README le présente comme une défense en profondeur, pas comme un bac à sable. Selon le README, son transport HTTP est livré sans authentification et ne se lie qu’à la boucle locale, et son analyse par défaut transmet le contenu des fichiers éligibles à un point d’accès de modèle ; \`--no-llm\` la limite aux contrôles statiques, et avec un fournisseur Ollama l’étape du modèle peut tourner sur votre propre machine.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: Recherche web et lecture de pages pour agents, sans clé API`,
+        content: [
+          `**Wigolo est un serveur MCP gratuit sous AGPL-3.0 qui donne à un agent IA la recherche web, la lecture de pages et le crawl depuis votre ordinateur, sans clé API.** Selon son [README](https://github.com/KnockOutEZ/wigolo#readme), le classement, les embeddings et le cache restent sur votre machine, un modèle local via Ollama est facultatif, et il s’installe avec \`npx wigolo init\` à partir de Node.js 22.`,
+          `${factsLine('wigolo', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous devez travailler hors ligne : vos requêtes atteignent les moteurs de recherche publics et les sites visés. Le projet se présente comme une bêta publique maintenue par un seul développeur et demande aux entreprises et aux usages commerciaux de prendre une licence commerciale ou de le sponsoriser.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1184,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Comment choisir sous Linux`,
         items: [
-          `**Choisissez une méthode d’installation que votre système prend déjà en charge.** Les choix utilisent un script ou un binaire (Codanna, XERJ, Engram), un moteur de conteneurs (ToolHive), des outils Python (Code-Graph-RAG, SkillSpector) ou Node.js (AgentMemory, Repomix) ; adaptez la méthode à ce qui est installé.`,
+          `**Choisissez une méthode d’installation que votre système prend déjà en charge.** Les choix utilisent un script ou un binaire (Codanna, XERJ, Engram), un moteur de conteneurs (ToolHive), des outils Python (Code-Graph-RAG, SkillSpector) ou Node.js (AgentMemory, Repomix, Wigolo) ; adaptez la méthode à ce qui est installé.`,
           `**Vérifiez l’architecture du processeur et les versions requises avant d’installer.** Les éditeurs indiquent leurs limites : la voie Cargo de Codanna exige glibc 2.38 ou plus récent, Code-Graph-RAG exige Python 3.12 ou plus récent, et l’application de bureau de ToolHive indique x86_64 alors que sa ligne de commande propose aussi une archive arm64.`,
           `**Décidez où le serveur écoute.** Les recommandations de sécurité de MCP préconisent le transport stdio pour les serveurs locaux, car il limite l’accès au client qui les a lancés, et un jeton d’autorisation pour les modes HTTP ; XERJ, AgentMemory et SkillSpector décrivent des liaisons à la boucle locale, laissez-les ainsi.`,
           `**Donnez à chaque serveur l’accès le plus étroit qui fonctionne.** Les mêmes recommandations indiquent que les serveurs locaux tournent avec les privilèges du client et suggèrent de restreindre l’accès aux fichiers, au réseau et au système, par exemple avec des conteneurs ; commencez par un dépôt ou un dossier et gardez les demandes de confirmation pour tout ce qui modifie des données.`,
@@ -1260,8 +1332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs serveurs MCP pour Linux : 8 choix pour le terminal, Docker et les machines sans écran`,
-      description: `Huit serveurs MCP pour Linux : Codanna, ToolHive, XERJ, Engram, AgentMemory et d’autres. Installation, prérequis, licence et mise à jour pour chaque outil.`,
+      headline: `Meilleurs serveurs MCP pour Linux : 9 choix pour le terminal, Docker et les machines sans écran`,
+      description: `Neuf serveurs MCP pour Linux : Codanna, ToolHive, XERJ, Engram, AgentMemory et d’autres. Installation, prérequis, licence et mise à jour pour chaque outil.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1281,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs serveurs MCP pour Linux : 8 choix pour le terminal, Docker et les machines sans écran`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs serveurs MCP pour Linux : 9 choix pour le terminal, Docker et les machines sans écran`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -1293,11 +1365,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Linux向けMCPサーバーおすすめ8選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介`,
-    seoTitle: `Linux向けMCPサーバーおすすめ8選と選び方`,
-    intro: `Linux上でローカルAIツールにコード、ドキュメント、メモリ、スキルを使わせる主な方法は、${reviewLink('codanna', 'ja')}、${reviewLink('toolhive', 'ja')}、${reviewLink('xerj', 'ja')}、${reviewLink('code-graph-rag', 'ja')}、${reviewLink('engram', 'ja')}、${reviewLink('agentmemory', 'ja')}、${reviewLink('repomix', 'ja')}、${reviewLink('skillspector', 'ja')}の8つのツールでカバーできます。このリストはLinux向けなので、各ツールがどう導入され、何を必要とするかを提供元のREADMEやドキュメントで確認しています。用途別の一般的な選び方は[全システム向けリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリの記録から取っており、末尾の表にはMCPサーバー・スキルのタグが付いたLinux対応アプリ全${N}本を掲載しています。`,
-    metaDescription: `Linuxで使えるMCPサーバー8本を紹介。Codanna、ToolHive、XERJ、Engram、AgentMemoryなど。導入方法、動作要件、ライセンス、最終更新を各ツールごとに掲載。`,
-    twitterDescription: `LinuxではどのMCPサーバーを選ぶべきか。コード、ドキュメント、メモリ、コンテナ、スキル向けの8本を、導入方法、動作要件、ライセンス別に紹介します。情報はアプリ記録から読み取っています。`,
+    title: `Linux向けMCPサーバーおすすめ9選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介`,
+    seoTitle: `Linux向けMCPサーバーおすすめ9選と選び方`,
+    intro: `Linux上でローカルAIツールにコード、ドキュメント、メモリ、スキルを使わせる主な方法は、${reviewLink('wigolo', 'ja')}、${reviewLink('codanna', 'ja')}、${reviewLink('toolhive', 'ja')}、${reviewLink('xerj', 'ja')}、${reviewLink('code-graph-rag', 'ja')}、${reviewLink('engram', 'ja')}、${reviewLink('agentmemory', 'ja')}、${reviewLink('repomix', 'ja')}、${reviewLink('skillspector', 'ja')}の9つのツールでカバーできます。このリストはLinux向けなので、各ツールがどう導入され、何を必要とするかを提供元のREADMEやドキュメントで確認しています。用途別の一般的な選び方は[全システム向けリスト](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリの記録から取っており、末尾の表にはMCPサーバー・スキルのタグが付いたLinux対応アプリ全${N}本を掲載しています。`,
+    metaDescription: `Linuxで使えるMCPサーバー9本を紹介。Codanna、ToolHive、XERJ、Engram、AgentMemoryなど。導入方法、動作要件、ライセンス、最終更新を各ツールごとに掲載。`,
+    twitterDescription: `LinuxではどのMCPサーバーを選ぶべきか。コード、ドキュメント、メモリ、コンテナ、スキル向けの9本を、導入方法、動作要件、ライセンス別に紹介します。情報はアプリ記録から読み取っています。`,
     audience: `ローカルAIアプリやコーディングエージェントをLinuxで動かし、コード、ドキュメント、メモリ、スキルにつなげたい人（デスクトップ、ノートPC、ヘッドレス環境）`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1339,7 +1411,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Linuxのパスとサンドボックスの注意があるメモリデーモン`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: サンドボックスオプション付きでリポジトリをまとめる`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: スキルをマシンに入れる前に検査`, anchor: 'pick-skillspector' },
-      { label: `8つの推奨ツールの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: APIキー不要のエージェント向けWeb検索・取得`, anchor: 'pick-wigolo' },
+      { label: `9つの推奨ツールの比較`, anchor: 'picks-table' },
       { label: `Linuxでの選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMCPサーバー・スキルのLinux対応アプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1354,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Linux向けに導入方法、動作要件、届く範囲で選んだ8本のMCPサーバーとスキル用ツールです。価格、プラットフォーム、ライセンスは各アプリの記録から取っています。` },
+          { type: 'one-sentence', text: `Linux向けに導入方法、動作要件、届く範囲で選んだ9本のMCPサーバーとスキル用ツールです。価格、プラットフォーム、ライセンスは各アプリの記録から取っています。` },
           { type: 'plain-terms', text: `MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。Linuxではサーバーが自分のユーザーアカウントで動くため、読める範囲はそのアカウントと、周囲にコンテナがあるかどうかで決まります。スキルは、コーディングエージェントが読み込む指示（場合によってはコード）のまとまりです。` },
         ],
         items: [
@@ -1363,6 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `メモリ：1つのバイナリなら${reviewLink('engram', 'ja')}、DockerとFlatpakの注意があるデーモンなら${reviewLink('agentmemory', 'ja')}。`,
           `コンテナとスキル：${reviewLink('toolhive', 'ja')}はサーバーをコンテナで動かし、${reviewLink('skillspector', 'ja')}はスキルを入れる前に検査します。`,
           `どのサーバーも与えたアクセス権で動くため、つなぐ前に何に届くかを読んでください。`,
+          `APIキー不要のWeb検索：${reviewLink('wigolo', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1376,6 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**FlatpakまたはSnapのクライアント：**${reviewLink('agentmemory', 'ja')}は、サンドボックス内でホストのlocalhostに届かないクライアント向けのプロキシ設定を説明しています。`,
           `**X11やWaylandでの画面履歴：**[ScreenMindのレビュー](/ja/power-local-llm/screenmind-review)で、READMEが両方を挙げるアプリを紹介しています。READMEによると、Linuxのホットキーにはrootまたはinputグループが必要です。`,
           `**別のシステムや条件：**[Mac](/ja/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/ja/power-local-llm/best-local-mcp-servers-for-windows)、[オフライン](/ja/power-local-llm/best-local-mcp-servers-offline)のリスト。Linuxアプリ全般は[Linux向けローカルAIアプリおすすめ](/ja/power-local-llm/best-local-ai-apps-for-linux)をご覧ください。`,
+          `**エージェントに最新のWeb検索とページ取得を持たせたい：**${reviewLink('wigolo', 'ja')}。`,
         ],
       },
       pick_codanna: {
@@ -1450,9 +1525,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `保証を期待する場合は避けてください。READMEはこれを多層防御であってサンドボックスではないとしています。READMEによると、HTTPトランスポートは認証なしで提供されループバックにのみバインドされ、既定のスキャンは対象のファイル内容をモデルのエンドポイントに渡します。\`--no-llm\`で静的チェックだけに限定でき、Ollamaプロバイダーを使えばモデルの処理を自分のマシンで実行できます。`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: APIキー不要のエージェント向けWeb検索・取得`,
+        content: [
+          `**Wigoloは、APIキーなしで、AIエージェントに手元のPCからのWeb検索、ページ取得、クロールを提供する無料のAGPL-3.0のMCPサーバーです。**[README](https://github.com/KnockOutEZ/wigolo#readme)によると、検索結果の順位付け、埋め込み、キャッシュは手元のPCに残り、Ollamaのローカルモデルは任意で、Node.js 22以降で \`npx wigolo init\` により導入します。`,
+          `${factsLine('wigolo', 'ja', LABELS.ja)}`,
+          `オフラインで作業する必要がある場合は向きません。検索内容は公開検索エンジンや対象サイトに届きます。プロジェクトは開発者1人が保守する公開ベータ版だと説明しており、企業や商用利用者には商用ライセンスの取得かスポンサー支援を求めています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨ツールの比較`,
+        title: `9つの推奨ツールの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録から取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1461,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Linuxでの選び方`,
         items: [
-          `**システムがすでに対応している導入方法を選びます。**推奨ツールはスクリプトやバイナリ（Codanna、XERJ、Engram）、コンテナ実行環境（ToolHive）、Pythonツール（Code-Graph-RAG、SkillSpector）、Node.js（AgentMemory、Repomix）を使うので、インストール済みのものに合わせてください。`,
+          `**システムがすでに対応している導入方法を選びます。**推奨ツールはスクリプトやバイナリ（Codanna、XERJ、Engram）、コンテナ実行環境（ToolHive）、Pythonツール（Code-Graph-RAG、SkillSpector）、Node.js（AgentMemory、Repomix、Wigolo）を使うので、インストール済みのものに合わせてください。`,
           `**導入前にCPUアーキテクチャと実行環境のバージョンを確認します。**提供元が条件を示しています。CodannaのCargo導入にはglibc 2.38以上、Code-Graph-RAGにはPython 3.12以上が必要で、ToolHiveのデスクトップ版はx86_64を挙げ、コマンドライン版にはarm64のtarballもあります。`,
           `**サーバーがどこで待ち受けるかを決めます。**MCPのセキュリティガイダンスは、ローカルサーバーには起動したクライアントだけにアクセスを限る標準入出力（stdio）を勧め、HTTPモードには認可トークンを勧めています。XERJ、AgentMemory、SkillSpectorはループバックへのバインドを説明しているので、そのままにしてください。`,
           `**各サーバーには、動く範囲で最小のアクセス権を与えます。**同じガイダンスは、ローカルサーバーがクライアントの権限で動くとし、たとえばコンテナなどでファイル、ネットワーク、システムへのアクセスを制限するよう勧めています。まず1つのリポジトリか1つのフォルダーから始め、データを変更する操作には確認を残してください。`,
@@ -1537,8 +1621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Linux向けMCPサーバーおすすめ8選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介`,
-      description: `Linuxで使えるMCPサーバー8本を紹介。Codanna、ToolHive、XERJ、Engram、AgentMemoryなど。導入方法、動作要件、ライセンス、最終更新を各ツールごとに掲載。`,
+      headline: `Linux向けMCPサーバーおすすめ9選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介`,
+      description: `Linuxで使えるMCPサーバー9本を紹介。Codanna、ToolHive、XERJ、Engram、AgentMemoryなど。導入方法、動作要件、ライセンス、最終更新を各ツールごとに掲載。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1558,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Linux向けMCPサーバーおすすめ8選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Linux向けMCPサーバーおすすめ9選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -1570,11 +1654,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Linux 适用的 MCP 服务器推荐：8 款适合终端、Docker 和无桌面机器的选择`,
-    seoTitle: `Linux 适用 MCP 服务器推荐：8 款本地 AI 工具`,
-    intro: `要让本地 AI 工具在 Linux 机器上访问代码、文档、记忆和技能，主要有 8 款工具可选：${reviewLink('codanna', 'zh')}、${reviewLink('toolhive', 'zh')}、${reviewLink('xerj', 'zh')}、${reviewLink('code-graph-rag', 'zh')}、${reviewLink('engram', 'zh')}、${reviewLink('agentmemory', 'zh')}、${reviewLink('repomix', 'zh')} 和 ${reviewLink('skillspector', 'zh')}。本列表面向 Linux，因此每款推荐都对照开发者的 README 或文档，查看它在 Linux 上如何安装、需要什么环境；按需求做通用选择，请看[适用于所有系统的列表](/zh/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了带有 MCP 服务器和技能标签、支持 Linux 的全部 ${N} 款应用。`,
-    metaDescription: `精选 8 款适用于 Linux 的 MCP 服务器：Codanna、ToolHive、XERJ、Engram、AgentMemory 等。每款工具都列出安装方式、运行环境要求、许可证和最近更新。`,
-    twitterDescription: `在 Linux 上该选哪款 MCP 服务器？8 款工具分别用于代码、文档、记忆、容器和技能，附安装方式、运行环境限制、许可证，以及来自应用记录的信息。`,
+    title: `Linux 适用的 MCP 服务器推荐：9 款适合终端、Docker 和无桌面机器的选择`,
+    seoTitle: `Linux 适用 MCP 服务器推荐：9 款本地 AI 工具`,
+    intro: `要让本地 AI 工具在 Linux 机器上访问代码、文档、记忆和技能，主要有 9 款工具可选：${reviewLink('wigolo', 'zh')}、${reviewLink('codanna', 'zh')}、${reviewLink('toolhive', 'zh')}、${reviewLink('xerj', 'zh')}、${reviewLink('code-graph-rag', 'zh')}、${reviewLink('engram', 'zh')}、${reviewLink('agentmemory', 'zh')}、${reviewLink('repomix', 'zh')} 和 ${reviewLink('skillspector', 'zh')}。本列表面向 Linux，因此每款推荐都对照开发者的 README 或文档，查看它在 Linux 上如何安装、需要什么环境；按需求做通用选择，请看[适用于所有系统的列表](/zh/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了带有 MCP 服务器和技能标签、支持 Linux 的全部 ${N} 款应用。`,
+    metaDescription: `精选 9 款适用于 Linux 的 MCP 服务器：Codanna、ToolHive、XERJ、Engram、AgentMemory 等。每款工具都列出安装方式、运行环境要求、许可证和最近更新。`,
+    twitterDescription: `在 Linux 上该选哪款 MCP 服务器？9 款工具分别用于代码、文档、记忆、容器和技能，附安装方式、运行环境限制、许可证，以及来自应用记录的信息。`,
     audience: `在 Linux 上运行本地 AI 应用或编程智能体，并希望把它连接到代码、文档、记忆或技能的用户，无论是桌面、笔记本还是无桌面的机器`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1616,7 +1700,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: 带 Linux 路径和沙箱说明的记忆守护进程`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: 带沙箱选项的仓库打包`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: 技能到达你的机器之前先扫描`, anchor: 'pick-skillspector' },
-      { label: `8 款推荐工具对比`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: 无需 API 密钥的智能体网页搜索与抓取`, anchor: 'pick-wigolo' },
+      { label: `9 款推荐工具对比`, anchor: 'picks-table' },
       { label: `在 Linux 上如何选择`, anchor: 'how-to-choose' },
       { label: `目录中支持 Linux 的 MCP 服务器和技能应用，共 ${N} 款`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1631,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `这 8 款 MCP 服务器和技能工具按 Linux 上的安装方式、运行环境限制和访问范围挑选，价格、平台和许可证取自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `这 9 款 MCP 服务器和技能工具按 Linux 上的安装方式、运行环境限制和访问范围挑选，价格、平台和许可证取自每款应用的目录记录。` },
           { type: 'plain-terms', text: `MCP（Model Context Protocol）是一项开放标准，让 AI 应用使用外部工具和数据，MCP 服务器就是提供这些能力的程序。在 Linux 上，服务器以你的用户账户运行，所以它能读取什么，取决于该账户以及外面有没有容器。技能是编程智能体加载的一组指令，有时还附带代码。` },
         ],
         items: [
@@ -1640,6 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `记忆：${reviewLink('engram', 'zh')} 只需一个二进制文件，${reviewLink('agentmemory', 'zh')} 是带 Docker 和 Flatpak 说明的守护进程。`,
           `容器和技能：${reviewLink('toolhive', 'zh')} 在容器中运行服务器，${reviewLink('skillspector', 'zh')} 在安装技能之前先扫描。`,
           `每个服务器都以你授予的权限运行，所以连接之前要先看清它能访问什么。`,
+          `无需 API 密钥的网页搜索：${reviewLink('wigolo', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1653,6 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Flatpak 或 Snap 客户端：**${reviewLink('agentmemory', 'zh')} 为无法访问主机 localhost 的沙箱客户端写明了代理设置。`,
           `**X11 或 Wayland 上的屏幕历史：**[ScreenMind 评测](/zh/power-local-llm/screenmind-review)介绍了一款 README 同时列出这两者的应用，并说明 Linux 上的快捷键需要 root 权限或 input 用户组。`,
           `**其他系统或条件：**[Mac](/zh/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/zh/power-local-llm/best-local-mcp-servers-for-windows) 和[离线](/zh/power-local-llm/best-local-mcp-servers-offline)列表；Linux 应用的总体情况请看[Linux 适用的本地 AI 应用推荐](/zh/power-local-llm/best-local-ai-apps-for-linux)。`,
+          `**为智能体提供实时网页搜索与页面抓取：**${reviewLink('wigolo', 'zh')}。`,
         ],
       },
       pick_codanna: {
@@ -1727,9 +1814,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你期待有保障，就不要选它：README 称它是纵深防御，而不是沙箱。README 称，其 HTTP 传输默认不带认证，只绑定到回环地址，默认扫描会把符合条件的文件内容交给模型端点；\`--no-llm\` 可限制为只做静态检查，使用 Ollama 提供方则可以让模型这一步在你自己的机器上运行。`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: 无需 API 密钥的智能体网页搜索与抓取`,
+        content: [
+          `**Wigolo 是一款免费的 AGPL-3.0 MCP 服务器，无需 API 密钥，即可让 AI 智能体从你自己的电脑进行网页搜索、抓取和爬取。**据其 [README](https://github.com/KnockOutEZ/wigolo#readme) 介绍，结果排序、嵌入和缓存保留在你的电脑上，经 Ollama 使用本地模型是可选项，在 Node.js 22 或更高版本上用 \`npx wigolo init\` 安装。`,
+          `${factsLine('wigolo', 'zh', LABELS.zh)}`,
+          `如果需要离线工作，可以跳过：你的查询会发送给公共搜索引擎和目标网站。项目自称为由一名开发者维护的公开测试版，并请企业和商业用户购买商业许可证或赞助项目。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐工具对比`,
+        title: `9 款推荐工具对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较同一项信息。点击名称可打开其 PromptQuorum 评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1738,7 +1834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `在 Linux 上如何选择`,
         items: [
-          `**选择系统已经支持的安装方式。**这些推荐使用脚本或二进制文件（Codanna、XERJ、Engram）、容器运行时（ToolHive）、Python 工具（Code-Graph-RAG、SkillSpector）或 Node.js（AgentMemory、Repomix），所以请让安装方式与已装的环境相匹配。`,
+          `**选择系统已经支持的安装方式。**这些推荐使用脚本或二进制文件（Codanna、XERJ、Engram）、容器运行时（ToolHive）、Python 工具（Code-Graph-RAG、SkillSpector）或 Node.js（AgentMemory、Repomix、Wigolo），所以请让安装方式与已装的环境相匹配。`,
           `**安装前先确认 CPU 架构和运行环境版本。**开发者写明了限制：Codanna 用 Cargo 安装需要 glibc 2.38 或更高版本，Code-Graph-RAG 需要 Python 3.12 或更高版本，ToolHive 桌面版列出 x86_64，而其命令行版本另有 arm64 的 tarball。`,
           `**决定服务器在哪里监听。**MCP 安全指南建议本地服务器使用 stdio 传输，因为它把访问限制在启动它的客户端，对 HTTP 模式则建议使用授权令牌；XERJ、AgentMemory 和 SkillSpector 都写明绑定到回环地址，请保持不变。`,
           `**给每个服务器尽可能最小的访问权限。**同一份指南说明本地服务器以客户端的权限运行，并建议限制文件、网络和系统访问，例如借助容器；先从一个仓库或一个文件夹开始，凡是会更改数据的操作都保留确认提示。`,
@@ -1814,8 +1910,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Linux 适用的 MCP 服务器推荐：8 款适合终端、Docker 和无桌面机器的选择`,
-      description: `精选 8 款适用于 Linux 的 MCP 服务器：Codanna、ToolHive、XERJ、Engram、AgentMemory 等。每款工具都列出安装方式、运行环境要求、许可证和最近更新。`,
+      headline: `Linux 适用的 MCP 服务器推荐：9 款适合终端、Docker 和无桌面机器的选择`,
+      description: `精选 9 款适用于 Linux 的 MCP 服务器：Codanna、ToolHive、XERJ、Engram、AgentMemory 等。每款工具都列出安装方式、运行环境要求、许可证和最近更新。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1835,7 +1931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Linux 适用的 MCP 服务器推荐：8 款适合终端、Docker 和无桌面机器的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Linux 适用的 MCP 服务器推荐：9 款适合终端、Docker 和无桌面机器的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -1847,11 +1943,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores servidores MCP para Linux: 8 opciones para terminal, Docker y equipos sin pantalla`,
-    seoTitle: `Mejores servidores MCP para Linux: 8 opciones locales`,
-    intro: `Ocho herramientas cubren las formas principales de dar a una herramienta de IA local acceso a código, documentos, memoria y skills en una máquina con Linux: ${reviewLink('codanna', 'es')}, ${reviewLink('toolhive', 'es')}, ${reviewLink('xerj', 'es')}, ${reviewLink('code-graph-rag', 'es')}, ${reviewLink('engram', 'es')}, ${reviewLink('agentmemory', 'es')}, ${reviewLink('repomix', 'es')} y ${reviewLink('skillspector', 'es')}. Esta lista es para Linux, así que cada opción se contrastó con el README o la documentación de su desarrollador para ver cómo se instala y qué necesita allí; para la elección general según la necesidad, consulta la [lista para todos los sistemas](/es/power-local-llm/best-local-mcp-servers). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps para Linux con la etiqueta servidores MCP y skills.`,
-    metaDescription: `Ocho servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory y más. Vía de instalación, requisitos, licencia y última actualización.`,
-    twitterDescription: `¿Qué servidor MCP elegir en Linux? Ocho herramientas para código, documentos, memoria, contenedores y skills, con vía de instalación, límites de ejecución, licencia y datos de los registros de las apps.`,
+    title: `Mejores servidores MCP para Linux: 9 opciones para terminal, Docker y equipos sin pantalla`,
+    seoTitle: `Mejores servidores MCP para Linux: 9 opciones locales`,
+    intro: `Nueve herramientas cubren las formas principales de dar a una herramienta de IA local acceso a código, documentos, memoria y skills en una máquina con Linux: ${reviewLink('wigolo', 'es')}, ${reviewLink('codanna', 'es')}, ${reviewLink('toolhive', 'es')}, ${reviewLink('xerj', 'es')}, ${reviewLink('code-graph-rag', 'es')}, ${reviewLink('engram', 'es')}, ${reviewLink('agentmemory', 'es')}, ${reviewLink('repomix', 'es')} y ${reviewLink('skillspector', 'es')}. Esta lista es para Linux, así que cada opción se contrastó con el README o la documentación de su desarrollador para ver cómo se instala y qué necesita allí; para la elección general según la necesidad, consulta la [lista para todos los sistemas](/es/power-local-llm/best-local-mcp-servers). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps para Linux con la etiqueta servidores MCP y skills.`,
+    metaDescription: `Nueve servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory y más. Vía de instalación, requisitos, licencia y última actualización.`,
+    twitterDescription: `¿Qué servidor MCP elegir en Linux? Nueve herramientas para código, documentos, memoria, contenedores y skills, con vía de instalación, límites de ejecución, licencia y datos de los registros de las apps.`,
     audience: `Usuarios de Linux que ejecutan una app de IA local o un agente de programación y quieren conectarlo con código, documentos, memoria o skills, en un escritorio, un portátil o una máquina sin pantalla`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1893,7 +1989,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Demonio de memoria con rutas de Linux y notas sobre sandbox`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: Empaquetar un repositorio con opción de sandbox`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: Analizar skills antes de que lleguen a tu máquina`, anchor: 'pick-skillspector' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: Búsqueda y lectura web para agentes sin clave de API`, anchor: 'pick-wigolo' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir en Linux`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps para Linux con la etiqueta servidores MCP y skills`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1908,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho servidores MCP y herramientas de skills se eligen para Linux según la vía de instalación, los límites de ejecución y lo que alcanzan, con el precio, las plataformas y la licencia tomados del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Nueve servidores MCP y herramientas de skills se eligen para Linux según la vía de instalación, los límites de ejecución y lo que alcanzan, con el precio, las plataformas y la licencia tomados del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) es un estándar abierto que permite a una app de IA usar herramientas y datos externos, y un servidor MCP es el programa que los ofrece. En Linux un servidor se ejecuta con tu cuenta de usuario, así que lo que puede leer depende de esa cuenta y de cualquier contenedor que lo rodee. Una skill es un paquete de instrucciones, y a veces de código, que carga un agente de programación.` },
         ],
         items: [
@@ -1917,6 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Memoria: ${reviewLink('engram', 'es')} en un solo binario, ${reviewLink('agentmemory', 'es')} como demonio con notas sobre Docker y Flatpak.`,
           `Contenedores y skills: ${reviewLink('toolhive', 'es')} ejecuta servidores en contenedores, ${reviewLink('skillspector', 'es')} analiza las skills antes de instalarlas.`,
           `Cada servidor se ejecuta con el acceso que le des, así que lee lo que puede alcanzar antes de conectarlo.`,
+          `Búsqueda web sin clave de API: ${reviewLink('wigolo', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1930,6 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un cliente Flatpak o Snap:** ${reviewLink('agentmemory', 'es')} documenta un ajuste de proxy para clientes en sandbox que no alcanzan el localhost del host.`,
           `**Historial de pantalla en X11 o Wayland:** la [reseña de ScreenMind](/es/power-local-llm/screenmind-review) trata una app cuyo README menciona ambos; indica que los atajos de teclado en Linux necesitan root o el grupo input.`,
           `**Otro sistema u otra condición:** las listas para [Mac](/es/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/es/power-local-llm/best-local-mcp-servers-for-windows) y [sin conexión](/es/power-local-llm/best-local-mcp-servers-offline); para las apps de Linux en general, consulta [Mejores apps de IA local para Linux](/es/power-local-llm/best-local-ai-apps-for-linux).`,
+          `**Búsqueda web actual y lectura de páginas para tu agente:** ${reviewLink('wigolo', 'es')}.`,
         ],
       },
       pick_codanna: {
@@ -2004,9 +2103,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si esperas una garantía: el README lo describe como defensa en profundidad, no como un sandbox. El README dice que su transporte HTTP se entrega sin autenticación y solo escucha en el bucle local, y que su análisis por defecto envía el contenido de los archivos admisibles a un endpoint de modelo; \`--no-llm\` lo limita a comprobaciones estáticas, y un proveedor Ollama permite ejecutar el paso del modelo en tu propia máquina.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: Búsqueda y lectura web para agentes sin clave de API`,
+        content: [
+          `**Wigolo es un servidor MCP gratuito bajo AGPL-3.0 que da a un agente de IA búsqueda web, lectura de páginas y rastreo desde tu equipo, sin clave de API.** Según su [README](https://github.com/KnockOutEZ/wigolo#readme), la ordenación de resultados, los embeddings y la caché se quedan en tu máquina, un modelo local con Ollama es opcional y se instala con \`npx wigolo init\` con Node.js 22 o posterior.`,
+          `${factsLine('wigolo', 'es', LABELS.es)}`,
+          `Descártalo si necesitas trabajar sin conexión: tus consultas llegan a los buscadores públicos y a los sitios que consultas. El proyecto se define como una beta pública mantenida por un solo desarrollador y pide a las empresas y usuarios comerciales que contraten una licencia comercial o lo patrocinen.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila de izquierda a derecha para comparar una app, o una columna de arriba abajo para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2015,7 +2123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Cómo elegir en Linux`,
         items: [
-          `**Elige una vía de instalación que tu sistema ya admita.** Las opciones usan un script o binario (Codanna, XERJ, Engram), un entorno de contenedores (ToolHive), herramientas de Python (Code-Graph-RAG, SkillSpector) o Node.js (AgentMemory, Repomix), así que haz coincidir la vía con lo que ya tienes instalado.`,
+          `**Elige una vía de instalación que tu sistema ya admita.** Las opciones usan un script o binario (Codanna, XERJ, Engram), un entorno de contenedores (ToolHive), herramientas de Python (Code-Graph-RAG, SkillSpector) o Node.js (AgentMemory, Repomix, Wigolo), así que haz coincidir la vía con lo que ya tienes instalado.`,
           `**Comprueba la arquitectura de la CPU y las versiones de los entornos antes de instalar.** Los desarrolladores indican límites: la vía de Cargo de Codanna necesita glibc 2.38 o superior, Code-Graph-RAG necesita Python 3.12 o superior, y la app de escritorio de ToolHive lista x86_64 mientras que su línea de comandos también tiene un tarball para arm64.`,
           `**Decide dónde escucha el servidor.** La guía de seguridad de MCP recomienda el transporte stdio para servidores locales, porque limita el acceso al cliente que los inició, y un token de autorización para los modos HTTP; XERJ, AgentMemory y SkillSpector describen enlaces al bucle local, así que déjalos así.`,
           `**Da a cada servidor el acceso más estrecho que funcione.** La misma guía dice que los servidores locales se ejecutan con los privilegios del cliente y sugiere restringir el acceso a archivos, red y sistema, por ejemplo con contenedores; empieza con un repositorio o una carpeta y mantén las confirmaciones activadas para todo lo que modifique datos.`,
@@ -2091,8 +2199,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores servidores MCP para Linux: 8 opciones para terminal, Docker y equipos sin pantalla`,
-      description: `Ocho servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory y más. Vía de instalación, requisitos, licencia y última actualización.`,
+      headline: `Mejores servidores MCP para Linux: 9 opciones para terminal, Docker y equipos sin pantalla`,
+      description: `Nueve servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory y más. Vía de instalación, requisitos, licencia y última actualización.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2112,7 +2220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores servidores MCP para Linux: 8 opciones para terminal, Docker y equipos sin pantalla`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Mejores servidores MCP para Linux: 9 opciones para terminal, Docker y equipos sin pantalla`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -2124,11 +2232,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores servidores MCP para Linux: 8 opções para terminal, Docker e máquinas sem tela`,
-    seoTitle: `Melhores servidores MCP para Linux: 8 opções locais`,
-    intro: `Oito ferramentas cobrem as principais formas de dar a uma ferramenta de IA local acesso a código, documentos, memória e skills em uma máquina com Linux: ${reviewLink('codanna', 'pt')}, ${reviewLink('toolhive', 'pt')}, ${reviewLink('xerj', 'pt')}, ${reviewLink('code-graph-rag', 'pt')}, ${reviewLink('engram', 'pt')}, ${reviewLink('agentmemory', 'pt')}, ${reviewLink('repomix', 'pt')} e ${reviewLink('skillspector', 'pt')}. Esta lista é para Linux, então cada opção foi conferida no README ou na documentação do desenvolvedor para saber como se instala e o que precisa lá; para a escolha geral por necessidade, veja a [lista para todos os sistemas](/pt/power-local-llm/best-local-mcp-servers). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps para Linux com a etiqueta servidores MCP e skills.`,
-    metaDescription: `Oito servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory e mais. Forma de instalação, requisitos, licença e última atualização.`,
-    twitterDescription: `Qual servidor MCP escolher no Linux? Oito ferramentas para código, documentos, memória, contêineres e skills, com forma de instalação, limites de execução, licença e dados dos registros dos apps.`,
+    title: `Melhores servidores MCP para Linux: 9 opções para terminal, Docker e máquinas sem tela`,
+    seoTitle: `Melhores servidores MCP para Linux: 9 opções locais`,
+    intro: `Nove ferramentas cobrem as principais formas de dar a uma ferramenta de IA local acesso a código, documentos, memória e skills em uma máquina com Linux: ${reviewLink('wigolo', 'pt')}, ${reviewLink('codanna', 'pt')}, ${reviewLink('toolhive', 'pt')}, ${reviewLink('xerj', 'pt')}, ${reviewLink('code-graph-rag', 'pt')}, ${reviewLink('engram', 'pt')}, ${reviewLink('agentmemory', 'pt')}, ${reviewLink('repomix', 'pt')} e ${reviewLink('skillspector', 'pt')}. Esta lista é para Linux, então cada opção foi conferida no README ou na documentação do desenvolvedor para saber como se instala e o que precisa lá; para a escolha geral por necessidade, veja a [lista para todos os sistemas](/pt/power-local-llm/best-local-mcp-servers). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps para Linux com a etiqueta servidores MCP e skills.`,
+    metaDescription: `Nove servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory e mais. Forma de instalação, requisitos, licença e última atualização.`,
+    twitterDescription: `Qual servidor MCP escolher no Linux? Nove ferramentas para código, documentos, memória, contêineres e skills, com forma de instalação, limites de execução, licença e dados dos registros dos apps.`,
     audience: `Usuários de Linux que executam um app de IA local ou um agente de programação e querem conectá-lo a código, documentos, memória ou skills, em um desktop, um notebook ou uma máquina sem tela`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2170,7 +2278,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Daemon de memória com caminhos do Linux e notas sobre sandbox`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: Empacotar um repositório com opção de sandbox`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: Analisar skills antes que cheguem à sua máquina`, anchor: 'pick-skillspector' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: Busca e leitura na web para agentes, sem chave de API`, anchor: 'pick-wigolo' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Como escolher no Linux`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps para Linux com a etiqueta servidores MCP e skills`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2185,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito servidores MCP e ferramentas de skills são escolhidos para Linux pela forma de instalação, pelos limites de execução e pelo que alcançam, com preço, plataformas e licença tirados do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Nove servidores MCP e ferramentas de skills são escolhidos para Linux pela forma de instalação, pelos limites de execução e pelo que alcançam, com preço, plataformas e licença tirados do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) é um padrão aberto que permite a um app de IA usar ferramentas e dados externos, e um servidor MCP é o programa que os oferece. No Linux um servidor roda com a sua conta de usuário, então o que ele consegue ler depende dessa conta e de qualquer contêiner ao redor. Uma skill é um pacote de instruções, às vezes com código, que um agente de programação carrega.` },
         ],
         items: [
@@ -2194,6 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Memória: ${reviewLink('engram', 'pt')} em um único binário, ${reviewLink('agentmemory', 'pt')} como daemon com notas sobre Docker e Flatpak.`,
           `Contêineres e skills: ${reviewLink('toolhive', 'pt')} roda servidores em contêineres, ${reviewLink('skillspector', 'pt')} analisa as skills antes de você instalá-las.`,
           `Cada servidor roda com o acesso que você der, então leia o que ele pode alcançar antes de conectá-lo.`,
+          `Busca na web sem chave de API: ${reviewLink('wigolo', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2207,6 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um cliente Flatpak ou Snap:** o ${reviewLink('agentmemory', 'pt')} documenta um ajuste de proxy para clientes em sandbox que não alcançam o localhost do host.`,
           `**Histórico de tela no X11 ou Wayland:** a [análise do ScreenMind](/pt/power-local-llm/screenmind-review) trata de um app cujo README cita os dois; ela diz que os atalhos no Linux precisam de root ou do grupo input.`,
           `**Outro sistema ou condição:** as listas para [Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows) e [offline](/pt/power-local-llm/best-local-mcp-servers-offline); para os apps de Linux em geral, veja [Melhores apps de IA local para Linux](/pt/power-local-llm/best-local-ai-apps-for-linux).`,
+          `**Busca atual na web e leitura de páginas para o seu agente:** ${reviewLink('wigolo', 'pt')}.`,
         ],
       },
       pick_codanna: {
@@ -2281,9 +2392,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dispense se você espera uma garantia: o README o descreve como defesa em profundidade, não como um sandbox. O README diz que o transporte HTTP vem sem autenticação e escuta apenas no loopback, e que a análise padrão envia o conteúdo dos arquivos elegíveis a um endpoint de modelo; \`--no-llm\` a limita a verificações estáticas, e um provedor Ollama permite rodar a etapa do modelo na sua própria máquina.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: Busca e leitura na web para agentes, sem chave de API`,
+        content: [
+          `**O Wigolo é um servidor MCP gratuito sob AGPL-3.0 que dá a um agente de IA busca na web, leitura de páginas e rastreamento a partir do seu computador, sem chave de API.** Segundo o [README](https://github.com/KnockOutEZ/wigolo#readme), a ordenação dos resultados, os embeddings e o cache ficam na sua máquina, um modelo local via Ollama é opcional e a instalação é feita com \`npx wigolo init\` no Node.js 22 ou superior.`,
+          `${factsLine('wigolo', 'pt', LABELS.pt)}`,
+          `Pule se você precisa trabalhar sem internet: suas consultas chegam aos buscadores públicos e aos sites acessados. O projeto se descreve como um beta público mantido por um único desenvolvedor e pede que empresas e usuários comerciais adquiram uma licença comercial ou o patrocinem.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha da esquerda para a direita para comparar um app, ou uma coluna de cima para baixo para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2292,7 +2412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Como escolher no Linux`,
         items: [
-          `**Escolha uma forma de instalação que o seu sistema já aceite.** As opções usam um script ou binário (Codanna, XERJ, Engram), um ambiente de contêineres (ToolHive), ferramentas Python (Code-Graph-RAG, SkillSpector) ou Node.js (AgentMemory, Repomix), então combine a forma com o que já está instalado.`,
+          `**Escolha uma forma de instalação que o seu sistema já aceite.** As opções usam um script ou binário (Codanna, XERJ, Engram), um ambiente de contêineres (ToolHive), ferramentas Python (Code-Graph-RAG, SkillSpector) ou Node.js (AgentMemory, Repomix, Wigolo), então combine a forma com o que já está instalado.`,
           `**Confira a arquitetura da CPU e as versões dos ambientes antes de instalar.** Os desenvolvedores indicam limites: o caminho do Cargo do Codanna exige glibc 2.38 ou superior, o Code-Graph-RAG exige Python 3.12 ou superior, e o app de desktop do ToolHive lista x86_64, enquanto a linha de comando também tem um tarball para arm64.`,
           `**Decida onde o servidor escuta.** O guia de segurança do MCP recomenda o transporte stdio para servidores locais, porque limita o acesso ao cliente que os iniciou, e um token de autorização para os modos HTTP; XERJ, AgentMemory e SkillSpector descrevem ligações ao loopback, então deixe-os assim.`,
           `**Dê a cada servidor o acesso mais estreito que funcione.** O mesmo guia diz que servidores locais rodam com os privilégios do cliente e sugere restringir o acesso a arquivos, rede e sistema, por exemplo com contêineres; comece com um repositório ou uma pasta e mantenha as confirmações ativas para tudo que altere dados.`,
@@ -2368,8 +2488,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores servidores MCP para Linux: 8 opções para terminal, Docker e máquinas sem tela`,
-      description: `Oito servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory e mais. Forma de instalação, requisitos, licença e última atualização.`,
+      headline: `Melhores servidores MCP para Linux: 9 opções para terminal, Docker e máquinas sem tela`,
+      description: `Nove servidores MCP para Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory e mais. Forma de instalação, requisitos, licença e última atualização.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2389,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores servidores MCP para Linux: 8 opções para terminal, Docker e máquinas sem tela`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Melhores servidores MCP para Linux: 9 opções para terminal, Docker e máquinas sem tela`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -2401,11 +2521,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل خوادم MCP لنظام Linux: 8 خيارات للطرفية وDocker والأجهزة بلا شاشة`,
-    seoTitle: `أفضل خوادم MCP لنظام Linux: 8 خيارات للذكاء المحلي`,
-    intro: `تغطي ثماني أدوات الطرق الرئيسية لمنح أداة ذكاء اصطناعي محلية وصولًا إلى الشيفرة والمستندات والذاكرة والمهارات على جهاز Linux: ${reviewLink('codanna', 'ar')} و${reviewLink('toolhive', 'ar')} و${reviewLink('xerj', 'ar')} و${reviewLink('code-graph-rag', 'ar')} و${reviewLink('engram', 'ar')} و${reviewLink('agentmemory', 'ar')} و${reviewLink('repomix', 'ar')} و${reviewLink('skillspector', 'ar')}. هذه القائمة مخصصة لنظام Linux، لذا قُورن كل خيار بملف README أو بتوثيق مطوّره لمعرفة كيف يُثبَّت وما الذي يحتاج إليه هناك؛ وللاختيار العام بحسب الحاجة راجع [القائمة لجميع الأنظمة](/ar/power-local-llm/best-local-mcp-servers). السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات Linux الـ ${N} الموسومة بخوادم MCP والمهارات.`,
-    metaDescription: `ثمانية خوادم MCP لنظام Linux: Codanna وToolHive وXERJ وEngram وAgentMemory وغيرها. طريقة التثبيت ومتطلبات التشغيل والترخيص وآخر تحديث لكل أداة.`,
-    twitterDescription: `أي خادم MCP تختار على Linux؟ ثماني أدوات للشيفرة والمستندات والذاكرة والحاويات والمهارات، مع طريقة التثبيت وحدود التشغيل والترخيص ومعلومات من سجلات التطبيقات.`,
+    title: `أفضل خوادم MCP لنظام Linux: 9 خيارات للطرفية وDocker والأجهزة بلا شاشة`,
+    seoTitle: `أفضل خوادم MCP لنظام Linux: 9 خيارات للذكاء المحلي`,
+    intro: `تغطي تسع أدوات الطرق الرئيسية لمنح أداة ذكاء اصطناعي محلية وصولًا إلى الشيفرة والمستندات والذاكرة والمهارات على جهاز Linux: ${reviewLink('wigolo', 'ar')}، ${reviewLink('codanna', 'ar')} و${reviewLink('toolhive', 'ar')} و${reviewLink('xerj', 'ar')} و${reviewLink('code-graph-rag', 'ar')} و${reviewLink('engram', 'ar')} و${reviewLink('agentmemory', 'ar')} و${reviewLink('repomix', 'ar')} و${reviewLink('skillspector', 'ar')}. هذه القائمة مخصصة لنظام Linux، لذا قُورن كل خيار بملف README أو بتوثيق مطوّره لمعرفة كيف يُثبَّت وما الذي يحتاج إليه هناك؛ وللاختيار العام بحسب الحاجة راجع [القائمة لجميع الأنظمة](/ar/power-local-llm/best-local-mcp-servers). السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات Linux الـ ${N} الموسومة بخوادم MCP والمهارات.`,
+    metaDescription: `تسعة خوادم MCP لنظام Linux: Codanna وToolHive وXERJ وEngram وAgentMemory وغيرها. طريقة التثبيت ومتطلبات التشغيل والترخيص وآخر تحديث لكل أداة.`,
+    twitterDescription: `أي خادم MCP تختار على Linux؟ تسع أدوات للشيفرة والمستندات والذاكرة والحاويات والمهارات، مع طريقة التثبيت وحدود التشغيل والترخيص ومعلومات من سجلات التطبيقات.`,
     audience: `مستخدمو Linux الذين يشغّلون تطبيق ذكاء اصطناعي محليًا أو وكيل برمجة ويريدون ربطه بالشيفرة أو المستندات أو الذاكرة أو المهارات، على حاسوب مكتبي أو محمول أو جهاز بلا شاشة`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2447,7 +2567,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: خدمة ذاكرة مع مسارات Linux وملاحظات عن العزل`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: تحزيم مستودع مع خيار العزل`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: فحص المهارات قبل أن تصل إلى جهازك`, anchor: 'pick-skillspector' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: بحث وجلب من الويب للوكلاء دون مفتاح API`, anchor: 'pick-wigolo' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `كيف تختار على Linux`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات Linux الـ ${N} الموسومة بخوادم MCP والمهارات`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2462,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `اختيرت ثمانية خوادم MCP وأدوات مهارات لنظام Linux بحسب طريقة التثبيت وحدود التشغيل وما تصل إليه، مع السعر والمنصات والترخيص المأخوذة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `اختيرت تسعة خوادم MCP وأدوات مهارات لنظام Linux بحسب طريقة التثبيت وحدود التشغيل وما تصل إليه، مع السعر والمنصات والترخيص المأخوذة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) معيار مفتوح يتيح لتطبيق ذكاء اصطناعي استخدام أدوات وبيانات خارجية، وخادم MCP هو البرنامج الذي يقدّمها. على Linux يعمل الخادم بحساب المستخدم الخاص بك، لذا فما يستطيع قراءته يتوقف على هذا الحساب وعلى أي حاوية تحيط به. المهارة حزمة تعليمات، وأحيانًا شيفرة، يحمّلها وكيل البرمجة.` },
         ],
         items: [
@@ -2471,6 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `الذاكرة: ${reviewLink('engram', 'ar')} في ملف تنفيذي واحد، و${reviewLink('agentmemory', 'ar')} كخدمة مع ملاحظات عن Docker وFlatpak.`,
           `الحاويات والمهارات: يشغّل ${reviewLink('toolhive', 'ar')} الخوادم داخل حاويات، ويفحص ${reviewLink('skillspector', 'ar')} المهارات قبل تثبيتها.`,
           `كل خادم يعمل بالصلاحيات التي تمنحها له، لذا اقرأ ما يستطيع الوصول إليه قبل أن تربطه.`,
+          `بحث في الويب دون مفتاح API: ${reviewLink('wigolo', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2484,6 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**عميل Flatpak أو Snap:** يوثّق ${reviewLink('agentmemory', 'ar')} إعداد وكيل (proxy) للعملاء المعزولين الذين لا يصلون إلى localhost على المضيف.`,
           `**سجل الشاشة على X11 أو Wayland:** تتناول [مراجعة ScreenMind](/ar/power-local-llm/screenmind-review) تطبيقًا يذكر ملف README الخاص به النظامين معًا؛ وتقول إن اختصارات لوحة المفاتيح على Linux تحتاج إلى root أو إلى المجموعة input.`,
           `**نظام أو شرط آخر:** قوائم [Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac) و[Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows) و[العمل دون اتصال](/ar/power-local-llm/best-local-mcp-servers-offline)؛ ولتطبيقات Linux عمومًا راجع [أفضل تطبيقات الذكاء الاصطناعي المحلي لنظام Linux](/ar/power-local-llm/best-local-ai-apps-for-linux).`,
+          `**بحث مباشر في الويب وجلب الصفحات لوكيلك:** ${reviewLink('wigolo', 'ar')}.`,
         ],
       },
       pick_codanna: {
@@ -2558,9 +2681,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا كنت تتوقع ضمانًا: يصفه README بأنه دفاع متعدد الطبقات وليس بيئة عزل. ويقول README إن نقل HTTP يأتي دون مصادقة ولا يستمع إلا على loopback، وإن الفحص الافتراضي يمرّر محتويات الملفات المؤهلة إلى نقطة نهاية نموذج؛ ويقصره الخيار \`--no-llm\` على الفحوص الثابتة، ويتيح مزوّد Ollama تشغيل خطوة النموذج على جهازك.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: بحث وجلب من الويب للوكلاء دون مفتاح API`,
+        content: [
+          `**Wigolo خادم MCP مجاني بترخيص AGPL-3.0 يمنح وكيل الذكاء الاصطناعي البحث في الويب وجلب الصفحات والزحف من جهازك دون مفتاح API.** بحسب [README](https://github.com/KnockOutEZ/wigolo#readme) يبقى ترتيب النتائج والتضمينات والذاكرة المؤقتة على جهازك، والنموذج المحلي عبر Ollama اختياري، ويُثبَّت بالأمر \`npx wigolo init\` على Node.js 22 أو أحدث.`,
+          `${factsLine('wigolo', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا احتجت إلى العمل دون اتصال: فاستعلاماتك تصل إلى محركات البحث العامة والمواقع المستهدفة. يصف المشروع نفسه بأنه نسخة تجريبية عامة يصونها مطور واحد، ويطلب من الشركات والمستخدمين التجاريين الحصول على ترخيص تجاري أو رعايته.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف من اليمين إلى اليسار لمقارنة تطبيق واحد، أو العمود من الأعلى إلى الأسفل لمقارنة معلومة واحدة. انقر على اسم لفتح مراجعته في PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2569,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `كيف تختار على Linux`,
         items: [
-          `**اختر طريقة تثبيت يدعمها نظامك أصلًا.** تستخدم الخيارات سكربتًا أو ملفًا تنفيذيًا (Codanna وXERJ وEngram) أو بيئة حاويات (ToolHive) أو أدوات Python (Code-Graph-RAG وSkillSpector) أو Node.js (AgentMemory وRepomix)، فطابق الطريقة مع ما هو مثبّت.`,
+          `**اختر طريقة تثبيت يدعمها نظامك أصلًا.** تستخدم الخيارات سكربتًا أو ملفًا تنفيذيًا (Codanna وXERJ وEngram) أو بيئة حاويات (ToolHive) أو أدوات Python (Code-Graph-RAG وSkillSpector) أو Node.js (AgentMemory وRepomix وWigolo)، فطابق الطريقة مع ما هو مثبّت.`,
           `**تحقق من معمارية المعالج وإصدارات بيئات التشغيل قبل التثبيت.** يذكر المطورون حدودًا: تحتاج طريقة Cargo في Codanna إلى glibc 2.38 أو أحدث، ويحتاج Code-Graph-RAG إلى Python 3.12 أو أحدث، ويذكر تطبيق سطح المكتب في ToolHive المعمارية x86_64 بينما لسطر الأوامر أرشيف tarball لـ arm64 أيضًا.`,
           `**قرّر أين يستمع الخادم.** يوصي دليل أمان MCP بنقل stdio للخوادم المحلية لأنه يحصر الوصول في العميل الذي شغّلها، وبرمز تفويض لأوضاع HTTP؛ ويصف XERJ وAgentMemory وSkillSpector ارتباطات loopback، فاتركها كما هي.`,
           `**امنح كل خادم أضيق وصول يعمل.** يقول الدليل نفسه إن الخوادم المحلية تعمل بصلاحيات العميل، ويقترح تقييد الوصول إلى الملفات والشبكة والنظام، مثلًا بالحاويات؛ ابدأ بمستودع واحد أو مجلد واحد وأبقِ رسائل التأكيد مفعّلة لكل ما يغيّر البيانات.`,
@@ -2645,8 +2777,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل خوادم MCP لنظام Linux: 8 خيارات للطرفية وDocker والأجهزة بلا شاشة`,
-      description: `ثمانية خوادم MCP لنظام Linux: Codanna وToolHive وXERJ وEngram وAgentMemory وغيرها. طريقة التثبيت ومتطلبات التشغيل والترخيص وآخر تحديث لكل أداة.`,
+      headline: `أفضل خوادم MCP لنظام Linux: 9 خيارات للطرفية وDocker والأجهزة بلا شاشة`,
+      description: `تسعة خوادم MCP لنظام Linux: Codanna وToolHive وXERJ وEngram وAgentMemory وغيرها. طريقة التثبيت ومتطلبات التشغيل والترخيص وآخر تحديث لكل أداة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2666,7 +2798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل خوادم MCP لنظام Linux: 8 خيارات للطرفية وDocker والأجهزة بلا شاشة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `أفضل خوادم MCP لنظام Linux: 9 خيارات للطرفية وDocker والأجهزة بلا شاشة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
@@ -2678,11 +2810,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Linux용 MCP 서버 추천 8선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택`,
-    seoTitle: `Linux용 MCP 서버 추천 8선: 로컬 AI 도구`,
-    intro: `로컬 AI 도구가 Linux 장비에서 코드, 문서, 메모리, 스킬에 접근하게 하는 주된 방법은 ${reviewLink('codanna', 'ko')}, ${reviewLink('toolhive', 'ko')}, ${reviewLink('xerj', 'ko')}, ${reviewLink('code-graph-rag', 'ko')}, ${reviewLink('engram', 'ko')}, ${reviewLink('agentmemory', 'ko')}, ${reviewLink('repomix', 'ko')}, ${reviewLink('skillspector', 'ko')} 이렇게 8개 도구로 다룰 수 있습니다. 이 목록은 Linux용이므로 각 추천 항목을 개발자의 README나 문서와 대조해 Linux에서 어떻게 설치되고 무엇이 필요한지 확인했으며, 필요에 따른 일반적인 선택은 [모든 시스템용 목록](/ko/power-local-llm/best-local-mcp-servers)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오고, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Linux 앱 전체 ${N}개를 담았습니다.`,
-    metaDescription: `8개의 Linux용 MCP 서버를 소개합니다. Codanna, ToolHive, XERJ 등의 설치 방법, 실행 요건, 라이선스, 마지막 업데이트를 정리했습니다.`,
-    twitterDescription: `Linux에서는 어떤 MCP 서버를 골라야 할까요? 코드, 문서, 메모리, 컨테이너, 스킬용 도구 8개를 설치 방법, 실행 제약, 라이선스와 앱 기록의 정보와 함께 소개합니다.`,
+    title: `Linux용 MCP 서버 추천 9선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택`,
+    seoTitle: `Linux용 MCP 서버 추천 9선: 로컬 AI 도구`,
+    intro: `로컬 AI 도구가 Linux 장비에서 코드, 문서, 메모리, 스킬에 접근하게 하는 주된 방법은 ${reviewLink('wigolo', 'ko')}, ${reviewLink('codanna', 'ko')}, ${reviewLink('toolhive', 'ko')}, ${reviewLink('xerj', 'ko')}, ${reviewLink('code-graph-rag', 'ko')}, ${reviewLink('engram', 'ko')}, ${reviewLink('agentmemory', 'ko')}, ${reviewLink('repomix', 'ko')}, ${reviewLink('skillspector', 'ko')} 이렇게 9개 도구로 다룰 수 있습니다. 이 목록은 Linux용이므로 각 추천 항목을 개발자의 README나 문서와 대조해 Linux에서 어떻게 설치되고 무엇이 필요한지 확인했으며, 필요에 따른 일반적인 선택은 [모든 시스템용 목록](/ko/power-local-llm/best-local-mcp-servers)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오고, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Linux 앱 전체 ${N}개를 담았습니다.`,
+    metaDescription: `9개의 Linux용 MCP 서버를 소개합니다. Codanna, ToolHive, XERJ 등의 설치 방법, 실행 요건, 라이선스, 마지막 업데이트를 정리했습니다.`,
+    twitterDescription: `Linux에서는 어떤 MCP 서버를 골라야 할까요? 코드, 문서, 메모리, 컨테이너, 스킬용 도구 9개를 설치 방법, 실행 제약, 라이선스와 앱 기록의 정보와 함께 소개합니다.`,
     audience: `Linux에서 로컬 AI 앱이나 코딩 에이전트를 실행하며 코드, 문서, 메모리, 스킬에 연결하려는 사용자(데스크톱, 노트북, 화면 없는 장비 모두 포함)`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2724,7 +2856,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('agentmemory').name}: Linux 경로와 샌드박스 안내가 있는 메모리 데몬`, anchor: 'pick-agentmemory' },
       { label: `${toolOf('repomix').name}: 샌드박스 옵션이 있는 저장소 묶기`, anchor: 'pick-repomix' },
       { label: `${toolOf('skillspector').name}: 스킬이 내 장비에 들어오기 전 검사`, anchor: 'pick-skillspector' },
-      { label: `추천 도구 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('wigolo').name}: API 키 없이 쓰는 에이전트용 웹 검색·가져오기`, anchor: 'pick-wigolo' },
+      { label: `추천 도구 9개 비교`, anchor: 'picks-table' },
       { label: `Linux에서 고르는 방법`, anchor: 'how-to-choose' },
       { label: `MCP 서버와 스킬 태그가 붙은 Linux 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2739,7 +2872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `MCP 서버와 스킬 도구 8개를 Linux에서의 설치 방법, 실행 제약, 접근 범위로 골랐으며 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `MCP 서버와 스킬 도구 9개를 Linux에서의 설치 방법, 실행 제약, 접근 범위로 골랐으며 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓰게 하는 개방형 표준이며, MCP 서버는 이를 제공하는 프로그램입니다. Linux에서는 서버가 사용자 계정으로 실행되므로 읽을 수 있는 범위는 그 계정과 주변 컨테이너 여부에 달려 있습니다. 스킬은 코딩 에이전트가 불러오는 지침(때로는 코드 포함) 묶음입니다.` },
         ],
         items: [
@@ -2748,6 +2881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `메모리: 바이너리 하나인 ${reviewLink('engram', 'ko')}, Docker와 Flatpak 안내가 있는 데몬 ${reviewLink('agentmemory', 'ko')}.`,
           `컨테이너와 스킬: ${reviewLink('toolhive', 'ko')}는 서버를 컨테이너에서 실행하고, ${reviewLink('skillspector', 'ko')}는 스킬을 설치하기 전에 검사합니다.`,
           `모든 서버는 부여한 권한으로 실행되므로 연결하기 전에 무엇에 접근할 수 있는지 읽으십시오.`,
+          `API 키 없는 웹 검색: ${reviewLink('wigolo', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2761,6 +2895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Flatpak이나 Snap 클라이언트:** ${reviewLink('agentmemory', 'ko')}는 호스트의 localhost에 닿지 못하는 샌드박스 클라이언트를 위한 프록시 설정을 문서화합니다.`,
           `**X11이나 Wayland의 화면 기록:** [ScreenMind 리뷰](/ko/power-local-llm/screenmind-review)는 README가 둘 다 언급하는 앱을 다루며, Linux 단축키에는 root 권한이나 input 그룹이 필요하다고 밝힙니다.`,
           `**다른 시스템이나 조건:** [Mac](/ko/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/ko/power-local-llm/best-local-mcp-servers-for-windows), [오프라인](/ko/power-local-llm/best-local-mcp-servers-offline) 목록. Linux 앱 전반은 [Linux용 로컬 AI 앱 추천](/ko/power-local-llm/best-local-ai-apps-for-linux)을 참고하십시오.`,
+          `**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** ${reviewLink('wigolo', 'ko')}.`,
         ],
       },
       pick_codanna: {
@@ -2835,9 +2970,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `보장을 기대한다면 피하십시오. README는 이를 샌드박스가 아니라 심층 방어라고 부릅니다. README에 따르면 HTTP 전송은 인증 없이 제공되고 루프백에만 바인딩되며, 기본 검사는 대상 파일의 내용을 모델 엔드포인트에 전달합니다. \`--no-llm\`은 정적 검사로 제한하고, Ollama 제공자를 쓰면 모델 단계를 내 장비에서 실행할 수 있습니다.`,
         ],
       },
+      pick_wigolo: {
+        id: 'pick-wigolo',
+        title: `${toolOf('wigolo').name}: API 키 없이 쓰는 에이전트용 웹 검색·가져오기`,
+        content: [
+          `**Wigolo는 API 키 없이 AI 에이전트에 내 컴퓨터에서의 웹 검색, 페이지 가져오기, 크롤링을 제공하는 AGPL-3.0 무료 MCP 서버입니다.** [README](https://github.com/KnockOutEZ/wigolo#readme)에 따르면 검색 순위 지정, 임베딩, 캐시는 내 컴퓨터에 남고, Ollama를 통한 로컬 모델은 선택 사항이며, Node.js 22 이상에서 \`npx wigolo init\`으로 설치합니다.`,
+          `${factsLine('wigolo', 'ko', LABELS.ko)}`,
+          `오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 도구 8개 비교`,
+        title: `추천 도구 9개 비교`,
         content: `행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2846,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Linux에서 고르는 방법`,
         items: [
-          `**시스템이 이미 지원하는 설치 방법을 고르십시오.** 추천 도구는 스크립트나 바이너리(Codanna, XERJ, Engram), 컨테이너 런타임(ToolHive), Python 도구(Code-Graph-RAG, SkillSpector), Node.js(AgentMemory, Repomix)를 쓰므로 이미 설치된 것에 맞추십시오.`,
+          `**시스템이 이미 지원하는 설치 방법을 고르십시오.** 추천 도구는 스크립트나 바이너리(Codanna, XERJ, Engram), 컨테이너 런타임(ToolHive), Python 도구(Code-Graph-RAG, SkillSpector), Node.js(AgentMemory, Repomix, Wigolo)를 쓰므로 이미 설치된 것에 맞추십시오.`,
           `**설치 전에 CPU 아키텍처와 런타임 버전을 확인하십시오.** 개발자가 제약을 밝혀 두었습니다. Codanna의 Cargo 방식은 glibc 2.38 이상, Code-Graph-RAG는 Python 3.12 이상이 필요하고, ToolHive 데스크톱 앱은 x86_64를 명시하며 명령줄에는 arm64 tarball도 있습니다.`,
           `**서버가 어디서 수신 대기하는지 정하십시오.** MCP 보안 가이드는 로컬 서버에 시작한 클라이언트로 접근을 제한하는 stdio 전송을, HTTP 모드에는 인증 토큰을 권장합니다. XERJ, AgentMemory, SkillSpector는 루프백 바인딩을 설명하므로 그대로 두십시오.`,
           `**각 서버에 작동하는 가장 좁은 권한만 주십시오.** 같은 가이드는 로컬 서버가 클라이언트의 권한으로 실행된다고 설명하며, 예를 들어 컨테이너로 파일, 네트워크, 시스템 접근을 제한하라고 권합니다. 저장소 하나나 폴더 하나로 시작하고, 데이터를 바꾸는 작업에는 승인 확인을 켜 두십시오.`,
@@ -2922,8 +3066,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Linux용 MCP 서버 추천 8선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택`,
-      description: `8개의 Linux용 MCP 서버를 소개합니다. Codanna, ToolHive, XERJ 등의 설치 방법, 실행 요건, 라이선스, 마지막 업데이트를 정리했습니다.`,
+      headline: `Linux용 MCP 서버 추천 9선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택`,
+      description: `9개의 Linux용 MCP 서버를 소개합니다. Codanna, ToolHive, XERJ 등의 설치 방법, 실행 요건, 라이선스, 마지막 업데이트를 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers-for-linux',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2943,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Linux용 MCP 서버 추천 8선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers-for-linux' },
+        { '@type': 'ListItem', position: 3, name: `Linux용 MCP 서버 추천 9선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers-for-linux' },
       ],
     },
   },
