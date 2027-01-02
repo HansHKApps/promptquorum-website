@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 966,
+    "totalCount": 967,
     "capped": true
   },
   "llama.cpp": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 470,
+    "totalCount": 471,
     "capped": true
   },
   "Atomic Chat": {
@@ -34666,9 +34666,31 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "respectaso-review",
+        "title": "RespectASO Review: ASO on Your Mac With a Local Model Option",
+        "url": "/power-local-llm/respectaso-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
+    "capped": false
+  },
+  "RespectASO": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "respectaso-review",
+        "title": "RespectASO Review: ASO on Your Mac With a Local Model Option",
+        "url": "/power-local-llm/respectaso-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Akatheon": {
@@ -51338,7 +51360,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1124,
+    "totalCount": 1125,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {

@@ -1,9 +1,9 @@
 // Local AI App Directory — RespectASO (Loheden AI Solutions AB, Sweden): App Store keyword research on the Mac.
-// Added 2026-12-30: named by the maker of Prokoll as a sister product; owner said add it. No founder badge. No hands-on test.
-// Facts read 2026-12-30 from respectaso.com (pricing, pro, privacy, terms) and github.com/respectlytics/respectaso (README, release v3.5.1).
+// Added 2027-01-02: named by the maker of Prokoll as a sister product; owner said add it. No founder badge. No hands-on test.
+// Facts read 2027-01-02 from respectaso.com (pricing, pro, aso-autopilot, docs/local-ai, privacy, terms) and github.com/respectlytics/respectaso (README, release v3.5.1).
 // The free edition has no AI; the AI tools are in paid Pro (own cloud key, or a local model via Ollama / LM Studio), hence locality 'hybrid'.
 // platforms: the Mac app only; the Docker build for Linux/Windows has the non-AI core, so it is not listed as a local AI platform.
-// Last upstream update: v3.5.1 (2026-12-22) -> NOT stale.
+// Last upstream update: v3.5.1 (2026-12-22); the only later commit (2026-12-30) changed the README. -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -19,14 +19,14 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0 (core); Pro features proprietary',
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 563,
-  addedDate: '2026-12-30',
+  stars: 565,
+  addedDate: '2027-01-02',
   status: 'listed',
   uses: ['docs'],
   url: 'respectaso.com',
   storeLinks: { web: 'https://respectaso.com/', github: 'https://github.com/respectlytics/respectaso' },
   installEffort: 'installer',
-  installEvidence: 'README and release v3.5.1: RespectASO.dmg for macOS 12+ on Apple silicon; checked 2026-12-30 (not downloaded)',
+  installEvidence: 'README and release v3.5.1: RespectASO.dmg for macOS 12+ on Apple silicon; checked 2027-01-02 (not downloaded)',
   hqCountry: 'SE',
   hqCountrySource: 'https://respectaso.com/privacy/',
   tagline: {
@@ -41,9 +41,13 @@ export const app: ToolRecord = {
     ko: "Mac에서 하는 App Store 키워드 조사, 오픈소스 핵심 기능. 유료 Pro AI는 Ollama나 LM Studio 사용 가능",
   },
   reviewSlug: 'respectaso-review',
-  pqReview: { date: '2026-12-30', version: '3.5.1', versionSourceUrl: 'https://github.com/respectlytics/respectaso/releases/tag/v3.5.1' },
+  pqReview: { date: '2027-01-02', version: '3.5.1', versionSourceUrl: 'https://github.com/respectlytics/respectaso/releases/tag/v3.5.1' },
   verdict: 'Best for Apple silicon app developers who want App Store keyword research that stays on their Mac; the AI tools are paid, and only a local model keeps prompts off cloud services.',
-  lastVerifiedDate: '2026-12-30',
+  lastVerifiedDate: '2027-01-02',
+  // Menu languages: no official statement found (the website's EN/JA/DE switch is not the app's interface) -> unset.
+  smallestLlm: { basis: 'not-stated', externalServers: ['Ollama', 'LM Studio'], sourceUrl: 'https://respectaso.com/docs/local-ai/', readDate: '2027-01-02' },
+  // Comparison data, 2027-01-02 (README, docs, Pro page): MCP server and Ollama in Pro; no documented CLI; web UI and Docker via the Docker build (core features).
+  compare: { mcp: true, ollama: true, cliTool: false, webUi: true, desktopApp: true, dockerDeploy: true, codeContext: false },
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/respectlytics/respectaso/releases/tag/v3.5.1',
 }
