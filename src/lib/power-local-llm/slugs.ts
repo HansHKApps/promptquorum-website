@@ -1712,4 +1712,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'resuma-review': 'resuma-review',
   'applire-review': 'applire-review',
   'destbreso-cv-generator-review': 'destbreso-cv-generator-review',
+  'applyjin-review': 'applyjin-review',
 }

@@ -1223,6 +1223,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'resuma': 'resuma',
   'applire': 'applire',
   'destbreso-cv-generator': 'destbreso-cv-generator',
+  'applyjin': 'applyjin',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

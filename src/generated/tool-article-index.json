@@ -11,9 +11,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "destbreso-cv-generator-review",
-        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
-        "url": "/power-local-llm/destbreso-cv-generator-review",
+        "slug": "applyjin-review",
+        "title": "ApplyJin Review: Resume Tailoring Checked Against Your Record",
+        "url": "/power-local-llm/applyjin-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 267,
+    "totalCount": 268,
     "capped": true
   },
   "LocalAI": {
@@ -51337,6 +51337,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applyjin-review",
+        "title": "ApplyJin Review: Resume Tailoring Checked Against Your Record",
+        "url": "/power-local-llm/applyjin-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "archestra-review",
         "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
         "url": "/power-local-llm/archestra-review",
@@ -51364,14 +51372,6 @@
         "slug": "darkmoon-review",
         "title": "Darkmoon Review: AI Penetration Testing With Local Models",
         "url": "/power-local-llm/darkmoon-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "destbreso-cv-generator-review",
-        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
-        "url": "/power-local-llm/destbreso-cv-generator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
@@ -57359,18 +57359,26 @@
     "totalCount": 1,
     "capped": false
   },
-  "CV Generator by destbreso": {
+  "ApplyJin": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "destbreso-cv-generator-review",
-        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
-        "url": "/power-local-llm/destbreso-cv-generator-review",
+        "slug": "applyjin-review",
+        "title": "ApplyJin Review: Resume Tailoring Checked Against Your Record",
+        "url": "/power-local-llm/applyjin-review",
         "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
         "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   }
 }

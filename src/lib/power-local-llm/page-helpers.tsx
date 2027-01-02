@@ -1777,6 +1777,7 @@ const HUB_THEMES: Array<{
       'resuma-review',
       'applire-review',
       'destbreso-cv-generator-review',
+      'applyjin-review',
       'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
