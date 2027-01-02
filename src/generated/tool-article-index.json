@@ -42635,6 +42635,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "areno-review",
+        "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
+        "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-raspberry-pi",
         "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
         "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
@@ -42696,17 +42704,9 @@
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-terminal-coding-agents-compared",
-        "title": "Local AI Terminal Coding Agents Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-terminal-coding-agents-compared",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 216,
+    "totalCount": 217,
     "capped": true
   },
   "DeerFlow": {
@@ -51227,6 +51227,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "areno-review",
+        "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
+        "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fast-agent-review",
         "title": "fast-agent Review: One Command to an Agent on llama.cpp",
         "url": "/power-local-llm/fast-agent-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ai-go-review",
-        "title": "AI:GO Review: Split Big Models Across Your Macs",
-        "url": "/power-local-llm/ai-go-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1097,
+    "totalCount": 1098,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56077,6 +56077,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "AReno": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "areno-review",
+        "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
+        "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

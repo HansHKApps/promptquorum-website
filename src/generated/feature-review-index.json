@@ -6278,5 +6278,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "fast-agent-review",
     "url": "/power-local-llm/fast-agent-review"
+  },
+  "areno": {
+    "cluster": "power-local-llm",
+    "urlSlug": "areno-review",
+    "url": "/power-local-llm/areno-review"
   }
 }
