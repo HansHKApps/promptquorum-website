@@ -36613,6 +36613,411 @@
   },
   {
     "lang": "en",
+    "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+    "excerpt": "Run teams of AI agents from your own computer: CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon and Eigent, compared by job and setup.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Tools für Multi-Agenten-Orchestrierung: 6 Empfehlungen für Agententeams",
+    "excerpt": "Agententeams vom eigenen Rechner aus steuern: CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon und Eigent nach Aufgabe und Einrichtung.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs outils d’orchestration multi-agents en local : 6 choix pour des équipes",
+    "excerpt": "Pilotez des équipes d’agents IA depuis votre machine : CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon et Eigent, par tâche et réglage.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルで使うマルチエージェント管理ツールのおすすめ：チーム向け6選",
+    "excerpt": "自分のPCからAIエージェントのチームを動かす。CrewAI、Open Multi-Agent、Agency Orchestrator、Paperclip、Archon、Eigentを用途と導入方法で比較。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地多智能体编排工具精选：组建智能体团队的6款工具",
+    "excerpt": "在自己的电脑上运行 AI 智能体团队：CrewAI、Open Multi-Agent、Agency Orchestrator、Paperclip、Archon 与 Eigent，按任务和安装方式对比。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores herramientas locales de orquestación multiagente: 6 opciones para equipos",
+    "excerpt": "Dirige equipos de agentes de IA desde tu equipo: CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon y Eigent, por tarea e instalación.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores ferramentas locais de orquestração multiagente: 6 opções para equipes",
+    "excerpt": "Comande equipes de agentes de IA do seu computador: CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon e Eigent, por tarefa e instalação.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات تنسيق الوكلاء المتعددين محلياً: 6 خيارات لفرق الوكلاء",
+    "excerpt": "شغّل فرق وكلاء الذكاء الاصطناعي من جهازك: CrewAI وOpen Multi-Agent وAgency Orchestrator وPaperclip وArchon وEigent حسب المهمة والإعداد.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 멀티 에이전트 오케스트레이션 도구 추천: 에이전트 팀을 위한 6선",
+    "excerpt": "내 컴퓨터에서 AI 에이전트 팀 운영. CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon, Eigent를 용도와 설치로 비교.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-multi-agent-orchestration-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+    "excerpt": "Give AI agents memory you control: Basic Memory, Engram, Hindsight, Mem0, cognee and mcp-memory-service, compared by job, storage, licence and defaults.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Speicher-Tools für KI-Agenten: 6 Empfehlungen für Gedächtnis",
+    "excerpt": "Agenten-Gedächtnis unter Ihrer Kontrolle: Basic Memory, Engram, Hindsight, Mem0, cognee und mcp-memory-service nach Aufgabe, Speicher und Voreinstellung.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs outils de mémoire pour agents IA en local : 6 choix pour se souvenir",
+    "excerpt": "Une mémoire d’agent sous votre contrôle : Basic Memory, Engram, Hindsight, Mem0, cognee et mcp-memory-service, par tâche, stockage, licence et réglages.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIエージェント向けメモリツールのおすすめ：記憶を持たせる6選",
+    "excerpt": "自分で管理できるエージェントの記憶。Basic Memory、Engram、Hindsight、Mem0、cognee、mcp-memory-serviceを用途、保存先、ライセンス、初期設定で比較。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 智能体记忆工具精选：让智能体记住内容的6款工具",
+    "excerpt": "自己掌控的智能体记忆：Basic Memory、Engram、Hindsight、Mem0、cognee 与 mcp-memory-service，按任务、存储方式、许可证和默认设置对比。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores herramientas de memoria local para agentes de IA: 6 opciones para recordar",
+    "excerpt": "Memoria de agentes bajo tu control: Basic Memory, Engram, Hindsight, Mem0, cognee y mcp-memory-service, por tarea, almacenamiento, licencia y ajustes.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores ferramentas de memória local para agentes de IA: 6 opções para lembrar",
+    "excerpt": "Memória de agentes sob seu controle: Basic Memory, Engram, Hindsight, Mem0, cognee e mcp-memory-service, por tarefa, armazenamento, licença e padrões.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات ذاكرة وكلاء الذكاء الاصطناعي محلياً: 6 خيارات للتذكّر",
+    "excerpt": "ذاكرة وكلاء تتحكم بها: Basic Memory وEngram وHindsight وMem0 وcognee وmcp-memory-service حسب المهمة والتخزين والترخيص والإعدادات الافتراضية.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 에이전트 메모리 도구 추천: 기억하는 에이전트를 위한 6선",
+    "excerpt": "직접 관리하는 에이전트 기억. Basic Memory, Engram, Hindsight, Mem0, cognee, mcp-memory-service를 용도, 저장 방식, 라이선스로 비교.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-agent-memory-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+    "excerpt": "Download and run local models: Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama and Docker Model Runner, compared by interface, platform and licence.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale LLM-Runtimes und Modellmanager: 7 Empfehlungen zum Ausführen",
+    "excerpt": "Lokale Modelle laden und ausführen: Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama und Docker Model Runner nach Oberfläche, Plattform und Lizenz.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs runtimes et gestionnaires de LLM en local : 7 choix pour lancer des modèles",
+    "excerpt": "Téléchargez et lancez des modèles : Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama et Docker Model Runner, par interface, plateforme et licence.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLMランタイム／モデル管理ツールのおすすめ：実行向けの7選",
+    "excerpt": "ローカルモデルの取得と実行。Ollama、LM Studio、Jan、Lemonade、llama.app、RamaLama、Docker Model Runnerを操作方法、対応環境、ライセンスで比較。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地大模型运行时与模型管理器精选：运行模型的7款工具",
+    "excerpt": "下载并运行本地模型：Ollama、LM Studio、Jan、Lemonade、llama.app、RamaLama 与 Docker Model Runner，按界面、平台和许可证对比，帮你按使用习惯选择。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores runtimes y gestores de LLM en local: 7 opciones para ejecutar modelos",
+    "excerpt": "Descarga y ejecuta modelos: Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama y Docker Model Runner, comparados por interfaz, plataforma y licencia.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores runtimes e gerenciadores de LLM local: 7 opções para rodar modelos",
+    "excerpt": "Baixe e rode modelos locais: Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama e Docker Model Runner, por interface, plataforma e licença.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل بيئات تشغيل النماذج ومديريها محلياً: 7 خيارات لتشغيل النماذج",
+    "excerpt": "نزّل وشغّل النماذج محلياً: Ollama وLM Studio وJan وLemonade وllama.app وRamaLama وDocker Model Runner حسب الواجهة والمنصة والترخيص.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM 런타임·모델 관리자 추천: 모델 실행을 위한 7선",
+    "excerpt": "로컬 모델 실행 도구. Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama, Docker Model Runner를 인터페이스, 플랫폼, 라이선스로 비교.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-llm-runtimes",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+    "excerpt": "Put one API address in front of local and cloud models: LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router and New API, compared by job and defaults.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale LLM-Router und Gateways: 6 Empfehlungen für einen Endpunkt",
+    "excerpt": "Eine API-Adresse vor lokalen und Cloud-Modellen: LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router und New API nach Aufgabe und Voreinstellung.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs routeurs et passerelles LLM en local : 6 choix pour une seule adresse",
+    "excerpt": "Une adresse d’API devant des modèles locaux et cloud : LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router et New API, par tâche et réglages.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLMルーター／ゲートウェイのおすすめ：1つのエンドポイントに6選",
+    "excerpt": "ローカルとクラウドのモデルを1つのAPIアドレスにまとめる。LiteLLM、Bifrost、llama-swap、Olla、vLLM Semantic Router、New APIを用途と初期設定で比較。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地大模型路由与网关精选：统一接口的6款工具",
+    "excerpt": "用一个 API 地址统一本地和云端模型：LiteLLM、Bifrost、llama-swap、Olla、vLLM Semantic Router 与 New API，按任务和默认设置对比，并说明各自需要先改的访问配置。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores routers y pasarelas LLM en local: 6 opciones para un solo endpoint",
+    "excerpt": "Una dirección de API ante modelos locales y en la nube: LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router y New API, por tarea y ajustes.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores roteadores e gateways de LLM local: 6 opções para um só endpoint",
+    "excerpt": "Um endereço de API à frente de modelos locais e na nuvem: LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router e New API, por tarefa e padrões.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل موجّهات وبوابات النماذج اللغوية محلياً: 6 خيارات لعنوان واحد",
+    "excerpt": "عنوان API واحد أمام النماذج المحلية والسحابية: LiteLLM وBifrost وllama-swap وOlla وvLLM Semantic Router وNew API حسب المهمة والإعدادات.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM 라우터·게이트웨이 추천: 하나의 엔드포인트를 위한 6선",
+    "excerpt": "로컬과 클라우드 모델 앞에 API 주소 하나. LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router, New API를 용도와 기본 설정으로 비교.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-llm-routers-gateways",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+    "excerpt": "See what your LLM app or coding agent did: Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools and CodeBurn, compared by job, licence and defaults.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Tools für lokale LLM-Observability: 7 Empfehlungen für Tracing und Kosten",
+    "excerpt": "Was hat Ihre LLM-App oder Ihr Coding-Agent getan? Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools und CodeBurn nach Aufgabe und Voreinstellung.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs outils d’observabilité LLM en local : 7 choix pour traces et coûts",
+    "excerpt": "Voyez ce qu’a fait votre appli LLM ou votre agent de code : Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools et CodeBurn, réglages compris.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルLLMオブザーバビリティツールのおすすめ：トレースとコストの7選",
+    "excerpt": "LLMアプリやコーディングエージェントの動きを確認。Langfuse、Phoenix、Opik、MLflow、OpenLIT、Claude DevTools、CodeBurnを用途と初期設定で比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地大模型可观测性工具精选：追踪与成本分析的7款工具",
+    "excerpt": "查看大模型应用或编程智能体做了什么：Langfuse、Phoenix、Opik、MLflow、OpenLIT、Claude DevTools 与 CodeBurn，按任务、许可证和默认设置对比。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores herramientas de observabilidad LLM en local: 7 opciones para trazas y costes",
+    "excerpt": "Mira qué hizo tu app LLM o tu agente de código: Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools y CodeBurn, por tarea, licencia y ajustes.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores ferramentas de observabilidade de LLM local: 7 opções para rastros e custos",
+    "excerpt": "Veja o que seu app de LLM ou agente de código fez: Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools e CodeBurn, por tarefa, licença e padrões.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات مراقبة النماذج اللغوية محلياً: 7 خيارات للتتبّع والتكلفة",
+    "excerpt": "اعرف ما فعله تطبيقك أو وكيل البرمجة: Langfuse وPhoenix وOpik وMLflow وOpenLIT وClaude DevTools وCodeBurn، حسب المهمة والترخيص والإعدادات.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 LLM 관측성 도구 추천: 추적과 비용을 위한 7선",
+    "excerpt": "LLM 앱과 코딩 에이전트의 동작 확인. Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools, CodeBurn을 용도와 기본 설정으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-llm-observability-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
     "excerpt": "Test prompts and models on your own computer: Promptfoo, ChainForge, Kiln, garak, OpenCompass and DSPy, compared by job, platform, licence and data flow.",
     "publishDate": "2027-01-02",

@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
         "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
@@ -38,6 +46,22 @@
         "slug": "best-local-llm-evaluation-tools",
         "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
         "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -56,33 +80,9 @@
         "url": "/power-local-llm/fx-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kagent-review",
-        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
-        "url": "/power-local-llm/kagent-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-accountant-review",
-        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
-        "url": "/power-local-llm/open-accountant-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "opensre-review",
-        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
-        "url": "/power-local-llm/opensre-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 976,
+    "totalCount": 980,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants-open-source",
-        "title": "Best Open-Source Local AI Code Assistants: 8 Picks and What Each Licence Means",
-        "url": "/power-local-llm/best-local-ai-code-assistants-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 398,
+    "totalCount": 401,
     "capped": true
   },
   "vLLM": {
@@ -179,6 +179,14 @@
         "title": "vLLM Explained: High-Throughput LLM Serving with PagedAttention (2026)",
         "url": "/power-local-llm/vllm-explained",
         "dateModified": "2026-11-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -244,17 +252,9 @@
         "url": "/power-local-llm/best-local-llm-apps-iphone",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 269,
+    "totalCount": 271,
     "capped": true
   },
   "LocalAI": {
@@ -909,6 +909,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
         "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
@@ -970,17 +978,9 @@
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
-        "url": "/power-local-llm/best-local-ai-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 473,
+    "totalCount": 476,
     "capped": true
   },
   "Atomic Chat": {
@@ -1057,6 +1057,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-app-low-end-pc",
         "title": "Best Local AI for Low-End PCs: 8 GB RAM and No-GPU Setups (2026)",
         "url": "/power-local-llm/best-local-ai-app-low-end-pc",
@@ -1118,17 +1126,9 @@
         "url": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-app-non-technical-users",
-        "title": "Best Local AI App for Beginners and Non-Technical Users (2026)",
-        "url": "/power-local-llm/local-ai-app-non-technical-users",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 84,
+    "totalCount": 85,
     "capped": true
   },
   "GPT4All": {
@@ -4997,6 +4997,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-multi-agent-orchestration-tools",
+        "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+        "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-multi-agent-orchestration-compared",
         "title": "Local AI Multi-Agent Orchestration Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-multi-agent-orchestration-compared",
@@ -5058,17 +5066,9 @@
         "url": "/power-local-llm/dspy-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "AutoGen": {
@@ -6299,6 +6299,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -6352,17 +6360,9 @@
         "url": "/power-local-llm/oats-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
-        "url": "/power-local-llm/refto-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 606,
+    "totalCount": 607,
     "capped": true
   },
   "Piper TTS": {
@@ -9889,6 +9889,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "amd-gaia-review",
         "title": "AMD GAIA Review: Local AI Agents for Ryzen AI PCs",
         "url": "/power-local-llm/amd-gaia-review",
@@ -9952,7 +9960,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "Foundry Local": {
@@ -10244,7 +10252,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 119,
+    "totalCount": 120,
     "capped": true
   },
   "MaxKB": {
@@ -10993,6 +11001,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lemonade-review",
         "title": "Lemonade Review: AMD-Sponsored Local AI Server for NPU and GPU",
         "url": "/power-local-llm/lemonade-review",
@@ -11054,17 +11070,9 @@
         "url": "/power-local-llm/amd-gaia-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "runanywhere-review",
-        "title": "RunAnywhere Review: On-Device AI SDK for LLM, STT, TTS, and VAD",
-        "url": "/power-local-llm/runanywhere-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "On Device AI": {
@@ -11805,6 +11813,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "olla-review",
         "title": "Olla Review: One Address for Several LLM Servers",
         "url": "/power-local-llm/olla-review",
@@ -11866,17 +11882,9 @@
         "url": "/power-local-llm/plano-review",
         "dateModified": "2026-12-15",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aiclient2api-review",
-        "title": "AIClient2API Review: One Local Proxy for Every AI Protocol",
-        "url": "/power-local-llm/aiclient2api-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "multica": {
@@ -17309,6 +17317,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -17316,7 +17332,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "On Device LLM (Local LLM)": {
@@ -17545,6 +17561,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agent-memory-compared",
         "title": "Local AI Agent Memory Compared: Kinds, Storage and Licences",
         "url": "/power-local-llm/local-ai-agent-memory-compared",
@@ -17606,18 +17630,10 @@
         "url": "/power-local-llm/memu-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "xberg-review",
-        "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
-        "url": "/power-local-llm/xberg-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "Cognira": {
     "articles": [
@@ -18757,6 +18773,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-multi-agent-orchestration-tools",
+        "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+        "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-multi-agent-orchestration-compared",
         "title": "Local AI Multi-Agent Orchestration Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-multi-agent-orchestration-compared",
@@ -18788,7 +18812,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Next AI Draw.io": {
@@ -19181,6 +19205,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-train-operate-compared",
         "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
         "url": "/power-local-llm/local-llm-train-operate-compared",
@@ -19242,17 +19274,9 @@
         "url": "/power-local-llm/morphic-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "next-ai-draw-io-review",
-        "title": "Next AI Draw.io Review: Chat-Driven draw.io Diagrams on the Web, Desktop and MCP",
-        "url": "/power-local-llm/next-ai-draw-io-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "little-coder": {
@@ -20177,6 +20201,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "open-accountant-review",
         "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
         "url": "/power-local-llm/open-accountant-review",
@@ -20214,17 +20246,9 @@
         "url": "/power-local-llm/sdnext-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 640,
+    "totalCount": 641,
     "capped": true
   },
   "Qdrant": {
@@ -33828,9 +33852,17 @@
         "url": "/power-local-llm/claude-devtools-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "OpenBitFun": {
@@ -35057,6 +35089,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-routers-gateways-compared",
         "title": "Local LLM Routers and Gateways Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-llm-routers-gateways-compared",
@@ -35080,7 +35120,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Tiledesk": {
@@ -37909,6 +37949,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -37932,7 +37980,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Hindsight": {
@@ -37943,6 +37991,14 @@
         "title": "Hindsight Review: Local AI Memory Server for Agents",
         "url": "/power-local-llm/hindsight-review",
         "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -37994,7 +38050,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Kestra": {
@@ -38609,6 +38665,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-multi-agent-orchestration-tools",
+        "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+        "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
         "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
@@ -38670,17 +38734,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-compared",
-        "title": "Local AI Agents Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-agents-compared",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "MLflow": {
@@ -38691,6 +38747,14 @@
         "title": "MLflow Has No Login by Default: Check Before Sharing",
         "url": "/power-local-llm/mlflow-review",
         "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -38726,7 +38790,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Promptfoo": {
@@ -38802,6 +38866,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-observability-tools-2026",
         "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
@@ -38826,7 +38898,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Windmill": {
@@ -39723,6 +39795,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
         "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
@@ -39784,17 +39864,9 @@
         "url": "/power-local-llm/everos-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mcp-memory-service-review",
-        "title": "MCP Memory Service: Old Versions Have Critical Flaws",
-        "url": "/power-local-llm/mcp-memory-service-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "ZoneMinder": {
@@ -41629,6 +41701,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-runtimes",
+        "title": "Best Local LLM Runtimes and Model Managers: 7 Picks for Running Models",
+        "url": "/power-local-llm/best-local-llm-runtimes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -41644,7 +41724,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "RapidOCR": {
@@ -42816,7 +42896,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 220,
+    "totalCount": 221,
     "capped": true
   },
   "DeerFlow": {
@@ -43437,6 +43517,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-multi-agent-orchestration-tools",
+        "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+        "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-multi-agent-orchestration-compared",
         "title": "Local AI Multi-Agent Orchestration Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-multi-agent-orchestration-compared",
@@ -43476,7 +43564,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "AutoClip": {
@@ -44271,6 +44359,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-routers-gateways-compared",
         "title": "Local LLM Routers and Gateways Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-llm-routers-gateways-compared",
@@ -44294,7 +44390,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Magnitude": {
@@ -44407,6 +44503,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agent-memory-compared",
         "title": "Local AI Agent Memory Compared: Kinds, Storage and Licences",
         "url": "/power-local-llm/local-ai-agent-memory-compared",
@@ -44470,7 +44574,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "MemOS": {
@@ -44636,6 +44740,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-observability-tools-2026",
         "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
@@ -44652,7 +44764,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "RuoYi AI": {
@@ -44803,6 +44915,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-routers-gateways-compared",
         "title": "Local LLM Routers and Gateways Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-llm-routers-gateways-compared",
@@ -44834,7 +44954,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Code-Graph-RAG": {
@@ -44868,9 +44988,17 @@
         "url": "/power-local-llm/codeburn-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Cog": {
@@ -44969,6 +45097,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
         "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
@@ -45008,7 +45144,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "FalkorDB": {
@@ -45625,6 +45761,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-routers-gateways",
+        "title": "Best Local LLM Routers and Gateways: 6 Picks for One Endpoint",
+        "url": "/power-local-llm/best-local-llm-routers-gateways",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -45640,7 +45784,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Yogurt": {
@@ -46539,6 +46683,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-multi-agent-orchestration-tools",
+        "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+        "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-multi-agent-orchestration-compared",
         "title": "Local AI Multi-Agent Orchestration Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-multi-agent-orchestration-compared",
@@ -46562,7 +46714,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Dossier": {
@@ -46791,6 +46943,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-memory-tools",
+        "title": "Best Local AI Agent Memory Tools: 6 Picks for Agents That Remember",
+        "url": "/power-local-llm/best-local-ai-agent-memory-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-offline",
         "title": "Best Offline MCP Servers: 8 Picks for Use Without an Internet Connection",
         "url": "/power-local-llm/best-local-mcp-servers-offline",
@@ -46814,7 +46974,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "CTranslate2": {
@@ -47200,9 +47360,17 @@
         "url": "/power-local-llm/openlit-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-observability-tools",
+        "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
+        "url": "/power-local-llm/best-local-llm-observability-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "nono": {
@@ -57369,6 +57537,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-multi-agent-orchestration-tools",
+        "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
+        "url": "/power-local-llm/best-local-multi-agent-orchestration-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
         "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
@@ -57408,7 +57584,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "BAML": {
