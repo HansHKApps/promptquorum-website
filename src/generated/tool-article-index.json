@@ -11,9 +11,33 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "applyjin-review",
+        "title": "ApplyJin Review: Resume Tailoring Checked Against Your Record",
+        "url": "/power-local-llm/applyjin-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "destbreso-cv-generator-review",
+        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
+        "url": "/power-local-llm/destbreso-cv-generator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -56,33 +80,9 @@
         "url": "/power-local-llm/synapseorch-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
-        "url": "/power-local-llm/best-local-chat-with-documents-apps",
-        "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks",
-        "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voik-review",
-        "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
-        "url": "/power-local-llm/voik-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 968,
+    "totalCount": 972,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 395,
+    "totalCount": 397,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 267,
+    "totalCount": 269,
     "capped": true
   },
   "LocalAI": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 472,
+    "totalCount": 473,
     "capped": true
   },
   "Atomic Chat": {
@@ -18650,7 +18650,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -20169,6 +20169,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "resuma-review",
+        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
+        "url": "/power-local-llm/resuma-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -20198,17 +20206,9 @@
         "url": "/power-local-llm/atlarix-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
-        "url": "/power-local-llm/best-local-chat-with-documents-apps",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 638,
+    "totalCount": 639,
     "capped": true
   },
   "Qdrant": {
@@ -46522,7 +46522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -46585,14 +46585,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "swanlab-review",
-        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
-        "url": "/power-local-llm/swanlab-review",
+        "slug": "resuma-review",
+        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
+        "url": "/power-local-llm/resuma-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 410,
+    "totalCount": 411,
     "capped": true
   },
   "AutoRAG": {
@@ -51345,6 +51345,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "applyjin-review",
+        "title": "ApplyJin Review: Resume Tailoring Checked Against Your Record",
+        "url": "/power-local-llm/applyjin-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "archestra-review",
         "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
         "url": "/power-local-llm/archestra-review",
@@ -51366,25 +51382,9 @@
         "url": "/power-local-llm/baml-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "darkmoon-review",
-        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
-        "url": "/power-local-llm/darkmoon-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dstack-review",
-        "title": "dstack Review: Serve Models on Your Own GPU Servers",
-        "url": "/power-local-llm/dstack-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 1125,
+    "totalCount": 1129,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55736,7 +55736,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -57373,6 +57373,182 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Resuma": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "resuma-review",
+        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
+        "url": "/power-local-llm/resuma-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "why-local-llm-refuses-harmless-requests",
+        "title": "Why Does Your Local LLM Refuse Harmless Requests? (2026)",
+        "url": "/power-local-llm/why-local-llm-refuses-harmless-requests",
+        "dateModified": "2026-12-29",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "clearminutes-review",
+        "title": "Clearminutes Review: Free Meeting Notes With AI Summaries",
+        "url": "/power-local-llm/clearminutes-review",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-app-with-built-in-rag",
+        "title": "Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files",
+        "url": "/power-local-llm/local-ai-app-with-built-in-rag",
+        "dateModified": "2026-12-26",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "apache-maka-review",
+        "title": "Apache Maka Review: Sandboxed AI Agents on Local Models",
+        "url": "/power-local-llm/apache-maka-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "gaia-review",
+        "title": "GAIA Review: A Self-Hostable Assistant for Your Inbox",
+        "url": "/power-local-llm/gaia-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-assistant-review",
+        "title": "Open Assistant Review: Self-Hosted Agent for Mail, Files",
+        "url": "/power-local-llm/open-assistant-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sayit-review",
+        "title": "SayIt Review: Free Offline Voice Input for Windows, Mac",
+        "url": "/power-local-llm/sayit-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 24,
+    "capped": true
+  },
+  "Applire": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "CV Generator by destbreso": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "destbreso-cv-generator-review",
+        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
+        "url": "/power-local-llm/destbreso-cv-generator-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "ApplyJin": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "applyjin-review",
+        "title": "ApplyJin Review: Resume Tailoring Checked Against Your Record",
+        "url": "/power-local-llm/applyjin-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   }
 }

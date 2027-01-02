@@ -1774,6 +1774,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'resuma-review',
+      'applire-review',
+      'destbreso-cv-generator-review',
+      'applyjin-review',
       'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
