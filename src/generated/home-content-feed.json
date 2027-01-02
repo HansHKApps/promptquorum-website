@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Voice Agents: 6 Picks",
+    "excerpt": "Build or run a live spoken AI agent: dograh, AIRI, Home Assistant Assist and three more, compared by use case, self-hosting and model choice.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Sprachagenten: 6 Empfehlungen",
+    "excerpt": "Live sprechende KI-Agenten bauen oder nutzen: dograh, AIRI, Home Assistant Assist und drei weitere verglichen nach Einsatz, Hosting und Modellwahl.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Agents vocaux à IA locale : 6 choix",
+    "excerpt": "Créez ou lancez un agent vocal en direct : dograh, AIRI, Home Assistant Assist et trois autres comparés par usage, hébergement et choix de modèle.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI音声エージェント6選",
+    "excerpt": "会話しながら動く音声AIを作る・使う。dograh、AIRI、Home Assistant Assistなど6つを、用途・自己ホスト・モデル選択で比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 语音代理：精选 6 款",
+    "excerpt": "搭建或运行实时对话的语音代理：按用途、自托管和模型选择对比 dograh、AIRI、Home Assistant Assist 等 6 款。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Agentes de voz con IA local: 6 opciones",
+    "excerpt": "Crea o usa un agente de voz en directo: dograh, AIRI, Home Assistant Assist y otros tres comparados por uso, alojamiento y elección de modelo.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Agentes de voz com IA local: 6 opções",
+    "excerpt": "Crie ou use um agente de voz ao vivo: dograh, AIRI, Home Assistant Assist e mais três comparados por uso, hospedagem e escolha do modelo de IA.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "وكلاء صوتيون بذكاء محلي: 6 خيارات",
+    "excerpt": "أنشئ أو شغّل وكيلاً صوتياً مباشراً: مقارنة dograh وAIRI وHome Assistant Assist وثلاثة آخرين حسب الاستخدام والاستضافة واختيار النموذج.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 음성 에이전트 추천 6가지",
+    "excerpt": "실시간으로 대화하는 음성 AI를 만들거나 씁니다. dograh, AIRI, Home Assistant Assist 등 6가지를 용도, 자체 호스팅, 모델 선택으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local AI Voice Assistants: 8 Picks",
     "excerpt": "Talk to your own AI: Home Assistant Assist, Open Voice OS, Jarvis and five more voice assistants compared by device, setup and what can stay local.",
     "publishDate": "2027-01-02",

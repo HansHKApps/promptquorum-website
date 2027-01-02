@@ -2181,6 +2181,7 @@ const HUB_THEMES: Array<{
       'elevenlabs-vs-local-tts-piper-xtts',
       'voice-ai-writers-cloud-vs-local',
       'local-llm-voice-audio-compared',
+      'best-local-ai-voice-agents',
       'best-local-ai-voice-assistants',
       'best-local-voice-cloning-apps-open-source',
       'best-local-voice-cloning-apps-for-windows',

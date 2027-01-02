@@ -293732,5 +293732,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "a7c138ee-efab-4171-8860-8a05e412e64b",
+    "slug": "/power-local-llm/best-local-ai-voice-agents",
+    "date": "2027-01-02T11:58:27.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Voice Agents: 6 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai voice agent",
+      "self hosted voice agent",
+      "open source voice agent platform"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

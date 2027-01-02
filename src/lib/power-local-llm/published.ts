@@ -378,6 +378,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-ai-translation-apps-compared',
   'local-ai-video-editing-compared',
   'best-offline-speech-to-text-apps',
+  'best-local-ai-voice-agents',
   'best-local-ai-voice-assistants',
   'best-local-ai-browser-assistants',
   'best-local-ai-chatbot-platforms',
