@@ -1194,6 +1194,11 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'wigolo': 'wigolo',
   'agentfield': 'agentfield',
   'laminar': 'laminar',
+  'areno': 'areno',
+  'fast-agent': 'fast-agent',
+  'okf-agent-memory': 'okf-agent-memory',
+  'opensre': 'opensre',
+  'synapseorch': 'synapseorch',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

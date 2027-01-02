@@ -1848,6 +1848,11 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'wigolo-review',
   'agentfield-review',
   'laminar-review',
+  'areno-review',
+  'fast-agent-review',
+  'okf-agent-memory-review',
+  'opensre-review',
+  'synapseorch-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

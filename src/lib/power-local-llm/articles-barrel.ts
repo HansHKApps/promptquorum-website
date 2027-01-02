@@ -1516,6 +1516,11 @@ import { article as a_paritok_review } from './articles/paritok-review'
 import { article as a_wigolo_review } from './articles/wigolo-review'
 import { article as a_agentfield_review } from './articles/agentfield-review'
 import { article as a_laminar_review } from './articles/laminar-review'
+import { article as a_areno_review } from './articles/areno-review'
+import { article as a_fast_agent_review } from './articles/fast-agent-review'
+import { article as a_okf_agent_memory_review } from './articles/okf-agent-memory-review'
+import { article as a_opensre_review } from './articles/opensre-review'
+import { article as a_synapseorch_review } from './articles/synapseorch-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3069,6 +3074,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'wigolo-review': a_wigolo_review,
   'agentfield-review': a_agentfield_review,
   'laminar-review': a_laminar_review,
+  'areno-review': a_areno_review,
+  'fast-agent-review': a_fast_agent_review,
+  'okf-agent-memory-review': a_okf_agent_memory_review,
+  'opensre-review': a_opensre_review,
+  'synapseorch-review': a_synapseorch_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

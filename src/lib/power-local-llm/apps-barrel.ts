@@ -1274,6 +1274,11 @@ import { app as app_paritok } from './apps/paritok'
 import { app as app_wigolo } from './apps/wigolo'
 import { app as app_agentfield } from './apps/agentfield'
 import { app as app_laminar } from './apps/laminar'
+import { app as app_areno } from './apps/areno'
+import { app as app_fast_agent } from './apps/fast-agent'
+import { app as app_okf_agent_memory } from './apps/okf-agent-memory'
+import { app as app_opensre } from './apps/opensre'
+import { app as app_synapseorch } from './apps/synapseorch'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2536,6 +2541,11 @@ export const localAiApps: ToolRecord[] = [
   app_wigolo,
   app_agentfield,
   app_laminar,
+  app_areno,
+  app_fast_agent,
+  app_okf_agent_memory,
+  app_opensre,
+  app_synapseorch,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

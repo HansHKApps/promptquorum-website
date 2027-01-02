@@ -1682,4 +1682,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'wigolo-review': 'wigolo-review',
   'agentfield-review': 'agentfield-review',
   'laminar-review': 'laminar-review',
+  'areno-review': 'areno-review',
+  'fast-agent-review': 'fast-agent-review',
+  'okf-agent-memory-review': 'okf-agent-memory-review',
+  'opensre-review': 'opensre-review',
+  'synapseorch-review': 'synapseorch-review',
 }

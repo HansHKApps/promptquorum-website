@@ -1186,6 +1186,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'okf-agent-memory-review',
+      'fast-agent-review',
       'paritok-review',
       'local-studio-review',
       'inferpal-review',
@@ -1286,6 +1288,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'synapseorch-review',
+      'opensre-review',
+      'areno-review',
       'laminar-review',
       'agentfield-review',
       'wigolo-review',
