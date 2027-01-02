@@ -1,6 +1,10 @@
 {
   "_comment": "Articles exempt from scripts/validate-local-currency.mjs. Key = article file path, value = { reason, date }. Allowed ONLY when every US-dollar price in the EN block is billed by the vendor in USD only (SaaS plans, API prices) so R1 keeps it in USD. The reason (25+ characters) names the prices and who bills them. Never use it for hardware, shop or retail prices, and never for pages where a local price exists. Each entry is reported as 'currency: n/a (allowlisted)' in the run report.",
   "entries": {
+    "src/lib/power-local-llm/articles/applire-review.ts": {
+      "reason": "The only price is the maker's estimate of AI provider API fees per application (about 0.50 US dollars), billed in USD by third-party providers; Applire itself is free.",
+      "date": "2027-01-02"
+    },
     "src/lib/power-local-llm/articles/elephas-review.ts": {
       "reason": "Elephas Personal, Professional and Team subscriptions are billed by the maker in US dollars only (US$19, US$29, US$180, US$288).",
       "date": "2027-01-02"
@@ -389,6 +393,10 @@
     },
     "src/lib/power-local-llm/articles/laminar-review.ts": {
       "reason": "All dollar amounts are Laminar Cloud plan and overage prices, listed and billed by LMNR AI, Inc. in US dollars only; no hardware or retail prices.",
+      "date": "2027-01-02"
+    },
+    "src/lib/power-local-llm/articles/open-accountant-review.ts": {
+      "reason": "Open Accountant Pro ($99/yr, $20/mo) is billed by the vendor in USD through Polar; no local price is published.",
       "date": "2027-01-02"
     }
   }

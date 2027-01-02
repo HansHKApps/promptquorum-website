@@ -1670,6 +1670,8 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'why-local-llm-refuses-harmless-requests': 'why-local-llm-refuses-harmless-requests',
   'huiyi-review': 'huiyi-review',
   'resume-matcher-review': 'resume-matcher-review',
+  'career-ops-review': 'career-ops-review',
+  'jadeai-review': 'jadeai-review',
   'ostt-review': 'ostt-review',
   'local-studio-review': 'local-studio-review',
   'ai-go-review': 'ai-go-review',
@@ -1715,4 +1717,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'escriptorium-review': 'escriptorium-review',
   'google-ai-edge-eloquent-review': 'google-ai-edge-eloquent-review',
   'swanlab-review': 'swanlab-review',
+  'resuma-review': 'resuma-review',
+  'applire-review': 'applire-review',
+  'destbreso-cv-generator-review': 'destbreso-cv-generator-review',
+  'applyjin-review': 'applyjin-review',
+  'open-accountant-review': 'open-accountant-review',
 }

@@ -798,6 +798,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'open-accountant-review',
       'swanlab-review',
       'dstack-review',
       'zinc-review',
@@ -1779,9 +1780,15 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'resuma-review',
+      'applire-review',
+      'destbreso-cv-generator-review',
+      'applyjin-review',
       'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
+      'career-ops-review',
+      'jadeai-review',
       'x-anylabeling-review',
       'ultrajournal-review',
       'local-ai-notes-review',
