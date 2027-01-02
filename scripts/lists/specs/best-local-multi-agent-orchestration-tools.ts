@@ -52,7 +52,7 @@ export const en = build('en', SRC, {
 
 export const spec: ListSpec = {
   slug: 'best-local-multi-agent-orchestration-tools',
-  theme: 'Tools & Comparisons',
+  theme: 'Local AI Agents & Tool Use',
   publishDate: '2027-01-02',
   nextRefreshDue: '2027-07-02',
   hero: true,

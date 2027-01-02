@@ -54,7 +54,7 @@ export const en = build('en', SRC, {
 
 export const spec: ListSpec = {
   slug: 'best-local-llm-runtimes',
-  theme: 'Tools & Comparisons',
+  theme: 'Productivity & Knowledge Tools',
   publishDate: '2027-01-02',
   nextRefreshDue: '2027-07-02',
   hero: true,
