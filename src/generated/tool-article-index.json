@@ -6136,7 +6136,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6144,7 +6144,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6152,7 +6152,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6222,7 +6222,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6331,6 +6331,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "meeting-transcriber-review",
+        "title": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
+        "url": "/power-local-llm/meeting-transcriber-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "prokoll-review",
         "title": "Prokoll Review: Mac Meeting Notes in Nine Languages",
         "url": "/power-local-llm/prokoll-review",
@@ -6342,14 +6350,6 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "separatevocals-review",
-        "title": "SeparateVocals Review: Free Vocal Remover That Runs in Your Browser",
-        "url": "/power-local-llm/separatevocals-review",
         "dateModified": "2026-12-29",
         "tier": "mentioned"
       }
@@ -12900,7 +12900,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13008,7 +13008,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13024,7 +13024,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13078,7 +13078,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 156,
+    "totalCount": 158,
     "capped": true
   },
   "FluidVoice": {
@@ -15748,7 +15748,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15810,7 +15810,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -16102,7 +16102,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16110,7 +16110,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16258,7 +16258,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16266,7 +16266,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -16622,7 +16622,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18164,7 +18164,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18172,7 +18172,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -19504,7 +19504,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -19512,7 +19512,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -19520,7 +19520,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -19532,6 +19532,14 @@
         "url": "/power-local-llm/local-ai-meeting-notes-apps-compared",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "meeting-transcriber-review",
+        "title": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
+        "url": "/power-local-llm/meeting-transcriber-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -19562,14 +19570,6 @@
         "slug": "audioscript-review",
         "title": "AudioScript Review: Live Subtitles, Unsigned Builds",
         "url": "/power-local-llm/audioscript-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "biscotti-review",
-        "title": "Biscotti Review: A Free Mac Recorder With a Noncompete License",
-        "url": "/power-local-llm/biscotti-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
@@ -23466,7 +23466,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23474,7 +23474,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23536,7 +23536,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23574,7 +23574,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25194,7 +25194,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25202,7 +25202,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25280,7 +25280,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25448,7 +25448,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25456,7 +25456,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -25540,7 +25540,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25548,7 +25548,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25556,7 +25556,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25610,7 +25610,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25850,7 +25850,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25904,7 +25904,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25950,7 +25950,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25988,7 +25988,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29096,7 +29096,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29180,7 +29180,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30634,7 +30634,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30642,7 +30642,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30726,7 +30726,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30734,7 +30734,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -34460,7 +34460,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34476,7 +34476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34498,7 +34498,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34506,7 +34506,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34614,7 +34614,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34622,7 +34622,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34690,7 +34690,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34698,7 +34698,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -35862,7 +35862,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36176,7 +36176,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37250,7 +37250,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37414,7 +37414,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37528,7 +37528,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39022,7 +39022,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39030,7 +39030,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -39186,7 +39186,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39278,7 +39278,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39286,7 +39286,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39294,7 +39294,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39309,18 +39309,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-dictation-apps-compared",
-        "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
-        "url": "/power-local-llm/local-ai-dictation-apps-compared",
-        "dateModified": "2026-12-26",
+        "slug": "meeting-transcriber-review",
+        "title": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
+        "url": "/power-local-llm/meeting-transcriber-review",
+        "dateModified": "2026-12-30",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "meeting-transcriber-review",
-        "title": "Meeting Transcriber Review: Summaries Use Claude by Default",
-        "url": "/power-local-llm/meeting-transcriber-review",
-        "dateModified": "2026-12-25",
+        "slug": "local-ai-dictation-apps-compared",
+        "title": "Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys",
+        "url": "/power-local-llm/local-ai-dictation-apps-compared",
+        "dateModified": "2026-12-26",
         "tier": "mentioned"
       },
       {
@@ -40526,7 +40526,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-mac",
-        "title": "Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40534,7 +40534,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42008,7 +42008,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42016,7 +42016,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42212,7 +42212,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42264,7 +42264,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42690,7 +42690,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 217,
+    "totalCount": 216,
     "capped": true
   },
   "DeerFlow": {
@@ -45004,7 +45004,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45522,7 +45522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45530,7 +45530,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45538,7 +45538,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46712,7 +46712,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps-for-windows",
-        "title": "Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
         "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -47204,7 +47204,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47212,10 +47212,18 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "meeting-transcriber-review",
+        "title": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
+        "url": "/power-local-llm/meeting-transcriber-review",
+        "dateModified": "2026-12-30",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -47231,14 +47239,6 @@
         "title": "Local AI Speech-to-Text Apps Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-speech-to-text-apps-compared",
         "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "meeting-transcriber-review",
-        "title": "Meeting Transcriber Review: Summaries Use Claude by Default",
-        "url": "/power-local-llm/meeting-transcriber-review",
-        "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
@@ -48844,15 +48844,15 @@
       {
         "cluster": "power-local-llm",
         "slug": "meeting-transcriber-review",
-        "title": "Meeting Transcriber Review: Summaries Use Claude by Default",
+        "title": "Meeting Transcriber Review: Mac Transcripts, Your Choice of Summary AI",
         "url": "/power-local-llm/meeting-transcriber-review",
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-30",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48922,7 +48922,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48930,7 +48930,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51404,7 +51404,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51412,7 +51412,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52266,7 +52266,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52274,7 +52274,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52282,7 +52282,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53368,7 +53368,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
-        "title": "Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53376,7 +53376,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps",
-        "title": "Best Offline Dictation Apps: 9 Picks for Mac, Windows, Linux and Phone",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
         "url": "/power-local-llm/best-offline-dictation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53474,7 +53474,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-open-source",
-        "title": "Best Open-Source Local AI Meeting Notes Apps: 8 Picks With the Licence Named",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -54140,7 +54140,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-mac",
-        "title": "Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54416,7 +54416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps-for-windows",
-        "title": "Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54424,7 +54424,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55002,7 +55002,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-offline-speech-to-text-apps",
-        "title": "Best Offline Speech-to-Text Apps: 9 Picks for Audio and Video",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55276,7 +55276,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-meeting-notes-apps",
-        "title": "Best Local AI Meeting Notes Apps: 10 Picks for Mac, Windows, Phone and Server",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
         "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55547,6 +55547,62 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-meeting-notes-apps-for-mac",
+        "title": "Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries",
+        "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-meeting-notes-apps-for-windows",
+        "title": "Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC",
+        "url": "/power-local-llm/best-local-ai-meeting-notes-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-meeting-notes-apps-open-source",
+        "title": "Best Open-Source Local AI Meeting Notes Apps: 9 Picks With the Licence Named",
+        "url": "/power-local-llm/best-local-ai-meeting-notes-apps-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-meeting-notes-apps",
+        "title": "Best Local AI Meeting Notes Apps: 11 Picks for Mac, Windows, Phone and Server",
+        "url": "/power-local-llm/best-local-ai-meeting-notes-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-windows",
+        "title": "Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -55554,7 +55610,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 9,
     "capped": false
   },
   "Resume Matcher": {
@@ -55591,6 +55647,38 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps-for-mac",
+        "title": "Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App",
+        "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-dictation-apps",
+        "title": "Best Offline Dictation Apps: 10 Picks for Mac, Windows, Linux and Phone",
+        "url": "/power-local-llm/best-offline-dictation-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps-for-mac",
+        "title": "Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-offline-speech-to-text-apps",
+        "title": "Best Offline Speech-to-Text Apps: 11 Picks for Audio and Video",
+        "url": "/power-local-llm/best-offline-speech-to-text-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -55598,7 +55686,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 6,
     "capped": false
   },
   "Local Studio": {

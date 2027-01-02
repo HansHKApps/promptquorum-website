@@ -1165,6 +1165,9 @@
   "dograh": [
     "home-assistant-assist"
   ],
+  "dossier": [
+    "resume-matcher"
+  ],
   "draw-things": [
     "ai-cutoutwerk",
     "conjure",
@@ -1681,6 +1684,7 @@
     "opentypeless",
     "openwhisper",
     "openwhispr",
+    "ostt",
     "phorminx",
     "quobi",
     "sayit",
@@ -1839,6 +1843,7 @@
     "stratosort"
   ],
   "hyprwhspr": [
+    "ostt",
     "vocalinux"
   ],
   "ilastik": [
@@ -2899,6 +2904,7 @@
     "doodlenote",
     "ghosty-notes",
     "hex",
+    "huiyi",
     "humla",
     "localbrief",
     "loyal-ai",
@@ -3606,6 +3612,7 @@
     "jcode",
     "kun",
     "lithe",
+    "local-studio",
     "loors",
     "martinloop",
     "mercury-cli",
@@ -3656,6 +3663,7 @@
     "gpt-engineer",
     "helix",
     "little-coder",
+    "local-studio",
     "mission-control",
     "open-interpreter",
     "openbitfun",
@@ -3693,6 +3701,7 @@
   ],
   "openoats": [
     "ghosty-notes",
+    "huiyi",
     "meeting-transcriber"
   ],
   "openqodex": [
@@ -3742,6 +3751,7 @@
     "dictus-desktop",
     "freestyle",
     "hex",
+    "huiyi",
     "hyprwhspr",
     "keysay",
     "opentypeless",
@@ -4265,7 +4275,8 @@
     "kerlig"
   ],
   "reactive-resume": [
-    "dossier"
+    "dossier",
+    "resume-matcher"
   ],
   "real-esrgan": [
     "ai-cutoutwerk",
@@ -4713,6 +4724,7 @@
     "claude-command-center",
     "cloud-cli",
     "emdash",
+    "local-studio",
     "opcode",
     "openbot",
     "penecho"
@@ -5218,6 +5230,7 @@
     "meetily",
     "mlx-audio",
     "openasr",
+    "ostt",
     "speechbrain",
     "subtitle-edit",
     "voz",
