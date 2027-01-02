@@ -1681,4 +1681,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'paritok-review': 'paritok-review',
   'wigolo-review': 'wigolo-review',
   'agentfield-review': 'agentfield-review',
+  'laminar-review': 'laminar-review',
 }

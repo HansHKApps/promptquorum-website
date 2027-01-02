@@ -382,6 +382,10 @@
     "src/lib/power-local-llm/articles/paritok-review.ts": {
       "reason": "All dollar amounts are Paritok's hosted compression price, credit and top-up limits, billed by Paritok in US dollars only; no hardware or retail prices.",
       "date": "2027-01-02"
+    },
+    "src/lib/power-local-llm/articles/laminar-review.ts": {
+      "reason": "All dollar amounts are Laminar Cloud plan and overage prices, listed and billed by LMNR AI, Inc. in US dollars only; no hardware or retail prices.",
+      "date": "2027-01-02"
     }
   }
 }

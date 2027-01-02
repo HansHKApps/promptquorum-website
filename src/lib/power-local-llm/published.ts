@@ -1847,6 +1847,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'paritok-review',
   'wigolo-review',
   'agentfield-review',
+  'laminar-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

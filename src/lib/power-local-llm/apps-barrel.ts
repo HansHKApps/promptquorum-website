@@ -1273,6 +1273,7 @@ import { app as app_sdnext } from './apps/sdnext'
 import { app as app_paritok } from './apps/paritok'
 import { app as app_wigolo } from './apps/wigolo'
 import { app as app_agentfield } from './apps/agentfield'
+import { app as app_laminar } from './apps/laminar'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,

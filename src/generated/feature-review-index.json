@@ -6263,5 +6263,30 @@
     "cluster": "power-local-llm",
     "urlSlug": "x-anylabeling-review",
     "url": "/power-local-llm/x-anylabeling-review"
+  },
+  "sdnext": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sdnext-review",
+    "url": "/power-local-llm/sdnext-review"
+  },
+  "paritok": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paritok-review",
+    "url": "/power-local-llm/paritok-review"
+  },
+  "wigolo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wigolo-review",
+    "url": "/power-local-llm/wigolo-review"
+  },
+  "agentfield": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agentfield-review",
+    "url": "/power-local-llm/agentfield-review"
+  },
+  "laminar": {
+    "cluster": "power-local-llm",
+    "urlSlug": "laminar-review",
+    "url": "/power-local-llm/laminar-review"
   }
 }
