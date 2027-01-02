@@ -712,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.`,
           `${factsLine('penguinharness', 'en', LABELS.en)}`,
-          `Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy, and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.`,
+          `Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy on the maker’s site or repository (read on 2 January 2027), and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.`,
         ],
       },
       picksTable: {
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.`,
           `${factsLine('penguinharness', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand keine Datenschutzerklärung, und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.`,
+          `Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand auf der Website und im Repository des Herstellers keine Datenschutzerklärung (gelesen am 2. Januar 2027), und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.`,
         ],
       },
       picksTable: {
@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness est un atelier gratuit sous Apache-2.0 qui, selon [son éditeur](https://github.com/Prism-Shadow/penguin-harness), exécute des agents IA avec plugins, serveurs MCP, mémoire modifiable et tâches planifiées.** Les agents peuvent piloter un navigateur et des programmes de bureau. Il existe en application de bureau pour Mac, Windows et Linux, en application web et en ligne de commande, avec des modèles cloud ou votre propre serveur.`,
           `${factsLine('penguinharness', 'fr', LABELS.fr)}`,
-          `Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité, et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.`,
+          `Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité sur le site ni dans le dépôt de l’éditeur (consultés le 2 janvier 2027), et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.`,
         ],
       },
       picksTable: {
@@ -1623,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarnessは、[開発元](https://github.com/Prism-Shadow/penguin-harness)によると、プラグイン、MCPサーバー、編集可能なメモリー、定期タスクを備えたAIエージェントを動かすApache-2.0の無料ツールです。** エージェントはブラウザーやデスクトップのプログラムを操作できます。Mac・Windows・Linuxのデスクトップアプリ、Webアプリ、コマンドラインがあり、クラウドモデルか自分のサーバーを使います。`,
           `${factsLine('penguinharness', 'ja', LABELS.ja)}`,
-          `公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumはプライバシーポリシーを確認できず、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。`,
+          `公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumは開発元のサイトとリポジトリでプライバシーポリシーを確認できず（2027年1月2日閲覧）、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。`,
         ],
       },
       picksTable: {
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。`,
           `${factsLine('penguinharness', 'zh', LABELS.zh)}`,
-          `如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未找到隐私政策，安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。`,
+          `如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。`,
         ],
       },
       picksTable: {
@@ -2229,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness es un banco de trabajo gratuito bajo Apache-2.0 que, según [su desarrollador](https://github.com/Prism-Shadow/penguin-harness), ejecuta agentes de IA con plugins, servidores MCP, memoria editable y tareas programadas.** Los agentes pueden manejar un navegador y programas de escritorio. Se ofrece como app de escritorio para Mac, Windows y Linux, app web y línea de comandos, con modelos en la nube o tu propio servidor.`,
           `${factsLine('penguinharness', 'es', LABELS.es)}`,
-          `Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad, y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.`,
+          `Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad en la web ni en el repositorio del fabricante (consultados el 2 de enero de 2027), y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.`,
         ],
       },
       picksTable: {
@@ -2532,7 +2532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness é uma bancada gratuita sob Apache-2.0 que, segundo [o desenvolvedor](https://github.com/Prism-Shadow/penguin-harness), roda agentes de IA com plugins, servidores MCP, memória editável e tarefas agendadas.** Os agentes podem operar um navegador e programas de desktop. Há app de desktop para Mac, Windows e Linux, app web e linha de comando, com modelos na nuvem ou seu próprio servidor.`,
           `${factsLine('penguinharness', 'pt', LABELS.pt)}`,
-          `Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade, e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.`,
+          `Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade no site nem no repositório do fabricante (consultados em 2 de janeiro de 2027), e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.`,
         ],
       },
       picksTable: {
@@ -2835,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness منصة مجانية برخصة Apache-2.0 تشغّل وكلاء ذكاء اصطناعي مع إضافات وخوادم MCP وذاكرة قابلة للتعديل ومهام مجدولة، بحسب [مطوّرها](https://github.com/Prism-Shadow/penguin-harness).** يستطيع الوكلاء تشغيل المتصفح وبرامج سطح المكتب. وتتوفر تطبيقًا لسطح المكتب على Mac وWindows وLinux وتطبيق ويب وسطر أوامر، مع نماذج سحابية أو خادمك الخاص.`,
           `${factsLine('penguinharness', 'ar', LABELS.ar)}`,
-          `تجاوزها إن احتجت إلى سياسة خصوصية منشورة أو إصدار مستقر: لم يجد PromptQuorum سياسة خصوصية، وتقول سياسة الأمان إن المشروع قبل الإصدار 1.0. يمكن للوكلاء تنفيذ الأوامر، فتحقق أولًا من بيئة العزل ووضع الأذونات. النموذج السحابي يستقبل طلباتك والملفات التي يقرؤها الوكيل.`,
+          `تجاوزها إن احتجت إلى سياسة خصوصية منشورة أو إصدار مستقر: لم يجد PromptQuorum سياسة خصوصية في موقع الجهة المطوّرة أو مستودعها (اطّلع عليهما في 2 يناير 2027)، وتقول سياسة الأمان إن المشروع قبل الإصدار 1.0. يمكن للوكلاء تنفيذ الأوامر، فتحقق أولًا من بيئة العزل ووضع الأذونات. النموذج السحابي يستقبل طلباتك والملفات التي يقرؤها الوكيل.`,
         ],
       },
       picksTable: {
@@ -3139,7 +3139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**PenguinHarness는 [개발사](https://github.com/Prism-Shadow/penguin-harness)에 따르면 플러그인, MCP 서버, 편집 가능한 메모리, 예약 작업을 갖춘 AI 에이전트를 실행하는 Apache-2.0 무료 작업대입니다.** 에이전트는 브라우저와 데스크톱 프로그램을 조작할 수 있습니다. Mac·Windows·Linux 데스크톱 앱, 웹 앱, 명령줄로 제공되며 클라우드 모델이나 자체 서버를 사용합니다.`,
           `${factsLine('penguinharness', 'ko', LABELS.ko)}`,
-          `공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 개인정보 처리방침을 찾지 못했고, 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.`,
+          `공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 제작사 사이트와 저장소에서 개인정보 처리방침을 찾지 못했고(2027년 1월 2일 확인), 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.`,
         ],
       },
       picksTable: {

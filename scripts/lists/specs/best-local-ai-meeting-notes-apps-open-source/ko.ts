@@ -150,7 +150,7 @@ export const copy: ListCopy = {
     items: [
       '**먼저 쓰는 시스템부터 봅니다.** Yogurt는 Mac, Windows, Linux를, Note67과 AutoDoc은 Mac과 Windows를, OpenOats와 Muesli는 Apple 실리콘 Mac만, Phorminx는 Windows만 나열합니다. StenoAI의 README는 Windows와 Linux 빌드를 알파라고 부릅니다. HuiYi의 README는 Mac, Windows, Android를 명시합니다.',
       '**라이선스 계열이 요구하는 것을 압니다.** [choosealicense.com](https://choosealicense.com/licenses/mit/)에 따르면 MIT 라이선스는 허용형이며 저작권과 라이선스 고지만 유지하라고 요구하고, [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/)은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구하며 네트워크 이용을 배포로 봅니다. 앱을 수정하거나 다른 사람에게 제공하기 전에 라이선스 본문을 읽으십시오. 법률 자문이 아닙니다. [choosealicense.com](https://choosealicense.com/licenses/apache-2.0/)은 Apache-2.0도 허용형으로 설명하며, 기여자의 명시적 특허 허여와 변경 사항 표시 의무를 듭니다.',
-      '**작업이 어디서 실행되는지 확인합니다.** 오픈소스라는 사실은 처리가 어디서 일어나는지 알려 주지 않습니다. OpenOats, Muesli, Minutes, StenoAI는 대화록이나 요약을 위한 선택형 클라우드 엔진을 설명하므로 각 추천과 실행 방식 열을 읽으십시오.',
+      '**작업이 어디서 실행되는지 확인합니다.** 오픈소스라는 사실은 처리가 어디서 일어나는지 알려 주지 않습니다. OpenOats, Muesli, Minutes, StenoAI는 대화록이나 요약을 위한 선택형 클라우드 엔진을 설명하므로 각 추천과 실행 방식 열을 읽으십시오. OATS는 README에 따르면 기본 백엔드가 Ariso의 클라우드이며, 음성이 그곳으로 전송됩니다.',
       '**메모를 어떻게 저장할지 정합니다.** OpenOats와 Minutes는 각 회의를 Markdown 파일로 쓰고, Minutes는 AI 비서가 MCP로 검색하게도 하며, Muesli에는 명령줄 도구가 있습니다.',
       '**알파 빌드에는 거친 부분이 있다고 생각합니다.** README에 따르면 Phorminx와 StenoAI의 Windows·Linux 빌드는 알파이고, 서명되지 않은 설치 파일은 Windows SmartScreen 경고를 띄우므로 제작사 자체 페이지에서만 내려받으십시오.',
       '**디스크 공간, 메모리, 업데이트 날짜를 계획합니다.** AutoDoc은 첫 실행에 약 10 GB의 여유 공간을, Yogurt는 8 GB 메모리를 밝힙니다. 3개월 넘게 업데이트가 없는 앱에는 타일에, 그리고 추천 항목이면 이 페이지에도 경고가 붙습니다.',
@@ -172,7 +172,7 @@ export const copy: ListCopy = {
     title: '흔한 실수',
     items: [
       '**“코드가 보인다”를 “오픈소스”로 착각합니다.** 일부 라이선스는 소스를 공개하면서도 조건을 덧붙이므로, 표기를 믿기 전에 제작사의 라이선스 페이지를 여십시오. 표에는 디렉터리 기록의 표기가 나옵니다.',
-      '**“오픈소스”를 “감사 완료”나 “비공개”로 읽습니다.** 라이선스는 코드로 무엇을 해도 되는지를 알려 줄 뿐, 누군가 검토했다는 뜻도 작업이 어디서 실행되는지도 알려 주지 않습니다. OpenOats, Muesli, Minutes, StenoAI는 선택형 클라우드 엔진을 설명합니다. 제작사의 공식 페이지에서 설치하고 앱이 접근할 수 있는 범위를 확인하십시오. 이는 일반적인 정보이며 보안 보증이 아닙니다.',
+      '**“오픈소스”를 “감사 완료”나 “비공개”로 읽습니다.** 라이선스는 코드로 무엇을 해도 되는지를 알려 줄 뿐, 누군가 검토했다는 뜻도 작업이 어디서 실행되는지도 알려 주지 않습니다. OpenOats, Muesli, Minutes, StenoAI는 선택형 클라우드 엔진을 설명합니다. OATS는 README에 따르면 기본 백엔드가 Ariso의 클라우드이며, 음성이 그곳으로 전송됩니다. 제작사의 공식 페이지에서 설치하고 앱이 접근할 수 있는 범위를 확인하십시오. 이는 일반적인 정보이며 보안 보증이 아닙니다.',
       '**앱 라이선스와 모델 라이선스를 섞어 생각합니다.** 앱의 라이선스는 앱 자체에 해당합니다. 앱이 내려받거나 호출하는 모델에는 각자의 조건이 있으며, Phorminx의 README도 내려받은 모델은 각자의 조건을 유지한다고 밝히므로 모델 페이지도 확인하십시오.',
       '**카피레프트 조건을 넘깁니다.** Note67과 AutoDoc이 쓰는 AGPL-3.0은 사용자가 네트워크로 이용하는 버전을 포함해 수정한 버전의 전체 소스 코드를 요구합니다. 앱을 수정하거나 다른 사람에게 제공할 계획이라면 라이선스 본문을 읽으십시오. 법률 자문이 아닙니다.',
       '**경고를 읽지 않고 알파 빌드를 설치합니다.** Phorminx와 StenoAI의 Windows 빌드는 알파이며, README에 따르면 서명되지 않은 설치 파일은 SmartScreen 경고를 띄웁니다. 제작사 자체 페이지에서만 내려받고 경고에 대한 README의 안내를 읽으십시오.',
@@ -185,7 +185,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '가장 좋은 오픈소스 로컬 AI 회의록 앱은 무엇입니까?', a: '시스템과 라이선스 계열에 따라 다릅니다. Yogurt(MIT)는 Mac, Windows, Linux를 나열하고, Note67과 AutoDoc(AGPL-3.0)은 Mac과 Windows를 다루며, Minutes(MIT)는 회의를 Markdown 파일로 저장하고, OpenOats와 Muesli(MIT)는 Apple 실리콘 Mac 앱입니다. 위의 추천에 각각의 이유를 적었습니다.' },
       { q: '이 앱들은 어떤 라이선스를 씁니까?', a: '각 저장소에 따르면 Yogurt, Minutes, StenoAI, OpenOats, Muesli, Phorminx는 MIT를, Note67과 AutoDoc은 AGPL-3.0을 씁니다. [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)에 따르면 MIT는 허용형이고 AGPL-3.0은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구합니다. 앱이 내려받는 모델에는 별도의 라이선스가 있습니다. HuiYi는 특허 허여가 포함된 허용형 Apache-2.0을 씁니다.' },
-      { q: '오픈소스는 비공개와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드에 관한 것이며 작업이 어디서 실행되는지와는 별개입니다. OpenOats, Muesli, Minutes, StenoAI는 선택형 클라우드 엔진을 설명하고, Yogurt와 AutoDoc은 모델 다운로드, 업데이트, 캘린더 연동에서 네트워크를 쓴다고 밝히므로 각 추천과 실행 방식 열을 확인하십시오.' },
+      { q: '오픈소스는 비공개와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드에 관한 것이며 작업이 어디서 실행되는지와는 별개입니다. OpenOats, Muesli, Minutes, StenoAI는 선택형 클라우드 엔진을 설명하고, Yogurt와 AutoDoc은 모델 다운로드, 업데이트, 캘린더 연동에서 네트워크를 쓴다고 밝히므로 각 추천과 실행 방식 열을 확인하십시오. OATS는 README에 따르면 기본 백엔드가 Ariso의 클라우드이며, 음성이 그곳으로 전송됩니다.' },
       { q: '이 중 Zoom, Teams, Google Meet을 언급하는 앱은 무엇입니까?', a: '제작사에 따르면 Yogurt는 Zoom, Teams, Google Meet 통화를 감지하고, AutoDoc, StenoAI, OpenOats, Muesli도 이 세 가지를 언급하며 일부는 Slack이나 Webex도 언급합니다. Minutes의 README는 macOS의 통화 자동 녹음에 Teams와 Zoom을 언급하고, Note67과 Phorminx는 통화 앱 이름을 나열하지 않으므로 의존하기 전에 통화 한 번을 시험해 보십시오.' },
       { q: '요약에 Ollama가 필요합니까?', a: '모든 앱에 필요한 것은 아닙니다. Note67은 Ollama로 요약을 작성하고, Phorminx는 로컬 Ollama 모델을 나열하며, AutoDoc은 첫 실행에 로컬 모델을 내려받고, OpenOats, Muesli, StenoAI는 요약 선택지에 Ollama를 나열합니다. Yogurt는 로컬 오픈 웨이트 모델을 나열하며, Ollama는 공식 사이트에서 설정합니다.' },
       { q: '녹음한다는 사실을 상대에게 알려야 합니까?', a: '대개는 그렇지만, 나와 참석자가 어디에 있는지에 따라 다릅니다. 통화 녹음 규칙은 나라마다 다르며, 모든 참석자의 동의를 요구하는 곳도 있습니다. 봇 없는 앱은 녹음 중이라는 사실을 아무에게도 보여 주지 않으므로 참석자에게 알리고, 법이 요구하는 곳에서는 동의를 받으십시오. PromptQuorum은 법률 자문을 하지 않으므로 본인에게 적용되는 규칙을 확인하십시오.' },

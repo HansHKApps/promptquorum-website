@@ -150,7 +150,7 @@ export const copy: ListCopy = {
     items: [
       '**先看你的系统。** Yogurt 列出 Mac、Windows 和 Linux；Note67 和 AutoDoc 列出 Mac 和 Windows；OpenOats 和 Muesli 只列出 Apple 芯片 Mac；Phorminx 只列出 Windows。StenoAI 的 README 把它的 Windows 和 Linux 构建称为 alpha 版。HuiYi 的 README 列出 Mac、Windows 和安卓。',
       '**了解许可证类型的要求。** 据 [choosealicense.com](https://choosealicense.com/licenses/mit/)，MIT 许可证属于宽松型，只要求保留版权和许可证声明，而 [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) 属于 Copyleft，要求公开修改版的完整源代码，并把网络使用视为分发。修改应用或把它提供给他人之前，请先阅读许可证文本；这不构成法律意见。[choosealicense.com](https://choosealicense.com/licenses/apache-2.0/) 将 Apache-2.0 也归为宽松型，包含贡献者的明确专利授权，并要求注明修改。',
-      '**查看工作在哪里运行。** 开源并不说明处理在哪里进行。OpenOats、Muesli、Minutes 和 StenoAI 都描述了用于转写或摘要的可选云端引擎，所以请阅读每款推荐并查看“运行方式”一列。',
+      '**查看工作在哪里运行。** 开源并不说明处理在哪里进行。OpenOats、Muesli、Minutes 和 StenoAI 都描述了用于转写或摘要的可选云端引擎，所以请阅读每款推荐并查看“运行方式”一列。OATS 更进一步：据其 README，默认后端是 Ariso 的云端，会接收你的音频。',
       '**决定笔记怎么保存。** OpenOats 和 Minutes 把每场会议写成 Markdown 文件，Minutes 还让 AI 助手通过 MCP 搜索，Muesli 自带命令行工具。',
       '**alpha 版会有毛病。** 据 README，Phorminx 以及 StenoAI 的 Windows 和 Linux 构建都是 alpha 版，未签名的安装包会让 Windows SmartScreen 警告，所以请只从开发者自己的页面下载。',
       '**规划磁盘空间、内存和更新日期。** AutoDoc 写明首次运行约需 10 GB 可用空间，Yogurt 写明 8 GB 内存。超过三个月没有更新的应用，会在它的卡片上显示警告，如果是推荐项，本页也会显示。',
@@ -172,7 +172,7 @@ export const copy: ListCopy = {
     title: '常见错误',
     items: [
       '**把“代码可见”当成“开源”。** 有些许可证公开源代码，却附加了条件，所以在相信某个标注之前，请先打开开发者的许可证页面。表格显示的是目录记录中的标注。',
-      '**把“开源”当成“已审计”或“私密”。** 许可证说明你可以如何使用代码，并不说明有人审查过，也不说明工作在哪里运行：OpenOats、Muesli、Minutes 和 StenoAI 都描述了可选的云端引擎。请从开发者的官方页面安装，并了解应用能访问什么；这是一般信息，不是安全保证。',
+      '**把“开源”当成“已审计”或“私密”。** 许可证说明你可以如何使用代码，并不说明有人审查过，也不说明工作在哪里运行：OpenOats、Muesli、Minutes 和 StenoAI 都描述了可选的云端引擎。OATS 更进一步：据其 README，默认后端是 Ariso 的云端，会接收你的音频。请从开发者的官方页面安装，并了解应用能访问什么；这是一般信息，不是安全保证。',
       '**把应用的许可证和模型的许可证混为一谈。** 应用的许可证只涵盖应用本身。它下载或调用的模型有各自的条款，Phorminx 的 README 就说下载的模型保留各自的条款，所以也请查看模型的页面。',
       '**忽略 Copyleft 的条件。** Note67 和 AutoDoc 使用的 AGPL-3.0 要求公开修改版的完整源代码，包括用户通过网络使用的版本。如果你打算修改应用或把它提供给他人，请阅读许可证文本；这不构成法律意见。',
       '**不读警告就安装 alpha 版。** Phorminx 和 StenoAI 的 Windows 版是 alpha 版，它们的 README 说未签名的安装包会让 SmartScreen 警告。请只从开发者自己的页面下载，并阅读 README 中关于警告的说明。',
@@ -185,7 +185,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '最好的开源本地 AI 会议纪要应用是哪一款？', a: '取决于你的系统和许可证类型。Yogurt（MIT）列出了 Mac、Windows 和 Linux，Note67 和 AutoDoc（AGPL-3.0）覆盖 Mac 和 Windows，Minutes（MIT）把会议保存为 Markdown 文件，OpenOats 和 Muesli（MIT）是 Apple 芯片 Mac 应用。上面的推荐给出了每一款的理由。' },
       { q: '这些应用使用哪些许可证？', a: '据它们的仓库，Yogurt、Minutes、StenoAI、OpenOats、Muesli 和 Phorminx 使用 MIT，Note67 和 AutoDoc 使用 AGPL-3.0。据 [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)，MIT 属于宽松型，AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码。应用下载的模型有各自的许可证。HuiYi 使用 Apache-2.0，属于宽松型并附带专利授权。' },
-      { q: '开源就等于私密吗？', a: '不等于。许可证涵盖的是代码，不是工作在哪里运行。OpenOats、Muesli、Minutes 和 StenoAI 描述了可选的云端引擎，Yogurt 和 AutoDoc 写明下载模型、更新或连接日历会用到网络，所以请查看每款推荐和“运行方式”一列。' },
+      { q: '开源就等于私密吗？', a: '不等于。许可证涵盖的是代码，不是工作在哪里运行。OpenOats、Muesli、Minutes 和 StenoAI 描述了可选的云端引擎，Yogurt 和 AutoDoc 写明下载模型、更新或连接日历会用到网络，所以请查看每款推荐和“运行方式”一列。OATS 更进一步：据其 README，默认后端是 Ariso 的云端，会接收你的音频。' },
       { q: '这些应用中哪些列出了 Zoom、Teams 和 Google Meet？', a: '据开发者，Yogurt 能检测 Zoom、Teams 和 Google Meet 通话，AutoDoc、StenoAI、OpenOats 和 Muesli 也列出这三个，有几款还加上 Slack 或 Webex。Minutes 的 README 在 macOS 的通话自动录制中列出 Teams 和 Zoom，Note67 和 Phorminx 没有列出通话应用，所以依赖它们之前请先试一次通话。' },
       { q: '生成摘要需要 Ollama 吗？', a: '并非每款应用都需要。Note67 通过 Ollama 生成摘要，Phorminx 列出本地 Ollama 模型，AutoDoc 在首次运行时下载本地模型，OpenOats、Muesli 和 StenoAI 把 Ollama 列在摘要选项中。Yogurt 列出本地开放权重模型，Ollama 则需要在它自己的网站上设置。' },
       { q: '我需要告诉别人我在录音吗？', a: '通常需要，但取决于你和参与者所在的地方：各国对录制通话的规定不同，有些要求所有人同意。无机器人的应用不会让任何人看出它在录音，所以请告知参与者，并在法律要求时取得同意。PromptQuorum 不提供法律意见；请查看适用于你的规定。' },
