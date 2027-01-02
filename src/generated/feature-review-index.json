@@ -5064,6 +5064,11 @@
     "urlSlug": "vocal2midi-review",
     "url": "/power-local-llm/vocal2midi-review"
   },
+  "harly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "harly-review",
+    "url": "/power-local-llm/harly-review"
+  },
   "crisp-video": {
     "cluster": "power-local-llm",
     "urlSlug": "crisp-video-review",
