@@ -1,4 +1,7 @@
 {
+  "1panel": [
+    "siliconscope"
+  ],
   "5ire": [
     "dive",
     "joanium",
@@ -239,6 +242,7 @@
     "minutes",
     "nomily",
     "note67",
+    "oats",
     "openoats",
     "openscribe",
     "perfect-memory",
@@ -257,6 +261,7 @@
   ],
   "anythingllm": [
     "5ire",
+    "ai-go",
     "ai-notebook",
     "arynwood-mcp",
     "askimo",
@@ -338,6 +343,9 @@
   "aori": [
     "cognira",
     "local-ai-mail"
+  ],
+  "apache-maka": [
+    "agent-safehouse"
   ],
   "apfel": [
     "lucinate"
@@ -1008,7 +1016,8 @@
     "fiftyone",
     "ilastik",
     "labelme",
-    "lightning-pose"
+    "lightning-pose",
+    "x-anylabeling"
   ],
   "dagu": [
     "archon",
@@ -1216,6 +1225,7 @@
   "easy-diffusion": [
     "amuse",
     "genva",
+    "ia-locale-facile-studio",
     "localpix",
     "pinokio",
     "sdai",
@@ -1443,6 +1453,7 @@
     "pretype",
     "sprich",
     "talkify",
+    "vocaldi",
     "vocamac",
     "voiceink",
     "voxkey",
@@ -1497,6 +1508,9 @@
     "askbotty",
     "localmee",
     "newton"
+  ],
+  "fully-local-transcribe": [
+    "kea-voice"
   ],
   "funclip": [
     "autoclip",
@@ -1579,6 +1593,7 @@
     "orca",
     "ownai",
     "paca",
+    "penguinharness",
     "pi-coding-agent",
     "pibot",
     "sillage",
@@ -1662,6 +1677,7 @@
     "arara-voice",
     "audiobud",
     "blurt",
+    "braina",
     "chordvox",
     "dictivo",
     "dictus-desktop",
@@ -1702,6 +1718,7 @@
     "voconly",
     "voibe",
     "voicebox",
+    "voiceflow",
     "voiceink",
     "voicetypr",
     "voltip",
@@ -1832,6 +1849,7 @@
   ],
   "humla": [
     "aloe-scribe",
+    "oats",
     "scrieb",
     "wafflenote"
   ],
@@ -1946,11 +1964,13 @@
   ],
   "jan": [
     "5ire",
+    "ai-go",
     "alpaca",
     "aqbot",
     "arynwood-mcp",
     "atomic-chat",
     "boltai",
+    "braina",
     "chatwise",
     "cove",
     "deepchat",
@@ -2144,7 +2164,8 @@
     "fiftyone",
     "ilastik",
     "labelme",
-    "lightning-pose"
+    "lightning-pose",
+    "x-anylabeling"
   ],
   "labelme": [
     "cellpose",
@@ -2153,7 +2174,8 @@
     "ilastik",
     "label-studio",
     "lightning-pose",
-    "sleap"
+    "sleap",
+    "x-anylabeling"
   ],
   "langbot": [
     "astrbot",
@@ -2495,6 +2517,9 @@
     "secret-ai",
     "tokforge"
   ],
+  "llm-radar": [
+    "siliconscope"
+  ],
   "llm-router": [
     "new-api",
     "opencodex",
@@ -2526,9 +2551,11 @@
     "localmind"
   ],
   "lm-studio": [
+    "ai-go",
     "amd-gaia",
     "arynwood-mcp",
     "atomic-chat",
+    "braina",
     "chatwise",
     "cove",
     "draggy",
@@ -2794,6 +2821,7 @@
     "localbrief",
     "murmure",
     "tonguetype",
+    "vocaldi",
     "yap-dictation"
   ],
   "macwhisper": [
@@ -2902,10 +2930,13 @@
     "diariz",
     "dicta-actnow",
     "doodlenote",
+    "fully-local-transcribe",
     "ghosty-notes",
     "hex",
     "huiyi",
     "humla",
+    "kea-voice",
+    "local-transcriber",
     "localbrief",
     "loyal-ai",
     "lyonesse",
@@ -2915,6 +2946,7 @@
     "muesli",
     "nomily",
     "note67",
+    "oats",
     "openoats",
     "openscribe",
     "perfect-memory",
@@ -2995,7 +3027,9 @@
     "claude-real-video",
     "clearminutes",
     "doodlenote",
+    "local-transcriber",
     "note67",
+    "oats",
     "openscribe",
     "sokuji",
     "stenoai",
@@ -3115,6 +3149,7 @@
   "muesli": [
     "ghosty-notes",
     "meeting-transcriber",
+    "voiceflow",
     "yogurt"
   ],
   "multica": [
@@ -3245,6 +3280,9 @@
     "on-device-ai",
     "solair-ai",
     "ygor"
+  ],
+  "nono": [
+    "agent-safehouse"
   ],
   "note-companion": [
     "smart-second-brain"
@@ -3583,6 +3621,7 @@
     "openskydive",
     "ownai",
     "paperclip",
+    "penguinharness",
     "personalclaw",
     "pibot",
     "picoclaw",
@@ -3673,6 +3712,7 @@
     "pr-agent"
   ],
   "openhuman": [
+    "penguinharness",
     "personalclaw"
   ],
   "openllm": [
@@ -3746,6 +3786,7 @@
     "audiobud",
     "blitztext",
     "blurt",
+    "braina",
     "chordvox",
     "dictivo",
     "dictus-desktop",
@@ -3761,6 +3802,7 @@
     "talk-dat",
     "vocalinux",
     "voicebox",
+    "voiceflow",
     "voquill",
     "weesper-neon-flow",
     "writher"
@@ -3774,6 +3816,7 @@
     "kruvo",
     "orkas",
     "paperclip",
+    "penguinharness",
     "valo"
   ],
   "opik": [
@@ -3939,6 +3982,7 @@
   "pinokio": [
     "1panel",
     "echobird",
+    "ia-locale-facile-studio",
     "phasyn-studio",
     "stability-matrix"
   ],
@@ -4603,6 +4647,7 @@
     "voicely"
   ],
   "stability-matrix": [
+    "ia-locale-facile-studio",
     "mix-studio"
   ],
   "stable-diffusion": [
@@ -4856,6 +4901,9 @@
   "transcribe-offline": [
     "private-transcriber"
   ],
+  "transcribeit": [
+    "fully-local-transcribe"
+  ],
   "transcriptionsuite": [
     "audiototext",
     "delive",
@@ -5028,6 +5076,9 @@
     "autosubs",
     "captionshaper",
     "diariz",
+    "fully-local-transcribe",
+    "kea-voice",
+    "local-transcriber",
     "mediachef",
     "memo-ai",
     "nomily",
@@ -5133,6 +5184,7 @@
     "superwhisper",
     "talk-dat",
     "talkify",
+    "vocaldi",
     "vocamac",
     "voibe",
     "voicetypr",
@@ -5292,6 +5344,9 @@
   ],
   "writeopia": [
     "pagekin"
+  ],
+  "x-anylabeling": [
+    "labelme"
   ],
   "xberg": [
     "docling",
