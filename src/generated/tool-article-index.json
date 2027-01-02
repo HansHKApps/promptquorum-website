@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kagent-review",
         "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
         "url": "/power-local-llm/kagent-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "timesheetme-review",
-        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
-        "url": "/power-local-llm/timesheetme-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 967,
+    "totalCount": 968,
     "capped": true
   },
   "llama.cpp": {
@@ -18657,6 +18657,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dossier-review",
         "title": "Dossier Review: Resume Import Sends the Whole File",
         "url": "/power-local-llm/dossier-review",
@@ -18664,7 +18672,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "T3 Code": {
@@ -47925,6 +47933,20 @@
     "totalCount": 5,
     "capped": false
   },
+  "Harly": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Crisp Video": {
     "articles": [
       {
@@ -51376,7 +51398,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1125,
+    "totalCount": 1126,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55732,9 +55754,17 @@
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "OSTT": {

@@ -1296,6 +1296,7 @@ const HUB_THEMES: Array<{
     colorDot: 'bg-orange-400',
     slugs: [
       'respectaso-review',
+      'harly-review',
       'baml-review',
       'agency-orchestrator-review',
       'versus-incident-review',
