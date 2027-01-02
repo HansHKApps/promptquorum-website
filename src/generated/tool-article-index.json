@@ -12,7 +12,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 5 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 967,
+    "totalCount": 970,
     "capped": true
   },
   "llama.cpp": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 471,
+    "totalCount": 472,
     "capped": true
   },
   "Atomic Chat": {
@@ -18650,7 +18650,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 5 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -18665,6 +18665,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "jadeai-review",
+        "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
+        "url": "/power-local-llm/jadeai-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dossier-review",
         "title": "Dossier Review: Resume Import Sends the Whole File",
         "url": "/power-local-llm/dossier-review",
@@ -18672,7 +18680,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "T3 Code": {
@@ -46522,7 +46530,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 5 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -46548,6 +46556,14 @@
         "slug": "agent-qa-review",
         "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
         "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
@@ -46582,17 +46598,9 @@
         "url": "/power-local-llm/ostt-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swanlab-review",
-        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
-        "url": "/power-local-llm/swanlab-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 410,
+    "totalCount": 411,
     "capped": true
   },
   "AutoRAG": {
@@ -51369,22 +51377,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "darkmoon-review",
-        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
-        "url": "/power-local-llm/darkmoon-review",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "dstack-review",
-        "title": "dstack Review: Serve Models on Your Own GPU Servers",
-        "url": "/power-local-llm/dstack-review",
+        "slug": "darkmoon-review",
+        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
+        "url": "/power-local-llm/darkmoon-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
     ],
-    "totalCount": 1125,
+    "totalCount": 1127,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55736,7 +55744,83 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 5 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "jadeai-review",
+        "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
+        "url": "/power-local-llm/jadeai-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 5,
+    "capped": false
+  },
+  "JadeAI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "jadeai-review",
+        "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
+        "url": "/power-local-llm/jadeai-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 5 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Career-Ops": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 5 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"

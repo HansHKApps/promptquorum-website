@@ -154,6 +154,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Running a whole job search"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "Editing on Mac or Windows"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "Screening many job ads from a terminal"
     }
   ],
   "de": [
@@ -168,6 +176,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Die gesamte Jobsuche führen"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "Bearbeiten auf Mac oder Windows"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "Viele Anzeigen im Terminal prüfen"
     }
   ],
   "fr": [
@@ -182,6 +198,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Gérer toute la recherche d’emploi"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "Éditer sur Mac ou Windows"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "Trier beaucoup d’offres depuis le terminal"
     }
   ],
   "ja": [
@@ -196,6 +220,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "転職活動全体の管理"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "MacやWindowsでの編集"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "端末で多くの求人をふるいにかける"
     }
   ],
   "zh": [
@@ -210,6 +242,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "管理整个求职过程"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "在 Mac 或 Windows 上编辑"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "在终端里筛选大量招聘启事"
     }
   ],
   "es": [
@@ -224,6 +264,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Llevar toda la búsqueda de empleo"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "Editar en Mac o Windows"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "Filtrar muchas ofertas desde la terminal"
     }
   ],
   "pt": [
@@ -238,6 +286,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Conduzir toda a busca de emprego"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "Editar no Mac ou Windows"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "Filtrar muitas vagas pelo terminal"
     }
   ],
   "ar": [
@@ -252,6 +308,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "إدارة البحث عن عمل كله"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "التحرير على Mac أو Windows"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "فرز إعلانات كثيرة من الطرفية"
     }
   ],
   "ko": [
@@ -266,6 +330,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "구직 활동 전체 관리"
+    },
+    {
+      "slug": "jadeai",
+      "bestFor": "Mac이나 Windows에서 편집"
+    },
+    {
+      "slug": "career-ops",
+      "bestFor": "터미널에서 많은 공고 선별"
     }
   ]
 }
@@ -282,12 +354,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Best Local AI Resume Builders: 3 Picks for Writing and Tailoring`,
+    title: `Best Local AI Resume Builders: 5 Picks for Writing and Tailoring`,
     heroImage: '/images/best-local-ai-resume-builders-hero-en.webp',
-    seoTitle: `Best Local AI Resume Builders: 3 Picks With Ollama`,
-    intro: `Pick ${reviewLink('reactive-resume', 'en')} to design and write a resume, ${reviewLink('resume-matcher', 'en')} to tailor it to each job ad, and ${reviewLink('dossier', 'en')} to run a whole job search in one place. All three are free, open source and can use a model on your own computer through Ollama. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} resume builders in our directory.`,
-    metaDescription: `Build and tailor your resume with a local model: Reactive Resume, Resume Matcher and Dossier compared by use, platforms, licence and data flow.`,
-    twitterDescription: `Three free resume builders that work with a local model through Ollama, and which one to pick.`,
+    seoTitle: `Best Local AI Resume Builders: 5 Free Picks Compared`,
+    intro: `Pick ${reviewLink('reactive-resume', 'en')} to design and write a resume, ${reviewLink('resume-matcher', 'en')} to tailor it to each job ad, and ${reviewLink('dossier', 'en')} to run a whole job search in one place. ${reviewLink('jadeai', 'en')} is the pick for a desktop editor and ${reviewLink('career-ops', 'en')} for working in an AI coding tool. All five are free and open source; four document local models through Ollama, and JadeAI names OpenAI-compatible endpoints. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} resume builders in our directory.`,
+    metaDescription: `Write and tailor a resume with local AI: Reactive Resume, Resume Matcher, Dossier, JadeAI and Career-Ops by use, platforms, licence and data flow.`,
+    twitterDescription: `Five free resume tools for use with local AI, and which one to pick.`,
     audience: `Job seekers who want AI help with a resume or cover letter and want to keep the text on their own computer`,
     readTime: `6 min read`,
     educationalLevel: 'Beginner',
@@ -307,11 +379,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: `What is the best local AI resume builder?`,
-        answer: `Reactive Resume is our pick for building the resume itself, with templates and PDF or Word export. Resume Matcher is the pick for tailoring it to a job ad, and Dossier for managing a whole job search. Each can use a local model through Ollama.`,
+        answer: `Reactive Resume is our pick for building the resume itself, with templates and PDF or Word export. Resume Matcher is the pick for tailoring it to a job ad, Dossier for managing a whole job search, JadeAI for a desktop editor and Career-Ops for a terminal workflow.`,
         bullets: [
           `Write and design a resume: Reactive Resume (free, MIT; online, iOS, Android or self-hosted).`,
           `Tailor it to each job ad: Resume Matcher (free, Apache-2.0; you run it yourself).`,
           `Run a job search: Dossier (free, AGPL-3.0; Windows, Linux or self-hosted).`,
+          `Edit on your desktop: JadeAI (free, Apache-2.0; Mac, Windows or Docker).`,
+          `Work in an AI coding tool: Career-Ops (free, MIT; Mac, Windows, Linux).`,
           `To keep the text on your machine, self-host and connect a local model.`,
         ],
       },
@@ -322,7 +396,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Resume and Cover-Letter Builder With Templates`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Tailoring One Resume to Each Job Ad`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Job Search Workspace With Tailored Documents`, anchor: 'pick-dossier' },
-      { label: `Comparison of the 3 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: Desktop Resume Editor With Templates`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: Job Search Agent Inside an AI Coding Tool`, anchor: 'pick-career-ops' },
+      { label: `Comparison of the 5 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All Resume Builders in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -337,13 +413,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume builds the resume, Resume Matcher tailors it to a job ad and Dossier manages the whole search; all three can use a local model.` },
+          { type: 'one-sentence', text: `Reactive Resume builds the resume, Resume Matcher tailors it to a job ad, Dossier manages the search, JadeAI is a desktop editor and Career-Ops runs in an AI coding tool.` },
           { type: 'plain-terms', text: `A local AI resume builder helps you write or adapt a resume with a language model that runs on your own computer, so the text need not go to a cloud AI service. That holds only when you run the app yourself and connect a local model.` },
         ],
         items: [
           `Writing, templates and export: ${reviewLink('reactive-resume', 'en')}.`,
           `One master resume, one tailored copy per job ad: ${reviewLink('resume-matcher', 'en')}.`,
           `Tailored documents plus application tracking: ${reviewLink('dossier', 'en')}.`,
+          `Desktop editor with a one-page PDF export: ${reviewLink('jadeai', 'en')}.`,
+          `Job search from a terminal with your AI coding tool: ${reviewLink('career-ops', 'en')}.`,
           `With a cloud provider, your resume text is sent to that provider.`,
         ],
       },
@@ -355,6 +433,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Making a good-looking resume from scratch:** ${reviewLink('reactive-resume', 'en')}.`,
           `**Adapting an existing resume to many job ads:** ${reviewLink('resume-matcher', 'en')}.`,
           `**Keeping postings, documents and application status together:** ${reviewLink('dossier', 'en')}.`,
+          `**Editing a resume in a Mac or Windows app:** ${reviewLink('jadeai', 'en')}.`,
+          `**Scoring job ads and drafting a CV from a terminal:** ${reviewLink('career-ops', 'en')}.`,
           `**Working in a browser or on a phone without a server:** ${reviewLink('reactive-resume', 'en')} has a hosted service; it stores your documents on the operator’s servers.`,
         ],
       },
@@ -385,9 +465,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you need a Mac desktop app or a non-English interface: the desktop app is for Windows and Linux. With a hosted model, [resume import sends the whole file text](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) to it.`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: Desktop Resume Editor With Templates`,
+        content: [
+          `**JadeAI is a free, Apache-2.0 resume editor with installers for Mac and Windows and a Docker image.** Its [README](https://github.com/LingyiChen-AI/JadeAI) lists 50 templates, drag-and-drop editing, a one-page PDF export, job-ad matching, cover letters and mock interviews.`,
+          `${factsLine('jadeai', 'en', LABELS.en)}`,
+          `Skip it if you need a documented Ollama setup: the [README](https://github.com/LingyiChen-AI/JadeAI) names OpenAI-compatible endpoints. It also says the installers are not signed, so macOS and Windows warn at the first start (read 2 January 2027).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: Job Search Agent Inside an AI Coding Tool`,
+        content: [
+          `**Career-Ops is a free, MIT-licensed set of prompts and scripts that scores a job ad against your CV.** According to its [README](https://github.com/career-ops-hq/career-ops), it drafts a tailored CV and cover letter, and you press Submit yourself. It runs in tools such as Claude Code or Codex and can use Ollama.`,
+          `${factsLine('career-ops', 'en', LABELS.en)}`,
+          `Skip it if you want a point-and-click app: setup needs a terminal, Node.js and an AI coding tool. What that tool reads, your CV included, goes to its model provider, per the [README](https://github.com/career-ops-hq/career-ops).`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 3 Picks`,
+        title: `Comparison of the 5 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -432,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `What is the best local AI resume builder?`, a: `Reactive Resume for building and designing the resume, Resume Matcher for tailoring it to job ads and Dossier for managing a job search. The choice depends on which of these tasks you need most.` },
           { q: `Can I write a resume with AI without uploading it to a cloud?`, a: `Yes. Run one of these apps on your own computer or server and connect a local model such as one served by Ollama. If you choose a cloud provider or a hosted service, your text leaves your computer.` },
-          { q: `Are these resume builders free?`, a: `All three are listed as free and open source. Hosting a server or using a paid AI provider can cost money.` },
+          { q: `Are these resume builders free?`, a: `All five are listed as free and open source. Hosting a server or using a paid AI provider can cost money.` },
           { q: `Which local model do I need?`, a: `Resume Matcher’s maker lists Llama 3.2 as one Ollama option, and Dossier’s provider guide suggests qwen2.5:7b with about 6 GB of memory. Neither is a tested minimum from PromptQuorum.` },
           { q: `Will an AI resume builder get me past hiring software?`, a: `No tool can promise that. Keyword checks show gaps between your resume and a job ad; the decision stays with the employer.` },
         ],
@@ -444,6 +542,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume README](https://github.com/reactive-resume/reactive-resume): features, licence and AI providers.`,
           `[Resume Matcher repository](https://github.com/srbhr/Resume-Matcher): features, setup and licence.`,
           `[Dossier repository](https://github.com/AienTech/dossier): features, platforms and privacy notes.`,
+          `[JadeAI repository](https://github.com/LingyiChen-AI/JadeAI): features, installers and licence.`,
+          `[Career-Ops repository](https://github.com/career-ops-hq/career-ops): features, setup and data flow.`,
         ],
       },
       relatedReading: {
@@ -454,14 +554,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume review](/power-local-llm/reactive-resume-review): setup, privacy and limits.`,
           `[Resume Matcher review](/power-local-llm/resume-matcher-review): data flow and setup.`,
           `[Dossier review](/power-local-llm/dossier-review): what to check before installing.`,
+          `[JadeAI review](/power-local-llm/jadeai-review): install and data flow.`,
+          `[Career-Ops review](/power-local-llm/career-ops-review): setup, models and data flow.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Resume Builders: 3 Picks for Writing and Tailoring`,
-      description: `Build and tailor your resume with a local model: Reactive Resume, Resume Matcher and Dossier compared by use, platforms, licence and data flow.`,
+      headline: `Best Local AI Resume Builders: 5 Picks for Writing and Tailoring`,
+      description: `Write and tailor a resume with local AI: Reactive Resume, Resume Matcher, Dossier, JadeAI and Career-Ops by use, platforms, licence and data flow.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'en',
       datePublished: '2027-01-02',
@@ -481,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Resume Builders: 3 Picks for Writing and Tailoring`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Resume Builders: 5 Picks for Writing and Tailoring`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -493,12 +595,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen`,
+    title: `Beste lokale KI-Lebenslauf-Builder: 5 Empfehlungen zum Schreiben und Anpassen`,
     heroImage: '/images/best-local-ai-resume-builders-hero-de.webp',
-    seoTitle: `Lebenslauf mit lokaler KI: 3 Empfehlungen mit Ollama`,
-    intro: `Wählen Sie ${reviewLink('reactive-resume', 'de')} zum Gestalten und Schreiben, ${reviewLink('resume-matcher', 'de')} zum Anpassen an jede Stellenanzeige und ${reviewLink('dossier', 'de')}, um die gesamte Jobsuche an einem Ort zu führen. Alle drei sind kostenlos, quelloffen und können über Ollama ein Modell auf Ihrem eigenen Computer nutzen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App; die Tabelle am Ende führt alle ${N} Lebenslauf-Werkzeuge unseres Verzeichnisses auf.`,
-    metaDescription: `Lebenslauf mit lokalem Modell erstellen und anpassen: Reactive Resume, Resume Matcher und Dossier nach Zweck, Plattformen, Lizenz und Datenfluss.`,
-    twitterDescription: `Drei kostenlose Lebenslauf-Werkzeuge, die über Ollama mit lokalem Modell arbeiten, und welches Sie wählen sollten.`,
+    seoTitle: `Lebenslauf mit lokaler KI: 5 kostenlose Empfehlungen`,
+    intro: `Wählen Sie ${reviewLink('reactive-resume', 'de')} zum Gestalten und Schreiben, ${reviewLink('resume-matcher', 'de')} zum Anpassen an jede Stellenanzeige und ${reviewLink('dossier', 'de')}, um die gesamte Jobsuche an einem Ort zu führen. ${reviewLink('jadeai', 'de')} ist die Wahl für einen Desktop-Editor, ${reviewLink('career-ops', 'de')} für die Arbeit in einem KI-Coding-Tool. Alle fünf sind kostenlos und quelloffen; vier dokumentieren lokale Modelle über Ollama, JadeAI nennt OpenAI-kompatible Endpunkte. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App; die Tabelle am Ende führt alle ${N} Lebenslauf-Werkzeuge unseres Verzeichnisses auf.`,
+    metaDescription: `Lebenslauf mit lokaler KI erstellen und anpassen: Reactive Resume, Resume Matcher, Dossier, JadeAI und Career-Ops nach Zweck, Lizenz und Datenfluss.`,
+    twitterDescription: `Fünf kostenlose Lebenslauf-Werkzeuge für lokale KI, und welches Sie wählen sollten.`,
     audience: `Bewerberinnen und Bewerber, die KI-Hilfe bei Lebenslauf oder Anschreiben möchten und den Text auf dem eigenen Computer behalten wollen`,
     readTime: `6 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -518,11 +620,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: `Welcher ist der beste lokale KI-Lebenslauf-Builder?`,
-        answer: `Für den Lebenslauf selbst empfehlen wir Reactive Resume mit Vorlagen und Export als PDF oder Word. Zum Anpassen an eine Anzeige Resume Matcher, zum Verwalten der gesamten Jobsuche Dossier. Alle können über Ollama ein lokales Modell nutzen.`,
+        answer: `Reactive Resume ist unsere Empfehlung zum Erstellen des Lebenslaufs, mit Vorlagen und PDF- oder Word-Export. Resume Matcher passt ihn an Anzeigen an, Dossier führt die ganze Jobsuche, JadeAI ist der Desktop-Editor und Career-Ops der Weg über das Terminal.`,
         bullets: [
           `Schreiben und gestalten: Reactive Resume (kostenlos, MIT; online, iOS, Android oder selbst gehostet).`,
           `An jede Anzeige anpassen: Resume Matcher (kostenlos, Apache-2.0; Sie betreiben es selbst).`,
           `Jobsuche führen: Dossier (kostenlos, AGPL-3.0; Windows, Linux oder selbst gehostet).`,
+          `Am Desktop bearbeiten: JadeAI (kostenlos, Apache-2.0; Mac, Windows oder Docker).`,
+          `Im KI-Coding-Tool arbeiten: Career-Ops (kostenlos, MIT; Mac, Windows, Linux).`,
           `Damit der Text bei Ihnen bleibt: selbst hosten und ein lokales Modell verbinden.`,
         ],
       },
@@ -533,7 +637,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Lebenslauf- und Anschreiben-Builder mit Vorlagen`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Einen Lebenslauf an jede Anzeige anpassen`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Arbeitsplatz für die Jobsuche mit angepassten Unterlagen`, anchor: 'pick-dossier' },
-      { label: `Die 3 Empfehlungen im Vergleich`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: Desktop-Editor für Lebensläufe mit Vorlagen`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: Jobsuche-Agent in einem KI-Coding-Tool`, anchor: 'pick-career-ops' },
+      { label: `Die 5 Empfehlungen im Vergleich`, anchor: 'picks-table' },
       { label: `So wählen Sie aus`, anchor: 'how-to-choose' },
       { label: `Alle Lebenslauf-Werkzeuge im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -548,13 +654,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an Anzeigen an und Dossier verwaltet die ganze Suche; alle drei können ein lokales Modell nutzen.` },
+          { type: 'one-sentence', text: `Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an Anzeigen an, Dossier verwaltet die Suche, JadeAI ist ein Desktop-Editor und Career-Ops läuft in einem KI-Coding-Tool.` },
           { type: 'plain-terms', text: `Ein lokaler KI-Lebenslauf-Builder hilft beim Schreiben oder Anpassen mit einem Sprachmodell auf Ihrem eigenen Computer, sodass der Text nicht an einen Cloud-KI-Dienst gehen muss. Das gilt nur, wenn Sie die App selbst betreiben und ein lokales Modell verbinden.` },
         ],
         items: [
           `Schreiben, Vorlagen und Export: ${reviewLink('reactive-resume', 'de')}.`,
           `Ein Stammlebenslauf, eine angepasste Kopie je Anzeige: ${reviewLink('resume-matcher', 'de')}.`,
           `Angepasste Unterlagen plus Bewerbungsübersicht: ${reviewLink('dossier', 'de')}.`,
+          `Desktop-Editor mit Ein-Seiten-PDF: ${reviewLink('jadeai', 'de')}.`,
+          `Jobsuche im Terminal mit Ihrem KI-Coding-Tool: ${reviewLink('career-ops', 'de')}.`,
           `Bei einem Cloud-Anbieter geht Ihr Lebenslauftext an diesen Anbieter.`,
         ],
       },
@@ -566,6 +674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Einen ansprechenden Lebenslauf neu erstellen:** ${reviewLink('reactive-resume', 'de')}.`,
           `**Einen vorhandenen Lebenslauf an viele Anzeigen anpassen:** ${reviewLink('resume-matcher', 'de')}.`,
           `**Anzeigen, Unterlagen und Bewerbungsstand zusammenhalten:** ${reviewLink('dossier', 'de')}.`,
+          `**Lebenslauf in einer Mac- oder Windows-App bearbeiten:** ${reviewLink('jadeai', 'de')}.`,
+          `**Anzeigen bewerten und Lebenslauf im Terminal entwerfen:** ${reviewLink('career-ops', 'de')}.`,
           `**Im Browser oder am Handy ohne eigenen Server:** ${reviewLink('reactive-resume', 'de')} hat einen gehosteten Dienst; dieser speichert Ihre Dokumente auf Servern des Betreibers.`,
         ],
       },
@@ -596,9 +706,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Nichts für Sie, wenn Sie eine Mac-Desktop-App oder eine deutsche Oberfläche brauchen: Die Desktop-App gibt es für Windows und Linux, die Oberfläche ist englisch. Bei einem gehosteten Modell [sendet der Lebenslauf-Import den gesamten Dateitext](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) dorthin.`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: Desktop-Editor für Lebensläufe mit Vorlagen`,
+        content: [
+          `**JadeAI ist ein kostenloser Lebenslauf-Editor (Apache-2.0) mit Installern für Mac und Windows und einem Docker-Image.** Die [README](https://github.com/LingyiChen-AI/JadeAI) nennt 50 Vorlagen, Drag-and-drop, Ein-Seiten-PDF, Stellenabgleich, Anschreiben und Probeinterviews.`,
+          `${factsLine('jadeai', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie eine dokumentierte Ollama-Einrichtung brauchen: Die [README](https://github.com/LingyiChen-AI/JadeAI) nennt OpenAI-kompatible Endpunkte. Laut README sind die Installer nicht signiert, daher warnen macOS und Windows beim ersten Start (gelesen am 2. Januar 2027).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: Jobsuche-Agent in einem KI-Coding-Tool`,
+        content: [
+          `**Career-Ops ist eine kostenlose Sammlung aus Prompts und Skripten (MIT), die Anzeigen anhand Ihres Lebenslaufs bewertet.** Laut [README](https://github.com/career-ops-hq/career-ops) entwirft sie angepassten Lebenslauf und Anschreiben; auf Senden klicken Sie selbst. Sie läuft in Tools wie Claude Code oder Codex und kann Ollama nutzen.`,
+          `${factsLine('career-ops', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie klicken statt tippen möchten: Die Einrichtung braucht Terminal, Node.js und ein KI-Coding-Tool. Was dieses liest, auch der Lebenslauf, geht laut [README](https://github.com/career-ops-hq/career-ops) an dessen Modellanbieter.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Die 3 Empfehlungen im Vergleich`,
+        title: `Die 5 Empfehlungen im Vergleich`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -643,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Welcher ist der beste lokale KI-Lebenslauf-Builder?`, a: `Reactive Resume zum Erstellen und Gestalten, Resume Matcher zum Anpassen an Stellenanzeigen und Dossier zum Verwalten der Jobsuche. Entscheidend ist, welche dieser Aufgaben Sie am meisten brauchen.` },
           { q: `Kann ich einen Lebenslauf mit KI schreiben, ohne ihn in eine Cloud hochzuladen?`, a: `Ja. Betreiben Sie eine dieser Apps auf eigenem Computer oder Server und verbinden Sie ein lokales Modell, etwa über Ollama. Bei einem Cloud-Anbieter oder gehosteten Dienst verlässt der Text Ihren Rechner.` },
-          { q: `Sind diese Lebenslauf-Werkzeuge kostenlos?`, a: `Alle drei sind als kostenlos und quelloffen erfasst. Ein eigener Server oder ein kostenpflichtiger KI-Anbieter kann Geld kosten.` },
+          { q: `Sind diese Lebenslauf-Werkzeuge kostenlos?`, a: `Alle fünf sind als kostenlos und quelloffen erfasst. Ein eigener Server oder ein kostenpflichtiger KI-Anbieter kann Geld kosten.` },
           { q: `Welches lokale Modell brauche ich?`, a: `Der Hersteller von Resume Matcher führt Llama 3.2 als eine Ollama-Option auf, der Anbieter-Leitfaden von Dossier schlägt qwen2.5:7b mit etwa 6 GB Speicher vor. Beides ist kein von PromptQuorum getestetes Minimum.` },
           { q: `Bringt mich ein KI-Lebenslauf durch die Bewerbersoftware?`, a: `Das kann kein Werkzeug versprechen. Keyword-Prüfungen zeigen Lücken zwischen Lebenslauf und Anzeige; die Entscheidung trifft der Arbeitgeber.` },
         ],
@@ -655,6 +783,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README von Reactive Resume](https://github.com/reactive-resume/reactive-resume): Funktionen, Lizenz und KI-Anbieter.`,
           `[Repository von Resume Matcher](https://github.com/srbhr/Resume-Matcher): Funktionen, Einrichtung und Lizenz.`,
           `[Repository von Dossier](https://github.com/AienTech/dossier): Funktionen, Plattformen und Datenschutzhinweise.`,
+          `[JadeAI-Repository](https://github.com/LingyiChen-AI/JadeAI): Funktionen, Installer und Lizenz.`,
+          `[Career-Ops-Repository](https://github.com/career-ops-hq/career-ops): Funktionen, Einrichtung und Datenfluss.`,
         ],
       },
       relatedReading: {
@@ -665,14 +795,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Rezension zu Reactive Resume](/de/power-local-llm/reactive-resume-review): Einrichtung, Datenschutz und Grenzen.`,
           `[Rezension zu Resume Matcher](/de/power-local-llm/resume-matcher-review): Datenfluss und Einrichtung.`,
           `[Rezension zu Dossier](/de/power-local-llm/dossier-review): vor der Installation prüfen.`,
+          `[Rezension zu JadeAI](/de/power-local-llm/jadeai-review): Installation und Datenfluss.`,
+          `[Rezension zu Career-Ops](/de/power-local-llm/career-ops-review): Einrichtung, Modelle und Datenfluss.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen`,
-      description: `Lebenslauf mit lokalem Modell erstellen und anpassen: Reactive Resume, Resume Matcher und Dossier nach Zweck, Plattformen, Lizenz und Datenfluss.`,
+      headline: `Beste lokale KI-Lebenslauf-Builder: 5 Empfehlungen zum Schreiben und Anpassen`,
+      description: `Lebenslauf mit lokaler KI erstellen und anpassen: Reactive Resume, Resume Matcher, Dossier, JadeAI und Career-Ops nach Zweck, Lizenz und Datenfluss.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'de',
       datePublished: '2027-01-02',
@@ -692,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Lebenslauf-Builder: 5 Empfehlungen zum Schreiben und Anpassen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -704,12 +836,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter`,
+    title: `Meilleurs créateurs de CV avec IA locale : 5 choix pour rédiger et adapter`,
     heroImage: '/images/best-local-ai-resume-builders-hero-fr.webp',
-    seoTitle: `CV avec IA locale : 3 outils compatibles Ollama`,
-    intro: `Choisissez ${reviewLink('reactive-resume', 'fr')} pour rédiger et mettre en page un CV, ${reviewLink('resume-matcher', 'fr')} pour l’adapter à chaque offre et ${reviewLink('dossier', 'fr')} pour suivre toute la recherche d’emploi au même endroit. Les trois sont gratuits, open source et peuvent utiliser un modèle sur votre ordinateur via Ollama. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application ; le tableau final réunit les ${N} outils de CV de notre répertoire.`,
-    metaDescription: `Créez et adaptez votre CV avec un modèle local : Reactive Resume, Resume Matcher et Dossier comparés par usage, plateformes, licence et données.`,
-    twitterDescription: `Trois outils de CV gratuits qui fonctionnent avec un modèle local via Ollama, et lequel choisir.`,
+    seoTitle: `Créer son CV avec une IA locale : 5 outils gratuits`,
+    intro: `Choisissez ${reviewLink('reactive-resume', 'fr')} pour rédiger et mettre en page un CV, ${reviewLink('resume-matcher', 'fr')} pour l’adapter à chaque offre et ${reviewLink('dossier', 'fr')} pour suivre toute la recherche d’emploi au même endroit. ${reviewLink('jadeai', 'fr')} est le choix pour un éditeur de bureau, ${reviewLink('career-ops', 'fr')} pour travailler dans un outil de code avec IA. Les cinq sont gratuits et open source ; quatre documentent les modèles locaux via Ollama, et JadeAI cite les points d’accès compatibles OpenAI. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application ; le tableau final réunit les ${N} outils de CV de notre répertoire.`,
+    metaDescription: `Adaptez votre CV avec une IA locale : Reactive Resume, Resume Matcher, Dossier, JadeAI et Career-Ops par usage, licence et circulation des données.`,
+    twitterDescription: `Cinq outils de CV gratuits à utiliser avec une IA locale, et lequel choisir.`,
     audience: `Personnes en recherche d’emploi qui veulent l’aide de l’IA pour un CV ou une lettre et garder le texte sur leur ordinateur`,
     readTime: `5 min de lecture`,
     educationalLevel: 'Beginner',
@@ -729,11 +861,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: `Quel est le meilleur créateur de CV avec IA locale ?`,
-        answer: `Reactive Resume est notre choix pour le CV lui-même, avec modèles de mise en page et export PDF ou Word. Resume Matcher pour l’adapter à une offre, Dossier pour gérer toute la recherche. Chacun peut utiliser un modèle local via Ollama.`,
+        answer: `Reactive Resume est notre choix pour construire le CV, avec modèles et export PDF ou Word. Resume Matcher l’adapte à une offre, Dossier gère toute la recherche, JadeAI est l’éditeur de bureau et Career-Ops la voie par le terminal.`,
         bullets: [
           `Rédiger et mettre en page : Reactive Resume (gratuit, MIT ; en ligne, iOS, Android ou auto-hébergé).`,
           `Adapter à chaque offre : Resume Matcher (gratuit, Apache-2.0 ; vous l’exécutez vous-même).`,
           `Suivre la recherche : Dossier (gratuit, AGPL-3.0 ; Windows, Linux ou auto-hébergé).`,
+          `Éditer sur votre ordinateur : JadeAI (gratuit, Apache-2.0 ; Mac, Windows ou Docker).`,
+          `Travailler dans un outil de code IA : Career-Ops (gratuit, MIT ; Mac, Windows, Linux).`,
           `Pour garder le texte chez vous, hébergez l’outil et connectez un modèle local.`,
         ],
       },
@@ -744,7 +878,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Créateur de CV et de lettres avec modèles`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Adapter un CV à chaque offre`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Espace de recherche d’emploi avec documents adaptés`, anchor: 'pick-dossier' },
-      { label: `Comparaison des 3 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: Éditeur de CV de bureau avec modèles`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: Agent de recherche d’emploi dans un outil de code IA`, anchor: 'pick-career-ops' },
+      { label: `Comparaison des 5 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Tous les outils de CV du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -759,13 +895,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume construit le CV, Resume Matcher l’adapte à une offre et Dossier gère toute la recherche ; les trois peuvent utiliser un modèle local.` },
+          { type: 'one-sentence', text: `Reactive Resume construit le CV, Resume Matcher l’adapte à une offre, Dossier gère la recherche, JadeAI est un éditeur de bureau et Career-Ops fonctionne dans un outil de code IA.` },
           { type: 'plain-terms', text: `Un créateur de CV avec IA locale vous aide à rédiger ou adapter un CV avec un modèle de langage exécuté sur votre ordinateur ; le texte n’a pas besoin d’aller vers un service d’IA en ligne. Cela suppose d’exécuter vous-même l’application et de connecter un modèle local.` },
         ],
         items: [
           `Rédaction, modèles et export : ${reviewLink('reactive-resume', 'fr')}.`,
           `Un CV de base, une copie adaptée par offre : ${reviewLink('resume-matcher', 'fr')}.`,
           `Documents adaptés et suivi des candidatures : ${reviewLink('dossier', 'fr')}.`,
+          `Éditeur de bureau avec PDF d’une page : ${reviewLink('jadeai', 'fr')}.`,
+          `Recherche d’emploi depuis le terminal avec votre outil de code IA : ${reviewLink('career-ops', 'fr')}.`,
           `Avec un fournisseur cloud, le texte de votre CV lui est envoyé.`,
         ],
       },
@@ -777,6 +915,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Créer un CV soigné à partir de zéro :** ${reviewLink('reactive-resume', 'fr')}.`,
           `**Adapter un CV existant à de nombreuses offres :** ${reviewLink('resume-matcher', 'fr')}.`,
           `**Réunir offres, documents et état des candidatures :** ${reviewLink('dossier', 'fr')}.`,
+          `**Modifier un CV dans une application Mac ou Windows :** ${reviewLink('jadeai', 'fr')}.`,
+          `**Noter des offres et préparer un CV depuis le terminal :** ${reviewLink('career-ops', 'fr')}.`,
           `**Travailler dans le navigateur ou sur téléphone sans serveur :** ${reviewLink('reactive-resume', 'fr')} propose un service hébergé, qui conserve vos documents sur les serveurs de l’exploitant.`,
         ],
       },
@@ -807,9 +947,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin s’il vous faut une application de bureau Mac ou une interface en français : l’application de bureau vise Windows et Linux, l’interface est en anglais. Avec un modèle hébergé, [l’import de CV envoie tout le texte du fichier](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) à ce modèle.`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: Éditeur de CV de bureau avec modèles`,
+        content: [
+          `**JadeAI est un éditeur de CV gratuit (Apache-2.0) avec installateurs Mac et Windows et une image Docker.** Son [README](https://github.com/LingyiChen-AI/JadeAI) liste 50 modèles, le glisser-déposer, un PDF d’une page, la comparaison à l’offre, les lettres et des entretiens simulés.`,
+          `${factsLine('jadeai', 'fr', LABELS.fr)}`,
+          `Passez votre chemin s’il vous faut une configuration Ollama documentée : le [README](https://github.com/LingyiChen-AI/JadeAI) cite les points d’accès compatibles OpenAI. Il indique aussi que les installateurs ne sont pas signés, d’où un avertissement au premier lancement (lu le 2 janvier 2027).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: Agent de recherche d’emploi dans un outil de code IA`,
+        content: [
+          `**Career-Ops est un ensemble gratuit de consignes et de scripts (MIT) qui note une offre par rapport à votre CV.** Selon son [README](https://github.com/career-ops-hq/career-ops), il prépare CV adapté et lettre, et vous envoyez vous-même. Il tourne dans Claude Code ou Codex, entre autres, et peut utiliser Ollama.`,
+          `${factsLine('career-ops', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application à la souris : il faut un terminal, Node.js et un outil de code IA. Ce que cet outil lit, CV compris, va à son fournisseur de modèle, selon le [README](https://github.com/career-ops-hq/career-ops).`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 3 choix`,
+        title: `Comparaison des 5 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -854,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Quel est le meilleur créateur de CV avec IA locale ?`, a: `Reactive Resume pour construire et mettre en page le CV, Resume Matcher pour l’adapter aux offres et Dossier pour gérer la recherche d’emploi. Tout dépend de la tâche dont vous avez le plus besoin.` },
           { q: `Puis-je rédiger un CV avec l’IA sans l’envoyer dans le cloud ?`, a: `Oui. Exécutez l’une de ces applications sur votre ordinateur ou serveur et connectez un modèle local, par exemple servi par Ollama. Avec un fournisseur cloud ou un service hébergé, le texte quitte votre ordinateur.` },
-          { q: `Ces créateurs de CV sont-ils gratuits ?`, a: `Les trois sont répertoriés comme gratuits et open source. Héberger un serveur ou utiliser un fournisseur d’IA payant peut coûter de l’argent.` },
+          { q: `Ces créateurs de CV sont-ils gratuits ?`, a: `Les cinq sont répertoriés comme gratuits et open source. Héberger un serveur ou utiliser un fournisseur d’IA payant peut coûter de l’argent.` },
           { q: `Quel modèle local me faut-il ?`, a: `L’éditeur de Resume Matcher mentionne Llama 3.2 parmi les options Ollama, et le guide de Dossier suggère qwen2.5:7b avec environ 6 Go de mémoire. Aucun n’est un minimum testé par PromptQuorum.` },
           { q: `Un CV fait avec l’IA passera-t-il les logiciels de recrutement ?`, a: `Aucun outil ne peut le promettre. La vérification des mots-clés montre les écarts entre votre CV et l’offre ; la décision revient à l’employeur.` },
         ],
@@ -866,6 +1024,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README de Reactive Resume](https://github.com/reactive-resume/reactive-resume) : fonctions, licence et fournisseurs d’IA.`,
           `[Dépôt de Resume Matcher](https://github.com/srbhr/Resume-Matcher) : fonctions, installation et licence.`,
           `[Dépôt de Dossier](https://github.com/AienTech/dossier) : fonctions, plateformes et confidentialité.`,
+          `[Dépôt de JadeAI](https://github.com/LingyiChen-AI/JadeAI) : fonctions, installateurs et licence.`,
+          `[Dépôt de Career-Ops](https://github.com/career-ops-hq/career-ops) : fonctions, installation et données.`,
         ],
       },
       relatedReading: {
@@ -876,14 +1036,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Avis sur Reactive Resume](/fr/power-local-llm/reactive-resume-review) : installation, confidentialité et limites.`,
           `[Avis sur Resume Matcher](/fr/power-local-llm/resume-matcher-review) : flux de données et installation.`,
           `[Avis sur Dossier](/fr/power-local-llm/dossier-review) : à vérifier avant d’installer.`,
+          `[Avis sur JadeAI](/fr/power-local-llm/jadeai-review) : installation et données.`,
+          `[Avis sur Career-Ops](/fr/power-local-llm/career-ops-review) : installation, modèles et données.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter`,
-      description: `Créez et adaptez votre CV avec un modèle local : Reactive Resume, Resume Matcher et Dossier comparés par usage, plateformes, licence et données.`,
+      headline: `Meilleurs créateurs de CV avec IA locale : 5 choix pour rédiger et adapter`,
+      description: `Adaptez votre CV avec une IA locale : Reactive Resume, Resume Matcher, Dossier, JadeAI et Career-Ops par usage, licence et circulation des données.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'fr',
       datePublished: '2027-01-02',
@@ -903,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs créateurs de CV avec IA locale : 5 choix pour rédiger et adapter`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -915,12 +1077,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `ローカルAIで履歴書・職務経歴書を作る：おすすめ3選`,
+    title: `ローカルAIで履歴書・職務経歴書を作る：おすすめ5選`,
     heroImage: '/images/best-local-ai-resume-builders-hero-ja.webp',
-    seoTitle: `職務経歴書をローカルAIで作成：Ollama対応3選`,
-    intro: `作成とデザインには${reviewLink('reactive-resume', 'ja')}、求人ごとの調整には${reviewLink('resume-matcher', 'ja')}、転職活動全体の管理には${reviewLink('dossier', 'ja')}を選びます。3つとも無料のオープンソースで、Ollamaを通じて手元のコンピューターのモデルを使えます。価格、対応環境、ライセンス、最終更新は各アプリのディレクトリ記録によります。末尾の表にはディレクトリ内の履歴書作成ツール全${N}件を掲載しています。`,
-    metaDescription: `ローカルモデルで職務経歴書を作成・調整。Reactive Resume、Resume Matcher、Dossierを用途、対応OS、ライセンス、データの流れで比較します。`,
-    twitterDescription: `Ollama経由のローカルモデルで使える無料の履歴書作成ツール3選と、その選び方。`,
+    seoTitle: `職務経歴書をローカルAIで作る：無料の作成ツール5選`,
+    intro: `作成とデザインには${reviewLink('reactive-resume', 'ja')}、求人ごとの調整には${reviewLink('resume-matcher', 'ja')}、転職活動全体の管理には${reviewLink('dossier', 'ja')}を選びます。デスクトップの編集には${reviewLink('jadeai', 'ja')}、AIコーディングツールでの作業には${reviewLink('career-ops', 'ja')}です。5つとも無料のオープンソースで、4つはOllamaによるローカルモデルの手順があり、JadeAIはOpenAI互換エンドポイントを挙げています。価格、対応環境、ライセンス、最終更新は各アプリのディレクトリ記録によります。末尾の表にはディレクトリ内の履歴書作成ツール全${N}件を掲載しています。`,
+    metaDescription: `ローカルAIの履歴書ツール：Reactive Resume、Resume Matcher、Dossier、JadeAI、Career-Opsを用途、対応環境、ライセンス、データの流れで紹介します。`,
+    twitterDescription: `ローカルAIで使える無料の履歴書作成ツール5選と、その選び方。`,
     audience: `職務経歴書やカバーレターにAIの助けがほしく、文章は自分のコンピューターに置いておきたい求職者・転職希望者`,
     readTime: `6分で読める`,
     educationalLevel: 'Beginner',
@@ -940,11 +1102,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: `ローカルAIで使える履歴書作成ツールはどれがおすすめですか？`,
-        answer: `書類そのものの作成には、テンプレートとPDF・Word出力を備えたReactive Resumeをおすすめします。求人への調整はResume Matcher、転職活動全体の管理はDossierです。いずれもOllama経由でローカルモデルを使えます。`,
+        answer: `書類そのものの作成にはテンプレートとPDF・Word出力のあるReactive Resumeがおすすめです。求人への調整はResume Matcher、活動全体の管理はDossier、デスクトップ編集はJadeAI、端末での作業はCareer-Opsです。`,
         bullets: [
           `作成とデザイン：Reactive Resume（無料、MIT。オンライン、iOS、Android、セルフホスト）。`,
           `求人ごとの調整：Resume Matcher（無料、Apache-2.0。自分で実行します）。`,
           `活動全体の管理：Dossier（無料、AGPL-3.0。Windows、Linux、セルフホスト）。`,
+          `パソコンで編集：JadeAI（無料、Apache-2.0。Mac、Windows、Docker）。`,
+          `AIコーディングツールで作業：Career-Ops（無料、MIT。Mac、Windows、Linux）。`,
           `文章を手元に置くには、自分で実行してローカルモデルを接続します。`,
         ],
       },
@@ -955,7 +1119,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: テンプレート付きの履歴書・カバーレター作成`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: 求人ごとに経歴書を調整`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: 書類調整ができる転職活動ワークスペース`, anchor: 'pick-dossier' },
-      { label: `おすすめ3件の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: テンプレート付きのデスクトップ経歴書エディター`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: AIコーディングツール内の就活エージェント`, anchor: 'pick-career-ops' },
+      { label: `おすすめ5件の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリ内の履歴書作成ツール一覧`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -970,13 +1136,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動全体を管理します。3つともローカルモデルを使えます。` },
+          { type: 'one-sentence', text: `Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理し、JadeAIはデスクトップ編集、Career-OpsはAIコーディングツール内で動きます。` },
           { type: 'plain-terms', text: `ローカルAIの履歴書作成ツールは、手元のコンピューターで動く言語モデルで文章の作成や調整を助けます。文章をクラウドのAIサービスに送る必要はありません。ただし、アプリを自分で実行し、ローカルモデルを接続した場合に限ります。` },
         ],
         items: [
           `作成、テンプレート、出力：${reviewLink('reactive-resume', 'ja')}。`,
           `基本の経歴を1つ用意し、求人ごとに調整版を作成：${reviewLink('resume-matcher', 'ja')}。`,
           `調整した書類と応募管理：${reviewLink('dossier', 'ja')}。`,
+          `1ページPDF出力のあるデスクトップ編集：${reviewLink('jadeai', 'ja')}。`,
+          `AIコーディングツールを使った端末での就活：${reviewLink('career-ops', 'ja')}。`,
           `クラウド事業者を使うと、経歴の文章はその事業者に送られます。`,
         ],
       },
@@ -988,6 +1156,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**見栄えのよい書類を一から作る：** ${reviewLink('reactive-resume', 'ja')}。`,
           `**手元の経歴を多くの求人に合わせる：** ${reviewLink('resume-matcher', 'ja')}。`,
           `**求人、書類、応募状況をまとめる：** ${reviewLink('dossier', 'ja')}。`,
+          `**MacやWindowsのアプリで経歴書を編集する：**${reviewLink('jadeai', 'ja')}。`,
+          `**端末で求人を採点し経歴書を下書きする：**${reviewLink('career-ops', 'ja')}。`,
           `**サーバーなしでブラウザーやスマホで使う：** ${reviewLink('reactive-resume', 'ja')}にはホスト型サービスがあり、書類は運営者のサーバーに保存されます。`,
           `**日本語の画面で使う：** ${reviewLink('resume-matcher', 'ja')}の公式リポジトリは日本語の画面を掲載しています。日本の応募書類の様式に合うかは、出力して確認してください。`,
         ],
@@ -1019,9 +1189,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac用デスクトップアプリや日本語の画面が必要な人には向きません。デスクトップ版はWindowsとLinux向けで、画面は英語です。ホスト型モデルを使うと、[経歴書の取り込み時にファイル全文が送られます](https://github.com/AienTech/dossier/blob/main/PRIVACY.md)。`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: テンプレート付きのデスクトップ経歴書エディター`,
+        content: [
+          `**JadeAIは、MacとWindowsのインストーラーとDockerイメージがある無料（Apache-2.0）の経歴書エディターです。** [README](https://github.com/LingyiChen-AI/JadeAI)には50テンプレート、ドラッグ＆ドロップ、1ページPDF、求人照合、カバーレター、模擬面接が挙げられています。`,
+          `${factsLine('jadeai', 'ja', LABELS.ja)}`,
+          `Ollamaの設定手順が必要な人には向きません。[README](https://github.com/LingyiChen-AI/JadeAI)が挙げるのはOpenAI互換エンドポイントです。インストーラーは未署名のため、初回起動時に警告が出ると記載されています（2027年1月2日確認）。`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: AIコーディングツール内の就活エージェント`,
+        content: [
+          `**Career-Opsは、求人を経歴書と照らして採点する無料（MIT）の指示文とスクリプトです。** [README](https://github.com/career-ops-hq/career-ops)によると、調整した経歴書とカバーレターを下書きし、送信は利用者が行います。Claude CodeやCodexなどで動き、Ollamaも使えます。`,
+          `${factsLine('career-ops', 'ja', LABELS.ja)}`,
+          `画面操作のアプリを求める人には向きません。ターミナル、Node.js、AIコーディングツールが必要です。[README](https://github.com/career-ops-hq/career-ops)によると、経歴書を含め読ませた内容はそのモデル提供元に送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `おすすめ3件の比較`,
+        title: `おすすめ5件の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によります。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1066,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `ローカルAIで使える履歴書作成ツールはどれがおすすめですか？`, a: `作成とデザインはReactive Resume、求人への調整はResume Matcher、転職活動の管理はDossierです。どの作業がいちばん必要かで選びます。` },
           { q: `クラウドに送らずにAIで職務経歴書を書けますか？`, a: `はい。これらのアプリを自分のコンピューターやサーバーで実行し、Ollamaなどのローカルモデルを接続します。クラウド事業者やホスト型サービスを使うと、文章は外部に送られます。` },
-          { q: `これらのツールは無料ですか？`, a: `3つとも無料のオープンソースとして記録されています。サーバーの運用や有料のAI事業者には費用がかかる場合があります。` },
+          { q: `これらのツールは無料ですか？`, a: `5つとも無料のオープンソースとして記録されています。サーバーの運用や有料のAI事業者には費用がかかる場合があります。` },
           { q: `どのローカルモデルが必要ですか？`, a: `Resume Matcherの開発元はOllamaの選択肢の1つとしてLlama 3.2を挙げ、Dossierのガイドは約6 GBのメモリを使うqwen2.5:7bを提案しています。どちらもPromptQuorumがテストした最低要件ではありません。` },
           { q: `AIで作った書類なら採用管理システムを通過できますか？`, a: `それを約束できるツールはありません。キーワード確認は書類と求人の差を示すもので、判断するのは採用側です。` },
         ],
@@ -1078,6 +1266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive ResumeのREADME](https://github.com/reactive-resume/reactive-resume)：機能、ライセンス、AI提供元。`,
           `[Resume Matcherのリポジトリ](https://github.com/srbhr/Resume-Matcher)：機能、導入、ライセンス。`,
           `[Dossierのリポジトリ](https://github.com/AienTech/dossier)：機能、対応環境、プライバシー。`,
+          `[JadeAIのリポジトリ](https://github.com/LingyiChen-AI/JadeAI)：機能、インストーラー、ライセンス。`,
+          `[Career-Opsのリポジトリ](https://github.com/career-ops-hq/career-ops)：機能、導入、データの流れ。`,
         ],
       },
       relatedReading: {
@@ -1088,14 +1278,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resumeレビュー](/ja/power-local-llm/reactive-resume-review)：導入、プライバシー、制限。`,
           `[Resume Matcherレビュー](/ja/power-local-llm/resume-matcher-review)：データの流れと導入。`,
           `[Dossierレビュー](/ja/power-local-llm/dossier-review)：導入前の確認点。`,
+          `[JadeAIレビュー](/ja/power-local-llm/jadeai-review)：導入とデータの流れ。`,
+          `[Career-Opsレビュー](/ja/power-local-llm/career-ops-review)：導入、モデル、データの流れ。`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIで履歴書・職務経歴書を作る：おすすめ3選`,
-      description: `ローカルモデルで職務経歴書を作成・調整。Reactive Resume、Resume Matcher、Dossierを用途、対応OS、ライセンス、データの流れで比較します。`,
+      headline: `ローカルAIで履歴書・職務経歴書を作る：おすすめ5選`,
+      description: `ローカルAIの履歴書ツール：Reactive Resume、Resume Matcher、Dossier、JadeAI、Career-Opsを用途、対応環境、ライセンス、データの流れで紹介します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'ja',
       datePublished: '2027-01-02',
@@ -1115,7 +1307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIで履歴書・職務経歴書を作る：おすすめ3選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIで履歴書・職務経歴書を作る：おすすめ5選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1127,12 +1319,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `最佳本地AI简历制作工具：写简历与定制简历的3个推荐`,
+    title: `最佳本地AI简历制作工具：写简历与定制简历的5个推荐`,
     heroImage: '/images/best-local-ai-resume-builders-hero-zh.webp',
-    seoTitle: `本地AI简历工具推荐：支持Ollama的3款`,
-    intro: `设计和撰写简历选 ${reviewLink('reactive-resume', 'zh')}，按招聘启事定制选 ${reviewLink('resume-matcher', 'zh')}，集中管理整个求职过程选 ${reviewLink('dossier', 'zh')}。三款都免费、开源，并可通过 Ollama 使用你自己电脑上的模型。价格、平台、许可证和最近更新来自各应用的目录记录；文末表格列出目录中全部 ${N} 款简历工具。`,
-    metaDescription: `用本地模型制作和定制简历：按用途、支持平台、许可证和数据流向比较 Reactive Resume、Resume Matcher 和 Dossier。`,
-    twitterDescription: `三款可通过 Ollama 使用本地模型的免费简历工具，以及该选哪一款。`,
+    seoTitle: `本地AI简历工具推荐：写简历与定制的5款免费开源选择`,
+    intro: `设计和撰写简历选 ${reviewLink('reactive-resume', 'zh')}，按招聘启事定制选 ${reviewLink('resume-matcher', 'zh')}，集中管理整个求职过程选 ${reviewLink('dossier', 'zh')}。想用桌面编辑器选 ${reviewLink('jadeai', 'zh')}，习惯在AI编程工具中操作选 ${reviewLink('career-ops', 'zh')}。五款都免费、开源；其中四款有通过 Ollama 使用本地模型的说明，JadeAI 提到的是兼容 OpenAI 的接口。价格、平台、许可证和最近更新来自各应用的目录记录；文末表格列出目录中全部 ${N} 款简历工具。`,
+    metaDescription: `用本地AI制作和定制简历：按用途、平台、许可证和数据流向介绍 Reactive Resume、Resume Matcher、Dossier、JadeAI 和 Career-Ops。`,
+    twitterDescription: `五款可配合本地AI使用的免费简历工具，以及该选哪一款。`,
     audience: `希望借助AI写简历或求职信、并把文字留在自己电脑上的求职者`,
     readTime: `阅读约5分钟`,
     educationalLevel: 'Beginner',
@@ -1152,11 +1344,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: `最好的本地AI简历工具是哪一款？`,
-        answer: `制作简历本身，我们推荐 Reactive Resume，它有模板，可导出 PDF 或 Word。按招聘启事定制选 Resume Matcher，管理整个求职过程选 Dossier。三款都能通过 Ollama 使用本地模型。`,
+        answer: `制作简历本身，我们推荐 Reactive Resume，它有模板，可导出 PDF 或 Word。按招聘启事定制选 Resume Matcher，管理求职过程选 Dossier，桌面编辑选 JadeAI，终端工作流选 Career-Ops。`,
         bullets: [
           `撰写和设计：Reactive Resume（免费，MIT；在线、iOS、Android 或自托管）。`,
           `按招聘启事定制：Resume Matcher（免费，Apache-2.0；需自己运行）。`,
           `管理求职过程：Dossier（免费，AGPL-3.0；Windows、Linux 或自托管）。`,
+          `在电脑上编辑：JadeAI（免费，Apache-2.0；Mac、Windows 或 Docker）。`,
+          `在AI编程工具中操作：Career-Ops（免费，MIT；Mac、Windows、Linux）。`,
           `想让文字留在本机，请自行运行并连接本地模型。`,
         ],
       },
@@ -1167,7 +1361,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: 带模板的简历与求职信制作工具`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: 按招聘启事定制简历`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: 带定制文档的求职工作台`, anchor: 'pick-dossier' },
-      { label: `3个推荐对比`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: 带模板的桌面简历编辑器`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: 在AI编程工具中运行的求职智能体`, anchor: 'pick-career-ops' },
+      { label: `5个推荐对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中的全部简历工具`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1182,13 +1378,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume 负责制作简历，Resume Matcher 负责按招聘启事定制，Dossier 负责管理整个求职过程；三款都能使用本地模型。` },
+          { type: 'one-sentence', text: `Reactive Resume 制作简历，Resume Matcher 按启事定制，Dossier 管理求职，JadeAI 是桌面编辑器，Career-Ops 在AI编程工具中运行。` },
           { type: 'plain-terms', text: `本地AI简历工具用运行在你自己电脑上的语言模型帮你撰写或改写简历，文字不必发送到云端AI服务。前提是你自己运行应用并连接本地模型。` },
         ],
         items: [
           `撰写、模板和导出：${reviewLink('reactive-resume', 'zh')}。`,
           `一份主简历，每个职位一份定制版：${reviewLink('resume-matcher', 'zh')}。`,
           `定制文档加申请跟踪：${reviewLink('dossier', 'zh')}。`,
+          `可导出一页 PDF 的桌面编辑器：${reviewLink('jadeai', 'zh')}。`,
+          `用AI编程工具在终端里求职：${reviewLink('career-ops', 'zh')}。`,
           `如果使用云端服务商，简历文字会发送给该服务商。`,
         ],
       },
@@ -1200,6 +1398,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**从零做一份好看的简历：** ${reviewLink('reactive-resume', 'zh')}。`,
           `**把现有简历改写给多个职位：** ${reviewLink('resume-matcher', 'zh')}。`,
           `**把招聘启事、文档和申请状态放在一起：** ${reviewLink('dossier', 'zh')}。`,
+          `**在 Mac 或 Windows 应用中编辑简历：**${reviewLink('jadeai', 'zh')}。`,
+          `**在终端里给招聘启事评分并起草简历：**${reviewLink('career-ops', 'zh')}。`,
           `**不搭服务器、在浏览器或手机上使用：** ${reviewLink('reactive-resume', 'zh')} 提供托管服务，文档保存在运营方的服务器上。`,
         ],
       },
@@ -1230,9 +1430,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你需要 Mac 桌面应用或中文界面，这款不适合：桌面版面向 Windows 和 Linux，界面为英文。使用托管模型时，[导入简历会把整个文件的文字发送给该模型](https://github.com/AienTech/dossier/blob/main/PRIVACY.md)。`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: 带模板的桌面简历编辑器`,
+        content: [
+          `**JadeAI 是一款免费（Apache-2.0）的简历编辑器，提供 Mac、Windows 安装包和 Docker 镜像。** 其 [README](https://github.com/LingyiChen-AI/JadeAI) 列出 50 个模板、拖放编辑、一页 PDF 导出、职位匹配、求职信和模拟面试。`,
+          `${factsLine('jadeai', 'zh', LABELS.zh)}`,
+          `需要有文档说明的 Ollama 配置时不适合：[README](https://github.com/LingyiChen-AI/JadeAI) 提到的是兼容 OpenAI 的接口。README 还说明安装包未签名，首次启动时 macOS 和 Windows 会发出警告（2027年1月2日查阅）。`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: 在AI编程工具中运行的求职智能体`,
+        content: [
+          `**Career-Ops 是一套免费（MIT）的提示词和脚本，对照你的简历为招聘启事评分。** 据其 [README](https://github.com/career-ops-hq/career-ops)，它起草定制简历和求职信，由你自己提交。可在 Claude Code、Codex 等工具中运行，也能使用 Ollama。`,
+          `${factsLine('career-ops', 'zh', LABELS.zh)}`,
+          `想要点选操作的应用时不适合：需要终端、Node.js 和AI编程工具。据 [README](https://github.com/career-ops-hq/career-ops)，该工具读取的内容（包括简历）会发给其模型服务商。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `3个推荐对比`,
+        title: `5个推荐对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开PromptQuorum的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1277,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `最好的本地AI简历工具是哪一款？`, a: `制作和设计简历选 Reactive Resume，按招聘启事定制选 Resume Matcher，管理求职过程选 Dossier。取决于你最需要哪项工作。` },
           { q: `能不上传到云端就用AI写简历吗？`, a: `可以。在自己的电脑或服务器上运行其中一款应用，并连接由 Ollama 等提供的本地模型。如果使用云端服务商或托管服务，文字会离开你的电脑。` },
-          { q: `这些简历工具免费吗？`, a: `三款在目录中均记录为免费开源。运行服务器或使用付费AI服务商可能产生费用。` },
+          { q: `这些简历工具免费吗？`, a: `五款在目录中均记录为免费开源。运行服务器或使用付费AI服务商可能产生费用。` },
           { q: `需要什么本地模型？`, a: `Resume Matcher 的开发者把 Llama 3.2 列为 Ollama 的可选模型之一，Dossier 的指南建议约需 6 GB 内存的 qwen2.5:7b。两者都不是 PromptQuorum 实测的最低要求。` },
           { q: `用AI做的简历能通过招聘系统筛选吗？`, a: `没有工具能保证。关键词检查能显示简历与招聘启事之间的差距，决定权在用人单位。` },
         ],
@@ -1289,6 +1507,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume 的 README](https://github.com/reactive-resume/reactive-resume)：功能、许可证和AI服务商。`,
           `[Resume Matcher 代码仓库](https://github.com/srbhr/Resume-Matcher)：功能、安装和许可证。`,
           `[Dossier 代码仓库](https://github.com/AienTech/dossier)：功能、平台和隐私说明。`,
+          `[JadeAI 代码仓库](https://github.com/LingyiChen-AI/JadeAI)：功能、安装包和许可证。`,
+          `[Career-Ops 代码仓库](https://github.com/career-ops-hq/career-ops)：功能、安装与数据流向。`,
         ],
       },
       relatedReading: {
@@ -1299,14 +1519,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume 评测](/zh/power-local-llm/reactive-resume-review)：安装、隐私和限制。`,
           `[Resume Matcher 评测](/zh/power-local-llm/resume-matcher-review)：数据流向和安装。`,
           `[Dossier 评测](/zh/power-local-llm/dossier-review)：安装前需要确认的事项。`,
+          `[JadeAI 评测](/zh/power-local-llm/jadeai-review)：安装与数据流向。`,
+          `[Career-Ops 评测](/zh/power-local-llm/career-ops-review)：安装、模型与数据流向。`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地AI简历制作工具：写简历与定制简历的3个推荐`,
-      description: `用本地模型制作和定制简历：按用途、支持平台、许可证和数据流向比较 Reactive Resume、Resume Matcher 和 Dossier。`,
+      headline: `最佳本地AI简历制作工具：写简历与定制简历的5个推荐`,
+      description: `用本地AI制作和定制简历：按用途、平台、许可证和数据流向介绍 Reactive Resume、Resume Matcher、Dossier、JadeAI 和 Career-Ops。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'zh',
       datePublished: '2027-01-02',
@@ -1326,7 +1548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地AI简历制作工具：写简历与定制简历的3个推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地AI简历制作工具：写简历与定制简历的5个推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1338,12 +1560,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar`,
+    title: `Mejores creadores de currículum con IA local: 5 opciones para redactar y adaptar`,
     heroImage: '/images/best-local-ai-resume-builders-hero-es.webp',
-    seoTitle: `Currículum con IA local: 3 opciones con Ollama`,
-    intro: `Elige ${reviewLink('reactive-resume', 'es')} para diseñar y redactar un currículum, ${reviewLink('resume-matcher', 'es')} para adaptarlo a cada oferta y ${reviewLink('dossier', 'es')} para llevar toda la búsqueda de empleo en un solo lugar. Los tres son gratuitos, de código abierto y pueden usar un modelo en tu equipo mediante Ollama. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app; la tabla final reúne los ${N} creadores de currículum de nuestro directorio.`,
-    metaDescription: `Crea y adapta tu currículum con un modelo local: Reactive Resume, Resume Matcher y Dossier comparados por uso, plataformas, licencia y datos.`,
-    twitterDescription: `Tres creadores de currículum gratuitos que funcionan con un modelo local mediante Ollama, y cuál elegir.`,
+    seoTitle: `Currículum con IA local: 5 opciones gratuitas a elegir`,
+    intro: `Elige ${reviewLink('reactive-resume', 'es')} para diseñar y redactar un currículum, ${reviewLink('resume-matcher', 'es')} para adaptarlo a cada oferta y ${reviewLink('dossier', 'es')} para llevar toda la búsqueda de empleo en un solo lugar. ${reviewLink('jadeai', 'es')} es la opción para un editor de escritorio y ${reviewLink('career-ops', 'es')} para trabajar en una herramienta de programación con IA. Las cinco son gratuitas y de código abierto; cuatro documentan modelos locales con Ollama, y JadeAI cita puntos de acceso compatibles con OpenAI. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app; la tabla final reúne los ${N} creadores de currículum de nuestro directorio.`,
+    metaDescription: `Crea tu currículum con IA local: Reactive Resume, Resume Matcher, Dossier, JadeAI y Career-Ops por uso, plataformas, licencia y flujo de datos.`,
+    twitterDescription: `Cinco herramientas de currículum gratuitas para usar con IA local, y cuál escoger.`,
     audience: `Personas que buscan empleo, quieren ayuda de la IA con el currículum o la carta y prefieren que el texto se quede en su equipo`,
     readTime: `6 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1363,11 +1585,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: `¿Cuál es el mejor creador de currículum con IA local?`,
-        answer: `Reactive Resume es nuestra opción para el currículum en sí, con plantillas y exportación a PDF o Word. Resume Matcher para adaptarlo a una oferta y Dossier para gestionar toda la búsqueda. Cada uno puede usar un modelo local mediante Ollama.`,
+        answer: `Reactive Resume es nuestra opción para crear el currículum, con plantillas y exportación a PDF o Word. Resume Matcher lo adapta a una oferta, Dossier gestiona toda la búsqueda, JadeAI es el editor de escritorio y Career-Ops la vía desde la terminal.`,
         bullets: [
           `Redactar y diseñar: Reactive Resume (gratis, MIT; en línea, iOS, Android o autoalojado).`,
           `Adaptar a cada oferta: Resume Matcher (gratis, Apache-2.0; lo ejecutas tú).`,
           `Llevar la búsqueda: Dossier (gratis, AGPL-3.0; Windows, Linux o autoalojado).`,
+          `Editar en el escritorio: JadeAI (gratis, Apache-2.0; Mac, Windows o Docker).`,
+          `Trabajar en una herramienta de IA: Career-Ops (gratis, MIT; Mac, Windows, Linux).`,
           `Para que el texto no salga de tu equipo, autoaloja y conecta un modelo local.`,
         ],
       },
@@ -1378,7 +1602,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Creador de currículum y cartas con plantillas`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Adaptar un currículum a cada oferta`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Espacio de búsqueda de empleo con documentos adaptados`, anchor: 'pick-dossier' },
-      { label: `Comparación de las 3 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: Editor de escritorio de currículum con plantillas`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: Agente de empleo dentro de una herramienta de IA`, anchor: 'pick-career-ops' },
+      { label: `Comparación de las 5 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Todos los creadores de currículum del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1393,13 +1619,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume crea el currículum, Resume Matcher lo adapta a una oferta y Dossier gestiona toda la búsqueda; los tres pueden usar un modelo local.` },
+          { type: 'one-sentence', text: `Reactive Resume crea el currículum, Resume Matcher lo adapta, Dossier gestiona la búsqueda, JadeAI es un editor de escritorio y Career-Ops funciona en una herramienta de programación con IA.` },
           { type: 'plain-terms', text: `Un creador de currículum con IA local te ayuda a redactar o adaptar con un modelo de lenguaje que corre en tu equipo, así que el texto no tiene que ir a un servicio de IA en la nube. Eso solo se cumple si ejecutas la app tú mismo y conectas un modelo local.` },
         ],
         items: [
           `Redacción, plantillas y exportación: ${reviewLink('reactive-resume', 'es')}.`,
           `Un currículum base y una copia adaptada por oferta: ${reviewLink('resume-matcher', 'es')}.`,
           `Documentos adaptados y seguimiento de candidaturas: ${reviewLink('dossier', 'es')}.`,
+          `Editor de escritorio con PDF de una página: ${reviewLink('jadeai', 'es')}.`,
+          `Búsqueda de empleo desde la terminal con tu herramienta de IA: ${reviewLink('career-ops', 'es')}.`,
           `Con un proveedor en la nube, el texto de tu currículum se le envía.`,
         ],
       },
@@ -1411,6 +1639,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Crear desde cero un currículum con buen diseño:** ${reviewLink('reactive-resume', 'es')}.`,
           `**Adaptar un currículum existente a muchas ofertas:** ${reviewLink('resume-matcher', 'es')}.`,
           `**Tener juntas ofertas, documentos y estado de las candidaturas:** ${reviewLink('dossier', 'es')}.`,
+          `**Editar un currículum en una app para Mac o Windows:** ${reviewLink('jadeai', 'es')}.`,
+          `**Puntuar ofertas y redactar un currículum desde la terminal:** ${reviewLink('career-ops', 'es')}.`,
           `**Trabajar en el navegador o el móvil sin servidor:** ${reviewLink('reactive-resume', 'es')} tiene un servicio alojado, que guarda tus documentos en servidores del operador.`,
         ],
       },
@@ -1441,9 +1671,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si necesitas una app de escritorio para Mac o una interfaz en español: la app de escritorio es para Windows y Linux y la interfaz está en inglés. Con un modelo alojado, [al importar el currículum se envía todo el texto del archivo](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: Editor de escritorio de currículum con plantillas`,
+        content: [
+          `**JadeAI es un editor de currículum gratuito (Apache-2.0) con instaladores para Mac y Windows e imagen de Docker.** Su [README](https://github.com/LingyiChen-AI/JadeAI) enumera 50 plantillas, arrastrar y soltar, PDF de una página, comparación con la oferta, cartas y entrevistas simuladas.`,
+          `${factsLine('jadeai', 'es', LABELS.es)}`,
+          `Descártalo si necesitas una configuración de Ollama documentada: el [README](https://github.com/LingyiChen-AI/JadeAI) cita puntos de acceso compatibles con OpenAI. También indica que los instaladores no están firmados, así que macOS y Windows avisan al primer arranque (leído el 2 de enero de 2027).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: Agente de empleo dentro de una herramienta de IA`,
+        content: [
+          `**Career-Ops es un conjunto gratuito de instrucciones y scripts (MIT) que puntúa una oferta frente a tu currículum.** Según su [README](https://github.com/career-ops-hq/career-ops), redacta currículum adaptado y carta, y tú pulsas Enviar. Funciona en Claude Code o Codex, entre otros, y puede usar Ollama.`,
+          `${factsLine('career-ops', 'es', LABELS.es)}`,
+          `Descártalo si quieres una app de clics: necesita terminal, Node.js y una herramienta de programación con IA. Lo que esta lee, incluido tu currículum, va a su proveedor de modelo, según el [README](https://github.com/career-ops-hq/career-ops).`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 3 opciones`,
+        title: `Comparación de las 5 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -1488,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `¿Cuál es el mejor creador de currículum con IA local?`, a: `Reactive Resume para crear y diseñar el currículum, Resume Matcher para adaptarlo a ofertas y Dossier para gestionar la búsqueda de empleo. Depende de cuál de esas tareas necesites más.` },
           { q: `¿Puedo escribir un currículum con IA sin subirlo a la nube?`, a: `Sí. Ejecuta una de estas apps en tu equipo o servidor y conecta un modelo local, por ejemplo servido con Ollama. Si eliges un proveedor en la nube o un servicio alojado, el texto sale de tu equipo.` },
-          { q: `¿Son gratuitos estos creadores de currículum?`, a: `Los tres figuran como gratuitos y de código abierto. Mantener un servidor o usar un proveedor de IA de pago puede costar dinero.` },
+          { q: `¿Son gratuitos estos creadores de currículum?`, a: `Las cinco figuran como gratuitas y de código abierto. Mantener un servidor o usar un proveedor de IA de pago puede costar dinero.` },
           { q: `¿Qué modelo local necesito?`, a: `El desarrollador de Resume Matcher menciona Llama 3.2 como una de las opciones con Ollama, y la guía de Dossier sugiere qwen2.5:7b con unos 6 GB de memoria. Ninguno es un mínimo probado por PromptQuorum.` },
           { q: `¿Un currículum con IA superará los programas de selección?`, a: `Ninguna herramienta puede prometerlo. La revisión de palabras clave muestra diferencias entre tu currículum y la oferta; la decisión es de la empresa.` },
         ],
@@ -1500,6 +1748,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README de Reactive Resume](https://github.com/reactive-resume/reactive-resume): funciones, licencia y proveedores de IA.`,
           `[Repositorio de Resume Matcher](https://github.com/srbhr/Resume-Matcher): funciones, instalación y licencia.`,
           `[Repositorio de Dossier](https://github.com/AienTech/dossier): funciones, plataformas y privacidad.`,
+          `[Repositorio de JadeAI](https://github.com/LingyiChen-AI/JadeAI): funciones, instaladores y licencia.`,
+          `[Repositorio de Career-Ops](https://github.com/career-ops-hq/career-ops): funciones, instalación y datos.`,
         ],
       },
       relatedReading: {
@@ -1510,14 +1760,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reseña de Reactive Resume](/es/power-local-llm/reactive-resume-review): instalación, privacidad y límites.`,
           `[Reseña de Resume Matcher](/es/power-local-llm/resume-matcher-review): flujo de datos e instalación.`,
           `[Reseña de Dossier](/es/power-local-llm/dossier-review): qué revisar antes de instalar.`,
+          `[Reseña de JadeAI](/es/power-local-llm/jadeai-review): instalación y datos.`,
+          `[Reseña de Career-Ops](/es/power-local-llm/career-ops-review): instalación, modelos y datos.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar`,
-      description: `Crea y adapta tu currículum con un modelo local: Reactive Resume, Resume Matcher y Dossier comparados por uso, plataformas, licencia y datos.`,
+      headline: `Mejores creadores de currículum con IA local: 5 opciones para redactar y adaptar`,
+      description: `Crea tu currículum con IA local: Reactive Resume, Resume Matcher, Dossier, JadeAI y Career-Ops por uso, plataformas, licencia y flujo de datos.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'es',
       datePublished: '2027-01-02',
@@ -1537,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Mejores creadores de currículum con IA local: 5 opciones para redactar y adaptar`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1549,12 +1801,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar`,
+    title: `Melhores criadores de currículo com IA local: 5 opções para escrever e adaptar`,
     heroImage: '/images/best-local-ai-resume-builders-hero-pt.webp',
-    seoTitle: `Currículo com IA local: 3 opções com Ollama`,
-    intro: `Escolha ${reviewLink('reactive-resume', 'pt')} para desenhar e escrever um currículo, ${reviewLink('resume-matcher', 'pt')} para adaptá-lo a cada vaga e ${reviewLink('dossier', 'pt')} para conduzir toda a busca de emprego em um só lugar. Os três são gratuitos, de código aberto e podem usar um modelo no seu computador pelo Ollama. Preço, plataformas, licença e última atualização vêm do registro de cada app; a tabela no fim reúne os ${N} criadores de currículo do nosso diretório.`,
-    metaDescription: `Crie e adapte seu currículo com um modelo local: Reactive Resume, Resume Matcher e Dossier comparados por uso, plataformas, licença e dados.`,
-    twitterDescription: `Três criadores de currículo gratuitos que funcionam com um modelo local pelo Ollama, e qual escolher.`,
+    seoTitle: `Currículo com IA local: 5 opções gratuitas comparadas`,
+    intro: `Escolha ${reviewLink('reactive-resume', 'pt')} para desenhar e escrever um currículo, ${reviewLink('resume-matcher', 'pt')} para adaptá-lo a cada vaga e ${reviewLink('dossier', 'pt')} para conduzir toda a busca de emprego em um só lugar. ${reviewLink('jadeai', 'pt')} é a opção para um editor de desktop e ${reviewLink('career-ops', 'pt')} para trabalhar em uma ferramenta de programação com IA. As cinco são gratuitas e de código aberto; quatro documentam modelos locais pelo Ollama, e o JadeAI cita endpoints compatíveis com OpenAI. Preço, plataformas, licença e última atualização vêm do registro de cada app; a tabela no fim reúne os ${N} criadores de currículo do nosso diretório.`,
+    metaDescription: `Crie seu currículo com IA local: Reactive Resume, Resume Matcher, Dossier, JadeAI e Career-Ops por uso, plataformas, licença e fluxo de dados.`,
+    twitterDescription: `Cinco ferramentas de currículo gratuitas para usar com IA local, e qual escolher.`,
     audience: `Quem procura emprego, quer ajuda de IA no currículo ou na carta e prefere manter o texto no próprio computador`,
     readTime: `6 min de leitura`,
     educationalLevel: 'Beginner',
@@ -1574,11 +1826,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor criador de currículo com IA local?`,
-        answer: `O Reactive Resume é nossa escolha para o currículo em si, com modelos de layout e exportação em PDF ou Word. O Resume Matcher para adaptá-lo a uma vaga e o Dossier para gerenciar toda a busca. Cada um pode usar um modelo local pelo Ollama.`,
+        answer: `O Reactive Resume é a nossa escolha para criar o currículo, com modelos e exportação em PDF ou Word. O Resume Matcher adapta a uma vaga, o Dossier gerencia toda a busca, o JadeAI é o editor de desktop e o Career-Ops o caminho pelo terminal.`,
         bullets: [
           `Escrever e desenhar: Reactive Resume (grátis, MIT; online, iOS, Android ou auto-hospedado).`,
           `Adaptar a cada vaga: Resume Matcher (grátis, Apache-2.0; você mesmo executa).`,
           `Conduzir a busca: Dossier (grátis, AGPL-3.0; Windows, Linux ou auto-hospedado).`,
+          `Editar no desktop: JadeAI (grátis, Apache-2.0; Mac, Windows ou Docker).`,
+          `Trabalhar em uma ferramenta de IA: Career-Ops (grátis, MIT; Mac, Windows, Linux).`,
           `Para o texto ficar com você, hospede por conta própria e conecte um modelo local.`,
         ],
       },
@@ -1589,7 +1843,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Criador de currículo e cartas com modelos de layout`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Adaptar um currículo a cada vaga`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Central da busca de emprego com documentos adaptados`, anchor: 'pick-dossier' },
-      { label: `Comparação das 3 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: Editor de currículo para desktop com modelos`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: Agente de emprego dentro de uma ferramenta de IA`, anchor: 'pick-career-ops' },
+      { label: `Comparação das 5 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os criadores de currículo do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -1604,13 +1860,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `O Reactive Resume cria o currículo, o Resume Matcher adapta a uma vaga e o Dossier gerencia toda a busca; os três podem usar um modelo local.` },
+          { type: 'one-sentence', text: `O Reactive Resume cria o currículo, o Resume Matcher adapta, o Dossier gerencia a busca, o JadeAI é um editor de desktop e o Career-Ops roda em uma ferramenta de programação com IA.` },
           { type: 'plain-terms', text: `Um criador de currículo com IA local ajuda a escrever ou adaptar com um modelo de linguagem que roda no seu computador, então o texto não precisa ir para um serviço de IA na nuvem. Isso só vale se você executar o app e conectar um modelo local.` },
         ],
         items: [
           `Escrita, modelos e exportação: ${reviewLink('reactive-resume', 'pt')}.`,
           `Um currículo base e uma cópia adaptada por vaga: ${reviewLink('resume-matcher', 'pt')}.`,
           `Documentos adaptados e acompanhamento das candidaturas: ${reviewLink('dossier', 'pt')}.`,
+          `Editor de desktop com PDF de uma página: ${reviewLink('jadeai', 'pt')}.`,
+          `Busca de emprego pelo terminal com sua ferramenta de IA: ${reviewLink('career-ops', 'pt')}.`,
           `Com um provedor na nuvem, o texto do currículo é enviado a ele.`,
         ],
       },
@@ -1622,6 +1880,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Criar do zero um currículo bem desenhado:** ${reviewLink('reactive-resume', 'pt')}.`,
           `**Adaptar um currículo pronto a muitas vagas:** ${reviewLink('resume-matcher', 'pt')}.`,
           `**Manter vagas, documentos e status das candidaturas juntos:** ${reviewLink('dossier', 'pt')}.`,
+          `**Editar um currículo em um app para Mac ou Windows:** ${reviewLink('jadeai', 'pt')}.`,
+          `**Avaliar vagas e redigir um currículo pelo terminal:** ${reviewLink('career-ops', 'pt')}.`,
           `**Usar no navegador ou no celular sem servidor:** o ${reviewLink('reactive-resume', 'pt')} tem um serviço hospedado, que guarda seus documentos em servidores do operador.`,
         ],
       },
@@ -1652,9 +1912,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Não é para você se precisar de app de desktop para Mac ou interface em português: o app de desktop é para Windows e Linux e a interface é em inglês. Com um modelo hospedado, [a importação do currículo envia todo o texto do arquivo](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: Editor de currículo para desktop com modelos`,
+        content: [
+          `**O JadeAI é um editor de currículo gratuito (Apache-2.0) com instaladores para Mac e Windows e imagem Docker.** O [README](https://github.com/LingyiChen-AI/JadeAI) lista 50 modelos, arrastar e soltar, PDF de uma página, comparação com a vaga, cartas e entrevistas simuladas.`,
+          `${factsLine('jadeai', 'pt', LABELS.pt)}`,
+          `Não é para você se precisar de configuração documentada do Ollama: o [README](https://github.com/LingyiChen-AI/JadeAI) cita endpoints compatíveis com OpenAI. Ele também diz que os instaladores não são assinados, então macOS e Windows avisam na primeira abertura (lido em 2 de janeiro de 2027).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: Agente de emprego dentro de uma ferramenta de IA`,
+        content: [
+          `**O Career-Ops é um conjunto gratuito de instruções e scripts (MIT) que avalia uma vaga em relação ao seu currículo.** Segundo o [README](https://github.com/career-ops-hq/career-ops), ele redige currículo adaptado e carta, e você clica em Enviar. Roda no Claude Code ou Codex, entre outros, e pode usar o Ollama.`,
+          `${factsLine('career-ops', 'pt', LABELS.pt)}`,
+          `Não é para você se quiser um app de cliques: exige terminal, Node.js e uma ferramenta de programação com IA. O que ela lê, inclusive o currículo, vai para o provedor do modelo, segundo o [README](https://github.com/career-ops-hq/career-ops).`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 3 opções`,
+        title: `Comparação das 5 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar uma informação. Clicar no nome abre a análise do PromptQuorum. Todas as informações vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -1699,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `Qual é o melhor criador de currículo com IA local?`, a: `Reactive Resume para criar e desenhar o currículo, Resume Matcher para adaptá-lo a vagas e Dossier para gerenciar a busca de emprego. Depende de qual tarefa você mais precisa.` },
           { q: `Posso escrever um currículo com IA sem enviá-lo para a nuvem?`, a: `Sim. Execute um desses apps no seu computador ou servidor e conecte um modelo local, por exemplo via Ollama. Com um provedor na nuvem ou serviço hospedado, o texto sai do seu computador.` },
-          { q: `Esses criadores de currículo são gratuitos?`, a: `Os três constam como gratuitos e de código aberto. Manter um servidor ou usar um provedor de IA pago pode custar dinheiro.` },
+          { q: `Esses criadores de currículo são gratuitos?`, a: `As cinco constam como gratuitas e de código aberto. Manter um servidor ou usar um provedor de IA pago pode custar dinheiro.` },
           { q: `De qual modelo local eu preciso?`, a: `O desenvolvedor do Resume Matcher lista o Llama 3.2 como uma das opções no Ollama, e o guia do Dossier sugere qwen2.5:7b com cerca de 6 GB de memória. Nenhum é um mínimo testado pelo PromptQuorum.` },
           { q: `Um currículo feito com IA passa nos sistemas de recrutamento?`, a: `Nenhuma ferramenta pode prometer isso. A verificação de palavras-chave mostra lacunas entre o currículo e a vaga; a decisão é da empresa.` },
         ],
@@ -1711,6 +1989,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README do Reactive Resume](https://github.com/reactive-resume/reactive-resume): recursos, licença e provedores de IA.`,
           `[Repositório do Resume Matcher](https://github.com/srbhr/Resume-Matcher): recursos, instalação e licença.`,
           `[Repositório do Dossier](https://github.com/AienTech/dossier): recursos, plataformas e privacidade.`,
+          `[Repositório do JadeAI](https://github.com/LingyiChen-AI/JadeAI): recursos, instaladores e licença.`,
+          `[Repositório do Career-Ops](https://github.com/career-ops-hq/career-ops): recursos, instalação e dados.`,
         ],
       },
       relatedReading: {
@@ -1721,14 +2001,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Análise do Reactive Resume](/pt/power-local-llm/reactive-resume-review): instalação, privacidade e limites.`,
           `[Análise do Resume Matcher](/pt/power-local-llm/resume-matcher-review): fluxo de dados e instalação.`,
           `[Análise do Dossier](/pt/power-local-llm/dossier-review): o que conferir antes de instalar.`,
+          `[Análise do JadeAI](/pt/power-local-llm/jadeai-review): instalação e dados.`,
+          `[Análise do Career-Ops](/pt/power-local-llm/career-ops-review): instalação, modelos e dados.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar`,
-      description: `Crie e adapte seu currículo com um modelo local: Reactive Resume, Resume Matcher e Dossier comparados por uso, plataformas, licença e dados.`,
+      headline: `Melhores criadores de currículo com IA local: 5 opções para escrever e adaptar`,
+      description: `Crie seu currículo com IA local: Reactive Resume, Resume Matcher, Dossier, JadeAI e Career-Ops por uso, plataformas, licença e fluxo de dados.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'pt-BR',
       datePublished: '2027-01-02',
@@ -1748,7 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Melhores criadores de currículo com IA local: 5 opções para escrever e adaptar`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1760,12 +2042,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف`,
+    title: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 5 خيارات للكتابة والتكييف`,
     heroImage: '/images/best-local-ai-resume-builders-hero-ar.webp',
-    seoTitle: `سيرة ذاتية بذكاء اصطناعي محلي: 3 خيارات مع Ollama`,
-    intro: `اختر ${reviewLink('reactive-resume', 'ar')} لتصميم السيرة الذاتية وكتابتها، و${reviewLink('resume-matcher', 'ar')} لتكييفها مع كل إعلان وظيفة، و${reviewLink('dossier', 'ar')} لإدارة رحلة البحث عن عمل كلها في مكان واحد. الثلاثة مجانية ومفتوحة المصدر ويمكنها استخدام نموذج على حاسوبك عبر Ollama. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق، ويضم الجدول في النهاية جميع أدوات السيرة الذاتية في دليلنا وعددها ${N}.`,
-    metaDescription: `أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: مقارنة بين Reactive Resume وResume Matcher وDossier من حيث الاستخدام والمنصات والرخصة ومسار البيانات.`,
-    twitterDescription: `ثلاث أدوات مجانية للسيرة الذاتية تعمل بنموذج محلي عبر Ollama، وأيها تختار.`,
+    seoTitle: `سيرة ذاتية بذكاء اصطناعي محلي: 5 خيارات مجانية`,
+    intro: `اختر ${reviewLink('reactive-resume', 'ar')} لتصميم السيرة الذاتية وكتابتها، و${reviewLink('resume-matcher', 'ar')} لتكييفها مع كل إعلان وظيفة، و${reviewLink('dossier', 'ar')} لإدارة رحلة البحث عن عمل كلها في مكان واحد. ويصلح ${reviewLink('jadeai', 'ar')} لمن يريد محررا على سطح المكتب، و${reviewLink('career-ops', 'ar')} لمن يعمل في أداة برمجة بالذكاء الاصطناعي. الخمسة مجانية ومفتوحة المصدر، وأربعة منها توثّق النماذج المحلية عبر Ollama، بينما يذكر JadeAI الواجهات المتوافقة مع OpenAI. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق، ويضم الجدول في النهاية جميع أدوات السيرة الذاتية في دليلنا وعددها ${N}.`,
+    metaDescription: `أنشئ سيرتك وكيّفها بذكاء اصطناعي محلي: Reactive Resume وResume Matcher وDossier وJadeAI وCareer-Ops بحسب الاستخدام والرخصة ومسار البيانات.`,
+    twitterDescription: `خمس أدوات مجانية للسيرة الذاتية مع ذكاء اصطناعي محلي، وأيها تختار.`,
     audience: `الباحثون عن عمل الذين يريدون مساعدة الذكاء الاصطناعي في السيرة الذاتية أو رسالة التقديم مع بقاء النص على حواسيبهم`,
     readTime: `6 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -1785,11 +2067,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: `ما أفضل أداة لإنشاء السيرة الذاتية بذكاء اصطناعي محلي؟`,
-        answer: `نرشّح Reactive Resume لإنشاء السيرة نفسها، ففيها قوالب وتصدير بصيغة PDF أو Word. وResume Matcher لتكييفها مع إعلان وظيفة، وDossier لإدارة البحث عن عمل كله. ويمكن لكل منها استخدام نموذج محلي عبر Ollama.`,
+        answer: `خيارنا لبناء السيرة نفسها هو Reactive Resume بقوالبه وتصدير PDF أو Word. ولتكييفها مع إعلان Resume Matcher، ولإدارة البحث كله Dossier، ولمحرر سطح المكتب JadeAI، وللعمل من الطرفية Career-Ops.`,
         bullets: [
           `الكتابة والتصميم: Reactive Resume (مجانية، MIT؛ عبر الإنترنت أو iOS أو Android أو استضافة ذاتية).`,
           `التكييف مع كل إعلان: Resume Matcher (مجانية، Apache-2.0؛ تشغّلها بنفسك).`,
           `إدارة البحث: Dossier (مجانية، AGPL-3.0؛ Windows أو Linux أو استضافة ذاتية).`,
+          `التحرير على الحاسوب: JadeAI (مجانية، Apache-2.0؛ Mac أو Windows أو Docker).`,
+          `العمل داخل أداة برمجة ذكية: Career-Ops (مجانية، MIT؛ Mac وWindows وLinux).`,
           `ليبقى النص على جهازك، شغّل الأداة بنفسك واربط نموذجا محليا.`,
         ],
       },
@@ -1800,7 +2084,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: أداة سيرة ذاتية ورسائل تقديم بقوالب`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: تكييف السيرة مع كل إعلان`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: مساحة عمل للبحث عن وظيفة بمستندات مكيّفة`, anchor: 'pick-dossier' },
-      { label: `مقارنة الخيارات الثلاثة`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: محرر سيرة لسطح المكتب مع قوالب`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: وكيل بحث عن عمل داخل أداة برمجة ذكية`, anchor: 'pick-career-ops' },
+      { label: `مقارنة الخيارات الخمسة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع أدوات السيرة الذاتية في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -1815,13 +2101,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume تبني السيرة، وResume Matcher تكيّفها مع الإعلان، وDossier تدير رحلة البحث كلها؛ ويمكن للثلاثة استخدام نموذج محلي.` },
+          { type: 'one-sentence', text: `Reactive Resume تبني السيرة، وResume Matcher تكيّفها، وDossier تدير البحث، وJadeAI محرر لسطح المكتب، وCareer-Ops تعمل داخل أداة برمجة بالذكاء الاصطناعي.` },
           { type: 'plain-terms', text: `أداة السيرة الذاتية بذكاء اصطناعي محلي تساعدك على الكتابة أو التعديل بنموذج لغوي يعمل على حاسوبك، فلا يلزم إرسال النص إلى خدمة ذكاء اصطناعي سحابية. ولا يصح ذلك إلا إذا شغّلت التطبيق بنفسك وربطت نموذجا محليا.` },
         ],
         items: [
           `الكتابة والقوالب والتصدير: ${reviewLink('reactive-resume', 'ar')}.`,
           `سيرة أساسية واحدة ونسخة مكيّفة لكل إعلان: ${reviewLink('resume-matcher', 'ar')}.`,
           `مستندات مكيّفة مع تتبع الطلبات: ${reviewLink('dossier', 'ar')}.`,
+          `محرر لسطح المكتب مع PDF من صفحة واحدة: ${reviewLink('jadeai', 'ar')}.`,
+          `البحث عن عمل من الطرفية بأداة البرمجة الذكية: ${reviewLink('career-ops', 'ar')}.`,
           `عند استخدام مزوّد سحابي يُرسل نص سيرتك إليه.`,
         ],
       },
@@ -1833,6 +2121,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**إنشاء سيرة أنيقة من الصفر:** ${reviewLink('reactive-resume', 'ar')}.`,
           `**تكييف سيرة موجودة مع إعلانات كثيرة:** ${reviewLink('resume-matcher', 'ar')}.`,
           `**جمع الإعلانات والمستندات وحالة الطلبات:** ${reviewLink('dossier', 'ar')}.`,
+          `**تحرير السيرة في تطبيق على Mac أو Windows:** ${reviewLink('jadeai', 'ar')}.`,
+          `**تقييم الإعلانات وصياغة السيرة من الطرفية:** ${reviewLink('career-ops', 'ar')}.`,
           `**العمل في المتصفح أو الهاتف دون خادم:** لدى ${reviewLink('reactive-resume', 'ar')} خدمة مستضافة تحفظ مستنداتك على خوادم المشغّل.`,
         ],
       },
@@ -1863,9 +2153,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `لا تناسبك إن احتجت إلى تطبيق مكتبي لنظام Mac أو واجهة عربية: التطبيق المكتبي لنظامي Windows وLinux والواجهة بالإنجليزية. ومع نموذج مستضاف [يُرسل استيراد السيرة نص الملف كاملا](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: محرر سيرة لسطح المكتب مع قوالب`,
+        content: [
+          `**JadeAI محرر سيرة مجاني (Apache-2.0) بمثبّتات لنظامي Mac وWindows وصورة Docker.** يذكر [ملف README](https://github.com/LingyiChen-AI/JadeAI) خمسين قالبا وتحريرا بالسحب والإفلات وPDF من صفحة واحدة ومطابقة للإعلان ورسائل تقديم ومقابلات تجريبية.`,
+          `${factsLine('jadeai', 'ar', LABELS.ar)}`,
+          `لا يناسبك إن احتجت إعدادا موثقا لـ Ollama، إذ يذكر [ملف README](https://github.com/LingyiChen-AI/JadeAI) الواجهات المتوافقة مع OpenAI. ويذكر أيضا أن المثبّتات غير موقّعة، لذا يظهر تحذير عند التشغيل الأول (قُرئ في 2 يناير 2027).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: وكيل بحث عن عمل داخل أداة برمجة ذكية`,
+        content: [
+          `**Career-Ops مجموعة مجانية (MIT) من التعليمات والنصوص البرمجية تقيّم الإعلان مقابل سيرتك.** وفق [ملف README](https://github.com/career-ops-hq/career-ops) تصوغ سيرة مكيّفة ورسالة تقديم، وتضغط أنت زر الإرسال. تعمل في Claude Code أو Codex وغيرهما، ويمكنها استخدام Ollama.`,
+          `${factsLine('career-ops', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن أردت تطبيقا بالنقر، فالإعداد يحتاج طرفية وNode.js وأداة برمجة ذكية. وما تقرؤه الأداة، ومنه سيرتك، يذهب إلى مزوّد نموذجها وفق [ملف README](https://github.com/career-ops-hq/career-ops).`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثلاثة`,
+        title: `مقارنة الخيارات الخمسة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. يفتح النقر على الاسم مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -1910,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `ما أفضل أداة لإنشاء السيرة الذاتية بذكاء اصطناعي محلي؟`, a: `Reactive Resume لإنشاء السيرة وتصميمها، وResume Matcher لتكييفها مع الإعلانات، وDossier لإدارة البحث عن عمل. ويتوقف الاختيار على المهمة التي تحتاجها أكثر.` },
           { q: `هل يمكنني كتابة سيرة ذاتية بالذكاء الاصطناعي دون رفعها إلى السحابة؟`, a: `نعم. شغّل أحد هذه التطبيقات على حاسوبك أو خادمك واربط نموذجا محليا مثل الذي يوفره Ollama. أما مع مزوّد سحابي أو خدمة مستضافة فيغادر النص جهازك.` },
-          { q: `هل أدوات السيرة الذاتية هذه مجانية؟`, a: `الثلاثة مسجلة على أنها مجانية ومفتوحة المصدر. وقد يكلّف تشغيل خادم أو استخدام مزوّد ذكاء اصطناعي مدفوع مالا.` },
+          { q: `هل أدوات السيرة الذاتية هذه مجانية؟`, a: `الخمسة مسجلة على أنها مجانية ومفتوحة المصدر. وقد يكلّف تشغيل خادم أو استخدام مزوّد ذكاء اصطناعي مدفوع مالا.` },
           { q: `أي نموذج محلي أحتاج؟`, a: `يذكر مطور Resume Matcher النموذج Llama 3.2 ضمن خيارات Ollama، ويقترح دليل Dossier النموذج qwen2.5:7b بنحو 6 GB من الذاكرة. وليس أي منهما حدا أدنى اختبرته PromptQuorum.` },
           { q: `هل تجتاز السيرة المكتوبة بالذكاء الاصطناعي أنظمة التوظيف؟`, a: `لا تستطيع أي أداة أن تعد بذلك. يبيّن فحص الكلمات المفتاحية الفجوات بين سيرتك والإعلان، والقرار لصاحب العمل.` },
         ],
@@ -1922,6 +2230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ملف README لـ Reactive Resume](https://github.com/reactive-resume/reactive-resume): الميزات والرخصة ومزوّدو الذكاء الاصطناعي.`,
           `[مستودع Resume Matcher](https://github.com/srbhr/Resume-Matcher): الميزات والإعداد والرخصة.`,
           `[مستودع Dossier](https://github.com/AienTech/dossier): الميزات والمنصات وملاحظات الخصوصية.`,
+          `[مستودع JadeAI](https://github.com/LingyiChen-AI/JadeAI): الميزات والمثبّتات والرخصة.`,
+          `[مستودع Career-Ops](https://github.com/career-ops-hq/career-ops): الميزات والإعداد ومسار البيانات.`,
         ],
       },
       relatedReading: {
@@ -1932,14 +2242,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[مراجعة Reactive Resume](/ar/power-local-llm/reactive-resume-review): الإعداد والخصوصية والحدود.`,
           `[مراجعة Resume Matcher](/ar/power-local-llm/resume-matcher-review): مسار البيانات والإعداد.`,
           `[مراجعة Dossier](/ar/power-local-llm/dossier-review): ما تتحقق منه قبل التثبيت.`,
+          `[مراجعة JadeAI](/ar/power-local-llm/jadeai-review): التثبيت ومسار البيانات.`,
+          `[مراجعة Career-Ops](/ar/power-local-llm/career-ops-review): الإعداد والنماذج ومسار البيانات.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف`,
-      description: `أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: مقارنة بين Reactive Resume وResume Matcher وDossier من حيث الاستخدام والمنصات والرخصة ومسار البيانات.`,
+      headline: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 5 خيارات للكتابة والتكييف`,
+      description: `أنشئ سيرتك وكيّفها بذكاء اصطناعي محلي: Reactive Resume وResume Matcher وDossier وJadeAI وCareer-Ops بحسب الاستخدام والرخصة ومسار البيانات.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'ar',
       datePublished: '2027-01-02',
@@ -1959,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 5 خيارات للكتابة والتكييف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1971,12 +2283,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지`,
+    title: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 5가지`,
     heroImage: '/images/best-local-ai-resume-builders-hero-ko.webp',
-    seoTitle: `로컬 AI 이력서 도구 추천: Ollama 지원 3선`,
-    intro: `이력서를 디자인하고 작성하려면 ${reviewLink('reactive-resume', 'ko')}, 채용 공고마다 맞추려면 ${reviewLink('resume-matcher', 'ko')}, 구직 활동 전체를 한곳에서 관리하려면 ${reviewLink('dossier', 'ko')}를 선택합니다. 세 가지 모두 무료 오픈소스이며 Ollama를 통해 내 컴퓨터의 모델을 사용할 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 이력서 도구 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume, Resume Matcher, Dossier를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.`,
-    twitterDescription: `Ollama를 통해 로컬 모델로 쓸 수 있는 무료 이력서 도구 3가지와 선택 방법입니다.`,
+    seoTitle: `로컬 AI 이력서 작성 도구 추천: 무료 오픈소스 5선`,
+    intro: `이력서를 디자인하고 작성하려면 ${reviewLink('reactive-resume', 'ko')}, 채용 공고마다 맞추려면 ${reviewLink('resume-matcher', 'ko')}, 구직 활동 전체를 한곳에서 관리하려면 ${reviewLink('dossier', 'ko')}를 선택합니다. 데스크톱 편집기를 원하면 ${reviewLink('jadeai', 'ko')}, AI 코딩 도구에서 작업하려면 ${reviewLink('career-ops', 'ko')}입니다. 다섯 가지 모두 무료 오픈소스이며, 네 가지는 Ollama로 로컬 모델을 쓰는 방법을 안내하고 JadeAI는 OpenAI 호환 엔드포인트를 언급합니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 이력서 도구 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `로컬 AI로 이력서를 만들고 맞추는 도구 Reactive Resume, Resume Matcher, Dossier, JadeAI, Career-Ops를 용도, 라이선스, 데이터 흐름별로 소개합니다.`,
+    twitterDescription: `로컬 AI와 함께 쓸 수 있는 무료 이력서 도구 5가지와 선택 방법입니다.`,
     audience: `이력서나 자기소개서에 AI의 도움을 받되 글은 내 컴퓨터에 두고 싶은 구직자`,
     readTime: `6분 읽기`,
     educationalLevel: 'Beginner',
@@ -1996,11 +2308,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: `가장 좋은 로컬 AI 이력서 작성 도구는 무엇입니까?`,
-        answer: `이력서 자체를 만들 때는 템플릿과 PDF·Word 내보내기를 갖춘 Reactive Resume를 추천합니다. 공고에 맞춘 수정은 Resume Matcher, 구직 활동 전체 관리는 Dossier입니다. 모두 Ollama를 통해 로컬 모델을 사용할 수 있습니다.`,
+        answer: `이력서 자체를 만들 때는 템플릿과 PDF·Word 내보내기를 갖춘 Reactive Resume를 추천합니다. 공고에 맞출 때는 Resume Matcher, 구직 전체 관리는 Dossier, 데스크톱 편집은 JadeAI, 터미널 작업은 Career-Ops입니다.`,
         bullets: [
           `작성과 디자인: Reactive Resume(무료, MIT, 온라인·iOS·Android·자체 호스팅).`,
           `공고별 맞춤: Resume Matcher(무료, Apache-2.0, 직접 실행).`,
           `구직 관리: Dossier(무료, AGPL-3.0, Windows·Linux·자체 호스팅).`,
+          `컴퓨터에서 편집: JadeAI(무료, Apache-2.0, Mac·Windows·Docker).`,
+          `AI 코딩 도구에서 작업: Career-Ops(무료, MIT, Mac·Windows·Linux).`,
           `글을 내 컴퓨터에 두려면 직접 실행하고 로컬 모델을 연결합니다.`,
         ],
       },
@@ -2011,7 +2325,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: 템플릿을 갖춘 이력서·자기소개서 작성 도구`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: 공고마다 이력서 맞추기`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: 맞춤 문서를 지원하는 구직 작업 공간`, anchor: 'pick-dossier' },
-      { label: `추천 3가지 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('jadeai').name}: 템플릿을 갖춘 데스크톱 이력서 편집기`, anchor: 'pick-jadeai' },
+      { label: `${toolOf('career-ops').name}: AI 코딩 도구 안의 구직 에이전트`, anchor: 'pick-career-ops' },
+      { label: `추천 5가지 비교`, anchor: 'picks-table' },
       { label: `선택 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 모든 이력서 도구`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2026,13 +2342,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동 전체를 관리합니다. 세 가지 모두 로컬 모델을 사용할 수 있습니다.` },
+          { type: 'one-sentence', text: `Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직을 관리하고, JadeAI는 데스크톱 편집기, Career-Ops는 AI 코딩 도구에서 작동합니다.` },
           { type: 'plain-terms', text: `로컬 AI 이력서 도구는 내 컴퓨터에서 실행되는 언어 모델로 이력서 작성과 수정을 돕습니다. 글을 클라우드 AI 서비스로 보낼 필요가 없습니다. 다만 앱을 직접 실행하고 로컬 모델을 연결한 경우에 한합니다.` },
         ],
         items: [
           `작성, 템플릿, 내보내기: ${reviewLink('reactive-resume', 'ko')}.`,
           `기본 이력서 하나와 공고별 맞춤본: ${reviewLink('resume-matcher', 'ko')}.`,
           `맞춤 문서와 지원 현황 관리: ${reviewLink('dossier', 'ko')}.`,
+          `한 페이지 PDF를 내보내는 데스크톱 편집기: ${reviewLink('jadeai', 'ko')}.`,
+          `AI 코딩 도구로 터미널에서 구직: ${reviewLink('career-ops', 'ko')}.`,
           `클라우드 제공업체를 쓰면 이력서 글이 그 업체로 전송됩니다.`,
         ],
       },
@@ -2044,6 +2362,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**보기 좋은 이력서를 처음부터 만들기:** ${reviewLink('reactive-resume', 'ko')}.`,
           `**기존 이력서를 여러 공고에 맞추기:** ${reviewLink('resume-matcher', 'ko')}.`,
           `**공고, 문서, 지원 상태를 함께 관리하기:** ${reviewLink('dossier', 'ko')}.`,
+          `**Mac이나 Windows 앱에서 이력서 편집:** ${reviewLink('jadeai', 'ko')}.`,
+          `**터미널에서 공고 평가와 이력서 초안 작성:** ${reviewLink('career-ops', 'ko')}.`,
           `**서버 없이 브라우저나 휴대전화에서 쓰기:** ${reviewLink('reactive-resume', 'ko')}는 호스팅 서비스를 제공하며 문서는 운영자의 서버에 저장됩니다.`,
           `**한국어 화면으로 쓰기:** ${reviewLink('resume-matcher', 'ko')}의 공식 저장소는 한국어 화면을 제공한다고 안내합니다. 국내 채용 양식에 맞는지는 내보낸 결과로 확인하십시오.`,
         ],
@@ -2075,9 +2395,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac 데스크톱 앱이나 한국어 화면이 필요하면 맞지 않습니다. 데스크톱 앱은 Windows와 Linux용이며 화면은 영어입니다. 호스팅 모델을 쓰면 [이력서를 가져올 때 파일의 전체 글이 전송됩니다](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_jadeai: {
+        id: 'pick-jadeai',
+        title: `${toolOf('jadeai').name}: 템플릿을 갖춘 데스크톱 이력서 편집기`,
+        content: [
+          `**JadeAI는 Mac·Windows 설치 파일과 Docker 이미지를 제공하는 무료(Apache-2.0) 이력서 편집기입니다.** [README](https://github.com/LingyiChen-AI/JadeAI)는 템플릿 50종, 드래그 앤 드롭, 한 페이지 PDF, 공고 비교, 자기소개서, 모의 면접을 안내합니다.`,
+          `${factsLine('jadeai', 'ko', LABELS.ko)}`,
+          `문서화된 Ollama 설정이 필요하면 맞지 않습니다. [README](https://github.com/LingyiChen-AI/JadeAI)가 언급하는 것은 OpenAI 호환 엔드포인트입니다. 설치 파일에 서명이 없어 처음 실행할 때 경고가 뜬다고도 안내합니다(2027년 1월 2일 확인).`,
+        ],
+      },
+      pick_career_ops: {
+        id: 'pick-career-ops',
+        title: `${toolOf('career-ops').name}: AI 코딩 도구 안의 구직 에이전트`,
+        content: [
+          `**Career-Ops는 공고를 이력서와 비교해 점수를 매기는 무료(MIT) 지시문과 스크립트 모음입니다.** [README](https://github.com/career-ops-hq/career-ops)에 따르면 맞춤 이력서와 자기소개서 초안을 만들고 제출은 본인이 합니다. Claude Code나 Codex 등에서 작동하며 Ollama도 쓸 수 있습니다.`,
+          `${factsLine('career-ops', 'ko', LABELS.ko)}`,
+          `클릭해서 쓰는 앱을 원하면 맞지 않습니다. 터미널, Node.js, AI 코딩 도구가 필요합니다. [README](https://github.com/career-ops-hq/career-ops)에 따르면 이력서를 포함해 읽힌 내용은 그 모델 제공업체로 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 3가지 비교`,
+        title: `추천 5가지 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2122,7 +2460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: `가장 좋은 로컬 AI 이력서 작성 도구는 무엇입니까?`, a: `작성과 디자인은 Reactive Resume, 공고별 맞춤은 Resume Matcher, 구직 관리는 Dossier입니다. 어떤 작업이 가장 필요한지에 따라 고릅니다.` },
           { q: `클라우드에 올리지 않고 AI로 이력서를 쓸 수 있습니까?`, a: `네. 이 앱 중 하나를 내 컴퓨터나 서버에서 실행하고 Ollama 등의 로컬 모델을 연결하면 됩니다. 클라우드 제공업체나 호스팅 서비스를 쓰면 글이 컴퓨터 밖으로 나갑니다.` },
-          { q: `이 이력서 도구들은 무료입니까?`, a: `세 가지 모두 무료 오픈소스로 기록되어 있습니다. 서버 운영이나 유료 AI 제공업체 이용에는 비용이 들 수 있습니다.` },
+          { q: `이 이력서 도구들은 무료입니까?`, a: `다섯 가지 모두 무료 오픈소스로 기록되어 있습니다. 서버 운영이나 유료 AI 제공업체 이용에는 비용이 들 수 있습니다.` },
           { q: `어떤 로컬 모델이 필요합니까?`, a: `Resume Matcher 개발사는 Ollama 선택지 중 하나로 Llama 3.2를 안내하고, Dossier 안내는 메모리 약 6 GB의 qwen2.5:7b를 제안합니다. 둘 다 PromptQuorum이 시험한 최소 사양은 아닙니다.` },
           { q: `AI로 만든 이력서는 채용 시스템을 통과합니까?`, a: `어떤 도구도 약속할 수 없습니다. 키워드 점검은 이력서와 공고의 차이를 보여 줄 뿐이며 결정은 채용하는 쪽이 합니다.` },
         ],
@@ -2134,6 +2472,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume README](https://github.com/reactive-resume/reactive-resume): 기능, 라이선스, AI 제공업체.`,
           `[Resume Matcher 저장소](https://github.com/srbhr/Resume-Matcher): 기능, 설치, 라이선스.`,
           `[Dossier 저장소](https://github.com/AienTech/dossier): 기능, 플랫폼, 개인정보 안내.`,
+          `[JadeAI 저장소](https://github.com/LingyiChen-AI/JadeAI): 기능, 설치 파일, 라이선스.`,
+          `[Career-Ops 저장소](https://github.com/career-ops-hq/career-ops): 기능, 설치, 데이터 흐름.`,
         ],
       },
       relatedReading: {
@@ -2144,14 +2484,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume 리뷰](/ko/power-local-llm/reactive-resume-review): 설치, 개인정보, 한계.`,
           `[Resume Matcher 리뷰](/ko/power-local-llm/resume-matcher-review): 데이터 흐름과 설치.`,
           `[Dossier 리뷰](/ko/power-local-llm/dossier-review): 설치 전 확인 사항.`,
+          `[JadeAI 리뷰](/ko/power-local-llm/jadeai-review): 설치와 데이터 흐름.`,
+          `[Career-Ops 리뷰](/ko/power-local-llm/career-ops-review): 설치, 모델, 데이터 흐름.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지`,
-      description: `로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume, Resume Matcher, Dossier를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.`,
+      headline: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 5가지`,
+      description: `로컬 AI로 이력서를 만들고 맞추는 도구 Reactive Resume, Resume Matcher, Dossier, JadeAI, Career-Ops를 용도, 라이선스, 데이터 흐름별로 소개합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'ko',
       datePublished: '2027-01-02',
@@ -2171,7 +2513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 5가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },

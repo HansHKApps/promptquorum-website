@@ -1830,6 +1830,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'why-local-llm-refuses-harmless-requests',
   'huiyi-review',
   'resume-matcher-review',
+  'career-ops-review',
+  'jadeai-review',
   'ostt-review',
   'local-studio-review',
   'ai-go-review',

@@ -1255,6 +1255,8 @@ import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 import { app as app_huiyi } from './apps/huiyi'
 import { app as app_resume_matcher } from './apps/resume-matcher'
+import { app as app_jadeai } from './apps/jadeai'
+import { app as app_career_ops } from './apps/career-ops'
 import { app as app_ostt } from './apps/ostt'
 import { app as app_local_studio } from './apps/local-studio'
 import { app as app_ai_go } from './apps/ai-go'
@@ -2543,6 +2545,8 @@ export const localAiApps: ToolRecord[] = [
   app_cedesk,
   app_huiyi,
   app_resume_matcher,
+  app_jadeai,
+  app_career_ops,
   app_ostt,
   app_local_studio,
   app_ai_go,

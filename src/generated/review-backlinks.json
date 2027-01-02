@@ -1207,6 +1207,7 @@
     "home-assistant-assist"
   ],
   "dossier": [
+    "career-ops",
     "resume-matcher"
   ],
   "draw-things": [
@@ -4419,6 +4420,7 @@
   ],
   "reactive-resume": [
     "dossier",
+    "jadeai",
     "resume-matcher"
   ],
   "real-esrgan": [
@@ -4471,6 +4473,10 @@
   ],
   "rescript": [
     "vidbee"
+  ],
+  "resume-matcher": [
+    "career-ops",
+    "jadeai"
   ],
   "return-editor": [
     "stella"

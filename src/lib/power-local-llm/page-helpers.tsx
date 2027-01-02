@@ -1777,6 +1777,8 @@ const HUB_THEMES: Array<{
       'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
+      'career-ops-review',
+      'jadeai-review',
       'x-anylabeling-review',
       'ultrajournal-review',
       'local-ai-notes-review',
