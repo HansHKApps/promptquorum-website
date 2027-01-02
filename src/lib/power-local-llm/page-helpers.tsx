@@ -1286,6 +1286,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'wigolo-review',
       'penguinharness-review',
       'agent-safehouse-review',
       'resident-review',

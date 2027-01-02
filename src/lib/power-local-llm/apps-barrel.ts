@@ -1271,6 +1271,7 @@ import { app as app_siliconscope } from './apps/siliconscope'
 import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_sdnext } from './apps/sdnext'
 import { app as app_paritok } from './apps/paritok'
+import { app as app_wigolo } from './apps/wigolo'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
