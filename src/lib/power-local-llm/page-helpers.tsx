@@ -798,6 +798,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'siliconscope-review',
       'why-local-llm-refuses-harmless-requests',
       'fregata-review',
       'tonguetype-review',
@@ -977,6 +978,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'ai-go-review',
       'radostllm-review',
       'metalmind-review',
       'inferencer-review',
@@ -1283,6 +1285,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'penguinharness-review',
+      'agent-safehouse-review',
       'resident-review',
       'verzeta-studio-review',
       'ownai-review',
@@ -1746,6 +1750,7 @@ const HUB_THEMES: Array<{
     colorDot: 'bg-amber-400',
     slugs: [
       'resume-matcher-review',
+      'x-anylabeling-review',
       'ultrajournal-review',
       'local-ai-notes-review',
       'cogitae-review',
@@ -1903,6 +1908,13 @@ const HUB_THEMES: Array<{
     slugs: [
       'ostt-review',
       'huiyi-review',
+      'local-transcriber-review',
+      'kea-voice-review',
+      'fully-local-transcribe-review',
+      'vocaldi-review',
+      'voiceflow-review',
+      'braina-review',
+      'oats-review',
       'vocatim-review',
       'viska-review',
       'thoth-ai-scribe-review',
@@ -2214,6 +2226,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'ia-locale-facile-studio-review',
       'localpix-review',
       'conjure-review',
       'kokon-review',

@@ -6077,7 +6077,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2027-01-02",
+      "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6095,7 +6095,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1243 listed projects."
+          "title": "The 14 categories of the directory, covering 1256 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -32381,6 +32381,240 @@
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ai-go-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "fully-local-transcribe-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "kea-voice-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-transcriber-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "voiceflow-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "vocaldi-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ia-locale-facile-studio-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "oats-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "braina-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "penguinharness-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "agent-safehouse-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "siliconscope-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "x-anylabeling-review": {
+      "dateModified": "2027-01-01",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-01",
       "hasSections": true,
       "langs": [
         "en",

@@ -1256,6 +1256,19 @@ import { app as app_huiyi } from './apps/huiyi'
 import { app as app_resume_matcher } from './apps/resume-matcher'
 import { app as app_ostt } from './apps/ostt'
 import { app as app_local_studio } from './apps/local-studio'
+import { app as app_ai_go } from './apps/ai-go'
+import { app as app_fully_local_transcribe } from './apps/fully-local-transcribe'
+import { app as app_kea_voice } from './apps/kea-voice'
+import { app as app_local_transcriber } from './apps/local-transcriber'
+import { app as app_voiceflow } from './apps/voiceflow'
+import { app as app_vocaldi } from './apps/vocaldi'
+import { app as app_ia_locale_facile_studio } from './apps/ia-locale-facile-studio'
+import { app as app_oats } from './apps/oats'
+import { app as app_braina } from './apps/braina'
+import { app as app_penguinharness } from './apps/penguinharness'
+import { app as app_agent_safehouse } from './apps/agent-safehouse'
+import { app as app_siliconscope } from './apps/siliconscope'
+import { app as app_x_anylabeling } from './apps/x-anylabeling'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2500,6 +2513,19 @@ export const localAiApps: ToolRecord[] = [
   app_resume_matcher,
   app_ostt,
   app_local_studio,
+  app_ai_go,
+  app_fully_local_transcribe,
+  app_kea_voice,
+  app_local_transcriber,
+  app_voiceflow,
+  app_vocaldi,
+  app_ia_locale_facile_studio,
+  app_oats,
+  app_braina,
+  app_penguinharness,
+  app_agent_safehouse,
+  app_siliconscope,
+  app_x_anylabeling,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

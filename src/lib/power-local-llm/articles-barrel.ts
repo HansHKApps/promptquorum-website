@@ -1498,6 +1498,19 @@ import { article as a_huiyi_review } from './articles/huiyi-review'
 import { article as a_resume_matcher_review } from './articles/resume-matcher-review'
 import { article as a_ostt_review } from './articles/ostt-review'
 import { article as a_local_studio_review } from './articles/local-studio-review'
+import { article as a_ai_go_review } from './articles/ai-go-review'
+import { article as a_fully_local_transcribe_review } from './articles/fully-local-transcribe-review'
+import { article as a_kea_voice_review } from './articles/kea-voice-review'
+import { article as a_local_transcriber_review } from './articles/local-transcriber-review'
+import { article as a_voiceflow_review } from './articles/voiceflow-review'
+import { article as a_vocaldi_review } from './articles/vocaldi-review'
+import { article as a_ia_locale_facile_studio_review } from './articles/ia-locale-facile-studio-review'
+import { article as a_oats_review } from './articles/oats-review'
+import { article as a_braina_review } from './articles/braina-review'
+import { article as a_penguinharness_review } from './articles/penguinharness-review'
+import { article as a_agent_safehouse_review } from './articles/agent-safehouse-review'
+import { article as a_siliconscope_review } from './articles/siliconscope-review'
+import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3033,6 +3046,19 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'resume-matcher-review': a_resume_matcher_review,
   'ostt-review': a_ostt_review,
   'local-studio-review': a_local_studio_review,
+  'ai-go-review': a_ai_go_review,
+  'fully-local-transcribe-review': a_fully_local_transcribe_review,
+  'kea-voice-review': a_kea_voice_review,
+  'local-transcriber-review': a_local_transcriber_review,
+  'voiceflow-review': a_voiceflow_review,
+  'vocaldi-review': a_vocaldi_review,
+  'ia-locale-facile-studio-review': a_ia_locale_facile_studio_review,
+  'oats-review': a_oats_review,
+  'braina-review': a_braina_review,
+  'penguinharness-review': a_penguinharness_review,
+  'agent-safehouse-review': a_agent_safehouse_review,
+  'siliconscope-review': a_siliconscope_review,
+  'x-anylabeling-review': a_x_anylabeling_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
