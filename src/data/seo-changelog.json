@@ -293672,5 +293672,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "0f37c882-f2cb-41b8-b6a5-14e6ec015072",
+    "slug": "/power-local-llm/best-local-ai-chatbot-platforms",
+    "date": "2027-01-02T11:32:50.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "self hosted ai chatbot",
+      "local ai chatbot platform",
+      "discord bot ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

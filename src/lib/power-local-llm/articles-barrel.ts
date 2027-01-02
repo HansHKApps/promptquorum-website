@@ -369,6 +369,7 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_ai_chatbot_platforms } from './articles/best-local-ai-chatbot-platforms'
 import { article as a_best_local_ai_one_click_installers } from './articles/best-local-ai-one-click-installers'
 import { article as a_best_local_ai_resume_builders } from './articles/best-local-ai-resume-builders'
 import { article as a_best_local_rag_frameworks } from './articles/best-local-rag-frameworks'
@@ -1774,6 +1775,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-ai-chatbot-platforms': a_best_local_ai_chatbot_platforms,
   'best-local-ai-one-click-installers': a_best_local_ai_one_click_installers,
   'best-local-ai-resume-builders': a_best_local_ai_resume_builders,
   'best-local-rag-frameworks': a_best_local_rag_frameworks,

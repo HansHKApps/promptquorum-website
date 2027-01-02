@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
+    "excerpt": "Host your own AI bot: LangBot, AstrBot, NanoClaw and four more platforms for chat apps, support desks, team chat and forums, with local model options.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Chatbot-Plattformen mit lokaler KI: 7 Tipps",
+    "excerpt": "Eigenen KI-Bot hosten: LangBot, AstrBot, NanoClaw und vier weitere Plattformen für Messenger, Support, Teamchat und Foren, auch mit lokalen Modellen.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Chatbots à IA locale : 7 plateformes à héberger",
+    "excerpt": "Hébergez votre bot d’IA : LangBot, AstrBot, NanoClaw et quatre autres plateformes pour messageries, support, chat d’équipe et forums, en local aussi.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIチャットボット基盤7選",
+    "excerpt": "自分のサーバーでAIボットを運用。LangBot、AstrBot、NanoClawなど7つを、チャット、顧客対応、社内チャット、掲示板の用途別に比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 聊天机器人平台：精选 7 款",
+    "excerpt": "在自己的服务器上运行 AI 机器人：LangBot、AstrBot、NanoClaw 等 7 个平台，按聊天应用、客服、团队聊天和论坛对比。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Chatbots con IA local: 7 plataformas para alojar",
+    "excerpt": "Aloja tu propio bot de IA: LangBot, AstrBot, NanoClaw y cuatro plataformas más para mensajería, soporte, chat de equipo y foros, con modelos locales.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Chatbots com IA local: 7 plataformas para hospedar",
+    "excerpt": "Hospede seu próprio bot de IA: LangBot, AstrBot, NanoClaw e mais quatro plataformas para mensagens, suporte, chat de equipe e fóruns, em local também.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "منصات روبوتات دردشة بذكاء محلي: 7 خيارات",
+    "excerpt": "شغّل روبوت ذكاء على خادمك: مقارنة LangBot وAstrBot وNanoClaw وأربع منصات أخرى للمراسلة ودعم العملاء ودردشة الفرق والمنتديات بنماذج محلية.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 챗봇 플랫폼 추천 7가지",
+    "excerpt": "내 서버에서 AI 봇을 운영합니다. LangBot, AstrBot, NanoClaw 등 7개 플랫폼을 메신저, 고객지원, 팀 채팅, 게시판 용도별로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local AI Installers: 7 One-Click Setup Picks",
     "excerpt": "Set up local AI without typing commands: Pinokio, Stability Matrix, Plinth and four more installers compared by job, platform, licence and data flow.",
     "publishDate": "2027-01-02",
