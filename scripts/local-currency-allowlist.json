@@ -378,6 +378,10 @@
     "src/lib/power-local-llm/articles/uncensored-ai-writing-cloud.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan and credit prices of aiWriter.ai, Sudowrite, Novelcrafter, Genesis Writer and Underfiction; no hardware or shop prices.",
       "date": "2027-01-01"
+    },
+    "src/lib/power-local-llm/articles/paritok-review.ts": {
+      "reason": "All dollar amounts are Paritok's hosted compression price, credit and top-up limits, billed by Paritok in US dollars only; no hardware or retail prices.",
+      "date": "2027-01-02"
     }
   }
 }
