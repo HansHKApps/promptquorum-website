@@ -6263,5 +6263,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "x-anylabeling-review",
     "url": "/power-local-llm/x-anylabeling-review"
+  },
+  "agent-qa": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agent-qa-review",
+    "url": "/power-local-llm/agent-qa-review"
   }
 }

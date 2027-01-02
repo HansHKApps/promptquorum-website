@@ -46467,6 +46467,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agent-qa-review",
+        "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
+        "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-studio-review",
         "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
         "url": "/power-local-llm/local-studio-review",
@@ -46512,17 +46520,9 @@
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 401,
+    "totalCount": 402,
     "capped": true
   },
   "AutoRAG": {
@@ -51227,6 +51227,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agent-qa-review",
+        "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
+        "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/braina-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "caretaky-review",
-        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
-        "url": "/power-local-llm/caretaky-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1094,
+    "totalCount": 1095,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56007,6 +56007,20 @@
         "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
         "url": "/power-local-llm/x-anylabeling-review",
         "dateModified": "2027-01-01",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Agent QA": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "agent-qa-review",
+        "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
+        "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       }
     ],
