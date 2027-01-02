@@ -1776,6 +1776,7 @@ const HUB_THEMES: Array<{
     slugs: [
       'resuma-review',
       'applire-review',
+      'destbreso-cv-generator-review',
       'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
