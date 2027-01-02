@@ -6419,6 +6419,21 @@
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
   },
+  "resuma": {
+    "cluster": "power-local-llm",
+    "urlSlug": "resuma-review",
+    "url": "/power-local-llm/resuma-review"
+  },
+  "applire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applire-review",
+    "url": "/power-local-llm/applire-review"
+  },
+  "destbreso-cv-generator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "destbreso-cv-generator-review",
+    "url": "/power-local-llm/destbreso-cv-generator-review"
+  },
   "applyjin": {
     "cluster": "power-local-llm",
     "urlSlug": "applyjin-review",
