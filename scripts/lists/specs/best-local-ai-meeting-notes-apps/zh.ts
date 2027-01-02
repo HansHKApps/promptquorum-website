@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的10款精选',
+  title: '本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的11款精选',
   seoTitle: '本地AI会议纪要应用推荐：Mac、Windows、手机',
-  metaDescription: '10款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。',
-  twitterDescription: '该选哪款会议纪要应用？10款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。',
-  intro: '要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这10款应用覆盖：{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes} 和 {app:prokoll}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 {N} 款应用。',
+  metaDescription: '11款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。',
+  twitterDescription: '该选哪款会议纪要应用？11款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。',
+  intro: '要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这11款应用覆盖：{app:huiyi}、{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes} 和 {app:prokoll}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 {N} 款应用。',
   audience: '想录下会议、通话和访谈，并得到转写与总结，又不想把音频上传到云端记录服务的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地AI会议纪要应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑出的10款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑出的11款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。',
     plain: '会议纪要应用会录下一次通话或会议，先生成转写，再生成带笔记或待办事项的总结。“本地”指应用在你自己的电脑或手机上完成这些工作，而不是交给网络服务；“不拉机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，请留意“运行方式”一列。',
     items: [
       '适合大多数人的免费应用：{app:yogurt}（Mac、Windows、Linux）。',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       '付费：{app:talat}（Mac 和 Windows，提供一次性买断选项）和 {app:viska}（iPhone 和安卓，一次性买断）。混合型：{app:clearminutes}（iPhone、Mac、Windows，免费计划对 AI 总结设有每月上限）。',
       '团队自托管：{app:diariz}（Docker，带说话人标签）。',
       '听写（用语音输入文字）和单纯的录音转写是另外的任务，各有专门的清单：请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)和[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。',
+      '在 Mac、Windows 和安卓上获得带发言人的字幕：{app:huiyi}（免费，Apache-2.0）。',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Mac 或 Windows，付费且提供一次性买断选项：**{app:talat}。',
       '**同时有 Mac 或 Windows 应用的 iPhone 方案：**{app:clearminutes}。**iPhone 或安卓，一次性买断：**{app:viska}。',
       '**团队共用的服务器，带说话人标签：**{app:diariz}。',
+      '**在电脑和安卓上免费获得带发言人的实时字幕：**{app:huiyi}。',
       '**想缩小范围：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -122,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Prokoll 是一款适用于 Mac 的会议笔记应用，据[其网站](https://prokoll.com/en/)介绍，它录制你的麦克风和 Mac 播放的声音，转写时标注谁说了什么，并在 Mac 上生成摘要、决定事项和行动项，无机器人加入通话，也无需账户。** 网站标注需要 Apple 芯片（M1 或更新）、16 GB 内存和 macOS 15 或更高版本，支持包括瑞典语、挪威语、丹麦语和芬兰语在内的九种会议语言，并称首次会议免费。',
       skip: '如果你想要一次性价格、开源软件，或会议中途切换语言，请跳过：[网站](https://prokoll.com/en/pricing/)介绍的是首次会议之后每台 Mac 的年度授权，没有显示源代码，每场会议只用一种语言转写。开发方表示，转写内容会在说话时出现，但说话人和笔记要在停止录音后才生成。',
     },
+    {
+      slug: 'huiyi',
+      role: 'Mac、Windows、安卓上的免费字幕与发言人识别',
+      bestFor: '免费字幕，三个系统',
+      why: '**HuiYi 是一款免费的 Apache-2.0 会议助手，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，无需机器人即可录制麦克风和电脑声音，语音识别和说话人分离默认在设备上运行。** 它显示实时字幕，并通过你接入的 AI 服务生成纪要，也可以是本地 Ollama 服务器。README 列出 macOS 14.2 及以上、Windows 10 或 11、Android 8 及以上；安卓版只能通过麦克风录音。',
+      skip: '如果你需要 iPhone 或 Linux 版（[README](https://github.com/LingyiChen-AI/huiyi) 未列出），或不想在 Mac 上遇到安全提示，请跳过：开发者称 Mac 版本未经公证。另请检查设置，因为远程识别、翻译和 AI 纪要会把音频或文字发送给所选服务。',
+    },
   ],
   table: {
-    title: '10款推荐应用对比',
+    title: '11款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -163,9 +172,9 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '最好的本地AI会议纪要应用是哪一款？', a: '对大多数人来说是 Yogurt：免费、采用 MIT 许可证，可在 Mac、Windows 和 Linux 上运行。Meetily 和 StenoAI 用本地 Ollama 模型生成总结，Anarlog 适合自己记笔记的人，talat 是提供一次性买断的付费选项；手机上选 Clearminutes 或 Viska，需要共享服务器则选 Diariz。合适的选择取决于你的设备，以及你想要免费还是付费的应用。' },
-      { q: '哪些会议纪要应用不会以机器人身份加入通话？', a: '据各开发者介绍，Yogurt、Meetily、StenoAI、Anarlog、talat 和 Clearminutes 都在你自己的设备上录音，通话中没有机器人。{app:vexa} 则相反：它会派机器人进入 Google Meet、Microsoft Teams 或 Zoom，由你自己托管；据其 [README](https://github.com/Vexa-ai/vexa)，快速入门使用托管的语音转文字令牌，除非你把它指向自己的服务。' },
+      { q: '哪些会议纪要应用不会以机器人身份加入通话？', a: '据各开发者介绍，HuiYi、Yogurt、Meetily、StenoAI、Anarlog、talat 和 Clearminutes 都在你自己的设备上录音，通话中没有机器人。{app:vexa} 则相反：它会派机器人进入 Google Meet、Microsoft Teams 或 Zoom，由你自己托管；据其 [README](https://github.com/Vexa-ai/vexa)，快速入门使用托管的语音转文字令牌，除非你把它指向自己的服务。' },
       { q: '哪些会议纪要应用可以在 iPhone 或安卓手机上使用？', a: 'Clearminutes 覆盖 iPhone 和 iPad，另有 Mac 和 Windows 应用；Viska 覆盖 iPhone、iPad 和安卓。Yogurt 的 iPhone 应用处于公开测试阶段，talat 的手机应用需要许可证。文末表格列出了所有在“平台”中显示 iOS 或安卓的带标签应用。' },
-      { q: '这些会议纪要应用中哪些是免费的？', a: '据各开发者介绍，Yogurt 和 StenoAI 免费且采用 MIT 许可证；Diariz 在 AGPL-3.0 下可免费自托管，并提供商业许可证。Meetily、Anarlog 和 Clearminutes 是免费增值，有免费版或免费计划，另有付费档。talat 和 Viska 是付费的，talat 从免费试用开始；限制请查看各应用的评测。' },
+      { q: '这些会议纪要应用中哪些是免费的？', a: '据各开发者介绍，Yogurt 和 StenoAI 免费且采用 MIT 许可证；Diariz 在 AGPL-3.0 下可免费自托管，并提供商业许可证。Meetily、Anarlog 和 Clearminutes 是免费增值，有免费版或免费计划，另有付费档。talat 和 Viska 是付费的，talat 从免费试用开始；限制请查看各应用的评测。HuiYi 也标注为免费。' },
       { q: '本地会议纪要应用需要联网吗？', a: '通常只需要一次：本地应用在首次使用时下载语音和总结模型，据各开发者介绍，之后主要步骤可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，像 Anarlog 这样的混合型应用可能把音频或文本发给你选的服务商。想验证自己的设置，请在下载完成后断开网络，录一场简短的测试会议。' },
       { q: '我需要告诉别人我在录音吗？', a: '多数情况下需要，但取决于你和参与者所在的地方：各国对通话录音的规定不同，有些要求所有人都同意。不拉机器人的应用不会让任何人知道正在录音，所以在法律要求的情况下，请告知参与者并取得同意。PromptQuorum 不提供法律意见；请确认适用于你的规则。' },
       { q: '会议纪要、听写和语音转文字有什么区别？', a: '会议纪要应用会录下一次通话或一间会议室里的声音，并返回转写以及总结、笔记或待办事项。听写是边说边把内容输入到另一个应用里，语音转文字则是把已有录音转成文字。很多应用能完成不止一项；这些任务请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)和[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。' },

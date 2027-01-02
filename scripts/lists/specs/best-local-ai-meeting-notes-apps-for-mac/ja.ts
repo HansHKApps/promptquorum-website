@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAI議事録アプリのおすすめ10選：通話の録音と要約',
-  seoTitle: 'Mac向けローカルAI議事録アプリのおすすめ10選',
-  metaDescription: 'ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ10選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。',
-  twitterDescription: 'Macにはどの議事録アプリを入れるべきでしょうか。ボットなしで通話を録音する10個のアプリを、macOSのバージョン、カレンダー連携、メニューバー、価格タイプ別に整理しました。情報はアプリの記録に基づきます。',
-  intro: 'Macで通話を録音し、文字起こしとメモを得る主な方法は、次の10個のアプリでほぼ網羅できます。{app:talat}、{app:meeting-transcriber}、{app:biscotti}、{app:humla}、{app:dicta-actnow}、{app:muesli}、{app:openoats}、{app:aloe-scribe}、{app:ghosty-notes}、{app:prokoll}です。このリストはMac向けに選んでいます。各アプリが必要とするmacOSのバージョンとチップ、通話の音声をどう取り込むか、カレンダー連携やメニューバーのアイコンがあるかを、開発元の説明に沿って見ています。すべてのデバイスを見るには[議事録アプリの全デバイス向けリスト](/power-local-llm/best-local-ai-meeting-notes-apps)を、音声で文字を入力するなら[Mac向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-mac)を、録音をテキストに変えるなら[Mac向け音声テキスト変換のリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。価格タイプ、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはMacが記録にある議事録アプリ{N}個がすべて載っています。',
+  title: 'Mac向けローカルAI議事録アプリのおすすめ11選：通話の録音と要約',
+  seoTitle: 'Mac向けローカルAI議事録アプリのおすすめ11選',
+  metaDescription: 'ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ11選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。',
+  twitterDescription: 'Macにはどの議事録アプリを入れるべきでしょうか。ボットなしで通話を録音する11個のアプリを、macOSのバージョン、カレンダー連携、メニューバー、価格タイプ別に整理しました。情報はアプリの記録に基づきます。',
+  intro: 'Macで通話を録音し、文字起こしとメモを得る主な方法は、次の11個のアプリでほぼ網羅できます。{app:huiyi}、{app:talat}、{app:meeting-transcriber}、{app:biscotti}、{app:humla}、{app:dicta-actnow}、{app:muesli}、{app:openoats}、{app:aloe-scribe}、{app:ghosty-notes}、{app:prokoll}です。このリストはMac向けに選んでいます。各アプリが必要とするmacOSのバージョンとチップ、通話の音声をどう取り込むか、カレンダー連携やメニューバーのアイコンがあるかを、開発元の説明に沿って見ています。すべてのデバイスを見るには[議事録アプリの全デバイス向けリスト](/power-local-llm/best-local-ai-meeting-notes-apps)を、音声で文字を入力するなら[Mac向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-mac)を、録音をテキストに変えるなら[Mac向け音声テキスト変換のリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。価格タイプ、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはMacが記録にある議事録アプリ{N}個がすべて載っています。',
   audience: '録音ボットを通話に参加させず、通話・インタビュー・講義を録音して文字起こしとメモを得たいMacユーザー',
   readTime: '9分で読める',
   primaryTerm: 'Mac向けローカルAI議事録アプリ',
@@ -18,13 +18,13 @@ export const copy: ListCopy = {
       'カレンダーのリマインドと会議名：talat（Apple、Google、Outlookのカレンダー）、Biscotti（Apple純正カレンダーアプリのカレンダー）、Muesli（macOSのカレンダーまたはGoogleカレンダー）。',
       'メニューバーのアイコン：Meeting TranscriberとOpenOats。Dictaはメニューバーのアイコンの表示と非表示を選べます。',
       '無料：Meeting Transcriber、Biscotti、Humla、Muesli、OpenOats。買い切りのライセンス：DictaとAloe Scribe。talatは永久ライセンスの選択肢を挙げています。',
-      '古いMac：Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOatsはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。開発元が挙げているのはApple Siliconのみです。',
+      '古いMac：Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOats、HuiYiはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。IntelにもあるHuiYiを除き、開発元が挙げているのはApple Siliconのみです。',
       'スマートフォンでの録音はiPhoneの領域です。[iPhone向け議事録アプリのリスト](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)をご覧ください。音声での入力と単なる録音は別の用途です。[Mac向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-mac)と[Mac向け音声テキスト変換のリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。',
     ],
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向け議事録アプリ10個を、macOSのバージョン、通話の取り込み方、カレンダー連携、メニューバー、価格タイプで選びました。プラットフォーム、価格タイプ、ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'Mac向け議事録アプリ11個を、macOSのバージョン、通話の取り込み方、カレンダー連携、メニューバー、価格タイプで選びました。プラットフォーム、価格タイプ、ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: '議事録アプリは、通話を録音して文字起こしを作り、決定事項やタスクを含む要約を作ります。「ローカル」とは、アプリがその処理をWebサービスではなくお使いのMac上で行うことを指し、「ボットなし」とは録音用のボットが通話に参加しないことを指すだけです。オンライン機能を任意で備えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'カレンダーのリマインドと永久ライセンスの選択肢：{app:talat}。無料で、カレンダーを使った話者の割り当て：{app:biscotti}。',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       '買い切りのライセンス：{app:dicta-actnow}と{app:aloe-scribe}。無料で、同じアプリに音声入力もある：{app:muesli}。',
       'スマートフォンでの録音はiPhoneの領域で、専用のリストがあります。[iPhone向け議事録アプリのリスト](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)をご覧ください。',
       '音声での入力と単なる録音は別の用途で、それぞれ専用のリストがあります。[Mac向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-mac)と[Mac向け音声テキスト変換のリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。',
+      'Mac・Windows・Androidで話者名付き字幕：{app:huiyi}（無料、Apache-2.0）。',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**無料でオープンソース：**{app:meeting-transcriber}、{app:humla}、{app:openoats}は各サイトによればMITライセンスで、{app:muesli}はGitHubでソースを公開しており、{app:biscotti}は無料ですがオープンソースではなくソース公開型です。',
       '**一度だけ支払う：**{app:dicta-actnow}と{app:aloe-scribe}は無料体験のあとに買い切りのライセンスを販売し、{app:talat}は月額と年額のプランに並べて永久ライセンスの選択肢を挙げています。',
       '**開発元によれば既定で要約がMac内にとどまる：**{app:talat}、{app:biscotti}、{app:dicta-actnow}、{app:aloe-scribe}、{app:humla}（端末内モードの場合）。{app:meeting-transcriber}は、公式サイトによれば、ローカルモデルに向け直さない限り要約にClaudeのコマンドラインツールを使います。',
+      '**Intel Macでも使える無料の話者名付きライブ字幕：**{app:huiyi}。',
     ],
   },
   picks: [
@@ -121,15 +123,22 @@ export const copy: ListCopy = {
       why: '**Prokollは、[サイト](https://prokoll.com/en/)によれば、マイクとMacが再生する音を録音し、誰が話したかを付けて文字起こしし、要約・決定事項・アクションポイントをMac上で作成するMac向けの会議ノートアプリで、通話にボットは参加せず、アカウントも不要です。** サイトにはApple Silicon（M1以降）で16 GBのメモリとmacOS 15以降が必要と記載され、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語を含む9つの会議言語が挙げられ、最初の会議は無料とされています。',
       skip: '買い切り価格、オープンソース、途中で言語が切り替わる会議が必要な場合は見送ってください。[サイト](https://prokoll.com/en/pricing/)には、最初の会議のあとはMac 1台ごとの年間ライセンスと記載され、ソースコードは示されておらず、各会議は1つの言語で文字起こしされます。提供元によれば、文字起こしは話している間に表示されますが、話者の判別とノートは録音を止めた後になります。',
     },
+    {
+      slug: 'huiyi',
+      role: 'Apple SiliconとIntel対応のボットなし無料字幕',
+      bestFor: '話者名・Intelも対応',
+      why: '**HuiYiはApache-2.0の無料会議アシスタントです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、ボットなしでマイクとパソコンの音を取り込み、音声認識と話者分離は標準で端末上で実行します。** ライブ字幕を表示し、接続したAIサービス（ローカルのOllamaサーバーも可）でメモを作成します。READMEはApple SiliconとIntelのmacOS 14.2以降を記載し、通話の取り込みに仮想オーディオドライバーは不要と説明しています。',
+      skip: 'iPhoneやLinux版が必要な場合（[README](https://github.com/LingyiChen-AI/huiyi)に記載はありません）や、Macでセキュリティ確認を避けたい場合は向きません。開発元によればMac版は公証されていません。クラウド認識、翻訳、AIメモは音声や文章を選んだサービスに送るため、設定も確認してください。',
+    },
   ],
   table: {
-    title: '10個の候補の比較',
+    title: '11個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取っています。',
   },
   how: {
     title: 'macOSのバージョン、通話の取り込み方、処理が行われる場所で選ぶ',
     items: [
-      '**まずmacOSとチップを確認します。**開発元は10個の候補すべてでApple Siliconを挙げ、Intel Macを挙げるものはありません。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOatsはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。',
+      '**まずmacOSとチップを確認します。**開発元は11個の候補すべてでApple Siliconを挙げ、Intel Macも挙げるのはHuiYiだけです。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOats、HuiYiはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。',
       '**システム音声の権限の確認画面が出ることを想定します。**ボットなしで通話の相手側を取り込むにはmacOSの権限が必要です。Meeting Transcriberはマイクとシステム音声の録音、Muesliは画面とシステム音声の録音、Biscottiはマイク、システム音声、カレンダーへのアクセスを求めます。「システム設定」の「プライバシーとセキュリティ」で許可してください。',
       '**4つの作業を分けて考えます。**取り込み、文字起こし、要約、保存は、それぞれ別の場所で動くことがあります。Meeting TranscriberはMac上で文字起こしをしますが、要約は既定でClaudeのコマンドラインツールを使います。HumlaとMuesliは任意のホスト型エンジンを挙げ、BiscottiとDictaが説明するMCPで接続したアシスタントは、読み取った内容を自社の提供元に送ります。「動作環境」の列にはローカルまたはハイブリッドが表示されます。',
       '**最初の本番の通話の前に、Wi-Fiを切ってテストします。**オンラインのうちにモデルをダウンロードし、Wi-Fiを切って短い録音を試し、文字起こしと要約が出ることを確認してください。Biscottiとtalatはオフラインで動くと述べ、Aloe ScribeとDictaは、モデルのダウンロードや更新の確認など挙げられた少数の作業のときだけオンラインになると述べています。',
@@ -153,7 +162,7 @@ export const copy: ListCopy = {
     title: 'よくある間違い',
     items: [
       '**「ボットなし」を「何もMacの外に出ない」と思い込む。**ボットなしの取り込みは、録音用のボットが通話に参加しないことを示すだけです。[Meeting Transcriberのサイト](https://meetingtranscriber.app)は要約の手順が既定でClaude CLI経由のクラウドモデルを使うと述べ、[Muesliのサイト](https://muesli.works)は任意のホスト型エンジンを挙げています。「動作環境」の列と各候補の説明を確認してください。',
-      '**Intel Macや古いmacOSにインストールする。**開発元はApple Siliconを挙げており、macOSの最低バージョンは13から15まで幅があります。インストールの前に、Appleメニューの「このMacについて」を開いてください。',
+      '**Intel Macや古いmacOSにインストールする。**IntelにもHuiYiは対応しますが、ほかの開発元はApple Siliconを挙げており、macOSの最低バージョンは13から15まで幅があります。インストールの前に、Appleメニューの「このMacについて」を開いてください。',
       '**システム音声の権限を飛ばす。**通話の相手側を取り込むには必要です。[Meeting Transcriberのサイト](https://meetingtranscriber.app)は必須としており、[Muesliのサイト](https://muesli.works)は画面とシステム音声の録音の権限を挙げています。「システム設定」の「プライバシーとセキュリティ」で許可してください。',
       '**テストせずにオフラインの記載を信じる。**オンラインのうちにモデルをダウンロードし、Wi-Fiを切って短いテスト会議を録音してから、アプリに頼るようにしてください。',
       '**送信内容を読まずにAIアシスタントを接続する。**[Biscottiのサイト](https://biscottiapp.com)と[Dictaのサイト](https://actnow.dev/dicta)は、接続したクラウドのアシスタントが読み取った内容を自社のモデル提供元に送ると述べています。共有してよいメモだけに接続してください。',
@@ -164,9 +173,9 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'Mac向けのローカルAI議事録アプリでおすすめはどれですか。', a: 'お使いのmacOSのバージョンと、録音まわりで何が必要かによって変わります。talatはカレンダーのリマインドと永久ライセンスの選択肢がほしい人向け、Biscottiはカレンダーを使って話者を割り当てる無料アプリ、Meeting TranscriberとOpenOatsはメニューバーのアイコンがあります。Humlaはオフラインモードのあるオープンソース、Muesliは音声入力も備え、DictaとAloe Scribeは買い切りのライセンスです。それぞれの理由は上の候補に書いてあります。' },
-      { q: 'これらの議事録アプリはIntel Macで動きますか。', a: '開発元が挙げているのはApple Siliconで、10個の候補のどれもIntel Macを挙げていません。Meeting Transcriberは、文字起こしがNeural Engineで動くためIntel Macは非対応と述べ、HumlaはIntelを未対応としています。macOSの最低バージョンは、Aloe ScribeとHumlaのmacOS 13から、talat、Biscotti、Dicta、ProkollのmacOS 15まで幅があります。' },
+      { q: 'これらの議事録アプリはIntel Macで動きますか。', a: 'HuiYiはREADMEによるとApple SiliconのほかIntel Macでも動きます。ほかの10個の候補はIntel対応を挙げていません。Meeting Transcriberは、文字起こしがNeural Engineで動くためIntel Macは非対応と述べ、HumlaはIntelを未対応としています。macOSの最低バージョンは、Aloe ScribeとHumlaのmacOS 13から、talat、Biscotti、Dicta、ProkollのmacOS 15まで幅があります。' },
       { q: 'これらのアプリはボットなしでどうやって通話を録音するのですか。', a: '会議に参加者として入る代わりに、Mac自身の音声を取り込みます。Meeting TranscriberはmacOS 14.2で導入された音声取得のインターフェースを挙げ、talat、Humla、Aloe Scribe、OpenOatsはマイクと通話の音声を別々のストリーム、チャンネル、トラックとして録音すると説明しています。これにはmacOSの権限が必要で、通話に録音ツールが表示されないため、参加者には知らせておくべきです。' },
-      { q: 'これらのMacアプリのうち、無料または買い切りのものはどれですか。', a: 'Meeting Transcriber、Biscotti、Humla、Muesli、OpenOatsは、各サイトによれば無料です。DictaとAloe Scribeは無料体験のあとに買い切りのライセンスを販売し、talatは月額と年額のプランに並べて永久ライセンスの選択肢を挙げています。「価格」の列には無料、フリーミアム、有料が表示されます。' },
+      { q: 'これらのMacアプリのうち、無料または買い切りのものはどれですか。', a: 'Meeting Transcriber、Biscotti、Humla、Muesli、OpenOatsは、各サイトによれば無料です。DictaとAloe Scribeは無料体験のあとに買い切りのライセンスを販売し、talatは月額と年額のプランに並べて永久ライセンスの選択肢を挙げています。「価格」の列には無料、フリーミアム、有料が表示されます。HuiYiも無料と記載されています。' },
       { q: 'これらの議事録アプリはインターネットなしで動きますか。', a: '多くはダウンロードのあとに動きます。アプリは初回の利用時に音声モデルとAIモデルを取得します。Biscottiとtalatはオフラインで動くと述べ、Aloe ScribeとDictaは、モデルのダウンロードや更新の確認など挙げられた少数の作業のときだけオンラインになると述べています。「動作環境」の列にはローカルまたはハイブリッドが表示されます。ご自身の環境で確かめるには、ダウンロードのあとにWi-Fiを切り、短い録音を試してください。' },
       { q: 'iPhone向けの議事録アプリはMacでも動きますか。', a: '動くものもあります。Basil、LocalBrief、Vocatimの開発元は、Mac上で通話の音声をボットなしで取り込むMacアプリを説明しており、この3つは下の表に載っています。スマートフォンでの録音には[iPhone向け議事録アプリのリスト](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)をご覧ください。' },
       { q: '録音していることを同席者に伝える必要はありますか。', a: '多くの場合は必要ですが、ご自身と参加者がどこにいるかによります。録音に関する規則は国によって異なり、全員の同意を求める国もあります。通話に参加しないアプリは録音していることを誰にも示さないため、参加者に知らせ、法律が求める場合は同意を得てください。PromptQuorumは法的助言を行いません。ご自身に適用される規則を確認してください。' },

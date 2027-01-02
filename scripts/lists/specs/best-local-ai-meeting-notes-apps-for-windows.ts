@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-meeting-notes-apps-for-windows/ko'
 // Meeting notes = record a call or a room, get a transcript and a summary. Typing by voice belongs to the Windows dictation list, plain recordings to the Windows speech-to-text list.
 // Picks chosen for Windows: installer route, Windows version and hardware, sound capture, call apps the maker names, price model; each read on the maker's own page on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local AI Meeting Notes Apps for Windows: 8 Picks for Calls on a Windows PC',
+  title: 'Best Local AI Meeting Notes Apps for Windows: 9 Picks for Calls on a Windows PC',
   seoTitle: 'Best Local AI Meeting Notes Apps for Windows PCs',
-  metaDescription: 'Eight meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.',
-  twitterDescription: 'Which meeting notes app should you pick on a Windows PC? Eight apps that record a call and write the notes on your own PC, by installer, call apps the maker names and price, with facts from the app records.',
-  intro: 'Eight apps cover the main ways to turn a call on a Windows PC into a transcript and notes: {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} and {app:wafflenote}. This list is for meetings, which means capturing a call and getting notes back; for typing by voice use the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows), and for turning recordings into text the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged meeting notes.',
+  metaDescription: 'Nine meeting notes apps for Windows that record calls and write notes on your PC: Yogurt, AutoDoc, Meetily, Scrieb and more. Installer, price, licence.',
+  twitterDescription: 'Which meeting notes app should you pick on a Windows PC? Nine apps that record a call and write the notes on your own PC, by installer, call apps the maker names and price, with facts from the app records.',
+  intro: 'Nine apps cover the main ways to turn a call on a Windows PC into a transcript and notes: {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} and {app:wafflenote}. This list is for meetings, which means capturing a call and getting notes back; for typing by voice use the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows), and for turning recordings into text the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged meeting notes.',
   audience: 'Windows users who want to record calls and meetings and get a transcript and a summary without sending the audio to a cloud notetaker',
   readTime: '8 min read',
   primaryTerm: 'local AI meeting notes apps for Windows',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight meeting-notes apps for Windows are picked by installer, hardware needs, call apps the maker names and price, with platforms, price and licence read from each app’s directory record.',
+    one: 'Nine meeting-notes apps for Windows are picked by installer, hardware needs, call apps the maker names and price, with platforms, price and licence read from each app’s directory record.',
     plain: 'A meeting-notes app records a call, writes a transcript and then a summary with notes or action items. “Local” means the app does that work on your own PC instead of a web service, while “bot-free” only means that no recorder joins the call. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free, open source: {app:yogurt} (MIT) and {app:autodoc} (AGPL-3.0, records the screen too). Free edition with a paid tier: {app:meetily}.',
@@ -43,6 +43,7 @@ export const en: ListCopy = {
       'Pay once: {app:aloe-scribe} and {app:talat}, both with a free trial first.',
       'Microsoft Store listing: {app:clearminutes}. Local or cloud chosen for each step: {app:wafflenote}.',
       'Typing by voice and plain recordings are different jobs and have their own lists: see the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows) and the [Windows speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Captions with speaker names on Mac, Windows and Android: {app:huiyi} (free, Apache-2.0).',
     ],
   },
   which: {
@@ -54,6 +55,7 @@ export const en: ListCopy = {
       '**A free plan with a daily limit, or a Snapdragon laptop:** {app:scrieb}. **Pay once with a free trial first:** {app:aloe-scribe} or {app:talat}.',
       '**Install from the Microsoft Store without admin rights:** {app:clearminutes}. **Calls in Slack, Discord, WhatsApp or Telegram, local or cloud for each step:** {app:wafflenote}.',
       '**Also worth a look:** {app:phorminx}, a Windows-only open-source app in early versions, {app:note67} for Whisper and Ollama notes, and {app:minutes} for meetings saved as Markdown files; the [open-source list](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) compares them.',
+      '**Free live captions with speaker names:** {app:huiyi}.',
       '**Another device:** the [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) and [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) meeting notes lists.',
     ],
   },
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**Wafflenote records the sound of a call on your PC with no bot, and [the maker’s site](https://www.wafflenote.com) says you choose “This computer” or “Cloud” separately for the transcript, the notes and Ask.** It offers a signed installer for Windows 10 and 11 and names Zoom, Google Meet, Microsoft Teams, Slack, Webex, Discord, WhatsApp and Telegram.',
       skip: 'Skip it if you want every step to stay on the PC without checking settings: the site does not state the default, and says cloud mode sends the sound for transcription. It states no software licence, and its free tier covers only the first meetings before a Pro plan is needed.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Free Bot-Free Captions With Speaker Names on Windows',
+      bestFor: 'Free captions on Windows',
+      why: '**HuiYi is a free, Apache-2.0 meeting assistant that, according to its [README](https://github.com/LingyiChen-AI/huiyi), captures your microphone and the computer’s sound with no bot and runs speech recognition and speaker separation on the device by default.** It shows live captions and writes notes through an AI service you connect, which can be a local Ollama server. The README lists Windows 10 or 11 on x64, with a setup file that needs no administrator rights and a portable zip.',
+      skip: 'Skip it if you want an iPhone or Linux app, which the [README](https://github.com/LingyiChen-AI/huiyi) does not list, or no security prompt on a Mac: the maker says the Mac build is not notarised. Check the settings too, because remote recognition, translation and AI notes send audio or text to the service you choose.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -158,7 +167,7 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best local AI meeting notes app for Windows?', a: 'It depends on how you want to install and pay. Yogurt is the free, MIT-licensed pick, AutoDoc the free open-source app that also records the screen, Meetily the one with local Ollama summaries, and Aloe Scribe and talat the paid apps with a one-time option. The picks above give the reason for each.' },
       { q: 'Which of these apps work with Teams, Zoom and Google Meet?', a: 'According to their makers, Yogurt detects Zoom, Teams and Google Meet calls, and AutoDoc, Scrieb, Aloe Scribe, talat, Clearminutes and Wafflenote name those three too, and several add Webex, Slack or Discord. Meetily’s README says it supports multiple meeting platforms and names none, so test one call before you rely on it.' },
-      { q: 'Which of these meeting notes apps are free on Windows?', a: 'Yogurt and AutoDoc are free according to their makers, and Meetily has a free edition with a paid Pro tier. Scrieb, Clearminutes and Wafflenote have free plans or tiers with limits, Aloe Scribe and talat start with a free trial, and the Price column shows free, freemium or paid for every app. Check each review for limits.' },
+      { q: 'Which of these meeting notes apps are free on Windows?', a: 'Yogurt and AutoDoc are free according to their makers, and Meetily has a free edition with a paid Pro tier. Scrieb, Clearminutes and Wafflenote have free plans or tiers with limits, Aloe Scribe and talat start with a free trial, and the Price column shows free, freemium or paid for every app. Check each review for limits. HuiYi is also listed as free.' },
       { q: 'Do I need a graphics card or a particular processor?', a: 'Not always. Yogurt’s README says it runs on the processor without a graphics card, and Aloe Scribe and Meetily name a processor with AVX2. Scrieb says its default transcription model depends on whether the PC has a 6 GB graphics card, and it offers a native build for Snapdragon laptops; for the others the makers list x64 or 64-bit Windows, so check the maker’s page for your PC.' },
       { q: 'Do these apps work without internet on Windows?', a: 'Usually once the models are downloaded, according to the makers. Aloe Scribe and Scrieb say they work offline after setup, AutoDoc calls itself offline after setup, and talat says transcription and summaries work offline while the licence is checked in the background. The Runs column shows Local or Hybrid; to check your own setup, switch the network off after the download and record a short test call.' },
       { q: 'Do I need a separate app if Teams, Zoom or Meet already offer notes?', a: 'Those features belong to the call software and its settings, and they are not in the directory, so PromptQuorum did not compare them. The apps here run on your own PC outside the call software, without a bot joining, and they work for any call app the maker supports. Typing by voice is a different job: see the [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows).' },

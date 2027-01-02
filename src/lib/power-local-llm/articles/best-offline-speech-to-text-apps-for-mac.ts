@@ -174,6 +174,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "Developers, local server"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "Files with speaker labels"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "Scripted file transcription"
     }
   ],
   "de": [
@@ -208,6 +216,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "Entwickler, lokaler Server"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "Dateien mit Sprechern"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "Dateien per Skript"
     }
   ],
   "fr": [
@@ -242,6 +258,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "Développeurs, serveur local"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "Fichiers avec les voix"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "Transcription scriptée"
     }
   ],
   "ja": [
@@ -276,6 +300,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "開発者向け、ローカルサーバー"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "話者付きのファイル"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "スクリプトで文字起こし"
     }
   ],
   "zh": [
@@ -310,6 +342,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "开发者，本地服务器"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "带说话人的文件转写"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "脚本化文件转写"
     }
   ],
   "es": [
@@ -344,6 +384,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "Desarrolladores, servidor local"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "Archivos con hablantes"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "Transcripción con scripts"
     }
   ],
   "pt": [
@@ -378,6 +426,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "Desenvolvedores, servidor local"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "Arquivos com falantes"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "Transcrição via scripts"
     }
   ],
   "ar": [
@@ -412,6 +468,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "المطورون، خادم محلي"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "ملفات مع أسماء المتحدثين"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "تفريغ مبرمج للملفات"
     }
   ],
   "ko": [
@@ -446,6 +510,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "whisper-cpp",
       "bestFor": "개발자, 로컬 서버"
+    },
+    {
+      "slug": "huiyi",
+      "bestFor": "화자 구분 파일 전사"
+    },
+    {
+      "slug": "ostt",
+      "bestFor": "스크립트 파일 전사"
     }
   ]
 }
@@ -462,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions`,
-    seoTitle: `Best Offline Speech-to-Text Apps for Mac: 8 Picks`,
-    intro: `Eight apps cover most ways to turn a recording into text on a Mac: ${reviewLink('vibe-transcribe', 'en')}, ${reviewLink('aiko', 'en')}, ${reviewLink('weesper-transcribe', 'en')}, ${reviewLink('whisper-mate', 'en')}, ${reviewLink('macparakeet', 'en')}, ${reviewLink('audioscript', 'en')}, ${reviewLink('mlx-audio', 'en')} and ${reviewLink('whisper-cpp', 'en')}. This is the Mac edition of the [offline speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps), with picks chosen for how apps install and run on macOS. Price, platforms, licence and last update come from each app’s directory record, and the long table at the end lists all ${N} reviewed apps whose record lists macOS.`,
-    metaDescription: `Eight speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.`,
-    twitterDescription: `Which speech-to-text app should you pick on a Mac? Eight apps for files, subtitles and live captions, by chip and need, with price and licence from the app records.`,
+    title: `Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions`,
+    seoTitle: `Best Offline Speech-to-Text Apps for Mac: 10 Picks`,
+    intro: `Ten apps cover most ways to turn a recording into text on a Mac: ${reviewLink('huiyi', 'en')}, ${reviewLink('ostt', 'en')}, ${reviewLink('vibe-transcribe', 'en')}, ${reviewLink('aiko', 'en')}, ${reviewLink('weesper-transcribe', 'en')}, ${reviewLink('whisper-mate', 'en')}, ${reviewLink('macparakeet', 'en')}, ${reviewLink('audioscript', 'en')}, ${reviewLink('mlx-audio', 'en')} and ${reviewLink('whisper-cpp', 'en')}. This is the Mac edition of the [offline speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps), with picks chosen for how apps install and run on macOS. Price, platforms, licence and last update come from each app’s directory record, and the long table at the end lists all ${N} reviewed apps whose record lists macOS.`,
+    metaDescription: `Ten speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.`,
+    twitterDescription: `Which speech-to-text app should you pick on a Mac? Ten apps for files, subtitles and live captions, by chip and need, with price and licence from the app records.`,
     audience: `Mac users who want to turn interviews, lectures, calls and videos into text, or to caption the audio their Mac plays, without uploading it to a transcription service`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -507,7 +579,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Live Bilingual Captions for Mac Audio`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Python Library and Server for Apple Silicon`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: Command-Line Engine With Metal and Core ML`, anchor: 'pick-whisper-cpp' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: Free File Import, Speaker Labels and Subtitle Export`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: Terminal Tool for Transcribing Files and Scripting`, anchor: 'pick-ostt' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Speech-to-Text Apps for Mac in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -522,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight speech-to-text apps are picked for the Mac by chip and need, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten speech-to-text apps are picked for the Mac by chip and need, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Speech-to-text turns spoken audio into written text. “Local” means the app does the work on your own Mac instead of sending the audio to a web service. Some apps also offer optional online engines or translation services, so check the Runs column.` },
         ],
         items: [
@@ -531,6 +605,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'en')}: live bilingual captions for system audio, selected apps or the microphone.`,
           `${reviewLink('mlx-audio', 'en')} and ${reviewLink('whisper-cpp', 'en')}: a Python library and a command-line engine for Apple silicon, both with a local server.`,
           `Typing by voice into other Mac apps is a different job with its own list: [offline dictation apps for Mac](/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `Files and live captions with speaker labels: ${reviewLink('huiyi', 'en')}.`,
+          `Files from the terminal or a script: ${reviewLink('ostt', 'en')} (Linux, macOS).`,
         ],
       },
       whichApp: {
@@ -544,6 +620,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Subtitles you edit before export, or the audio of a call or video app:** ${reviewLink('whisper-mate', 'en')}.`,
           `**Free app for files, video links and meetings on an Apple silicon Mac:** ${reviewLink('macparakeet', 'en')}. **Live captions of what your Mac plays:** ${reviewLink('audioscript', 'en')}.`,
           `**Scripts and local servers on Apple silicon:** ${reviewLink('mlx-audio', 'en')} for Python, ${reviewLink('whisper-cpp', 'en')} for the command line and an HTTP server.`,
+          `**Recordings with speaker names, in a window:** ${reviewLink('huiyi', 'en')}.`,
+          `**Transcribe files from the terminal on Linux or a Mac:** ${reviewLink('ostt', 'en')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -618,9 +696,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you do not want to use a terminal: Vibe or Aiko give you a window for the same kind of models.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: Free File Import, Speaker Labels and Subtitle Export`,
+        content: [
+          `**HuiYi is a free, Apache-2.0 app that, according to its [README](https://github.com/LingyiChen-AI/huiyi), imports audio and video files and transcribes them on the device with SenseVoice or Whisper, and also captions meetings live.** It labels speakers and exports text, Word, Markdown and SRT or VTT subtitle files. The README lists macOS 14.2 or later on Apple silicon and Intel.`,
+          `${factsLine('huiyi', 'en', LABELS.en)}`,
+          `Skip it if you only need a plain transcript with the least setup; Vibe is the more direct choice. The maker says the Mac build is not notarised, and with a Soniox or cloud engine selected the audio is sent to that service.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: Terminal Tool for Transcribing Files and Scripting`,
+        content: [
+          `**OSTT is a free, MIT-licensed command-line tool that, according to its [README](https://github.com/kristoferlund/ostt), transcribes audio files with local Parakeet, Whisper, Moonshine or Voxtral models.** It reads WAV, MP3, M4A and other formats without ffmpeg, can retry a recording with another model and prints JSON for scripts. On a Mac it uses the GPU through Metal, and release 0.0.40 has files for Apple silicon and Intel.`,
+          `${factsLine('ostt', 'en', LABELS.en)}`,
+          `Skip it if you want a window with buttons, a phone app or Windows: it is used from the terminal on Linux and macOS. With a cloud model selected, the audio is sent to that provider.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -647,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `How We Chose`,
         content: [
           `Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review. A licence named here covers the app itself; the speech models an app downloads carry their own licences.`,
-          `The eight picks were chosen for the Mac and follow each maker’s website, README or App Store listing, linked in the pick. PromptQuorum did not run or benchmark these apps on a Mac for this list, so it makes no claim about accuracy or speed.`,
+          `The ten picks were chosen for the Mac and follow each maker’s website, README or App Store listing, linked in the pick. PromptQuorum did not run or benchmark these apps on a Mac for this list, so it makes no claim about accuracy or speed.`,
           `An app is only listed with its own PromptQuorum review, and only made a pick when its record shows a dated update. Apps with no dated update are shown without a date, never as “no update”.`,
         ],
       },
@@ -672,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Which of these apps work on an Intel Mac?`, a: `Weesper Transcribe’s page lists a universal app that also runs on Intel Macs with AVX2 support, and Aiko’s page says transcription on an Intel Mac is very slow. MacParakeet’s site says Intel Macs are not supported, AudioScript’s page says there is no Intel build at the moment, and mlx-audio’s README describes Apple silicon only. For Vibe, Whisper Mate and Whisper.cpp, check the maker’s page for your Mac before you install.` },
           { q: `Which apps can caption the audio my Mac is playing?`, a: `AudioScript shows live bilingual subtitles for system audio, selected apps or the microphone. Whisper Mate captures the audio of another app such as a call or video, Vibe’s README lists system-audio input and a realtime preview, and MacParakeet’s site describes meeting recording of system audio and microphone with a live transcript. Apple’s Live Captions, described above, also transcribes computer audio on Apple silicon Macs.` },
           { q: `Which apps export subtitle files such as SRT and VTT?`, a: `Aiko, Weesper Transcribe, Whisper Mate, MacParakeet and Vibe name SRT and VTT exports on their makers’ pages, listings or READMEs. AudioScript’s page mentions Markdown export only. For mlx-audio and Whisper.cpp, which are developer tools, read the README before you rely on a subtitle format.` },
-          { q: `Which of these apps are free?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio and Whisper.cpp are listed as free. Aiko is paid with a one-time price. Weesper Transcribe and Whisper Mate are free to install with in-app purchases, so read their App Store listings for the limits.` },
+          { q: `Which of these apps are free?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio and Whisper.cpp are listed as free. Aiko is paid with a one-time price. Weesper Transcribe and Whisper Mate are free to install with in-app purchases, so read their App Store listings for the limits. HuiYi and OSTT are also listed as free.` },
           { q: `Which apps label different speakers?`, a: `Vibe’s README and MacParakeet’s site describe speaker diarization. Whisper Mate’s listing describes setting a speaker for each subtitle, and AudioScript’s page describes speaker separation in meeting mode. Aiko’s maker says speaker identification is not supported yet, and Weesper Transcribe’s page does not mention speaker labels.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.` },
         ],
@@ -704,8 +800,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions`,
-      description: `Eight speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.`,
+      headline: `Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions`,
+      description: `Ten speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -725,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -737,11 +833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste Offline-Speech-to-Text-Apps für den Mac: 8 Empfehlungen für Dateien, Untertitel und Live-Untertitel`,
-    seoTitle: `Beste Offline-Speech-to-Text-Apps für den Mac: 8 Tipps`,
-    intro: `Acht Apps decken die meisten Wege ab, auf dem Mac eine Aufnahme in Text zu verwandeln: ${reviewLink('vibe-transcribe', 'de')}, ${reviewLink('aiko', 'de')}, ${reviewLink('weesper-transcribe', 'de')}, ${reviewLink('whisper-mate', 'de')}, ${reviewLink('macparakeet', 'de')}, ${reviewLink('audioscript', 'de')}, ${reviewLink('mlx-audio', 'de')} und ${reviewLink('whisper-cpp', 'de')}. Das ist die Mac-Ausgabe der [Liste der Offline-Speech-to-Text-Apps](/de/power-local-llm/best-offline-speech-to-text-apps); die Empfehlungen sind danach gewählt, wie sich die Apps unter macOS installieren und ausführen lassen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die lange Tabelle am Ende führt alle ${N} geprüften Apps auf, deren Eintrag macOS nennt.`,
-    metaDescription: `Acht Speech-to-Text-Apps für den Mac, die auf Ihrem Gerät transkribieren: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp u. a. Preis, Chip, Lizenz.`,
-    twitterDescription: `Welche Speech-to-Text-App passt auf Ihren Mac? Acht Apps für Dateien, Untertitel und Live-Untertitel, nach Chip und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
+    title: `Beste Offline-Speech-to-Text-Apps für den Mac: 10 Empfehlungen für Dateien, Untertitel und Live-Untertitel`,
+    seoTitle: `Beste Offline-Speech-to-Text-Apps für den Mac: 10 Tipps`,
+    intro: `Zehn Apps decken die meisten Wege ab, auf dem Mac eine Aufnahme in Text zu verwandeln: ${reviewLink('huiyi', 'de')}, ${reviewLink('ostt', 'de')}, ${reviewLink('vibe-transcribe', 'de')}, ${reviewLink('aiko', 'de')}, ${reviewLink('weesper-transcribe', 'de')}, ${reviewLink('whisper-mate', 'de')}, ${reviewLink('macparakeet', 'de')}, ${reviewLink('audioscript', 'de')}, ${reviewLink('mlx-audio', 'de')} und ${reviewLink('whisper-cpp', 'de')}. Das ist die Mac-Ausgabe der [Liste der Offline-Speech-to-Text-Apps](/de/power-local-llm/best-offline-speech-to-text-apps); die Empfehlungen sind danach gewählt, wie sich die Apps unter macOS installieren und ausführen lassen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die lange Tabelle am Ende führt alle ${N} geprüften Apps auf, deren Eintrag macOS nennt.`,
+    metaDescription: `Zehn Speech-to-Text-Apps für den Mac, die auf Ihrem Gerät transkribieren: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp u. a. Preis, Chip, Lizenz.`,
+    twitterDescription: `Welche Speech-to-Text-App passt auf Ihren Mac? Zehn Apps für Dateien, Untertitel und Live-Untertitel, nach Chip und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Mac-Nutzer, die Interviews, Vorlesungen, Gespräche und Videos in Text umwandeln oder den Ton ihres Macs mit Untertiteln versehen möchten, ohne ihn zu einem Transkriptionsdienst hochzuladen`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -782,7 +878,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Zweisprachige Live-Untertitel für Mac-Ton`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Python-Bibliothek und Server für Apple Silicon`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: Kommandozeilen-Engine mit Metal und Core ML`, anchor: 'pick-whisper-cpp' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: Dateiimport, Sprechertrennung und Untertitel-Export, kostenlos`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: Terminal-Werkzeug für Dateien und Skripte`, anchor: 'pick-ostt' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Speech-to-Text-Apps für den Mac im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -797,7 +895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Speech-to-Text-Apps, nach Chip und Bedarf für den Mac ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn Speech-to-Text-Apps, nach Chip und Bedarf für den Mac ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Speech-to-Text wandelt gesprochene Sprache in geschriebenen Text um. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Mac erledigt, statt den Ton an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines oder Übersetzungsdienste; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -806,6 +904,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'de')}: zweisprachige Live-Untertitel für Systemton, einzelne Apps oder das Mikrofon.`,
           `${reviewLink('mlx-audio', 'de')} und ${reviewLink('whisper-cpp', 'de')}: eine Python-Bibliothek und eine Kommandozeilen-Engine für Apple Silicon, beide mit lokalem Server.`,
           `Per Sprache in andere Mac-Apps zu tippen ist eine andere Aufgabe mit eigener Liste: [Offline-Diktier-Apps für den Mac](/de/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `Dateien und Live-Untertitel mit Sprechern: ${reviewLink('huiyi', 'de')}.`,
+          `Dateien aus Terminal oder Skript: ${reviewLink('ostt', 'de')} (Linux, macOS).`,
         ],
       },
       whichApp: {
@@ -819,6 +919,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Untertitel, die Sie vor dem Export bearbeiten, oder der Ton einer Anruf- oder Video-App:** ${reviewLink('whisper-mate', 'de')}.`,
           `**Kostenlose App für Dateien, Video-Links und Meetings auf einem Mac mit Apple Silicon:** ${reviewLink('macparakeet', 'de')}. **Live-Untertitel für das, was Ihr Mac abspielt:** ${reviewLink('audioscript', 'de')}.`,
           `**Skripte und lokale Server auf Apple Silicon:** ${reviewLink('mlx-audio', 'de')} für Python, ${reviewLink('whisper-cpp', 'de')} für die Kommandozeile und einen HTTP-Server.`,
+          `**Aufnahmen mit Sprechernamen, mit Oberfläche:** ${reviewLink('huiyi', 'de')}.`,
+          `**Dateien im Terminal unter Linux oder auf dem Mac transkribieren:** ${reviewLink('ostt', 'de')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -893,9 +995,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie kein Terminal nutzen möchten: Vibe oder Aiko bieten ein Fenster für ähnliche Modelle.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: Dateiimport, Sprechertrennung und Untertitel-Export, kostenlos`,
+        content: [
+          `**HuiYi ist eine kostenlose App unter Apache-2.0, die laut [README](https://github.com/LingyiChen-AI/huiyi) Audio- und Videodateien importiert und auf dem Gerät mit SenseVoice oder Whisper transkribiert und Meetings live untertitelt.** Sie kennzeichnet Sprecher und exportiert Text, Word, Markdown und SRT- oder VTT-Untertitel. Die README nennt macOS ab 14.2 auf Apple Silicon und Intel.`,
+          `${factsLine('huiyi', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie nur ein einfaches Transkript mit wenig Einrichtung brauchen; Vibe ist direkter. Laut Hersteller ist die Mac-Version nicht notarisiert, und mit Soniox oder einer Cloud-Engine geht das Audio an diesen Dienst.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: Terminal-Werkzeug für Dateien und Skripte`,
+        content: [
+          `**OSTT ist ein kostenloses Kommandozeilenwerkzeug unter MIT-Lizenz, das laut [README](https://github.com/kristoferlund/ostt) Audiodateien mit lokalen Parakeet-, Whisper-, Moonshine- oder Voxtral-Modellen transkribiert.** Es liest WAV, MP3, M4A und weitere Formate ohne ffmpeg, wiederholt eine Aufnahme mit anderem Modell und gibt JSON für Skripte aus. Auf dem Mac nutzt es die GPU über Metal, und Version 0.0.40 bietet Dateien für Apple Silicon und Intel.`,
+          `${factsLine('ostt', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine Oberfläche mit Schaltflächen, eine Handy-App oder Windows brauchen: Es wird im Terminal unter Linux und macOS genutzt. Mit einem Cloud-Modell geht das Audio an diesen Anbieter.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -922,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `So haben wir ausgewählt`,
         content: [
           `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen. Eine hier genannte Lizenz gilt für die App selbst; die Sprachmodelle, die eine App herunterlädt, haben eigene Lizenzen.`,
-          `Die acht Empfehlungen sind für den Mac gewählt und folgen der Website, der README oder dem App-Store-Eintrag des jeweiligen Herstellers, die bei der Empfehlung verlinkt sind. PromptQuorum hat diese Apps für diese Liste auf keinem Mac ausgeführt oder gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.`,
+          `Die zehn Empfehlungen sind für den Mac gewählt und folgen der Website, der README oder dem App-Store-Eintrag des jeweiligen Herstellers, die bei der Empfehlung verlinkt sind. PromptQuorum hat diese Apps für diese Liste auf keinem Mac ausgeführt oder gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.`,
           `Eine App erscheint nur mit eigener PromptQuorum-Rezension und wird nur dann zur Empfehlung, wenn ihr Eintrag ein datiertes Update zeigt. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.`,
         ],
       },
@@ -947,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche dieser Apps laufen auf einem Intel-Mac?`, a: `Die Seite von Weesper Transcribe nennt eine Universal-App, die auch auf Intel-Macs mit AVX2-Unterstützung läuft, und laut Aikos Seite ist die Transkription auf einem Intel-Mac sehr langsam. Die Seite von MacParakeet sagt, Intel-Macs würden nicht unterstützt, die Seite von AudioScript nennt derzeit keine Intel-Version, und die README von mlx-audio beschreibt nur Apple Silicon. Prüfen Sie bei Vibe, Whisper Mate und Whisper.cpp die Herstellerseite für Ihren Mac, bevor Sie installieren.` },
           { q: `Welche Apps können den Ton, den mein Mac abspielt, untertiteln?`, a: `AudioScript blendet zweisprachige Live-Untertitel für Systemton, einzelne Apps oder das Mikrofon ein. Whisper Mate nimmt den Ton einer anderen App wie eines Anrufs oder Videos auf, die README von Vibe nennt Systemton-Eingabe und eine Echtzeit-Vorschau, und die Seite von MacParakeet beschreibt die Meeting-Aufnahme von Systemton und Mikrofon mit Live-Transkript. Auch Apples Live-Untertitel, siehe oben, transkribieren den Ton des Computers auf Macs mit Apple Silicon.` },
           { q: `Welche Apps exportieren Untertiteldateien wie SRT und VTT?`, a: `Aiko, Weesper Transcribe, Whisper Mate, MacParakeet und Vibe nennen SRT- und VTT-Export auf den Seiten, Einträgen oder READMEs ihrer Hersteller. Die Seite von AudioScript erwähnt nur Markdown-Export. Lesen Sie bei mlx-audio und Whisper.cpp, die Entwicklerwerkzeuge sind, die README, bevor Sie sich auf ein Untertitelformat verlassen.` },
-          { q: `Welche dieser Apps sind kostenlos?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Weesper Transcribe und Whisper Mate lassen sich kostenlos installieren und haben In-App-Käufe; lesen Sie die Grenzen in ihren App-Store-Einträgen nach.` },
+          { q: `Welche dieser Apps sind kostenlos?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Weesper Transcribe und Whisper Mate lassen sich kostenlos installieren und haben In-App-Käufe; lesen Sie die Grenzen in ihren App-Store-Einträgen nach. HuiYi und OSTT sind ebenfalls als kostenlos geführt.` },
           { q: `Welche Apps kennzeichnen verschiedene Sprecher?`, a: `Die README von Vibe und die Seite von MacParakeet beschreiben Sprecherdiarisierung. Der Eintrag von Whisper Mate beschreibt, dass Sie je Untertitel einen Sprecher festlegen können, und die Seite von AudioScript beschreibt Sprechertrennung im Meeting-Modus. Beim Hersteller von Aiko heißt es, Sprechererkennung werde noch nicht unterstützt, und die Seite von Weesper Transcribe erwähnt keine Sprecherkennzeichnung.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
@@ -979,8 +1099,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste Offline-Speech-to-Text-Apps für den Mac: 8 Empfehlungen für Dateien, Untertitel und Live-Untertitel`,
-      description: `Acht Speech-to-Text-Apps für den Mac, die auf Ihrem Gerät transkribieren: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp u. a. Preis, Chip, Lizenz.`,
+      headline: `Beste Offline-Speech-to-Text-Apps für den Mac: 10 Empfehlungen für Dateien, Untertitel und Live-Untertitel`,
+      description: `Zehn Speech-to-Text-Apps für den Mac, die auf Ihrem Gerät transkribieren: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp u. a. Preis, Chip, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1000,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste Offline-Speech-to-Text-Apps für den Mac: 8 Empfehlungen für Dateien, Untertitel und Live-Untertitel`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste Offline-Speech-to-Text-Apps für den Mac: 10 Empfehlungen für Dateien, Untertitel und Live-Untertitel`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -1012,11 +1132,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de transcription hors ligne pour Mac : 8 choix pour fichiers, sous-titres et sous-titres en direct`,
+    title: `Meilleures applications de transcription hors ligne pour Mac : 10 choix pour fichiers, sous-titres et sous-titres en direct`,
     seoTitle: `Meilleures applis de transcription hors ligne pour Mac`,
-    intro: `Huit applications couvrent l’essentiel des façons de transformer un enregistrement en texte sur un Mac : ${reviewLink('vibe-transcribe', 'fr')}, ${reviewLink('aiko', 'fr')}, ${reviewLink('weesper-transcribe', 'fr')}, ${reviewLink('whisper-mate', 'fr')}, ${reviewLink('macparakeet', 'fr')}, ${reviewLink('audioscript', 'fr')}, ${reviewLink('mlx-audio', 'fr')} et ${reviewLink('whisper-cpp', 'fr')}. C’est l’édition Mac de la [liste des applications de transcription hors ligne](/fr/power-local-llm/best-offline-speech-to-text-apps), avec des choix faits d’après l’installation et le fonctionnement sous macOS. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application, et le long tableau final réunit les ${N} applications évaluées dont la fiche mentionne macOS.`,
-    metaDescription: `Huit applications de transcription pour Mac qui travaillent sur votre appareil : Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp… Prix, puce, licence.`,
-    twitterDescription: `Quelle application de transcription choisir sur Mac ? Huit applications pour fichiers, sous-titres et sous-titres en direct, selon la puce et le besoin, avec prix et licence issus des fiches.`,
+    intro: `Dix applications couvrent l’essentiel des façons de transformer un enregistrement en texte sur un Mac : ${reviewLink('huiyi', 'fr')}, ${reviewLink('ostt', 'fr')}, ${reviewLink('vibe-transcribe', 'fr')}, ${reviewLink('aiko', 'fr')}, ${reviewLink('weesper-transcribe', 'fr')}, ${reviewLink('whisper-mate', 'fr')}, ${reviewLink('macparakeet', 'fr')}, ${reviewLink('audioscript', 'fr')}, ${reviewLink('mlx-audio', 'fr')} et ${reviewLink('whisper-cpp', 'fr')}. C’est l’édition Mac de la [liste des applications de transcription hors ligne](/fr/power-local-llm/best-offline-speech-to-text-apps), avec des choix faits d’après l’installation et le fonctionnement sous macOS. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application, et le long tableau final réunit les ${N} applications évaluées dont la fiche mentionne macOS.`,
+    metaDescription: `Dix applications de transcription pour Mac qui travaillent sur votre appareil : Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp… Prix, puce, licence.`,
+    twitterDescription: `Quelle application de transcription choisir sur Mac ? Dix applications pour fichiers, sous-titres et sous-titres en direct, selon la puce et le besoin, avec prix et licence issus des fiches.`,
     audience: `Les utilisateurs de Mac qui veulent transformer entretiens, cours, appels et vidéos en texte, ou sous-titrer le son de leur Mac, sans l’envoyer à un service de transcription`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1057,7 +1177,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Sous-titres bilingues en direct pour le son du Mac`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Bibliothèque Python et serveur pour Apple silicon`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: Moteur en ligne de commande avec Metal et Core ML`, anchor: 'pick-whisper-cpp' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: Import de fichiers, voix identifiées et sous-titres, gratuit`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: Outil de terminal pour fichiers et scripts`, anchor: 'pick-ostt' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de reconnaissance vocale pour Mac du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1072,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de transcription choisies pour le Mac selon la puce et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Dix applications de transcription choisies pour le Mac selon la puce et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `La transcription transforme la parole en texte écrit. « Local » signifie que l’application travaille sur votre propre Mac au lieu d’envoyer le son à un service web. Certaines applications proposent aussi des moteurs en ligne ou des services de traduction facultatifs ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1081,6 +1203,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'fr')} : sous-titres bilingues en direct pour le son du système, des applications choisies ou le micro.`,
           `${reviewLink('mlx-audio', 'fr')} et ${reviewLink('whisper-cpp', 'fr')} : une bibliothèque Python et un moteur en ligne de commande pour Apple silicon, tous deux avec un serveur local.`,
           `Dicter du texte dans d’autres applications du Mac est une autre tâche, avec sa propre liste : [applications de dictée hors ligne pour Mac](/fr/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `Fichiers et sous-titres en direct avec les voix : ${reviewLink('huiyi', 'fr')}.`,
+          `Fichiers depuis le terminal ou un script : ${reviewLink('ostt', 'fr')} (Linux, macOS).`,
         ],
       },
       whichApp: {
@@ -1094,6 +1218,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Sous-titres à modifier avant l’export, ou son d’une application d’appel ou de vidéo :** ${reviewLink('whisper-mate', 'fr')}.`,
           `**Application gratuite pour fichiers, liens vidéo et réunions sur un Mac Apple silicon :** ${reviewLink('macparakeet', 'fr')}. **Sous-titres en direct de ce que lit votre Mac :** ${reviewLink('audioscript', 'fr')}.`,
           `**Scripts et serveurs locaux sur Apple silicon :** ${reviewLink('mlx-audio', 'fr')} pour Python, ${reviewLink('whisper-cpp', 'fr')} pour la ligne de commande et un serveur HTTP.`,
+          `**Enregistrements avec les noms des voix, en fenêtre :** ${reviewLink('huiyi', 'fr')}.`,
+          `**Transcrire des fichiers dans le terminal sous Linux ou sur Mac :** ${reviewLink('ostt', 'fr')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -1168,9 +1294,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous ne voulez pas utiliser de terminal : Vibe ou Aiko offrent une fenêtre pour des modèles du même genre.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: Import de fichiers, voix identifiées et sous-titres, gratuit`,
+        content: [
+          `**HuiYi est une application gratuite sous Apache-2.0 qui, selon son [README](https://github.com/LingyiChen-AI/huiyi), importe des fichiers audio et vidéo et les transcrit sur l’appareil avec SenseVoice ou Whisper, et sous-titre aussi les réunions en direct.** Elle identifie les voix et exporte en texte, Word, Markdown et sous-titres SRT ou VTT. Le README indique macOS 14.2 ou plus récent sur Apple silicon et Intel.`,
+          `${factsLine('huiyi', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez seulement une transcription avec peu de réglages ; Vibe est plus direct. L’éditeur indique que la version Mac n’est pas notariée, et avec Soniox ou un moteur cloud l’audio est envoyé à ce service.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: Outil de terminal pour fichiers et scripts`,
+        content: [
+          `**OSTT est un outil en ligne de commande gratuit sous licence MIT qui, selon son [README](https://github.com/kristoferlund/ostt), transcrit des fichiers audio avec des modèles locaux Parakeet, Whisper, Moonshine ou Voxtral.** Il lit WAV, MP3, M4A et d’autres formats sans ffmpeg, relance une transcription avec un autre modèle et produit du JSON pour les scripts. Sur Mac, il utilise le GPU via Metal, et la version 0.0.40 propose des fichiers pour Apple silicon et Intel.`,
+          `${factsLine('ostt', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une fenêtre avec des boutons, une application mobile ou Windows : il s’utilise dans le terminal sous Linux et macOS. Avec un modèle cloud, l’audio part chez ce fournisseur.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1197,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Comment nous avons choisi`,
         content: [
           `Prix, licence, plateformes, lieu d’exécution et date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit et ne peut donc pas contredire l’avis sur l’application. Une licence citée ici couvre l’application elle-même ; les modèles vocaux qu’une application télécharge ont leurs propres licences.`,
-          `Les huit choix ont été faits pour le Mac et suivent le site, le README ou la fiche de store de chaque éditeur, liés dans le choix. PromptQuorum n’a ni exécuté ni mesuré ces applications sur un Mac pour cette liste et n’avance donc rien sur leur précision ou leur vitesse.`,
+          `Les dix choix ont été faits pour le Mac et suivent le site, le README ou la fiche de store de chaque éditeur, liés dans le choix. PromptQuorum n’a ni exécuté ni mesuré ces applications sur un Mac pour cette liste et n’avance donc rien sur leur précision ou leur vitesse.`,
           `Une application n’apparaît qu’avec son propre avis PromptQuorum, et elle ne devient un choix que si sa fiche montre une mise à jour datée. Les applications sans mise à jour datée s’affichent sans date, jamais comme « aucune mise à jour ».`,
         ],
       },
@@ -1222,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Lesquelles de ces applications fonctionnent sur un Mac Intel ?`, a: `La page de Weesper Transcribe indique une application universelle qui fonctionne aussi sur les Mac Intel compatibles AVX2, et celle d’Aiko juge la transcription très lente sur un Mac Intel. Le site de MacParakeet indique que les Mac Intel ne sont pas pris en charge, la page d’AudioScript signale qu’il n’existe pas de version Intel pour l’instant, et le README de mlx-audio ne décrit qu’Apple silicon. Pour Vibe, Whisper Mate et Whisper.cpp, consultez la page de l’éditeur pour votre Mac avant d’installer.` },
           { q: `Quelles applications peuvent sous-titrer le son que lit mon Mac ?`, a: `AudioScript affiche des sous-titres bilingues en direct pour le son du système, des applications choisies ou le micro. Whisper Mate capte le son d’une autre application, comme un appel ou une vidéo ; le README de Vibe cite l’entrée du son du système et un aperçu en temps réel, et le site de MacParakeet décrit l’enregistrement de réunions (son du système et micro) avec transcription en direct. Les sous-titres en direct d’Apple, décrits plus haut, transcrivent aussi le son de l’ordinateur sur les Mac Apple silicon.` },
           { q: `Quelles applications exportent des fichiers de sous-titres comme SRT et VTT ?`, a: `Aiko, Weesper Transcribe, Whisper Mate, MacParakeet et Vibe annoncent des exports SRT et VTT sur les pages, fiches ou README de leurs éditeurs. La page d’AudioScript ne mentionne que l’export Markdown. Pour mlx-audio et Whisper.cpp, qui sont des outils de développement, lisez le README avant de compter sur un format de sous-titres.` },
-          { q: `Lesquelles de ces applications sont gratuites ?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Weesper Transcribe et Whisper Mate s’installent gratuitement et proposent des achats intégrés ; consultez leurs fiches App Store pour les limites.` },
+          { q: `Lesquelles de ces applications sont gratuites ?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Weesper Transcribe et Whisper Mate s’installent gratuitement et proposent des achats intégrés ; consultez leurs fiches App Store pour les limites. HuiYi et OSTT sont aussi indiqués comme gratuits.` },
           { q: `Quelles applications distinguent les locuteurs ?`, a: `Le README de Vibe et le site de MacParakeet décrivent la diarisation des locuteurs. La fiche de Whisper Mate décrit la possibilité de définir un locuteur pour chaque sous-titre, et la page d’AudioScript décrit la séparation des locuteurs en mode réunion. L’éditeur d’Aiko indique que l’identification des locuteurs n’est pas encore prise en charge, et la page de Weesper Transcribe ne mentionne pas d’étiquettes de locuteurs.` },
           { q: `PromptQuorum gagne-t-il de l’argent grâce à ces liens ?`, a: `PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.` },
         ],
@@ -1254,8 +1398,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de transcription hors ligne pour Mac : 8 choix pour fichiers, sous-titres et sous-titres en direct`,
-      description: `Huit applications de transcription pour Mac qui travaillent sur votre appareil : Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp… Prix, puce, licence.`,
+      headline: `Meilleures applications de transcription hors ligne pour Mac : 10 choix pour fichiers, sous-titres et sous-titres en direct`,
+      description: `Dix applications de transcription pour Mac qui travaillent sur votre appareil : Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp… Prix, puce, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1275,7 +1419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de transcription hors ligne pour Mac : 8 choix pour fichiers, sous-titres et sous-titres en direct`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de transcription hors ligne pour Mac : 10 choix pour fichiers, sous-titres et sous-titres en direct`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -1287,11 +1431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕`,
-    seoTitle: `Mac向けオフライン文字起こしアプリ8選｜字幕・ライブ字幕`,
-    intro: `Macで録音をテキストに変える方法は、ほとんどが次の8つのアプリでカバーできます。${reviewLink('vibe-transcribe', 'ja')}、${reviewLink('aiko', 'ja')}、${reviewLink('weesper-transcribe', 'ja')}、${reviewLink('whisper-mate', 'ja')}、${reviewLink('macparakeet', 'ja')}、${reviewLink('audioscript', 'ja')}、${reviewLink('mlx-audio', 'ja')}、${reviewLink('whisper-cpp', 'ja')}です。これは[オフライン文字起こしアプリ一覧](/ja/power-local-llm/best-offline-speech-to-text-apps)のMac版で、macOSでのインストール方法や動かし方を基準に選びました。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の長い表にはmacOSに対応すると記録されたレビュー済みの${N}個のアプリをすべて載せています。`,
-    metaDescription: `Macで使えるオフライン文字起こしアプリ8つを紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。`,
-    twitterDescription: `Macではどの文字起こしアプリを選ぶべきか。ファイル、字幕、ライブ字幕に使える8つのアプリを、チップと用途別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `Mac向けオフライン文字起こしアプリおすすめ10選｜ファイル・字幕・ライブ字幕`,
+    seoTitle: `Mac向けオフライン文字起こしアプリ10選｜字幕・ライブ字幕`,
+    intro: `Macで録音をテキストに変える方法は、ほとんどが次の10個のアプリでカバーできます。${reviewLink('huiyi', 'ja')}、${reviewLink('ostt', 'ja')}、${reviewLink('vibe-transcribe', 'ja')}、${reviewLink('aiko', 'ja')}、${reviewLink('weesper-transcribe', 'ja')}、${reviewLink('whisper-mate', 'ja')}、${reviewLink('macparakeet', 'ja')}、${reviewLink('audioscript', 'ja')}、${reviewLink('mlx-audio', 'ja')}、${reviewLink('whisper-cpp', 'ja')}です。これは[オフライン文字起こしアプリ一覧](/ja/power-local-llm/best-offline-speech-to-text-apps)のMac版で、macOSでのインストール方法や動かし方を基準に選びました。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の長い表にはmacOSに対応すると記録されたレビュー済みの${N}個のアプリをすべて載せています。`,
+    metaDescription: `Macで使えるオフライン文字起こしアプリ10個を紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。`,
+    twitterDescription: `Macではどの文字起こしアプリを選ぶべきか。ファイル、字幕、ライブ字幕に使える10個のアプリを、チップと用途別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `インタビュー、講義、通話、動画をテキストにしたい、またはMacで再生される音声に字幕を付けたい人で、音声を文字起こしサービスにアップロードしたくない人`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1332,7 +1476,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Macの音声に付ける二か国語ライブ字幕`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Apple silicon向けのPythonライブラリとサーバー`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: MetalとCore MLに対応したコマンドラインのエンジン`, anchor: 'pick-whisper-cpp' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: ファイル読み込み・話者分離・字幕書き出しを無料で`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: ファイル文字起こしとスクリプト向けの端末ツール`, anchor: 'pick-ostt' },
+      { label: `10個の候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向け音声認識アプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1347,7 +1493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `チップと用途別にMac向けに選んだ8つの文字起こしアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `チップと用途別にMac向けに選んだ10個の文字起こしアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のMac上でアプリが処理することを指します。オンラインのエンジンや翻訳サービスを任意で使えるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1356,6 +1502,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'ja')}：システム音声、指定したアプリ、マイクの二か国語ライブ字幕。`,
           `${reviewLink('mlx-audio', 'ja')}と${reviewLink('whisper-cpp', 'ja')}：Apple silicon向けのPythonライブラリとコマンドラインのエンジンで、どちらもローカルサーバーを備えています。`,
           `声で他のMacアプリに文字を入力するのは別の用途で、専用の一覧があります：[Mac向けオフライン音声入力アプリ](/ja/power-local-llm/best-offline-dictation-apps-for-mac)。`,
+          `話者付きのファイル文字起こしとライブ字幕：${reviewLink('huiyi', 'ja')}。`,
+          `端末やスクリプトからファイルを処理：${reviewLink('ostt', 'ja')}（Linux、macOS）。`,
         ],
       },
       whichApp: {
@@ -1369,6 +1517,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**書き出す前に編集する字幕、または通話や動画アプリの音声：**${reviewLink('whisper-mate', 'ja')}。`,
           `**Apple siliconのMacで、ファイル、動画リンク、会議に使う無料アプリ：**${reviewLink('macparakeet', 'ja')}。**Macで再生中の音声のライブ字幕：**${reviewLink('audioscript', 'ja')}。`,
           `**Apple siliconでのスクリプトとローカルサーバー：**Pythonなら${reviewLink('mlx-audio', 'ja')}、コマンドラインとHTTPサーバーなら${reviewLink('whisper-cpp', 'ja')}。`,
+          `**話者名付きで録音を文字にする画面操作アプリ：**${reviewLink('huiyi', 'ja')}。`,
+          `**LinuxやMacの端末でファイルを文字起こし：**${reviewLink('ostt', 'ja')}。`,
         ],
       },
       pick_vibe_transcribe: {
@@ -1443,9 +1593,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ターミナルを使いたくない場合は見送ってください。同じ種類のモデルをウィンドウで使うなら、VibeかAikoが向いています。`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: ファイル読み込み・話者分離・字幕書き出しを無料で`,
+        content: [
+          `**HuiYiはApache-2.0の無料アプリです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、音声や動画のファイルを読み込み、SenseVoiceかWhisperを使って端末上で文字起こしし、会議のライブ字幕も表示します。** 話者を区別し、テキスト、Word、Markdown、SRT・VTT字幕で書き出せます。READMEはApple SiliconとIntelのmacOS 14.2以降を記載しています。`,
+          `${factsLine('huiyi', 'ja', LABELS.ja)}`,
+          `手軽に文字起こしだけしたい場合はVibeのほうが簡単です。開発元によればMac版は公証されておらず、Sonioxやクラウドのエンジンを選ぶと音声はそのサービスに送られます。`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: ファイル文字起こしとスクリプト向けの端末ツール`,
+        content: [
+          `**OSTTはMITライセンスの無料コマンドラインツールです。[README](https://github.com/kristoferlund/ostt)によれば、ローカルのParakeet、Whisper、Moonshine、Voxtralモデルで音声ファイルを文字起こしします。** ffmpegなしでWAV、MP3、M4Aなどを読み込み、別のモデルで再認識でき、スクリプト向けにJSONを出力します。MacではMetalでGPUを使い、0.0.40にはApple SiliconとIntel向けのファイルがあります。`,
+          `${factsLine('ostt', 'ja', LABELS.ja)}`,
+          `ボタンのある画面、スマホアプリ、Windowsが必要な場合は向きません。LinuxとmacOSの端末で使うツールです。クラウドモデルを選ぶと音声はその事業者に送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `10個の候補の比較`,
         content: `1行を横に読むと1つのアプリがわかり、1列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1472,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `選定方法`,
         content: [
           `価格、ライセンス、対応プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1か所だけ保存されています。このページはそこから読み取るため、アプリのレビューと食い違うことはありません。ここに書いたライセンスはアプリ本体のもので、アプリがダウンロードする音声モデルには別のライセンスがあります。`,
-          `8つの候補はMac向けに選び、各開発元のウェブサイト、README、App Storeの掲載ページに基づいています。リンクは各候補に付けています。PromptQuorumはこのリストのためにこれらのアプリをMacで実行も計測もしていないため、精度や速度については何も主張しません。`,
+          `10個の候補はMac向けに選び、各開発元のウェブサイト、README、App Storeの掲載ページに基づいています。リンクは各候補に付けています。PromptQuorumはこのリストのためにこれらのアプリをMacで実行も計測もしていないため、精度や速度については何も主張しません。`,
           `アプリは、PromptQuorum自身のレビューがあるものだけを掲載し、記録に日付付きの更新がある場合にのみ候補にします。日付付きの更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。`,
         ],
       },
@@ -1497,7 +1665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `これらのアプリのうち、IntelのMacで動くのはどれですか。`, a: `Weesper Transcribeのページには、AVX2に対応したIntel Macでも動くユニバーサルアプリと書かれており、Aikoのページは、IntelのMacでは文字起こしがとても遅いとしています。MacParakeetのサイトはIntel Macは非対応、AudioScriptのページは現時点でIntel版はないとし、mlx-audioのREADMEはApple siliconのみを説明しています。Vibe、Whisper Mate、Whisper.cppは、インストールする前に開発元のページで自分のMacに対応しているか確認してください。` },
           { q: `Macで再生中の音声に字幕を付けられるアプリはどれですか。`, a: `AudioScriptは、システム音声、指定したアプリ、マイクの二か国語ライブ字幕を表示します。Whisper Mateは通話や動画など別のアプリの音声を取り込み、VibeのREADMEにはシステム音声の入力とリアルタイムのプレビューが挙げられ、MacParakeetのサイトにはシステム音声とマイクの会議録音とライブの文字起こしが説明されています。上で紹介したAppleのライブキャプションも、Apple siliconのMacでコンピュータの音声を文字にします。` },
           { q: `SRTやVTTの字幕ファイルを書き出せるアプリはどれですか。`, a: `Aiko、Weesper Transcribe、Whisper Mate、MacParakeet、Vibeは、開発元のページ、掲載ページ、READMEでSRTとVTTの書き出しを挙げています。AudioScriptのページにあるのはMarkdownの書き出しだけです。開発者向けのmlx-audioとWhisper.cppは、字幕形式を当てにする前にREADMEを確認してください。` },
-          { q: `これらのアプリのうち無料のものはどれですか。`, a: `Vibe、MacParakeet、AudioScript、mlx-audio、Whisper.cppは無料と記載されています。Aikoは有料の買い切りです。Weesper TranscribeとWhisper Mateは無料でインストールでき、アプリ内課金があります。制限はそれぞれのApp Storeの掲載ページで確認してください。` },
+          { q: `これらのアプリのうち無料のものはどれですか。`, a: `Vibe、MacParakeet、AudioScript、mlx-audio、Whisper.cppは無料と記載されています。Aikoは有料の買い切りです。Weesper TranscribeとWhisper Mateは無料でインストールでき、アプリ内課金があります。制限はそれぞれのApp Storeの掲載ページで確認してください。HuiYiとOSTTも無料と記載されています。` },
           { q: `話者を区別して表示できるアプリはどれですか。`, a: `VibeのREADMEとMacParakeetのサイトには、話者の識別（ダイアライゼーション）が書かれています。Whisper Mateの掲載ページには字幕ごとに話者を設定できることが、AudioScriptのページには会議モードでの話者分離が書かれています。Aikoの開発者は話者の特定はまだ対応していないとしており、Weesper Transcribeのページには話者ラベルの記載がありません。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `PromptQuorumは、執筆時点でこのページのアプリとアフィリエイトの関係はなく、ここにあるどのリンクからも手数料は発生しません。` },
         ],
@@ -1529,8 +1697,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕`,
-      description: `Macで使えるオフライン文字起こしアプリ8つを紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。`,
+      headline: `Mac向けオフライン文字起こしアプリおすすめ10選｜ファイル・字幕・ライブ字幕`,
+      description: `Macで使えるオフライン文字起こしアプリ10個を紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1550,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けオフライン文字起こしアプリおすすめ10選｜ファイル・字幕・ライブ字幕`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -1562,11 +1730,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐`,
-    seoTitle: `Mac离线语音转文字应用推荐：8款文件与字幕转写工具`,
-    intro: `在 Mac 上把录音转成文字，大多数情况可以用这 8 款应用解决：${reviewLink('vibe-transcribe', 'zh')}、${reviewLink('aiko', 'zh')}、${reviewLink('weesper-transcribe', 'zh')}、${reviewLink('whisper-mate', 'zh')}、${reviewLink('macparakeet', 'zh')}、${reviewLink('audioscript', 'zh')}、${reviewLink('mlx-audio', 'zh')} 和 ${reviewLink('whisper-cpp', 'zh')}。这是[离线语音转文字应用榜单](/zh/power-local-llm/best-offline-speech-to-text-apps)的 Mac 版，入选依据是应用在 macOS 上的安装和运行方式。价格、平台、许可证和最近更新来自各应用的目录记录，文末的长表格列出了记录中支持 macOS 的全部 ${N} 款已评测应用。`,
-    metaDescription: `Mac 上可离线使用的 8 款语音转文字应用：Vibe、Aiko、MacParakeet、AudioScript、Whisper.cpp 等，按价格、芯片和许可证对比，帮你选出合适的一款。`,
-    twitterDescription: `Mac 上该选哪款语音转文字应用？8 款适合文件、字幕和实时字幕的应用，按芯片和需求分类，价格与许可证取自应用记录。`,
+    title: `Mac 最佳离线语音转文字应用：10款文件、字幕与实时字幕转写工具推荐`,
+    seoTitle: `Mac离线语音转文字应用推荐：10款文件与字幕转写工具`,
+    intro: `在 Mac 上把录音转成文字，大多数情况可以用这 10 款应用解决：${reviewLink('huiyi', 'zh')}、${reviewLink('ostt', 'zh')}、${reviewLink('vibe-transcribe', 'zh')}、${reviewLink('aiko', 'zh')}、${reviewLink('weesper-transcribe', 'zh')}、${reviewLink('whisper-mate', 'zh')}、${reviewLink('macparakeet', 'zh')}、${reviewLink('audioscript', 'zh')}、${reviewLink('mlx-audio', 'zh')} 和 ${reviewLink('whisper-cpp', 'zh')}。这是[离线语音转文字应用榜单](/zh/power-local-llm/best-offline-speech-to-text-apps)的 Mac 版，入选依据是应用在 macOS 上的安装和运行方式。价格、平台、许可证和最近更新来自各应用的目录记录，文末的长表格列出了记录中支持 macOS 的全部 ${N} 款已评测应用。`,
+    metaDescription: `Mac 上可离线使用的 10 款语音转文字应用：Vibe、Aiko、MacParakeet、AudioScript、Whisper.cpp 等，按价格、芯片和许可证对比，帮你选出合适的一款。`,
+    twitterDescription: `Mac 上该选哪款语音转文字应用？10 款适合文件、字幕和实时字幕的应用，按芯片和需求分类，价格与许可证取自应用记录。`,
     audience: `想把采访、课程、通话和视频转成文字，或给 Mac 正在播放的声音加字幕，又不想把音频上传到转写服务的 Mac 用户`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1607,7 +1775,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: 为 Mac 声音生成双语实时字幕`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: 面向 Apple 芯片的 Python 库和服务器`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: 支持 Metal 和 Core ML 的命令行引擎`, anchor: 'pick-whisper-cpp' },
-      { label: `8款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: 免费导入文件、区分说话人并导出字幕`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: 用于文件转写与脚本的终端工具`, anchor: 'pick-ostt' },
+      { label: `10款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Mac 语音转文字应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1622,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按芯片和需求为 Mac 挑选的 8 款语音转文字应用，价格、平台和许可证取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按芯片和需求为 Mac 挑选的 10 款语音转文字应用，价格、平台和许可证取自各应用的目录记录。` },
           { type: 'plain-terms', text: `语音转文字就是把语音变成文字。“本地”指应用在你自己的 Mac 上处理，而不是把音频发给网络服务。有些应用还提供可选的在线引擎或翻译服务，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1631,6 +1801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'zh')}：为系统声音、指定应用或麦克风生成双语实时字幕。`,
           `${reviewLink('mlx-audio', 'zh')} 和 ${reviewLink('whisper-cpp', 'zh')}：面向 Apple 芯片的 Python 库和命令行引擎，都带本地服务器。`,
           `用语音在其他 Mac 应用里打字是另一类用途，有单独的榜单：[Mac 离线听写应用](/zh/power-local-llm/best-offline-dictation-apps-for-mac)。`,
+          `带说话人的文件转写与实时字幕：${reviewLink('huiyi', 'zh')}。`,
+          `用终端或脚本转写文件：${reviewLink('ostt', 'zh')}（Linux、macOS）。`,
         ],
       },
       whichApp: {
@@ -1644,6 +1816,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**导出前要编辑的字幕，或通话、视频应用的声音：**${reviewLink('whisper-mate', 'zh')}。`,
           `**Apple 芯片 Mac 上处理文件、视频链接和会议的免费应用：**${reviewLink('macparakeet', 'zh')}。**Mac 正在播放的声音的实时字幕：**${reviewLink('audioscript', 'zh')}。`,
           `**Apple 芯片上的脚本和本地服务器：**Python 用 ${reviewLink('mlx-audio', 'zh')}，命令行和 HTTP 服务器用 ${reviewLink('whisper-cpp', 'zh')}。`,
+          `**带说话人姓名的录音转写（图形界面）：**${reviewLink('huiyi', 'zh')}。`,
+          `**在 Linux 或 Mac 终端转写文件：**${reviewLink('ostt', 'zh')}。`,
         ],
       },
       pick_vibe_transcribe: {
@@ -1718,9 +1892,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你不想使用终端，可以跳过：想用窗口运行同类模型，可选 Vibe 或 Aiko。`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: 免费导入文件、区分说话人并导出字幕`,
+        content: [
+          `**HuiYi 是一款免费的 Apache-2.0 应用，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，可导入音频和视频文件，用 SenseVoice 或 Whisper 在设备上转写，也能为会议提供实时字幕。** 它区分说话人，可导出文本、Word、Markdown 以及 SRT 或 VTT 字幕。README 列出 Apple 芯片和 Intel 上的 macOS 14.2 及以上。`,
+          `${factsLine('huiyi', 'zh', LABELS.zh)}`,
+          `如果只需要省事的纯文本转写，请跳过，Vibe 更直接。开发者称 Mac 版本未经公证；选择 Soniox 或云端引擎时，音频会发送给该服务。`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: 用于文件转写与脚本的终端工具`,
+        content: [
+          `**OSTT 是一款免费的 MIT 许可命令行工具，据其 [README](https://github.com/kristoferlund/ostt) 称，用本地的 Parakeet、Whisper、Moonshine 或 Voxtral 模型转写音频文件。** 无需 ffmpeg 即可读取 WAV、MP3、M4A 等格式，可换模型重新转写，并为脚本输出 JSON。在 Mac 上通过 Metal 使用 GPU，0.0.40 版提供 Apple 芯片和 Intel 的文件。`,
+          `${factsLine('ostt', 'zh', LABELS.zh)}`,
+          `如果你需要带按钮的窗口、手机应用或 Windows 版，请跳过：它在 Linux 和 macOS 的终端中使用。选择云端模型时，音频会发送给该服务商。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐应用对比`,
+        title: `10款推荐应用对比`,
         content: `横向阅读一行可了解一款应用，纵向阅读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1747,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `我们如何挑选`,
         content: [
           `价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次。本页从那里读取，因此不会与应用的评测互相矛盾。这里写出的许可证指应用本身；应用下载的语音模型有各自的许可证。`,
-          `这 8 款应用是针对 Mac 挑选的，依据各开发者的网站、README 或 App Store 页面，并在每个推荐里附有链接。PromptQuorum 没有为这份榜单在 Mac 上运行或测量这些应用，因此不对准确率或速度作任何说明。`,
+          `这 10 款应用是针对 Mac 挑选的，依据各开发者的网站、README 或 App Store 页面，并在每个推荐里附有链接。PromptQuorum 没有为这份榜单在 Mac 上运行或测量这些应用，因此不对准确率或速度作任何说明。`,
           `应用只有在拥有 PromptQuorum 自己的评测时才会列出，并且只有记录中带有日期的更新时才会入选。没有带日期更新的应用会显示为无日期，绝不会写成“没有更新”。`,
         ],
       },
@@ -1772,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `这些应用里哪些能在 Intel 芯片的 Mac 上用？`, a: `Weesper Transcribe 的页面写明是通用应用，也能在支持 AVX2 的 Intel Mac 上运行；Aiko 的页面称在 Intel Mac 上转写非常慢。MacParakeet 的网站写明不支持 Intel Mac，AudioScript 的页面称目前没有 Intel 版本，mlx-audio 的 README 只描述了 Apple 芯片。Vibe、Whisper Mate 和 Whisper.cpp 请在安装前到开发者页面确认是否支持你的 Mac。` },
           { q: `哪些应用能给我的 Mac 正在播放的声音加字幕？`, a: `AudioScript 为系统声音、指定应用或麦克风显示双语实时字幕。Whisper Mate 可捕获通话或视频等其他应用的声音，Vibe 的 README 列出了系统声音输入和实时预览，MacParakeet 的网站介绍了录制系统声音和麦克风的会议并生成实时转写。上文提到的 Apple 实时字幕也能在搭载 Apple 芯片的 Mac 上转写电脑播放的声音。` },
           { q: `哪些应用能导出 SRT 和 VTT 之类的字幕文件？`, a: `Aiko、Weesper Transcribe、Whisper Mate、MacParakeet 和 Vibe 在各自开发者的页面、商店页面或 README 中都列出了 SRT 和 VTT 导出。AudioScript 的页面只提到 Markdown 导出。mlx-audio 和 Whisper.cpp 属于开发者工具，请先阅读 README，再决定是否依赖某种字幕格式。` },
-          { q: `这些应用里哪些是免费的？`, a: `Vibe、MacParakeet、AudioScript、mlx-audio 和 Whisper.cpp 标注为免费。Aiko 是付费的一次性买断。Weesper Transcribe 和 Whisper Mate 可免费安装，含应用内购买，限制请查看它们的 App Store 页面。` },
+          { q: `这些应用里哪些是免费的？`, a: `Vibe、MacParakeet、AudioScript、mlx-audio 和 Whisper.cpp 标注为免费。Aiko 是付费的一次性买断。Weesper Transcribe 和 Whisper Mate 可免费安装，含应用内购买，限制请查看它们的 App Store 页面。HuiYi 和 OSTT 也标注为免费。` },
           { q: `哪些应用能区分不同的说话人？`, a: `Vibe 的 README 和 MacParakeet 的网站介绍了说话人区分（diarization）。Whisper Mate 的页面介绍了可为每条字幕设置说话人，AudioScript 的页面介绍了会议模式下的说话人分离。Aiko 的开发者表示目前尚不支持识别说话人，Weesper Transcribe 的页面没有提到说话人标签。` },
           { q: `PromptQuorum 会从这些链接获得收入吗？`, a: `截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会产生佣金。` },
         ],
@@ -1804,8 +1996,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐`,
-      description: `Mac 上可离线使用的 8 款语音转文字应用：Vibe、Aiko、MacParakeet、AudioScript、Whisper.cpp 等，按价格、芯片和许可证对比，帮你选出合适的一款。`,
+      headline: `Mac 最佳离线语音转文字应用：10款文件、字幕与实时字幕转写工具推荐`,
+      description: `Mac 上可离线使用的 10 款语音转文字应用：Vibe、Aiko、MacParakeet、AudioScript、Whisper.cpp 等，按价格、芯片和许可证对比，帮你选出合适的一款。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1825,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 最佳离线语音转文字应用：10款文件、字幕与实时字幕转写工具推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -1837,11 +2029,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de voz a texto sin conexión para Mac: 8 opciones para archivos, subtítulos y subtítulos en vivo`,
+    title: `Mejores apps de voz a texto sin conexión para Mac: 10 opciones para archivos, subtítulos y subtítulos en vivo`,
     seoTitle: `Mejores apps de voz a texto sin conexión para Mac`,
-    intro: `Ocho apps cubren casi todas las formas de convertir una grabación en texto en un Mac: ${reviewLink('vibe-transcribe', 'es')}, ${reviewLink('aiko', 'es')}, ${reviewLink('weesper-transcribe', 'es')}, ${reviewLink('whisper-mate', 'es')}, ${reviewLink('macparakeet', 'es')}, ${reviewLink('audioscript', 'es')}, ${reviewLink('mlx-audio', 'es')} y ${reviewLink('whisper-cpp', 'es')}. Es la edición para Mac de la [lista de apps de voz a texto sin conexión](/es/power-local-llm/best-offline-speech-to-text-apps), con opciones elegidas según cómo se instalan y funcionan las apps en macOS. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla larga del final reúne las ${N} apps analizadas cuyo registro menciona macOS.`,
-    metaDescription: `Ocho apps de voz a texto para Mac que transcriben en tu propio equipo: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp y más. Precio, chip y licencia.`,
-    twitterDescription: `¿Qué app de voz a texto elegir en un Mac? Ocho apps para archivos, subtítulos y subtítulos en vivo, según el chip y la necesidad, con precio y licencia tomados de los registros.`,
+    intro: `Diez apps cubren casi todas las formas de convertir una grabación en texto en un Mac: ${reviewLink('huiyi', 'es')}, ${reviewLink('ostt', 'es')}, ${reviewLink('vibe-transcribe', 'es')}, ${reviewLink('aiko', 'es')}, ${reviewLink('weesper-transcribe', 'es')}, ${reviewLink('whisper-mate', 'es')}, ${reviewLink('macparakeet', 'es')}, ${reviewLink('audioscript', 'es')}, ${reviewLink('mlx-audio', 'es')} y ${reviewLink('whisper-cpp', 'es')}. Es la edición para Mac de la [lista de apps de voz a texto sin conexión](/es/power-local-llm/best-offline-speech-to-text-apps), con opciones elegidas según cómo se instalan y funcionan las apps en macOS. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla larga del final reúne las ${N} apps analizadas cuyo registro menciona macOS.`,
+    metaDescription: `Diez apps de voz a texto para Mac que transcriben en tu propio equipo: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp y más. Precio, chip y licencia.`,
+    twitterDescription: `¿Qué app de voz a texto elegir en un Mac? Diez apps para archivos, subtítulos y subtítulos en vivo, según el chip y la necesidad, con precio y licencia tomados de los registros.`,
     audience: `Personas con Mac que quieren convertir entrevistas, clases, llamadas y vídeos en texto, o subtitular el audio que reproduce su Mac, sin subirlo a un servicio de transcripción`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1882,7 +2074,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Subtítulos bilingües en vivo para el audio del Mac`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Biblioteca de Python y servidor para Apple silicon`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: Motor de línea de comandos con Metal y Core ML`, anchor: 'pick-whisper-cpp' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: Importa archivos, identifica hablantes y exporta subtítulos`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: Herramienta de terminal para archivos y scripts`, anchor: 'pick-ostt' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de voz a texto para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1897,7 +2091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de voz a texto elegidas para el Mac según el chip y la necesidad, con precio, plataformas y licencia tomados del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Diez apps de voz a texto elegidas para el Mac según el chip y la necesidad, con precio, plataformas y licencia tomados del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `La voz a texto convierte el habla en texto escrito. «Local» significa que la app hace el trabajo en tu propio Mac en lugar de enviar el audio a un servicio web. Algunas apps ofrecen además motores en línea o servicios de traducción opcionales, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1906,6 +2100,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'es')}: subtítulos bilingües en vivo para el audio del sistema, apps concretas o el micrófono.`,
           `${reviewLink('mlx-audio', 'es')} y ${reviewLink('whisper-cpp', 'es')}: una biblioteca de Python y un motor de línea de comandos para Apple silicon, ambos con servidor local.`,
           `Dictar texto en otras apps del Mac es otra tarea, con su propia lista: [apps de dictado sin conexión para Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `Archivos y subtítulos en directo con hablantes: ${reviewLink('huiyi', 'es')}.`,
+          `Archivos desde el terminal o un script: ${reviewLink('ostt', 'es')} (Linux, macOS).`,
         ],
       },
       whichApp: {
@@ -1919,6 +2115,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Subtítulos que editas antes de exportar, o el audio de una app de llamadas o vídeo:** ${reviewLink('whisper-mate', 'es')}.`,
           `**App gratuita para archivos, enlaces de vídeo y reuniones en un Mac con Apple silicon:** ${reviewLink('macparakeet', 'es')}. **Subtítulos en vivo de lo que reproduce tu Mac:** ${reviewLink('audioscript', 'es')}.`,
           `**Scripts y servidores locales en Apple silicon:** ${reviewLink('mlx-audio', 'es')} para Python, ${reviewLink('whisper-cpp', 'es')} para la línea de comandos y un servidor HTTP.`,
+          `**Grabaciones con nombres de hablantes, en una ventana:** ${reviewLink('huiyi', 'es')}.`,
+          `**Transcribir archivos desde el terminal en Linux o Mac:** ${reviewLink('ostt', 'es')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -1993,9 +2191,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si no quieres usar una terminal: Vibe o Aiko ofrecen una ventana para modelos del mismo tipo.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: Importa archivos, identifica hablantes y exporta subtítulos`,
+        content: [
+          `**HuiYi es una app gratuita con licencia Apache-2.0 que, según su [README](https://github.com/LingyiChen-AI/huiyi), importa archivos de audio y vídeo y los transcribe en el dispositivo con SenseVoice o Whisper, y además subtitula reuniones en directo.** Identifica a los hablantes y exporta texto, Word, Markdown y subtítulos SRT o VTT. El README indica macOS 14.2 o posterior en Apple silicon e Intel.`,
+          `${factsLine('huiyi', 'es', LABELS.es)}`,
+          `Descártala si solo necesitas una transcripción sencilla con poca configuración; Vibe es más directo. El desarrollador indica que la versión de Mac no está notarizada y, con Soniox o un motor en la nube, el audio se envía a ese servicio.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: Herramienta de terminal para archivos y scripts`,
+        content: [
+          `**OSTT es una herramienta de línea de comandos gratuita con licencia MIT que, según su [README](https://github.com/kristoferlund/ostt), transcribe archivos de audio con modelos locales Parakeet, Whisper, Moonshine o Voxtral.** Lee WAV, MP3, M4A y otros formatos sin ffmpeg, repite una grabación con otro modelo y devuelve JSON para scripts. En el Mac usa la GPU con Metal, y la versión 0.0.40 tiene archivos para Apple silicon e Intel.`,
+          `${factsLine('ostt', 'es', LABELS.es)}`,
+          `Descártala si quieres una ventana con botones, una app móvil o Windows: se usa desde el terminal en Linux y macOS. Con un modelo en la nube, el audio se envía a ese proveedor.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2022,7 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Cómo elegimos`,
         content: [
           `El precio, la licencia, las plataformas, dónde se ejecuta y la fecha de la última actualización se guardan una sola vez, en el registro de cada app en el directorio. Esta página los lee de ahí, por lo que no puede contradecir la reseña de la app. Una licencia citada aquí cubre la app en sí; los modelos de voz que descarga una app tienen sus propias licencias.`,
-          `Las ocho opciones se eligieron para el Mac y siguen el sitio web, el README o la ficha de tienda de cada creador, enlazados en la opción. PromptQuorum no ejecutó ni midió estas apps en un Mac para esta lista, por lo que no afirma nada sobre precisión o velocidad.`,
+          `Las diez opciones se eligieron para el Mac y siguen el sitio web, el README o la ficha de tienda de cada creador, enlazados en la opción. PromptQuorum no ejecutó ni midió estas apps en un Mac para esta lista, por lo que no afirma nada sobre precisión o velocidad.`,
           `Una app solo aparece con su propia reseña de PromptQuorum y solo pasa a ser una opción si su registro muestra una actualización con fecha. Las apps sin actualización fechada se muestran sin fecha, nunca como «sin actualizaciones».`,
         ],
       },
@@ -2047,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Cuáles de estas apps funcionan en un Mac Intel?`, a: `La página de Weesper Transcribe indica una app universal que también funciona en Macs Intel con soporte AVX2, y la de Aiko dice que la transcripción en un Mac Intel es muy lenta. El sitio de MacParakeet dice que los Mac Intel no son compatibles, la página de AudioScript indica que por ahora no hay versión para Intel y el README de mlx-audio solo describe Apple silicon. Para Vibe, Whisper Mate y Whisper.cpp, consulta la página del creador para tu Mac antes de instalar.` },
           { q: `¿Qué apps pueden subtitular el audio que reproduce mi Mac?`, a: `AudioScript muestra subtítulos bilingües en vivo del audio del sistema, de apps concretas o del micrófono. Whisper Mate captura el audio de otra app, como una llamada o un vídeo; el README de Vibe menciona la entrada de audio del sistema y una vista previa en tiempo real, y el sitio de MacParakeet describe la grabación de reuniones (audio del sistema y micrófono) con transcripción en vivo. Los subtítulos en vivo de Apple, descritos arriba, también transcriben el audio del equipo en los Mac con Apple silicon.` },
           { q: `¿Qué apps exportan archivos de subtítulos como SRT y VTT?`, a: `Aiko, Weesper Transcribe, Whisper Mate, MacParakeet y Vibe indican exportación a SRT y VTT en las páginas, fichas o README de sus creadores. La página de AudioScript solo menciona la exportación a Markdown. En mlx-audio y Whisper.cpp, que son herramientas para desarrolladores, lee el README antes de contar con un formato de subtítulos.` },
-          { q: `¿Cuáles de estas apps son gratis?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio y Whisper.cpp figuran como gratuitas. Aiko es de pago con un precio único. Weesper Transcribe y Whisper Mate se instalan gratis y tienen compras dentro de la app; lee sus fichas de la App Store para conocer los límites.` },
+          { q: `¿Cuáles de estas apps son gratis?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio y Whisper.cpp figuran como gratuitas. Aiko es de pago con un precio único. Weesper Transcribe y Whisper Mate se instalan gratis y tienen compras dentro de la app; lee sus fichas de la App Store para conocer los límites. HuiYi y OSTT también figuran como gratuitos.` },
           { q: `¿Qué apps distinguen a los distintos hablantes?`, a: `El README de Vibe y el sitio de MacParakeet describen la diarización de hablantes. La ficha de Whisper Mate describe cómo asignar un hablante a cada subtítulo, y la página de AudioScript describe la separación de hablantes en modo reunión. El creador de Aiko dice que la identificación de hablantes aún no es compatible, y la página de Weesper Transcribe no menciona etiquetas de hablantes.` },
           { q: `¿PromptQuorum gana dinero con estos enlaces?`, a: `PromptQuorum no tiene ninguna relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión.` },
         ],
@@ -2079,8 +2295,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de voz a texto sin conexión para Mac: 8 opciones para archivos, subtítulos y subtítulos en vivo`,
-      description: `Ocho apps de voz a texto para Mac que transcriben en tu propio equipo: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp y más. Precio, chip y licencia.`,
+      headline: `Mejores apps de voz a texto sin conexión para Mac: 10 opciones para archivos, subtítulos y subtítulos en vivo`,
+      description: `Diez apps de voz a texto para Mac que transcriben en tu propio equipo: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp y más. Precio, chip y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2100,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de voz a texto sin conexión para Mac: 8 opciones para archivos, subtítulos y subtítulos en vivo`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de voz a texto sin conexión para Mac: 10 opciones para archivos, subtítulos y subtítulos en vivo`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -2112,11 +2328,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de transcrição offline para Mac: 8 opções para arquivos, legendas e legendas ao vivo`,
-    seoTitle: `Melhores apps de transcrição offline para Mac: 8 opções`,
-    intro: `Oito apps cobrem a maioria das formas de transformar uma gravação em texto no Mac: ${reviewLink('vibe-transcribe', 'pt')}, ${reviewLink('aiko', 'pt')}, ${reviewLink('weesper-transcribe', 'pt')}, ${reviewLink('whisper-mate', 'pt')}, ${reviewLink('macparakeet', 'pt')}, ${reviewLink('audioscript', 'pt')}, ${reviewLink('mlx-audio', 'pt')} e ${reviewLink('whisper-cpp', 'pt')}. Esta é a edição para Mac da [lista de apps de transcrição offline](/pt/power-local-llm/best-offline-speech-to-text-apps), com opções escolhidas pela forma como os apps são instalados e funcionam no macOS. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela longa no final reúne os ${N} apps analisados cujo registro cita macOS.`,
-    metaDescription: `Oito apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.`,
-    twitterDescription: `Qual app de voz para texto escolher no Mac? Oito apps para arquivos, legendas e legendas ao vivo, por chip e necessidade, com preço e licença tirados dos registros.`,
+    title: `Melhores apps de transcrição offline para Mac: 10 opções para arquivos, legendas e legendas ao vivo`,
+    seoTitle: `Melhores apps de transcrição offline para Mac: 10 opções`,
+    intro: `Dez apps cobrem a maioria das formas de transformar uma gravação em texto no Mac: ${reviewLink('huiyi', 'pt')}, ${reviewLink('ostt', 'pt')}, ${reviewLink('vibe-transcribe', 'pt')}, ${reviewLink('aiko', 'pt')}, ${reviewLink('weesper-transcribe', 'pt')}, ${reviewLink('whisper-mate', 'pt')}, ${reviewLink('macparakeet', 'pt')}, ${reviewLink('audioscript', 'pt')}, ${reviewLink('mlx-audio', 'pt')} e ${reviewLink('whisper-cpp', 'pt')}. Esta é a edição para Mac da [lista de apps de transcrição offline](/pt/power-local-llm/best-offline-speech-to-text-apps), com opções escolhidas pela forma como os apps são instalados e funcionam no macOS. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela longa no final reúne os ${N} apps analisados cujo registro cita macOS.`,
+    metaDescription: `Dez apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.`,
+    twitterDescription: `Qual app de voz para texto escolher no Mac? Dez apps para arquivos, legendas e legendas ao vivo, por chip e necessidade, com preço e licença tirados dos registros.`,
     audience: `Usuários de Mac que querem transformar entrevistas, aulas, chamadas e vídeos em texto, ou legendar o áudio que o Mac reproduz, sem enviá-lo a um serviço de transcrição`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2157,7 +2373,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Legendas bilíngues ao vivo para o áudio do Mac`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Biblioteca Python e servidor para Apple silicon`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: Mecanismo de linha de comando com Metal e Core ML`, anchor: 'pick-whisper-cpp' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: Importa arquivos, identifica falantes e exporta legendas`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: Ferramenta de terminal para arquivos e scripts`, anchor: 'pick-ostt' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de voz para texto para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2172,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de voz para texto escolhidos para o Mac por chip e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Dez apps de voz para texto escolhidos para o Mac por chip e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Voz para texto transforma fala em texto escrito. “Local” significa que o app faz o trabalho no seu próprio Mac, em vez de enviar o áudio a um serviço na web. Alguns apps também oferecem mecanismos online ou serviços de tradução opcionais, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2181,6 +2399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'pt')}: legendas bilíngues ao vivo para o áudio do sistema, apps escolhidos ou o microfone.`,
           `${reviewLink('mlx-audio', 'pt')} e ${reviewLink('whisper-cpp', 'pt')}: uma biblioteca Python e um mecanismo de linha de comando para Apple silicon, ambos com servidor local.`,
           `Ditar texto em outros apps do Mac é outra tarefa, com lista própria: [apps de ditado offline para Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `Arquivos e legendas ao vivo com falantes: ${reviewLink('huiyi', 'pt')}.`,
+          `Arquivos pelo terminal ou por script: ${reviewLink('ostt', 'pt')} (Linux, macOS).`,
         ],
       },
       whichApp: {
@@ -2194,6 +2414,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Legendas que você edita antes de exportar, ou o áudio de um app de chamada ou de vídeo:** ${reviewLink('whisper-mate', 'pt')}.`,
           `**App gratuito para arquivos, links de vídeo e reuniões em um Mac com Apple silicon:** ${reviewLink('macparakeet', 'pt')}. **Legendas ao vivo do que o seu Mac reproduz:** ${reviewLink('audioscript', 'pt')}.`,
           `**Scripts e servidores locais em Apple silicon:** ${reviewLink('mlx-audio', 'pt')} para Python, ${reviewLink('whisper-cpp', 'pt')} para a linha de comando e um servidor HTTP.`,
+          `**Gravações com nomes de quem fala, em uma janela:** ${reviewLink('huiyi', 'pt')}.`,
+          `**Transcrever arquivos pelo terminal no Linux ou no Mac:** ${reviewLink('ostt', 'pt')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -2268,9 +2490,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Deixe de lado se você não quer usar o terminal: Vibe ou Aiko oferecem uma janela para modelos do mesmo tipo.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: Importa arquivos, identifica falantes e exporta legendas`,
+        content: [
+          `**O HuiYi é um app gratuito sob Apache-2.0 que, segundo o [README](https://github.com/LingyiChen-AI/huiyi), importa arquivos de áudio e vídeo e os transcreve no aparelho com SenseVoice ou Whisper, além de legendar reuniões ao vivo.** Identifica quem fala e exporta texto, Word, Markdown e legendas SRT ou VTT. O README indica macOS 14.2 ou mais recente em Apple silicon e Intel.`,
+          `${factsLine('huiyi', 'pt', LABELS.pt)}`,
+          `Pule se você só precisa de uma transcrição simples com pouca configuração; o Vibe é mais direto. O desenvolvedor informa que a versão para Mac não é notarizada e, com Soniox ou um motor na nuvem, o áudio é enviado a esse serviço.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: Ferramenta de terminal para arquivos e scripts`,
+        content: [
+          `**O OSTT é uma ferramenta de linha de comando gratuita sob licença MIT que, segundo o [README](https://github.com/kristoferlund/ostt), transcreve arquivos de áudio com modelos locais Parakeet, Whisper, Moonshine ou Voxtral.** Lê WAV, MP3, M4A e outros formatos sem ffmpeg, refaz uma transcrição com outro modelo e gera JSON para scripts. No Mac usa a GPU com Metal, e a versão 0.0.40 tem arquivos para Apple silicon e Intel.`,
+          `${factsLine('ostt', 'pt', LABELS.pt)}`,
+          `Pule se você quer uma janela com botões, um app de celular ou Windows: ele é usado no terminal do Linux e do macOS. Com um modelo na nuvem, o áudio vai para esse provedor.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2297,7 +2537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Como escolhemos`,
         content: [
           `Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma só vez, no registro de cada app no diretório. Esta página lê esses dados de lá e, por isso, não pode contradizer a análise do app. Uma licença citada aqui vale para o app em si; os modelos de voz que um app baixa têm licenças próprias.`,
-          `As oito opções foram escolhidas para o Mac e seguem o site, o README ou a página de loja de cada criador, com link na própria opção. O PromptQuorum não executou nem mediu esses apps em um Mac para esta lista e, por isso, não faz nenhuma afirmação sobre precisão ou velocidade.`,
+          `As dez opções foram escolhidas para o Mac e seguem o site, o README ou a página de loja de cada criador, com link na própria opção. O PromptQuorum não executou nem mediu esses apps em um Mac para esta lista e, por isso, não faz nenhuma afirmação sobre precisão ou velocidade.`,
           `Um app só aparece com análise própria do PromptQuorum e só vira opção quando o registro mostra uma atualização datada. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.`,
         ],
       },
@@ -2322,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quais destes apps funcionam em um Mac Intel?`, a: `A página do Weesper Transcribe cita um app universal que também roda em Macs Intel com suporte a AVX2, e a do Aiko diz que a transcrição em um Mac Intel é muito lenta. O site do MacParakeet diz que Macs Intel não são suportados, a página do AudioScript informa que não há versão para Intel no momento e o README do mlx-audio descreve só Apple silicon. Para Vibe, Whisper Mate e Whisper.cpp, consulte a página do criador para o seu Mac antes de instalar.` },
           { q: `Quais apps conseguem legendar o áudio que o meu Mac reproduz?`, a: `O AudioScript mostra legendas bilíngues ao vivo do áudio do sistema, de apps escolhidos ou do microfone. O Whisper Mate captura o áudio de outro app, como uma chamada ou um vídeo; o README do Vibe cita a entrada de áudio do sistema e uma prévia em tempo real, e o site do MacParakeet descreve a gravação de reuniões (áudio do sistema e microfone) com transcrição ao vivo. As Legendas ao Vivo da Apple, descritas acima, também transcrevem o áudio do computador em Macs com Apple silicon.` },
           { q: `Quais apps exportam arquivos de legendas como SRT e VTT?`, a: `Aiko, Weesper Transcribe, Whisper Mate, MacParakeet e Vibe informam exportação em SRT e VTT nas páginas, listagens ou READMEs de seus criadores. A página do AudioScript cita só a exportação em Markdown. No mlx-audio e no Whisper.cpp, que são ferramentas para desenvolvedores, leia o README antes de contar com um formato de legenda.` },
-          { q: `Quais destes apps são gratuitos?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio e Whisper.cpp constam como gratuitos. O Aiko é pago, com preço único. Weesper Transcribe e Whisper Mate podem ser instalados de graça e têm compras dentro do app; leia as páginas deles na App Store para ver os limites.` },
+          { q: `Quais destes apps são gratuitos?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio e Whisper.cpp constam como gratuitos. O Aiko é pago, com preço único. Weesper Transcribe e Whisper Mate podem ser instalados de graça e têm compras dentro do app; leia as páginas deles na App Store para ver os limites. HuiYi e OSTT também constam como gratuitos.` },
           { q: `Quais apps identificam falantes diferentes?`, a: `O README do Vibe e o site do MacParakeet descrevem diarização de falantes. A página do Whisper Mate descreve a definição de um falante para cada legenda, e a página do AudioScript descreve a separação de falantes no modo reunião. O criador do Aiko diz que a identificação de falantes ainda não é suportada, e a página do Weesper Transcribe não cita rótulos de falantes.` },
           { q: `O PromptQuorum ganha dinheiro com esses links?`, a: `O PromptQuorum não tem relação de afiliação com os apps desta página no momento da escrita, e nenhum link aqui rende comissão.` },
         ],
@@ -2354,8 +2594,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de transcrição offline para Mac: 8 opções para arquivos, legendas e legendas ao vivo`,
-      description: `Oito apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.`,
+      headline: `Melhores apps de transcrição offline para Mac: 10 opções para arquivos, legendas e legendas ao vivo`,
+      description: `Dez apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2375,7 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de transcrição offline para Mac: 8 opções para arquivos, legendas e legendas ao vivo`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de transcrição offline para Mac: 10 opções para arquivos, legendas e legendas ao vivo`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -2387,11 +2627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 8 خيارات للملفات والترجمات النصية والترجمة الفورية`,
+    title: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 10 خيارات للملفات والترجمات النصية والترجمة الفورية`,
     seoTitle: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال`,
-    intro: `تغطي ثمانية تطبيقات معظم طرق تحويل التسجيل إلى نص على Mac: ${reviewLink('vibe-transcribe', 'ar')} و${reviewLink('aiko', 'ar')} و${reviewLink('weesper-transcribe', 'ar')} و${reviewLink('whisper-mate', 'ar')} و${reviewLink('macparakeet', 'ar')} و${reviewLink('audioscript', 'ar')} و${reviewLink('mlx-audio', 'ar')} و${reviewLink('whisper-cpp', 'ar')}. هذه نسخة Mac من [قائمة تطبيقات تحويل الكلام إلى نص دون اتصال](/ar/power-local-llm/best-offline-speech-to-text-apps)، والخيارات فيها مبنية على طريقة تثبيت التطبيقات وتشغيلها على macOS. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الطويل في النهاية جميع التطبيقات المراجَعة البالغ عددها ${N} والتي يذكر سجلها macOS.`,
-    metaDescription: `ثمانية تطبيقات لتحويل الكلام إلى نص على Mac تعمل على جهازك: Vibe وAiko وMacParakeet وAudioScript وWhisper.cpp وغيرها. السعر والرقاقة والرخصة.`,
-    twitterDescription: `أي تطبيق لتحويل الكلام إلى نص تختار على Mac؟ ثمانية تطبيقات للملفات والترجمات النصية والترجمة الفورية حسب الرقاقة والحاجة، مع السعر والرخصة من سجلات التطبيقات.`,
+    intro: `تغطي عشرة تطبيقات معظم طرق تحويل التسجيل إلى نص على Mac: ${reviewLink('huiyi', 'ar')} و${reviewLink('ostt', 'ar')} و${reviewLink('vibe-transcribe', 'ar')} و${reviewLink('aiko', 'ar')} و${reviewLink('weesper-transcribe', 'ar')} و${reviewLink('whisper-mate', 'ar')} و${reviewLink('macparakeet', 'ar')} و${reviewLink('audioscript', 'ar')} و${reviewLink('mlx-audio', 'ar')} و${reviewLink('whisper-cpp', 'ar')}. هذه نسخة Mac من [قائمة تطبيقات تحويل الكلام إلى نص دون اتصال](/ar/power-local-llm/best-offline-speech-to-text-apps)، والخيارات فيها مبنية على طريقة تثبيت التطبيقات وتشغيلها على macOS. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الطويل في النهاية جميع التطبيقات المراجَعة البالغ عددها ${N} والتي يذكر سجلها macOS.`,
+    metaDescription: `عشرة تطبيقات لتحويل الكلام إلى نص على Mac تعمل على جهازك: Vibe وAiko وMacParakeet وAudioScript وWhisper.cpp وغيرها. السعر والرقاقة والرخصة.`,
+    twitterDescription: `أي تطبيق لتحويل الكلام إلى نص تختار على Mac؟ عشرة تطبيقات للملفات والترجمات النصية والترجمة الفورية حسب الرقاقة والحاجة، مع السعر والرخصة من سجلات التطبيقات.`,
     audience: `مستخدمو Mac الذين يريدون تحويل المقابلات والمحاضرات والمكالمات ومقاطع الفيديو إلى نص، أو إضافة ترجمة نصية إلى الصوت الذي يشغّله جهازهم، من دون رفعه إلى خدمة تفريغ صوتي`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2432,7 +2672,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: ترجمة فورية ثنائية اللغة لصوت Mac`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: مكتبة Python وخادم لـ Apple silicon`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: محرك بسطر الأوامر مع Metal وCore ML`, anchor: 'pick-whisper-cpp' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: استيراد الملفات وتمييز المتحدثين وتصدير الترجمة مجانًا`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: أداة طرفية لتفريغ الملفات والبرمجة`, anchor: 'pick-ostt' },
+      { label: `مقارنة الخيارات العشرة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات تحويل الكلام إلى نص على Mac في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2447,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات لتحويل الكلام إلى نص اختيرت لجهاز Mac حسب الرقاقة والحاجة، مع السعر والمنصات والرخصة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `عشرة تطبيقات لتحويل الكلام إلى نص اختيرت لجهاز Mac حسب الرقاقة والحاجة، مع السعر والمنصات والرخصة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `تحويل الكلام إلى نص يحوّل الصوت المنطوق إلى نص مكتوب. تعني كلمة «محلي» أن التطبيق ينفذ العمل على جهاز Mac الخاص بك بدلاً من إرسال الصوت إلى خدمة ويب. تقدم بعض التطبيقات أيضاً محركات أو خدمات ترجمة اختيارية عبر الإنترنت، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2456,6 +2698,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'ar')}: ترجمة فورية ثنائية اللغة لصوت النظام أو تطبيقات محددة أو الميكروفون.`,
           `${reviewLink('mlx-audio', 'ar')} و${reviewLink('whisper-cpp', 'ar')}: مكتبة Python ومحرك بسطر الأوامر لـ Apple silicon، ولكل منهما خادم محلي.`,
           `الكتابة بالصوت داخل تطبيقات Mac الأخرى مهمة مختلفة ولها قائمتها الخاصة: [تطبيقات الإملاء دون اتصال على Mac](/ar/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `ملفات ونص حي مع أسماء المتحدثين: ${reviewLink('huiyi', 'ar')}.`,
+          `ملفات من الطرفية أو من نص برمجي: ${reviewLink('ostt', 'ar')} (Linux وmacOS).`,
         ],
       },
       whichApp: {
@@ -2469,6 +2713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ترجمات نصية تحررها قبل التصدير، أو صوت تطبيق مكالمات أو فيديو:** ${reviewLink('whisper-mate', 'ar')}.`,
           `**تطبيق مجاني للملفات وروابط الفيديو والاجتماعات على جهاز Mac بمعالج Apple silicon:** ${reviewLink('macparakeet', 'ar')}. **ترجمة فورية لما يشغّله Mac:** ${reviewLink('audioscript', 'ar')}.`,
           `**نصوص برمجية وخوادم محلية على Apple silicon:** ${reviewLink('mlx-audio', 'ar')} لـ Python، و${reviewLink('whisper-cpp', 'ar')} لسطر الأوامر وخادم HTTP.`,
+          `**تسجيلات بأسماء المتحدثين في نافذة رسومية:** ${reviewLink('huiyi', 'ar')}.`,
+          `**تفريغ الملفات من الطرفية على Linux أو Mac:** ${reviewLink('ostt', 'ar')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -2543,9 +2789,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كنت لا تريد استخدام الطرفية: يقدم Vibe أو Aiko نافذة لنماذج من النوع نفسه.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: استيراد الملفات وتمييز المتحدثين وتصدير الترجمة مجانًا`,
+        content: [
+          `**HuiYi تطبيق مجاني برخصة Apache-2.0 يستورد، بحسب [README](https://github.com/LingyiChen-AI/huiyi)، ملفات الصوت والفيديو ويفرّغها على الجهاز بـ SenseVoice أو Whisper، ويقدّم أيضًا نصًا حيًا للاجتماعات.** يميّز المتحدثين ويصدّر نصًا وWord وMarkdown وترجمات SRT أو VTT. يذكر ملف README نظام macOS 14.2 أو أحدث على معالجات Apple وIntel.`,
+          `${factsLine('huiyi', 'ar', LABELS.ar)}`,
+          `تجاوزه إن كنت تريد تفريغًا بسيطًا بأقل إعداد؛ فـ Vibe أيسر. يقول المطوّر إن نسخة ماك غير موثّقة من Apple، وعند اختيار Soniox أو محرك سحابي يُرسل الصوت إلى تلك الخدمة.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: أداة طرفية لتفريغ الملفات والبرمجة`,
+        content: [
+          `**OSTT أداة سطر أوامر مجانية برخصة MIT تفرّغ، بحسب [README](https://github.com/kristoferlund/ostt)، الملفات الصوتية بنماذج Parakeet أو Whisper أو Moonshine أو Voxtral المحلية.** تقرأ WAV وMP3 وM4A وغيرها دون ffmpeg، وتعيد التفريغ بنموذج آخر، وتُخرج JSON للنصوص البرمجية. وعلى Mac تستخدم المعالج الرسومي عبر Metal، ويتضمن الإصدار 0.0.40 ملفات لمعالجات Apple وIntel.`,
+          `${factsLine('ostt', 'ar', LABELS.ar)}`,
+          `تجاوزها إن أردت نافذة بأزرار أو تطبيق هاتف أو Windows: فهي تُستخدم من الطرفية على Linux وmacOS. ومع اختيار نموذج سحابي يُرسل الصوت إلى ذلك المزوّد.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات العشرة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. يفتح النقر على الاسم مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2572,7 +2836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `كيف اخترنا`,
         content: [
           `يُحفظ السعر والرخصة والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق في الدليل. تقرؤها هذه الصفحة من هناك، فلا يمكن أن تناقض مراجعة التطبيق. الرخصة المذكورة هنا تخص التطبيق نفسه؛ أما نماذج الكلام التي ينزّلها التطبيق فلها رخصها الخاصة.`,
-          `اختيرت الخيارات الثمانية لجهاز Mac وتتبع موقع كل مطور أو README أو صفحة المتجر، وهي مرتبطة في كل خيار. لم تشغّل PromptQuorum هذه التطبيقات ولم تقِسها على جهاز Mac لهذه القائمة، لذلك لا تقدم أي ادعاء عن الدقة أو السرعة.`,
+          `اختيرت الخيارات العشرة لجهاز Mac وتتبع موقع كل مطور أو README أو صفحة المتجر، وهي مرتبطة في كل خيار. لم تشغّل PromptQuorum هذه التطبيقات ولم تقِسها على جهاز Mac لهذه القائمة، لذلك لا تقدم أي ادعاء عن الدقة أو السرعة.`,
           `لا يظهر تطبيق إلا إذا كانت له مراجعة PromptQuorum خاصة، ولا يصبح خياراً إلا إذا أظهر سجله تحديثاً مؤرخاً. التطبيقات التي بلا تحديث مؤرخ تُعرض دون تاريخ، ولا تُعرض أبداً على أنها «بلا تحديث».`,
         ],
       },
@@ -2597,7 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `أي هذه التطبيقات يعمل على Mac بمعالج Intel؟`, a: `تذكر صفحة Weesper Transcribe تطبيقاً شاملاً يعمل أيضاً على أجهزة Mac بمعالج Intel التي تدعم AVX2، وتقول صفحة Aiko إن التفريغ على Mac بمعالج Intel بطيء جداً. ويقول موقع MacParakeet إن أجهزة Intel غير مدعومة، وتقول صفحة AudioScript إنه لا توجد نسخة لـ Intel حالياً، ويصف README الخاص بـ mlx-audio Apple silicon فقط. أما Vibe وWhisper Mate وWhisper.cpp فراجع صفحة المطور لجهازك قبل التثبيت.` },
           { q: `أي التطبيقات يمكنها إضافة ترجمة نصية للصوت الذي يشغّله Mac؟`, a: `يعرض AudioScript ترجمات فورية ثنائية اللغة لصوت النظام أو تطبيقات محددة أو الميكروفون. ويلتقط Whisper Mate صوت تطبيق آخر مثل مكالمة أو فيديو، ويذكر README الخاص بـ Vibe إدخال صوت النظام ومعاينة فورية، ويصف موقع MacParakeet تسجيل الاجتماعات (صوت النظام والميكروفون) مع تفريغ مباشر. كما أن التسميات التوضيحية الفورية من Apple، الموصوفة أعلاه، تفرّغ صوت الجهاز على أجهزة Mac بمعالج Apple silicon.` },
           { q: `أي التطبيقات تصدّر ملفات ترجمة مثل SRT وVTT؟`, a: `يذكر Aiko وWeesper Transcribe وWhisper Mate وMacParakeet وVibe التصدير بصيغتي SRT وVTT في صفحات مطوريها أو صفحات المتاجر أو ملفات README. أما صفحة AudioScript فتذكر التصدير بصيغة Markdown فقط. وفي mlx-audio وWhisper.cpp، وهما أداتان للمطورين، اقرأ README قبل أن تعتمد على صيغة ترجمة.` },
-          { q: `أي هذه التطبيقات مجاني؟`, a: `Vibe وMacParakeet وAudioScript وmlx-audio وWhisper.cpp مصنفة كمجانية. Aiko مدفوع بسعر لمرة واحدة. يمكن تثبيت Weesper Transcribe وWhisper Mate مجاناً وفيهما مشتريات داخل التطبيق، فاقرأ صفحتيهما في App Store لمعرفة القيود.` },
+          { q: `أي هذه التطبيقات مجاني؟`, a: `Vibe وMacParakeet وAudioScript وmlx-audio وWhisper.cpp مصنفة كمجانية. Aiko مدفوع بسعر لمرة واحدة. يمكن تثبيت Weesper Transcribe وWhisper Mate مجاناً وفيهما مشتريات داخل التطبيق، فاقرأ صفحتيهما في App Store لمعرفة القيود. كما أن HuiYi وOSTT مدرجان على أنهما مجانيان.` },
           { q: `أي التطبيقات تميّز بين المتحدثين؟`, a: `يصف README الخاص بـ Vibe وموقع MacParakeet تمييز المتحدثين (diarization). وتصف صفحة Whisper Mate تحديد متحدث لكل ترجمة، وتصف صفحة AudioScript فصل المتحدثين في وضع الاجتماعات. ويقول مطور Aiko إن تحديد المتحدثين غير مدعوم بعد، ولا تذكر صفحة Weesper Transcribe تسميات المتحدثين.` },
           { q: `هل تكسب PromptQuorum مالاً من هذه الروابط؟`, a: `لا تربط PromptQuorum أي علاقة تسويق بالعمولة بالتطبيقات في هذه الصفحة وقت الكتابة، ولا يدرّ أي رابط هنا عمولة.` },
         ],
@@ -2629,8 +2893,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 8 خيارات للملفات والترجمات النصية والترجمة الفورية`,
-      description: `ثمانية تطبيقات لتحويل الكلام إلى نص على Mac تعمل على جهازك: Vibe وAiko وMacParakeet وAudioScript وWhisper.cpp وغيرها. السعر والرقاقة والرخصة.`,
+      headline: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 10 خيارات للملفات والترجمات النصية والترجمة الفورية`,
+      description: `عشرة تطبيقات لتحويل الكلام إلى نص على Mac تعمل على جهازك: Vibe وAiko وMacParakeet وAudioScript وWhisper.cpp وغيرها. السعر والرقاقة والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2650,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 8 خيارات للملفات والترجمات النصية والترجمة الفورية`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات تحويل الكلام إلى نص على Mac دون اتصال: 10 خيارات للملفات والترجمات النصية والترجمة الفورية`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },
@@ -2662,11 +2926,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선`,
-    seoTitle: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막 8선`,
-    intro: `Mac에서 녹음을 텍스트로 바꾸는 방법은 대부분 다음 8개 앱으로 해결됩니다. ${reviewLink('vibe-transcribe', 'ko')}, ${reviewLink('aiko', 'ko')}, ${reviewLink('weesper-transcribe', 'ko')}, ${reviewLink('whisper-mate', 'ko')}, ${reviewLink('macparakeet', 'ko')}, ${reviewLink('audioscript', 'ko')}, ${reviewLink('mlx-audio', 'ko')}, ${reviewLink('whisper-cpp', 'ko')}입니다. 이 목록은 [오프라인 음성 텍스트 변환 앱 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)의 Mac 버전으로, macOS에서 앱을 설치하고 실행하는 방식을 기준으로 골랐습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막의 긴 표에는 기록에 macOS가 나와 있는 검토된 앱 ${N}개가 모두 나와 있습니다.`,
-    metaDescription: `Mac에서 내 기기로 음성을 텍스트로 바꾸는 앱 8개를 소개합니다. Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp 등을 가격, 칩, 라이선스로 비교합니다.`,
-    twitterDescription: `Mac에서는 어떤 음성 텍스트 변환 앱을 골라야 할까요? 파일, 자막, 실시간 자막에 쓸 앱 8개를 칩과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 10선`,
+    seoTitle: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막 10선`,
+    intro: `Mac에서 녹음을 텍스트로 바꾸는 방법은 대부분 다음 10개 앱으로 해결됩니다. ${reviewLink('huiyi', 'ko')}, ${reviewLink('ostt', 'ko')}, ${reviewLink('vibe-transcribe', 'ko')}, ${reviewLink('aiko', 'ko')}, ${reviewLink('weesper-transcribe', 'ko')}, ${reviewLink('whisper-mate', 'ko')}, ${reviewLink('macparakeet', 'ko')}, ${reviewLink('audioscript', 'ko')}, ${reviewLink('mlx-audio', 'ko')}, ${reviewLink('whisper-cpp', 'ko')}입니다. 이 목록은 [오프라인 음성 텍스트 변환 앱 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)의 Mac 버전으로, macOS에서 앱을 설치하고 실행하는 방식을 기준으로 골랐습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막의 긴 표에는 기록에 macOS가 나와 있는 검토된 앱 ${N}개가 모두 나와 있습니다.`,
+    metaDescription: `Mac에서 내 기기로 음성을 텍스트로 바꾸는 앱 10개를 소개합니다. Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp 등을 가격·칩·라이선스로 비교합니다.`,
+    twitterDescription: `Mac에서는 어떤 음성 텍스트 변환 앱을 골라야 할까요? 파일, 자막, 실시간 자막에 쓸 앱 10개를 칩과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `인터뷰, 강의, 통화, 영상을 텍스트로 바꾸거나 Mac에서 재생되는 소리에 자막을 붙이고 싶지만, 오디오를 전사 서비스에 올리고 싶지 않은 Mac 사용자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2707,7 +2971,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('audioscript').name}: Mac 소리에 붙이는 이중 언어 실시간 자막`, anchor: 'pick-audioscript' },
       { label: `${toolOf('mlx-audio').name}: Apple silicon용 Python 라이브러리와 서버`, anchor: 'pick-mlx-audio' },
       { label: `${toolOf('whisper-cpp').name}: Metal과 Core ML을 지원하는 명령줄 엔진`, anchor: 'pick-whisper-cpp' },
-      { label: `추천 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('huiyi').name}: 파일 가져오기, 화자 구분, 자막 내보내기 무료`, anchor: 'pick-huiyi' },
+      { label: `${toolOf('ostt').name}: 파일 전사와 스크립트용 터미널 도구`, anchor: 'pick-ostt' },
+      { label: `추천 10개 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac용 음성 텍스트 변환 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2722,7 +2988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `칩과 용도별로 Mac용으로 고른 음성 텍스트 변환 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `칩과 용도별로 Mac용으로 고른 음성 텍스트 변환 앱 10개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `음성 텍스트 변환은 말소리를 글로 바꾸는 기술입니다. "로컬"은 앱이 오디오를 웹 서비스로 보내지 않고 내 Mac에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진이나 번역 서비스도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2731,6 +2997,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${reviewLink('audioscript', 'ko')}: 시스템 소리, 선택한 앱, 마이크의 이중 언어 실시간 자막.`,
           `${reviewLink('mlx-audio', 'ko')}와 ${reviewLink('whisper-cpp', 'ko')}: Apple silicon용 Python 라이브러리와 명령줄 엔진으로, 둘 다 로컬 서버를 제공합니다.`,
           `음성으로 다른 Mac 앱에 입력하는 일은 다른 용도이며 별도의 목록이 있습니다: [Mac용 오프라인 받아쓰기 앱](/ko/power-local-llm/best-offline-dictation-apps-for-mac).`,
+          `화자 구분 파일 전사와 실시간 자막: ${reviewLink('huiyi', 'ko')}.`,
+          `터미널이나 스크립트로 파일 처리: ${reviewLink('ostt', 'ko')}(Linux, macOS).`,
         ],
       },
       whichApp: {
@@ -2744,6 +3012,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**내보내기 전에 고치는 자막, 또는 통화나 영상 앱의 소리:** ${reviewLink('whisper-mate', 'ko')}.`,
           `**Apple silicon Mac에서 파일, 영상 링크, 회의에 쓰는 무료 앱:** ${reviewLink('macparakeet', 'ko')}. **Mac에서 재생되는 소리의 실시간 자막:** ${reviewLink('audioscript', 'ko')}.`,
           `**Apple silicon에서 스크립트와 로컬 서버:** Python에는 ${reviewLink('mlx-audio', 'ko')}, 명령줄과 HTTP 서버에는 ${reviewLink('whisper-cpp', 'ko')}.`,
+          `**화자 이름이 붙는 녹음 전사(창 방식):** ${reviewLink('huiyi', 'ko')}.`,
+          `**Linux나 Mac 터미널에서 파일 전사:** ${reviewLink('ostt', 'ko')}.`,
         ],
       },
       pick_vibe_transcribe: {
@@ -2818,9 +3088,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `터미널을 쓰고 싶지 않다면 건너뛰십시오. 같은 종류의 모델을 창에서 쓰려면 Vibe나 Aiko가 맞습니다.`,
         ],
       },
+      pick_huiyi: {
+        id: 'pick-huiyi',
+        title: `${toolOf('huiyi').name}: 파일 가져오기, 화자 구분, 자막 내보내기 무료`,
+        content: [
+          `**HuiYi는 Apache-2.0 라이선스의 무료 앱으로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 음성·영상 파일을 가져와 SenseVoice나 Whisper로 기기에서 받아 적고 회의 실시간 자막도 제공합니다.** 화자를 구분하고 텍스트, Word, Markdown, SRT·VTT 자막으로 내보냅니다. README는 Apple 실리콘과 Intel의 macOS 14.2 이상을 명시합니다.`,
+          `${factsLine('huiyi', 'ko', LABELS.ko)}`,
+          `설정이 적은 단순 전사만 필요하면 Vibe가 더 간단합니다. 개발사에 따르면 Mac 빌드는 공증되지 않았으며, Soniox나 클라우드 엔진을 선택하면 음성이 해당 서비스로 전송됩니다.`,
+        ],
+      },
+      pick_ostt: {
+        id: 'pick-ostt',
+        title: `${toolOf('ostt').name}: 파일 전사와 스크립트용 터미널 도구`,
+        content: [
+          `**OSTT는 MIT 라이선스의 무료 명령줄 도구로, [README](https://github.com/kristoferlund/ostt)에 따르면 로컬 Parakeet, Whisper, Moonshine, Voxtral 모델로 오디오 파일을 받아 적습니다.** ffmpeg 없이 WAV, MP3, M4A 등을 읽고 다른 모델로 다시 받아 적으며 스크립트용 JSON을 출력합니다. Mac에서는 Metal로 GPU를 사용하며, 0.0.40에는 Apple 실리콘과 Intel용 파일이 있습니다.`,
+          `${factsLine('ostt', 'ko', LABELS.ko)}`,
+          `버튼이 있는 창, 휴대전화 앱, Windows가 필요하면 맞지 않습니다. Linux와 macOS 터미널에서 쓰는 도구입니다. 클라우드 모델을 선택하면 음성이 해당 업체로 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8개 비교`,
+        title: `추천 10개 비교`,
         content: `한 행을 읽으면 앱 하나를 평가할 수 있고, 한 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2847,7 +3135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `선정 방법`,
         content: [
           `가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱 리뷰와 어긋날 수 없습니다. 여기에 적은 라이선스는 앱 자체에 해당하며, 앱이 내려받는 음성 모델에는 별도의 라이선스가 있습니다.`,
-          `추천 8개는 Mac용으로 골랐으며 각 제작사의 웹사이트, README, App Store 목록을 따르고, 각 추천에 링크를 달았습니다. PromptQuorum은 이 목록을 위해 이 앱들을 Mac에서 실행하거나 측정하지 않았으므로 정확도나 속도에 대해서는 아무 주장도 하지 않습니다.`,
+          `추천 10개는 Mac용으로 골랐으며 각 제작사의 웹사이트, README, App Store 목록을 따르고, 각 추천에 링크를 달았습니다. PromptQuorum은 이 목록을 위해 이 앱들을 Mac에서 실행하거나 측정하지 않았으므로 정확도나 속도에 대해서는 아무 주장도 하지 않습니다.`,
           `앱은 자체 PromptQuorum 리뷰가 있을 때만 실리며, 기록에 날짜가 있는 업데이트가 확인될 때만 추천이 됩니다. 날짜가 있는 업데이트가 없는 앱은 날짜 없이 표시하며, "업데이트 없음"으로는 표시하지 않습니다.`,
         ],
       },
@@ -2872,7 +3160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `이 앱들 중 Intel Mac에서 작동하는 것은 무엇입니까?`, a: `Weesper Transcribe 페이지에는 AVX2를 지원하는 Intel Mac에서도 실행되는 유니버설 앱이라고 나와 있고, Aiko 페이지는 Intel Mac에서 변환이 매우 느리다고 합니다. MacParakeet 사이트는 Intel Mac을 지원하지 않는다고 하고, AudioScript 페이지는 현재 Intel 버전이 없다고 하며, mlx-audio의 README는 Apple silicon만 설명합니다. Vibe, Whisper Mate, Whisper.cpp는 설치하기 전에 제작사 페이지에서 내 Mac이 지원되는지 확인하십시오.` },
           { q: `내 Mac에서 재생되는 소리에 자막을 붙일 수 있는 앱은 무엇입니까?`, a: `AudioScript는 시스템 소리, 선택한 앱, 마이크에 이중 언어 실시간 자막을 보여 줍니다. Whisper Mate는 통화나 영상 같은 다른 앱의 소리를 가져오고, Vibe의 README에는 시스템 소리 입력과 실시간 미리보기가 나와 있으며, MacParakeet 사이트에는 시스템 소리와 마이크를 함께 쓰는 회의 녹음과 실시간 전사가 설명되어 있습니다. 위에서 설명한 Apple의 실시간 자막도 Apple silicon Mac에서 컴퓨터 소리를 변환합니다.` },
           { q: `SRT나 VTT 같은 자막 파일을 내보내는 앱은 무엇입니까?`, a: `Aiko, Weesper Transcribe, Whisper Mate, MacParakeet, Vibe는 제작사 페이지, 스토어 목록, README에서 SRT와 VTT 내보내기를 밝힙니다. AudioScript 페이지에는 Markdown 내보내기만 나옵니다. 개발자 도구인 mlx-audio와 Whisper.cpp는 자막 형식에 의존하기 전에 README를 읽으십시오.` },
-          { q: `이 앱들 중 무료인 것은 무엇입니까?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio, Whisper.cpp는 무료로 표시되어 있습니다. Aiko는 1회 결제로 쓰는 유료 앱입니다. Weesper Transcribe와 Whisper Mate는 무료로 설치할 수 있고 앱 내 구입이 있으므로, 제한은 각 앱의 App Store 목록에서 확인하십시오.` },
+          { q: `이 앱들 중 무료인 것은 무엇입니까?`, a: `Vibe, MacParakeet, AudioScript, mlx-audio, Whisper.cpp는 무료로 표시되어 있습니다. Aiko는 1회 결제로 쓰는 유료 앱입니다. Weesper Transcribe와 Whisper Mate는 무료로 설치할 수 있고 앱 내 구입이 있으므로, 제한은 각 앱의 App Store 목록에서 확인하십시오. HuiYi와 OSTT도 무료로 표시되어 있습니다.` },
           { q: `화자를 구분해 주는 앱은 무엇입니까?`, a: `Vibe의 README와 MacParakeet 사이트에는 화자 구분(diarization)이 설명되어 있습니다. Whisper Mate 목록에는 자막마다 화자를 지정하는 기능이, AudioScript 페이지에는 회의 모드의 화자 분리가 나와 있습니다. Aiko 제작자는 화자 식별을 아직 지원하지 않는다고 하며, Weesper Transcribe 페이지에는 화자 라벨 언급이 없습니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴(어필리에이트) 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
         ],
@@ -2904,8 +3192,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선`,
-      description: `Mac에서 내 기기로 음성을 텍스트로 바꾸는 앱 8개를 소개합니다. Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp 등을 가격, 칩, 라이선스로 비교합니다.`,
+      headline: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 10선`,
+      description: `Mac에서 내 기기로 음성을 텍스트로 바꾸는 앱 10개를 소개합니다. Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp 등을 가격·칩·라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2925,7 +3213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 10선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac' },
       ],
     },
   },

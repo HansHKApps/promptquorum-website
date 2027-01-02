@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de IA local para atas de reunião: 10 opções para Mac, Windows, celular e servidor',
-  seoTitle: 'Melhores apps de IA local para atas de reunião: 10 opções',
-  metaDescription: 'Dez apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.',
-  twitterDescription: 'Qual app de notas de reunião escolher? Dez apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.',
-  intro: 'Dez apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} e {app:prokoll}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta notas de reunião.',
+  title: 'Melhores apps de IA local para atas de reunião: 11 opções para Mac, Windows, celular e servidor',
+  seoTitle: 'Melhores apps de IA local para atas de reunião: 11 opções',
+  metaDescription: 'Onze apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço, plataformas e licença.',
+  twitterDescription: 'Qual app de notas de reunião escolher? Onze apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.',
+  intro: 'Onze apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} e {app:prokoll}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta notas de reunião.',
   audience: 'Pessoas que querem gravar reuniões, chamadas e entrevistas e obter uma transcrição e um resumo sem enviar o áudio para um serviço de notas na nuvem',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de IA local para atas de reunião',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Dez apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Onze apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um app de notas de reunião grava uma chamada ou uma reunião, escreve uma transcrição e depois um resumo com notas ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio computador ou celular em vez de em um serviço web, enquanto “sem bot” só significa que nenhum gravador entra na chamada. Alguns apps também oferecem mecanismos online opcionais, então confira a coluna Execução.',
     items: [
       'App gratuito para a maioria: {app:yogurt} (Mac, Windows, Linux).',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       'Pagos: {app:talat} (Mac e Windows, opção de compra única) e {app:viska} (iPhone e Android, compra única). Misto: {app:clearminutes} (iPhone, Mac, Windows, plano gratuito com limite mensal de resumos com IA).',
       'Auto-hospedado para uma equipe: {app:diariz} (Docker, rótulos de falante).',
       'Ditado (digitar com a voz) e gravações avulsas são outras tarefas e têm listas próprias: veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps) e a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).',
+      'Legendas com nomes de falantes no Mac, Windows e Android: {app:huiyi} (grátis, Apache-2.0).',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Mac ou Windows, pago com opção de compra única:** {app:talat}.',
       '**iPhone com um app para Mac ou Windows:** {app:clearminutes}. **iPhone ou Android, compra única:** {app:viska}.',
       '**Um servidor compartilhado para uma equipe, com rótulos de falante:** {app:diariz}.',
+      '**Legendas ao vivo grátis com falantes, no computador e no Android:** {app:huiyi}.',
       '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-meeting-notes-apps-open-source).',
     ],
   },
@@ -122,9 +124,16 @@ export const copy: ListCopy = {
       why: '**O Prokoll é um app de notas de reuniões para Mac que, segundo [o site](https://prokoll.com/en/), grava seu microfone e o som que o Mac reproduz, transcreve indicando quem disse o quê e escreve o resumo, as decisões e as tarefas no Mac, sem bot na chamada e sem conta.** O site indica Apple silicon (M1 ou mais recente) com 16 GB de memória e macOS 15 ou mais recente, nove idiomas de reunião, entre eles sueco, norueguês, dinamarquês e finlandês, e diz que a primeira reunião é grátis.',
       skip: 'Pule-o se você quer um preço único, código aberto ou reuniões que trocam de idioma: o [site](https://prokoll.com/en/pricing/) descreve uma licença anual por Mac depois da primeira reunião, não mostra código-fonte e cada reunião é transcrita em um único idioma. O fabricante diz que a transcrição aparece enquanto as pessoas falam, mas os nomes de quem falou e as notas só vêm depois que você para a gravação.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Legendas e nomes de falantes grátis em Mac, Windows e Android',
+      bestFor: 'Legendas, três sistemas',
+      why: '**O HuiYi é um assistente de reuniões gratuito sob Apache-2.0 que, segundo o [README](https://github.com/LingyiChen-AI/huiyi), capta o microfone e o som do computador sem bot e executa por padrão o reconhecimento de fala e a separação de falantes no próprio aparelho.** Mostra legendas ao vivo e escreve as atas por um serviço de IA que você conectar, como um servidor Ollama local. O README indica macOS 14.2 ou mais recente, Windows 10 ou 11 e Android 8 ou mais recente; no Android ele grava apenas pelo microfone.',
+      skip: 'Pule se você quer um app para iPhone ou Linux, que o [README](https://github.com/LingyiChen-AI/huiyi) não cita, ou nenhum aviso de segurança no Mac: o desenvolvedor informa que a versão para Mac não é notarizada. Confira também os ajustes, pois o reconhecimento remoto, a tradução e as atas por IA enviam áudio ou texto ao serviço escolhido.',
+    },
   ],
   table: {
-    title: 'Comparação das 10 opções',
+    title: 'Comparação das 11 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -163,9 +172,9 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor app de IA local para notas de reunião?', a: 'Para a maioria, o Yogurt: é gratuito, tem licença MIT e roda em Mac, Windows e Linux. O Meetily e o StenoAI escrevem os resumos com um modelo local do Ollama, o Anarlog serve para quem faz as próprias notas e o talat é a opção paga com compra única; em celulares escolha o Clearminutes ou o Viska, e para um servidor compartilhado o Diariz. A escolha certa depende do seu dispositivo e de você preferir um app gratuito ou pago.' },
-      { q: 'Quais apps de notas de reunião não entram na chamada como bot?', a: 'Yogurt, Meetily, StenoAI, Anarlog, talat e Clearminutes gravam no seu próprio dispositivo, sem bot na chamada, segundo os desenvolvedores. O {app:vexa} é o oposto: ele envia um bot ao Google Meet, Microsoft Teams ou Zoom e você mesmo o hospeda; segundo o [README](https://github.com/Vexa-ai/vexa), o início rápido usa um token de voz para texto hospedado, a menos que você o aponte para um serviço próprio.' },
+      { q: 'Quais apps de notas de reunião não entram na chamada como bot?', a: 'HuiYi, Yogurt, Meetily, StenoAI, Anarlog, talat e Clearminutes gravam no seu próprio dispositivo, sem bot na chamada, segundo os desenvolvedores. O {app:vexa} é o oposto: ele envia um bot ao Google Meet, Microsoft Teams ou Zoom e você mesmo o hospeda; segundo o [README](https://github.com/Vexa-ai/vexa), o início rápido usa um token de voz para texto hospedado, a menos que você o aponte para um serviço próprio.' },
       { q: 'Quais apps de notas de reunião funcionam no iPhone ou em um celular Android?', a: 'O Clearminutes cobre iPhone e iPad com apps para Mac e Windows, e o Viska cobre iPhone, iPad e Android. O Yogurt tem um app de iPhone em beta público, e os apps de celular do talat exigem uma licença. A tabela final reúne todos os apps etiquetados que mostram iOS ou Android em Plataformas.' },
-      { q: 'Quais destes apps de notas de reunião são gratuitos?', a: 'Yogurt e StenoAI são gratuitos e têm licença MIT, segundo os desenvolvedores, e o Diariz é gratuito para auto-hospedar sob AGPL-3.0, com licença comercial oferecida. Meetily, Anarlog e Clearminutes são freemium, com uma edição ou plano gratuito e um nível pago. talat e Viska são pagos, e o talat começa com um teste gratuito; consulte cada análise para saber os limites.' },
+      { q: 'Quais destes apps de notas de reunião são gratuitos?', a: 'Yogurt e StenoAI são gratuitos e têm licença MIT, segundo os desenvolvedores, e o Diariz é gratuito para auto-hospedar sob AGPL-3.0, com licença comercial oferecida. Meetily, Anarlog e Clearminutes são freemium, com uma edição ou plano gratuito e um nível pago. talat e Viska são pagos, e o talat começa com um teste gratuito; consulte cada análise para saber os limites. O HuiYi também consta como gratuito.' },
       { q: 'Os apps locais de notas de reunião precisam de internet?', a: 'Geralmente uma vez: os apps locais baixam modelos de voz e de resumo no primeiro uso e depois as etapas principais podem rodar sem conexão, segundo os desenvolvedores. A coluna Execução mostra Local ou Híbrido, e um app híbrido como o Anarlog pode enviar áudio ou texto a um provedor de sua escolha. Para conferir a sua própria configuração, desligue a rede depois do download e grave uma reunião de teste curta.' },
       { q: 'Preciso avisar as pessoas de que estou gravando?', a: 'Muitas vezes sim, mas depende de onde você e os participantes estão: as regras sobre gravar chamadas variam de país para país, e algumas exigem o acordo de todos. Um app sem bot não mostra a ninguém que está gravando, então avise os participantes e peça consentimento onde a lei exigir. O PromptQuorum não dá aconselhamento jurídico; confira as regras que se aplicam a você.' },
       { q: 'Qual é a diferença entre notas de reunião, ditado e voz para texto?', a: 'Um app de notas de reunião grava uma chamada ou uma sala e devolve uma transcrição com um resumo, notas ou tarefas. O ditado digita o que você diz em outro app enquanto fala, e a voz para texto transforma uma gravação existente em transcrição. Muitos apps fazem mais de uma coisa; para essas tarefas veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps) e a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).' },

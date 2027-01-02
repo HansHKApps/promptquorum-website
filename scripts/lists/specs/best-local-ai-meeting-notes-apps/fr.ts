@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications d’IA locale pour notes de réunion : 10 choix pour Mac, Windows, mobile et serveur',
+  title: 'Meilleures applications d’IA locale pour notes de réunion : 11 choix pour Mac, Windows, mobile et serveur',
   seoTitle: 'Meilleures applis d’IA locale pour notes de réunion',
-  metaDescription: 'Dix applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.',
-  twitterDescription: 'Quelle application de notes de réunion choisir ? Dix applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.',
-  intro: 'Dix applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} et {app:prokoll}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette notes de réunion.',
+  metaDescription: 'Onze applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.',
+  twitterDescription: 'Quelle application de notes de réunion choisir ? Onze applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.',
+  intro: 'Onze applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} et {app:prokoll}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette notes de réunion.',
   audience: 'Les personnes qui veulent enregistrer des réunions, des appels et des entretiens et obtenir une transcription et un résumé sans envoyer l’audio à un service de prise de notes dans le cloud',
   readTime: '8 min de lecture',
   primaryTerm: 'applications d’IA locale pour notes de réunion',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Dix applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Onze applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'Une application de notes de réunion enregistre un appel ou une réunion, produit une transcription, puis un résumé avec des notes ou des actions à mener. « Local » signifie que l’application fait ce travail sur votre propre ordinateur ou téléphone plutôt que sur un service web, alors que « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applications proposent aussi des moteurs en ligne en option ; vérifiez donc la colonne Exécution.',
     items: [
       'Application gratuite pour la plupart des gens : {app:yogurt} (Mac, Windows, Linux).',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       'Payant : {app:talat} (Mac et Windows, option d’achat unique) et {app:viska} (iPhone et Android, achat unique). Mixte : {app:clearminutes} (iPhone, Mac, Windows, formule gratuite avec plafond mensuel de résumés par IA).',
       'Auto-hébergé pour une équipe : {app:diariz} (Docker, étiquettes de locuteurs).',
       'La dictée (taper par la voix) et les simples enregistrements sont d’autres tâches et ont leurs propres listes : voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps) et la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps).',
+      'Sous-titres avec noms des intervenants sur Mac, Windows et Android : {app:huiyi} (gratuit, Apache-2.0).',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Mac ou Windows, payant avec option d’achat unique :** {app:talat}.',
       '**iPhone avec une application Mac ou Windows :** {app:clearminutes}. **iPhone ou Android, achat unique :** {app:viska}.',
       '**Un serveur partagé pour une équipe, avec étiquettes de locuteurs :** {app:diariz}.',
+      '**Sous-titres en direct gratuits avec noms des voix, sur ordinateur et Android :** {app:huiyi}.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) et [les applications open source](/power-local-llm/best-local-ai-meeting-notes-apps-open-source).',
     ],
   },
@@ -122,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Prokoll est une application de notes de réunion pour Mac qui, selon [son site](https://prokoll.com/fr/), enregistre votre micro et le son que lit votre Mac, transcrit en indiquant qui a dit quoi et rédige le résumé, les décisions et les actions sur le Mac, sans robot dans l’appel et sans compte.** Le site indique Apple silicon (M1 ou plus récent) avec 16 Go de mémoire et macOS 15 ou plus récent, neuf langues de réunion dont le suédois, le norvégien, le danois et le finnois, et précise que la première réunion est gratuite.',
       skip: 'Passez votre chemin si vous voulez un prix unique, de l’open source ou des réunions qui changent de langue : le [site](https://prokoll.com/fr/tarifs/) décrit une licence annuelle par Mac après la première réunion, ne montre aucun code source, et chaque réunion est transcrite dans une seule langue. Selon l’éditeur, la transcription apparaît pendant que l’on parle, mais les noms des intervenants et les notes ne viennent qu’à l’arrêt de l’enregistrement.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Sous-titres et noms des intervenants gratuits sur Mac, Windows et Android',
+      bestFor: 'Sous-titres, trois systèmes',
+      why: '**HuiYi est un assistant de réunion gratuit sous Apache-2.0 qui, selon son [README](https://github.com/LingyiChen-AI/huiyi), capte le micro et le son de l’ordinateur sans bot et exécute par défaut la reconnaissance vocale et la séparation des voix sur l’appareil.** Il affiche des sous-titres en direct et rédige les notes via un service d’IA que vous connectez, par exemple un serveur Ollama local. Le README indique macOS 14.2 ou plus récent, Windows 10 ou 11 et Android 8 ou plus récent ; sur Android, l’enregistrement passe uniquement par le micro.',
+      skip: 'Passez votre chemin si vous voulez une application iPhone ou Linux, que le [README](https://github.com/LingyiChen-AI/huiyi) ne cite pas, ou aucune alerte de sécurité sur Mac : l’éditeur indique que la version Mac n’est pas notariée. Vérifiez aussi les réglages, car la reconnaissance distante, la traduction et les notes par IA envoient l’audio ou le texte au service choisi.',
+    },
   ],
   table: {
-    title: 'Comparaison des 10 choix',
+    title: 'Comparaison des 11 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
@@ -163,9 +172,9 @@ export const copy: ListCopy = {
     title: 'Questions fréquentes',
     faqs: [
       { q: 'Quelle est la meilleure application d’IA locale pour les notes de réunion ?', a: 'Pour la plupart des gens, Yogurt : elle est gratuite, sous licence MIT et fonctionne sur Mac, Windows et Linux. Meetily et StenoAI rédigent les résumés avec un modèle Ollama local, Anarlog convient à ceux qui prennent leurs propres notes et talat est l’option payante avec achat unique ; sur téléphone, choisissez Clearminutes ou Viska, et pour un serveur partagé Diariz. Le bon choix dépend de votre appareil et du fait que vous souhaitiez une application gratuite ou payante.' },
-      { q: 'Quelles applications de notes de réunion ne rejoignent pas l’appel comme un bot ?', a: 'Yogurt, Meetily, StenoAI, Anarlog, talat et Clearminutes enregistrent sur votre propre appareil, sans bot dans l’appel, d’après leurs éditeurs. {app:vexa} fait l’inverse : il envoie un bot dans Google Meet, Microsoft Teams ou Zoom et vous l’hébergez vous-même ; d’après son [README](https://github.com/Vexa-ai/vexa), le démarrage rapide utilise un jeton de transcription hébergé, sauf si vous le pointez vers votre propre service.' },
+      { q: 'Quelles applications de notes de réunion ne rejoignent pas l’appel comme un bot ?', a: 'HuiYi, Yogurt, Meetily, StenoAI, Anarlog, talat et Clearminutes enregistrent sur votre propre appareil, sans bot dans l’appel, d’après leurs éditeurs. {app:vexa} fait l’inverse : il envoie un bot dans Google Meet, Microsoft Teams ou Zoom et vous l’hébergez vous-même ; d’après son [README](https://github.com/Vexa-ai/vexa), le démarrage rapide utilise un jeton de transcription hébergé, sauf si vous le pointez vers votre propre service.' },
       { q: 'Quelles applications de notes de réunion fonctionnent sur iPhone ou sur un téléphone Android ?', a: 'Clearminutes couvre l’iPhone et l’iPad avec des applications Mac et Windows, et Viska couvre l’iPhone, l’iPad et Android. Yogurt propose une application iPhone en bêta publique, et celles de talat pour téléphone exigent une licence. Le tableau final recense toutes les applications étiquetées qui affichent iOS ou Android sous Plateformes.' },
-      { q: 'Lesquelles de ces applications de notes de réunion sont gratuites ?', a: 'Yogurt et StenoAI sont gratuites et sous licence MIT d’après leurs éditeurs, et Diariz est gratuit à auto-héberger sous AGPL-3.0, avec une licence commerciale proposée. Meetily, Anarlog et Clearminutes sont freemium, avec une édition ou une formule gratuite et un niveau payant. talat et Viska sont payantes, et talat commence par un essai gratuit ; consultez chaque avis pour connaître les limites.' },
+      { q: 'Lesquelles de ces applications de notes de réunion sont gratuites ?', a: 'Yogurt et StenoAI sont gratuites et sous licence MIT d’après leurs éditeurs, et Diariz est gratuit à auto-héberger sous AGPL-3.0, avec une licence commerciale proposée. Meetily, Anarlog et Clearminutes sont freemium, avec une édition ou une formule gratuite et un niveau payant. talat et Viska sont payantes, et talat commence par un essai gratuit ; consultez chaque avis pour connaître les limites. HuiYi est aussi indiqué comme gratuit.' },
       { q: 'Les applications locales de notes de réunion ont-elles besoin d’internet ?', a: 'Généralement une fois : les applications locales téléchargent des modèles de voix et de résumé au premier lancement, puis les étapes principales peuvent fonctionner sans connexion, d’après les éditeurs. La colonne Exécution indique Local ou Hybride, et une application hybride comme Anarlog peut envoyer de l’audio ou du texte à un fournisseur de votre choix. Pour vérifier votre propre installation, coupez le réseau après le téléchargement et enregistrez une courte réunion d’essai.' },
       { q: 'Dois-je prévenir les gens que j’enregistre ?', a: 'Souvent, mais cela dépend de l’endroit où vous et les participants vous trouvez : les règles sur l’enregistrement des appels diffèrent selon les pays, et certaines exigent l’accord de tous. Une application sans bot ne montre à personne qu’elle enregistre : informez donc les participants et recueillez leur consentement là où la loi l’exige. PromptQuorum ne donne pas de conseil juridique ; vérifiez les règles qui s’appliquent à vous.' },
       { q: 'Quelle est la différence entre notes de réunion, dictée et transcription audio ?', a: 'Une application de notes de réunion enregistre un appel ou une salle et renvoie une transcription accompagnée d’un résumé, de notes ou d’actions à mener. La dictée saisit ce que vous dites dans une autre application au fur et à mesure, et la transcription audio transforme un enregistrement existant en texte. Beaucoup d’applications font plusieurs de ces tâches ; voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps) et la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps).' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 10선',
-  seoTitle: '로컬 AI 회의록 앱 추천 10선: Mac·Windows·스마트폰',
-  metaDescription: '회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 10개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 10개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 10개 앱으로 대부분 해결됩니다. {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes}, {app:prokoll}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 {N}개 앱을 모두 담았습니다.',
+  title: '로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 11선',
+  seoTitle: '로컬 AI 회의록 앱 추천 11선: Mac·Windows·스마트폰',
+  metaDescription: '회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 11개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 11개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 11개 앱으로 대부분 해결됩니다. {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes}, {app:prokoll}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 {N}개 앱을 모두 담았습니다.',
   audience: '회의, 통화, 인터뷰를 녹음하고 오디오를 클라우드 메모 서비스에 보내지 않은 채 받아쓰기와 요약을 얻고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 회의록 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 회의록 앱 10개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 회의록 앱 11개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '회의록 앱은 통화나 회의를 녹음해 받아쓰기를 만들고, 이어서 메모나 할 일이 담긴 요약을 만듭니다. "로컬"은 앱이 그 작업을 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 처리한다는 뜻이고, "봇 없음"은 녹음용 봇이 통화에 들어오지 않는다는 뜻일 뿐입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 앱: {app:yogurt}(Mac, Windows, Linux).',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       '유료: {app:talat}(Mac과 Windows, 1회 결제 옵션)와 {app:viska}(iPhone과 Android, 1회 결제). 혼합형: {app:clearminutes}(iPhone, Mac, Windows, 무료 플랜은 AI 요약에 월별 한도).',
       '팀용 자체 호스팅: {app:diariz}(Docker, 화자 구분).',
       '받아쓰기(목소리로 입력)와 단순 녹음 받아쓰기는 다른 용도이며 각각 별도 목록이 있습니다. [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)과 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.',
+      'Mac·Windows·Android에서 화자별 자막: {app:huiyi}(무료, Apache-2.0).',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Mac 또는 Windows, 1회 결제 옵션이 있는 유료 앱:** {app:talat}.',
       '**Mac이나 Windows 앱도 있는 iPhone용:** {app:clearminutes}. **iPhone 또는 Android, 1회 결제:** {app:viska}.',
       '**팀이 함께 쓰는 공유 서버(화자 구분 포함):** {app:diariz}.',
+      '**데스크톱과 Android에서 무료 화자별 실시간 자막:** {app:huiyi}.',
       '**범위를 좁히려면:** [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -122,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Prokoll은 [사이트](https://prokoll.com/en/)에 따르면 마이크와 Mac이 재생하는 소리를 녹음하고, 누가 말했는지 표시하며 받아쓰고, 요약·결정 사항·할 일을 Mac에서 작성하는 Mac용 회의 노트 앱이며, 통화에 봇이 들어오지 않고 계정도 필요 없습니다.** 사이트에는 Apple 실리콘(M1 이상)에 16 GB 메모리와 macOS 15 이상이 명시되어 있고, 스웨덴어, 노르웨이어, 덴마크어, 핀란드어를 포함한 9개 회의 언어를 지원하며 첫 회의는 무료라고 밝힙니다.',
       skip: '1회 결제 가격, 오픈소스, 중간에 언어가 바뀌는 회의가 필요하다면 건너뛰십시오. [사이트](https://prokoll.com/en/pricing/)는 첫 회의 이후 Mac 1대당 연간 라이선스를 설명하고, 소스 코드를 보여 주지 않으며, 각 회의는 한 언어로 받아씁니다. 제작사에 따르면 받아쓰기는 말하는 동안 나타나지만, 화자 구분과 노트는 녹음을 멈춘 뒤에 나옵니다.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Mac·Windows·Android용 무료 화자별 자막',
+      bestFor: '무료 자막, 3개 OS',
+      why: '**HuiYi는 Apache-2.0 라이선스의 무료 회의 도우미로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 봇 없이 마이크와 컴퓨터 소리를 녹음하고 음성 인식과 화자 분리를 기본적으로 기기에서 실행합니다.** 실시간 자막을 보여 주고, 연결한 AI 서비스(로컬 Ollama 서버도 가능)로 회의록을 작성합니다. README는 macOS 14.2 이상, Windows 10·11, Android 8 이상을 명시합니다. Android에서는 마이크로만 녹음합니다.',
+      skip: 'iPhone이나 Linux 앱이 필요하거나([README](https://github.com/LingyiChen-AI/huiyi)에 없음) Mac에서 보안 경고를 원하지 않는다면 맞지 않습니다. 개발사에 따르면 Mac 빌드는 공증되지 않았습니다. 원격 인식, 번역, AI 회의록은 음성이나 글을 선택한 서비스로 보내므로 설정도 확인하십시오.',
+    },
   ],
   table: {
-    title: '추천 10개 비교',
+    title: '추천 11개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -163,9 +172,9 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '가장 좋은 로컬 AI 회의록 앱은 무엇입니까?', a: '대부분의 사용자에게는 Yogurt입니다. 무료이고 MIT 라이선스이며 Mac, Windows, Linux에서 실행됩니다. Meetily와 StenoAI는 로컬 Ollama 모델로 요약을 작성하고, Anarlog는 직접 메모하는 사람에게 맞으며, talat은 1회 결제가 가능한 유료 옵션입니다. 스마트폰에서는 Clearminutes나 Viska, 공유 서버에는 Diariz를 고르십시오. 알맞은 선택은 기기와 무료 앱을 원하는지 유료 앱을 원하는지에 따라 달라집니다.' },
-      { q: '통화에 봇으로 들어오지 않는 회의록 앱은 무엇입니까?', a: '개발사에 따르면 Yogurt, Meetily, StenoAI, Anarlog, talat, Clearminutes는 내 기기에서 녹음하며 통화에 봇이 없습니다. {app:vexa}는 반대로 Google Meet, Microsoft Teams, Zoom에 봇을 보내며 직접 호스팅합니다. [README](https://github.com/Vexa-ai/vexa)에 따르면 빠른 시작은 호스팅된 음성 텍스트 변환 토큰을 사용하며, 자체 서비스를 지정해야 달라집니다.' },
+      { q: '통화에 봇으로 들어오지 않는 회의록 앱은 무엇입니까?', a: '개발사에 따르면 HuiYi, Yogurt, Meetily, StenoAI, Anarlog, talat, Clearminutes는 내 기기에서 녹음하며 통화에 봇이 없습니다. {app:vexa}는 반대로 Google Meet, Microsoft Teams, Zoom에 봇을 보내며 직접 호스팅합니다. [README](https://github.com/Vexa-ai/vexa)에 따르면 빠른 시작은 호스팅된 음성 텍스트 변환 토큰을 사용하며, 자체 서비스를 지정해야 달라집니다.' },
       { q: 'iPhone이나 Android 스마트폰에서 쓸 수 있는 회의록 앱은 무엇입니까?', a: 'Clearminutes는 iPhone과 iPad를 지원하고 Mac과 Windows 앱도 있으며, Viska는 iPhone, iPad, Android를 지원합니다. Yogurt의 iPhone 앱은 공개 베타이고, talat의 스마트폰 앱은 라이선스가 필요합니다. 한국어 회의라면 먼저 언어 지원을 확인하십시오. Clearminutes와 Viska의 웹사이트 언어 목록에는 한국어가 없습니다. 마지막 표에는 플랫폼에 iOS 또는 Android가 표시된 태그 앱이 모두 들어 있습니다.' },
-      { q: '이 회의록 앱 중 무료인 것은 무엇입니까?', a: 'Yogurt와 StenoAI는 개발사에 따르면 무료이며 MIT 라이선스이고, Diariz는 AGPL-3.0으로 직접 호스팅하면 무료이며 상업용 라이선스도 제공됩니다. Meetily, Anarlog, Clearminutes는 프리미엄으로, 무료 에디션 또는 플랜과 유료 등급이 있습니다. talat과 Viska는 유료이며 talat은 무료 체험으로 시작합니다. 제한 사항은 각 리뷰에서 확인하십시오.' },
+      { q: '이 회의록 앱 중 무료인 것은 무엇입니까?', a: 'Yogurt와 StenoAI는 개발사에 따르면 무료이며 MIT 라이선스이고, Diariz는 AGPL-3.0으로 직접 호스팅하면 무료이며 상업용 라이선스도 제공됩니다. Meetily, Anarlog, Clearminutes는 프리미엄으로, 무료 에디션 또는 플랜과 유료 등급이 있습니다. talat과 Viska는 유료이며 talat은 무료 체험으로 시작합니다. 제한 사항은 각 리뷰에서 확인하십시오. HuiYi도 무료로 표시되어 있습니다.' },
       { q: '로컬 회의록 앱에도 인터넷이 필요합니까?', a: '대개 한 번 필요합니다. 로컬 앱은 처음 사용할 때 음성 인식 모델과 요약 모델을 내려받고, 이후 주요 단계는 연결 없이 실행될 수 있다고 각 개발사는 밝힙니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되며, Anarlog 같은 하이브리드 앱은 내가 고른 제공업체로 오디오나 텍스트를 보낼 수 있습니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 짧은 테스트 회의를 녹음해 보십시오.' },
       { q: '녹음 중이라는 것을 참석자에게 알려야 합니까?', a: '대부분 그렇지만 나와 참석자가 어디에 있는지에 따라 다릅니다. 통화 녹음 규정은 나라마다 다르며 모든 참석자의 동의를 요구하는 곳도 있습니다. 봇 없는 앱은 녹음 중이라는 사실을 아무에게도 알리지 않으므로 법이 요구하는 경우 참석자에게 알리고 동의를 받으십시오. PromptQuorum은 법률 자문을 제공하지 않으므로 본인에게 적용되는 규정을 확인하십시오.' },
       { q: '회의록, 받아쓰기, 음성 텍스트 변환은 무엇이 다릅니까?', a: '회의록 앱은 통화나 회의실의 소리를 녹음해 받아쓴 내용과 요약, 메모, 할 일을 돌려줍니다. 받아쓰기는 말하는 대로 다른 앱에 글자를 입력하고, 음성 텍스트 변환은 이미 있는 녹음을 텍스트로 바꿉니다. 여러 가지를 함께 하는 앱도 많으므로 해당 용도는 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)과 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.' },

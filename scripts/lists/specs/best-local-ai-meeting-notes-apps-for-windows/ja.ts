@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAI議事録アプリのおすすめ8選：Windows PCでの通話に',
-  seoTitle: 'Windows向けローカルAI議事録アプリのおすすめ8選',
-  metaDescription: '通話を録音してPC上で議事録を作るWindows向けアプリ8選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。',
-  twitterDescription: 'Windows PCではどの議事録アプリを選べばよいでしょうか。通話を録音し、自分のPCでメモを作る8つのアプリを、インストーラー、開発元が挙げる通話アプリ、価格で整理しました。情報はアプリの記録に基づきます。',
-  intro: 'Windows PCでの通話を文字起こしとメモにする主な方法は、次の8つのアプリでほぼカバーできます。{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes}、{app:wafflenote}です。このリストは会議用で、通話を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[Windows向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-windows)を、録音ファイルを文字にしたい場合は[Windows向け音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いたWindows対応の{N}個のアプリすべてを掲載しています。',
+  title: 'Windows向けローカルAI議事録アプリのおすすめ9選：Windows PCでの通話に',
+  seoTitle: 'Windows向けローカルAI議事録アプリのおすすめ9選',
+  metaDescription: '通話を録音してPC上で議事録を作るWindows向けアプリ9選。Yogurt、AutoDoc、Meetilyなどを、インストーラー・価格・ライセンスで比較します。',
+  twitterDescription: 'Windows PCではどの議事録アプリを選べばよいでしょうか。通話を録音し、自分のPCでメモを作る9つのアプリを、インストーラー、開発元が挙げる通話アプリ、価格で整理しました。情報はアプリの記録に基づきます。',
+  intro: 'Windows PCでの通話を文字起こしとメモにする主な方法は、次の9つのアプリでほぼカバーできます。{app:huiyi}、{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes}、{app:wafflenote}です。このリストは会議用で、通話を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[Windows向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-windows)を、録音ファイルを文字にしたい場合は[Windows向け音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いたWindows対応の{N}個のアプリすべてを掲載しています。',
   audience: '通話や会議を録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たいWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルAI議事録アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けの議事録アプリ8つを、インストーラー、必要なハードウェア、開発元が挙げる通話アプリ、価格で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'Windows向けの議事録アプリ9つを、インストーラー、必要なハードウェア、開発元が挙げる通話アプリ、価格で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: '議事録アプリは、通話を録音して文字起こしを作り、その後にメモやアクション項目を含む要約を作ります。「ローカル」とは、Webサービスではなく自分のPC上で処理することを指し、「ボットなし」は録音用のボットが通話に参加しないことだけを意味します。オンラインのエンジンを選べるアプリもあるため、動作環境の列を確認してください。',
     items: [
       '無料でオープンソース：{app:yogurt}（MIT）と {app:autodoc}（AGPL-3.0、画面も録画）。有料プランのある無料版：{app:meetily}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '一度だけ支払う：{app:aloe-scribe} と {app:talat}。どちらも先に無料試用があります。',
       'Microsoft Storeに掲載：{app:clearminutes}。手順ごとにローカルかクラウドを選択：{app:wafflenote}。',
       '音声入力と録音ファイルの文字起こしは別の用途で、それぞれ専用のリストがあります。[Windows向け音声入力リスト](/power-local-llm/best-offline-dictation-apps-for-windows)と[Windows向け音声文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-windows)をご覧ください。',
+      'Mac・Windows・Androidで話者名付き字幕：{app:huiyi}（無料、Apache-2.0）。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**1日の上限がある無料プラン、またはSnapdragon搭載ノートPC：**{app:scrieb}。**先に無料で試して一度だけ支払う：**{app:aloe-scribe} または {app:talat}。',
       '**管理者権限なしでMicrosoft Storeからインストール：**{app:clearminutes}。**Slack、Discord、WhatsApp、Telegramの通話で、手順ごとにローカルかクラウドを選択：**{app:wafflenote}。',
       '**あわせて確認したいアプリ：**初期バージョンのWindows専用オープンソースアプリ {app:phorminx}、WhisperとOllamaでメモを作る {app:note67}、会議をMarkdownファイルとして保存する {app:minutes}。[オープンソースのリスト](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)で比較しています。',
+      '**話者名付きのライブ字幕を無料で：**{app:huiyi}。',
       '**ほかの端末：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)と[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)の議事録アプリのリストです。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Wafflenote はボットなしでPC上の通話の音を録音し、[開発元のサイト](https://www.wafflenote.com)によれば、文字起こし、メモ、Askのそれぞれで「このコンピューター」か「クラウド」を個別に選べます。** Windows 10と11向けの署名済みインストーラーがあり、Zoom、Google Meet、Microsoft Teams、Slack、Webex、Discord、WhatsApp、Telegramが挙げられています。',
       skip: '設定を確認せずにすべての手順をPC内にとどめたい場合には向きません。サイトには既定の設定が書かれておらず、クラウドモードでは文字起こしのために音声が送信されると書かれています。ソフトウェアのライセンスは記載されておらず、無料枠は最初の数回の会議までで、その後はProプランが必要です。',
     },
+    {
+      slug: 'huiyi',
+      role: 'ボットなしで話者名付き字幕を出すWindows向け無料アプリ',
+      bestFor: 'Windowsの無料字幕',
+      why: '**HuiYiはApache-2.0の無料会議アシスタントです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、ボットなしでマイクとパソコンの音を取り込み、音声認識と話者分離は標準で端末上で実行します。** ライブ字幕を表示し、接続したAIサービス（ローカルのOllamaサーバーも可）でメモを作成します。READMEはx64のWindows 10・11を記載し、管理者権限が不要なセットアップファイルとポータブル版zipがあります。',
+      skip: 'iPhoneやLinux版が必要な場合（[README](https://github.com/LingyiChen-AI/huiyi)に記載はありません）や、Macでセキュリティ確認を避けたい場合は向きません。開発元によればMac版は公証されていません。クラウド認識、翻訳、AIメモは音声や文章を選んだサービスに送るため、設定も確認してください。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録に基づきます。',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windowsで最も良いローカルAI議事録アプリはどれですか。', a: 'インストールと支払いの方法によって変わります。Yogurt は無料でMITライセンスの選択肢、AutoDoc は画面も録画する無料のオープンソースアプリ、Meetily はローカルのOllama要約があるアプリで、Aloe Scribe と talat は買い切りの選択肢がある有料アプリです。上のおすすめに、それぞれの理由を書いています。' },
       { q: 'これらのうち、Teams、Zoom、Google Meetで使えるのはどれですか。', a: '開発元によれば、Yogurt はZoom、Teams、Google Meetの通話を検出します。AutoDoc、Scrieb、Aloe Scribe、talat、Clearminutes、Wafflenote もこの3つを挙げており、Webex、Slack、Discordを加えているものもあります。MeetilyのREADMEは複数の会議プラットフォームに対応すると書くだけで名前は挙げていないため、頼る前に1回の通話で試してください。' },
-      { q: 'Windowsで無料の議事録アプリはどれですか。', a: 'YogurtとAutoDocは開発元によれば無料で、Meetilyは有料のProプランがある無料版です。Scrieb、Clearminutes、Wafflenote には上限のある無料プランまたは無料枠があり、Aloe Scribe と talat は無料試用から始まります。価格の列には各アプリの無料、フリーミアム、有料が表示されます。上限はレビューで確認してください。' },
+      { q: 'Windowsで無料の議事録アプリはどれですか。', a: 'YogurtとAutoDocは開発元によれば無料で、Meetilyは有料のProプランがある無料版です。Scrieb、Clearminutes、Wafflenote には上限のある無料プランまたは無料枠があり、Aloe Scribe と talat は無料試用から始まります。価格の列には各アプリの無料、フリーミアム、有料が表示されます。上限はレビューで確認してください。HuiYiも無料と記載されています。' },
       { q: 'グラフィックスカードや特定のプロセッサは必要ですか。', a: '常に必要とは限りません。YogurtのREADMEはグラフィックスカードなしでプロセッサ上で動作すると書いており、Aloe Scribe と Meetily はAVX2対応のプロセッサを挙げています。Scrieb は既定のモデルが6 GBのグラフィックスカードの有無で変わると説明し、Snapdragon搭載ノートPC向けのネイティブビルドも提供しています。そのほかは開発元がx64または64ビット版Windowsを挙げているため、PCに合うか開発元のページで確認してください。' },
       { q: 'これらのアプリはWindowsでインターネットなしでも動きますか。', a: '開発元によれば、モデルをダウンロードした後は動作することが多いです。Aloe Scribe と Scrieb はセットアップ後にオフラインで動作すると説明し、AutoDoc はセットアップ後はオフラインとしています。talat は、文字起こしと要約はオフラインで動作し、ライセンスはバックグラウンドで確認されると説明しています。動作環境の列にはローカルまたはハイブリッドが表示されます。ご自身の環境を確認するには、ダウンロード後にネットワークを切り、短いテスト通話を録音してください。' },
       { q: 'Teams、Zoom、Meetにすでにメモ機能がある場合、別のアプリは必要ですか。', a: 'それらの機能は通話ソフトとその設定に属し、ディレクトリには含まれないため、PromptQuorumは比較していません。ここで紹介するアプリは通話ソフトの外にある自分のPCで動作し、ボットは参加せず、開発元が対応する通話アプリであれば使えます。音声で文字を入力するのは別の用途です。[Windows向け音声入力リスト](/power-local-llm/best-offline-dictation-apps-for-windows)をご覧ください。' },

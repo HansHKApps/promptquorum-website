@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de dictado por voz sin conexión: 9 opciones para Mac, Windows, Linux y móvil',
+  title: 'Mejores apps de dictado por voz sin conexión: 10 opciones para Mac, Windows, Linux y móvil',
   seoTitle: 'Mejores apps de dictado por voz sin conexión (Mac y móvil)',
-  metaDescription: 'Nueve apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.',
-  twitterDescription: '¿Qué app de dictado por voz elegir? Nueve apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.',
-  intro: 'Nueve apps cubren las principales formas de escribir con la voz en tu propio dispositivo: {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como dictado.',
+  metaDescription: 'Diez apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.',
+  twitterDescription: '¿Qué app de dictado por voz elegir? Diez apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.',
+  intro: 'Diez apps cubren las principales formas de escribir con la voz en tu propio dispositivo: {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como dictado.',
   audience: 'Personas que quieren dictar en cualquier app del ordenador o del teléfono y prefieren un modelo de voz que se ejecute en su propio dispositivo',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de dictado por voz sin conexión',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
+    one: 'Diez apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
     plain: 'Dictar es hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio ordenador o teléfono en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna «Ejecución».',
     items: [
       'App de escritorio gratuita para la mayoría: {app:handy} (Windows, macOS, Linux).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Teléfonos: {app:blitztext} en iPhone, {app:futo-voice-input} en Android, {app:hex} en ambos.',
       'Dictado gratis con comandos de voz en Windows o Mac: {app:heynixi}.',
       'Las grabaciones y los archivos de video son otra tarea y tienen su propia lista: consulta la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps).',
+      'Dictado programable con atajo desde el terminal: {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -46,6 +47,7 @@ export const copy: ListCopy = {
       '**Teclado o entrada de voz en Android:** {app:futo-voice-input}.',
       '**La misma app en ordenador y teléfono:** {app:hex}, cuya versión para Android es un avance.',
       '**Dictado gratis y comandos de voz en Windows o Mac, en beta:** {app:heynixi}.',
+      '**Dictar desde el terminal y pasar el texto a tus comandos:** {app:ostt}.',
       '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) y [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**HeyNixi es un asistente de voz gratuito en beta para Windows y Mac que escribe lo que dices en el campo activo y también puede abrir apps, poner temporizadores y buscar archivos.** Según [el sitio del desarrollador](https://heynixi.app), el reconocimiento de voz y la IA integrada se ejecutan en tu ordenador, el dictado es gratis y sin límite de palabras, y las funciones principales funcionan sin conexión tras la configuración.',
       skip: 'Descártala si usas Linux o un teléfono, o quieres código abierto o un instalador firmado: solo cubre Windows y Mac, es de código cerrado con un [acuerdo de licencia](https://heynixi.app/eula), y el desarrollador confirma que ningún instalador está firmado todavía. La [página de privacidad](https://heynixi.app/privacy) dice que siempre se ejecuta una comprobación diaria que envía la versión y el sistema, sin identificador.',
     },
+    {
+      slug: 'ostt',
+      role: 'Dictado con atajo desde el terminal en Linux y Mac',
+      bestFor: 'Programable, terminal',
+      why: '**OSTT es una herramienta gratuita con licencia MIT que, según su [README](https://github.com/kristoferlund/ostt), graba al pulsar un atajo, transcribe con un modelo en tu equipo y pega el texto en la app que usabas.** También puedes enviar el texto a un archivo, un comando del shell o un agente de IA antes de entregarlo. Funciona en Linux y macOS.',
+      skip: 'Descártala si no quieres usar el terminal ni configurar tú el atajo global, o si necesitas Windows o un móvil. Con un modelo o agente en la nube, tu audio o texto se envía allí.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: '¿Cuál es la mejor app de dictado por voz sin conexión?', a: 'Para la mayoría de las personas con ordenador, Handy: es gratis, tiene licencia MIT y funciona en Windows, macOS y Linux. En Mac con precio único, VoiceInk; en iPhone, Blitztext; en Android, FUTO Voice Input; en Linux, hyprwhspr. La elección depende de tu dispositivo y de si prefieres una app gratuita o una compra única.' },
       { q: '¿Qué diferencia hay entre dictado y voz a texto?', a: 'El dictado escribe lo que dices, mientras hablas, en la app que estás usando. La voz a texto convierte una grabación existente o un flujo en vivo en una transcripción. Muchas apps hacen las dos cosas; para grabaciones y archivos de video consulta la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps).' },
       { q: '¿Qué apps de dictado funcionan en iPhone o en Android?', a: 'Según [el sitio del desarrollador](https://blitztext.de), Blitztext tiene un teclado de dictado para iPhone, y [el sitio de Hex](https://anoma.ly/hex) indica iOS y un APK de avance para Android. En Android, FUTO Voice Input añade voz a texto a otros teclados, según su [README](https://github.com/futo-org/voice-input). La tabla final reúne todas las apps etiquetadas que muestran iOS o Android en «Plataformas».' },
-      { q: '¿Cuáles de estas apps de dictado son gratuitas?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input y Hex figuran como gratuitas, aunque el desarrollador de FUTO Voice Input también vende una licencia de pago único. VoiceInk y SpeechPulse son de pago con precio único. Revisa cada reseña para conocer los límites y las partes de pago opcionales. HeyNixi también figura como gratuita; es una beta.' },
+      { q: '¿Cuáles de estas apps de dictado son gratuitas?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input y Hex figuran como gratuitas, aunque el desarrollador de FUTO Voice Input también vende una licencia de pago único. VoiceInk y SpeechPulse son de pago con precio único. Revisa cada reseña para conocer los límites y las partes de pago opcionales. HeyNixi también figura como gratuita; es una beta. OSTT también figura como gratuito.' },
       { q: '¿El dictado sin conexión necesita internet?', a: 'Normalmente una vez: las apps locales descargan un modelo de voz en el primer uso y después el dictado puede funcionar sin conexión. La columna «Ejecución» muestra Local o Híbrido, y una app híbrida también puede usar servicios en línea. Para comprobar tu propia configuración, desactiva la red tras la descarga y dicta una vez.' },
       { q: '¿Qué apps de dictado funcionan en Linux?', a: 'Según el [README de hyprwhspr](https://github.com/goodroot/hyprwhspr), está hecha para Linux y admite Wayland y X11. Los README de Handy, Murmure y Hex también indican Linux; según el [README de Handy](https://github.com/cjpais/Handy), la compatibilidad con Wayland es limitada y la escritura del texto puede requerir herramientas adicionales como wtype o dotool.' },
       { q: '¿Necesito una tarjeta gráfica para dictar en local?', a: 'No necesariamente: según el [README de Murmure](https://github.com/Kieirra/murmure), funciona en la CPU y no necesita tarjeta gráfica, y el [README de Handy](https://github.com/cjpais/Handy) describe su modelo Parakeet como optimizado para CPU. Para las demás opciones, consulta la página del desarrollador; PromptQuorum no midió ninguna.' },

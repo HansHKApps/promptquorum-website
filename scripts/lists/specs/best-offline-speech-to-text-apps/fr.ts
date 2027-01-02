@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de transcription hors ligne : 9 choix pour l’audio et la vidéo',
+  title: 'Meilleures applications de transcription hors ligne : 11 choix pour l’audio et la vidéo',
   seoTitle: 'Meilleures applis de transcription audio hors ligne',
-  metaDescription: 'Neuf applications qui transcrivent audio et vidéo sur votre appareil : Vibe, Buzz, OpenASR, Aiko, WhisperX et d’autres. Prix, plateformes et licence.',
-  twitterDescription: 'Quelle application de transcription choisir ? Neuf applications qui travaillent sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
-  intro: 'Neuf applications couvrent la plupart des façons de transformer un enregistrement en texte sur votre propre appareil : {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} et {app:whisper-cpp}. Cette liste vous dit laquelle choisir pour votre ordinateur, votre téléphone ou votre propre code. Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées reconnaissance vocale.',
+  metaDescription: 'Onze applications qui transcrivent audio et vidéo sur votre appareil : Vibe, Buzz, OpenASR, Aiko, WhisperX et d’autres. Prix, plateformes et licence.',
+  twitterDescription: 'Quelle application de transcription choisir ? Onze applications qui travaillent sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
+  intro: 'Onze applications couvrent la plupart des façons de transformer un enregistrement en texte sur votre propre appareil : {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} et {app:whisper-cpp}. Cette liste vous dit laquelle choisir pour votre ordinateur, votre téléphone ou votre propre code. Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées reconnaissance vocale.',
   audience: 'Les personnes qui veulent transformer des entretiens, cours, appels et vidéos en texte sans envoyer l’audio à un service de transcription',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de transcription hors ligne',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applications de reconnaissance vocale sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
+    one: 'Onze applications de reconnaissance vocale sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
     plain: 'La reconnaissance vocale transforme la parole en texte écrit. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer l’audio à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».',
     items: [
       'Application de bureau gratuite pour la plupart : {app:vibe-transcribe} (Windows, macOS, Linux).',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'Pour votre propre code : {app:whisperx} ou {app:whisper-cpp}.',
       'Dossiers d’enregistrements avec fichiers SRT, trois gratuits par jour : {app:transcribeit}.',
       'La dictée (taper à la voix) et les notes de réunion sont d’autres usages et ont leurs propres listes.',
+      'Fichiers et sous-titres en direct avec les voix : {app:huiyi}.',
+      'Fichiers depuis le terminal ou un script : {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -45,6 +47,8 @@ export const copy: ListCopy = {
       '**Linux, avec étiquettes de locuteurs et éditeur de transcription :** {app:transcribe-offline}.',
       '**Vos propres scripts et pipelines :** {app:whisperx} pour l’horodatage par mot et les étiquettes de locuteurs, {app:whisper-cpp} pour un moteur local avec option de serveur.',
       '**Un dossier d’entretiens ou de cours transformé en texte et en fichiers SRT, avec une interface graphique :** {app:transcribeit}, gratuit pour trois fichiers par jour.',
+      '**Enregistrements avec les noms des voix, en fenêtre :** {app:huiyi}.',
+      '**Transcrire des fichiers dans le terminal sous Linux ou sur Mac :** {app:ostt}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) et [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
     ],
   },
@@ -112,9 +116,23 @@ export const copy: ListCopy = {
       why: '**TranscribeIt transforme en texte, sur un PC Windows, une file ou un dossier entier de fichiers audio et vidéo.** Selon [SoftOrbits](https://www.softorbits.fr/audio-video-to-text-transcriber/), l’application fonctionne hors ligne avec un modèle local, n’exige pas de GPU et exporte des fichiers .txt et .srt horodatés ; la [description winget](https://github.com/microsoft/winget-pkgs/pull/517048) de l’éditeur nomme le modèle Parakeet V3 (environ 400 Mo, téléchargé une fois), et son [comparatif de logiciels](https://www.softorbits.net/how-to/best-audio-transcription-software.html) décrit l’étiquetage des locuteurs et 25 langues.',
       skip: 'Passez votre chemin s’il vous faut la dictée en direct, du code ouvert ou un usage gratuit illimité : l’application transcrit des fichiers enregistrés, son code est fermé et, selon l’éditeur, le mode gratuit s’arrête à trois fichiers par jour. Vérifiez d’abord votre langue : la page produit cite le japonais parmi les 25, mais la liste des 25 du comparatif ne le contient pas.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Import de fichiers, voix identifiées et sous-titres, gratuit',
+      bestFor: 'Fichiers avec les voix',
+      why: '**HuiYi est une application gratuite sous Apache-2.0 qui, selon son [README](https://github.com/LingyiChen-AI/huiyi), importe des fichiers audio et vidéo et les transcrit sur l’appareil avec SenseVoice ou Whisper, et sous-titre aussi les réunions en direct.** Elle identifie les voix et exporte en texte, Word, Markdown et sous-titres SRT ou VTT. Elle fonctionne sous macOS, Windows et Android.',
+      skip: 'Passez votre chemin si vous voulez seulement une transcription avec peu de réglages ; Vibe est plus direct. L’éditeur indique que la version Mac n’est pas notariée, et avec Soniox ou un moteur cloud l’audio est envoyé à ce service.',
+    },
+    {
+      slug: 'ostt',
+      role: 'Outil de terminal pour fichiers et scripts',
+      bestFor: 'Transcription scriptée',
+      why: '**OSTT est un outil en ligne de commande gratuit sous licence MIT qui, selon son [README](https://github.com/kristoferlund/ostt), transcrit des fichiers audio avec des modèles locaux Parakeet, Whisper, Moonshine ou Voxtral.** Il lit WAV, MP3, M4A et d’autres formats sans ffmpeg, relance une transcription avec un autre modèle et produit du JSON pour les scripts. Il fonctionne sous Linux et macOS.',
+      skip: 'Passez votre chemin si vous voulez une fenêtre avec des boutons, une application mobile ou Windows : il s’utilise dans le terminal sous Linux et macOS. Avec un modèle cloud, l’audio part chez ce fournisseur.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 11 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -154,7 +172,7 @@ export const copy: ListCopy = {
     title: 'Questions fréquentes',
     faqs: [
       { q: 'Quelle est la meilleure application de transcription hors ligne ?', a: 'Pour la plupart des gens sur ordinateur, Vibe : gratuite, sous licence MIT, disponible sur Windows, macOS et Linux. Sur iPhone, Aiko (payante, prix unique) ou Private Transcriber Offline (gratuite). Le bon choix dépend de votre appareil et de votre besoin : sous-titres, étiquettes de locuteurs ou accès par le code.' },
-      { q: 'Lesquelles de ces applications sont gratuites ?', a: 'Vibe, Buzz (la version open source), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes. TranscribeIt est indiqué comme freemium : trois fichiers par jour sont gratuits, et une licence payante supprime ce plafond.' },
+      { q: 'Lesquelles de ces applications sont gratuites ?', a: 'Vibe, Buzz (la version open source), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX et Whisper.cpp sont indiquées comme gratuites. Aiko est payante, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes. TranscribeIt est indiqué comme freemium : trois fichiers par jour sont gratuits, et une licence payante supprime ce plafond. HuiYi et OSTT sont aussi indiqués comme gratuits.' },
       { q: 'Lesquelles fonctionnent sur iPhone ?', a: 'Aiko et Private Transcriber Offline sont les deux choix pour iPhone de cette page. Le tableau final recense chaque application étiquetée qui indique iOS sous « Plateformes ».' },
       { q: 'Lesquelles distinguent les locuteurs ?', a: 'Les README de Vibe, Buzz, OpenASR, Transcribe Offline et WhisperX décrivent des étiquettes de locuteurs (diarisation, identification ou séparation des locuteurs). L’éditeur d’Aiko indique que l’identification des locuteurs n’est pas encore prise en charge. Pour Private Transcriber Offline et Whisper.cpp, consultez la page de l’éditeur avant de vous y fier.' },
       { q: 'Quelle différence entre reconnaissance vocale et dictée ?', a: 'La reconnaissance vocale transforme un enregistrement existant ou un flux en direct en transcription. La dictée tape ce que vous dites dans l’application que vous utilisez. Beaucoup d’applications font les deux, mais chacune est conçue surtout pour l’une.' },

@@ -12,11 +12,11 @@ import { copy as ko } from './best-offline-speech-to-text-apps-for-mac/ko'
 // Own picks for the Mac (install route, Apple silicon vs Intel, App Store vs download, app-audio capture, developer engines); dictation lives in best-offline-dictation-apps-for-mac.
 // Table: every reviewed speech-to-text app whose record lists macOS (long on purpose; see the report for proposed excludes).
 export const en: ListCopy = {
-  title: 'Best Offline Speech-to-Text Apps for Mac: 8 Picks for Files, Subtitles and Live Captions',
-  seoTitle: 'Best Offline Speech-to-Text Apps for Mac: 8 Picks',
-  metaDescription: 'Eight speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.',
-  twitterDescription: 'Which speech-to-text app should you pick on a Mac? Eight apps for files, subtitles and live captions, by chip and need, with price and licence from the app records.',
-  intro: 'Eight apps cover most ways to turn a recording into text on a Mac: {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} and {app:whisper-cpp}. This is the Mac edition of the [offline speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps), with picks chosen for how apps install and run on macOS. Price, platforms, licence and last update come from each app’s directory record, and the long table at the end lists all {N} reviewed apps whose record lists macOS.',
+  title: 'Best Offline Speech-to-Text Apps for Mac: 10 Picks for Files, Subtitles and Live Captions',
+  seoTitle: 'Best Offline Speech-to-Text Apps for Mac: 10 Picks',
+  metaDescription: 'Ten speech-to-text apps for Mac that transcribe on your own device: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp and more. Price, chip, licence.',
+  twitterDescription: 'Which speech-to-text app should you pick on a Mac? Ten apps for files, subtitles and live captions, by chip and need, with price and licence from the app records.',
+  intro: 'Ten apps cover most ways to turn a recording into text on a Mac: {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} and {app:whisper-cpp}. This is the Mac edition of the [offline speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps), with picks chosen for how apps install and run on macOS. Price, platforms, licence and last update come from each app’s directory record, and the long table at the end lists all {N} reviewed apps whose record lists macOS.',
   audience: 'Mac users who want to turn interviews, lectures, calls and videos into text, or to caption the audio their Mac plays, without uploading it to a transcription service',
   readTime: '7 min read',
   primaryTerm: 'offline speech-to-text apps for Mac',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight speech-to-text apps are picked for the Mac by chip and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten speech-to-text apps are picked for the Mac by chip and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'Speech-to-text turns spoken audio into written text. “Local” means the app does the work on your own Mac instead of sending the audio to a web service. Some apps also offer optional online engines or translation services, so check the Runs column.',
     items: [
       '{app:vibe-transcribe}: free direct download for files and system audio. {app:macparakeet}: free, Apple silicon only, for files, links and meetings.',
@@ -42,6 +42,8 @@ export const en: ListCopy = {
       '{app:audioscript}: live bilingual captions for system audio, selected apps or the microphone.',
       '{app:mlx-audio} and {app:whisper-cpp}: a Python library and a command-line engine for Apple silicon, both with a local server.',
       'Typing by voice into other Mac apps is a different job with its own list: [offline dictation apps for Mac](/power-local-llm/best-offline-dictation-apps-for-mac).',
+      'Files and live captions with speaker labels: {app:huiyi}.',
+      'Files from the terminal or a script: {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -54,6 +56,8 @@ export const en: ListCopy = {
       '**Subtitles you edit before export, or the audio of a call or video app:** {app:whisper-mate}.',
       '**Free app for files, video links and meetings on an Apple silicon Mac:** {app:macparakeet}. **Live captions of what your Mac plays:** {app:audioscript}.',
       '**Scripts and local servers on Apple silicon:** {app:mlx-audio} for Python, {app:whisper-cpp} for the command line and an HTTP server.',
+      '**Recordings with speaker names, in a window:** {app:huiyi}.',
+      '**Transcribe files from the terminal on Linux or a Mac:** {app:ostt}.',
     ],
   },
   picks: [
@@ -113,9 +117,23 @@ export const en: ListCopy = {
       why: '**Whisper.cpp is a free MIT-licensed local speech-recognition engine whose README calls Apple silicon a first-class citizen.** The [README](https://github.com/ggml-org/whisper.cpp) lists Metal and Core ML support, a command-line tool, a real-time microphone example and an HTTP transcription server that other tools can call. It also says the command-line tool reads 16-bit WAV, so other audio formats need converting first, for example with ffmpeg.',
       skip: 'Skip it if you do not want to use a terminal: Vibe or Aiko give you a window for the same kind of models.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Free File Import, Speaker Labels and Subtitle Export',
+      bestFor: 'Files with speaker labels',
+      why: '**HuiYi is a free, Apache-2.0 app that, according to its [README](https://github.com/LingyiChen-AI/huiyi), imports audio and video files and transcribes them on the device with SenseVoice or Whisper, and also captions meetings live.** It labels speakers and exports text, Word, Markdown and SRT or VTT subtitle files. The README lists macOS 14.2 or later on Apple silicon and Intel.',
+      skip: 'Skip it if you only need a plain transcript with the least setup; Vibe is the more direct choice. The maker says the Mac build is not notarised, and with a Soniox or cloud engine selected the audio is sent to that service.',
+    },
+    {
+      slug: 'ostt',
+      role: 'Terminal Tool for Transcribing Files and Scripting',
+      bestFor: 'Scripted file transcription',
+      why: '**OSTT is a free, MIT-licensed command-line tool that, according to its [README](https://github.com/kristoferlund/ostt), transcribes audio files with local Parakeet, Whisper, Moonshine or Voxtral models.** It reads WAV, MP3, M4A and other formats without ffmpeg, can retry a recording with another model and prints JSON for scripts. On a Mac it uses the GPU through Metal, and release 0.0.40 has files for Apple silicon and Intel.',
+      skip: 'Skip it if you want a window with buttons, a phone app or Windows: it is used from the terminal on Linux and macOS. With a cloud model selected, the audio is sent to that provider.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -136,7 +154,7 @@ export const en: ListCopy = {
     title: 'How We Chose',
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review. A licence named here covers the app itself; the speech models an app downloads carry their own licences.',
-      'The eight picks were chosen for the Mac and follow each maker’s website, README or App Store listing, linked in the pick. PromptQuorum did not run or benchmark these apps on a Mac for this list, so it makes no claim about accuracy or speed.',
+      'The ten picks were chosen for the Mac and follow each maker’s website, README or App Store listing, linked in the pick. PromptQuorum did not run or benchmark these apps on a Mac for this list, so it makes no claim about accuracy or speed.',
       'An app is only listed with its own PromptQuorum review, and only made a pick when its record shows a dated update. Apps with no dated update are shown without a date, never as “no update”.',
     ],
   },
@@ -159,7 +177,7 @@ export const en: ListCopy = {
       { q: 'Which of these apps work on an Intel Mac?', a: 'Weesper Transcribe’s page lists a universal app that also runs on Intel Macs with AVX2 support, and Aiko’s page says transcription on an Intel Mac is very slow. MacParakeet’s site says Intel Macs are not supported, AudioScript’s page says there is no Intel build at the moment, and mlx-audio’s README describes Apple silicon only. For Vibe, Whisper Mate and Whisper.cpp, check the maker’s page for your Mac before you install.' },
       { q: 'Which apps can caption the audio my Mac is playing?', a: 'AudioScript shows live bilingual subtitles for system audio, selected apps or the microphone. Whisper Mate captures the audio of another app such as a call or video, Vibe’s README lists system-audio input and a realtime preview, and MacParakeet’s site describes meeting recording of system audio and microphone with a live transcript. Apple’s Live Captions, described above, also transcribes computer audio on Apple silicon Macs.' },
       { q: 'Which apps export subtitle files such as SRT and VTT?', a: 'Aiko, Weesper Transcribe, Whisper Mate, MacParakeet and Vibe name SRT and VTT exports on their makers’ pages, listings or READMEs. AudioScript’s page mentions Markdown export only. For mlx-audio and Whisper.cpp, which are developer tools, read the README before you rely on a subtitle format.' },
-      { q: 'Which of these apps are free?', a: 'Vibe, MacParakeet, AudioScript, mlx-audio and Whisper.cpp are listed as free. Aiko is paid with a one-time price. Weesper Transcribe and Whisper Mate are free to install with in-app purchases, so read their App Store listings for the limits.' },
+      { q: 'Which of these apps are free?', a: 'Vibe, MacParakeet, AudioScript, mlx-audio and Whisper.cpp are listed as free. Aiko is paid with a one-time price. Weesper Transcribe and Whisper Mate are free to install with in-app purchases, so read their App Store listings for the limits. HuiYi and OSTT are also listed as free.' },
       { q: 'Which apps label different speakers?', a: 'Vibe’s README and MacParakeet’s site describe speaker diarization. Whisper Mate’s listing describes setting a speaker for each subtitle, and AudioScript’s page describes speaker separation in meeting mode. Aiko’s maker says speaker identification is not supported yet, and Weesper Transcribe’s page does not mention speaker labels.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],

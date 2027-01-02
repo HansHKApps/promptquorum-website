@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر بالذكاء الاصطناعي: 8 خيارات مع ذكر الرخصة',
+  title: 'أفضل تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر بالذكاء الاصطناعي: 9 خيارات مع ذكر الرخصة',
   seoTitle: 'أفضل تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر',
-  metaDescription: 'ثمانية تطبيقات مفتوحة المصدر لمحاضر الاجتماعات تسجّل على حاسوبك، مع الرخصة المقروءة من مستودع كل تطبيق: Yogurt وNote67 وAutoDoc وMinutes وغيرها.',
-  twitterDescription: 'أي تطبيق مفتوح المصدر لمحاضر الاجتماعات تختار؟ ثمانية تطبيقات حسب النظام وعائلة الرخصة (MIT أو AGPL-3.0)، وقد قرأنا كل رخصة في المستودع الخاص بجهته المطوّرة.',
-  intro: 'ثمانية تطبيقات تنشر شيفرتها برخصة مفتوحة المصدر معروفة وتسجّل الاجتماعات على حاسوبك: {app:yogurt} و{app:note67} و{app:autodoc} و{app:minutes} و{app:stenoai} و{app:openoats} و{app:muesli} و{app:phorminx}. تتناول هذه القائمة الرخصة وشكل كل تطبيق، لذلك يذكر كل خيار الرخصة التي يذكرها مستودع مطوّره والأنظمة التي يعرضها ومكان حفظ الملاحظات؛ ولجهاز واحد استخدم قائمة [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) أو [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) أو [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). السعر والمنصات ووسم الرخصة وآخر تحديث تأتي من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات محاضر الاجتماعات مفتوحة المصدر في الدليل ({N}).',
+  metaDescription: 'تسعة تطبيقات مفتوحة المصدر لمحاضر الاجتماعات تسجّل على حاسوبك، مع الرخصة المقروءة من مستودع كل تطبيق: Yogurt وNote67 وAutoDoc وMinutes وغيرها.',
+  twitterDescription: 'أي تطبيق مفتوح المصدر لمحاضر الاجتماعات تختار؟ تسعة تطبيقات حسب النظام وعائلة الرخصة (MIT، Apache-2.0 أو AGPL-3.0)، وقد قرأنا كل رخصة في المستودع الخاص بجهته المطوّرة.',
+  intro: 'تسعة تطبيقات تنشر شيفرتها برخصة مفتوحة المصدر معروفة وتسجّل الاجتماعات على حاسوبك: {app:huiyi} و{app:yogurt} و{app:note67} و{app:autodoc} و{app:minutes} و{app:stenoai} و{app:openoats} و{app:muesli} و{app:phorminx}. تتناول هذه القائمة الرخصة وشكل كل تطبيق، لذلك يذكر كل خيار الرخصة التي يذكرها مستودع مطوّره والأنظمة التي يعرضها ومكان حفظ الملاحظات؛ ولجهاز واحد استخدم قائمة [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) أو [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) أو [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). السعر والمنصات ووسم الرخصة وآخر تحديث تأتي من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات محاضر الاجتماعات مفتوحة المصدر في الدليل ({N}).',
   audience: 'من يريدون تسجيل الاجتماعات والحصول على نص مفرَّغ وملخص من تطبيق تُنشر شيفرته برخصة مفتوحة المصدر، ويريدون معرفة رخصة كل تطبيق ونظامه وصيغة حفظ ملاحظاته',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيقات محاضر الاجتماعات المحلية مفتوحة المصدر',
@@ -13,9 +13,9 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**ابدأ بـ Yogurt: يقول ملف README الخاص به إنه مجاني ومفتوح المصدر برخصة MIT، ويذكر Mac وWindows وLinux.** اختر Note67 أو AutoDoc إن كانت AGPL-3.0 تناسبك، واختر OpenOats إن أردت ملف Markdown واحدًا لكل اجتماع على Mac بمعالج Apple silicon.',
   quickAnswer: {
     question: 'ما أفضل تطبيق مفتوح المصدر لمحاضر الاجتماعات بالذكاء الاصطناعي المحلي؟',
-    answer: 'يعتمد على نظامك وعلى عائلة الرخصة التي تقبلها. يذكر Yogurt (MIT) أنظمة Mac وWindows وLinux، ويغطي Note67 وAutoDoc (AGPL-3.0) نظامَي Mac وWindows، ويحفظ Minutes (MIT) الاجتماعات في ملفات Markdown. أما OpenOats وMuesli (MIT) فتطبيقان لأجهزة Mac بمعالج Apple silicon، ويذكر StenoAI (MIT) نظامَي Windows وLinux بإصدار ألفا، وPhorminx (MIT) تطبيق Windows بإصدار ألفا.',
+    answer: 'يعتمد على نظامك وعلى عائلة الرخصة التي تقبلها. يذكر Yogurt (MIT) أنظمة Mac وWindows وLinux، ويغطي Note67 وAutoDoc (AGPL-3.0) نظامَي Mac وWindows، ويحفظ Minutes (MIT) الاجتماعات في ملفات Markdown. أما OpenOats وMuesli (MIT) فتطبيقان لأجهزة Mac بمعالج Apple silicon، ويذكر StenoAI (MIT) نظامَي Windows وLinux بإصدار ألفا، وPhorminx (MIT) تطبيق Windows بإصدار ألفا. ويذكر HuiYi (Apache-2.0) أنظمة Mac وWindows وAndroid.',
     bullets: [
-      'رخصة متساهلة (MIT): Yogurt وMinutes وStenoAI وOpenOats وMuesli وPhorminx. رخصة Copyleft (AGPL-3.0): Note67 وAutoDoc.',
+      'رخصة متساهلة (MIT): Yogurt وMinutes وStenoAI وOpenOats وMuesli وPhorminx. رخصة Copyleft (AGPL-3.0): Note67 وAutoDoc. رخصة متساهلة مع منح براءات الاختراع (Apache-2.0): HuiYi.',
       'Mac وWindows وLinux في تطبيق واحد: Yogurt. Mac وWindows: Note67 وAutoDoc (وهذا الأخير يسجّل الشاشة أيضًا).',
       'اجتماعات محفوظة في ملفات Markdown: Minutes وOpenOats. أجهزة Mac بمعالج Apple silicon فقط: OpenOats وMuesli.',
       'تطبيق لنظام Windows فقط بإصدار ألفا: Phorminx. إصدارات Windows وLinux بنسخة ألفا إلى جانب تطبيق Mac: StenoAI.',
@@ -24,14 +24,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية تطبيقات مفتوحة المصدر لمحاضر الاجتماعات اختيرت حسب النظام وعائلة الرخصة وطريقة حفظ الملاحظات، وقد قرأنا كل رخصة في مستودع جهتها المطوّرة، أما السعر والمنصات وتاريخ التحديث فمن سجلات التطبيقات.',
-    plain: 'تعني عبارة «مفتوح المصدر» أن الجهة المطوّرة تنشر الشيفرة برخصة معروفة. رخصة MIT متساهلة، أما AGPL-3.0 فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة، بما فيها النسخة التي يصل إليها المستخدمون عبر الشبكة. والرخصة لا تخبرك إن كانت الشيفرة قد دُققت ولا أين يجري العمل، وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة.',
+    one: 'تسعة تطبيقات مفتوحة المصدر لمحاضر الاجتماعات اختيرت حسب النظام وعائلة الرخصة وطريقة حفظ الملاحظات، وقد قرأنا كل رخصة في مستودع جهتها المطوّرة، أما السعر والمنصات وتاريخ التحديث فمن سجلات التطبيقات.',
+    plain: 'تعني عبارة «مفتوح المصدر» أن الجهة المطوّرة تنشر الشيفرة برخصة معروفة. رخصة MIT متساهلة، أما AGPL-3.0 فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة، بما فيها النسخة التي يصل إليها المستخدمون عبر الشبكة. والرخصة لا تخبرك إن كانت الشيفرة قد دُققت ولا أين يجري العمل، وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة. ورخصة Apache-2.0 متساهلة أيضًا وتضيف منح براءات الاختراع.',
     items: [
       'MIT على Mac وWindows وLinux: {app:yogurt}. MIT على أجهزة Mac بمعالج Apple silicon: {app:openoats} و{app:muesli}.',
       'AGPL-3.0 على Mac وWindows: {app:note67}، و{app:autodoc} الذي يسجّل الشاشة أيضًا.',
       'اجتماعات في ملفات Markdown يستطيع مساعدو الذكاء الاصطناعي البحث فيها: {app:minutes} (MIT). ذكاء اصطناعي محلي افتراضيًا مع Windows وLinux بإصدار ألفا: {app:stenoai} (MIT).',
       'تطبيق لنظام Windows فقط بإصدار ألفا: {app:phorminx} (MIT).',
       'أجهزة ومهام أخرى: قوائم محاضر الاجتماعات لـ[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) و[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) و[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)، و[قائمة الإملاء](/power-local-llm/best-offline-dictation-apps) للكتابة بالصوت.',
+      'نص حي بأسماء المتحدثين على Mac وWindows وAndroid: {app:huiyi} (مجاني، Apache-2.0).',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**تطبيق Mac يكتب بالصوت أيضًا وفيه أداة سطر أوامر:** {app:muesli} (MIT). **تطبيق Mac بإصدارات Windows وLinux بنسخة ألفا:** {app:stenoai} (MIT).',
       '**تطبيق لنظام Windows فقط، بإصدار ألفا:** {app:phorminx} (MIT).',
       '**مفتوح المصدر مع خيار مدفوع:** {app:meetily} و{app:anarlog} تطبيقان مفتوحا المصدر تذكر سجلاتهما سعرًا بنظام فريميوم؛ وتقارن بينهما [القائمة الرئيسية](/power-local-llm/best-local-ai-meeting-notes-apps).',
+      '**أنظمة Mac وWindows وAndroid برخصة Apache-2.0:** {app:huiyi}.',
       '**جهاز آخر أو مهمة أخرى:** قوائم [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) و[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) و[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)، و[قائمة تحويل الكلام إلى نص](/power-local-llm/best-offline-speech-to-text-apps) للتسجيلات، و[قائمة الإملاء](/power-local-llm/best-offline-dictation-apps) للكتابة بالصوت.',
     ],
   },
@@ -104,16 +106,23 @@ export const copy: ListCopy = {
       why: '**Phorminx تطبيق Windows يقول [README](https://github.com/impossibleG/phorminx) الخاص به إن شيفرته الأصلية مرخَّصة برخصة MIT، وإن المكوّنات الخارجية والنماذج المنزَّلة تحتفظ بشروطها الخاصة.** يذكر README نظامَي Windows 10 و11 بمعالج x64 ويقول إن صوت الحاسوب والميكروفون يُلتقطان معًا، ويقول [موقع الجهة المطوّرة](https://phorminx.net) إن Vosk يعطي النص المباشر وWhisper تفريغًا نهائيًا أدق، وإن نموذج Ollama محليًا يتولى التنسيق والترجمة.',
       skip: 'تجنّبه إذا كنت تحتاج إلى إصدار نهائي: يصف README تطبيق Phorminx بأنه برنامج ألفا، ويقول إن الدقة والتأخير والتوافق تختلف باختلاف الجهاز، وإن إصدارات ألفا غير موقّعة بعد، فقد يحذّر Windows SmartScreen. لا يذكر أي تطبيقات مكالمات، ويقول الموقع إن الصوت والنص يغادران الحاسوب عندما ترسلهما إلى مساعد بعيد أو إجراء تربطه أو كملاحظات.',
     },
+    {
+      slug: 'huiyi',
+      role: 'تطبيق برخصة Apache-2.0 لأنظمة Mac وWindows وAndroid',
+      bestFor: 'Apache-2.0 لثلاثة أنظمة',
+      why: '**HuiYi مساعد اجتماعات مجاني برخصة Apache-2.0 يلتقط، بحسب [README](https://github.com/LingyiChen-AI/huiyi)، صوت الميكروفون والحاسوب دون بوت، ويشغّل التعرف على الكلام وفصل المتحدثين على الجهاز افتراضيًا.** يعرض نصًا حيًا ويكتب الملاحظات عبر خدمة ذكاء اصطناعي تربطها، ويمكن أن تكون خادم Ollama محليًا. يذكر [المستودع](https://github.com/LingyiChen-AI/huiyi) رخصة Apache-2.0 وأنظمة macOS وWindows وAndroid.',
+      skip: 'تجاوزه إن أردت تطبيقًا لـ iPhone أو Linux، إذ لا يذكرهما [README](https://github.com/LingyiChen-AI/huiyi)، أو لا تريد تنبيه أمان على Mac: يقول المطوّر إن نسخة ماك غير موثّقة من Apple. وتحقق من الإعدادات أيضًا، لأن التعرف السحابي والترجمة والملاحظات بالذكاء الاصطناعي ترسل الصوت أو النص إلى الخدمة التي تختارها.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات تأتي من سجلات الدليل.',
   },
   how: {
     title: 'اختر حسب النظام وعائلة الرخصة ومكان تنفيذ العمل وطريقة حفظ الملاحظات',
     items: [
-      '**ابدأ بنظامك.** يذكر Yogurt أنظمة Mac وWindows وLinux؛ ويذكر Note67 وAutoDoc نظامَي Mac وWindows؛ ويذكر OpenOats وMuesli أجهزة Mac بمعالج Apple silicon فقط؛ ويذكر Phorminx نظام Windows فقط. ويصف README الخاص بـ StenoAI إصداري Windows وLinux بأنهما ألفا.',
-      '**اعرف ما تطلبه عائلة الرخصة.** بحسب [choosealicense.com](https://choosealicense.com/licenses/mit/)، رخصة MIT متساهلة ولا تطلب سوى الاحتفاظ بإشعار حقوق النشر والرخصة، أما [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة وتعدّ الاستخدام عبر الشبكة توزيعًا. اقرأ نص الرخصة قبل أن تعدّل تطبيقًا أو تقدّمه لآخرين؛ وهذا ليس استشارة قانونية.',
+      '**ابدأ بنظامك.** يذكر Yogurt أنظمة Mac وWindows وLinux؛ ويذكر Note67 وAutoDoc نظامَي Mac وWindows؛ ويذكر OpenOats وMuesli أجهزة Mac بمعالج Apple silicon فقط؛ ويذكر Phorminx نظام Windows فقط. ويصف README الخاص بـ StenoAI إصداري Windows وLinux بأنهما ألفا. يذكر ملف README الخاص بـ HuiYi أنظمة Mac وWindows وAndroid.',
+      '**اعرف ما تطلبه عائلة الرخصة.** بحسب [choosealicense.com](https://choosealicense.com/licenses/mit/)، رخصة MIT متساهلة ولا تطلب سوى الاحتفاظ بإشعار حقوق النشر والرخصة، أما [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة وتعدّ الاستخدام عبر الشبكة توزيعًا. اقرأ نص الرخصة قبل أن تعدّل تطبيقًا أو تقدّمه لآخرين؛ وهذا ليس استشارة قانونية. ويصف [choosealicense.com](https://choosealicense.com/licenses/apache-2.0/) رخصة Apache-2.0 بأنها متساهلة أيضًا، مع منح صريح لبراءات الاختراع من المساهمين ووجوب ذكر التعديلات.',
       '**تحقق من مكان تنفيذ العمل.** كون التطبيق مفتوح المصدر لا يقول شيئًا عن مكان المعالجة. ويصف OpenOats وMuesli وMinutes وStenoAI محركات سحابية اختيارية للتفريغ أو الملخصات، لذا اقرأ كل خيار وعمود التشغيل.',
       '**قرّر كيف تريد حفظ الملاحظات.** يكتب OpenOats وMinutes كل اجتماع في ملف Markdown، ويتيح Minutes أيضًا لمساعدي الذكاء الاصطناعي البحث فيها عبر MCP، ويأتي Muesli بأداة سطر أوامر.',
       '**توقّع بعض الخشونة في إصدارات ألفا.** يصف README كلًّا من Phorminx وإصداري Windows وLinux من StenoAI بأنها ألفا، والمثبّت غير الموقّع يجعل Windows SmartScreen يحذّر، لذا نزّل فقط من صفحة الجهة المطوّرة نفسها.',
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
     title: 'الأسئلة الشائعة',
     faqs: [
       { q: 'ما أفضل تطبيق مفتوح المصدر لمحاضر الاجتماعات بالذكاء الاصطناعي المحلي؟', a: 'يعتمد على نظامك وعائلة الرخصة. يذكر Yogurt (MIT) أنظمة Mac وWindows وLinux، ويغطي Note67 وAutoDoc (AGPL-3.0) نظامَي Mac وWindows، ويحفظ Minutes (MIT) الاجتماعات في ملفات Markdown، وOpenOats وMuesli (MIT) تطبيقان لأجهزة Mac بمعالج Apple silicon. وتعطي الخيارات أعلاه سبب كل واحد منها.' },
-      { q: 'ما الرخص التي تستخدمها هذه التطبيقات؟', a: 'بحسب مستودعاتها، تستخدم Yogurt وMinutes وStenoAI وOpenOats وMuesli وPhorminx رخصة MIT، وتستخدم Note67 وAutoDoc رخصة AGPL-3.0. رخصة MIT متساهلة، أما AGPL-3.0 فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة بحسب [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة.' },
+      { q: 'ما الرخص التي تستخدمها هذه التطبيقات؟', a: 'بحسب مستودعاتها، تستخدم Yogurt وMinutes وStenoAI وOpenOats وMuesli وPhorminx رخصة MIT، وتستخدم Note67 وAutoDoc رخصة AGPL-3.0. رخصة MIT متساهلة، أما AGPL-3.0 فمن نوع Copyleft وتطلب الشيفرة المصدرية الكاملة لأي نسخة معدَّلة بحسب [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). وللنماذج التي ينزّلها التطبيق تراخيصها الخاصة. ويستخدم HuiYi رخصة Apache-2.0 المتساهلة التي تتضمن منح براءات الاختراع.' },
       { q: 'هل «مفتوح المصدر» يعني «خاص»؟', a: 'لا. الرخصة تخص الشيفرة لا مكان تنفيذ العمل. تصف OpenOats وMuesli وMinutes وStenoAI محركات سحابية اختيارية، وتذكر Yogurt وAutoDoc استخدام الشبكة لتنزيل النماذج أو التحديثات أو التقويمات، لذا راجع كل خيار وعمود التشغيل.' },
       { q: 'أيّ هذه التطبيقات يذكر Zoom وTeams وGoogle Meet؟', a: 'بحسب الجهات المطوّرة، يكتشف Yogurt مكالمات Zoom وTeams وGoogle Meet، ويذكر AutoDoc وStenoAI وOpenOats وMuesli هذه الثلاثة أيضًا، ويضيف عدد منها Slack أو Webex. ويذكر README الخاص بـ Minutes تطبيقي Teams وZoom للتسجيل التلقائي للمكالمات على macOS، ولا يذكر Note67 وPhorminx أي تطبيقات مكالمات، فجرّب مكالمة واحدة قبل الاعتماد عليها.' },
       { q: 'هل أحتاج إلى Ollama للملخصات؟', a: 'ليس في كل التطبيقات. يكتب Note67 الملخصات عبر Ollama، ويذكر Phorminx نموذج Ollama محليًا، وينزّل AutoDoc نماذج محلية عند التشغيل الأول، ويذكر OpenOats وMuesli وStenoAI خيار Ollama بين خيارات الملخصات. ويذكر Yogurt نموذجًا محليًا مفتوح الأوزان، ويُعدّ Ollama من موقعه الخاص.' },

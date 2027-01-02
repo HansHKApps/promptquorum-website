@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 9가지',
-  seoTitle: 'Mac 오프라인 받아쓰기 앱 추천: 음성으로 입력하는 9가지',
-  metaDescription: 'Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 9개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.',
-  twitterDescription: 'Mac에서는 어떤 받아쓰기 앱을 골라야 할까요? 내 Mac에서 음성을 어떤 앱에든 입력해 주는 앱 9개를 칩, macOS 버전, 가격별로 소개하며, 정보는 앱 기록에서 가져왔습니다.',
-  intro: 'Mac에서 음성으로 글자를 입력하는 주요 방법은 {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper}, {app:heynixi}의 9개 앱으로 다룰 수 있습니다. 이 목록은 받아쓰기, 즉 Mac의 어떤 앱에든 말해서 입력하는 용도를 다루며, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Mac을 지원하고 받아쓰기 태그가 붙은 앱 {N}개를 모두 실었습니다.',
+  title: 'Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 10가지',
+  seoTitle: 'Mac 오프라인 받아쓰기 앱 추천: 음성으로 입력하는 10가지',
+  metaDescription: 'Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 10개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.',
+  twitterDescription: 'Mac에서는 어떤 받아쓰기 앱을 골라야 할까요? 내 Mac에서 음성을 어떤 앱에든 입력해 주는 앱 10개를 칩, macOS 버전, 가격별로 소개하며, 정보는 앱 기록에서 가져왔습니다.',
+  intro: 'Mac에서 음성으로 글자를 입력하는 주요 방법은 {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper}, {app:heynixi}의 10개 앱으로 다룰 수 있습니다. 이 목록은 받아쓰기, 즉 Mac의 어떤 앱에든 말해서 입력하는 용도를 다루며, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Mac을 지원하고 받아쓰기 태그가 붙은 앱 {N}개를 모두 실었습니다.',
   audience: '어떤 앱에든 음성으로 입력하고 싶으며, 자신의 Mac에서 실행되는 음성 모델을 선호하는 Mac 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Mac 오프라인 받아쓰기 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '칩, macOS 버전, 가격, 부가 기능별로 고른 Mac용 받아쓰기 앱 9개이며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '칩, macOS 버전, 가격, 부가 기능별로 고른 Mac용 받아쓰기 앱 10개이며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 Mac에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Apple 실리콘 Mac용 무료 메뉴 막대 앱: {app:vocamac}. Windows와 Linux에서도 쓰는 무료 앱: {app:handy}.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '받아쓰기와 회의 노트를 한 앱에서: {app:muesli}. 모드와 스마트폰 앱이 있는 무료 플랜: {app:superwhisper}.',
       'Mac에서 음성 명령이 있는 무료 받아쓰기: {app:heynixi}.',
       '녹음과 동영상 파일은 다른 작업이며 별도 목록이 있습니다. [Mac용 음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps-for-mac)을 참고하십시오.',
+      '터미널의 스크립트형 단축키 받아쓰기: {app:ostt}(Linux, macOS).',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**macOS 26과 Apple의 자체 음성 엔진:** {app:talkify}. **Homebrew 설치와 설정 파일:** {app:open-wispr}.',
       '**받아쓰기와 회의 노트를 한 앱에서:** {app:muesli}. **모드와 스마트폰 앱이 있는 무료 플랜:** {app:superwhisper}.',
       '**Mac에서 음성 명령이 있는 무료 받아쓰기(베타):** {app:heynixi}.',
+      '**터미널에서 받아쓰고 내 명령으로 넘기기:** {app:ostt}.',
       '**독일어 받아쓰기와 Mac 로컬 모드:** {app:sprich}. **다른 기기:** [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows), [Android](/power-local-llm/best-offline-dictation-apps-for-android) 받아쓰기 목록.',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**HeyNixi는 Windows와 Mac용 무료 베타 음성 비서이며, Mac 버전은 Apple silicon(M1 이상)용 베타입니다.** [개발사 사이트](https://heynixi.app)에 따르면 음성 인식과 내장 AI는 내 컴퓨터에서 실행되고, 받아쓰기는 단어 수 제한 없이 무료이며, 주요 기능은 설정 후 오프라인으로 작동합니다. [릴리스 노트](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)에는 Apple silicon Mac(M1 이상)용 .dmg 다운로드가 나와 있습니다.',
       skip: 'Intel Mac을 쓰거나 오픈소스 또는 서명된 앱이 필요하면 건너뛰십시오. Mac 베타는 Apple silicon이 필요하고, 비공개 소스이며 [사용권 계약](https://heynixi.app/eula)이 있고, 릴리스 노트에 서명되지 않았다고 되어 있어 시스템 설정의 개인정보 보호 및 보안에서 “그래도 열기”로 열어야 합니다. [개인정보 페이지](https://heynixi.app/privacy)에 따르면 하루 한 번 확인 요청이 항상 실행되어 버전과 시스템을 전송하며 ID는 포함되지 않습니다.',
     },
+    {
+      slug: 'ostt',
+      role: '터미널 사용자를 위한 스크립트형 받아쓰기',
+      bestFor: '스크립트, 터미널',
+      why: '**OSTT는 MIT 라이선스의 무료 도구로, [README](https://github.com/kristoferlund/ostt)에 따르면 단축키를 누르면 녹음하고 내 컴퓨터의 모델로 받아 적어 사용 중인 앱에 붙여 넣습니다.** 전달 전에 글을 파일, 셸 명령, AI 에이전트로 보낼 수도 있습니다. 0.0.40에는 Apple 실리콘과 Intel용 파일이 있으며, [ostt.ai/macos](https://ostt.ai/macos)에서 macOS 15 이상용 메뉴 막대 앱(베타)도 제공합니다.',
+      skip: '터미널을 쓰거나 전역 단축키를 직접 설정하고 싶지 않거나 Windows·휴대전화가 필요하면 맞지 않습니다. 클라우드 모델이나 에이전트를 추가하면 음성이나 글이 그곳으로 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 앱 9개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: 'Mac에서 가장 좋은 오프라인 받아쓰기 앱은 무엇입니까?', a: 'Mac과 결제 방식에 따라 다릅니다. VocaMac은 Apple 실리콘 Mac용 무료 메뉴 막대 앱, VoiceInk는 한 번 결제하는 앱이며, Blitztext는 제작사가 모델 하나가 모든 Mac에서 실행된다고 밝히고, Talkify는 macOS 26에서 Apple의 자체 음성 엔진을 씁니다. 위 추천에 각각의 이유를 적었습니다.' },
       { q: 'Mac에는 이미 받아쓰기 기능이 내장되어 있지 않습니까?', a: '있습니다. Apple의 [Mac 사용 설명서](https://support.apple.com/ko-kr/guide/mac-help/mh40584/mac)에 따르면 "시스템 설정"의 "키보드"에서 "받아쓰기"를 켤 수 있고, 일반 텍스트 받아쓰기가 기기에서 처리되고 Siri 서버로 전송되지 않는지도 키보드 설정에서 볼 수 있습니다. 이 목록은 별도 앱을 다루며, 제작사는 음성 모델 선택, 앱별 모드, 사용자 사전 같은 부가 기능을 설명합니다. PromptQuorum은 이들을 내장 기능과 비교하지 않았습니다.' },
       { q: '이 받아쓰기 앱 중 Intel Mac에서 쓸 수 있는 것은 무엇입니까?', a: '앱마다 다릅니다. 제작사에 따르면 VocaMac은 지원되는 Intel 버전이 없고, Talkify와 Muesli는 Apple 실리콘을 명시하며, VoiceInk는 로컬 모델이 Intel Mac에서 안정적이지 않다고 하고, Superwhisper는 오프라인 모델이 Apple 실리콘에서만 잘 동작한다고 합니다. [Blitztext 사이트](https://blitztext.de)에 따르면 Parakeet Ultra 모델은 모든 Mac에서 실행되므로, Intel Mac에서는 먼저 이것을 써 보십시오.' },
-      { q: '이 Mac용 받아쓰기 앱 중 무료인 것은 무엇입니까?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr, Muesli가 무료로 등록되어 있습니다. Superwhisper는 무료 플랜과 유료 플랜이 있고, VoiceInk는 사이트에 따르면 1회 결제 유료 앱입니다. 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오. HeyNixi도 무료로 기록되어 있지만 베타입니다.' },
+      { q: '이 Mac용 받아쓰기 앱 중 무료인 것은 무엇입니까?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr, Muesli가 무료로 등록되어 있습니다. Superwhisper는 무료 플랜과 유료 플랜이 있고, VoiceInk는 사이트에 따르면 1회 결제 유료 앱입니다. 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오. HeyNixi도 무료로 기록되어 있지만 베타입니다. OSTT도 무료로 표시되어 있습니다.' },
       { q: 'Mac의 오프라인 받아쓰기에 인터넷이 필요합니까?', a: '보통 한 번 필요합니다. 로컬 앱은 처음 쓸 때 음성 모델을 내려받고, 그 이후에는 연결 없이 받아쓰기가 동작할 수 있습니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 내 환경을 확인하려면 다운로드 후 Wi-Fi를 끄고 받아쓰기를 한 번 해 보십시오.' },
       { q: '이 받아쓰기 앱들은 Mac App Store에 있습니까?', a: '이 목록을 위해 읽은 제작사 페이지는 직접 다운로드, GitHub의 DMG, Homebrew 설치를 설명하며 Mac App Store는 언급하지 않습니다. 스토어 정보는 바뀌므로 각 추천에 링크된 제작사 페이지에서 현재 설치 방법을 확인하십시오.' },
       { q: 'Mac 받아쓰기 앱은 어떤 macOS 권한을 요청합니까?', a: '제작사는 마이크와 손쉬운 사용 접근을 언급하며, [VocaMac](https://vocamac.com)과 [Talkify](https://usetalkify.app) 사이트는 입력 모니터링도 언급합니다. Talkify는 음성 인식도 더합니다. 허용하기 전에 각 요청을 읽고, 제작사의 공식 페이지에서 설치한 앱에만 접근을 허용하십시오.' },

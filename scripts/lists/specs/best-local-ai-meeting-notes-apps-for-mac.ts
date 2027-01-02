@@ -14,11 +14,11 @@ import { copy as ko } from './best-local-ai-meeting-notes-apps-for-mac/ko'
 // Not picked but in the table: Yogurt, Meetily, Clearminutes (picks of the all-devices or Windows list), StenoAI, Anarlog, LocalBrief, Basil, Vocatim, Scrieb, Wafflenote, Doodlenote, Minutes, Note67, AutoDoc and others.
 // Excluded from the table as not Mac meeting-notes apps (dictation, subtitles, STT tooling, server/bot hosting, medical scribe, screen memory): blitztext, hovor, enviouswispr, speakoflow, loyal-ai, openscribe, audioscript, cicada, transcriptionsuite, diariz, vexa, memo-ai, perfect-memory.
 export const en: ListCopy = {
-  title: 'Best Local AI Meeting Notes Apps for Mac: 10 Picks for Calls and Summaries',
-  seoTitle: 'Best Local AI Meeting Notes Apps for Mac: 10 Picks',
-  metaDescription: 'Ten Mac apps that record calls without a bot and write transcripts and summaries: talat, Biscotti, Humla and more. macOS version, price and licence.',
-  twitterDescription: 'Which meeting notes app should you install on a Mac? Ten picks that record calls without a bot, by macOS version, calendar, menu bar and price type, with facts from the app records.',
-  intro: 'Ten apps cover the main ways to record a call and get a transcript and notes on a Mac: {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes} and {app:prokoll}. This list is picked for the Mac: which macOS version and chip each app needs, how it captures the audio of a call, and whether it offers calendar integration or a menu bar item, as the makers describe it. For every device see the [meeting notes list for all devices](/power-local-llm/best-local-ai-meeting-notes-apps), for typing by voice the [dictation list for Mac](/power-local-llm/best-offline-dictation-apps-for-mac), and for turning a recording into text the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). Price type, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} reviewed meeting-notes apps whose record names Mac.',
+  title: 'Best Local AI Meeting Notes Apps for Mac: 11 Picks for Calls and Summaries',
+  seoTitle: 'Best Local AI Meeting Notes Apps for Mac: 11 Picks',
+  metaDescription: 'Eleven Mac apps that record calls without a bot and write transcripts and summaries: talat, Biscotti, Humla and more. macOS version, price and licence.',
+  twitterDescription: 'Which meeting notes app should you install on a Mac? Eleven picks that record calls without a bot, by macOS version, calendar, menu bar and price type, with facts from the app records.',
+  intro: 'Eleven apps cover the main ways to record a call and get a transcript and notes on a Mac: {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes} and {app:prokoll}. This list is picked for the Mac: which macOS version and chip each app needs, how it captures the audio of a call, and whether it offers calendar integration or a menu bar item, as the makers describe it. For every device see the [meeting notes list for all devices](/power-local-llm/best-local-ai-meeting-notes-apps), for typing by voice the [dictation list for Mac](/power-local-llm/best-offline-dictation-apps-for-mac), and for turning a recording into text the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). Price type, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} reviewed meeting-notes apps whose record names Mac.',
   audience: 'Mac users who want to record calls, interviews and lectures and get a transcript and notes without a recorder bot joining the call',
   readTime: '9 min read',
   primaryTerm: 'local AI meeting notes apps for Mac',
@@ -31,13 +31,13 @@ export const en: ListCopy = {
       'Calendar reminders and meeting names: talat (Apple, Google and Outlook calendars), Biscotti (calendars in Apple Calendar), Muesli (macOS Calendar or Google Calendar).',
       'A menu bar item: Meeting Transcriber and OpenOats; Dicta lets you show or hide its menu bar icon.',
       'Free: Meeting Transcriber, Biscotti, Humla, Muesli and OpenOats. One-time licence: Dicta and Aloe Scribe. talat lists a lifetime option.',
-      'Older Macs: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli and OpenOats list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15; the makers list Apple silicon only.',
+      'Older Macs: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli, OpenOats and HuiYi list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15; apart from HuiYi, which also lists Intel, the makers list Apple silicon only.',
       'A recorder on a phone is an iPhone job: see the [meeting notes list for iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Typing by voice and plain recordings are different jobs: see the [dictation list for Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
     ],
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten Mac meeting-notes apps are picked by macOS version, call capture, calendar, menu bar and price type, with platforms, price type and licence read from each app’s directory record.',
+    one: 'Eleven Mac meeting-notes apps are picked by macOS version, call capture, calendar, menu bar and price type, with platforms, price type and licence read from each app’s directory record.',
     plain: 'A meeting-notes app records a call, writes a transcript and then a summary with decisions or action items. “Local” means the app does that work on your own Mac instead of a web service, and “bot-free” only means that no recorder joins the call. Some apps also offer optional online features, so check the Runs column.',
     items: [
       'Calendar reminders and a lifetime option: {app:talat}. Free with calendar-based speaker matching: {app:biscotti}.',
@@ -47,6 +47,7 @@ export const en: ListCopy = {
       'One-time licence: {app:dicta-actnow} and {app:aloe-scribe}. Free, with dictation in the same app: {app:muesli}.',
       'A recorder on a phone is an iPhone job and has its own list: see the [meeting notes list for iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone).',
       'Typing by voice and plain recordings are different jobs and have their own lists: see the [dictation list for Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
+      'Captions with speaker names on Mac, Windows and Android: {app:huiyi} (free, Apache-2.0).',
     ],
   },
   which: {
@@ -61,6 +62,7 @@ export const en: ListCopy = {
       '**Free and open source:** {app:meeting-transcriber}, {app:humla} and {app:openoats} are MIT licensed according to their sites, {app:muesli} links its source on GitHub, and {app:biscotti} is free but source-available rather than open source.',
       '**Pay once:** {app:dicta-actnow} and {app:aloe-scribe} sell a one-time licence after a free trial, and {app:talat} lists a lifetime option next to monthly and yearly plans.',
       '**Summaries the makers say stay on the Mac by default:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe} and {app:humla} in its on-device mode; according to its site, {app:meeting-transcriber} uses a Claude command-line tool for summaries unless you point it at a local model.',
+      '**Free live captions with speaker names, on Intel Macs too:** {app:huiyi}.',
     ],
   },
   picks: [
@@ -134,15 +136,22 @@ export const en: ListCopy = {
       why: '**Prokoll is a Mac meeting notes app that, according to [its site](https://prokoll.com/en/), records your microphone and the sound your Mac plays, transcribes with who said what and writes the summary, decisions and action points on the Mac, with no bot in the call and no account.** The site lists Apple silicon (M1 or later) with 16 GB of memory and macOS 15 or later, nine meeting languages including Swedish, Norwegian, Danish and Finnish, and says your first meeting is free.',
       skip: 'Skip it if you want a one-time price, open source or a meeting that switches languages: the [site](https://prokoll.com/en/pricing/) describes a yearly licence per Mac after the first meeting, it shows no source code, and each meeting is transcribed in one language. The maker says the transcript appears as people talk, but speaker names and notes come only after you stop the recording.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Free Bot-Free Captions With Speaker Names, Apple Silicon and Intel',
+      bestFor: 'Speaker names, Intel too',
+      why: '**HuiYi is a free, Apache-2.0 meeting assistant that, according to its [README](https://github.com/LingyiChen-AI/huiyi), captures your microphone and the computer’s sound with no bot and runs speech recognition and speaker separation on the device by default.** It shows live captions and writes notes through an AI service you connect, which can be a local Ollama server. The README lists macOS 14.2 or later on Apple silicon and Intel and says no virtual audio driver is needed to capture the call.',
+      skip: 'Skip it if you want an iPhone or Linux app, which the [README](https://github.com/LingyiChen-AI/huiyi) does not list, or no security prompt on a Mac: the maker says the Mac build is not notarised. Check the settings too, because remote recognition, translation and AI notes send audio or text to the service you choose.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
     title: 'Choose by macOS Version, Call Capture and Where the Work Runs',
     items: [
-      '**Check macOS and the chip first.** The makers list Apple silicon for all ten picks and none names an Intel Mac: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli and OpenOats list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15. The Apple menu, About This Mac, shows yours.',
+      '**Check macOS and the chip first.** The makers list Apple silicon for all eleven picks, and only HuiYi also names Intel Macs: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli, OpenOats and HuiYi list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15. The Apple menu, About This Mac, shows yours.',
       '**Expect a permission prompt for system audio.** Capturing the other side of a call without a bot needs a macOS permission: Meeting Transcriber asks for microphone and system audio recording, Muesli for Screen and System Audio Recording, and Biscotti for microphone, system audio and calendar access. Grant them in System Settings, Privacy and Security.',
       '**Separate the four jobs.** Capture, transcription, summary and storage can each run in a different place: Meeting Transcriber transcribes on the Mac but defaults to a Claude command-line tool for the summary, Humla and Muesli list optional hosted engines, and an assistant you connect through MCP, which Biscotti and Dicta describe, sends what it reads to its own provider. The Runs column shows Local or Hybrid.',
       '**Test with Wi-Fi off before the first real call.** Download the models while you are online, switch Wi-Fi off, record a short test and check that a transcript and summary still appear; Biscotti and talat say theirs work offline, and Aloe Scribe and Dicta say they go online only for a few listed tasks such as model downloads and update checks.',
@@ -166,7 +175,7 @@ export const en: ListCopy = {
     title: 'Common Mistakes',
     items: [
       '**Assuming “no bot” means “nothing leaves the Mac”.** Capture without a bot says only that no recorder joins the call; [Meeting Transcriber’s site](https://meetingtranscriber.app) says its summary step defaults to a cloud model through the Claude CLI, and [Muesli’s site](https://muesli.works) lists optional hosted engines. Check the Runs column and each pick’s line.',
-      '**Installing on an Intel Mac or an old macOS.** The makers list Apple silicon, and the macOS minimums run from 13 to 15, so open the Apple menu, About This Mac before you install.',
+      '**Installing on an Intel Mac or an old macOS.** Apart from HuiYi, which also lists Intel, the makers list Apple silicon, and the macOS minimums run from 13 to 15, so open the Apple menu, About This Mac before you install.',
       '**Skipping the system-audio permission.** Capturing the other side of a call needs it: [Meeting Transcriber’s site](https://meetingtranscriber.app) lists it as required, and [Muesli’s site](https://muesli.works) names the Screen and System Audio Recording permission. Grant it in System Settings, Privacy and Security.',
       '**Trusting the offline claim without a test.** Download the models while you are online, switch Wi-Fi off and record a short test meeting before you depend on the app.',
       '**Connecting an AI assistant without reading what it sends.** [Biscotti’s site](https://biscottiapp.com) and [Dicta’s site](https://actnow.dev/dicta) say a cloud assistant you connect sends what it reads to its own model provider, so connect one only for notes you are happy to share.',
@@ -177,9 +186,9 @@ export const en: ListCopy = {
     title: 'Frequently Asked Questions',
     faqs: [
       { q: 'What is the best local AI meeting notes app for Mac?', a: 'It depends on your macOS version and on what you need around the recording. talat suits people who want calendar reminders and a lifetime option, Biscotti is a free app with calendar-based speaker matching, and Meeting Transcriber and OpenOats offer a menu bar item. Humla is the open-source option with an offline mode, Muesli adds dictation, and Dicta and Aloe Scribe sell a one-time licence; the picks above give the reason for each.' },
-      { q: 'Do these meeting notes apps run on an Intel Mac?', a: 'The makers list Apple silicon and none of the ten picks names an Intel Mac: Meeting Transcriber says Intel Macs are not supported because transcription runs on the Neural Engine, and Humla lists Intel as not yet supported. The macOS minimums run from macOS 13 for Aloe Scribe and Humla to macOS 15 for talat, Biscotti, Dicta and Prokoll.' },
+      { q: 'Do these meeting notes apps run on an Intel Mac?', a: 'According to its README, HuiYi runs on Intel Macs as well as Apple silicon; the other ten picks name no Intel support: Meeting Transcriber says Intel Macs are not supported because transcription runs on the Neural Engine, and Humla lists Intel as not yet supported. The macOS minimums run from macOS 13 for Aloe Scribe and Humla to macOS 15 for talat, Biscotti, Dicta and Prokoll.' },
       { q: 'How do these apps record a call without a bot?', a: 'They capture the Mac’s own audio instead of joining the meeting as a participant. Meeting Transcriber names the audio-capture interface that shipped with macOS 14.2, and talat, Humla, Aloe Scribe and OpenOats describe recording the microphone and the call audio as separate streams, channels or tracks. That needs a macOS permission, and because no recorder appears in the call, you should tell the participants.' },
-      { q: 'Which of these Mac apps are free or a one-time purchase?', a: 'Meeting Transcriber, Biscotti, Humla, Muesli and OpenOats are free according to their sites. Dicta and Aloe Scribe sell a one-time licence after a free trial, and talat lists a lifetime option next to monthly and yearly plans; the Price column shows free, freemium or paid.' },
+      { q: 'Which of these Mac apps are free or a one-time purchase?', a: 'Meeting Transcriber, Biscotti, Humla, Muesli and OpenOats are free according to their sites. Dicta and Aloe Scribe sell a one-time licence after a free trial, and talat lists a lifetime option next to monthly and yearly plans; the Price column shows free, freemium or paid. HuiYi is also listed as free.' },
       { q: 'Do these meeting notes apps work without internet?', a: 'Usually after a download: the apps fetch speech and AI models on first use. Biscotti and talat say theirs work offline, and Aloe Scribe and Dicta say they go online only for a few listed tasks such as downloading models and checking for updates. The Runs column shows Local or Hybrid; to check your own setup, switch Wi-Fi off after the download and record a short test.' },
       { q: 'Do the iPhone meeting apps also run on a Mac?', a: 'Some do. The makers of Basil, LocalBrief and Vocatim describe Mac apps that capture the audio of calls on the Mac without a bot, and the three appear in the table below; for a recorder on the phone see the [meeting notes list for iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone).' },
       { q: 'Do I need to tell people I am recording?', a: 'Often, but it depends on where you and the participants are: rules on recording differ by country, and some require everyone to agree. An app that joins no call shows nobody that it is recording, so tell participants and get consent where the law requires it. PromptQuorum gives no legal advice; check the rules that apply to you.' },

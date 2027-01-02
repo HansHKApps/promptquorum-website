@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 회의록 앱 추천 8선: 라이선스를 명시한 선택',
-  seoTitle: '오픈소스 로컬 AI 회의록 앱 추천 8선: 라이선스 확인',
-  metaDescription: '회의를 녹음해 내 컴퓨터에서 회의록을 만드는 오픈소스 앱 8종. 각 저장소에서 확인한 라이선스와 함께 Yogurt, Note67, AutoDoc, Minutes 등을 소개합니다.',
-  twitterDescription: '어떤 오픈소스 회의록 앱을 고를까요? 시스템과 라이선스 계열(MIT 또는 AGPL-3.0)별로 고른 앱 8개이며, 각 라이선스는 제작사 저장소에서 확인했습니다.',
-  intro: '표준 오픈소스 라이선스로 코드를 공개하고 내 컴퓨터에서 회의를 녹음하는 앱이 8개 있습니다. {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli}, {app:phorminx}입니다. 이 목록은 라이선스와 앱의 형태를 기준으로 하므로 각 추천에 제작사 저장소가 밝힌 라이선스, 앱이 나열한 시스템, 메모가 저장되는 위치를 적었고, 기기 하나만 볼 때는 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 목록을 이용하십시오. 가격, 플랫폼, 라이선스 표기, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 오픈소스 회의록 앱 {N}개가 모두 나옵니다.',
+  title: '오픈소스 로컬 AI 회의록 앱 추천 9선: 라이선스를 명시한 선택',
+  seoTitle: '오픈소스 로컬 AI 회의록 앱 추천 9선: 라이선스 확인',
+  metaDescription: '회의를 녹음해 내 컴퓨터에서 회의록을 만드는 오픈소스 앱 9종. 각 저장소에서 확인한 라이선스와 함께 Yogurt, Note67, AutoDoc, Minutes 등을 소개합니다.',
+  twitterDescription: '어떤 오픈소스 회의록 앱을 고를까요? 시스템과 라이선스 계열(MIT, Apache-2.0 또는 AGPL-3.0)별로 고른 앱 9개이며, 각 라이선스는 제작사 저장소에서 확인했습니다.',
+  intro: '표준 오픈소스 라이선스로 코드를 공개하고 내 컴퓨터에서 회의를 녹음하는 앱이 9개 있습니다. {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli}, {app:phorminx}입니다. 이 목록은 라이선스와 앱의 형태를 기준으로 하므로 각 추천에 제작사 저장소가 밝힌 라이선스, 앱이 나열한 시스템, 메모가 저장되는 위치를 적었고, 기기 하나만 볼 때는 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 목록을 이용하십시오. 가격, 플랫폼, 라이선스 표기, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 오픈소스 회의록 앱 {N}개가 모두 나옵니다.',
   audience: '회의를 녹음해 대화록과 요약을 얻고 싶고, 코드가 오픈소스 라이선스로 공개된 앱을 원하며, 앱마다 라이선스와 시스템과 저장 형식이 어떤지 알고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '오픈소스 로컬 AI 회의록 앱',
@@ -13,9 +13,9 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**먼저 Yogurt를 써 보십시오. README에 무료이며 MIT 라이선스의 오픈소스라고 나와 있고, Mac, Windows, Linux를 나열합니다.** AGPL-3.0이 괜찮다면 Note67이나 AutoDoc, Apple 실리콘 Mac에서 회의마다 Markdown 파일 하나를 원하면 OpenOats를 고르십시오.',
   quickAnswer: {
     question: '가장 좋은 오픈소스 로컬 AI 회의록 앱은 무엇입니까?',
-    answer: '쓰는 시스템과 받아들일 수 있는 라이선스 계열에 따라 다릅니다. Yogurt(MIT)는 Mac, Windows, Linux를 나열하고, Note67과 AutoDoc(AGPL-3.0)은 Mac과 Windows를 다루며, Minutes(MIT)는 회의를 Markdown 파일로 저장합니다. OpenOats와 Muesli(MIT)는 Apple 실리콘 Mac 앱이고, StenoAI(MIT)는 Windows와 Linux를 알파 버전으로 나열하며, Phorminx(MIT)는 알파 단계의 Windows 앱입니다.',
+    answer: '쓰는 시스템과 받아들일 수 있는 라이선스 계열에 따라 다릅니다. Yogurt(MIT)는 Mac, Windows, Linux를 나열하고, Note67과 AutoDoc(AGPL-3.0)은 Mac과 Windows를 다루며, Minutes(MIT)는 회의를 Markdown 파일로 저장합니다. OpenOats와 Muesli(MIT)는 Apple 실리콘 Mac 앱이고, StenoAI(MIT)는 Windows와 Linux를 알파 버전으로 나열하며, Phorminx(MIT)는 알파 단계의 Windows 앱입니다. HuiYi(Apache-2.0)는 Mac, Windows, Android를 명시합니다.',
     bullets: [
-      '허용형 라이선스(MIT): Yogurt, Minutes, StenoAI, OpenOats, Muesli, Phorminx. 카피레프트 라이선스(AGPL-3.0): Note67과 AutoDoc.',
+      '허용형 라이선스(MIT): Yogurt, Minutes, StenoAI, OpenOats, Muesli, Phorminx. 카피레프트 라이선스(AGPL-3.0): Note67과 AutoDoc. 특허 허여가 포함된 허용형 라이선스(Apache-2.0): HuiYi.',
       'Mac, Windows, Linux를 한 앱으로: Yogurt. Mac과 Windows: Note67과 AutoDoc(AutoDoc은 화면도 녹화).',
       '회의를 Markdown 파일로 저장: Minutes와 OpenOats. Apple 실리콘 Mac만: OpenOats와 Muesli.',
       'Windows 전용이며 알파 단계: Phorminx. Mac 앱 옆에 Windows와 Linux 알파 빌드: StenoAI.',
@@ -24,14 +24,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '오픈소스 회의록 앱 8개를 시스템, 라이선스 계열, 메모 저장 방식으로 골랐으며, 각 라이선스는 제작사 저장소에서 확인했고 가격, 플랫폼, 업데이트 날짜는 앱 기록에서 가져왔습니다.',
-    plain: '“오픈소스”는 제작사가 코드를 일반적인 라이선스로 공개한다는 뜻입니다. MIT는 허용형이고, AGPL-3.0은 카피레프트로서 수정한 버전(사용자가 네트워크로 이용하는 버전 포함)의 전체 소스 코드를 요구합니다. 라이선스는 코드가 감사를 받았는지, 작업이 어디서 실행되는지 알려 주지 않으며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다.',
+    one: '오픈소스 회의록 앱 9개를 시스템, 라이선스 계열, 메모 저장 방식으로 골랐으며, 각 라이선스는 제작사 저장소에서 확인했고 가격, 플랫폼, 업데이트 날짜는 앱 기록에서 가져왔습니다.',
+    plain: '“오픈소스”는 제작사가 코드를 일반적인 라이선스로 공개한다는 뜻입니다. MIT는 허용형이고, AGPL-3.0은 카피레프트로서 수정한 버전(사용자가 네트워크로 이용하는 버전 포함)의 전체 소스 코드를 요구합니다. 라이선스는 코드가 감사를 받았는지, 작업이 어디서 실행되는지 알려 주지 않으며, 앱이 내려받는 모델에는 별도의 라이선스가 있습니다. Apache-2.0도 허용형이며 특허 허여가 추가됩니다.',
     items: [
       'Mac, Windows, Linux에서 MIT: {app:yogurt}. Apple 실리콘 Mac에서 MIT: {app:openoats}와 {app:muesli}.',
       'Mac과 Windows에서 AGPL-3.0: {app:note67}, 그리고 화면도 녹화하는 {app:autodoc}.',
       'AI 비서가 검색할 수 있는 Markdown 파일로 회의 저장: {app:minutes}(MIT). 기본값이 로컬 AI이고 Windows와 Linux는 알파: {app:stenoai}(MIT).',
       'Windows 전용이며 알파 단계: {app:phorminx}(MIT).',
       '다른 기기와 용도: [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 회의록 목록과 음성 타이핑용 [음성 입력 목록](/power-local-llm/best-offline-dictation-apps).',
+      'Mac·Windows·Android에서 화자별 자막: {app:huiyi}(무료, Apache-2.0).',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**음성 타이핑도 되고 명령줄 도구가 있는 Mac 앱:** {app:muesli}(MIT). **Windows와 Linux 알파 빌드가 있는 Mac 앱:** {app:stenoai}(MIT).',
       '**Windows 전용, 알파 단계:** {app:phorminx}(MIT).',
       '**유료 옵션이 있는 오픈소스:** {app:meetily}와 {app:anarlog}는 기록에 프리미엄 가격이 나오는 오픈소스 앱이며, [종합 목록](/power-local-llm/best-local-ai-meeting-notes-apps)에서 비교합니다.',
+      '**Apache-2.0의 Mac·Windows·Android:** {app:huiyi}.',
       '**다른 기기나 용도:** [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 목록, 녹음 파일용 [음성 받아쓰기 목록](/power-local-llm/best-offline-speech-to-text-apps), 음성 타이핑용 [음성 입력 목록](/power-local-llm/best-offline-dictation-apps).',
     ],
   },
@@ -104,16 +106,23 @@ export const copy: ListCopy = {
       why: '**Phorminx는 [README](https://github.com/impossibleG/phorminx)가 원본 소스에 MIT 라이선스를 적용한다고 밝히는 Windows 앱이며, 서드파티 구성 요소와 내려받은 모델은 각자의 조건을 유지합니다.** README는 x64 Windows 10과 11을 나열하고 컴퓨터 오디오와 마이크를 함께 캡처한다고 밝히며, [제작사 사이트](https://phorminx.net)에 따르면 Vosk가 실시간 텍스트를, Whisper가 더 정확한 최종 대화록을 제공하고, 로컬 Ollama 모델이 서식 정리와 번역을 처리합니다.',
       skip: '정식 릴리스가 필요하다면 건너뛰십시오. README는 Phorminx를 알파 소프트웨어라고 부르며 정확도, 지연, 호환성은 기기마다 다르고 알파 빌드는 아직 서명되지 않아 Windows SmartScreen이 경고할 수 있다고 밝힙니다. 통화 앱 이름은 나열하지 않으며, 사이트에 따르면 연결한 원격 비서나 동작에 보내거나 피드백으로 보낼 때 오디오와 텍스트가 PC를 떠납니다.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Mac·Windows·Android용 Apache-2.0 앱',
+      bestFor: 'Apache-2.0, 3개 OS',
+      why: '**HuiYi는 Apache-2.0 라이선스의 무료 회의 도우미로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 봇 없이 마이크와 컴퓨터 소리를 녹음하고 음성 인식과 화자 분리를 기본적으로 기기에서 실행합니다.** 실시간 자막을 보여 주고, 연결한 AI 서비스(로컬 Ollama 서버도 가능)로 회의록을 작성합니다. [저장소](https://github.com/LingyiChen-AI/huiyi)는 Apache-2.0 라이선스와 macOS, Windows, Android를 명시합니다.',
+      skip: 'iPhone이나 Linux 앱이 필요하거나([README](https://github.com/LingyiChen-AI/huiyi)에 없음) Mac에서 보안 경고를 원하지 않는다면 맞지 않습니다. 개발사에 따르면 Mac 빌드는 공증되지 않았습니다. 원격 인식, 번역, AI 회의록은 음성이나 글을 선택한 서비스로 보내므로 설정도 확인하십시오.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '시스템, 라이선스 계열, 작업 실행 위치, 메모 저장 방식으로 고릅니다',
     items: [
-      '**먼저 쓰는 시스템부터 봅니다.** Yogurt는 Mac, Windows, Linux를, Note67과 AutoDoc은 Mac과 Windows를, OpenOats와 Muesli는 Apple 실리콘 Mac만, Phorminx는 Windows만 나열합니다. StenoAI의 README는 Windows와 Linux 빌드를 알파라고 부릅니다.',
-      '**라이선스 계열이 요구하는 것을 압니다.** [choosealicense.com](https://choosealicense.com/licenses/mit/)에 따르면 MIT 라이선스는 허용형이며 저작권과 라이선스 고지만 유지하라고 요구하고, [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/)은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구하며 네트워크 이용을 배포로 봅니다. 앱을 수정하거나 다른 사람에게 제공하기 전에 라이선스 본문을 읽으십시오. 법률 자문이 아닙니다.',
+      '**먼저 쓰는 시스템부터 봅니다.** Yogurt는 Mac, Windows, Linux를, Note67과 AutoDoc은 Mac과 Windows를, OpenOats와 Muesli는 Apple 실리콘 Mac만, Phorminx는 Windows만 나열합니다. StenoAI의 README는 Windows와 Linux 빌드를 알파라고 부릅니다. HuiYi의 README는 Mac, Windows, Android를 명시합니다.',
+      '**라이선스 계열이 요구하는 것을 압니다.** [choosealicense.com](https://choosealicense.com/licenses/mit/)에 따르면 MIT 라이선스는 허용형이며 저작권과 라이선스 고지만 유지하라고 요구하고, [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/)은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구하며 네트워크 이용을 배포로 봅니다. 앱을 수정하거나 다른 사람에게 제공하기 전에 라이선스 본문을 읽으십시오. 법률 자문이 아닙니다. [choosealicense.com](https://choosealicense.com/licenses/apache-2.0/)은 Apache-2.0도 허용형으로 설명하며, 기여자의 명시적 특허 허여와 변경 사항 표시 의무를 듭니다.',
       '**작업이 어디서 실행되는지 확인합니다.** 오픈소스라는 사실은 처리가 어디서 일어나는지 알려 주지 않습니다. OpenOats, Muesli, Minutes, StenoAI는 대화록이나 요약을 위한 선택형 클라우드 엔진을 설명하므로 각 추천과 실행 방식 열을 읽으십시오.',
       '**메모를 어떻게 저장할지 정합니다.** OpenOats와 Minutes는 각 회의를 Markdown 파일로 쓰고, Minutes는 AI 비서가 MCP로 검색하게도 하며, Muesli에는 명령줄 도구가 있습니다.',
       '**알파 빌드에는 거친 부분이 있다고 생각합니다.** README에 따르면 Phorminx와 StenoAI의 Windows·Linux 빌드는 알파이고, 서명되지 않은 설치 파일은 Windows SmartScreen 경고를 띄우므로 제작사 자체 페이지에서만 내려받으십시오.',
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '가장 좋은 오픈소스 로컬 AI 회의록 앱은 무엇입니까?', a: '시스템과 라이선스 계열에 따라 다릅니다. Yogurt(MIT)는 Mac, Windows, Linux를 나열하고, Note67과 AutoDoc(AGPL-3.0)은 Mac과 Windows를 다루며, Minutes(MIT)는 회의를 Markdown 파일로 저장하고, OpenOats와 Muesli(MIT)는 Apple 실리콘 Mac 앱입니다. 위의 추천에 각각의 이유를 적었습니다.' },
-      { q: '이 앱들은 어떤 라이선스를 씁니까?', a: '각 저장소에 따르면 Yogurt, Minutes, StenoAI, OpenOats, Muesli, Phorminx는 MIT를, Note67과 AutoDoc은 AGPL-3.0을 씁니다. [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)에 따르면 MIT는 허용형이고 AGPL-3.0은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구합니다. 앱이 내려받는 모델에는 별도의 라이선스가 있습니다.' },
+      { q: '이 앱들은 어떤 라이선스를 씁니까?', a: '각 저장소에 따르면 Yogurt, Minutes, StenoAI, OpenOats, Muesli, Phorminx는 MIT를, Note67과 AutoDoc은 AGPL-3.0을 씁니다. [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)에 따르면 MIT는 허용형이고 AGPL-3.0은 카피레프트로서 수정한 버전의 전체 소스 코드를 요구합니다. 앱이 내려받는 모델에는 별도의 라이선스가 있습니다. HuiYi는 특허 허여가 포함된 허용형 Apache-2.0을 씁니다.' },
       { q: '오픈소스는 비공개와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드에 관한 것이며 작업이 어디서 실행되는지와는 별개입니다. OpenOats, Muesli, Minutes, StenoAI는 선택형 클라우드 엔진을 설명하고, Yogurt와 AutoDoc은 모델 다운로드, 업데이트, 캘린더 연동에서 네트워크를 쓴다고 밝히므로 각 추천과 실행 방식 열을 확인하십시오.' },
       { q: '이 중 Zoom, Teams, Google Meet을 언급하는 앱은 무엇입니까?', a: '제작사에 따르면 Yogurt는 Zoom, Teams, Google Meet 통화를 감지하고, AutoDoc, StenoAI, OpenOats, Muesli도 이 세 가지를 언급하며 일부는 Slack이나 Webex도 언급합니다. Minutes의 README는 macOS의 통화 자동 녹음에 Teams와 Zoom을 언급하고, Note67과 Phorminx는 통화 앱 이름을 나열하지 않으므로 의존하기 전에 통화 한 번을 시험해 보십시오.' },
       { q: '요약에 Ollama가 필요합니까?', a: '모든 앱에 필요한 것은 아닙니다. Note67은 Ollama로 요약을 작성하고, Phorminx는 로컬 Ollama 모델을 나열하며, AutoDoc은 첫 실행에 로컬 모델을 내려받고, OpenOats, Muesli, StenoAI는 요약 선택지에 Ollama를 나열합니다. Yogurt는 로컬 오픈 웨이트 모델을 나열하며, Ollama는 공식 사이트에서 설정합니다.' },

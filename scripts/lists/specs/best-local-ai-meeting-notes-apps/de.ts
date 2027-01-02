@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Apps für Meeting-Notizen: 10 Empfehlungen für Mac, Windows, Smartphone und Server',
+  title: 'Beste lokale KI-Apps für Meeting-Notizen: 11 Empfehlungen für Mac, Windows, Smartphone und Server',
   seoTitle: 'Beste lokale KI-Apps für Meeting-Notizen: Mac und Windows',
-  metaDescription: 'Zehn lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche Meeting-App passt zu Ihnen? Zehn Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Zehn Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} und {app:prokoll}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Meeting-Notizen auf.',
+  metaDescription: 'Elf lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche Meeting-App passt zu Ihnen? Elf Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Elf Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} und {app:prokoll}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Meeting-Notizen auf.',
   audience: 'Menschen, die Meetings, Telefonate und Interviews aufnehmen und ein Transkript samt Zusammenfassung erhalten möchten, ohne die Audiodatei an einen Cloud-Notizdienst zu schicken',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Apps für Meeting-Notizen',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Zehn Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Elf Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine Meeting-App nimmt ein Gespräch oder eine Besprechung auf, schreibt ein Transkript und danach eine Zusammenfassung mit Notizen oder Aufgaben. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt statt in einem Webdienst, während „ohne Bot“ nur bedeutet, dass kein Aufnahmegerät dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose App für die meisten: {app:yogurt} (Mac, Windows, Linux).',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       'Kostenpflichtig: {app:talat} (Mac und Windows, Einmalkauf-Option) und {app:viska} (iPhone und Android, Einmalkauf). Gemischt: {app:clearminutes} (iPhone, Mac, Windows, kostenloser Tarif mit monatlicher Obergrenze für KI-Zusammenfassungen).',
       'Selbst gehostet für ein Team: {app:diariz} (Docker, Sprecherkennzeichnung).',
       'Diktieren (Tippen per Sprache) und reine Aufnahmen sind andere Aufgaben und haben eigene Listen: siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps) und die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).',
+      'Untertitel mit Sprechernamen auf Mac, Windows und Android: {app:huiyi} (kostenlos, Apache-2.0).',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Mac oder Windows, kostenpflichtig mit Einmalkauf-Option:** {app:talat}.',
       '**iPhone mit Mac- oder Windows-App:** {app:clearminutes}. **iPhone oder Android, Einmalkauf:** {app:viska}.',
       '**Ein gemeinsamer Server für ein Team, mit Sprecherkennzeichnung:** {app:diariz}.',
+      '**Kostenlose Live-Untertitel mit Sprechernamen auf Desktop und Android:** {app:huiyi}.',
       '**Eine engere Liste:** Für [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -122,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Prokoll ist eine Meeting-Notiz-App für den Mac, die laut [ihrer Website](https://prokoll.com/de/) Ihr Mikrofon und den Ton Ihres Macs aufnimmt, mit Angabe, wer was gesagt hat, transkribiert und Zusammenfassung, Beschlüsse und Aufgaben auf dem Mac schreibt, ohne Bot im Gespräch und ohne Konto.** Die Website nennt Apple Silicon (M1 oder neuer) mit 16 GB Arbeitsspeicher und macOS 15 oder neuer, neun Meeting-Sprachen darunter Schwedisch, Norwegisch, Dänisch und Finnisch und sagt, das erste Meeting sei kostenlos.',
       skip: 'Überspringen Sie sie, wenn Sie einen Einmalpreis, Open Source oder Meetings mit Sprachwechsel brauchen: Die [Website](https://prokoll.com/de/preise/) beschreibt nach dem ersten Meeting eine Jahreslizenz pro Mac, zeigt keinen Quellcode, und jedes Meeting wird in einer Sprache transkribiert. Laut Hersteller erscheint das Transkript beim Sprechen, die Sprechernamen und die Notizen kommen aber erst, wenn Sie die Aufnahme beenden.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Kostenlose Untertitel mit Sprechernamen für Mac, Windows und Android',
+      bestFor: 'Untertitel, drei Systeme',
+      why: '**HuiYi ist ein kostenloser Meeting-Assistent unter Apache-2.0, der laut [README](https://github.com/LingyiChen-AI/huiyi) Mikrofon und Computerton ohne Bot aufnimmt und Spracherkennung und Sprechertrennung standardmäßig auf dem Gerät ausführt.** Er zeigt Live-Untertitel und schreibt Notizen über einen von Ihnen angebundenen KI-Dienst, auch einen lokalen Ollama-Server. Die README nennt macOS ab 14.2, Windows 10 oder 11 und Android ab 8; unter Android nimmt es nur über das Mikrofon auf.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine iPhone- oder Linux-App brauchen, die die [README](https://github.com/LingyiChen-AI/huiyi) nicht nennt, oder auf dem Mac keine Sicherheitsabfrage wollen: Laut Hersteller ist die Mac-Version nicht notarisiert. Prüfen Sie auch die Einstellungen, denn Cloud-Erkennung, Übersetzung und KI-Notizen senden Audio oder Text an den gewählten Dienst.',
+    },
   ],
   table: {
-    title: 'Vergleich der 10 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -163,9 +172,9 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welche ist die beste lokale KI-App für Meeting-Notizen?', a: 'Für die meisten Menschen ist es Yogurt: kostenlos, MIT-lizenziert und für Mac, Windows und Linux verfügbar. Meetily und StenoAI schreiben Zusammenfassungen mit einem lokalen Ollama-Modell, Anarlog passt zu Menschen, die selbst mitschreiben, und talat ist die kostenpflichtige Option mit Einmalkauf; auf Smartphones nehmen Sie Clearminutes oder Viska, für einen gemeinsamen Server Diariz. Die richtige Wahl hängt vom Gerät ab und davon, ob Sie eine kostenlose oder eine kostenpflichtige App möchten.' },
-      { q: 'Welche Apps für Meeting-Notizen treten dem Gespräch nicht als Bot bei?', a: 'Yogurt, Meetily, StenoAI, Anarlog, talat und Clearminutes nehmen laut ihren Herstellern auf Ihrem eigenen Gerät auf, ohne Bot im Gespräch. {app:vexa} ist das Gegenteil: Es schickt einen Bot in Google Meet, Microsoft Teams oder Zoom und wird von Ihnen selbst gehostet; laut [README](https://github.com/Vexa-ai/vexa) nutzt der Schnellstart ein gehostetes Speech-to-Text-Token, sofern Sie ihn nicht auf einen eigenen Dienst richten.' },
+      { q: 'Welche Apps für Meeting-Notizen treten dem Gespräch nicht als Bot bei?', a: 'HuiYi, Yogurt, Meetily, StenoAI, Anarlog, talat und Clearminutes nehmen laut ihren Herstellern auf Ihrem eigenen Gerät auf, ohne Bot im Gespräch. {app:vexa} ist das Gegenteil: Es schickt einen Bot in Google Meet, Microsoft Teams oder Zoom und wird von Ihnen selbst gehostet; laut [README](https://github.com/Vexa-ai/vexa) nutzt der Schnellstart ein gehostetes Speech-to-Text-Token, sofern Sie ihn nicht auf einen eigenen Dienst richten.' },
       { q: 'Welche Apps für Meeting-Notizen laufen auf dem iPhone oder auf Android?', a: 'Clearminutes deckt iPhone und iPad mit Apps für Mac und Windows ab, und Viska deckt iPhone, iPad und Android ab. Yogurt hat eine iPhone-App in der öffentlichen Beta, und die Smartphone-Apps von talat brauchen eine Lizenz. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS oder Android nennt.' },
-      { q: 'Welche dieser Apps für Meeting-Notizen sind kostenlos?', a: 'Yogurt und StenoAI sind laut ihren Herstellern kostenlos und MIT-lizenziert, und Diariz lässt sich unter AGPL-3.0 kostenlos selbst hosten, mit angebotener kommerzieller Lizenz. Meetily, Anarlog und Clearminutes sind Freemium, mit kostenloser Edition bzw. kostenlosem Tarif und kostenpflichtiger Stufe. talat und Viska sind kostenpflichtig, und talat beginnt mit einer kostenlosen Testphase; lesen Sie in der jeweiligen Rezension nach, welche Grenzen es gibt.' },
+      { q: 'Welche dieser Apps für Meeting-Notizen sind kostenlos?', a: 'Yogurt und StenoAI sind laut ihren Herstellern kostenlos und MIT-lizenziert, und Diariz lässt sich unter AGPL-3.0 kostenlos selbst hosten, mit angebotener kommerzieller Lizenz. Meetily, Anarlog und Clearminutes sind Freemium, mit kostenloser Edition bzw. kostenlosem Tarif und kostenpflichtiger Stufe. talat und Viska sind kostenpflichtig, und talat beginnt mit einer kostenlosen Testphase; lesen Sie in der jeweiligen Rezension nach, welche Grenzen es gibt. HuiYi ist ebenfalls als kostenlos geführt.' },
       { q: 'Brauchen lokale Apps für Meeting-Notizen Internet?', a: 'Meist einmal: Lokale Apps laden beim ersten Start Sprach- und Zusammenfassungsmodelle herunter, danach können die Hauptschritte laut Herstellern ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App wie Anarlog kann Audio oder Text an einen Anbieter Ihrer Wahl senden. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und nehmen Sie ein kurzes Test-Meeting auf.' },
       { q: 'Muss ich den Beteiligten sagen, dass ich aufnehme?', a: 'Oft ja, aber das hängt davon ab, wo Sie und die Teilnehmenden sich befinden: Die Regeln für das Aufzeichnen von Gesprächen unterscheiden sich je nach Land, und manche verlangen die Zustimmung aller. Eine App ohne Bot zeigt niemandem, dass sie aufnimmt; informieren Sie daher die Teilnehmenden und holen Sie die Einwilligung ein, wo das Gesetz sie verlangt. PromptQuorum gibt keine Rechtsberatung; prüfen Sie die für Sie geltenden Regeln.' },
       { q: 'Was ist der Unterschied zwischen Meeting-Notizen, Diktat und Speech-to-Text?', a: 'Eine Meeting-App nimmt ein Gespräch oder einen Raum auf und liefert ein Transkript samt Zusammenfassung, Notizen oder Aufgaben. Diktat tippt das Gesagte beim Sprechen in eine andere App, und Speech-to-Text verwandelt eine vorhandene Aufnahme in ein Transkript. Viele Apps können mehr als eines; für diese Aufgaben sehen Sie in die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps) und die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps).' },

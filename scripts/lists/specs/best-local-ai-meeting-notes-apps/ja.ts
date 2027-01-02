@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI議事録アプリのおすすめ10選：Mac・Windows・スマホ・サーバー向け',
-  seoTitle: 'ローカルAI議事録アプリのおすすめ10選｜Mac・Windows',
-  metaDescription: '会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ10選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する10個のアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。',
-  intro: '会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の10個のアプリでほぼカバーできます。{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes}、{app:prokoll}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた{N}個のアプリすべてを掲載しています。',
+  title: 'ローカルAI議事録アプリのおすすめ11選：Mac・Windows・スマホ・サーバー向け',
+  seoTitle: 'ローカルAI議事録アプリのおすすめ11選｜Mac・Windows',
+  metaDescription: '会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ11選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する11個のアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。',
+  intro: '会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の11個のアプリでほぼカバーできます。{app:huiyi}、{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes}、{app:prokoll}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた{N}個のアプリすべてを掲載しています。',
   audience: '会議、通話、インタビューを録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI議事録アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ議事録アプリ10個です。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ議事録アプリ11個です。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '議事録アプリは、通話や会議を録音して文字起こしを作り、そのあとメモや対応事項を含む要約を作ります。「ローカル」とは、アプリがその作業をWebサービスではなく自分のパソコンやスマホで行うことです。「ボットなし」は、録音用のボットが通話に参加しないという意味にすぎません。一部のアプリはオンラインのエンジンも任意で使えるため、「動作環境」列を確認してください。',
     items: [
       'ほとんどの人に向く無料アプリ：{app:yogurt}（Mac、Windows、Linux）。',
@@ -34,6 +34,7 @@ export const copy: ListCopy = {
       '有料：{app:talat}（MacとWindows、買い切りの選択肢あり）と {app:viska}（iPhoneとAndroid、買い切り）。混在型：{app:clearminutes}（iPhone、Mac、Windows、無料プランはAI要約に月ごとの上限あり）。',
       'チーム向けセルフホスト：{app:diariz}（Docker、話者ラベル）。',
       '音声入力（声で文字を打つこと）と単なる録音の文字起こしは別の用途で、それぞれ専用のリストがあります。[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)と[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。',
+      'Mac・Windows・Androidで話者名付き字幕：{app:huiyi}（無料、Apache-2.0）。',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**MacまたはWindowsで、買い切りの選択肢がある有料アプリ：**{app:talat}。',
       '**MacやWindowsのアプリもあるiPhone向け：**{app:clearminutes}。**iPhoneまたはAndroidで買い切り：**{app:viska}。',
       '**チーム向けの共有サーバー（話者ラベルあり）：**{app:diariz}。',
+      '**パソコンとAndroidで話者名付きライブ字幕を無料で：**{app:huiyi}。',
       '**さらに絞り込むなら：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -122,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Prokollは、[サイト](https://prokoll.com/en/)によれば、マイクとMacが再生する音を録音し、誰が話したかを付けて文字起こしし、要約・決定事項・アクションポイントをMac上で作成するMac向けの会議ノートアプリで、通話にボットは参加せず、アカウントも不要です。** サイトにはApple Silicon（M1以降）で16 GBのメモリとmacOS 15以降が必要と記載され、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語を含む9つの会議言語が挙げられ、最初の会議は無料とされています。',
       skip: '買い切り価格、オープンソース、途中で言語が切り替わる会議が必要な場合は見送ってください。[サイト](https://prokoll.com/en/pricing/)には、最初の会議のあとはMac 1台ごとの年間ライセンスと記載され、ソースコードは示されておらず、各会議は1つの言語で文字起こしされます。提供元によれば、文字起こしは話している間に表示されますが、話者の判別とノートは録音を止めた後になります。',
     },
+    {
+      slug: 'huiyi',
+      role: 'Mac・Windows・Androidで使える話者名付きの無料字幕',
+      bestFor: '無料字幕・3つのOS',
+      why: '**HuiYiはApache-2.0の無料会議アシスタントです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、ボットなしでマイクとパソコンの音を取り込み、音声認識と話者分離は標準で端末上で実行します。** ライブ字幕を表示し、接続したAIサービス（ローカルのOllamaサーバーも可）でメモを作成します。READMEはmacOS 14.2以降、Windows 10・11、Android 8以降を記載しています。Androidではマイク録音のみです。',
+      skip: 'iPhoneやLinux版が必要な場合（[README](https://github.com/LingyiChen-AI/huiyi)に記載はありません）や、Macでセキュリティ確認を避けたい場合は向きません。開発元によればMac版は公証されていません。クラウド認識、翻訳、AIメモは音声や文章を選んだサービスに送るため、設定も確認してください。',
+    },
   ],
   table: {
-    title: '10個の候補の比較',
+    title: '11個の候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。',
   },
   how: {
@@ -163,9 +172,9 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: '議事録に向いている最も良いローカルAIアプリはどれですか。', a: 'ほとんどの方には Yogurt です。無料でMITライセンスで、Mac、Windows、Linuxで動作します。Meetily と StenoAI はローカルのOllamaモデルで要約を作成し、Anarlog は自分でメモを取る人に向き、talat は買い切りの選択肢がある有料アプリです。スマホなら Clearminutes か Viska、共有サーバーなら Diariz を選んでください。最適な選択は端末と、無料か有料かの希望によって変わります。' },
-      { q: '通話にボットとして参加しない議事録アプリはどれですか。', a: 'Yogurt、Meetily、StenoAI、Anarlog、talat、Clearminutes は、各開発元によれば、自分の端末で録音し、通話にボットは参加しません。{app:vexa} はその逆で、Google Meet、Microsoft Teams、Zoom にボットを送り込み、自分でホストします。[README](https://github.com/Vexa-ai/vexa)によれば、クイックスタートはホスト型の音声文字起こしのトークンを使い、自前のサービスを指定した場合のみ別になります。' },
+      { q: '通話にボットとして参加しない議事録アプリはどれですか。', a: 'HuiYi、Yogurt、Meetily、StenoAI、Anarlog、talat、Clearminutes は、各開発元によれば、自分の端末で録音し、通話にボットは参加しません。{app:vexa} はその逆で、Google Meet、Microsoft Teams、Zoom にボットを送り込み、自分でホストします。[README](https://github.com/Vexa-ai/vexa)によれば、クイックスタートはホスト型の音声文字起こしのトークンを使い、自前のサービスを指定した場合のみ別になります。' },
       { q: 'iPhoneやAndroidで使える議事録アプリはどれですか。', a: 'Clearminutes はiPhoneとiPadに対応し、MacとWindowsのアプリもあります。Viska はiPhone、iPad、Androidに対応します。Yogurt のiPhoneアプリは公開ベータで、talat のスマホアプリにはライセンスが必要です。日本語の会議では、Clearminutes のWebサイトは文字起こしの対応言語に日本語を挙げていますが、Viska のサイトの言語一覧には日本語がありません。末尾の表には、プラットフォームにiOSまたはAndroidと表示されているタグ付きアプリすべてを掲載しています。' },
-      { q: 'これらの議事録アプリのうち無料のものはどれですか。', a: 'Yogurt と StenoAI は、各開発元によれば無料でMITライセンスです。Diariz はAGPL-3.0でセルフホストなら無料で、商用ライセンスも提供されています。Meetily、Anarlog、Clearminutes はフリーミアムで、無料版または無料プランと有料プランがあります。talat と Viska は有料で、talat は無料のお試しから始まります。制限は各レビューでご確認ください。' },
+      { q: 'これらの議事録アプリのうち無料のものはどれですか。', a: 'Yogurt と StenoAI は、各開発元によれば無料でMITライセンスです。Diariz はAGPL-3.0でセルフホストなら無料で、商用ライセンスも提供されています。Meetily、Anarlog、Clearminutes はフリーミアムで、無料版または無料プランと有料プランがあります。talat と Viska は有料で、talat は無料のお試しから始まります。制限は各レビューでご確認ください。HuiYiも無料と記載されています。' },
       { q: 'ローカルの議事録アプリにインターネットは必要ですか。', a: '多くは1回だけです。ローカルのアプリは初回に音声認識と要約のモデルをダウンロードし、その後は主要な手順を接続なしで実行できると各開発元は説明しています。「動作環境」列にはローカルかハイブリッドかが表示され、Anarlog のようなハイブリッドのアプリは、選んだプロバイダーに音声やテキストを送ることがあります。自分の環境を確かめるには、ダウンロード後にネットワークを切って、短いテスト会議を録音してください。' },
       { q: '録音していることを参加者に伝える必要がありますか。', a: '多くの場合は必要ですが、ご自身と参加者がどこにいるかによって変わります。通話の録音に関するルールは国によって異なり、全員の同意を求めるところもあります。ボットなしのアプリは録音していることを誰にも知らせないため、法律が求める場合は参加者に伝えて同意を得てください。PromptQuorumは法的助言を行いません。ご自身に適用されるルールをご確認ください。' },
       { q: '議事録、音声入力、音声文字起こしの違いは何ですか。', a: '議事録アプリは通話や会議室の音声を録音し、文字起こしに要約、メモ、対応事項を添えて返します。音声入力は話すそばから別のアプリに文字を入力し、音声文字起こしは既存の録音を文字に変えます。多くのアプリは複数の用途をこなします。それらの用途は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)と[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。' },

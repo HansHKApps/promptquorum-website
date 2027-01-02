@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Apps für Meeting-Notizen unter Windows: 8 Empfehlungen für Gespräche am Windows-PC',
+  title: 'Beste lokale KI-Apps für Meeting-Notizen unter Windows: 9 Empfehlungen für Gespräche am Windows-PC',
   seoTitle: 'Beste lokale KI-Meeting-Notizen-Apps für Windows-PCs',
-  metaDescription: 'Acht Apps für Meeting-Notizen unter Windows, die Gespräche aufnehmen und die Notizen auf Ihrem PC schreiben: Yogurt, AutoDoc, Meetily u. a. Preis, Lizenz.',
-  twitterDescription: 'Welche App für Meeting-Notizen passt auf Ihren Windows-PC? Acht Apps, die ein Gespräch aufnehmen und die Notizen auf dem eigenen PC schreiben, nach Installer, genannten Anruf-Apps und Preis, mit Angaben aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, ein Gespräch am Windows-PC in ein Transkript und Notizen zu verwandeln: {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} und {app:wafflenote}. Diese Liste gilt für Meetings, also dafür, ein Gespräch aufzunehmen und Notizen zurückzubekommen; zum Tippen per Sprache gibt es die [Diktier-Liste für Windows](/power-local-llm/best-offline-dictation-apps-for-windows), und Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Windows-Apps mit dem Tag Meeting-Notizen auf.',
+  metaDescription: 'Neun Apps für Meeting-Notizen unter Windows, die Gespräche aufnehmen und die Notizen auf Ihrem PC schreiben: Yogurt, AutoDoc, Meetily u. a. Preis, Lizenz.',
+  twitterDescription: 'Welche App für Meeting-Notizen passt auf Ihren Windows-PC? Neun Apps, die ein Gespräch aufnehmen und die Notizen auf dem eigenen PC schreiben, nach Installer, genannten Anruf-Apps und Preis, mit Angaben aus den App-Einträgen.',
+  intro: 'Neun Apps decken die wichtigsten Wege ab, ein Gespräch am Windows-PC in ein Transkript und Notizen zu verwandeln: {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} und {app:wafflenote}. Diese Liste gilt für Meetings, also dafür, ein Gespräch aufzunehmen und Notizen zurückzubekommen; zum Tippen per Sprache gibt es die [Diktier-Liste für Windows](/power-local-llm/best-offline-dictation-apps-for-windows), und Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Windows-Apps mit dem Tag Meeting-Notizen auf.',
   audience: 'Windows-Nutzer, die Gespräche und Meetings aufnehmen und ein Transkript samt Zusammenfassung erhalten möchten, ohne das Audio an einen Cloud-Notetaker zu schicken',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Apps für Meeting-Notizen unter Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Apps für Meeting-Notizen unter Windows, nach Installer, Hardware-Anforderungen, genannten Anruf-Apps und Preis ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun Apps für Meeting-Notizen unter Windows, nach Installer, Hardware-Anforderungen, genannten Anruf-Apps und Preis ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine App für Meeting-Notizen nimmt ein Gespräch auf, schreibt ein Transkript und danach eine Zusammenfassung mit Notizen oder Aufgaben. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen PC erledigt statt in einem Webdienst, während „ohne Bot“ nur bedeutet, dass kein Aufnahmegerät dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlos, Open Source: {app:yogurt} (MIT) und {app:autodoc} (AGPL-3.0, nimmt auch den Bildschirm auf). Kostenlose Ausgabe mit Bezahlstufe: {app:meetily}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Einmal zahlen: {app:aloe-scribe} und {app:talat}, beide mit kostenloser Testphase.',
       'Eintrag im Microsoft Store: {app:clearminutes}. Lokal oder Cloud pro Schritt wählbar: {app:wafflenote}.',
       'Tippen per Sprache und reine Aufnahmen sind andere Aufgaben und haben eigene Listen: siehe die [Diktier-Liste für Windows](/power-local-llm/best-offline-dictation-apps-for-windows) und die [Speech-to-Text-Liste für Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Untertitel mit Sprechernamen auf Mac, Windows und Android: {app:huiyi} (kostenlos, Apache-2.0).',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Ein kostenloser Tarif mit Tageslimit oder ein Snapdragon-Laptop:** {app:scrieb}. **Einmal zahlen, zuvor kostenlos testen:** {app:aloe-scribe} oder {app:talat}.',
       '**Installation aus dem Microsoft Store ohne Administratorrechte:** {app:clearminutes}. **Gespräche in Slack, Discord, WhatsApp oder Telegram, lokal oder Cloud pro Schritt:** {app:wafflenote}.',
       '**Außerdem einen Blick wert:** {app:phorminx}, eine Open-Source-App nur für Windows in frühen Versionen, {app:note67} für Notizen mit Whisper und Ollama und {app:minutes} für Meetings als Markdown-Dateien; die [Open-Source-Liste](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) vergleicht sie.',
+      '**Kostenlose Live-Untertitel mit Sprechernamen:** {app:huiyi}.',
       '**Ein anderes Gerät:** die Listen für Meeting-Notizen auf dem [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) und dem [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Wafflenote nimmt den Ton eines Gesprächs auf Ihrem PC ohne Bot auf, und laut [Website des Herstellers](https://www.wafflenote.com) wählen Sie für Transkript, Notizen und Ask jeweils einzeln „Dieser Computer“ oder „Cloud“.** Es bietet einen signierten Installer für Windows 10 und 11 und nennt Zoom, Google Meet, Microsoft Teams, Slack, Webex, Discord, WhatsApp und Telegram.',
       skip: 'Verzichten Sie darauf, wenn jeder Schritt auf dem PC bleiben soll, ohne dass Sie Einstellungen prüfen: Die Website nennt die Voreinstellung nicht und sagt, dass der Cloud-Modus den Ton zur Transkription sendet. Sie nennt keine Software-Lizenz, und der kostenlose Tarif deckt nur die ersten Meetings ab, bevor ein Pro-Tarif nötig ist.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Kostenlose Untertitel ohne Bot unter Windows',
+      bestFor: 'Untertitel unter Windows',
+      why: '**HuiYi ist ein kostenloser Meeting-Assistent unter Apache-2.0, der laut [README](https://github.com/LingyiChen-AI/huiyi) Mikrofon und Computerton ohne Bot aufnimmt und Spracherkennung und Sprechertrennung standardmäßig auf dem Gerät ausführt.** Er zeigt Live-Untertitel und schreibt Notizen über einen von Ihnen angebundenen KI-Dienst, auch einen lokalen Ollama-Server. Die README nennt Windows 10 oder 11 (x64), mit einer Setup-Datei ohne Administratorrechte und einem portablen Zip.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine iPhone- oder Linux-App brauchen, die die [README](https://github.com/LingyiChen-AI/huiyi) nicht nennt, oder auf dem Mac keine Sicherheitsabfrage wollen: Laut Hersteller ist die Mac-Version nicht notarisiert. Prüfen Sie auch die Einstellungen, denn Cloud-Erkennung, Übersetzung und KI-Notizen senden Audio oder Text an den gewählten Dienst.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Welche ist die beste lokale KI-App für Meeting-Notizen unter Windows?', a: 'Das hängt davon ab, wie Sie installieren und zahlen möchten. Yogurt ist die kostenlose Wahl unter MIT-Lizenz, AutoDoc die kostenlose Open-Source-App, die auch den Bildschirm aufnimmt, Meetily die mit lokalen Ollama-Zusammenfassungen, und Aloe Scribe und talat sind die kostenpflichtigen Apps mit Einmal-Option. Die Empfehlungen oben nennen jeweils den Grund.' },
       { q: 'Welche dieser Apps funktionieren mit Teams, Zoom und Google Meet?', a: 'Laut ihren Herstellern erkennt Yogurt Anrufe in Zoom, Teams und Google Meet, und auch AutoDoc, Scrieb, Aloe Scribe, talat, Clearminutes und Wafflenote nennen diese drei, mehrere zusätzlich Webex, Slack oder Discord. Die README von Meetily sagt, dass es mehrere Meeting-Plattformen unterstützt, und nennt keine; testen Sie daher ein Gespräch, bevor Sie sich darauf verlassen.' },
-      { q: 'Welche dieser Apps für Meeting-Notizen sind unter Windows kostenlos?', a: 'Yogurt und AutoDoc sind laut ihren Herstellern kostenlos, und Meetily hat eine kostenlose Ausgabe mit kostenpflichtiger Pro-Stufe. Scrieb, Clearminutes und Wafflenote haben kostenlose Tarife oder Stufen mit Limits, Aloe Scribe und talat beginnen mit einer kostenlosen Testphase, und die Spalte „Preis“ zeigt für jede App kostenlos, Freemium oder kostenpflichtig. Lesen Sie in der Rezension nach, welche Grenzen es gibt.' },
+      { q: 'Welche dieser Apps für Meeting-Notizen sind unter Windows kostenlos?', a: 'Yogurt und AutoDoc sind laut ihren Herstellern kostenlos, und Meetily hat eine kostenlose Ausgabe mit kostenpflichtiger Pro-Stufe. Scrieb, Clearminutes und Wafflenote haben kostenlose Tarife oder Stufen mit Limits, Aloe Scribe und talat beginnen mit einer kostenlosen Testphase, und die Spalte „Preis“ zeigt für jede App kostenlos, Freemium oder kostenpflichtig. Lesen Sie in der Rezension nach, welche Grenzen es gibt. HuiYi ist ebenfalls als kostenlos geführt.' },
       { q: 'Brauche ich eine Grafikkarte oder einen bestimmten Prozessor?', a: 'Nicht immer. Laut README von Yogurt läuft es ohne Grafikkarte auf dem Prozessor, und Aloe Scribe und Meetily nennen einen Prozessor mit AVX2. Scrieb sagt, dass sein Standardmodell davon abhängt, ob der PC eine 6-GB-Grafikkarte hat, und bietet eine native Version für Snapdragon-Laptops; bei den anderen nennen die Hersteller x64 oder 64-Bit-Windows, prüfen Sie daher auf der Seite des Herstellers, ob die App zu Ihrem PC passt.' },
       { q: 'Funktionieren diese Apps unter Windows ohne Internet?', a: 'Laut den Herstellern meist, sobald die Modelle heruntergeladen sind. Aloe Scribe und Scrieb sagen, dass sie nach der Einrichtung offline arbeiten, AutoDoc nennt sich nach der Einrichtung offline, und talat sagt, dass Transkription und Zusammenfassungen offline funktionieren, während die Lizenz im Hintergrund geprüft wird. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das Netzwerk aus und nehmen Sie einen kurzen Testanruf auf.' },
       { q: 'Brauche ich eine zusätzliche App, wenn Teams, Zoom oder Meet schon Notizen anbieten?', a: 'Diese Funktionen gehören zur Anruf-Software und ihren Einstellungen und stehen nicht im Verzeichnis, daher hat PromptQuorum sie nicht verglichen. Die Apps hier laufen auf Ihrem eigenen PC außerhalb der Anruf-Software, ohne dass ein Bot beitritt, und funktionieren mit jeder Anruf-App, die der Hersteller unterstützt. Tippen per Sprache ist eine andere Aufgabe: siehe die [Diktier-Liste für Windows](/power-local-llm/best-offline-dictation-apps-for-windows).' },

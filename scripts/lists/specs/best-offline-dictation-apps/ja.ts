@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'オフラインで使える音声入力アプリおすすめ9選｜Mac・Windows・Linux・スマホ',
-  seoTitle: 'オフライン音声入力アプリおすすめ9選｜Mac・Win・スマホ',
-  metaDescription: '話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ9つを紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える9つのアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '自分の端末で声から文字を入力する方法は、ほとんどが次の9つのアプリでカバーできます。{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex}、{app:heynixi}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた{N}個のアプリをすべて載せています。',
+  title: 'オフラインで使える音声入力アプリおすすめ10選｜Mac・Windows・Linux・スマホ',
+  seoTitle: 'オフライン音声入力アプリおすすめ10選｜Mac・Win・スマホ',
+  metaDescription: '話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ10個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える10個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '自分の端末で声から文字を入力する方法は、ほとんどが次の10個のアプリでカバーできます。{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex}、{app:heynixi}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた{N}個のアプリをすべて載せています。',
   audience: 'パソコンやスマートフォンの任意のアプリに音声で入力したく、音声モデルを自分の端末で動かしたい人',
   readTime: '7分で読める',
   primaryTerm: 'オフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ9つの音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ10個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどの人向けの無料デスクトップアプリ：{app:handy}（Windows、macOS、Linux）。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'スマートフォン：iPhoneは{app:blitztext}、Androidは{app:futo-voice-input}、両方なら{app:hex}。',
       'WindowsまたはMacで使える、音声コマンド付きの無料の音声入力：{app:heynixi}。',
       '録音や動画ファイルの文字起こしは別の用途で、専用のリストがあります。[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を参照してください。',
+      '端末から使うスクリプト可能な音声入力：{app:ostt}（Linux、macOS）。',
     ],
   },
   which: {
@@ -46,6 +47,7 @@ export const copy: ListCopy = {
       '**Androidのキーボードや音声入力：**{app:futo-voice-input}。',
       '**パソコンとスマートフォンで同じアプリ：**{app:hex}。ただしAndroid版はプレビューです。',
       '**WindowsまたはMacで、音声コマンド付きの無料の音声入力（ベータ版）：** {app:heynixi}。',
+      '**端末で音声入力し、自分のコマンドに渡す：**{app:ostt}。',
       '**特定の端末だけ：**[Android](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**HeyNixiは、WindowsとMacに対応した無料のベータ版音声アシスタントで、話した内容をアクティブな入力欄に入力し、アプリを開く、タイマーを設定する、ファイルを探すといった操作もできます。**[提供元のサイト](https://heynixi.app)によると、音声認識と内蔵AIはお使いのコンピューター上で動作し、音声入力は無料で語数の上限がなく、主な機能はセットアップ後にオフラインで使えます。',
       skip: 'Linuxやスマートフォンのユーザー、オープンソースや署名付きインストーラーを求める人には向きません。対応はWindowsとMacのみで、クローズドソースで[使用許諾契約](https://heynixi.app/eula)があり、提供元は現時点でどちらのインストーラーにもコード署名がないことを認めています。[プライバシーページ](https://heynixi.app/privacy)によると、1日1回のチェックインが常に行われ、バージョンとシステムが送信されます（IDは含まれません）。',
     },
+    {
+      slug: 'ostt',
+      role: 'LinuxとMacの端末から使うショートカット音声入力',
+      bestFor: '端末でスクリプト連携',
+      why: '**OSTTはMITライセンスの無料ツールです。[README](https://github.com/kristoferlund/ostt)によれば、ショートカットで録音し、手元のモデルで文字起こしして、使用中のアプリに貼り付けます。** 出力の前に、ファイル、シェルコマンド、AIエージェントに文章を渡すこともできます。LinuxとmacOSで動きます。',
+      skip: '端末を使いたくない、グローバルショートカットを自分で設定したくない、またはWindowsやスマホが必要な場合は向きません。クラウドのモデルやエージェントを加えると、音声や文章はそこに送られます。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: 'オフラインで使える最良の音声入力アプリはどれですか。', a: 'パソコンで使うほとんどの人にはHandyです。無料でMITライセンスで、Windows、macOS、Linuxで動きます。Macで買い切りならVoiceInk、iPhoneならBlitztext、AndroidならFUTO Voice Input、Linuxならhyprwhsprです。最適な選択は、端末と、無料のアプリか買い切りのアプリかによって変わります。' },
       { q: '音声入力と文字起こしの違いは何ですか。', a: '音声入力は、話しながら、使っているアプリにその内容を入力します。文字起こしは、既存の録音やライブストリームをテキストにします。両方できるアプリも多いですが、録音や動画ファイルには[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を参照してください。' },
       { q: 'iPhoneやAndroidで使える音声入力アプリはどれですか。', a: '[提供元のサイト](https://blitztext.de)によると、BlitztextにはiPhone用の音声入力キーボードがあり、[Hexのサイト](https://anoma.ly/hex)にはiOSとAndroidのプレビューAPKが載っています。Androidでは、[README](https://github.com/futo-org/voice-input)によるとFUTO Voice Inputが他のキーボードに音声入力を追加します。末尾の表には、「プラットフォーム」にiOSまたはAndroidと表示されるタグ付きアプリをすべて載せています。' },
-      { q: 'これらの音声入力アプリのうち無料なのはどれですか。', a: 'Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input、Hexは無料と記録されていますが、FUTO Voice Inputの提供元は1回払いのライセンスも販売しています。VoiceInkとSpeechPulseは買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。HeyNixiも無料として記録されていますが、ベータ版です。' },
+      { q: 'これらの音声入力アプリのうち無料なのはどれですか。', a: 'Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input、Hexは無料と記録されていますが、FUTO Voice Inputの提供元は1回払いのライセンスも販売しています。VoiceInkとSpeechPulseは買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。HeyNixiも無料として記録されていますが、ベータ版です。OSTTも無料と記載されています。' },
       { q: 'オフラインの音声入力でもインターネットは必要ですか。', a: '多くの場合、一度だけ必要です。ローカルのアプリは初回に音声モデルをダウンロードし、そのあとは接続なしで音声入力が動きます。「動作環境」の列にローカルかハイブリッドかが出ており、ハイブリッドのアプリはオンラインサービスも使えます。自分の環境を確かめるには、ダウンロード後にネットワークを切って一度試してください。' },
       { q: 'Linuxで使える音声入力アプリはどれですか。', a: '[hyprwhsprのREADME](https://github.com/goodroot/hyprwhspr)によると、Linux向けに作られ、WaylandとX11に対応しています。Handy、Murmure、HexのREADMEもLinuxに触れています。[HandyのREADME](https://github.com/cjpais/Handy)によると、Waylandへの対応は限定的で、テキスト入力にはwtypeやdotoolなどの追加ツールが必要になることがあります。' },
       { q: 'ローカルの音声入力にグラフィックボードは必要ですか。', a: '必ずしも必要ではありません。[MurmureのREADME](https://github.com/Kieirra/murmure)によるとCPUで動作しグラフィックボードは不要で、[HandyのREADME](https://github.com/cjpais/Handy)はParakeetモデルをCPU向けに最適化されていると説明しています。他の候補は提供元のページで確認してください。PromptQuorumはどれも計測していません。' },

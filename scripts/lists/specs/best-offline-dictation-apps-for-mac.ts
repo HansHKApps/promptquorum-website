@@ -13,11 +13,11 @@ import { copy as ko } from './best-offline-dictation-apps-for-mac/ko'
 // Picks chosen for the Mac: chip (Apple silicon vs Intel), macOS version, install route, price model; each verified on the maker's own page on 2026-12-26.
 // HeyNixi pick added 2026-12-30 (heynixi.app, release notes v0.6.4, privacy page and EULA read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Dictation Apps for Mac: 9 Picks for Typing by Voice in Any Mac App',
-  seoTitle: 'Best Offline Dictation Apps for Mac: 9 Picks to Try',
-  metaDescription: 'Nine Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.',
-  twitterDescription: 'Which dictation app should you pick on a Mac? Nine apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.',
-  intro: 'Nine apps cover the main ways to type by voice on a Mac: {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} and {app:heynixi}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged dictation.',
+  title: 'Best Offline Dictation Apps for Mac: 10 Picks for Typing by Voice in Any Mac App',
+  seoTitle: 'Best Offline Dictation Apps for Mac: 10 Picks to Try',
+  metaDescription: 'Ten Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.',
+  twitterDescription: 'Which dictation app should you pick on a Mac? Ten apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.',
+  intro: 'Ten apps cover the main ways to type by voice on a Mac: {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} and {app:heynixi}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged dictation.',
   audience: 'Mac users who want to dictate into any app and prefer a speech model that runs on their own Mac',
   readTime: '7 min read',
   primaryTerm: 'offline dictation apps for Mac',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.',
+    one: 'Ten Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.',
     plain: 'Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own Mac instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free menu-bar app for Apple silicon Macs: {app:vocamac}. A free app that also runs on Windows and Linux: {app:handy}.',
@@ -45,6 +45,7 @@ export const en: ListCopy = {
       'Dictation plus meeting notes: {app:muesli}. A free plan with modes and phone apps: {app:superwhisper}.',
       'Free dictation with voice commands on Mac: {app:heynixi}.',
       'Recordings and video files are a different job and have their own list: see the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
+      'Scriptable hotkey dictation from the terminal: {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -57,6 +58,7 @@ export const en: ListCopy = {
       '**macOS 26 and Apple’s own speech engine:** {app:talkify}. **A Homebrew install and a config file:** {app:open-wispr}.',
       '**Dictation and meeting notes in one app:** {app:muesli}. **A free plan with modes and phone apps:** {app:superwhisper}.',
       '**Free dictation plus voice commands on Mac, in beta:** {app:heynixi}.',
+      '**Dictate from the terminal and pipe the text into your own commands:** {app:ostt}.',
       '**German dictation with a local Mac mode:** {app:sprich}. **Another device:** the [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) and [Android](/power-local-llm/best-offline-dictation-apps-for-android) dictation lists.',
     ],
   },
@@ -124,9 +126,16 @@ export const en: ListCopy = {
       why: '**HeyNixi is a free beta voice assistant for Windows and Mac, and its Mac version is a beta for Apple silicon (M1 or later).** According to [the maker’s site](https://heynixi.app), speech recognition and the built-in AI run on your computer, dictation is free with no word limit, and core features work offline after setup. The [release notes](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) list a .dmg download for Apple silicon Macs (M1 or later).',
       skip: 'Skip it if you have an Intel Mac or want open source or a signed app: the Mac beta needs Apple silicon, it is closed source with a [licence agreement](https://heynixi.app/eula), and the release notes say it is unsigned, so you open it through System Settings, Privacy & Security, Open Anyway. The [privacy page](https://heynixi.app/privacy) says a daily check-in always runs and sends the version and system, with no ID.',
     },
+    {
+      slug: 'ostt',
+      role: 'Scriptable Hotkey Dictation for Terminal Users',
+      bestFor: 'Scriptable, terminal',
+      why: '**OSTT is a free, MIT-licensed tool that, according to its [README](https://github.com/kristoferlund/ostt), records when you press a hotkey, transcribes with a model on your machine and pastes the text into the app you were using.** You can also send the text to a file, a shell command or an AI agent before it is delivered. Release 0.0.40 has files for Apple silicon and Intel, and a separate beta menu bar app for macOS 15 or later is offered at [ostt.ai/macos](https://ostt.ai/macos).',
+      skip: 'Skip it if you do not want to use a terminal or set up a global shortcut yourself, or if you need Windows or a phone. If you add a cloud model or a cloud agent, your audio or text is sent there.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -169,7 +178,7 @@ export const en: ListCopy = {
       { q: 'What is the best offline dictation app for Mac?', a: 'It depends on your Mac and how you want to pay. VocaMac is the free menu-bar pick for Apple silicon Macs, VoiceInk is the one with a one-time price, Blitztext is the one whose maker says a model runs on any Mac, and Talkify uses Apple’s own speech engine on macOS 26. The picks above give the reason for each.' },
       { q: 'Does the Mac not already have built-in dictation?', a: 'It does: Apple’s [Mac guide](https://support.apple.com/guide/mac-help/use-dictation-mh40584/mac) says you turn it on under System Settings > Keyboard > Dictation, and that you can check there whether general text dictation is processed on your device. This list covers separate apps, which their makers describe with extras such as a choice of speech models, per-app modes and custom dictionaries; PromptQuorum did not compare them with the built-in feature.' },
       { q: 'Which of these dictation apps work on an Intel Mac?', a: 'It depends on the app. According to the makers, VocaMac has no supported Intel build, Talkify and Muesli list Apple silicon, VoiceInk says local models are not reliable on Intel Macs, and Superwhisper says offline models run well only on Apple silicon. [Blitztext’s site](https://blitztext.de) says its Parakeet Ultra model runs on any Mac, so it is the first one to try on an Intel Mac.' },
-      { q: 'Which of these Mac dictation apps are free?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr and Muesli are listed as free. Superwhisper has a free plan and paid plans, and VoiceInk is paid with a one-time price according to its site. Check each review for limits and optional paid parts. HeyNixi is also listed as free; it is a beta.' },
+      { q: 'Which of these Mac dictation apps are free?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr and Muesli are listed as free. Superwhisper has a free plan and paid plans, and VoiceInk is paid with a one-time price according to its site. Check each review for limits and optional paid parts. HeyNixi is also listed as free; it is a beta. OSTT is also listed as free.' },
       { q: 'Does offline dictation on a Mac need the internet at all?', a: 'Usually once: local apps download a speech model on first use, and after that dictation can run without a connection. The Runs column shows Local or Hybrid, and a Hybrid app can also use online services. To check your own setup, switch Wi-Fi off after the download and dictate once.' },
       { q: 'Are these dictation apps in the Mac App Store?', a: 'The maker pages read for this list describe a direct download, a DMG from GitHub or a Homebrew install and do not mention the Mac App Store. Store listings change, so open the maker’s page linked in each pick for the current way to install.' },
       { q: 'Which macOS permissions do Mac dictation apps ask for?', a: 'The makers list Microphone and Accessibility access, and the [VocaMac](https://vocamac.com) and [Talkify](https://usetalkify.app) sites also list Input Monitoring; Talkify adds Speech Recognition. Read each prompt before you allow it, and grant access only to an app you installed from the maker’s own page.' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 8선',
-  seoTitle: 'Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막 8선',
-  metaDescription: 'Mac에서 내 기기로 음성을 텍스트로 바꾸는 앱 8개를 소개합니다. Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp 등을 가격, 칩, 라이선스로 비교합니다.',
-  twitterDescription: 'Mac에서는 어떤 음성 텍스트 변환 앱을 골라야 할까요? 파일, 자막, 실시간 자막에 쓸 앱 8개를 칩과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: 'Mac에서 녹음을 텍스트로 바꾸는 방법은 대부분 다음 8개 앱으로 해결됩니다. {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio}, {app:whisper-cpp}입니다. 이 목록은 [오프라인 음성 텍스트 변환 앱 목록](/power-local-llm/best-offline-speech-to-text-apps)의 Mac 버전으로, macOS에서 앱을 설치하고 실행하는 방식을 기준으로 골랐습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막의 긴 표에는 기록에 macOS가 나와 있는 검토된 앱 {N}개가 모두 나와 있습니다.',
+  title: 'Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막·실시간 자막 10선',
+  seoTitle: 'Mac 오프라인 음성 텍스트 변환 앱 추천: 파일·자막 10선',
+  metaDescription: 'Mac에서 내 기기로 음성을 텍스트로 바꾸는 앱 10개를 소개합니다. Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp 등을 가격·칩·라이선스로 비교합니다.',
+  twitterDescription: 'Mac에서는 어떤 음성 텍스트 변환 앱을 골라야 할까요? 파일, 자막, 실시간 자막에 쓸 앱 10개를 칩과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: 'Mac에서 녹음을 텍스트로 바꾸는 방법은 대부분 다음 10개 앱으로 해결됩니다. {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio}, {app:whisper-cpp}입니다. 이 목록은 [오프라인 음성 텍스트 변환 앱 목록](/power-local-llm/best-offline-speech-to-text-apps)의 Mac 버전으로, macOS에서 앱을 설치하고 실행하는 방식을 기준으로 골랐습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막의 긴 표에는 기록에 macOS가 나와 있는 검토된 앱 {N}개가 모두 나와 있습니다.',
   audience: '인터뷰, 강의, 통화, 영상을 텍스트로 바꾸거나 Mac에서 재생되는 소리에 자막을 붙이고 싶지만, 오디오를 전사 서비스에 올리고 싶지 않은 Mac 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Mac 오프라인 음성 텍스트 변환 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '칩과 용도별로 Mac용으로 고른 음성 텍스트 변환 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '칩과 용도별로 Mac용으로 고른 음성 텍스트 변환 앱 10개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '음성 텍스트 변환은 말소리를 글로 바꾸는 기술입니다. "로컬"은 앱이 오디오를 웹 서비스로 보내지 않고 내 Mac에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진이나 번역 서비스도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '{app:vibe-transcribe}: 파일과 시스템 소리용 무료 직접 다운로드. {app:macparakeet}: 무료, Apple silicon 전용, 파일·링크·회의용.',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       '{app:audioscript}: 시스템 소리, 선택한 앱, 마이크의 이중 언어 실시간 자막.',
       '{app:mlx-audio}와 {app:whisper-cpp}: Apple silicon용 Python 라이브러리와 명령줄 엔진으로, 둘 다 로컬 서버를 제공합니다.',
       '음성으로 다른 Mac 앱에 입력하는 일은 다른 용도이며 별도의 목록이 있습니다: [Mac용 오프라인 받아쓰기 앱](/power-local-llm/best-offline-dictation-apps-for-mac).',
+      '화자 구분 파일 전사와 실시간 자막: {app:huiyi}.',
+      '터미널이나 스크립트로 파일 처리: {app:ostt}(Linux, macOS).',
     ],
   },
   which: {
@@ -43,6 +45,8 @@ export const copy: ListCopy = {
       '**내보내기 전에 고치는 자막, 또는 통화나 영상 앱의 소리:** {app:whisper-mate}.',
       '**Apple silicon Mac에서 파일, 영상 링크, 회의에 쓰는 무료 앱:** {app:macparakeet}. **Mac에서 재생되는 소리의 실시간 자막:** {app:audioscript}.',
       '**Apple silicon에서 스크립트와 로컬 서버:** Python에는 {app:mlx-audio}, 명령줄과 HTTP 서버에는 {app:whisper-cpp}.',
+      '**화자 이름이 붙는 녹음 전사(창 방식):** {app:huiyi}.',
+      '**Linux나 Mac 터미널에서 파일 전사:** {app:ostt}.',
     ],
   },
   picks: [
@@ -102,9 +106,23 @@ export const copy: ListCopy = {
       why: '**Whisper.cpp는 README에서 Apple silicon을 최우선 플랫폼으로 꼽는 MIT 라이선스의 무료 로컬 음성 인식 엔진입니다.** [README](https://github.com/ggml-org/whisper.cpp)에는 Metal과 Core ML 지원, 명령줄 도구, 마이크를 쓰는 실시간 변환 예제, 다른 도구가 호출할 수 있는 HTTP 변환 서버가 나와 있습니다. 또한 명령줄 도구는 16비트 WAV를 읽으므로 다른 오디오 형식은 먼저 ffmpeg 등으로 변환해야 합니다.',
       skip: '터미널을 쓰고 싶지 않다면 건너뛰십시오. 같은 종류의 모델을 창에서 쓰려면 Vibe나 Aiko가 맞습니다.',
     },
+    {
+      slug: 'huiyi',
+      role: '파일 가져오기, 화자 구분, 자막 내보내기 무료',
+      bestFor: '화자 구분 파일 전사',
+      why: '**HuiYi는 Apache-2.0 라이선스의 무료 앱으로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 음성·영상 파일을 가져와 SenseVoice나 Whisper로 기기에서 받아 적고 회의 실시간 자막도 제공합니다.** 화자를 구분하고 텍스트, Word, Markdown, SRT·VTT 자막으로 내보냅니다. README는 Apple 실리콘과 Intel의 macOS 14.2 이상을 명시합니다.',
+      skip: '설정이 적은 단순 전사만 필요하면 Vibe가 더 간단합니다. 개발사에 따르면 Mac 빌드는 공증되지 않았으며, Soniox나 클라우드 엔진을 선택하면 음성이 해당 서비스로 전송됩니다.',
+    },
+    {
+      slug: 'ostt',
+      role: '파일 전사와 스크립트용 터미널 도구',
+      bestFor: '스크립트 파일 전사',
+      why: '**OSTT는 MIT 라이선스의 무료 명령줄 도구로, [README](https://github.com/kristoferlund/ostt)에 따르면 로컬 Parakeet, Whisper, Moonshine, Voxtral 모델로 오디오 파일을 받아 적습니다.** ffmpeg 없이 WAV, MP3, M4A 등을 읽고 다른 모델로 다시 받아 적으며 스크립트용 JSON을 출력합니다. Mac에서는 Metal로 GPU를 사용하며, 0.0.40에는 Apple 실리콘과 Intel용 파일이 있습니다.',
+      skip: '버튼이 있는 창, 휴대전화 앱, Windows가 필요하면 맞지 않습니다. Linux와 macOS 터미널에서 쓰는 도구입니다. 클라우드 모델을 선택하면 음성이 해당 업체로 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 10개 비교',
     text: '한 행을 읽으면 앱 하나를 평가할 수 있고, 한 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
     title: '선정 방법',
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱 리뷰와 어긋날 수 없습니다. 여기에 적은 라이선스는 앱 자체에 해당하며, 앱이 내려받는 음성 모델에는 별도의 라이선스가 있습니다.',
-      '추천 8개는 Mac용으로 골랐으며 각 제작사의 웹사이트, README, App Store 목록을 따르고, 각 추천에 링크를 달았습니다. PromptQuorum은 이 목록을 위해 이 앱들을 Mac에서 실행하거나 측정하지 않았으므로 정확도나 속도에 대해서는 아무 주장도 하지 않습니다.',
+      '추천 10개는 Mac용으로 골랐으며 각 제작사의 웹사이트, README, App Store 목록을 따르고, 각 추천에 링크를 달았습니다. PromptQuorum은 이 목록을 위해 이 앱들을 Mac에서 실행하거나 측정하지 않았으므로 정확도나 속도에 대해서는 아무 주장도 하지 않습니다.',
       '앱은 자체 PromptQuorum 리뷰가 있을 때만 실리며, 기록에 날짜가 있는 업데이트가 확인될 때만 추천이 됩니다. 날짜가 있는 업데이트가 없는 앱은 날짜 없이 표시하며, "업데이트 없음"으로는 표시하지 않습니다.',
     ],
   },
@@ -148,7 +166,7 @@ export const copy: ListCopy = {
       { q: '이 앱들 중 Intel Mac에서 작동하는 것은 무엇입니까?', a: 'Weesper Transcribe 페이지에는 AVX2를 지원하는 Intel Mac에서도 실행되는 유니버설 앱이라고 나와 있고, Aiko 페이지는 Intel Mac에서 변환이 매우 느리다고 합니다. MacParakeet 사이트는 Intel Mac을 지원하지 않는다고 하고, AudioScript 페이지는 현재 Intel 버전이 없다고 하며, mlx-audio의 README는 Apple silicon만 설명합니다. Vibe, Whisper Mate, Whisper.cpp는 설치하기 전에 제작사 페이지에서 내 Mac이 지원되는지 확인하십시오.' },
       { q: '내 Mac에서 재생되는 소리에 자막을 붙일 수 있는 앱은 무엇입니까?', a: 'AudioScript는 시스템 소리, 선택한 앱, 마이크에 이중 언어 실시간 자막을 보여 줍니다. Whisper Mate는 통화나 영상 같은 다른 앱의 소리를 가져오고, Vibe의 README에는 시스템 소리 입력과 실시간 미리보기가 나와 있으며, MacParakeet 사이트에는 시스템 소리와 마이크를 함께 쓰는 회의 녹음과 실시간 전사가 설명되어 있습니다. 위에서 설명한 Apple의 실시간 자막도 Apple silicon Mac에서 컴퓨터 소리를 변환합니다.' },
       { q: 'SRT나 VTT 같은 자막 파일을 내보내는 앱은 무엇입니까?', a: 'Aiko, Weesper Transcribe, Whisper Mate, MacParakeet, Vibe는 제작사 페이지, 스토어 목록, README에서 SRT와 VTT 내보내기를 밝힙니다. AudioScript 페이지에는 Markdown 내보내기만 나옵니다. 개발자 도구인 mlx-audio와 Whisper.cpp는 자막 형식에 의존하기 전에 README를 읽으십시오.' },
-      { q: '이 앱들 중 무료인 것은 무엇입니까?', a: 'Vibe, MacParakeet, AudioScript, mlx-audio, Whisper.cpp는 무료로 표시되어 있습니다. Aiko는 1회 결제로 쓰는 유료 앱입니다. Weesper Transcribe와 Whisper Mate는 무료로 설치할 수 있고 앱 내 구입이 있으므로, 제한은 각 앱의 App Store 목록에서 확인하십시오.' },
+      { q: '이 앱들 중 무료인 것은 무엇입니까?', a: 'Vibe, MacParakeet, AudioScript, mlx-audio, Whisper.cpp는 무료로 표시되어 있습니다. Aiko는 1회 결제로 쓰는 유료 앱입니다. Weesper Transcribe와 Whisper Mate는 무료로 설치할 수 있고 앱 내 구입이 있으므로, 제한은 각 앱의 App Store 목록에서 확인하십시오. HuiYi와 OSTT도 무료로 표시되어 있습니다.' },
       { q: '화자를 구분해 주는 앱은 무엇입니까?', a: 'Vibe의 README와 MacParakeet 사이트에는 화자 구분(diarization)이 설명되어 있습니다. Whisper Mate 목록에는 자막마다 화자를 지정하는 기능이, AudioScript 페이지에는 회의 모드의 화자 분리가 나와 있습니다. Aiko 제작자는 화자 식별을 아직 지원하지 않는다고 하며, Weesper Transcribe 페이지에는 화자 라벨 언급이 없습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴(어필리에이트) 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de dictée vocale hors ligne : 9 choix pour Mac, Windows, Linux et mobile',
+  title: 'Meilleures applications de dictée vocale hors ligne : 10 choix pour Mac, Windows, Linux et mobile',
   seoTitle: 'Meilleures applications de dictée vocale hors ligne',
-  metaDescription: 'Neuf applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.',
-  twitterDescription: 'Quelle application de dictée vocale choisir ? Neuf applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
-  intro: 'Neuf applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées dictée.',
+  metaDescription: 'Dix applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.',
+  twitterDescription: 'Quelle application de dictée vocale choisir ? Dix applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
+  intro: 'Dix applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées dictée.',
   audience: 'Les personnes qui veulent dicter dans n’importe quelle appli sur ordinateur ou téléphone et préfèrent un modèle vocal qui tourne sur leur propre appareil',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de dictée vocale hors ligne',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
+    one: 'Dix applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
     plain: 'Dicter, c’est parler et voir le texte saisi dans l’application que vous utilisez. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer votre voix à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».',
     items: [
       'Application de bureau gratuite pour la plupart : {app:handy} (Windows, macOS, Linux).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Téléphones : {app:blitztext} sur iPhone, {app:futo-voice-input} sous Android, {app:hex} sur les deux.',
       'Dictée gratuite avec commandes vocales sous Windows ou Mac : {app:heynixi}.',
       'Les enregistrements et les fichiers vidéo sont un autre usage et ont leur propre liste : voir la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps).',
+      'Dictée scriptable par raccourci depuis le terminal : {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -46,6 +47,7 @@ export const copy: ListCopy = {
       '**Clavier ou saisie vocale Android :** {app:futo-voice-input}.',
       '**La même application sur ordinateur et téléphone :** {app:hex}, dont la version Android est un aperçu.',
       '**Dictée gratuite et commandes vocales sous Windows ou Mac, en bêta :** {app:heynixi}.',
+      '**Dicter depuis le terminal et envoyer le texte à vos commandes :** {app:ostt}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) et [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**HeyNixi est un assistant vocal gratuit en version bêta pour Windows et Mac, qui saisit ce que vous dites dans le champ actif et peut aussi ouvrir des applications, régler des minuteurs et chercher des fichiers.** Selon [le site du développeur](https://heynixi.app), la reconnaissance vocale et l’IA intégrée fonctionnent sur votre ordinateur, la dictée est gratuite et sans limite de mots, et les fonctions principales marchent hors ligne après la configuration.',
       skip: 'Passez votre chemin si vous utilisez Linux ou un téléphone, ou voulez du code ouvert ou un installateur signé : elle ne couvre que Windows et Mac, est à code fermé avec un [contrat de licence](https://heynixi.app/eula), et le développeur confirme qu’aucun installateur n’est encore signé. La [page de confidentialité](https://heynixi.app/privacy) indique qu’une vérification quotidienne s’exécute toujours et envoie la version et le système, sans identifiant.',
     },
+    {
+      slug: 'ostt',
+      role: 'Dictée par raccourci depuis le terminal, Linux et Mac',
+      bestFor: 'Scriptable, terminal',
+      why: '**OSTT est un outil gratuit sous licence MIT qui, selon son [README](https://github.com/kristoferlund/ostt), enregistre après un raccourci, transcrit avec un modèle sur votre machine et colle le texte dans l’application utilisée.** Vous pouvez aussi envoyer le texte vers un fichier, une commande shell ou un agent IA avant livraison. Il fonctionne sous Linux et macOS.',
+      skip: 'Passez votre chemin si vous ne voulez ni terminal ni raccourci global à configurer, ou s’il vous faut Windows ou un téléphone. Avec un modèle ou un agent cloud, l’audio ou le texte y est envoyé.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: 'Quelle est la meilleure application de dictée vocale hors ligne ?', a: 'Pour la plupart des gens sur ordinateur, Handy : gratuite, sous licence MIT, disponible sur Windows, macOS et Linux. Sur Mac à prix unique, VoiceInk ; sur iPhone, Blitztext ; sous Android, FUTO Voice Input ; sous Linux, hyprwhspr. Le bon choix dépend de votre appareil et de votre préférence entre application gratuite et achat unique.' },
       { q: 'Quelle différence entre dictée et reconnaissance vocale de fichiers ?', a: 'La dictée tape ce que vous dites, au fil de la parole, dans l’application que vous utilisez. La transcription transforme un enregistrement existant ou un flux en direct en texte. Beaucoup d’applications font les deux ; pour les enregistrements et les fichiers vidéo, voir la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps).' },
       { q: 'Quelles applications de dictée fonctionnent sur iPhone ou Android ?', a: 'Selon [le site de l’éditeur](https://blitztext.de), Blitztext propose un clavier de dictée pour iPhone, et [le site de Hex](https://anoma.ly/hex) cite iOS et un APK Android en aperçu. Sous Android, FUTO Voice Input ajoute la saisie vocale à d’autres claviers, selon son [README](https://github.com/futo-org/voice-input). Le tableau final recense chaque application étiquetée qui indique iOS ou Android sous « Plateformes ».' },
-      { q: 'Lesquelles de ces applications de dictée sont gratuites ?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input et Hex sont indiquées comme gratuites, bien que l’éditeur de FUTO Voice Input vende aussi une licence unique. VoiceInk et SpeechPulse sont payantes, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes. HeyNixi est aussi classée comme gratuite ; c’est une bêta.' },
+      { q: 'Lesquelles de ces applications de dictée sont gratuites ?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input et Hex sont indiquées comme gratuites, bien que l’éditeur de FUTO Voice Input vende aussi une licence unique. VoiceInk et SpeechPulse sont payantes, à prix unique. Consultez chaque avis pour connaître les limites et les éventuelles options payantes. HeyNixi est aussi classée comme gratuite ; c’est une bêta. OSTT est aussi indiqué comme gratuit.' },
       { q: 'La dictée hors ligne a-t-elle besoin d’internet ?', a: 'En général une fois : les applications locales téléchargent un modèle vocal au premier lancement, puis la dictée peut fonctionner sans connexion. La colonne « Exécution » indique Local ou Hybride, et une application hybride peut aussi utiliser des services en ligne. Pour vérifier votre propre installation, coupez le réseau après le téléchargement et dictez une fois.' },
       { q: 'Quelles applications de dictée fonctionnent sous Linux ?', a: 'Selon le [README de hyprwhspr](https://github.com/goodroot/hyprwhspr), il est conçu pour Linux et prend en charge Wayland et X11. Les README de Handy, Murmure et Hex citent aussi Linux ; selon le [README de Handy](https://github.com/cjpais/Handy), la prise en charge de Wayland est limitée et la saisie du texte peut exiger des outils supplémentaires comme wtype ou dotool.' },
       { q: 'Faut-il une carte graphique pour dicter en local ?', a: 'Pas forcément : selon le [README de Murmure](https://github.com/Kieirra/murmure), il tourne sur le processeur et n’exige aucune carte graphique, et le [README de Handy](https://github.com/cjpais/Handy) décrit son modèle Parakeet comme optimisé pour le processeur. Pour les autres choix, consultez la page de l’éditeur ; PromptQuorum n’en a mesuré aucun.' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de notas de reunião com IA local de código aberto: 8 opções com a licença indicada',
+  title: 'Melhores apps de notas de reunião com IA local de código aberto: 9 opções com a licença indicada',
   seoTitle: 'Melhores apps de notas de reunião de código aberto',
-  metaDescription: 'Oito apps de código aberto para notas de reunião que gravam no seu computador, com a licença de cada repositório: Yogurt, Note67, AutoDoc, Minutes e mais.',
-  twitterDescription: 'Qual app de notas de reunião de código aberto escolher? Oito apps por sistema e família de licença (MIT ou AGPL-3.0), com a licença lida no repositório de cada fabricante.',
-  intro: 'Oito apps publicam o código com uma licença de código aberto comum e gravam reuniões no seu próprio computador: {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} e {app:phorminx}. Esta lista trata da licença e da forma de cada app, então cada opção informa a licença que o repositório do fabricante declara, os sistemas que cita e onde as notas ficam; para um único dispositivo há as listas de [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) e [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Preço, plataformas, rótulo de licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os {N} apps de código aberto para notas de reunião do diretório.',
+  metaDescription: 'Nove apps de código aberto para notas de reunião que gravam no seu computador, com a licença de cada repositório: Yogurt, Note67, AutoDoc, Minutes e mais.',
+  twitterDescription: 'Qual app de notas de reunião de código aberto escolher? Nove apps por sistema e família de licença (MIT, Apache-2.0 ou AGPL-3.0), com a licença lida no repositório de cada fabricante.',
+  intro: 'Nove apps publicam o código com uma licença de código aberto comum e gravam reuniões no seu próprio computador: {app:huiyi}, {app:yogurt}, {app:note67}, {app:autodoc}, {app:minutes}, {app:stenoai}, {app:openoats}, {app:muesli} e {app:phorminx}. Esta lista trata da licença e da forma de cada app, então cada opção informa a licença que o repositório do fabricante declara, os sistemas que cita e onde as notas ficam; para um único dispositivo há as listas de [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) e [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone). Preço, plataformas, rótulo de licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os {N} apps de código aberto para notas de reunião do diretório.',
   audience: 'Pessoas que querem gravar reuniões e obter uma transcrição e um resumo com um app cujo código é publicado sob uma licença de código aberto, e saber qual licença, sistema e formato de armazenamento cada app tem',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de notas de reunião com IA local de código aberto',
@@ -13,9 +13,9 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Comece pelo Yogurt: segundo o README, ele é gratuito e de código aberto com licença MIT, e cita Mac, Windows e Linux.** Escolha o Note67 ou o AutoDoc se a AGPL-3.0 servir para você, e o OpenOats se quiser um arquivo Markdown por reunião em um Mac com Apple silicon.',
   quickAnswer: {
     question: 'Qual é o melhor app de código aberto de notas de reunião com IA local?',
-    answer: 'Depende do seu sistema e da família de licença que você aceita. O Yogurt (MIT) cita Mac, Windows e Linux, o Note67 e o AutoDoc (AGPL-3.0) cobrem Mac e Windows, e o Minutes (MIT) salva reuniões como arquivos Markdown. OpenOats e Muesli (MIT) são apps para Mac com Apple silicon, o StenoAI (MIT) cita Windows e Linux em alfa, e o Phorminx (MIT) é um app de Windows em alfa.',
+    answer: 'Depende do seu sistema e da família de licença que você aceita. O Yogurt (MIT) cita Mac, Windows e Linux, o Note67 e o AutoDoc (AGPL-3.0) cobrem Mac e Windows, e o Minutes (MIT) salva reuniões como arquivos Markdown. OpenOats e Muesli (MIT) são apps para Mac com Apple silicon, o StenoAI (MIT) cita Windows e Linux em alfa, e o Phorminx (MIT) é um app de Windows em alfa. O HuiYi (Apache-2.0) lista Mac, Windows e Android.',
     bullets: [
-      'Licença permissiva (MIT): Yogurt, Minutes, StenoAI, OpenOats, Muesli e Phorminx. Licença copyleft (AGPL-3.0): Note67 e AutoDoc.',
+      'Licença permissiva (MIT): Yogurt, Minutes, StenoAI, OpenOats, Muesli e Phorminx. Licença copyleft (AGPL-3.0): Note67 e AutoDoc. Licença permissiva com concessão de patentes (Apache-2.0): HuiYi.',
       'Mac, Windows e Linux em um só app: Yogurt. Mac e Windows: Note67 e AutoDoc, que também grava a tela.',
       'Reuniões salvas como arquivos Markdown: Minutes e OpenOats. Só Mac com Apple silicon: OpenOats e Muesli.',
       'Um app só para Windows, em alfa: Phorminx. Versões de Windows e Linux em alfa ao lado do app de Mac: StenoAI.',
@@ -24,14 +24,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de código aberto para notas de reunião, escolhidos por sistema, família de licença e formato de armazenamento, com cada licença lida no repositório do fabricante e preço, plataformas e data de atualização tirados dos registros dos apps.',
-    plain: '“Código aberto” significa que o fabricante publica o código com uma licença comum. A MIT é permissiva; a AGPL-3.0 é copyleft e pede o código-fonte completo de uma versão modificada, inclusive quando os usuários a acessam por uma rede. Uma licença não diz se o código foi auditado nem onde o trabalho roda, e os modelos que um app baixa têm licenças próprias.',
+    one: 'Nove apps de código aberto para notas de reunião, escolhidos por sistema, família de licença e formato de armazenamento, com cada licença lida no repositório do fabricante e preço, plataformas e data de atualização tirados dos registros dos apps.',
+    plain: '“Código aberto” significa que o fabricante publica o código com uma licença comum. A MIT é permissiva; a AGPL-3.0 é copyleft e pede o código-fonte completo de uma versão modificada, inclusive quando os usuários a acessam por uma rede. Uma licença não diz se o código foi auditado nem onde o trabalho roda, e os modelos que um app baixa têm licenças próprias. A Apache-2.0 também é permissiva e acrescenta uma concessão de patentes.',
     items: [
       'MIT em Mac, Windows e Linux: {app:yogurt}. MIT em Mac com Apple silicon: {app:openoats} e {app:muesli}.',
       'AGPL-3.0 em Mac e Windows: {app:note67}, e {app:autodoc}, que também grava a tela.',
       'Reuniões como arquivos Markdown que assistentes de IA podem consultar: {app:minutes} (MIT). IA local por padrão, com Windows e Linux em alfa: {app:stenoai} (MIT).',
       'Um app só para Windows, em alfa: {app:phorminx} (MIT).',
       'Outros dispositivos e tarefas: as listas de notas de reunião para [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) e [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), e a [lista de ditado](/power-local-llm/best-offline-dictation-apps) para digitar com a voz.',
+      'Legendas com nomes de falantes no Mac, Windows e Android: {app:huiyi} (grátis, Apache-2.0).',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Um app de Mac que também digita com a voz e traz uma ferramenta de linha de comando:** {app:muesli} (MIT). **Um app de Mac com versões de Windows e Linux em alfa:** {app:stenoai} (MIT).',
       '**Um app só para Windows, em alfa:** {app:phorminx} (MIT).',
       '**Código aberto com opção paga:** {app:meetily} e {app:anarlog} são apps de código aberto cujos registros indicam preço freemium; a [lista principal](/power-local-llm/best-local-ai-meeting-notes-apps) os compara.',
+      '**Mac, Windows e Android sob Apache-2.0:** {app:huiyi}.',
       '**Outro dispositivo ou outra tarefa:** as listas de [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) e [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), a [lista de fala para texto](/power-local-llm/best-offline-speech-to-text-apps) para gravações e a [lista de ditado](/power-local-llm/best-offline-dictation-apps) para digitar com a voz.',
     ],
   },
@@ -104,16 +106,23 @@ export const copy: ListCopy = {
       why: '**O Phorminx é um app de Windows cujo [README](https://github.com/impossibleG/phorminx) diz que o código-fonte original está sob a licença MIT, e que componentes de terceiros e modelos baixados mantêm os próprios termos.** O README cita Windows 10 e 11 em x64 e diz que o áudio do computador e o microfone são captados juntos; segundo [o site do fabricante](https://phorminx.net), o Vosk dá o texto ao vivo, o Whisper uma transcrição final mais precisa e um modelo local do Ollama cuida da formatação e da tradução.',
       skip: 'Pule se precisar de uma versão final: o README chama o Phorminx de software alfa, diz que precisão, latência e compatibilidade variam conforme o dispositivo e que as versões alfa ainda não são assinadas, então o Windows SmartScreen pode avisar. Ele não cita apps de chamada, e segundo o site o áudio e o texto saem do PC quando você os envia a um assistente remoto ou a uma ação que conecta, ou como feedback.',
     },
+    {
+      slug: 'huiyi',
+      role: 'App Apache-2.0 para Mac, Windows e Android',
+      bestFor: 'Apache-2.0, três sistemas',
+      why: '**O HuiYi é um assistente de reuniões gratuito sob Apache-2.0 que, segundo o [README](https://github.com/LingyiChen-AI/huiyi), capta o microfone e o som do computador sem bot e executa por padrão o reconhecimento de fala e a separação de falantes no próprio aparelho.** Mostra legendas ao vivo e escreve as atas por um serviço de IA que você conectar, como um servidor Ollama local. O [repositório](https://github.com/LingyiChen-AI/huiyi) cita a licença Apache-2.0 e lista macOS, Windows e Android.',
+      skip: 'Pule se você quer um app para iPhone ou Linux, que o [README](https://github.com/LingyiChen-AI/huiyi) não cita, ou nenhum aviso de segurança no Mac: o desenvolvedor informa que a versão para Mac não é notarizada. Confira também os ajustes, pois o reconhecimento remoto, a tradução e as atas por IA enviam áudio ou texto ao serviço escolhido.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Escolha pelo sistema, pela família de licença, por onde o trabalho roda e por como as notas são salvas',
     items: [
-      '**Comece pelo seu sistema.** O Yogurt cita Mac, Windows e Linux; Note67 e AutoDoc citam Mac e Windows; OpenOats e Muesli citam só Mac com Apple silicon; o Phorminx cita só Windows. O README do StenoAI chama de alfa as versões de Windows e Linux.',
-      '**Saiba o que a família de licença pede.** Segundo o [choosealicense.com](https://choosealicense.com/licenses/mit/), a licença MIT é permissiva e só pede que você mantenha o aviso de direitos autorais e de licença, enquanto a [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) é copyleft, pede o código-fonte completo de uma versão modificada e trata o uso em rede como distribuição. Leia o texto da licença antes de alterar um app ou oferecê-lo a outras pessoas; isto não é aconselhamento jurídico.',
+      '**Comece pelo seu sistema.** O Yogurt cita Mac, Windows e Linux; Note67 e AutoDoc citam Mac e Windows; OpenOats e Muesli citam só Mac com Apple silicon; o Phorminx cita só Windows. O README do StenoAI chama de alfa as versões de Windows e Linux. O README do HuiYi lista Mac, Windows e Android.',
+      '**Saiba o que a família de licença pede.** Segundo o [choosealicense.com](https://choosealicense.com/licenses/mit/), a licença MIT é permissiva e só pede que você mantenha o aviso de direitos autorais e de licença, enquanto a [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) é copyleft, pede o código-fonte completo de uma versão modificada e trata o uso em rede como distribuição. Leia o texto da licença antes de alterar um app ou oferecê-lo a outras pessoas; isto não é aconselhamento jurídico. O [choosealicense.com](https://choosealicense.com/licenses/apache-2.0/) também descreve a Apache-2.0 como permissiva, com concessão expressa de patentes pelos colaboradores e a obrigação de indicar alterações.',
       '**Confira onde o trabalho roda.** Código aberto não diz nada sobre onde o processamento acontece. OpenOats, Muesli, Minutes e StenoAI descrevem mecanismos opcionais na nuvem para transcrições ou resumos, então leia cada opção e a coluna Execução.',
       '**Decida como quer guardar as notas.** OpenOats e Minutes escrevem cada reunião como arquivo Markdown, o Minutes ainda deixa assistentes de IA consultá-los por MCP, e o Muesli vem com uma ferramenta de linha de comando.',
       '**Espere arestas nas versões alfa.** O Phorminx e as versões de Windows e Linux do StenoAI estão em alfa segundo os READMEs, e um instalador sem assinatura faz o Windows SmartScreen avisar; baixe só da página do fabricante.',
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor app de código aberto de notas de reunião com IA local?', a: 'Depende do seu sistema e da sua família de licença. O Yogurt (MIT) cita Mac, Windows e Linux, o Note67 e o AutoDoc (AGPL-3.0) cobrem Mac e Windows, o Minutes (MIT) salva reuniões como arquivos Markdown, e OpenOats e Muesli (MIT) são apps para Mac com Apple silicon. As opções acima dão o motivo de cada uma.' },
-      { q: 'Quais licenças estes apps usam?', a: 'Segundo os repositórios, Yogurt, Minutes, StenoAI, OpenOats, Muesli e Phorminx usam MIT, e Note67 e AutoDoc usam AGPL-3.0. A MIT é permissiva, enquanto a AGPL-3.0 é copyleft e pede o código-fonte completo de uma versão modificada, segundo o [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). Os modelos que um app baixa têm licenças próprias.' },
+      { q: 'Quais licenças estes apps usam?', a: 'Segundo os repositórios, Yogurt, Minutes, StenoAI, OpenOats, Muesli e Phorminx usam MIT, e Note67 e AutoDoc usam AGPL-3.0. A MIT é permissiva, enquanto a AGPL-3.0 é copyleft e pede o código-fonte completo de uma versão modificada, segundo o [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/). Os modelos que um app baixa têm licenças próprias. O HuiYi usa Apache-2.0, permissiva e com concessão de patentes.' },
       { q: 'Código aberto é a mesma coisa que privado?', a: 'Não. Uma licença trata do código, não de onde o trabalho roda. OpenOats, Muesli, Minutes e StenoAI descrevem mecanismos opcionais na nuvem, e Yogurt e AutoDoc citam uso de rede para baixar modelos, atualizar ou conectar calendários, então confira cada opção e a coluna Execução.' },
       { q: 'Quais destes apps citam Zoom, Teams e Google Meet?', a: 'Segundo os fabricantes, o Yogurt detecta chamadas de Zoom, Teams e Google Meet, e AutoDoc, StenoAI, OpenOats e Muesli também citam esses três, vários com Slack ou Webex. O README do Minutes cita Teams e Zoom para a gravação automática de chamadas no macOS, e Note67 e Phorminx não citam apps de chamada, então teste uma chamada antes de depender deles.' },
       { q: 'Preciso do Ollama para os resumos?', a: 'Não para todos os apps. O Note67 escreve os resumos pelo Ollama, o Phorminx cita um modelo local do Ollama, o AutoDoc baixa modelos locais na primeira execução, e OpenOats, Muesli e StenoAI incluem o Ollama entre as opções de resumo. O Yogurt menciona um modelo local de pesos abertos, e o Ollama se configura no site dele.' },
