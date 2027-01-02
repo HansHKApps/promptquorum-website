@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ko', SRC, {
+  title: '로컬 멀티 에이전트 오케스트레이션 도구 추천: 에이전트 팀을 위한 6선',
+  seo: '로컬 멀티 에이전트 오케스트레이션 도구 추천 6선 비교',
+  meta: '내 컴퓨터에서 AI 에이전트 팀 운영. CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon, Eigent를 용도와 설치로 비교.',
+  tw: '여러 AI 에이전트를 함께 돌리는 도구 6가지와 용도별 선택법.',
+  intro: 'Python으로 에이전트 팀을 만들려면 {app:crewai}, TypeScript는 {app:open-multi-agent}, 캔버스에서 준비된 역할을 쓰려면 {app:agency-orchestrator}, 예산과 승인으로 관리하려면 {app:paperclip}, 반복되는 코딩 작업은 {app:archon}, 데스크톱 에이전트 팀은 {app:eigent}를 고르세요. 오케스트레이터가 내 컴퓨터에서 돌아도 모델은 아닐 수 있으니 각 에이전트가 호출하는 모델을 확인하세요. 마지막 표에는 멀티 에이전트 오케스트레이션으로 분류한 디렉터리의 리뷰 완료 앱 {N}개가 나옵니다.',
+  audience: '여러 AI 에이전트에 일을 나눠 내 컴퓨터나 서버에서 돌리려는 개발자와 기술 사용자',
+  term: '로컬 멀티 에이전트 오케스트레이션',
+  kw: ['로컬 멀티 에이전트', '멀티 에이전트 프레임워크', 'CrewAI 대안', '로컬 AI 에이전트 팀', '멀티 에이전트 Ollama', '오픈소스 오케스트레이터', '여러 AI 에이전트'],
+  lead: '**가장 좋은 로컬 멀티 에이전트 도구는 만드는 방식에 달렸습니다. Python은 CrewAI, TypeScript는 Open Multi-Agent, 캔버스는 Agency Orchestrator, 예산과 승인 관리는 Paperclip입니다.**',
+  q: '로컬 멀티 에이전트 오케스트레이션 도구는 무엇이 좋나요?',
+  a: 'Python은 CrewAI, TypeScript는 Open Multi-Agent, 캔버스는 Agency Orchestrator, 에이전트 관리는 Paperclip을 추천합니다. Archon은 반복 코딩 작업, Eigent는 로컬 모델을 지원하는 데스크톱 팀에 맞습니다.',
+  one: 'CrewAI는 Python, Open Multi-Agent는 TypeScript, Agency Orchestrator는 캔버스, Paperclip은 관리, Archon은 코딩, Eigent는 데스크톱용입니다.',
+  plain: '오케스트레이터는 어떤 AI 에이전트가 어느 단계를 맡을지 정하고 결과를 다음으로 넘깁니다.',
+  caveat: '에이전트가 많을수록 모델 호출도 늘어납니다. 긴 실행 전에 한도를 정하세요.',
+  picks: [
+    ['Python 에이전트 팀', 'Python 개발자', '**CrewAI는 에이전트에 역할과 작업을 주어 팀으로 실행하는 MIT 라이선스 무료 Python 프레임워크입니다.** 설치와 예제는 [저장소](https://github.com/crewAIInc/crewAI)에 있습니다.', '플랫폼 여부를 정하세요. 오픈소스와 별도로 유료 호스팅 CrewAI AMP가 있습니다.'],
+    ['TypeScript 에이전트 팀', 'TypeScript 개발자', '**Open Multi-Agent는 여러 에이전트를 조율하고 승인 단계를 제공하는 TypeScript 라이브러리입니다.** 사용법은 [저장소](https://github.com/open-multi-agent/open-multi-agent)에 있습니다.', '셸 도구는 격리하세요. [문서](https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/sandbox-and-shell.md)에 따르면 프로세스 권한으로 실행됩니다.'],
+    ['캔버스의 준비된 역할', '코드 없이 시작하려는 사람', '**Agency Orchestrator는 준비된 AI 역할을 시각 캔버스에서 연결하는 Apache-2.0 무료 도구입니다.** [저장소](https://github.com/jnMetaCode/agency-orchestrator)에 따르면 Ollama를 쓸 수 있습니다.', '먼저 자신의 모델로 시험하세요. 개발자는 약한 로컬 모델은 여러 단계가 한 번 호출보다 나쁠 수 있다고 밝힙니다.'],
+    ['예산으로 에이전트 관리', '에이전트를 감독하는 사람', '**Paperclip은 예산과 승인 기능이 있는 MIT 라이선스 무료 에이전트 관리 화면입니다.** [저장소](https://github.com/paperclipai/paperclip)에 명령 한 줄 실행법이 있습니다.', '에이전트와 모델은 직접 준비하세요. Paperclip은 모델을 포함하지 않아 비용은 연결 대상에 따릅니다.'],
+    ['반복 가능한 코딩 작업', '같은 개발 작업을 반복하는 사람', '**Archon은 Claude Code, Codex, Pi 같은 코딩 에이전트를 YAML 워크플로로 실행하는 MIT 라이선스 도구입니다.** 자세한 내용은 [저장소](https://github.com/coleam00/Archon)에 있습니다.', '일회용 환경에서 쓰세요. [보안 페이지](https://archon.diy/reference/security/)에 따르면 Claude는 권한 확인 없이 실행되며 git worktree는 샌드박스가 아닙니다.'],
+    ['데스크톱 에이전트 팀', '앱 화면을 원하는 사람', '**Eigent는 에이전트 팀이 작업을 처리하는 Apache-2.0 데스크톱 앱으로 로컬 모델을 지원합니다.** 개발사가 [문서](https://www.eigent.ai/docs/local-model)에서 설명합니다.', '먼저 계정을 확인하세요. [빠른 시작](https://www.eigent.ai/docs/quick-start)은 로그인을 요구하며, 계정 없이 쓰려면 Docker와 소스 코드가 필요합니다.'],
+  ],
+  how: ['**에이전트 하나로 시작하세요.** 별도 역할이 필요한 단계에만 추가합니다.', '**형태를 고르세요.** 라이브러리, 캔버스, 웹 관리, 데스크톱 앱.', '**권한을 제한하세요.** 셸이나 파일을 주기 전에.', '**비용과 시간을 확인하세요.** 에이전트마다 호출이 늘어납니다.'],
+  allTitle: '디렉터리의 모든 멀티 에이전트 오케스트레이션 도구',
+  allText: '표에는 멀티 에이전트 오케스트레이션으로 분류한 리뷰 완료 앱 {N}개가 알파벳순으로 나옵니다. 코딩 에이전트 관리 도구도 포함됩니다.',
+  mistakes: ['**약한 프롬프트를 에이전트 추가로 고치기.** 분명한 작업 하나가 나을 때가 많습니다.', '**모든 에이전트에 주 컴퓨터의 전체 셸 권한 주기.**', '**로컬이면 오프라인이라고 생각하기.** 클라우드 모델은 작업 내용을 받습니다.'],
+  faqs: [
+    ['로컬 멀티 에이전트 도구는 무엇이 좋나요?', 'Python은 CrewAI, TypeScript는 Open Multi-Agent, 캔버스는 Agency Orchestrator, 관리는 Paperclip입니다. Archon과 Eigent는 코딩과 데스크톱용입니다.'],
+    ['로컬 모델로 돌릴 수 있나요?', 'Ollama를 쓰는 Agency Orchestrator, 로컬 모델을 지원하는 Eigent 등 여러 개가 됩니다. 작은 모델은 긴 연쇄에 약합니다.'],
+    ['코딩을 알아야 하나요?', 'CrewAI와 Open Multi-Agent는 개발자용 라이브러리입니다. Agency Orchestrator와 Eigent는 화면이 있습니다.'],
+    ['무료인가요?', '오픈소스 버전은 무료지만 유료 모델 호출에는 비용이 듭니다. Eigent는 유료 요금제도 있습니다.'],
+    ['프레임워크와 오케스트레이터의 차이는?', '프레임워크는 에이전트를 만드는 코드이고 오케스트레이터는 역할을 조율합니다. 둘 다인 도구도 있습니다.'],
+    ['명령 실행을 맡겨도 안전한가요?', '제한이 있어야 합니다. 파일을 바꾸는 작업은 승인, 컨테이너, 별도 컴퓨터를 쓰세요.'],
+  ],
+  about: ['멀티 에이전트 시스템', 'AI 에이전트', '로컬 AI'],
+  guides: ['[로컬 AI 멀티 에이전트 오케스트레이션 비교](/power-local-llm/local-ai-multi-agent-orchestration-compared): 유형, 라이선스, 구성.', '[로컬 AI 에이전트 메모리 도구 추천](/power-local-llm/best-local-ai-agent-memory-tools): 실행 사이에도 기억하기.'],
+})

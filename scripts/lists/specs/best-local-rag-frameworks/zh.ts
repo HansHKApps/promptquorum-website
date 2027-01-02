@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-rag-frameworks-for-mac/zh'
 
 export const copy: ListCopy = {
-  title: '本地 RAG 框架推荐：用于开发的 10 个库与服务器',
-  seoTitle: '本地RAG框架推荐：10个用于开发文档检索的库与服务器对比',
-  metaDescription: '在自己的机器上搭建文档检索的 10 个 RAG 框架：LlamaIndex、LangChain、Haystack、RAGFlow 等，按支持系统、许可证和运行位置对比，帮助你选出适合项目的一款。',
-  twitterDescription: '用于检索自有文档的 10 个库、服务器和引擎，附支持系统、许可证、运行位置和开发方安装信息。',
-  intro: '这 10 个框架涵盖了就自有文档问答的主要搭建方式：{app:llamaindex}、{app:langchain}、{app:haystack}、{app:txtai}、{app:privategpt}、{app:ragflow}、{app:lilbee}、{app:vespa}、{app:cocoindex} 和 {app:openrag}。它们是用于开发或自行运行的库、服务器和引擎；想要成品应用，请看[文档对话应用](/power-local-llm/best-local-chat-with-documents-apps)。安装细节见 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows)、[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 的单独清单。文末表格列出目录中标记为 RAG 框架的全部 {N} 项。',
+  title: '本地 RAG 框架推荐：用于开发的 11 个库与服务器',
+  seoTitle: '本地RAG框架推荐：11个用于开发文档检索的库与服务器对比',
+  metaDescription: '在自己的机器上搭建文档检索的 11 个 RAG 框架：LlamaIndex、LangChain、Haystack、RAGFlow 等，按支持系统、许可证和运行位置对比，帮助你选出适合项目的一款。',
+  twitterDescription: '用于检索自有文档的 11 个库、服务器和引擎，附支持系统、许可证、运行位置和开发方安装信息。',
+  intro: '这 11 个框架涵盖了就自有文档问答的主要搭建方式：{app:ragleap-core}、{app:llamaindex}、{app:langchain}、{app:haystack}、{app:txtai}、{app:privategpt}、{app:ragflow}、{app:lilbee}、{app:vespa}、{app:cocoindex} 和 {app:openrag}。它们是用于开发或自行运行的库、服务器和引擎；想要成品应用，请看[文档对话应用](/power-local-llm/best-local-chat-with-documents-apps)。安装细节见 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows)、[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 的单独清单。文末表格列出目录中标记为 RAG 框架的全部 {N} 项。',
   audience: '希望用自有硬件上的模型搭建或运行自有文档检索的开发者',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 RAG 框架',
@@ -25,13 +25,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '10 个用于检索自有文档的框架，按类型、安装方式、许可证和运行位置挑选。',
+    one: '11 个用于检索自有文档的框架，按类型、安装方式、许可证和运行位置挑选。',
     plain: 'RAG（检索增强生成）指模型依据在你文件中找到的段落作答，而不只凭记忆。框架负责把文件切分、建索引，并把最相关的段落交给模型。“本地”表示模型和索引在自己的硬件上运行；多个框架也可调用在线模型，请看“运行方式”一栏。',
     items: [
       '写代码调用的库：{app:llamaindex}、{app:langchain}、{app:haystack}、{app:txtai} 和 {app:cocoindex}。',
       '服务器和平台：{app:privategpt}、{app:ragflow} 和 {app:openrag}。',
       '引擎：应用底层检索用 {app:vespa}，单文件检索用 {app:lilbee}。',
-      '多个入选项为混合型，也可使用在线模型。',
+      '多个入选项为混合型，也可使用在线模型。', '带审批式助手的自托管服务器：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -41,7 +41,7 @@ export const copy: ListCopy = {
       'Python 脚本或服务：{app:llamaindex}、{app:haystack}、{app:txtai} 或 {app:langchain}。',
       '团队在浏览器中使用的 Web 服务器：{app:ragflow} 或 {app:openrag}。',
       '架在已有模型服务器上的 API：{app:privategpt}。',
-      '大量或常变的资料：检索用 {app:vespa}，保持索引最新用 {app:cocoindex}。',
+      '大量或常变的资料：检索用 {app:vespa}，保持索引最新用 {app:cocoindex}。', '**文档问答，外加经你批准后行动的助手：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -75,15 +75,18 @@ export const copy: ListCopy = {
     { slug: 'openrag', role: '整合 Langflow 与 OpenSearch 的平台', bestFor: '现成组装的技术栈',
       why: '**OpenRAG 是整合 Langflow、Docling 和 OpenSearch、用于文档搜索与对话的 Apache-2.0 平台。**[快速入门](https://docs.openr.ag/quickstart)列出 Python 3.13 和 uv，Windows 需要 WSL 2。',
       skip: '打算用本地模型请先核实：快速入门使用 OpenAI 密钥，它和 [README](https://github.com/langflow-ai/openrag) 都未提及 Ollama。' },
+    { slug: 'ragleap-core', role: '带审批式助手的文档问答服务器', bestFor: '带出处的回答与操作',
+      why: '**RagLeap Core 是自行托管的 MIT 许可服务器。其 README 称，它依据你的文档回答问题并指向来源文件。** [README](https://github.com/ragleap/ragleap-core) 列出了混合检索、操作需经你批准的助手、基于 Ollama 的本地选项，以及以 Python 包 ragleap-rag 发布的检索引擎。',
+      skip: '如果你想要带聊天窗口的桌面应用，请跳过：它在 Docker 中运行，README 称控制面板目前还没有聊天界面。默认设置使用云端模型，如果希望文本留在自己的服务器上，安装时请选择 Ollama。' },
   ],
-  table: { title: '10 个推荐对比', text: '平台、价格、许可证和最后更新日期，取自各工具的目录记录。' },
+  table: { title: '11 个推荐对比', text: '平台、价格、许可证和最后更新日期，取自各工具的目录记录。' },
   how: {
     title: '如何挑选',
     items: [
       '**库、服务器还是引擎。** 库嵌入你的代码，服务器独立运行，引擎负责存储和搜索。',
       '**默认模型。** 索引私密文件前先确认。',
       '**安装分量。** pip 很轻；Docker 技术栈需要内存和磁盘。',
-      '**许可证。** 10 个框架本身均标为 MIT 或 Apache 2.0；模型另有许可证。',
+      '**许可证。** 11 个框架本身均标为 MIT 或 Apache 2.0；模型另有许可证。',
     ],
   },
   all: { title: '目录中的全部 {N} 个 RAG 框架', text: '所有已评测并标记为 RAG 框架的条目。近期未更新的条目带有提示。' },
@@ -91,7 +94,7 @@ export const copy: ListCopy = {
     title: '挑选方法',
     content: [
       '入选项须有 PromptQuorum 单独评测、能搭建或运行自有文件的检索，并在最近三个月内有更新。这是按不同任务做出的编辑推荐，并非实测排名。价格、许可证、平台和最后更新日期取自目录记录。',
-      '安装信息来自开发方的安装页面、README 或文档，链接见各推荐项，查阅日期为 2026年12月26日。PromptQuorum 未为本清单运行或测试这些工具，因此不对回答质量或速度作任何判断。',
+      '安装信息来自开发方的安装页面、README 或文档，链接见各推荐项，查阅日期为 2026年12月26日。PromptQuorum 未为本清单运行或测试这些工具，因此不对回答质量或速度作任何判断。RagLeap Core 的 README 读取于 2027 年 1 月 2 日。',
     ],
   },
   mistakes: {
@@ -109,7 +112,7 @@ export const copy: ListCopy = {
       { q: 'RAG 框架和向量数据库有何区别？', a: '框架负责加载和切分文件、生成嵌入、检索段落并调用模型；向量数据库存储嵌入并查找最接近的结果。向量数据库对比见[本地 RAG 工具指南](/local-llms/best-local-rag-tools)。' },
       { q: '这些框架能用本地模型吗？', a: 'LlamaIndex、LangChain、Haystack、txtai、PrivateGPT 和 lilbee 说明了本地配置。RAGFlow 需自行填写模型服务，OpenRAG 快速入门使用 OpenAI 密钥。' },
       { q: '哪些是免费的？', a: '除 CocoIndex 标记为免费增值外，其余均标记为免费。托管模型服务的 API 可能收费。' },
-      { q: '需要 Docker 吗？', a: 'RAGFlow 和 Vespa 在容器中运行，OpenRAG 的 Windows 指南要求 Docker Desktop。各库用 pip 安装。' },
+      { q: '需要 Docker 吗？', a: 'RAGFlow 和 Vespa 在容器中运行，OpenRAG 的 Windows 指南要求 Docker Desktop。各库用 pip 安装。RagLeap Core 也通过 Docker 运行。' },
       { q: '哪个操作系统最合适？', a: '这些库支持 Windows、Mac 和 Linux。各系统的安装限制见 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows)、[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 清单。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '撰写本文时，PromptQuorum 与本页工具没有联盟营销关系，链接不产生佣金。' },
     ],
@@ -117,7 +120,7 @@ export const copy: ListCopy = {
   sources: {
     title: '资料来源',
     items: [
-      '各工具的安装页面、README 或文档（链接见各推荐项，2026年12月26日查阅）。',
+      '各工具的安装页面、README 或文档（链接见各推荐项，2026年12月26日查阅）。RagLeap Core 的 README 读取于 2027 年 1 月 2 日。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
     ],
   },

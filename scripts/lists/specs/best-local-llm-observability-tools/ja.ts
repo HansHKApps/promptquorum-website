@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ja', SRC, {
+  title: 'ローカルLLMオブザーバビリティツールのおすすめ：トレースとコストの7選',
+  seo: 'ローカルLLM監視ツールおすすめ7選を用途別に比較',
+  meta: 'LLMアプリやコーディングエージェントの動きを確認。Langfuse、Phoenix、Opik、MLflow、OpenLIT、Claude DevTools、CodeBurnを用途と初期設定で比較します。',
+  tw: 'トレース、評価、AIコーディング費用を確認するセルフホスト／ローカルの7ツール。',
+  intro: 'アプリのトレースには{app:langfuse}、{app:phoenix}、{app:opik}、{app:mlflow}、{app:openlit}から選びます。自分のPC上のAIコーディングを振り返るなら、{app:claude-devtools}はClaude Codeが何をしたかを、{app:codeburn}はセッションの費用を示します。利用状況レポートや開いたままのログインなど、変えるべき初期設定を持つものがあるため、各項目に確認点を記しました。末尾の表は、オブザーバビリティに分類した当ディレクトリのレビュー済みアプリ{N}件です。',
+  audience: 'LLMアプリやAIコーディングエージェントを動かし、トレースと費用を手元やサーバーで確認したい開発者',
+  term: 'ローカルLLM オブザーバビリティ',
+  kw: ['LLM オブザーバビリティ ローカル', 'LLM トレーシング セルフホスト', 'LLM監視 オープンソース', 'Langfuse 代替 セルフホスト', 'Claude Code コスト 確認', 'Ollama トレーシング'],
+  lead: '**多くのチームにはLangfuseがおすすめです。トレース、評価、デバッグができるセルフホスト型の基盤です。pipで手軽に始めるならArize Phoenix、AIコーディングの費用管理ならCodeBurnです。**',
+  q: 'ローカルLLMのオブザーバビリティツールはどれがおすすめですか？',
+  a: 'チーム向けのトレース基盤はLangfuseです。Arize Phoenixはpipで起動、Opikは失敗をテストケース化、MLflowは従来のML管理と併用、OpenLITはOpenTelemetry、Claude DevToolsはClaude Codeのログ、CodeBurnは費用の見積もりに向きます。',
+  one: 'Langfuse、Phoenix、Opik、MLflow、OpenLITはLLMアプリの動きを記録し、Claude DevToolsとCodeBurnはAIコーディングのセッションを確認します。',
+  plain: 'オブザーバビリティとは、モデル呼び出しを記録しておき、回答がどこで崩れ、いくらかかったかを追えるようにすることです。',
+  caveat: 'トレースにはプロンプトと回答が含まれます。保存するサーバーを保護してください。',
+  picks: [
+    ['オープンソースのLLM開発基盤', 'チーム向けトレース基盤', '**Langfuseは、LLMアプリのトレース、評価、デバッグができるセルフホスト型の基盤です。**中核はMITライセンスで、[リポジトリ](https://github.com/langfuse/langfuse)では一部の企業向け機能を別の商用ライセンスにしています。Docker ComposeやKubernetesで動かせます。', '小さな単体インストールを望むなら向きません。ClickHouseを使うサーバー構成です。'],
+    ['pipで入るトレースと評価', '手元で素早く始める', '**Arize PhoenixはLLMアプリをトレース・評価するツールで、開発元はセルフホストは無料で機能制限もないとしています。**[ドキュメント](https://arize.com/docs/phoenix/self-hosting)によるとOpenTelemetryでトレースを受け取り、pipで起動します。', 'OSI認定のオープンソースライセンスが必須なら向きません。[Elastic License 2.0](https://arize.com/docs/phoenix/self-hosting/license)です。Web画面は[無効化](https://arize.com/docs/phoenix/self-hosting/security/privacy)するまで基本的な利用分析を収集します。'],
+    ['トレースがテストケースになる', '失敗をテストに変える', '**OpikはCometのApache-2.0プラットフォームで、トレースを集め、失敗をテストケース化し、新版を採点します。**[リポジトリ](https://github.com/comet-ml/opik)にDockerとKubernetesの導入手順があります。', '複数人で個別アカウントが必要なら向きません。[セルフホスト概要](https://www.comet.com/docs/opik/self-host/overview)はユーザー管理がないと明記しています。[日次の利用レポート](https://github.com/comet-ml/opik/blob/main/apps/opik-documentation/documentation/fern/docs-v2/self-host/configure/anonymous_usage_statistics.mdx)は既定で有効ですが停止できます。'],
+    ['従来の実験管理と並ぶトレース', 'モデル学習もするチーム', '**MLflowは、従来の機械学習の実行記録と並べて、LLMのトレース、評価、プロンプトを記録するApache-2.0の基盤です。**[プロジェクト](https://github.com/mlflow/mlflow)はLF Projectsに属します。', '初期状態の保護を期待するなら向きません。[セキュリティポリシー](https://github.com/mlflow/mlflow/blob/master/SECURITY.md)によると、認証のないサーバーに到達できる人は誰でもデータを読み書きできます。認証を有効にし、最新版を使ってください。'],
+    ['OpenTelemetryベースのトレースと評価', 'OpenTelemetryを使うチーム', '**OpenLITは、OpenTelemetryでAIアプリの動きを記録し結果を採点するApache-2.0の基盤です。**[リポジトリ](https://github.com/openlit/openlit)はGPU監視も説明しています。', '他人が到達する前に、初期ログインとデータベースのパスワードを変更し、同梱の[Docker Composeファイル](https://github.com/openlit/openlit/blob/main/docker-compose.yml)のテレメトリ設定を確認してください。'],
+    ['Claude Codeのセッションビューア', 'Claude Codeの操作を確認', '**Claude DevToolsは、Claude Codeのログをファイル、コマンド、トークン使用の時系列にするMITライセンスの無料デスクトップアプリです。**[リポジトリ](https://github.com/matt1398/claude-devtools)にmacOS、Windows、Linux向けインストーラーがあります。', '他のエージェントや稼働中のアプリには使えません。Dockerではポートを自分のPCに限定してください。同梱の[Composeファイル](https://github.com/matt1398/claude-devtools/blob/v0.6.0/docker-compose.yml)はホストアドレスを指定していません。'],
+    ['AIコーディングツールの費用トラッカー', 'AIコーディングの費用を把握', '**CodeBurnは手元のAIコーディングツールのセッションファイルを読み、プロジェクトやモデル別のトークン使用量と推定費用を表示します。**[リポジトリ](https://github.com/getagentseal/codeburn)によるとMITライセンスで無料です。', '金額は請求額ではなく推定です。デスクトップ版はテレメトリが有効な状態で始まるか一度尋ねます。[プライバシー設定](https://codeburn.app/docs/privacy)を確認してください。'],
+  ],
+  how: ['**何を見るかを決めます。**自分のアプリか、使っているコーディングエージェントかです。', '**サーバーに誰が到達できるか確認します。**ログインの有効化や変更が必要なツールがあります。', '**利用レポートを確認します。**ホスト名や件数を外に出したくなければ停止します。', '**保存容量を計画します。**トレースは増え、プロンプトの本文を含みます。'],
+  allTitle: 'ディレクトリのLLMオブザーバビリティツール一覧',
+  allText: '表は、オブザーバビリティに分類したレビュー済みアプリ{N}件をアルファベット順に並べています。実行を記録するゲートウェイや学習トラッカーも含まれます。',
+  mistakes: ['**初期設定のまま公開する。**ログインとパスワードを変え、ポートは手元に限定します。', '**機密テキストを方針なしに記録する。**何をどれだけ残すか決めます。', '**費用表示を請求書と考える。**公開価格にもとづく推定です。'],
+  faqs: [
+    ['ローカルLLMのオブザーバビリティツールはどれがおすすめですか？', 'チーム基盤はLangfuse、pipで始めるならArize Phoenix、失敗をテストにするならOpik、コーディング費用はCodeBurnです。'],
+    ['Ollamaの呼び出しをトレースできますか？', 'いくつかでできます。OpenLITはOllamaのトレースを挙げ、Phoenixなどはコードから送るOpenTelemetryトレースを受け付けます。詳しくは各レビューをご覧ください。'],
+    ['データは外部に送られますか？', '既定で利用統計を送るものがあります。Phoenix、Opik、MLflow、OpenLIT、CodeBurnはそれぞれ設定を確認してください。'],
+    ['無料ですか？', '7つとも無料で使えます。クラウドや企業向けプランを販売する開発元もあります。'],
+    ['サーバーは必要ですか？', '基盤系は自分のPCでもサーバーとして動きます。Claude DevToolsとCodeBurnはファイルを読むローカルアプリです。'],
+    ['トレースと評価は同じですか？', '違います。トレースは起きたことの記録、評価は回答の採点です。両方を備える基盤もあります。'],
+  ],
+  about: ['LLMオブザーバビリティ', 'トレーシング', 'ローカルAI'],
+  guides: ['[ローカルLLM評価ツールのおすすめ](/power-local-llm/best-local-llm-evaluation-tools)：回答を採点するツール。', '[ローカルモデルの学習と運用ツールの比較](/power-local-llm/local-llm-train-operate-compared)：オブザーバビリティを含む機能一覧表。'],
+})

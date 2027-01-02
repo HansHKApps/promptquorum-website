@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "Composable pipelines, Apache licence"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "Referenced answers plus actions"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "Zusammensetzbare Pipelines, Apache-Lizenz"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "Antworten mit Quellenbezug und Aktionen"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "Pipelines composables, licence Apache"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "Réponses sourcées et actions"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "組み合わせ可能なパイプライン、Apacheライセンス"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "出典付きの回答と操作"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "可组合的流水线、Apache 许可证"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "带出处的回答与操作"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "Pipelines componibles, licencia Apache"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "Respuestas con fuente y acciones"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "Pipelines componíveis, licença Apache"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "Respostas com fonte e ações"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "خطوط معالجة قابلة للتركيب، رخصة Apache"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "إجابات بمصدرها وإجراءات"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "haystack",
       "bestFor": "조합 가능한 파이프라인, Apache 라이선스"
+    },
+    {
+      "slug": "ragleap-core",
+      "bestFor": "출처가 있는 답변과 작업"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On`,
-    seoTitle: `Best Local RAG Frameworks for Windows: 8 Picks to Install`,
-    intro: `Eight tools cover the main ways to build question answering over your own files on Windows: ${reviewLink('lilbee', 'en')}, ${reviewLink('privategpt', 'en')}, ${reviewLink('docsgpt', 'en')}, ${reviewLink('openrag', 'en')}, ${reviewLink('txtai', 'en')}, ${reviewLink('cocoindex', 'en')}, ${reviewLink('vespa', 'en')} and ${reviewLink('haystack', 'en')}. This list is for RAG frameworks, which means libraries, engines and servers you build on or run yourself; for a ready-made app that chats with your files, use the [chat-with-documents list for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows). The wider [Best Local RAG Tools](/local-llms/best-local-rag-tools) guide compares chat apps, frameworks and vector databases for any computer. Install routes come from each maker’s page, and the table at the end lists all ${N} Windows tools in the directory that are tagged as RAG frameworks.`,
-    metaDescription: `Eight RAG frameworks for Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai and more, with install route, WSL or Docker need, Python version and licence.`,
-    twitterDescription: `Which RAG framework should you install on Windows? Eight picks sorted by install route, WSL or Docker need and Python version, with facts from each maker’s own page.`,
+    title: `Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On`,
+    seoTitle: `Best Local RAG Frameworks for Windows: 9 Picks to Install`,
+    intro: `Nine tools cover the main ways to build question answering over your own files on Windows: ${reviewLink('ragleap-core', 'en')}, ${reviewLink('lilbee', 'en')}, ${reviewLink('privategpt', 'en')}, ${reviewLink('docsgpt', 'en')}, ${reviewLink('openrag', 'en')}, ${reviewLink('txtai', 'en')}, ${reviewLink('cocoindex', 'en')}, ${reviewLink('vespa', 'en')} and ${reviewLink('haystack', 'en')}. This list is for RAG frameworks, which means libraries, engines and servers you build on or run yourself; for a ready-made app that chats with your files, use the [chat-with-documents list for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows). The wider [Best Local RAG Tools](/local-llms/best-local-rag-tools) guide compares chat apps, frameworks and vector databases for any computer. Install routes come from each maker’s page, and the table at the end lists all ${N} Windows tools in the directory that are tagged as RAG frameworks.`,
+    metaDescription: `Nine RAG frameworks for Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai and more, with install route, WSL or Docker need, Python version and licence.`,
+    twitterDescription: `Which RAG framework should you install on Windows? Nine picks sorted by install route, WSL or Docker need and Python version, with facts from each maker’s own page.`,
     audience: `Windows users who want to build or run retrieval over their own documents with models on their own PC`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: Keeps the Index Current as Your Files Change`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Search Engine Run in Docker Desktop or Podman Desktop`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: Pipeline Library for pip, uv or conda`, anchor: 'pick-haystack' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: Server for Document Answers With Approval-Gated Assistants`, anchor: 'pick-ragleap-core' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Install Route, WSL and Docker Needs, Python Version and Where the Model Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Windows RAG Frameworks in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,15 +560,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight Windows RAG tools are picked by install route, WSL and Docker needs, Python version and how much you want to code, with install facts read from each maker’s own page.` },
+          { type: 'one-sentence', text: `Nine Windows RAG tools are picked by install route, WSL and Docker needs, Python version and how much you want to code, with install facts read from each maker’s own page.` },
           { type: 'plain-terms', text: `RAG (retrieval-augmented generation) means a model answers from passages found in your own files instead of from memory alone. A framework is the toolkit that cuts files into passages, indexes them and hands the best ones to a model. “Local” means the model and the index run on your own PC; several tools can also call online models, so check the Runs column.` },
         ],
         items: [
           `One install with Scoop or PowerShell: ${reviewLink('lilbee', 'en')}. A Docker-based server: ${reviewLink('docsgpt', 'en')}. uv plus your own model server: ${reviewLink('privategpt', 'en')}.`,
           `A bundled platform that needs WSL 2 and Docker Desktop: ${reviewLink('openrag', 'en')}. A search engine in Docker Desktop or Podman Desktop: ${reviewLink('vespa', 'en')}.`,
           `Python libraries to build on: ${reviewLink('txtai', 'en')}, ${reviewLink('cocoindex', 'en')} and ${reviewLink('haystack', 'en')}.`,
-          `Windows is named by the makers of ${reviewLink('lilbee', 'en')}, ${reviewLink('privategpt', 'en')}, ${reviewLink('docsgpt', 'en')}, ${reviewLink('openrag', 'en')}, ${reviewLink('txtai', 'en')}, ${reviewLink('cocoindex', 'en')} and ${reviewLink('vespa', 'en')}; the ${reviewLink('haystack', 'en')} install page names no operating system.`,
+          `Windows is named by the makers of ${reviewLink('ragleap-core', 'en')}, ${reviewLink('lilbee', 'en')}, ${reviewLink('privategpt', 'en')}, ${reviewLink('docsgpt', 'en')}, ${reviewLink('openrag', 'en')}, ${reviewLink('txtai', 'en')}, ${reviewLink('cocoindex', 'en')} and ${reviewLink('vespa', 'en')}; the ${reviewLink('haystack', 'en')} install page names no operating system.`,
           `A finished app rather than a framework has its own list: see the [chat-with-documents list for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows).`,
+          `A Docker Desktop server on WSL 2 with approval-gated assistants: ${reviewLink('ragleap-core', 'en')}.`,
         ],
       },
       whichApp: {
@@ -544,6 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**You write Python and want local models:** ${reviewLink('txtai', 'en')} or ${reviewLink('haystack', 'en')}. **Your files change often and the index has to follow:** ${reviewLink('cocoindex', 'en')}.`,
           `**A search engine under your retrieval:** ${reviewLink('vespa', 'en')}, on the Windows 10 Pro setup its guide names.`,
           `**A finished app instead of a framework:** the [chat-with-documents list for Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) and the [search apps for Windows](/power-local-llm/best-local-ai-search-apps-for-windows). **Another computer:** the [Mac](/power-local-llm/best-local-rag-frameworks-for-mac) and [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) framework lists.`,
+          `**Referenced document answers plus approved actions, if you accept Docker Desktop and WSL 2:** ${reviewLink('ragleap-core', 'en')}.`,
         ],
       },
       pick_lilbee: {
@@ -618,9 +657,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want guidance written for Windows: [the install page](https://docs.haystack.deepset.ai/docs/installation) names no operating system. The same page says optional dependencies are not installed by default, and a missing one raises an ImportError that names the package to add.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: Server for Document Answers With Approval-Gated Assistants`,
+        content: [
+          `**RagLeap Core is an MIT-licensed server you host yourself that, according to its README, answers from your own documents and refers to the source file.** The [README](https://github.com/ragleap/ragleap-core) lists hybrid search, assistants whose actions wait for your approval, a local Ollama option and the retrieval engine as the ragleap-rag Python package.`,
+          `${factsLine('ragleap-core', 'en', LABELS.en)}`,
+          `Skip it if you do not want Docker: on Windows the README asks for Docker Desktop with WSL 2 and Git for Windows, and says the installer has been run on two Windows machines so far. Choose Ollama at setup if text should stay on your PC.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one tool, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts in the table come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -630,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Choose by Install Route, WSL and Docker Needs, Python Version and Where the Model Runs`,
         items: [
           `**Check how it installs on Windows first.** The [lilbee site](https://lilbee.sh) lists Scoop, a PowerShell script and a direct download, the [PrivateGPT README](https://github.com/zylon-ai/private-gpt) uses uv in PowerShell, the [DocsGPT README](https://github.com/arc53/DocsGPT) uses a PowerShell script that checks for Docker, and the [OpenRAG quickstart](https://docs.openr.ag/quickstart) requires WSL.`,
-          `**Check whether you need Docker or WSL.** DocsGPT’s one-command installer requires Docker (a pip install is also documented), OpenRAG needs WSL 2 with Docker Desktop, and Vespa needs Docker Desktop or Podman Desktop with at least 4 GB of RAM; the install pages of lilbee, PrivateGPT, txtai, CocoIndex and Haystack list pip, uv, Scoop or a download instead.`,
+          `**Check whether you need Docker or WSL.** DocsGPT’s one-command installer requires Docker (a pip install is also documented), OpenRAG needs WSL 2 with Docker Desktop, and Vespa needs Docker Desktop or Podman Desktop with at least 4 GB of RAM; the install pages of lilbee, PrivateGPT, txtai, CocoIndex and Haystack list pip, uv, Scoop or a download instead. RagLeap Core needs Docker Desktop with WSL 2.`,
           `**Check the Python version.** txtai and Haystack list Python 3.11 or newer, CocoIndex lists 3.11 to 3.13, PrivateGPT’s command passes Python 3.11 to uv and OpenRAG’s quickstart lists Python 3.13, so keep each project in its own virtual environment.`,
           `**Decide where the model runs.** PrivateGPT needs a running OpenAI-compatible model server such as Ollama, DocsGPT lists local models through Ollama, vLLM and other OpenAI-compatible servers, OpenRAG’s quickstart uses an OpenAI key, and the Runs column shows Local or Hybrid.`,
           `**Plan for the extras an install page names.** txtai’s optional dependencies need the C++ Build Tools, and lilbee’s older-CPU CUDA build needs NVIDIA driver 551.61 or newer, while its Windows build is not code-signed, so SmartScreen may warn the first time.`,
@@ -669,12 +717,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local RAG framework for Windows?`, a: `It depends on how you want to install it and how much you want to code. lilbee is the one-install pick, DocsGPT installs with a PowerShell script and runs in Docker, PrivateGPT installs with uv on top of a model server such as Ollama, and txtai, CocoIndex and Haystack are the Python libraries to build on. The picks above give the reason for each.` },
-          { q: `Do I need WSL on Windows for a RAG framework?`, a: `Of these eight picks, OpenRAG is the one whose maker says Windows requires WSL: its quickstart says so, and its Windows guide lists WSL 2 with Ubuntu and Docker Desktop. The maker pages of the other picks give Windows routes with Scoop, PowerShell, uv, pip or Docker instead.` },
-          { q: `Do I need Docker on Windows for a RAG framework?`, a: `DocsGPT’s one-command installer requires Docker, and a pip install is also documented (Python 3.12 or newer plus your own PostgreSQL and Redis). OpenRAG needs Docker Desktop with WSL integration, and Vespa needs Docker Desktop or Podman Desktop running with at least 4 GB of RAM. lilbee, PrivateGPT, txtai, CocoIndex and Haystack list non-container installs, and Haystack also describes Docker images as an option.` },
+          { q: `Do I need WSL on Windows for a RAG framework?`, a: `Of these nine picks, OpenRAG and RagLeap Core are the ones whose makers name WSL. OpenRAG’s quickstart says Windows requires it, its Windows guide lists WSL 2 with Ubuntu and Docker Desktop, and RagLeap Core’s README says Docker Desktop needs WSL 2. The maker pages of the other picks give Windows routes with Scoop, PowerShell, uv, pip or Docker instead.` },
+          { q: `Do I need Docker on Windows for a RAG framework?`, a: `DocsGPT’s one-command installer requires Docker, and a pip install is also documented (Python 3.12 or newer plus your own PostgreSQL and Redis). OpenRAG needs Docker Desktop with WSL integration, and Vespa needs Docker Desktop or Podman Desktop running with at least 4 GB of RAM. lilbee, PrivateGPT, txtai, CocoIndex and Haystack list non-container installs, and Haystack also describes Docker images as an option. RagLeap Core needs Docker Desktop with WSL 2.` },
           { q: `Which Python version do RAG libraries need on Windows?`, a: `txtai says 3.11+, Haystack lists 3.11 or newer on PyPI, CocoIndex lists 3.11 to 3.13, PrivateGPT’s README installs with Python 3.11, and OpenRAG’s quickstart lists 3.13. Use a separate virtual environment for each project so the versions do not clash.` },
           { q: `What is the difference between a RAG framework and a vector database?`, a: `A framework loads files, splits them, creates embeddings, retrieves passages and calls a model, while a vector database stores the embeddings and finds the closest ones. [LangChain’s RAG page](https://docs.langchain.com/oss/python/langchain/rag) describes a vector store as the part that persists document chunks and their embeddings. Vespa sits between the two, and the [Best Local RAG Tools](/local-llms/best-local-rag-tools) guide compares vector databases.` },
           { q: `Can these tools use local models on Windows?`, a: `Yes, in different ways. txtai’s README names llama.cpp, lilbee runs models itself and lists Vulkan and CUDA builds for Windows, PrivateGPT and DocsGPT connect to a model server such as Ollama, and OpenRAG’s quickstart uses an OpenAI key. The Runs column shows Local or Hybrid, and a Hybrid tool can also call online models.` },
-          { q: `Which of these RAG frameworks are free?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa and Haystack are listed as free, and DocsGPT and CocoIndex as freemium because their makers mention paid options. A hosted model provider can charge for its own API, and OpenRAG’s quickstart uses an OpenAI key, so check which model you connect.` },
+          { q: `Which of these RAG frameworks are free?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa and Haystack are listed as free, and DocsGPT and CocoIndex as freemium because their makers mention paid options. A hosted model provider can charge for its own API, and OpenRAG’s quickstart uses an OpenAI key, so check which model you connect. RagLeap Core is listed as free too.` },
           { q: `Does PromptQuorum earn money from these links?`, a: `PromptQuorum has no affiliate relationship with the tools on this page at the time of writing, and no link here earns a commission.` },
         ],
       },
@@ -704,8 +752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On`,
-      description: `Eight RAG frameworks for Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai and more, with install route, WSL or Docker need, Python version and licence.`,
+      headline: `Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On`,
+      description: `Nine RAG frameworks for Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai and more, with install route, WSL or Docker need, Python version and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -725,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On`, item: 'https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On`, item: 'https://www.promptquorum.com/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -737,11 +785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Beste lokale RAG-Frameworks für Windows: 8 Empfehlungen zum Installieren und Aufbauen`,
-    seoTitle: `Beste lokale RAG-Frameworks für Windows: 8 Empfehlungen`,
-    intro: `Acht Werkzeuge decken die wichtigsten Wege ab, unter Windows Fragen zu den eigenen Dateien zu beantworten: ${reviewLink('lilbee', 'de')}, ${reviewLink('privategpt', 'de')}, ${reviewLink('docsgpt', 'de')}, ${reviewLink('openrag', 'de')}, ${reviewLink('txtai', 'de')}, ${reviewLink('cocoindex', 'de')}, ${reviewLink('vespa', 'de')} und ${reviewLink('haystack', 'de')}. Diese Liste gilt für RAG-Frameworks, also Bibliotheken, Engines und Server, auf denen Sie aufbauen oder die Sie selbst betreiben; für eine fertige App, die mit Ihren Dateien chattet, nehmen Sie die [Liste „Mit Dokumenten chatten“ für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows). Der breitere Leitfaden [Beste lokale RAG-Werkzeuge](/de/local-llms/best-local-rag-tools) vergleicht Chat-Apps, Frameworks und Vektordatenbanken für jeden Rechner. Die Installationswege stammen von der Seite des jeweiligen Herstellers, und die Tabelle am Ende führt alle ${N} Windows-Werkzeuge des Verzeichnisses auf, die als RAG-Framework markiert sind.`,
-    metaDescription: `Acht RAG-Frameworks für Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, mit Installationsweg, WSL- oder Docker-Bedarf, Python-Version und Lizenz.`,
-    twitterDescription: `Welches RAG-Framework installieren Sie unter Windows? Acht Empfehlungen nach Installationsweg, WSL- oder Docker-Bedarf und Python-Version, mit Angaben von der Seite des jeweiligen Herstellers.`,
+    title: `Beste lokale RAG-Frameworks für Windows: 9 Empfehlungen zum Installieren und Aufbauen`,
+    seoTitle: `Beste lokale RAG-Frameworks für Windows: 9 Empfehlungen`,
+    intro: `Neun Werkzeuge decken die wichtigsten Wege ab, unter Windows Fragen zu den eigenen Dateien zu beantworten: ${reviewLink('ragleap-core', 'de')}, ${reviewLink('lilbee', 'de')}, ${reviewLink('privategpt', 'de')}, ${reviewLink('docsgpt', 'de')}, ${reviewLink('openrag', 'de')}, ${reviewLink('txtai', 'de')}, ${reviewLink('cocoindex', 'de')}, ${reviewLink('vespa', 'de')} und ${reviewLink('haystack', 'de')}. Diese Liste gilt für RAG-Frameworks, also Bibliotheken, Engines und Server, auf denen Sie aufbauen oder die Sie selbst betreiben; für eine fertige App, die mit Ihren Dateien chattet, nehmen Sie die [Liste „Mit Dokumenten chatten“ für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows). Der breitere Leitfaden [Beste lokale RAG-Werkzeuge](/de/local-llms/best-local-rag-tools) vergleicht Chat-Apps, Frameworks und Vektordatenbanken für jeden Rechner. Die Installationswege stammen von der Seite des jeweiligen Herstellers, und die Tabelle am Ende führt alle ${N} Windows-Werkzeuge des Verzeichnisses auf, die als RAG-Framework markiert sind.`,
+    metaDescription: `Neun RAG-Frameworks für Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, mit Installationsweg, WSL- oder Docker-Bedarf, Python-Version und Lizenz.`,
+    twitterDescription: `Welches RAG-Framework installieren Sie unter Windows? Neun Empfehlungen nach Installationsweg, WSL- oder Docker-Bedarf und Python-Version, mit Angaben von der Seite des jeweiligen Herstellers.`,
     audience: `Windows-Nutzer, die Retrieval über eigene Dokumente mit Modellen auf dem eigenen PC aufbauen oder betreiben möchten`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -783,7 +831,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: Hält den Index aktuell, wenn sich Ihre Dateien ändern`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Suchmaschine, betrieben in Docker Desktop oder Podman Desktop`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: Pipeline-Bibliothek für pip, uv oder conda`, anchor: 'pick-haystack' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: Server für Dokumentantworten mit freigabepflichtigen Assistenten`, anchor: 'pick-ragleap-core' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Installationsweg, WSL- und Docker-Bedarf, Python-Version und Ausführungsort des Modells wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Windows-RAG-Frameworks im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -798,15 +847,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht RAG-Werkzeuge für Windows, nach Installationsweg, WSL- und Docker-Bedarf, Python-Version und Programmieraufwand ausgewählt; die Installationsangaben stammen von der Seite des jeweiligen Herstellers.` },
+          { type: 'one-sentence', text: `Neun RAG-Werkzeuge für Windows, nach Installationsweg, WSL- und Docker-Bedarf, Python-Version und Programmieraufwand ausgewählt; die Installationsangaben stammen von der Seite des jeweiligen Herstellers.` },
           { type: 'plain-terms', text: `RAG (Retrieval-Augmented Generation) heißt: Ein Modell antwortet aus Textstellen, die in Ihren eigenen Dateien gefunden werden, statt nur aus dem Gedächtnis. Ein Framework ist der Werkzeugkasten, der Dateien in Abschnitte zerlegt, indexiert und die besten Treffer an ein Modell weiterreicht. „Lokal“ heißt, dass Modell und Index auf Ihrem eigenen PC laufen; mehrere Werkzeuge können auch Online-Modelle aufrufen, prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
           `Eine Installation mit Scoop oder PowerShell: ${reviewLink('lilbee', 'de')}. Ein Docker-basierter Server: ${reviewLink('docsgpt', 'de')}. uv plus eigener Modellserver: ${reviewLink('privategpt', 'de')}.`,
           `Eine gebündelte Plattform, die WSL 2 und Docker Desktop braucht: ${reviewLink('openrag', 'de')}. Eine Suchmaschine in Docker Desktop oder Podman Desktop: ${reviewLink('vespa', 'de')}.`,
           `Python-Bibliotheken zum Aufbauen: ${reviewLink('txtai', 'de')}, ${reviewLink('cocoindex', 'de')} und ${reviewLink('haystack', 'de')}.`,
-          `Windows nennen die Hersteller von ${reviewLink('lilbee', 'de')}, ${reviewLink('privategpt', 'de')}, ${reviewLink('docsgpt', 'de')}, ${reviewLink('openrag', 'de')}, ${reviewLink('txtai', 'de')}, ${reviewLink('cocoindex', 'de')} und ${reviewLink('vespa', 'de')}; die Installationsseite von ${reviewLink('haystack', 'de')} nennt kein Betriebssystem.`,
+          `Windows nennen die Hersteller von ${reviewLink('ragleap-core', 'de')}, ${reviewLink('lilbee', 'de')}, ${reviewLink('privategpt', 'de')}, ${reviewLink('docsgpt', 'de')}, ${reviewLink('openrag', 'de')}, ${reviewLink('txtai', 'de')}, ${reviewLink('cocoindex', 'de')} und ${reviewLink('vespa', 'de')}; die Installationsseite von ${reviewLink('haystack', 'de')} nennt kein Betriebssystem.`,
           `Eine fertige App statt eines Frameworks hat eine eigene Liste: siehe die [Liste „Mit Dokumenten chatten“ für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows).`,
+          `Ein Server für Docker Desktop mit WSL 2 und freigabepflichtigen Assistenten: ${reviewLink('ragleap-core', 'de')}.`,
         ],
       },
       whichApp: {
@@ -819,6 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Sie schreiben Python und wollen lokale Modelle:** ${reviewLink('txtai', 'de')} oder ${reviewLink('haystack', 'de')}. **Ihre Dateien ändern sich oft, und der Index muss folgen:** ${reviewLink('cocoindex', 'de')}.`,
           `**Eine Suchmaschine unter Ihrem Retrieval:** ${reviewLink('vespa', 'de')}, auf dem Windows-10-Pro-Aufbau, den ihre Anleitung nennt.`,
           `**Eine fertige App statt eines Frameworks:** die [Liste „Mit Dokumenten chatten“ für Windows](/de/power-local-llm/best-local-chat-with-documents-apps-for-windows) und die [Suchen-Apps für Windows](/de/power-local-llm/best-local-ai-search-apps-for-windows). **Ein anderer Rechner:** die Framework-Listen für [Mac](/de/power-local-llm/best-local-rag-frameworks-for-mac) und [Linux](/de/power-local-llm/best-local-rag-frameworks-for-linux).`,
+          `**Antworten mit Quellenbezug und freigegebene Aktionen, wenn Docker Desktop und WSL 2 für Sie passen:** ${reviewLink('ragleap-core', 'de')}.`,
         ],
       },
       pick_lilbee: {
@@ -893,9 +944,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine Anleitung speziell für Windows wollen: Die [Installationsseite](https://docs.haystack.deepset.ai/docs/installation) nennt kein Betriebssystem. Dieselbe Seite sagt, dass optionale Abhängigkeiten nicht standardmäßig installiert werden, und eine fehlende löst einen ImportError aus, der das nachzuinstallierende Paket nennt.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: Server für Dokumentantworten mit freigabepflichtigen Assistenten`,
+        content: [
+          `**RagLeap Core ist ein selbst gehosteter Server unter MIT-Lizenz, der laut README aus Ihren eigenen Dokumenten antwortet und auf die Quelldatei verweist.** Das [README](https://github.com/ragleap/ragleap-core) nennt hybride Suche, Assistenten, deren Aktionen auf Ihre Freigabe warten, eine lokale Option mit Ollama und die Retrieval-Engine als Python-Paket ragleap-rag.`,
+          `${factsLine('ragleap-core', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie kein Docker möchten: Unter Windows verlangt das README Docker Desktop mit WSL 2 und Git für Windows und sagt, dass der Installer bisher auf zwei Windows-Rechnern gelaufen ist. Wählen Sie bei der Einrichtung Ollama, wenn Texte auf Ihrem PC bleiben sollen.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um ein Werkzeug zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben in der Tabelle stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -905,7 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Nach Installationsweg, WSL- und Docker-Bedarf, Python-Version und Ausführungsort des Modells wählen`,
         items: [
           `**Prüfen Sie zuerst, wie es unter Windows installiert wird.** Die [Website von lilbee](https://lilbee.sh) nennt Scoop, ein PowerShell-Skript und einen direkten Download, die [README von PrivateGPT](https://github.com/zylon-ai/private-gpt) nutzt uv in PowerShell, die [README von DocsGPT](https://github.com/arc53/DocsGPT) nutzt ein PowerShell-Skript, das auf Docker prüft, und die [Schnellstartseite von OpenRAG](https://docs.openr.ag/quickstart) verlangt WSL.`,
-          `**Prüfen Sie, ob Sie Docker oder WSL brauchen.** Der Einzeiler-Installer von DocsGPT setzt Docker voraus (eine pip-Installation ist ebenfalls dokumentiert), OpenRAG braucht WSL 2 mit Docker Desktop, und Vespa braucht Docker Desktop oder Podman Desktop mit mindestens 4 GB Arbeitsspeicher; die Installationsseiten von lilbee, PrivateGPT, txtai, CocoIndex und Haystack nennen stattdessen pip, uv, Scoop oder einen Download.`,
+          `**Prüfen Sie, ob Sie Docker oder WSL brauchen.** Der Einzeiler-Installer von DocsGPT setzt Docker voraus (eine pip-Installation ist ebenfalls dokumentiert), OpenRAG braucht WSL 2 mit Docker Desktop, und Vespa braucht Docker Desktop oder Podman Desktop mit mindestens 4 GB Arbeitsspeicher; die Installationsseiten von lilbee, PrivateGPT, txtai, CocoIndex und Haystack nennen stattdessen pip, uv, Scoop oder einen Download. RagLeap Core braucht Docker Desktop mit WSL 2.`,
           `**Prüfen Sie die Python-Version.** txtai und Haystack nennen Python 3.11 oder neuer, CocoIndex nennt 3.11 bis 3.13, der Befehl von PrivateGPT übergibt Python 3.11 an uv und der Schnellstart von OpenRAG nennt Python 3.13; halten Sie daher jedes Projekt in einer eigenen virtuellen Umgebung.`,
           `**Legen Sie fest, wo das Modell läuft.** PrivateGPT braucht einen laufenden OpenAI-kompatiblen Modellserver wie Ollama, DocsGPT nennt lokale Modelle über Ollama, vLLM und andere OpenAI-kompatible Server, der Schnellstart von OpenRAG nutzt einen OpenAI-Schlüssel, und die Spalte „Ausführung“ zeigt Lokal oder Hybrid.`,
           `**Planen Sie die Extras ein, die eine Installationsseite nennt.** Die optionalen Abhängigkeiten von txtai brauchen die C++ Build Tools, und der CUDA-Build von lilbee für ältere CPUs braucht NVIDIA-Treiber 551.61 oder neuer, während sein Windows-Build nicht code-signiert ist, sodass SmartScreen beim ersten Mal warnen kann.`,
@@ -944,12 +1004,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welches ist das beste lokale RAG-Framework für Windows?`, a: `Das hängt davon ab, wie Sie installieren möchten und wie viel Sie programmieren wollen. lilbee ist die Wahl mit einer einzigen Installation, DocsGPT wird mit einem PowerShell-Skript installiert und läuft in Docker, PrivateGPT wird mit uv installiert und setzt auf einen Modellserver wie Ollama, und txtai, CocoIndex und Haystack sind die Python-Bibliotheken zum Aufbauen. Die Empfehlungen oben nennen jeweils den Grund.` },
-          { q: `Brauche ich unter Windows WSL für ein RAG-Framework?`, a: `Unter diesen acht Empfehlungen ist OpenRAG diejenige, deren Hersteller sagt, dass Windows WSL voraussetzt: Die Schnellstartseite sagt das, und die Windows-Anleitung nennt WSL 2 mit Ubuntu und Docker Desktop. Die Herstellerseiten der übrigen Empfehlungen geben stattdessen Windows-Wege mit Scoop, PowerShell, uv, pip oder Docker an.` },
-          { q: `Brauche ich unter Windows Docker für ein RAG-Framework?`, a: `Der Einzeiler-Installer von DocsGPT setzt Docker voraus, und eine pip-Installation ist ebenfalls dokumentiert (Python 3.12 oder neuer sowie eigenes PostgreSQL und Redis). OpenRAG braucht Docker Desktop mit WSL-Integration, und Vespa braucht laufendes Docker Desktop oder Podman Desktop mit mindestens 4 GB Arbeitsspeicher. lilbee, PrivateGPT, txtai, CocoIndex und Haystack nennen Installationen ohne Container, und Haystack beschreibt Docker-Images zusätzlich als Möglichkeit.` },
+          { q: `Brauche ich unter Windows WSL für ein RAG-Framework?`, a: `Unter diesen neun Empfehlungen nennen die Hersteller von OpenRAG und RagLeap Core WSL. Laut Schnellstartseite von OpenRAG setzt Windows WSL voraus, die Windows-Anleitung nennt WSL 2 mit Ubuntu und Docker Desktop, und laut README von RagLeap Core braucht Docker Desktop WSL 2. Die Herstellerseiten der übrigen Empfehlungen geben stattdessen Windows-Wege mit Scoop, PowerShell, uv, pip oder Docker an.` },
+          { q: `Brauche ich unter Windows Docker für ein RAG-Framework?`, a: `Der Einzeiler-Installer von DocsGPT setzt Docker voraus, und eine pip-Installation ist ebenfalls dokumentiert (Python 3.12 oder neuer sowie eigenes PostgreSQL und Redis). OpenRAG braucht Docker Desktop mit WSL-Integration, und Vespa braucht laufendes Docker Desktop oder Podman Desktop mit mindestens 4 GB Arbeitsspeicher. lilbee, PrivateGPT, txtai, CocoIndex und Haystack nennen Installationen ohne Container, und Haystack beschreibt Docker-Images zusätzlich als Möglichkeit. RagLeap Core braucht Docker Desktop mit WSL 2.` },
           { q: `Welche Python-Version brauchen RAG-Bibliotheken unter Windows?`, a: `txtai sagt 3.11+, Haystack nennt auf PyPI 3.11 oder neuer, CocoIndex nennt 3.11 bis 3.13, die README von PrivateGPT installiert mit Python 3.11, und der Schnellstart von OpenRAG nennt 3.13. Nutzen Sie für jedes Projekt eine eigene virtuelle Umgebung, damit die Versionen sich nicht in die Quere kommen.` },
           { q: `Was ist der Unterschied zwischen einem RAG-Framework und einer Vektordatenbank?`, a: `Ein Framework lädt Dateien, zerlegt sie, erzeugt Embeddings, ruft Textstellen ab und ruft ein Modell auf, während eine Vektordatenbank die Embeddings speichert und die nächstliegenden findet. Die [RAG-Seite von LangChain](https://docs.langchain.com/oss/python/langchain/rag) beschreibt einen Vektorspeicher als den Teil, der Dokumentabschnitte und ihre Embeddings dauerhaft ablegt. Vespa liegt zwischen beiden, und der Leitfaden [Beste lokale RAG-Werkzeuge](/de/local-llms/best-local-rag-tools) vergleicht Vektordatenbanken.` },
           { q: `Können diese Werkzeuge unter Windows lokale Modelle nutzen?`, a: `Ja, aber auf unterschiedliche Weise. Die README von txtai nennt llama.cpp, lilbee führt Modelle selbst aus und nennt Vulkan- und CUDA-Builds für Windows, PrivateGPT und DocsGPT verbinden sich mit einem Modellserver wie Ollama, und der Schnellstart von OpenRAG nutzt einen OpenAI-Schlüssel. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrides Werkzeug kann auch Online-Modelle aufrufen.` },
-          { q: `Welche dieser RAG-Frameworks sind kostenlos?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa und Haystack sind als kostenlos eingetragen, DocsGPT und CocoIndex als Freemium, weil ihre Hersteller kostenpflichtige Optionen erwähnen. Ein Anbieter gehosteter Modelle kann für seine eigene API Geld verlangen, und der Schnellstart von OpenRAG nutzt einen OpenAI-Schlüssel; prüfen Sie daher, welches Modell Sie anbinden.` },
+          { q: `Welche dieser RAG-Frameworks sind kostenlos?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa und Haystack sind als kostenlos eingetragen, DocsGPT und CocoIndex als Freemium, weil ihre Hersteller kostenpflichtige Optionen erwähnen. Ein Anbieter gehosteter Modelle kann für seine eigene API Geld verlangen, und der Schnellstart von OpenRAG nutzt einen OpenAI-Schlüssel; prüfen Sie daher, welches Modell Sie anbinden. RagLeap Core wird ebenfalls als kostenlos geführt.` },
           { q: `Verdient PromptQuorum an diesen Links?`, a: `PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Werkzeugen auf dieser Seite, und kein Link hier bringt eine Provision.` },
         ],
       },
@@ -979,8 +1039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale RAG-Frameworks für Windows: 8 Empfehlungen zum Installieren und Aufbauen`,
-      description: `Acht RAG-Frameworks für Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, mit Installationsweg, WSL- oder Docker-Bedarf, Python-Version und Lizenz.`,
+      headline: `Beste lokale RAG-Frameworks für Windows: 9 Empfehlungen zum Installieren und Aufbauen`,
+      description: `Neun RAG-Frameworks für Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, mit Installationsweg, WSL- oder Docker-Bedarf, Python-Version und Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1000,7 +1060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale RAG-Frameworks für Windows: 8 Empfehlungen zum Installieren und Aufbauen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale RAG-Frameworks für Windows: 9 Empfehlungen zum Installieren und Aufbauen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -1012,11 +1072,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Meilleurs frameworks RAG locaux pour Windows : 8 choix à installer et sur lesquels construire`,
-    seoTitle: `Meilleurs frameworks RAG locaux pour Windows : 8 choix`,
-    intro: `Huit outils couvrent les principales façons de construire des réponses à partir de vos propres fichiers sous Windows : ${reviewLink('lilbee', 'fr')}, ${reviewLink('privategpt', 'fr')}, ${reviewLink('docsgpt', 'fr')}, ${reviewLink('openrag', 'fr')}, ${reviewLink('txtai', 'fr')}, ${reviewLink('cocoindex', 'fr')}, ${reviewLink('vespa', 'fr')} et ${reviewLink('haystack', 'fr')}. Cette liste concerne les frameworks RAG, c’est-à-dire les bibliothèques, moteurs et serveurs sur lesquels vous construisez ou que vous exploitez vous-même ; pour une application toute prête qui dialogue avec vos fichiers, utilisez la [liste « Discuter avec ses documents » pour Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows). Le guide plus large [Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) compare applications de discussion, frameworks et bases vectorielles pour n’importe quel ordinateur. Les modes d’installation viennent de la page de chaque développeur, et le tableau final recense les ${N} outils Windows du répertoire classés comme frameworks RAG.`,
-    metaDescription: `Huit frameworks RAG pour Windows : lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, avec installation, besoin de WSL ou Docker, version de Python et licence.`,
-    twitterDescription: `Quel framework RAG installer sous Windows ? Huit choix classés par mode d’installation, besoin de WSL ou Docker et version de Python, avec les informations de la page de chaque développeur.`,
+    title: `Meilleurs frameworks RAG locaux pour Windows : 9 choix à installer et sur lesquels construire`,
+    seoTitle: `Meilleurs frameworks RAG locaux pour Windows : 9 choix`,
+    intro: `Neuf outils couvrent les principales façons de construire des réponses à partir de vos propres fichiers sous Windows : ${reviewLink('ragleap-core', 'fr')}, ${reviewLink('lilbee', 'fr')}, ${reviewLink('privategpt', 'fr')}, ${reviewLink('docsgpt', 'fr')}, ${reviewLink('openrag', 'fr')}, ${reviewLink('txtai', 'fr')}, ${reviewLink('cocoindex', 'fr')}, ${reviewLink('vespa', 'fr')} et ${reviewLink('haystack', 'fr')}. Cette liste concerne les frameworks RAG, c’est-à-dire les bibliothèques, moteurs et serveurs sur lesquels vous construisez ou que vous exploitez vous-même ; pour une application toute prête qui dialogue avec vos fichiers, utilisez la [liste « Discuter avec ses documents » pour Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows). Le guide plus large [Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) compare applications de discussion, frameworks et bases vectorielles pour n’importe quel ordinateur. Les modes d’installation viennent de la page de chaque développeur, et le tableau final recense les ${N} outils Windows du répertoire classés comme frameworks RAG.`,
+    metaDescription: `Neuf frameworks RAG pour Windows : lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, avec installation, besoin de WSL ou Docker, version de Python et licence.`,
+    twitterDescription: `Quel framework RAG installer sous Windows ? Neuf choix classés par mode d’installation, besoin de WSL ou Docker et version de Python, avec les informations de la page de chaque développeur.`,
     audience: `Utilisateurs de Windows qui veulent construire ou exploiter une récupération sur leurs propres documents avec des modèles sur leur propre PC`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1058,7 +1118,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: Garde l’index à jour quand vos fichiers changent`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Moteur de recherche exécuté dans Docker Desktop ou Podman Desktop`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: Bibliothèque de pipelines pour pip, uv ou conda`, anchor: 'pick-haystack' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: Serveur de réponses sur documents avec assistants sous validation`, anchor: 'pick-ragleap-core' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon le mode d’installation, le besoin de WSL et de Docker, la version de Python et le lieu d’exécution du modèle`, anchor: 'how-to-choose' },
       { label: `Les ${N} frameworks RAG pour Windows du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1073,15 +1134,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit outils RAG pour Windows, choisis selon le mode d’installation, le besoin de WSL et de Docker, la version de Python et l’effort de code, avec des informations d’installation lues sur la page de chaque développeur.` },
+          { type: 'one-sentence', text: `Neuf outils RAG pour Windows, choisis selon le mode d’installation, le besoin de WSL et de Docker, la version de Python et l’effort de code, avec des informations d’installation lues sur la page de chaque développeur.` },
           { type: 'plain-terms', text: `RAG (génération augmentée par récupération) signifie qu’un modèle répond à partir de passages trouvés dans vos propres fichiers plutôt que de sa seule mémoire. Un framework est la boîte à outils qui découpe les fichiers en passages, les indexe et transmet les meilleurs à un modèle. « Local » signifie que le modèle et l’index tournent sur votre propre PC ; plusieurs outils peuvent aussi appeler des modèles en ligne, vérifiez donc la colonne Exécution.` },
         ],
         items: [
           `Une installation avec Scoop ou PowerShell : ${reviewLink('lilbee', 'fr')}. Un serveur sous Docker : ${reviewLink('docsgpt', 'fr')}. uv plus votre propre serveur de modèles : ${reviewLink('privategpt', 'fr')}.`,
           `Une plateforme regroupée qui exige WSL 2 et Docker Desktop : ${reviewLink('openrag', 'fr')}. Un moteur de recherche dans Docker Desktop ou Podman Desktop : ${reviewLink('vespa', 'fr')}.`,
           `Bibliothèques Python sur lesquelles construire : ${reviewLink('txtai', 'fr')}, ${reviewLink('cocoindex', 'fr')} et ${reviewLink('haystack', 'fr')}.`,
-          `Windows est cité par les développeurs de ${reviewLink('lilbee', 'fr')}, ${reviewLink('privategpt', 'fr')}, ${reviewLink('docsgpt', 'fr')}, ${reviewLink('openrag', 'fr')}, ${reviewLink('txtai', 'fr')}, ${reviewLink('cocoindex', 'fr')} et ${reviewLink('vespa', 'fr')} ; la page d’installation de ${reviewLink('haystack', 'fr')} ne cite aucun système d’exploitation.`,
+          `Windows est cité par les développeurs de ${reviewLink('ragleap-core', 'fr')}, ${reviewLink('lilbee', 'fr')}, ${reviewLink('privategpt', 'fr')}, ${reviewLink('docsgpt', 'fr')}, ${reviewLink('openrag', 'fr')}, ${reviewLink('txtai', 'fr')}, ${reviewLink('cocoindex', 'fr')} et ${reviewLink('vespa', 'fr')} ; la page d’installation de ${reviewLink('haystack', 'fr')} ne cite aucun système d’exploitation.`,
           `Une application toute prête plutôt qu’un framework a sa propre liste : voir la [liste « Discuter avec ses documents » pour Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows).`,
+          `Un serveur pour Docker Desktop et WSL 2 avec des assistants sous validation : ${reviewLink('ragleap-core', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1094,6 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Vous écrivez du Python et voulez des modèles locaux :** ${reviewLink('txtai', 'fr')} ou ${reviewLink('haystack', 'fr')}. **Vos fichiers changent souvent et l’index doit suivre :** ${reviewLink('cocoindex', 'fr')}.`,
           `**Un moteur de recherche sous votre récupération :** ${reviewLink('vespa', 'fr')}, sur la configuration Windows 10 Pro que son guide cite.`,
           `**Une application toute prête plutôt qu’un framework :** la [liste « Discuter avec ses documents » pour Windows](/fr/power-local-llm/best-local-chat-with-documents-apps-for-windows) et les [applications de recherche pour Windows](/fr/power-local-llm/best-local-ai-search-apps-for-windows). **Un autre ordinateur :** les listes de frameworks pour [Mac](/fr/power-local-llm/best-local-rag-frameworks-for-mac) et [Linux](/fr/power-local-llm/best-local-rag-frameworks-for-linux).`,
+          `**Réponses sourcées et actions validées, si Docker Desktop et WSL 2 vous conviennent :** ${reviewLink('ragleap-core', 'fr')}.`,
         ],
       },
       pick_lilbee: {
@@ -1168,9 +1231,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `À écarter si vous voulez des instructions écrites pour Windows : [la page d’installation](https://docs.haystack.deepset.ai/docs/installation) ne cite aucun système d’exploitation. La même page indique que les dépendances facultatives ne sont pas installées par défaut, et qu’une dépendance manquante déclenche une ImportError qui nomme le paquet à ajouter.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: Serveur de réponses sur documents avec assistants sous validation`,
+        content: [
+          `**RagLeap Core est un serveur sous licence MIT que vous hébergez vous-même et qui, selon son README, répond à partir de vos documents en renvoyant au fichier source.** Le [README](https://github.com/ragleap/ragleap-core) cite la recherche hybride, des assistants dont les actions attendent votre accord, une option locale avec Ollama et le moteur de recherche publié comme paquet Python ragleap-rag.`,
+          `${factsLine('ragleap-core', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous ne voulez pas de Docker : sous Windows, le README demande Docker Desktop avec WSL 2 et Git for Windows, et indique que l’installateur a été lancé sur deux machines Windows jusqu’ici. Choisissez Ollama à l’installation si le texte doit rester sur votre PC.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour comparer un outil, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations du tableau proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1180,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Choisir selon le mode d’installation, le besoin de WSL et de Docker, la version de Python et le lieu d’exécution du modèle`,
         items: [
           `**Vérifiez d’abord comment l’outil s’installe sous Windows.** [Le site de lilbee](https://lilbee.sh) cite Scoop, un script PowerShell et un téléchargement direct, le [README de PrivateGPT](https://github.com/zylon-ai/private-gpt) utilise uv dans PowerShell, le [README de DocsGPT](https://github.com/arc53/DocsGPT) utilise un script PowerShell qui vérifie la présence de Docker, et le [démarrage rapide d’OpenRAG](https://docs.openr.ag/quickstart) exige WSL.`,
-          `**Vérifiez si vous avez besoin de Docker ou de WSL.** L’installateur en une commande de DocsGPT exige Docker (une installation par pip est aussi documentée), OpenRAG a besoin de WSL 2 avec Docker Desktop, et Vespa a besoin de Docker Desktop ou Podman Desktop avec au moins 4 Go de RAM ; les pages d’installation de lilbee, PrivateGPT, txtai, CocoIndex et Haystack citent plutôt pip, uv, Scoop ou un téléchargement.`,
+          `**Vérifiez si vous avez besoin de Docker ou de WSL.** L’installateur en une commande de DocsGPT exige Docker (une installation par pip est aussi documentée), OpenRAG a besoin de WSL 2 avec Docker Desktop, et Vespa a besoin de Docker Desktop ou Podman Desktop avec au moins 4 Go de RAM ; les pages d’installation de lilbee, PrivateGPT, txtai, CocoIndex et Haystack citent plutôt pip, uv, Scoop ou un téléchargement. RagLeap Core nécessite Docker Desktop avec WSL 2.`,
           `**Vérifiez la version de Python.** txtai et Haystack citent Python 3.11 ou plus récent, CocoIndex cite 3.11 à 3.13, la commande de PrivateGPT passe Python 3.11 à uv et le démarrage rapide d’OpenRAG cite Python 3.13 ; gardez donc chaque projet dans son propre environnement virtuel.`,
           `**Décidez où tourne le modèle.** PrivateGPT a besoin d’un serveur de modèles compatible OpenAI en cours d’exécution, comme Ollama, DocsGPT cite des modèles locaux via Ollama, vLLM et d’autres serveurs compatibles OpenAI, le démarrage rapide d’OpenRAG utilise une clé OpenAI, et la colonne Exécution indique Local ou Hybride.`,
           `**Prévoyez les éléments supplémentaires qu’une page d’installation cite.** Les dépendances facultatives de txtai exigent les C++ Build Tools, et la version CUDA de lilbee pour processeurs anciens exige le pilote NVIDIA 551.61 ou plus récent, tandis que sa version Windows n’est pas signée, de sorte que SmartScreen peut avertir la première fois.`,
@@ -1219,12 +1291,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quel est le meilleur framework RAG local pour Windows ?`, a: `Cela dépend de votre façon d’installer et de l’effort de code que vous acceptez. lilbee est le choix à installation unique, DocsGPT s’installe avec un script PowerShell et tourne dans Docker, PrivateGPT s’installe avec uv et s’appuie sur un serveur de modèles comme Ollama, et txtai, CocoIndex et Haystack sont les bibliothèques Python sur lesquelles construire. Les choix ci-dessus donnent la raison de chacun.` },
-          { q: `Ai-je besoin de WSL sous Windows pour un framework RAG ?`, a: `Parmi ces huit choix, OpenRAG est celui dont le développeur indique que Windows exige WSL : son démarrage rapide le dit, et son guide Windows cite WSL 2 avec Ubuntu et Docker Desktop. Les pages des développeurs des autres choix donnent plutôt des voies Windows avec Scoop, PowerShell, uv, pip ou Docker.` },
-          { q: `Ai-je besoin de Docker sous Windows pour un framework RAG ?`, a: `L’installateur en une commande de DocsGPT exige Docker, et une installation par pip est aussi documentée (Python 3.12 ou plus récent avec votre propre PostgreSQL et Redis). OpenRAG a besoin de Docker Desktop avec l’intégration WSL, et Vespa a besoin de Docker Desktop ou Podman Desktop en cours d’exécution avec au moins 4 Go de RAM. lilbee, PrivateGPT, txtai, CocoIndex et Haystack citent des installations sans conteneur, et Haystack décrit aussi des images Docker comme option.` },
+          { q: `Ai-je besoin de WSL sous Windows pour un framework RAG ?`, a: `Parmi ces neuf choix, OpenRAG et RagLeap Core sont ceux dont les développeurs mentionnent WSL. Le démarrage rapide d’OpenRAG indique que Windows l’exige, son guide Windows cite WSL 2 avec Ubuntu et Docker Desktop, et le README de RagLeap Core précise que Docker Desktop a besoin de WSL 2. Les pages des développeurs des autres choix donnent plutôt des voies Windows avec Scoop, PowerShell, uv, pip ou Docker.` },
+          { q: `Ai-je besoin de Docker sous Windows pour un framework RAG ?`, a: `L’installateur en une commande de DocsGPT exige Docker, et une installation par pip est aussi documentée (Python 3.12 ou plus récent avec votre propre PostgreSQL et Redis). OpenRAG a besoin de Docker Desktop avec l’intégration WSL, et Vespa a besoin de Docker Desktop ou Podman Desktop en cours d’exécution avec au moins 4 Go de RAM. lilbee, PrivateGPT, txtai, CocoIndex et Haystack citent des installations sans conteneur, et Haystack décrit aussi des images Docker comme option. RagLeap Core nécessite Docker Desktop avec WSL 2.` },
           { q: `Quelle version de Python faut-il pour les bibliothèques RAG sous Windows ?`, a: `txtai indique 3.11+, Haystack cite 3.11 ou plus récent sur PyPI, CocoIndex cite 3.11 à 3.13, le README de PrivateGPT installe avec Python 3.11, et le démarrage rapide d’OpenRAG cite 3.13. Utilisez un environnement virtuel distinct pour chaque projet afin que les versions ne se gênent pas.` },
           { q: `Quelle est la différence entre un framework RAG et une base vectorielle ?`, a: `Un framework charge des fichiers, les découpe, crée des embeddings, récupère des passages et appelle un modèle, tandis qu’une base vectorielle stocke les embeddings et trouve les plus proches. [La page RAG de LangChain](https://docs.langchain.com/oss/python/langchain/rag) décrit un magasin vectoriel comme la partie qui conserve les segments de documents et leurs embeddings. Vespa se situe entre les deux, et le guide [Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) compare des bases vectorielles.` },
           { q: `Ces outils peuvent-ils utiliser des modèles locaux sous Windows ?`, a: `Oui, de façons différentes. Le README de txtai cite llama.cpp, lilbee exécute lui-même les modèles et cite des versions Vulkan et CUDA pour Windows, PrivateGPT et DocsGPT se connectent à un serveur de modèles comme Ollama, et le démarrage rapide d’OpenRAG utilise une clé OpenAI. La colonne Exécution indique Local ou Hybride, et un outil hybride peut aussi appeler des modèles en ligne.` },
-          { q: `Lesquels de ces frameworks RAG sont gratuits ?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa et Haystack sont classés gratuits, DocsGPT et CocoIndex en freemium, car leurs développeurs mentionnent des options payantes. Un fournisseur de modèles hébergés peut facturer sa propre API, et le démarrage rapide d’OpenRAG utilise une clé OpenAI ; vérifiez donc quel modèle vous connectez.` },
+          { q: `Lesquels de ces frameworks RAG sont gratuits ?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa et Haystack sont classés gratuits, DocsGPT et CocoIndex en freemium, car leurs développeurs mentionnent des options payantes. Un fournisseur de modèles hébergés peut facturer sa propre API, et le démarrage rapide d’OpenRAG utilise une clé OpenAI ; vérifiez donc quel modèle vous connectez. RagLeap Core est lui aussi classé comme gratuit.` },
           { q: `PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `PromptQuorum n’a aucune relation d’affiliation avec les outils de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.` },
         ],
       },
@@ -1254,8 +1326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs frameworks RAG locaux pour Windows : 8 choix à installer et sur lesquels construire`,
-      description: `Huit frameworks RAG pour Windows : lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, avec installation, besoin de WSL ou Docker, version de Python et licence.`,
+      headline: `Meilleurs frameworks RAG locaux pour Windows : 9 choix à installer et sur lesquels construire`,
+      description: `Neuf frameworks RAG pour Windows : lilbee, PrivateGPT, DocsGPT, OpenRAG, txtai, avec installation, besoin de WSL ou Docker, version de Python et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1275,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs frameworks RAG locaux pour Windows : 8 choix à installer et sur lesquels construire`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs frameworks RAG locaux pour Windows : 9 choix à installer et sur lesquels construire`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -1287,11 +1359,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Windows向けローカルRAGフレームワークのおすすめ8選：導入して土台にできるツール`,
-    seoTitle: `Windows向けローカルRAGフレームワーク8選`,
-    intro: `自分のファイルに質問して答えを得る仕組みをWindowsで作る主な方法を、8つのツールでカバーします。${reviewLink('lilbee', 'ja')}、${reviewLink('privategpt', 'ja')}、${reviewLink('docsgpt', 'ja')}、${reviewLink('openrag', 'ja')}、${reviewLink('txtai', 'ja')}、${reviewLink('cocoindex', 'ja')}、${reviewLink('vespa', 'ja')}、${reviewLink('haystack', 'ja')}です。このリストの対象はRAGフレームワーク、つまり自分で組み込んだり運用したりするライブラリ、エンジン、サーバーで、ファイルと会話できる完成済みのアプリは[Windows向けドキュメントチャット一覧](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)をご覧ください。より広い[ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools)では、チャットアプリ、フレームワーク、ベクトルデータベースをあらゆるパソコン向けに比較しています。導入方法は各開発元のページに基づき、末尾の表にはディレクトリでRAGフレームワークに分類されたWindows向けツール${N}本をすべて載せています。`,
-    metaDescription: `Windows向けRAGフレームワーク8本：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtaiなどの導入方法、WSL・Dockerの要否、Pythonのバージョン、ライセンスを整理します。`,
-    twitterDescription: `WindowsにはどのRAGフレームワークを入れるべきか。導入方法、WSLやDockerの要否、Pythonのバージョンで8本を整理し、各開発元のページから確認した情報を載せています。`,
+    title: `Windows向けローカルRAGフレームワークのおすすめ9選：導入して土台にできるツール`,
+    seoTitle: `Windows向けローカルRAGフレームワーク9選`,
+    intro: `自分のファイルに質問して答えを得る仕組みをWindowsで作る主な方法を、9つのツールでカバーします。${reviewLink('ragleap-core', 'ja')}、${reviewLink('lilbee', 'ja')}、${reviewLink('privategpt', 'ja')}、${reviewLink('docsgpt', 'ja')}、${reviewLink('openrag', 'ja')}、${reviewLink('txtai', 'ja')}、${reviewLink('cocoindex', 'ja')}、${reviewLink('vespa', 'ja')}、${reviewLink('haystack', 'ja')}です。このリストの対象はRAGフレームワーク、つまり自分で組み込んだり運用したりするライブラリ、エンジン、サーバーで、ファイルと会話できる完成済みのアプリは[Windows向けドキュメントチャット一覧](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)をご覧ください。より広い[ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools)では、チャットアプリ、フレームワーク、ベクトルデータベースをあらゆるパソコン向けに比較しています。導入方法は各開発元のページに基づき、末尾の表にはディレクトリでRAGフレームワークに分類されたWindows向けツール${N}本をすべて載せています。`,
+    metaDescription: `Windows向けRAGフレームワーク9本：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtaiなどの導入方法、WSL・Dockerの要否、Pythonのバージョン、ライセンスを整理します。`,
+    twitterDescription: `WindowsにはどのRAGフレームワークを入れるべきか。導入方法、WSLやDockerの要否、Pythonのバージョンで9本を整理し、各開発元のページから確認した情報を載せています。`,
     audience: `自分のPC上のモデルで、自分のドキュメントに対する検索を組み立てたり運用したりしたいWindowsユーザー`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1333,7 +1405,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: ファイルが変わっても索引を最新に保つ`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Docker DesktopまたはPodman Desktopで動かす検索エンジン`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: pip、uv、condaで入れるパイプライン用ライブラリ`, anchor: 'pick-haystack' },
-      { label: `8つの推奨ツールの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: 承認制アシスタントを備えた文書回答サーバー`, anchor: 'pick-ragleap-core' },
+      { label: `9つの推奨ツールの比較`, anchor: 'picks-table' },
       { label: `導入方法、WSLとDockerの要否、Pythonのバージョン、モデルの動作場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向けRAGフレームワーク全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1348,15 +1421,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows向けRAGツール8本を、導入方法、WSLとDockerの要否、Pythonのバージョン、書くコードの量で選び、導入情報は各開発元のページから確認しています。` },
+          { type: 'one-sentence', text: `Windows向けRAGツール9本を、導入方法、WSLとDockerの要否、Pythonのバージョン、書くコードの量で選び、導入情報は各開発元のページから確認しています。` },
           { type: 'plain-terms', text: `RAG（検索拡張生成）とは、モデルが記憶だけに頼らず、自分のファイルから見つけた箇所をもとに答える仕組みです。フレームワークは、ファイルを区切って索引化し、最適な箇所をモデルに渡す道具一式です。「ローカル」はモデルと索引が自分のPC上で動くことを指しますが、オンラインのモデルも呼び出せるツールがあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
           `ScoopまたはPowerShellで1回の導入：${reviewLink('lilbee', 'ja')}。Dockerベースのサーバー：${reviewLink('docsgpt', 'ja')}。uvと自前のモデルサーバー：${reviewLink('privategpt', 'ja')}。`,
           `WSL 2とDocker Desktopが必要な一体型プラットフォーム：${reviewLink('openrag', 'ja')}。Docker DesktopまたはPodman Desktopで動かす検索エンジン：${reviewLink('vespa', 'ja')}。`,
           `土台にできるPythonライブラリ：${reviewLink('txtai', 'ja')}、${reviewLink('cocoindex', 'ja')}、${reviewLink('haystack', 'ja')}。`,
-          `${reviewLink('lilbee', 'ja')}、${reviewLink('privategpt', 'ja')}、${reviewLink('docsgpt', 'ja')}、${reviewLink('openrag', 'ja')}、${reviewLink('txtai', 'ja')}、${reviewLink('cocoindex', 'ja')}、${reviewLink('vespa', 'ja')}の開発元はWindowsに言及しています。${reviewLink('haystack', 'ja')}の導入ページはOSを挙げていません。`,
+          `${reviewLink('ragleap-core', 'ja')}、${reviewLink('lilbee', 'ja')}、${reviewLink('privategpt', 'ja')}、${reviewLink('docsgpt', 'ja')}、${reviewLink('openrag', 'ja')}、${reviewLink('txtai', 'ja')}、${reviewLink('cocoindex', 'ja')}、${reviewLink('vespa', 'ja')}の開発元はWindowsに言及しています。${reviewLink('haystack', 'ja')}の導入ページはOSを挙げていません。`,
           `フレームワークではなく完成済みのアプリは別のリストがあります：[Windows向けドキュメントチャット一覧](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)をご覧ください。`,
+          `承認制アシスタントを備えた、WSL 2のDocker Desktop向けサーバー：${reviewLink('ragleap-core', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1369,6 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Pythonを書いてローカルモデルを使う：**${reviewLink('txtai', 'ja')}または${reviewLink('haystack', 'ja')}。**ファイルが頻繁に変わり索引が追従する必要がある：**${reviewLink('cocoindex', 'ja')}。`,
           `**検索の下に置く検索エンジン：**${reviewLink('vespa', 'ja')}。ガイドが挙げるWindows 10 Proの構成が対象です。`,
           `**フレームワークではなく完成済みのアプリ：**[Windows向けドキュメントチャット一覧](/ja/power-local-llm/best-local-chat-with-documents-apps-for-windows)と[Windows向け検索アプリ](/ja/power-local-llm/best-local-ai-search-apps-for-windows)。**別のパソコン：**[Mac](/ja/power-local-llm/best-local-rag-frameworks-for-mac)と[Linux](/ja/power-local-llm/best-local-rag-frameworks-for-linux)向けのフレームワーク一覧。`,
+          `**Docker DesktopとWSL 2が使えるなら、出典付きの回答と承認制の操作：** ${reviewLink('ragleap-core', 'ja')}。`,
         ],
       },
       pick_lilbee: {
@@ -1443,9 +1518,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows向けに書かれた手順が欲しい場合は見送ってください。[導入ページ](https://docs.haystack.deepset.ai/docs/installation)はOSを挙げていません。同じページは、オプションの依存関係は既定では入らず、足りないとImportErrorが出て追加すべきパッケージ名が示されると述べています。`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: 承認制アシスタントを備えた文書回答サーバー`,
+        content: [
+          `**RagLeap CoreはMITライセンスで自分で運用するサーバーです。READMEによると、自分の文書から回答し、元のファイルを示します。** [README](https://github.com/ragleap/ragleap-core)には、ハイブリッド検索、承認を待ってから操作するアシスタント、Ollamaを使うローカル構成、そしてPythonパッケージragleap-ragとして公開されている検索エンジンが挙げられています。`,
+          `${factsLine('ragleap-core', 'ja', LABELS.ja)}`,
+          `Dockerを使いたくない方には向きません。WindowsではREADMEがWSL 2を使うDocker DesktopとGit for Windowsを求めており、インストーラーはこれまで2台のWindows機で実行されたと説明しています。テキストをパソコン内に置きたい場合は導入時にOllamaを選んでください。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨ツールの比較`,
+        title: `9つの推奨ツールの比較`,
         content: `行を横に読むと1つのツールを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。表の情報はすべてディレクトリの記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1455,7 +1539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `導入方法、WSLとDockerの要否、Pythonのバージョン、モデルの動作場所で選ぶ`,
         items: [
           `**まずWindowsでどう導入するかを確認します。**[lilbeeのサイト](https://lilbee.sh)はScoop、PowerShellスクリプト、直接ダウンロードを挙げ、[PrivateGPTのREADME](https://github.com/zylon-ai/private-gpt)はPowerShellでuvを使い、[DocsGPTのREADME](https://github.com/arc53/DocsGPT)はDockerの有無を確認するPowerShellスクリプトを使い、[OpenRAGのクイックスタート](https://docs.openr.ag/quickstart)はWSLを必須としています。`,
-          `**DockerやWSLが必要かを確認します。**DocsGPTのワンコマンドのインストーラーはDockerが必須（pipでの導入も文書化されています）、OpenRAGはWSL 2とDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopと4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackの導入ページが挙げているのは、pip、uv、Scoop、またはダウンロードです。`,
+          `**DockerやWSLが必要かを確認します。**DocsGPTのワンコマンドのインストーラーはDockerが必須（pipでの導入も文書化されています）、OpenRAGはWSL 2とDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopと4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackの導入ページが挙げているのは、pip、uv、Scoop、またはダウンロードです。RagLeap CoreにはWSL 2を使うDocker Desktopが必要です。`,
           `**Pythonのバージョンを確認します。**txtaiとHaystackはPython 3.11以降、CocoIndexは3.11〜3.13を挙げ、PrivateGPTのコマンドはuvにPython 3.11を渡し、OpenRAGのクイックスタートはPython 3.13を挙げています。プロジェクトごとに別の仮想環境を使ってください。`,
           `**モデルをどこで動かすかを決めます。**PrivateGPTはOllamaなどの稼働中のOpenAI互換モデルサーバーが必要で、DocsGPTはOllama、vLLM、その他のOpenAI互換サーバー経由のローカルモデルを挙げ、OpenRAGのクイックスタートはOpenAIのキーを使います。「動作環境」の列にはローカルまたはハイブリッドと表示されます。`,
           `**導入ページが挙げる追加要件を見込んでおきます。**txtaiのオプションの依存関係にはC++ Build Toolsが必要で、lilbeeの古いCPU向けCUDA版にはNVIDIAドライバー551.61以降が必要です。またWindows版はコード署名されていないため、初回にSmartScreenが警告することがあります。`,
@@ -1494,12 +1578,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `Windows向けのおすすめのローカルRAGフレームワークは？`, a: `導入の仕方と、どれだけコードを書くかで変わります。lilbeeは1回の導入で済む選択肢、DocsGPTはPowerShellスクリプトで入れてDockerで動かすもの、PrivateGPTはuvで入れてOllamaなどのモデルサーバーに載せるもので、txtai、CocoIndex、Haystackは土台にできるPythonライブラリです。それぞれの理由は上の各項目に書いています。` },
-          { q: `WindowsでRAGフレームワークを使うのにWSLは必要ですか？`, a: `この8本のうち、WindowsにWSLが必要だと開発元が述べているのはOpenRAGです。クイックスタートがそう述べ、Windows向けガイドはWSL 2とUbuntu、Docker Desktopを挙げています。ほかのツールの開発元のページは、Scoop、PowerShell、uv、pip、Dockerを使うWindows向けの方法を示しています。` },
-          { q: `WindowsでRAGフレームワークを使うのにDockerは必要ですか？`, a: `DocsGPTのワンコマンドのインストーラーはDockerが必須で、pipでの導入も文書化されています（Python 3.12以降と自前のPostgreSQL、Redis）。OpenRAGはWSL連携を有効にしたDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopが稼働し4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackはコンテナなしの導入を挙げており、HaystackはDockerイメージも選択肢として説明しています。` },
+          { q: `WindowsでRAGフレームワークを使うのにWSLは必要ですか？`, a: `この9本のうち、開発元がWSLに言及しているのはOpenRAGとRagLeap Coreです。OpenRAGのクイックスタートはWindowsにWSLが必要だと述べ、Windows向けガイドはWSL 2とUbuntu、Docker Desktopを挙げています。RagLeap CoreのREADMEは、Docker DesktopにWSL 2が必要だと説明しています。ほかのツールの開発元のページは、Scoop、PowerShell、uv、pip、Dockerを使うWindows向けの方法を示しています。` },
+          { q: `WindowsでRAGフレームワークを使うのにDockerは必要ですか？`, a: `DocsGPTのワンコマンドのインストーラーはDockerが必須で、pipでの導入も文書化されています（Python 3.12以降と自前のPostgreSQL、Redis）。OpenRAGはWSL連携を有効にしたDocker Desktopが必要、VespaはDocker DesktopまたはPodman Desktopが稼働し4GB以上のRAMが必要です。lilbee、PrivateGPT、txtai、CocoIndex、Haystackはコンテナなしの導入を挙げており、HaystackはDockerイメージも選択肢として説明しています。RagLeap CoreにはWSL 2を使うDocker Desktopが必要です。` },
           { q: `Windowsで、RAGライブラリにはどのPythonバージョンが必要ですか？`, a: `txtaiは3.11以降、HaystackはPyPIで3.11以降、CocoIndexは3.11〜3.13、PrivateGPTのREADMEはPython 3.11での導入、OpenRAGのクイックスタートは3.13を挙げています。バージョンが衝突しないよう、プロジェクトごとに別の仮想環境を使ってください。` },
           { q: `RAGフレームワークとベクトルデータベースの違いは何ですか？`, a: `フレームワークはファイルを読み込んで分割し、埋め込みを作り、該当箇所を取り出してモデルを呼び出します。ベクトルデータベースは埋め込みを保存し、近いものを探します。[LangChainのRAGのページ](https://docs.langchain.com/oss/python/langchain/rag)は、ベクトルストアを文書の断片とその埋め込みを保持する部分と説明しています。Vespaは両者の中間に位置し、[ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools)ではベクトルデータベースも比較しています。` },
           { q: `これらのツールはWindowsでローカルモデルを使えますか？`, a: `使えますが、方法はそれぞれ違います。txtaiのREADMEはllama.cppを挙げ、lilbeeは自分でモデルを動かしてWindows向けにVulkan版とCUDA版を挙げ、PrivateGPTとDocsGPTはOllamaなどのモデルサーバーに接続し、OpenRAGのクイックスタートはOpenAIのキーを使います。「動作環境」の列にはローカルまたはハイブリッドと表示され、ハイブリッドのツールはオンラインのモデルも呼び出せます。` },
-          { q: `これらのRAGフレームワークのうち、無料のものはどれですか？`, a: `lilbee、PrivateGPT、OpenRAG、txtai、Vespa、Haystackは無料として登録されており、DocsGPTとCocoIndexは開発元が有料の選択肢に言及しているためフリーミアムです。ホスト型モデルの提供元は自社のAPIに課金することがあり、OpenRAGのクイックスタートはOpenAIのキーを使うため、接続するモデルを確認してください。` },
+          { q: `これらのRAGフレームワークのうち、無料のものはどれですか？`, a: `lilbee、PrivateGPT、OpenRAG、txtai、Vespa、Haystackは無料として登録されており、DocsGPTとCocoIndexは開発元が有料の選択肢に言及しているためフリーミアムです。ホスト型モデルの提供元は自社のAPIに課金することがあり、OpenRAGのクイックスタートはOpenAIのキーを使うため、接続するモデルを確認してください。RagLeap Coreも無料に分類されています。` },
           { q: `PromptQuorumはこれらのリンクで収益を得ていますか？`, a: `PromptQuorumは、執筆時点でこのページのツールとアフィリエイト関係になく、ここにあるどのリンクも報酬を生みません。` },
         ],
       },
@@ -1529,8 +1613,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows向けローカルRAGフレームワークのおすすめ8選：導入して土台にできるツール`,
-      description: `Windows向けRAGフレームワーク8本：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtaiなどの導入方法、WSL・Dockerの要否、Pythonのバージョン、ライセンスを整理します。`,
+      headline: `Windows向けローカルRAGフレームワークのおすすめ9選：導入して土台にできるツール`,
+      description: `Windows向けRAGフレームワーク9本：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtaiなどの導入方法、WSL・Dockerの要否、Pythonのバージョン、ライセンスを整理します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1550,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows向けローカルRAGフレームワークのおすすめ8選：導入して土台にできるツール`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows向けローカルRAGフレームワークのおすすめ9選：導入して土台にできるツール`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -1562,11 +1646,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Windows 本地 RAG 框架推荐：8 个可安装、可在其上开发的选择`,
-    seoTitle: `Windows 本地 RAG 框架推荐：8 个可安装选择`,
-    intro: `八个工具涵盖了在 Windows 上对自己的文件做问答的主要做法：${reviewLink('lilbee', 'zh')}、${reviewLink('privategpt', 'zh')}、${reviewLink('docsgpt', 'zh')}、${reviewLink('openrag', 'zh')}、${reviewLink('txtai', 'zh')}、${reviewLink('cocoindex', 'zh')}、${reviewLink('vespa', 'zh')} 和 ${reviewLink('haystack', 'zh')}。本清单针对 RAG 框架，也就是你自己在其上开发或自己运行的库、引擎和服务器；如果想要一个现成的、能与你的文件对话的应用，请看 [Windows 文档对话应用清单](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)。范围更广的 [本地 RAG 工具推荐](/zh/local-llms/best-local-rag-tools)则针对所有电脑比较对话应用、框架和向量数据库。安装方式取自各开发者的页面，文末的表格列出了目录中归为 RAG 框架的全部 ${N} 个 Windows 工具。`,
-    metaDescription: `Windows 适用的 8 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtai 等，列出安装方式、是否需要 WSL 或 Docker、Python 版本和许可证。`,
-    twitterDescription: `在 Windows 上该装哪个 RAG 框架？按安装方式、是否需要 WSL 或 Docker 以及 Python 版本整理出 8 个选择，信息均来自各开发者自己的页面。`,
+    title: `Windows 本地 RAG 框架推荐：9 个可安装、可在其上开发的选择`,
+    seoTitle: `Windows 本地 RAG 框架推荐：9 个可安装选择`,
+    intro: `九个工具涵盖了在 Windows 上对自己的文件做问答的主要做法：${reviewLink('ragleap-core', 'zh')}、${reviewLink('lilbee', 'zh')}、${reviewLink('privategpt', 'zh')}、${reviewLink('docsgpt', 'zh')}、${reviewLink('openrag', 'zh')}、${reviewLink('txtai', 'zh')}、${reviewLink('cocoindex', 'zh')}、${reviewLink('vespa', 'zh')} 和 ${reviewLink('haystack', 'zh')}。本清单针对 RAG 框架，也就是你自己在其上开发或自己运行的库、引擎和服务器；如果想要一个现成的、能与你的文件对话的应用，请看 [Windows 文档对话应用清单](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)。范围更广的 [本地 RAG 工具推荐](/zh/local-llms/best-local-rag-tools)则针对所有电脑比较对话应用、框架和向量数据库。安装方式取自各开发者的页面，文末的表格列出了目录中归为 RAG 框架的全部 ${N} 个 Windows 工具。`,
+    metaDescription: `Windows 适用的 9 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtai 等，列出安装方式、是否需要 WSL 或 Docker、Python 版本和许可证。`,
+    twitterDescription: `在 Windows 上该装哪个 RAG 框架？按安装方式、是否需要 WSL 或 Docker 以及 Python 版本整理出 9 个选择，信息均来自各开发者自己的页面。`,
     audience: `想用自己电脑上的模型，对自己的文档构建或运行检索的 Windows 用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1608,7 +1692,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: 文件变化时让索引保持最新`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: 在 Docker Desktop 或 Podman Desktop 中运行的搜索引擎`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: 可用 pip、uv 或 conda 安装的流水线库`, anchor: 'pick-haystack' },
-      { label: `8 个推荐工具对比`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: 带审批式助手的文档问答服务器`, anchor: 'pick-ragleap-core' },
+      { label: `9 个推荐工具对比`, anchor: 'picks-table' },
       { label: `按安装方式、是否需要 WSL 和 Docker、Python 版本以及模型运行位置选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 个 Windows RAG 框架`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1623,15 +1708,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按安装方式、是否需要 WSL 和 Docker、Python 版本以及想写多少代码，选出 8 个 Windows RAG 工具，安装信息读自各开发者自己的页面。` },
+          { type: 'one-sentence', text: `按安装方式、是否需要 WSL 和 Docker、Python 版本以及想写多少代码，选出 9 个 Windows RAG 工具，安装信息读自各开发者自己的页面。` },
           { type: 'plain-terms', text: `RAG（检索增强生成）是指模型依据在你自己文件中找到的段落作答，而不只是凭记忆。框架是一套工具：把文件切成段落、建立索引，再把最合适的段落交给模型。“本地”是指模型和索引都在你自己的电脑上运行；有些工具也能调用在线模型，所以请看“运行方式”一列。` },
         ],
         items: [
           `用 Scoop 或 PowerShell 一次安装：${reviewLink('lilbee', 'zh')}。基于 Docker 的服务器：${reviewLink('docsgpt', 'zh')}。uv 加上你自己的模型服务器：${reviewLink('privategpt', 'zh')}。`,
           `需要 WSL 2 和 Docker Desktop 的一体化平台：${reviewLink('openrag', 'zh')}。在 Docker Desktop 或 Podman Desktop 中运行的搜索引擎：${reviewLink('vespa', 'zh')}。`,
           `可以在其上开发的 Python 库：${reviewLink('txtai', 'zh')}、${reviewLink('cocoindex', 'zh')} 和 ${reviewLink('haystack', 'zh')}。`,
-          `${reviewLink('lilbee', 'zh')}、${reviewLink('privategpt', 'zh')}、${reviewLink('docsgpt', 'zh')}、${reviewLink('openrag', 'zh')}、${reviewLink('txtai', 'zh')}、${reviewLink('cocoindex', 'zh')} 和 ${reviewLink('vespa', 'zh')} 的开发者提到了 Windows；${reviewLink('haystack', 'zh')} 的安装页面没有提到任何操作系统。`,
+          `${reviewLink('ragleap-core', 'zh')}、${reviewLink('lilbee', 'zh')}、${reviewLink('privategpt', 'zh')}、${reviewLink('docsgpt', 'zh')}、${reviewLink('openrag', 'zh')}、${reviewLink('txtai', 'zh')}、${reviewLink('cocoindex', 'zh')} 和 ${reviewLink('vespa', 'zh')} 的开发者提到了 Windows；${reviewLink('haystack', 'zh')} 的安装页面没有提到任何操作系统。`,
           `想要现成应用而不是框架，另有专门的清单：见 [Windows 文档对话应用清单](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)。`,
+          `面向 WSL 2 上的 Docker Desktop、带审批式助手的服务器：${reviewLink('ragleap-core', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1644,6 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**你会写 Python，想用本地模型：**${reviewLink('txtai', 'zh')} 或 ${reviewLink('haystack', 'zh')}。**文件经常变化，索引必须跟上：**${reviewLink('cocoindex', 'zh')}。`,
           `**放在检索下面的搜索引擎：**${reviewLink('vespa', 'zh')}，使用其指南提到的 Windows 10 Pro 配置。`,
           `**想要现成应用而不是框架：**[Windows 文档对话应用清单](/zh/power-local-llm/best-local-chat-with-documents-apps-for-windows)和 [Windows 搜索应用](/zh/power-local-llm/best-local-ai-search-apps-for-windows)。**换一台电脑：**[Mac](/zh/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Linux](/zh/power-local-llm/best-local-rag-frameworks-for-linux) 的框架清单。`,
+          `**如果可以接受 Docker Desktop 和 WSL 2，即可获得带出处的回答和经批准的操作：** ${reviewLink('ragleap-core', 'zh')}。`,
         ],
       },
       pick_lilbee: {
@@ -1718,9 +1805,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要专为 Windows 写的说明，就先不要选它：[安装页面](https://docs.haystack.deepset.ai/docs/installation)没有提到任何操作系统。同一页面称可选依赖默认不会安装，缺少时会抛出 ImportError 并指出要补装的包。`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: 带审批式助手的文档问答服务器`,
+        content: [
+          `**RagLeap Core 是自行托管的 MIT 许可服务器。其 README 称，它依据你的文档回答问题并指向来源文件。** [README](https://github.com/ragleap/ragleap-core) 列出了混合检索、操作需经你批准的助手、基于 Ollama 的本地选项，以及以 Python 包 ragleap-rag 发布的检索引擎。`,
+          `${factsLine('ragleap-core', 'zh', LABELS.zh)}`,
+          `如果你不想用 Docker，请跳过：在 Windows 上，README 要求带 WSL 2 的 Docker Desktop 和 Git for Windows，并称安装脚本目前只在两台 Windows 电脑上运行过。如果希望文本留在自己的电脑上，安装时请选择 Ollama。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 个推荐工具对比`,
+        title: `9 个推荐工具对比`,
         content: `横向读一行可以了解一个工具，纵向读一列可以比较同一项信息。点击名称可打开其 PromptQuorum 评测。表中所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1730,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `按安装方式、是否需要 WSL 和 Docker、Python 版本以及模型运行位置选择`,
         items: [
           `**先确认它在 Windows 上怎么安装。**[lilbee 的网站](https://lilbee.sh)列出 Scoop、PowerShell 脚本和直接下载，[PrivateGPT 的 README](https://github.com/zylon-ai/private-gpt) 在 PowerShell 中使用 uv，[DocsGPT 的 README](https://github.com/arc53/DocsGPT) 使用会检查 Docker 的 PowerShell 脚本，[OpenRAG 的快速入门](https://docs.openr.ag/quickstart)则要求使用 WSL。`,
-          `**确认是否需要 Docker 或 WSL。**DocsGPT 的一键安装脚本需要 Docker（文档中也有 pip 安装方式），OpenRAG 需要 WSL 2 加 Docker Desktop，Vespa 需要 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存；lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 的安装页面列出的则是 pip、uv、Scoop 或下载。`,
+          `**确认是否需要 Docker 或 WSL。**DocsGPT 的一键安装脚本需要 Docker（文档中也有 pip 安装方式），OpenRAG 需要 WSL 2 加 Docker Desktop，Vespa 需要 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存；lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 的安装页面列出的则是 pip、uv、Scoop 或下载。RagLeap Core 需要带 WSL 2 的 Docker Desktop。`,
           `**确认 Python 版本。**txtai 和 Haystack 列出 Python 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的命令把 Python 3.11 传给 uv，OpenRAG 的快速入门列出 Python 3.13；所以请让每个项目使用各自的虚拟环境。`,
           `**决定模型在哪里运行。**PrivateGPT 需要 Ollama 之类正在运行的兼容 OpenAI 的模型服务器，DocsGPT 列出通过 Ollama、vLLM 和其他兼容 OpenAI 的服务器使用本地模型，OpenRAG 的快速入门使用 OpenAI 密钥，“运行方式”一列显示本地或混合。`,
           `**为安装页面提到的额外要求留出准备。**txtai 的可选依赖需要 C++ Build Tools，lilbee 面向旧 CPU 的 CUDA 版本需要 NVIDIA 驱动 551.61 或更新版本，而它的 Windows 版本没有代码签名，所以首次运行时 SmartScreen 可能会发出警告。`,
@@ -1769,12 +1865,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `Windows 上最好的本地 RAG 框架是哪个？`, a: `取决于你想怎么安装，以及想写多少代码。lilbee 是一次安装就能用的选择，DocsGPT 用 PowerShell 脚本安装并在 Docker 中运行，PrivateGPT 用 uv 安装并依托 Ollama 之类的模型服务器，txtai、CocoIndex 和 Haystack 则是可以在其上开发的 Python 库。上面各条推荐都写明了理由。` },
-          { q: `在 Windows 上使用 RAG 框架需要 WSL 吗？`, a: `在这八个推荐中，OpenRAG 的开发者称 Windows 需要 WSL：它的快速入门这样说，Windows 指南则列出了 WSL 2 加 Ubuntu 和 Docker Desktop。其他推荐的开发者页面给出的是用 Scoop、PowerShell、uv、pip 或 Docker 的 Windows 做法。` },
-          { q: `在 Windows 上使用 RAG 框架需要 Docker 吗？`, a: `DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。OpenRAG 需要启用 WSL 集成的 Docker Desktop，Vespa 需要运行中的 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存。lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 列出的是不用容器的安装方式，Haystack 还把 Docker 镜像作为一种选项介绍。` },
+          { q: `在 Windows 上使用 RAG 框架需要 WSL 吗？`, a: `在这九个推荐中，OpenRAG 和 RagLeap Core 的开发者提到了 WSL。OpenRAG 的快速入门称 Windows 需要 WSL，其 Windows 指南列出了 WSL 2 加 Ubuntu 和 Docker Desktop；RagLeap Core 的 README 称 Docker Desktop 需要 WSL 2。其他推荐的开发者页面给出的是用 Scoop、PowerShell、uv、pip 或 Docker 的 Windows 做法。` },
+          { q: `在 Windows 上使用 RAG 框架需要 Docker 吗？`, a: `DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。OpenRAG 需要启用 WSL 集成的 Docker Desktop，Vespa 需要运行中的 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存。lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 列出的是不用容器的安装方式，Haystack 还把 Docker 镜像作为一种选项介绍。RagLeap Core 需要带 WSL 2 的 Docker Desktop。` },
           { q: `在 Windows 上，RAG 库需要哪个 Python 版本？`, a: `txtai 写的是 3.11+，Haystack 在 PyPI 上列出 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的 README 用 Python 3.11 安装，OpenRAG 的快速入门列出 3.13。请为每个项目使用单独的虚拟环境，避免版本冲突。` },
           { q: `RAG 框架和向量数据库有什么区别？`, a: `框架负责加载文件、切分、生成嵌入、检索段落并调用模型，向量数据库则负责存储嵌入并找出最接近的几条。[LangChain 的 RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)把向量存储描述为持久保存文档片段及其嵌入的部分。Vespa 介于两者之间，[本地 RAG 工具推荐](/zh/local-llms/best-local-rag-tools)中也比较了向量数据库。` },
           { q: `这些工具在 Windows 上能使用本地模型吗？`, a: `可以，但方式各不相同。txtai 的 README 提到 llama.cpp，lilbee 自己运行模型并列出面向 Windows 的 Vulkan 和 CUDA 构建，PrivateGPT 和 DocsGPT 连接 Ollama 之类的模型服务器，OpenRAG 的快速入门使用 OpenAI 密钥。“运行方式”一列显示本地或混合，混合型工具也可以调用在线模型。` },
-          { q: `这些 RAG 框架中哪些是免费的？`, a: `lilbee、PrivateGPT、OpenRAG、txtai、Vespa 和 Haystack 登记为免费，DocsGPT 和 CocoIndex 登记为免费增值，因为它们的开发者提到了付费选项。托管模型的提供方可能对自己的 API 收费，OpenRAG 的快速入门又使用 OpenAI 密钥，所以请确认你连接的是哪个模型。` },
+          { q: `这些 RAG 框架中哪些是免费的？`, a: `lilbee、PrivateGPT、OpenRAG、txtai、Vespa 和 Haystack 登记为免费，DocsGPT 和 CocoIndex 登记为免费增值，因为它们的开发者提到了付费选项。托管模型的提供方可能对自己的 API 收费，OpenRAG 的快速入门又使用 OpenAI 密钥，所以请确认你连接的是哪个模型。RagLeap Core 同样列为免费。` },
           { q: `PromptQuorum 会从这些链接中获利吗？`, a: `截至撰写时，PromptQuorum 与本页的工具没有任何联盟营销关系，这里的任何链接都不会带来佣金。` },
         ],
       },
@@ -1804,8 +1900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 本地 RAG 框架推荐：8 个可安装、可在其上开发的选择`,
-      description: `Windows 适用的 8 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtai 等，列出安装方式、是否需要 WSL 或 Docker、Python 版本和许可证。`,
+      headline: `Windows 本地 RAG 框架推荐：9 个可安装、可在其上开发的选择`,
+      description: `Windows 适用的 9 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtai 等，列出安装方式、是否需要 WSL 或 Docker、Python 版本和许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1825,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 本地 RAG 框架推荐：8 个可安装、可在其上开发的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 本地 RAG 框架推荐：9 个可安装、可在其上开发的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -1837,11 +1933,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Mejores frameworks RAG locales para Windows: 8 opciones para instalar y sobre las que construir`,
-    seoTitle: `Mejores frameworks RAG locales para Windows: 8 opciones`,
-    intro: `Ocho herramientas cubren las principales formas de crear respuestas sobre tus propios archivos en Windows: ${reviewLink('lilbee', 'es')}, ${reviewLink('privategpt', 'es')}, ${reviewLink('docsgpt', 'es')}, ${reviewLink('openrag', 'es')}, ${reviewLink('txtai', 'es')}, ${reviewLink('cocoindex', 'es')}, ${reviewLink('vespa', 'es')} y ${reviewLink('haystack', 'es')}. Esta lista es de frameworks RAG, es decir, bibliotecas, motores y servidores sobre los que construyes o que ejecutas tú mismo; para una app lista que conversa con tus archivos, usa la [lista de chat con documentos para Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows). La guía más amplia [Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) compara apps de chat, frameworks y bases de datos vectoriales para cualquier ordenador. Las formas de instalación proceden de la página de cada desarrollador, y la tabla final recoge las ${N} herramientas de Windows del directorio etiquetadas como frameworks RAG.`,
-    metaDescription: `Ocho frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG y txtai, con instalación, necesidad de WSL o Docker, versión de Python y licencia.`,
-    twitterDescription: `¿Qué framework RAG instalar en Windows? Ocho opciones ordenadas por forma de instalación, necesidad de WSL o Docker y versión de Python, con datos de la página de cada desarrollador.`,
+    title: `Mejores frameworks RAG locales para Windows: 9 opciones para instalar y sobre las que construir`,
+    seoTitle: `Mejores frameworks RAG locales para Windows: 9 opciones`,
+    intro: `Nueve herramientas cubren las principales formas de crear respuestas sobre tus propios archivos en Windows: ${reviewLink('ragleap-core', 'es')}, ${reviewLink('lilbee', 'es')}, ${reviewLink('privategpt', 'es')}, ${reviewLink('docsgpt', 'es')}, ${reviewLink('openrag', 'es')}, ${reviewLink('txtai', 'es')}, ${reviewLink('cocoindex', 'es')}, ${reviewLink('vespa', 'es')} y ${reviewLink('haystack', 'es')}. Esta lista es de frameworks RAG, es decir, bibliotecas, motores y servidores sobre los que construyes o que ejecutas tú mismo; para una app lista que conversa con tus archivos, usa la [lista de chat con documentos para Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows). La guía más amplia [Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) compara apps de chat, frameworks y bases de datos vectoriales para cualquier ordenador. Las formas de instalación proceden de la página de cada desarrollador, y la tabla final recoge las ${N} herramientas de Windows del directorio etiquetadas como frameworks RAG.`,
+    metaDescription: `Nueve frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG y txtai, con instalación, necesidad de WSL o Docker, versión de Python y licencia.`,
+    twitterDescription: `¿Qué framework RAG instalar en Windows? Nueve opciones ordenadas por forma de instalación, necesidad de WSL o Docker y versión de Python, con datos de la página de cada desarrollador.`,
     audience: `Usuarios de Windows que quieren crear o ejecutar recuperación sobre sus propios documentos con modelos en su propio PC`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1883,7 +1979,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: Mantiene el índice al día cuando cambian tus archivos`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Motor de búsqueda ejecutado en Docker Desktop o Podman Desktop`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: Biblioteca de pipelines para pip, uv o conda`, anchor: 'pick-haystack' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: Servidor de respuestas sobre documentos con asistentes bajo aprobación`, anchor: 'pick-ragleap-core' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según la forma de instalación, la necesidad de WSL y Docker, la versión de Python y dónde se ejecuta el modelo`, anchor: 'how-to-choose' },
       { label: `Los ${N} frameworks RAG para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1898,15 +1995,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho herramientas RAG para Windows elegidas por forma de instalación, necesidad de WSL y Docker, versión de Python y cuánto quieres programar, con datos de instalación leídos en la página de cada desarrollador.` },
+          { type: 'one-sentence', text: `Nueve herramientas RAG para Windows elegidas por forma de instalación, necesidad de WSL y Docker, versión de Python y cuánto quieres programar, con datos de instalación leídos en la página de cada desarrollador.` },
           { type: 'plain-terms', text: `RAG (generación aumentada por recuperación) significa que un modelo responde a partir de pasajes encontrados en tus propios archivos y no solo de su memoria. Un framework es el conjunto de herramientas que divide los archivos en pasajes, los indexa y entrega los mejores a un modelo. «Local» significa que el modelo y el índice se ejecutan en tu propio PC; varias herramientas también pueden llamar a modelos en línea, así que revisa la columna Ejecución.` },
         ],
         items: [
           `Una instalación con Scoop o PowerShell: ${reviewLink('lilbee', 'es')}. Un servidor con Docker: ${reviewLink('docsgpt', 'es')}. uv más tu propio servidor de modelos: ${reviewLink('privategpt', 'es')}.`,
           `Una plataforma integrada que necesita WSL 2 y Docker Desktop: ${reviewLink('openrag', 'es')}. Un motor de búsqueda en Docker Desktop o Podman Desktop: ${reviewLink('vespa', 'es')}.`,
           `Bibliotecas de Python sobre las que construir: ${reviewLink('txtai', 'es')}, ${reviewLink('cocoindex', 'es')} y ${reviewLink('haystack', 'es')}.`,
-          `Los desarrolladores de ${reviewLink('lilbee', 'es')}, ${reviewLink('privategpt', 'es')}, ${reviewLink('docsgpt', 'es')}, ${reviewLink('openrag', 'es')}, ${reviewLink('txtai', 'es')}, ${reviewLink('cocoindex', 'es')} y ${reviewLink('vespa', 'es')} mencionan Windows; la página de instalación de ${reviewLink('haystack', 'es')} no menciona ningún sistema operativo.`,
+          `Los desarrolladores de ${reviewLink('ragleap-core', 'es')}, ${reviewLink('lilbee', 'es')}, ${reviewLink('privategpt', 'es')}, ${reviewLink('docsgpt', 'es')}, ${reviewLink('openrag', 'es')}, ${reviewLink('txtai', 'es')}, ${reviewLink('cocoindex', 'es')} y ${reviewLink('vespa', 'es')} mencionan Windows; la página de instalación de ${reviewLink('haystack', 'es')} no menciona ningún sistema operativo.`,
           `Una app lista en lugar de un framework tiene su propia lista: consulta la [lista de chat con documentos para Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows).`,
+          `Un servidor para Docker Desktop con WSL 2 y asistentes bajo aprobación: ${reviewLink('ragleap-core', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1919,6 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Escribes Python y quieres modelos locales:** ${reviewLink('txtai', 'es')} o ${reviewLink('haystack', 'es')}. **Tus archivos cambian a menudo y el índice debe seguirlos:** ${reviewLink('cocoindex', 'es')}.`,
           `**Un motor de búsqueda bajo tu recuperación:** ${reviewLink('vespa', 'es')}, con la configuración de Windows 10 Pro que menciona su guía.`,
           `**Una app lista en lugar de un framework:** la [lista de chat con documentos para Windows](/es/power-local-llm/best-local-chat-with-documents-apps-for-windows) y las [apps de búsqueda para Windows](/es/power-local-llm/best-local-ai-search-apps-for-windows). **Otro ordenador:** las listas de frameworks para [Mac](/es/power-local-llm/best-local-rag-frameworks-for-mac) y [Linux](/es/power-local-llm/best-local-rag-frameworks-for-linux).`,
+          `**Respuestas con fuente y acciones aprobadas, si te encajan Docker Desktop y WSL 2:** ${reviewLink('ragleap-core', 'es')}.`,
         ],
       },
       pick_lilbee: {
@@ -1993,9 +2092,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres instrucciones escritas para Windows: [la página de instalación](https://docs.haystack.deepset.ai/docs/installation) no menciona ningún sistema operativo. La misma página dice que las dependencias opcionales no se instalan por defecto y que una ausente provoca un ImportError que nombra el paquete que hay que añadir.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: Servidor de respuestas sobre documentos con asistentes bajo aprobación`,
+        content: [
+          `**RagLeap Core es un servidor con licencia MIT que alojas tú mismo y que, según su README, responde a partir de tus documentos remitiendo al archivo de origen.** El [README](https://github.com/ragleap/ragleap-core) menciona búsqueda híbrida, asistentes cuyas acciones esperan tu aprobación, una opción local con Ollama y el motor de recuperación publicado como paquete de Python ragleap-rag.`,
+          `${factsLine('ragleap-core', 'es', LABELS.es)}`,
+          `No es para ti si no quieres Docker: en Windows el README pide Docker Desktop con WSL 2 y Git for Windows, y dice que el instalador se ha ejecutado hasta ahora en dos equipos con Windows. Elige Ollama al instalar si el texto debe quedarse en tu PC.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para comparar una herramienta o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos de la tabla proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2005,7 +2113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Elige según la forma de instalación, la necesidad de WSL y Docker, la versión de Python y dónde se ejecuta el modelo`,
         items: [
           `**Comprueba primero cómo se instala en Windows.** [El sitio de lilbee](https://lilbee.sh) menciona Scoop, un script de PowerShell y una descarga directa, el [README de PrivateGPT](https://github.com/zylon-ai/private-gpt) usa uv en PowerShell, el [README de DocsGPT](https://github.com/arc53/DocsGPT) usa un script de PowerShell que comprueba si hay Docker, y el [inicio rápido de OpenRAG](https://docs.openr.ag/quickstart) exige WSL.`,
-          `**Comprueba si necesitas Docker o WSL.** El instalador de un solo comando de DocsGPT exige Docker (también hay una instalación con pip documentada), OpenRAG necesita WSL 2 con Docker Desktop, y Vespa necesita Docker Desktop o Podman Desktop con al menos 4 GB de RAM; las páginas de instalación de lilbee, PrivateGPT, txtai, CocoIndex y Haystack mencionan en cambio pip, uv, Scoop o una descarga.`,
+          `**Comprueba si necesitas Docker o WSL.** El instalador de un solo comando de DocsGPT exige Docker (también hay una instalación con pip documentada), OpenRAG necesita WSL 2 con Docker Desktop, y Vespa necesita Docker Desktop o Podman Desktop con al menos 4 GB de RAM; las páginas de instalación de lilbee, PrivateGPT, txtai, CocoIndex y Haystack mencionan en cambio pip, uv, Scoop o una descarga. RagLeap Core necesita Docker Desktop con WSL 2.`,
           `**Comprueba la versión de Python.** txtai y Haystack mencionan Python 3.11 o posterior, CocoIndex menciona 3.11 a 3.13, el comando de PrivateGPT pasa Python 3.11 a uv y el inicio rápido de OpenRAG menciona Python 3.13; mantén por tanto cada proyecto en su propio entorno virtual.`,
           `**Decide dónde se ejecuta el modelo.** PrivateGPT necesita un servidor de modelos compatible con OpenAI en ejecución, como Ollama, DocsGPT menciona modelos locales mediante Ollama, vLLM y otros servidores compatibles con OpenAI, el inicio rápido de OpenRAG usa una clave de OpenAI, y la columna Ejecución muestra Local o Híbrido.`,
           `**Prevé los extras que menciona una página de instalación.** Las dependencias opcionales de txtai necesitan las C++ Build Tools, y la compilación CUDA de lilbee para CPU antiguas requiere el controlador de NVIDIA 551.61 o posterior, mientras que su compilación de Windows no está firmada, así que SmartScreen puede avisar la primera vez.`,
@@ -2044,12 +2152,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es el mejor framework RAG local para Windows?`, a: `Depende de cómo quieras instalarlo y de cuánto quieras programar. lilbee es la opción de una sola instalación, DocsGPT se instala con un script de PowerShell y funciona en Docker, PrivateGPT se instala con uv y se apoya en un servidor de modelos como Ollama, y txtai, CocoIndex y Haystack son las bibliotecas de Python sobre las que construir. Las opciones de arriba dan el motivo de cada una.` },
-          { q: `¿Necesito WSL en Windows para un framework RAG?`, a: `De estas ocho opciones, OpenRAG es aquella cuyo desarrollador dice que Windows requiere WSL: lo dice su guía de inicio rápido, y su guía de Windows menciona WSL 2 con Ubuntu y Docker Desktop. Las páginas de los desarrolladores de las demás opciones indican en cambio vías para Windows con Scoop, PowerShell, uv, pip o Docker.` },
-          { q: `¿Necesito Docker en Windows para un framework RAG?`, a: `El instalador de un solo comando de DocsGPT exige Docker, y también hay una instalación con pip documentada (Python 3.12 o posterior con tu propio PostgreSQL y Redis). OpenRAG necesita Docker Desktop con integración de WSL, y Vespa necesita Docker Desktop o Podman Desktop en ejecución con al menos 4 GB de RAM. lilbee, PrivateGPT, txtai, CocoIndex y Haystack mencionan instalaciones sin contenedor, y Haystack describe además imágenes de Docker como opción.` },
+          { q: `¿Necesito WSL en Windows para un framework RAG?`, a: `De estas nueve opciones, OpenRAG y RagLeap Core son aquellas cuyos desarrolladores mencionan WSL. La guía de inicio rápido de OpenRAG dice que Windows lo requiere, su guía de Windows menciona WSL 2 con Ubuntu y Docker Desktop, y el README de RagLeap Core indica que Docker Desktop necesita WSL 2. Las páginas de los desarrolladores de las demás opciones indican en cambio vías para Windows con Scoop, PowerShell, uv, pip o Docker.` },
+          { q: `¿Necesito Docker en Windows para un framework RAG?`, a: `El instalador de un solo comando de DocsGPT exige Docker, y también hay una instalación con pip documentada (Python 3.12 o posterior con tu propio PostgreSQL y Redis). OpenRAG necesita Docker Desktop con integración de WSL, y Vespa necesita Docker Desktop o Podman Desktop en ejecución con al menos 4 GB de RAM. lilbee, PrivateGPT, txtai, CocoIndex y Haystack mencionan instalaciones sin contenedor, y Haystack describe además imágenes de Docker como opción. RagLeap Core necesita Docker Desktop con WSL 2.` },
           { q: `¿Qué versión de Python necesitan las bibliotecas RAG en Windows?`, a: `txtai dice 3.11+, Haystack indica 3.11 o posterior en PyPI, CocoIndex menciona 3.11 a 3.13, el README de PrivateGPT instala con Python 3.11, y el inicio rápido de OpenRAG menciona 3.13. Usa un entorno virtual aparte para cada proyecto para que las versiones no choquen.` },
           { q: `¿Qué diferencia hay entre un framework RAG y una base de datos vectorial?`, a: `Un framework carga archivos, los divide, crea embeddings, recupera pasajes y llama a un modelo, mientras que una base de datos vectorial almacena los embeddings y encuentra los más cercanos. [La página RAG de LangChain](https://docs.langchain.com/oss/python/langchain/rag) describe un almacén vectorial como la parte que conserva los fragmentos de documentos y sus embeddings. Vespa se sitúa entre ambos, y la guía [Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) compara bases de datos vectoriales.` },
           { q: `¿Pueden estas herramientas usar modelos locales en Windows?`, a: `Sí, de formas distintas. El README de txtai menciona llama.cpp, lilbee ejecuta los modelos por sí mismo y menciona compilaciones Vulkan y CUDA para Windows, PrivateGPT y DocsGPT se conectan a un servidor de modelos como Ollama, y el inicio rápido de OpenRAG usa una clave de OpenAI. La columna Ejecución muestra Local o Híbrido, y una herramienta híbrida también puede llamar a modelos en línea.` },
-          { q: `¿Cuáles de estos frameworks RAG son gratuitos?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa y Haystack figuran como gratuitos, y DocsGPT y CocoIndex como freemium porque sus desarrolladores mencionan opciones de pago. Un proveedor de modelos alojados puede cobrar por su propia API, y el inicio rápido de OpenRAG usa una clave de OpenAI; comprueba por tanto qué modelo conectas.` },
+          { q: `¿Cuáles de estos frameworks RAG son gratuitos?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa y Haystack figuran como gratuitos, y DocsGPT y CocoIndex como freemium porque sus desarrolladores mencionan opciones de pago. Un proveedor de modelos alojados puede cobrar por su propia API, y el inicio rápido de OpenRAG usa una clave de OpenAI; comprueba por tanto qué modelo conectas. RagLeap Core también figura como gratuito.` },
           { q: `¿Gana dinero PromptQuorum con estos enlaces?`, a: `PromptQuorum no tiene ninguna relación de afiliación con las herramientas de esta página en el momento de la redacción, y ningún enlace de aquí genera comisión.` },
         ],
       },
@@ -2079,8 +2187,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores frameworks RAG locales para Windows: 8 opciones para instalar y sobre las que construir`,
-      description: `Ocho frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG y txtai, con instalación, necesidad de WSL o Docker, versión de Python y licencia.`,
+      headline: `Mejores frameworks RAG locales para Windows: 9 opciones para instalar y sobre las que construir`,
+      description: `Nueve frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG y txtai, con instalación, necesidad de WSL o Docker, versión de Python y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2100,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores frameworks RAG locales para Windows: 8 opciones para instalar y sobre las que construir`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores frameworks RAG locales para Windows: 9 opciones para instalar y sobre las que construir`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -2112,11 +2220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Melhores frameworks RAG locais para Windows: 8 opções para instalar e usar como base`,
-    seoTitle: `Melhores frameworks RAG locais para Windows: 8 opções`,
-    intro: `Oito ferramentas cobrem as principais formas de criar respostas sobre seus próprios arquivos no Windows: ${reviewLink('lilbee', 'pt')}, ${reviewLink('privategpt', 'pt')}, ${reviewLink('docsgpt', 'pt')}, ${reviewLink('openrag', 'pt')}, ${reviewLink('txtai', 'pt')}, ${reviewLink('cocoindex', 'pt')}, ${reviewLink('vespa', 'pt')} e ${reviewLink('haystack', 'pt')}. Esta lista é de frameworks RAG, isto é, bibliotecas, mecanismos e servidores sobre os quais você constrói ou que você mesmo executa; para um app pronto que conversa com seus arquivos, use a [lista de chat com documentos para Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows). O guia mais amplo [Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) compara apps de chat, frameworks e bancos de dados vetoriais para qualquer computador. As formas de instalação vêm da página de cada desenvolvedor, e a tabela final reúne as ${N} ferramentas para Windows do diretório marcadas como frameworks RAG.`,
-    metaDescription: `Oito frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG e txtai, com instalação, necessidade de WSL ou Docker, versão do Python e licença.`,
-    twitterDescription: `Qual framework RAG instalar no Windows? Oito opções organizadas por forma de instalação, necessidade de WSL ou Docker e versão do Python, com dados da página de cada desenvolvedor.`,
+    title: `Melhores frameworks RAG locais para Windows: 9 opções para instalar e usar como base`,
+    seoTitle: `Melhores frameworks RAG locais para Windows: 9 opções`,
+    intro: `Nove ferramentas cobrem as principais formas de criar respostas sobre seus próprios arquivos no Windows: ${reviewLink('ragleap-core', 'pt')}, ${reviewLink('lilbee', 'pt')}, ${reviewLink('privategpt', 'pt')}, ${reviewLink('docsgpt', 'pt')}, ${reviewLink('openrag', 'pt')}, ${reviewLink('txtai', 'pt')}, ${reviewLink('cocoindex', 'pt')}, ${reviewLink('vespa', 'pt')} e ${reviewLink('haystack', 'pt')}. Esta lista é de frameworks RAG, isto é, bibliotecas, mecanismos e servidores sobre os quais você constrói ou que você mesmo executa; para um app pronto que conversa com seus arquivos, use a [lista de chat com documentos para Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows). O guia mais amplo [Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) compara apps de chat, frameworks e bancos de dados vetoriais para qualquer computador. As formas de instalação vêm da página de cada desenvolvedor, e a tabela final reúne as ${N} ferramentas para Windows do diretório marcadas como frameworks RAG.`,
+    metaDescription: `Nove frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG e txtai, com instalação, necessidade de WSL ou Docker, versão do Python e licença.`,
+    twitterDescription: `Qual framework RAG instalar no Windows? Nove opções organizadas por forma de instalação, necessidade de WSL ou Docker e versão do Python, com dados da página de cada desenvolvedor.`,
     audience: `Usuários de Windows que querem criar ou executar recuperação sobre seus próprios documentos com modelos no próprio PC`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2158,7 +2266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: Mantém o índice atualizado quando seus arquivos mudam`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Mecanismo de busca executado no Docker Desktop ou no Podman Desktop`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: Biblioteca de pipelines para pip, uv ou conda`, anchor: 'pick-haystack' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: Servidor de respostas sobre documentos com assistentes sob aprovação`, anchor: 'pick-ragleap-core' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pela forma de instalação, pela necessidade de WSL e Docker, pela versão do Python e pelo lugar onde o modelo roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} frameworks RAG para Windows do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2173,15 +2282,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito ferramentas RAG para Windows escolhidas por forma de instalação, necessidade de WSL e Docker, versão do Python e quanto você quer programar, com dados de instalação lidos na página de cada desenvolvedor.` },
+          { type: 'one-sentence', text: `Nove ferramentas RAG para Windows escolhidas por forma de instalação, necessidade de WSL e Docker, versão do Python e quanto você quer programar, com dados de instalação lidos na página de cada desenvolvedor.` },
           { type: 'plain-terms', text: `RAG (geração aumentada por recuperação) significa que um modelo responde a partir de trechos encontrados nos seus próprios arquivos, e não só da própria memória. Um framework é o conjunto de ferramentas que divide os arquivos em trechos, os indexa e entrega os melhores a um modelo. “Local” significa que o modelo e o índice rodam no seu próprio PC; várias ferramentas também podem chamar modelos online, então confira a coluna Execução.` },
         ],
         items: [
           `Uma instalação com Scoop ou PowerShell: ${reviewLink('lilbee', 'pt')}. Um servidor com Docker: ${reviewLink('docsgpt', 'pt')}. uv mais o seu próprio servidor de modelos: ${reviewLink('privategpt', 'pt')}.`,
           `Uma plataforma integrada que exige WSL 2 e Docker Desktop: ${reviewLink('openrag', 'pt')}. Um mecanismo de busca no Docker Desktop ou no Podman Desktop: ${reviewLink('vespa', 'pt')}.`,
           `Bibliotecas Python para construir: ${reviewLink('txtai', 'pt')}, ${reviewLink('cocoindex', 'pt')} e ${reviewLink('haystack', 'pt')}.`,
-          `Os desenvolvedores de ${reviewLink('lilbee', 'pt')}, ${reviewLink('privategpt', 'pt')}, ${reviewLink('docsgpt', 'pt')}, ${reviewLink('openrag', 'pt')}, ${reviewLink('txtai', 'pt')}, ${reviewLink('cocoindex', 'pt')} e ${reviewLink('vespa', 'pt')} citam o Windows; a página de instalação do ${reviewLink('haystack', 'pt')} não cita nenhum sistema operacional.`,
+          `Os desenvolvedores de ${reviewLink('ragleap-core', 'pt')}, ${reviewLink('lilbee', 'pt')}, ${reviewLink('privategpt', 'pt')}, ${reviewLink('docsgpt', 'pt')}, ${reviewLink('openrag', 'pt')}, ${reviewLink('txtai', 'pt')}, ${reviewLink('cocoindex', 'pt')} e ${reviewLink('vespa', 'pt')} citam o Windows; a página de instalação do ${reviewLink('haystack', 'pt')} não cita nenhum sistema operacional.`,
           `Um app pronto em vez de um framework tem a sua própria lista: veja a [lista de chat com documentos para Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows).`,
+          `Um servidor para Docker Desktop com WSL 2 e assistentes sob aprovação: ${reviewLink('ragleap-core', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2194,6 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Você escreve Python e quer modelos locais:** ${reviewLink('txtai', 'pt')} ou ${reviewLink('haystack', 'pt')}. **Seus arquivos mudam com frequência e o índice precisa acompanhar:** ${reviewLink('cocoindex', 'pt')}.`,
           `**Um mecanismo de busca sob a sua recuperação:** ${reviewLink('vespa', 'pt')}, na configuração do Windows 10 Pro que o guia dele cita.`,
           `**Um app pronto em vez de um framework:** a [lista de chat com documentos para Windows](/pt/power-local-llm/best-local-chat-with-documents-apps-for-windows) e os [apps de busca para Windows](/pt/power-local-llm/best-local-ai-search-apps-for-windows). **Outro computador:** as listas de frameworks para [Mac](/pt/power-local-llm/best-local-rag-frameworks-for-mac) e [Linux](/pt/power-local-llm/best-local-rag-frameworks-for-linux).`,
+          `**Respostas com fonte e ações aprovadas, se o Docker Desktop e o WSL 2 servem para você:** ${reviewLink('ragleap-core', 'pt')}.`,
         ],
       },
       pick_lilbee: {
@@ -2268,9 +2379,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descarte-o se você quer instruções escritas para o Windows: [a página de instalação](https://docs.haystack.deepset.ai/docs/installation) não cita nenhum sistema operacional. A mesma página diz que as dependências opcionais não são instaladas por padrão e que uma ausente gera um ImportError que nomeia o pacote a adicionar.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: Servidor de respostas sobre documentos com assistentes sob aprovação`,
+        content: [
+          `**RagLeap Core é um servidor com licença MIT que você mesmo hospeda e que, segundo o README, responde a partir dos seus documentos apontando o arquivo de origem.** O [README](https://github.com/ragleap/ragleap-core) cita busca híbrida, assistentes cujas ações aguardam a sua aprovação, uma opção local com o Ollama e o mecanismo de recuperação publicado como o pacote Python ragleap-rag.`,
+          `${factsLine('ragleap-core', 'pt', LABELS.pt)}`,
+          `Não é para você se não quer usar Docker: no Windows, o README pede o Docker Desktop com WSL 2 e o Git for Windows e diz que o instalador foi executado até agora em duas máquinas com Windows. Escolha o Ollama na instalação se o texto precisar ficar no seu PC.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para comparar uma ferramenta ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados da tabela vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2280,7 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Escolha pela forma de instalação, pela necessidade de WSL e Docker, pela versão do Python e pelo lugar onde o modelo roda`,
         items: [
           `**Confira primeiro como ele se instala no Windows.** [O site do lilbee](https://lilbee.sh) cita Scoop, um script do PowerShell e um download direto, o [README do PrivateGPT](https://github.com/zylon-ai/private-gpt) usa uv no PowerShell, o [README do DocsGPT](https://github.com/arc53/DocsGPT) usa um script do PowerShell que verifica se há Docker, e o [início rápido do OpenRAG](https://docs.openr.ag/quickstart) exige WSL.`,
-          `**Confira se você precisa de Docker ou WSL.** O instalador de um só comando do DocsGPT exige Docker (uma instalação com pip também está documentada), o OpenRAG precisa de WSL 2 com Docker Desktop, e o Vespa precisa de Docker Desktop ou Podman Desktop com pelo menos 4 GB de RAM; as páginas de instalação de lilbee, PrivateGPT, txtai, CocoIndex e Haystack citam pip, uv, Scoop ou um download.`,
+          `**Confira se você precisa de Docker ou WSL.** O instalador de um só comando do DocsGPT exige Docker (uma instalação com pip também está documentada), o OpenRAG precisa de WSL 2 com Docker Desktop, e o Vespa precisa de Docker Desktop ou Podman Desktop com pelo menos 4 GB de RAM; as páginas de instalação de lilbee, PrivateGPT, txtai, CocoIndex e Haystack citam pip, uv, Scoop ou um download. O RagLeap Core precisa do Docker Desktop com WSL 2.`,
           `**Confira a versão do Python.** txtai e Haystack citam Python 3.11 ou mais recente, o CocoIndex cita 3.11 a 3.13, o comando do PrivateGPT passa Python 3.11 ao uv e o início rápido do OpenRAG cita Python 3.13; mantenha por isso cada projeto em seu próprio ambiente virtual.`,
           `**Decida onde o modelo roda.** O PrivateGPT precisa de um servidor de modelos compatível com a OpenAI em execução, como o Ollama, o DocsGPT cita modelos locais via Ollama, vLLM e outros servidores compatíveis com a OpenAI, o início rápido do OpenRAG usa uma chave da OpenAI, e a coluna Execução mostra Local ou Híbrido.`,
           `**Preveja os extras que uma página de instalação cita.** As dependências opcionais do txtai exigem as C++ Build Tools, e a compilação CUDA do lilbee para CPUs antigas exige o driver da NVIDIA 551.61 ou mais recente, enquanto a compilação dele para Windows não é assinada, então o SmartScreen pode avisar na primeira vez.`,
@@ -2319,12 +2439,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor framework RAG local para Windows?`, a: `Depende de como você quer instalar e de quanto quer programar. O lilbee é a escolha de instalação única, o DocsGPT se instala com um script do PowerShell e roda no Docker, o PrivateGPT se instala com uv e usa um servidor de modelos como o Ollama, e txtai, CocoIndex e Haystack são as bibliotecas Python para construir. As opções acima dão o motivo de cada uma.` },
-          { q: `Preciso de WSL no Windows para um framework RAG?`, a: `Entre estas oito opções, o OpenRAG é aquela cujo desenvolvedor diz que o Windows exige WSL: o guia de início rápido diz isso, e o guia para Windows cita WSL 2 com Ubuntu e Docker Desktop. As páginas dos desenvolvedores das demais opções indicam caminhos para Windows com Scoop, PowerShell, uv, pip ou Docker.` },
-          { q: `Preciso de Docker no Windows para um framework RAG?`, a: `O instalador de um só comando do DocsGPT exige Docker, e uma instalação com pip também está documentada (Python 3.12 ou mais recente com o seu próprio PostgreSQL e Redis). O OpenRAG precisa de Docker Desktop com integração do WSL, e o Vespa precisa de Docker Desktop ou Podman Desktop em execução com pelo menos 4 GB de RAM. lilbee, PrivateGPT, txtai, CocoIndex e Haystack citam instalações sem contêiner, e o Haystack também descreve imagens Docker como opção.` },
+          { q: `Preciso de WSL no Windows para um framework RAG?`, a: `Entre estas nove opções, OpenRAG e RagLeap Core são aquelas cujos desenvolvedores citam o WSL. O guia de início rápido do OpenRAG diz que o Windows o exige, o guia para Windows cita WSL 2 com Ubuntu e Docker Desktop, e o README do RagLeap Core diz que o Docker Desktop precisa do WSL 2. As páginas dos desenvolvedores das demais opções indicam caminhos para Windows com Scoop, PowerShell, uv, pip ou Docker.` },
+          { q: `Preciso de Docker no Windows para um framework RAG?`, a: `O instalador de um só comando do DocsGPT exige Docker, e uma instalação com pip também está documentada (Python 3.12 ou mais recente com o seu próprio PostgreSQL e Redis). O OpenRAG precisa de Docker Desktop com integração do WSL, e o Vespa precisa de Docker Desktop ou Podman Desktop em execução com pelo menos 4 GB de RAM. lilbee, PrivateGPT, txtai, CocoIndex e Haystack citam instalações sem contêiner, e o Haystack também descreve imagens Docker como opção. O RagLeap Core precisa do Docker Desktop com WSL 2.` },
           { q: `Qual versão do Python as bibliotecas RAG exigem no Windows?`, a: `O txtai diz 3.11+, o Haystack cita 3.11 ou mais recente no PyPI, o CocoIndex cita 3.11 a 3.13, o README do PrivateGPT instala com Python 3.11, e o início rápido do OpenRAG cita 3.13. Use um ambiente virtual separado para cada projeto, para que as versões não entrem em conflito.` },
           { q: `Qual a diferença entre um framework RAG e um banco de dados vetorial?`, a: `Um framework carrega arquivos, divide-os, cria embeddings, recupera trechos e chama um modelo, enquanto um banco de dados vetorial armazena os embeddings e encontra os mais próximos. [A página de RAG do LangChain](https://docs.langchain.com/oss/python/langchain/rag) descreve um armazenamento vetorial como a parte que guarda os trechos de documentos e seus embeddings. O Vespa fica entre os dois, e o guia [Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) compara bancos de dados vetoriais.` },
           { q: `Estas ferramentas podem usar modelos locais no Windows?`, a: `Sim, de formas diferentes. O README do txtai cita llama.cpp, o lilbee executa os modelos por conta própria e cita compilações Vulkan e CUDA para Windows, PrivateGPT e DocsGPT se conectam a um servidor de modelos como o Ollama, e o início rápido do OpenRAG usa uma chave da OpenAI. A coluna Execução mostra Local ou Híbrido, e uma ferramenta híbrida também pode chamar modelos online.` },
-          { q: `Quais destes frameworks RAG são gratuitos?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa e Haystack constam como gratuitos, e DocsGPT e CocoIndex como freemium porque seus desenvolvedores citam opções pagas. Um provedor de modelos hospedados pode cobrar pela própria API, e o início rápido do OpenRAG usa uma chave da OpenAI; confira por isso qual modelo você conecta.` },
+          { q: `Quais destes frameworks RAG são gratuitos?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa e Haystack constam como gratuitos, e DocsGPT e CocoIndex como freemium porque seus desenvolvedores citam opções pagas. Um provedor de modelos hospedados pode cobrar pela própria API, e o início rápido do OpenRAG usa uma chave da OpenAI; confira por isso qual modelo você conecta. O RagLeap Core também consta como gratuito.` },
           { q: `A PromptQuorum ganha dinheiro com estes links?`, a: `A PromptQuorum não tem nenhuma relação de afiliação com as ferramentas desta página no momento da redação, e nenhum link aqui gera comissão.` },
         ],
       },
@@ -2354,8 +2474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores frameworks RAG locais para Windows: 8 opções para instalar e usar como base`,
-      description: `Oito frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG e txtai, com instalação, necessidade de WSL ou Docker, versão do Python e licença.`,
+      headline: `Melhores frameworks RAG locais para Windows: 9 opções para instalar e usar como base`,
+      description: `Nove frameworks RAG para Windows: lilbee, PrivateGPT, DocsGPT, OpenRAG e txtai, com instalação, necessidade de WSL ou Docker, versão do Python e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2375,7 +2495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores frameworks RAG locais para Windows: 8 opções para instalar e usar como base`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores frameworks RAG locais para Windows: 9 opções para instalar e usar como base`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -2387,11 +2507,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `أفضل أطر RAG المحلية لنظام Windows: 8 خيارات للتثبيت والبناء عليها`,
-    seoTitle: `أفضل أطر RAG المحلية لنظام Windows: 8 خيارات`,
-    intro: `تغطي ثماني أدوات الطرق الرئيسية لبناء إجابات عن ملفاتك الخاصة على Windows: ${reviewLink('lilbee', 'ar')} و${reviewLink('privategpt', 'ar')} و${reviewLink('docsgpt', 'ar')} و${reviewLink('openrag', 'ar')} و${reviewLink('txtai', 'ar')} و${reviewLink('cocoindex', 'ar')} و${reviewLink('vespa', 'ar')} و${reviewLink('haystack', 'ar')}. هذه القائمة مخصصة لأطر RAG، أي المكتبات والمحركات والخوادم التي تبني عليها أو تشغّلها بنفسك؛ وللحصول على تطبيق جاهز يتحدث مع ملفاتك استخدم [قائمة الدردشة مع المستندات لنظام Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows). ويقارن الدليل الأوسع [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) بين تطبيقات الدردشة والأطر وقواعد البيانات المتجهية لأي جهاز. تأتي طرق التثبيت من صفحة مطوّر كل أداة، ويسرد الجدول الأخير جميع أدوات Windows البالغ عددها ${N} في الدليل المصنّفة أطر RAG.`,
-    metaDescription: `ثمانية أطر RAG لنظام Windows: lilbee وPrivateGPT وDocsGPT وOpenRAG وtxtai وغيرها، مع طريقة التثبيت والحاجة إلى WSL أو Docker وإصدار Python والرخصة.`,
-    twitterDescription: `أي إطار RAG تثبّت على Windows؟ ثمانية خيارات مرتبة حسب طريقة التثبيت والحاجة إلى WSL أو Docker وإصدار Python، بمعلومات من صفحة مطوّر كل أداة.`,
+    title: `أفضل أطر RAG المحلية لنظام Windows: 9 خيارات للتثبيت والبناء عليها`,
+    seoTitle: `أفضل أطر RAG المحلية لنظام Windows: 9 خيارات`,
+    intro: `تغطي تسع أدوات الطرق الرئيسية لبناء إجابات عن ملفاتك الخاصة على Windows: ${reviewLink('ragleap-core', 'ar')} و${reviewLink('lilbee', 'ar')} و${reviewLink('privategpt', 'ar')} و${reviewLink('docsgpt', 'ar')} و${reviewLink('openrag', 'ar')} و${reviewLink('txtai', 'ar')} و${reviewLink('cocoindex', 'ar')} و${reviewLink('vespa', 'ar')} و${reviewLink('haystack', 'ar')}. هذه القائمة مخصصة لأطر RAG، أي المكتبات والمحركات والخوادم التي تبني عليها أو تشغّلها بنفسك؛ وللحصول على تطبيق جاهز يتحدث مع ملفاتك استخدم [قائمة الدردشة مع المستندات لنظام Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows). ويقارن الدليل الأوسع [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) بين تطبيقات الدردشة والأطر وقواعد البيانات المتجهية لأي جهاز. تأتي طرق التثبيت من صفحة مطوّر كل أداة، ويسرد الجدول الأخير جميع أدوات Windows البالغ عددها ${N} في الدليل المصنّفة أطر RAG.`,
+    metaDescription: `تسعة أطر RAG لنظام Windows: lilbee وPrivateGPT وDocsGPT وOpenRAG وtxtai وغيرها، مع طريقة التثبيت والحاجة إلى WSL أو Docker وإصدار Python والرخصة.`,
+    twitterDescription: `أي إطار RAG تثبّت على Windows؟ تسعة خيارات مرتبة حسب طريقة التثبيت والحاجة إلى WSL أو Docker وإصدار Python، بمعلومات من صفحة مطوّر كل أداة.`,
     audience: `مستخدمو Windows الذين يريدون بناء استرجاع على مستنداتهم الخاصة أو تشغيله بنماذج على حاسوبهم الشخصي`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2433,7 +2553,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: يُبقي الفهرس محدّثًا عند تغيّر ملفاتك`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: محرك بحث يعمل في Docker Desktop أو Podman Desktop`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: مكتبة خطوط معالجة لـ pip أو uv أو conda`, anchor: 'pick-haystack' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: خادم إجابات من المستندات بمساعدين يعملون بموافقتك`, anchor: 'pick-ragleap-core' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب طريقة التثبيت والحاجة إلى WSL وDocker وإصدار Python ومكان تشغيل النموذج`, anchor: 'how-to-choose' },
       { label: `جميع أطر RAG لنظام Windows في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2448,15 +2569,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثماني أدوات RAG لنظام Windows اختيرت حسب طريقة التثبيت والحاجة إلى WSL وDocker وإصدار Python ومقدار ما تريد برمجته، مع معلومات تثبيت قُرئت من صفحة مطوّر كل أداة.` },
+          { type: 'one-sentence', text: `تسع أدوات RAG لنظام Windows اختيرت حسب طريقة التثبيت والحاجة إلى WSL وDocker وإصدار Python ومقدار ما تريد برمجته، مع معلومات تثبيت قُرئت من صفحة مطوّر كل أداة.` },
           { type: 'plain-terms', text: `RAG (التوليد المعزَّز بالاسترجاع) يعني أن النموذج يجيب اعتمادًا على مقاطع وُجدت في ملفاتك الخاصة بدل الاعتماد على ذاكرته وحدها. الإطار هو مجموعة الأدوات التي تقسّم الملفات إلى مقاطع وتفهرسها وتمرّر أفضلها إلى نموذج. «محلي» يعني أن النموذج والفهرس يعملان على حاسوبك الشخصي؛ ويمكن لعدة أدوات أيضًا استدعاء نماذج عبر الإنترنت، لذا راجع عمود التشغيل.` },
         ],
         items: [
           `تثبيت واحد بـ Scoop أو PowerShell: ${reviewLink('lilbee', 'ar')}. خادم يعمل على Docker: ${reviewLink('docsgpt', 'ar')}. uv مع خادم النماذج الخاص بك: ${reviewLink('privategpt', 'ar')}.`,
           `منصة متكاملة تتطلب WSL 2 وDocker Desktop: ${reviewLink('openrag', 'ar')}. محرك بحث في Docker Desktop أو Podman Desktop: ${reviewLink('vespa', 'ar')}.`,
           `مكتبات Python لتبني عليها: ${reviewLink('txtai', 'ar')} و${reviewLink('cocoindex', 'ar')} و${reviewLink('haystack', 'ar')}.`,
-          `يذكر مطوّرو ${reviewLink('lilbee', 'ar')} و${reviewLink('privategpt', 'ar')} و${reviewLink('docsgpt', 'ar')} و${reviewLink('openrag', 'ar')} و${reviewLink('txtai', 'ar')} و${reviewLink('cocoindex', 'ar')} و${reviewLink('vespa', 'ar')} نظام Windows؛ أما صفحة تثبيت ${reviewLink('haystack', 'ar')} فلا تذكر أي نظام تشغيل.`,
+          `يذكر مطوّرو ${reviewLink('ragleap-core', 'ar')} و${reviewLink('lilbee', 'ar')} و${reviewLink('privategpt', 'ar')} و${reviewLink('docsgpt', 'ar')} و${reviewLink('openrag', 'ar')} و${reviewLink('txtai', 'ar')} و${reviewLink('cocoindex', 'ar')} و${reviewLink('vespa', 'ar')} نظام Windows؛ أما صفحة تثبيت ${reviewLink('haystack', 'ar')} فلا تذكر أي نظام تشغيل.`,
           `التطبيق الجاهز بدل الإطار له قائمته الخاصة: راجع [قائمة الدردشة مع المستندات لنظام Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows).`,
+          `خادم لبرنامج Docker Desktop مع WSL 2 بمساعدين ينتظرون موافقتك: ${reviewLink('ragleap-core', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2469,6 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تكتب Python وتريد نماذج محلية:** ${reviewLink('txtai', 'ar')} أو ${reviewLink('haystack', 'ar')}. **ملفاتك تتغير كثيرًا ويجب أن يواكبها الفهرس:** ${reviewLink('cocoindex', 'ar')}.`,
           `**محرك بحث تحت الاسترجاع:** ${reviewLink('vespa', 'ar')}، على إعداد Windows 10 Pro الذي يذكره دليله.`,
           `**تطبيق جاهز بدل إطار:** [قائمة الدردشة مع المستندات لنظام Windows](/ar/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[تطبيقات البحث لنظام Windows](/ar/power-local-llm/best-local-ai-search-apps-for-windows). **جهاز آخر:** قوائم الأطر لنظام [Mac](/ar/power-local-llm/best-local-rag-frameworks-for-mac) و[Linux](/ar/power-local-llm/best-local-rag-frameworks-for-linux).`,
+          `**إجابات بمصدرها وإجراءات بموافقتك، إذا ناسبك Docker Desktop وWSL 2:** ${reviewLink('ragleap-core', 'ar')}.`,
         ],
       },
       pick_lilbee: {
@@ -2543,9 +2666,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا كنت تريد إرشادات مكتوبة لنظام Windows: لا تذكر [صفحة التثبيت](https://docs.haystack.deepset.ai/docs/installation) أي نظام تشغيل. وتقول الصفحة نفسها إن التبعيات الاختيارية لا تُثبَّت افتراضيًا وإن غياب إحداها يطلق ImportError يسمّي الحزمة الواجب إضافتها.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: خادم إجابات من المستندات بمساعدين يعملون بموافقتك`,
+        content: [
+          `**RagLeap Core خادم برخصة MIT تستضيفه بنفسك ويجيب، بحسب README، من مستنداتك مع الإشارة إلى الملف المصدر.** يذكر [README](https://github.com/ragleap/ragleap-core) البحث الهجين، ومساعدين تنتظر إجراءاتهم موافقتك، وخيارًا محليًا عبر Ollama، ومحرك الاسترجاع المنشور كحزمة Python باسم ragleap-rag.`,
+          `${factsLine('ragleap-core', 'ar', LABELS.ar)}`,
+          `لا يناسبك إذا كنت لا تريد Docker: على Windows يطلب README برنامج Docker Desktop مع WSL 2 وGit for Windows، ويذكر أن المثبِّت شُغّل حتى الآن على جهازين بنظام Windows. اختر Ollama عند التثبيت إن أردت أن يبقى النص على حاسوبك.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ صفًا لمقارنة أداة واحدة، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات في الجدول مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2555,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `اختر حسب طريقة التثبيت والحاجة إلى WSL وDocker وإصدار Python ومكان تشغيل النموذج`,
         items: [
           `**تحقق أولًا من طريقة التثبيت على Windows.** يذكر [موقع lilbee](https://lilbee.sh) أداة Scoop وسكربت PowerShell وتنزيلًا مباشرًا، ويستخدم [README الخاص بـ PrivateGPT](https://github.com/zylon-ai/private-gpt) أداة uv في PowerShell، ويستخدم [README الخاص بـ DocsGPT](https://github.com/arc53/DocsGPT) سكربت PowerShell يتحقق من وجود Docker، ويتطلب [البدء السريع في OpenRAG](https://docs.openr.ag/quickstart) نظام WSL.`,
-          `**تحقق من حاجتك إلى Docker أو WSL.** يتطلب مثبّت الأمر الواحد في DocsGPT نظام Docker (والتثبيت عبر pip موثّق أيضًا)، ويحتاج OpenRAG إلى WSL 2 مع Docker Desktop، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop مع 4 غيغابايت على الأقل من الذاكرة؛ أما صفحات تثبيت lilbee وPrivateGPT وtxtai وCocoIndex وHaystack فتذكر pip أو uv أو Scoop أو تنزيلًا.`,
+          `**تحقق من حاجتك إلى Docker أو WSL.** يتطلب مثبّت الأمر الواحد في DocsGPT نظام Docker (والتثبيت عبر pip موثّق أيضًا)، ويحتاج OpenRAG إلى WSL 2 مع Docker Desktop، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop مع 4 غيغابايت على الأقل من الذاكرة؛ أما صفحات تثبيت lilbee وPrivateGPT وtxtai وCocoIndex وHaystack فتذكر pip أو uv أو Scoop أو تنزيلًا. ويحتاج RagLeap Core إلى Docker Desktop مع WSL 2.`,
           `**تحقق من إصدار Python.** يذكر txtai وHaystack إصدار Python 3.11 أو أحدث، ويذكر CocoIndex الإصدارات من 3.11 إلى 3.13، ويمرّر أمر PrivateGPT إصدار Python 3.11 إلى uv، ويذكر البدء السريع في OpenRAG إصدار Python 3.13؛ لذا أبقِ كل مشروع في بيئة افتراضية خاصة به.`,
           `**حدّد أين يعمل النموذج.** يحتاج PrivateGPT إلى خادم نماذج متوافق مع OpenAI قيد التشغيل مثل Ollama، ويذكر DocsGPT نماذج محلية عبر Ollama وvLLM وخوادم أخرى متوافقة مع OpenAI، ويستخدم البدء السريع في OpenRAG مفتاح OpenAI، ويعرض عمود التشغيل «محلي» أو «هجين».`,
           `**احسب حساب الإضافات التي تذكرها صفحة التثبيت.** تحتاج التبعيات الاختيارية في txtai إلى C++ Build Tools، ويتطلب إصدار CUDA في lilbee للمعالجات القديمة تعريف NVIDIA بالإصدار 551.61 أو أحدث، بينما إصدار Windows فيه غير موقّع برمجيًا، لذا قد يحذّر SmartScreen في المرة الأولى.`,
@@ -2594,12 +2726,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل إطار RAG محلي لنظام Windows؟`, a: `يعتمد ذلك على طريقة التثبيت التي تفضلها ومقدار ما تريد برمجته. lilbee هو خيار التثبيت الواحد، وDocsGPT يُثبَّت بسكربت PowerShell ويعمل على Docker، وPrivateGPT يُثبَّت بـ uv ويعتمد على خادم نماذج مثل Ollama، أما txtai وCocoIndex وHaystack فهي مكتبات Python التي تبني عليها. وتعطي الخيارات أعلاه سبب كل منها.` },
-          { q: `هل أحتاج إلى WSL على Windows لإطار RAG؟`, a: `من بين هذه الخيارات الثمانية، OpenRAG هو الذي يقول مطوّره إن Windows يتطلب WSL: يقول ذلك البدء السريع، ويذكر دليل Windows نظام WSL 2 مع Ubuntu وDocker Desktop. أما صفحات مطوّري الخيارات الأخرى فتعطي مسارات لنظام Windows بـ Scoop أو PowerShell أو uv أو pip أو Docker.` },
-          { q: `هل أحتاج إلى Docker على Windows لإطار RAG؟`, a: `يتطلب مثبّت الأمر الواحد في DocsGPT نظام Docker، والتثبيت عبر pip موثّق أيضًا (Python 3.12 أو أحدث مع PostgreSQL وRedis خاصَّين بك). ويحتاج OpenRAG إلى Docker Desktop مع تكامل WSL، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop قيد التشغيل مع 4 غيغابايت على الأقل من الذاكرة. وتذكر lilbee وPrivateGPT وtxtai وCocoIndex وHaystack تثبيتًا دون حاويات، ويصف Haystack صور Docker خيارًا إضافيًا.` },
+          { q: `هل أحتاج إلى WSL على Windows لإطار RAG؟`, a: `من بين هذه الخيارات التسعة، يذكر مطوّرا OpenRAG وRagLeap Core نظام WSL. يقول البدء السريع لـ OpenRAG إن Windows يتطلبه، ويذكر دليل Windows نظام WSL 2 مع Ubuntu وDocker Desktop، ويقول README الخاص بـ RagLeap Core إن Docker Desktop يحتاج إلى WSL 2. أما صفحات مطوّري الخيارات الأخرى فتعطي مسارات لنظام Windows بـ Scoop أو PowerShell أو uv أو pip أو Docker.` },
+          { q: `هل أحتاج إلى Docker على Windows لإطار RAG؟`, a: `يتطلب مثبّت الأمر الواحد في DocsGPT نظام Docker، والتثبيت عبر pip موثّق أيضًا (Python 3.12 أو أحدث مع PostgreSQL وRedis خاصَّين بك). ويحتاج OpenRAG إلى Docker Desktop مع تكامل WSL، ويحتاج Vespa إلى Docker Desktop أو Podman Desktop قيد التشغيل مع 4 غيغابايت على الأقل من الذاكرة. وتذكر lilbee وPrivateGPT وtxtai وCocoIndex وHaystack تثبيتًا دون حاويات، ويصف Haystack صور Docker خيارًا إضافيًا. ويحتاج RagLeap Core إلى Docker Desktop مع WSL 2.` },
           { q: `أي إصدار من Python تحتاجه مكتبات RAG على Windows؟`, a: `يقول txtai إنه 3.11+، ويذكر Haystack على PyPI الإصدار 3.11 أو أحدث، ويذكر CocoIndex الإصدارات من 3.11 إلى 3.13، ويثبّت README الخاص بـ PrivateGPT بإصدار Python 3.11، ويذكر البدء السريع في OpenRAG الإصدار 3.13. استخدم بيئة افتراضية منفصلة لكل مشروع حتى لا تتعارض الإصدارات.` },
           { q: `ما الفرق بين إطار RAG وقاعدة بيانات متجهية؟`, a: `يحمّل الإطار الملفات ويقسّمها وينشئ التضمينات ويسترجع المقاطع ويستدعي نموذجًا، بينما تخزّن قاعدة البيانات المتجهية التضمينات وتجد الأقرب منها. تصف [صفحة RAG في LangChain](https://docs.langchain.com/oss/python/langchain/rag) المخزن المتجهي بأنه الجزء الذي يحفظ مقاطع المستندات وتضميناتها. ويقع Vespa بين الاثنين، ويقارن دليل [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) قواعد البيانات المتجهية.` },
           { q: `هل تستطيع هذه الأدوات استخدام نماذج محلية على Windows؟`, a: `نعم، بطرق مختلفة. يذكر README الخاص بـ txtai أداة llama.cpp، ويشغّل lilbee النماذج بنفسه ويذكر إصدارات Vulkan وCUDA لنظام Windows، ويتصل PrivateGPT وDocsGPT بخادم نماذج مثل Ollama، ويستخدم البدء السريع في OpenRAG مفتاح OpenAI. ويعرض عمود التشغيل «محلي» أو «هجين»، ويمكن للأداة الهجينة أيضًا استدعاء نماذج عبر الإنترنت.` },
-          { q: `أي أطر RAG هذه مجانية؟`, a: `تُصنَّف lilbee وPrivateGPT وOpenRAG وtxtai وVespa وHaystack بأنها مجانية، وDocsGPT وCocoIndex بأنهما مجانيان جزئيًا لأن مطوّريهما يذكران خيارات مدفوعة. وقد يتقاضى مزوّد النماذج المستضافة رسومًا عن واجهته البرمجية الخاصة، ويستخدم البدء السريع في OpenRAG مفتاح OpenAI؛ لذا تحقق من النموذج الذي تربطه.` },
+          { q: `أي أطر RAG هذه مجانية؟`, a: `تُصنَّف lilbee وPrivateGPT وOpenRAG وtxtai وVespa وHaystack بأنها مجانية، وDocsGPT وCocoIndex بأنهما مجانيان جزئيًا لأن مطوّريهما يذكران خيارات مدفوعة. وقد يتقاضى مزوّد النماذج المستضافة رسومًا عن واجهته البرمجية الخاصة، ويستخدم البدء السريع في OpenRAG مفتاح OpenAI؛ لذا تحقق من النموذج الذي تربطه. ويُدرج RagLeap Core أيضًا بوصفه مجانيًا.` },
           { q: `هل تربح PromptQuorum من هذه الروابط؟`, a: `ليست لدى PromptQuorum أي علاقة تسويق بالعمولة مع الأدوات الواردة في هذه الصفحة وقت الكتابة، ولا يدرّ أي رابط هنا عمولة.` },
         ],
       },
@@ -2629,8 +2761,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل أطر RAG المحلية لنظام Windows: 8 خيارات للتثبيت والبناء عليها`,
-      description: `ثمانية أطر RAG لنظام Windows: lilbee وPrivateGPT وDocsGPT وOpenRAG وtxtai وغيرها، مع طريقة التثبيت والحاجة إلى WSL أو Docker وإصدار Python والرخصة.`,
+      headline: `أفضل أطر RAG المحلية لنظام Windows: 9 خيارات للتثبيت والبناء عليها`,
+      description: `تسعة أطر RAG لنظام Windows: lilbee وPrivateGPT وDocsGPT وOpenRAG وtxtai وغيرها، مع طريقة التثبيت والحاجة إلى WSL أو Docker وإصدار Python والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2650,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل أطر RAG المحلية لنظام Windows: 8 خيارات للتثبيت والبناء عليها`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل أطر RAG المحلية لنظام Windows: 9 خيارات للتثبيت والبناء عليها`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },
@@ -2662,11 +2794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: `Windows용 로컬 RAG 프레임워크 추천 8선: 설치해서 바탕으로 쓸 수 있는 도구`,
-    seoTitle: `Windows용 로컬 RAG 프레임워크 추천 8선: 설치 비교`,
-    intro: `Windows에서 내 파일에 대해 질문하고 답을 얻는 방법은 크게 여덟 가지 도구로 나뉩니다. ${reviewLink('lilbee', 'ko')}, ${reviewLink('privategpt', 'ko')}, ${reviewLink('docsgpt', 'ko')}, ${reviewLink('openrag', 'ko')}, ${reviewLink('txtai', 'ko')}, ${reviewLink('cocoindex', 'ko')}, ${reviewLink('vespa', 'ko')}, ${reviewLink('haystack', 'ko')}입니다. 이 목록은 RAG 프레임워크, 즉 직접 위에 만들거나 직접 운영하는 라이브러리, 엔진, 서버를 대상으로 하며, 내 파일과 대화하는 완성된 앱이 필요하시면 [Windows용 문서 채팅 목록](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows)을 이용하십시오. 더 넓은 [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) 가이드는 채팅 앱, 프레임워크, 벡터 데이터베이스를 모든 컴퓨터 기준으로 비교합니다. 설치 방법은 각 개발사의 페이지에 따랐으며, 끝의 표에는 디렉터리에서 RAG 프레임워크로 분류된 Windows용 도구 ${N}개를 모두 실었습니다.`,
-    metaDescription: `Windows용 RAG 프레임워크 8개(lilbee, PrivateGPT, DocsGPT 등)의 설치 방법, WSL·Docker 필요 여부, Python 버전, 라이선스를 정리했습니다.`,
-    twitterDescription: `Windows에는 어떤 RAG 프레임워크를 설치해야 할까요? 설치 방법, WSL·Docker 필요 여부, Python 버전별로 8개를 정리했으며 정보는 각 개발사의 페이지에서 확인했습니다.`,
+    title: `Windows용 로컬 RAG 프레임워크 추천 9선: 설치해서 바탕으로 쓸 수 있는 도구`,
+    seoTitle: `Windows용 로컬 RAG 프레임워크 추천 9선: 설치 비교`,
+    intro: `Windows에서 내 파일에 대해 질문하고 답을 얻는 방법은 크게 아홉 가지 도구로 나뉩니다. ${reviewLink('ragleap-core', 'ko')}, ${reviewLink('lilbee', 'ko')}, ${reviewLink('privategpt', 'ko')}, ${reviewLink('docsgpt', 'ko')}, ${reviewLink('openrag', 'ko')}, ${reviewLink('txtai', 'ko')}, ${reviewLink('cocoindex', 'ko')}, ${reviewLink('vespa', 'ko')}, ${reviewLink('haystack', 'ko')}입니다. 이 목록은 RAG 프레임워크, 즉 직접 위에 만들거나 직접 운영하는 라이브러리, 엔진, 서버를 대상으로 하며, 내 파일과 대화하는 완성된 앱이 필요하시면 [Windows용 문서 채팅 목록](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows)을 이용하십시오. 더 넓은 [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) 가이드는 채팅 앱, 프레임워크, 벡터 데이터베이스를 모든 컴퓨터 기준으로 비교합니다. 설치 방법은 각 개발사의 페이지에 따랐으며, 끝의 표에는 디렉터리에서 RAG 프레임워크로 분류된 Windows용 도구 ${N}개를 모두 실었습니다.`,
+    metaDescription: `Windows용 RAG 프레임워크 9개(lilbee, PrivateGPT, DocsGPT 등)의 설치 방법, WSL·Docker 필요 여부, Python 버전, 라이선스를 정리했습니다.`,
+    twitterDescription: `Windows에는 어떤 RAG 프레임워크를 설치해야 할까요? 설치 방법, WSL·Docker 필요 여부, Python 버전별로 9개를 정리했으며 정보는 각 개발사의 페이지에서 확인했습니다.`,
     audience: `자신의 PC에서 모델을 사용해 자신의 문서에 대한 검색을 구성하거나 운영하려는 Windows 사용자`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2708,7 +2840,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('cocoindex').name}: 파일이 바뀌어도 색인을 최신으로 유지합니다`, anchor: 'pick-cocoindex' },
       { label: `${toolOf('vespa').name}: Docker Desktop 또는 Podman Desktop에서 실행하는 검색 엔진`, anchor: 'pick-vespa' },
       { label: `${toolOf('haystack').name}: pip, uv, conda로 설치하는 파이프라인 라이브러리`, anchor: 'pick-haystack' },
-      { label: `추천 도구 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('ragleap-core').name}: 승인형 도우미를 갖춘 문서 답변 서버`, anchor: 'pick-ragleap-core' },
+      { label: `추천 도구 9개 비교`, anchor: 'picks-table' },
       { label: `설치 방법, WSL·Docker 필요 여부, Python 버전, 모델 실행 위치로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 RAG 프레임워크 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2723,15 +2856,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows용 RAG 도구 8개를 설치 방법, WSL·Docker 필요 여부, Python 버전, 작성할 코드의 양으로 골랐으며, 설치 정보는 각 개발사의 페이지에서 읽었습니다.` },
+          { type: 'one-sentence', text: `Windows용 RAG 도구 9개를 설치 방법, WSL·Docker 필요 여부, Python 버전, 작성할 코드의 양으로 골랐으며, 설치 정보는 각 개발사의 페이지에서 읽었습니다.` },
           { type: 'plain-terms', text: `RAG(검색 증강 생성)는 모델이 기억에만 의존하지 않고 내 파일에서 찾은 대목을 바탕으로 답하는 방식입니다. 프레임워크는 파일을 대목으로 나누어 색인하고 가장 알맞은 대목을 모델에 넘기는 도구 모음입니다. "로컬"은 모델과 색인이 내 PC에서 실행된다는 뜻이며, 온라인 모델도 호출할 수 있는 도구가 있으므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
           `Scoop 또는 PowerShell로 한 번 설치: ${reviewLink('lilbee', 'ko')}. Docker 기반 서버: ${reviewLink('docsgpt', 'ko')}. uv와 직접 운영하는 모델 서버: ${reviewLink('privategpt', 'ko')}.`,
           `WSL 2와 Docker Desktop이 필요한 통합 플랫폼: ${reviewLink('openrag', 'ko')}. Docker Desktop 또는 Podman Desktop에서 실행하는 검색 엔진: ${reviewLink('vespa', 'ko')}.`,
           `위에 만들 수 있는 Python 라이브러리: ${reviewLink('txtai', 'ko')}, ${reviewLink('cocoindex', 'ko')}, ${reviewLink('haystack', 'ko')}.`,
-          `${reviewLink('lilbee', 'ko')}, ${reviewLink('privategpt', 'ko')}, ${reviewLink('docsgpt', 'ko')}, ${reviewLink('openrag', 'ko')}, ${reviewLink('txtai', 'ko')}, ${reviewLink('cocoindex', 'ko')}, ${reviewLink('vespa', 'ko')}의 개발사는 Windows를 언급합니다. ${reviewLink('haystack', 'ko')}의 설치 페이지는 운영체제를 언급하지 않습니다.`,
+          `${reviewLink('ragleap-core', 'ko')}, ${reviewLink('lilbee', 'ko')}, ${reviewLink('privategpt', 'ko')}, ${reviewLink('docsgpt', 'ko')}, ${reviewLink('openrag', 'ko')}, ${reviewLink('txtai', 'ko')}, ${reviewLink('cocoindex', 'ko')}, ${reviewLink('vespa', 'ko')}의 개발사는 Windows를 언급합니다. ${reviewLink('haystack', 'ko')}의 설치 페이지는 운영체제를 언급하지 않습니다.`,
           `프레임워크가 아니라 완성된 앱은 별도 목록이 있습니다. [Windows용 문서 채팅 목록](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows)을 참고하십시오.`,
+          `승인형 도우미를 갖춘 WSL 2의 Docker Desktop용 서버: ${reviewLink('ragleap-core', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2744,6 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Python을 작성하고 로컬 모델을 쓰려는 경우:** ${reviewLink('txtai', 'ko')} 또는 ${reviewLink('haystack', 'ko')}. **파일이 자주 바뀌고 색인이 따라가야 하는 경우:** ${reviewLink('cocoindex', 'ko')}.`,
           `**검색 아래에 두는 검색 엔진:** ${reviewLink('vespa', 'ko')}. 가이드가 명시한 Windows 10 Pro 구성이 기준입니다.`,
           `**프레임워크가 아니라 완성된 앱:** [Windows용 문서 채팅 목록](/ko/power-local-llm/best-local-chat-with-documents-apps-for-windows)과 [Windows용 검색 앱](/ko/power-local-llm/best-local-ai-search-apps-for-windows). **다른 컴퓨터:** [Mac](/ko/power-local-llm/best-local-rag-frameworks-for-mac)과 [Linux](/ko/power-local-llm/best-local-rag-frameworks-for-linux)용 프레임워크 목록.`,
+          `**Docker Desktop과 WSL 2를 사용할 수 있다면, 출처 있는 답변과 승인한 작업:** ${reviewLink('ragleap-core', 'ko')}.`,
         ],
       },
       pick_lilbee: {
@@ -2818,9 +2953,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows용으로 쓰인 안내를 원하시면 건너뛰십시오. [설치 페이지](https://docs.haystack.deepset.ai/docs/installation)는 운영체제를 언급하지 않습니다. 같은 페이지는 선택 의존성이 기본으로 설치되지 않으며, 빠진 것이 있으면 추가할 패키지 이름을 알려 주는 ImportError가 발생한다고 설명합니다.`,
         ],
       },
+      pick_ragleap_core: {
+        id: 'pick-ragleap-core',
+        title: `${toolOf('ragleap-core').name}: 승인형 도우미를 갖춘 문서 답변 서버`,
+        content: [
+          `**RagLeap Core는 직접 호스팅하는 MIT 라이선스 서버로, README에 따르면 내 문서에서 답하고 원본 파일을 알려 줍니다.** [README](https://github.com/ragleap/ragleap-core)는 하이브리드 검색, 승인을 기다려 작업하는 도우미, Ollama를 쓰는 로컬 옵션, Python 패키지 ragleap-rag로 배포되는 검색 엔진을 소개합니다.`,
+          `${factsLine('ragleap-core', 'ko', LABELS.ko)}`,
+          `Docker를 쓰고 싶지 않다면 맞지 않습니다. Windows에서는 README가 WSL 2를 쓰는 Docker Desktop과 Git for Windows를 요구하며, 설치 프로그램은 지금까지 Windows 컴퓨터 두 대에서 실행되었다고 밝힙니다. 텍스트를 내 PC에 두려면 설치할 때 Ollama를 선택하세요.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 도구 8개 비교`,
+        title: `추천 도구 9개 비교`,
         content: `행을 따라 읽으면 도구 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 표의 모든 정보는 디렉터리 기록에 근거합니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2830,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `설치 방법, WSL·Docker 필요 여부, Python 버전, 모델 실행 위치로 고르십시오`,
         items: [
           `**먼저 Windows에서 어떻게 설치하는지 확인하십시오.** [lilbee 사이트](https://lilbee.sh)는 Scoop, PowerShell 스크립트, 직접 내려받기를 명시하고, [PrivateGPT README](https://github.com/zylon-ai/private-gpt)는 PowerShell에서 uv를 쓰며, [DocsGPT README](https://github.com/arc53/DocsGPT)는 Docker 유무를 확인하는 PowerShell 스크립트를 쓰고, [OpenRAG 빠른 시작](https://docs.openr.ag/quickstart)은 WSL을 요구합니다.`,
-          `**Docker나 WSL이 필요한지 확인하십시오.** DocsGPT의 원커맨드 설치 프로그램은 Docker가 필요하고(pip 설치도 문서화되어 있습니다), OpenRAG는 WSL 2와 Docker Desktop이 필요하며, Vespa는 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack의 설치 페이지는 pip, uv, Scoop 또는 내려받기를 명시합니다.`,
+          `**Docker나 WSL이 필요한지 확인하십시오.** DocsGPT의 원커맨드 설치 프로그램은 Docker가 필요하고(pip 설치도 문서화되어 있습니다), OpenRAG는 WSL 2와 Docker Desktop이 필요하며, Vespa는 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack의 설치 페이지는 pip, uv, Scoop 또는 내려받기를 명시합니다. RagLeap Core는 WSL 2를 쓰는 Docker Desktop이 필요합니다.`,
           `**Python 버전을 확인하십시오.** txtai와 Haystack은 Python 3.11 이상, CocoIndex는 3.11~3.13을 명시하고, PrivateGPT의 명령은 uv에 Python 3.11을 전달하며, OpenRAG의 빠른 시작은 Python 3.13을 명시합니다. 프로젝트마다 별도의 가상 환경을 쓰십시오.`,
           `**모델을 어디서 실행할지 정하십시오.** PrivateGPT는 Ollama 같은 실행 중인 OpenAI 호환 모델 서버가 필요하고, DocsGPT는 Ollama, vLLM 및 기타 OpenAI 호환 서버를 통한 로컬 모델을 명시하며, OpenRAG의 빠른 시작은 OpenAI 키를 쓰고, "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다.`,
           `**설치 페이지가 명시한 추가 요건을 미리 준비하십시오.** txtai의 선택 의존성에는 C++ Build Tools가 필요하고, lilbee의 구형 CPU용 CUDA 빌드에는 NVIDIA 드라이버 551.61 이상이 필요하며, Windows 빌드는 코드 서명되어 있지 않아 처음 실행할 때 SmartScreen이 경고할 수 있습니다.`,
@@ -2869,12 +3013,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `Windows에서 가장 좋은 로컬 RAG 프레임워크는 무엇입니까?`, a: `설치 방식과 작성할 코드의 양에 따라 다릅니다. lilbee는 한 번 설치로 끝나는 선택, DocsGPT는 PowerShell 스크립트로 설치해 Docker에서 실행하는 도구, PrivateGPT는 uv로 설치해 Ollama 같은 모델 서버 위에서 쓰는 도구이며, txtai, CocoIndex, Haystack은 위에 만들 수 있는 Python 라이브러리입니다. 각 이유는 위의 항목에 있습니다.` },
-          { q: `Windows에서 RAG 프레임워크를 쓰려면 WSL이 필요합니까?`, a: `이 여덟 가지 중에서 Windows에 WSL이 필요하다고 개발사가 설명하는 것은 OpenRAG입니다. 빠른 시작이 그렇게 설명하고, Windows 가이드는 WSL 2와 Ubuntu, Docker Desktop을 명시합니다. 나머지 도구의 개발사 페이지는 Scoop, PowerShell, uv, pip, Docker를 쓰는 Windows용 방법을 안내합니다.` },
-          { q: `Windows에서 RAG 프레임워크를 쓰려면 Docker가 필요합니까?`, a: `DocsGPT의 원커맨드 설치 프로그램은 Docker가 필요하고 pip 설치도 문서화되어 있습니다(Python 3.12 이상과 직접 준비한 PostgreSQL, Redis). OpenRAG는 WSL 연동을 켠 Docker Desktop이 필요하며, Vespa는 실행 중인 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack은 컨테이너 없는 설치를 명시하며, Haystack은 Docker 이미지도 선택지로 설명합니다.` },
+          { q: `Windows에서 RAG 프레임워크를 쓰려면 WSL이 필요합니까?`, a: `이 아홉 가지 중에서 개발사가 WSL을 언급하는 것은 OpenRAG와 RagLeap Core입니다. OpenRAG의 빠른 시작은 Windows에 WSL이 필요하다고 설명하고, Windows 가이드는 WSL 2와 Ubuntu, Docker Desktop을 명시합니다. RagLeap Core의 README는 Docker Desktop에 WSL 2가 필요하다고 설명합니다. 나머지 도구의 개발사 페이지는 Scoop, PowerShell, uv, pip, Docker를 쓰는 Windows용 방법을 안내합니다.` },
+          { q: `Windows에서 RAG 프레임워크를 쓰려면 Docker가 필요합니까?`, a: `DocsGPT의 원커맨드 설치 프로그램은 Docker가 필요하고 pip 설치도 문서화되어 있습니다(Python 3.12 이상과 직접 준비한 PostgreSQL, Redis). OpenRAG는 WSL 연동을 켠 Docker Desktop이 필요하며, Vespa는 실행 중인 Docker Desktop 또는 Podman Desktop과 최소 4GB RAM이 필요합니다. lilbee, PrivateGPT, txtai, CocoIndex, Haystack은 컨테이너 없는 설치를 명시하며, Haystack은 Docker 이미지도 선택지로 설명합니다. RagLeap Core는 WSL 2를 쓰는 Docker Desktop이 필요합니다.` },
           { q: `Windows에서 RAG 라이브러리에는 어떤 Python 버전이 필요합니까?`, a: `txtai는 3.11+, Haystack은 PyPI에서 3.11 이상, CocoIndex는 3.11~3.13을 명시하고, PrivateGPT의 README는 Python 3.11로 설치하며, OpenRAG의 빠른 시작은 3.13을 명시합니다. 버전이 충돌하지 않도록 프로젝트마다 별도의 가상 환경을 쓰십시오.` },
           { q: `RAG 프레임워크와 벡터 데이터베이스는 무엇이 다릅니까?`, a: `프레임워크는 파일을 불러와 나누고, 임베딩을 만들고, 대목을 찾아 모델을 호출하며, 벡터 데이터베이스는 임베딩을 저장하고 가장 가까운 것을 찾습니다. [LangChain의 RAG 페이지](https://docs.langchain.com/oss/python/langchain/rag)는 벡터 저장소를 문서 조각과 그 임베딩을 보존하는 부분으로 설명합니다. Vespa는 둘 사이에 있으며, [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) 가이드는 벡터 데이터베이스를 비교합니다.` },
           { q: `이 도구들은 Windows에서 로컬 모델을 쓸 수 있습니까?`, a: `쓸 수 있지만 방식은 다릅니다. txtai의 README는 llama.cpp를 명시하고, lilbee는 모델을 직접 실행하며 Windows용 Vulkan·CUDA 빌드를 명시하고, PrivateGPT와 DocsGPT는 Ollama 같은 모델 서버에 연결하며, OpenRAG의 빠른 시작은 OpenAI 키를 씁니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 도구는 온라인 모델도 호출할 수 있습니다.` },
-          { q: `이 RAG 프레임워크 중 무료인 것은 무엇입니까?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa, Haystack은 무료로 등록되어 있으며, DocsGPT와 CocoIndex는 개발사가 유료 옵션을 언급하므로 프리미엄 모델(freemium)로 등록되어 있습니다. 호스팅 모델 제공업체는 자사 API에 요금을 부과할 수 있고 OpenRAG의 빠른 시작은 OpenAI 키를 쓰므로, 어떤 모델을 연결하는지 확인하십시오.` },
+          { q: `이 RAG 프레임워크 중 무료인 것은 무엇입니까?`, a: `lilbee, PrivateGPT, OpenRAG, txtai, Vespa, Haystack은 무료로 등록되어 있으며, DocsGPT와 CocoIndex는 개발사가 유료 옵션을 언급하므로 프리미엄 모델(freemium)로 등록되어 있습니다. 호스팅 모델 제공업체는 자사 API에 요금을 부과할 수 있고 OpenRAG의 빠른 시작은 OpenAI 키를 쓰므로, 어떤 모델을 연결하는지 확인하십시오. RagLeap Core도 무료로 분류됩니다.` },
           { q: `PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `PromptQuorum은 작성 시점에 이 페이지의 도구들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.` },
         ],
       },
@@ -2904,8 +3048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows용 로컬 RAG 프레임워크 추천 8선: 설치해서 바탕으로 쓸 수 있는 도구`,
-      description: `Windows용 RAG 프레임워크 8개(lilbee, PrivateGPT, DocsGPT 등)의 설치 방법, WSL·Docker 필요 여부, Python 버전, 라이선스를 정리했습니다.`,
+      headline: `Windows용 로컬 RAG 프레임워크 추천 9선: 설치해서 바탕으로 쓸 수 있는 도구`,
+      description: `Windows용 RAG 프레임워크 9개(lilbee, PrivateGPT, DocsGPT 등)의 설치 방법, WSL·Docker 필요 여부, Python 버전, 라이선스를 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-rag-frameworks-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2925,7 +3069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 RAG 프레임워크 추천 8선: 설치해서 바탕으로 쓸 수 있는 도구`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-rag-frameworks-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows용 로컬 RAG 프레임워크 추천 9선: 설치해서 바탕으로 쓸 수 있는 도구`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-rag-frameworks-for-windows' },
       ],
     },
   },

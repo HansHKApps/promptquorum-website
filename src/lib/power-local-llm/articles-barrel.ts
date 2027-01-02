@@ -375,6 +375,21 @@ import { article as a_best_local_ai_voice_assistants } from './articles/best-loc
 import { article as a_best_local_ai_browser_assistants } from './articles/best-local-ai-browser-assistants'
 import { article as a_best_local_ai_chatbot_platforms } from './articles/best-local-ai-chatbot-platforms'
 import { article as a_best_local_ai_one_click_installers } from './articles/best-local-ai-one-click-installers'
+import { article as a_best_local_multi_agent_orchestration_tools } from './articles/best-local-multi-agent-orchestration-tools'
+import { article as a_best_local_ai_agent_memory_tools } from './articles/best-local-ai-agent-memory-tools'
+import { article as a_best_local_llm_runtimes } from './articles/best-local-llm-runtimes'
+import { article as a_best_local_llm_routers_gateways } from './articles/best-local-llm-routers-gateways'
+import { article as a_best_local_llm_observability_tools } from './articles/best-local-llm-observability-tools'
+import { article as a_best_local_llm_evaluation_tools } from './articles/best-local-llm-evaluation-tools'
+import { article as a_best_local_data_labeling_tools } from './articles/best-local-data-labeling-tools'
+import { article as a_best_local_llm_gpu_monitoring_apps } from './articles/best-local-llm-gpu-monitoring-apps'
+import { article as a_best_local_ai_agent_sandboxes } from './articles/best-local-ai-agent-sandboxes'
+import { article as a_best_local_ai_deep_research_tools } from './articles/best-local-ai-deep-research-tools'
+import { article as a_best_local_ai_smart_home_apps } from './articles/best-local-ai-smart-home-apps'
+import { article as a_best_local_ai_developer_tools } from './articles/best-local-ai-developer-tools'
+import { article as a_best_local_ai_fine_tuning_tools } from './articles/best-local-ai-fine-tuning-tools'
+import { article as a_best_local_ai_sdks } from './articles/best-local-ai-sdks'
+import { article as a_best_local_ai_agent_frameworks } from './articles/best-local-ai-agent-frameworks'
 import { article as a_best_local_ai_resume_builders } from './articles/best-local-ai-resume-builders'
 import { article as a_best_local_rag_frameworks } from './articles/best-local-rag-frameworks'
 import { article as a_best_local_chat_with_documents_apps } from './articles/best-local-chat-with-documents-apps'
@@ -1557,6 +1572,10 @@ import { article as a_applire_review } from './articles/applire-review'
 import { article as a_destbreso_cv_generator_review } from './articles/destbreso-cv-generator-review'
 import { article as a_applyjin_review } from './articles/applyjin-review'
 import { article as a_open_accountant_review } from './articles/open-accountant-review'
+import { article as a_ofintech_desk_review } from './articles/ofintech-desk-review'
+import { article as a_rechly_review } from './articles/rechly-review'
+import { article as a_boki_review } from './articles/boki-review'
+import { article as a_ragleap_core_review } from './articles/ragleap-core-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1785,6 +1804,21 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'best-local-ai-browser-assistants': a_best_local_ai_browser_assistants,
   'best-local-ai-chatbot-platforms': a_best_local_ai_chatbot_platforms,
   'best-local-ai-one-click-installers': a_best_local_ai_one_click_installers,
+  'best-local-multi-agent-orchestration-tools': a_best_local_multi_agent_orchestration_tools,
+  'best-local-ai-agent-memory-tools': a_best_local_ai_agent_memory_tools,
+  'best-local-llm-runtimes': a_best_local_llm_runtimes,
+  'best-local-llm-routers-gateways': a_best_local_llm_routers_gateways,
+  'best-local-llm-observability-tools': a_best_local_llm_observability_tools,
+  'best-local-llm-evaluation-tools': a_best_local_llm_evaluation_tools,
+  'best-local-data-labeling-tools': a_best_local_data_labeling_tools,
+  'best-local-llm-gpu-monitoring-apps': a_best_local_llm_gpu_monitoring_apps,
+  'best-local-ai-agent-sandboxes': a_best_local_ai_agent_sandboxes,
+  'best-local-ai-deep-research-tools': a_best_local_ai_deep_research_tools,
+  'best-local-ai-smart-home-apps': a_best_local_ai_smart_home_apps,
+  'best-local-ai-developer-tools': a_best_local_ai_developer_tools,
+  'best-local-ai-fine-tuning-tools': a_best_local_ai_fine_tuning_tools,
+  'best-local-ai-sdks': a_best_local_ai_sdks,
+  'best-local-ai-agent-frameworks': a_best_local_ai_agent_frameworks,
   'best-local-ai-resume-builders': a_best_local_ai_resume_builders,
   'best-local-rag-frameworks': a_best_local_rag_frameworks,
   'best-local-chat-with-documents-apps': a_best_local_chat_with_documents_apps,
@@ -3151,6 +3185,10 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'destbreso-cv-generator-review': a_destbreso_cv_generator_review,
   'applyjin-review': a_applyjin_review,
   'open-accountant-review': a_open_accountant_review,
+  'ofintech-desk-review': a_ofintech_desk_review,
+  'rechly-review': a_rechly_review,
+  'boki-review': a_boki_review,
+  'ragleap-core-review': a_ragleap_core_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

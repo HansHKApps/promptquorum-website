@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Agenten für den Mac: 11 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac',
-  seoTitle: 'Beste lokale KI-Agenten für den Mac: 11 Empfehlungen',
-  metaDescription: 'Elf lokale KI-Agenten für den Mac, die mehrstufige Aufgaben erledigen: Abu, Grux AI, Local, Coil, Cogitae u. a. Chip, Installation, Preis und Lizenz.',
-  twitterDescription: 'Welcher lokale KI-Agent passt auf Ihren Mac? Elf Agenten im Vergleich nach Chip, Installationsweg, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.',
-  intro: 'Elf Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten auf dem Mac mehrstufige Aufgaben erledigen zu lassen: {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy} und {app:zeraix}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem Mac ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle {N} Mac-Apps mit dem Tag autonome Agenten.',
+  title: 'Beste lokale KI-Agenten für den Mac: 12 Empfehlungen für mehrstufige Aufgaben auf Ihrem Mac',
+  seoTitle: 'Beste lokale KI-Agenten für den Mac: 12 Empfehlungen',
+  metaDescription: 'Zwölf lokale KI-Agenten für den Mac, die mehrstufige Aufgaben erledigen: Abu, Grux AI, Local, Coil, Cogitae u. a. Chip, Installation, Preis und Lizenz.',
+  twitterDescription: 'Welcher lokale KI-Agent passt auf Ihren Mac? Zwölf Agenten im Vergleich nach Chip, Installationsweg, Preis, Lizenz und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.',
+  intro: 'Zwölf Apps decken die wichtigsten Wege ab, einen lokalen KI-Agenten auf dem Mac mehrstufige Aufgaben erledigen zu lassen: {app:ragleap-core}, {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:abu}, {app:grux-ai}, {app:local-by-base-compute}, {app:coil}, {app:cogitae}, {app:eigent}, {app:agenvoy} und {app:zeraix}. Diese Liste gilt für Agenten, die eine Aufgabe auf Ihrem Mac ausführen; für alle Geräte gibt es die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle {N} Mac-Apps mit dem Tag autonome Agenten.',
   audience: 'Mac-Nutzer, die einen Agenten für mehrstufige Aufgaben auf dem eigenen Mac suchen und wissen möchten, welchen Chip, Installationsweg und welche Berechtigungen jeder braucht',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokale KI-Agenten für den Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Elf lokale KI-Agenten für den Mac, nach Chip, Installationsweg, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zwölf lokale KI-Agenten für den Mac, nach Chip, Installationsweg, Preis und Handlungsspielraum ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und macht weiter, bis die Aufgabe erledigt ist; ein Chatfenster tut das nicht. „Lokal“ heißt, dass die App auf Ihrem eigenen Mac läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Open Source mit macOS-Sandbox: {app:abu}. Kostenlose MIT-App mit Rückgängig-Funktion für Shell-Befehle: {app:grux-ai}.',
@@ -34,7 +34,7 @@ export const copy: ListCopy = {
       'Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: {app:voik} (Closed Source, nach 7 Tagen kostenpflichtig).',
       'Lesen Sie vor dem Anbinden echter Dateien oder Konten die Freigabe- und Sandbox-Einstellungen jeder App; Coding-Agenten, Browser-Agenten und Smartphone-Assistenten sind eigene Aufgaben mit eigenen Listen.',
       'Eigene Agenten mit einem Modell Ihrer Wahl bauen: {app:penguinharness}.',
-      'Agenten nach Zeitplan und kleine Apps, jeweils im eigenen Container: {app:sandboxd}.',
+      'Agenten nach Zeitplan und kleine Apps, jeweils im eigenen Container: {app:sandboxd}.', 'Selbst gehostete Assistenten mit Freigabeschritt, auf dem Mac in Docker Desktop: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -49,7 +49,7 @@ export const copy: ListCopy = {
       '**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** {app:voik}.',
       '**Eigene Agenten mit Browser- und Desktop-Steuerung:** {app:penguinharness}.',
       '**Eine andere Aufgabe oder ein anderes Gerät:** die Listen für [Windows](/power-local-llm/best-local-ai-agents-for-windows) und [Open Source](/power-local-llm/best-local-ai-agents-open-source), [Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents), [Terminal-Coding-Agenten](/power-local-llm/best-local-terminal-coding-agents) und [persönliche Assistenten](/power-local-llm/best-local-ai-personal-assistants).',
-      '**Agenten und kleine Apps, die jeweils im eigenen Docker-Container laufen:** {app:sandboxd}.',
+      '**Agenten und kleine Apps, die jeweils im eigenen Docker-Container laufen:** {app:sandboxd}.', '**Dokumentantworten und freigabepflichtige Aktionen in Docker Desktop:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -130,9 +130,12 @@ export const copy: ListCopy = {
       why: '**sandboxd ist ein kostenloses Werkzeug unter MIT-Lizenz, das laut [README](https://github.com/tastyeffectco/sandboxd) KI-Agenten ausführt und Apps baut, jeweils in getrennten Containern auf Ihrem eigenen Computer oder Server.** Agenten können Aufgaben nach Zeitplan erledigen, und Sie können Ollama, LM Studio oder andere kompatible Endpunkte anbinden. Die Installation mit einem Befehl braucht Docker mit Compose und git; für macOS und Windows gibt es Desktop-Vorabversionen.',
       skip: 'Nichts für Sie, wenn Sie kein Docker möchten oder von Beginn an ein abgesichertes Setup brauchen: Laut README ist die API-Anmeldung standardmäßig ausgeschaltet, und die Trennung erfolgt über Container, nicht über virtuelle Maschinen. Die Engine bindet den Docker-Socket ein, selbst gehostete Installationen senden anonyme Telemetrie, solange Sie sie nicht abschalten, und das Projekt bezeichnet seine Desktop-Versionen als unsignierte Vorabversionen.',
     },
+    { slug: 'ragleap-core', role: 'Selbst gehostete Assistenten, die nach Ihrer Freigabe handeln', bestFor: 'Dokumentantworten und freigegebene Aktionen',
+      why: '**RagLeap Core ist eine Server-Software unter MIT-Lizenz, die laut README aus Ihren eigenen Dokumenten antwortet und KI-Assistenten mit festen Rollen Aktionen zur Freigabe vorschlagen lässt.** Das [README](https://github.com/ragleap/ragleap-core) sagt, dass die Autonomie standardmäßig ausgeschaltet ist, dass Chat und Embeddings lokal mit Ollama laufen können und dass ein einziger Befehl die Installation mit Docker erledigt.',
+      skip: 'Nichts für Sie, wenn Sie eine native Mac-App oder eine vom Hersteller auf dem Mac geprüfte Installation suchen: Sie brauchen Docker Desktop, und laut README sind macOS-Desktops noch nicht geprüft. Wählen Sie bei der Einrichtung Ollama, wenn Texte auf Ihrem Mac bleiben sollen.' },
   ],
   table: {
-    title: 'Vergleich der 11 Empfehlungen',
+    title: 'Vergleich der 12 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu vergleichen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -176,7 +179,7 @@ export const copy: ListCopy = {
       { q: 'Welche dieser lokalen KI-Agenten laufen auf einem Intel-Mac?', a: 'Abu und Eigent bieten laut README und Download-Seite eigene Intel-Versionen, und Cogitae nennt Intel-Macs, doch sein Änderungsprotokoll erwähnt MLX-Modelle für Apple Silicon. Grux AI, Coil, Local und Zeraix nennen Apple Silicon, und das README von Agenvoy nennt den Chip nicht; prüfen Sie daher die Seite des Herstellers für Ihren Mac. Die Website von Voik nennt nur Apple Silicon. Die neueste macOS-Desktop-Vorabversion von sandboxd ist ein DMG für x64 (Intel).' },
       { q: 'Schützt eine Sandbox unter macOS meine Dateien vor einem lokalen KI-Agenten?', a: 'Sie kann den Schaden begrenzen, aber keine App beseitigt das Risiko. Laut Herstellern beschränkt Abu den Dateizugriff eines Shell-Befehls mit Seatbelt auf den Arbeitsbereich, und Agenvoy führt Befehle unter sandbox-exec aus, mit abgeschaltetem Netzwerk, bis Sie es freigeben; PromptQuorum hat diese Schutzfunktionen nicht geprüft. Grux AI beschreibt stattdessen eine Rückgängig-Funktion und ein Protokoll; legen Sie in jedem Fall ein Backup an.' },
       { q: 'Welche dieser Mac-Agenten führen das Modell auf dem Mac selbst aus?', a: 'Mehrere können das. Laut Herstellern führt Coil offene Gewichte auf Apple Silicon aus, Local offene Modelle auf Ihrem Computer, Cogitae MLX-Modelle auf Apple Silicon, Grux AI ein lokales Modell über Ollama, Zeraix lädt GGUF-Modelle herunter und führt sie aus, und Abu, Agenvoy und Eigent können Ollama nutzen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Agent kann auch gehostete Modelle nutzen. Laut Website kann Voik ein lokales Modell über Ollama oder ein kompatibles Programm nutzen. sandboxd kann Ollama oder LM Studio nutzen.' },
-      { q: 'Welche dieser Mac-Agenten sind kostenlos und Open Source?', a: 'Grux AI (MIT), Abu (Apache-2.0), Eigent (Apache-2.0), Zeraix (Apache-2.0) und Agenvoy (AGPL-3.0) veröffentlichen ihre Lizenz, während Local, Coil und Cogitae Closed Source sind. Abu und Eigent gelten als Freemium wegen einer Enterprise-Edition und bezahlter Tarife, und Coil ist laut Seite kostenpflichtig mit Einmalpreis. Prüfen Sie in jeder Rezension die Grenzen und optionalen kostenpflichtigen Teile. Voik ist Closed Source und ist mit eigener KI nach 7 Gratistagen kostenpflichtig. sandboxd steht unter MIT-Lizenz und wird wegen optionalem kostenpflichtigem Hosting als Freemium geführt.' },
+      { q: 'Welche dieser Mac-Agenten sind kostenlos und Open Source?', a: 'Grux AI (MIT), Abu (Apache-2.0), Eigent (Apache-2.0), Zeraix (Apache-2.0) und Agenvoy (AGPL-3.0) veröffentlichen ihre Lizenz, während Local, Coil und Cogitae Closed Source sind. Abu und Eigent gelten als Freemium wegen einer Enterprise-Edition und bezahlter Tarife, und Coil ist laut Seite kostenpflichtig mit Einmalpreis. Prüfen Sie in jeder Rezension die Grenzen und optionalen kostenpflichtigen Teile. Voik ist Closed Source und ist mit eigener KI nach 7 Gratistagen kostenpflichtig. sandboxd steht unter MIT-Lizenz und wird wegen optionalem kostenpflichtigem Hosting als Freemium geführt. RagLeap Core steht unter MIT und wird als kostenlos geführt.' },
       { q: 'Bekomme ich diese lokalen KI-Agenten im Mac App Store?', a: 'Die Herstellerseite von Coil nennt den Mac App Store als Bezugsweg. Die übrigen für diese Liste gelesenen Seiten beschreiben Direkt-Downloads, ein DMG, Homebrew oder einen Installationsbefehl in einer Zeile, und die Seite von Cogitae sagt nicht, wie die App vertrieben wird. Store-Einträge ändern sich; öffnen Sie daher die bei jeder Empfehlung verlinkte Herstellerseite für den aktuellen Installationsweg.' },
       { q: 'Wo finde ich Agenten, die Code schreiben, im Web surfen oder als persönliche Assistenten arbeiten?', a: 'Dafür gibt es eigene Listen. Agenten, die im Terminal Code schreiben, stehen in der [Liste der Terminal-Coding-Agenten](/power-local-llm/best-local-terminal-coding-agents), Agenten, die einen Bildschirm oder Browser steuern, in der [Liste der Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents), und Agenten für E-Mails und Notizen in der [Liste der persönlichen Assistenten](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },

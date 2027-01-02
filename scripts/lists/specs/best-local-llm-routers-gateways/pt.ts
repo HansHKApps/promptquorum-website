@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('pt', SRC, {
+  title: 'Melhores roteadores e gateways de LLM local: 6 opções para um só endpoint',
+  seo: 'Roteadores e gateways de LLM local: 6 opções comparadas',
+  meta: 'Um endereço de API à frente de modelos locais e na nuvem: LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router e New API, por tarefa e padrões.',
+  tw: 'Seis roteadores e gateways auto-hospedados para modelos locais, e qual escolher.',
+  intro: 'Escolha o {app:litellm} para chamar muitos provedores por uma só interface, o {app:bifrost} para um gateway com interface web, o {app:llama-swap} para carregar modelos locais sob demanda, o {app:olla} para dividir a carga entre servidores, o {app:vllm-semantic-router} para escolher o modelo pelo conteúdo do pedido e o {app:new-api} para usuários, chaves e cotas. Confira primeiro o acesso: vários iniciam sem login ou com senhas de exemplo. A tabela no fim lista os {N} aplicativos analisados do nosso diretório marcados como roteadores e gateways.',
+  audience: 'Quem roda um ou vários servidores de modelos e quer um endereço único, failover ou controle de acesso na frente',
+  term: 'roteador de LLM local',
+  kw: ['roteador de LLM local', 'gateway de LLM auto-hospedado', 'balanceador de carga Ollama', 'proxy compatível com OpenAI', 'alternativa ao llama-swap', 'alternativa ao LiteLLM', 'gateway de LLM local'],
+  lead: '**Para a maioria dos desenvolvedores, o melhor gateway de LLM local é o LiteLLM: uma interface compatível com OpenAI para muitos provedores e servidores. O llama-swap troca modelos em uma máquina; o Olla divide a carga.**',
+  q: 'Qual é o melhor roteador ou gateway de LLM local?',
+  a: 'O LiteLLM é nossa escolha para uma só interface a muitos provedores. O Bifrost traz interface web, o llama-swap carrega modelos sob demanda, o Olla equilibra vários servidores, o vLLM Semantic Router escolhe pelo conteúdo e o New API adiciona usuários e cotas.',
+  one: 'LiteLLM conecta provedores, Bifrost traz interface web, llama-swap troca modelos, Olla divide a carga, vLLM Semantic Router escolhe pelo conteúdo e New API gerencia usuários.',
+  plain: 'Um roteador ou gateway é o endereço único com que seus apps falam; ele encaminha cada pedido ao modelo ou servidor certo.',
+  caveat: 'Se uma rota aponta para um provedor na nuvem, o pedido sai da sua rede.',
+  picks: [
+    ['Uma interface para muitos provedores', 'Chamar vários provedores do mesmo jeito', '**O LiteLLM é um gateway e uma biblioteca Python de código aberto que chama muitos provedores de LLM por uma interface compatível com OpenAI.** O núcleo tem licença MIT; o [repositório](https://github.com/BerriAI/litellm) mantém o código corporativo sob licença separada.', 'Deixe de lado se você só distribui pedidos entre seus servidores: um proxy menor basta. Fixe a versão e acompanhe os avisos de segurança antes de atualizar.'],
+    ['Gateway com interface web', 'Configurar o gateway no navegador', '**O Bifrost é um gateway Apache-2.0 que envia pedidos a servidores Ollama ou vLLM locais e a modelos na nuvem por um só endereço, com fallback.** O [repositório](https://github.com/maximhq/bifrost) descreve também uma interface web; a edição Enterprise é vendida à parte.', 'Defina a senha primeiro: segundo o [guia de instalação](https://docs.getbifrost.ai/quickstart/gateway/setting-up), uma instância nova não tem. Pedidos e respostas são [registrados por padrão](https://docs.getbifrost.ai/features/observability/default).'],
+    ['Trocador de modelos para uma máquina', 'Trocar de modelo local sob demanda', '**O llama-swap é um proxy gratuito sob licença MIT que carrega servidores de modelos locais sob demanda atrás de um endereço compatível com OpenAI e Anthropic.** Você mantém seus servidores e escolhe modelos pelo nome, como descreve o [repositório](https://github.com/mostlygeek/llama-swap).', 'Deixe de lado se quiser configuração gráfica: você escreve o arquivo. Por padrão ele [escuta em todas as interfaces](https://github.com/mostlygeek/llama-swap/blob/main/llama-swap.go) sem chave; ajuste os dois.'],
+    ['Proxy e balanceador para servidores de modelos', 'Dividir carga entre servidores', '**O Olla é um proxy gratuito Apache-2.0 que coloca um endereço na frente de vários servidores de modelos e alterna em caso de falha.** Segundo o [repositório](https://github.com/thushan/olla), aceita Ollama, LM Studio, vLLM e llama.cpp.', 'Deixe de lado se precisar de logins: o [guia de segurança](https://thushan.github.io/olla/configuration/practices/security/) não lista autenticação nem TLS embutidos; coloque um proxy reverso na frente.'],
+    ['Roteador que lê o pedido', 'Escolher modelo pelo conteúdo', '**O vLLM Semantic Router lê cada pedido e o envia ao modelo local ou na nuvem que suas regras escolherem.** É uma pilha Docker gratuita Apache-2.0 com painel, segundo o [repositório](https://github.com/vllm-project/semantic-router).', 'Deixe de lado para um só servidor: é bem mais pesado que um proxy. Defina chaves ou prenda à sua máquina, pois o [exemplo documentado](https://vllm-sr.ai/docs/installation/configuration/) escuta em todas as interfaces.'],
+    ['Gateway com usuários e cotas', 'Compartilhar modelos com contas e cotas', '**O New API coloca provedores de IA e seus servidores atrás de um endereço com usuários, chaves de API, cotas e registros de uso.** É gratuito sob AGPL-3.0 com termos de atribuição adicionais, segundo o [repositório](https://github.com/QuantumNous/new-api).', 'Troque as senhas de exemplo do [arquivo Compose](https://github.com/QuantumNous/new-api/blob/main/docker-compose.yml) antes do primeiro início e atualize sempre: [avisos de segurança](https://github.com/QuantumNous/new-api/security/advisories) foram publicados em 2026.'],
+  ],
+  how: ['**Nomeie o problema:** muitos provedores, troca de modelos, balanceamento, roteamento por conteúdo ou contas.', '**Acerte o acesso antes de tudo.** Confira endereço de escuta, chaves e senhas.', '**Defina o que pode ser registrado.** Um gateway vê cada prompt.', '**Fixe a versão** e leia as notas antes de atualizar.'],
+  allTitle: 'Todos os roteadores e gateways do diretório',
+  allText: 'A tabela lista em ordem alfabética os {N} aplicativos analisados marcados como roteadores e gateways, de seletores de provedor a gateways de cluster.',
+  mistakes: ['**Abrir a porta para toda a rede** sem chave.', '**Achar que um gateway local mantém os dados no local.** Uma rota para a nuvem envia o prompt para fora.', '**Colocar um roteador para um único servidor.** Aponte o app para o servidor.'],
+  faqs: [
+    ['Qual é o melhor gateway de LLM local?', 'LiteLLM para muitos provedores, Bifrost pela interface web, llama-swap para uma máquina e Olla para vários servidores.'],
+    ['Preciso de um roteador para um servidor Ollama?', 'Em geral não. Ele ajuda com vários servidores, provedores ou usuários.'],
+    ['Qual a diferença entre llama-swap e Olla?', 'O llama-swap inicia e troca servidores de modelos sob demanda; o Olla distribui pedidos entre servidores já ativos.'],
+    ['São gratuitos?', 'Os seis podem ser usados sem custo. Bifrost e LiteLLM também têm opções corporativas pagas.'],
+    ['Posso expor um gateway na internet?', 'Não com os padrões. Configure autenticação e TLS antes, ou mantenha na rede privada.'],
+    ['Eles roteiam entre modelos locais e na nuvem?', 'Vários sim, como LiteLLM, Bifrost e vLLM Semantic Router. Confira o que sai da sua máquina em uma rota de nuvem.'],
+  ],
+  about: ['Gateway de LLM', 'Roteamento de modelos', 'IA local'],
+  guides: ['[Roteadores e gateways de LLM local comparados](/power-local-llm/local-llm-routers-gateways-compared): os oito tipos, plataformas e licenças.', '[Melhores ferramentas de observabilidade de LLM local](/power-local-llm/best-local-llm-observability-tools): ver o que passa.'],
+})

@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ko', SRC, {
+  title: '로컬 LLM 런타임·모델 관리자 추천: 모델 실행을 위한 7선',
+  seo: '로컬 LLM 런타임 추천 7선, 모델 관리자 비교 가이드',
+  meta: '로컬 모델 실행 도구. Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama, Docker Model Runner를 인터페이스, 플랫폼, 라이선스로 비교.',
+  tw: '로컬 모델을 내려받고 관리하고 실행하는 7가지 방법과 선택법.',
+  intro: '대부분에게는 {app:ollama}가 가장 쉬운 출발점입니다. 그래픽 앱은 {app:lm-studio} 또는 {app:jan}, AMD 하드웨어는 {app:lemonade}, llama.cpp용 작은 메뉴 막대 앱은 {app:llama-app}, 이미 컨테이너를 쓴다면 {app:ramalama}나 {app:docker-model-runner}를 고르세요. 일곱 가지 모두 내 컴퓨터에서 모델을 실행하며 일부는 클라우드에도 연결합니다. 마지막 표에는 런타임·모델 관리자로 분류한 디렉터리의 리뷰 완료 앱 {N}개가 나옵니다.',
+  audience: '내 컴퓨터에서 언어 모델을 내려받아 실행하며 작업 방식에 맞는 도구를 고르려는 사람',
+  term: '로컬 LLM 런타임',
+  kw: ['로컬 LLM 런타임', 'LLM 로컬 실행', 'Ollama 대안', 'LM Studio Ollama 비교', '로컬 모델 관리자', 'Docker Model Runner 대안', 'AMD LLM 서버'],
+  lead: '**대부분에게는 명령 하나로 모델을 내려받아 실행하고 로컬 API를 제공하는 Ollama를 추천합니다. 그래픽 앱은 LM Studio나 Jan, AMD 하드웨어는 Lemonade입니다.**',
+  q: '로컬 LLM 런타임은 무엇이 좋나요?',
+  a: '간단한 명령줄과 로컬 API라면 Ollama를 추천합니다. LM Studio와 Jan은 그래픽 앱, Lemonade는 AMD 하드웨어, llama.app은 llama.cpp의 작은 화면, RamaLama와 Docker Model Runner는 컨테이너를 씁니다.',
+  one: 'Ollama가 간단한 기본 선택이고, LM Studio와 Jan은 그래픽 앱, Lemonade, llama.app, RamaLama, Docker Model Runner는 AMD, 트레이 앱, 컨테이너용입니다.',
+  plain: '런타임은 모델 파일을 불러 요청에 답하고, 모델 관리자는 모델을 내려받아 정리까지 합니다.',
+  caveat: '클라우드에 연결할 수 있는 런타임은 로컬 모델만 써야 로컬에 머뭅니다.',
+  picks: [
+    ['로컬 API를 갖춘 명령줄 런타임', '쉬운 시작과 다른 앱용 API', '**Ollama는 공개 모델을 내려받아 실행하고 로컬 API를 제공하는 MIT 라이선스의 무료 도구입니다.** [저장소](https://github.com/ollama/ollama)에 따르면 데스크톱 앱도 있습니다.', '엔진 설정을 창에서 하나하나 조정하려면 그래픽 앱이 더 맞습니다.'],
+    ['모델 탐색기가 있는 그래픽 앱', '완성도 높은 그래픽 앱', '**LM Studio는 그래픽 화면으로 모델을 내려받아 실행하는 무료 데스크톱 앱으로, 모델 탐색기와 OpenAI 호환 로컬 서버가 있습니다.** 개발사는 [업무에도 무료](https://lmstudio.ai/blog/free-for-work)라고 밝힙니다.', '오픈소스가 필요하면 맞지 않습니다. [약관](https://lmstudio.ai/app-terms)에 따르면 독점 소프트웨어입니다.'],
+    ['오픈소스 데스크톱 채팅 앱', '오픈소스 그래픽 앱', '**Jan은 내장 llama.cpp 엔진으로 내 컴퓨터에서 모델을 실행하는 무료 앱이며 클라우드 연결은 선택입니다.** [라이선스 파일](https://github.com/janhq/jan/blob/main/LICENSE)은 저작자 표시 요청이 더해진 Apache 2.0 변형입니다.', '데스크톱 화면 없는 서버가 필요하면 맞지 않습니다.'],
+    ['AMD 등 하드웨어용 로컬 서버', 'AMD Ryzen AI·Radeon 컴퓨터', '**Lemonade는 채팅, 비전, 이미지, 음성 모델을 OpenAI 호환 API로 제공하는 Apache-2.0 무료 로컬 AI 서버입니다.** [README](https://github.com/lemonade-sdk/lemonade)에 따르면 AMD가 프로젝트를 후원합니다.', '설치 전에 README에서 내 칩에 맞는 백엔드를 확인하세요. 모든 형식이 모든 장치에서 돌지는 않습니다.'],
+    ['llama.cpp 팀의 작은 앱', 'llama.cpp 트레이 앱', '**Llama(llama.app)는 llama.cpp를 설치하고 메모리에 맞는 모델을 추천하며 로컬 API를 여는 Mac·Windows 11용 MIT 라이선스 무료 앱입니다.** 내용은 [llama.app](https://llama.app)과 저장소에 근거합니다.', 'Linux를 쓰거나 안정판을 원하면 맞지 않습니다. 초기 0.x 버전입니다.'],
+    ['컨테이너에서 모델 실행', 'Podman·Docker 사용자', '**RamaLama는 GPU에 맞는 컨테이너에서 모델을 실행하는 MIT 라이선스 무료 명령줄 도구입니다.** [README](https://github.com/containers/ramalama/blob/v0.26.0/README.md)에 따르면 Podman이나 Docker에서는 실행 중 네트워크 접근이 없습니다.', '그래픽 앱을 원하면 맞지 않습니다. 게시자/모델 전체 이름을 쓰세요. 격리는 Podman이나 Docker가 있을 때만 적용됩니다.'],
+    ['Docker 안의 모델 명령', '이미 Docker를 쓰는 팀', '**Docker Model Runner는 `docker model` 명령으로 모델을 내려받아 실행합니다.** Docker Desktop과 Docker Engine의 일부이며 [저장소](https://github.com/docker/model-runner)에 따르면 llama.cpp나 vLLM을 씁니다.', 'Docker를 안 쓰면 필요 없습니다. Docker Desktop은 큰 기업에 별도 [라이선스 조건](https://docs.docker.com/subscription/desktop-license/)이 있으니 확인하세요.'],
+  ],
+  how: ['**먼저 사용 방식을 고르세요.** 명령줄, 그래픽 앱, 컨테이너 중 무엇인지.', '**하드웨어를 확인하세요.** GPU 종류와 메모리가 백엔드와 모델 크기를 정합니다.', '**업무용이면 라이선스를 확인하세요.**', '**접근 제어가 없다면 API는 로컬로 두세요.**'],
+  allTitle: '디렉터리의 모든 런타임과 모델 관리자',
+  allText: '표에는 런타임·모델 관리자로 분류한 리뷰 완료 앱 {N}개가 알파벳순으로 나옵니다. 모델 선택 도구, 라우터, SDK도 포함됩니다.',
+  mistakes: ['**메모리보다 큰 모델 내려받기.** 먼저 크기를 확인하세요.', '**같은 GPU 메모리를 두고 다투는 런타임 둘 실행하기.**', '**키 없이 API를 네트워크에 열기.**'],
+  faqs: [
+    ['로컬 LLM 런타임은 무엇이 좋나요?', '명령줄과 API는 Ollama, 그래픽 앱은 LM Studio나 Jan, AMD 하드웨어는 Lemonade입니다.'],
+    ['Ollama와 LM Studio 중 무엇인가요?', 'Ollama는 오픈소스이며 명령줄과 API 중심입니다. LM Studio는 모델 탐색기가 있는 독점 그래픽 앱입니다.'],
+    ['무료인가요?', '일곱 가지 모두 비용 없이 쓸 수 있습니다. Docker Desktop은 일부 조직에 유료 요금제가 있고 LM Studio는 독점 소프트웨어입니다.'],
+    ['오프라인에서 되나요?', '내려받은 로컬 모델은 연결 없이 실행됩니다. 클라우드 기능은 연결이 필요합니다.'],
+    ['추론 엔진과 무엇이 다른가요?', 'llama.cpp, vLLM 같은 엔진은 계산을 맡고, 런타임·관리자는 다운로드, 화면, API를 더합니다.'],
+    ['컨테이너에는 무엇이 맞나요?', 'Podman이나 Docker를 쓰면 RamaLama, 이미 Docker를 쓰면 Docker Model Runner입니다.'],
+  ],
+  about: ['LLM 런타임', '모델 관리자', '로컬 AI'],
+  guides: ['[로컬 LLM 추론 엔진 추천](/power-local-llm/best-local-inference-engines): 바탕이 되는 엔진.', '[로컬 추론 엔진·런타임·게이트웨이 비교](/power-local-llm/local-llm-run-serve-compared): 기능 표.', '[로컬 LLM 라우터·게이트웨이 추천](/power-local-llm/best-local-llm-routers-gateways): 여러 서버 앞의 단일 주소.'],
+})

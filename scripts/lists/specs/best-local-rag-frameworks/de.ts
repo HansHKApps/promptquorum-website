@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-rag-frameworks-for-mac/de'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale RAG-Frameworks: 10 Bibliotheken und Server zum Aufbauen',
-  seoTitle: 'Lokale RAG-Frameworks: 10 Bibliotheken und Server',
-  metaDescription: '10 RAG-Frameworks für Dokumentensuche auf dem eigenen Rechner: LlamaIndex, LangChain, Haystack, RAGFlow und mehr, nach Plattform und Lizenz.',
-  twitterDescription: 'Zehn Bibliotheken, Server und Engines für Retrieval über eigene Dokumente, mit Plattform, Lizenz, Ausführungsort und Installationsangaben der Hersteller.',
-  intro: 'Zehn Frameworks decken die wichtigsten Wege ab, Fragen an eigene Dokumente zu beantworten: {app:llamaindex}, {app:langchain}, {app:haystack}, {app:txtai}, {app:privategpt}, {app:ragflow}, {app:lilbee}, {app:vespa}, {app:cocoindex} und {app:openrag}. Es sind Bibliotheken, Server und Engines, auf denen Sie aufbauen oder die Sie selbst betreiben; eine fertige App zum Chatten mit Dateien finden Sie in der Liste der [Dokumenten-Chat-Apps](/power-local-llm/best-local-chat-with-documents-apps). Für [Windows](/power-local-llm/best-local-rag-frameworks-for-windows), [Mac](/power-local-llm/best-local-rag-frameworks-for-mac) und [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) gibt es eigene Listen mit Installationsdetails. Die Tabelle am Ende zeigt alle {N} Einträge des Verzeichnisses, die als RAG-Framework markiert sind.',
+  title: 'Beste lokale RAG-Frameworks: 11 Bibliotheken und Server zum Aufbauen',
+  seoTitle: 'Lokale RAG-Frameworks: 11 Bibliotheken und Server',
+  metaDescription: '11 RAG-Frameworks für Dokumentensuche auf dem eigenen Rechner: LlamaIndex, LangChain, Haystack, RAGFlow und mehr, nach Plattform und Lizenz.',
+  twitterDescription: 'Elf Bibliotheken, Server und Engines für Retrieval über eigene Dokumente, mit Plattform, Lizenz, Ausführungsort und Installationsangaben der Hersteller.',
+  intro: 'Elf Frameworks decken die wichtigsten Wege ab, Fragen an eigene Dokumente zu beantworten: {app:ragleap-core}, {app:llamaindex}, {app:langchain}, {app:haystack}, {app:txtai}, {app:privategpt}, {app:ragflow}, {app:lilbee}, {app:vespa}, {app:cocoindex} und {app:openrag}. Es sind Bibliotheken, Server und Engines, auf denen Sie aufbauen oder die Sie selbst betreiben; eine fertige App zum Chatten mit Dateien finden Sie in der Liste der [Dokumenten-Chat-Apps](/power-local-llm/best-local-chat-with-documents-apps). Für [Windows](/power-local-llm/best-local-rag-frameworks-for-windows), [Mac](/power-local-llm/best-local-rag-frameworks-for-mac) und [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) gibt es eigene Listen mit Installationsdetails. Die Tabelle am Ende zeigt alle {N} Einträge des Verzeichnisses, die als RAG-Framework markiert sind.',
   audience: 'Entwickler, die Retrieval über eigene Dokumente mit Modellen auf eigener Hardware bauen oder betreiben wollen',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale RAG-Frameworks',
@@ -25,13 +25,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Zehn Frameworks für Retrieval über eigene Dokumente, ausgewählt nach Art, Installationsweg, Lizenz und Ausführungsort.',
+    one: 'Elf Frameworks für Retrieval über eigene Dokumente, ausgewählt nach Art, Installationsweg, Lizenz und Ausführungsort.',
     plain: 'RAG (Retrieval-Augmented Generation) heißt: Ein Modell antwortet aus Textstellen Ihrer eigenen Dateien statt nur aus dem Gedächtnis. Ein Framework ist der Baukasten, der Dateien zerlegt, indiziert und die passendsten Stellen an ein Modell gibt. „Lokal“ heißt, Modell und Index laufen auf Ihrer Hardware; mehrere Frameworks können auch Online-Modelle nutzen, prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Bibliotheken zum Programmieren: {app:llamaindex}, {app:langchain}, {app:haystack}, {app:txtai} und {app:cocoindex}.',
       'Server und Plattformen: {app:privategpt}, {app:ragflow} und {app:openrag}.',
       'Engines: {app:vespa} für Suche unter eigener Anwendung, {app:lilbee} für Retrieval aus einer Datei.',
-      'Mehrere Favoriten sind hybrid, können also auch Online-Modelle nutzen.',
+      'Mehrere Favoriten sind hybrid, können also auch Online-Modelle nutzen.', 'Ein selbst gehosteter Server mit freigabepflichtigen Assistenten: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -41,7 +41,7 @@ export const copy: ListCopy = {
       'Ein Python-Skript oder -Dienst: {app:llamaindex}, {app:haystack}, {app:txtai} oder {app:langchain}.',
       'Ein Webserver, den Ihr Team im Browser öffnet: {app:ragflow} oder {app:openrag}.',
       'Eine API über einem Modellserver, den Sie schon betreiben: {app:privategpt}.',
-      'Große oder häufig geänderte Bestände: {app:vespa} für die Suche, {app:cocoindex} für den aktuellen Index.',
+      'Große oder häufig geänderte Bestände: {app:vespa} für die Suche, {app:cocoindex} für den aktuellen Index.', '**Dokumentantworten plus Assistenten, die nach Ihrer Freigabe handeln:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -75,15 +75,18 @@ export const copy: ListCopy = {
     { slug: 'openrag', role: 'Gebündelte Plattform mit Langflow und OpenSearch', bestFor: 'Fertig zusammengestellter Stack',
       why: '**OpenRAG ist eine Apache-2.0-lizenzierte Plattform, die Langflow, Docling und OpenSearch zum Suchen und Chatten mit Dokumenten bündelt.** Der [Quickstart](https://docs.openr.ag/quickstart) nennt Python 3.13 und uv; unter Windows braucht es WSL 2.',
       skip: 'Nicht ungeprüft für lokale Modelle: Der Quickstart nutzt einen OpenAI-Schlüssel, und weder er noch das [README](https://github.com/langflow-ai/openrag) erwähnen Ollama.' },
+    { slug: 'ragleap-core', role: 'Server für Dokumentantworten mit freigabepflichtigen Assistenten', bestFor: 'Antworten mit Quellenbezug und Aktionen',
+      why: '**RagLeap Core ist ein selbst gehosteter Server unter MIT-Lizenz, der laut README aus Ihren eigenen Dokumenten antwortet und auf die Quelldatei verweist.** Das [README](https://github.com/ragleap/ragleap-core) nennt hybride Suche, Assistenten, deren Aktionen auf Ihre Freigabe warten, eine lokale Option mit Ollama und die Retrieval-Engine als Python-Paket ragleap-rag.',
+      skip: 'Nichts für Sie, wenn Sie eine Desktop-App mit Chatfenster suchen: Die Software läuft in Docker, und laut README hat das Dashboard noch keine Chat-Ansicht. Die Standardeinrichtung nutzt ein Cloud-Modell; wählen Sie bei der Einrichtung Ollama, wenn Texte auf Ihrem Server bleiben sollen.' },
   ],
-  table: { title: 'Die 10 Favoriten im Vergleich', text: 'Plattformen, Preis, Lizenz und letztes Update, gelesen aus dem Verzeichniseintrag jedes Werkzeugs.' },
+  table: { title: 'Die 11 Favoriten im Vergleich', text: 'Plattformen, Preis, Lizenz und letztes Update, gelesen aus dem Verzeichniseintrag jedes Werkzeugs.' },
   how: {
     title: 'So wählen Sie',
     items: [
       '**Bibliothek, Server oder Engine.** Eine Bibliothek steckt in Ihrem Code, ein Server läuft selbstständig, eine Engine speichert und sucht.',
       '**Standardmodelle.** Prüfen Sie vor dem Indizieren privater Dateien, welches Modell und Embedding-Modell voreingestellt sind.',
       '**Gewicht der Installation.** pip ist leicht, Docker-Stacks brauchen Speicher und Plattenplatz.',
-      '**Lizenz.** Alle zehn nennen MIT oder Apache 2.0 für das Framework; Modelle haben eigene Lizenzen.',
+      '**Lizenz.** Alle elf nennen MIT oder Apache 2.0 für das Framework; Modelle haben eigene Lizenzen.',
     ],
   },
   all: { title: 'Alle {N} RAG-Frameworks im Verzeichnis', text: 'Jeder rezensierte Eintrag mit der Markierung RAG-Framework. Einträge ohne aktuelles Update tragen eine Warnung.' },
@@ -91,7 +94,7 @@ export const copy: ListCopy = {
     title: 'So haben wir ausgewählt',
     content: [
       'Ein Favorit braucht eine eigene PromptQuorum-Rezension, eine Möglichkeit, Retrieval über eigene Dateien zu bauen oder zu betreiben, und ein Update in den letzten drei Monaten. Die Auswahl ist redaktionell für verschiedene Aufgaben, keine gemessene Rangliste. Preis, Lizenz, Plattformen und letztes Update stammen aus dem Verzeichniseintrag.',
-      'Die Installationsangaben stammen von Installationsseite, README oder Dokumentation des Herstellers, verlinkt in den Favoriten und gelesen am 26. Dezember 2026. PromptQuorum hat diese Werkzeuge für diese Liste weder ausgeführt noch gemessen und macht keine Aussage zu Antwortqualität oder Tempo.',
+      'Die Installationsangaben stammen von Installationsseite, README oder Dokumentation des Herstellers, verlinkt in den Favoriten und gelesen am 26. Dezember 2026. PromptQuorum hat diese Werkzeuge für diese Liste weder ausgeführt noch gemessen und macht keine Aussage zu Antwortqualität oder Tempo. Das README von RagLeap Core wurde am 2. Januar 2027 gelesen.',
     ],
   },
   mistakes: {
@@ -109,7 +112,7 @@ export const copy: ListCopy = {
       { q: 'Was unterscheidet ein RAG-Framework von einer Vektordatenbank?', a: 'Ein Framework lädt und zerlegt Dateien, erzeugt Embeddings, sucht Stellen und ruft ein Modell auf. Eine Vektordatenbank speichert die Embeddings und findet die nächsten. Der Leitfaden [Beste lokale RAG-Tools](/local-llms/best-local-rag-tools) vergleicht Vektordatenbanken.' },
       { q: 'Können die Frameworks lokale Modelle nutzen?', a: 'LlamaIndex, LangChain, Haystack, txtai, PrivateGPT und lilbee beschreiben lokale Setups. Bei RAGFlow tragen Sie den Modelldienst selbst ein, und der OpenRAG-Quickstart nutzt einen OpenAI-Schlüssel.' },
       { q: 'Welche Frameworks sind kostenlos?', a: 'Alle Favoriten sind als kostenlos geführt, nur CocoIndex als Freemium. Ein gehosteter Modellanbieter kann für seine API Geld verlangen.' },
-      { q: 'Brauche ich Docker?', a: 'RAGFlow und Vespa laufen in Containern, und die Windows-Anleitung von OpenRAG verlangt Docker Desktop. Die Bibliotheken installieren Sie per pip.' },
+      { q: 'Brauche ich Docker?', a: 'RAGFlow und Vespa laufen in Containern, und die Windows-Anleitung von OpenRAG verlangt Docker Desktop. Die Bibliotheken installieren Sie per pip. Auch RagLeap Core läuft mit Docker.' },
       { q: 'Welches Betriebssystem ist am besten?', a: 'Die Bibliotheken laufen unter Windows, Mac und Linux. Die Installationsgrenzen je Rechner zeigen die Listen für [Windows](/power-local-llm/best-local-rag-frameworks-for-windows), [Mac](/power-local-llm/best-local-rag-frameworks-for-mac) und [Linux](/power-local-llm/best-local-rag-frameworks-for-linux).' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Erstellung keine Affiliate-Beziehung zu den Werkzeugen auf dieser Seite, und kein Link bringt eine Provision.' },
     ],
@@ -117,7 +120,7 @@ export const copy: ListCopy = {
   sources: {
     title: 'Quellen',
     items: [
-      'Installationsseite, README oder Dokumentation jedes Werkzeugs, beim Favoriten verlinkt, gelesen am 26. Dezember 2026.',
+      'Installationsseite, README oder Dokumentation jedes Werkzeugs, beim Favoriten verlinkt, gelesen am 26. Dezember 2026. Das README von RagLeap Core wurde am 2. Januar 2027 gelesen.',
       '[PromptQuorum-Verzeichnis lokaler KI-Apps](/directory): die Einträge, die diese Seite liest.',
     ],
   },

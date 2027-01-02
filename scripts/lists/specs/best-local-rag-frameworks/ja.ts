@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-rag-frameworks-for-mac/ja'
 
 export const copy: ListCopy = {
-  title: 'ローカルRAGフレームワークのおすすめ：開発の土台になる10選',
-  seoTitle: 'ローカルRAGフレームワーク10選：ライブラリとサーバー比較',
-  metaDescription: '手元のマシンで文書検索を構築する10のRAGフレームワーク。LlamaIndex、LangChain、Haystack、RAGFlowなどを対応OS、ライセンス、動作場所で比較します。',
-  twitterDescription: '自分の文書を検索するためのライブラリ、サーバー、エンジン10本を、対応OS、ライセンス、動作場所、開発元の導入情報とともに紹介します。',
-  intro: '自分の文書に質問できる仕組みを作る主な方法を、10のフレームワークで紹介します：{app:llamaindex}、{app:langchain}、{app:haystack}、{app:txtai}、{app:privategpt}、{app:ragflow}、{app:lilbee}、{app:vespa}、{app:cocoindex}、{app:openrag}。いずれも開発の土台にしたり自分で運用したりするライブラリ、サーバー、エンジンです。完成品アプリは[文書チャットアプリ](/power-local-llm/best-local-chat-with-documents-apps)をご覧ください。導入の詳細は[Windows版](/power-local-llm/best-local-rag-frameworks-for-windows)、[Mac版](/power-local-llm/best-local-rag-frameworks-for-mac)、[Linux版](/power-local-llm/best-local-rag-frameworks-for-linux)にあります。末尾の表には、RAGフレームワークに分類された全{N}件を掲載しています。',
+  title: 'ローカルRAGフレームワークのおすすめ：開発の土台になる11選',
+  seoTitle: 'ローカルRAGフレームワーク11選：ライブラリとサーバー比較',
+  metaDescription: '手元のマシンで文書検索を構築する11のRAGフレームワーク。LlamaIndex、LangChain、Haystack、RAGFlowなどを対応OS、ライセンス、動作場所で比較します。',
+  twitterDescription: '自分の文書を検索するためのライブラリ、サーバー、エンジン11本を、対応OS、ライセンス、動作場所、開発元の導入情報とともに紹介します。',
+  intro: '自分の文書に質問できる仕組みを作る主な方法を、11のフレームワークで紹介します：{app:ragleap-core}、{app:llamaindex}、{app:langchain}、{app:haystack}、{app:txtai}、{app:privategpt}、{app:ragflow}、{app:lilbee}、{app:vespa}、{app:cocoindex}、{app:openrag}。いずれも開発の土台にしたり自分で運用したりするライブラリ、サーバー、エンジンです。完成品アプリは[文書チャットアプリ](/power-local-llm/best-local-chat-with-documents-apps)をご覧ください。導入の詳細は[Windows版](/power-local-llm/best-local-rag-frameworks-for-windows)、[Mac版](/power-local-llm/best-local-rag-frameworks-for-mac)、[Linux版](/power-local-llm/best-local-rag-frameworks-for-linux)にあります。末尾の表には、RAGフレームワークに分類された全{N}件を掲載しています。',
   audience: '自分のハードウェア上のモデルで、自分の文書の検索を構築・運用したい開発者',
   readTime: '8分で読める',
   primaryTerm: 'ローカルRAGフレームワーク',
@@ -25,13 +25,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '自分の文書を検索する10のフレームワークを、種類、導入方法、ライセンス、動作場所で選びました。',
+    one: '自分の文書を検索する11のフレームワークを、種類、導入方法、ライセンス、動作場所で選びました。',
     plain: 'RAG（検索拡張生成）は、モデルが記憶だけでなく自分のファイルから見つけた箇所をもとに答える仕組みです。フレームワークはファイルを分割して索引化し、適した箇所をモデルに渡す道具一式です。「ローカル」はモデルと索引が自分の機器で動くこと。オンラインモデルも使えるものがあるため「動作環境」の列を確認してください。',
     items: [
       'コードから使うライブラリ：{app:llamaindex}、{app:langchain}、{app:haystack}、{app:txtai}、{app:cocoindex}。',
       'サーバーとプラットフォーム：{app:privategpt}、{app:ragflow}、{app:openrag}。',
       'エンジン：自作アプリの検索基盤には{app:vespa}、実行ファイル1つの検索には{app:lilbee}。',
-      '複数の候補はハイブリッドで、オンラインモデルも使えます。',
+      '複数の候補はハイブリッドで、オンラインモデルも使えます。', '承認制アシスタントを備えたセルフホスト型サーバー：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -41,7 +41,7 @@ export const copy: ListCopy = {
       'Pythonのスクリプトやサービス：{app:llamaindex}、{app:haystack}、{app:txtai}、{app:langchain}。',
       'チームがブラウザで使うWebサーバー：{app:ragflow}、{app:openrag}。',
       '既に動かしているモデルサーバー上のAPI：{app:privategpt}。',
-      '大量・更新の多い文書：検索に{app:vespa}、索引の更新に{app:cocoindex}。',
+      '大量・更新の多い文書：検索に{app:vespa}、索引の更新に{app:cocoindex}。', '**文書への回答と、承認後に動くアシスタント：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -75,15 +75,18 @@ export const copy: ListCopy = {
     { slug: 'openrag', role: 'LangflowとOpenSearchをまとめた基盤', bestFor: '組み上げ済みの構成',
       why: '**OpenRAGはLangflow、Docling、OpenSearchをまとめ、文書の検索とチャットを行うApache-2.0のプラットフォームです。**[クイックスタート](https://docs.openr.ag/quickstart)はPython 3.13とuvを挙げ、WindowsではWSL 2が必要です。',
       skip: 'ローカルモデル前提なら事前確認が必要です。クイックスタートはOpenAIキーを使い、[README](https://github.com/langflow-ai/openrag)ともにOllamaへの言及はありません。' },
+    { slug: 'ragleap-core', role: '承認制アシスタントを備えた文書回答サーバー', bestFor: '出典付きの回答と操作',
+      why: '**RagLeap CoreはMITライセンスで自分で運用するサーバーです。READMEによると、自分の文書から回答し、元のファイルを示します。** [README](https://github.com/ragleap/ragleap-core)には、ハイブリッド検索、承認を待ってから操作するアシスタント、Ollamaを使うローカル構成、そしてPythonパッケージragleap-ragとして公開されている検索エンジンが挙げられています。',
+      skip: 'チャット画面のあるデスクトップアプリを探している方には向きません。Dockerで動作し、READMEによるとダッシュボードにはまだチャット画面がありません。標準の設定はクラウドのモデルを使うため、テキストをサーバー内に置きたい場合は導入時にOllamaを選んでください。' },
   ],
-  table: { title: '10件の比較表', text: '対応OS、料金、ライセンス、最終更新を各ツールのディレクトリ記録から表示します。' },
+  table: { title: '11件の比較表', text: '対応OS、料金、ライセンス、最終更新を各ツールのディレクトリ記録から表示します。' },
   how: {
     title: '選び方',
     items: [
       '**ライブラリ、サーバー、エンジン。** ライブラリはコードに組み込み、サーバーは単独で動き、エンジンは保存と検索を担います。',
       '**既定のモデル。** 非公開ファイルを索引化する前に確認します。',
       '**導入の重さ。** pipは軽く、Docker構成はメモリとディスクを使います。',
-      '**ライセンス。** 10件はいずれもフレームワークがMITまたはApache 2.0と示され、モデルには別のライセンスがあります。',
+      '**ライセンス。** 11件はいずれもフレームワークがMITまたはApache 2.0と示され、モデルには別のライセンスがあります。',
     ],
   },
   all: { title: 'ディレクトリのRAGフレームワーク全{N}件', text: 'RAGフレームワークに分類されたレビュー済みの全件です。最近更新のないものには注意表示があります。' },
@@ -91,7 +94,7 @@ export const copy: ListCopy = {
     title: '選定方法',
     content: [
       '選定の条件は、PromptQuorumの個別レビューがあること、自分のファイルの検索を構築・運用できること、直近3か月以内に更新があることです。用途ごとの編集部の選択で、測定による順位ではありません。料金、ライセンス、対応OS、最終更新はディレクトリ記録から読み取ります。',
-      '導入に関する事実は各開発元の導入ページ、README、ドキュメントに基づき、各項目にリンクしています（2026年12月26日に確認）。PromptQuorumはこのリストのためにこれらを実行・測定していないため、回答品質や速度については主張しません。',
+      '導入に関する事実は各開発元の導入ページ、README、ドキュメントに基づき、各項目にリンクしています（2026年12月26日に確認）。PromptQuorumはこのリストのためにこれらを実行・測定していないため、回答品質や速度については主張しません。RagLeap CoreのREADMEは2027年1月2日に確認しました。',
     ],
   },
   mistakes: {
@@ -109,7 +112,7 @@ export const copy: ListCopy = {
       { q: 'RAGフレームワークとベクトルデータベースの違いは？', a: 'フレームワークはファイルの読み込みと分割、埋め込み作成、検索、モデル呼び出しを行います。ベクトルデータベースは埋め込みを保存し、近いものを探します。ベクトルDBの比較は[ローカルRAGツールのガイド](/local-llms/best-local-rag-tools)をご覧ください。' },
       { q: 'ローカルモデルを使えますか？', a: 'LlamaIndex、LangChain、Haystack、txtai、PrivateGPT、lilbeeはローカル構成を説明しています。RAGFlowはモデルサービスを自分で登録し、OpenRAGのクイックスタートはOpenAIキーを使います。' },
       { q: '無料で使えるのは？', a: 'CocoIndex（フリーミアム）を除き、いずれも無料と登録されています。ホスト型モデルのAPIは料金がかかる場合があります。' },
-      { q: 'Dockerは必要ですか？', a: 'RAGFlowとVespaはコンテナで動き、OpenRAGのWindows手順はDocker Desktopを求めます。ライブラリはpipで導入します。' },
+      { q: 'Dockerは必要ですか？', a: 'RAGFlowとVespaはコンテナで動き、OpenRAGのWindows手順はDocker Desktopを求めます。ライブラリはpipで導入します。RagLeap CoreもDockerで動かします。' },
       { q: 'どのOSが向いていますか？', a: 'ライブラリはWindows、Mac、Linuxで動きます。OSごとの制約は[Windows版](/power-local-llm/best-local-rag-frameworks-for-windows)、[Mac版](/power-local-llm/best-local-rag-frameworks-for-mac)、[Linux版](/power-local-llm/best-local-rag-frameworks-for-linux)にまとめています。' },
       { q: 'PromptQuorumはこのリンクで収益を得ていますか？', a: '執筆時点で、このページのツールとアフィリエイト関係はなく、リンクから手数料は発生しません。' },
     ],
@@ -117,7 +120,7 @@ export const copy: ListCopy = {
   sources: {
     title: '情報源',
     items: [
-      '各ツールの導入ページ、README、ドキュメント（各項目にリンク、2026年12月26日に確認）。',
+      '各ツールの導入ページ、README、ドキュメント（各項目にリンク、2026年12月26日に確認）。RagLeap CoreのREADMEは2027年1月2日に確認しました。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み取る記録です。',
     ],
   },

@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('es', SRC, {
+  title: 'Mejores herramientas para evaluar LLM en local: 6 opciones para prompts y modelos',
+  seo: 'Evaluar LLM en local: 6 herramientas elegidas y comparadas',
+  meta: 'Prueba prompts y modelos en tu equipo: Promptfoo, ChainForge, Kiln, garak, OpenCompass y DSPy, comparados por tarea, plataforma, licencia y datos.',
+  tw: 'Seis herramientas para probar modelos y prompts en local, y cuál encaja con tu tarea.',
+  intro: 'Usa {app:promptfoo} para lanzar los mismos casos de prueba contra varios modelos, {app:chainforge} para comparar variantes de prompts de forma visual, {app:kiln} para evaluaciones en una app de escritorio, {app:garak} para buscar debilidades conocidas, {app:opencompass} para ejecutar benchmarks y {app:dspy} para mejorar prompts según una puntuación. Las seis pueden trabajar con modelos locales, pero varias también se conectan a servicios en la nube, así que comprueba adónde van tus datos de prueba. La tabla final recoge las {N} aplicaciones reseñadas de nuestro directorio etiquetadas como evaluación o prueba de prompts.',
+  audience: 'Desarrolladores y equipos que quieren probar modelos y prompts locales antes de confiar en ellos',
+  term: 'evaluar LLM en local',
+  kw: ['evaluación de LLM local', 'probar prompts con Ollama', 'evaluación LLM open source', 'benchmark LLM local', 'red teaming LLM open source', 'herramienta de evaluación de prompts'],
+  lead: '**La mejor herramienta para evaluar LLM en local para la mayoría de desarrolladores es Promptfoo, que lanza los mismos casos contra modelos locales y alojados. ChainForge compara prompts visualmente; Kiln es una app de escritorio.**',
+  q: '¿Cuál es la mejor herramienta para evaluar LLM en local?',
+  a: 'Promptfoo es nuestra opción para pruebas repetibles de prompts y modelos junto al código. ChainForge compara variantes visualmente, Kiln ofrece una app de escritorio, garak busca debilidades, OpenCompass ejecuta benchmarks y DSPy optimiza prompts según tu métrica.',
+  one: 'Promptfoo prueba, ChainForge compara, Kiln da un espacio de escritorio, garak escanea, OpenCompass mide benchmarks y DSPy optimiza.',
+  plain: 'Una herramienta de evaluación hace a un modelo las mismas preguntas una y otra vez y puntúa las respuestas, para ver si un cambio lo mejoró o lo empeoró.',
+  caveat: 'Si el modelo que puntúa es un servicio en la nube, tus datos de prueba se envían allí.',
+  picks: [
+    ['Casos de prueba para prompts y modelos', 'Pruebas repetibles junto al código', '**Promptfoo es una herramienta de línea de comandos gratuita con licencia MIT que ejecuta los mismos casos contra varios prompts y modelos.** Su [documentación](https://www.promptfoo.dev/docs/intro/) muestra modelos locales de Ollama junto a modelos alojados, y las reglas de aprobado las escribes tú.', 'Descártala si no quieres usar la terminal. Con datos sensibles, ajusta las opciones: la [telemetría viene activada](https://www.promptfoo.dev/docs/configuration/telemetry/) y el red teaming puede usar un servicio alojado por Promptfoo si no lo desactivas.'],
+    ['Comparación visual de prompts y modelos', 'Comparar variantes de forma visual', '**ChainForge es una herramienta gratuita con licencia MIT que compara prompts y modelos en un flujo visual.** Según su [repositorio](https://github.com/ianarawjo/ChainForge), combina variables de plantilla, modelos y ajustes, puntúa respuestas con código Python o con un modelo y grafica los resultados.', 'Descártala para servidores compartidos: el proyecto indica que no tiene inicio de sesión y que los flujos pueden ejecutar código Python. Revisa los flujos ajenos antes de ejecutarlos.'],
+    ['App de escritorio para evaluaciones y datos', 'Evaluaciones en una app de escritorio', '**Kiln es una app de escritorio gratuita con una biblioteca Python con licencia MIT que reúne la tarea, sus datos y sus evaluaciones.** El [proyecto](https://github.com/Kiln-AI/Kiln) dice que puede funcionar totalmente sin conexión con Ollama.', 'Descártala si la propia app debe ser de código abierto: es de código disponible bajo licencia propia y envía analíticas de uso según su documentación. El ajuste fino guiado se ejecuta en servicios en la nube.'],
+    ['Escáner de seguridad para modelos', 'Encontrar debilidades conocidas', '**garak es un escáner de línea de comandos con licencia Apache-2.0 que sondea un modelo o una aplicación en busca de inyección de prompts y fugas de datos.** Según su [repositorio](https://github.com/NVIDIA/garak), llega a modelos locales mediante Hugging Face, Ollama o llama.cpp.', 'Descártalo si buscas una única nota de calidad: sus [preguntas frecuentes](https://github.com/NVIDIA/garak/blob/main/FAQ.md) dicen que las puntuaciones no son comparables entre sondas. Úsalo solo en sistemas que tengas permiso para probar.'],
+    ['Framework de benchmarks', 'Ejecutar benchmarks estándar', '**OpenCompass es un framework con licencia Apache-2.0 que ejecuta benchmarks estándar en modelos locales y por API.** La instalación y los datos se describen en su [repositorio](https://github.com/open-compass/opencompass).', 'Descártalo si solo quieres probar tus propios prompts. Algunos benchmarks de código [ejecutan el código que escribe el modelo](https://github.com/open-compass/opencompass/blob/main/opencompass/utils/code_execution.py): usa una máquina o un contenedor aislado.'],
+    ['Framework que optimiza prompts según una métrica', 'Mejorar prompts automáticamente', '**DSPy es un framework de Python gratuito con licencia MIT: describes la tarea en código y sus optimizadores mejoran los prompts según tu métrica.** El [proyecto](https://github.com/stanfordnlp/dspy) nace en Stanford NLP.', 'Descártalo si aún no tienes ejemplos ni métrica, o si no programas en Python: es un framework de programación, no un informe de pruebas.'],
+  ],
+  how: ['**Anota primero la tarea:** probar tus prompts, comparar modelos, revisar la seguridad o pasar un benchmark público.', '**Decide qué modelo puntúa.** Un evaluador local mantiene los datos en tu equipo.', '**Usa tus propios ejemplos.** Las puntuaciones de benchmarks públicos dicen poco de tu tarea.', '**Lee las respuestas fallidas** antes de fiarte de un total.'],
+  allTitle: 'Todas las herramientas de evaluación y prueba de prompts del directorio',
+  allText: 'La tabla recoge en orden alfabético las {N} aplicaciones reseñadas con la etiqueta de evaluación o prueba de prompts. Algunas son plataformas de trazas que también puntúan respuestas.',
+  mistakes: ['**Probar con tres prompts y dar por terminado.** Usa casos suficientes para cubrir tus entradas reales.', '**Dar por neutral al modelo que puntúa.** Revisa tú una muestra de sus veredictos.', '**Suponer que un modelo local implica una prueba local.** Evaluadores, telemetría y funciones de compartir pueden enviar datos.'],
+  faqs: [
+    ['¿Cuál es la mejor herramienta para evaluar LLM en local?', 'Promptfoo para pruebas repetibles, ChainForge para la comparación visual y Kiln como app de escritorio. garak, OpenCompass y DSPy cubren seguridad, benchmarks y optimización de prompts.'],
+    ['¿Puedo evaluar modelos sin cuenta en la nube?', 'Sí. Apunta el modelo probado y el evaluador a un servidor local como Ollama y revisa la telemetría y las opciones de compartir.'],
+    ['¿Son gratuitas?', 'Las seis se pueden usar gratis. Promptfoo y Kiln tienen además ofertas de pago, y la app de Kiln tiene su propia licencia de código disponible.'],
+    ['¿Qué herramienta compara Ollama con modelos alojados?', 'Promptfoo ejecuta los mismos casos contra ambos desde un solo archivo de configuración.'],
+    ['¿Necesito trazas además de evaluaciones?', 'Las trazas registran lo que hizo una aplicación en marcha; las evaluaciones puntúan respuestas con casos. Algunas plataformas de la tabla hacen ambas cosas.'],
+    ['¿Un benchmark me dice qué modelo usar?', 'Solo como primer filtro. Prueba los modelos con tus ejemplos antes de decidir.'],
+  ],
+  about: ['Evaluación de LLM', 'Prueba de prompts', 'IA local'],
+  guides: ['[Herramientas de entrenamiento y operación de modelos locales comparadas](/power-local-llm/local-llm-train-operate-compared): tabla de funciones con herramientas de evaluación.'],
+})

@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ja', SRC, {
+  title: 'ローカルで使うマルチエージェント管理ツールのおすすめ：チーム向け6選',
+  seo: 'ローカルのマルチエージェント管理ツールおすすめ6選',
+  meta: '自分のPCからAIエージェントのチームを動かす。CrewAI、Open Multi-Agent、Agency Orchestrator、Paperclip、Archon、Eigentを用途と導入方法で比較。',
+  tw: '複数のAIエージェントを連携させる6ツールと、用途ごとの選び方。',
+  intro: 'Pythonでチームを組むなら{app:crewai}、TypeScriptなら{app:open-multi-agent}、用意された役割を画面で組むなら{app:agency-orchestrator}、予算と承認で管理するなら{app:paperclip}、繰り返すコーディング作業なら{app:archon}、デスクトップのエージェントチームなら{app:eigent}です。管理ツールが手元で動いても、モデルは手元で動くとは限りません。各エージェントが呼ぶモデルを確認してください。末尾の表は、マルチエージェント管理に分類した当ディレクトリのレビュー済みアプリ{N}件です。',
+  audience: '複数のAIエージェントに仕事を分担させたい開発者と技術に詳しい利用者',
+  term: 'ローカル マルチエージェント',
+  kw: ['マルチエージェント ローカル', 'マルチエージェント フレームワーク', 'CrewAI 代替', 'AIエージェントチーム', 'マルチエージェント Ollama', 'オープンソース オーケストレーター', '複数AIエージェント'],
+  lead: '**最適なツールは作り方で変わります。PythonはCrewAI、TypeScriptはOpen Multi-Agent、画面で組むならAgency Orchestrator、予算と承認で管理するならPaperclipです。**',
+  q: 'ローカルで使うマルチエージェント管理ツールはどれがおすすめですか？',
+  a: 'PythonならCrewAI、TypeScriptならOpen Multi-Agent、画面で組むならAgency Orchestrator、管理ならPaperclipです。Archonは繰り返すコーディング作業、Eigentはローカルモデル対応のデスクトップ向けです。',
+  one: 'CrewAIはPython、Open Multi-AgentはTypeScript、Agency Orchestratorは画面、Paperclipは管理、Archonはコード作業、Eigentはデスクトップ向けです。',
+  plain: 'オーケストレーターは、どのAIエージェントがどの手順を担うかを決め、結果を次へ渡します。',
+  caveat: 'エージェントが増えるほどモデル呼び出しも増えます。長い実行の前に上限を決めましょう。',
+  picks: [
+    ['Pythonのエージェントチーム', 'Pythonで開発する人', '**CrewAIは、エージェントに役割と作業を与えてチームとして動かすMITライセンスの無料Pythonフレームワークです。**[リポジトリ](https://github.com/crewAIInc/crewAI)に導入手順と例があります。', 'プラットフォームを検討してください。オープンソースとは別に有料のCrewAI AMPがあります。'],
+    ['TypeScriptのエージェントチーム', 'TypeScriptで開発する人', '**Open Multi-Agentは、複数のエージェントを調整し承認ゲートも備えるTypeScriptライブラリです。**使い方は[リポジトリ](https://github.com/open-multi-agent/open-multi-agent)にあります。', 'シェル機能は隔離してください。[ドキュメント](https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/sandbox-and-shell.md)によるとプロセスと同じ権限で実行します。'],
+    ['用意された役割を画面で組む', 'コードなしで始めたい人', '**Agency Orchestratorは、用意されたAIの役割を画面上でつなぐApache-2.0の無料ツールです。**[リポジトリ](https://github.com/jnMetaCode/agency-orchestrator)によるとOllamaを使えます。', 'まず自分のモデルで試してください。開発者は、弱いローカルモデルは多段にすると1回の呼び出しより悪くなる場合があると述べています。'],
+    ['予算と承認で管理', 'エージェントを監督する人', '**Paperclipは、予算と承認を備えたMITライセンスの無料エージェント管理基盤です。**[リポジトリ](https://github.com/paperclipai/paperclip)に1コマンドでの起動方法があります。', 'エージェントとモデルは自分で用意します。Paperclipはモデルを含まず、費用は接続先次第です。'],
+    ['繰り返すコーディング作業', '同じ開発作業を何度も行う人', '**Archonは、Claude Code、Codex、PiなどのコーディングエージェントをYAMLのワークフローで動かすMITライセンスのツールです。**詳細は[リポジトリ](https://github.com/coleam00/Archon)にあります。', '使い捨て環境で動かしてください。[セキュリティページ](https://archon.diy/reference/security/)によるとClaudeは許可確認なしで動き、git worktreeはサンドボックスではありません。'],
+    ['デスクトップのエージェントチーム', 'アプリ画面で使いたい人', '**Eigentは、エージェントのチームが作業するApache-2.0のデスクトップアプリで、ローカルモデルに対応します。**開発元は[ドキュメント](https://www.eigent.ai/docs/local-model)で説明しています。', 'まずアカウントを確認してください。[クイックスタート](https://www.eigent.ai/docs/quick-start)はサインインを求め、アカウントなしにはDockerとソースコードが必要です。'],
+  ],
+  how: ['**エージェント1つから始めます。**役割が必要な手順にだけ追加します。', '**形を選びます。**ライブラリ、画面、Web管理、デスクトップアプリです。', '**権限を制限します。**シェルやファイルを渡す前に行います。', '**費用と時間を確認します。**エージェントが増えると呼び出しも増えます。'],
+  allTitle: 'ディレクトリのマルチエージェント管理ツール一覧',
+  allText: '表は、マルチエージェント管理に分類したレビュー済みアプリ{N}件をアルファベット順に並べています。コーディングエージェント管理ツールも含まれます。',
+  mistakes: ['**弱いプロンプトをエージェント追加で直そうとする。**明確な1つの指示の方が効くことが多いです。', '**全エージェントにメインPCのシェル権限を与える。**', '**ローカルならオフラインと考える。**クラウドモデルには作業内容が送られます。'],
+  faqs: [
+    ['おすすめのマルチエージェント管理ツールは？', 'PythonはCrewAI、TypeScriptはOpen Multi-Agent、画面ならAgency Orchestrator、管理はPaperclipです。ArchonとEigentはコード作業とデスクトップ向けです。'],
+    ['ローカルモデルで動きますか？', 'Ollama対応のAgency Orchestratorや、ローカルモデル対応のEigentなど複数あります。小さいモデルは長い連鎖が苦手です。'],
+    ['プログラミングは必要ですか？', 'CrewAIとOpen Multi-Agentは開発者向けライブラリです。Agency OrchestratorとEigentは画面があります。'],
+    ['無料ですか？', 'オープンソース版は無料ですが、有料モデルの呼び出しには費用がかかります。Eigentには有料プランもあります。'],
+    ['フレームワークとオーケストレーターの違いは？', 'フレームワークはエージェントを作るコードで、オーケストレーターは分担を調整します。両方を兼ねるものもあります。'],
+    ['コマンド実行を任せても安全ですか？', '制限があれば使えます。ファイルを変える作業は承認、コンテナ、別PCで行ってください。'],
+  ],
+  about: ['マルチエージェント', 'AIエージェント', 'ローカルAI'],
+  guides: ['[ローカルAIのマルチエージェント管理比較](/power-local-llm/local-ai-multi-agent-orchestration-compared)：種類、ライセンス、構成。', '[AIエージェントの記憶ツールおすすめ](/power-local-llm/best-local-ai-agent-memory-tools)：実行をまたいで記憶します。'],
+})

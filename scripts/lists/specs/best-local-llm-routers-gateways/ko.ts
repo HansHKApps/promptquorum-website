@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ko', SRC, {
+  title: '로컬 LLM 라우터·게이트웨이 추천: 하나의 엔드포인트를 위한 6선',
+  seo: '로컬 LLM 라우터·게이트웨이 추천 6선, 용도별 비교',
+  meta: '로컬과 클라우드 모델 앞에 API 주소 하나. LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router, New API를 용도와 기본 설정으로 비교.',
+  tw: '로컬 모델을 위한 자체 호스팅 라우터·게이트웨이 6가지와 선택법.',
+  intro: '여러 제공업체를 하나의 인터페이스로 부르려면 {app:litellm}, 웹 화면이 있는 게이트웨이는 {app:bifrost}, 로컬 모델을 필요할 때 올리려면 {app:llama-swap}, 여러 모델 서버에 부하를 나누려면 {app:olla}, 요청 내용으로 모델을 고르려면 {app:vllm-semantic-router}, 사용자·키·할당량 관리는 {app:new-api}입니다. 먼저 접근 설정을 확인하세요. 로그인이 없거나 예시 비밀번호로 시작하는 도구가 있습니다. 마지막 표에는 라우터·게이트웨이로 분류한 디렉터리의 리뷰 완료 앱 {N}개가 나옵니다.',
+  audience: '모델 서버를 하나 이상 운영하며 앞단에 단일 주소, 장애 전환, 접근 제어를 두려는 사람',
+  term: '로컬 LLM 라우터',
+  kw: ['로컬 LLM 라우터', 'LLM 게이트웨이 자체 호스팅', 'Ollama 로드 밸런서', 'OpenAI 호환 프록시', 'llama-swap 대안', 'LiteLLM 대안', '로컬 LLM 게이트웨이'],
+  lead: '**대부분의 개발자에게는 여러 제공업체와 로컬 서버를 OpenAI 호환 인터페이스 하나로 묶는 LiteLLM을 추천합니다. 한 대에서 모델을 바꾸려면 llama-swap, 여러 서버 분산은 Olla입니다.**',
+  q: '로컬 LLM 라우터나 게이트웨이는 무엇이 좋나요?',
+  a: '여러 제공업체를 하나로 묶으려면 LiteLLM을 추천합니다. Bifrost는 웹 화면, llama-swap은 필요할 때 모델 로드, Olla는 여러 서버 분산, vLLM Semantic Router는 내용 기반 선택, New API는 사용자와 할당량 관리에 맞습니다.',
+  one: 'LiteLLM은 연결, Bifrost는 웹 화면, llama-swap은 모델 교체, Olla는 부하 분산, vLLM Semantic Router는 내용 기반 선택, New API는 사용자 관리입니다.',
+  plain: '라우터나 게이트웨이는 앱이 접속하는 단 하나의 주소로, 요청을 알맞은 모델이나 서버로 넘깁니다.',
+  caveat: '경로가 클라우드 제공업체를 가리키면 요청이 내 네트워크 밖으로 나갑니다.',
+  picks: [
+    ['여러 제공업체를 위한 하나의 창구', '여러 제공업체를 같은 방식으로 호출', '**LiteLLM은 여러 LLM 제공업체를 OpenAI 호환 인터페이스 하나로 호출하는 오픈소스 게이트웨이이자 Python 라이브러리입니다.** 핵심은 MIT 라이선스이며 [저장소](https://github.com/BerriAI/litellm)의 기업용 코드는 별도 라이선스입니다.', '내 서버들에 요청만 나눈다면 더 작은 프록시로 충분합니다. 버전을 고정하고 업데이트 전에 프로젝트의 보안 공지를 확인하세요.'],
+    ['웹 화면이 있는 게이트웨이', '브라우저에서 설정', '**Bifrost는 로컬 Ollama·vLLM 서버와 클라우드 모델로 주소 하나를 통해 요청을 보내고 대체 경로도 지원하는 Apache-2.0 게이트웨이입니다.** [저장소](https://github.com/maximhq/bifrost)는 웹 화면도 설명하며 Enterprise판은 별도 판매합니다.', '먼저 비밀번호를 설정하세요. [설정 안내](https://docs.getbifrost.ai/quickstart/gateway/setting-up)에 따르면 새 인스턴스에는 없습니다. 요청과 응답은 [기본으로 기록](https://docs.getbifrost.ai/features/observability/default)됩니다.'],
+    ['한 대용 모델 교체기', '필요할 때 로컬 모델 교체', '**llama-swap은 OpenAI·Anthropic 호환 주소 하나 뒤에서 로컬 모델 서버를 필요할 때 띄우는 MIT 라이선스의 무료 프록시입니다.** [저장소](https://github.com/mostlygeek/llama-swap) 설명대로 추론 서버는 직접 두고 이름으로 모델을 고릅니다.', '그래픽 설정을 원하면 맞지 않습니다. 설정 파일을 직접 씁니다. 기본값은 [모든 인터페이스에서 대기](https://github.com/mostlygeek/llama-swap/blob/main/llama-swap.go)하며 키가 없으므로 둘 다 설정하세요.'],
+    ['모델 서버용 프록시·로드 밸런서', '여러 서버에 부하 분산', '**Olla는 여러 모델 서버 앞에 주소 하나를 두고 장애 시 전환하는 Apache-2.0 무료 프록시입니다.** [저장소](https://github.com/thushan/olla)에 따르면 Ollama, LM Studio, vLLM, llama.cpp를 지원합니다.', '로그인이 필요하면 맞지 않습니다. [보안 안내](https://thushan.github.io/olla/configuration/practices/security/)에는 내장 인증이나 TLS가 없으니 앞에 리버스 프록시를 두세요.'],
+    ['요청을 읽는 라우터', '내용에 따라 모델 선택', '**vLLM Semantic Router는 요청을 읽고 규칙이 고른 로컬 또는 클라우드 모델로 보냅니다.** [저장소](https://github.com/vllm-project/semantic-router)에 따르면 대시보드가 있는 Apache-2.0 무료 Docker 구성입니다.', '서버가 하나면 맞지 않습니다. 단순 프록시보다 훨씬 무겁습니다. [문서 예시](https://vllm-sr.ai/docs/installation/configuration/)는 모든 인터페이스에서 대기하므로 API 키를 설정하거나 내 컴퓨터로 제한하세요.'],
+    ['사용자와 할당량이 있는 게이트웨이', '계정과 할당량으로 공유', '**New API는 AI 제공업체와 내 모델 서버를 주소 하나 뒤에 두고 사용자, API 키, 할당량, 사용 기록을 관리합니다.** [저장소](https://github.com/QuantumNous/new-api)에 따르면 저작자 표시 조건이 추가된 AGPL-3.0으로 무료입니다.', '첫 실행 전에 [Compose 파일](https://github.com/QuantumNous/new-api/blob/main/docker-compose.yml)의 예시 비밀번호를 바꾸고 자주 업데이트하세요. 2026년에 [보안 권고](https://github.com/QuantumNous/new-api/security/advisories)가 공개되었습니다.'],
+  ],
+  how: ['**문제를 정하세요.** 여러 제공업체, 모델 교체, 부하 분산, 내용 기반 라우팅, 사용자 계정 중 무엇인지.', '**접근 설정이 먼저입니다.** 대기 주소, 키, 비밀번호를 확인하세요.', '**무엇을 기록할지 정하세요.** 게이트웨이는 모든 프롬프트를 봅니다.', '**버전을 고정하고** 업데이트 전에 릴리스 노트를 읽으세요.'],
+  allTitle: '디렉터리의 모든 라우터와 게이트웨이',
+  allText: '표에는 라우터·게이트웨이로 분류한 리뷰 완료 앱 {N}개가 알파벳순으로 나옵니다. 제공업체 전환 도구부터 클러스터 게이트웨이까지 포함됩니다.',
+  mistakes: ['**키 없이 포트를 네트워크 전체에 열기.**', '**로컬 게이트웨이면 데이터가 남는다고 생각하기.** 클라우드 경로는 프롬프트를 내보냅니다.', '**서버 하나에 라우터 추가하기.** 앱을 서버에 직접 연결하세요.'],
+  faqs: [
+    ['로컬 LLM 게이트웨이는 무엇이 좋나요?', '여러 제공업체는 LiteLLM, 웹 화면은 Bifrost, 한 대는 llama-swap, 여러 서버는 Olla입니다.'],
+    ['Ollama 서버 하나에 라우터가 필요한가요?', '대개 필요 없습니다. 서버, 제공업체, 사용자가 여럿일 때 도움이 됩니다.'],
+    ['llama-swap과 Olla의 차이는?', 'llama-swap은 필요할 때 모델 서버를 띄워 교체하고, Olla는 이미 실행 중인 서버에 요청을 나눕니다.'],
+    ['무료인가요?', '여섯 가지 모두 비용 없이 쓸 수 있습니다. Bifrost와 LiteLLM은 유료 기업 옵션도 있습니다.'],
+    ['게이트웨이를 인터넷에 열어도 되나요?', '기본 설정으로는 안 됩니다. 인증과 TLS를 먼저 설정하거나 사설망에 두세요.'],
+    ['로컬과 클라우드 모델을 라우팅할 수 있나요?', 'LiteLLM, Bifrost, vLLM Semantic Router 등이 가능합니다. 클라우드 경로에서 무엇이 나가는지 확인하세요.'],
+  ],
+  about: ['LLM 게이트웨이', '모델 라우팅', '로컬 AI'],
+  guides: ['[로컬 LLM 라우터·게이트웨이 비교](/power-local-llm/local-llm-routers-gateways-compared): 여덟 가지 유형, 플랫폼, 라이선스.', '[로컬 LLM 관측성 도구 추천](/power-local-llm/best-local-llm-observability-tools): 오가는 내용 확인.'],
+})

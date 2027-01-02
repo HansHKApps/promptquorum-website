@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 에이전트 추천 10선: 라이선스별로 무엇이 다른지',
-  seoTitle: '오픈소스 로컬 AI 에이전트 추천 10선: 라이선스별 비교',
-  metaDescription: '라이선스별로 비교한 오픈소스 로컬 AI 에이전트 10개: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent 등. 앱별 라이선스, 가격, 설치 방법.',
-  twitterDescription: '어떤 오픈소스 로컬 AI 에이전트를 고를까요? 라이선스, 가격, 설치 방법, 개발자가 문서화한 승인과 샌드박스 동작으로 10개 에이전트를 비교합니다.',
-  intro: '오픈소스가 내 컴퓨터에서 작업을 수행하는 로컬 AI 에이전트에 무엇을 뜻하는지 10개 앱으로 살펴봅니다: {app:sandboxd}, {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora}, {app:agenvoy}. 각 추천에는 저장소에서 확인한 라이선스와 그 라이선스가 허용하는 것과 허용하지 않는 것이 적혀 있으며, 모든 기기와 라이선스를 보려면 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 오픈소스 에이전트 앱 {N}개가 모두 나옵니다.',
+  title: '오픈소스 로컬 AI 에이전트 추천 11선: 라이선스별로 무엇이 다른지',
+  seoTitle: '오픈소스 로컬 AI 에이전트 추천 11선: 라이선스별 비교',
+  metaDescription: '라이선스별로 비교한 오픈소스 로컬 AI 에이전트 11개: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent 등. 앱별 라이선스, 가격, 설치 방법.',
+  twitterDescription: '어떤 오픈소스 로컬 AI 에이전트를 고를까요? 라이선스, 가격, 설치 방법, 개발자가 문서화한 승인과 샌드박스 동작으로 11개 에이전트를 비교합니다.',
+  intro: '오픈소스가 내 컴퓨터에서 작업을 수행하는 로컬 AI 에이전트에 무엇을 뜻하는지 11개 앱으로 살펴봅니다: {app:ragleap-core}, {app:sandboxd}, {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora}, {app:agenvoy}. 각 추천에는 저장소에서 확인한 라이선스와 그 라이선스가 허용하는 것과 허용하지 않는 것이 적혀 있으며, 모든 기기와 라이선스를 보려면 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 오픈소스 에이전트 앱 {N}개가 모두 나옵니다.',
   audience: '소스 코드를 직접 읽을 수 있는 로컬 AI 에이전트를 찾고, 각 라이선스가 무엇을 허용하며 어떤 부분이 다른 조건을 따르는지 알고 싶은 분',
   readTime: '9분 읽기',
   primaryTerm: '오픈소스 로컬 AI 에이전트',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '오픈소스 로컬 AI 에이전트 10개를 라이선스 계열, 거버넌스, 릴리스를 검증할 수 있는지로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '오픈소스 로컬 AI 에이전트 11개를 라이선스 계열, 거버넌스, 릴리스를 검증할 수 있는지로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 쓰며, 작업이 끝날 때까지 계속 진행합니다. 채팅 창은 이렇게 하지 못합니다. 오픈소스는 코드가 읽을 수 있는 라이선스로 공개되어 있다는 뜻이며, 그 코드로 무엇을 해도 되는지는 라이선스가 정합니다. 라이선스는 에이전트가 안전한지, 데이터를 어딘가로 보내는지는 알려 주지 않으므로 “실행 방식” 열과 각 앱의 설명을 확인하십시오.',
     items: [
       '재단 인큐베이션 중인 Apache-2.0: {app:apache-maka}. 권한 모드 3가지가 있는 MIT: {app:mercury-agent}.',
@@ -33,7 +33,7 @@ export const copy: ListCopy = {
       '서면 허가 경로가 있는 AGPL-3.0: {app:lexora}. 단일 Go 바이너리의 AGPL-3.0 또는 상용 라이선스: {app:agenvoy}.',
       '오픈소스는 감사를 받았다거나 비공개라는 뜻이 아닙니다. 실제 파일이나 계정을 연결하기 전에 라이선스, 권한 설정, 데이터 안내를 읽으십시오.',
       '원하는 모델로 나만의 에이전트 만들기: {app:penguinharness}.',
-      '예약 실행 에이전트와 작은 앱을 각각의 컨테이너에서: {app:sandboxd}.',
+      '예약 실행 에이전트와 작은 앱을 각각의 컨테이너에서: {app:sandboxd}.', '문서 답변과 승인형 도우미를 위한 MIT 서버: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**검증할 수 있는 릴리스:** {app:atomic-agent}는 서명된 체크섬과 빌드 증명을 문서화했고, {app:apache-maka}는 공식 릴리스가 서명된 소스 아카이브라고 합니다. **오픈 코드 옆의 유료 에디션:** {app:abu}.',
       '**브라우저와 데스크톱을 제어하는 자체 에이전트:** {app:penguinharness}.',
       '**다른 작업이나 다른 기기:** [Mac](/power-local-llm/best-local-ai-agents-for-mac)과 [Windows](/power-local-llm/best-local-ai-agents-for-windows) 에이전트 목록, [컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [개인 비서](/power-local-llm/best-local-ai-personal-assistants).',
-      '**각자 자체 Docker 컨테이너에서 실행되는 에이전트와 작은 앱:** {app:sandboxd}.',
+      '**각자 자체 Docker 컨테이너에서 실행되는 에이전트와 작은 앱:** {app:sandboxd}.', '**문서를 바탕으로 답하고 승인을 기다리는 도우미의 MIT 코드:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -121,15 +121,18 @@ export const copy: ListCopy = {
       why: '**sandboxd는 MIT 라이선스의 무료 도구이며, [README](https://github.com/tastyeffectco/sandboxd)에 따르면 내 컴퓨터나 서버에서 분리된 컨테이너로 AI 에이전트를 실행하고 앱을 만듭니다.** 에이전트는 예약된 작업을 실행할 수 있고, Ollama, LM Studio 또는 기타 호환 엔드포인트를 연결할 수 있습니다. 명령 한 줄 설치에는 Compose를 포함한 Docker와 git이 필요하며, macOS와 Windows용 데스크톱 프리뷰 빌드가 있습니다.',
       skip: 'Docker를 쓰고 싶지 않거나 처음부터 강하게 잠긴 구성이 필요하다면 맞지 않습니다. README에 따르면 API 인증은 기본적으로 꺼져 있고, 격리는 가상 머신이 아니라 컨테이너 방식입니다. 엔진은 Docker 소켓을 마운트하고, 자체 호스팅 설치는 끄지 않으면 익명 사용 데이터를 보내며, 프로젝트는 데스크톱 빌드를 서명되지 않은 프리뷰라고 설명합니다.',
     },
+    { slug: 'ragleap-core', role: '승인 후에 작업하는 셀프 호스팅 도우미', bestFor: '문서 답변과 승인된 작업',
+      why: '**RagLeap Core는 MIT 라이선스 서버 소프트웨어로, README에 따르면 내 문서를 바탕으로 답하고 역할별 AI 도우미가 작업을 제안하면 승인을 기다립니다.** [README](https://github.com/ragleap/ragleap-core)는 자율 실행이 기본적으로 꺼져 있고, 채팅과 임베딩을 Ollama로 로컬에서 실행할 수 있으며, 명령 한 줄로 Docker에 설치한다고 설명합니다.',
+      skip: '채팅 창이 있는 데스크톱 앱을 원한다면 맞지 않습니다. Docker에서 실행되며, README에 따르면 대시보드에는 아직 채팅 화면이 없습니다. 기본 설정은 클라우드 모델을 사용하므로 텍스트를 내 서버에 두려면 설치할 때 Ollama를 선택하세요.' },
   ],
   table: {
-    title: '추천 앱 10개 비교',
+    title: '추천 앱 11개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '라이선스 계열, 거버넌스, 검증 가능한 릴리스, 코드로 하려는 일로 고릅니다',
     items: [
-      '**배지가 아니라 라이선스 파일을 읽으십시오.** 이 페이지의 라이선스는 모두 개발자 저장소의 LICENSE 파일에서 확인했습니다. Mercury Agent, Agent Zero, Atomic Agent는 MIT, Apache Maka와 Abu는 Apache-2.0, OpenHuman은 GPL-3.0, Lexora와 Agenvoy는 AGPL-3.0입니다. sandboxd도 LICENSE 파일에 따르면 MIT입니다.',
+      '**배지가 아니라 라이선스 파일을 읽으십시오.** 이 페이지의 라이선스는 모두 개발자 저장소의 LICENSE 파일에서 확인했습니다. Mercury Agent, Agent Zero, Atomic Agent는 MIT, Apache Maka와 Abu는 Apache-2.0, OpenHuman은 GPL-3.0, Lexora와 Agenvoy는 AGPL-3.0입니다. sandboxd도 LICENSE 파일에 따르면 MIT입니다. LICENSE 파일에 따르면 RagLeap Core도 MIT입니다.',
       '**코드로 무엇을 할지 정하십시오.** MIT와 Apache-2.0은 저작권 고지를 유지하는 등의 조건으로 코드를 재사용할 수 있는 허용적 라이선스이고, GPL-3.0과 AGPL-3.0은 배포하거나 서비스로 실행하는 것에 소스 공개 조건을 붙입니다. 기준은 라이선스 원문이며 법률 자문이 아닙니다.',
       '**오픈 라이선스 밖에 있는 것을 확인하십시오.** Abu의 README는 Enterprise 에디션에 라이선스가 필요하다고 하고, Lexora의 README는 비공개 소스 파생물에 서면 허가가 필요하다고 하며, Agenvoy의 README는 상용 라이선스를 제공하므로 공개된 코드가 제품 전체가 아닐 수 있습니다.',
       '**릴리스를 어떻게 검증할 수 있는지 보십시오.** Atomic Agent의 README는 서명된 체크섬과 빌드 증명을 문서화했고, Apache Maka의 README는 공식 Apache 릴리스가 서명된 소스 아카이브이며 설치 파일은 편의용 빌드라고 합니다.',
@@ -164,10 +167,10 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '가장 좋은 오픈소스 로컬 AI 에이전트는 무엇입니까?', a: '코드로 무엇을 하려는지에 따라 다릅니다. Apache Maka는 재단 인큐베이션 중인 Apache-2.0 프로젝트이고, Mercury Agent, Agent Zero, Atomic Agent는 MIT, OpenHuman은 GPL-3.0이며, Lexora와 Agenvoy는 다른 조건으로 가는 문서화된 경로가 있는 AGPL-3.0입니다. 각각의 이유는 위 추천에 있습니다.' },
-      { q: '이 에이전트 중 어떤 것이 허용적 라이선스이고 어떤 것이 카피레프트입니까?', a: '저장소의 LICENSE 파일에는 Mercury Agent, Agent Zero, Atomic Agent가 MIT, Apache Maka와 Abu가 Apache-2.0, OpenHuman이 GPL-3.0, Lexora와 Agenvoy가 AGPL-3.0으로 되어 있습니다. MIT와 Apache-2.0은 허용적이고 GPL-3.0과 AGPL-3.0은 카피레프트 라이선스이며, 무엇을 해도 되는지는 라이선스 원문이 정합니다. sandboxd도 LICENSE 파일에 따르면 MIT입니다.' },
+      { q: '이 에이전트 중 어떤 것이 허용적 라이선스이고 어떤 것이 카피레프트입니까?', a: '저장소의 LICENSE 파일에는 Mercury Agent, Agent Zero, Atomic Agent가 MIT, Apache Maka와 Abu가 Apache-2.0, OpenHuman이 GPL-3.0, Lexora와 Agenvoy가 AGPL-3.0으로 되어 있습니다. MIT와 Apache-2.0은 허용적이고 GPL-3.0과 AGPL-3.0은 카피레프트 라이선스이며, 무엇을 해도 되는지는 라이선스 원문이 정합니다. sandboxd도 LICENSE 파일에 따르면 MIT입니다. LICENSE 파일에 따르면 RagLeap Core도 MIT입니다.' },
       { q: '이 오픈소스 에이전트를 상업적으로 사용할 수 있습니까?', a: 'README마다 다릅니다. Abu의 README는 저작권 고지를 유지하면 Apache 2.0이 상업적 사용을 허용하고 Enterprise 에디션에는 라이선스가 필요하다고 하고, Lexora의 README는 AGPL을 지키면 상업적 사용에 별도 라이선스가 필요 없다고 하며, Agenvoy의 README는 AGPL을 충족할 수 없는 용도에 상용 라이선스를 제공한다고 합니다. 나머지는 LICENSE 파일을 읽으십시오. PromptQuorum은 법률 사무소가 아니며 이는 법률 자문이 아닙니다.' },
       { q: '이 오픈소스 에이전트 중 어떤 것이 내 컴퓨터에서 모델을 실행합니까?', a: '여러 개가 가능합니다. 개발자에 따르면 Atomic Agent는 llama.cpp로 모델을 실행하고, Apache Maka, Mercury Agent, Agenvoy는 Ollama와 LM Studio를 나열하며, OpenHuman은 Ollama, LM Studio, MLX를 나열하고, Agent Zero는 로컬 모델 옵션을, Lexora는 로컬 모델 플러그인을 제공합니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 에이전트는 호스팅 모델도 사용할 수 있습니다. sandboxd도 Ollama와 LM Studio를 나열합니다.' },
-      { q: '오픈소스는 무료와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드로 무엇을 해도 되는지를 알려 주고 가격은 별개입니다. 기록은 이 추천 중 8개를 무료로, Abu를 프리미엄으로 분류하며, Abu의 README는 Enterprise 에디션에 라이선스가 필요하다고 하고, Lexora의 README는 모델 크레딧이 포함되어 있지 않으며 제공자가 별도로 청구한다고 합니다. sandboxd도 선택형 유료 호스팅이 있어 프리미엄으로 분류됩니다.' },
+      { q: '오픈소스는 무료와 같은 뜻입니까?', a: '아닙니다. 라이선스는 코드로 무엇을 해도 되는지를 알려 주고 가격은 별개입니다. 기록은 이 추천 중 9개를 무료로, Abu를 프리미엄으로 분류하며, Abu의 README는 Enterprise 에디션에 라이선스가 필요하다고 하고, Lexora의 README는 모델 크레딧이 포함되어 있지 않으며 제공자가 별도로 청구한다고 합니다. sandboxd도 선택형 유료 호스팅이 있어 프리미엄으로 분류됩니다.' },
       { q: '이 에이전트 중 다운로드를 검증할 수 있는 것은 어떤 것입니까?', a: 'Atomic Agent의 README는 서명된 체크섬 파일, 파일별 GitHub 빌드 출처 증명, 공증된 macOS 바이너리, Authenticode로 서명된 Windows 바이너리를 문서화했습니다. Apache Maka의 README는 공식 릴리스가 서명된 소스 아카이브이고 설치 파일은 편의용 빌드라고 하며, 이 목록을 위해 읽은 다른 README에는 검증 절차가 나와 있지 않습니다. 예외는 sandboxd입니다. README에 따르면 cosign이 설치되어 있으면 설치 스크립트가 미리 빌드된 이미지가 cosign으로 서명되고 빌드 출처 증명이 있는지 확인합니다.' },
       { q: 'Mac이나 Windows용 에이전트, 또는 코드를 작성하거나 웹을 탐색하는 에이전트는 어디에 있습니까?', a: '각각 별도의 목록이 있습니다: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [개인 비서](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

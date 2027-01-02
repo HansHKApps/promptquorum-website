@@ -9283,7 +9283,7 @@
       ],
       "images": []
     },
-    "best-local-ai-chat-with-data-apps": {
+    "best-local-multi-agent-orchestration-tools": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9301,7 +9301,7 @@
       ],
       "images": []
     },
-    "best-local-ai-voice-agents": {
+    "best-local-ai-agent-memory-tools": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9319,7 +9319,7 @@
       ],
       "images": []
     },
-    "best-local-ai-voice-assistants": {
+    "best-local-llm-runtimes": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9337,7 +9337,7 @@
       ],
       "images": []
     },
-    "best-local-ai-browser-assistants": {
+    "best-local-llm-routers-gateways": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9355,7 +9355,7 @@
       ],
       "images": []
     },
-    "best-local-ai-chatbot-platforms": {
+    "best-local-llm-observability-tools": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9373,7 +9373,169 @@
       ],
       "images": []
     },
-    "best-local-ai-one-click-installers": {
+    "best-local-llm-evaluation-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-data-labeling-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-llm-gpu-monitoring-apps": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-agent-sandboxes": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-deep-research-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-smart-home-apps": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-developer-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-fine-tuning-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-sdks": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-agent-frameworks": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",

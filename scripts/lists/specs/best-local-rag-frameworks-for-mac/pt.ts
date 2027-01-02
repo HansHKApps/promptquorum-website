@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores frameworks RAG locais para Mac: 8 opções para instalar e construir',
-  seoTitle: 'Melhores frameworks RAG locais para Mac: 8 opções',
-  metaDescription: 'Oito frameworks RAG para Mac: lilbee, PrivateGPT, LlamaIndex, Haystack e outros, com chip, versão do Python, forma de instalação e licença de cada um.',
-  twitterDescription: 'Qual framework RAG você deve instalar no Mac? Oito opções organizadas por chip, versão do Python e forma de instalação, com dados de instalação da página de cada fabricante.',
-  intro: 'Oito ferramentas cobrem as principais formas de responder a perguntas sobre os seus próprios arquivos em um Mac: {app:lilbee}, {app:privategpt}, {app:llamaindex}, {app:haystack}, {app:txtai}, {app:cocoindex}, {app:vespa} e {app:langchain}. Esta lista trata de frameworks RAG, ou seja, bibliotecas, mecanismos e servidores sobre os quais você constrói ou que você mesmo executa; para um app pronto que conversa com os seus arquivos, use a [lista de chat com documentos para Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac). O guia mais amplo [Melhores ferramentas RAG locais](/local-llms/best-local-rag-tools) compara apps de chat, frameworks e bancos de dados vetoriais para qualquer computador. As formas de instalação vêm da página de cada fabricante, e a tabela final lista as {N} ferramentas para Mac do diretório marcadas como frameworks RAG.',
+  title: 'Melhores frameworks RAG locais para Mac: 9 opções para instalar e construir',
+  seoTitle: 'Melhores frameworks RAG locais para Mac: 9 opções',
+  metaDescription: 'Nove frameworks RAG para Mac: lilbee, PrivateGPT, LlamaIndex, Haystack e outros, com chip, versão do Python, forma de instalação e licença de cada um.',
+  twitterDescription: 'Qual framework RAG você deve instalar no Mac? Nove opções organizadas por chip, versão do Python e forma de instalação, com dados de instalação da página de cada fabricante.',
+  intro: 'Nove ferramentas cobrem as principais formas de responder a perguntas sobre os seus próprios arquivos em um Mac: {app:ragleap-core}, {app:lilbee}, {app:privategpt}, {app:llamaindex}, {app:haystack}, {app:txtai}, {app:cocoindex}, {app:vespa} e {app:langchain}. Esta lista trata de frameworks RAG, ou seja, bibliotecas, mecanismos e servidores sobre os quais você constrói ou que você mesmo executa; para um app pronto que conversa com os seus arquivos, use a [lista de chat com documentos para Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac). O guia mais amplo [Melhores ferramentas RAG locais](/local-llms/best-local-rag-tools) compara apps de chat, frameworks e bancos de dados vetoriais para qualquer computador. As formas de instalação vêm da página de cada fabricante, e a tabela final lista as {N} ferramentas para Mac do diretório marcadas como frameworks RAG.',
   audience: 'Usuários de Mac que querem construir ou executar busca nos próprios documentos com modelos rodando no próprio Mac',
   readTime: '8 min de leitura',
   primaryTerm: 'frameworks RAG locais para Mac',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito ferramentas RAG para Mac escolhidas por chip, forma de instalação, versão do Python e quanto código você quer escrever, com dados de instalação lidos na página de cada fabricante.',
+    one: 'Nove ferramentas RAG para Mac escolhidas por chip, forma de instalação, versão do Python e quanto código você quer escrever, com dados de instalação lidos na página de cada fabricante.',
     plain: 'RAG (geração aumentada por recuperação) significa que um modelo responde com trechos encontrados nos seus próprios arquivos, e não só com o que tem na memória. Um framework é o conjunto de ferramentas que divide os arquivos em trechos, indexa e entrega os melhores a um modelo. “Local” significa que o modelo e o índice rodam no seu próprio Mac; várias ferramentas também podem chamar modelos online, então confira a coluna Execução.',
     items: [
       'Uma única instalação em um Mac com Apple silicon: {app:lilbee}. Homebrew mais o seu próprio servidor de modelos: {app:privategpt}.',
       'Bibliotecas Python para construir: {app:llamaindex}, {app:haystack} e {app:txtai}. A busca dentro de um app maior: {app:langchain}.',
       'Um índice que acompanha arquivos que mudam: {app:cocoindex}. Um mecanismo de busca no Docker ou no Podman Desktop: {app:vespa}.',
       'Um Mac com Intel: {app:cocoindex} e {app:vespa} citam x86_64 no macOS; {app:lilbee} cita só Apple silicon.',
-      'Um app pronto em vez de um framework tem lista própria: veja a [lista de chat com documentos para Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac).',
+      'Um app pronto em vez de um framework tem lista própria: veja a [lista de chat com documentos para Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac).', 'Um servidor para Docker Desktop com assistentes sob aprovação: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -43,7 +43,7 @@ export const copy: ListCopy = {
       '**Seus arquivos mudam com frequência e o índice precisa acompanhar:** {app:cocoindex}. **Um mecanismo de busca sob o seu RAG:** {app:vespa}.',
       '**A busca é só uma parte de um agente ou app maior:** {app:langchain}.',
       '**Um Mac com Intel:** {app:cocoindex} e {app:vespa} citam x86_64 no macOS; {app:lilbee} cita só uma versão para Apple silicon.',
-      '**Um app pronto em vez de um framework:** a [lista de chat com documentos para Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) e os [apps de busca para Mac](/power-local-llm/best-local-ai-search-apps-for-mac). **Outro computador:** as listas de frameworks para [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) e [Linux](/power-local-llm/best-local-rag-frameworks-for-linux).',
+      '**Um app pronto em vez de um framework:** a [lista de chat com documentos para Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) e os [apps de busca para Mac](/power-local-llm/best-local-ai-search-apps-for-mac). **Outro computador:** as listas de frameworks para [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) e [Linux](/power-local-llm/best-local-rag-frameworks-for-linux).', '**Respostas com fonte e ações aprovadas no Docker Desktop:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -103,9 +103,12 @@ export const copy: ListCopy = {
       why: '**O LangChain é um framework Python com licença MIT para aplicativos com LLM, e a página de RAG dele cobre embeddings, armazenamentos de vetores e recuperação.** [A página de instalação](https://docs.langchain.com/oss/python/langchain/install) exige Python 3.11 ou mais recente e instala com pip ou uv, e [a página de RAG](https://docs.langchain.com/oss/python/langchain/rag) mostra embeddings do Ollama e do Hugging Face e um armazenamento Chroma que guarda os dados localmente.',
       skip: 'Descarte se você quer um único pacote que reúna busca e suporte a modelos locais: [a página de instalação](https://docs.langchain.com/oss/python/langchain/install) diz que as integrações ficam em pacotes de provedores separados, e ela não cita nenhum sistema operacional.',
     },
+    { slug: 'ragleap-core', role: 'Servidor de respostas sobre documentos com assistentes sob aprovação', bestFor: 'Respostas com fonte e ações',
+      why: '**RagLeap Core é um servidor com licença MIT que você mesmo hospeda e que, segundo o README, responde a partir dos seus documentos apontando o arquivo de origem.** O [README](https://github.com/ragleap/ragleap-core) cita busca híbrida, assistentes cujas ações aguardam a sua aprovação, uma opção local com o Ollama e o mecanismo de recuperação publicado como o pacote Python ragleap-rag.',
+      skip: 'Não é para você se procura um app nativo para Mac ou uma instalação verificada no Mac pelo desenvolvedor: ele precisa do Docker Desktop, e o README diz que desktops macOS ainda não foram verificados. Escolha o Ollama na instalação se o texto precisar ficar no seu Mac.' },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar uma ferramenta, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise da PromptQuorum. Todos os dados da tabela vêm dos registros do diretório.',
   },
   how: {
@@ -113,7 +116,7 @@ export const copy: ListCopy = {
     items: [
       '**Confira primeiro o seu chip.** O [site do lilbee](https://lilbee.sh) cita só uma versão para Apple silicon no macOS, a [página de instalação do CocoIndex](https://cocoindex.io/docs/getting_started/installation) cita arm64 e x86_64, e o [guia local do Vespa](https://docs.vespa.ai/en/basics/deploy-an-application-local.html) cita x86_64 ou arm64.',
       '**Confira a versão do Python.** LlamaIndex, Haystack, LangChain e txtai indicam Python 3.11 ou mais recente, o CocoIndex indica 3.11 a 3.13, e a página de instalação do txtai recomenda um ambiente virtual, um hábito que serve também para as outras bibliotecas.',
-      '**Escolha a forma de instalação que você realmente vai manter.** As bibliotecas se instalam com pip ou uv, lilbee e PrivateGPT com Homebrew, e o Vespa pelo Docker Desktop ou pelo Podman Desktop.',
+      '**Escolha a forma de instalação que você realmente vai manter.** As bibliotecas se instalam com pip ou uv, lilbee e PrivateGPT com Homebrew, e o Vespa pelo Docker Desktop ou pelo Podman Desktop. O RagLeap Core é instalado por script e roda no Docker Desktop.',
       '**Decida onde o modelo roda.** A configuração padrão do LlamaIndex usa modelos da OpenAI e precisa de uma chave, o PrivateGPT precisa de um servidor de modelos compatível com a OpenAI em execução, como o Ollama, e a coluna Execução mostra Local ou Híbrido.',
       '**Planeje os extras que uma página de instalação cita.** O txtai lista pacotes do Homebrew para versões antigas do Faiss e para os pipelines de áudio, e o Haystack deixa de fora as dependências opcionais até que uma função precise delas.',
       '**Teste com os seus próprios arquivos.** A PromptQuorum não executou nem mediu estas ferramentas; indexe primeiro uma pasta pequena e compare as respostas com os trechos de origem.',
@@ -147,11 +150,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Qual é o melhor framework RAG local para Mac?', a: 'Depende do seu chip e de quanto código você quer escrever. O lilbee é a escolha de instalação única para Apple silicon, o PrivateGPT se instala com Homebrew sobre um servidor de modelos como o Ollama, e LlamaIndex, Haystack e txtai são as bibliotecas Python para construir. As escolhas acima dão o motivo de cada uma.' },
       { q: 'Esses frameworks rodam em Apple silicon?', a: 'Os fabricantes respondem de formas diferentes. O lilbee cita só uma versão para Apple silicon, o CocoIndex cita macOS 11.0 ou mais recente em arm64, e o guia local do Vespa cita arm64 dentro de um mecanismo de contêineres. LlamaIndex, Haystack, LangChain e txtai são pacotes Python cujas páginas de instalação não citam nenhum chip; se uma dependência falhar na instalação, consulte o rastreador de problemas do projeto para o seu chip.' },
-      { q: 'Preciso do Docker em um Mac para um framework RAG?', a: 'Entre estas escolhas, só o Vespa precisa de um mecanismo de contêineres: o guia local pede o Docker Desktop ou o Podman Desktop em execução com pelo menos 4 GB de memória. As demais se instalam com Homebrew, pip ou uv, e Haystack e txtai também descrevem o Docker como opção.' },
+      { q: 'Preciso do Docker em um Mac para um framework RAG?', a: 'Entre estas escolhas, o Vespa e o RagLeap Core precisam de um mecanismo de contêineres. O guia local do Vespa pede o Docker Desktop ou o Podman Desktop em execução com pelo menos 4 GB de memória. As demais se instalam com Homebrew, pip ou uv, e Haystack e txtai também descrevem o Docker como opção. O RagLeap Core é instalado por script e roda no Docker Desktop.' },
       { q: 'Que versão do Python as bibliotecas RAG exigem em um Mac?', a: 'LlamaIndex, Haystack e LangChain indicam Python 3.11 ou mais recente no PyPI ou na documentação, o txtai diz 3.11+, o CocoIndex indica 3.11 a 3.13, e o README do PrivateGPT instala com Python 3.11. Use um ambiente virtual para manter o projeto separado das outras ferramentas Python do seu Mac.' },
       { q: 'Qual é a diferença entre um framework RAG e um banco de dados vetorial?', a: 'Um framework carrega arquivos, divide, cria embeddings, recupera trechos e chama um modelo, enquanto um banco de dados vetorial guarda os embeddings e encontra os mais próximos. A [página de RAG do LangChain](https://docs.langchain.com/oss/python/langchain/rag) descreve um armazenamento de vetores como a parte que guarda os trechos de documentos e seus embeddings. O Vespa fica entre os dois, e o guia [Melhores ferramentas RAG locais](/local-llms/best-local-rag-tools) compara bancos de dados vetoriais.' },
       { q: 'Essas ferramentas conseguem usar modelos locais em um Mac?', a: 'Sim, de formas diferentes. A página de instalação do LlamaIndex mostra Ollama e embeddings do Hugging Face, o README do txtai cita llama.cpp, a página de RAG do LangChain mostra embeddings do Ollama, o lilbee executa modelos pelo llama.cpp, e o PrivateGPT se conecta a um servidor de modelos que você executa. A coluna Execução mostra Local ou Híbrido, e uma ferramenta híbrida também pode chamar modelos online.' },
-      { q: 'Quais destes frameworks RAG são gratuitos?', a: 'lilbee, PrivateGPT, LlamaIndex, Haystack, txtai, Vespa e LangChain estão registrados como gratuitos, e o CocoIndex como freemium porque o fabricante menciona uma oferta Plus paga. Um provedor de modelos hospedados pode cobrar pela própria API, e a configuração padrão do LlamaIndex usa modelos da OpenAI; confira qual modelo você conecta.' },
+      { q: 'Quais destes frameworks RAG são gratuitos?', a: 'lilbee, PrivateGPT, LlamaIndex, Haystack, txtai, Vespa e LangChain estão registrados como gratuitos, e o CocoIndex como freemium porque o fabricante menciona uma oferta Plus paga. Um provedor de modelos hospedados pode cobrar pela própria API, e a configuração padrão do LlamaIndex usa modelos da OpenAI; confira qual modelo você conecta. O RagLeap Core também consta como gratuito.' },
       { q: 'A PromptQuorum ganha dinheiro com esses links?', a: 'A PromptQuorum não tem, na data da redação, nenhuma relação de afiliação com as ferramentas desta página, e nenhum link aqui rende comissão.' },
     ],
   },

@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('zh', SRC, {
+  title: '本地大模型路由与网关精选：统一接口的6款工具',
+  seo: '本地大模型路由与网关精选：6款按任务对比与选择指南',
+  meta: '用一个 API 地址统一本地和云端模型：LiteLLM、Bifrost、llama-swap、Olla、vLLM Semantic Router 与 New API，按任务和默认设置对比，并说明各自需要先改的访问配置。',
+  tw: '六款面向本地模型的自托管路由与网关，以及如何选择。',
+  intro: '用一个接口调用众多服务商选 {app:litellm}，需要带网页界面的网关选 {app:bifrost}，按需加载本地模型选 {app:llama-swap}，在多台模型服务器间分担负载选 {app:olla}，按请求内容挑选模型选 {app:vllm-semantic-router}，管理用户、密钥和额度选 {app:new-api}。请先检查访问设置：其中几款默认没有登录或带有示例密码。文末表格列出目录中标记为路由与网关的 {N} 款已评测应用。',
+  audience: '运行一台或多台模型服务器、希望在前面放一个统一地址、故障切换或访问控制的用户',
+  term: '本地大模型路由',
+  kw: ['本地大模型路由', '自托管 LLM 网关', 'Ollama 负载均衡', 'OpenAI 兼容代理', 'llama-swap 替代', 'LiteLLM 替代', '本地大模型网关'],
+  lead: '**对多数开发者来说，首选是 LiteLLM：用一个 OpenAI 兼容接口连接众多服务商和本地服务器。单机切换模型选 llama-swap，多服务器分担负载选 Olla。**',
+  q: '本地大模型路由或网关哪个好？',
+  a: '要用一个接口连接众多服务商，首选 LiteLLM。Bifrost 带网页界面，llama-swap 按需加载模型，Olla 在多台服务器间分担负载，vLLM Semantic Router 按内容挑选模型，New API 增加用户和额度管理。',
+  one: 'LiteLLM 连接服务商，Bifrost 带网页界面，llama-swap 切换模型，Olla 分担负载，vLLM Semantic Router 按内容选择，New API 管理用户。',
+  plain: '路由或网关是应用访问的唯一地址，它把每个请求转给合适的模型或服务器。',
+  caveat: '如果某条路由指向云服务商，请求就会离开你的网络。',
+  picks: [
+    ['统一接口连接众多服务商', '用同一方式调用多个服务商', '**LiteLLM 是开源网关和 Python 库，通过一个 OpenAI 兼容接口调用众多大模型服务商。**核心采用 MIT 许可，[仓库](https://github.com/BerriAI/litellm)中的企业代码另用许可。', '如果只是在自己的服务器间分发请求则不必用它，更小的代理即可。固定版本，升级前留意项目的安全公告。'],
+    ['带网页界面的网关', '在浏览器里配置网关', '**Bifrost 是 Apache-2.0 网关，用一个地址把请求发往本地 Ollama 或 vLLM 服务器和云端模型，并支持回退。**[仓库](https://github.com/maximhq/bifrost)还介绍了网页界面，企业版另售。', '先设置密码：据[安装指南](https://docs.getbifrost.ai/quickstart/gateway/setting-up)，新实例没有密码。请求和回答[默认会记录](https://docs.getbifrost.ai/features/observability/default)。'],
+    ['单机模型切换器', '按需切换本地模型', '**llama-swap 是 MIT 许可的免费代理，在一个兼容 OpenAI 和 Anthropic 的地址后面按需启动本地模型服务器。**如[仓库](https://github.com/mostlygeek/llama-swap)所述，推理服务器仍由你管理，按名称选择模型。', '想要图形化配置则不适合：配置文件需要手写。默认[监听所有网络接口](https://github.com/mostlygeek/llama-swap/blob/main/llama-swap.go)且不要求密钥，请两项都设置。'],
+    ['模型服务器的代理与负载均衡', '在多台服务器间分担负载', '**Olla 是 Apache-2.0 免费代理，在多个模型服务器前提供一个地址，并在故障时切换。**据其[仓库](https://github.com/thushan/olla)，支持 Ollama、LM Studio、vLLM 和 llama.cpp。', '需要登录功能则不适合：其[安全指南](https://thushan.github.io/olla/configuration/practices/security/)未提供内置认证或 TLS，请在前面放反向代理。'],
+    ['读取请求内容的路由器', '按请求内容选模型', '**vLLM Semantic Router 读取每个请求，按你的规则发给本地或云端模型。**据[仓库](https://github.com/vllm-project/semantic-router)，它是带控制台的 Apache-2.0 免费 Docker 组件栈。', '只有一台服务器则不适合：它比普通代理重得多。请设置 API 密钥或只绑定本机，因为[文档示例](https://vllm-sr.ai/docs/installation/configuration/)监听所有接口。'],
+    ['带用户与额度的网关', '用账号和额度共享模型', '**New API 把 AI 服务商和你的模型服务器放在一个地址后面，并提供用户、API 密钥、额度和使用日志。**据其[仓库](https://github.com/QuantumNous/new-api)，以附加署名条款的 AGPL-3.0 免费提供。', '首次启动前替换 [Compose 文件](https://github.com/QuantumNous/new-api/blob/main/docker-compose.yml)里的示例密码，并经常更新：2026 年曾发布[安全公告](https://github.com/QuantumNous/new-api/security/advisories)。'],
+  ],
+  how: ['**先说清问题：**多服务商、切换模型、负载均衡、按内容路由还是用户账号。', '**首先设置访问。**检查监听地址、密钥和密码。', '**决定记录什么。**网关能看到每个提示词。', '**固定版本，**升级前阅读发布说明。'],
+  allTitle: '目录中的全部路由与网关',
+  allText: '表格按字母顺序列出标记为路由与网关的 {N} 款已评测应用，从桌面服务商切换器到集群网关。',
+  mistakes: ['**不设密钥就向整个网络开放端口。**', '**以为本地网关就能让数据不出本机。**云路由会把提示词发出去。', '**只有一台服务器还加路由器。**让应用直接连服务器即可。'],
+  faqs: [
+    ['本地大模型网关哪个好？', '多服务商用 LiteLLM，要网页界面用 Bifrost，单机用 llama-swap，多服务器用 Olla。'],
+    ['只有一台 Ollama 需要路由器吗？', '通常不需要。有多台服务器、多个服务商或多个用户时才有帮助。'],
+    ['llama-swap 和 Olla 有何区别？', 'llama-swap 按需启动并切换模型服务器；Olla 把请求分给已经在运行的服务器。'],
+    ['它们免费吗？', '六款都能免费使用。Bifrost 和 LiteLLM 另有付费企业选项。'],
+    ['网关能直接暴露到公网吗？', '不要用默认设置。先配置认证和 TLS，或只在私有网络内使用。'],
+    ['能在本地和云端模型间路由吗？', '多款可以，如 LiteLLM、Bifrost 和 vLLM Semantic Router。请确认云路由会发出哪些内容。'],
+  ],
+  about: ['大模型网关', '模型路由', '本地 AI'],
+  guides: ['[本地大模型路由与网关对比](/power-local-llm/local-llm-routers-gateways-compared)：八类工具、平台与许可证。', '[本地大模型可观测性工具精选](/power-local-llm/best-local-llm-observability-tools)：查看经过的内容。'],
+})

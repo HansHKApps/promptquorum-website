@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux 本地 RAG 框架推荐：8 个可安装、可在其上开发的选择',
-  seoTitle: 'Linux 本地 RAG 框架推荐：8 个可安装选择',
-  metaDescription: 'Linux 适用的 8 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、RAGFlow、Dify 等，列出安装方式、是否需要 Docker、CPU 架构和许可证。',
-  twitterDescription: '在 Linux 上该装哪个 RAG 框架？按安装方式、是否需要 Docker、硬件和 CPU 架构整理出 8 个选择，信息均来自各开发者自己的页面。',
-  intro: '八个工具涵盖了在 Linux 上对自己的文件做问答的主要做法：{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:ragflow}、{app:dify}、{app:maxkb}、{app:onyx} 和 {app:cocoindex}。本清单针对 RAG 框架，也就是你自己在其上开发、部署或自己运行的库、引擎和服务器；如果想要现成的应用，请看 [Linux 本地 AI 应用清单](/power-local-llm/best-local-ai-apps-for-linux)。范围更广的 [本地 RAG 工具推荐](/local-llms/best-local-rag-tools)则针对所有电脑比较对话应用、框架和向量数据库。安装方式取自各开发者的页面，文末的表格列出了目录中归为 RAG 框架的全部 {N} 个 Linux 工具。',
+  title: 'Linux 本地 RAG 框架推荐：9 个可安装、可在其上开发的选择',
+  seoTitle: 'Linux 本地 RAG 框架推荐：9 个可安装选择',
+  metaDescription: 'Linux 适用的 9 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、RAGFlow、Dify 等，列出安装方式、是否需要 Docker、CPU 架构和许可证。',
+  twitterDescription: '在 Linux 上该装哪个 RAG 框架？按安装方式、是否需要 Docker、硬件和 CPU 架构整理出 9 个选择，信息均来自各开发者自己的页面。',
+  intro: '九个工具涵盖了在 Linux 上对自己的文件做问答的主要做法：{app:ragleap-core}、{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:ragflow}、{app:dify}、{app:maxkb}、{app:onyx} 和 {app:cocoindex}。本清单针对 RAG 框架，也就是你自己在其上开发、部署或自己运行的库、引擎和服务器；如果想要现成的应用，请看 [Linux 本地 AI 应用清单](/power-local-llm/best-local-ai-apps-for-linux)。范围更广的 [本地 RAG 工具推荐](/local-llms/best-local-rag-tools)则针对所有电脑比较对话应用、框架和向量数据库。安装方式取自各开发者的页面，文末的表格列出了目录中归为 RAG 框架的全部 {N} 个 Linux 工具。',
   audience: '想用自己机器或服务器上的模型，对自己的文档构建或运行检索的 Linux 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Linux 本地 RAG 框架',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装方式、CPU 架构、是否需要 Docker 和硬件以及想写多少代码，选出 8 个 Linux RAG 工具，安装信息读自各开发者自己的页面。',
+    one: '按安装方式、CPU 架构、是否需要 Docker 和硬件以及想写多少代码，选出 9 个 Linux RAG 工具，安装信息读自各开发者自己的页面。',
     plain: 'RAG（检索增强生成）是指模型依据在你自己文件中找到的段落作答，而不只是凭记忆。框架是一套工具：把文件切成段落、建立索引，再把最合适的段落交给模型。“本地”是指模型和索引都在你自己的机器或服务器上运行；有些工具也能调用在线模型，所以请看“运行方式”一列。',
     items: [
       '一次安装、Linux 上安装途径很多：{app:lilbee}。uv 加上你自己的模型服务器：{app:privategpt}。基于 Docker 的服务器：{app:docsgpt}。',
       '用 Docker 部署的服务器：{app:ragflow}、{app:dify}、{app:maxkb} 和 {app:onyx}。跟随文件变化的 Python 库：{app:cocoindex}。',
       '架构：{app:lilbee} 只列出 x86_64 的 Linux 构建，{app:cocoindex} 列出 x86_64 和 arm64。',
       '硬件：{app:ragflow} 建议 4 个 CPU 核心、16 GB 内存和 50 GB 可用磁盘，{app:dify} 列出至少 2 个 CPU 核心和 4 GiB 内存。',
-      '想要现成应用而不是框架，另有专门的清单：见 [Linux 本地 AI 应用清单](/power-local-llm/best-local-ai-apps-for-linux)。',
+      '想要现成应用而不是框架，另有专门的清单：见 [Linux 本地 AI 应用清单](/power-local-llm/best-local-ai-apps-for-linux)。', '面向 Docker Engine、带审批式助手的服务器：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**基于 Docker 的文档问答服务器：**{app:docsgpt}。**在资源充裕的 Docker 主机上深度解析文档：**{app:ragflow}。',
       '**工作流和知识库合在一个服务器里：**{app:dify}。**只需一条 docker run 命令的知识库服务器：**{app:maxkb}。**跨团队已连接应用的搜索：**{app:onyx}。',
       '**你会写 Python，且文件经常变化：**{app:cocoindex}。',
-      '**想要现成应用而不是框架：**[Linux 本地 AI 应用清单](/power-local-llm/best-local-ai-apps-for-linux)。**换一台电脑：**[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) 的框架清单。',
+      '**想要现成应用而不是框架：**[Linux 本地 AI 应用清单](/power-local-llm/best-local-ai-apps-for-linux)。**换一台电脑：**[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) 的框架清单。', '**在 Docker 主机上获得带出处的回答和经批准的操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -102,9 +102,12 @@ export const copy: ListCopy = {
       why: '**CocoIndex 是一个采用 Apache-2.0 许可证的 Python 框架，用于增量索引：只重新处理发生变化的输入，因此你的文档索引能保持最新。**[安装页面](https://cocoindex.io/docs/getting_started/installation)列出 Python 3.11 到 3.13，以及 x86_64 或 arm64 上 glibc 2.28 或更新版本的 Linux，[README](https://github.com/cocoindex-io/cocoindex) 展示了对 PDF 建立向量索引的检索流水线。',
       skip: '如果你想要现成的问答工具，就先不要选它：它负责准备和更新索引，README 的示例列表包含一个从 PDF 生成 RAG 索引的流程和一个代码嵌入示例，后者使用的是 sentence-transformers，而不是自带的对话模型。[首页](https://cocoindex.io)还在开源框架之外提到了付费的 Plus 方案，目录将其列为免费增值。',
     },
+    { slug: 'ragleap-core', role: '带审批式助手的文档问答服务器', bestFor: '带出处的回答与操作',
+      why: '**RagLeap Core 是自行托管的 MIT 许可服务器。其 README 称，它依据你的文档回答问题并指向来源文件。** [README](https://github.com/ragleap/ragleap-core) 列出了混合检索、操作需经你批准的助手、基于 Ollama 的本地选项，以及以 Python 包 ragleap-rag 发布的检索引擎。',
+      skip: '如果你想要开发者已在 Linux 桌面上验证过的安装方式，请跳过：它需要 Docker Engine，README 称 Linux 桌面环境尚未验证。默认设置使用云端模型，如果希望文本留在自己的服务器上，请选择 Ollama。' },
   ],
   table: {
-    title: '8 个推荐工具对比',
+    title: '9 个推荐工具对比',
     text: '横向读一行可以了解一个工具，纵向读一列可以比较同一项信息。点击名称可打开其 PromptQuorum 评测。表中所有信息都来自目录记录。',
   },
   how: {
@@ -146,11 +149,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Linux 上最好的本地 RAG 框架是哪个？', a: '取决于你想要程序、库还是服务器。lilbee 是 x86_64 上一次安装就能用的选择，PrivateGPT 用 uv 安装并依托 Ollama 之类的模型服务器，DocsGPT 在 Docker 中运行，RAGFlow、Dify、MaxKB 和 Onyx 是自托管服务器，CocoIndex 则是可以在其上开发的 Python 库。上面各条推荐都写明了理由。' },
       { q: '这些框架能在 arm64 的 Linux 上运行吗？', a: '各开发者的说法不同。lilbee 只列出 x86_64 的 Linux 构建，CocoIndex 列出 x86_64 或 arm64 以及 glibc 2.28 或更新版本。对于服务器类推荐，请在指望它们之前，先查看开发者提供的镜像或软件包列表是否支持你的架构。' },
-      { q: '在 Linux 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。RAGFlow 列出 Docker 24.0.0 或更新版本和 Compose v2.26.1 或更新版本，Dify 列出运行中的 Docker 守护进程和 Compose v2.35.0 或更新版本，MaxKB 用一条 docker run 命令安装，Onyx 列出 Docker 和 Kubernetes 部署。lilbee、PrivateGPT 和 CocoIndex 列出的是不用容器的安装方式，lilbee 另外也提供 Docker 镜像。' },
+      { q: '在 Linux 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。RAGFlow 列出 Docker 24.0.0 或更新版本和 Compose v2.26.1 或更新版本，Dify 列出运行中的 Docker 守护进程和 Compose v2.35.0 或更新版本，MaxKB 用一条 docker run 命令安装，Onyx 列出 Docker 和 Kubernetes 部署。lilbee、PrivateGPT 和 CocoIndex 列出的是不用容器的安装方式，lilbee 另外也提供 Docker 镜像。RagLeap Core 在 Linux 上需要 Docker Engine。' },
       { q: '这些服务器需要多少硬件资源？', a: 'RAGFlow 的 README 建议起步配置为 4 个 CPU 核心、16 GB 内存和 50 GB 可用磁盘，Dify 的 README 列出至少 2 个 CPU 核心和 4 GiB 内存，Onyx 的 README 称其精简模式需要的内存不到 1 GB，但不为文档建立索引。正如 RAGFlow 的 README 所说，本地模型还需要额外的资源。' },
       { q: 'RAG 框架和向量数据库有什么区别？', a: '框架负责加载文件、切分、生成嵌入、检索段落并调用模型，向量数据库则负责存储嵌入并找出最接近的几条。[LangChain 的 RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)把向量存储描述为持久保存文档片段及其嵌入的部分。[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)中也比较了向量数据库。' },
       { q: '这些工具在 Linux 上能使用本地模型吗？', a: '可以，但方式各不相同。lilbee 自己运行模型，并提供 CUDA 或 ROCm 构建，PrivateGPT 和 DocsGPT 连接 Ollama 之类的模型服务器，Onyx 列出 Ollama、LiteLLM 和 vLLM，RAGFlow 和 Dify 则需要你添加模型提供方。“运行方式”一列显示本地或混合，混合型工具也可以调用在线模型。' },
-      { q: '这些 RAG 框架中哪些是免费的？', a: 'lilbee、PrivateGPT 和 RAGFlow 登记为免费，DocsGPT、Dify、MaxKB、Onyx 和 CocoIndex 登记为免费增值；DocsGPT、Onyx 和 CocoIndex 在各自页面上提到了付费或企业选项。托管模型的提供方可能对自己的 API 收费，所以请确认你连接的是哪个模型。' },
+      { q: '这些 RAG 框架中哪些是免费的？', a: 'lilbee、PrivateGPT 和 RAGFlow 登记为免费，DocsGPT、Dify、MaxKB、Onyx 和 CocoIndex 登记为免费增值；DocsGPT、Onyx 和 CocoIndex 在各自页面上提到了付费或企业选项。托管模型的提供方可能对自己的 API 收费，所以请确认你连接的是哪个模型。RagLeap Core 同样列为免费。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '截至撰写时，PromptQuorum 与本页的工具没有任何联盟营销关系，这里的任何链接都不会带来佣金。' },
     ],
   },

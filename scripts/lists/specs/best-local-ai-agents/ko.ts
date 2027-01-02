@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 에이전트 추천 11선: 여러 단계 작업과 자동화에 맞는 앱',
-  seoTitle: '로컬 AI 에이전트 추천 11선: 작업과 자동화용 앱',
-  metaDescription: '내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 11종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.',
-  twitterDescription: '어떤 로컬 AI 에이전트를 고를까요? 내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 앱 11종을 플랫폼, 가격, 라이선스, 개발사가 문서로 밝힌 승인과 샌드박스 동작과 함께 정리했습니다.',
-  intro: '앱 11종이 내 컴퓨터나 서버에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 대부분의 방식을 다룹니다. {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka}, {app:deerflow}입니다. 이 목록은 어떤 앱을 고를지, 어디서 실행되는지, 에이전트가 스스로 얼마나 할 수 있는지를 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 앱 {N}개가 모두 나옵니다.',
+  title: '로컬 AI 에이전트 추천 12선: 여러 단계 작업과 자동화에 맞는 앱',
+  seoTitle: '로컬 AI 에이전트 추천 12선: 작업과 자동화용 앱',
+  metaDescription: '내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 12종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.',
+  twitterDescription: '어떤 로컬 AI 에이전트를 고를까요? 내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 앱 12종을 플랫폼, 가격, 라이선스, 개발사가 문서로 밝힌 승인과 샌드박스 동작과 함께 정리했습니다.',
+  intro: '앱 12종이 내 컴퓨터나 서버에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 대부분의 방식을 다룹니다. {app:ragleap-core}, {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka}, {app:deerflow}입니다. 이 목록은 어떤 앱을 고를지, 어디서 실행되는지, 에이전트가 스스로 얼마나 할 수 있는지를 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 앱 {N}개가 모두 나옵니다.',
   audience: '내 컴퓨터나 서버에서 여러 단계 작업을 직접 처리하는 에이전트를 원하고, 각 에이전트가 무엇에 접근하는지 알고 싶은 분',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI 에이전트',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 에이전트 11종을 실행 위치와 스스로 할 수 있는 범위로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.',
+    one: '로컬 AI 에이전트 12종을 실행 위치와 스스로 할 수 있는 범위로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.',
     plain: '로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 쓰며 작업이 끝날 때까지 이어 갑니다. 채팅 창은 이렇게 하지 못합니다. 여기서 “로컬”은 앱이 내 컴퓨터나 서버에서 실행되고, 직접 호스팅하는 모델을 쓸 수 있다는 뜻입니다. 호스팅 모델도 함께 제공하는 앱이 많으니 실행 방식 열을 확인하십시오.',
     items: [
       '먼저 확인을 구하는 데스크톱 에이전트: {app:kruvo}(Windows, macOS, Linux), {app:abu}(Mac, Windows).',
@@ -33,7 +33,7 @@ export const copy: ListCopy = {
       '내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: {app:voik}(비공개 소스, 7일 후 유료).',
       '코딩 에이전트, 브라우저 에이전트, 개인 비서는 다른 용도이며, 코드 가이드와 비서 목록에서 다룹니다.',
       '원하는 모델로 나만의 에이전트 만들기: {app:penguinharness}.',
-      '예약 실행 에이전트와 작은 앱을 각각의 컨테이너에서: {app:sandboxd}.',
+      '예약 실행 에이전트와 작은 앱을 각각의 컨테이너에서: {app:sandboxd}.', '내 서버에서 문서 답변과 승인형 도우미: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -49,7 +49,7 @@ export const copy: ListCopy = {
       '**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** {app:voik}.',
       '**브라우저와 데스크톱을 제어하는 자체 에이전트:** {app:penguinharness}.',
       '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [오픈소스 에이전트](/power-local-llm/best-local-ai-agents-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
-      '**각자 자체 Docker 컨테이너에서 실행되는 에이전트와 작은 앱:** {app:sandboxd}.',
+      '**각자 자체 Docker 컨테이너에서 실행되는 에이전트와 작은 앱:** {app:sandboxd}.', '**내 서버에서 문서 답변과 승인한 작업까지:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -130,9 +130,12 @@ export const copy: ListCopy = {
       why: '**sandboxd는 MIT 라이선스의 무료 도구이며, [README](https://github.com/tastyeffectco/sandboxd)에 따르면 내 컴퓨터나 서버에서 분리된 컨테이너로 AI 에이전트를 실행하고 앱을 만듭니다.** 에이전트는 예약된 작업을 실행할 수 있고, Ollama, LM Studio 또는 기타 호환 엔드포인트를 연결할 수 있습니다. 명령 한 줄 설치에는 Compose를 포함한 Docker와 git이 필요하며, macOS와 Windows용 데스크톱 프리뷰 빌드가 있습니다.',
       skip: 'Docker를 쓰고 싶지 않거나 처음부터 강하게 잠긴 구성이 필요하다면 맞지 않습니다. README에 따르면 API 인증은 기본적으로 꺼져 있고, 격리는 가상 머신이 아니라 컨테이너 방식입니다. 엔진은 Docker 소켓을 마운트하고, 자체 호스팅 설치는 끄지 않으면 익명 사용 데이터를 보내며, 프로젝트는 데스크톱 빌드를 서명되지 않은 프리뷰라고 설명합니다.',
     },
+    { slug: 'ragleap-core', role: '승인 후에 작업하는 셀프 호스팅 도우미', bestFor: '문서 답변과 승인된 작업',
+      why: '**RagLeap Core는 MIT 라이선스 서버 소프트웨어로, README에 따르면 내 문서를 바탕으로 답하고 역할별 AI 도우미가 작업을 제안하면 승인을 기다립니다.** [README](https://github.com/ragleap/ragleap-core)는 자율 실행이 기본적으로 꺼져 있고, 채팅과 임베딩을 Ollama로 로컬에서 실행할 수 있으며, 명령 한 줄로 Docker에 설치한다고 설명합니다.',
+      skip: '채팅 창이 있는 데스크톱 앱을 원한다면 맞지 않습니다. Docker에서 실행되며, README에 따르면 대시보드에는 아직 채팅 화면이 없습니다. 기본 설정은 클라우드 모델을 사용하므로 텍스트를 내 서버에 두려면 설치할 때 Ollama를 선택하세요.' },
   ],
   table: {
-    title: '추천 11선 비교',
+    title: '추천 12선 비교',
     text: '행을 따라가면 앱 하나를, 열을 따라가면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {
@@ -178,7 +181,7 @@ export const copy: ListCopy = {
       { q: '로컬 AI 에이전트의 API 키는 어떻게 다뤄야 합니까?', a: '제공업체가 허용하면 에이전트마다 사용 한도를 건 별도 키를 쓰고, 다른 서비스도 보호하는 키는 붙여 넣지 마십시오. Agenvoy의 README는 키가 운영체제 키체인에 저장된다고 하고, Kruvo의 개인정보 처리방침은 모델 키가 내 컴퓨터의 로컬 저장소에 남는다고 합니다. 이는 개발사의 설명이며 PromptQuorum이 확인하지 않았습니다. 호스팅 모델은 여전히 사용자가 보내는 텍스트와 때로는 스크린샷을 받습니다.' },
       { q: '내 서버에서 로컬 AI 에이전트를 실행할 수 있습니까? 어떤 하드웨어가 필요합니까?', a: '네. Agent Zero와 DeerFlow는 Docker에서 실행되고, Capka는 Docker가 있는 Linux 서버가 필요하며, Agenvoy는 macOS나 Linux에서 바이너리 하나로 실행됩니다. 고른 모델이 사양을 정하므로 추천 항목 대부분은 고정된 최소 사양을 밝히지 않으며, DeerFlow와 Capka 문서는 서버 크기를 안내합니다. 자체 키로 호스팅 모델을 연결하면 모델 작업은 그 제공업체로 넘어갑니다.' },
       { q: '로컬 AI 에이전트가 내 데이터를 어딘가로 보냅니까?', a: '보낼 수 있습니다. 실행 방식 열에 로컬 또는 하이브리드가 표시되며, 추천 항목 중 로컬로 분류된 것은 Local by Base Compute뿐이지만 이 앱도 선택 사항인 클라우드 모델과 제3자를 거치는 웹 검색을 제공합니다. 하이브리드 에이전트는 보내는 텍스트를 받는 호스팅 모델을 쓸 수 있고, 웹 검색, 채팅 채널, 연결된 계정도 해당 서비스로 데이터를 보내므로 실제 파일을 연결하기 전에 앱 리뷰의 데이터 항목을 읽으십시오.' },
-      { q: '로컬 AI 에이전트는 비용이 듭니까? PromptQuorum은 이 링크로 수익을 얻습니까?', a: '추천 11종 중 11종은 각 추천 아래 정보에서 가격이 무료 또는 무료로 시작으로 표시됩니다. Kruvo 개발사는 로컬 앱이 무료라고 하고, Local by Base Compute 개발사는 계정이 필요 없고 토큰당 비용이 없다고 하며, 나머지 8종은 오픈소스 라이선스(MIT, Apache-2.0 또는 AGPL-3.0)를 따릅니다. 호스팅 모델은 사용량만큼 과금되고 서버에도 비용이 들며, Kruvo와 Eigent는 유료 플랜을 제공하며, Abu의 README는 엔터프라이즈 에디션에 라이선스가 필요하다고 밝힙니다. 작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 이곳의 어떤 링크로도 수수료를 받지 않습니다. Voik는 비공개 소스이며 본인 AI를 쓰면 7일 무료 후 유료입니다.' },
+      { q: '로컬 AI 에이전트는 비용이 듭니까? PromptQuorum은 이 링크로 수익을 얻습니까?', a: '추천 12종 중 11종은 각 추천 아래 정보에서 가격이 무료 또는 무료로 시작으로 표시됩니다. Kruvo 개발사는 로컬 앱이 무료라고 하고, Local by Base Compute 개발사는 계정이 필요 없고 토큰당 비용이 없다고 하며, 나머지 9종은 오픈소스 라이선스(MIT, Apache-2.0 또는 AGPL-3.0)를 따릅니다. 호스팅 모델은 사용량만큼 과금되고 서버에도 비용이 들며, Kruvo와 Eigent는 유료 플랜을 제공하며, Abu의 README는 엔터프라이즈 에디션에 라이선스가 필요하다고 밝힙니다. 작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 이곳의 어떤 링크로도 수수료를 받지 않습니다. Voik는 비공개 소스이며 본인 AI를 쓰면 7일 무료 후 유료입니다.' },
     ],
   },
   sources: {
