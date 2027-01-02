@@ -25,7 +25,7 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 15 | Models and Price | https://outlier.host/ | confirmed |
 | 16 | Outlier is a Mac app that runs open AI models locally for chat, file and coding tasks, and research with sources. | https://outlier.host/ | confirmed |
 | 17 | You download the app and a model once; after that your Mac writes the answers, even without internet. | https://outlier.host/ | confirmed |
-| 18 | Price: a free version with two small models, and a Pro licence paid once ($39; $28.47 with code NEWYEAR27 through 31 January 2027). | https://outlier.host/download/ ; https://outlier.host/ | confirmed |
+| 18 | Price: a free version with two small models, and a Pro licence paid once ($16.99 through 31 January 2027, then $39). | https://outlier.host/pricing/ (read 2027-01-02) | changed |
 | 19 | Platform: Macs with an M1 chip or newer and macOS 15 or later; Intel Macs are not supported. | https://outlier.host/download/ | confirmed |
 | 20 | On Windows 10 22H2 or 11 (64-bit, AVX2) only the free Nano and Lite models run for now. | https://outlier.host/download/ | confirmed |
 | 21 | Maker: Kerr & Company LLC in Grand Rapids, Michigan, a one-person project. | https://outlier.host/about/ ; https://outlier.host/terms.html | confirmed |
@@ -36,13 +36,13 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 26 | Outlier also runs on Windows 10 22H2 or Windows 11 (64-bit x86 processor with AVX2); the [download page](https://outlier.host/download/) lists Mac and Windows. | https://outlier.host/download/ | confirmed |
 | 27 | Only Nano and Lite are available there for now, even with Pro. | https://outlier.host/ | confirmed |
 | 28 | No Linux version is listed. | https://outlier.host/download/ | confirmed |
-| 29 | Mac 1.11.1036 (25 December 2026); Windows 1.11.1028 (22 December 2026) | https://github.com/Outlier-host/outlier-app-releases/releases | changed |
+| 29 | Mac / Windows 1.11.1048 (1 January 2027) | https://github.com/Outlier-host/outlier-app-releases/releases (read 2027-01-02) | changed |
 | 30 | Mac (Apple silicon); Windows 10 22H2 or 11 (Nano and Lite only) | https://outlier.host/download/ | confirmed |
 | 31 | 6 GB for the smallest model | https://outlier.host/ | confirmed |
 | 32 | Works offline | https://outlier.host/ | confirmed |
 | 33 | The Pro version serves a local API at `127.0.0.1:8766`, so other tools can use the model, and the release notes mention a button for connecting Claude Code. | https://outlier.host/developers/ ; https://github.com/Outlier-host/outlier-app-releases/releases | confirmed |
-| 34 | The free version needs no account; Pro costs $39 once, with no subscription, and can be active on up to three Macs or PCs. | https://outlier.host/terms.html ; https://outlier.host/help/ | changed |
-| 35 | Through 31 January 2027 the maker offers it at 27% off with code NEWYEAR27, for $28.47; after that it is $39 again. The terms offer a 30-day refund. | https://outlier.host/download/ ; https://outlier.host/ | confirmed |
+| 34 | The free version needs no account; Pro is paid once, with no subscription, and can be active on up to three Macs or PCs. | https://outlier.host/pricing/ (read 2027-01-02) | changed |
+| 35 | It costs $16.99 through 31 January 2027, with no code needed, then $39. The terms offer a 30-day refund. | https://outlier.host/pricing/ (read 2027-01-02) | changed |
 | 36 | Free chats are limited to an 8K context, Pro on Mac to 128K. | https://outlier.host/ | confirmed |
 | 37 | On Windows, only Nano and Lite are available for now, even with Pro. | https://outlier.host/download/ | confirmed |
 | 38 | 6 GB | https://outlier.host/ | confirmed |
@@ -69,14 +69,14 @@ Source: the primary page read in this run. Lines kept from an earlier run must b
 | 59 | Features and prices change; check each project before deciding. | https://outlier.host/ ; https://lmstudio.ai/pricing | confirmed |
 | 60 | Matthew Kerr, the maker of Outlier, confirmed that this review is accurate and sent two updates, the Windows release and the year-end price, which are applied. | https://outlier.host/download/ (public check of both updates); the confirmation itself: maker email to the owner | confirmed |
 | 61 | On 25 December 2026 a corrected New Year price followed, which is applied. | https://outlier.host/ (public check of the price); the correction itself: maker email of 2026-12-25 to the owner | confirmed |
-| 62 | The note below is the maker’s own words, not PromptQuorum’s independent assessment. | https://outlier.host/about/ (maker); quote supplied by email to the owner | confirmed |
-| 63 | “The idea behind Outlier is one Mac app where chat, your files and web research all stay on your own computer, paid for once instead of every month. | https://outlier.host/ ; https://outlier.host/privacy.html (facts in the quote); quote supplied by email to the owner | confirmed |
-| 64 | The file agent asks before it changes anything, Research cites its sources, and Pro’s local API lets tools like Claude Code use the same models on your Mac.” | https://outlier.host/developers/ ; https://outlier.host/privacy.html (facts in the quote); quote supplied by email to the owner | confirmed |
-| 65 | The maker lists Apple-silicon chips only, starting with the M1. | https://outlier.host/download/ | confirmed |
-| 66 | Per the maker, Windows 10 22H2 or Windows 11 on a 64-bit x86 processor with AVX2 is supported, and the download is on the maker’s download page. | https://outlier.host/download/ | confirmed |
-| 67 | For now only the Nano and Lite models run there, even with Pro. | https://outlier.host/ | confirmed |
-| 68 | $39 once, with no subscription. | https://outlier.host/download/ ; https://outlier.host/ | confirmed |
-| 69 | Through 31 January 2027 the maker offers it at 27% off with code NEWYEAR27, for $28.47; after that it is $39 again. | https://outlier.host/download/ ; https://outlier.host/ | confirmed |
+| 62 | On 2 January 2027 the maker reported the current price, $16.99 through 31 January with no code, which is applied. | maker email of 2027-01-02 to the owner; https://outlier.host/pricing/ (read 2027-01-02) | changed |
+| 63 | The note below is the maker’s own words, not PromptQuorum’s independent assessment. | https://outlier.host/about/ (maker); quote supplied by email to the owner | confirmed |
+| 64 | “The idea behind Outlier is one Mac app where chat, your files and web research all stay on your own computer, paid for once instead of every month. | https://outlier.host/ ; https://outlier.host/privacy.html (facts in the quote); quote supplied by email to the owner | confirmed |
+| 65 | The file agent asks before it changes anything, Research cites its sources, and Pro’s local API lets tools like Claude Code use the same models on your Mac.” | https://outlier.host/developers/ ; https://outlier.host/privacy.html (facts in the quote); quote supplied by email to the owner | confirmed |
+| 66 | The maker lists Apple-silicon chips only, starting with the M1. | https://outlier.host/download/ | confirmed |
+| 67 | Per the maker, Windows 10 22H2 or Windows 11 on a 64-bit x86 processor with AVX2 is supported, and the download is on the maker’s download page. | https://outlier.host/download/ | confirmed |
+| 68 | For now only the Nano and Lite models run there, even with Pro. | https://outlier.host/ | confirmed |
+| 69 | $16.99 once through 31 January 2027, then $39, with no subscription and no code needed. | https://outlier.host/pricing/ (read 2027-01-02) | changed |
 | 70 | You can add a key for OpenAI, Anthropic or a compatible service; those chats are then processed by that provider, not on your Mac. | https://outlier.host/privacy.html | confirmed |
 | 71 | The terms say the licence lasts for the lifetime of the product, with 90 days’ notice and a final version if it is shut down. | https://outlier.host/terms.html | confirmed |
 | 72 | The terms list Apache 2.0 for the chat models. | https://outlier.host/terms.html | confirmed |
