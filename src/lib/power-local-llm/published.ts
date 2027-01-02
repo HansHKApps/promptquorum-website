@@ -1881,6 +1881,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'applire-review',
   'destbreso-cv-generator-review',
   'applyjin-review',
+  'open-accountant-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
