@@ -1273,6 +1273,7 @@ import { app as app_geti } from './apps/geti'
 import { app as app_dstack } from './apps/dstack'
 import { app as app_kagent } from './apps/kagent'
 import { app as app_darkmoon } from './apps/darkmoon'
+import { app as app_versus_incident } from './apps/versus-incident'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2534,6 +2535,7 @@ export const localAiApps: ToolRecord[] = [
   app_dstack,
   app_kagent,
   app_darkmoon,
+  app_versus_incident,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

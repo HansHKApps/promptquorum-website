@@ -6283,5 +6283,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "darkmoon-review",
     "url": "/power-local-llm/darkmoon-review"
+  },
+  "versus-incident": {
+    "cluster": "power-local-llm",
+    "urlSlug": "versus-incident-review",
+    "url": "/power-local-llm/versus-incident-review"
   }
 }
