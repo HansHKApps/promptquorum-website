@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('zh', SRC, {
+  title: '本地大模型评测工具精选：测试提示词与模型的6款工具',
+  seo: '本地大模型评测工具精选：6款按任务对比与选择指南',
+  meta: '在自己的电脑上测试提示词和模型：Promptfoo、ChainForge、Kiln、garak、OpenCompass 与 DSPy，按任务、平台、许可证和数据流向对比，并说明各自需要注意的设置和适用场景。',
+  tw: '六款在本地测试模型和提示词的工具，以及如何按任务选择。',
+  intro: '要用同一组测试用例对比多个模型，用 {app:promptfoo}；要可视化比较提示词变体，用 {app:chainforge}；想在桌面应用里做评测，用 {app:kiln}；排查已知弱点用 {app:garak}；跑基准测试用 {app:opencompass}；按评分自动改进提示词用 {app:dspy}。六款都能使用本地模型，但其中几款也能连接云服务，请确认测试数据发往何处。文末表格列出目录中标记为评测或提示词测试的全部 {N} 款已评测应用。',
+  audience: '希望在依赖本地模型和提示词之前先做测试的开发者与团队',
+  term: '本地大模型评测工具',
+  kw: ['本地大模型评测', 'Ollama 提示词测试', '开源 LLM 评测', '本地 LLM 基准测试', '开源 LLM 红队测试', '提示词评估工具'],
+  lead: '**对多数开发者来说，首选是 Promptfoo：同一组测试用例可同时跑本地模型和云端模型。想可视化比较提示词选 ChainForge，想要桌面应用选 Kiln。**',
+  q: '本地大模型评测工具哪个好？',
+  a: '需要可重复、随代码管理的提示词与模型测试，首选 Promptfoo。ChainForge 适合可视化比较，Kiln 提供桌面应用，garak 扫描弱点，OpenCompass 跑基准测试，DSPy 按你的指标优化提示词。',
+  one: 'Promptfoo 做测试，ChainForge 做对比，Kiln 提供桌面工作区，garak 做扫描，OpenCompass 跑基准，DSPy 做优化。',
+  plain: '评测工具反复向模型提出同一批问题并给回答打分，让你看清一次改动是变好还是变差。',
+  caveat: '如果打分模型是云服务，测试数据会发送给它。',
+  picks: [
+    ['提示词与模型的测试用例', '随代码管理的可重复测试', '**Promptfoo 是 MIT 许可的免费命令行工具，可用同一组测试用例跑多个提示词和模型。**其[文档](https://www.promptfoo.dev/docs/intro/)展示了本地 Ollama 模型与云端模型并排比较，通过规则由你自己编写。', '不想用终端的人不适合。处理敏感数据要改设置：[遥测默认开启](https://www.promptfoo.dev/docs/configuration/telemetry/)，红队测试在未关闭时可能使用 Promptfoo 托管的服务。'],
+    ['提示词与模型的可视化对比', '可视化比较提示词变体', '**ChainForge 是 MIT 许可的免费工具，用可视化流程比较提示词和模型。**据其[代码仓库](https://github.com/ianarawjo/ChainForge)，它组合模板变量、模型和参数，用 Python 代码或模型打分并绘图。', '不适合共享服务器：项目说明它没有登录功能，且流程能运行 Python 代码。运行他人的流程前请先阅读。'],
+    ['评测与数据集的桌面应用', '在桌面应用里做评测', '**Kiln 是免费桌面应用，配有 MIT 许可的 Python 库，把任务、数据集和评测放在一起。**[项目](https://github.com/Kiln-AI/Kiln)称配合 Ollama 可完全离线运行。', '如果应用本身必须开源则不适合：桌面应用为自有许可的源码可见软件，文档称它会发送使用分析。引导式微调在云服务上运行。'],
+    ['模型安全扫描器', '查找已知弱点', '**garak 是 Apache-2.0 的命令行扫描器，检测模型或应用是否存在提示词注入、数据泄露等问题。**据[仓库](https://github.com/NVIDIA/garak)，它可通过 Hugging Face、Ollama 或 llama.cpp 访问本地模型。', '想要单一质量分数的人不适合：其[常见问题](https://github.com/NVIDIA/garak/blob/main/FAQ.md)说明不同探针的分数不可比较。只对有权测试的系统使用。'],
+    ['基准测试框架', '运行标准基准测试', '**OpenCompass 是 Apache-2.0 框架，可对本地模型和 API 模型运行标准基准测试。**安装和数据集见其[仓库](https://github.com/open-compass/opencompass)。', '只想测试自己的提示词则不适合。部分代码类基准会[执行模型写出的代码](https://github.com/open-compass/opencompass/blob/main/opencompass/utils/code_execution.py)，请在隔离的机器或容器中运行。'],
+    ['按指标优化提示词的框架', '自动改进提示词', '**DSPy 是 MIT 许可的免费 Python 框架：用代码描述任务，由优化器按你的指标改进提示词。**该[项目](https://github.com/stanfordnlp/dspy)来自 Stanford NLP。', '还没有样例和指标，或者不写 Python，则不适合：它是编程框架，不是测试报告。'],
+  ],
+  how: ['**先写下目的：**测试自己的提示词、比较模型、检查安全，还是跑公开基准。', '**决定由哪个模型打分。**本地打分模型能让测试数据留在本机。', '**用自己的样例。**公开基准分数对你的任务参考有限。', '**亲自阅读失败的回答**，再相信总分。'],
+  allTitle: '目录中的全部评测与提示词测试工具',
+  allText: '表格按字母顺序列出标记为评测或提示词测试的 {N} 款已评测应用。其中一些是同时能给回答打分的追踪平台。',
+  mistakes: ['**只测三个提示词就收工。**用例要足以覆盖真实输入。', '**把打分模型当作中立裁判。**请亲自抽查它的判定。', '**以为用本地模型就等于本地测试。**打分、遥测和分享功能仍可能外发数据。'],
+  faqs: [
+    ['本地大模型评测工具哪个好？', '可重复测试用 Promptfoo，可视化对比用 ChainForge，桌面应用用 Kiln。安全扫描、基准测试和提示词优化分别用 garak、OpenCompass 和 DSPy。'],
+    ['没有云账号能评测模型吗？', '可以。把被测模型和打分模型都指向 Ollama 这类本地服务器，并检查遥测和分享设置。'],
+    ['这些工具免费吗？', '六款都有免费用法。Promptfoo 和 Kiln 另有付费方案，Kiln 桌面应用采用自有的源码可见许可。'],
+    ['哪个工具能比较 Ollama 和云端模型？', 'Promptfoo 用一个配置文件对两者运行同一组用例。'],
+    ['除了评测还需要追踪吗？', '追踪记录线上应用做了什么，评测用测试用例给回答打分。表中部分平台两者兼备。'],
+    ['基准分数能决定用哪个模型吗？', '只能做初步筛选。决定前请用自己的样例测试。'],
+  ],
+  about: ['大模型评测', '提示词测试', '本地 AI'],
+  guides: ['[本地模型训练与运维工具对比](/power-local-llm/local-llm-train-operate-compared)：包含评测工具的功能表。'],
+})

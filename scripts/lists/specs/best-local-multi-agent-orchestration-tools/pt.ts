@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('pt', SRC, {
+  title: 'Melhores ferramentas locais de orquestração multiagente: 6 opções para equipes',
+  seo: 'Orquestração multiagente local: 6 ferramentas escolhidas',
+  meta: 'Comande equipes de agentes de IA do seu computador: CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon e Eigent, por tarefa e instalação.',
+  tw: 'Seis ferramentas para vários agentes de IA trabalharem juntos, e qual escolher.',
+  intro: 'Escolha o {app:crewai} para equipes de agentes em Python, o {app:open-multi-agent} em TypeScript, o {app:agency-orchestrator} para papéis prontos num quadro visual, o {app:paperclip} para gerenciar agentes com orçamentos e aprovações, o {app:archon} para fluxos de programação repetíveis e o {app:eigent} para uma equipe de agentes no desktop. O orquestrador pode rodar no seu computador enquanto o modelo dos agentes não: verifique qual modelo cada agente chama. A tabela no fim lista os {N} aplicativos analisados do nosso diretório marcados como orquestração multiagente.',
+  audience: 'Desenvolvedores e usuários técnicos que querem dividir uma tarefa entre vários agentes de IA no próprio computador ou servidor',
+  term: 'orquestração multiagente local',
+  kw: ['orquestração multiagente local', 'framework multiagente', 'alternativa ao CrewAI', 'equipe de agentes IA local', 'multiagente Ollama', 'orquestrador de agentes open source', 'vários agentes de IA'],
+  lead: '**A melhor ferramenta multiagente local depende de como você constrói: CrewAI para Python, Open Multi-Agent para TypeScript, Agency Orchestrator para um quadro visual e Paperclip para gerenciar agentes com orçamentos e aprovações.**',
+  q: 'Qual é a melhor ferramenta local de orquestração multiagente?',
+  a: 'O CrewAI é nossa escolha para Python, o Open Multi-Agent para TypeScript, o Agency Orchestrator para o quadro visual e o Paperclip para gerenciar agentes. O Archon serve a fluxos de código repetidos e o Eigent a uma equipe no desktop com modelos locais.',
+  one: 'CrewAI para Python, Open Multi-Agent para TypeScript, Agency Orchestrator como quadro, Paperclip para gestão, Archon para código e Eigent para o desktop.',
+  plain: 'Um orquestrador decide qual agente de IA faz cada etapa e passa os resultados ao próximo.',
+  caveat: 'Mais agentes significam mais chamadas ao modelo: defina limites antes de execuções longas.',
+  picks: [
+    ['Equipes de agentes em Python', 'Quem programa em Python', '**O CrewAI é um framework Python gratuito sob licença MIT em que agentes recebem papéis e tarefas e trabalham como equipe.** O [repositório](https://github.com/crewAIInc/crewAI) traz instalação e exemplos.', 'Decida sobre a plataforma: ao lado do framework aberto existe o CrewAI AMP, serviço hospedado pago.'],
+    ['Equipes de agentes em TypeScript', 'Quem usa TypeScript', '**O Open Multi-Agent é uma biblioteca TypeScript que coordena vários agentes e oferece etapas de aprovação.** O [repositório](https://github.com/open-multi-agent/open-multi-agent) explica o uso.', 'Isole a ferramenta de shell: a [documentação](https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/sandbox-and-shell.md) diz que ela roda com as permissões do processo.'],
+    ['Papéis prontos num quadro', 'Começar sem programar', '**O Agency Orchestrator é uma ferramenta gratuita Apache-2.0 com papéis de IA prontos que você liga num quadro visual.** Segundo o [repositório](https://github.com/jnMetaCode/agency-orchestrator), pode usar o Ollama.', 'Teste antes com o seu modelo: o autor avisa que um modelo local fraco pode ir pior em várias etapas do que numa única chamada.'],
+    ['Gerenciar agentes com orçamentos', 'Supervisionar agentes', '**O Paperclip é um painel de controle gratuito sob licença MIT para agentes, com orçamentos e aprovações.** O [repositório](https://github.com/paperclipai/paperclip) mostra como iniciá-lo com um comando.', 'Traga seus agentes e modelos: o Paperclip não inclui nenhum, e o custo segue o que você conectar.'],
+    ['Fluxos de programação repetíveis', 'Tarefas de código recorrentes', '**O Archon é uma ferramenta sob licença MIT que conduz agentes de código como Claude Code, Codex ou Pi por fluxos em YAML.** Detalhes no [repositório](https://github.com/coleam00/Archon).', 'Use um ambiente descartável: segundo a [página de segurança](https://archon.diy/reference/security/), o Claude roda sem pedir permissão, e um worktree do git não é isolamento.'],
+    ['Equipe de agentes no desktop', 'Quem quer uma janela', '**O Eigent é um app de desktop Apache-2.0 em que uma equipe de agentes faz suas tarefas, com suporte a modelos locais.** O fabricante explica na [documentação](https://www.eigent.ai/docs/local-model).', 'Veja antes a conta: o [início rápido](https://www.eigent.ai/docs/quick-start) pede login; sem conta são necessários Docker e o código-fonte.'],
+  ],
+  how: ['**Comece com um agente.** Acrescente só onde uma etapa precise de papel próprio.', '**Escolha a interface:** biblioteca, quadro, painel web ou app de desktop.', '**Limite o que os agentes podem fazer** antes de dar shell ou arquivos.', '**Acompanhe custo e tempo.** Cada agente soma chamadas ao modelo.'],
+  allTitle: 'Todas as ferramentas de orquestração multiagente do diretório',
+  allText: 'A tabela lista em ordem alfabética os {N} aplicativos analisados marcados como orquestração multiagente, incluindo gerenciadores de agentes de código.',
+  mistakes: ['**Somar agentes para consertar um prompt fraco.** Uma tarefa clara costuma funcionar melhor.', '**Dar shell completo a todos os agentes** no seu computador principal.', '**Achar que local é offline.** Um modelo na nuvem recebe o texto da tarefa.'],
+  faqs: [
+    ['Qual é a melhor ferramenta multiagente local?', 'CrewAI para Python, Open Multi-Agent para TypeScript, Agency Orchestrator como quadro e Paperclip para gestão. Archon e Eigent cobrem código e desktop.'],
+    ['Elas funcionam com modelos locais?', 'Várias sim, como Agency Orchestrator com Ollama e Eigent com modelos locais. Modelos pequenos sofrem em cadeias longas.'],
+    ['Preciso saber programar?', 'CrewAI e Open Multi-Agent são bibliotecas para desenvolvedores. Agency Orchestrator e Eigent têm interface visual.'],
+    ['São gratuitas?', 'As versões abertas não custam nada, mas chamadas a um provedor pago custam. O Eigent também tem planos pagos.'],
+    ['Framework ou orquestrador?', 'Framework é código para criar agentes. Orquestrador divide o trabalho; várias destas ferramentas são as duas coisas.'],
+    ['É seguro deixar agentes rodarem comandos?', 'Só com limites: aprovações, contêiner ou outra máquina para tudo que altera arquivos.'],
+  ],
+  about: ['Sistemas multiagente', 'Agentes de IA', 'IA local'],
+  guides: ['[Orquestração multiagente local comparada](/power-local-llm/local-ai-multi-agent-orchestration-compared): tipos, licenças e instalação.', '[Melhores ferramentas de memória para agentes](/power-local-llm/best-local-ai-agent-memory-tools): lembrar entre execuções.'],
+})

@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('de', SRC, {
+  title: 'Beste lokale LLM-Router und Gateways: 6 Empfehlungen für einen Endpunkt',
+  seo: 'Lokale LLM-Router und Gateways: 6 Tools im Vergleich',
+  meta: 'Eine API-Adresse vor lokalen und Cloud-Modellen: LiteLLM, Bifrost, llama-swap, Olla, vLLM Semantic Router und New API nach Aufgabe und Voreinstellung.',
+  tw: 'Sechs selbst gehostete Router und Gateways für lokale Modelle und die passende Wahl.',
+  intro: 'Wählen Sie {app:litellm}, um viele Anbieter über eine Schnittstelle anzusprechen, {app:bifrost} für ein Gateway mit Weboberfläche, {app:llama-swap}, um lokale Modelle bei Bedarf zu laden, {app:olla}, um mehrere Modellserver auszulasten, {app:vllm-semantic-router}, um nach dem Inhalt der Anfrage ein Modell zu wählen, und {app:new-api} für Benutzer, Schlüssel und Kontingente. Prüfen Sie zuerst die Zugriffseinstellungen: Mehrere starten ohne Login oder mit Beispielpasswörtern. Die Tabelle am Ende führt alle {N} geprüften Apps unseres Verzeichnisses mit der Markierung Router und Gateways auf.',
+  audience: 'Alle, die einen oder mehrere Modellserver betreiben und eine Adresse, Failover oder Zugriffskontrolle davor wollen',
+  term: 'lokaler LLM Router',
+  kw: ['lokaler LLM Router', 'LLM Gateway selbst hosten', 'Ollama Load Balancer', 'OpenAI kompatibler Proxy', 'llama-swap Alternative', 'LiteLLM Alternative', 'lokales LLM Gateway'],
+  lead: '**Für die meisten Entwickler ist LiteLLM das beste lokale LLM-Gateway: eine OpenAI-kompatible Schnittstelle zu vielen Anbietern und lokalen Servern. llama-swap tauscht Modelle auf einem Rechner, Olla verteilt Last auf mehrere Server.**',
+  q: 'Welches ist der beste lokale LLM-Router oder das beste Gateway?',
+  a: 'LiteLLM ist unsere Empfehlung für eine Schnittstelle zu vielen Anbietern. Bifrost bringt eine Weboberfläche, llama-swap lädt Modelle bei Bedarf, Olla verteilt Last auf mehrere Server, vLLM Semantic Router wählt nach Inhalt und New API ergänzt Benutzer und Kontingente.',
+  one: 'LiteLLM verbindet Anbieter, Bifrost bringt eine Weboberfläche, llama-swap tauscht Modelle, Olla verteilt Last, vLLM Semantic Router wählt nach Inhalt und New API verwaltet Benutzer.',
+  plain: 'Ein Router oder Gateway ist eine Adresse, mit der Ihre Apps sprechen; er reicht jede Anfrage an das passende Modell oder den passenden Server weiter.',
+  caveat: 'Führt eine Route zu einem Cloud-Anbieter, verlässt die Anfrage Ihr Netz.',
+  picks: [
+    ['Eine Schnittstelle zu vielen Anbietern', 'Viele Anbieter gleich ansprechen', '**LiteLLM ist ein quelloffenes Gateway und eine Python-Bibliothek, die viele LLM-Anbieter über eine OpenAI-kompatible Schnittstelle aufrufen.** Der Kern steht unter MIT-Lizenz; das [Repository](https://github.com/BerriAI/litellm) führt Enterprise-Code unter eigener Lizenz.', 'Nichts für Sie, wenn Sie nur Anfragen auf eigene Server verteilen; ein kleinerer Proxy genügt. Version festpinnen und die Sicherheitshinweise des Projekts vor Updates lesen.'],
+    ['Gateway mit Weboberfläche', 'Gateway im Browser einrichten', '**Bifrost ist ein Gateway unter Apache-2.0, das Anfragen über eine Adresse an lokale Ollama- oder vLLM-Server und Cloud-Modelle schickt, mit Fallbacks.** Das [Repository](https://github.com/maximhq/bifrost) beschreibt auch eine Weboberfläche; eine Enterprise-Edition wird separat verkauft.', 'Zuerst das Passwort setzen: Laut [Einrichtungsanleitung](https://docs.getbifrost.ai/quickstart/gateway/setting-up) hat eine neue Instanz keines. Anfragen und Antworten werden [standardmäßig protokolliert](https://docs.getbifrost.ai/features/observability/default).'],
+    ['Modellwechsler für einen Rechner', 'Lokale Modelle bei Bedarf wechseln', '**llama-swap ist ein kostenloser Proxy unter MIT-Lizenz, der lokale Modellserver bei Bedarf hinter einer OpenAI- und Anthropic-kompatiblen Adresse startet.** Sie behalten eigene Inferenzserver und wählen Modelle per Name, wie das [Repository](https://github.com/mostlygeek/llama-swap) beschreibt.', 'Nichts für Sie, wenn Sie eine grafische Einrichtung wollen: Sie schreiben die Konfigurationsdatei. Standardmäßig [lauscht er auf allen Schnittstellen](https://github.com/mostlygeek/llama-swap/blob/main/llama-swap.go) ohne Schlüssel; setzen Sie beides.'],
+    ['Proxy und Load Balancer für Modellserver', 'Last auf mehrere Server verteilen', '**Olla ist ein kostenloser Proxy unter Apache-2.0, der eine Adresse vor mehrere Modellserver stellt und bei Ausfall umschaltet.** Laut [Repository](https://github.com/thushan/olla) unterstützt er Ollama, LM Studio, vLLM und llama.cpp.', 'Nichts für Sie, wenn Sie Logins brauchen: Der [Sicherheitsleitfaden](https://thushan.github.io/olla/configuration/practices/security/) nennt weder eingebaute Anmeldung noch TLS; setzen Sie einen Reverse Proxy davor.'],
+    ['Router, der die Anfrage liest', 'Modell nach Anfrageinhalt wählen', '**vLLM Semantic Router liest jede Anfrage und schickt sie an das lokale oder Cloud-Modell, das Ihre Regeln wählen.** Laut [Repository](https://github.com/vllm-project/semantic-router) ein kostenloser Docker-Stack unter Apache-2.0 mit Dashboard.', 'Nichts für einen einzelnen Server; deutlich schwerer als ein einfacher Proxy. API-Schlüssel setzen oder an den eigenen Rechner binden, denn das [dokumentierte Beispiel](https://vllm-sr.ai/docs/installation/configuration/) lauscht auf allen Schnittstellen.'],
+    ['Gateway mit Benutzern und Kontingenten', 'Modelle mit Konten und Kontingenten teilen', '**New API stellt KI-Anbieter und eigene Modellserver hinter eine Adresse, mit Benutzern, API-Schlüsseln, Kontingenten und Nutzungsprotokollen.** Laut [Repository](https://github.com/QuantumNous/new-api) kostenlos unter AGPL-3.0 mit zusätzlichen Namensnennungsbedingungen.', 'Beispielpasswörter in der [Compose-Datei](https://github.com/QuantumNous/new-api/blob/main/docker-compose.yml) vor dem ersten Start ersetzen und oft aktualisieren: 2026 wurden [Sicherheitshinweise](https://github.com/QuantumNous/new-api/security/advisories) veröffentlicht.'],
+  ],
+  how: ['**Das Problem benennen:** viele Anbieter, Modellwechsel, Lastverteilung, Routing nach Inhalt oder Benutzerkonten.', '**Zuerst den Zugriff regeln.** Lauschadresse, Schlüssel und Passwörter prüfen.', '**Festlegen, was protokolliert wird.** Gateways sehen jeden Prompt.', '**Version festpinnen** und vor Updates die Release Notes lesen.'],
+  allTitle: 'Alle Router und Gateways im Verzeichnis',
+  allText: 'Die Tabelle führt alle {N} geprüften Apps mit der Markierung Router und Gateways in alphabetischer Reihenfolge auf, vom Anbieterumschalter bis zum Cluster-Gateway.',
+  mistakes: ['**Den Port ohne Schlüssel ins ganze Netz öffnen.**', '**Annehmen, ein lokales Gateway halte Daten lokal.** Eine Cloud-Route schickt den Prompt hinaus.', '**Einen Router für einen einzigen Server ergänzen.** Die App direkt auf den Server zeigen.'],
+  faqs: [
+    ['Welches ist das beste lokale LLM-Gateway?', 'LiteLLM für viele Anbieter, Bifrost für die Weboberfläche, llama-swap für einen Rechner und Olla für mehrere Server.'],
+    ['Brauche ich einen Router für einen Ollama-Server?', 'Meist nicht. Er hilft bei mehreren Servern, Anbietern oder Benutzern.'],
+    ['Was unterscheidet llama-swap und Olla?', 'llama-swap startet und wechselt Modellserver bei Bedarf; Olla verteilt Anfragen auf bereits laufende Server.'],
+    ['Sind sie kostenlos?', 'Alle sechs lassen sich ohne Kosten nutzen. Bifrost und LiteLLM haben auch bezahlte Enterprise-Optionen.'],
+    ['Darf ein Gateway ins Internet?', 'Nicht mit Voreinstellungen. Erst Anmeldung und TLS einrichten oder im privaten Netz lassen.'],
+    ['Können sie zwischen lokalen und Cloud-Modellen routen?', 'Mehrere, darunter LiteLLM, Bifrost und vLLM Semantic Router. Prüfen Sie bei Cloud-Routen, was den Rechner verlässt.'],
+  ],
+  about: ['LLM-Gateway', 'Modell-Routing', 'Lokale KI'],
+  guides: ['[Lokale LLM-Router und Gateways im Vergleich](/power-local-llm/local-llm-routers-gateways-compared): die acht Arten, Plattformen und Lizenzen.', '[Beste Tools für lokale LLM-Observability](/power-local-llm/best-local-llm-observability-tools): sehen, was durchläuft.'],
+})

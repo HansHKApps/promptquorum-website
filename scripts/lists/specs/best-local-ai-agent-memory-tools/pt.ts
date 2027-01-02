@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('pt', SRC, {
+  title: 'Melhores ferramentas de memória local para agentes de IA: 6 opções para lembrar',
+  seo: 'Memória local para agentes de IA: 6 ferramentas comparadas',
+  meta: 'Memória de agentes sob seu controle: Basic Memory, Engram, Hindsight, Mem0, cognee e mcp-memory-service, por tarefa, armazenamento, licença e padrões.',
+  tw: 'Seis ferramentas de memória para agentes de IA que você pode hospedar, e qual escolher.',
+  intro: 'Escolha o {app:basic-memory} para memória em arquivos Markdown, o {app:engram} para um armazenamento comum a vários agentes de código, o {app:hindsight} como servidor de memória, o {app:mem0} para dar memória ao seu próprio agente, o {app:cognee} para um grafo de conhecimento e o {app:mcp-memory-service} para memória compartilhada por MCP e REST. Onde se guarda é só metade da questão de privacidade: um modelo na nuvem que lê a memória também a recebe. A tabela no fim lista os {N} aplicativos analisados do nosso diretório marcados como memória de agentes.',
+  audience: 'Desenvolvedores e usuários de agentes que querem memória entre sessões guardada no próprio computador',
+  term: 'memória local para agentes de IA',
+  kw: ['memória local agentes IA', 'servidor de memória MCP', 'memória Claude Code', 'memória de agentes auto-hospedada', 'alternativa ao Mem0', 'memória IA Ollama', 'memória de agentes open source'],
+  lead: '**A melhor ferramenta de memória local depende de como você trabalha: Basic Memory para arquivos Markdown legíveis, Engram para agentes de código e Hindsight para um servidor de memória com modelos locais.**',
+  q: 'Qual é a melhor ferramenta de memória local para agentes de IA?',
+  a: 'O Basic Memory é nossa escolha para memória legível em Markdown, o Engram para agentes de código e o Hindsight como servidor auto-hospedado. O Mem0 serve ao seu próprio agente, o cognee cria um grafo e o mcp-memory-service compartilha memória por MCP e REST.',
+  one: 'Basic Memory guarda Markdown, Engram atende agentes de código, Hindsight é um servidor, Mem0 uma biblioteca, cognee cria um grafo e mcp-memory-service compartilha por MCP.',
+  plain: 'Uma ferramenta de memória guarda o que um assistente de IA aprendeu para a próxima sessão consultar em vez de começar do zero.',
+  caveat: 'Um modelo na nuvem recebe o que o agente recuperar da memória para ele.',
+  picks: [
+    ['Memória em arquivos Markdown', 'Notas que você lê e edita', '**O Basic Memory guarda a memória de um assistente de IA como arquivos Markdown no seu disco e os serve por MCP.** Segundo o [repositório](https://github.com/basicmachines-co/basic-memory), os links entre notas formam um grafo de conhecimento.', 'Decida antes sobre atualizações: o [README](https://github.com/basicmachines-co/basic-memory#readme) diz que instalações com uv e Homebrew se atualizam sozinhas por padrão. Há também nuvem paga.'],
+    ['Memória comum para agentes de código', 'Vários agentes de código, um armazenamento', '**O Engram dá aos agentes de código uma memória comum em um arquivo SQLite no seu computador, com um único programa em Go.** O [repositório](https://github.com/Gentleman-Programming/engram) traz comandos de instalação para Claude Code, Codex, OpenCode e outros.', 'O que for salvo pode chegar ao provedor do modelo: o [documento de privacidade](https://github.com/Gentleman-Programming/engram/blob/main/docs/privacy.md) diz que o agente conectado pode enviar memórias a ele.'],
+    ['Servidor de memória auto-hospedado', 'Servidor de memória com modelos locais', '**O Hindsight é um servidor de memória gratuito sob licença MIT que transforma o que o agente envia em fatos e os devolve por API, SDKs ou MCP.** A [documentação](https://hindsight.ai/oss/developer/configuration) cobre Ollama, LM Studio e llama.cpp.', 'Ative a autenticação: a referência de configuração diz que vem desligada. Prenda as portas ao seu computador.'],
+    ['Camada de memória para seu agente', 'Acrescentar memória ao seu código', '**O Mem0 é uma camada de memória Apache-2.0 usada como biblioteca ou servidor auto-hospedado.** Segundo o [repositório](https://github.com/mem0ai/mem0), a biblioteca pode rodar com Ollama para o modelo e os embeddings; nossa análise não encontrou provedor Ollama no servidor auto-hospedado.', 'Configure antes: a biblioteca chama a OpenAI por padrão e a [telemetria](https://github.com/mem0ai/mem0/blob/main/mem0/memory/telemetry.py) fica ligada até você definir `MEM0_TELEMETRY=False`.'],
+    ['Memória em grafo de conhecimento', 'Memória a partir de documentos e código', '**O cognee é uma biblioteca Python gratuita Apache-2.0 que cria um grafo de conhecimento auto-hospedado com documentos, código e conversas.** O [repositório](https://github.com/topoteretes/cognee) explica a instalação.', 'Confira o modelo: por padrão o texto vai para um modelo externo; configure um local se ele deve ficar com você.'],
+    ['Memória compartilhada por MCP e REST', 'Uma memória para vários agentes e apps', '**O mcp-memory-service é um servidor de memória gratuito Apache-2.0 que vários agentes compartilham por MCP e REST.** Segundo o [repositório](https://github.com/doobidoo/mcp-memory-service), o servidor HTTP escuta por padrão só no seu computador.', 'Instale a versão atual e mantenha a autenticação: os [avisos de segurança](https://github.com/doobidoo/mcp-memory-service/security/advisories) incluem falhas críticas em versões antigas.'],
+  ],
+  how: ['**Escolha o formato:** arquivos legíveis, base compartilhada, servidor ou biblioteca.', '**Siga o texto.** Que modelo lê a memória e onde roda?', '**Proteja tudo que escuta em uma porta.**', '**Planeje a limpeza.** Memórias erradas ou antigas confundem sessões seguintes.'],
+  allTitle: 'Todas as ferramentas de memória de agentes do diretório',
+  allText: 'A tabela lista em ordem alfabética os {N} aplicativos analisados marcados como memória de agentes, incluindo gravadores de sessão e memórias de tela.',
+  mistakes: ['**Confundir armazenamento local com uso privado.** Um modelo na nuvem vê as memórias recuperadas.', '**Guardar segredos.** Deixe chaves e senhas fora.', '**Rodar um servidor de memória sem login** em rede compartilhada.'],
+  faqs: [
+    ['Qual é a melhor ferramenta de memória local para agentes?', 'Basic Memory para arquivos Markdown, Engram para agentes de código e Hindsight como servidor. Mem0, cognee e mcp-memory-service cobrem biblioteca, grafo e acesso compartilhado.'],
+    ['A memória pode rodar totalmente local?', 'O armazenamento pode ficar local nas seis. Quanto ao modelo, Hindsight, Mem0 e cognee podem usar um local; veja as análises.'],
+    ['Quais funcionam com o Claude Code?', 'Várias por MCP ou comandos de instalação, como Engram e Basic Memory. O Claude Code usa um modelo na nuvem, que recebe as memórias recuperadas.'],
+    ['São gratuitas?', 'As seis são quando você mesmo hospeda. Basic Memory e Mem0 também oferecem serviços pagos.'],
+    ['É o mesmo que RAG?', 'Há sobreposição. O RAG busca em documentos fornecidos; a memória guarda também o que acontece nas sessões.'],
+    ['Como apago uma memória errada?', 'Depende da ferramenta. Memória em Markdown se edita como arquivo; outras usam interface ou API.'],
+  ],
+  about: ['Memória de agentes', 'MCP', 'IA local'],
+  guides: ['[Memória local de agentes de IA comparada](/power-local-llm/local-ai-agent-memory-compared): tipos, armazenamento e licenças.', '[Melhores servidores MCP locais](/power-local-llm/best-local-mcp-servers): outras ferramentas para agentes.'],
+})

@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ja', SRC, {
+  title: 'ローカルLLMランタイム／モデル管理ツールのおすすめ：実行向けの7選',
+  seo: 'ローカルLLMランタイムおすすめ7選を用途別に比較',
+  meta: 'ローカルモデルの取得と実行。Ollama、LM Studio、Jan、Lemonade、llama.app、RamaLama、Docker Model Runnerを操作方法、対応環境、ライセンスで比較。',
+  tw: 'ローカルモデルを取得、管理、実行する7つの方法と選び方。',
+  intro: '多くの人には{app:ollama}がいちばん簡単な出発点です。グラフィカルなアプリなら{app:lm-studio}か{app:jan}、AMDのハードウェアなら{app:lemonade}、llama.cppの小さなメニューバー型なら{app:llama-app}、コンテナを使っているなら{app:ramalama}か{app:docker-model-runner}です。7つとも自分のPCでモデルを動かせ、クラウドに接続できるものもあります。末尾の表は、ランタイム／モデル管理に分類した当ディレクトリのレビュー済みアプリ{N}件です。',
+  audience: '自分のPCで言語モデルを取得して動かし、使い方に合うツールを選びたい人',
+  term: 'ローカルLLM ランタイム',
+  kw: ['ローカルLLM ランタイム', 'LLM ローカル実行', 'Ollama 代替', 'LM Studio Ollama 比較', 'ローカルモデル管理', 'Docker Model Runner 代替', 'AMD LLMサーバー'],
+  lead: '**多くの人にはOllamaがおすすめです。コマンド1つでモデルを取得して実行し、ローカルAPIも使えます。グラフィカルなアプリならLM StudioかJan、AMDの環境ならLemonadeです。**',
+  q: 'ローカルLLMのランタイムはどれがおすすめですか？',
+  a: '簡単なコマンドラインとローカルAPIならOllamaです。LM StudioとJanはグラフィカルなアプリ、LemonadeはAMD向け、llama.appはllama.cppの小さな画面、RamaLamaとDocker Model Runnerはコンテナを使います。',
+  one: '標準はOllama。LM StudioとJanは画面操作、Lemonade、llama.app、RamaLama、Docker Model RunnerはAMD、常駐アプリ、コンテナに向きます。',
+  plain: 'ランタイムはモデルファイルを読み込んで依頼に答えるソフトで、モデル管理ツールは取得と整理も行います。',
+  caveat: 'クラウドに接続できるランタイムは、ローカルモデルだけを使えば手元で完結します。',
+  picks: [
+    ['ローカルAPI付きのコマンドライン実行環境', '簡単に始めてAPIを他のアプリに', '**Ollamaは、オープンモデルを取得して実行し、ローカルAPIを提供するMITライセンスの無料ツールです。**[リポジトリ](https://github.com/ollama/ollama)によるとデスクトップアプリもあります。', 'エンジンの細かい設定を画面で調整したい人には、グラフィカルなアプリが向きます。'],
+    ['モデル一覧を備えたグラフィカルアプリ', '完成度の高い画面操作', '**LM Studioは、画面操作でモデルを取得して実行できる無料デスクトップアプリで、モデル一覧とOpenAI互換のローカルサーバーがあります。**開発元は[仕事でも無料で使える](https://lmstudio.ai/blog/free-for-work)としています。', 'オープンソースが必要なら向きません。[利用規約](https://lmstudio.ai/app-terms)によるとプロプライエタリです。'],
+    ['オープンソースのチャットアプリ', 'オープンソースの画面操作', '**Janは、内蔵のllama.cppエンジンで自分のPC上のモデルを動かす無料アプリで、クラウド接続は任意です。**[ライセンスファイル](https://github.com/janhq/jan/blob/main/LICENSE)はApache 2.0に帰属表示の要望を加えた版です。', 'デスクトップ画面のないサーバーが必要なら向きません。'],
+    ['AMDなど向けのローカルサーバー', 'AMD Ryzen AIやRadeonのPC', '**Lemonadeは、チャット、画像認識、画像生成、音声のモデルをOpenAI互換APIで提供するApache-2.0の無料ローカルAIサーバーです。**[README](https://github.com/lemonade-sdk/lemonade)によるとAMDがプロジェクトを支援しています。', '自分のチップに合うバックエンドをREADMEで確認してください。すべての形式がどの機器でも動くわけではありません。'],
+    ['llama.cppチームの小型アプリ', 'llama.cppの常駐アプリ', '**Llama（llama.app）は、llama.cppを導入し、メモリに合うモデルを勧め、ローカルAPIを提供するMacとWindows 11向けのMITライセンス無料アプリです。**内容は[llama.app](https://llama.app)と各リポジトリによります。', 'Linuxや安定版を求める場合は向きません。初期の0.x版です。'],
+    ['コンテナでモデルを実行', 'PodmanやDockerを使う人', '**RamaLamaは、GPUに合ったコンテナでモデルを実行するMITライセンスの無料コマンドラインツールです。**[README](https://github.com/containers/ramalama/blob/v0.26.0/README.md)によると、PodmanやDockerがあれば実行中はネットワークにアクセスしません。', 'グラフィカルなアプリが欲しい人には向きません。提供元/モデル名を完全な形で指定してください。隔離はPodmanかDockerがある場合に限られます。'],
+    ['Docker内のモデルコマンド', 'すでにDockerを使うチーム', '**Docker Model Runnerは`docker model`コマンドでモデルを取得して実行できます。**Docker DesktopとDocker Engineの一部で、[リポジトリ](https://github.com/docker/model-runner)によるとllama.cppかvLLMを使います。', 'Dockerを使わないなら不要です。Docker Desktopには大企業向けの[独自ライセンス条件](https://docs.docker.com/subscription/desktop-license/)があるので確認してください。'],
+  ],
+  how: ['**まず操作方法を決めます。**コマンドライン、画面操作、コンテナのどれかです。', '**ハードウェアを確認します。**GPUの種類とメモリで使えるバックエンドとモデル規模が決まります。', '**業務利用ならライセンスを確認します。**', '**アクセス制御がない間はAPIを手元に限定します。**'],
+  allTitle: 'ディレクトリのランタイム／モデル管理ツール一覧',
+  allText: '表は、ランタイム／モデル管理に分類したレビュー済みアプリ{N}件をアルファベット順に並べています。モデル選定ツール、ルーター、SDKも含まれます。',
+  mistakes: ['**メモリより大きいモデルを取得する。**事前にサイズを確認します。', '**同じGPUメモリを取り合う2つのランタイムを同時に使う。**', '**キーなしでAPIをネットワークに開く。**'],
+  faqs: [
+    ['ローカルLLMのランタイムはどれがおすすめですか？', 'コマンドラインとAPIならOllama、画面操作ならLM StudioかJan、AMDならLemonadeです。'],
+    ['OllamaとLM Studioのどちら？', 'Ollamaはオープンソースで、コマンドとAPIが中心です。LM Studioはモデル一覧を持つプロプライエタリな画面アプリです。'],
+    ['無料ですか？', '7つとも無料で使えます。Docker Desktopは一部の組織向けに有料で、LM Studioはプロプライエタリです。'],
+    ['オフラインで動きますか？', '取得済みのローカルモデルは接続なしで動きます。クラウド機能には接続が必要です。'],
+    ['推論エンジンとの違いは？', 'llama.cppやvLLMなどのエンジンは計算を担当し、ランタイムや管理ツールは取得、画面、APIを加えます。'],
+    ['コンテナ向けは？', 'PodmanかDockerでRamaLama、Dockerをすでに使うならDocker Model Runnerです。'],
+  ],
+  about: ['LLMランタイム', 'モデル管理', 'ローカルAI'],
+  guides: ['[ローカルLLM推論エンジンのおすすめ](/power-local-llm/best-local-inference-engines)：土台となるエンジン。', '[推論エンジン、ランタイム、ゲートウェイの比較](/power-local-llm/local-llm-run-serve-compared)：機能一覧表。', '[ローカルLLMゲートウェイのおすすめ](/power-local-llm/best-local-llm-routers-gateways)：複数サーバーの前の窓口。'],
+})

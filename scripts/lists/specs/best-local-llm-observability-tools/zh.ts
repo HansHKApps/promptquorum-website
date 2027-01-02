@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('zh', SRC, {
+  title: '本地大模型可观测性工具精选：追踪与成本分析的7款工具',
+  seo: '本地大模型可观测性工具精选：7款按任务对比与选择指南',
+  meta: '查看大模型应用或编程智能体做了什么：Langfuse、Phoenix、Opik、MLflow、OpenLIT、Claude DevTools 与 CodeBurn，按任务、许可证和默认设置对比。',
+  tw: '七款自托管或本地工具，查看追踪、评测和 AI 编程成本。',
+  intro: '追踪应用可选 {app:langfuse}、{app:phoenix}、{app:opik}、{app:mlflow} 或 {app:openlit}。想回顾本机上的 AI 编程会话，{app:claude-devtools} 显示 Claude Code 做了什么，{app:codeburn} 显示会话花了多少钱。其中几款的默认设置应当修改，例如使用报告或开放的登录，每条推荐都写明要检查什么。文末表格列出目录中标记为可观测性的 {N} 款已评测应用。',
+  audience: '运行大模型应用或 AI 编程智能体、希望在本机或自有服务器上查看追踪与成本的开发者',
+  term: '本地大模型可观测性',
+  kw: ['本地大模型可观测性', '自托管 LLM 追踪', '开源 LLM 监控', '自托管 Langfuse 替代', 'Claude Code 成本统计', 'Ollama 调用追踪'],
+  lead: '**对多数团队来说，首选是 Langfuse：可自托管的大模型追踪、评测与调试平台。想用 pip 快速上手选 Arize Phoenix，跟踪 AI 编程成本选 CodeBurn。**',
+  q: '本地大模型可观测性工具哪个好？',
+  a: '团队追踪平台首选 Langfuse。Arize Phoenix 用 pip 启动，Opik 把失败变成测试用例，MLflow 适合同时做传统机器学习记录的团队，OpenLIT 基于 OpenTelemetry，Claude DevTools 读取 Claude Code 日志，CodeBurn 估算编程成本。',
+  one: 'Langfuse、Phoenix、Opik、MLflow 和 OpenLIT 记录你的大模型应用做了什么；Claude DevTools 和 CodeBurn 查看 AI 编程会话。',
+  plain: '可观测性就是记录每一次模型调用，便于找出回答在哪里出错以及花了多少钱。',
+  caveat: '追踪记录包含提示词和回答，请保护存储它们的服务器。',
+  picks: [
+    ['开源大模型工程平台', '团队级追踪平台', '**Langfuse 是可自托管的大模型应用追踪、评测与调试平台。**核心采用 MIT 许可，[仓库](https://github.com/langfuse/langfuse)中少量企业功能另用商业许可。可用 Docker Compose 或 Kubernetes 运行。', '只想要一个小型单体安装则不适合：它是基于 ClickHouse 的服务器组件栈。'],
+    ['用 pip 安装的追踪与评测', '在本机快速上手', '**Arize Phoenix 用于追踪和评测大模型应用，开发方称自托管免费且功能不限。**据[文档](https://arize.com/docs/phoenix/self-hosting)，它通过 OpenTelemetry 接收追踪，并用 pip 启动。', '需要 OSI 认可的开源许可则不适合：它采用 [Elastic License 2.0](https://arize.com/docs/phoenix/self-hosting/license)。网页界面会收集基本使用分析，可[关闭](https://arize.com/docs/phoenix/self-hosting/security/privacy)。'],
+    ['追踪记录转为测试用例', '把失败变成测试', '**Opik 是 Comet 的 Apache-2.0 平台，收集追踪、把失败变成测试用例并给新版本打分。**[仓库](https://github.com/comet-ml/opik)提供 Docker 和 Kubernetes 安装说明。', '多人需要独立账号则不适合：[自托管概览](https://www.comet.com/docs/opik/self-host/overview)说明没有用户管理。[每日使用报告](https://github.com/comet-ml/opik/blob/main/apps/opik-documentation/documentation/fern/docs-v2/self-host/configure/anonymous_usage_statistics.mdx)默认开启，可以关闭。'],
+    ['与传统实验记录并行的追踪', '同时训练模型的团队', '**MLflow 是 Apache-2.0 平台，把大模型追踪、评测和提示词与传统机器学习运行记录放在一起。**该[项目](https://github.com/mlflow/mlflow)属于 LF Projects。', '期望开箱即受保护则不适合：[安全政策](https://github.com/mlflow/mlflow/blob/master/SECURITY.md)指出，任何能访问未启用认证服务器的人都能读取和修改数据。请启用登录并使用新版本。'],
+    ['基于 OpenTelemetry 的追踪与评测', '已使用 OpenTelemetry 的团队', '**OpenLIT 是 Apache-2.0 平台，通过 OpenTelemetry 记录 AI 应用的行为并给结果打分。**[仓库](https://github.com/openlit/openlit)还介绍了 GPU 监控。', '在他人可访问之前，请修改默认登录和数据库密码，并检查随附 [Docker Compose 文件](https://github.com/openlit/openlit/blob/main/docker-compose.yml)中的遥测设置。'],
+    ['Claude Code 会话查看器', '查看 Claude Code 做了什么', '**Claude DevTools 是 MIT 许可的免费桌面应用，把 Claude Code 日志整理成文件、命令和令牌用量的时间线。**[仓库](https://github.com/matt1398/claude-devtools)提供 macOS、Windows 和 Linux 安装包。', '不适用于其他智能体或线上应用。用 Docker 时请把端口限定在本机：随附的 [Compose 文件](https://github.com/matt1398/claude-devtools/blob/v0.6.0/docker-compose.yml)未指定主机地址。'],
+    ['AI 编程工具的成本跟踪器', '跟踪 AI 编程花费', '**CodeBurn 读取本机 AI 编程工具的会话文件，按项目和模型显示令牌用量与估算成本。**据其[仓库](https://github.com/getagentseal/codeburn)，MIT 许可、免费。', '金额是估算值，不是账单。桌面应用默认开启遥测或询问一次，请检查[隐私设置](https://codeburn.app/docs/privacy)。'],
+  ],
+  how: ['**先确定观察对象：**自己的应用，还是你使用的编程智能体。', '**确认谁能访问服务器。**有些工具需要你开启或修改登录。', '**检查使用报告。**主机名或计数需要保密时请关闭。', '**规划存储。**追踪记录会不断增长，并包含提示词原文。'],
+  allTitle: '目录中的全部大模型可观测性工具',
+  allText: '表格按字母顺序列出标记为可观测性的 {N} 款已评测应用，其中也包括记录运行情况的网关和训练跟踪工具。',
+  mistakes: ['**用默认配置对外开放。**修改登录和密码，端口只限本机。', '**没有方案就记录敏感文本。**先决定记录什么、保留多久。', '**把成本数字当账单。**工具按公开价格估算。'],
+  faqs: [
+    ['本地大模型可观测性工具哪个好？', '团队平台用 Langfuse，pip 快速上手用 Arize Phoenix，把失败变成测试用 Opik，编程成本用 CodeBurn。'],
+    ['能追踪 Ollama 调用吗？', '部分工具可以。OpenLIT 列出了 Ollama 追踪，Phoenix 等接收你代码发出的 OpenTelemetry 追踪。具体方式见各评测。'],
+    ['这些工具会外发数据吗？', '有些默认发送使用统计。Phoenix、Opik、MLflow、OpenLIT 和 CodeBurn 各有需要检查的设置。'],
+    ['免费吗？', '七款都能免费使用，部分开发方另售云服务或企业方案。'],
+    ['需要服务器吗？', '平台类需要以服务器方式运行，可以就在自己的电脑上。Claude DevTools 和 CodeBurn 是读取文件的本地应用。'],
+    ['追踪和评测是一回事吗？', '不是。追踪记录发生了什么，评测给回答打分。部分平台两者都有。'],
+  ],
+  about: ['大模型可观测性', '追踪', '本地 AI'],
+  guides: ['[本地大模型评测工具精选](/power-local-llm/best-local-llm-evaluation-tools)：给回答打分的工具。', '[本地模型训练与运维工具对比](/power-local-llm/local-llm-train-operate-compared)：包含可观测性的功能表。'],
+})
