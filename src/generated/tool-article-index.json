@@ -5902,7 +5902,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "OpenHuman": {
@@ -6291,6 +6291,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ai-go-review",
         "title": "AI:GO Review: Split Big Models Across Your Macs",
         "url": "/power-local-llm/ai-go-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/transcribeit-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 604,
+    "totalCount": 605,
     "capped": true
   },
   "Piper TTS": {
@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 117,
+    "totalCount": 118,
     "capped": true
   },
   "MaxKB": {
@@ -13078,7 +13078,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 159,
+    "totalCount": 160,
     "capped": true
   },
   "FluidVoice": {
@@ -28965,6 +28965,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tecadrisebot-review",
         "title": "TecAdRiseBot Review: Free Windows Agent Desktop, Cursor or BYOK",
         "url": "/power-local-llm/tecadrisebot-review",
@@ -28972,7 +28980,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Stirling PDF": {
@@ -42706,7 +42714,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 216,
+    "totalCount": 217,
     "capped": true
   },
   "DeerFlow": {
@@ -51267,6 +51275,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agent-safehouse-review",
         "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
         "url": "/power-local-llm/agent-safehouse-review",
@@ -51288,17 +51304,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1095,
+    "totalCount": 1096,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56025,6 +56033,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "sandboxd": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

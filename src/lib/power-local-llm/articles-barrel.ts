@@ -1512,6 +1512,7 @@ import { article as a_agent_safehouse_review } from './articles/agent-safehouse-
 import { article as a_siliconscope_review } from './articles/siliconscope-review'
 import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
 import { article as a_agent_qa_review } from './articles/agent-qa-review'
+import { article as a_sandboxd_review } from './articles/sandboxd-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3061,6 +3062,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'siliconscope-review': a_siliconscope_review,
   'x-anylabeling-review': a_x_anylabeling_review,
   'agent-qa-review': a_agent_qa_review,
+  'sandboxd-review': a_sandboxd_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

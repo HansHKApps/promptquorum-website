@@ -6268,5 +6268,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "agent-qa-review",
     "url": "/power-local-llm/agent-qa-review"
+  },
+  "sandboxd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sandboxd-review",
+    "url": "/power-local-llm/sandboxd-review"
   }
 }
