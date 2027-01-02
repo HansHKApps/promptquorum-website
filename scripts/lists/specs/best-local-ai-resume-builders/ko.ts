@@ -30,7 +30,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin, JadeAI, Career-Ops는 다른 작업 방식에 맞고, 아홉 가지 모두 로컬 모델을 사용할 수 있습니다.',
+    one: 'Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin, JadeAI, Career-Ops는 다른 작업 방식에 맞고, 모두 로컬 모델을 사용할 수 있으며, JadeAI에서는 OpenAI 호환 서버를 이용합니다.',
     plain: '로컬 AI 이력서 도구는 내 컴퓨터에서 실행되는 언어 모델로 이력서 작성과 수정을 돕습니다. 글을 클라우드 AI 서비스로 보낼 필요가 없습니다. 다만 앱을 직접 실행하고 로컬 모델을 연결한 경우에 한합니다.',
     items: [
       '작성, 템플릿, 내보내기: {app:reactive-resume}.',

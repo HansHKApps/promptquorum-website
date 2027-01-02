@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator, ApplyJin, JadeAI and Career-Ops cover other ways of working, and all nine can use a local model.` },
+          { type: 'one-sentence', text: `Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator, ApplyJin, JadeAI and Career-Ops cover other ways of working, and each can use a local model; for JadeAI that means an OpenAI-compatible server.` },
           { type: 'plain-terms', text: `A local AI resume builder helps you write or adapt a resume with a language model that runs on your own computer, so the text need not go to a cloud AI service. That holds only when you run the app yourself and connect a local model.` },
         ],
         items: [
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator, ApplyJin, JadeAI und Career-Ops decken weitere Arbeitsweisen ab, und alle neun können ein lokales Modell nutzen.` },
+          { type: 'one-sentence', text: `Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator, ApplyJin, JadeAI und Career-Ops decken weitere Arbeitsweisen ab, und jede kann ein lokales Modell nutzen; bei JadeAI über einen OpenAI-kompatiblen Server.` },
           { type: 'plain-terms', text: `Ein lokaler KI-Lebenslauf-Builder hilft beim Schreiben oder Anpassen mit einem Sprachmodell auf Ihrem eigenen Computer, sodass der Text nicht an einen Cloud-KI-Dienst gehen muss. Das gilt nur, wenn Sie die App selbst betreiben und ein lokales Modell verbinden.` },
         ],
         items: [
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume construit le CV, Resume Matcher l’adapte et Dossier gère la recherche ; Resuma, Applire, CV Generator, ApplyJin, JadeAI et Career-Ops couvrent d’autres façons de travailler, et les neuf peuvent utiliser un modèle local.` },
+          { type: 'one-sentence', text: `Reactive Resume construit le CV, Resume Matcher l’adapte et Dossier gère la recherche ; Resuma, Applire, CV Generator, ApplyJin, JadeAI et Career-Ops couvrent d’autres façons de travailler, et chacune peut utiliser un modèle local ; avec JadeAI, via un serveur compatible OpenAI.` },
           { type: 'plain-terms', text: `Un créateur de CV avec IA locale vous aide à rédiger ou adapter un CV avec un modèle de langage exécuté sur votre ordinateur ; le texte n’a pas besoin d’aller vers un service d’IA en ligne. Cela suppose d’exécuter vous-même l’application et de connecter un modèle local.` },
         ],
         items: [
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJin、JadeAI、Career-Opsは別の使い方に対応し、9つともローカルモデルを使えます。` },
+          { type: 'one-sentence', text: `Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJin、JadeAI、Career-Opsは別の使い方に対応し、どれもローカルモデルを使えます。JadeAIではOpenAI互換サーバーを使います。` },
           { type: 'plain-terms', text: `ローカルAIの履歴書作成ツールは、手元のコンピューターで動く言語モデルで文章の作成や調整を助けます。文章をクラウドのAIサービスに送る必要はありません。ただし、アプリを自分で実行し、ローカルモデルを接続した場合に限ります。` },
         ],
         items: [
@@ -1769,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator、ApplyJin、JadeAI 和 Career-Ops 适合其他工作方式，九款都能使用本地模型。` },
+          { type: 'one-sentence', text: `Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator、ApplyJin、JadeAI 和 Career-Ops 适合其他工作方式，每款都能使用本地模型；JadeAI 需通过兼容 OpenAI 的服务器。` },
           { type: 'plain-terms', text: `本地AI简历工具用运行在你自己电脑上的语言模型帮你撰写或改写简历，文字不必发送到云端AI服务。前提是你自己运行应用并连接本地模型。` },
         ],
         items: [
@@ -2070,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator, ApplyJin, JadeAI y Career-Ops cubren otras formas de trabajar, y los nueve pueden usar un modelo local.` },
+          { type: 'one-sentence', text: `Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator, ApplyJin, JadeAI y Career-Ops cubren otras formas de trabajar, y cada uno puede usar un modelo local; en JadeAI, mediante un servidor compatible con OpenAI.` },
           { type: 'plain-terms', text: `Un creador de currículum con IA local te ayuda a redactar o adaptar con un modelo de lenguaje que corre en tu equipo, así que el texto no tiene que ir a un servicio de IA en la nube. Eso solo se cumple si ejecutas la app tú mismo y conectas un modelo local.` },
         ],
         items: [
@@ -2371,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `O Reactive Resume cria o currículo, o Resume Matcher o adapta e o Dossier gerencia a busca; Resuma, Applire, CV Generator, ApplyJin, JadeAI e Career-Ops cobrem outras formas de trabalhar, e os nove podem usar um modelo local.` },
+          { type: 'one-sentence', text: `O Reactive Resume cria o currículo, o Resume Matcher o adapta e o Dossier gerencia a busca; Resuma, Applire, CV Generator, ApplyJin, JadeAI e Career-Ops cobrem outras formas de trabalhar, e cada um pode usar um modelo local; no JadeAI, por meio de um servidor compatível com OpenAI.` },
           { type: 'plain-terms', text: `Um criador de currículo com IA local ajuda a escrever ou adaptar com um modelo de linguagem que roda no seu computador, então o texto não precisa ir para um serviço de IA na nuvem. Isso só vale se você executar o app e conectar um modelo local.` },
         ],
         items: [
@@ -2672,7 +2672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume تبني السيرة، وResume Matcher تكيّفها، وDossier تدير البحث؛ وتغطي Resuma وApplire وCV Generator وApplyJin وJadeAI وCareer-Ops طرق عمل أخرى، ويمكن للتسعة استخدام نموذج محلي.` },
+          { type: 'one-sentence', text: `Reactive Resume تبني السيرة، وResume Matcher تكيّفها، وDossier تدير البحث؛ وتغطي Resuma وApplire وCV Generator وApplyJin وJadeAI وCareer-Ops طرق عمل أخرى، ويمكن لكل منها استخدام نموذج محلي، وفي JadeAI عبر خادم متوافق مع OpenAI.` },
           { type: 'plain-terms', text: `أداة السيرة الذاتية بذكاء اصطناعي محلي تساعدك على الكتابة أو التعديل بنموذج لغوي يعمل على حاسوبك، فلا يلزم إرسال النص إلى خدمة ذكاء اصطناعي سحابية. ولا يصح ذلك إلا إذا شغّلت التطبيق بنفسك وربطت نموذجا محليا.` },
         ],
         items: [
@@ -2973,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin, JadeAI, Career-Ops는 다른 작업 방식에 맞고, 아홉 가지 모두 로컬 모델을 사용할 수 있습니다.` },
+          { type: 'one-sentence', text: `Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin, JadeAI, Career-Ops는 다른 작업 방식에 맞고, 모두 로컬 모델을 사용할 수 있으며, JadeAI에서는 OpenAI 호환 서버를 이용합니다.` },
           { type: 'plain-terms', text: `로컬 AI 이력서 도구는 내 컴퓨터에서 실행되는 언어 모델로 이력서 작성과 수정을 돕습니다. 글을 클라우드 AI 서비스로 보낼 필요가 없습니다. 다만 앱을 직접 실행하고 로컬 모델을 연결한 경우에 한합니다.` },
         ],
         items: [
