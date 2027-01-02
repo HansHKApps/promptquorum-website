@@ -10,7 +10,7 @@ import type { ToolRecord } from './types'
 export const app: ToolRecord = {
   slug: 'respectaso',
   name: 'RespectASO',
-  categories: ['dev-tools-testing-docs'],
+  categories: ['dev-tools-testing-docs', 'mcp-servers-skills'],
   interfaces: ['desktop'],
   locality: 'hybrid',
   platforms: ['mac'],
@@ -47,7 +47,7 @@ export const app: ToolRecord = {
   // Menu languages: no official statement found (the website's EN/JA/DE switch is not the app's interface) -> unset.
   smallestLlm: { basis: 'not-stated', externalServers: ['Ollama', 'LM Studio'], sourceUrl: 'https://respectaso.com/docs/local-ai/', readDate: '2027-01-02' },
   // Comparison data, 2027-01-02 (README, docs, Pro page): MCP server and Ollama in Pro; no documented CLI; web UI and Docker via the Docker build (core features).
-  compare: { mcp: true, ollama: true, cliTool: false, webUi: true, desktopApp: true, dockerDeploy: true, codeContext: false },
+  compare: { mcp: true, mcpServer: true, mcpGateway: false, agentPlugin: false, ollama: true, cliTool: false, webUi: true, desktopApp: true, dockerDeploy: true, codeContext: false },
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/respectlytics/respectaso/releases/tag/v3.5.1',
 }

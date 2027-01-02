@@ -186,6 +186,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "Live web search for your AI agent"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "App store keywords"
     }
   ],
   "de": [
@@ -232,6 +236,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "Aktuelle Websuche für Ihren KI-Agenten"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "Keywords für App-Stores"
     }
   ],
   "fr": [
@@ -278,6 +286,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "Recherche web en direct pour votre agent IA"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "Mots-clés des boutiques d’apps"
     }
   ],
   "ja": [
@@ -324,6 +336,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "AIエージェントに最新のWeb検索を持たせる"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "アプリストアのキーワード"
     }
   ],
   "zh": [
@@ -370,6 +386,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "为 AI 智能体提供实时网页搜索"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "应用商店关键词"
     }
   ],
   "es": [
@@ -416,6 +436,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "Búsqueda web actual para tu agente de IA"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "Palabras clave de tiendas de apps"
     }
   ],
   "pt": [
@@ -462,6 +486,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "Busca atual na web para o seu agente de IA"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "Palavras-chave de lojas de apps"
     }
   ],
   "ar": [
@@ -508,6 +536,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "بحث مباشر في الويب لوكيلك الذكي"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "الكلمات المفتاحية لمتاجر التطبيقات"
     }
   ],
   "ko": [
@@ -554,6 +586,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "wigolo",
       "bestFor": "AI 에이전트를 위한 실시간 웹 검색"
+    },
+    {
+      "slug": "respectaso",
+      "bestFor": "앱 스토어 키워드"
     }
   ]
 }
@@ -570,11 +606,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser`,
-    seoTitle: `Best MCP Servers and Skills for Local AI: 11 Picks`,
-    intro: `Eleven tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: ${reviewLink('wigolo', 'en')}, ${reviewLink('caretaky', 'en')}, ${reviewLink('tabroost', 'en')}, ${reviewLink('qmd', 'en')}, ${reviewLink('localmcp', 'en')}, ${reviewLink('basic-memory', 'en')}, ${reviewLink('codanna', 'en')}, ${reviewLink('browser-mcp', 'en')}, ${reviewLink('toolhive', 'en')}, ${reviewLink('ecc', 'en')} and ${reviewLink('skillspector', 'en')}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged MCP servers and skills.`,
-    metaDescription: `Eleven MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.`,
-    twitterDescription: `Which MCP servers and skills should you pick for local AI? Eleven tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.`,
+    title: `Best MCP Servers and Skills for Local AI: 12 Picks for Files, Mail, Code and Browser`,
+    seoTitle: `Best MCP Servers and Skills for Local AI: 12 Picks`,
+    intro: `Twelve tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: ${reviewLink('respectaso', 'en')}, ${reviewLink('wigolo', 'en')}, ${reviewLink('caretaky', 'en')}, ${reviewLink('tabroost', 'en')}, ${reviewLink('qmd', 'en')}, ${reviewLink('localmcp', 'en')}, ${reviewLink('basic-memory', 'en')}, ${reviewLink('codanna', 'en')}, ${reviewLink('browser-mcp', 'en')}, ${reviewLink('toolhive', 'en')}, ${reviewLink('ecc', 'en')} and ${reviewLink('skillspector', 'en')}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged MCP servers and skills. ${reviewLink('respectaso', 'en')} is the pick for app store keywords: its MCP server needs paid Pro, runs only on a Mac and fetches store data over the network.`,
+    metaDescription: `Twelve MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.`,
+    twitterDescription: `Which MCP servers and skills should you pick for local AI? Twelve tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.`,
     audience: `People who run a local AI app or a coding agent and want to give it access to their files, notes, Mac data, code, browser or memory, and to check the skills it loads`,
     readTime: `10 min read`,
     educationalLevel: 'Beginner',
@@ -602,6 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Code: Codanna (free, Apache-2.0). Memory between sessions: Basic Memory (freemium, AGPL-3.0).`,
           `Your signed-in browser: Browser MCP (free, Apache-2.0).`,
           `Skills for coding agents: ECC (freemium, MIT), scanned first with SkillSpector (free, Apache-2.0). Containers for servers: ToolHive (freemium, Apache-2.0).`,
+          `App store keywords: RespectASO (the MCP server needs paid Pro, Mac only, online).`,
         ],
       },
     },
@@ -619,7 +656,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: Disk Cleanup and Health Checks From a Local Model`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: Browser RAM Back Before a Model Loads`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: Web Search and Fetch for Agents Without an API Key`, anchor: 'pick-wigolo' },
-      { label: `Comparison of the 11 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: App Store and Google Play Keyword Work From Your AI Client`, anchor: 'pick-respectaso' },
+      { label: `Comparison of the 12 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} MCP Server and Skill Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -634,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eleven MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Twelve MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. A skill is a package of instructions, and sometimes code, that a coding agent loads. Both run with the access you give them, so what they can reach matters more than their name.` },
         ],
         items: [
@@ -644,6 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Running servers: ${reviewLink('toolhive', 'en')} starts each server in its own container.`,
           `Every server runs with the access you give it, so read what it can reach before you connect it.`,
           `Web search without an API key: ${reviewLink('wigolo', 'en')}.`,
+          `App store keywords: ${reviewLink('respectaso', 'en')}, whose MCP server needs paid Pro and runs only on a Mac.`,
         ],
       },
       whichApp: {
@@ -661,6 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Web search for a local model:** see the [web-search-mcp review](/power-local-llm/web-search-mcp-review); its [GitHub repository](https://github.com/mrkrsl/web-search-mcp) shows the last commit in August 2025, so check the project before you rely on it.`,
           `**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [offline use](/power-local-llm/best-local-mcp-servers-offline) and [Linux](/power-local-llm/best-local-mcp-servers-for-linux).`,
           `**Live web search and page fetching for your agent:** ${reviewLink('wigolo', 'en')}.`,
+          `**App Store and Google Play keywords (Mac, paid Pro):** ${reviewLink('respectaso', 'en')}.`,
         ],
       },
       pick_qmd: {
@@ -762,9 +802,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you need to work offline: your queries reach the public search engines and sites you target. The project calls itself a public beta maintained by one developer, and companies and commercial users are asked to take a commercial licence or sponsor it.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: App Store and Google Play Keyword Work From Your AI Client`,
+        content: [
+          `**RespectASO is a Mac app for app store optimisation whose paid Pro edition includes an MCP server, so an AI client can research keywords, check rivals and draft store text for the App Store and Google Play.** According to its [MCP page](https://respectaso.com/aso-mcp/), the server runs on your Mac and saves or sends store changes only when you turn that on in Settings. Its [setup guide](https://respectaso.com/docs/mcp/) names Claude Desktop, Claude Code, Codex and VS Code among the clients.`,
+          `${factsLine('respectaso', 'en', LABELS.en)}`,
+          `Skip it if you publish no apps, use Windows or Linux, or want it for free: the MCP server needs paid Pro and runs only in the Mac app (Apple silicon, macOS 12 or later). Store data is fetched from Apple and Google over the network, so it does not work offline, and your AI client may send what the server returns to a hosted model.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 11 Picks`,
+        title: `Comparison of the 12 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -852,8 +901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser`,
-      description: `Eleven MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.`,
+      headline: `Best MCP Servers and Skills for Local AI: 12 Picks for Files, Mail, Code and Browser`,
+      description: `Twelve MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -873,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser`, item: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `Best MCP Servers and Skills for Local AI: 12 Picks for Files, Mail, Code and Browser`, item: 'https://www.promptquorum.com/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -885,11 +934,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste MCP-Server und Skills für lokale KI: 11 Empfehlungen für Dateien, Mail, Code und Browser`,
-    seoTitle: `Beste MCP-Server und Skills für lokale KI: 11 Tipps`,
-    intro: `Elf Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: ${reviewLink('wigolo', 'de')}, ${reviewLink('caretaky', 'de')}, ${reviewLink('tabroost', 'de')}, ${reviewLink('qmd', 'de')}, ${reviewLink('localmcp', 'de')}, ${reviewLink('basic-memory', 'de')}, ${reviewLink('codanna', 'de')}, ${reviewLink('browser-mcp', 'de')}, ${reviewLink('toolhive', 'de')}, ${reviewLink('ecc', 'de')} und ${reviewLink('skillspector', 'de')}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „MCP-Server und Skills“ auf.`,
-    metaDescription: `Elf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.`,
-    twitterDescription: `Welche MCP-Server und Skills passen zu lokaler KI? Elf Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.`,
+    title: `Beste MCP-Server und Skills für lokale KI: 12 Empfehlungen für Dateien, Mail, Code und Browser`,
+    seoTitle: `Beste MCP-Server und Skills für lokale KI: 12 Tipps`,
+    intro: `Zwölf Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: ${reviewLink('respectaso', 'de')}, ${reviewLink('wigolo', 'de')}, ${reviewLink('caretaky', 'de')}, ${reviewLink('tabroost', 'de')}, ${reviewLink('qmd', 'de')}, ${reviewLink('localmcp', 'de')}, ${reviewLink('basic-memory', 'de')}, ${reviewLink('codanna', 'de')}, ${reviewLink('browser-mcp', 'de')}, ${reviewLink('toolhive', 'de')}, ${reviewLink('ecc', 'de')} und ${reviewLink('skillspector', 'de')}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „MCP-Server und Skills“ auf. ${reviewLink('respectaso', 'de')} ist die Empfehlung für App-Store-Keywords: Der MCP-Server braucht das kostenpflichtige Pro, läuft nur auf dem Mac und ruft Store-Daten über das Netz ab.`,
+    metaDescription: `Zwölf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.`,
+    twitterDescription: `Welche MCP-Server und Skills passen zu lokaler KI? Zwölf Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.`,
     audience: `Menschen, die eine lokale KI-App oder einen Coding-Agenten betreiben, ihm Zugriff auf Dateien, Notizen, Mac-Daten, Code, Browser oder ein Gedächtnis geben und die geladenen Skills prüfen möchten`,
     readTime: `10 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -917,6 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Code: Codanna (kostenlos, Apache-2.0). Gedächtnis über Sitzungen hinweg: Basic Memory (Freemium, AGPL-3.0).`,
           `Ihr angemeldeter Browser: Browser MCP (kostenlos, Apache-2.0).`,
           `Skills für Coding-Agenten: ECC (Freemium, MIT), vorher mit SkillSpector (kostenlos, Apache-2.0) geprüft. Container für Server: ToolHive (Freemium, Apache-2.0).`,
+          `App-Store-Keywords: RespectASO (MCP-Server nur mit kostenpflichtigem Pro, nur Mac, online).`,
         ],
       },
     },
@@ -934,7 +984,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: Speicherplatz und Systemzustand per lokalem Modell prüfen`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: Browser-RAM zurück, bevor ein Modell lädt`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: Websuche und Seitenabruf für Agenten ohne API-Schlüssel`, anchor: 'pick-wigolo' },
-      { label: `Vergleich der 11 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: Keyword-Arbeit für App Store und Google Play aus Ihrem KI-Client`, anchor: 'pick-respectaso' },
+      { label: `Vergleich der 12 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Apps für MCP-Server und Skills im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -949,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Elf MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zwölf MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzt; ein MCP-Server ist das Programm, das sie bereitstellt. Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent lädt. Beide laufen mit dem Zugriff, den Sie ihnen geben, deshalb zählt mehr, was sie erreichen können, als ihr Name.` },
         ],
         items: [
@@ -959,6 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Server betreiben: ${reviewLink('toolhive', 'de')} startet jeden Server in einem eigenen Container.`,
           `Jeder Server läuft mit dem Zugriff, den Sie ihm geben; lesen Sie, was er erreichen kann, bevor Sie ihn verbinden.`,
           `Websuche ohne API-Schlüssel: ${reviewLink('wigolo', 'de')}.`,
+          `App-Store-Keywords: ${reviewLink('respectaso', 'de')}, dessen MCP-Server das kostenpflichtige Pro braucht und nur auf dem Mac läuft.`,
         ],
       },
       whichApp: {
@@ -976,6 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Websuche für ein lokales Modell:** siehe die [Rezension von web-search-mcp](/de/power-local-llm/web-search-mcp-review); das [GitHub-Repository](https://github.com/mrkrsl/web-search-mcp) zeigt den letzten Commit im August 2025, prüfen Sie das Projekt also, bevor Sie sich darauf verlassen.`,
           `**Eine engere Liste:** Für den [Mac](/de/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/de/power-local-llm/best-local-mcp-servers-for-windows), den [Offline-Einsatz](/de/power-local-llm/best-local-mcp-servers-offline) und [Linux](/de/power-local-llm/best-local-mcp-servers-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
           `**Aktuelle Websuche und Seitenabruf für Ihren Agenten:** ${reviewLink('wigolo', 'de')}.`,
+          `**Keywords für App Store und Google Play (Mac, Pro kostenpflichtig):** ${reviewLink('respectaso', 'de')}.`,
         ],
       },
       pick_qmd: {
@@ -1077,9 +1130,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie offline arbeiten müssen: Ihre Anfragen erreichen die öffentlichen Suchmaschinen und Websites, die Sie ansprechen. Das Projekt bezeichnet sich als öffentliche Beta eines einzelnen Entwicklers und bittet Unternehmen und kommerzielle Nutzer, eine kommerzielle Lizenz zu nehmen oder es zu sponsern.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: Keyword-Arbeit für App Store und Google Play aus Ihrem KI-Client`,
+        content: [
+          `**RespectASO ist eine Mac-App für App-Store-Optimierung, deren kostenpflichtige Pro-Version einen MCP-Server enthält: Ein KI-Client kann damit Keywords recherchieren, Konkurrenten prüfen und Store-Texte für den App Store und Google Play entwerfen.** Laut [MCP-Seite des Herstellers](https://respectaso.com/aso-mcp/) läuft der Server auf Ihrem Mac und speichert oder sendet Änderungen an den Stores nur, wenn Sie das in den Einstellungen aktivieren. Die [Einrichtungsanleitung](https://respectaso.com/docs/mcp/) nennt unter anderem Claude Desktop, Claude Code, Codex und VS Code als Clients.`,
+          `${factsLine('respectaso', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie keine Apps veröffentlichen, Windows oder Linux nutzen oder kostenlos arbeiten wollen: Der MCP-Server braucht das kostenpflichtige Pro und läuft nur in der Mac-App (Apple Silicon, macOS 12 oder neuer). Store-Daten werden über das Netz von Apple und Google abgerufen, offline funktioniert das also nicht, und Ihr KI-Client kann die Ergebnisse an ein gehostetes Modell senden.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 11 Empfehlungen`,
+        title: `Vergleich der 12 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1167,8 +1229,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste MCP-Server und Skills für lokale KI: 11 Empfehlungen für Dateien, Mail, Code und Browser`,
-      description: `Elf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.`,
+      headline: `Beste MCP-Server und Skills für lokale KI: 12 Empfehlungen für Dateien, Mail, Code und Browser`,
+      description: `Zwölf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1188,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste MCP-Server und Skills für lokale KI: 11 Empfehlungen für Dateien, Mail, Code und Browser`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `Beste MCP-Server und Skills für lokale KI: 12 Empfehlungen für Dateien, Mail, Code und Browser`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -1200,11 +1262,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs serveurs MCP et skills pour l’IA locale : 11 choix pour les fichiers, les e-mails, le code et le navigateur`,
-    seoTitle: `Meilleurs serveurs MCP et skills pour IA locale : 11 choix`,
-    intro: `Onze outils couvrent les principales façons de donner à une application d’IA locale l’accès à vos notes, aux données de votre Mac, à votre code, à votre navigateur et à une mémoire, et de contrôler les skills qu’elle charge : ${reviewLink('wigolo', 'fr')}, ${reviewLink('caretaky', 'fr')}, ${reviewLink('tabroost', 'fr')}, ${reviewLink('qmd', 'fr')}, ${reviewLink('localmcp', 'fr')}, ${reviewLink('basic-memory', 'fr')}, ${reviewLink('codanna', 'fr')}, ${reviewLink('browser-mcp', 'fr')}, ${reviewLink('toolhive', 'fr')}, ${reviewLink('ecc', 'fr')} et ${reviewLink('skillspector', 'fr')}. Cette liste vous dit lequel choisir selon ce que votre outil d’IA doit atteindre. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications étiquetées serveurs MCP et skills.`,
-    metaDescription: `Onze serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.`,
-    twitterDescription: `Quels serveurs MCP et skills choisir pour l’IA locale ? Onze outils pour les notes, le courrier du Mac, le code, la mémoire, le navigateur et le contrôle des skills, avec prix, plateformes et licence.`,
+    title: `Meilleurs serveurs MCP et skills pour l’IA locale : 12 choix pour les fichiers, les e-mails, le code et le navigateur`,
+    seoTitle: `Meilleurs serveurs MCP et skills pour IA locale : 12 choix`,
+    intro: `Douze outils couvrent les principales façons de donner à une application d’IA locale l’accès à vos notes, aux données de votre Mac, à votre code, à votre navigateur et à une mémoire, et de contrôler les skills qu’elle charge : ${reviewLink('respectaso', 'fr')}, ${reviewLink('wigolo', 'fr')}, ${reviewLink('caretaky', 'fr')}, ${reviewLink('tabroost', 'fr')}, ${reviewLink('qmd', 'fr')}, ${reviewLink('localmcp', 'fr')}, ${reviewLink('basic-memory', 'fr')}, ${reviewLink('codanna', 'fr')}, ${reviewLink('browser-mcp', 'fr')}, ${reviewLink('toolhive', 'fr')}, ${reviewLink('ecc', 'fr')} et ${reviewLink('skillspector', 'fr')}. Cette liste vous dit lequel choisir selon ce que votre outil d’IA doit atteindre. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les ${N} applications étiquetées serveurs MCP et skills. ${reviewLink('respectaso', 'fr')} est le choix pour les mots-clés des boutiques d’apps : son serveur MCP exige la version Pro payante, ne fonctionne que sur Mac et récupère les données en ligne.`,
+    metaDescription: `Douze serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.`,
+    twitterDescription: `Quels serveurs MCP et skills choisir pour l’IA locale ? Douze outils pour les notes, le courrier du Mac, le code, la mémoire, le navigateur et le contrôle des skills, avec prix, plateformes et licence.`,
     audience: `Les personnes qui utilisent une application d’IA locale ou un agent de code et veulent lui donner accès à leurs fichiers, notes, données du Mac, code, navigateur ou mémoire, et contrôler les skills qu’elle charge`,
     readTime: `10 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1232,6 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Code : Codanna (gratuit, Apache-2.0). Mémoire d’une session à l’autre : Basic Memory (freemium, AGPL-3.0).`,
           `Votre navigateur connecté : Browser MCP (gratuit, Apache-2.0).`,
           `Skills pour agents de code : ECC (freemium, MIT), analysé d’abord avec SkillSpector (gratuit, Apache-2.0). Conteneurs pour les serveurs : ToolHive (freemium, Apache-2.0).`,
+          `Mots-clés des boutiques : RespectASO (serveur MCP réservé à la version Pro payante, Mac uniquement, en ligne).`,
         ],
       },
     },
@@ -1249,7 +1312,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: Vérifier disque et système avec un modèle local`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: Récupérer la RAM avant le chargement d’un modèle`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: Recherche web et lecture de pages pour agents, sans clé API`, anchor: 'pick-wigolo' },
-      { label: `Comparaison des 11 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: Travail sur les mots-clés App Store et Google Play depuis votre client d’IA`, anchor: 'pick-respectaso' },
+      { label: `Comparaison des 12 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de serveurs MCP et de skills du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1264,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Onze serveurs MCP et outils de skills, choisis selon ce qu’ils permettent d’atteindre à une application d’IA locale ; prix, plateformes et licence viennent de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Douze serveurs MCP et outils de skills, choisis selon ce qu’ils permettent d’atteindre à une application d’IA locale ; prix, plateformes et licence viennent de la fiche de chaque application.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) est un standard ouvert qui permet à une application d’IA d’utiliser des outils et des données extérieurs, et un serveur MCP est le programme qui les fournit. Un skill est un paquet d’instructions, parfois de code, qu’un agent de code charge. Les deux fonctionnent avec l’accès que vous leur donnez : ce qu’ils peuvent atteindre compte plus que leur nom.` },
         ],
         items: [
@@ -1274,6 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Faire tourner des serveurs : ${reviewLink('toolhive', 'fr')} lance chaque serveur dans son propre conteneur.`,
           `Chaque serveur fonctionne avec l’accès que vous lui donnez ; lisez ce qu’il peut atteindre avant de le connecter.`,
           `Recherche web sans clé API : ${reviewLink('wigolo', 'fr')}.`,
+          `Mots-clés des boutiques d’apps : ${reviewLink('respectaso', 'fr')}, dont le serveur MCP exige la version Pro payante et ne fonctionne que sur Mac.`,
         ],
       },
       whichApp: {
@@ -1291,6 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Une recherche web pour un modèle local :** voir l’[avis sur web-search-mcp](/fr/power-local-llm/web-search-mcp-review) ; son [dépôt GitHub](https://github.com/mrkrsl/web-search-mcp) montre le dernier commit en août 2025, vérifiez donc le projet avant de vous y fier.`,
           `**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows), l’[usage hors ligne](/fr/power-local-llm/best-local-mcp-servers-offline) et [Linux](/fr/power-local-llm/best-local-mcp-servers-for-linux).`,
           `**Recherche web en direct et lecture de pages pour votre agent :** ${reviewLink('wigolo', 'fr')}.`,
+          `**Mots-clés App Store et Google Play (Mac, Pro payant) :** ${reviewLink('respectaso', 'fr')}.`,
         ],
       },
       pick_qmd: {
@@ -1392,9 +1458,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous devez travailler hors ligne : vos requêtes atteignent les moteurs de recherche publics et les sites visés. Le projet se présente comme une bêta publique maintenue par un seul développeur et demande aux entreprises et aux usages commerciaux de prendre une licence commerciale ou de le sponsoriser.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: Travail sur les mots-clés App Store et Google Play depuis votre client d’IA`,
+        content: [
+          `**RespectASO est une app Mac d’optimisation pour les boutiques d’applications dont l’édition Pro payante comprend un serveur MCP : un client d’IA peut ainsi rechercher des mots-clés, observer les concurrents et rédiger des textes de fiche pour l’App Store et Google Play.** Selon sa [page MCP](https://respectaso.com/aso-mcp/), le serveur tourne sur votre Mac et n’enregistre ou n’envoie de modifications aux boutiques que si vous l’activez dans les réglages. Son [guide de configuration](https://respectaso.com/docs/mcp/) cite notamment Claude Desktop, Claude Code, Codex et VS Code parmi les clients.`,
+          `${factsLine('respectaso', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous ne publiez pas d’apps, si vous utilisez Windows ou Linux ou si vous voulez un outil gratuit : le serveur MCP exige la version Pro payante et ne fonctionne que dans l’app Mac (Apple silicon, macOS 12 ou plus récent). Les données des boutiques sont récupérées en ligne auprès d’Apple et de Google, il ne fonctionne donc pas hors connexion, et votre client d’IA peut transmettre les réponses à un modèle hébergé.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 11 choix`,
+        title: `Comparaison des 12 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1482,8 +1557,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs serveurs MCP et skills pour l’IA locale : 11 choix pour les fichiers, les e-mails, le code et le navigateur`,
-      description: `Onze serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.`,
+      headline: `Meilleurs serveurs MCP et skills pour l’IA locale : 12 choix pour les fichiers, les e-mails, le code et le navigateur`,
+      description: `Douze serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1503,7 +1578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs serveurs MCP et skills pour l’IA locale : 11 choix pour les fichiers, les e-mails, le code et le navigateur`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs serveurs MCP et skills pour l’IA locale : 12 choix pour les fichiers, les e-mails, le code et le navigateur`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -1515,11 +1590,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `ローカルAI向けMCPサーバーとスキルおすすめ11選：ファイル・メール・コード・ブラウザをつなぐ`,
-    seoTitle: `ローカルAI向けMCPサーバーとスキルおすすめ11選`,
-    intro: `ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の11つでおおむねカバーできます：${reviewLink('wigolo', 'ja')}、${reviewLink('caretaky', 'ja')}、${reviewLink('tabroost', 'ja')}、${reviewLink('qmd', 'ja')}、${reviewLink('localmcp', 'ja')}、${reviewLink('basic-memory', 'ja')}、${reviewLink('codanna', 'ja')}、${reviewLink('browser-mcp', 'ja')}、${reviewLink('toolhive', 'ja')}、${reviewLink('ecc', 'ja')}、${reviewLink('skillspector', 'ja')}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた${N}個のアプリをすべて載せています。`,
-    metaDescription: `ローカルAI向けのMCPサーバーとスキル関連ツール11つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。`,
-    twitterDescription: `ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの11つを、価格・対応OS・ライセンス付きで紹介します。`,
+    title: `ローカルAI向けMCPサーバーとスキルおすすめ12選：ファイル・メール・コード・ブラウザをつなぐ`,
+    seoTitle: `ローカルAI向けMCPサーバーとスキルおすすめ12選`,
+    intro: `ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の12つでおおむねカバーできます：${reviewLink('respectaso', 'ja')}、${reviewLink('wigolo', 'ja')}、${reviewLink('caretaky', 'ja')}、${reviewLink('tabroost', 'ja')}、${reviewLink('qmd', 'ja')}、${reviewLink('localmcp', 'ja')}、${reviewLink('basic-memory', 'ja')}、${reviewLink('codanna', 'ja')}、${reviewLink('browser-mcp', 'ja')}、${reviewLink('toolhive', 'ja')}、${reviewLink('ecc', 'ja')}、${reviewLink('skillspector', 'ja')}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた${N}個のアプリをすべて載せています。アプリストアのキーワードには${reviewLink('respectaso', 'ja')}を推奨します。そのMCPサーバーは有料のProが必要で、Macでのみ動き、ストアのデータをネット経由で取得します。`,
+    metaDescription: `ローカルAI向けのMCPサーバーとスキル関連ツール12つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。`,
+    twitterDescription: `ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの12つを、価格・対応OS・ライセンス付きで紹介します。`,
     audience: `ローカルAIアプリやコーディングエージェントを使い、ファイル、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与えたい人、読み込むスキルを確かめたい人`,
     readTime: `10分で読める`,
     educationalLevel: 'Beginner',
@@ -1547,6 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `コード：Codanna（無料、Apache-2.0）。セッションをまたぐ記憶：Basic Memory（フリーミアム、AGPL-3.0）。`,
           `ログイン済みのブラウザ：Browser MCP（無料、Apache-2.0）。`,
           `コーディングエージェント用スキル：ECC（フリーミアム、MIT）。先にSkillSpector（無料、Apache-2.0）で検査します。サーバーのコンテナ化：ToolHive（フリーミアム、Apache-2.0）。`,
+          `ストアのキーワード：RespectASO（MCPサーバーは有料Proが必要、Macのみ、要ネット接続）。`,
         ],
       },
     },
@@ -1564,7 +1640,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: ローカルモデルでディスクと状態を確認`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: モデル読み込み前にRAMを取り戻す`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: APIキー不要のエージェント向けWeb検索・取得`, anchor: 'pick-wigolo' },
-      { label: `11つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: AIクライアントから行うApp StoreとGoogle Playのキーワード対策`, anchor: 'pick-respectaso' },
+      { label: `12つの候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMCPサーバーとスキルのアプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1579,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール11つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。` },
+          { type: 'one-sentence', text: `ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール12つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。` },
           { type: 'plain-terms', text: `MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。スキルは、コーディングエージェントが読み込む指示（場合によってはコードも）をまとめたパッケージです。どちらも与えたアクセス権で動くため、名前よりも何に届くかが重要です。` },
         ],
         items: [
@@ -1589,6 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `サーバーの実行：${reviewLink('toolhive', 'ja')}は各サーバーを専用のコンテナで起動します。`,
           `どのサーバーも与えたアクセス権で動くため、接続する前に何に届くかを確認してください。`,
           `APIキー不要のWeb検索：${reviewLink('wigolo', 'ja')}。`,
+          `アプリストアのキーワード：${reviewLink('respectaso', 'ja')}。MCPサーバーは有料のProが必要で、Macでのみ動きます。`,
         ],
       },
       whichApp: {
@@ -1606,6 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/ja/power-local-llm/web-search-mcp-review)を参照してください。[GitHubリポジトリ](https://github.com/mrkrsl/web-search-mcp)では最後のコミットが2025年8月のため、頼る前にプロジェクトの状況を確認してください。`,
           `**さらに絞り込んだリスト：**[Mac](/ja/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/ja/power-local-llm/best-local-mcp-servers-for-windows)、[オフラインでの利用](/ja/power-local-llm/best-local-mcp-servers-offline)、[Linux](/ja/power-local-llm/best-local-mcp-servers-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。`,
           `**エージェントに最新のWeb検索とページ取得を持たせたい：**${reviewLink('wigolo', 'ja')}。`,
+          `**App StoreとGoogle Playのキーワード（Mac、有料Pro）：**${reviewLink('respectaso', 'ja')}。`,
         ],
       },
       pick_qmd: {
@@ -1707,9 +1786,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `オフラインで作業する必要がある場合は向きません。検索内容は公開検索エンジンや対象サイトに届きます。プロジェクトは開発者1人が保守する公開ベータ版だと説明しており、企業や商用利用者には商用ライセンスの取得かスポンサー支援を求めています。`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: AIクライアントから行うApp StoreとGoogle Playのキーワード対策`,
+        content: [
+          `**RespectASOはアプリストア最適化のためのMacアプリで、有料のPro版にはMCPサーバーが含まれます。AIクライアントからキーワード調査、競合の確認、App StoreとGoogle Play向けのストア掲載文の下書きができます。**[MCPの案内ページ](https://respectaso.com/aso-mcp/)によると、サーバーはお使いのMacで動き、ストアへの保存や送信は設定で有効にした場合に限られます。[設定ガイド](https://respectaso.com/docs/mcp/)では、クライアントとしてClaude Desktop、Claude Code、Codex、VS Codeなどを挙げています。`,
+          `${factsLine('respectaso', 'ja', LABELS.ja)}`,
+          `アプリを公開していない方、WindowsやLinuxを使う方、無料で使いたい方には向きません。MCPサーバーは有料のProが必要で、Mac版アプリ（Apple silicon、macOS 12以降）でのみ動きます。ストアのデータはAppleとGoogleからネット経由で取得するためオフラインでは使えず、AIクライアントが結果をクラウド上のモデルに送る場合があります。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `11つの候補の比較`,
+        title: `12つの候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1797,8 +1885,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAI向けMCPサーバーとスキルおすすめ11選：ファイル・メール・コード・ブラウザをつなぐ`,
-      description: `ローカルAI向けのMCPサーバーとスキル関連ツール11つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。`,
+      headline: `ローカルAI向けMCPサーバーとスキルおすすめ12選：ファイル・メール・コード・ブラウザをつなぐ`,
+      description: `ローカルAI向けのMCPサーバーとスキル関連ツール12つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1818,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAI向けMCPサーバーとスキルおすすめ11選：ファイル・メール・コード・ブラウザをつなぐ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAI向けMCPサーバーとスキルおすすめ12選：ファイル・メール・コード・ブラウザをつなぐ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -1830,11 +1918,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `本地 AI 的最佳 MCP 服务器与技能：11款适合文件、邮件、代码和浏览器的推荐`,
-    seoTitle: `本地 AI 最佳 MCP 服务器与技能：11款推荐`,
-    intro: `要让本地 AI 应用访问你的笔记、Mac 数据、代码、浏览器和记忆，并检查它加载的技能，下面11款工具基本涵盖了主要方式：${reviewLink('wigolo', 'zh')}、${reviewLink('caretaky', 'zh')}、${reviewLink('tabroost', 'zh')}、${reviewLink('qmd', 'zh')}、${reviewLink('localmcp', 'zh')}、${reviewLink('basic-memory', 'zh')}、${reviewLink('codanna', 'zh')}、${reviewLink('browser-mcp', 'zh')}、${reviewLink('toolhive', 'zh')}、${reviewLink('ecc', 'zh')} 和 ${reviewLink('skillspector', 'zh')}。这份清单会根据你的 AI 工具需要访问什么，告诉你该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了所有带“MCP 服务器与技能”标签的 ${N} 款应用。`,
-    metaDescription: `为本地 AI 精选11款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。`,
-    twitterDescription: `本地 AI 该选哪些 MCP 服务器和技能？11款工具覆盖笔记、Mac 邮件、代码、记忆、浏览器和技能检查，并列出价格、平台和许可证。`,
+    title: `本地 AI 的最佳 MCP 服务器与技能：12款适合文件、邮件、代码和浏览器的推荐`,
+    seoTitle: `本地 AI 最佳 MCP 服务器与技能：12款推荐`,
+    intro: `要让本地 AI 应用访问你的笔记、Mac 数据、代码、浏览器和记忆，并检查它加载的技能，下面12款工具基本涵盖了主要方式：${reviewLink('respectaso', 'zh')}、${reviewLink('wigolo', 'zh')}、${reviewLink('caretaky', 'zh')}、${reviewLink('tabroost', 'zh')}、${reviewLink('qmd', 'zh')}、${reviewLink('localmcp', 'zh')}、${reviewLink('basic-memory', 'zh')}、${reviewLink('codanna', 'zh')}、${reviewLink('browser-mcp', 'zh')}、${reviewLink('toolhive', 'zh')}、${reviewLink('ecc', 'zh')} 和 ${reviewLink('skillspector', 'zh')}。这份清单会根据你的 AI 工具需要访问什么，告诉你该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了所有带“MCP 服务器与技能”标签的 ${N} 款应用。应用商店关键词推荐 ${reviewLink('respectaso', 'zh')}：它的 MCP 服务器需要付费的 Pro，只能在 Mac 上运行，并联网获取商店数据。`,
+    metaDescription: `为本地 AI 精选12款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。`,
+    twitterDescription: `本地 AI 该选哪些 MCP 服务器和技能？12款工具覆盖笔记、Mac 邮件、代码、记忆、浏览器和技能检查，并列出价格、平台和许可证。`,
     audience: `使用本地 AI 应用或编程智能体，想让它访问文件、笔记、Mac 数据、代码、浏览器或记忆，并想检查其所加载技能的人`,
     readTime: `阅读约10分钟`,
     educationalLevel: 'Beginner',
@@ -1862,6 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `代码：Codanna（免费，Apache-2.0）。跨会话记忆：Basic Memory（免费增值，AGPL-3.0）。`,
           `已登录的浏览器：Browser MCP（免费，Apache-2.0）。`,
           `编程智能体的技能：ECC（免费增值，MIT），先用 SkillSpector（免费，Apache-2.0）扫描。把服务器放进容器：ToolHive（免费增值，Apache-2.0）。`,
+          `商店关键词：RespectASO（MCP 服务器需付费 Pro，仅限 Mac，需联网）。`,
         ],
       },
     },
@@ -1879,7 +1968,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: 用本地模型检查磁盘和系统状况`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: 模型加载前收回浏览器内存`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: 无需 API 密钥的智能体网页搜索与抓取`, anchor: 'pick-wigolo' },
-      { label: `11款推荐对比`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: 用 AI 客户端做 App Store 和 Google Play 关键词工作`, anchor: 'pick-respectaso' },
+      { label: `12款推荐对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 MCP 服务器与技能应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1894,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `11款 MCP 服务器与技能工具按“能让本地 AI 应用访问什么”来挑选，价格、平台和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `12款 MCP 服务器与技能工具按“能让本地 AI 应用访问什么”来挑选，价格、平台和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。技能是编程智能体加载的一组指令（有时还带代码）。两者都以你授予的权限运行，所以比名称更重要的是它们能访问什么。` },
         ],
         items: [
@@ -1904,6 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `运行服务器：${reviewLink('toolhive', 'zh')} 把每个服务器放进各自的容器。`,
           `每个服务器都以你授予的权限运行，连接前请先看清它能访问什么。`,
           `无需 API 密钥的网页搜索：${reviewLink('wigolo', 'zh')}。`,
+          `应用商店关键词：${reviewLink('respectaso', 'zh')}，其 MCP 服务器需要付费的 Pro，且仅限 Mac。`,
         ],
       },
       whichApp: {
@@ -1921,6 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**给本地模型联网搜索：**见 [web-search-mcp 的评测](/zh/power-local-llm/web-search-mcp-review)；其 [GitHub 仓库](https://github.com/mrkrsl/web-search-mcp)显示最近一次提交在2025年8月，依赖前请先确认项目现状。`,
           `**更细分的清单：**[Mac](/zh/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/zh/power-local-llm/best-local-mcp-servers-for-windows)、[离线使用](/zh/power-local-llm/best-local-mcp-servers-offline)和 [Linux](/zh/power-local-llm/best-local-mcp-servers-for-linux) 各有一份单独的清单，附有各自的推荐。`,
           `**为智能体提供实时网页搜索与页面抓取：**${reviewLink('wigolo', 'zh')}。`,
+          `**App Store 和 Google Play 关键词（Mac，付费 Pro）：**${reviewLink('respectaso', 'zh')}。`,
         ],
       },
       pick_qmd: {
@@ -2022,9 +2114,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果需要离线工作，可以跳过：你的查询会发送给公共搜索引擎和目标网站。项目自称为由一名开发者维护的公开测试版，并请企业和商业用户购买商业许可证或赞助项目。`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: 用 AI 客户端做 App Store 和 Google Play 关键词工作`,
+        content: [
+          `**RespectASO 是一款做应用商店优化的 Mac 应用，付费的 Pro 版包含 MCP 服务器，AI 客户端可以借此研究关键词、查看竞品，并为 App Store 和 Google Play 起草商店文案。**据其 [MCP 介绍页](https://respectaso.com/aso-mcp/)，服务器运行在你的 Mac 上，只有在设置中开启后才会向商店保存或发送更改。其[配置指南](https://respectaso.com/docs/mcp/)列出的客户端包括 Claude Desktop、Claude Code、Codex 和 VS Code。`,
+          `${factsLine('respectaso', 'zh', LABELS.zh)}`,
+          `如果你不发布应用、使用 Windows 或 Linux，或者只想免费使用，就不适合：MCP 服务器需要付费的 Pro，且只在 Mac 版应用中运行（Apple 芯片，macOS 12 或更高）。商店数据要联网从 Apple 和 Google 获取，因此无法离线使用，你的 AI 客户端也可能把返回结果发给云端模型。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `11款推荐对比`,
+        title: `12款推荐对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -2112,8 +2213,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `本地 AI 的最佳 MCP 服务器与技能：11款适合文件、邮件、代码和浏览器的推荐`,
-      description: `为本地 AI 精选11款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。`,
+      headline: `本地 AI 的最佳 MCP 服务器与技能：12款适合文件、邮件、代码和浏览器的推荐`,
+      description: `为本地 AI 精选12款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -2133,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `本地 AI 的最佳 MCP 服务器与技能：11款适合文件、邮件、代码和浏览器的推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `本地 AI 的最佳 MCP 服务器与技能：12款适合文件、邮件、代码和浏览器的推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -2145,11 +2246,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores servidores MCP y skills para IA local: 11 opciones para archivos, correo, código y navegador`,
-    seoTitle: `Mejores servidores MCP y skills para IA local: 11 opciones`,
-    intro: `Once herramientas cubren las principales formas de dar a una app de IA local acceso a tus notas, a los datos de tu Mac, a tu código, a tu navegador y a una memoria, y de revisar los skills que carga: ${reviewLink('wigolo', 'es')}, ${reviewLink('caretaky', 'es')}, ${reviewLink('tabroost', 'es')}, ${reviewLink('qmd', 'es')}, ${reviewLink('localmcp', 'es')}, ${reviewLink('basic-memory', 'es')}, ${reviewLink('codanna', 'es')}, ${reviewLink('browser-mcp', 'es')}, ${reviewLink('toolhive', 'es')}, ${reviewLink('ecc', 'es')} y ${reviewLink('skillspector', 'es')}. Esta lista te dice cuál elegir según lo que tu herramienta de IA necesita alcanzar. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las ${N} apps etiquetadas como servidores MCP y skills.`,
-    metaDescription: `Once servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.`,
-    twitterDescription: `¿Qué servidores MCP y skills elegir para IA local? Once herramientas para notas, correo del Mac, código, memoria, navegador y revisión de skills, con precio, plataformas y licencia.`,
+    title: `Mejores servidores MCP y skills para IA local: 12 opciones para archivos, correo, código y navegador`,
+    seoTitle: `Mejores servidores MCP y skills para IA local: 12 opciones`,
+    intro: `Doce herramientas cubren las principales formas de dar a una app de IA local acceso a tus notas, a los datos de tu Mac, a tu código, a tu navegador y a una memoria, y de revisar los skills que carga: ${reviewLink('respectaso', 'es')}, ${reviewLink('wigolo', 'es')}, ${reviewLink('caretaky', 'es')}, ${reviewLink('tabroost', 'es')}, ${reviewLink('qmd', 'es')}, ${reviewLink('localmcp', 'es')}, ${reviewLink('basic-memory', 'es')}, ${reviewLink('codanna', 'es')}, ${reviewLink('browser-mcp', 'es')}, ${reviewLink('toolhive', 'es')}, ${reviewLink('ecc', 'es')} y ${reviewLink('skillspector', 'es')}. Esta lista te dice cuál elegir según lo que tu herramienta de IA necesita alcanzar. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app, y la tabla final reúne las ${N} apps etiquetadas como servidores MCP y skills. ${reviewLink('respectaso', 'es')} es la opción para palabras clave de tiendas de apps: su servidor MCP necesita la versión Pro de pago, solo funciona en Mac y obtiene los datos por internet.`,
+    metaDescription: `Doce servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.`,
+    twitterDescription: `¿Qué servidores MCP y skills elegir para IA local? Doce herramientas para notas, correo del Mac, código, memoria, navegador y revisión de skills, con precio, plataformas y licencia.`,
     audience: `Personas que usan una app de IA local o un agente de código y quieren darle acceso a sus archivos, notas, datos del Mac, código, navegador o memoria, y revisar los skills que carga`,
     readTime: `10 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2177,6 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Código: Codanna (gratis, Apache-2.0). Memoria entre sesiones: Basic Memory (freemium, AGPL-3.0).`,
           `Tu navegador con sesión iniciada: Browser MCP (gratis, Apache-2.0).`,
           `Skills para agentes de código: ECC (freemium, MIT), analizado antes con SkillSpector (gratis, Apache-2.0). Contenedores para servidores: ToolHive (freemium, Apache-2.0).`,
+          `Palabras clave de tiendas: RespectASO (el servidor MCP necesita Pro de pago, solo Mac, en línea).`,
         ],
       },
     },
@@ -2194,7 +2296,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: Revisar disco y sistema con un modelo local`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: Recuperar RAM antes de que cargue un modelo`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: Búsqueda y lectura web para agentes sin clave de API`, anchor: 'pick-wigolo' },
-      { label: `Comparación de las 11 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: Palabras clave de App Store y Google Play desde tu cliente de IA`, anchor: 'pick-respectaso' },
+      { label: `Comparación de las 12 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de servidores MCP y skills del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2209,7 +2312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Once servidores MCP y herramientas de skills, elegidos según lo que dejan alcanzar a una app de IA local; el precio, las plataformas y la licencia salen del registro de cada app.` },
+          { type: 'one-sentence', text: `Doce servidores MCP y herramientas de skills, elegidos según lo que dejan alcanzar a una app de IA local; el precio, las plataformas y la licencia salen del registro de cada app.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) es un estándar abierto que permite a una app de IA usar herramientas y datos externos, y un servidor MCP es el programa que los ofrece. Un skill es un paquete de instrucciones, a veces con código, que carga un agente de código. Ambos funcionan con el acceso que tú les das, así que importa más lo que pueden alcanzar que su nombre.` },
         ],
         items: [
@@ -2219,6 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ejecutar servidores: ${reviewLink('toolhive', 'es')} inicia cada servidor en su propio contenedor.`,
           `Cada servidor funciona con el acceso que le des; lee lo que puede alcanzar antes de conectarlo.`,
           `Búsqueda web sin clave de API: ${reviewLink('wigolo', 'es')}.`,
+          `Palabras clave de tiendas de apps: ${reviewLink('respectaso', 'es')}, cuyo servidor MCP necesita la versión Pro de pago y solo funciona en Mac.`,
         ],
       },
       whichApp: {
@@ -2236,6 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Búsqueda web para un modelo local:** consulta la [reseña de web-search-mcp](/es/power-local-llm/web-search-mcp-review); su [repositorio de GitHub](https://github.com/mrkrsl/web-search-mcp) muestra el último commit en agosto de 2025, así que revisa el proyecto antes de depender de él.`,
           `**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/es/power-local-llm/best-local-mcp-servers-for-windows), el [uso sin conexión](/es/power-local-llm/best-local-mcp-servers-offline) y [Linux](/es/power-local-llm/best-local-mcp-servers-for-linux).`,
           `**Búsqueda web actual y lectura de páginas para tu agente:** ${reviewLink('wigolo', 'es')}.`,
+          `**Palabras clave de App Store y Google Play (Mac, Pro de pago):** ${reviewLink('respectaso', 'es')}.`,
         ],
       },
       pick_qmd: {
@@ -2337,9 +2442,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si necesitas trabajar sin conexión: tus consultas llegan a los buscadores públicos y a los sitios que consultas. El proyecto se define como una beta pública mantenida por un solo desarrollador y pide a las empresas y usuarios comerciales que contraten una licencia comercial o lo patrocinen.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: Palabras clave de App Store y Google Play desde tu cliente de IA`,
+        content: [
+          `**RespectASO es una app de Mac para la optimización en tiendas de apps cuya edición Pro de pago incluye un servidor MCP: así un cliente de IA puede investigar palabras clave, revisar competidores y redactar textos de ficha para el App Store y Google Play.** Según su [página de MCP](https://respectaso.com/aso-mcp/), el servidor se ejecuta en tu Mac y solo guarda o envía cambios a las tiendas si lo activas en los ajustes. Su [guía de configuración](https://respectaso.com/docs/mcp/) cita entre los clientes Claude Desktop, Claude Code, Codex y VS Code.`,
+          `${factsLine('respectaso', 'es', LABELS.es)}`,
+          `Descártalo si no publicas apps, usas Windows o Linux o lo quieres gratis: el servidor MCP necesita la versión Pro de pago y solo funciona en la app de Mac (Apple silicon, macOS 12 o posterior). Los datos de las tiendas se obtienen por internet de Apple y Google, así que no funciona sin conexión, y tu cliente de IA puede enviar las respuestas a un modelo alojado en la nube.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 11 opciones`,
+        title: `Comparación de las 12 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2427,8 +2541,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores servidores MCP y skills para IA local: 11 opciones para archivos, correo, código y navegador`,
-      description: `Once servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.`,
+      headline: `Mejores servidores MCP y skills para IA local: 12 opciones para archivos, correo, código y navegador`,
+      description: `Doce servidores MCP y skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna y más. A qué accede cada uno, plataformas y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2448,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores servidores MCP y skills para IA local: 11 opciones para archivos, correo, código y navegador`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `Mejores servidores MCP y skills para IA local: 12 opciones para archivos, correo, código y navegador`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -2460,11 +2574,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores servidores MCP e skills para IA local: 11 opções para arquivos, e-mail, código e navegador`,
-    seoTitle: `Melhores servidores MCP e skills para IA local: 11 opções`,
-    intro: `Onze ferramentas cobrem as principais formas de dar a um app de IA local acesso às suas notas, aos dados do seu Mac, ao seu código, ao seu navegador e a uma memória, e de checar os skills que ele carrega: ${reviewLink('wigolo', 'pt')}, ${reviewLink('caretaky', 'pt')}, ${reviewLink('tabroost', 'pt')}, ${reviewLink('qmd', 'pt')}, ${reviewLink('localmcp', 'pt')}, ${reviewLink('basic-memory', 'pt')}, ${reviewLink('codanna', 'pt')}, ${reviewLink('browser-mcp', 'pt')}, ${reviewLink('toolhive', 'pt')}, ${reviewLink('ecc', 'pt')} e ${reviewLink('skillspector', 'pt')}. Esta lista diz qual escolher conforme o que sua ferramenta de IA precisa alcançar. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os ${N} apps marcados como servidores MCP e skills.`,
-    metaDescription: `Onze servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.`,
-    twitterDescription: `Quais servidores MCP e skills escolher para IA local? Onze ferramentas para notas, e-mail do Mac, código, memória, navegador e checagem de skills, com preço, plataformas e licença.`,
+    title: `Melhores servidores MCP e skills para IA local: 12 opções para arquivos, e-mail, código e navegador`,
+    seoTitle: `Melhores servidores MCP e skills para IA local: 12 opções`,
+    intro: `Doze ferramentas cobrem as principais formas de dar a um app de IA local acesso às suas notas, aos dados do seu Mac, ao seu código, ao seu navegador e a uma memória, e de checar os skills que ele carrega: ${reviewLink('respectaso', 'pt')}, ${reviewLink('wigolo', 'pt')}, ${reviewLink('caretaky', 'pt')}, ${reviewLink('tabroost', 'pt')}, ${reviewLink('qmd', 'pt')}, ${reviewLink('localmcp', 'pt')}, ${reviewLink('basic-memory', 'pt')}, ${reviewLink('codanna', 'pt')}, ${reviewLink('browser-mcp', 'pt')}, ${reviewLink('toolhive', 'pt')}, ${reviewLink('ecc', 'pt')} e ${reviewLink('skillspector', 'pt')}. Esta lista diz qual escolher conforme o que sua ferramenta de IA precisa alcançar. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os ${N} apps marcados como servidores MCP e skills. O ${reviewLink('respectaso', 'pt')} é a opção para palavras-chave de lojas de apps: o servidor MCP exige a versão Pro paga, só funciona no Mac e busca os dados pela internet.`,
+    metaDescription: `Doze servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.`,
+    twitterDescription: `Quais servidores MCP e skills escolher para IA local? Doze ferramentas para notas, e-mail do Mac, código, memória, navegador e checagem de skills, com preço, plataformas e licença.`,
     audience: `Pessoas que usam um app de IA local ou um agente de código e querem dar a ele acesso a arquivos, notas, dados do Mac, código, navegador ou memória, e checar os skills que ele carrega`,
     readTime: `10 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2492,6 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Código: Codanna (grátis, Apache-2.0). Memória entre sessões: Basic Memory (freemium, AGPL-3.0).`,
           `Seu navegador com login feito: Browser MCP (grátis, Apache-2.0).`,
           `Skills para agentes de código: ECC (freemium, MIT), analisado antes com o SkillSpector (grátis, Apache-2.0). Contêineres para servidores: ToolHive (freemium, Apache-2.0).`,
+          `Palavras-chave de lojas: RespectASO (o servidor MCP exige Pro pago, só Mac, on-line).`,
         ],
       },
     },
@@ -2509,7 +2624,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: Checar disco e sistema com um modelo local`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: RAM de volta antes de o modelo carregar`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: Busca e leitura na web para agentes, sem chave de API`, anchor: 'pick-wigolo' },
-      { label: `Comparação das 11 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: Palavras-chave da App Store e do Google Play pelo seu cliente de IA`, anchor: 'pick-respectaso' },
+      { label: `Comparação das 12 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de servidores MCP e skills do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2524,7 +2640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Onze servidores MCP e ferramentas de skills, escolhidos pelo que deixam um app de IA local alcançar; preço, plataformas e licença vêm do registro de cada app.` },
+          { type: 'one-sentence', text: `Doze servidores MCP e ferramentas de skills, escolhidos pelo que deixam um app de IA local alcançar; preço, plataformas e licença vêm do registro de cada app.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) é um padrão aberto que permite a um app de IA usar ferramentas e dados externos, e um servidor MCP é o programa que os oferece. Um skill é um pacote de instruções, às vezes com código, que um agente de código carrega. Ambos rodam com o acesso que você dá a eles, então importa mais o que conseguem alcançar do que o nome.` },
         ],
         items: [
@@ -2534,6 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Rodar servidores: ${reviewLink('toolhive', 'pt')} inicia cada servidor em seu próprio contêiner.`,
           `Cada servidor roda com o acesso que você der a ele; leia o que ele pode alcançar antes de conectá-lo.`,
           `Busca na web sem chave de API: ${reviewLink('wigolo', 'pt')}.`,
+          `Palavras-chave de lojas de apps: ${reviewLink('respectaso', 'pt')}, cujo servidor MCP exige a versão Pro paga e só funciona no Mac.`,
         ],
       },
       whichApp: {
@@ -2551,6 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Busca na web para um modelo local:** veja a [análise do web-search-mcp](/pt/power-local-llm/web-search-mcp-review); o [repositório no GitHub](https://github.com/mrkrsl/web-search-mcp) mostra o último commit em agosto de 2025, então confira o projeto antes de depender dele.`,
           `**Uma lista mais específica:** existe uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows), o [uso offline](/pt/power-local-llm/best-local-mcp-servers-offline) e [Linux](/pt/power-local-llm/best-local-mcp-servers-for-linux).`,
           `**Busca atual na web e leitura de páginas para o seu agente:** ${reviewLink('wigolo', 'pt')}.`,
+          `**Palavras-chave da App Store e do Google Play (Mac, Pro pago):** ${reviewLink('respectaso', 'pt')}.`,
         ],
       },
       pick_qmd: {
@@ -2652,9 +2770,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você precisa trabalhar sem internet: suas consultas chegam aos buscadores públicos e aos sites acessados. O projeto se descreve como um beta público mantido por um único desenvolvedor e pede que empresas e usuários comerciais adquiram uma licença comercial ou o patrocinem.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: Palavras-chave da App Store e do Google Play pelo seu cliente de IA`,
+        content: [
+          `**O RespectASO é um app de Mac para otimização em lojas de apps cuja edição Pro paga inclui um servidor MCP: assim um cliente de IA pode pesquisar palavras-chave, acompanhar concorrentes e redigir textos de página para a App Store e o Google Play.** Segundo a [página de MCP](https://respectaso.com/aso-mcp/), o servidor roda no seu Mac e só salva ou envia alterações às lojas se você ativar isso nos ajustes. O [guia de configuração](https://respectaso.com/docs/mcp/) cita entre os clientes Claude Desktop, Claude Code, Codex e VS Code.`,
+          `${factsLine('respectaso', 'pt', LABELS.pt)}`,
+          `Passe adiante se você não publica apps, usa Windows ou Linux ou quer algo grátis: o servidor MCP exige a versão Pro paga e só funciona no app de Mac (Apple silicon, macOS 12 ou posterior). Os dados das lojas são buscados pela internet na Apple e no Google, por isso não funciona offline, e o seu cliente de IA pode enviar as respostas a um modelo hospedado.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 11 opções`,
+        title: `Comparação das 12 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2742,8 +2869,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores servidores MCP e skills para IA local: 11 opções para arquivos, e-mail, código e navegador`,
-      description: `Onze servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.`,
+      headline: `Melhores servidores MCP e skills para IA local: 12 opções para arquivos, e-mail, código e navegador`,
+      description: `Doze servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2763,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores servidores MCP e skills para IA local: 11 opções para arquivos, e-mail, código e navegador`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `Melhores servidores MCP e skills para IA local: 12 opções para arquivos, e-mail, código e navegador`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -2775,11 +2902,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 11 خيارًا للملفات والبريد والشيفرة والمتصفح`,
+    title: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 12 خيارًا للملفات والبريد والشيفرة والمتصفح`,
     seoTitle: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي`,
-    intro: `تغطي 11 أداة أهم الطرق لمنح تطبيق ذكاء اصطناعي محلي إمكانية الوصول إلى ملاحظاتك وبيانات Mac وشيفرتك البرمجية ومتصفحك وذاكرة دائمة، ولفحص المهارات التي يحمّلها: ${reviewLink('wigolo', 'ar')}، ${reviewLink('caretaky', 'ar')} و${reviewLink('tabroost', 'ar')} و${reviewLink('qmd', 'ar')} و${reviewLink('localmcp', 'ar')} و${reviewLink('basic-memory', 'ar')} و${reviewLink('codanna', 'ar')} و${reviewLink('browser-mcp', 'ar')} و${reviewLink('toolhive', 'ar')} و${reviewLink('ecc', 'ar')} و${reviewLink('skillspector', 'ar')}. تخبرك هذه القائمة بالأداة التي تختارها بحسب ما تحتاج أداة الذكاء الاصطناعي إلى الوصول إليه. تأتي الأسعار والمنصات والرخصة وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات الوسم «خوادم MCP والمهارات» وعددها ${N}.`,
-    metaDescription: `11 خادم MCP وأدوات مهارات للذكاء الاصطناعي المحلي: ToolHive وQMD وLocalMCP وBasic Memory وCodanna وغيرها. ما يصل إليه كل منها والمنصات والرخصة.`,
-    twitterDescription: `أي خوادم MCP ومهارات تختار للذكاء الاصطناعي المحلي؟ 11 أداة للملاحظات وبريد Mac والشيفرة والذاكرة والمتصفح وفحص المهارات، مع السعر والمنصات والرخصة.`,
+    intro: `تغطي 12 أداة أهم الطرق لمنح تطبيق ذكاء اصطناعي محلي إمكانية الوصول إلى ملاحظاتك وبيانات Mac وشيفرتك البرمجية ومتصفحك وذاكرة دائمة، ولفحص المهارات التي يحمّلها: ${reviewLink('respectaso', 'ar')}، ${reviewLink('wigolo', 'ar')}، ${reviewLink('caretaky', 'ar')} و${reviewLink('tabroost', 'ar')} و${reviewLink('qmd', 'ar')} و${reviewLink('localmcp', 'ar')} و${reviewLink('basic-memory', 'ar')} و${reviewLink('codanna', 'ar')} و${reviewLink('browser-mcp', 'ar')} و${reviewLink('toolhive', 'ar')} و${reviewLink('ecc', 'ar')} و${reviewLink('skillspector', 'ar')}. تخبرك هذه القائمة بالأداة التي تختارها بحسب ما تحتاج أداة الذكاء الاصطناعي إلى الوصول إليه. تأتي الأسعار والمنصات والرخصة وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات الوسم «خوادم MCP والمهارات» وعددها ${N}. أما ${reviewLink('respectaso', 'ar')} فهو الخيار لكلمات متاجر التطبيقات: خادم MCP فيه يحتاج إلى Pro المدفوعة، ويعمل على Mac فقط، ويجلب بيانات المتاجر عبر الشبكة.`,
+    metaDescription: `12 خادم MCP وأدوات مهارات للذكاء الاصطناعي المحلي: ToolHive وQMD وLocalMCP وBasic Memory وCodanna وغيرها. ما يصل إليه كل منها والمنصات والرخصة.`,
+    twitterDescription: `أي خوادم MCP ومهارات تختار للذكاء الاصطناعي المحلي؟ 12 أداة للملاحظات وبريد Mac والشيفرة والذاكرة والمتصفح وفحص المهارات، مع السعر والمنصات والرخصة.`,
     audience: `من يشغّلون تطبيق ذكاء اصطناعي محليًا أو وكيل برمجة ويريدون منحه إمكانية الوصول إلى الملفات أو الملاحظات أو بيانات Mac أو الشيفرة أو المتصفح أو الذاكرة، وفحص المهارات التي يحمّلها`,
     readTime: `10 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2807,6 +2934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `الشيفرة: Codanna (مجاني، Apache-2.0). الذاكرة عبر الجلسات: Basic Memory (مجاني جزئيًا، AGPL-3.0).`,
           `متصفحك المسجَّل دخولك فيه: Browser MCP (مجاني، Apache-2.0).`,
           `مهارات وكلاء البرمجة: ECC (مجاني جزئيًا، MIT) بعد فحصها أولًا بـ SkillSpector (مجاني، Apache-2.0). حاويات للخوادم: ToolHive (مجاني جزئيًا، Apache-2.0).`,
+          `كلمات المتاجر: RespectASO (خادم MCP يحتاج إلى Pro المدفوعة، على Mac فقط، عبر الإنترنت).`,
         ],
       },
     },
@@ -2824,7 +2952,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: فحص القرص وحالة النظام بنموذج محلي`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: استعادة الذاكرة قبل تحميل النموذج`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: بحث وجلب من الويب للوكلاء دون مفتاح API`, anchor: 'pick-wigolo' },
-      { label: `مقارنة الخيارات الـ11`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: العمل على كلمات App Store وGoogle Play من عميل الذكاء الاصطناعي`, anchor: 'pick-respectaso' },
+      { label: `مقارنة الخيارات الـ12`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات خوادم MCP والمهارات الـ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2839,7 +2968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `11 خادم MCP وأدوات مهارات اختيرت بحسب ما تتيحه لتطبيق ذكاء اصطناعي محلي من وصول، وتُقرأ الأسعار والمنصات والرخصة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `12 خادم MCP وأدوات مهارات اختيرت بحسب ما تتيحه لتطبيق ذكاء اصطناعي محلي من وصول، وتُقرأ الأسعار والمنصات والرخصة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `MCP (Model Context Protocol) معيار مفتوح يتيح لتطبيق ذكاء اصطناعي استخدام أدوات وبيانات خارجية، وخادم MCP هو البرنامج الذي يوفّرها. والمهارة حزمة تعليمات، وأحيانًا شيفرة، يحمّلها وكيل برمجة. وكلاهما يعمل بالصلاحيات التي تمنحها له، لذلك يهم ما يمكنه الوصول إليه أكثر من اسمه.` },
         ],
         items: [
@@ -2849,6 +2978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تشغيل الخوادم: ${reviewLink('toolhive', 'ar')} يشغّل كل خادم في حاوية خاصة به.`,
           `يعمل كل خادم بالصلاحيات التي تمنحها له، فاقرأ ما يمكنه الوصول إليه قبل أن تربطه.`,
           `بحث في الويب دون مفتاح API: ${reviewLink('wigolo', 'ar')}.`,
+          `كلمات متاجر التطبيقات: ${reviewLink('respectaso', 'ar')}، ويحتاج خادم MCP فيه إلى Pro المدفوعة ويعمل على Mac فقط.`,
         ],
       },
       whichApp: {
@@ -2866,6 +2996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**بحث على الويب لنموذج محلي:** راجع [مراجعة web-search-mcp](/ar/power-local-llm/web-search-mcp-review)؛ يُظهر [مستودعه على GitHub](https://github.com/mrkrsl/web-search-mcp) أن آخر إيداع كان في أغسطس 2025، فتحقق من المشروع قبل الاعتماد عليه.`,
           `**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac) و[Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows) و[الاستخدام دون اتصال](/ar/power-local-llm/best-local-mcp-servers-offline) و[Linux](/ar/power-local-llm/best-local-mcp-servers-for-linux).`,
           `**بحث مباشر في الويب وجلب الصفحات لوكيلك:** ${reviewLink('wigolo', 'ar')}.`,
+          `**كلمات App Store وGoogle Play المفتاحية (Mac، نسخة Pro مدفوعة):** ${reviewLink('respectaso', 'ar')}.`,
         ],
       },
       pick_qmd: {
@@ -2967,9 +3098,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا احتجت إلى العمل دون اتصال: فاستعلاماتك تصل إلى محركات البحث العامة والمواقع المستهدفة. يصف المشروع نفسه بأنه نسخة تجريبية عامة يصونها مطور واحد، ويطلب من الشركات والمستخدمين التجاريين الحصول على ترخيص تجاري أو رعايته.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: العمل على كلمات App Store وGoogle Play من عميل الذكاء الاصطناعي`,
+        content: [
+          `**RespectASO تطبيق Mac لتحسين الظهور في متاجر التطبيقات، وتتضمن نسخة Pro المدفوعة منه خادم MCP، فيستطيع عميل الذكاء الاصطناعي بحث الكلمات المفتاحية ومتابعة المنافسين وصياغة نصوص صفحة المتجر في App Store وGoogle Play.** وفق [صفحة MCP](https://respectaso.com/aso-mcp/)، يعمل الخادم على جهاز Mac لديك ولا يحفظ التغييرات أو يرسلها إلى المتاجر إلا إذا فعّلت ذلك في الإعدادات. ويذكر [دليل الإعداد](https://respectaso.com/docs/mcp/) من بين العملاء Claude Desktop وClaude Code وCodex وVS Code.`,
+          `${factsLine('respectaso', 'ar', LABELS.ar)}`,
+          `تجاوزه إن كنت لا تنشر تطبيقات، أو تستخدم Windows أو Linux، أو تريده مجانًا: خادم MCP يحتاج إلى نسخة Pro المدفوعة ولا يعمل إلا في تطبيق Mac (معالج Apple silicon وmacOS 12 أو أحدث). تُجلب بيانات المتاجر عبر الشبكة من Apple وGoogle، لذلك لا يعمل دون اتصال، وقد يرسل عميل الذكاء الاصطناعي ما يعيده الخادم إلى نموذج مستضاف.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الـ11`,
+        title: `مقارنة الخيارات الـ12`,
         content: `اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. اضغط على الاسم لفتح مراجعته في PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -3057,8 +3197,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 11 خيارًا للملفات والبريد والشيفرة والمتصفح`,
-      description: `11 خادم MCP وأدوات مهارات للذكاء الاصطناعي المحلي: ToolHive وQMD وLocalMCP وBasic Memory وCodanna وغيرها. ما يصل إليه كل منها والمنصات والرخصة.`,
+      headline: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 12 خيارًا للملفات والبريد والشيفرة والمتصفح`,
+      description: `12 خادم MCP وأدوات مهارات للذكاء الاصطناعي المحلي: ToolHive وQMD وLocalMCP وBasic Memory وCodanna وغيرها. ما يصل إليه كل منها والمنصات والرخصة.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -3078,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 11 خيارًا للملفات والبريد والشيفرة والمتصفح`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي: 12 خيارًا للملفات والبريد والشيفرة والمتصفح`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },
@@ -3090,11 +3230,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `로컬 AI용 MCP 서버·스킬 추천 11선: 파일·메일·코드·브라우저에 연결하기`,
-    seoTitle: `로컬 AI용 MCP 서버·스킬 추천 11선: 연결 대상별 정리`,
-    intro: `로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 11가지로 대부분 다룰 수 있습니다: ${reviewLink('wigolo', 'ko')}, ${reviewLink('caretaky', 'ko')}, ${reviewLink('tabroost', 'ko')}, ${reviewLink('qmd', 'ko')}, ${reviewLink('localmcp', 'ko')}, ${reviewLink('basic-memory', 'ko')}, ${reviewLink('codanna', 'ko')}, ${reviewLink('browser-mcp', 'ko')}, ${reviewLink('toolhive', 'ko')}, ${reviewLink('ecc', 'ko')}, ${reviewLink('skillspector', 'ko')}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `로컬 AI용 MCP 서버와 스킬 도구 11가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.`,
-    twitterDescription: `로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 11가지를 가격·플랫폼·라이선스와 함께 정리했습니다.`,
+    title: `로컬 AI용 MCP 서버·스킬 추천 12선: 파일·메일·코드·브라우저에 연결하기`,
+    seoTitle: `로컬 AI용 MCP 서버·스킬 추천 12선: 연결 대상별 정리`,
+    intro: `로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 12가지로 대부분 다룰 수 있습니다: ${reviewLink('respectaso', 'ko')}, ${reviewLink('wigolo', 'ko')}, ${reviewLink('caretaky', 'ko')}, ${reviewLink('tabroost', 'ko')}, ${reviewLink('qmd', 'ko')}, ${reviewLink('localmcp', 'ko')}, ${reviewLink('basic-memory', 'ko')}, ${reviewLink('codanna', 'ko')}, ${reviewLink('browser-mcp', 'ko')}, ${reviewLink('toolhive', 'ko')}, ${reviewLink('ecc', 'ko')}, ${reviewLink('skillspector', 'ko')}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 ${N}개를 모두 실었습니다. 앱 스토어 키워드에는 ${reviewLink('respectaso', 'ko')}를 추천합니다. MCP 서버는 유료 Pro가 필요하고 맥에서만 실행되며, 스토어 데이터를 네트워크로 가져옵니다.`,
+    metaDescription: `로컬 AI용 MCP 서버와 스킬 도구 12가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.`,
+    twitterDescription: `로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 12가지를 가격·플랫폼·라이선스와 함께 정리했습니다.`,
     audience: `로컬 AI 앱이나 코딩 에이전트를 사용하며 파일, 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 싶고, 불러오는 스킬을 점검하려는 분`,
     readTime: `10분 읽기`,
     educationalLevel: 'Beginner',
@@ -3122,6 +3262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `코드: Codanna(무료, Apache-2.0). 세션을 넘는 기억: Basic Memory(프리미엄, AGPL-3.0).`,
           `로그인한 브라우저: Browser MCP(무료, Apache-2.0).`,
           `코딩 에이전트용 스킬: ECC(프리미엄, MIT)를 먼저 SkillSpector(무료, Apache-2.0)로 점검합니다. 서버용 컨테이너: ToolHive(프리미엄, Apache-2.0).`,
+          `스토어 키워드: RespectASO(MCP 서버는 유료 Pro 필요, 맥 전용, 네트워크 필요).`,
         ],
       },
     },
@@ -3139,7 +3280,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('caretaky').name}: 로컬 모델로 디스크와 시스템 상태 점검`, anchor: 'pick-caretaky' },
       { label: `${toolOf('tabroost').name}: 모델 로드 전에 RAM 되찾기`, anchor: 'pick-tabroost' },
       { label: `${toolOf('wigolo').name}: API 키 없이 쓰는 에이전트용 웹 검색·가져오기`, anchor: 'pick-wigolo' },
-      { label: `추천 11선 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('respectaso').name}: AI 클라이언트에서 하는 App Store·Google Play 키워드 작업`, anchor: 'pick-respectaso' },
+      { label: `추천 12선 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 MCP 서버·스킬 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -3154,7 +3296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 11가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.` },
+          { type: 'one-sentence', text: `로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 12가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.` },
           { type: 'plain-terms', text: `MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓰게 해 주는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. 스킬은 코딩 에이전트가 불러오는 지침(경우에 따라 코드 포함)의 묶음입니다. 둘 다 사용자가 준 권한으로 동작하므로, 이름보다 무엇에 닿을 수 있는지가 더 중요합니다.` },
         ],
         items: [
@@ -3164,6 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `서버 실행: ${reviewLink('toolhive', 'ko')}는 각 서버를 전용 컨테이너에서 시작합니다.`,
           `모든 서버는 사용자가 준 권한으로 동작하므로, 연결하기 전에 무엇에 접근할 수 있는지 확인하십시오.`,
           `API 키 없는 웹 검색: ${reviewLink('wigolo', 'ko')}.`,
+          `앱 스토어 키워드: ${reviewLink('respectaso', 'ko')}. MCP 서버는 유료 Pro가 필요하고 맥에서만 실행됩니다.`,
         ],
       },
       whichApp: {
@@ -3181,6 +3324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**로컬 모델의 웹 검색:** [web-search-mcp 리뷰](/ko/power-local-llm/web-search-mcp-review)를 참고하십시오. [GitHub 저장소](https://github.com/mrkrsl/web-search-mcp)에서 마지막 커밋이 2025년 8월이므로, 의존하기 전에 프로젝트 상태를 확인하십시오.`,
           `**더 좁힌 목록:** [Mac](/ko/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/ko/power-local-llm/best-local-mcp-servers-for-windows), [오프라인 사용](/ko/power-local-llm/best-local-mcp-servers-offline), [Linux](/ko/power-local-llm/best-local-mcp-servers-for-linux)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
           `**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** ${reviewLink('wigolo', 'ko')}.`,
+          `**App Store·Google Play 키워드(맥, 유료 Pro):** ${reviewLink('respectaso', 'ko')}.`,
         ],
       },
       pick_qmd: {
@@ -3282,9 +3426,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.`,
         ],
       },
+      pick_respectaso: {
+        id: 'pick-respectaso',
+        title: `${toolOf('respectaso').name}: AI 클라이언트에서 하는 App Store·Google Play 키워드 작업`,
+        content: [
+          `**RespectASO는 앱 스토어 최적화용 맥 앱으로, 유료 Pro 버전에 MCP 서버가 들어 있습니다. AI 클라이언트에서 키워드를 조사하고 경쟁 앱을 살펴보고 App Store와 Google Play의 스토어 문구 초안을 만들 수 있습니다.** [MCP 소개 페이지](https://respectaso.com/aso-mcp/)에 따르면 서버는 사용자의 맥에서 실행되며, 설정에서 켠 경우에만 스토어에 변경 내용을 저장하거나 보냅니다. [설정 가이드](https://respectaso.com/docs/mcp/)는 클라이언트로 Claude Desktop, Claude Code, Codex, VS Code 등을 듭니다.`,
+          `${factsLine('respectaso', 'ko', LABELS.ko)}`,
+          `앱을 출시하지 않거나, Windows·Linux를 쓰거나, 무료를 원한다면 맞지 않습니다. MCP 서버는 유료 Pro가 필요하고 맥 앱(Apple silicon, macOS 12 이상)에서만 실행됩니다. 스토어 데이터는 네트워크로 Apple과 Google에서 가져오므로 오프라인에서는 쓸 수 없고, AI 클라이언트가 결과를 클라우드 모델로 보낼 수 있습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 11선 비교`,
+        title: `추천 12선 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3372,8 +3525,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI용 MCP 서버·스킬 추천 11선: 파일·메일·코드·브라우저에 연결하기`,
-      description: `로컬 AI용 MCP 서버와 스킬 도구 11가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.`,
+      headline: `로컬 AI용 MCP 서버·스킬 추천 12선: 파일·메일·코드·브라우저에 연결하기`,
+      description: `로컬 AI용 MCP 서버와 스킬 도구 12가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3393,7 +3546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI용 MCP 서버·스킬 추천 11선: 파일·메일·코드·브라우저에 연결하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI용 MCP 서버·스킬 추천 12선: 파일·메일·코드·브라우저에 연결하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-mcp-servers' },
       ],
     },
   },

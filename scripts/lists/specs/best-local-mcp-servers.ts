@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-mcp-servers/ko'
 // List #5 (wave 1): MCP servers and skills. Question answered: "which MCP servers and skills should I pick to give my local AI tools and data access?"
 // The setup how-to (local-ai-agents-with-mcp), the concept page (mcp-vs-api-explained) and the spec news page are different jobs; this list is the choice between servers and skill tools.
 export const en: ListCopy = {
-  title: 'Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser',
-  seoTitle: 'Best MCP Servers and Skills for Local AI: 11 Picks',
-  metaDescription: 'Eleven MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.',
-  twitterDescription: 'Which MCP servers and skills should you pick for local AI? Eleven tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.',
-  intro: 'Eleven tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} and {app:skillspector}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged MCP servers and skills.',
+  title: 'Best MCP Servers and Skills for Local AI: 12 Picks for Files, Mail, Code and Browser',
+  seoTitle: 'Best MCP Servers and Skills for Local AI: 12 Picks',
+  metaDescription: 'Twelve MCP servers and skill tools for local AI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna and more. What each reaches, platforms, licence.',
+  twitterDescription: 'Which MCP servers and skills should you pick for local AI? Twelve tools for notes, Mac mail, code, memory, browser and skill checks, with price, platforms and licence.',
+  intro: 'Twelve tools cover the main ways to give a local AI app access to your notes, Mac data, code, browser and memory, and to check the skills it loads: {app:respectaso}, {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} and {app:skillspector}. This list tells you which one to pick for what your AI tool needs to reach. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged MCP servers and skills. {app:respectaso} is the pick for app store keywords: its MCP server needs paid Pro, runs only on a Mac and fetches store data over the network.',
   audience: 'People who run a local AI app or a coding agent and want to give it access to their files, notes, Mac data, code, browser or memory, and to check the skills it loads',
   readTime: '10 min read',
   primaryTerm: 'best mcp servers for local ai',
@@ -31,11 +31,12 @@ export const en: ListCopy = {
       'Code: Codanna (free, Apache-2.0). Memory between sessions: Basic Memory (freemium, AGPL-3.0).',
       'Your signed-in browser: Browser MCP (free, Apache-2.0).',
       'Skills for coding agents: ECC (freemium, MIT), scanned first with SkillSpector (free, Apache-2.0). Containers for servers: ToolHive (freemium, Apache-2.0).',
+      'App store keywords: RespectASO (the MCP server needs paid Pro, Mac only, online).',
     ],
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eleven MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.',
+    one: 'Twelve MCP servers and skill tools are picked by what they let a local AI app reach, with price, platforms and licence read from each app’s directory record.',
     plain: 'MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. A skill is a package of instructions, and sometimes code, that a coding agent loads. Both run with the access you give them, so what they can reach matters more than their name.',
     items: [
       'Data: {app:qmd} for notes and documents, {app:localmcp} for Mac Mail and Calendar, {app:basic-memory} for memory between sessions.',
@@ -44,6 +45,7 @@ export const en: ListCopy = {
       'Running servers: {app:toolhive} starts each server in its own container.',
       'Every server runs with the access you give it, so read what it can reach before you connect it.',
       'Web search without an API key: {app:wigolo}.',
+      'App store keywords: {app:respectaso}, whose MCP server needs paid Pro and runs only on a Mac.',
     ],
   },
   which: {
@@ -60,6 +62,7 @@ export const en: ListCopy = {
       '**Web search for a local model:** see the [web-search-mcp review](/power-local-llm/web-search-mcp-review); its [GitHub repository](https://github.com/mrkrsl/web-search-mcp) shows the last commit in August 2025, so check the project before you rely on it.',
       '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [offline use](/power-local-llm/best-local-mcp-servers-offline) and [Linux](/power-local-llm/best-local-mcp-servers-for-linux).',
       '**Live web search and page fetching for your agent:** {app:wigolo}.',
+      '**App Store and Google Play keywords (Mac, paid Pro):** {app:respectaso}.',
     ],
   },
   picks: [
@@ -140,9 +143,16 @@ export const en: ListCopy = {
       why: '**Wigolo is a free, AGPL-3.0 MCP server that gives an AI agent web search, page fetching and crawling from your own computer, with no API key.** According to its [README](https://github.com/KnockOutEZ/wigolo#readme), search ranking, embeddings and the cache stay on your machine, a local model through Ollama is optional, and it installs with `npx wigolo init` on Node.js 22 or later.',
       skip: 'Skip it if you need to work offline: your queries reach the public search engines and sites you target. The project calls itself a public beta maintained by one developer, and companies and commercial users are asked to take a commercial licence or sponsor it.',
     },
+    {
+      slug: 'respectaso',
+      role: 'App Store and Google Play Keyword Work From Your AI Client',
+      bestFor: 'App store keywords',
+      why: '**RespectASO is a Mac app for app store optimisation whose paid Pro edition includes an MCP server, so an AI client can research keywords, check rivals and draft store text for the App Store and Google Play.** According to its [MCP page](https://respectaso.com/aso-mcp/), the server runs on your Mac and saves or sends store changes only when you turn that on in Settings. Its [setup guide](https://respectaso.com/docs/mcp/) names Claude Desktop, Claude Code, Codex and VS Code among the clients.',
+      skip: 'Skip it if you publish no apps, use Windows or Linux, or want it for free: the MCP server needs paid Pro and runs only in the Mac app (Apple silicon, macOS 12 or later). Store data is fetched from Apple and Google over the network, so it does not work offline, and your AI client may send what the server returns to a hosted model.',
+    },
   ],
   table: {
-    title: 'Comparison of the 11 Picks',
+    title: 'Comparison of the 12 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI向けMCPサーバーとスキルおすすめ11選：ファイル・メール・コード・ブラウザをつなぐ',
-  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ11選',
-  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール11つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
-  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの11つを、価格・対応OS・ライセンス付きで紹介します。',
-  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の11つでおおむねカバーできます：{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI向けMCPサーバーとスキルおすすめ12選：ファイル・メール・コード・ブラウザをつなぐ',
+  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ12選',
+  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール12つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
+  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの12つを、価格・対応OS・ライセンス付きで紹介します。',
+  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の12つでおおむねカバーできます：{app:respectaso}、{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。アプリストアのキーワードには{app:respectaso}を推奨します。そのMCPサーバーは有料のProが必要で、Macでのみ動き、ストアのデータをネット経由で取得します。',
   audience: 'ローカルAIアプリやコーディングエージェントを使い、ファイル、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与えたい人、読み込むスキルを確かめたい人',
   readTime: '10分で読める',
   primaryTerm: 'ローカルAI向けMCPサーバー',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       'コード：Codanna（無料、Apache-2.0）。セッションをまたぐ記憶：Basic Memory（フリーミアム、AGPL-3.0）。',
       'ログイン済みのブラウザ：Browser MCP（無料、Apache-2.0）。',
       'コーディングエージェント用スキル：ECC（フリーミアム、MIT）。先にSkillSpector（無料、Apache-2.0）で検査します。サーバーのコンテナ化：ToolHive（フリーミアム、Apache-2.0）。',
+      'ストアのキーワード：RespectASO（MCPサーバーは有料Proが必要、Macのみ、要ネット接続）。',
     ],
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール11つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール12つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。スキルは、コーディングエージェントが読み込む指示（場合によってはコードも）をまとめたパッケージです。どちらも与えたアクセス権で動くため、名前よりも何に届くかが重要です。',
     items: [
       'データ：メモと文書は{app:qmd}、Macのメールと予定は{app:localmcp}、セッションをまたぐ記憶は{app:basic-memory}。',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       'サーバーの実行：{app:toolhive}は各サーバーを専用のコンテナで起動します。',
       'どのサーバーも与えたアクセス権で動くため、接続する前に何に届くかを確認してください。',
       'APIキー不要のWeb検索：{app:wigolo}。',
+      'アプリストアのキーワード：{app:respectaso}。MCPサーバーは有料のProが必要で、Macでのみ動きます。',
     ],
   },
   which: {
@@ -50,6 +52,7 @@ export const copy: ListCopy = {
       '**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/power-local-llm/web-search-mcp-review)を参照してください。[GitHubリポジトリ](https://github.com/mrkrsl/web-search-mcp)では最後のコミットが2025年8月のため、頼る前にプロジェクトの状況を確認してください。',
       '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[オフラインでの利用](/power-local-llm/best-local-mcp-servers-offline)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。',
       '**エージェントに最新のWeb検索とページ取得を持たせたい：**{app:wigolo}。',
+      '**App StoreとGoogle Playのキーワード（Mac、有料Pro）：**{app:respectaso}。',
     ],
   },
   picks: [
@@ -130,9 +133,16 @@ export const copy: ListCopy = {
       why: '**Wigoloは、APIキーなしで、AIエージェントに手元のPCからのWeb検索、ページ取得、クロールを提供する無料のAGPL-3.0のMCPサーバーです。**[README](https://github.com/KnockOutEZ/wigolo#readme)によると、検索結果の順位付け、埋め込み、キャッシュは手元のPCに残り、Ollamaのローカルモデルは任意で、Node.js 22以降で `npx wigolo init` により導入します。',
       skip: 'オフラインで作業する必要がある場合は向きません。検索内容は公開検索エンジンや対象サイトに届きます。プロジェクトは開発者1人が保守する公開ベータ版だと説明しており、企業や商用利用者には商用ライセンスの取得かスポンサー支援を求めています。',
     },
+    {
+      slug: 'respectaso',
+      role: 'AIクライアントから行うApp StoreとGoogle Playのキーワード対策',
+      bestFor: 'アプリストアのキーワード',
+      why: '**RespectASOはアプリストア最適化のためのMacアプリで、有料のPro版にはMCPサーバーが含まれます。AIクライアントからキーワード調査、競合の確認、App StoreとGoogle Play向けのストア掲載文の下書きができます。**[MCPの案内ページ](https://respectaso.com/aso-mcp/)によると、サーバーはお使いのMacで動き、ストアへの保存や送信は設定で有効にした場合に限られます。[設定ガイド](https://respectaso.com/docs/mcp/)では、クライアントとしてClaude Desktop、Claude Code、Codex、VS Codeなどを挙げています。',
+      skip: 'アプリを公開していない方、WindowsやLinuxを使う方、無料で使いたい方には向きません。MCPサーバーは有料のProが必要で、Mac版アプリ（Apple silicon、macOS 12以降）でのみ動きます。ストアのデータはAppleとGoogleからネット経由で取得するためオフラインでは使えず、AIクライアントが結果をクラウド上のモデルに送る場合があります。',
+    },
   ],
   table: {
-    title: '11つの候補の比較',
+    title: '12つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

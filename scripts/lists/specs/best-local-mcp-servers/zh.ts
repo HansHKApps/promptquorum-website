@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 的最佳 MCP 服务器与技能：11款适合文件、邮件、代码和浏览器的推荐',
-  seoTitle: '本地 AI 最佳 MCP 服务器与技能：11款推荐',
-  metaDescription: '为本地 AI 精选11款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。',
-  twitterDescription: '本地 AI 该选哪些 MCP 服务器和技能？11款工具覆盖笔记、Mac 邮件、代码、记忆、浏览器和技能检查，并列出价格、平台和许可证。',
-  intro: '要让本地 AI 应用访问你的笔记、Mac 数据、代码、浏览器和记忆，并检查它加载的技能，下面11款工具基本涵盖了主要方式：{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc} 和 {app:skillspector}。这份清单会根据你的 AI 工具需要访问什么，告诉你该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了所有带“MCP 服务器与技能”标签的 {N} 款应用。',
+  title: '本地 AI 的最佳 MCP 服务器与技能：12款适合文件、邮件、代码和浏览器的推荐',
+  seoTitle: '本地 AI 最佳 MCP 服务器与技能：12款推荐',
+  metaDescription: '为本地 AI 精选12款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。',
+  twitterDescription: '本地 AI 该选哪些 MCP 服务器和技能？12款工具覆盖笔记、Mac 邮件、代码、记忆、浏览器和技能检查，并列出价格、平台和许可证。',
+  intro: '要让本地 AI 应用访问你的笔记、Mac 数据、代码、浏览器和记忆，并检查它加载的技能，下面12款工具基本涵盖了主要方式：{app:respectaso}、{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc} 和 {app:skillspector}。这份清单会根据你的 AI 工具需要访问什么，告诉你该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了所有带“MCP 服务器与技能”标签的 {N} 款应用。应用商店关键词推荐 {app:respectaso}：它的 MCP 服务器需要付费的 Pro，只能在 Mac 上运行，并联网获取商店数据。',
   audience: '使用本地 AI 应用或编程智能体，想让它访问文件、笔记、Mac 数据、代码、浏览器或记忆，并想检查其所加载技能的人',
   readTime: '阅读约10分钟',
   primaryTerm: '本地 AI MCP 服务器推荐',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       '代码：Codanna（免费，Apache-2.0）。跨会话记忆：Basic Memory（免费增值，AGPL-3.0）。',
       '已登录的浏览器：Browser MCP（免费，Apache-2.0）。',
       '编程智能体的技能：ECC（免费增值，MIT），先用 SkillSpector（免费，Apache-2.0）扫描。把服务器放进容器：ToolHive（免费增值，Apache-2.0）。',
+      '商店关键词：RespectASO（MCP 服务器需付费 Pro，仅限 Mac，需联网）。',
     ],
   },
   tldr: {
     title: '核心要点',
-    one: '11款 MCP 服务器与技能工具按“能让本地 AI 应用访问什么”来挑选，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '12款 MCP 服务器与技能工具按“能让本地 AI 应用访问什么”来挑选，价格、平台和许可证均读取自各应用的目录记录。',
     plain: 'MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。技能是编程智能体加载的一组指令（有时还带代码）。两者都以你授予的权限运行，所以比名称更重要的是它们能访问什么。',
     items: [
       '数据：笔记和文档用 {app:qmd}，Mac 邮件和日历用 {app:localmcp}，跨会话记忆用 {app:basic-memory}。',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       '运行服务器：{app:toolhive} 把每个服务器放进各自的容器。',
       '每个服务器都以你授予的权限运行，连接前请先看清它能访问什么。',
       '无需 API 密钥的网页搜索：{app:wigolo}。',
+      '应用商店关键词：{app:respectaso}，其 MCP 服务器需要付费的 Pro，且仅限 Mac。',
     ],
   },
   which: {
@@ -50,6 +52,7 @@ export const copy: ListCopy = {
       '**给本地模型联网搜索：**见 [web-search-mcp 的评测](/power-local-llm/web-search-mcp-review)；其 [GitHub 仓库](https://github.com/mrkrsl/web-search-mcp)显示最近一次提交在2025年8月，依赖前请先确认项目现状。',
       '**更细分的清单：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[离线使用](/power-local-llm/best-local-mcp-servers-offline)和 [Linux](/power-local-llm/best-local-mcp-servers-for-linux) 各有一份单独的清单，附有各自的推荐。',
       '**为智能体提供实时网页搜索与页面抓取：**{app:wigolo}。',
+      '**App Store 和 Google Play 关键词（Mac，付费 Pro）：**{app:respectaso}。',
     ],
   },
   picks: [
@@ -130,9 +133,16 @@ export const copy: ListCopy = {
       why: '**Wigolo 是一款免费的 AGPL-3.0 MCP 服务器，无需 API 密钥，即可让 AI 智能体从你自己的电脑进行网页搜索、抓取和爬取。**据其 [README](https://github.com/KnockOutEZ/wigolo#readme) 介绍，结果排序、嵌入和缓存保留在你的电脑上，经 Ollama 使用本地模型是可选项，在 Node.js 22 或更高版本上用 `npx wigolo init` 安装。',
       skip: '如果需要离线工作，可以跳过：你的查询会发送给公共搜索引擎和目标网站。项目自称为由一名开发者维护的公开测试版，并请企业和商业用户购买商业许可证或赞助项目。',
     },
+    {
+      slug: 'respectaso',
+      role: '用 AI 客户端做 App Store 和 Google Play 关键词工作',
+      bestFor: '应用商店关键词',
+      why: '**RespectASO 是一款做应用商店优化的 Mac 应用，付费的 Pro 版包含 MCP 服务器，AI 客户端可以借此研究关键词、查看竞品，并为 App Store 和 Google Play 起草商店文案。**据其 [MCP 介绍页](https://respectaso.com/aso-mcp/)，服务器运行在你的 Mac 上，只有在设置中开启后才会向商店保存或发送更改。其[配置指南](https://respectaso.com/docs/mcp/)列出的客户端包括 Claude Desktop、Claude Code、Codex 和 VS Code。',
+      skip: '如果你不发布应用、使用 Windows 或 Linux，或者只想免费使用，就不适合：MCP 服务器需要付费的 Pro，且只在 Mac 版应用中运行（Apple 芯片，macOS 12 或更高）。商店数据要联网从 Apple 和 Google 获取，因此无法离线使用，你的 AI 客户端也可能把返回结果发给云端模型。',
+    },
   ],
   table: {
-    title: '11款推荐对比',
+    title: '12款推荐对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

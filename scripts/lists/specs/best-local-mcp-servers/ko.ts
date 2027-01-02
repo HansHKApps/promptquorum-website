@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI용 MCP 서버·스킬 추천 11선: 파일·메일·코드·브라우저에 연결하기',
-  seoTitle: '로컬 AI용 MCP 서버·스킬 추천 11선: 연결 대상별 정리',
-  metaDescription: '로컬 AI용 MCP 서버와 스킬 도구 11가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.',
-  twitterDescription: '로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 11가지를 가격·플랫폼·라이선스와 함께 정리했습니다.',
-  intro: '로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 11가지로 대부분 다룰 수 있습니다: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc}, {app:skillspector}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 {N}개를 모두 실었습니다.',
+  title: '로컬 AI용 MCP 서버·스킬 추천 12선: 파일·메일·코드·브라우저에 연결하기',
+  seoTitle: '로컬 AI용 MCP 서버·스킬 추천 12선: 연결 대상별 정리',
+  metaDescription: '로컬 AI용 MCP 서버와 스킬 도구 12가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.',
+  twitterDescription: '로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 12가지를 가격·플랫폼·라이선스와 함께 정리했습니다.',
+  intro: '로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 12가지로 대부분 다룰 수 있습니다: {app:respectaso}, {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc}, {app:skillspector}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 {N}개를 모두 실었습니다. 앱 스토어 키워드에는 {app:respectaso}를 추천합니다. MCP 서버는 유료 Pro가 필요하고 맥에서만 실행되며, 스토어 데이터를 네트워크로 가져옵니다.',
   audience: '로컬 AI 앱이나 코딩 에이전트를 사용하며 파일, 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 싶고, 불러오는 스킬을 점검하려는 분',
   readTime: '10분 읽기',
   primaryTerm: '로컬 AI MCP 서버 추천',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       '코드: Codanna(무료, Apache-2.0). 세션을 넘는 기억: Basic Memory(프리미엄, AGPL-3.0).',
       '로그인한 브라우저: Browser MCP(무료, Apache-2.0).',
       '코딩 에이전트용 스킬: ECC(프리미엄, MIT)를 먼저 SkillSpector(무료, Apache-2.0)로 점검합니다. 서버용 컨테이너: ToolHive(프리미엄, Apache-2.0).',
+      '스토어 키워드: RespectASO(MCP 서버는 유료 Pro 필요, 맥 전용, 네트워크 필요).',
     ],
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 11가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.',
+    one: '로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 12가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓰게 해 주는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. 스킬은 코딩 에이전트가 불러오는 지침(경우에 따라 코드 포함)의 묶음입니다. 둘 다 사용자가 준 권한으로 동작하므로, 이름보다 무엇에 닿을 수 있는지가 더 중요합니다.',
     items: [
       '데이터: 메모와 문서는 {app:qmd}, Mac의 메일과 일정은 {app:localmcp}, 세션을 넘는 기억은 {app:basic-memory}.',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       '서버 실행: {app:toolhive}는 각 서버를 전용 컨테이너에서 시작합니다.',
       '모든 서버는 사용자가 준 권한으로 동작하므로, 연결하기 전에 무엇에 접근할 수 있는지 확인하십시오.',
       'API 키 없는 웹 검색: {app:wigolo}.',
+      '앱 스토어 키워드: {app:respectaso}. MCP 서버는 유료 Pro가 필요하고 맥에서만 실행됩니다.',
     ],
   },
   which: {
@@ -50,6 +52,7 @@ export const copy: ListCopy = {
       '**로컬 모델의 웹 검색:** [web-search-mcp 리뷰](/power-local-llm/web-search-mcp-review)를 참고하십시오. [GitHub 저장소](https://github.com/mrkrsl/web-search-mcp)에서 마지막 커밋이 2025년 8월이므로, 의존하기 전에 프로젝트 상태를 확인하십시오.',
       '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [오프라인 사용](/power-local-llm/best-local-mcp-servers-offline), [Linux](/power-local-llm/best-local-mcp-servers-for-linux)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
       '**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** {app:wigolo}.',
+      '**App Store·Google Play 키워드(맥, 유료 Pro):** {app:respectaso}.',
     ],
   },
   picks: [
@@ -130,9 +133,16 @@ export const copy: ListCopy = {
       why: '**Wigolo는 API 키 없이 AI 에이전트에 내 컴퓨터에서의 웹 검색, 페이지 가져오기, 크롤링을 제공하는 AGPL-3.0 무료 MCP 서버입니다.** [README](https://github.com/KnockOutEZ/wigolo#readme)에 따르면 검색 순위 지정, 임베딩, 캐시는 내 컴퓨터에 남고, Ollama를 통한 로컬 모델은 선택 사항이며, Node.js 22 이상에서 `npx wigolo init`으로 설치합니다.',
       skip: '오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.',
     },
+    {
+      slug: 'respectaso',
+      role: 'AI 클라이언트에서 하는 App Store·Google Play 키워드 작업',
+      bestFor: '앱 스토어 키워드',
+      why: '**RespectASO는 앱 스토어 최적화용 맥 앱으로, 유료 Pro 버전에 MCP 서버가 들어 있습니다. AI 클라이언트에서 키워드를 조사하고 경쟁 앱을 살펴보고 App Store와 Google Play의 스토어 문구 초안을 만들 수 있습니다.** [MCP 소개 페이지](https://respectaso.com/aso-mcp/)에 따르면 서버는 사용자의 맥에서 실행되며, 설정에서 켠 경우에만 스토어에 변경 내용을 저장하거나 보냅니다. [설정 가이드](https://respectaso.com/docs/mcp/)는 클라이언트로 Claude Desktop, Claude Code, Codex, VS Code 등을 듭니다.',
+      skip: '앱을 출시하지 않거나, Windows·Linux를 쓰거나, 무료를 원한다면 맞지 않습니다. MCP 서버는 유료 Pro가 필요하고 맥 앱(Apple silicon, macOS 12 이상)에서만 실행됩니다. 스토어 데이터는 네트워크로 Apple과 Google에서 가져오므로 오프라인에서는 쓸 수 없고, AI 클라이언트가 결과를 클라우드 모델로 보낼 수 있습니다.',
+    },
   ],
   table: {
-    title: '추천 11선 비교',
+    title: '추천 12선 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

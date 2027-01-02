@@ -231,7 +231,7 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリで絞り込んで探せます。',
       '[ローカルのコーディングアシスタント・エージェント・ワークフローツール比較](/power-local-llm/local-llm-code-development-compared)：コーディングアシスタント、エージェントフレームワーク、ワークフローツールを比べるガイドで、MCPサーバーがつながる先を扱います。',
-      '[ローカルAI向けMCPサーバーとスキルおすすめ11選](/power-local-llm/best-local-mcp-servers)：すべてのシステムを対象にした親リスト。',
+      '[ローカルAI向けMCPサーバーとスキルおすすめ12選](/power-local-llm/best-local-mcp-servers)：すべてのシステムを対象にした親リスト。',
       '[Mac向けローカルMCPサーバー](/power-local-llm/best-local-mcp-servers-for-mac)、[Linux向け](/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン](/power-local-llm/best-local-mcp-servers-offline)：ほかのシステム向けと、インターネットなしで使う場合の姉妹リスト。',
       '[ローカルAIエージェント](/power-local-llm/best-local-ai-agents)、[ローカルのコンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ローカルのターミナル向けコーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[ローカルAIコードアシスタント](/power-local-llm/best-local-ai-code-assistants)：これらのサーバーを使うツールの隣接リスト。',
       '[OllamaとMCPのセットアップ：ローカルモデルをファイル・データベース・APIにつなぐ](/power-local-llm/local-ai-agents-with-mcp)：MCPでローカルモデルをつなぐセットアップガイド。',
