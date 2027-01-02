@@ -1708,4 +1708,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'escriptorium-review': 'escriptorium-review',
   'google-ai-edge-eloquent-review': 'google-ai-edge-eloquent-review',
   'swanlab-review': 'swanlab-review',
+  'resuma-review': 'resuma-review',
 }

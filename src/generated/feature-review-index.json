@@ -6418,5 +6418,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
+  },
+  "resuma": {
+    "cluster": "power-local-llm",
+    "urlSlug": "resuma-review",
+    "url": "/power-local-llm/resuma-review"
   }
 }
