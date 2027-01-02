@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-chat-with-documents-apps-for-mac/fr'
 
 export const copy: ListCopy = {
-  title: 'Meilleures apps locales pour discuter avec ses documents : 12 choix ordinateur et mobile',
+  title: 'Meilleures apps locales pour discuter avec ses documents : 13 choix ordinateur et mobile',
   seoTitle: 'Chat local avec ses documents : PC, Mac et téléphone',
-  metaDescription: 'Discutez avec vos PDF et fichiers sur votre appareil : 12 apps pour Windows, Mac, Linux, iPhone et Android, comparées par système, prix et exécution.',
-  twitterDescription: 'Douze apps prêtes à l’emploi répondent à vos questions sur vos fichiers, sous Windows, Mac, Linux, iPhone et Android, avec plateforme, prix et licence.',
-  intro: 'Douze apps prêtes à l’emploi permettent d’interroger vos propres fichiers sur votre appareil : {app:anythingllm}, {app:erudi}, {app:qube}, {app:hilbertraum}, {app:dognugget}, {app:compunity}, {app:mortise}, {app:knovum}, {app:surfsense}, {app:private-mind}, {app:anythingllm-mobile} et {app:off-grid-ai}. Cette page couvre toutes les plateformes ; [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) et [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) ont aussi leur propre liste avec les détails d’installation. Pour des bibliothèques et des serveurs à assembler, voyez les [frameworks RAG locaux](/power-local-llm/best-local-rag-frameworks). Le tableau final recense les {N} apps de l’annuaire étiquetées pour le chat avec des documents.',
+  metaDescription: 'Discutez avec vos PDF et fichiers sur votre appareil : 13 apps pour Windows, Mac, Linux, iPhone et Android, comparées par système, prix et exécution.',
+  twitterDescription: 'Treize apps prêtes à l’emploi répondent à vos questions sur vos fichiers, sous Windows, Mac, Linux, iPhone et Android, avec plateforme, prix et licence.',
+  intro: 'Treize apps prêtes à l’emploi permettent d’interroger vos propres fichiers sur votre appareil : {app:anythingllm}, {app:erudi}, {app:qube}, {app:hilbertraum}, {app:dognugget}, {app:compunity}, {app:mortise}, {app:knovum}, {app:surfsense}, {app:private-mind}, {app:anythingllm-mobile} et {app:off-grid-ai}. Cette page couvre toutes les plateformes ; [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) et [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) ont aussi leur propre liste avec les détails d’installation. Pour des bibliothèques et des serveurs à assembler, voyez les [frameworks RAG locaux](/power-local-llm/best-local-rag-frameworks). Le tableau final recense les {N} apps de l’annuaire étiquetées pour le chat avec des documents. {app:elephas} est un choix supplémentaire : une application payante avec citations de page, dont le mode par défaut utilise le cloud de l’éditeur.',
   audience: 'Les personnes qui veulent interroger leurs fichiers sans coder, sur ordinateur ou téléphone',
   readTime: '9 min de lecture',
   primaryTerm: 'apps locales pour discuter avec ses documents',
@@ -25,13 +25,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Douze apps qui répondent à des questions sur vos fichiers, choisies selon la plateforme, les types de fichiers, le prix et le lieu d’exécution.',
+    one: 'Treize apps qui répondent à des questions sur vos fichiers, choisies selon la plateforme, les types de fichiers, le prix et le lieu d’exécution.',
     plain: '« Discuter avec ses documents » signifie que vous donnez vos fichiers à l’app, qu’elle trouve les passages utiles et qu’un modèle répond à partir d’eux. « Local » signifie que le modèle tourne sur votre ordinateur ou téléphone. Certaines apps peuvent aussi appeler des modèles en ligne ; le texte envoyé quitte alors l’appareil.',
     items: [
       'Ordinateur, gratuit et open source : {app:anythingllm}, {app:erudi}, {app:hilbertraum} et {app:surfsense}.',
       'Espaces de notes et de recherche : {app:knovum} et {app:qube}. Payant ou avec offre payante : {app:dognugget}, {app:compunity} et {app:mortise}.',
       'Téléphone : {app:private-mind}, {app:anythingllm-mobile} et {app:off-grid-ai} ; {app:mortise} tourne aussi sur iPhone et iPad.',
       'Avant d’installer, vérifiez plateforme, mémoire et types de fichiers : ils diffèrent d’une app à l’autre.',
+      'Application payante avec citations de page ; IA cloud par défaut, IA locale au choix : {app:elephas}.',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       'Téléphone Android : {app:private-mind}, {app:anythingllm-mobile} ou {app:off-grid-ai}.',
       'iPhone ou iPad : {app:private-mind}, {app:mortise} ou {app:off-grid-ai}.',
       'PDF numérisés et photos de pages : {app:hilbertraum}, {app:knovum} ou {app:surfsense}, qui annoncent l’OCR ou la lecture d’images.',
+      '**Une application payante avec citations de page, sur Mac ou Windows :** {app:elephas} ; passez en Local AI, car le cloud de l’éditeur est le mode par défaut.',
     ],
   },
   picks: [
@@ -81,8 +83,15 @@ export const copy: ListCopy = {
     { slug: 'off-grid-ai', role: 'Une app pour téléphones et ordinateurs', bestFor: 'La même app partout',
       why: '**Off Grid AI est une app d’IA locale pour Android, iPhone, Mac, Windows et Linux où vous chargez des PDF et textes dans la base de connaissances d’un projet.** Selon le [README](https://github.com/alichherawalla/off-grid-mobile-ai), l’app mobile découpe et vectorise les documents sur l’appareil.',
       skip: 'Pas si vous ne voulez aucune offre payante : le [site](https://getoffgridai.co) liste des options Pro. Vérifiez dans l’app les fonctions documentaires de votre plateforme.' },
+      {
+      slug: 'elephas',
+      role: 'Application payante à citations de page, cloud par défaut',
+      bestFor: 'Réponses sourcées, appli payante',
+      why: '**Elephas est une application payante et propriétaire pour Mac et Windows qui répond aux questions sur vos fichiers et, selon [son éditeur](https://elephas.app), cite le passage avec sa page, sa diapositive ou sa feuille.** Sa [documentation](https://elephas.app/docs/ai-options/choose-a-local-model) décrit un mode d’IA locale avec des modèles Qwen à sélectionner dans les réglages.',
+      skip: 'L’IA cloud de l’éditeur est le mode par défaut : votre question et les passages pertinents y sont alors envoyés. Sélectionnez Local AI dans Settings > AI avant d’ajouter des fichiers privés s’ils doivent rester sur votre ordinateur. Passez si vous voulez une application gratuite ou open source, ou qui n’a jamais besoin d’Internet : la connexion au compte et la vérification de l’abonnement l’exigent.',
+    },
   ],
-  table: { title: 'Les 12 choix côte à côte', text: 'Plateformes, prix, licence et dernière mise à jour, lus dans la fiche d’annuaire de chaque app.' },
+  table: { title: 'Les 13 choix côte à côte', text: 'Plateformes, prix, licence et dernière mise à jour, lus dans la fiche d’annuaire de chaque app.' },
   how: {
     title: 'Comment choisir',
     items: [
@@ -97,7 +106,7 @@ export const copy: ListCopy = {
     title: 'Notre méthode de sélection',
     content: [
       'Un choix doit avoir son propre test PromptQuorum, permettre d’ajouter vos fichiers, utiliser un modèle local et avoir reçu une mise à jour de l’éditeur depuis moins de trois mois. Ce sont des choix éditoriaux pour des appareils et des fichiers différents, pas un classement mesuré. Prix, licence, plateformes et dernière mise à jour viennent de la fiche d’annuaire.',
-      'Les informations d’installation viennent du site, du README, de la documentation ou de la fiche App Store de l’éditeur, liés dans les choix et consultés le 26 décembre 2026. PromptQuorum n’a ni exécuté ni mesuré ces apps pour cette liste et n’affirme rien sur la qualité ou la vitesse.',
+      'Les informations d’installation viennent du site, du README, de la documentation ou de la fiche App Store de l’éditeur, liés dans les choix et consultés le 26 décembre 2026. PromptQuorum n’a ni exécuté ni mesuré ces apps pour cette liste et n’affirme rien sur la qualité ou la vitesse. Les pages d’Elephas ont été lues le 2 janvier 2027.',
     ],
   },
   mistakes: {
@@ -112,8 +121,8 @@ export const copy: ListCopy = {
   faq: {
     title: 'Questions fréquentes',
     faqs: [
-      { q: 'Puis-je interroger mes PDF sans internet ?', a: 'Oui, avec un modèle local. Il faut internet pour télécharger l’app et le modèle, et certaines apps vérifient aussi les mises à jour ou la licence ; lisez la note du choix.' },
-      { q: 'Lesquelles de ces apps sont gratuites ?', a: 'AnythingLLM, Erudi, HilbertRaum, Knovum, SurfSense, Private Mind et AnythingLLM Mobile sont indiquées gratuites. Qube, Compunity et Off Grid AI ont une offre payante, DogNugget et Mortise sont payantes.' },
+      { q: 'Puis-je interroger mes PDF sans internet ?', a: 'Oui, avec un modèle local. Il faut internet pour télécharger l’app et le modèle, et certaines apps vérifient aussi les mises à jour ou la licence ; lisez la note du choix. Elephas exige une connexion pour le compte et la vérification de l’abonnement, et son mode par défaut utilise le cloud de l’éditeur.' },
+      { q: 'Lesquelles de ces apps sont gratuites ?', a: 'AnythingLLM, Erudi, HilbertRaum, Knovum, SurfSense, Private Mind et AnythingLLM Mobile sont indiquées gratuites. Qube, Compunity et Off Grid AI ont une offre payante, DogNugget et Mortise sont payantes. Elephas est une application payante.' },
       { q: 'Quelles apps fonctionnent sur Android ou iPhone ?', a: 'Private Mind et Off Grid AI tournent sur Android et iPhone, AnythingLLM Mobile sur Android, Mortise sur iPhone, iPad et Mac.' },
       { q: 'De combien de mémoire ai-je besoin ?', a: 'HilbertRaum indique 8 Go au minimum et Qube 16 Go. Les modèles plus grands en demandent davantage, et un téléphone exécute des modèles plus petits qu’un ordinateur.' },
       { q: 'Quelle différence avec un framework RAG ?', a: 'Ce sont des apps finies avec une interface. Un [framework RAG](/power-local-llm/best-local-rag-frameworks) est une bibliothèque ou un serveur sur lequel construire. Pour trois apps de bureau avec recherche intégrée, voyez [les apps d’IA locale avec RAG intégré](/power-local-llm/local-ai-app-with-built-in-rag).' },
@@ -123,8 +132,9 @@ export const copy: ListCopy = {
   sources: {
     title: 'Sources',
     items: [
-      'Le site, le README, la documentation ou la fiche App Store de chaque app, liés dans son choix, consultés le 26 décembre 2026.',
+      'Le site, le README, la documentation ou la fiche App Store de chaque app, liés dans son choix, consultés le 26 décembre 2026. Les pages d’Elephas ont été lues le 2 janvier 2027.',
       '[Annuaire PromptQuorum des apps d’IA locale](/directory) : les fiches lues par cette page.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

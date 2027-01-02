@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용',
-  seoTitle: '로컬 OCR 앱 추천 8선: 스캔, 스크린샷, PDF용',
-  metaDescription: '스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 8가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.',
-  twitterDescription: '스캔 문서, 스크린샷, PDF를 내 컴퓨터에서 텍스트로 바꾸려면 어떤 OCR 앱을 골라야 할까요? 앱 기록에서 가져온 플랫폼, 라이선스, 마지막 업데이트와 함께 8가지를 소개합니다.',
-  intro: '8개 앱이 내 컴퓨터나 휴대폰에서 스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 대부분의 방법을 다룹니다. {app:trex}, {app:text-grab}, {app:ocrmypdf}, {app:stirling-pdf}, {app:paperless-ngx}, {app:docling}, {app:paddleocr}, {app:scanly}입니다. 이 목록은 기기, 문서, 필요한 텍스트 형태에 따라 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이미지와 문서에서 텍스트를 읽는 리뷰 완료 앱 {N}개가 모두 담겨 있습니다.',
+  title: '로컬 OCR 앱 추천 9선: 스캔, 스크린샷, PDF용',
+  seoTitle: '로컬 OCR 앱 추천 9선: 스캔, 스크린샷, PDF용',
+  metaDescription: '스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 로컬 OCR 앱 9가지. TRex, Text Grab, OCRmyPDF, Stirling PDF 등을 플랫폼과 라이선스별로 비교합니다.',
+  twitterDescription: '스캔 문서, 스크린샷, PDF를 내 컴퓨터에서 텍스트로 바꾸려면 어떤 OCR 앱을 골라야 할까요? 앱 기록에서 가져온 플랫폼, 라이선스, 마지막 업데이트와 함께 9가지를 소개합니다.',
+  intro: '9개 앱이 내 컴퓨터나 휴대폰에서 스캔 문서, 스크린샷, PDF를 텍스트로 바꾸는 대부분의 방법을 다룹니다. {app:trex}, {app:text-grab}, {app:ocrmypdf}, {app:stirling-pdf}, {app:paperless-ngx}, {app:docling}, {app:paddleocr}, {app:scanly}입니다. 이 목록은 기기, 문서, 필요한 텍스트 형태에 따라 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이미지와 문서에서 텍스트를 읽는 리뷰 완료 앱 {N}개가 모두 담겨 있습니다. 역사 필사본 전사에는 {app:escriptorium}도 추천합니다.',
   audience: '스캔한 페이지, 문서 사진, 스크린샷, PDF를 자신의 컴퓨터나 휴대폰에서 실행되는 소프트웨어로 검색하거나 편집할 수 있는 텍스트로 바꾸고 싶은 분',
   readTime: '8분 읽기',
   primaryTerm: '로컬 OCR 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'OCR 앱 8개를 시작점(화면, 스캔한 PDF, 보관함, 코드, 휴대폰)에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'OCR 앱 9개를 시작점(화면, 스캔한 PDF, 보관함, 코드, 휴대폰)에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: 'OCR(광학 문자 인식)은 스캔, 사진, 스크린샷에 있는 글자의 이미지를 컴퓨터가 검색하고 복사할 수 있는 텍스트로 바꾸는 기술입니다. "로컬"은 페이지를 웹 서비스로 보내지 않고 내 컴퓨터나 휴대폰에서 앱이 처리한다는 뜻입니다. 일부 앱은 선택 사항인 온라인 기능도 제공하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '화면의 글자: Mac은 {app:trex}, Windows는 {app:text-grab}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '종이 문서를 검색할 수 있는 보관함: 내 서버에서 실행하는 {app:paperless-ngx}.',
       '직접 만든 코드용: {app:docling}(PDF를 Markdown이나 JSON으로) 또는 {app:paddleocr}. Android 휴대폰은 {app:scanly}.',
       'PromptQuorum은 이 앱들을 실행하거나 비교하지 않았으므로, 이 목록은 정확도나 속도에 대해 아무것도 말하지 않습니다.',
+      '브라우저에서 역사 필사본을 전사하고 모델 학습: {app:escriptorium}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**이미지와 PDF용 OCR 툴킷이나 라이브러리:** {app:paddleocr}. {app:rapidocr}는 이미지용 오프라인 라이브러리이자 명령줄 도구이고, {app:kraken}은 Linux와 macOS에서 쓰는 역사적 문자와 비라틴 문자용 OCR 엔진입니다.',
       '**Android 휴대폰으로 스캔:** {app:scanly}.',
       '**OCR 앱 대신 비전 모델:** {app:ollama-vision-models}는 Ollama로 실행하는 비전 모델을 다룹니다. 글자를 얼마나 잘 읽는지는 PromptQuorum이 비교하지 않았습니다.',
+      '**역사 필사본 전사와 자체 모델 학습:** {app:escriptorium}.',
       '**한 가지 기기만 쓸 때:** [Mac](/power-local-llm/best-local-ocr-apps-for-mac), [Windows](/power-local-llm/best-local-ocr-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Scanly는 글자 인식이 휴대폰에서 실행되는 Android용 스캐너 겸 PDF 편집기입니다.** README에는 문서 스캔, 문자 팩을 쓰는 오프라인 OCR, PDF 도구, 바코드 스캔이 계정 없이 동작한다고 적혀 있습니다. 소스 코드는 Apache-2.0이며, 이름과 로고는 이 라이선스에 포함되지 않습니다.',
       skip: 'iPhone이나 컴퓨터를 쓰거나 모든 것이 휴대폰 안에 있어야 한다면 건너뛰십시오. README에 따르면 AI 스캔과 음성 텍스트 변환 기능은 로그인과 호스팅 서비스가 필요합니다.',
     },
+      {
+      slug: 'escriptorium',
+      role: '역사 필사본용 웹 플랫폼',
+      bestFor: '필사본 프로젝트',
+      why: '**eScriptorium은 [프로젝트 페이지](https://escriptorium.eu/about/)에 따르면 역사 필사본을 전사하고 교정 결과로 Kraken 모델을 학습시키는 무료 MIT 라이선스 웹 플랫폼입니다.** 페이지를 영역 분할하고 브라우저에서 본문을 교정한 뒤, 직접 설치한 환경에서 ALTO나 PAGE XML로 내보냅니다.',
+      skip: '스캔 몇 장을 한 번만 읽으려면 건너뛰십시오. 여러 서비스로 구성된 Docker 설치이며, [Docker 가이드](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)는 임시 비밀 키와 admin/admin 계정으로 시작하므로 바꿔야 합니다.',
+    },
   ],
   table: {
-    title: '추천 8선 비교',
+    title: '추천 9선 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '가장 좋은 로컬 OCR 앱은 무엇입니까?', a: '하나뿐인 최고의 앱은 없으며, 무엇으로 시작하는지에 따라 달라집니다. TRex(Mac)와 Text Grab(Windows)은 화면의 글자를 복사하고, OCRmyPDF는 명령줄에서 스캔한 PDF를 검색 가능하게 만들며, Paperless-ngx는 스캔본을 서버에 보관하고, Scanly는 Android에서 스캔합니다. 개발자는 Docling이나 PaddleOCR를 쓸 수 있습니다.' },
-      { q: '이 OCR 앱 중 무료인 것은 무엇입니까?', a: 'OCRmyPDF, Paperless-ngx, Docling, PaddleOCR는 무료로 기록되어 있습니다. Text Grab, Stirling PDF, Scanly는 프리미엄입니다. 제작사에 따르면 TRex는 GitHub에 무료 오픈소스 버전이 있고 Mac App Store에는 유료 버전이 있습니다. 제한과 선택 사항인 유료 부분은 각 리뷰에서 확인하십시오.' },
+      { q: '이 OCR 앱 중 무료인 것은 무엇입니까?', a: 'OCRmyPDF, Paperless-ngx, Docling, PaddleOCR는 무료로 기록되어 있습니다. Text Grab, Stirling PDF, Scanly는 프리미엄입니다. 제작사에 따르면 TRex는 GitHub에 무료 오픈소스 버전이 있고 Mac App Store에는 유료 버전이 있습니다. 제한과 선택 사항인 유료 부분은 각 리뷰에서 확인하십시오. eScriptorium도 무료입니다.' },
       { q: '스캔한 PDF를 검색 가능하게 만들려면 어떻게 합니까?', a: 'OCRmyPDF는 명령줄에서 스캔한 PDF에 텍스트 레이어를 더하고 기본으로 PDF/A를 만듭니다. Stirling PDF는 PDF 도구 중 하나로 OCR을 꼽으며 데스크톱 앱, 브라우저 페이지, 서버로 쓸 수 있습니다. Paperless-ngx는 보관함에 추가한 스캔본에 OCR을 적용합니다.' },
       { q: '스크린샷이나 이미지에서 글자를 복사하려면 어떻게 합니까?', a: 'Mac에서는 TRex, Windows에서는 Text Grab을 쓰십시오. 둘 다 화면의 글자를 복사합니다. eSearch(Windows, macOS, Linux)와 Snow Shot(Windows, macOS)은 OCR이 있는 스크린샷 도구이며, 표에서 둘 다 하이브리드입니다.' },
       { q: '휴대폰에서 쓸 수 있는 OCR 앱은 무엇입니까?', a: '이 페이지의 Android 후보는 Scanly입니다. 오프라인 글자 인식은 휴대폰에서 실행되고, AI 기능은 로그인과 호스팅 서비스가 필요합니다. 표에는 플랫폼에 Android나 iOS가 표시된 태그 앱이 모두 나와 있습니다.' },
@@ -168,6 +177,7 @@ export const copy: ListCopy = {
       'PaddleOCR: [GitHub README](https://github.com/PaddlePaddle/PaddleOCR).',
       'Scanly: [GitHub README](https://github.com/Azyrn/Scanly).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

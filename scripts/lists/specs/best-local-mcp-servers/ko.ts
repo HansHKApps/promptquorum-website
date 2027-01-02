@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI용 MCP 서버·스킬 추천 10선: 파일·메일·코드·브라우저에 연결하기',
-  seoTitle: '로컬 AI용 MCP 서버·스킬 추천 10선: 연결 대상별 정리',
-  metaDescription: '로컬 AI용 MCP 서버와 스킬 도구 10가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.',
-  twitterDescription: '로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 10가지를 가격·플랫폼·라이선스와 함께 정리했습니다.',
-  intro: '로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 10가지로 대부분 다룰 수 있습니다: {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc}, {app:skillspector}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 {N}개를 모두 실었습니다.',
+  title: '로컬 AI용 MCP 서버·스킬 추천 11선: 파일·메일·코드·브라우저에 연결하기',
+  seoTitle: '로컬 AI용 MCP 서버·스킬 추천 11선: 연결 대상별 정리',
+  metaDescription: '로컬 AI용 MCP 서버와 스킬 도구 11가지를 소개합니다. ToolHive, QMD, LocalMCP, Basic Memory, Codanna 등의 접근 범위, 플랫폼, 라이선스를 비교합니다.',
+  twitterDescription: '로컬 AI에는 어떤 MCP 서버와 스킬을 골라야 할까요? 메모, Mac 메일, 코드, 기억, 브라우저, 스킬 점검용 도구 11가지를 가격·플랫폼·라이선스와 함께 정리했습니다.',
+  intro: '로컬 AI 앱에 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 앱이 불러오는 스킬을 점검하는 방법은 다음 11가지로 대부분 다룰 수 있습니다: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc}, {app:skillspector}. 이 목록은 AI 도구가 무엇에 접근해야 하는지에 따라 어떤 것을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 “MCP 서버와 스킬” 태그가 붙은 앱 {N}개를 모두 실었습니다.',
   audience: '로컬 AI 앱이나 코딩 에이전트를 사용하며 파일, 메모, Mac 데이터, 코드, 브라우저, 기억에 대한 접근 권한을 주고 싶고, 불러오는 스킬을 점검하려는 분',
   readTime: '10분 읽기',
   primaryTerm: '로컬 AI MCP 서버 추천',
@@ -25,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 10가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.',
+    one: '로컬 AI 앱이 무엇에 접근할 수 있게 해 주는지를 기준으로 고른 MCP 서버와 스킬 도구 11가지이며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록을 따릅니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓰게 해 주는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. 스킬은 코딩 에이전트가 불러오는 지침(경우에 따라 코드 포함)의 묶음입니다. 둘 다 사용자가 준 권한으로 동작하므로, 이름보다 무엇에 닿을 수 있는지가 더 중요합니다.',
     items: [
       '데이터: 메모와 문서는 {app:qmd}, Mac의 메일과 일정은 {app:localmcp}, 세션을 넘는 기억은 {app:basic-memory}.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '스킬: {app:ecc}는 코딩 에이전트에 도구 모음을 설치하고, {app:skillspector}는 설치 전에 스킬을 점검합니다.',
       '서버 실행: {app:toolhive}는 각 서버를 전용 컨테이너에서 시작합니다.',
       '모든 서버는 사용자가 준 권한으로 동작하므로, 연결하기 전에 무엇에 접근할 수 있는지 확인하십시오.',
+      'API 키 없는 웹 검색: {app:wigolo}.',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**서버를 별도 컨테이너로:** {app:toolhive}. **여러 서버를 하나의 주소로:** {app:mcphub} 또는 {app:agentgateway}.',
       '**로컬 모델의 웹 검색:** [web-search-mcp 리뷰](/power-local-llm/web-search-mcp-review)를 참고하십시오. [GitHub 저장소](https://github.com/mrkrsl/web-search-mcp)에서 마지막 커밋이 2025년 8월이므로, 의존하기 전에 프로젝트 상태를 확인하십시오.',
       '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [오프라인 사용](/power-local-llm/best-local-mcp-servers-offline), [Linux](/power-local-llm/best-local-mcp-servers-for-linux)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
+      '**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**Tabroost는 탭 절전 도구이며 Windows 도우미는 MCP 서버이기도 해서, AI 클라이언트가 모델이나 렌더링을 시작하기 전에 여유 RAM을 요청할 수 있습니다.** [개발사의 AI 도구 안내](https://ohteq.com/tabroost/ai-tools/)에 도구 다섯 가지와 Claude Code용 한 줄 설정이 있으며, 내린 탭은 클릭하면 돌아옵니다.',
       skip: 'GPU 메모리가 부족하거나 Windows를 쓰지 않는다면 건너뛰세요. Tabroost는 GPU 메모리를 비우지 않고, 도우미는 Windows 전용이며, 로드된 탭 압축은 유료이고 소스 코드는 공개되지 않았습니다.',
     },
+    {
+      slug: 'wigolo',
+      role: 'API 키 없이 쓰는 에이전트용 웹 검색·가져오기',
+      bestFor: 'AI 에이전트를 위한 실시간 웹 검색',
+      why: '**Wigolo는 API 키 없이 AI 에이전트에 내 컴퓨터에서의 웹 검색, 페이지 가져오기, 크롤링을 제공하는 AGPL-3.0 무료 MCP 서버입니다.** [README](https://github.com/KnockOutEZ/wigolo#readme)에 따르면 검색 순위 지정, 임베딩, 캐시는 내 컴퓨터에 남고, Ollama를 통한 로컬 모델은 선택 사항이며, Node.js 22 이상에서 `npx wigolo init`으로 설치합니다.',
+      skip: '오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.',
+    },
   ],
   table: {
-    title: '추천 10선 비교',
+    title: '추천 11선 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -168,7 +177,7 @@ export const copy: ListCopy = {
       { q: '스킬과 MCP 서버는 무엇이 다릅니까?', a: '스킬은 Claude Code나 Codex 같은 코딩 에이전트가 절차를 따르기 위해 불러오는 지침(경우에 따라 코드 포함)의 묶음입니다. MCP 서버는 반대로 에이전트가 호출하는 도구와 데이터를 제공합니다. 둘 다 사용자가 준 권한으로 동작하므로, SkillSpector는 스킬을 점검하고 ToolHive는 서버를 격리합니다.' },
       { q: 'MCP 서버를 설치해도 안전합니까?', a: '자동으로 안전하지는 않습니다. 로컬 MCP 서버는 사용자 계정의 권한으로 실행되므로, 결함이 있거나 악의적인 서버는 파일을 읽거나 명령을 실행할 수 있습니다. 공식 MCP 보안 지침은 접근 제한과, 명령 실행 전 동의를 권고합니다. 제작사의 페이지에서 설치하고, 서버가 무엇에 접근할 수 있는지 읽고, 필요한 만큼의 가장 좁은 권한만 주십시오.' },
       { q: 'MCP 서버가 제 데이터를 어딘가로 보냅니까?', a: '로컬 서버는 자신의 컴퓨터에서 실행되지만, 연결한 AI 클라이언트는 서버가 돌려준 내용을 받아 호스팅 모델에 넘길 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 일부 기능에서 클라우드 서비스를 쓸 수 있습니다.' },
-      { q: '로컬 모델에 웹 검색을 제공하는 MCP 서버는 무엇입니까?', a: '디렉터리에는 이 용도로 web-search-mcp가 올라 있습니다. [README](https://github.com/mrkrsl/web-search-mcp#readme)는 로컬 모델에 웹 검색과 페이지 내용 추출을 제공하는, 로컬에서 호스팅하는 MCP 서버라고 설명하며 LM Studio와 LibreChat으로 개발·테스트했다고 밝힙니다. 저장소에서 마지막 커밋이 2025년 8월이므로 [리뷰](/power-local-llm/web-search-mcp-review)를 읽고 의존하기 전에 프로젝트 상태를 확인하십시오. Browser MCP로도 로그인한 브라우저에서 작업할 수 있습니다.' },
+      { q: '로컬 모델에 웹 검색을 제공하는 MCP 서버는 무엇입니까?', a: '디렉터리에는 이 용도로 web-search-mcp가 올라 있습니다. [README](https://github.com/mrkrsl/web-search-mcp#readme)는 로컬 모델에 웹 검색과 페이지 내용 추출을 제공하는, 로컬에서 호스팅하는 MCP 서버라고 설명하며 LM Studio와 LibreChat으로 개발·테스트했다고 밝힙니다. 저장소에서 마지막 커밋이 2025년 8월이므로 [리뷰](/power-local-llm/web-search-mcp-review)를 읽고 의존하기 전에 프로젝트 상태를 확인하십시오. Browser MCP로도 로그인한 브라우저에서 작업할 수 있습니다. 추천 앱 중 하나인 Wigolo도 README에 따르면 API 키 없이 웹 검색을 제공합니다.' },
       { q: 'Ollama나 LM Studio 같은 로컬 모델과 함께 쓸 수 있는 서버는 무엇입니까?', a: '모델은 서버가 아니라 연결한 클라이언트에서 실행되므로, MCP와 자신의 로컬 모델을 지원하는 클라이언트를 고르십시오. ToolHive는 설정할 수 있는 클라이언트로 LM Studio를 꼽고, [Ollama와 MCP 설정 가이드](/power-local-llm/local-ai-agents-with-mcp)는 Ollama용 클라이언트를 다룹니다. SkillSpector처럼 자체 분석을 위해 로컬 모델을 호출할 수 있는 서버도 있습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 링크는 수수료를 발생시키지 않습니다.' },
     ],

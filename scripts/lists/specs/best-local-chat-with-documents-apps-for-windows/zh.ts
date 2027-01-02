@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 文档对话应用推荐：9 款可在电脑上向自己的 PDF 和文件提问的应用',
-  seoTitle: 'Windows 本地 PDF 对话应用推荐：9 款文档问答',
-  metaDescription: 'Windows 电脑上可向自己的 PDF 和文件提问的 9 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。',
-  twitterDescription: '想和自己的 PDF 与文件对话，该选哪款 Windows 应用？我们按文件类型、内存需求和价格对比了 9 款应用，信息来自开发者页面和应用记录。',
-  intro: '9 款应用涵盖了在 Windows 电脑上向自己的文件提问的主要方式：{app:vow-ask-your-files}、{app:anythingllm}、{app:erudi}、{app:compunity}、{app:surfsense}、{app:better-vault}、{app:qube} 和 {app:hilbertraum}。本列表针对 Windows 电脑；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和[安卓](/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 {N} 款 Windows 应用。第九款是 {app:dognugget}，适合想查看答案依据页面的小型事务所。',
+  title: 'Windows 本地 AI 文档对话应用推荐：10 款可在电脑上向自己的 PDF 和文件提问的应用',
+  seoTitle: 'Windows 本地 PDF 对话应用推荐：10 款文档问答',
+  metaDescription: 'Windows 电脑上可向自己的 PDF 和文件提问的 10 款应用：Vow Ask Your Files、AnythingLLM、Erudi 等。对比文件类型、内存需求和价格，信息来自开发者页面。',
+  twitterDescription: '想和自己的 PDF 与文件对话，该选哪款 Windows 应用？我们按文件类型、内存需求和价格对比了 10 款应用，信息来自开发者页面和应用记录。',
+  intro: '10 款应用涵盖了在 Windows 电脑上向自己的文件提问的主要方式：{app:vow-ask-your-files}、{app:anythingllm}、{app:erudi}、{app:compunity}、{app:surfsense}、{app:better-vault}、{app:qube} 和 {app:hilbertraum}。本列表针对 Windows 电脑；其他设备上的同类做法，请看[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)，以及 [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) 和[安卓](/power-local-llm/best-local-chat-with-documents-apps-for-android)列表。价格、平台、许可证和最近更新来自每款应用在目录中的记录，文末的表格列出了带有文档对话标签的全部 {N} 款 Windows 应用。第十款是 {app:dognugget}，适合想查看答案依据页面的小型事务所。{app:elephas} 也在推荐之列：这是一款带页码引用的付费应用，默认模式使用厂商的云端。',
   audience: '想向自己的 PDF 和文件提问、并倾向于在电脑上运行模型的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 文档对话应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9 款 Windows 应用按文件类型、内存需求、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。',
+    one: '10 款 Windows 应用按文件类型、内存需求、价格和运行位置挑选，平台、价格和许可证读取自每款应用的目录记录。',
     plain: '与文档对话，指的是添加 PDF 或其他文件后，向应用提问，应用根据文件文本回答。“本地”指应用用已下载的模型在你自己的电脑上完成这些工作，而不是把文件发送给网络服务。有些应用也能连接远程模型服务商，请查看“运行方式”一列。',
     items: [
       '无需额外下载模型即可搜索文件夹，并显示匹配句子及其文件和页码：{app:vow-ask-your-files}。免费的一体化工作区应用：{app:anythingllm}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '自选模型，本地或远程：{app:surfsense} 和 {app:better-vault}。可检查的编号回答：{app:qube}。',
       '在 8 GB 内存的电脑上用 OCR 处理扫描 PDF 和照片：{app:hilbertraum}。',
       '其他设备：请看 [Mac 列表](/power-local-llm/best-local-chat-with-documents-apps-for-mac)和[安卓列表](/power-local-llm/best-local-chat-with-documents-apps-for-android)。',
+      '带页码引用的付费应用；默认云端 AI，可改用本地 AI：{app:elephas}。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**自带模型，本地或远程：**{app:surfsense} 和 {app:better-vault} 让你自选；远程模型会收到你发送的文本。',
       '**扫描的 PDF 和照片：**{app:hilbertraum} 和 {app:surfsense} 列出了 OCR，{app:vow-ask-your-files} 在付费版中列出；其他应用请先用一个扫描文件试一试。',
       '**内存较小的电脑：**{app:hilbertraum} 把 8 GB 列为最低要求，而 {app:erudi}、{app:compunity} 和 {app:qube} 列出 16 GB。',
+      '**Mac 或 Windows 上带页码引用的付费应用：**{app:elephas}；默认是厂商云端，请切换到 Local AI。',
       '**Windows 上的通用对话，文档只是众多功能之一：**请看 [Windows 应用列表](/power-local-llm/best-local-ai-apps-for-windows)。',
     ],
   },
@@ -110,18 +112,25 @@ export const copy: ListCopy = {
       why: '**DogNugget 是面向物业、工程和会计事务所的闭源应用，根据你的文件作答并打开依据页面。**[开发者网站](https://dognugget.app/)列出 Windows 10/11 和 8 GB 内存，称 AI 在你的电脑上运行，办公套装一次性 199 美元，最多 10 台电脑。',
       skip: '如果你想要免费、开源应用或试用版，请跳过。[设置文档](https://dognugget.app/docs)称应用在首次启动时及之后不时在线核验授权码。',
     },
+      {
+      slug: 'elephas',
+      role: '带页码引用的付费应用，默认走云端',
+      bestFor: '带引用的回答、付费应用',
+      why: '**Elephas 是面向 64 位（x64）Windows 10 22H2 或 11 的闭源付费应用，从 Microsoft Store 安装；据[厂商](https://elephas.app)介绍，每个回答都会引用原文段落及其页码、幻灯片或工作表。** 其[文档](https://elephas.app/docs/ai-options/choose-a-local-model)介绍了可在设置中选择的本地 AI 模式，使用 Qwen 模型。',
+      skip: '默认使用厂商的云端 AI：该模式下你的问题和相关段落会发送到云端。如果私密文件必须留在电脑上，请在添加之前于 Settings > AI 中选择 Local AI。如果想要免费或开源应用，或完全不需要联网的应用，请跳过：登录和套餐验证需要网络连接。',
+    },
   ],
   table: {
-    title: '9 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '按文件类型、内存、价格和运行位置选择',
     items: [
-      '**先看你的 Windows 版本和处理器。**Vow Ask Your Files 列出 64 位的 Windows 10（1809 或更高版本）和 11，Erudi 列出 64 位的 Windows 10 或 11，AnythingLLM 列出 x64 和 Arm 安装包。',
+      '**先看你的 Windows 版本和处理器。**Vow Ask Your Files 列出 64 位的 Windows 10（1809 或更高版本）和 11，Erudi 列出 64 位的 Windows 10 或 11，AnythingLLM 列出 x64 和 Arm 安装包。Elephas 列出的是 64 位（x64）Windows 10 22H2 或 11。',
       '**让应用匹配你的文件类型。**Vow Ask Your Files、SurfSense 和 better-vault 列出了 Word、Excel 和 PowerPoint 文件，Erudi 列出 .pdf、.docx、.xlsx、.csv、.txt 和 .md 文件，Qube 列出 PDF、EPUB 和文本。',
-      '**决定你想怎么付费。**“价格”一列显示免费或免费增值；据其页面，Vow Ask Your Files 的付费版是一次性付款。',
-      '**确认工作在哪里完成。**“运行方式”一列显示本地或混合；AnythingLLM、SurfSense 和 better-vault 也能使用远程模型，所以依赖之前请先看你选择的模型。',
+      '**决定你想怎么付费。**“价格”一列显示免费、免费增值或付费；据其页面，Vow Ask Your Files 的付费版是一次性付款。',
+      '**确认工作在哪里完成。**“运行方式”一列显示本地或混合；AnythingLLM、SurfSense 和 better-vault 也能使用远程模型，所以依赖之前请先看你选择的模型。Elephas 默认使用厂商云端，请改选 Local AI。',
       '**为首次下载模型和你的内存做好准备。**HilbertRaum 把 8 GB 列为最低要求，Qube 列出 16 GB，Erudi 和 Compunity 推荐 16 GB，请查看你所选应用的页面。',
       '**谨慎阅读更新日期。**超过三个月没有更新的应用，其卡片会带警告；若是推荐应用，本页也会显示警告。',
     ],
@@ -144,7 +153,7 @@ export const copy: ListCopy = {
       '**以为每款 Windows 应用都能在 Windows on Arm 上运行。**AnythingLLM 列出了 Arm 安装包，而 Vow Ask Your Files、Erudi 和 Qube 列出的是 64 位或 x64，下载前请先确认处理器。',
       '**指望大模型在很小的内存里运行。**HilbertRaum 把 8 GB 列为最低要求，Qube 列出 16 GB，Erudi 列出显存 8 GB 的显卡或 16 GB 内存；请把你的电脑与应用页面对照。',
       '**把扫描的 PDF 当作文本 PDF。**扫描页是图片，只有部分开发者列出了 OCR：HilbertRaum 和 SurfSense 列出了，Vow Ask Your Files 在付费版中列出；依赖某个应用处理扫描件之前，请先用一个扫描文件试一试。',
-      '**以为“本地”适用于所有设置。**请查看“运行方式”一列和模型设置：AnythingLLM、SurfSense 和 better-vault 也能使用远程模型，远程模型会收到你发送的文本。',
+      '**以为“本地”适用于所有设置。**请查看“运行方式”一列和模型设置：AnythingLLM、SurfSense 和 better-vault 也能使用远程模型，远程模型会收到你发送的文本。Elephas 默认使用厂商云端，请改选 Local AI。',
       '**不打开源文件就相信回答。**即使是会显示页码的应用，也可能读错表格或段落，所以重要的数字和引文请对照原文核实，处理含有他人个人数据的文档时要格外小心。本页是一般性信息，不构成法律意见。',
       '**跳过开发者对未签名应用的步骤。**HilbertRaum 称其版本未签名，所以 Windows 在首次启动时可能会警告；请只从开发者自己的页面或代码仓库下载，并按其说明操作。',
     ],
@@ -153,10 +162,10 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '在 Windows 上本地与文档对话，哪款应用最好？', a: '这取决于你的文件类型、内存和付费方式。Vow Ask Your Files 是仅限 Windows、无需下载模型就能搜索文件夹的选择，AnythingLLM 是免费的一体化工作区应用，Erudi 能读取整个文件夹，SurfSense 和 better-vault 让你自选模型。上面的推荐给出了各自的理由。' },
-      { q: '这些应用不联网也能用吗？', a: 'Vow Ask Your Files 的开发者称，读取文件、搜索索引和两个模型都在本地运行，应用可离线使用。Erudi、Compunity 和 HilbertRaum 的开发者称，模型下载完成后应用可离线使用。下载模型、检查更新或使用可选的远程模型需要联网，“运行方式”一列显示本地或混合。' },
-      { q: '这些 Windows 应用中哪些是免费的？', a: 'AnythingLLM、Erudi、SurfSense 和 HilbertRaum 记录为免费。Vow Ask Your Files、Compunity、Qube 和 better-vault 记录为免费增值，据开发者称，免费版之外还有付费选项。限制和可选的付费部分请查看各应用的评测。' },
-      { q: '我可以对哪些文件类型提问？', a: '因应用而异。Vow Ask Your Files 列出 PDF、Word、Excel、PowerPoint、OpenDocument、文本、Markdown、CSV 和 EPUB，Erudi 列出 .pdf、.docx、.xlsx、.csv、.txt 和 .md，Qube 列出 PDF、EPUB 和文本，better-vault 列出 PDF、Word、Excel、PowerPoint、EPUB、Markdown 和 CSV。你自己的文件是否支持，请查看每条推荐中链接的开发者页面。' },
-      { q: '这些应用能在 Windows on Arm 上运行吗？', a: 'AnythingLLM 列出了 x64 和 Arm 的 Windows 安装包。Vow Ask Your Files、Erudi 和 Qube 列出的是 64 位或 x64 的 Windows，其他应用在为本列表读取的页面中没有提到 Arm 版本。下载前请再看一次开发者页面，因为支持情况可能变化。' },
+      { q: '这些应用不联网也能用吗？', a: 'Vow Ask Your Files 的开发者称，读取文件、搜索索引和两个模型都在本地运行，应用可离线使用。Erudi、Compunity 和 HilbertRaum 的开发者称，模型下载完成后应用可离线使用。下载模型、检查更新或使用可选的远程模型需要联网，“运行方式”一列显示本地或混合。Elephas 的登录和套餐验证需要联网，默认模式使用厂商云端。' },
+      { q: '这些 Windows 应用中哪些是免费的？', a: 'AnythingLLM、Erudi、SurfSense 和 HilbertRaum 记录为免费。Vow Ask Your Files、Compunity、Qube 和 better-vault 记录为免费增值，据开发者称，免费版之外还有付费选项。限制和可选的付费部分请查看各应用的评测。Elephas 是付费应用。' },
+      { q: '我可以对哪些文件类型提问？', a: '因应用而异。Vow Ask Your Files 列出 PDF、Word、Excel、PowerPoint、OpenDocument、文本、Markdown、CSV 和 EPUB，Erudi 列出 .pdf、.docx、.xlsx、.csv、.txt 和 .md，Qube 列出 PDF、EPUB 和文本，better-vault 列出 PDF、Word、Excel、PowerPoint、EPUB、Markdown 和 CSV。你自己的文件是否支持，请查看每条推荐中链接的开发者页面。Elephas 列出 PDF、Office 文件、Markdown、纯文本、CSV、HTML、EPUB 和含文字的图片。' },
+      { q: '这些应用能在 Windows on Arm 上运行吗？', a: 'AnythingLLM 列出了 x64 和 Arm 的 Windows 安装包。Vow Ask Your Files、Erudi 和 Qube 列出的是 64 位或 x64 的 Windows，其他应用在为本列表读取的页面中没有提到 Arm 版本。下载前请再看一次开发者页面，因为支持情况可能变化。Elephas 列出的是 64 位（x64）Windows 10 22H2 或 11。' },
       { q: '我需要多少内存？', a: '取决于应用和模型。HilbertRaum 把 8 GB 列为最低要求，Qube 列出 16 GB，Erudi 和 Compunity 推荐 16 GB，Erudi 还列出了显存 8 GB 的显卡。具体数字见每条推荐中链接的开发者页面。' },
       { q: '这与上级页面的桌面应用有什么不同？', a: '上级页面[内置 RAG 的本地 AI 应用](/power-local-llm/local-ai-app-with-built-in-rag)在一般桌面电脑上对比 AnythingLLM、LM Studio 和 Jan。本页列出写明有 Windows 版本的应用，而 AnythingLLM 是两页都出现的唯一应用。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会带来佣金。' },
@@ -167,6 +176,7 @@ export const copy: ListCopy = {
     items: [
       '每款应用的官方网站、README 或文档，已在其推荐和 PromptQuorum 评测中附上链接。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

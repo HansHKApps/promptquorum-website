@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 OCR 应用推荐：截图、扫描件和 PDF 的 8 款选择',
-  seoTitle: 'Windows 本地 OCR 应用推荐：8 款文字识别工具',
-  metaDescription: 'Windows 上的 8 款本地 OCR 应用：Text Grab、Snow Shot、eSearch、OCRmyPDF、PaddleOCR 等，逐一列出 Windows 版本、安装方式和许可证。',
-  twitterDescription: 'Windows 电脑上该选哪款 OCR 应用？8 款可在你自己的电脑上把截图、扫描件和 PDF 转成文字的应用，按 Windows 版本、处理器和安装方式整理，信息来自应用记录。',
-  intro: '在 Windows 电脑上从截图、扫描件和 PDF 中提取文字，主要有 8 款应用可选：{app:text-grab}、{app:snow-shot}、{app:esearch}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:paddleocr} 和 {app:mineru}。本榜单只针对 Windows；覆盖所有设备的选择见[全平台 OCR 榜单](/power-local-llm/best-local-ocr-apps)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了全部 {N} 款可从图片和文档中读取文字、已有评测的 Windows 应用。',
+  title: 'Windows 本地 OCR 应用推荐：截图、扫描件和 PDF 的 9 款选择',
+  seoTitle: 'Windows 本地 OCR 应用推荐：9 款文字识别工具',
+  metaDescription: 'Windows 上的 9 款本地 OCR 应用：Text Grab、Snow Shot、eSearch、OCRmyPDF、PaddleOCR 等，逐一列出 Windows 版本、安装方式和许可证。',
+  twitterDescription: 'Windows 电脑上该选哪款 OCR 应用？9 款可在你自己的电脑上把截图、扫描件和 PDF 转成文字的应用，按 Windows 版本、处理器和安装方式整理，信息来自应用记录。',
+  intro: '在 Windows 电脑上从截图、扫描件和 PDF 中提取文字，主要有 9 款应用可选：{app:text-grab}、{app:snow-shot}、{app:esearch}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:paddleocr} 和 {app:mineru}。本榜单只针对 Windows；覆盖所有设备的选择见[全平台 OCR 榜单](/power-local-llm/best-local-ocr-apps)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了全部 {N} 款可从图片和文档中读取文字、已有评测的 Windows 应用。{app:escriptorium} 也在推荐之列，用于转写历史手稿。',
   audience: '想用运行在自己电脑上的软件，把截图、扫描页和 PDF 转成文字的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 本地 OCR 应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款 Windows OCR 应用按起点（屏幕、扫描 PDF、自己的代码）、Windows 版本、处理器和安装方式挑选，价格、平台和许可证读取自各应用的目录记录。',
+    one: '这 9 款 Windows OCR 应用按起点（屏幕、扫描 PDF、自己的代码）、Windows 版本、处理器和安装方式挑选，价格、平台和许可证读取自各应用的目录记录。',
     plain: 'OCR（光学字符识别）把截图、扫描件或照片中文字的图像转成可搜索、可复制的文字。“本地”指应用在你自己的电脑上完成这件事，而不是把页面发送给网络服务。有几款应用还提供可选的在线功能，所以请查看“运行方式”一列。',
     items: [
       '屏幕上的文字：{app:text-grab}、{app:snow-shot} 和 {app:esearch}。屏幕文字加翻译：{app:click-n-translate}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '自己写代码：处理文档用 {app:docling} 和 {app:mineru}，处理图片和 PDF 用 {app:paddleocr}。',
       '先确认你的 Windows 版本和处理器：{app:snow-shot} 列出 x64 和 ARM64，{app:click-n-translate} 列出 x64，{app:esearch} 列出 Windows 10 和 11，但不含 Windows 7 和 8。',
       'PromptQuorum 没有运行或测评这些应用，因此本榜单不涉及识别准确率或速度。',
+      '在浏览器中转写历史手稿并训练模型：{app:escriptorium}。',
     ],
   },
   which: {
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**用 Windows OCR API 读取 Windows 屏幕上的文字：**{app:text-grab}。**面向 x64 和 ARM64、带本地 OCR 的截图和录屏工具：**{app:snow-shot}。**面向 Windows 10 和 11、带离线 OCR 引擎的截图工具：**{app:esearch}。',
       '**屏幕文字加翻译：**{app:click-n-translate}，列出了 x64 上的 Windows 10 和 11。Windows 自身也有工具，即 PowerToys 的 Text Extractor，以及 Windows 11 中截图工具的文本操作，详见常见问题。',
       '**在命令行处理扫描 PDF：**{app:ocrmypdf}，需要 Tesseract 和 Ghostscript，或在 WSL 或 Docker 中运行。{app:stirling-pdf} 列出了 Windows，但[其关于桌面工具在哪里运行的文档](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)把 OCR 列入通常需要 Stirling Cloud 或服务器的工具，请查看“运行方式”一列。',
+      '**转写历史手稿并训练自己的模型：**{app:escriptorium}。',
       '**把 PDF 和 Office 文件转成 Markdown 或 JSON，供自己的代码使用：**{app:docling} 和 {app:mineru}（后者列出了 Windows 上兼容硬件的 GPU 加速）。{app:paddleocr} 读取图片和 PDF，{app:rapidocr} 和 {app:marker} 是另外两个库；[本地 PDF 解析器对比](/power-local-llm/local-pdf-parsers-compared)把这些解析器并排比较。',
       '**较旧的 Windows 或 Windows on ARM：**请核对各开发者的页面，因为在这里使用的来源中，只有 {app:snow-shot} 和 {app:docling} 列出了 ARM64，而 {app:esearch} 称不支持 Windows 7 和 8。',
       '**其他设备或用途：**[Mac OCR 榜单](/power-local-llm/best-local-ocr-apps-for-mac)；用[最佳本地 AI 搜索应用](/power-local-llm/best-local-ai-search-apps)搜索你抓取的内容；用 [Windows 本地 AI 文档对话应用推荐](/power-local-llm/best-local-chat-with-documents-apps-for-windows)向 PDF 提问；下一步可看[最佳离线翻译应用](/power-local-llm/best-offline-translation-apps)。',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**MinerU 是一款文档解析器，可把 PDF、Office 文件和图片转换成 Markdown 等格式，并为扫描件提供 OCR。**其 [README](https://github.com/opendatalab/MinerU) 称在 Windows 上，兼容的 Intel、AMD 和 NVIDIA 硬件可使用 GPU 加速，基础包支持本地 CPU 推理，需要 Python 3.11 至 3.14，用 uv 安装，并会在首次使用时下载所需的模型。',
       skip: '如果你需要单纯的 Apache-2.0 许可证，或想要带窗口的应用，请跳过它：README 称其许可证基于 Apache 2.0 并附加了条件，所以商业使用前请先阅读这些条件；NVIDIA CUDA 加速则需要另行安装 CUDA 和支持 CUDA 的 PyTorch 版本。',
     },
+      {
+      slug: 'escriptorium',
+      role: '面向历史手稿的网页平台',
+      bestFor: '手稿项目',
+      why: '**eScriptorium 是免费、采用 MIT 许可的历史手稿转写网页平台；在 Windows 上通过 WSL 运行，并非原生 Windows 应用。** 其 [README](https://gitlab.com/scripta/escriptorium) 列出带 WSL 的 Windows，[项目页面](https://escriptorium.eu/about/)介绍了在浏览器中进行版面分割、转写和训练 Kraken 模型。',
+      skip: '如果只是处理几张零散扫描件，请跳过：它是包含多个服务的 Docker 部署，[Docker 指南](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)默认使用占位密钥和 admin/admin 账户，应当修改。',
+    },
   ],
   table: {
-    title: '8 款推荐对比',
+    title: '9 款推荐对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**从你手头有的东西入手。**屏幕上可见的内容、扫描 PDF、一个图片文件夹和一堆报告需要不同的应用，上面的每一行都由此出发。',
       '**核对你的 Windows 版本和处理器。**开发者各自写明了限制：Text Grab 列出 Windows 10 或更高版本，eSearch 列出 Windows 10 和 11 而不含 Windows 7 和 8，Click’n’Translate 列出 x64 上的 Windows 10 和 11，Snow Shot 列出 x64 和 ARM64，OCRmyPDF 只支持 64 位软件。',
-      '**选一种你习惯的安装方式。**Text Grab 列出 Microsoft Store、GitHub、Scoop 和 Chocolatey，Snow Shot 和 Click’n’Translate 是安装程序或便携 ZIP，eSearch 是 winget 或安装程序，OCRmyPDF 是 winget 或 Chocolatey 加手动安装的 Ghostscript，或者 WSL 或 Docker，Docling 是 pip，MinerU 是 uv，PaddleOCR 有自己的安装文档。',
+      '**选一种你习惯的安装方式。**Text Grab 列出 Microsoft Store、GitHub、Scoop 和 Chocolatey，Snow Shot 和 Click’n’Translate 是安装程序或便携 ZIP，eSearch 是 winget 或安装程序，OCRmyPDF 是 winget 或 Chocolatey 加手动安装的 Ghostscript，或者 WSL 或 Docker，Docling 是 pip，MinerU 是 uv，PaddleOCR 有自己的安装文档。eScriptorium 通过 WSL 运行，从其 GitLab 仓库安装。',
       '**确认处理在哪里进行。**“运行方式”一列显示“本地”或“混合”。混合应用也可以使用在线服务，另有几款推荐提供翻译、表格识别或在线 OCR 引擎等可选的在线功能。',
       '**确认语言和模型。**据 Text Grab 的 README，其 Windows OCR 的语言取决于 Windows 中已安装的语言包，OCRmyPDF 通过选项指定语言，MinerU 在首次使用时下载模型。在依赖某款应用之前，先用你自己的几页文档试一试。',
       '**查看更新日期。**超过三个月没有更新的应用，会在目录卡片和表格中带有警告。',
@@ -151,7 +160,7 @@ export const copy: ListCopy = {
       { q: '这些应用中哪些使用 Windows 的 OCR 引擎？', a: '据 README，Text Grab 把 Windows OCR API 作为大多数用户的默认捕获方式，并提供 Tesseract 作为替代；Click’n’Translate 把 Windows OCR 列为其 OCR 引擎之一。eSearch 的 README 描述了基于 PaddleOCR 的离线引擎，OCRmyPDF 的简介称它使用 Tesseract。' },
       { q: '这些 OCR 应用中哪些可以在 Windows on ARM 上使用？', a: 'Snow Shot 的 README 列出了 x64 和 ARM64 的 Windows，Docling 的安装指南列出了 arm64。Click’n’Translate 的网站列出了 x64，没有提到 ARM，OCRmyPDF 的安装页面也没有提到 ARM，所以其他应用请到各开发者页面核对。' },
       { q: '如何在 Windows 上让扫描的 PDF 可搜索？', a: 'OCRmyPDF 在命令行中为扫描 PDF 添加文字层，其安装页面为原生 Windows 列出了 Tesseract、Ghostscript 和 uv，或者 WSL 或 Docker。Docling 返回的是 Markdown、HTML 或 JSON，而不是可搜索的 PDF，Text Grab 的 README 称它可以扫描文件夹中的图片和 PDF。' },
-      { q: '这些 Windows OCR 应用从哪里下载？', a: '视应用而定。Text Grab 列出 Microsoft Store、GitHub Releases、Scoop 和 Chocolatey，Snow Shot 和 Click’n’Translate 是安装程序或便携 ZIP，eSearch 是 winget 或开发者网站上的安装程序，OCRmyPDF 是 winget 或 Chocolatey 加 Ghostscript，Docling 是 pip，MinerU 是 uv，PaddleOCR 有自己的安装文档。商店页面和包名会变化，请打开每个推荐中链接的开发者页面，查看当前的安装方式。' },
+      { q: '这些 Windows OCR 应用从哪里下载？', a: '视应用而定。Text Grab 列出 Microsoft Store、GitHub Releases、Scoop 和 Chocolatey，Snow Shot 和 Click’n’Translate 是安装程序或便携 ZIP，eSearch 是 winget 或开发者网站上的安装程序，OCRmyPDF 是 winget 或 Chocolatey 加 Ghostscript，Docling 是 pip，MinerU 是 uv，PaddleOCR 有自己的安装文档。商店页面和包名会变化，请打开每个推荐中链接的开发者页面，查看当前的安装方式。eScriptorium 通过 WSL 运行，从其 GitLab 仓库安装。' },
       { q: '为什么安装其中一些应用时 Windows 会发出警告？', a: '据 [Click’n’Translate 的网站](https://translate.clickn.dev/zh-CN/)，其 Windows 版使用自签名证书，所以首次启动时 SmartScreen 可能会发出警告；网站称这是信誉警告而不是杀毒软件的检测结果，并且只建议对你信任的文件选择“更多信息”再选“仍要运行”。据 eSearch 的 README，大多数 Windows 用户在安装后会被提示下载一个依赖库。请只从开发者自己的页面下载，并在继续之前读完每一条提示。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会带来佣金。' },
     ],
@@ -170,6 +179,7 @@ export const copy: ListCopy = {
       'Stirling PDF：[关于桌面工具在哪里运行的文档](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)。',
       '[Microsoft 的 PowerToys Text Extractor 页面](https://learn.microsoft.com/zh-cn/windows/powertoys/text-extractor)和 [Microsoft 的截图工具页面](https://support.microsoft.com/zh-cn/windows/apps/use-snipping-tool-to-capture-screenshots)：常见问题中提到的内置工具。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

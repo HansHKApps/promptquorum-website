@@ -1,6 +1,10 @@
 {
   "_comment": "Articles exempt from scripts/validate-local-currency.mjs. Key = article file path, value = { reason, date }. Allowed ONLY when every US-dollar price in the EN block is billed by the vendor in USD only (SaaS plans, API prices) so R1 keeps it in USD. The reason (25+ characters) names the prices and who bills them. Never use it for hardware, shop or retail prices, and never for pages where a local price exists. Each entry is reported as 'currency: n/a (allowlisted)' in the run report.",
   "entries": {
+    "src/lib/power-local-llm/articles/elephas-review.ts": {
+      "reason": "Elephas Personal, Professional and Team subscriptions are billed by the maker in US dollars only (US$19, US$29, US$180, US$288).",
+      "date": "2027-01-02"
+    },
     "src/lib/power-local-llm/articles/vocaldi-review.ts": {
       "reason": "The only dollar amount is Vocaldi's own licence price (US$29.99 once), listed by the maker in US dollars and sold through Polar; no hardware or retail prices.",
       "date": "2027-01-01"
@@ -378,6 +382,14 @@
     "src/lib/power-local-llm/articles/uncensored-ai-writing-cloud.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan and credit prices of aiWriter.ai, Sudowrite, Novelcrafter, Genesis Writer and Underfiction; no hardware or shop prices.",
       "date": "2027-01-01"
+    },
+    "src/lib/power-local-llm/articles/paritok-review.ts": {
+      "reason": "All dollar amounts are Paritok's hosted compression price, credit and top-up limits, billed by Paritok in US dollars only; no hardware or retail prices.",
+      "date": "2027-01-02"
+    },
+    "src/lib/power-local-llm/articles/laminar-review.ts": {
+      "reason": "All dollar amounts are Laminar Cloud plan and overage prices, listed and billed by LMNR AI, Inc. in US dollars only; no hardware or retail prices.",
+      "date": "2027-01-02"
     }
   }
 }

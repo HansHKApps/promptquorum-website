@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores agentes de IA local: 10 opciones para tareas de varios pasos y automatización',
-  seoTitle: 'Mejores agentes de IA local: 10 opciones para tareas',
-  metaDescription: 'Diez agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.',
-  twitterDescription: '¿Qué agente de IA local elegir? Diez apps para tareas de varios pasos en tu ordenador o servidor, con plataformas, precio, licencia y el comportamiento de aprobación y sandbox que documentan sus creadores.',
-  intro: 'Diez apps cubren casi todas las formas de dejar que un agente de IA local haga tareas de varios pasos en tu propio ordenador o servidor: {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} y {app:deerflow}. Esta lista te dice cuál elegir, dónde funciona y cuánto puede hacer por su cuenta. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps con la etiqueta de agentes autónomos.',
+  title: 'Mejores agentes de IA local: 11 opciones para tareas de varios pasos y automatización',
+  seoTitle: 'Mejores agentes de IA local: 11 opciones para tareas',
+  metaDescription: 'Once agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.',
+  twitterDescription: '¿Qué agente de IA local elegir? Once apps para tareas de varios pasos en tu ordenador o servidor, con plataformas, precio, licencia y el comportamiento de aprobación y sandbox que documentan sus creadores.',
+  intro: 'Once apps cubren casi todas las formas de dejar que un agente de IA local haga tareas de varios pasos en tu propio ordenador o servidor: {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} y {app:deerflow}. Esta lista te dice cuál elegir, dónde funciona y cuánto puede hacer por su cuenta. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps con la etiqueta de agentes autónomos.',
   audience: 'Personas que quieren un agente que haga tareas de varios pasos en su propio ordenador o servidor y quieren saber a qué puede acceder cada uno',
   readTime: '9 min de lectura',
   primaryTerm: 'agentes de IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Diez agentes de IA local elegidos por dónde funcionan y cuánto pueden hacer por su cuenta; el precio, las plataformas y la licencia se leen del registro de cada app.',
+    one: 'Once agentes de IA local elegidos por dónde funcionan y cuánto pueden hacer por su cuenta; el precio, las plataformas y la licencia se leen del registro de cada app.',
     plain: 'Un agente de IA local recibe un objetivo, planifica los pasos, usa herramientas como archivos, una shell o un navegador y sigue hasta terminar el trabajo, algo que una ventana de chat no hace. «Local» significa que la app funciona en tu propio ordenador o servidor y puede usar un modelo que tú alojas. Muchas también ofrecen modelos alojados, así que revisa la columna «Ejecución».',
     items: [
       'Agentes de escritorio que preguntan primero: {app:kruvo} (Windows, macOS, Linux) y {app:abu} (Mac, Windows).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Manejar apps por voz con tu modelo de Ollama o tu clave: {app:voik} (código cerrado, de pago tras 7 días).',
       'Los agentes de código, los agentes de navegador y los asistentes personales son otros trabajos; la guía de código y la lista de asistentes los cubren.',
       'Crear tus propios agentes con el modelo que elijas: {app:penguinharness}.',
+      'Agentes programados y apps pequeñas, cada uno en su contenedor: {app:sandboxd}.',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**Quieres decir la tarea en voz alta y elegir el modelo, incluido uno local de Ollama:** {app:voik}.',
       '**Agentes propios con control del navegador y del escritorio:** {app:penguinharness}.',
       '**Una lista más acotada:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) y [agentes de código abierto](/power-local-llm/best-local-ai-agents-open-source).',
+      '**Agentes y apps pequeñas que se ejecutan cada uno en su propio contenedor Docker:** {app:sandboxd}.',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**PenguinHarness es un banco de trabajo gratuito bajo Apache-2.0 que, según [su desarrollador](https://github.com/Prism-Shadow/penguin-harness), ejecuta agentes de IA con plugins, servidores MCP, memoria editable y tareas programadas.** Los agentes pueden manejar un navegador y programas de escritorio. Se ofrece como app de escritorio para Mac, Windows y Linux, app web y línea de comandos, con modelos en la nube o tu propio servidor.',
       skip: 'Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad en la web ni en el repositorio del fabricante (consultados el 2 de enero de 2027), y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.',
     },
+    {
+      slug: 'sandboxd',
+      role: 'Agentes y apps autoalojados en contenedores separados',
+      bestFor: 'Agentes y apps pequeñas en contenedores',
+      why: '**sandboxd es una herramienta gratuita con licencia MIT que, según su [README](https://github.com/tastyeffectco/sandboxd), ejecuta agentes de IA y crea apps en contenedores separados en tu propio ordenador o servidor.** Los agentes pueden ejecutar trabajos programados, y puedes conectar Ollama, LM Studio u otros endpoints compatibles. La instalación con un comando requiere Docker con Compose y git, y hay versiones preliminares de escritorio para macOS y Windows.',
+      skip: 'Descártalo si no quieres Docker o necesitas una configuración blindada desde el principio: el README dice que la autenticación de la API está desactivada por defecto y que el aislamiento es mediante contenedores, no máquinas virtuales. El motor monta el socket de Docker, las instalaciones autoalojadas envían telemetría anónima salvo que la desactives y el proyecto describe sus versiones de escritorio como previas sin firmar.',
+    },
   ],
   table: {
-    title: 'Comparación de las 10 opciones',
+    title: 'Comparación de las 11 opciones',
     text: 'Lee una fila para valorar una app o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
@@ -169,7 +178,7 @@ export const copy: ListCopy = {
       { q: '¿Cómo debo manejar las claves de API de un agente de IA local?', a: 'Donde el proveedor lo permita, usa una clave distinta con límite de gasto para cada agente y nunca pegues una clave que también proteja otros servicios. El README de Agenvoy dice que las claves están en el llavero del sistema operativo, y la política de privacidad de Kruvo dice que las claves de modelo se quedan en un almacén local de tu ordenador; son afirmaciones de los fabricantes que PromptQuorum no ha comprobado. Un modelo alojado sigue recibiendo el texto, y a veces capturas de pantalla, que le envías.' },
       { q: '¿Puedo ejecutar un agente de IA local en mi propio servidor y qué hardware necesita?', a: 'Sí: Agent Zero y DeerFlow funcionan en Docker, Capka necesita un servidor Linux con Docker y Agenvoy funciona como un único binario en macOS o Linux. La mayoría de las opciones no indican un mínimo fijo, porque lo decide el modelo que elijas; la documentación de DeerFlow y de Capka indica tamaños de servidor. Si conectas un modelo alojado con tu propia clave, el trabajo del modelo pasa a ese proveedor.' },
       { q: '¿Un agente de IA local envía mis datos a algún sitio?', a: 'Puede hacerlo. La columna «Ejecución» muestra Local o Híbrido; entre las opciones solo Local by Base Compute figura como Local, y aun así ofrece modelos en la nube opcionales y una búsqueda web que pasa por un tercero. Un agente híbrido puede usar un modelo alojado, que recibe el texto que envías, y la búsqueda web, los canales de chat y las cuentas conectadas envían datos a esos servicios; lee la sección de datos de la reseña de la app antes de conectar archivos reales.' },
-      { q: '¿Cuestan dinero los agentes de IA local y gana dinero PromptQuorum con estos enlaces?', a: 'Nueve de las diez opciones muestran un precio gratuito o gratis para empezar en los datos bajo cada opción. Según el creador de Kruvo, la app local es gratuita; según el creador de Local by Base Compute, no hay cuenta ni coste por token; las otras siete tienen licencias de código abierto (MIT, Apache-2.0 o AGPL-3.0). Un modelo alojado se factura por uso, un servidor cuesta dinero y Kruvo y Eigent ofrecen planes de pago, mientras que según el README de Abu su edición Enterprise requiere una licencia. PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión. Voik es de código cerrado y, con tu IA, es de pago tras 7 días gratis.' },
+      { q: '¿Cuestan dinero los agentes de IA local y gana dinero PromptQuorum con estos enlaces?', a: 'Once de las once opciones muestran un precio gratuito o gratis para empezar en los datos bajo cada opción. Según el creador de Kruvo, la app local es gratuita; según el creador de Local by Base Compute, no hay cuenta ni coste por token; las otras ocho tienen licencias de código abierto (MIT, Apache-2.0 o AGPL-3.0). Un modelo alojado se factura por uso, un servidor cuesta dinero y Kruvo y Eigent ofrecen planes de pago, mientras que según el README de Abu su edición Enterprise requiere una licencia. PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión. Voik es de código cerrado y, con tu IA, es de pago tras 7 días gratis.' },
     ],
   },
   sources: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs serveurs MCP locaux pour Windows : 10 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs',
-  seoTitle: 'Meilleurs serveurs MCP pour Windows : 10 choix d’IA locale',
-  metaDescription: 'Dix serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.',
-  twitterDescription: 'Quels serveurs MCP choisir sous Windows ? Dix outils pour piloter le bureau, la mémoire, les notes, le code, les réunions et les conteneurs, selon l’installation, la signature et les clients que chaque éditeur indique.',
-  intro: 'Dix outils couvrent les principales façons de relier un client d’IA sous Windows à vos apps de bureau, à une mémoire, à vos notes, à votre code, à vos réunions et à des conteneurs : {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} et {app:toolhive}. Cette liste concerne les installations Windows et suit donc la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique ; la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} apps Windows étiquetées serveurs MCP et skills.',
+  title: 'Meilleurs serveurs MCP locaux pour Windows : 11 choix pour le pilotage du bureau, la mémoire, le code et les conteneurs',
+  seoTitle: 'Meilleurs serveurs MCP pour Windows : 11 choix d’IA locale',
+  metaDescription: 'Onze serveurs MCP pour Windows : DeskDive, Cua, Engram, Basic Memory, Codanna et plus, selon l’installation, la signature, les clients et la licence.',
+  twitterDescription: 'Quels serveurs MCP choisir sous Windows ? Onze outils pour piloter le bureau, la mémoire, les notes, le code, les réunions et les conteneurs, selon l’installation, la signature et les clients que chaque éditeur indique.',
+  intro: 'Onze outils couvrent les principales façons de relier un client d’IA sous Windows à vos apps de bureau, à une mémoire, à vos notes, à votre code, à vos réunions et à des conteneurs : {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} et {app:toolhive}. Cette liste concerne les installations Windows et suit donc la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique ; la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} apps Windows étiquetées serveurs MCP et skills.',
   audience: 'Utilisateurs de Windows qui font tourner une app d’IA locale ou un agent de code et veulent lui donner accès à des apps de bureau, à une mémoire, à des notes, à du code ou à des réunions',
   readTime: '10 min de lecture',
   primaryTerm: 'meilleurs serveurs MCP pour Windows',
@@ -35,7 +35,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Dix serveurs MCP sont choisis pour Windows selon la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.',
+    one: 'Onze serveurs MCP sont choisis pour Windows selon la méthode d’installation, les notes de signature et de sécurité des éditeurs et les clients que chaque éditeur indique, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.',
     plain: 'MCP (Model Context Protocol) est un standard ouvert qui permet à une app d’IA d’utiliser des outils et des données extérieurs, et un serveur MCP est le programme qui les propose. Sous Windows, un tel serveur peut venir d’un script PowerShell, d’un fichier d’installation, d’un zip contenant un exe, d’uv ou de npm, et Windows peut demander une règle de pare-feu ou bloquer un lanceur non signé. Un serveur tourne avec l’accès que vous lui donnez ; ce qu’il peut atteindre compte donc plus que son nom.',
     items: [
       'Apps Windows : {app:deskdive} et {app:cua} laissent un agent les voir et les piloter ; {app:minutes} enregistre réunions et mémos.',
@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       'Conteneurs : {app:toolhive} lance chaque serveur dans son propre conteneur et demande un moteur de conteneurs.',
       'Vérifiez d’abord la méthode d’installation et la note de signature : les éditeurs de DeskDive et d’Engram disent que la signature de production de leurs versions Windows est encore en attente, et Basic Memory décrit un cas avec Smart App Control.',
       'Chaque serveur tourne avec l’accès que vous lui donnez ; lisez donc ce qu’il peut atteindre avant de le connecter.',
+      'Recherche web sans clé API : {app:wigolo}.',
     ],
   },
   which: {
@@ -57,6 +58,7 @@ export const copy: ListCopy = {
       '**Recherche de code et graphes d’appels :** {app:codanna}, dont le README qualifie la prise en charge de Windows d’expérimentale. **Un dépôt regroupé en un seul fichier pour un modèle :** {app:repomix}, installé avec npx ou npm.',
       '**Réunions et mémos vocaux en fichiers Markdown :** {app:minutes}. **Des serveurs gardés dans des conteneurs séparés :** {app:toolhive}, qui demande Docker Desktop, Podman Desktop ou Rancher Desktop.',
       '**Un autre système ou une autre condition :** les listes pour [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) et [les serveurs qui fonctionnent sans internet](/power-local-llm/best-local-mcp-servers-offline).',
+      '**Recherche web en direct et lecture de pages pour votre agent :** {app:wigolo}.',
     ],
   },
   picks: [
@@ -130,15 +132,22 @@ export const copy: ListCopy = {
       why: '**Tabroost met les onglets en veille et son assistant Windows est aussi un serveur MCP : un client d’IA peut demander de la RAM libre avant de lancer un modèle ou un rendu.** La [page de l’éditeur sur les outils d’IA](https://ohteq.com/tabroost/ai-tools/) décrit cinq outils et une configuration en une ligne pour Claude Code ; les onglets déchargés se rechargent au clic.',
       skip: 'À éviter si vous manquez de mémoire graphique ou n’avez pas de PC Windows : Tabroost ne libère pas la mémoire GPU, l’assistant est réservé à Windows, la compression des onglets chargés est payante et le code source n’est pas publié.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Recherche web et lecture de pages pour agents, sans clé API',
+      bestFor: 'Recherche web en direct pour votre agent IA',
+      why: '**Wigolo est un serveur MCP gratuit sous AGPL-3.0 qui donne à un agent IA la recherche web, la lecture de pages et le crawl depuis votre ordinateur, sans clé API.** Selon son [README](https://github.com/KnockOutEZ/wigolo#readme), le classement, les embeddings et le cache restent sur votre machine, un modèle local via Ollama est facultatif, et il s’installe avec `npx wigolo init` à partir de Node.js 22.',
+      skip: 'Passez votre chemin si vous devez travailler hors ligne : vos requêtes atteignent les moteurs de recherche publics et les sites visés. Le projet se présente comme une bêta publique maintenue par un seul développeur et demande aux entreprises et aux usages commerciaux de prendre une licence commerciale ou de le sponsoriser.',
+    },
   ],
   table: {
-    title: 'Comparaison des 10 choix',
+    title: 'Comparaison des 11 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
     title: 'Choisir selon l’installation, la note de signature, le client et l’accès',
     items: [
-      '**Vérifiez d’abord la méthode d’installation.** Les voies de cette page sont un script PowerShell (DeskDive, Cua, Codanna), un fichier d’installation (ToolHive, Minutes), un zip avec un exe (Engram, DeskDive), `uv tool install` (Basic Memory) et npx ou npm (Repomix) ; les voies npm et npx utilisent Node.js.',
+      '**Vérifiez d’abord la méthode d’installation.** Les voies de cette page sont un script PowerShell (DeskDive, Cua, Codanna), un fichier d’installation (ToolHive, Minutes), un zip avec un exe (Engram, DeskDive), `uv tool install` (Basic Memory) et npx ou npm (Repomix, Wigolo) ; les voies npm et npx utilisent Node.js.',
       '**Lisez un script PowerShell d’une ligne avant de l’exécuter.** Une commande comme `irm https://… | iex` télécharge un script et l’exécute aussitôt ; ouvrez donc le script d’abord ou utilisez l’archive de la version et ses sommes de contrôle quand l’éditeur en fournit, comme DeskDive et Engram.',
       '**Attendez-vous à des notes de signature et de sécurité.** DeskDive dit que la signature de production de ses versions Windows est en attente, Engram dit que ses binaires ne sont pas signés et que des antivirus en ont signalé certains, et Basic Memory décrit un cas avec Smart App Control ; gardez les protections activées et demandez à votre administrateur.',
       '**Choisissez le client avant le serveur.** Les éditeurs indiquent les clients avec lesquels ils fonctionnent, comme Claude Desktop, Claude Code, Cursor, Codex, VS Code ou LM Studio ; le tableau de ToolHive indique Claude Desktop comme non configurable automatiquement et le guide des clients de Cua ne le mentionne pas, vérifiez donc que votre client figure sur la liste de l’éditeur.',
@@ -184,7 +193,7 @@ export const copy: ListCopy = {
       },
       {
         q: 'Ai-je besoin de Node.js, de Python ou de Go pour les installer ?',
-        a: 'Pas pour tous. DeskDive, Cua et Codanna proposent un script PowerShell, Engram propose un zip précompilé, et ToolHive et Minutes proposent un téléchargement Windows. Basic Memory demande Python via uv, Repomix passe par npx ou npm, et Engram n’a besoin de Go que pour `go install`.',
+        a: 'Pas pour tous. DeskDive, Cua et Codanna proposent un script PowerShell, Engram propose un zip précompilé, et ToolHive et Minutes proposent un téléchargement Windows. Basic Memory demande Python via uv, Repomix passe par npx ou npm, et Engram n’a besoin de Go que pour `go install`. La voie `npx` de Wigolo demande Node.js 22 ou plus récent.',
       },
       {
         q: 'Ai-je besoin de WSL pour les faire tourner ?',
@@ -196,7 +205,7 @@ export const copy: ListCopy = {
       },
       {
         q: 'Ces serveurs fonctionnent-ils sous Windows sur ARM ?',
-        a: 'Cela dépend. Engram propose un zip arm64, ToolHive, DeskDive et Minutes indiquent des versions x64, et les pages lues pour les autres choix ne citent aucune puce. Vérifiez votre processeur dans les informations système et la page de l’éditeur avant d’installer.',
+        a: 'Cela dépend. Engram propose un zip arm64, ToolHive, DeskDive et Minutes indiquent des versions x64, et les pages lues pour les autres choix ne citent aucune puce. Vérifiez votre processeur dans les informations système et la page de l’éditeur avant d’installer. Wigolo fait exception : la [page des versions](https://github.com/KnockOutEZ/wigolo/releases) de Wigolo propose un fichier Windows x64.',
       },
       {
         q: 'Les serveurs MCP envoient-ils mes données sur internet ?',

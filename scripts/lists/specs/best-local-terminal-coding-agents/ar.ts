@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل وكلاء البرمجة المحليين في الطرفية: 8 خيارات لسطر الأوامر',
-  seoTitle: 'أفضل وكلاء البرمجة المحليين في الطرفية: 8 خيارات',
-  metaDescription: 'ثمانية وكلاء برمجة للطرفية يعملون مع النماذج المحلية: Nanocoder وCodex CLI وCrush وPi وGitHub Copilot CLI وغيرها. السعر والمنصات والرخصة.',
-  twitterDescription: 'أي وكيل برمجة في الطرفية تستخدمه مع النماذج المحلية؟ ثمانية خيارات حسب المنظومة التي تستخدمها وحاجتك، مع السعر والمنصات والرخصة من سجلات التطبيقات.',
-  intro: 'يغطي ثمانية وكلاء برمجة في الطرفية معظم طرق تشغيل وكيل من سطر الأوامر مع نموذج محلي: {app:nanocoder} و{app:codex-cli} و{app:crush} و{app:pi-coding-agent} و{app:github-copilot-cli-local} و{app:openjet} و{app:mercury-cli} و{app:gptme}. تخبرك هذه القائمة بأيها تختار بحسب المنظومة التي تستخدمها بالفعل ومقدار التحكم الذي تريده فيما يُسمح للوكيل بفعله. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات فئة وكلاء البرمجة في الطرفية وعددها {N}. أما إضافات المحررات فلها قائمتها الخاصة.',
+  title: 'أفضل وكلاء البرمجة المحليين في الطرفية: 10 خيارات لسطر الأوامر',
+  seoTitle: 'أفضل وكلاء البرمجة المحليين في الطرفية: 10 خيارات',
+  metaDescription: 'عشرة وكلاء برمجة للطرفية يعملون مع النماذج المحلية: Nanocoder وCodex CLI وCrush وPi وGitHub Copilot CLI وغيرها. السعر والمنصات والرخصة.',
+  twitterDescription: 'أي وكيل برمجة في الطرفية تستخدمه مع النماذج المحلية؟ عشرة خيارات حسب المنظومة التي تستخدمها وحاجتك، مع السعر والمنصات والرخصة من سجلات التطبيقات.',
+  intro: 'يغطي عشرة وكلاء برمجة في الطرفية معظم طرق تشغيل وكيل من سطر الأوامر مع نموذج محلي: {app:nanocoder} و{app:codex-cli} و{app:crush} و{app:pi-coding-agent} و{app:github-copilot-cli-local} و{app:openjet} و{app:mercury-cli} و{app:gptme}. تخبرك هذه القائمة بأيها تختار بحسب المنظومة التي تستخدمها بالفعل ومقدار التحكم الذي تريده فيما يُسمح للوكيل بفعله. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات فئة وكلاء البرمجة في الطرفية وعددها {N}. أما إضافات المحررات فلها قائمتها الخاصة. ويُعد {app:fast-agent} خيارًا إضافيًا لأدوات MCP ولطريق قصير إلى llama.cpp. ويأتي {app:fx} أيضًا ضمن الخيارات، بوصفه ملفًا تنفيذيًا أصليًا صغيرًا يستطيع استخدام Ollama.',
   audience: 'المطورون الذين يبحثون عن وكيل برمجة لسطر الأوامر يستطيع العمل مع نموذج على حاسوبهم الخاص، لا مع خدمة مستضافة فقط',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'وكلاء البرمجة المحليون في الطرفية',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية وكلاء برمجة في الطرفية يمكنهم استخدام النماذج المحلية، اختيروا بحسب المنظومة والحاجة؛ والسعر والمنصات والرخصة مأخوذة من سجل كل تطبيق في الدليل.',
+    one: 'عشرة وكلاء برمجة في الطرفية يمكنهم استخدام النماذج المحلية، اختيروا بحسب المنظومة والحاجة؛ والسعر والمنصات والرخصة مأخوذة من سجل كل تطبيق في الدليل.',
     plain: 'وكيل البرمجة في الطرفية برنامج تشغله في نافذة سطر الأوامر: يقرأ مشروعك ويعدّل الملفات وينفذ الأوامر نيابة عنك، بمساعدة نموذج ذكاء اصطناعي. تعني كلمة «محلي» أن النموذج يعمل على حاسوبك الخاص، مثلاً عبر Ollama؛ ويستطيع معظم هؤلاء الوكلاء استخدام نماذج مستضافة أيضاً، لذا راجع عمود «التشغيل».',
     items: [
       'مصمم للنماذج المحلية، مجاني وبرخصة MIT: {app:nanocoder}.',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'تطبيق طرفية بأوضاع على مستوى المشروع: {app:crush}. وكيل بسيط توسّعه بنفسك: {app:pi-coding-agent}.',
       'تقديم نموذج محلي لوكلاء آخرين: {app:openjet}. محرك محلي مدمج دون حساب: {app:mercury-cli}. وكيل طرفية يتصفح الويب أيضاً: {app:gptme}.',
       'الوكلاء يعدّلون الملفات وينفذون الأوامر: ابدأ في مجلد مشروع أو حاوية، واقرأ أوضاع الموافقة في كل أداة.',
+      'أدوات MCP واتصال بخادم llama.cpp بأمر واحد: {app:fast-agent}.',
+      'ملف تنفيذي أصلي صغير يستطيع استخدام Ollama: {app:fx}.',
     ],
   },
   which: {
@@ -43,6 +45,8 @@ export const copy: ListCopy = {
       '**تطبيق طرفية بأوضاع على مستوى المشروع:** {app:crush}. **وكيل بسيط توسّعه بنفسك:** {app:pi-coding-agent}.',
       '**نموذج محلي لـ Claude Code أو Codex:** {app:openjet}. **محرك llama.cpp مدمج دون حساب:** {app:mercury-cli}.',
       '**وكيل واحد للشيفرة وأوامر الصدفة والمتصفح:** {app:gptme}.',
+      '**أدوات MCP وخادم llama.cpp قيد التشغيل:** {app:fast-agent}.',
+      '**وكيل أصلي صغير دون بيئة تشغيل تحتاج إلى تثبيت:** {app:fx}.',
       '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) و[Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) و[الأدوات مفتوحة المصدر](/power-local-llm/best-local-terminal-coding-agents-open-source).',
     ],
   },
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**gptme وكيل مجاني برخصة MIT يعيش في الطرفية، ويعدّل الشيفرة وينفّذ أوامر الصدفة ويستطيع التحكم في متصفح.** يذكر [موقعه](https://gptme.org) واجهة طرفية وواجهة ويب وتطبيق سطح مكتب وتكاملاً مع المحررات، ويقول إنه يمكنك توجيهه إلى نموذج محلي.',
       skip: 'تجاوزه إذا كنت تحتاج عزلاً قوياً: بحسب [صفحة الأمان](https://gptme.org/docs/security.html) يسأل gptme قبل استخدام الأدوات افتراضياً، لكن صندوق الحماية الاختياري لنظام التشغيل لا يزال قليل الاستخدام، ويلغي الخيار `-y` والتشغيل غير التفاعلي هذه الأسئلة.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'وكيل بترخيص Apache-2.0 يدعم MCP ويتصل بـ llama.cpp',
+      bestFor: 'أدوات MCP ومستخدمو llama.cpp',
+      why: '**fast-agent وكيل طرفية وعميل MCP مجاني بترخيص Apache-2.0 يتصل بخادم llama.cpp قيد التشغيل بأمر واحد.** وفق [دليل llama.cpp](https://fast-agent.ai/models/providers/llamacpp/) يعثر `fast-agent local` على الخادم ويتصل بالنموذج المحمّل دون ملف إعدادات.',
+      skip: 'تجاوزه إذا كنت لا تريد أداة Python أو تريد حاجز أذونات موثقًا: يتطلب [دليل التثبيت](https://fast-agent.ai/getting_started/installation/) Python 3.12 أو أحدث و uv، ويذكر [مرجع الإعدادات](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة.',
+    },
+      {
+      slug: 'fx',
+      role: 'وكيل أصلي صغير من Vercel Labs',
+      bestFor: 'ملف صغير ومستخدمو Ollama',
+      why: '**fx وكيل برمجة مجاني من Vercel Labs بترخيص Apache-2.0، يأتي في ملف أصلي واحد ويستطيع استخدام النماذج المحلية عبر Ollama.** يذكر [ملف README](https://github.com/vercel-labs/fx#readme) أنه مكتوب بلغة Zig دون بيئة تشغيل للتثبيت، ويعرض [دليل الاتصال](https://fx.sh/docs/configure-fx/custom-model-connections) إعدادًا لـ Ollama.',
+      skip: 'تجاوزه إذا كنت تحتاج إلى إصدار مستقر أو تريد الموافقة على كل إجراء: يصف المشروع fx بأنه تجريبي، ووضع `auto` الافتراضي ينفذ الأعمال المعتادة دون سؤال ويجعل نموذجًا يفحص الإجراءات الأخرى. وتصف [صفحة الأذونات](https://fx.sh/docs/configure-fx/permissions) وضع `ask`.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات العشرة',
     text: 'اقرأ صفاً لمقارنة تطبيق واحد، أو عموداً لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum له. جميع المعلومات مأخوذة من سجلات الدليل.',
   },
   how: {
@@ -127,7 +145,7 @@ export const copy: ListCopy = {
     content: [
       'يُحفظ السعر والرخصة والمنصات ومكان التنفيذ وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق في الدليل، ويقرؤها الجدول من هناك. ويذكر نص كل خيار صفحة الجهة المطورة نفسها للادعاءات المهمة، مثل دعم النماذج المحلية والصلاحيات ومقاييس الاستخدام.',
       'لم تشغّل PromptQuorum هؤلاء الوكلاء ولم تقِس أداءهم لأجل هذه القائمة، لذا لا تدّعي شيئاً عن جودة الإجابات أو السرعة أو مدى عمل وكيل ما مع نموذج معين. وتأتي تفاصيل الإعداد من README أو موقع أو وثائق كل جهة مطورة.',
-      'لا يُدرج تطبيق إلا بمراجعة PromptQuorum الخاصة به. اختيرت الخيارات الثمانية من تطبيقات لها مراجعة وغير مؤرشفة ولها تحديث خلال ثلاثة أشهر من وقت الكتابة؛ وتُعرض التطبيقات التي لا تحديث مؤرّخاً لها دون تاريخ، ولا تُعرض أبداً على أنها «بلا تحديث».',
+      'لا يُدرج تطبيق إلا بمراجعة PromptQuorum الخاصة به. اختيرت الخيارات العشرة من تطبيقات لها مراجعة وغير مؤرشفة ولها تحديث خلال ثلاثة أشهر من وقت الكتابة؛ وتُعرض التطبيقات التي لا تحديث مؤرّخاً لها دون تاريخ، ولا تُعرض أبداً على أنها «بلا تحديث».',
     ],
   },
   mistakes: {
@@ -145,11 +163,11 @@ export const copy: ListCopy = {
     title: 'الأسئلة الشائعة',
     faqs: [
       { q: 'ما أفضل وكيل برمجة محلي في الطرفية؟', a: 'يعتمد ذلك على المنظومة التي تستخدمها بالفعل. Nanocoder هو الوكيل المجاني برخصة MIT الذي يعمل مع النماذج المحلية؛ ويناسب Codex CLI وGitHub Copilot CLI من يستخدمون هاتين الخدمتين؛ ويغطي Crush وPi وOpenJet وMercury CLI وgptme حاجات أخرى. لم تقِس PromptQuorum أداءهم، لذا لا يوجد فائز واحد.' },
-      { q: 'أي هؤلاء الوكلاء مجاني؟', a: 'سُجّل Nanocoder وCrush وPi وOpenJet وMercury CLI وgptme على أنها مجانية. وسُجّل Codex CLI وGitHub Copilot CLI على أنهما freemium: يتطلب الاستخدام المستضاف خطة ChatGPT أو مفتاح API أو اشتراك Copilot. راجع كل مراجعة لمعرفة الحدود والأجزاء المدفوعة الاختيارية.' },
-      { q: 'هل يمكن لهؤلاء الوكلاء العمل مع نماذج محلية؟', a: 'نعم، بحسب صفحات الجهات المطورة يمكن توجيه كل واحد من الثمانية إلى نموذج محلي، وهي تصف الطريقة: يستخدم Codex CLI الخيار `--oss`، ويستخدم GitHub Copilot CLI إعداداً بمفتاحك الخاص، ويستخدم Mercury CLI محرك llama.cpp مدمجاً. ويعرض عمود «التشغيل» القيمة هجين عندما يستطيع الوكيل استخدام نماذج مستضافة أيضاً.' },
+      { q: 'أي هؤلاء الوكلاء مجاني؟', a: 'سُجّل Nanocoder وCrush وPi وOpenJet وMercury CLI وgptme على أنها مجانية. وسُجّل Codex CLI وGitHub Copilot CLI على أنهما freemium: يتطلب الاستخدام المستضاف خطة ChatGPT أو مفتاح API أو اشتراك Copilot. راجع كل مراجعة لمعرفة الحدود والأجزاء المدفوعة الاختيارية. كما أن fast-agent و fx مدرجان على أنهما مجانيان.' },
+      { q: 'هل يمكن لهؤلاء الوكلاء العمل مع نماذج محلية؟', a: 'نعم، بحسب صفحات الجهات المطورة يمكن توجيه كل واحد من العشرة إلى نموذج محلي، وهي تصف الطريقة: يستخدم Codex CLI الخيار `--oss`، ويستخدم GitHub Copilot CLI إعداداً بمفتاحك الخاص، ويستخدم Mercury CLI محرك llama.cpp مدمجاً. ويعرض عمود «التشغيل» القيمة هجين عندما يستطيع الوكيل استخدام نماذج مستضافة أيضاً.' },
       { q: 'ما الفرق بين وكيل برمجة في الطرفية وإضافة للمحرر؟', a: 'يعمل وكيل الطرفية في نافذة سطر الأوامر على مجلد مشروعك: يقرأ الملفات ويعدّلها وينفّذ الأوامر. أما إضافة المحرر فتعيش داخل VS Code أو JetBrains أو محرر آخر وتضيف الإكمال التلقائي أو الدردشة أو لوحة وكيل. وللجانب الخاص بالمحررات راجع [أفضل مساعدات الشيفرة المحلية بالذكاء الاصطناعي](/power-local-llm/best-local-ai-code-assistants).' },
       { q: 'هل يمكنني تشغيل Claude Code بنموذج محلي؟', a: 'Claude Code ليس من الخيارات المقترحة. بحسب موقع OpenJet ينفّذ خادمه واجهة Anthropic Messages التي يستخدمها Claude Code، وتغطي [مراجعة claude-code-local](/power-local-llm/claude-code-local-review) خادماً محلياً منفصلاً لـ Claude Code. يعتمد التوافق على الإصدارات، فاقرأ صفحة كل مشروع أولاً.' },
-      { q: 'أين Aider؟', a: 'لدى Aider [مراجعة](/power-local-llm/aider-review) خاصة به صف في الجدول يعرض تاريخ آخر تحديث وتحذيراً إذا مرّ على ذلك التاريخ أكثر من ثلاثة أشهر. وهو ليس ضمن الخيارات الثمانية التي اختيرت من تطبيقات لها تحديث خلال ثلاثة أشهر من وقت الكتابة.' },
+      { q: 'أين Aider؟', a: 'لدى Aider [مراجعة](/power-local-llm/aider-review) خاصة به صف في الجدول يعرض تاريخ آخر تحديث وتحذيراً إذا مرّ على ذلك التاريخ أكثر من ثلاثة أشهر. وهو ليس ضمن الخيارات العشرة التي اختيرت من تطبيقات لها تحديث خلال ثلاثة أشهر من وقت الكتابة.' },
       { q: 'هل من الآمن ترك وكيل ينفّذ أوامر على حاسوبي؟', a: 'يعتمد ذلك على إعدادك. يعدّل هؤلاء الوكلاء الملفات وينفّذون أوامر الصدفة، لذا اختر وضع موافقة يسأل أولاً، واعمل في مجلد مشروع أو حاوية، وأبقِ المشروع تحت نظام إدارة الإصدارات، واقرأ ملاحظات الأمان لدى كل وكيل. وهذه معلومات عامة وليست ضماناً للأمان.' },
       { q: 'هل تكسب PromptQuorum مالاً من هذه الروابط؟', a: 'لا تربط PromptQuorum أي علاقة تسويق بالعمولة بتطبيقات هذه الصفحة وقت الكتابة، ولا يدرّ أي رابط هنا عمولة.' },
     ],
@@ -160,6 +178,8 @@ export const copy: ListCopy = {
       'الموقع الرسمي أو README أو الوثائق لكل تطبيق، مرتبطة من مراجعته في PromptQuorum.',
       'الصفحات الأولية المذكورة في الخيارات والأخطاء: [README الخاص بـ Nanocoder](https://github.com/Nano-Collective/nanocoder#readme)، [README الخاص بـ Codex CLI](https://github.com/openai/codex#readme)، [Ollama: Codex](https://docs.ollama.com/integrations/codex)، [README الخاص بـ Crush](https://github.com/charmbracelet/crush#readme)، [مقاييس استخدام Crush](https://next-docs.charm.land/crush/advanced/metrics.html)، [موقع Pi](https://pi.dev)، [README الخاص بـ Pi](https://github.com/earendil-works/pi#readme)، [Ollama: Pi](https://docs.ollama.com/integrations/pi)، [وثائق GitHub Copilot CLI بمفتاحك الخاص](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models)، [README الخاص بـ GitHub Copilot CLI](https://github.com/github/copilot-cli#readme)، [موقع OpenJet](https://www.openjet.dev)، [موقع Mercury CLI](https://mercury-cli.ai)، [README الخاص بـ Mercury CLI](https://github.com/Whq02/MercuryCLI#readme)، [موقع gptme](https://gptme.org)، [صفحة أمان gptme](https://gptme.org/docs/security.html).',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرؤها هذه الصفحة.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

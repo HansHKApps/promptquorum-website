@@ -1269,6 +1269,36 @@ import { app as app_penguinharness } from './apps/penguinharness'
 import { app as app_agent_safehouse } from './apps/agent-safehouse'
 import { app as app_siliconscope } from './apps/siliconscope'
 import { app as app_x_anylabeling } from './apps/x-anylabeling'
+import { app as app_sdnext } from './apps/sdnext'
+import { app as app_paritok } from './apps/paritok'
+import { app as app_wigolo } from './apps/wigolo'
+import { app as app_agentfield } from './apps/agentfield'
+import { app as app_laminar } from './apps/laminar'
+import { app as app_areno } from './apps/areno'
+import { app as app_fast_agent } from './apps/fast-agent'
+import { app as app_okf_agent_memory } from './apps/okf-agent-memory'
+import { app as app_opensre } from './apps/opensre'
+import { app as app_synapseorch } from './apps/synapseorch'
+import { app as app_ai_playground } from './apps/ai-playground'
+import { app as app_fastsurfer } from './apps/fastsurfer'
+import { app as app_fx } from './apps/fx'
+import { app as app_mcpjam } from './apps/mcpjam'
+import { app as app_reef } from './apps/reef'
+import { app as app_agent_qa } from './apps/agent-qa'
+import { app as app_archestra } from './apps/archestra'
+import { app as app_elephas } from './apps/elephas'
+import { app as app_sandboxd } from './apps/sandboxd'
+import { app as app_zinc } from './apps/zinc'
+import { app as app_darkmoon } from './apps/darkmoon'
+import { app as app_dstack } from './apps/dstack'
+import { app as app_geti } from './apps/geti'
+import { app as app_kagent } from './apps/kagent'
+import { app as app_versus_incident } from './apps/versus-incident'
+import { app as app_agency_orchestrator } from './apps/agency-orchestrator'
+import { app as app_baml } from './apps/baml'
+import { app as app_escriptorium } from './apps/escriptorium'
+import { app as app_google_ai_edge_eloquent } from './apps/google-ai-edge-eloquent'
+import { app as app_swanlab } from './apps/swanlab'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2526,6 +2556,36 @@ export const localAiApps: ToolRecord[] = [
   app_agent_safehouse,
   app_siliconscope,
   app_x_anylabeling,
+  app_sdnext,
+  app_paritok,
+  app_wigolo,
+  app_agentfield,
+  app_laminar,
+  app_areno,
+  app_fast_agent,
+  app_okf_agent_memory,
+  app_opensre,
+  app_synapseorch,
+  app_ai_playground,
+  app_fastsurfer,
+  app_fx,
+  app_mcpjam,
+  app_reef,
+  app_agent_qa,
+  app_archestra,
+  app_elephas,
+  app_sandboxd,
+  app_zinc,
+  app_darkmoon,
+  app_dstack,
+  app_geti,
+  app_kagent,
+  app_versus_incident,
+  app_agency_orchestrator,
+  app_baml,
+  app_escriptorium,
+  app_google_ai_edge_eloquent,
+  app_swanlab,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

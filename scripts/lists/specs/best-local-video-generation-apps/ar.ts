@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات لأنظمة Windows وMac وLinux',
-  seoTitle: 'أفضل 9 تطبيقات لتوليد الفيديو بالذكاء الاصطناعي المحلي',
-  metaDescription: '9 تطبيقات لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.',
-  twitterDescription: 'أي تطبيق تختار لتوليد مقاطع فيديو على حاسوبك؟ 9 خيارات لأنظمة Windows وMac وLinux، مع المنصات والرخصة ومتطلبات العتاد كما تذكرها الجهات المطوِّرة.',
-  intro: 'تغطي 9 تطبيقات الطرق الرئيسية لتوليد مقاطع الفيديو من النصوص أو الصور على حاسوبك: {app:ia-locale-facile-studio} و{app:amuse} و{app:ltx-desktop} و{app:phosphene} و{app:phasyn-studio} و{app:mold} و{app:guaardvark} و{app:mix-studio} و{app:iv-studio}. تخبرك هذه القائمة أيها تختار بحسب نظام التشغيل وبطاقة الرسوميات أو الشريحة، وهي تنقل متطلبات العتاد كما تذكرها كل جهة مطوِّرة بدلًا من حدّ أدنى من عندنا. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ{N} الموسومة بتوليد الفيديو.',
+  title: 'أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 11 خيارًا لأنظمة Windows وMac وLinux',
+  seoTitle: 'أفضل 11 تطبيقًا لتوليد الفيديو بالذكاء الاصطناعي المحلي',
+  metaDescription: '11 تطبيقًا لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.',
+  twitterDescription: 'أي تطبيق تختار لتوليد مقاطع فيديو على حاسوبك؟ 11 خيارًا لأنظمة Windows وMac وLinux، مع المنصات والرخصة ومتطلبات العتاد كما تذكرها الجهات المطوِّرة.',
+  intro: 'تغطي 11 تطبيقًا الطرق الرئيسية لتوليد مقاطع الفيديو من النصوص أو الصور على حاسوبك: {app:sdnext}، {app:ai-playground}، {app:ia-locale-facile-studio} و{app:amuse} و{app:ltx-desktop} و{app:phosphene} و{app:phasyn-studio} و{app:mold} و{app:guaardvark} و{app:mix-studio} و{app:iv-studio}. تخبرك هذه القائمة أيها تختار بحسب نظام التشغيل وبطاقة الرسوميات أو الشريحة، وهي تنقل متطلبات العتاد كما تذكرها كل جهة مطوِّرة بدلًا من حدّ أدنى من عندنا. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ{N} الموسومة بتوليد الفيديو.',
   audience: 'من يريدون توليد مقاطع فيديو قصيرة من النصوص أو الصور الثابتة على حاسوب Windows أو Mac أو Linux الخاص بهم، ويحتاجون إلى تطبيق يناسب بطاقة الرسوميات أو الشريحة ومقدار الإعداد الذي يقبلونه',
   readTime: '9 دقائق للقراءة',
   primaryTerm: 'أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: '9 تطبيقات لتوليد الفيديو اختيرت بحسب نظام التشغيل وعتاد الرسوميات؛ يُقرأ السعر والمنصات والرخصة من سجل كل تطبيق في الدليل، وتؤخذ أرقام العتاد من صفحات الجهات المطوِّرة نفسها.',
+    one: '11 تطبيقًا لتوليد الفيديو اختيرت بحسب نظام التشغيل وعتاد الرسوميات؛ يُقرأ السعر والمنصات والرخصة من سجل كل تطبيق في الدليل، وتؤخذ أرقام العتاد من صفحات الجهات المطوِّرة نفسها.',
     plain: 'توليد الفيديو محليًا يعني أن تطبيقًا على حاسوبك يحوّل وصفًا نصيًا أو صورة ثابتة إلى مقطع قصير بنموذج فيديو تنزّله مرة واحدة. التطبيق والنموذج شيئان مختلفان، ولكل نموذج رخصته الخاصة التي قد تقيّد الاستخدام التجاري أو حتى المكان الذي يجوز فيه استخدام المقطع. ويعني «محلي» أن العمل يجري على بطاقة الرسوميات أو الشريحة لديك؛ وبعض تطبيقات الجدول يستدعي نماذج فيديو عبر الإنترنت، فتحقق من عمود «التشغيل».',
     items: [
       'Windows: {app:amuse}. Mac بشريحة Apple: {app:phosphene}. نماذج LTX على Windows أو Linux أو Mac: {app:ltx-desktop}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'يتطلب الفيديو ذاكرة رسوميات ومساحة قرص كبيرتين، لذلك تنقل هذه القائمة متطلبات الجهات المطوِّرة ولا تضع حدًّا أدنى من عندها.',
       'لم تشغّل PromptQuorum هذه التطبيقات ولم تقِس أداءها، لذلك لا تقول القائمة شيئًا عن جودة الفيديو أو السرعة.',
       'على Windows دون ربط عُقد: {app:ia-locale-facile-studio}.',
+      'واجهة متصفح واحدة للصور والفيديو على بطاقات رسوم كثيرة: {app:sdnext}.',
+      'حاسوب Intel Core Ultra أو Arc: {app:ai-playground}.',
     ],
   },
   which: {
@@ -48,6 +50,8 @@ export const copy: ListCopy = {
       '**نموذج لا تطبيق (Wan وLTX وHunyuanVideo):** راجع [Invideo مقابل الفيديو بالذكاء الاصطناعي المحلي](/power-local-llm/local-ai-video-generation-vs-cloud) الذي يقارن نماذج الفيديو المحلية بخدمة سحابية.',
       '**حاسوب Windows ببطاقة NVIDIA أو Intel Arc دون ربط عُقد:** {app:ia-locale-facile-studio}.',
       '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لنظام [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).',
+      '**رسوم NVIDIA أو AMD أو Intel أو Apple وواجهة متصفح واحدة للصور والفيديو:** {app:sdnext}.',
+      '**حاسوب Intel Core Ultra أو Arc مع الصور والفيديو والدردشة في تطبيق واحد:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**IA Locale Facile Studio تطبيق Windows يثبّت محرك ComfyUI والنماذج داخل مجلده ولا يتطلب ربط عُقد، بحسب [README](https://github.com/gm59110-blip/ia-locale-facile-studio).** يغطي الصور ومقاطع Wan 2.2 القصيرة والصوت والمحادثة، بإصدار مجاني وترخيص Premium يُدفع مرة واحدة.',
       skip: 'تجاوزه إن كانت بطاقتك من AMD أو كنت على Mac أو Linux، أو إن اشترطت المصدر المفتوح. يذكر المطوّر 6 GB من ذاكرة الفيديو و16 GB من الذاكرة و40 GB على القرص حدًا أدنى. التطبيق حديث جدًا ويطوّره شخص واحد، والإصدار المجاني يتصل بخادم تراخيص.',
     },
+    {
+      slug: 'sdnext',
+      role: 'واجهة متصفح للصور والفيديو على أنواع كثيرة من المعالجات الرسومية',
+      bestFor: 'واجهة ويب واحدة على NVIDIA أو AMD أو Intel أو Apple',
+      why: '**SD.Next واجهة ويب مجانية ومفتوحة المصدر تنشئ الصور والفيديو وتعدّلها بنماذج الانتشار على جهازك.** بحسب [المستودع](https://github.com/vladmandic/sdnext) تغطي عتاد NVIDIA وAMD وIntel وApple، وأضافت خلفية Vulkan في ديسمبر 2026، وتشمل إعادة رسم أجزاء الصورة وControlNet وLoRA. يثبتها مشغّل على Windows، وملف الترخيص يذكر Apache-2.0.',
+      skip: 'تجاوزها إذا أردت تطبيقًا بسيطًا جدًا: فهي واجهة ويب كاملة، وعلى Linux وmacOS تستنسخ المستودع وتشغّل سكربتًا. لا تذكر الوثائق حدًا أدنى لذاكرة الفيديو، ويحتاج مشغّل Windows إلى 6 GB أو أكثر من المساحة الحرة قبل النماذج، ولكل نموذج ترخيصه.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'مثبّت Intel للصور والفيديو والدردشة محليًا',
+      bestFor: 'حواسيب Intel Core Ultra أو Arc',
+      why: '**AI Playground تطبيق سطح مكتب مجاني من Intel بترخيص MIT ينشئ الصور والفيديو ويشغّل الدردشة على حاسوبك.** بحسب [README](https://github.com/intel/AI-Playground) يُثبَّت بمثبّت Windows، مع حزمة Linux تجريبية، ويوفر نماذج صور مثل SDXL وFlux.1 وZ-Image ونماذج فيديو مثل LTX وWan.',
+      skip: 'تجاوزه إذا لم يكن لديك عتاد Intel مدعوم: يذكر README شريحة Core Series 3 بذاكرة 12 GB لوضع Essentials، ومعالج Core Ultra أو بطاقة Arc بذاكرة فيديو 8 GB على الأقل لوضع Studio. البرنامج في مرحلة تجريبية، ويوصى له بمساحة 82 GB أو أكثر، وفيه نماذج سحابية اختيارية تضيفها بمفاتيحك، ولكل نموذج ترخيصه.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات 9',
+    title: 'مقارنة الخيارات الـ11',
     text: 'اقرأ الصف لمقارنة تطبيق واحد، أو العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. تأتي جميع المعلومات من سجلات الدليل.',
   },
   how: {
@@ -181,6 +199,8 @@ export const copy: ListCopy = {
       '[ملف README الخاص بـIV Studio](https://github.com/hollisorg/iv-studio): المنصات والعتاد والتصيير السحابي وشروط MiniMax.',
       'ملفات README الخاصة بـ[NodeTool](https://github.com/nodetool-ai/nodetool) و[ArcReel](https://github.com/ArcReel/ArcReel) و[LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) و[CozyClay](https://github.com/HaD0Yun/CozyClay) و[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) و[Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): المزوّدون عبر الإنترنت ومفاتيحهم والمحركات المحلية الاختيارية.',
       '[دليل تطبيقات الذكاء الاصطناعي المحلي من PromptQuorum](/directory): السجلات التي تقرؤها هذه الصفحة.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): ملف README وموقع المشروع: المنصات والعتاد وطريقة التثبيت والترخيص.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): ملف README وموقع المشروع: المنصات والعتاد وطريقة التثبيت والترخيص.',
     ],
   },
   related: {

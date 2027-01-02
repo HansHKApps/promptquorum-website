@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 9 个选择',
-  seoTitle: '本地 AI 视频生成应用推荐：9 款 PC 与 Mac 之选',
-  metaDescription: '9 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。',
-  twitterDescription: '想在自己的电脑上生成视频片段，该选哪款应用？9 个适用于 Windows、Mac 和 Linux 的选择，附平台、许可证和各开发者给出的硬件要求。',
-  intro: '9 款应用涵盖了在自己的电脑上用文字或图片生成视频片段的主要方式：{app:ia-locale-facile-studio}、{app:amuse}、{app:ltx-desktop}、{app:phosphene}、{app:phasyn-studio}、{app:mold}、{app:guaardvark}、{app:mix-studio} 和 {app:iv-studio}。本列表按操作系统和显卡或芯片告诉你该选哪一款，并引用各开发者自己给出的硬件要求，而不是自行设定最低配置。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带视频生成标签的 {N} 款应用。',
+  title: '本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 11 个选择',
+  seoTitle: '本地 AI 视频生成应用推荐：11 款 PC 与 Mac 之选',
+  metaDescription: '11 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。',
+  twitterDescription: '想在自己的电脑上生成视频片段，该选哪款应用？11 个适用于 Windows、Mac 和 Linux 的选择，附平台、许可证和各开发者给出的硬件要求。',
+  intro: '11 款应用涵盖了在自己的电脑上用文字或图片生成视频片段的主要方式：{app:sdnext}、{app:ai-playground}、{app:ia-locale-facile-studio}、{app:amuse}、{app:ltx-desktop}、{app:phosphene}、{app:phasyn-studio}、{app:mold}、{app:guaardvark}、{app:mix-studio} 和 {app:iv-studio}。本列表按操作系统和显卡或芯片告诉你该选哪一款，并引用各开发者自己给出的硬件要求，而不是自行设定最低配置。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带视频生成标签的 {N} 款应用。',
   audience: '想在自己的 Windows PC、Mac 或 Linux 电脑上，用文字或静态图片生成短视频片段，并需要一款适配自己显卡或芯片、且配置难度可接受的应用的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地 AI 视频生成应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9 款视频生成应用按操作系统和显卡硬件挑选；价格、平台和许可证来自每款应用的目录记录，硬件数据来自各开发者自己的页面。',
+    one: '11 款视频生成应用按操作系统和显卡硬件挑选；价格、平台和许可证来自每款应用的目录记录，硬件数据来自各开发者自己的页面。',
     plain: '本地视频生成是指电脑上的应用借助你下载一次的视频模型，把文字提示词或静态图片变成短片段。应用和模型是两回事，每个模型都有自己的许可证，可能限制商业使用，甚至限制片段可使用的地区。“本地”是指运算在你自己的显卡或芯片上进行；表格中有些应用会调用在线视频模型，请查看“运行方式”一列。',
     items: [
       'Windows：{app:amuse}。Apple 芯片 Mac：{app:phosphene}。在 Windows、Linux 或 Mac 上用 LTX 模型：{app:ltx-desktop}。',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       '视频需要大量显存和磁盘空间，所以本列表引用各开发者自己的要求，不另设最低配置。',
       'PromptQuorum 没有运行或测试这些应用，因此本列表不涉及视频质量或速度。',
       'Windows 上无需连接节点：{app:ia-locale-facile-studio}。',
+      '一个浏览器界面在多种显卡上处理图像与视频：{app:sdnext}。',
+      'Intel Core Ultra 或 Arc 电脑：{app:ai-playground}。',
     ],
   },
   which: {
@@ -48,6 +50,8 @@ export const copy: ListCopy = {
       '**要找模型而不是应用（Wan、LTX、HunyuanVideo）：**请看[Invideo 与本地 AI 视频对比](/power-local-llm/local-ai-video-generation-vs-cloud)，它把本地视频模型与云服务做了比较。',
       '**配备 NVIDIA 或 Intel Arc 显卡、不想连节点的 Windows 电脑：** {app:ia-locale-facile-studio}。',
       '**只看某一种设备：**[Windows](/power-local-llm/best-local-video-generation-apps-for-windows) 有一份单独的列表，有各自的推荐。',
+      '**使用 NVIDIA、AMD、Intel 或 Apple 图形硬件，想在一个浏览器界面里做图像和视频：**{app:sdnext}。',
+      '**Intel Core Ultra 或 Arc 电脑，想在一个应用里做图像、视频和聊天：**{app:ai-playground}。',
     ],
   },
   picks: [
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**据其 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)，IA Locale Facile Studio 是一款 Windows 应用，把 ComfyUI 引擎和模型安装到自己的文件夹中，无需连接节点。** 支持图像、Wan 2.2 短视频、音频和聊天，提供免费版和一次性购买的 Premium 许可。',
       skip: '如果你使用 AMD 显卡、Mac 或 Linux，或要求开源，请跳过。开发者称最低需要 6 GB 显存、16 GB 内存和 40 GB 磁盘空间。应用非常新，由一人开发，免费版会连接许可服务器。',
     },
+    {
+      slug: 'sdnext',
+      role: '支持多类 GPU 的图像与视频浏览器界面',
+      bestFor: '在 NVIDIA、AMD、Intel 或 Apple 上使用同一网页界面',
+      why: '**SD.Next 是一款免费开源的网页界面，用扩散模型在你自己的硬件上生成和编辑图像与视频。**据其[代码仓库](https://github.com/vladmandic/sdnext)介绍，它支持 NVIDIA、AMD、Intel 和 Apple 硬件，2026 年 12 月加入了 Vulkan 后端，并提供局部重绘、ControlNet 和 LoRA。Windows 上由启动器完成安装；许可证文件为 Apache-2.0。',
+      skip: '如果你想要非常简单的应用，可以跳过：它是功能完整的网页界面，在 Linux 和 macOS 上需要克隆仓库并运行脚本。文档未给出最低显存，Windows 启动器在下载模型之前需要 6 GB 或以上的可用磁盘空间，每个模型另有自己的许可证。',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel 推出的本地图像、视频与聊天安装程序',
+      bestFor: '搭载 Intel Core Ultra 或 Arc 的电脑',
+      why: '**AI Playground 是 Intel 推出的 MIT 许可免费桌面应用，可在自己的电脑上生成图像和视频并运行聊天。**据其 [README](https://github.com/intel/AI-Playground) 介绍，它通过 Windows 安装程序安装，另有实验性的 Linux 软件包，提供 SDXL、Flux.1、Z-Image 等图像模型和 LTX、Wan 等视频模型。',
+      skip: '如果没有受支持的 Intel 硬件，可以跳过：README 为 Essentials 模式列出配 12 GB 内存的 Core Series 3 芯片，为 Studio 模式列出 Core Ultra 处理器或至少 8 GB 显存的 Arc 显卡。它是测试版软件，建议预留 82 GB 或以上磁盘空间，可用自己的密钥添加可选的云端模型，每个模型另有自己的许可证。',
+    },
   ],
   table: {
-    title: '9 款推荐对比',
+    title: '11 款推荐对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -181,6 +199,8 @@ export const copy: ListCopy = {
       '[IV Studio README](https://github.com/hollisorg/iv-studio)：平台、硬件、云端渲染和 MiniMax 条款。',
       '[NodeTool](https://github.com/nodetool-ai/nodetool)、[ArcReel](https://github.com/ArcReel/ArcReel)、[LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama)、[CozyClay](https://github.com/HaD0Yun/CozyClay)、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) 和 [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) 的 README：在线服务商、服务商密钥和可选的本地引擎。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页所读取的记录。',
+      '[SD.Next README](https://github.com/vladmandic/sdnext)：README 与项目网站：平台、硬件、安装方式和许可证。',
+      '[AI Playground README](https://github.com/intel/AI-Playground)：README 与项目网站：平台、硬件、安装方式和许可证。',
     ],
   },
   related: {

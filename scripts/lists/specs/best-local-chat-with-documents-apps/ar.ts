@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-chat-with-documents-apps-for-mac/ar'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات محلية للدردشة مع المستندات: 12 خيارًا للحاسوب والهاتف',
+  title: 'أفضل تطبيقات محلية للدردشة مع المستندات: 13 خيارًا للحاسوب والهاتف',
   seoTitle: 'دردشة محلية مع مستنداتك: للحاسوب وماك والهاتف',
-  metaDescription: 'دردش مع ملفات PDF وملفاتك على جهازك: 12 تطبيقًا لأنظمة Windows وMac وLinux وiPhone وAndroid، مع مقارنة النظام والسعر ومكان التشغيل.',
-  twitterDescription: 'اثنا عشر تطبيقًا جاهزًا يجيب عن أسئلتك حول ملفاتك على Windows وMac وLinux وiPhone وAndroid، مع النظام والسعر والترخيص.',
-  intro: 'تتيح لك اثنا عشر تطبيقًا جاهزًا طرح الأسئلة عن ملفاتك على جهازك: {app:anythingllm} و{app:erudi} و{app:qube} و{app:hilbertraum} و{app:dognugget} و{app:compunity} و{app:mortise} و{app:knovum} و{app:surfsense} و{app:private-mind} و{app:anythingllm-mobile} و{app:off-grid-ai}. تغطي هذه الصفحة جميع المنصات، ولكل من [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) و[Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) قائمة خاصة بتفاصيل التثبيت. وإذا أردت مكتبات وخوادم تبني عليها فانظر [أطر RAG المحلية](/power-local-llm/best-local-rag-frameworks). يضم الجدول في النهاية كل التطبيقات ({N}) المصنفة للدردشة مع المستندات في الدليل.',
+  metaDescription: 'دردش مع ملفات PDF وملفاتك على جهازك: 13 تطبيقًا لأنظمة Windows وMac وLinux وiPhone وAndroid، مع مقارنة النظام والسعر ومكان التشغيل.',
+  twitterDescription: 'ثلاثة عشر تطبيقًا جاهزًا يجيب عن أسئلتك حول ملفاتك على Windows وMac وLinux وiPhone وAndroid، مع النظام والسعر والترخيص.',
+  intro: 'تتيح لك ثلاثة عشر تطبيقًا جاهزًا طرح الأسئلة عن ملفاتك على جهازك: {app:anythingllm} و{app:erudi} و{app:qube} و{app:hilbertraum} و{app:dognugget} و{app:compunity} و{app:mortise} و{app:knovum} و{app:surfsense} و{app:private-mind} و{app:anythingllm-mobile} و{app:off-grid-ai}. تغطي هذه الصفحة جميع المنصات، ولكل من [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) و[Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) و[Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) قائمة خاصة بتفاصيل التثبيت. وإذا أردت مكتبات وخوادم تبني عليها فانظر [أطر RAG المحلية](/power-local-llm/best-local-rag-frameworks). يضم الجدول في النهاية كل التطبيقات ({N}) المصنفة للدردشة مع المستندات في الدليل. ويأتي {app:elephas} خيارًا إضافيًا: تطبيق مدفوع يذكر الصفحة المصدر، ويستخدم وضعه الافتراضي سحابة الشركة المطورة.',
   audience: 'من يريد طرح أسئلة عن ملفاته دون برمجة، على الحاسوب أو الهاتف',
   readTime: '9 دقائق للقراءة',
   primaryTerm: 'تطبيقات محلية للدردشة مع المستندات',
@@ -25,13 +25,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'اثنا عشر تطبيقًا يجيب عن أسئلتك حول ملفاتك، مختارة حسب المنصة وأنواع الملفات والسعر ومكان التشغيل.',
+    one: 'ثلاثة عشر تطبيقًا يجيب عن أسئلتك حول ملفاتك، مختارة حسب المنصة وأنواع الملفات والسعر ومكان التشغيل.',
     plain: '«الدردشة مع المستندات» تعني أن تعطي التطبيق ملفاتك فيجد المقاطع المناسبة لسؤالك ويجيب النموذج منها. و«محلي» يعني أن النموذج يعمل على حاسوبك أو هاتفك. وبعض التطبيقات تستطيع استدعاء نماذج عبر الإنترنت، فيغادر النص المرسل جهازك حينئذ.',
     items: [
       'للحاسوب، مجاني ومفتوح المصدر: {app:anythingllm} و{app:erudi} و{app:hilbertraum} و{app:surfsense}.',
       'مساحات للملاحظات والبحث: {app:knovum} و{app:qube}. مدفوعة أو ذات خطة مدفوعة: {app:dognugget} و{app:compunity} و{app:mortise}.',
       'للهاتف: {app:private-mind} و{app:anythingllm-mobile} و{app:off-grid-ai}؛ ويعمل {app:mortise} على iPhone وiPad أيضًا.',
       'تحقق من المنصة والذاكرة وأنواع الملفات قبل التثبيت، فهي تختلف بين التطبيقات.',
+      'تطبيق مدفوع يذكر الصفحة؛ الذكاء السحابي افتراضي والمحلي باختيارك: {app:elephas}.',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       'هاتف Android: {app:private-mind} أو {app:anythingllm-mobile} أو {app:off-grid-ai}.',
       'iPhone أو iPad: {app:private-mind} أو {app:mortise} أو {app:off-grid-ai}.',
       'ملفات PDF الممسوحة وصور الصفحات: {app:hilbertraum} أو {app:knovum} أو {app:surfsense} التي تذكر OCR أو قراءة الصور.',
+      '**تطبيق مدفوع يذكر الصفحة على Mac أو Windows:** {app:elephas}؛ حوّله إلى Local AI لأن سحابة الشركة هي الوضع الافتراضي.',
     ],
   },
   picks: [
@@ -81,8 +83,15 @@ export const copy: ListCopy = {
     { slug: 'off-grid-ai', role: 'تطبيق واحد للهواتف والحواسيب', bestFor: 'التطبيق نفسه في كل مكان',
       why: '**Off Grid AI تطبيق ذكاء اصطناعي محلي على Android وiPhone وMac وWindows وLinux ترفع فيه ملفات PDF والنصوص إلى قاعدة معرفة المشروع.** يقول ملف [README](https://github.com/alichherawalla/off-grid-mobile-ai) إن تطبيق الهاتف يقسم المستندات ويضمّنها على الجهاز.',
       skip: 'لا يناسبك إن لم ترد أي خطة مدفوعة، فـ[الموقع](https://getoffgridai.co) يذكر خيارات Pro. تحقق داخل التطبيق من ميزات المستندات على منصتك.' },
+      {
+      slug: 'elephas',
+      role: 'تطبيق مدفوع يذكر الصفحة، والسحابة افتراضية',
+      bestFor: 'إجابات موثقة، تطبيق مدفوع',
+      why: '**Elephas تطبيق مدفوع مغلق المصدر لنظامي Mac و Windows يجيب عن أسئلة حول ملفاتك، ووفق [الشركة المطورة](https://elephas.app) يقتبس المقطع مع رقم الصفحة أو الشريحة أو الورقة.** تصف [وثائقه](https://elephas.app/docs/ai-options/choose-a-local-model) وضع ذكاء محليًا بنماذج Qwen تختاره من الإعدادات.',
+      skip: 'الوضع الافتراضي هو ذكاء الشركة السحابي: فيه يُرسل سؤالك والمقاطع ذات الصلة إليها، فاختر Local AI من Settings > AI قبل إضافة ملفات خاصة إن وجب أن تبقى على جهازك. تجاوزه إذا كنت تريد تطبيقًا مجانيًا أو مفتوح المصدر، أو تطبيقًا لا يحتاج إلى الإنترنت أبدًا: تسجيل الدخول والتحقق من الاشتراك يتطلبان اتصالًا.',
+    },
   ],
-  table: { title: 'مقارنة الخيارات الاثني عشر', text: 'المنصات والسعر والترخيص وآخر تحديث من سجل كل تطبيق في الدليل.' },
+  table: { title: 'مقارنة الخيارات الثلاثة عشر', text: 'المنصات والسعر والترخيص وآخر تحديث من سجل كل تطبيق في الدليل.' },
   how: {
     title: 'كيف تختار',
     items: [
@@ -97,7 +106,7 @@ export const copy: ListCopy = {
     title: 'كيف اخترنا',
     content: [
       'يشترط في الخيار وجود مراجعة خاصة من PromptQuorum، وإمكانية إضافة ملفاتك، واستخدام نموذج محلي، وتحديث من المطور خلال الأشهر الثلاثة الأخيرة. هذه اختيارات تحريرية لأجهزة وملفات مختلفة وليست ترتيبًا مقاسًا. السعر والترخيص والمنصات وآخر تحديث من سجل الدليل.',
-      'معلومات التثبيت من موقع كل مطور أو README أو الوثائق أو صفحة App Store، مرتبطة في الخيارات وقُرئت في 26 ديسمبر 2026. لم يشغّل PromptQuorum هذه التطبيقات ولم يقسها لهذه القائمة، ولا يدّعي شيئًا عن جودة الإجابات أو السرعة.',
+      'معلومات التثبيت من موقع كل مطور أو README أو الوثائق أو صفحة App Store، مرتبطة في الخيارات وقُرئت في 26 ديسمبر 2026. لم يشغّل PromptQuorum هذه التطبيقات ولم يقسها لهذه القائمة، ولا يدّعي شيئًا عن جودة الإجابات أو السرعة. أما صفحات Elephas فقُرئت في 2 يناير 2027.',
     ],
   },
   mistakes: {
@@ -112,8 +121,8 @@ export const copy: ListCopy = {
   faq: {
     title: 'الأسئلة الشائعة',
     faqs: [
-      { q: 'هل يمكنني الدردشة مع ملفات PDF دون إنترنت؟', a: 'نعم مع نموذج محلي. تحتاج الإنترنت لتنزيل التطبيق والنموذج، وبعض التطبيقات يفحص التحديثات أو الترخيص أيضًا، فاقرأ ملاحظة كل خيار.' },
-      { q: 'أي هذه التطبيقات مجاني؟', a: 'AnythingLLM وErudi وHilbertRaum وKnovum وSurfSense وPrivate Mind وAnythingLLM Mobile مسجلة مجانية. ولدى Qube وCompunity وOff Grid AI خطة مدفوعة، وDogNugget وMortise مدفوعان.' },
+      { q: 'هل يمكنني الدردشة مع ملفات PDF دون إنترنت؟', a: 'نعم مع نموذج محلي. تحتاج الإنترنت لتنزيل التطبيق والنموذج، وبعض التطبيقات يفحص التحديثات أو الترخيص أيضًا، فاقرأ ملاحظة كل خيار. ويحتاج Elephas إلى اتصال لتسجيل الدخول والتحقق من الاشتراك، ووضعه الافتراضي يستخدم سحابة الشركة.' },
+      { q: 'أي هذه التطبيقات مجاني؟', a: 'AnythingLLM وErudi وHilbertRaum وKnovum وSurfSense وPrivate Mind وAnythingLLM Mobile مسجلة مجانية. ولدى Qube وCompunity وOff Grid AI خطة مدفوعة، وDogNugget وMortise مدفوعان. أما Elephas فتطبيق مدفوع.' },
       { q: 'أي التطبيقات يعمل على Android أو iPhone؟', a: 'يعمل Private Mind وOff Grid AI على Android وiPhone، وAnythingLLM Mobile على Android، وMortise على iPhone وiPad وMac.' },
       { q: 'كم من الذاكرة أحتاج؟', a: 'يذكر HilbertRaum حدًا أدنى 8 GB وQube 16 GB. النماذج الأكبر تحتاج أكثر، والهاتف يشغّل نماذج أصغر من الحاسوب.' },
       { q: 'ما الفرق بينها وبين إطار RAG؟', a: 'هذه تطبيقات جاهزة بواجهة. أما [إطار RAG](/power-local-llm/best-local-rag-frameworks) فمكتبة أو خادم تبني عليه. ولثلاثة تطبيقات سطح مكتب باسترجاع مدمج انظر [تطبيقات الذكاء الاصطناعي المحلي مع RAG مدمج](/power-local-llm/local-ai-app-with-built-in-rag).' },
@@ -123,8 +132,9 @@ export const copy: ListCopy = {
   sources: {
     title: 'المصادر',
     items: [
-      'موقع كل تطبيق أو README أو الوثائق أو صفحة App Store، مرتبطة في خياره، قُرئت في 26 ديسمبر 2026.',
+      'موقع كل تطبيق أو README أو الوثائق أو صفحة App Store، مرتبطة في خياره، قُرئت في 26 ديسمبر 2026. أما صفحات Elephas فقُرئت في 2 يناير 2027.',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرؤها هذه الصفحة.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

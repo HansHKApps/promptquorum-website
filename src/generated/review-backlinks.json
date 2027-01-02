@@ -23,6 +23,7 @@
     "hexabot",
     "kestra",
     "lonelynathan",
+    "synapseorch",
     "windmill"
   ],
   "affine": [
@@ -95,6 +96,7 @@
     "hippo-memory",
     "mcp-memory-service",
     "memorix",
+    "okf-agent-memory",
     "reme",
     "superlocalmemory",
     "uteke"
@@ -109,6 +111,9 @@
     "risuai",
     "swerve-ai",
     "synfu"
+  ],
+  "agno": [
+    "agentfield"
   ],
   "ai-cutoutwerk": [
     "unbagrnd"
@@ -152,6 +157,7 @@
     "continue-dev",
     "devo",
     "ecc",
+    "fx",
     "github-copilot-cli-local",
     "goose",
     "gpt-engineer",
@@ -228,6 +234,7 @@
     "whispering"
   ],
   "amuse": [
+    "ai-playground",
     "guaardvark"
   ],
   "anarlog": [
@@ -278,6 +285,7 @@
     "docsgpt",
     "dognugget",
     "eidon-ai",
+    "elephas",
     "erudi",
     "gno",
     "gpt4all",
@@ -449,9 +457,11 @@
   ],
   "autogen": [
     "agent-zero",
+    "agentfield",
     "camel",
     "crewai",
     "intentkit",
+    "kagent",
     "langchain",
     "langgraph",
     "leon-ai",
@@ -489,10 +499,12 @@
     "prefy"
   ],
   "axolotl": [
+    "areno",
     "colossalai",
     "deepspeed",
     "llama-factory",
     "megatron-lm",
+    "reef",
     "songe",
     "soup",
     "unsloth"
@@ -545,6 +557,7 @@
     "mcp-memory-service",
     "mem0",
     "memorix",
+    "okf-agent-memory",
     "openviking",
     "reme",
     "superlocalmemory",
@@ -552,10 +565,12 @@
     "wenlan"
   ],
   "bifrost": [
+    "archestra",
     "experiential",
     "gomodel",
     "hermes-router",
-    "kong-gateway"
+    "kong-gateway",
+    "paritok"
   ],
   "big-agi": [
     "obscurify"
@@ -588,7 +603,8 @@
   "bolt-diy": [
     "algernon",
     "dyad",
-    "open-design"
+    "open-design",
+    "sandboxd"
   ],
   "boltai": [
     "cogitae",
@@ -613,6 +629,7 @@
     "tandem-browser"
   ],
   "browser-use": [
+    "agent-qa",
     "browser-mcp",
     "crawl4ai",
     "cua",
@@ -690,6 +707,9 @@
     "opcode",
     "opencodex"
   ],
+  "cellpose": [
+    "fastsurfer"
+  ],
   "chainforge": [
     "garak",
     "ifixai",
@@ -758,7 +778,8 @@
     "joebro"
   ],
   "claude-devtools": [
-    "codeburn"
+    "codeburn",
+    "mcpjam"
   ],
   "claude-mem": [
     "akatheon",
@@ -880,6 +901,7 @@
     "megatron-lm"
   ],
   "comfyui": [
+    "ai-playground",
     "amuse",
     "arcreel",
     "automatic1111-webui",
@@ -905,6 +927,7 @@
     "phasyn-studio",
     "phosphene",
     "pixlstash",
+    "sdnext",
     "stability-matrix",
     "stable-diffusion-forge",
     "stableswarmui"
@@ -965,15 +988,22 @@
     "kition",
     "lichtfeld-studio"
   ],
+  "crawl4ai": [
+    "wigolo"
+  ],
   "crewai": [
+    "agency-orchestrator",
     "agent-zero",
+    "agentfield",
     "agno",
     "atomic-agent",
     "autogen",
     "babyagi",
+    "baml",
     "camel",
     "genkit",
     "intentkit",
+    "kagent",
     "langchain",
     "langgraph",
     "letta",
@@ -993,6 +1023,7 @@
   ],
   "crush": [
     "autohand-code",
+    "fx",
     "nanocoder",
     "openjet"
   ],
@@ -1021,7 +1052,8 @@
   ],
   "dagu": [
     "archon",
-    "kestra"
+    "kestra",
+    "synapseorch"
   ],
   "daily-stock-analysis": [
     "quantdinger",
@@ -1197,8 +1229,10 @@
     "pinokio"
   ],
   "dspy": [
+    "baml",
     "firecrawl",
-    "pydantic-ai"
+    "pydantic-ai",
+    "reef"
   ],
   "dux": [
     "bambooai",
@@ -1211,7 +1245,8 @@
   "dyad": [
     "algernon",
     "bolt-diy",
-    "open-design"
+    "open-design",
+    "sandboxd"
   ],
   "dynamo": [
     "candle-vllm",
@@ -1357,6 +1392,7 @@
   ],
   "exo": [
     "alzeo",
+    "dstack",
     "llmkube",
     "omlx",
     "paddler",
@@ -1424,6 +1460,7 @@
   "firecrawl": [
     "crawl4ai",
     "maxun",
+    "wigolo",
     "xberg"
   ],
   "fish-speech": [
@@ -1536,6 +1573,9 @@
     "skillspector",
     "strix"
   ],
+  "genkit": [
+    "baml"
+  ],
   "genoffice": [
     "kition",
     "oh-my-ppt",
@@ -1615,6 +1655,7 @@
     "boltai",
     "docker-model-runner",
     "ekorbia",
+    "elephas",
     "enchanted",
     "friedrichai",
     "greencube",
@@ -1639,6 +1680,7 @@
   ],
   "gpustack": [
     "dreamserver",
+    "dstack",
     "dynamo",
     "exo",
     "llm-d",
@@ -1749,7 +1791,8 @@
     "self-hosted-ai-starter-kit"
   ],
   "headroom": [
-    "lean-ctx"
+    "lean-ctx",
+    "paritok"
   ],
   "helicone": [
     "future-agi",
@@ -1793,6 +1836,7 @@
   ],
   "hex": [
     "freestyle",
+    "google-ai-edge-eloquent",
     "tonguetype"
   ],
   "higress": [
@@ -1816,6 +1860,7 @@
     "mem0",
     "memanto",
     "memos",
+    "okf-agent-memory",
     "openviking"
   ],
   "holdspeak": [
@@ -1823,6 +1868,12 @@
   ],
   "hollama": [
     "overtchat"
+  ],
+  "holmesgpt": [
+    "darkmoon",
+    "kagent",
+    "opensre",
+    "versus-incident"
   ],
   "home-assistant-assist": [
     "evershelf",
@@ -1866,6 +1917,7 @@
   ],
   "ilastik": [
     "cellpose",
+    "fastsurfer",
     "orange-data-mining"
   ],
   "immersive-translate": [
@@ -1932,6 +1984,7 @@
     "modly",
     "nodetool",
     "open-generative-ai",
+    "sdnext",
     "stability-matrix",
     "stable-diffusion-forge",
     "stableswarmui"
@@ -2034,6 +2087,9 @@
   ],
   "kady": [
     "openresearch"
+  ],
+  "kagent": [
+    "versus-incident"
   ],
   "kangaroo": [
     "sqlbot"
@@ -2149,6 +2205,9 @@
     "stella",
     "synaplan"
   ],
+  "kraken": [
+    "escriptorium"
+  ],
   "kruvo": [
     "halo"
   ],
@@ -2162,6 +2221,7 @@
   "label-studio": [
     "cvat",
     "fiftyone",
+    "geti",
     "ilastik",
     "labelme",
     "lightning-pose",
@@ -2171,6 +2231,7 @@
     "cellpose",
     "cvat",
     "fiftyone",
+    "geti",
     "ilastik",
     "label-studio",
     "lightning-pose",
@@ -2222,6 +2283,7 @@
     "garak",
     "helicone",
     "kiln",
+    "laminar",
     "langwatch",
     "mission-control",
     "mlflow",
@@ -2278,7 +2340,8 @@
     "llamactl",
     "llamastash",
     "magnitude",
-    "ocak"
+    "ocak",
+    "zinc"
   ],
   "leon-ai": [
     "agent-zero",
@@ -2379,6 +2442,7 @@
     "agentgateway",
     "aiclient2api",
     "aiursoft-ollama-gateway",
+    "archestra",
     "bifrost",
     "cc-switch",
     "clawrouter",
@@ -2402,6 +2466,7 @@
     "opencodex",
     "openllm",
     "orbit",
+    "paritok",
     "plano",
     "torrix",
     "vllm-semantic-router"
@@ -2444,6 +2509,7 @@
   ],
   "llama-factory": [
     "appfl",
+    "areno",
     "axolotl",
     "dashai",
     "deepspeed",
@@ -2536,6 +2602,7 @@
     "llm-radar"
   ],
   "llmkube": [
+    "dstack",
     "holmesgpt",
     "llm-d"
   ],
@@ -2606,7 +2673,8 @@
     "vllm",
     "vortelio",
     "zeraix",
-    "zero1llm"
+    "zero1llm",
+    "zinc"
   ],
   "lmdeploy": [
     "candle-vllm",
@@ -3067,7 +3135,8 @@
     "webllm"
   ],
   "mlflow": [
-    "phoenix"
+    "phoenix",
+    "swanlab"
   ],
   "mlx-audio": [
     "audiosmith",
@@ -3119,6 +3188,7 @@
     "cogitae",
     "cove",
     "ekorbia",
+    "elephas",
     "enchanted",
     "erudi",
     "gpt4all",
@@ -3187,6 +3257,7 @@
   ],
   "n8n": [
     "activepieces",
+    "agency-orchestrator",
     "agenta",
     "baserow",
     "budibase",
@@ -3203,6 +3274,7 @@
     "openclaw",
     "self-hosted-ai-starter-kit",
     "sim",
+    "synapseorch",
     "tale",
     "tooljet",
     "typebot",
@@ -3308,6 +3380,7 @@
     "opendataloader-pdf"
   ],
   "ocrmypdf": [
+    "escriptorium",
     "kraken",
     "rapidocr",
     "snow-shot"
@@ -3410,7 +3483,8 @@
     "vllm",
     "vortelio",
     "webllm",
-    "ypipe"
+    "ypipe",
+    "zinc"
   ],
   "ollama-vision-models": [
     "pixlstash"
@@ -3454,6 +3528,7 @@
     "ranuts-document"
   ],
   "onyx": [
+    "archestra",
     "bionic-gpt",
     "capka",
     "doc-haus",
@@ -3518,6 +3593,9 @@
     "voxta",
     "wingman-ai"
   ],
+  "open-multi-agent": [
+    "fast-agent"
+  ],
   "open-notebook": [
     "ai-notebook",
     "better-vault",
@@ -3572,6 +3650,7 @@
     "writher"
   ],
   "openadapt": [
+    "agent-qa",
     "peekaboo"
   ],
   "openagent": [
@@ -3645,6 +3724,7 @@
     "eca",
     "ecc",
     "frontman",
+    "fx",
     "github-copilot-cli-local",
     "gptme",
     "holmesgpt",
@@ -3709,11 +3789,18 @@
     "opencode",
     "orbi",
     "paca",
-    "pr-agent"
+    "pr-agent",
+    "sandboxd"
   ],
   "openhuman": [
     "penguinharness",
     "personalclaw"
+  ],
+  "openless": [
+    "google-ai-edge-eloquent"
+  ],
+  "openlit": [
+    "laminar"
   ],
   "openllm": [
     "cog",
@@ -3823,9 +3910,11 @@
     "future-agi",
     "helicone",
     "langwatch",
+    "mcpjam",
     "opencompass",
     "openlit",
-    "phoenix"
+    "phoenix",
+    "swanlab"
   ],
   "orca": [
     "atlas",
@@ -3857,6 +3946,7 @@
     "mlxhub"
   ],
   "paddleocr": [
+    "escriptorium",
     "kraken",
     "scanly"
   ],
@@ -3881,6 +3971,7 @@
     "next-wiki"
   ],
   "paperclip": [
+    "agency-orchestrator",
     "kwant",
     "my-virtual-office",
     "openwork",
@@ -3915,6 +4006,7 @@
     "windsurf"
   ],
   "pentagi": [
+    "darkmoon",
     "openhack",
     "strix"
   ],
@@ -3930,8 +4022,10 @@
   "phoenix": [
     "future-agi",
     "helicone",
+    "laminar",
     "langwatch",
-    "openlit"
+    "openlit",
+    "swanlab"
   ],
   "phone-harness": [
     "defthand",
@@ -3971,6 +4065,9 @@
     "home-gallery",
     "librephotos",
     "lumio"
+  ],
+  "pi-coding-agent": [
+    "fast-agent"
   ],
   "picoclaw": [
     "home-generative-agent",
@@ -4219,10 +4316,12 @@
   "promptfoo": [
     "garak",
     "ifixai",
+    "mcpjam",
     "opencompass"
   ],
   "pydantic-ai": [
     "agno",
+    "fast-agent",
     "firecrawl",
     "mastra"
   ],
@@ -4457,6 +4556,12 @@
   "sdai": [
     "conjure"
   ],
+  "sdnext": [
+    "automatic1111-webui"
+  ],
+  "searxng": [
+    "wigolo"
+  ],
   "second-me": [
     "agentic-inbox",
     "cognira",
@@ -4574,7 +4679,11 @@
     "lexora",
     "prefy"
   ],
+  "skyvern": [
+    "agent-qa"
+  ],
   "sleap": [
+    "fastsurfer",
     "fed-biomed"
   ],
   "smart-connections": [
@@ -4647,6 +4756,7 @@
     "voicely"
   ],
   "stability-matrix": [
+    "ai-playground",
     "ia-locale-facile-studio",
     "mix-studio"
   ],
@@ -4698,6 +4808,7 @@
     "vostlinx"
   ],
   "strix": [
+    "darkmoon",
     "openhack",
     "pentagi"
   ],
@@ -4997,6 +5108,7 @@
   ],
   "unsloth": [
     "appfl",
+    "areno",
     "deepspeed",
     "h2o-llm-studio",
     "kiln",
@@ -5007,6 +5119,7 @@
     "metalmind",
     "onetrainer",
     "pmetal",
+    "reef",
     "songe",
     "soup"
   ],
@@ -5294,6 +5407,7 @@
     "aiko",
     "basil",
     "clearminutes",
+    "google-ai-edge-eloquent",
     "local-ai-notes",
     "lyonesse",
     "notely-voice",
@@ -5346,6 +5460,7 @@
     "pagekin"
   ],
   "x-anylabeling": [
+    "geti",
     "labelme"
   ],
   "xberg": [

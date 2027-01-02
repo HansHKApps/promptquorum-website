@@ -1,0 +1,50 @@
+// Local AI App Directory — Wigolo (local-first web search and fetch for AI agents, MCP)
+// Added 2027-01-02 (owner intake). Read 2027-01-02: GitHub KnockOutEZ/wigolo (README, LICENSING.md, docs, releases), wigolo.app. Not installed or tested.
+// HQ BD: the maintainer's own GitHub profile states Dhaka, Bangladesh.
+
+import type { ToolRecord } from './types'
+
+export const app: ToolRecord = {
+  slug: 'wigolo',
+  name: 'Wigolo',
+  categories: ['web-scraping-for-ai', 'mcp-servers-skills'],
+  interfaces: ['cli', 'library'],
+  locality: 'hybrid',
+  platforms: ['mac', 'win', 'linux', 'selfhosted'],
+  worksWith: ['MCP', 'Claude Code', 'Cursor', 'Codex', 'Ollama', 'LangChain', 'CrewAI'],
+  engine: 'both',
+  license: 'AGPL-3.0, commercial licence available',
+  price: 'free',
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true },
+  stars: 5761,
+  uses: ['agent', 'build', 'code'],
+  url: 'wigolo.app',
+  storeLinks: { web: 'https://wigolo.app', github: 'https://github.com/KnockOutEZ/wigolo' },
+  installEffort: 'one-command',
+  installEvidence: 'Checked 2027-01-02: README: npx wigolo init (Node 22+); release v0.4.1 also ships single-file binaries.',
+  hqCountry: 'BD',
+  hqCountrySource: 'https://github.com/KnockOutEZ',
+  mcpSupport: true,
+  exposesApi: true,
+  compare: { ollama: true, mcpServer: true, cliTool: true, dockerDeploy: true },
+  smallestLlm: { basis: 'not-stated', externalServers: ['Ollama'], sourceUrl: 'https://github.com/KnockOutEZ/wigolo/blob/main/docs/configuration.md', readDate: '2027-01-02' },
+  pqReview: { date: '2027-01-02', version: '0.4.1', versionSourceUrl: 'https://github.com/KnockOutEZ/wigolo/releases' },
+  verdict: 'Best for agents that need web search without a metered API; limited by AGPL-3.0 duties and a one-developer public beta; not tested by PromptQuorum.',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/KnockOutEZ/wigolo/commits/main',
+  tagline: {
+    en: 'Web search, fetch and crawl for AI agents from your own computer, with no API key',
+    de: 'Websuche, Seitenabruf und Crawling für KI-Agenten vom eigenen Rechner, ohne API-Schlüssel',
+    fr: 'Recherche web, lecture de pages et crawl pour agents IA depuis votre machine, sans clé API',
+    es: 'Búsqueda web, lectura y rastreo para agentes de IA desde tu equipo, sin clave de API',
+    pt: 'Busca na web, leitura e rastreamento para agentes de IA no seu PC, sem chave de API',
+    ja: 'AIエージェント向けのWeb検索・取得・クロールを手元のPCから。APIキー不要',
+    zh: '在自己电脑上为 AI 智能体提供网页搜索、抓取与爬取，无需 API 密钥',
+    ar: 'بحث وجلب وزحف على الويب لوكلاء الذكاء الاصطناعي من جهازك دون مفتاح API',
+    ko: 'API 키 없이 내 컴퓨터에서 AI 에이전트에 웹 검색·가져오기·크롤링 제공',
+  },
+  addedDate: '2027-01-02',
+  status: 'listed',
+  reviewSlug: 'wigolo-review',
+  lastVerifiedDate: '2027-01-02',
+}

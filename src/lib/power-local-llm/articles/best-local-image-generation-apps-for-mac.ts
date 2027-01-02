@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Terminal users on Apple silicon"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "A browser interface on a Mac"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Terminal-Nutzer mit Apple Silicon"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Eine Browser-Oberfläche auf dem Mac"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Utilisateurs de terminal sur Apple silicon"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Une interface dans le navigateur sur Mac"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Appleシリコンでターミナルをよく使う人"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Macでブラウザ画面を使う"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Apple 芯片上的终端用户"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "在 Mac 上使用浏览器界面"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Usuarios de terminal en Apple silicon"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Una interfaz de navegador en el Mac"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Usuários de terminal em Apple silicon"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Uma interface no navegador no Mac"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "مستخدمو الطرفية على Apple silicon"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "واجهة في المتصفح على Mac"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mold",
       "bestFor": "Apple 실리콘에서 터미널을 쓰는 사용자"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Mac에서 브라우저 화면 사용"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version`,
-    seoTitle: `Best Local AI Image Generator Apps for Mac: 8 Picks`,
-    intro: `Eight apps cover the main ways to generate images with local AI on a Mac: ${reviewLink('radiant-canvas', 'en')}, ${reviewLink('diffusionbear', 'en')}, ${reviewLink('nativ', 'en')}, ${reviewLink('invoke-ai', 'en')}, ${reviewLink('comfyui', 'en')}, ${reviewLink('krita-ai-diffusion', 'en')}, ${reviewLink('easy-diffusion', 'en')} and ${reviewLink('mold', 'en')}. This list sorts them by what a Mac decides: the chip, the macOS version and how each app installs. For Windows and Linux readers, the [image generator list for every system](/power-local-llm/best-local-image-generation-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged image generation.`,
-    metaDescription: `Eight image generator apps for Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI and more, with macOS version, install route and licence per app.`,
-    twitterDescription: `Which image generator app should you pick on a Mac? Eight apps sorted by chip, macOS version and install route, with facts from the makers and the app records.`,
+    title: `Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version`,
+    seoTitle: `Best Local AI Image Generator Apps for Mac: 9 Picks`,
+    intro: `Nine apps cover the main ways to generate images with local AI on a Mac: ${reviewLink('sdnext', 'en')}, ${reviewLink('radiant-canvas', 'en')}, ${reviewLink('diffusionbear', 'en')}, ${reviewLink('nativ', 'en')}, ${reviewLink('invoke-ai', 'en')}, ${reviewLink('comfyui', 'en')}, ${reviewLink('krita-ai-diffusion', 'en')}, ${reviewLink('easy-diffusion', 'en')} and ${reviewLink('mold', 'en')}. This list sorts them by what a Mac decides: the chip, the macOS version and how each app installs. For Windows and Linux readers, the [image generator list for every system](/power-local-llm/best-local-image-generation-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged image generation.`,
+    metaDescription: `Nine image generator apps for Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI and more, with macOS version, install route and licence per app.`,
+    twitterDescription: `Which image generator app should you pick on a Mac? Nine apps sorted by chip, macOS version and install route, with facts from the makers and the app records.`,
     audience: `Mac owners who want to generate images from text prompts on their own Mac and need an app that fits their chip, their macOS version and the setup they accept`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Inpainting and Live Painting Inside Krita`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: Browser Interface Started From a ZIP and a Script`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: Command-Line Tool and Mac Apps on Apple’s Metal`, anchor: 'pick-mold' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Web Interface for Images and Video Started From a Script`, anchor: 'pick-sdnext' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by Chip, macOS Version, Install Route and Memory`, anchor: 'how-to-choose' },
       { label: `All ${N} Mac Image Generation Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight Mac image generator apps are picked by chip, macOS version and install route, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine Mac image generator apps are picked by chip, macOS version and install route, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Local image generation means an app on your Mac turns a text prompt into a picture with an image model that you download once. The app and the model are two different things, and each model carries its own licence. “Local” means the work runs on your own Mac; a few apps also offer optional online features, so check the Runs column.` },
         ],
         items: [
@@ -532,6 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `More control: ${reviewLink('comfyui', 'en')} for node graphs, ${reviewLink('invoke-ai', 'en')} for a layered canvas and ${reviewLink('krita-ai-diffusion', 'en')} inside Krita.`,
           `A script or terminal start: ${reviewLink('easy-diffusion', 'en')} from a ZIP, ${reviewLink('mold', 'en')} as a command-line tool with Mac desktop apps.`,
           `PromptQuorum did not run or benchmark these apps, so the list says nothing about image quality or speed.`,
+          `A browser interface for images and video, started from a script: ${reviewLink('sdnext', 'en')}.`,
         ],
       },
       whichApp: {
@@ -546,6 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A script or terminal start:** ${reviewLink('easy-diffusion', 'en')} from a ZIP and a start script, or ${reviewLink('mold', 'en')} as a command-line tool. **Several interfaces from one launcher:** ${reviewLink('stability-matrix', 'en')}, whose README lists an Apple silicon download.`,
           `**Other Mac image apps in the table, such as DiffusionBee (a different project from DiffusionBear), AUTOMATIC1111 and Fooocus:** ${reviewLink('diffusionbee', 'en')}, ${reviewLink('automatic1111-webui', 'en')} and ${reviewLink('fooocus', 'en')} still list a Mac version, and the table shows each one’s last update date with a warning when it is more than three months old.`,
           `**Another system or another job:** the [image generator list for every system](/power-local-llm/best-local-image-generation-apps), [photo editing and upscaling on a Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) for changing a photo you already have, and [video generation](/power-local-llm/best-local-video-generation-apps) for moving pictures.`,
+          `**A browser interface for images and video from a cloned repository:** ${reviewLink('sdnext', 'en')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -620,9 +659,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a step-by-step tutorial or have an Intel Mac: the Mac downloads are Apple silicon builds, the README says models download automatically on first use and points to its model catalog for hardware needs. It also describes remote hosts (LAN, Tailscale, RunPod), so leave those unset if images must stay on your Mac.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Web Interface for Images and Video Started From a Script`,
+        content: [
+          `**SD.Next is a free, open-source web interface for creating and editing images and video with local diffusion models, and its [repository](https://github.com/vladmandic/sdnext) lists Apple MPS among its backends.** On a Mac you clone the repository and run \`./webui.sh\`, then use it in your browser. The licence file is Apache-2.0.`,
+          `${factsLine('sdnext', 'en', LABELS.en)}`,
+          `Skip it if you want a Mac app from a disk image or the App Store: the setup is developer-style. The documentation names no minimum memory, and each model carries its own licence.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -694,6 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Easy Diffusion README](https://github.com/easydiffusion/easydiffusion): Mac download, hardware list and use restrictions.`,
           `[Mold website](https://utensils.io/mold) and [Mold README](https://github.com/utensils/mold): Mac apps, Metal, models and remote hosts.`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README and project site: platforms, hardware, install method and licence.`,
         ],
       },
       relatedReading: {
@@ -713,8 +762,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version`,
-      description: `Eight image generator apps for Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI and more, with macOS version, install route and licence per app.`,
+      headline: `Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version`,
+      description: `Nine image generator apps for Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI and more, with macOS version, install route and licence per app.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -734,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version`, item: 'https://www.promptquorum.com/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version`, item: 'https://www.promptquorum.com/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -746,11 +795,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Empfehlungen nach Chip und macOS-Version`,
-    seoTitle: `Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Tipps`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Bilder zu erzeugen: ${reviewLink('radiant-canvas', 'de')}, ${reviewLink('diffusionbear', 'de')}, ${reviewLink('nativ', 'de')}, ${reviewLink('invoke-ai', 'de')}, ${reviewLink('comfyui', 'de')}, ${reviewLink('krita-ai-diffusion', 'de')}, ${reviewLink('easy-diffusion', 'de')} und ${reviewLink('mold', 'de')}. Diese Liste sortiert sie nach dem, was der Mac vorgibt: Chip, macOS-Version und Installationsweg der App. Für Windows und Linux gibt es die [Bildgenerator-Liste für alle Systeme](/de/power-local-llm/best-local-image-generation-apps) mit dem breiteren Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag Bildgenerierung auf.`,
-    metaDescription: `Acht Bildgenerator-Apps für den Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI u. a. Mit macOS-Version, Installationsweg und Lizenz je App.`,
-    twitterDescription: `Welche Bildgenerator-App passt auf Ihren Mac? Acht Apps nach Chip, macOS-Version und Installationsweg sortiert, mit Angaben der Hersteller und aus den App-Einträgen.`,
+    title: `Beste lokale KI-Bildgenerator-Apps für den Mac: 9 Empfehlungen nach Chip und macOS-Version`,
+    seoTitle: `Beste lokale KI-Bildgenerator-Apps für den Mac: 9 Tipps`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Bilder zu erzeugen: ${reviewLink('sdnext', 'de')}, ${reviewLink('radiant-canvas', 'de')}, ${reviewLink('diffusionbear', 'de')}, ${reviewLink('nativ', 'de')}, ${reviewLink('invoke-ai', 'de')}, ${reviewLink('comfyui', 'de')}, ${reviewLink('krita-ai-diffusion', 'de')}, ${reviewLink('easy-diffusion', 'de')} und ${reviewLink('mold', 'de')}. Diese Liste sortiert sie nach dem, was der Mac vorgibt: Chip, macOS-Version und Installationsweg der App. Für Windows und Linux gibt es die [Bildgenerator-Liste für alle Systeme](/de/power-local-llm/best-local-image-generation-apps) mit dem breiteren Spektrum. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag Bildgenerierung auf.`,
+    metaDescription: `Neun Bildgenerator-Apps für den Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI u. a. Mit macOS-Version, Installationsweg und Lizenz je App.`,
+    twitterDescription: `Welche Bildgenerator-App passt auf Ihren Mac? Neun Apps nach Chip, macOS-Version und Installationsweg sortiert, mit Angaben der Hersteller und aus den App-Einträgen.`,
     audience: `Mac-Nutzer, die auf dem eigenen Mac Bilder aus Textbeschreibungen erzeugen möchten und eine App brauchen, die zu Chip, macOS-Version und gewünschtem Einrichtungsaufwand passt`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -792,7 +841,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Inpainting und Live-Malen in Krita`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: Browser-Oberfläche, gestartet aus ZIP und Skript`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: Kommandozeilenwerkzeug und Mac-Apps auf Apples Metal`, anchor: 'pick-mold' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Weboberfläche für Bilder und Videos, per Skript gestartet`, anchor: 'pick-sdnext' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Chip, macOS-Version, Installationsweg und Speicher wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Mac-Apps zur Bildgenerierung im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -807,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Bildgenerator-Apps für den Mac, nach Chip, macOS-Version und Installationsweg ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Bildgenerator-Apps für den Mac, nach Chip, macOS-Version und Installationsweg ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Lokale Bildgenerierung heißt: Eine App auf Ihrem Mac macht aus einer Textbeschreibung ein Bild, mithilfe eines Bildmodells, das Sie einmal herunterladen. App und Modell sind zwei verschiedene Dinge, und jedes Modell hat eine eigene Lizenz. „Lokal“ heißt, dass die Arbeit auf Ihrem eigenen Mac läuft; einige Apps bieten zusätzlich optionale Online-Funktionen, prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -816,6 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mehr Kontrolle: ${reviewLink('comfyui', 'de')} für Knotengraphen, ${reviewLink('invoke-ai', 'de')} für eine Leinwand mit Ebenen und ${reviewLink('krita-ai-diffusion', 'de')} in Krita.`,
           `Start per Skript oder Terminal: ${reviewLink('easy-diffusion', 'de')} aus einer ZIP-Datei, ${reviewLink('mold', 'de')} als Kommandozeilenwerkzeug mit Desktop-Apps für den Mac.`,
           `PromptQuorum hat diese Apps weder ausgeführt noch gemessen; die Liste sagt daher nichts über Bildqualität oder Geschwindigkeit.`,
+          `Eine Browser-Oberfläche für Bilder und Videos, per Skript gestartet: ${reviewLink('sdnext', 'de')}.`,
         ],
       },
       whichApp: {
@@ -830,6 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Start per Skript oder Terminal:** ${reviewLink('easy-diffusion', 'de')} aus einer ZIP-Datei mit Startskript oder ${reviewLink('mold', 'de')} als Kommandozeilenwerkzeug. **Mehrere Oberflächen aus einem Starter:** ${reviewLink('stability-matrix', 'de')}, deren README einen Download für Apple Silicon nennt.`,
           `**Weitere Mac-Bild-Apps in der Tabelle, etwa DiffusionBee (ein anderes Projekt als DiffusionBear), AUTOMATIC1111 und Fooocus:** ${reviewLink('diffusionbee', 'de')}, ${reviewLink('automatic1111-webui', 'de')} und ${reviewLink('fooocus', 'de')} nennen weiterhin eine Mac-Version; die Tabelle zeigt das letzte Update jeder App und eine Warnung, wenn es länger als drei Monate zurückliegt.`,
           `**Ein anderes System oder eine andere Aufgabe:** die [Bildgenerator-Liste für alle Systeme](/de/power-local-llm/best-local-image-generation-apps), [Fotobearbeitung und Hochskalieren auf dem Mac](/de/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) für Fotos, die Sie schon haben, und [Videogenerierung](/de/power-local-llm/best-local-video-generation-apps) für bewegte Bilder.`,
+          `**Eine Browser-Oberfläche für Bilder und Videos aus einem geklonten Repository:** ${reviewLink('sdnext', 'de')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -904,9 +956,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine Schritt-für-Schritt-Anleitung wollen oder einen Intel-Mac haben: Die Mac-Downloads sind Builds für Apple Silicon, und die README sagt, dass Modelle beim ersten Einsatz automatisch geladen werden, und verweist für den Hardwarebedarf auf ihren Modellkatalog. Sie beschreibt auch entfernte Hosts (LAN, Tailscale, RunPod); lassen Sie diese ungesetzt, wenn Bilder Ihren Mac nicht verlassen sollen.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Weboberfläche für Bilder und Videos, per Skript gestartet`,
+        content: [
+          `**SD.Next ist eine kostenlose Open-Source-Weboberfläche, die mit lokalen Diffusionsmodellen Bilder und Videos erzeugt und bearbeitet; das [Repository](https://github.com/vladmandic/sdnext) nennt Apple MPS unter den Backends.** Auf dem Mac klonen Sie das Repository, starten \`./webui.sh\` und arbeiten dann im Browser. Die Lizenzdatei nennt Apache-2.0.`,
+          `${factsLine('sdnext', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine Mac-App als Disk-Image oder aus dem App Store suchen: Die Einrichtung richtet sich an Entwickler. Die Dokumentation nennt keinen Mindestspeicher, und jedes Modell hat eine eigene Lizenz.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -978,6 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README von Easy Diffusion](https://github.com/easydiffusion/easydiffusion): Mac-Download, Hardwareliste und Nutzungsbeschränkungen.`,
           `[Website von Mold](https://utensils.io/mold) und [README von Mold](https://github.com/utensils/mold): Mac-Apps, Metal, Modelle und entfernte Hosts.`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.`,
         ],
       },
       relatedReading: {
@@ -997,8 +1059,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Empfehlungen nach Chip und macOS-Version`,
-      description: `Acht Bildgenerator-Apps für den Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI u. a. Mit macOS-Version, Installationsweg und Lizenz je App.`,
+      headline: `Beste lokale KI-Bildgenerator-Apps für den Mac: 9 Empfehlungen nach Chip und macOS-Version`,
+      description: `Neun Bildgenerator-Apps für den Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI u. a. Mit macOS-Version, Installationsweg und Lizenz je App.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1018,7 +1080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Bildgenerator-Apps für den Mac: 8 Empfehlungen nach Chip und macOS-Version`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Bildgenerator-Apps für den Mac: 9 Empfehlungen nach Chip und macOS-Version`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -1030,11 +1092,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Meilleures applications locales de génération d’images pour Mac : 8 choix selon la puce et macOS`,
-    seoTitle: `Meilleures apps d’images IA locales pour Mac : 8 choix`,
-    intro: `Huit applications couvrent les principales façons de générer des images avec une IA locale sur un Mac : ${reviewLink('radiant-canvas', 'fr')}, ${reviewLink('diffusionbear', 'fr')}, ${reviewLink('nativ', 'fr')}, ${reviewLink('invoke-ai', 'fr')}, ${reviewLink('comfyui', 'fr')}, ${reviewLink('krita-ai-diffusion', 'fr')}, ${reviewLink('easy-diffusion', 'fr')} et ${reviewLink('mold', 'fr')}. Cette liste les classe selon ce que le Mac impose : la puce, la version de macOS et le mode d’installation de chaque application. Pour Windows et Linux, la [liste des générateurs d’images pour tous les systèmes](/fr/power-local-llm/best-local-image-generation-apps) offre un éventail plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications Mac classées en génération d’images.`,
-    metaDescription: `Huit applications d’images pour Mac : Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI et d’autres, avec version de macOS, installation et licence.`,
-    twitterDescription: `Quelle application de génération d’images choisir sur un Mac ? Huit applications classées par puce, version de macOS et mode d’installation, avec les informations des éditeurs et des fiches.`,
+    title: `Meilleures applications locales de génération d’images pour Mac : 9 choix selon la puce et macOS`,
+    seoTitle: `Meilleures apps d’images IA locales pour Mac : 9 choix`,
+    intro: `Neuf applications couvrent les principales façons de générer des images avec une IA locale sur un Mac : ${reviewLink('sdnext', 'fr')}, ${reviewLink('radiant-canvas', 'fr')}, ${reviewLink('diffusionbear', 'fr')}, ${reviewLink('nativ', 'fr')}, ${reviewLink('invoke-ai', 'fr')}, ${reviewLink('comfyui', 'fr')}, ${reviewLink('krita-ai-diffusion', 'fr')}, ${reviewLink('easy-diffusion', 'fr')} et ${reviewLink('mold', 'fr')}. Cette liste les classe selon ce que le Mac impose : la puce, la version de macOS et le mode d’installation de chaque application. Pour Windows et Linux, la [liste des générateurs d’images pour tous les systèmes](/fr/power-local-llm/best-local-image-generation-apps) offre un éventail plus large. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications Mac classées en génération d’images.`,
+    metaDescription: `Neuf applications d’images pour Mac : Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI et d’autres, avec version de macOS, installation et licence.`,
+    twitterDescription: `Quelle application de génération d’images choisir sur un Mac ? Neuf applications classées par puce, version de macOS et mode d’installation, avec les informations des éditeurs et des fiches.`,
     audience: `Les utilisateurs de Mac qui veulent générer des images à partir de texte sur leur propre Mac et cherchent une application adaptée à leur puce, à leur version de macOS et à l’effort d’installation qu’ils acceptent`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1076,7 +1138,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Inpainting et peinture en direct dans Krita`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: Interface dans le navigateur lancée depuis un ZIP et un script`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: Outil en ligne de commande et applications Mac sur Metal d’Apple`, anchor: 'pick-mold' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Interface web pour images et vidéos lancée par un script`, anchor: 'pick-sdnext' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la puce, la version de macOS, l’installation et la mémoire`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications Mac de génération d’images du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1091,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de génération d’images pour Mac, choisies selon la puce, la version de macOS et le mode d’installation ; le prix, les plateformes et la licence viennent de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applications de génération d’images pour Mac, choisies selon la puce, la version de macOS et le mode d’installation ; le prix, les plateformes et la licence viennent de la fiche de chaque application.` },
           { type: 'plain-terms', text: `La génération d’images en local signifie qu’une application sur votre Mac transforme un texte en image grâce à un modèle d’image que vous téléchargez une fois. L’application et le modèle sont deux choses distinctes, et chaque modèle a sa propre licence. « Local » signifie que le travail s’exécute sur votre Mac ; quelques applications proposent aussi des fonctions en ligne facultatives, vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1100,6 +1163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Plus de contrôle : ${reviewLink('comfyui', 'fr')} pour les graphes de nœuds, ${reviewLink('invoke-ai', 'fr')} pour un canevas à calques et ${reviewLink('krita-ai-diffusion', 'fr')} dans Krita.`,
           `Un démarrage par script ou terminal : ${reviewLink('easy-diffusion', 'fr')} depuis un ZIP, ${reviewLink('mold', 'fr')} en ligne de commande avec des applications de bureau pour Mac.`,
           `PromptQuorum n’a ni exécuté ni mesuré ces applications ; la liste ne dit donc rien de la qualité des images ni de la vitesse.`,
+          `Une interface web pour images et vidéos, lancée par un script : ${reviewLink('sdnext', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1114,6 +1178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un démarrage par script ou terminal :** ${reviewLink('easy-diffusion', 'fr')} depuis un ZIP avec script de lancement, ou ${reviewLink('mold', 'fr')} en ligne de commande. **Plusieurs interfaces depuis un seul lanceur :** ${reviewLink('stability-matrix', 'fr')}, dont le README indique un téléchargement pour Apple silicon.`,
           `**D’autres apps d’images pour Mac dans le tableau, comme DiffusionBee (un projet différent de DiffusionBear), AUTOMATIC1111 et Fooocus :** ${reviewLink('diffusionbee', 'fr')}, ${reviewLink('automatic1111-webui', 'fr')} et ${reviewLink('fooocus', 'fr')} indiquent toujours une version Mac ; le tableau affiche la dernière mise à jour de chacune et un avertissement au-delà de trois mois.`,
           `**Un autre système ou une autre tâche :** la [liste des générateurs d’images pour tous les systèmes](/fr/power-local-llm/best-local-image-generation-apps), la [retouche photo et le suréchantillonnage sur Mac](/fr/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) pour modifier une photo existante, et la [génération vidéo](/fr/power-local-llm/best-local-video-generation-apps) pour les images animées.`,
+          `**Une interface web pour images et vidéos à partir d’un dépôt cloné :** ${reviewLink('sdnext', 'fr')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -1188,9 +1253,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez un tutoriel pas à pas ou avez un Mac Intel : les téléchargements Mac sont des versions pour Apple silicon, et le README précise que les modèles se téléchargent automatiquement au premier usage et renvoie à son catalogue de modèles pour les besoins matériels. Il décrit aussi des hôtes distants (LAN, Tailscale, RunPod) ; ne les configurez pas si les images doivent rester sur votre Mac.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Interface web pour images et vidéos lancée par un script`,
+        content: [
+          `**SD.Next est une interface web libre et gratuite qui crée et retouche des images et des vidéos avec des modèles de diffusion locaux ; son [dépôt](https://github.com/vladmandic/sdnext) cite Apple MPS parmi ses moteurs.** Sur Mac, vous clonez le dépôt, lancez \`./webui.sh\` puis travaillez dans le navigateur. Le fichier de licence indique Apache-2.0.`,
+          `${factsLine('sdnext', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application Mac en image disque ou via l’App Store : l’installation s’adresse à des profils développeur. La documentation n’indique aucune mémoire minimale, et chaque modèle a sa propre licence.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1262,6 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README d’Easy Diffusion](https://github.com/easydiffusion/easydiffusion) : téléchargement Mac, liste de matériel et restrictions d’usage.`,
           `[Site de Mold](https://utensils.io/mold) et [README de Mold](https://github.com/utensils/mold) : applications Mac, Metal, modèles et hôtes distants.`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que cette page lit.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext) : README et site du projet : plateformes, matériel, installation et licence.`,
         ],
       },
       relatedReading: {
@@ -1281,8 +1356,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications locales de génération d’images pour Mac : 8 choix selon la puce et macOS`,
-      description: `Huit applications d’images pour Mac : Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI et d’autres, avec version de macOS, installation et licence.`,
+      headline: `Meilleures applications locales de génération d’images pour Mac : 9 choix selon la puce et macOS`,
+      description: `Neuf applications d’images pour Mac : Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI et d’autres, avec version de macOS, installation et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1302,7 +1377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications locales de génération d’images pour Mac : 8 choix selon la puce et macOS`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications locales de génération d’images pour Mac : 9 choix selon la puce et macOS`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -1314,11 +1389,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ`,
-    seoTitle: `Mac向けローカル画像生成AIアプリおすすめ8選と選び方`,
-    intro: `Macでローカルの画像生成AIを使う主な方法は、${reviewLink('radiant-canvas', 'ja')}、${reviewLink('diffusionbear', 'ja')}、${reviewLink('nativ', 'ja')}、${reviewLink('invoke-ai', 'ja')}、${reviewLink('comfyui', 'ja')}、${reviewLink('krita-ai-diffusion', 'ja')}、${reviewLink('easy-diffusion', 'ja')}、${reviewLink('mold', 'ja')}の8本でほぼ網羅できます。このリストでは、Macで条件になる3点、つまりチップ、macOSのバージョン、アプリの入手方法で分けて紹介します。WindowsやLinuxについては、[全システム向けの画像生成アプリリスト](/ja/power-local-llm/best-local-image-generation-apps)で幅広く扱っています。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表には「画像生成」タグが付いたMac向けアプリ全${N}本を載せています。`,
-    metaDescription: `Macで使える画像生成AIアプリ8本を紹介。Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUIなど。macOSのバージョン、入手方法、ライセンスを掲載。`,
-    twitterDescription: `Macで使う画像生成アプリはどれを選ぶ？ チップ、macOSのバージョン、入手方法で分けた8本を、提供元の情報とアプリ記録をもとに紹介します。`,
+    title: `Mac向けローカル画像生成AIアプリおすすめ9選：チップとmacOSのバージョンで選ぶ`,
+    seoTitle: `Mac向けローカル画像生成AIアプリおすすめ9選と選び方`,
+    intro: `Macでローカルの画像生成AIを使う主な方法は、${reviewLink('sdnext', 'ja')}、${reviewLink('radiant-canvas', 'ja')}、${reviewLink('diffusionbear', 'ja')}、${reviewLink('nativ', 'ja')}、${reviewLink('invoke-ai', 'ja')}、${reviewLink('comfyui', 'ja')}、${reviewLink('krita-ai-diffusion', 'ja')}、${reviewLink('easy-diffusion', 'ja')}、${reviewLink('mold', 'ja')}の9本でほぼ網羅できます。このリストでは、Macで条件になる3点、つまりチップ、macOSのバージョン、アプリの入手方法で分けて紹介します。WindowsやLinuxについては、[全システム向けの画像生成アプリリスト](/ja/power-local-llm/best-local-image-generation-apps)で幅広く扱っています。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表には「画像生成」タグが付いたMac向けアプリ全${N}本を載せています。`,
+    metaDescription: `Macで使える画像生成AIアプリ9本を紹介。Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUIなど。macOSのバージョン、入手方法、ライセンスを掲載。`,
+    twitterDescription: `Macで使う画像生成アプリはどれを選ぶ？ チップ、macOSのバージョン、入手方法で分けた9本を、提供元の情報とアプリ記録をもとに紹介します。`,
     audience: `自分のMacでテキストから画像を生成したく、チップとmacOSのバージョン、許容できるセットアップの手間に合うアプリを探しているMacユーザー`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1360,7 +1435,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Krita内のインペイントとライブペイント`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: ZIPとスクリプトで起動するブラウザ画面`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: AppleのMetal上のコマンドラインツールとMacアプリ`, anchor: 'pick-mold' },
-      { label: `8つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: スクリプトで起動する画像・動画のWeb画面`, anchor: 'pick-sdnext' },
+      { label: `9つの推奨アプリの比較`, anchor: 'picks-table' },
       { label: `チップ、macOSのバージョン、入手方法、メモリで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向け画像生成アプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1375,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac向けの画像生成アプリ8本を、チップ、macOSのバージョン、入手方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `Mac向けの画像生成アプリ9本を、チップ、macOSのバージョン、入手方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `ローカルの画像生成とは、Mac上のアプリが、一度ダウンロードした画像モデルを使い、文章から画像を作ることです。アプリとモデルは別のもので、モデルごとにライセンスがあります。「ローカル」は処理が自分のMac上で動くという意味で、オンライン機能を任意で備えるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1384,6 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `より細かく制御：ノードグラフなら${reviewLink('comfyui', 'ja')}、レイヤー付きキャンバスなら${reviewLink('invoke-ai', 'ja')}、Kritaの中で使うなら${reviewLink('krita-ai-diffusion', 'ja')}。`,
           `スクリプトやターミナルで起動：ZIPから使う${reviewLink('easy-diffusion', 'ja')}、コマンドラインとMac用デスクトップアプリがある${reviewLink('mold', 'ja')}。`,
           `PromptQuorumはこれらのアプリを実行も計測もしていないため、このリストは画像の品質や速度については何も述べていません。`,
+          `スクリプトで起動し、画像と動画を扱うブラウザ画面：${reviewLink('sdnext', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1398,6 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**スクリプトやターミナルで起動：**スクリプト付きZIPの${reviewLink('easy-diffusion', 'ja')}、またはコマンドラインの${reviewLink('mold', 'ja')}。**複数の画面を1つのランチャーから：**${reviewLink('stability-matrix', 'ja')}。READMEにAppleシリコン向けのダウンロードがあります。`,
           `**表にあるそのほかのMac用画像アプリ（DiffusionBee、AUTOMATIC1111、Fooocusなど。DiffusionBeeはDiffusionBearとは別のプロジェクトです）：**${reviewLink('diffusionbee', 'ja')}、${reviewLink('automatic1111-webui', 'ja')}、${reviewLink('fooocus', 'ja')}は今もMac版が記載されています。表には各アプリの最終更新日が載り、3か月以上更新がなければ警告が出ます。`,
           `**別のシステムや別の用途：**[全システム向けの画像生成アプリリスト](/ja/power-local-llm/best-local-image-generation-apps)、手元の写真を加工するなら[Mac向けの写真編集・高画質化アプリ](/ja/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)、動画を作るなら[動画生成アプリ](/ja/power-local-llm/best-local-video-generation-apps)があります。`,
+          `**複製したリポジトリから画像と動画のブラウザ画面を使いたい：**${reviewLink('sdnext', 'ja')}。`,
         ],
       },
       pick_radiant_canvas: {
@@ -1472,9 +1550,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `手順の丁寧な解説が欲しい場合や、Intel Macでは向きません。Mac向けのダウンロードはAppleシリコン用ビルドで、READMEはモデルが初回利用時に自動でダウンロードされるとし、必要なハードウェアはモデルカタログを参照するよう案内しています。LAN、Tailscale、RunPodなどのリモートホストも説明されているため、画像をMacの外に出したくない場合は設定しないでください。`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: スクリプトで起動する画像・動画のWeb画面`,
+        content: [
+          `**SD.Nextは、ローカルの拡散モデルで画像と動画を生成・編集する無料のオープンソースWebインターフェースで、[リポジトリ](https://github.com/vladmandic/sdnext)はバックエンドの一つにApple MPSを挙げています。**Macではリポジトリを複製して \`./webui.sh\` を実行し、ブラウザで操作します。ライセンスファイルはApache-2.0です。`,
+          `${factsLine('sdnext', 'ja', LABELS.ja)}`,
+          `ディスクイメージやApp Storeから入れるMacアプリを求める場合は向きません。導入は開発者向けの手順です。ドキュメントに最低限のメモリの記載はなく、モデルごとにライセンスが異なります。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨アプリの比較`,
+        title: `9つの推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1546,6 +1633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Easy DiffusionのREADME](https://github.com/easydiffusion/easydiffusion)：Mac版のダウンロード、ハードウェア一覧、使用制限。`,
           `[Moldのサイト](https://utensils.io/mold)と[MoldのREADME](https://github.com/utensils/mold)：Macアプリ、Metal、モデル、リモートホスト。`,
           `[PromptQuorumのローカルAIアプリディレクトリ](/ja/directory)：このページが読み取る記録。`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext)：READMEとプロジェクトサイト：対応OS、ハードウェア、導入方法、ライセンス。`,
         ],
       },
       relatedReading: {
@@ -1565,8 +1653,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ`,
-      description: `Macで使える画像生成AIアプリ8本を紹介。Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUIなど。macOSのバージョン、入手方法、ライセンスを掲載。`,
+      headline: `Mac向けローカル画像生成AIアプリおすすめ9選：チップとmacOSのバージョンで選ぶ`,
+      description: `Macで使える画像生成AIアプリ9本を紹介。Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUIなど。macOSのバージョン、入手方法、ライセンスを掲載。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1586,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けローカル画像生成AIアプリおすすめ9選：チップとmacOSのバージョンで選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -1598,11 +1686,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择`,
-    seoTitle: `Mac 本地 AI 绘图应用推荐：8 款按芯片与系统挑选`,
-    intro: `在 Mac 上用本地 AI 生成图片，主要有 8 种做法：${reviewLink('radiant-canvas', 'zh')}、${reviewLink('diffusionbear', 'zh')}、${reviewLink('nativ', 'zh')}、${reviewLink('invoke-ai', 'zh')}、${reviewLink('comfyui', 'zh')}、${reviewLink('krita-ai-diffusion', 'zh')}、${reviewLink('easy-diffusion', 'zh')} 和 ${reviewLink('mold', 'zh')}。本列表按 Mac 决定的几项来分：芯片、macOS 版本，以及每款应用的安装方式。Windows 和 Linux 用户可以看[适用于所有系统的绘图应用列表](/zh/power-local-llm/best-local-image-generation-apps)。价格、平台、许可证和最近更新都来自每款应用的目录记录，文末表格列出了目录中带“图像生成”标签的全部 ${N} 款 Mac 应用。`,
-    metaDescription: `8 款适用于 Mac 的 AI 绘图应用：Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUI 等，列出 macOS 版本、安装方式与许可证。`,
-    twitterDescription: `在 Mac 上该选哪款 AI 绘图应用？8 款应用按芯片、macOS 版本和安装方式整理，信息来自开发者页面和应用记录。`,
+    title: `Mac 本地 AI 绘图应用推荐：9 款按芯片和 macOS 版本挑选的选择`,
+    seoTitle: `Mac 本地 AI 绘图应用推荐：9 款按芯片与系统挑选`,
+    intro: `在 Mac 上用本地 AI 生成图片，主要有 9 种做法：${reviewLink('sdnext', 'zh')}、${reviewLink('radiant-canvas', 'zh')}、${reviewLink('diffusionbear', 'zh')}、${reviewLink('nativ', 'zh')}、${reviewLink('invoke-ai', 'zh')}、${reviewLink('comfyui', 'zh')}、${reviewLink('krita-ai-diffusion', 'zh')}、${reviewLink('easy-diffusion', 'zh')} 和 ${reviewLink('mold', 'zh')}。本列表按 Mac 决定的几项来分：芯片、macOS 版本，以及每款应用的安装方式。Windows 和 Linux 用户可以看[适用于所有系统的绘图应用列表](/zh/power-local-llm/best-local-image-generation-apps)。价格、平台、许可证和最近更新都来自每款应用的目录记录，文末表格列出了目录中带“图像生成”标签的全部 ${N} 款 Mac 应用。`,
+    metaDescription: `9 款适用于 Mac 的 AI 绘图应用：Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUI 等，列出 macOS 版本、安装方式与许可证。`,
+    twitterDescription: `在 Mac 上该选哪款 AI 绘图应用？9 款应用按芯片、macOS 版本和安装方式整理，信息来自开发者页面和应用记录。`,
     audience: `想在自己的 Mac 上根据文字提示生成图片，并需要一款与芯片、macOS 版本和可接受的设置难度相匹配的应用的 Mac 用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1644,7 +1732,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Krita 内的局部重绘与实时绘画`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: 从 ZIP 和脚本启动的浏览器界面`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: 基于苹果 Metal 的命令行工具和 Mac 应用`, anchor: 'pick-mold' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: 用脚本启动的图像与视频网页界面`, anchor: 'pick-sdnext' },
+      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按芯片、macOS 版本、安装方式和内存选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Mac 图像生成应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1659,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `8 款 Mac 绘图应用按芯片、macOS 版本和安装方式挑选，价格、平台和许可证来自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `9 款 Mac 绘图应用按芯片、macOS 版本和安装方式挑选，价格、平台和许可证来自每款应用的目录记录。` },
           { type: 'plain-terms', text: `本地生成图片是指 Mac 上的应用用一次性下载好的图像模型，把文字提示变成图片。应用和模型是两回事，每个模型都有自己的许可证。“本地”指工作在你自己的 Mac 上完成；少数应用还提供可选的在线功能，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1668,6 +1757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `更多控制：节点图用 ${reviewLink('comfyui', 'zh')}，带图层的画布用 ${reviewLink('invoke-ai', 'zh')}，在 Krita 内使用 ${reviewLink('krita-ai-diffusion', 'zh')}。`,
           `脚本或终端启动：用 ZIP 的 ${reviewLink('easy-diffusion', 'zh')}，以及有命令行工具和 Mac 桌面应用的 ${reviewLink('mold', 'zh')}。`,
           `PromptQuorum 没有运行或测量这些应用，因此本列表不涉及图像质量或速度。`,
+          `用脚本启动、处理图像与视频的浏览器界面：${reviewLink('sdnext', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1682,6 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**脚本或终端启动：**带启动脚本的 ZIP 版 ${reviewLink('easy-diffusion', 'zh')}，或命令行工具 ${reviewLink('mold', 'zh')}。**一个启动器管理多个界面：**${reviewLink('stability-matrix', 'zh')}，其 README 列出 Apple 芯片下载。`,
           `**表格中的其他 Mac 图像应用，例如 DiffusionBee（与 DiffusionBear 是不同的项目）、AUTOMATIC1111 和 Fooocus：**${reviewLink('diffusionbee', 'zh')}、${reviewLink('automatic1111-webui', 'zh')} 和 ${reviewLink('fooocus', 'zh')} 仍列有 Mac 版本；表格会显示每款应用的最近更新日期，超过三个月没有更新时会有警告。`,
           `**其他系统或其他任务：**[适用于所有系统的绘图应用列表](/zh/power-local-llm/best-local-image-generation-apps)；要修改手头的照片，见 [Mac 照片编辑与放大应用](/zh/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)；要生成视频，见[视频生成应用](/zh/power-local-llm/best-local-video-generation-apps)。`,
+          `**想从克隆的仓库运行图像与视频浏览器界面：**${reviewLink('sdnext', 'zh')}。`,
         ],
       },
       pick_radiant_canvas: {
@@ -1756,9 +1847,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要一步步的教程，或用 Intel Mac，就不适合：Mac 下载是 Apple 芯片版本，README 称模型首次使用时自动下载，并让读者参阅其模型目录了解硬件需求。它还介绍了远程主机（局域网、Tailscale、RunPod）；如果图片不应离开你的 Mac，请不要设置它们。`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: 用脚本启动的图像与视频网页界面`,
+        content: [
+          `**SD.Next 是一款免费开源的网页界面，用本地扩散模型生成和编辑图像与视频，其[代码仓库](https://github.com/vladmandic/sdnext)将 Apple MPS 列为后端之一。**在 Mac 上克隆仓库并运行 \`./webui.sh\`，然后在浏览器中使用。许可证文件为 Apache-2.0。`,
+          `${factsLine('sdnext', 'zh', LABELS.zh)}`,
+          `如果你想要磁盘映像或 App Store 里的 Mac 应用，可以跳过：它的安装方式面向开发者。文档未给出最低内存，每个模型另有自己的许可证。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `9 款推荐应用对比`,
         content: `横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1830,6 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Easy Diffusion README](https://github.com/easydiffusion/easydiffusion)：Mac 下载、硬件列表和使用限制。`,
           `[Mold 网站](https://utensils.io/mold)和 [Mold README](https://github.com/utensils/mold)：Mac 应用、Metal、模型和远程主机。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页读取的记录。`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext)：README 与项目网站：平台、硬件、安装方式和许可证。`,
         ],
       },
       relatedReading: {
@@ -1849,8 +1950,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择`,
-      description: `8 款适用于 Mac 的 AI 绘图应用：Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUI 等，列出 macOS 版本、安装方式与许可证。`,
+      headline: `Mac 本地 AI 绘图应用推荐：9 款按芯片和 macOS 版本挑选的选择`,
+      description: `9 款适用于 Mac 的 AI 绘图应用：Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUI 等，列出 macOS 版本、安装方式与许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1870,7 +1971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 绘图应用推荐：9 款按芯片和 macOS 版本挑选的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -1882,11 +1983,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS`,
-    seoTitle: `Mejores generadores de imágenes con IA local para Mac: 8`,
-    intro: `Ocho apps cubren las formas principales de generar imágenes con IA local en un Mac: ${reviewLink('radiant-canvas', 'es')}, ${reviewLink('diffusionbear', 'es')}, ${reviewLink('nativ', 'es')}, ${reviewLink('invoke-ai', 'es')}, ${reviewLink('comfyui', 'es')}, ${reviewLink('krita-ai-diffusion', 'es')}, ${reviewLink('easy-diffusion', 'es')} y ${reviewLink('mold', 'es')}. Esta lista las ordena según lo que decide el Mac: el chip, la versión de macOS y cómo se instala cada app. Si usas Windows o Linux, la [lista de generadores de imágenes para todos los sistemas](/es/power-local-llm/best-local-image-generation-apps) tiene un abanico más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps para Mac con la etiqueta de generación de imágenes.`,
-    metaDescription: `Ocho apps de imágenes para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI y más. Con versión de macOS, instalación y licencia de cada app.`,
-    twitterDescription: `¿Qué app de generación de imágenes elegir en un Mac? Ocho apps ordenadas por chip, versión de macOS y forma de instalación, con datos de los desarrolladores y de los registros.`,
+    title: `Mejores apps de generación de imágenes con IA local para Mac: 9 opciones según chip y macOS`,
+    seoTitle: `Mejores generadores de imágenes con IA local para Mac: 9`,
+    intro: `Nueve apps cubren las formas principales de generar imágenes con IA local en un Mac: ${reviewLink('sdnext', 'es')}, ${reviewLink('radiant-canvas', 'es')}, ${reviewLink('diffusionbear', 'es')}, ${reviewLink('nativ', 'es')}, ${reviewLink('invoke-ai', 'es')}, ${reviewLink('comfyui', 'es')}, ${reviewLink('krita-ai-diffusion', 'es')}, ${reviewLink('easy-diffusion', 'es')} y ${reviewLink('mold', 'es')}. Esta lista las ordena según lo que decide el Mac: el chip, la versión de macOS y cómo se instala cada app. Si usas Windows o Linux, la [lista de generadores de imágenes para todos los sistemas](/es/power-local-llm/best-local-image-generation-apps) tiene un abanico más amplio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps para Mac con la etiqueta de generación de imágenes.`,
+    metaDescription: `Nueve apps de imágenes para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI y más. Con versión de macOS, instalación y licencia de cada app.`,
+    twitterDescription: `¿Qué app de generación de imágenes elegir en un Mac? Nueve apps ordenadas por chip, versión de macOS y forma de instalación, con datos de los desarrolladores y de los registros.`,
     audience: `Usuarios de Mac que quieren generar imágenes a partir de texto en su propio Mac y necesitan una app que encaje con su chip, su versión de macOS y el esfuerzo de configuración que aceptan`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1928,7 +2029,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Inpainting y pintura en directo dentro de Krita`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: Interfaz en el navegador que se inicia desde un ZIP y un script`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: Herramienta de línea de comandos y apps para Mac sobre Metal de Apple`, anchor: 'pick-mold' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Interfaz web para imágenes y vídeo que se inicia con un script`, anchor: 'pick-sdnext' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según el chip, la versión de macOS, la instalación y la memoria`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de generación de imágenes para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1943,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de generación de imágenes para Mac, elegidas según el chip, la versión de macOS y la forma de instalación; el precio, las plataformas y la licencia salen del registro de cada app.` },
+          { type: 'one-sentence', text: `Nueve apps de generación de imágenes para Mac, elegidas según el chip, la versión de macOS y la forma de instalación; el precio, las plataformas y la licencia salen del registro de cada app.` },
           { type: 'plain-terms', text: `Generar imágenes en local significa que una app de tu Mac convierte un texto en una imagen con un modelo de imagen que descargas una vez. La app y el modelo son cosas distintas, y cada modelo tiene su propia licencia. «Local» significa que el trabajo se ejecuta en tu propio Mac; algunas apps también ofrecen funciones en línea opcionales, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1952,6 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Más control: ${reviewLink('comfyui', 'es')} para grafos de nodos, ${reviewLink('invoke-ai', 'es')} para un lienzo con capas y ${reviewLink('krita-ai-diffusion', 'es')} dentro de Krita.`,
           `Inicio con script o terminal: ${reviewLink('easy-diffusion', 'es')} desde un ZIP y ${reviewLink('mold', 'es')} como herramienta de línea de comandos con apps de escritorio para Mac.`,
           `PromptQuorum no ejecutó ni midió estas apps, así que la lista no dice nada sobre la calidad de imagen ni la velocidad.`,
+          `Una interfaz de navegador para imágenes y vídeo, iniciada con un script: ${reviewLink('sdnext', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1966,6 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Inicio con script o terminal:** ${reviewLink('easy-diffusion', 'es')} desde un ZIP con script de inicio, o ${reviewLink('mold', 'es')} como herramienta de línea de comandos. **Varias interfaces desde un solo lanzador:** ${reviewLink('stability-matrix', 'es')}, cuyo README indica una descarga para Apple silicon.`,
           `**Otras apps de imágenes para Mac en la tabla, como DiffusionBee (un proyecto distinto de DiffusionBear), AUTOMATIC1111 y Fooocus:** ${reviewLink('diffusionbee', 'es')}, ${reviewLink('automatic1111-webui', 'es')} y ${reviewLink('fooocus', 'es')} siguen indicando una versión para Mac; la tabla muestra la última actualización de cada una y una advertencia si pasan más de tres meses.`,
           `**Otro sistema u otra tarea:** la [lista de generadores de imágenes para todos los sistemas](/es/power-local-llm/best-local-image-generation-apps), la [edición de fotos y el escalado en Mac](/es/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) para cambiar una foto que ya tienes, y la [generación de vídeo](/es/power-local-llm/best-local-video-generation-apps) para imágenes en movimiento.`,
+          `**Una interfaz de navegador para imágenes y vídeo desde un repositorio clonado:** ${reviewLink('sdnext', 'es')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -2040,9 +2144,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres un tutorial paso a paso o tienes un Mac con Intel: las descargas para Mac son compilaciones para Apple silicon, y el README dice que los modelos se descargan solos en el primer uso y remite a su catálogo de modelos para las necesidades de hardware. También describe hosts remotos (LAN, Tailscale, RunPod); déjalos sin configurar si las imágenes deben quedarse en tu Mac.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Interfaz web para imágenes y vídeo que se inicia con un script`,
+        content: [
+          `**SD.Next es una interfaz web gratuita y de código abierto que crea y edita imágenes y vídeo con modelos de difusión locales; su [repositorio](https://github.com/vladmandic/sdnext) incluye Apple MPS entre sus backends.** En el Mac clonas el repositorio, ejecutas \`./webui.sh\` y trabajas en el navegador. El archivo de licencia indica Apache-2.0.`,
+          `${factsLine('sdnext', 'es', LABELS.es)}`,
+          `Descártala si quieres una app de Mac en imagen de disco o desde la App Store: la instalación es propia de desarrolladores. La documentación no indica una memoria mínima y cada modelo tiene su propia licencia.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2114,6 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README de Easy Diffusion](https://github.com/easydiffusion/easydiffusion): descarga para Mac, lista de hardware y restricciones de uso.`,
           `[Sitio de Mold](https://utensils.io/mold) y [README de Mold](https://github.com/utensils/mold): apps para Mac, Metal, modelos y hosts remotos.`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README y web del proyecto: plataformas, hardware, instalación y licencia.`,
         ],
       },
       relatedReading: {
@@ -2133,8 +2247,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS`,
-      description: `Ocho apps de imágenes para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI y más. Con versión de macOS, instalación y licencia de cada app.`,
+      headline: `Mejores apps de generación de imágenes con IA local para Mac: 9 opciones según chip y macOS`,
+      description: `Nueve apps de imágenes para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI y más. Con versión de macOS, instalación y licencia de cada app.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2154,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de generación de imágenes con IA local para Mac: 8 opciones según chip y macOS`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de generación de imágenes con IA local para Mac: 9 opciones según chip y macOS`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -2166,11 +2280,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS`,
-    seoTitle: `Melhores geradores de imagens com IA local para Mac: 8`,
-    intro: `Oito apps cobrem as principais formas de gerar imagens com IA local em um Mac: ${reviewLink('radiant-canvas', 'pt')}, ${reviewLink('diffusionbear', 'pt')}, ${reviewLink('nativ', 'pt')}, ${reviewLink('invoke-ai', 'pt')}, ${reviewLink('comfyui', 'pt')}, ${reviewLink('krita-ai-diffusion', 'pt')}, ${reviewLink('easy-diffusion', 'pt')} e ${reviewLink('mold', 'pt')}. Esta lista os organiza pelo que o Mac define: o chip, a versão do macOS e a forma de instalação de cada app. Para Windows e Linux, a [lista de geradores de imagens para todos os sistemas](/pt/power-local-llm/best-local-image-generation-apps) tem um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps para Mac com a etiqueta de geração de imagens.`,
-    metaDescription: `Oito apps de imagens para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI e mais. Com versão do macOS, forma de instalar e licença de cada app.`,
-    twitterDescription: `Qual app de geração de imagens escolher no Mac? Oito apps organizados por chip, versão do macOS e forma de instalação, com dados dos desenvolvedores e dos registros.`,
+    title: `Melhores apps de geração de imagens com IA local para Mac: 9 opções por chip e versão do macOS`,
+    seoTitle: `Melhores geradores de imagens com IA local para Mac: 9`,
+    intro: `Nove apps cobrem as principais formas de gerar imagens com IA local em um Mac: ${reviewLink('sdnext', 'pt')}, ${reviewLink('radiant-canvas', 'pt')}, ${reviewLink('diffusionbear', 'pt')}, ${reviewLink('nativ', 'pt')}, ${reviewLink('invoke-ai', 'pt')}, ${reviewLink('comfyui', 'pt')}, ${reviewLink('krita-ai-diffusion', 'pt')}, ${reviewLink('easy-diffusion', 'pt')} e ${reviewLink('mold', 'pt')}. Esta lista os organiza pelo que o Mac define: o chip, a versão do macOS e a forma de instalação de cada app. Para Windows e Linux, a [lista de geradores de imagens para todos os sistemas](/pt/power-local-llm/best-local-image-generation-apps) tem um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps para Mac com a etiqueta de geração de imagens.`,
+    metaDescription: `Nove apps de imagens para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI e mais. Com versão do macOS, forma de instalar e licença de cada app.`,
+    twitterDescription: `Qual app de geração de imagens escolher no Mac? Nove apps organizados por chip, versão do macOS e forma de instalação, com dados dos desenvolvedores e dos registros.`,
     audience: `Usuários de Mac que querem gerar imagens a partir de texto no próprio Mac e precisam de um app que combine com o chip, a versão do macOS e o esforço de configuração que aceitam`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2212,7 +2326,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Inpainting e pintura ao vivo dentro do Krita`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: Interface no navegador iniciada a partir de um ZIP e um script`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: Ferramenta de linha de comando e apps para Mac sobre o Metal da Apple`, anchor: 'pick-mold' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Interface web para imagens e vídeo iniciada por script`, anchor: 'pick-sdnext' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo chip, pela versão do macOS, pela instalação e pela memória`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de geração de imagens para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2227,7 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de geração de imagens para Mac, escolhidos por chip, versão do macOS e forma de instalação; preço, plataformas e licença vêm do registro de cada app.` },
+          { type: 'one-sentence', text: `Nove apps de geração de imagens para Mac, escolhidos por chip, versão do macOS e forma de instalação; preço, plataformas e licença vêm do registro de cada app.` },
           { type: 'plain-terms', text: `Gerar imagens em local significa que um app no seu Mac transforma um texto em imagem com um modelo de imagem que você baixa uma vez. O app e o modelo são coisas diferentes, e cada modelo tem a própria licença. “Local” significa que o trabalho roda no seu próprio Mac; alguns apps também oferecem recursos on-line opcionais, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2236,6 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mais controle: ${reviewLink('comfyui', 'pt')} para grafos de nós, ${reviewLink('invoke-ai', 'pt')} para uma tela com camadas e ${reviewLink('krita-ai-diffusion', 'pt')} dentro do Krita.`,
           `Início por script ou terminal: ${reviewLink('easy-diffusion', 'pt')} a partir de um ZIP e ${reviewLink('mold', 'pt')} como ferramenta de linha de comando com apps de desktop para Mac.`,
           `A PromptQuorum não executou nem mediu estes apps, então a lista não diz nada sobre qualidade de imagem ou velocidade.`,
+          `Uma interface no navegador para imagens e vídeo, iniciada por script: ${reviewLink('sdnext', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2250,6 +2366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Início por script ou terminal:** ${reviewLink('easy-diffusion', 'pt')} a partir de um ZIP com script de início, ou ${reviewLink('mold', 'pt')} como ferramenta de linha de comando. **Várias interfaces a partir de um só iniciador:** ${reviewLink('stability-matrix', 'pt')}, cujo README indica um download para Apple silicon.`,
           `**Outros apps de imagens para Mac na tabela, como DiffusionBee (um projeto diferente do DiffusionBear), AUTOMATIC1111 e Fooocus:** ${reviewLink('diffusionbee', 'pt')}, ${reviewLink('automatic1111-webui', 'pt')} e ${reviewLink('fooocus', 'pt')} ainda indicam uma versão para Mac; a tabela mostra a última atualização de cada um e um aviso quando passa de três meses.`,
           `**Outro sistema ou outra tarefa:** a [lista de geradores de imagens para todos os sistemas](/pt/power-local-llm/best-local-image-generation-apps), a [edição de fotos e ampliação no Mac](/pt/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) para alterar uma foto que você já tem, e a [geração de vídeo](/pt/power-local-llm/best-local-video-generation-apps) para imagens em movimento.`,
+          `**Uma interface no navegador para imagens e vídeo a partir de um repositório clonado:** ${reviewLink('sdnext', 'pt')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -2324,9 +2441,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descarte se você quer um tutorial passo a passo ou tem um Mac com Intel: os downloads para Mac são versões para Apple silicon, e o README diz que os modelos são baixados automaticamente no primeiro uso e remete ao catálogo de modelos para as necessidades de hardware. Ele também descreve hosts remotos (LAN, Tailscale, RunPod); deixe-os sem configurar se as imagens precisam ficar no seu Mac.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Interface web para imagens e vídeo iniciada por script`,
+        content: [
+          `**O SD.Next é uma interface web gratuita e de código aberto que cria e edita imagens e vídeo com modelos de difusão locais; o [repositório](https://github.com/vladmandic/sdnext) lista o Apple MPS entre os backends.** No Mac você clona o repositório, roda \`./webui.sh\` e usa no navegador. O arquivo de licença indica Apache-2.0.`,
+          `${factsLine('sdnext', 'pt', LABELS.pt)}`,
+          `Pule se você quer um app de Mac em imagem de disco ou pela App Store: a instalação é coisa de desenvolvedor. A documentação não informa memória mínima e cada modelo tem a própria licença.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2398,6 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README do Easy Diffusion](https://github.com/easydiffusion/easydiffusion): download para Mac, lista de hardware e restrições de uso.`,
           `[Site do Mold](https://utensils.io/mold) e [README do Mold](https://github.com/utensils/mold): apps para Mac, Metal, modelos e hosts remotos.`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README e site do projeto: plataformas, hardware, instalação e licença.`,
         ],
       },
       relatedReading: {
@@ -2417,8 +2544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS`,
-      description: `Oito apps de imagens para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI e mais. Com versão do macOS, forma de instalar e licença de cada app.`,
+      headline: `Melhores apps de geração de imagens com IA local para Mac: 9 opções por chip e versão do macOS`,
+      description: `Nove apps de imagens para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI e mais. Com versão do macOS, forma de instalar e licença de cada app.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2438,7 +2565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de geração de imagens com IA local para Mac: 9 opções por chip e versão do macOS`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -2450,11 +2577,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS`,
-    seoTitle: `أفضل تطبيقات توليد الصور محليًا لجهاز Mac: 8 خيارات`,
-    intro: `ثمانية تطبيقات تغطي الطرق الرئيسية لتوليد الصور بالذكاء الاصطناعي المحلي على جهاز Mac: ${reviewLink('radiant-canvas', 'ar')} و${reviewLink('diffusionbear', 'ar')} و${reviewLink('nativ', 'ar')} و${reviewLink('invoke-ai', 'ar')} و${reviewLink('comfyui', 'ar')} و${reviewLink('krita-ai-diffusion', 'ar')} و${reviewLink('easy-diffusion', 'ar')} و${reviewLink('mold', 'ar')}. ترتّبها هذه القائمة حسب ما يحدده جهاز Mac: الشريحة وإصدار macOS وطريقة تثبيت كل تطبيق. أما مستخدمو Windows وLinux فتجد لهم [قائمة توليد الصور لجميع الأنظمة](/ar/power-local-llm/best-local-image-generation-apps) بنطاق أوسع. السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول في النهاية جميع تطبيقات Mac الـ ${N} الموسومة بتوليد الصور.`,
-    metaDescription: `ثمانية تطبيقات لتوليد الصور على Mac: Radiant Canvas وDiffusionBear وNativ وInvoke وComfyUI وغيرها، مع إصدار macOS وطريقة التثبيت والترخيص.`,
-    twitterDescription: `أي تطبيق لتوليد الصور تختار على جهاز Mac؟ ثمانية تطبيقات مرتبة حسب الشريحة وإصدار macOS وطريقة التثبيت، مع معلومات من الجهات المطورة ومن سجلات التطبيقات.`,
+    title: `أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات حسب الشريحة وإصدار macOS`,
+    seoTitle: `أفضل تطبيقات توليد الصور محليًا لجهاز Mac: 9 خيارات`,
+    intro: `تسعة تطبيقات تغطي الطرق الرئيسية لتوليد الصور بالذكاء الاصطناعي المحلي على جهاز Mac: ${reviewLink('sdnext', 'ar')}، ${reviewLink('radiant-canvas', 'ar')} و${reviewLink('diffusionbear', 'ar')} و${reviewLink('nativ', 'ar')} و${reviewLink('invoke-ai', 'ar')} و${reviewLink('comfyui', 'ar')} و${reviewLink('krita-ai-diffusion', 'ar')} و${reviewLink('easy-diffusion', 'ar')} و${reviewLink('mold', 'ar')}. ترتّبها هذه القائمة حسب ما يحدده جهاز Mac: الشريحة وإصدار macOS وطريقة تثبيت كل تطبيق. أما مستخدمو Windows وLinux فتجد لهم [قائمة توليد الصور لجميع الأنظمة](/ar/power-local-llm/best-local-image-generation-apps) بنطاق أوسع. السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول في النهاية جميع تطبيقات Mac الـ ${N} الموسومة بتوليد الصور.`,
+    metaDescription: `تسعة تطبيقات لتوليد الصور على Mac: Radiant Canvas وDiffusionBear وNativ وInvoke وComfyUI وغيرها، مع إصدار macOS وطريقة التثبيت والترخيص.`,
+    twitterDescription: `أي تطبيق لتوليد الصور تختار على جهاز Mac؟ تسعة تطبيقات مرتبة حسب الشريحة وإصدار macOS وطريقة التثبيت، مع معلومات من الجهات المطورة ومن سجلات التطبيقات.`,
     audience: `مستخدمو Mac الذين يريدون توليد صور من وصف نصي على جهازهم الخاص ويحتاجون إلى تطبيق يناسب شريحتهم وإصدار macOS وقدر الإعداد الذي يقبلونه`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2496,7 +2623,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: إعادة رسم جزئي ورسم مباشر داخل Krita`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: واجهة متصفح تبدأ من ملف ZIP وسكربت`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: أداة سطر أوامر وتطبيقات Mac على Metal من Apple`, anchor: 'pick-mold' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: واجهة ويب للصور والفيديو تُشغَّل بسكربت`, anchor: 'pick-sdnext' },
+      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
       { label: `اختر حسب الشريحة وإصدار macOS وطريقة التثبيت والذاكرة`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات توليد الصور لجهاز Mac في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2511,7 +2639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات لتوليد الصور على Mac اختيرت حسب الشريحة وإصدار macOS وطريقة التثبيت، والسعر والمنصات والترخيص مأخوذة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات لتوليد الصور على Mac اختيرت حسب الشريحة وإصدار macOS وطريقة التثبيت، والسعر والمنصات والترخيص مأخوذة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `توليد الصور محليًا يعني أن تطبيقًا على جهاز Mac يحوّل وصفًا نصيًا إلى صورة بنموذج صور تنزّله مرة واحدة. التطبيق والنموذج شيئان مختلفان، ولكل نموذج ترخيصه. «محلي» يعني أن العمل يجري على جهاز Mac الخاص بك؛ وبعض التطبيقات تقدّم أيضًا ميزات اختيارية عبر الإنترنت، لذلك راجع عمود «التشغيل».` },
         ],
         items: [
@@ -2520,6 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تحكم أكبر: ${reviewLink('comfyui', 'ar')} لمخططات العقد، و${reviewLink('invoke-ai', 'ar')} للوحة رسم بطبقات، و${reviewLink('krita-ai-diffusion', 'ar')} داخل Krita.`,
           `بدء عبر سكربت أو الطرفية: ${reviewLink('easy-diffusion', 'ar')} من ملف ZIP، و${reviewLink('mold', 'ar')} كأداة سطر أوامر مع تطبيقات سطح مكتب لـ Mac.`,
           `لم تشغّل PromptQuorum هذه التطبيقات ولم تقِسها، لذلك لا تقول القائمة شيئًا عن جودة الصور أو السرعة.`,
+          `واجهة متصفح للصور والفيديو تُشغَّل بسكربت: ${reviewLink('sdnext', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2534,6 +2663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**بدء عبر سكربت أو الطرفية:** ${reviewLink('easy-diffusion', 'ar')} من ملف ZIP مع سكربت تشغيل، أو ${reviewLink('mold', 'ar')} كأداة سطر أوامر. **عدة واجهات من مشغّل واحد:** ${reviewLink('stability-matrix', 'ar')}، ويذكر README الخاص به تنزيلًا لمعالج Apple silicon.`,
           `**تطبيقات صور أخرى لـ Mac في الجدول، مثل DiffusionBee (وهو مشروع مختلف عن DiffusionBear) وAUTOMATIC1111 وFooocus:** ما زال ${reviewLink('diffusionbee', 'ar')} و${reviewLink('automatic1111-webui', 'ar')} و${reviewLink('fooocus', 'ar')} تذكر نسخة لـ Mac؛ ويعرض الجدول آخر تحديث لكل منها وتحذيرًا إذا مرّ عليه أكثر من ثلاثة أشهر.`,
           `**نظام آخر أو مهمة أخرى:** [قائمة توليد الصور لجميع الأنظمة](/ar/power-local-llm/best-local-image-generation-apps)، و[تحرير الصور وتكبيرها على Mac](/ar/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) لتعديل صورة موجودة لديك، و[توليد الفيديو](/ar/power-local-llm/best-local-video-generation-apps) للصور المتحركة.`,
+          `**واجهة متصفح للصور والفيديو من مستودع مستنسخ:** ${reviewLink('sdnext', 'ar')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -2608,9 +2738,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت شرحًا خطوة بخطوة أو كان جهازك Mac بمعالج Intel: فتنزيلات Mac هي إصدارات لمعالج Apple silicon، ويقول README إن النماذج تُنزَّل تلقائيًا عند أول استخدام ويحيل إلى كتالوج النماذج لمعرفة متطلبات العتاد. ويصف أيضًا مضيفين بعيدين (الشبكة المحلية وTailscale وRunPod)؛ فاتركها دون إعداد إذا كان يجب أن تبقى الصور على جهاز Mac.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: واجهة ويب للصور والفيديو تُشغَّل بسكربت`,
+        content: [
+          `**SD.Next واجهة ويب مجانية ومفتوحة المصدر تنشئ الصور والفيديو وتعدّلها بنماذج انتشار محلية، ويذكر [المستودع](https://github.com/vladmandic/sdnext) تقنية Apple MPS ضمن خلفياتها.** على Mac تستنسخ المستودع وتشغّل \`./webui.sh\` ثم تستخدمها في المتصفح. ملف الترخيص يذكر Apache-2.0.`,
+          `${factsLine('sdnext', 'ar', LABELS.ar)}`,
+          `تجاوزها إذا أردت تطبيق Mac من صورة قرص أو من App Store: فالإعداد موجّه للمطورين. لا تذكر الوثائق حدًا أدنى للذاكرة، ولكل نموذج ترخيصه.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات التسعة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2682,6 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README الخاص بـ Easy Diffusion](https://github.com/easydiffusion/easydiffusion): تنزيل Mac وقائمة العتاد وقيود الاستخدام.`,
           `[موقع Mold](https://utensils.io/mold) و[README الخاص بـ Mold](https://github.com/utensils/mold): تطبيقات Mac وMetal والنماذج والمضيفون البعيدون.`,
           `[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/ar/directory): السجلات التي تقرأها هذه الصفحة.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): ملف README وموقع المشروع: المنصات والعتاد وطريقة التثبيت والترخيص.`,
         ],
       },
       relatedReading: {
@@ -2701,8 +2841,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS`,
-      description: `ثمانية تطبيقات لتوليد الصور على Mac: Radiant Canvas وDiffusionBear وNativ وInvoke وComfyUI وغيرها، مع إصدار macOS وطريقة التثبيت والترخيص.`,
+      headline: `أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات حسب الشريحة وإصدار macOS`,
+      description: `تسعة تطبيقات لتوليد الصور على Mac: Radiant Canvas وDiffusionBear وNativ وInvoke وComfyUI وغيرها، مع إصدار macOS وطريقة التثبيت والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2722,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات حسب الشريحة وإصدار macOS`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },
@@ -2734,11 +2874,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지`,
-    seoTitle: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩·macOS 기준 8가지`,
-    intro: `Mac에서 로컬 AI로 이미지를 생성하는 주요 방법은 ${reviewLink('radiant-canvas', 'ko')}, ${reviewLink('diffusionbear', 'ko')}, ${reviewLink('nativ', 'ko')}, ${reviewLink('invoke-ai', 'ko')}, ${reviewLink('comfyui', 'ko')}, ${reviewLink('krita-ai-diffusion', 'ko')}, ${reviewLink('easy-diffusion', 'ko')}, ${reviewLink('mold', 'ko')}의 8개 앱으로 정리됩니다. 이 목록은 Mac이 정하는 조건, 곧 칩, macOS 버전, 각 앱의 설치 방법을 기준으로 나눕니다. Windows와 Linux는 [모든 시스템용 이미지 생성 앱 목록](/ko/power-local-llm/best-local-image-generation-apps)에서 더 넓게 다룹니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 이미지 생성 태그가 붙은 Mac용 앱 전체 ${N}개를 실었습니다.`,
-    metaDescription: `Mac용 이미지 생성 앱 8개: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI 등. macOS 버전, 설치 방법, 라이선스를 앱별로 정리했습니다.`,
-    twitterDescription: `Mac에서 어떤 이미지 생성 앱을 고를까요? 칩, macOS 버전, 설치 방법으로 나눈 8개 앱을 개발사 정보와 앱 기록을 바탕으로 소개합니다.`,
+    title: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 9가지`,
+    seoTitle: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩·macOS 기준 9가지`,
+    intro: `Mac에서 로컬 AI로 이미지를 생성하는 주요 방법은 ${reviewLink('sdnext', 'ko')}, ${reviewLink('radiant-canvas', 'ko')}, ${reviewLink('diffusionbear', 'ko')}, ${reviewLink('nativ', 'ko')}, ${reviewLink('invoke-ai', 'ko')}, ${reviewLink('comfyui', 'ko')}, ${reviewLink('krita-ai-diffusion', 'ko')}, ${reviewLink('easy-diffusion', 'ko')}, ${reviewLink('mold', 'ko')}의 9개 앱으로 정리됩니다. 이 목록은 Mac이 정하는 조건, 곧 칩, macOS 버전, 각 앱의 설치 방법을 기준으로 나눕니다. Windows와 Linux는 [모든 시스템용 이미지 생성 앱 목록](/ko/power-local-llm/best-local-image-generation-apps)에서 더 넓게 다룹니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 이미지 생성 태그가 붙은 Mac용 앱 전체 ${N}개를 실었습니다.`,
+    metaDescription: `Mac용 이미지 생성 앱 9개: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI 등. macOS 버전, 설치 방법, 라이선스를 앱별로 정리했습니다.`,
+    twitterDescription: `Mac에서 어떤 이미지 생성 앱을 고를까요? 칩, macOS 버전, 설치 방법으로 나눈 9개 앱을 개발사 정보와 앱 기록을 바탕으로 소개합니다.`,
     audience: `자신의 Mac에서 텍스트로 이미지를 생성하려 하며, 칩과 macOS 버전, 감당할 수 있는 설정의 번거로움에 맞는 앱이 필요한 Mac 사용자`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2780,7 +2920,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('krita-ai-diffusion').name}: Krita 안의 인페인팅과 라이브 페인팅`, anchor: 'pick-krita-ai-diffusion' },
       { label: `${toolOf('easy-diffusion').name}: ZIP과 스크립트로 시작하는 브라우저 화면`, anchor: 'pick-easy-diffusion' },
       { label: `${toolOf('mold').name}: Apple Metal 기반의 명령줄 도구와 Mac 앱`, anchor: 'pick-mold' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: 스크립트로 실행하는 이미지·영상 웹 인터페이스`, anchor: 'pick-sdnext' },
+      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
       { label: `칩, macOS 버전, 설치 방법, 메모리로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac용 이미지 생성 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2795,7 +2936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac용 이미지 생성 앱 8개를 칩, macOS 버전, 설치 방법으로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `Mac용 이미지 생성 앱 9개를 칩, macOS 버전, 설치 방법으로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `로컬 이미지 생성이란 Mac의 앱이 한 번 내려받은 이미지 모델로 텍스트를 이미지로 바꾸는 것입니다. 앱과 모델은 서로 다른 것이며, 모델마다 라이선스가 있습니다. "로컬"은 작업이 자신의 Mac에서 실행된다는 뜻이며, 일부 앱은 선택적인 온라인 기능도 제공하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2804,6 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `더 세밀한 제어: 노드 그래프는 ${reviewLink('comfyui', 'ko')}, 레이어가 있는 캔버스는 ${reviewLink('invoke-ai', 'ko')}, Krita 안에서는 ${reviewLink('krita-ai-diffusion', 'ko')}.`,
           `스크립트나 터미널로 시작: ZIP으로 쓰는 ${reviewLink('easy-diffusion', 'ko')}, 명령줄 도구와 Mac용 데스크톱 앱이 있는 ${reviewLink('mold', 'ko')}.`,
           `PromptQuorum은 이 앱들을 실행하거나 측정하지 않았으므로, 이 목록은 이미지 품질이나 속도에 대해 아무것도 말하지 않습니다.`,
+          `스크립트로 실행하는 이미지·영상 브라우저 화면: ${reviewLink('sdnext', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2818,6 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**스크립트나 터미널로 시작:** 시작 스크립트가 든 ZIP의 ${reviewLink('easy-diffusion', 'ko')}, 또는 명령줄 도구인 ${reviewLink('mold', 'ko')}. **하나의 런처에서 여러 화면:** ${reviewLink('stability-matrix', 'ko')}. README에 Apple 실리콘용 다운로드가 있습니다.`,
           `**표에 있는 다른 Mac 이미지 앱, 예를 들어 DiffusionBee(DiffusionBear와는 다른 프로젝트), AUTOMATIC1111, Fooocus:** ${reviewLink('diffusionbee', 'ko')}, ${reviewLink('automatic1111-webui', 'ko')}, ${reviewLink('fooocus', 'ko')}는 지금도 Mac 버전을 밝히고 있으며, 표에는 각 앱의 마지막 업데이트와 3개월이 넘었을 때의 경고가 표시됩니다.`,
           `**다른 시스템이나 다른 작업:** [모든 시스템용 이미지 생성 앱 목록](/ko/power-local-llm/best-local-image-generation-apps), 이미 있는 사진을 고치려면 [Mac용 사진 편집·업스케일 앱](/ko/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac), 영상을 만들려면 [영상 생성 앱](/ko/power-local-llm/best-local-video-generation-apps)이 있습니다.`,
+          `**복제한 저장소에서 이미지·영상 브라우저 화면을 쓰려면:** ${reviewLink('sdnext', 'ko')}.`,
         ],
       },
       pick_radiant_canvas: {
@@ -2892,9 +3035,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `단계별 안내가 필요하거나 Intel Mac이라면 맞지 않습니다. Mac용 다운로드는 Apple 실리콘용 빌드이며, README에는 모델이 처음 사용할 때 자동으로 내려받아지고 하드웨어 요건은 모델 카탈로그를 참고하라고 적혀 있습니다. LAN, Tailscale, RunPod 같은 원격 호스트도 설명하므로, 이미지가 Mac 밖으로 나가면 안 된다면 설정하지 마십시오.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: 스크립트로 실행하는 이미지·영상 웹 인터페이스`,
+        content: [
+          `**SD.Next는 로컬 확산 모델로 이미지와 영상을 만들고 편집하는 무료 오픈 소스 웹 인터페이스이며, [저장소](https://github.com/vladmandic/sdnext)는 백엔드 중 하나로 Apple MPS를 적고 있습니다.** Mac에서는 저장소를 복제해 \`./webui.sh\`를 실행한 뒤 브라우저에서 사용합니다. 라이선스 파일은 Apache-2.0입니다.`,
+          `${factsLine('sdnext', 'ko', LABELS.ko)}`,
+          `디스크 이미지나 App Store로 설치하는 Mac 앱을 원한다면 건너뛰십시오. 설치 방식이 개발자용입니다. 문서에는 최소 메모리가 명시되어 있지 않고, 모델마다 라이선스가 따로 있습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 9개 비교`,
         content: `행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2966,6 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Easy Diffusion README](https://github.com/easydiffusion/easydiffusion): Mac용 다운로드, 하드웨어 목록, 사용 제한.`,
           `[Mold 사이트](https://utensils.io/mold)와 [Mold README](https://github.com/utensils/mold): Mac 앱, Metal, 모델, 원격 호스트.`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽는 기록.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.`,
         ],
       },
       relatedReading: {
@@ -2985,8 +3138,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지`,
-      description: `Mac용 이미지 생성 앱 8개: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI 등. macOS 버전, 설치 방법, 라이선스를 앱별로 정리했습니다.`,
+      headline: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 9가지`,
+      description: `Mac용 이미지 생성 앱 9개: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI 등. macOS 버전, 설치 방법, 라이선스를 앱별로 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-image-generation-apps-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3006,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 8가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-image-generation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 이미지 생성 앱 추천: 칩과 macOS 버전으로 고르는 9가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-image-generation-apps-for-mac' },
       ],
     },
   },

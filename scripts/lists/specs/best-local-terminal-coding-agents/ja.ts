@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルLLM対応のターミナル型コーディングエージェントおすすめ8選',
-  seoTitle: 'ローカルLLM対応CLIコーディングエージェントおすすめ8選',
-  metaDescription: 'ローカルLLMで使えるターミナル型コーディングエージェントを8つ紹介。Nanocoder、Codex CLI、Crush、Pi、GitHub Copilot CLIなど。価格、対応OS、ライセンスも掲載。',
-  twitterDescription: 'ローカルLLMで使うコーディングエージェントはどれを選ぶべき？ 使っているサービスと用途別に8つを紹介し、価格・対応OS・ライセンスはアプリ記録から掲載します。',
-  intro: 'ターミナル型コーディングエージェントのうち、コマンドラインからローカルモデルで動かす主な方法は、{app:nanocoder}、{app:codex-cli}、{app:crush}、{app:pi-coding-agent}、{app:github-copilot-cli-local}、{app:openjet}、{app:mercury-cli}、{app:gptme}の8つでほぼ網羅できます。このリストでは、すでに使っているサービスと、エージェントにどこまで任せるかに応じて、どれを選ぶべきかをお伝えします。価格、対応OS、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表にはターミナル型コーディングエージェントのカテゴリにある{N}個のアプリをすべて掲載しています。エディタのプラグインは別のリストで扱っています。',
+  title: 'ローカルLLM対応のターミナル型コーディングエージェントおすすめ10選',
+  seoTitle: 'ローカルLLM対応CLIコーディングエージェントおすすめ10選',
+  metaDescription: 'ローカルLLMで使えるターミナル型コーディングエージェントを10つ紹介。Nanocoder、Codex CLI、Crush、Pi、GitHub Copilot CLIなど。価格、対応OS、ライセンスも掲載。',
+  twitterDescription: 'ローカルLLMで使うコーディングエージェントはどれを選ぶべき？ 使っているサービスと用途別に10つを紹介し、価格・対応OS・ライセンスはアプリ記録から掲載します。',
+  intro: 'ターミナル型コーディングエージェントのうち、コマンドラインからローカルモデルで動かす主な方法は、{app:nanocoder}、{app:codex-cli}、{app:crush}、{app:pi-coding-agent}、{app:github-copilot-cli-local}、{app:openjet}、{app:mercury-cli}、{app:gptme}の10つでほぼ網羅できます。このリストでは、すでに使っているサービスと、エージェントにどこまで任せるかに応じて、どれを選ぶべきかをお伝えします。価格、対応OS、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表にはターミナル型コーディングエージェントのカテゴリにある{N}個のアプリをすべて掲載しています。エディタのプラグインは別のリストで扱っています。MCPツールとllama.cppへの手軽な接続を求めるなら、{app:fast-agent}も候補です。Ollamaも使える小型のネイティブバイナリとして、{app:fx}も候補です。',
   audience: 'ホスト型サービスだけでなく、自分のパソコン上のモデルでも動かせるコマンドライン用コーディングエージェントを探している開発者',
   readTime: '8分で読める',
   primaryTerm: 'ローカルLLM対応のターミナル型コーディングエージェント',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルモデルを使えるターミナル型コーディングエージェントを、使っているサービスと用途別に8つ選びました。価格、対応OS、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: 'ローカルモデルを使えるターミナル型コーディングエージェントを、使っているサービスと用途別に10つ選びました。価格、対応OS、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'ターミナル型コーディングエージェントは、コマンドラインのウィンドウで動かすプログラムで、AIモデルを使ってプロジェクトを読み、ファイルを編集し、コマンドを実行します。「ローカル」とは、モデルが自分のパソコン上（たとえばOllama経由）で動くという意味です。多くのエージェントはホスト型モデルも使えるため、「動作環境」列を確認してください。',
     items: [
       'ローカルモデル向けで、無料かつMITライセンス：{app:nanocoder}。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'プロジェクト単位のモードがあるターミナルアプリ：{app:crush}。自分で拡張する最小構成のエージェント：{app:pi-coding-agent}。',
       '他のエージェントにローカルモデルを提供：{app:openjet}。ローカルエンジン内蔵でアカウント不要：{app:mercury-cli}。ブラウザも操作できるターミナルエージェント：{app:gptme}。',
       'エージェントはファイルを編集しコマンドを実行します。プロジェクト用フォルダやコンテナで始め、各ツールの承認モードを確認してください。',
+      'MCPツールと、コマンド一つでのllama.cpp接続：{app:fast-agent}。',
+      'Ollamaも使える小型のネイティブバイナリ：{app:fx}。',
     ],
   },
   which: {
@@ -43,6 +45,8 @@ export const copy: ListCopy = {
       '**プロジェクト単位のモードがあるターミナルアプリ：**{app:crush}。**自分で拡張する最小構成のエージェント：**{app:pi-coding-agent}。',
       '**Claude CodeやCodexに提供するローカルモデル：**{app:openjet}。**llama.cppエンジン内蔵でアカウント不要：**{app:mercury-cli}。',
       '**コード、シェルコマンド、ブラウザ操作を1つで：**{app:gptme}。',
+      '**MCPツールと起動中のllama.cppサーバー：** {app:fast-agent}。',
+      '**ランタイム不要の小型ネイティブエージェント：** {app:fx}。',
       '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac)、[Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows)、[オープンソースのツール](/power-local-llm/best-local-terminal-coding-agents-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**gptmeは、ターミナル上で動き、コードを編集し、シェルコマンドを実行し、ブラウザも操作できる、無料のMITライセンスのエージェントです。** [サイト](https://gptme.org)には、ターミナルUI、Web UI、デスクトップアプリ、エディタ連携があり、ローカルモデルに向けられると書かれています。',
       skip: '強い隔離が必要な場合は見送ってください。[セキュリティのページ](https://gptme.org/docs/security.html)によれば、gptmeは既定ではツールの実行前に確認しますが、任意のOSサンドボックスはまだ広く使われておらず、`-y`フラグや非対話の実行では確認が行われません。',
     },
+      {
+      slug: 'fast-agent',
+      role: 'MCPとllama.cpp接続を備えたApache-2.0エージェント',
+      bestFor: 'MCPツール、llama.cpp利用者',
+      why: '**fast-agentは、起動中のllama.cppサーバーにコマンド一つで接続できる、無料でApache-2.0のターミナルエージェント兼MCPクライアントです。** [llama.cppガイド](https://fast-agent.ai/models/providers/llamacpp/)によると、`fast-agent local`がサーバーを見つけ、設定ファイルなしで読み込み済みのモデルに接続します。',
+      skip: 'Pythonのツールを使いたくない場合や、明文化された権限の歯止めを求める場合は見送ってください。[インストールガイド](https://fast-agent.ai/getting_started/installation/)はPython 3.12以上とuvを求め、[設定リファレンス](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)は、ローカルシェルを有効にするとCode Modeのサンドボックスのファイル操作が権限確認なしで実行されると記しています。',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labsの小型ネイティブエージェント',
+      bestFor: '小型バイナリ、Ollama利用者',
+      why: '**fxはVercel Labsによる無料でApache-2.0のコーディングエージェントで、単一のネイティブバイナリとして配布され、Ollama経由でローカルモデルを使えます。** [README](https://github.com/vercel-labs/fx#readme)によるとZig製でランタイムのインストールは不要で、[接続ガイド](https://fx.sh/docs/configure-fx/custom-model-connections)にOllamaの設定例があります。',
+      skip: '安定版が必要な場合や、すべての操作を自分で承認したい場合は見送ってください。プロジェクトはfxを実験的と位置づけており、既定の`auto`モードは定型の作業を確認なしで実行し、その他の操作はモデルが確認します。`ask`モードは[権限のページ](https://fx.sh/docs/configure-fx/permissions)にあります。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '10つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録から取得しています。',
   },
   how: {
@@ -127,7 +145,7 @@ export const copy: ListCopy = {
     content: [
       '価格、ライセンス、対応OS、動作場所、最終更新日は、各アプリのディレクトリ記録に一度だけ保存されており、表はそこから読み込みます。各おすすめの本文では、ローカルモデル対応、権限、利用メトリクスなど重要な記述について、開発元自身のページを示しています。',
       'PromptQuorumはこのリストのためにこれらのエージェントを実行も測定もしていないため、回答品質や速度、特定のモデルとの相性については何も述べません。設定の詳細は各開発元のREADME、サイト、ドキュメントによります。',
-      'アプリはPromptQuorum独自のレビューがある場合にのみ掲載します。8つのおすすめは、レビュー済みでアーカイブされておらず、執筆時点から3か月以内に更新があったアプリから選びました。更新日が不明なアプリは日付なしで表示し、「更新なし」とは表示しません。',
+      'アプリはPromptQuorum独自のレビューがある場合にのみ掲載します。10つのおすすめは、レビュー済みでアーカイブされておらず、執筆時点から3か月以内に更新があったアプリから選びました。更新日が不明なアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },
   mistakes: {
@@ -145,11 +163,11 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'ローカルLLMで使うのにおすすめのターミナル型コーディングエージェントは？', a: 'すでに使っているサービスによって変わります。ローカルモデルで使う無料のMITライセンスのエージェントはNanocoderです。CodexやGitHub Copilotをすでに使っているならCodex CLIとGitHub Copilot CLIが合い、Crush、Pi、OpenJet、Mercury CLI、gptmeはそれ以外のニーズをカバーします。PromptQuorumは性能を測定していないため、唯一の勝者はありません。' },
-      { q: 'これらのエージェントのうち無料なのはどれですか？', a: 'Nanocoder、Crush、Pi、OpenJet、Mercury CLI、gptmeは無料と記録されています。Codex CLIとGitHub Copilot CLIはフリーミアムと記録されており、ホスト型の利用にはChatGPTのプラン、APIキー、またはCopilotのサブスクリプションが必要です。制限や任意の有料部分は各レビューで確認してください。' },
-      { q: 'これらのエージェントはローカルモデルで動きますか？', a: 'はい。各開発元のページによれば、8つはいずれもローカルモデルに向けられ、その方法も書かれています。Codex CLIは`--oss`フラグ、GitHub Copilot CLIは自分のキーを持ち込む設定、Mercury CLIは内蔵のllama.cppエンジンを使います。「動作環境」列は、ホスト型モデルも使えるエージェントにハイブリッドと表示します。' },
+      { q: 'これらのエージェントのうち無料なのはどれですか？', a: 'Nanocoder、Crush、Pi、OpenJet、Mercury CLI、gptmeは無料と記録されています。Codex CLIとGitHub Copilot CLIはフリーミアムと記録されており、ホスト型の利用にはChatGPTのプラン、APIキー、またはCopilotのサブスクリプションが必要です。制限や任意の有料部分は各レビューで確認してください。fast-agentとfxも無料と記載されています。' },
+      { q: 'これらのエージェントはローカルモデルで動きますか？', a: 'はい。各開発元のページによれば、10つはいずれもローカルモデルに向けられ、その方法も書かれています。Codex CLIは`--oss`フラグ、GitHub Copilot CLIは自分のキーを持ち込む設定、Mercury CLIは内蔵のllama.cppエンジンを使います。「動作環境」列は、ホスト型モデルも使えるエージェントにハイブリッドと表示します。' },
       { q: 'ターミナル型コーディングエージェントとエディタのプラグインは何が違いますか？', a: 'ターミナルエージェントは、コマンドラインのウィンドウでプロジェクトのフォルダを対象に、ファイルを読み、編集し、コマンドを実行します。エディタのプラグインはVS CodeやJetBrainsなどのエディタの中で動き、補完、チャット、エージェントパネルを追加します。エディタ側については[ローカルAIコードアシスタントのおすすめ](/power-local-llm/best-local-ai-code-assistants)をご覧ください。' },
       { q: 'Claude Codeをローカルモデルで使えますか？', a: 'Claude Codeはおすすめには含まれていません。OpenJetのサイトによれば、そのサーバーはClaude Codeが使うAnthropic Messages APIを実装しており、[claude-code-localのレビュー](/power-local-llm/claude-code-local-review)ではClaude Code向けの別のローカルサーバーを扱っています。互換性はバージョンによるため、先に各プロジェクトのページを読んでください。' },
-      { q: 'Aiderはどこにありますか？', a: 'Aiderには独自の[レビュー](/power-local-llm/aider-review)があり、表に行があります。表には最終更新日が表示され、その日付が3か月以上前なら警告も表示されます。8つのおすすめは執筆時点から3か月以内に更新のあったアプリから選んでおり、Aiderは含まれていません。' },
+      { q: 'Aiderはどこにありますか？', a: 'Aiderには独自の[レビュー](/power-local-llm/aider-review)があり、表に行があります。表には最終更新日が表示され、その日付が3か月以上前なら警告も表示されます。10つのおすすめは執筆時点から3か月以内に更新のあったアプリから選んでおり、Aiderは含まれていません。' },
       { q: 'エージェントに自分のパソコンでコマンドを実行させても安全ですか？', a: '設定次第です。これらのエージェントはファイルを編集し、シェルコマンドを実行します。先に確認を求める承認モードを選び、プロジェクト用フォルダやコンテナで作業し、プロジェクトをバージョン管理下に置き、各エージェントのセキュリティに関する説明を読んでください。これは一般的な情報であり、安全性を保証するものではありません。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係を持っておらず、ここにあるリンクから手数料は発生しません。' },
     ],
@@ -160,6 +178,8 @@ export const copy: ListCopy = {
       '各アプリの公式サイト、README、ドキュメント（各アプリのPromptQuorumレビューからリンク）。',
       'おすすめと間違いの項で引用した一次ページ：[NanocoderのREADME](https://github.com/Nano-Collective/nanocoder#readme)、[Codex CLIのREADME](https://github.com/openai/codex#readme)、[Ollama：Codex](https://docs.ollama.com/integrations/codex)、[CrushのREADME](https://github.com/charmbracelet/crush#readme)、[Crushの利用メトリクス](https://next-docs.charm.land/crush/advanced/metrics.html)、[Piのサイト](https://pi.dev)、[PiのREADME](https://github.com/earendil-works/pi#readme)、[Ollama：Pi](https://docs.ollama.com/integrations/pi)、[GitHub Copilot CLIの自分のキーを使う設定のドキュメント](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models)、[GitHub Copilot CLIのREADME](https://github.com/github/copilot-cli#readme)、[OpenJetのサイト](https://www.openjet.dev)、[Mercury CLIのサイト](https://mercury-cli.ai)、[Mercury CLIのREADME](https://github.com/Whq02/MercuryCLI#readme)、[gptmeのサイト](https://gptme.org)、[gptmeのセキュリティのページ](https://gptme.org/docs/security.html)。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み込む記録。',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

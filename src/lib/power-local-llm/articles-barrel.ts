@@ -1511,6 +1511,36 @@ import { article as a_penguinharness_review } from './articles/penguinharness-re
 import { article as a_agent_safehouse_review } from './articles/agent-safehouse-review'
 import { article as a_siliconscope_review } from './articles/siliconscope-review'
 import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
+import { article as a_sdnext_review } from './articles/sdnext-review'
+import { article as a_paritok_review } from './articles/paritok-review'
+import { article as a_wigolo_review } from './articles/wigolo-review'
+import { article as a_agentfield_review } from './articles/agentfield-review'
+import { article as a_laminar_review } from './articles/laminar-review'
+import { article as a_areno_review } from './articles/areno-review'
+import { article as a_fast_agent_review } from './articles/fast-agent-review'
+import { article as a_okf_agent_memory_review } from './articles/okf-agent-memory-review'
+import { article as a_opensre_review } from './articles/opensre-review'
+import { article as a_synapseorch_review } from './articles/synapseorch-review'
+import { article as a_ai_playground_review } from './articles/ai-playground-review'
+import { article as a_fastsurfer_review } from './articles/fastsurfer-review'
+import { article as a_fx_review } from './articles/fx-review'
+import { article as a_mcpjam_review } from './articles/mcpjam-review'
+import { article as a_reef_review } from './articles/reef-review'
+import { article as a_agent_qa_review } from './articles/agent-qa-review'
+import { article as a_archestra_review } from './articles/archestra-review'
+import { article as a_elephas_review } from './articles/elephas-review'
+import { article as a_sandboxd_review } from './articles/sandboxd-review'
+import { article as a_zinc_review } from './articles/zinc-review'
+import { article as a_darkmoon_review } from './articles/darkmoon-review'
+import { article as a_dstack_review } from './articles/dstack-review'
+import { article as a_geti_review } from './articles/geti-review'
+import { article as a_kagent_review } from './articles/kagent-review'
+import { article as a_versus_incident_review } from './articles/versus-incident-review'
+import { article as a_agency_orchestrator_review } from './articles/agency-orchestrator-review'
+import { article as a_baml_review } from './articles/baml-review'
+import { article as a_escriptorium_review } from './articles/escriptorium-review'
+import { article as a_google_ai_edge_eloquent_review } from './articles/google-ai-edge-eloquent-review'
+import { article as a_swanlab_review } from './articles/swanlab-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3059,6 +3089,36 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'agent-safehouse-review': a_agent_safehouse_review,
   'siliconscope-review': a_siliconscope_review,
   'x-anylabeling-review': a_x_anylabeling_review,
+  'sdnext-review': a_sdnext_review,
+  'paritok-review': a_paritok_review,
+  'wigolo-review': a_wigolo_review,
+  'agentfield-review': a_agentfield_review,
+  'laminar-review': a_laminar_review,
+  'areno-review': a_areno_review,
+  'fast-agent-review': a_fast_agent_review,
+  'okf-agent-memory-review': a_okf_agent_memory_review,
+  'opensre-review': a_opensre_review,
+  'synapseorch-review': a_synapseorch_review,
+  'ai-playground-review': a_ai_playground_review,
+  'fastsurfer-review': a_fastsurfer_review,
+  'fx-review': a_fx_review,
+  'mcpjam-review': a_mcpjam_review,
+  'reef-review': a_reef_review,
+  'agent-qa-review': a_agent_qa_review,
+  'archestra-review': a_archestra_review,
+  'elephas-review': a_elephas_review,
+  'sandboxd-review': a_sandboxd_review,
+  'zinc-review': a_zinc_review,
+  'darkmoon-review': a_darkmoon_review,
+  'dstack-review': a_dstack_review,
+  'geti-review': a_geti_review,
+  'kagent-review': a_kagent_review,
+  'versus-incident-review': a_versus_incident_review,
+  'agency-orchestrator-review': a_agency_orchestrator_review,
+  'baml-review': a_baml_review,
+  'escriptorium-review': a_escriptorium_review,
+  'google-ai-edge-eloquent-review': a_google_ai_edge_eloquent_review,
+  'swanlab-review': a_swanlab_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

@@ -1,6 +1,8 @@
 # Claim check: power-local-llm--best-local-llm-apps-mac
 
 Checked: 2026-12-26
+Mode: number-only
+Number-only check 2027-01-02: pick counts in five quoted list titles updated and counted in the list specs (terminal coding agents 10, workflow builders 10, OCR 9, image generation 9, inference engines 9). No words changed.
 Owner approval: Hans 2026-12-26 (rows marked owner-reviewed are titles, meta lines, headings, advice, link titles with a number or year, table labels and row 121, the Loci founder's message to the owner, which has no public source; no other product fact is left unchecked)
 Publisher: 
 

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 LLM용 터미널 코딩 에이전트 추천: 명령줄에서 쓰는 8선',
-  seoTitle: '로컬 LLM용 터미널 코딩 에이전트 8선: 명령줄 추천',
-  metaDescription: '로컬 모델과 함께 쓰는 터미널 코딩 에이전트 8종: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI 등. 가격, 플랫폼, 라이선스를 정리했습니다.',
-  twitterDescription: '로컬 모델에는 어떤 터미널 코딩 에이전트를 써야 할까요? 이미 쓰는 서비스와 용도별로 8종을 고르고, 가격·플랫폼·라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '터미널 코딩 에이전트 8종으로 명령줄에서 로컬 모델과 함께 에이전트를 실행하는 대부분의 방법을 다룰 수 있습니다. {app:nanocoder}, {app:codex-cli}, {app:crush}, {app:pi-coding-agent}, {app:github-copilot-cli-local}, {app:openjet}, {app:mercury-cli}, {app:gptme}입니다. 이 목록은 이미 쓰는 서비스와 에이전트가 할 수 있는 일을 얼마나 직접 통제하고 싶은지에 따라 무엇을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 터미널 코딩 에이전트 카테고리의 앱 {N}개가 모두 나옵니다. 에디터 플러그인은 별도 목록에서 다룹니다.',
+  title: '로컬 LLM용 터미널 코딩 에이전트 추천: 명령줄에서 쓰는 10선',
+  seoTitle: '로컬 LLM용 터미널 코딩 에이전트 10선: 명령줄 추천',
+  metaDescription: '로컬 모델과 함께 쓰는 터미널 코딩 에이전트 10종: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI 등. 가격, 플랫폼, 라이선스를 정리했습니다.',
+  twitterDescription: '로컬 모델에는 어떤 터미널 코딩 에이전트를 써야 할까요? 이미 쓰는 서비스와 용도별로 10종을 고르고, 가격·플랫폼·라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '터미널 코딩 에이전트 10종으로 명령줄에서 로컬 모델과 함께 에이전트를 실행하는 대부분의 방법을 다룰 수 있습니다. {app:nanocoder}, {app:codex-cli}, {app:crush}, {app:pi-coding-agent}, {app:github-copilot-cli-local}, {app:openjet}, {app:mercury-cli}, {app:gptme}입니다. 이 목록은 이미 쓰는 서비스와 에이전트가 할 수 있는 일을 얼마나 직접 통제하고 싶은지에 따라 무엇을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 터미널 코딩 에이전트 카테고리의 앱 {N}개가 모두 나옵니다. 에디터 플러그인은 별도 목록에서 다룹니다. MCP 도구와 llama.cpp로 바로 연결되는 방법이 필요하다면 {app:fast-agent}도 추천합니다. Ollama도 쓸 수 있는 작은 네이티브 바이너리인 {app:fx}도 추천합니다.',
   audience: '호스팅 서비스만이 아니라 자기 컴퓨터의 모델로도 동작하는 명령줄용 코딩 에이전트를 찾는 개발자',
   readTime: '8분 읽기',
   primaryTerm: '로컬 LLM용 터미널 코딩 에이전트',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 모델을 쓸 수 있는 터미널 코딩 에이전트 8종을 이미 쓰는 서비스와 용도에 따라 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '로컬 모델을 쓸 수 있는 터미널 코딩 에이전트 10종을 이미 쓰는 서비스와 용도에 따라 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '터미널 코딩 에이전트는 명령줄 창에서 실행하는 프로그램으로, AI 모델을 이용해 프로젝트를 읽고 파일을 수정하고 명령을 실행합니다. "로컬"은 모델이 자기 컴퓨터에서, 예를 들어 Ollama를 통해 실행된다는 뜻입니다. 이 에이전트 대부분은 호스팅 모델도 쓸 수 있으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '로컬 모델 중심, 무료, MIT 라이선스: {app:nanocoder}.',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       '프로젝트 단위 모드가 있는 터미널 앱: {app:crush}. 직접 확장하는 최소 구성 에이전트: {app:pi-coding-agent}.',
       '다른 에이전트에 로컬 모델 제공: {app:openjet}. 로컬 엔진 내장, 계정 불필요: {app:mercury-cli}. 브라우저도 다루는 터미널 에이전트: {app:gptme}.',
       '에이전트는 파일을 수정하고 명령을 실행합니다. 프로젝트 폴더나 컨테이너에서 시작하고 각 도구의 승인 모드를 읽어 보십시오.',
+      'MCP 도구와 명령 하나로 llama.cpp 연결: {app:fast-agent}.',
+      'Ollama를 쓸 수 있는 작은 네이티브 바이너리: {app:fx}.',
     ],
   },
   which: {
@@ -43,6 +45,8 @@ export const copy: ListCopy = {
       '**프로젝트 단위 모드가 있는 터미널 앱:** {app:crush}. **직접 확장하는 최소 구성 에이전트:** {app:pi-coding-agent}.',
       '**Claude Code나 Codex에 제공할 로컬 모델:** {app:openjet}. **llama.cpp 엔진 내장, 계정 불필요:** {app:mercury-cli}.',
       '**코드, 셸 명령, 브라우저를 하나로:** {app:gptme}.',
+      '**MCP 도구와 실행 중인 llama.cpp 서버:** {app:fast-agent}.',
+      '**런타임 설치가 필요 없는 작은 네이티브 에이전트:** {app:fx}.',
       '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac), [Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows), [오픈소스 도구](/power-local-llm/best-local-terminal-coding-agents-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**gptme은 터미널에서 동작하며 코드를 수정하고 셸 명령을 실행하고 브라우저도 제어할 수 있는, 무료 MIT 라이선스 에이전트입니다.** [사이트](https://gptme.org)에는 터미널 UI, 웹 UI, 데스크톱 앱, 에디터 연동이 나와 있으며 로컬 모델을 가리키도록 설정할 수 있다고 밝힙니다.',
       skip: '강한 격리가 필요하다면 건너뛰십시오. [보안 페이지](https://gptme.org/docs/security.html)에 따르면 gptme은 기본적으로 도구를 쓰기 전에 확인하지만 선택 사항인 OS 샌드박스는 아직 널리 쓰이지 않으며, `-y` 플래그나 비대화형 실행에서는 확인 절차가 없습니다.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'MCP와 llama.cpp 연결을 갖춘 Apache-2.0 에이전트',
+      bestFor: 'MCP 도구, llama.cpp 사용자',
+      why: '**fast-agent는 실행 중인 llama.cpp 서버에 명령 하나로 연결되는 무료 Apache-2.0 터미널 에이전트 겸 MCP 클라이언트입니다.** [llama.cpp 가이드](https://fast-agent.ai/models/providers/llamacpp/)에 따르면 `fast-agent local`이 서버를 찾아 설정 파일 없이 로드된 모델에 연결합니다.',
+      skip: 'Python 도구를 원하지 않거나 문서화된 권한 차단이 필요하다면 건너뛰십시오. [설치 가이드](https://fast-agent.ai/getting_started/installation/)는 Python 3.12 이상과 uv를 요구하며, [설정 참조 문서](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)에 따르면 로컬 셸 접근이 켜진 상태에서는 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행됩니다.',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs의 작은 네이티브 에이전트',
+      bestFor: '작은 바이너리, Ollama 사용자',
+      why: '**fx는 Vercel Labs의 무료 Apache-2.0 코딩 에이전트로, 네이티브 바이너리 하나로 배포되며 Ollama를 통해 로컬 모델을 쓸 수 있습니다.** [README](https://github.com/vercel-labs/fx#readme)에 따르면 Zig로 작성되어 런타임 설치가 필요 없고, [연결 가이드](https://fx.sh/docs/configure-fx/custom-model-connections)에 Ollama 설정 예시가 있습니다.',
+      skip: '안정 버전이 필요하거나 모든 작업을 직접 승인하려면 건너뛰십시오. 프로젝트는 fx를 실험 단계로 표시하며, 기본 `auto` 모드는 일상 작업을 묻지 않고 실행하고 그 밖의 작업은 모델이 검사합니다. `ask` 모드는 [권한 페이지](https://fx.sh/docs/configure-fx/permissions)에 설명되어 있습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -127,7 +145,7 @@ export const copy: ListCopy = {
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장되며 표는 그곳에서 읽어 옵니다. 각 추천의 본문은 로컬 모델 지원, 권한, 사용 지표처럼 중요한 주장에 대해 제작사 자신의 페이지를 밝힙니다.',
       'PromptQuorum은 이 목록을 위해 이 에이전트들을 실행하거나 측정하지 않았으므로, 답변 품질, 속도, 특정 모델과의 궁합에 대해서는 아무 주장도 하지 않습니다. 설정 세부 사항은 각 제작사의 README, 사이트, 문서에서 가져왔습니다.',
-      '앱은 자체 PromptQuorum 리뷰가 있을 때만 목록에 오릅니다. 추천 8개는 리뷰가 있고 보관 처리되지 않았으며 작성 시점 기준 3개월 이내에 업데이트가 있는 앱 중에서 골랐습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며, "업데이트 없음"으로 표시하지 않습니다.',
+      '앱은 자체 PromptQuorum 리뷰가 있을 때만 목록에 오릅니다. 추천 10개는 리뷰가 있고 보관 처리되지 않았으며 작성 시점 기준 3개월 이내에 업데이트가 있는 앱 중에서 골랐습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며, "업데이트 없음"으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -145,11 +163,11 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '가장 좋은 로컬 터미널 코딩 에이전트는 무엇입니까?', a: '이미 쓰는 서비스에 따라 다릅니다. Nanocoder는 로컬 모델과 함께 동작하는 무료 MIT 라이선스 에이전트이고, Codex CLI와 GitHub Copilot CLI는 이미 해당 서비스를 쓰는 사람에게 맞으며, Crush, Pi, OpenJet, Mercury CLI, gptme는 다른 필요를 채웁니다. PromptQuorum은 성능을 측정하지 않았으므로 단 하나의 승자는 없습니다.' },
-      { q: '이 에이전트 중 무료인 것은 무엇입니까?', a: 'Nanocoder, Crush, Pi, OpenJet, Mercury CLI, gptme는 무료로 기록되어 있습니다. Codex CLI와 GitHub Copilot CLI는 프리미엄으로 기록되어 있으며, 호스팅 모델을 쓰려면 ChatGPT 요금제, API 키 또는 Copilot 구독이 필요합니다. 한도와 선택적 유료 부분은 각 리뷰에서 확인하십시오.' },
-      { q: '이 에이전트들은 로컬 모델로 실행할 수 있습니까?', a: '예, 제작사 페이지에 따르면 8개 모두 로컬 모델을 가리키도록 설정할 수 있으며 방법도 나와 있습니다. Codex CLI는 `--oss` 플래그를, GitHub Copilot CLI는 자신의 키를 쓰는 설정을, Mercury CLI는 내장 llama.cpp 엔진을 사용합니다. 에이전트가 호스팅 모델도 쓸 수 있으면 "실행 방식" 열에 하이브리드로 표시됩니다.' },
+      { q: '이 에이전트 중 무료인 것은 무엇입니까?', a: 'Nanocoder, Crush, Pi, OpenJet, Mercury CLI, gptme는 무료로 기록되어 있습니다. Codex CLI와 GitHub Copilot CLI는 프리미엄으로 기록되어 있으며, 호스팅 모델을 쓰려면 ChatGPT 요금제, API 키 또는 Copilot 구독이 필요합니다. 한도와 선택적 유료 부분은 각 리뷰에서 확인하십시오. fast-agent와 fx도 무료로 표시되어 있습니다.' },
+      { q: '이 에이전트들은 로컬 모델로 실행할 수 있습니까?', a: '예, 제작사 페이지에 따르면 10개 모두 로컬 모델을 가리키도록 설정할 수 있으며 방법도 나와 있습니다. Codex CLI는 `--oss` 플래그를, GitHub Copilot CLI는 자신의 키를 쓰는 설정을, Mercury CLI는 내장 llama.cpp 엔진을 사용합니다. 에이전트가 호스팅 모델도 쓸 수 있으면 "실행 방식" 열에 하이브리드로 표시됩니다.' },
       { q: '터미널 코딩 에이전트와 에디터 플러그인은 무엇이 다릅니까?', a: '터미널 에이전트는 명령줄 창에서 프로젝트 폴더를 대상으로 파일을 읽고, 수정하고, 명령을 실행합니다. 에디터 플러그인은 VS Code, JetBrains 등 에디터 안에서 동작하며 자동 완성, 채팅, 에이전트 패널을 더합니다. 에디터 쪽은 [최고의 로컬 AI 코드 어시스턴트](/power-local-llm/best-local-ai-code-assistants)를 보십시오.' },
       { q: 'Claude Code를 로컬 모델로 쓸 수 있습니까?', a: 'Claude Code는 추천에 포함되어 있지 않습니다. OpenJet 사이트에 따르면 서버가 Claude Code가 쓰는 Anthropic Messages API를 구현하며, [claude-code-local 리뷰](/power-local-llm/claude-code-local-review)는 Claude Code용 별도 로컬 서버를 다룹니다. 호환성은 버전에 따라 다르므로 먼저 각 프로젝트의 페이지를 읽으십시오.' },
-      { q: 'Aider는 어디에 있습니까?', a: 'Aider에는 자체 [리뷰](/power-local-llm/aider-review)가 있고 표에 행이 있으며, 표에는 마지막 업데이트 날짜가 나오고 그 날짜가 3개월보다 오래되면 경고가 표시됩니다. 추천 8개는 작성 시점 기준 3개월 이내에 업데이트가 있는 앱에서 골랐으며 Aider는 포함되지 않았습니다.' },
+      { q: 'Aider는 어디에 있습니까?', a: 'Aider에는 자체 [리뷰](/power-local-llm/aider-review)가 있고 표에 행이 있으며, 표에는 마지막 업데이트 날짜가 나오고 그 날짜가 3개월보다 오래되면 경고가 표시됩니다. 추천 10개는 작성 시점 기준 3개월 이내에 업데이트가 있는 앱에서 골랐으며 Aider는 포함되지 않았습니다.' },
       { q: '에이전트가 내 컴퓨터에서 명령을 실행하게 해도 안전합니까?', a: '설정에 따라 다릅니다. 이 에이전트들은 파일을 수정하고 셸 명령을 실행하므로, 먼저 물어보는 승인 모드를 고르고, 프로젝트 폴더나 컨테이너에서 작업하고, 프로젝트를 버전 관리 아래에 두고, 각 에이전트의 보안 안내를 읽으십시오. 이는 일반 정보이며 안전을 보장하지 않습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -160,6 +178,8 @@ export const copy: ListCopy = {
       '각 앱의 공식 사이트, README, 문서(해당 앱의 PromptQuorum 리뷰에서 연결).',
       '추천과 실수 항목에서 인용한 1차 페이지: [Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme), [Codex CLI README](https://github.com/openai/codex#readme), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Crush README](https://github.com/charmbracelet/crush#readme), [Crush 사용 지표](https://next-docs.charm.land/crush/advanced/metrics.html), [Pi 사이트](https://pi.dev), [Pi README](https://github.com/earendil-works/pi#readme), [Ollama: Pi](https://docs.ollama.com/integrations/pi), [GitHub Copilot CLI 자신의 키 사용 문서](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models), [GitHub Copilot CLI README](https://github.com/github/copilot-cli#readme), [OpenJet 사이트](https://www.openjet.dev), [Mercury CLI 사이트](https://mercury-cli.ai), [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [gptme 사이트](https://gptme.org), [gptme 보안 페이지](https://gptme.org/docs/security.html).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

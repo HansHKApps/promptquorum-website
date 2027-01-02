@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルOCRアプリおすすめ8選：スクリーンショット・スキャン・PDFを文字に',
-  seoTitle: 'Mac向けローカルOCRアプリおすすめ8選と選び方',
-  metaDescription: 'MacでスクリーンショットやPDFを文字にするローカルOCRアプリ8本。TRex、OhMyShot、Snow Shot、OCRmyPDF、Doclingなどをチップ、macOS、導入方法、ライセンスで紹介します。',
-  twitterDescription: 'Macで使うOCRアプリはどれがよいか。スクリーンショット、スキャン、PDFを自分のMac上で文字にする8本を、チップ、macOSのバージョン、導入方法別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Macでスクリーンショット、スキャン、PDFから文字を取り出す主な方法は、{app:trex}、{app:ohmyshot}、{app:snow-shot}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:kraken}、{app:rapidocr}の8つのアプリでカバーできます。このリストはMacだけが対象で、より広い選択肢は[全端末向けOCRリスト](/power-local-llm/best-local-ocr-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や文書から文字を読み取るレビュー済みのMacアプリ{N}本をすべて掲載しています。',
+  title: 'Mac向けローカルOCRアプリおすすめ9選：スクリーンショット・スキャン・PDFを文字に',
+  seoTitle: 'Mac向けローカルOCRアプリおすすめ9選と選び方',
+  metaDescription: 'MacでスクリーンショットやPDFを文字にするローカルOCRアプリ9本。TRex、OhMyShot、Snow Shot、OCRmyPDF、Doclingなどをチップ、macOS、導入方法、ライセンスで紹介します。',
+  twitterDescription: 'Macで使うOCRアプリはどれがよいか。スクリーンショット、スキャン、PDFを自分のMac上で文字にする9本を、チップ、macOSのバージョン、導入方法別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Macでスクリーンショット、スキャン、PDFから文字を取り出す主な方法は、{app:trex}、{app:ohmyshot}、{app:snow-shot}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:kraken}、{app:rapidocr}の9つのアプリでカバーできます。このリストはMacだけが対象で、より広い選択肢は[全端末向けOCRリスト](/power-local-llm/best-local-ocr-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や文書から文字を読み取るレビュー済みのMacアプリ{N}本をすべて掲載しています。歴史的な手稿の翻刻には{app:escriptorium}も候補です。',
   audience: 'スクリーンショット、スキャンしたページ、PDFを、自分のMac上で動くソフトで文字に変えたいMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルOCRアプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けOCRアプリ8つを、何から始めるか（画面、スキャンしたPDF、自分のコード）、チップ、macOSのバージョン、導入方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: 'Mac向けOCRアプリ9つを、何から始めるか（画面、スキャンしたPDF、自分のコード）、チップ、macOSのバージョン、導入方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'OCR（光学文字認識）とは、スクリーンショット、スキャン、写真の中の文字の画像を、検索やコピーのできる文字データに変えることです。「ローカル」とは、ページをウェブサービスに送るのではなく、自分のMac上でアプリが処理するという意味です。一部のアプリにはオプションのオンライン機能もあるため、「動作環境」の列を確認してください。',
     items: [
       '画面上の文字：{app:trex}と{app:ohmyshot}。Windowsでも動くスクリーンショットツール：{app:snow-shot}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '自分のコードで扱う：文書には{app:docling}、歴史的文字や非ラテン文字には{app:kraken}、画像には{app:rapidocr}。',
       'まずチップを確認してください。{app:ohmyshot}はApple silicon向けで、{app:trex}、{app:snow-shot}、{app:click-n-translate}はIntel Macにも触れています。',
       'PromptQuorumはこれらのアプリを実行も計測もしていないため、このリストは精度や速度については何も述べていません。',
+      '歴史的な手稿をブラウザで翻刻し、モデルを学習：{app:escriptorium}。',
     ],
   },
   which: {
@@ -41,9 +42,10 @@ export const copy: ListCopy = {
       '**AppleのVisionフレームワークでMacの画面の文字を読む：**{app:trex}。**Capture Textコマンドを持つスクリーンショット・録画アプリ（Apple silicon向け）：**{app:ohmyshot}。**Windowsでも動き、Apple siliconとIntelの両方に対応するスクリーンショットツール：**{app:snow-shot}。',
       '**画面の文字を翻訳もしたい場合：**{app:click-n-translate}。{app:esearch}もスクリーンショットツールで、READMEにオフラインのOCRエンジンの記載がありますが、READMEにMacのチップの記載はなく、macOS Catalinaでテスト済みとあるため、頼る前に確認してください。',
       '**スキャンしたPDFをターミナルから：**{app:ocrmypdf}（Homebrewで導入）。{app:stirling-pdf}にはMac用デスクトップアプリがありますが、[ドキュメント](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)はOCRを、通常はStirling Cloudまたはサーバーが必要なツールに挙げています。「動作環境」の列を確認してください。',
+      '**歴史的な手稿の翻刻と独自モデルの学習：** {app:escriptorium}。',
       '**PDFやOffice文書をMarkdownやJSONにして自分のコードで使う：**{app:docling}。ほかのパーサーとして{app:mineru}と{app:marker}があります。[ローカルPDFパーサー比較](/power-local-llm/local-pdf-parsers-compared)で並べて比較しています。',
       '**歴史的文字や非ラテン文字：**{app:kraken}。**画像内の文字を読むPythonライブラリ：**{app:rapidocr}。',
-      '**ほかの端末や用途：**[Windows向けOCRリスト](/power-local-llm/best-local-ocr-apps-for-windows)、読み取った内容を検索するなら[ローカルAI検索アプリおすすめ8選](/power-local-llm/best-local-ai-search-apps)、PDFに質問するなら[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/power-local-llm/best-local-chat-with-documents-apps-for-mac)、次の段階として[オフライン翻訳アプリおすすめ8選](/power-local-llm/best-offline-translation-apps)。',
+      '**ほかの端末や用途：**[Windows向けOCRリスト](/power-local-llm/best-local-ocr-apps-for-windows)、読み取った内容を検索するなら[ローカルAI検索アプリおすすめ9選](/power-local-llm/best-local-ai-search-apps)、PDFに質問するなら[Mac向けローカルAIドキュメントチャットアプリおすすめ10選](/power-local-llm/best-local-chat-with-documents-apps-for-mac)、次の段階として[オフライン翻訳アプリおすすめ9選](/power-local-llm/best-offline-translation-apps)。',
     ],
   },
   picks: [
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**RapidOCRは、画像内の文字を読み取る、Apache-2.0ライセンスのPython向けOCRライブラリです。**[README](https://github.com/RapidAI/RapidOCR)はプラットフォームにMacを挙げ、ONNX Runtimeと一緒にpipで導入でき、オフライン展開に触れています。[利用ドキュメント](https://rapidai.github.io/RapidOCRDocs/main/install_usage/rapidocr/usage/)には、オフライン利用のためにモデルを事前にダウンロードするコマンドが載っています。',
       skip: 'ウィンドウのあるアプリが欲しい場合や、PDF全体を扱いたい場合は向きません。利用ドキュメントの入力は画像で、PDFには触れておらず、READMEにApple siliconの記載はなく、既定の言語は中国語と英語です。',
     },
+      {
+      slug: 'escriptorium',
+      role: '歴史的手稿向けのWebプラットフォーム',
+      bestFor: '手稿のプロジェクト',
+      why: '**eScriptoriumは歴史的な手稿を翻刻する無料のMITライセンスのWebプラットフォームで、[README](https://gitlab.com/scripta/escriptorium)はmacOS、Linux、WSLを使うWindowsを挙げています。** 自分のマシンでDockerを使って動かし、ブラウザで操作して、修正内容でKrakenモデルを学習します。',
+      skip: '数枚のスキャンを一度だけ読み取りたい場合は見送ってください。複数サービスのDocker構成で、[Dockerガイド](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)の初期設定は仮の秘密鍵とadmin/adminアカウントなので、変更が必要です。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**手元にあるものから始めてください。**見えている画面、スキャンしたPDF、画像のフォルダ、歴史的な写本では必要なアプリが異なり、上の各行はそこから出発しています。',
       '**チップとmacOSのバージョンを確認してください。**開発元が条件を示しています。OhMyShotはApple silicon向け、Click’n’TranslateはmacOS 13.4以降、Snow ShotはmacOS 15以降、TRexはmacOS Big Sur以降です。',
-      '**無理なく使える導入方法を選んでください。**TRexはMac App Store、GitHub、Homebrew、Snow ShotはDMGまたはHomebrewのcask、Click’n’TranslateとOhMyShotはDMG、OCRmyPDFはHomebrew、Docling、Kraken、RapidOCRはpipです。',
+      '**無理なく使える導入方法を選んでください。**TRexはMac App Store、GitHub、Homebrew、Snow ShotはDMGまたはHomebrewのcask、Click’n’TranslateとOhMyShotはDMG、OCRmyPDFはHomebrew、Docling、Kraken、RapidOCRはpipです。eScriptoriumはDockerで導入します。',
       '**処理がどこで行われるかを確認してください。**「動作環境」の列にはローカルまたはハイブリッドと表示されます。ハイブリッドのアプリはオンラインサービスも使えます。翻訳や言語モデルなど、オプションのオンライン機能を持つ候補もいくつかあります。',
       '**言語とモデルを確認してください。**エンジンによって読める言語が異なり、追加のダウンロードが必要な場合もあります。OCRmyPDFはオプションで言語を指定し、Krakenは先にモデルの取得が必要で、RapidOCRは既定で中国語と英語を挙げています。頼る前に、自分のページ数枚で試してください。',
       '**更新日を確認してください。**3か月以上更新のないアプリには、ディレクトリのタイルと表に警告が表示されます。',
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: 'どのアプリがAppleのVisionフレームワークを使いますか？', a: '開発元によると、TRexは文字認識にVisionを使い、Click’n’TranslateはOCRエンジンの1つとしてApple Visionを挙げています。OhMyShotのREADMEはVisionによる表認識にmacOS 26以降が必要だと述べ、Doclingのインストールガイドは、OcrMacエンジンのオプションを挙げています。' },
       { q: 'Intel MacでどのOCRアプリが使えますか？', a: 'TRexとClick’n’TranslateはIntel Macを挙げ、Snow ShotのREADMEはmacOS 15以降のApple siliconまたはIntelを、KrakenのREADMEはmacOSのx64とARMを挙げています。OhMyShotはIntel向けの実験的なソースビルドだけを挙げ、DoclingのインストールガイドはIntel MacでのPyTorchのwheelについて注意を促しています。お使いのmacOSのバージョンは、各開発元のページで確認してください。' },
       { q: 'Macでスキャンしたpdfを検索可能にするには？', a: 'OCRmyPDFはターミナルからスキャンしたPDFにテキストレイヤーを加え、インストールのページはHomebrewでの導入を勧めています。Doclingは検索可能なPDFではなくMarkdown、HTML、JSONを返し、インストールガイドによると、macOSのx86_64とarm64で動作します。' },
-      { q: 'これらのMac向けOCRアプリはどこで入手できますか？', a: 'アプリによって異なります。TRexの開発元はMac App Store、GitHub Releases、Homebrewのcaskを、Snow ShotはDMGまたはHomebrewのcaskを、Click’n’TranslateとOhMyShotは開発元のサイトのDMGを、OCRmyPDFはHomebrewを、Docling、Kraken、RapidOCRはpipを挙げています。ストアの掲載内容は変わるため、各候補のリンク先にある開発元のページで最新の導入方法を確認してください。' },
+      { q: 'これらのMac向けOCRアプリはどこで入手できますか？', a: 'アプリによって異なります。TRexの開発元はMac App Store、GitHub Releases、Homebrewのcaskを、Snow ShotはDMGまたはHomebrewのcaskを、Click’n’TranslateとOhMyShotは開発元のサイトのDMGを、OCRmyPDFはHomebrewを、Docling、Kraken、RapidOCRはpipを挙げています。ストアの掲載内容は変わるため、各候補のリンク先にある開発元のページで最新の導入方法を確認してください。eScriptoriumはDockerで導入します。' },
       { q: '画面のOCRアプリはmacOSでどの権限を求めますか？', a: '[Click’n’Translateのサイト](https://translate.clickn.dev/en/)は、OCRに画面収録の権限、選択した文字に対する操作にアクセシビリティの権限を挙げています。画面を読み取るほかのアプリも同様のアクセスを求めることがあります。許可する前にシステム設定で各確認画面を読み、開発元のページから導入したアプリにだけアクセスを与えてください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリと提携関係になく、ここにあるリンクで手数料を得ることもありません。' },
     ],
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       'Stirling PDF：[デスクトップのツールがどこで動くかについてのドキュメント](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)。',
       '[Appleのプレビューのテキスト認識表示のガイド](https://support.apple.com/ja-jp/guide/preview/prvw625a5b2c/mac)：FAQで触れた標準機能。',
       '[PromptQuorumローカルAIアプリディレクトリ](/directory)：このページが読み取る記録。',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {
@@ -176,10 +186,10 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリ別に探せます。',
       '[ローカルPDFパーサー比較](/power-local-llm/local-pdf-parsers-compared)：Docling、Marker、MinerUなどのPDFパーサーを、形式、OCR、ライセンスで比較するガイドです。',
-      '[ローカルOCRアプリおすすめ8選](/power-local-llm/best-local-ocr-apps)：Mac、Windows、サーバー、コード、スマートフォン向けの候補を載せた親リストです。',
+      '[ローカルOCRアプリおすすめ9選](/power-local-llm/best-local-ocr-apps)：Mac、Windows、サーバー、コード、スマートフォン向けの候補を載せた親リストです。',
       '[Windows向けローカルOCRアプリ](/power-local-llm/best-local-ocr-apps-for-windows)：Windows PC向けの姉妹リストです。',
-      '[ローカルAI検索アプリおすすめ8選](/power-local-llm/best-local-ai-search-apps)と[Mac向けローカルAIドキュメントチャットアプリおすすめ8選](/power-local-llm/best-local-chat-with-documents-apps-for-mac)：ファイルを読み取れるようにした後に、その文字を活用する方法です。',
-      '[オフライン翻訳アプリおすすめ8選](/power-local-llm/best-offline-translation-apps)と[動画の字幕作成・吹き替えアプリおすすめ8選](/power-local-llm/best-local-subtitle-dubbing-apps)：読み取った文字の翻訳と、ページではなく動画や音声を扱う場合の隣のリストです。',
+      '[ローカルAI検索アプリおすすめ9選](/power-local-llm/best-local-ai-search-apps)と[Mac向けローカルAIドキュメントチャットアプリおすすめ10選](/power-local-llm/best-local-chat-with-documents-apps-for-mac)：ファイルを読み取れるようにした後に、その文字を活用する方法です。',
+      '[オフライン翻訳アプリおすすめ9選](/power-local-llm/best-offline-translation-apps)と[動画の字幕作成・吹き替えアプリおすすめ9選](/power-local-llm/best-local-subtitle-dubbing-apps)：読み取った文字の翻訳と、ページではなく動画や音声を扱う場合の隣のリストです。',
       '[Mac向けローカルLLMアプリ](/power-local-llm/best-local-llm-apps-mac)：Mac上のほかのローカルAIアプリを扱う端末別リストです。',
     ],
   },

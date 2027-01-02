@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルLLM推論エンジンのおすすめ8選：ハードウェア別・用途別の選び方',
-  seoTitle: 'ローカルLLM推論エンジンのおすすめ8選｜ハードウェア別',
-  metaDescription: '自分のハードウェアでモデルを動かし提供する推論エンジンを8つ紹介します。llama.cpp、Ollama、vLLM、MLX-LM、FastFlowLMなど。対応環境とライセンスを記載。',
-  twitterDescription: 'ローカルの推論エンジンはどれを選ぶべきでしょうか。CPU、GPU、Apple Silicon、Ryzen AI、Intel、スマートフォン別に、自分のハードウェアでモデルを動かし提供する8つのエンジンを、アプリ記録の対応環境とライセンスとともに紹介します。',
-  intro: '自分のハードウェアでモデルを動かして提供する主な方法は、{app:llama-cpp}、{app:ollama}、{app:vllm}、{app:mlx-lm}、{app:fastflowlm}、{app:openvino-model-server}、{app:litert-lm}、{app:exo}の8つのエンジンでカバーできます。このリストは、モデルを読み込んでリクエストに応答するプログラムである推論エンジンを選ぶためのものです。エンジン、ランタイム、ゲートウェイを種類別に比べたい場合は[実行・提供ガイド](/power-local-llm/local-llm-run-serve-compared)をご覧ください。対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には「推論エンジン」タグの付いた全{N}アプリを掲載しています。',
+  title: 'ローカルLLM推論エンジンのおすすめ9選：ハードウェア別・用途別の選び方',
+  seoTitle: 'ローカルLLM推論エンジンのおすすめ9選｜ハードウェア別',
+  metaDescription: '自分のハードウェアでモデルを動かし提供する推論エンジンを9つ紹介します。llama.cpp、Ollama、vLLM、MLX-LM、FastFlowLMなど。対応環境とライセンスを記載。',
+  twitterDescription: 'ローカルの推論エンジンはどれを選ぶべきでしょうか。CPU、GPU、Apple Silicon、Ryzen AI、Intel、スマートフォン別に、自分のハードウェアでモデルを動かし提供する9つのエンジンを、アプリ記録の対応環境とライセンスとともに紹介します。',
+  intro: '自分のハードウェアでモデルを動かして提供する主な方法は、{app:llama-cpp}、{app:ollama}、{app:vllm}、{app:mlx-lm}、{app:fastflowlm}、{app:openvino-model-server}、{app:litert-lm}、{app:exo}の9つのエンジンでカバーできます。このリストは、モデルを読み込んでリクエストに応答するプログラムである推論エンジンを選ぶためのものです。エンジン、ランタイム、ゲートウェイを種類別に比べたい場合は[実行・提供ガイド](/power-local-llm/local-llm-run-serve-compared)をご覧ください。対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には「推論エンジン」タグの付いた全{N}アプリを掲載しています。Linux上のAMD Radeon向けには{app:zinc}も候補です。',
   audience: '自分のコンピューター、サーバー、スマートフォンでモデルサーバーを動かし、ハードウェアに合うエンジンを知りたい開発者と上級ユーザー',
   readTime: '8分で読める',
   primaryTerm: 'ローカルLLM推論エンジン',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '推論エンジン8つを、ハードウェアと用途別に選びました。対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録から読み取っています。',
+    one: '推論エンジン9つを、ハードウェアと用途別に選びました。対応環境、ライセンス、最終更新日は各アプリのディレクトリ記録から読み取っています。',
     plain: '推論エンジンとは、モデルを読み込んで回答を計算するプログラムです。アプリやエージェントはOpenAI互換APIなどを通じてこれに接続します。「ローカル」とは、そのエンジンが自分のコンピューター、サーバー、スマートフォン上で処理を行うという意味です。ディレクトリにはオンラインサービスも使えるアプリが一部あるため、表の「動作環境」の列を確認してください。',
     items: [
       '万能型と、1つのコマンドで始められるもの：{app:llama-cpp}（Windows、macOS、Linux）と{app:ollama}（モデルライブラリ、OpenAI互換API）。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Apple Silicon：{app:mlx-lm}。AMD Ryzen AIのNPU：{app:fastflowlm}。Intel CPU、GPU、NPU：{app:openvino-model-server}。',
       'スマートフォンとエッジ機器：{app:litert-lm}。複数のコンピューターを1台のように使う：{app:exo}。',
       'エンジン、ランタイム、ゲートウェイを種類別に比べるのは別の用途です：[実行・提供ガイド](/power-local-llm/local-llm-run-serve-compared)をご覧ください。',
+      'Linux上のAMD Radeonで、APIとブラウザチャットを1本にまとめた{app:zinc}。',
     ],
   },
   which: {
@@ -47,6 +48,7 @@ export const copy: ListCopy = {
       '**スマートフォン、Raspberry Pi、その他のエッジ機器：**{app:litert-lm}または{app:mlc-llm}。',
       '**複数のコンピューターを1台のように使う：**{app:exo}。',
       '**複数のバックエンドの前に置くOpenAI形式のAPI：**{app:localai}。',
+      '**Linux上のAMD Radeon（RDNA4）：** {app:zinc}。',
       '**特定のOSだけ：**[Mac](/power-local-llm/best-local-inference-engines-for-mac)と[Windows](/power-local-llm/best-local-inference-engines-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -107,9 +109,16 @@ export const copy: ListCopy = {
       why: '**exoは、同じネットワーク上の複数の機器をつなぎ、1つのモデルを全体で動かせるようにする、exo labs製のApache-2.0ライセンスの無料フレームワークです。** [README](https://github.com/exo-explore/exo)には、機器の自動検出、Apple Silicon搭載Mac向けのmacOSアプリ、現時点ではLinuxでCPUで動作すること、OpenAI Chat Completions APIとの互換性が説明されています。',
       skip: 'コンピューターが1台の場合やWindowsを使う場合は向きません。READMEにはmacOSアプリと、macOSまたはLinuxでソースから実行する方法が説明され、LinuxプラットフォームのGPU対応は開発中とされています。',
     },
+      {
+      slug: 'zinc',
+      role: 'Linux上のAMD Radeon向けの単一バイナリ',
+      bestFor: 'LinuxのAMD Radeon',
+      why: '**ZINCは、コマンドライン、OpenAI互換API、ブラウザチャットを1本のZigプログラムにまとめた無料のMITライセンスのエンジンで、主にLinux上のAMD Radeon向けです。** [README](https://github.com/zolotukhin/zinc#readme)はAMD RDNA4向けのHIP/ROCm、Intel Arc向けのVulkan、Apple silicon向けのMetalプレビューを挙げ、[ハードウェアガイド](https://zolotukhin.ai/zinc/docs/hardware-requirements/)に検証済みのカードがあります。',
+      skip: '信頼できないネットワークでは、ポートを遮断しない限り見送ってください。0.7.0のソースではサーバーがすべてのネットワークインターフェースで待ち受け、ホスト設定やAPIキーの項目は見つかりませんでした。16 GB未満のカード向けにテスト済みのカタログモデルは記載されていません。',
+    },
   ],
   table: {
-    title: '8つのおすすめの比較',
+    title: '9つのおすすめの比較',
     text: '行を横に読むと1つのエンジンを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -117,8 +126,8 @@ export const copy: ListCopy = {
     items: [
       '**まずハードウェアを確認します。** NVIDIAまたはAMDのGPU、Apple Silicon搭載Mac、Ryzen AIやIntelのチップ、スマートフォン、複数のコンピューターには、それぞれ向いたエンジンがあります。Windows、macOS、Linuxで動くのはllama.cppとOllamaの2つです。',
       '**エンジンにアクセスする人やプログラムの数を決めます。** 1台のマシンで1人が使うならllama.cppかOllama、GPUで多数のリクエストを同時にさばくならvLLMが想定している用途です。',
-      '**APIを確認します。** 8つのうち7つがOpenAI互換APIを文書化しているため、OpenAI API向けに書かれた多くのクライアントは、接続先のアドレスを変えるだけで使えます。MLX-LMのサーバードキュメントはAPIをOpenAIのチャットAPIに似たものと説明しているため、先に詳細を確認してください。',
-      '**サーバーの待ち受け先を確認します。** ドキュメントによると、OpenVINO Model Serverは既定ですべてのネットワークインターフェースで待ち受け、FastFlowLMは既定でローカルアドレスで待ち受けます。LiteRT-LMはドキュメントとソースコードで既定のホストが異なります。共有ネットワークで使う前に、アドレスとキーの要否を確認してください。',
+      '**APIを確認します。** 9つのうち8つがOpenAI互換APIを文書化しているため、OpenAI API向けに書かれた多くのクライアントは、接続先のアドレスを変えるだけで使えます。MLX-LMのサーバードキュメントはAPIをOpenAIのチャットAPIに似たものと説明しているため、先に詳細を確認してください。',
+      '**サーバーの待ち受け先を確認します。** ドキュメントによると、OpenVINO Model Serverは既定ですべてのネットワークインターフェースで待ち受け、FastFlowLMは既定でローカルアドレスで待ち受けます。LiteRT-LMはドキュメントとソースコードで既定のホストが異なります。共有ネットワークで使う前に、アドレスとキーの要否を確認してください。ZINC 0.7.0のソースではサーバーがすべてのネットワークインターフェースで待ち受け、ホスト設定やAPIキーの項目は見つかりませんでした。',
       '**「動作環境」の列と更新日に注意します。** 「動作環境」にはローカルかハイブリッドかが出ます。3か月以上更新のないエンジンは、タイルと、おすすめの場合はこのページにも警告が付きます。ダウンロードするモデルのライセンスは、エンジンのライセンスとは別です。',
     ],
   },
@@ -138,7 +147,7 @@ export const copy: ListCopy = {
     title: 'よくある間違い',
     items: [
       '**速度の宣伝文句でエンジンを選ぶ。** PromptQuorumはこれらのエンジンを計測していません。結果はモデル、その量子化、ハードウェアによって変わるため、決める前に自分のモデルで確認してください。',
-      '**モデルサーバーを気づかずにネットワークへ公開する。** ドキュメントによると、OpenVINO Model Serverは既定ですべてのネットワークインターフェースで待ち受け、キーを設定しない限り認証も求められません。共有ネットワークで使う前に、どのサーバーでも待ち受けアドレスを確認してください。',
+      '**モデルサーバーを気づかずにネットワークへ公開する。** ドキュメントによると、OpenVINO Model Serverは既定ですべてのネットワークインターフェースで待ち受け、キーを設定しない限り認証も求められません。共有ネットワークで使う前に、どのサーバーでも待ち受けアドレスを確認してください。ZINC 0.7.0のソースではサーバーがすべてのネットワークインターフェースで待ち受け、ホスト設定やAPIキーの項目は見つかりませんでした。',
       '**1人のユーザー向けにGPUサーバー用のエンジンを使う。** vLLMのREADMEは受信リクエストの連続バッチ処理によるサービングを説明しており、GPU向けインストールガイドはLinuxを挙げています。1台のMacやWindows PCなら、llama.cpp、Ollama、MLX-LMのほうが扱いやすいです。',
       '**1つのモデルファイルがどのエンジンでも動くと思い込む。** LiteRT-LMのREADMEは1つの.litertlmファイルを動かすことを説明しており、GGUFには触れていません。モデルをダウンロードする前に、エンジンが受け付ける形式を確認してください。',
       '**モデルのライセンスを読み飛ばす。** このリストのエンジンはMITやApache-2.0などの自由なライセンスですが、ダウンロードする各モデルには独自のライセンスがあり、エンジンのものと異なる場合があります。',
@@ -152,7 +161,7 @@ export const copy: ListCopy = {
       { q: 'Apple Silicon搭載Macに向いた推論エンジンはどれですか？', a: 'MLX-LMはAppleのMLXフレームワークの上に作られたApple Silicon向けのPythonパッケージで、Ollamaとllama.cppもMacで動きます。複数のMacを1つのクラスターにまとめるなら、exoにmacOSアプリがあります。表には{app:mlx-serve}や{app:swiftlm}など、Apple Silicon向けのエンジンがほかにも載っています。' },
       { q: 'NVIDIAまたはAMDのGPUに向いた推論エンジンはどれですか？', a: '多数のユーザーに同時に提供するならvLLMです。[README](https://github.com/vllm-project/vllm)にNVIDIAとAMDのGPUが載り、[GPU向けインストールガイド](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/)にはLinuxが載っています。TensorRT-LLMの[README](https://github.com/NVIDIA/TensorRT-LLM)はNVIDIA GPUでの推論を説明しており、llama.cppのビルドガイドはNVIDIA向けのCUDAとAMD向けのHIPを扱っています。PromptQuorumはいずれも計測していません。' },
       { q: 'CPUだけで動く推論エンジンはどれですか？', a: 'CPUでの利用を各開発元のページに載せているおすすめは複数あります。llama.cppの[ビルドガイド](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)にはCPUビルドがあり、OpenVINO Model Serverの[README](https://github.com/openvinotoolkit/model_server)にはIntel CPUが載り、LiteRT-LMの[概要ページ](https://developers.google.com/edge/litert-lm/overview)にはCPUバックエンドが載り、exoの[README](https://github.com/exo-explore/exo)は現時点ではLinuxでCPUで動作するとしています。PromptQuorumはいずれも計測していないため、CPUでの速度についてこのページは何も主張しません。' },
-      { q: 'OpenAI互換APIとは何ですか？どのおすすめが対応していますか？', a: 'OpenAI APIと同じ形式のリクエストを受け付けるローカルのWebアドレスのことで、多くのアプリやエージェントが接続先のアドレスを変えるだけでローカルモデルを使えます。llama.cpp、Ollama、vLLM、FastFlowLM、OpenVINO Model Server、LiteRT-LM、exoが文書化しています。一方、MLX-LMのサーバードキュメントはAPIをOpenAIのチャットAPIに似たものと説明しています。' },
+      { q: 'OpenAI互換APIとは何ですか？どのおすすめが対応していますか？', a: 'OpenAI APIと同じ形式のリクエストを受け付けるローカルのWebアドレスのことで、多くのアプリやエージェントが接続先のアドレスを変えるだけでローカルモデルを使えます。llama.cpp、Ollama、vLLM、FastFlowLM、OpenVINO Model Server、LiteRT-LM、exoが文書化しています。一方、MLX-LMのサーバードキュメントはAPIをOpenAIのチャットAPIに似たものと説明しています。ZINCもドキュメントに記載しています。' },
       { q: 'スマートフォンやRaspberry Piで動く推論エンジンはどれですか？', a: 'LiteRT-LMの[概要ページ](https://developers.google.com/edge/litert-lm/overview)にはAndroid、iOS、Web、デスクトップ、Raspberry Piが載っています。MLC LLMの[README](https://github.com/mlc-ai/mlc-llm)にはiOS、iPadOS、Androidが載っており、末尾の表には「プラットフォーム」にiOSまたはAndroidが載っているタグ付きアプリがすべて並んでいます。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: '本記事の執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるどのリンクも報酬を生みません。' },
     ],
@@ -162,7 +171,8 @@ export const copy: ListCopy = {
     items: [
       '各エンジンの公式Webサイト、README、ドキュメント（PromptQuorumの各レビューからリンクしています）。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み取っている記録。',
-      '8つのおすすめの開発元ページ：[llama.cpp](https://github.com/ggml-org/llama.cpp)、[Ollama](https://docs.ollama.com/api/openai-compatibility)、[vLLM](https://github.com/vllm-project/vllm)、[MLX-LM](https://github.com/ml-explore/mlx-lm)、[FastFlowLM](https://fastflowlm.com/docs/)、[OpenVINO Model Server](https://github.com/openvinotoolkit/model_server)、[LiteRT-LM](https://developers.google.com/edge/litert-lm/overview)、[exo](https://github.com/exo-explore/exo)。',
+      '9つのおすすめの開発元ページ：[llama.cpp](https://github.com/ggml-org/llama.cpp)、[Ollama](https://docs.ollama.com/api/openai-compatibility)、[vLLM](https://github.com/vllm-project/vllm)、[MLX-LM](https://github.com/ml-explore/mlx-lm)、[FastFlowLM](https://fastflowlm.com/docs/)、[OpenVINO Model Server](https://github.com/openvinotoolkit/model_server)、[LiteRT-LM](https://developers.google.com/edge/litert-lm/overview)、[exo](https://github.com/exo-explore/exo)。',
+      'ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).',
     ],
   },
   related: {
@@ -170,7 +180,7 @@ export const copy: ListCopy = {
     items: [
       '[ローカルAIアプリディレクトリ](/directory)：すべてのローカルAIアプリをカテゴリ別に絞り込めます。',
       '[ローカル推論エンジン・ランタイム・ゲートウェイ比較](/power-local-llm/local-llm-run-serve-compared)：エンジン、ランタイム、ゲートウェイを種類別に比べるガイドで、同じ記録から作った表があります。',
-      '[ローカルAIエンジン比較](/local-llms/local-ai-engines-compared)：8つのエンジンを、ハードウェア、モデルサイズ、用途別に詳しく比べた記事です。',
+      '[ローカルAIエンジン比較](/local-llms/local-ai-engines-compared)：9つのエンジンを、ハードウェア、モデルサイズ、用途別に詳しく比べた記事です。',
       '[llama.cpp・Ollama・vLLMの比較](/local-llms/llamacpp-vs-ollama-vs-vllm)：広く使われている3つのエンジンを直接比べた記事です。',
       '[MacでのMLX・Ollama・llama.cppの比較](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac)：Apple Siliconで使うエンジンの選び方です。',
       '[Mac向けローカルLLM推論エンジンおすすめ](/power-local-llm/best-local-inference-engines-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs serveurs MCP locaux pour Mac : 9 choix pour le courrier, les notes, le code et les apps Mac',
-  seoTitle: 'Meilleurs serveurs MCP pour Mac : 9 choix pour l’IA locale',
-  metaDescription: 'Neuf serveurs MCP pour Mac : LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram et d’autres, par version de macOS, installation, clients et licence.',
-  twitterDescription: 'Quels serveurs MCP choisir sur un Mac ? Neuf outils pour le courrier, les notes, les réunions, le code, la mémoire et le pilotage d’apps, selon la version de macOS, l’installation et les clients cités par chaque éditeur.',
-  intro: 'Neuf outils couvrent les principales façons de relier un client d’IA sur Mac à vos apps Mac, vos notes, vos réunions, votre code et votre mémoire : {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix} et {app:toolhive}. Cette liste vaut pour les installations sur Mac : elle suit la version de macOS, la puce, le mode d’installation et les clients cités par chaque éditeur, tandis que la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble du paysage. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final réunit les {N} apps Mac étiquetées serveurs MCP et skills.',
+  title: 'Meilleurs serveurs MCP locaux pour Mac : 10 choix pour le courrier, les notes, le code et les apps Mac',
+  seoTitle: 'Meilleurs serveurs MCP pour Mac : 10 choix d’IA locale',
+  metaDescription: 'Dix serveurs MCP pour Mac : LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram et d’autres, par version de macOS, installation, clients et licence.',
+  twitterDescription: 'Quels serveurs MCP choisir sur un Mac ? Dix outils pour le courrier, les notes, les réunions, le code, la mémoire et le pilotage d’apps, selon la version de macOS, l’installation et les clients cités par chaque éditeur.',
+  intro: 'Dix outils couvrent les principales façons de relier un client d’IA sur Mac à vos apps Mac, vos notes, vos réunions, votre code et votre mémoire : {app:wigolo}, {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix} et {app:toolhive}. Cette liste vaut pour les installations sur Mac : elle suit la version de macOS, la puce, le mode d’installation et les clients cités par chaque éditeur, tandis que la [liste pour tous les systèmes](/power-local-llm/best-local-mcp-servers) couvre l’ensemble du paysage. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final réunit les {N} apps Mac étiquetées serveurs MCP et skills.',
   audience: 'Utilisateurs de Mac qui font tourner une app d’IA locale ou un agent de code et veulent lui donner accès aux apps Mac, aux notes, aux réunions, au code ou à la mémoire',
   readTime: '9 min de lecture',
   primaryTerm: 'meilleurs serveurs MCP pour Mac',
@@ -25,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf serveurs MCP sont choisis pour le Mac selon la version de macOS, la puce, le mode d’installation et les clients cités par chaque éditeur, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Dix serveurs MCP sont choisis pour le Mac selon la version de macOS, la puce, le mode d’installation et les clients cités par chaque éditeur, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'MCP (Model Context Protocol) est un standard ouvert qui permet à une app d’IA d’utiliser des outils et des données extérieurs, et un serveur MCP est le programme qui les propose. Sur Mac, un tel serveur peut venir du Mac App Store, d’une image disque, de Homebrew ou de npm, et macOS vous demande d’approuver des accès comme l’enregistrement de l’écran ou l’accessibilité. Un serveur tourne avec l’accès que vous lui donnez ; ce qu’il peut atteindre compte donc plus que son nom.',
     items: [
       'Apps Mac : {app:localmcp} et {app:keeploop} atteignent Mail, Calendrier, Notes et Contacts ; {app:peekaboo} voit et pilote les apps Mac.',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Conteneurs : {app:toolhive} lance chaque serveur dans son propre conteneur et demande un moteur de conteneurs.',
       'Vérifiez d’abord la version de macOS et la puce : les éditeurs indiquent macOS 15 ou plus récent pour LocalMCP et Peekaboo, et Apple silicon avec macOS 26 ou plus récent pour Keeploop.',
       'Chaque serveur tourne avec l’accès que vous lui donnez ; lisez donc ce qu’il peut atteindre avant de le connecter.',
+      'Recherche web sans clé API : {app:wigolo}.',
     ],
   },
   which: {
@@ -46,6 +47,7 @@ export const copy: ListCopy = {
       '**Une mémoire qui dure d’une session d’agent à l’autre :** {app:engram}, installé avec Homebrew. **Un dépôt regroupé en un seul fichier pour un modèle :** {app:repomix}.',
       '**Des serveurs gardés dans des conteneurs séparés :** {app:toolhive}, qui demande Docker Desktop, Podman Desktop, Colima ou Rancher Desktop. **Un modèle de décision sur un Mac Apple silicon :** {app:verdict}, selon [le site de l’éditeur](https://verdict.pymodel.com).',
       '**Un autre système ou une autre condition :** les listes pour [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) et [les serveurs qui fonctionnent sans internet](/power-local-llm/best-local-mcp-servers-offline).',
+      '**Recherche web en direct et lecture de pages pour votre agent :** {app:wigolo}.',
     ],
   },
   picks: [
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**Caretaky est un nettoyeur Mac et Windows avec son propre serveur MCP : un client IA peut demander ce qui remplit le disque.** Selon le [guide LM Studio de l’éditeur](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), aucune donnée de fichier ne part en ligne quand le modèle tourne sur votre ordinateur ; il doit gérer les appels d’outils avec un contexte d’au moins 16 384.',
       skip: 'À éviter si vous ne voulez pas payer la connexion IA : sur Mac elle demande Pro ou l’essai de 7 jours, et le code source n’est pas publié. Avec « Let AI apps clean », l’IA peut aussi supprimer ; laissez-le désactivé au début.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Recherche web et lecture de pages pour agents, sans clé API',
+      bestFor: 'Recherche web en direct pour votre agent IA',
+      why: '**Wigolo est un serveur MCP gratuit sous AGPL-3.0 qui donne à un agent IA la recherche web, la lecture de pages et le crawl depuis votre ordinateur, sans clé API.** Selon son [README](https://github.com/KnockOutEZ/wigolo#readme), le classement, les embeddings et le cache restent sur votre machine, un modèle local via Ollama est facultatif, et il s’installe avec `npx wigolo init` à partir de Node.js 22.',
+      skip: 'Passez votre chemin si vous devez travailler hors ligne : vos requêtes atteignent les moteurs de recherche publics et les sites visés. Le projet se présente comme une bêta publique maintenue par un seul développeur et demande aux entreprises et aux usages commerciaux de prendre une licence commerciale ou de le sponsoriser.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
@@ -161,7 +170,7 @@ export const copy: ListCopy = {
       { q: 'Faut-il Node.js ou Homebrew pour les installer ?', a: 'Pas pour tous. LocalMCP vient du Mac App Store, et Keeploop et ToolHive s’installent depuis une image disque. Engram, Minutes, Repomix et Peekaboo proposent Homebrew, QMD s’installe avec npm ou Bun, et les modes npm et npx demandent Node.js, dont les pages de QMD et de Peekaboo citent la version 22 ou plus récente.' },
       { q: 'Lesquels de ces serveurs ne fonctionnent que sur Mac ?', a: 'Les fiches du répertoire n’indiquent que le Mac pour LocalMCP, Keeploop et Peekaboo, ainsi que pour Verdict, qui ne fait pas partie des choix. Les autres choix indiquent d’autres systèmes ; voir la [liste Windows](/power-local-llm/best-local-mcp-servers-for-windows) et la [liste Linux](/power-local-llm/best-local-mcp-servers-for-linux), et vérifiez la page de l’éditeur pour votre système.' },
       { q: 'Quelles autorisations macOS demandent-ils ?', a: 'Les pages lues pour cette liste en citent peu. Le [README de Peekaboo](https://github.com/openclaw/Peekaboo#readme) cite l’enregistrement de l’écran et l’accessibilité, et la [fiche App Store de LocalMCP](https://apps.apple.com/us/app/localmcp/id6811374818) dit que Notes et iMessage demandent l’autorisation d’automatisation de macOS. Lisez chaque invite avant d’autoriser, et n’accordez l’accès qu’à une app installée depuis la page de l’éditeur.' },
-      { q: 'Ces serveurs fonctionnent-ils sur un Mac Intel ?', a: 'Cela dépend. Keeploop indique Apple silicon, Minutes cite les Mac Apple silicon, et ToolHive propose un DMG pour Apple silicon ou Intel ; les pages lues pour les autres choix ne citent aucune puce. Vérifiez votre puce dans « À propos de ce Mac » et la page de l’éditeur avant d’installer. Caretaky indique les deux.' },
+      { q: 'Ces serveurs fonctionnent-ils sur un Mac Intel ?', a: 'Cela dépend. Keeploop indique Apple silicon, Minutes cite les Mac Apple silicon, et ToolHive propose un DMG pour Apple silicon ou Intel ; les pages lues pour les autres choix ne citent aucune puce. Vérifiez votre puce dans « À propos de ce Mac » et la page de l’éditeur avant d’installer. Caretaky indique les deux. Wigolo fait exception : la [page des versions](https://github.com/KnockOutEZ/wigolo/releases) de Wigolo propose des fichiers macOS pour puce Apple et Intel.' },
       { q: 'Les serveurs MCP envoient-ils mes données en ligne ?', a: 'Un serveur tourne sur votre Mac, mais le client d’IA que vous connectez reçoit ce que le serveur renvoie et peut le transmettre à un modèle hébergé. La colonne Exécution indique Local ou Hybride, et une app hybride peut utiliser des services cloud pour certaines fonctions, comme les résumés optionnels de Minutes ou le service de connexion de Keeploop.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.' },
     ],

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAIワークフロー作成ツールおすすめ8選：Macでタスクを自動化する',
-  seoTitle: 'Mac向けローカルAIワークフロー作成ツールおすすめ8選',
-  metaDescription: 'Macで使えるローカルAIのワークフロー作成ツール8本を紹介。NodeTool、n8n、Dify、Langflow、Simなどのインストール方法、チップ、価格、ライセンスを整理しました。',
-  twitterDescription: 'Macで選ぶべきワークフロー作成ツールは？ インストール方法（Macアプリ、Homebrew、Docker Desktop）、チップ、macOSの条件で8本を整理し、価格とライセンスはアプリ記録から示します。',
-  intro: 'Macでローカルモデルを使ってワークフローを作る主な方法は、{app:nodetool}、{app:sim}、{app:n8n}、{app:dify}、{app:langflow}、{app:dagu}、{app:loors}、{app:self-hosted-ai-starter-kit}の8本でカバーできます。このリストは、各アプリがMacでどうインストールされ、どう動くかに焦点を当てています。全デバイス向けは[ワークフロー作成ツールのリスト](/power-local-llm/best-local-ai-workflow-builders)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはワークフロー／ノードビルダーのタグが付いたMacアプリ全{N}本を掲載しています。',
+  title: 'Mac向けローカルAIワークフロー作成ツールおすすめ10選：Macでタスクを自動化する',
+  seoTitle: 'Mac向けローカルAIワークフロー作成ツールおすすめ10選',
+  metaDescription: 'Macで使えるローカルAIのワークフロー作成ツール10本を紹介。NodeTool、n8n、Dify、Langflow、Simなどのインストール方法、チップ、価格、ライセンスを整理しました。',
+  twitterDescription: 'Macで選ぶべきワークフロー作成ツールは？ インストール方法（Macアプリ、Homebrew、Docker Desktop）、チップ、macOSの条件で10本を整理し、価格とライセンスはアプリ記録から示します。',
+  intro: 'Macでローカルモデルを使ってワークフローを作る主な方法は、{app:synapseorch}、{app:agency-orchestrator}、{app:nodetool}、{app:sim}、{app:n8n}、{app:dify}、{app:langflow}、{app:dagu}、{app:loors}、{app:self-hosted-ai-starter-kit}の10本でカバーできます。このリストは、各アプリがMacでどうインストールされ、どう動くかに焦点を当てています。全デバイス向けは[ワークフロー作成ツールのリスト](/power-local-llm/best-local-ai-workflow-builders)をご覧ください。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表にはワークフロー／ノードビルダーのタグが付いたMacアプリ全{N}本を掲載しています。',
   audience: 'ビジュアルまたはコードベースのワークフローと、自分のMacで動くモデルを使ってタスクを自動化したく、各ツールのインストール方法と制限を知りたいMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルAIワークフロー作成ツール',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Macへのインストール方法、必要なチップとmacOS、モデルへの接続方法で選んだ8本のワークフロー作成ツールです。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: 'Macへのインストール方法、必要なチップとmacOS、モデルへの接続方法で選んだ10本のワークフロー作成ツールです。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'ワークフロー作成ツールは、トリガー、モデル呼び出し、アクションといったステップを、コードではなくエディタでつなぎます。「ローカル」とは、ツールを自分のMacで動かし、モデルのステップを同じMacで動くモデルに向けられるという意味です。多くはハイブリッドでオンラインサービスも呼び出せるため、「動作環境」の列を確認してください。',
     items: [
       'Dockerなしで使えるMacアプリ：{app:nodetool}、Langflow Desktop（{app:langflow}）、アルファ版の{app:loors}。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'Homebrewで入れるYAMLワークフロー：{app:dagu}。',
       'OllamaをMac側に置くまとめ済みスタック：{app:self-hosted-ai-starter-kit}。',
       'ワークフロー作成ツールは自分で決めたステップを実行します。自分でステップを決めるのはエージェントで、専用のリストがあります。',
+      '説明文から作る承認ステップ付きワークフロー：{app:synapseorch}。',
+      '1文の依頼からAIロールのチームを作る：{app:agency-orchestrator}。',
     ],
   },
   which: {
@@ -44,6 +46,8 @@ export const copy: ListCopy = {
       '**Ollamaを自分のMacで動かすまとめ済みスタック：**{app:self-hosted-ai-starter-kit}。',
       '**IntelのMac：**{app:nodetool}と{app:sim}のデスクトップアプリはIntel版を挙げており、{app:loors}はApple siliconのみです。',
       '**自分でステップを決めるエージェント：**[Mac向けローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents-for-mac)。**モデルにツールを渡すサーバー：**[Mac向けMCPサーバーのリスト](/power-local-llm/best-local-mcp-servers-for-mac)。',
+      '**承認を待ち、実行ごとの支出上限があるワークフロー：**{app:synapseorch}。',
+      '**複数のAIロールがキャンバス上で1つの作業を進める：**{app:agency-orchestrator}。',
     ],
   },
   picks: [
@@ -103,15 +107,29 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kitは、n8n、Ollama、Qdrant、PostgreSQLをまとめた、n8n提供の無料のDocker Composeテンプレートです。**[README](https://github.com/n8n-io/self-hosted-ai-starter-kit)はApache-2.0ライセンスで、M1以降のチップのMacではGPUをDockerに渡せないため、OllamaはMac上で動かし、OLLAMA_HOSTをhost.docker.internalのポート11434に設定するよう述べています。',
       skip: '本番環境が必要な場合は向きません。READMEによると、このキットは本番環境向けに完全には最適化されておらず、中のn8nは上記のライセンスのままです。',
     },
+    {
+      slug: 'synapseorch',
+      role: '承認ステップ付きのセルフホスト型ワークフロー',
+      bestFor: '承認とコスト上限のあるエージェント作業',
+      why: '**SynapseOrchはセルフホスト型のワークフロー・エージェント作成ツールで、[README](https://github.com/synapseorch-ai/synapse-ai)によれば、普段の言葉の説明を手順に変え、承認する箇所を示し、承認した経路どおりに実行します。** キャンバス上でワークフローを描くこともでき、実行ごとに支出の上限を設定し、Ollamaや自分のモデルのAPIキーを使えます。エンジンはAGPL-3.0でセルフホストは無料、開発元は無料と有料プランのあるクラウド版も販売しています。',
+      skip: '小さなローカルモデルだけで、説明文からワークフローを組み立てたい場合は向きません。READMEは、それはまだうまくいかないと述べています。Dockerのコマンドはすべてのネットワークインターフェースにwebポートを公開し、Dockerソケットをマウントするため、コピーする前にこの2行を確認してください。',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '1文の依頼から作るAIロールのチーム',
+      bestFor: 'キャンバスで使える役割チーム',
+      why: '**Agency OrchestratorはApache-2.0の無料ツールで、[README](https://github.com/jnMetaCode/agency-orchestrator)によれば、1文の依頼をAIロールのワークフローに変え、ビジュアルキャンバス上で進行を追って編集できます。** macOS、Windows、Linux向けのデスクトップインストーラー、npmコマンド、Dockerイメージがあり、Ollamaやホスト型の提供元と連携します。重要な手順はあなたの承認を待たせることができます。',
+      skip: '小さなローカルモデルしかない場合や、署名付きのWindows版が必要な場合は向きません。開発元は、8B前後のモデルは1回の呼び出しより劣ることがあると報告しており、Windows版は未署名です。Dockerイメージにはログインがないため、信頼できるネットワーク内で使ってください。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '10個の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。',
   },
   how: {
     title: 'インストール方法、チップ、メモリ、モデルの動作場所で選ぶ',
     items: [
-      '**まずインストール方法を確認します。**NodeTool、Langflow Desktop、LoorsはMacアプリまたはターミナルのスクリプトで、DaguはHomebrewで入れます。n8n、Dify、AI Starter KitはDockerで動き、Macでは多くの場合Docker Desktopを使います。',
+      '**まずインストール方法を確認します。**NodeTool、Langflow Desktop、LoorsはMacアプリまたはターミナルのスクリプトで、DaguはHomebrewで入れます。n8n、Dify、AI Starter KitはDockerで動き、Macでは多くの場合Docker Desktopを使います。開発元によれば、Agency OrchestratorにはMac用のDMGがあり、SynapseOrchはターミナルのスクリプトでインストールします。',
       '**チップとmacOSのバージョンを確認します。**制限は各メーカーが示しています。LoorsはApple siliconのみ、NodeToolとSimのデスクトップアプリはIntel版を挙げ、Langflow DesktopはmacOS 13以降、NodeToolのMLXエンジンはApple siliconのmacOS 14以降が必要です。',
       '**Docker Desktopのメモリを見込みます。**Difyのガイドは、Docker Desktopの仮想マシンに少なくとも8 GiBを求めており、Simのガイドも少なくとも8 GiBを求めています。横で動かすモデルがその分を使う前の話です。',
       '**モデルをどこで動かすか決めます。**AI Starter KitのREADMEは、MacのDockerではGPUが使えないためOllamaをMacで動かすよう勧めており、コンテナはlocalhostではなくhost.docker.internalに向けます。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのツールはホスト型モデルやオンラインサービスも呼び出せます。',
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '価格、ライセンス、プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1か所だけ保存されています。このページはそこから読み込むため、アプリのレビューと食い違うことはありません。ここに書かれたライセンスはアプリ本体に関するもので、アプリが接続するモデルには別のライセンスがあります。',
       '推奨アプリは、各メーカーのWebサイト、README、ドキュメントに基づいており、Macでのインストール方法、チップ、macOSの制限もそこから取っています。PromptQuorumはこのリストのためにこれらのアプリを実行したりベンチマークしたりしておらず、ワークフローがどれだけうまく、速く、確実に動くかについては何も主張しません。',
-      'リストに載るのはPromptQuorumのレビューがあるアプリのみで、アーカイブ済みのプロジェクトは除きます。推奨には、メーカーのページでMacのインストール方法と、自分でホストするモデルを使う方法が確認できることを条件にしたため、どちらかがないアプリは表にはありますが8本には入っていません。日付付きの更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
+      'リストに載るのはPromptQuorumのレビューがあるアプリのみで、アーカイブ済みのプロジェクトは除きます。推奨には、メーカーのページでMacのインストール方法と、自分でホストするモデルを使う方法が確認できることを条件にしたため、どちらかがないアプリは表にはありますが10本には入っていません。日付付きの更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },
   mistakes: {
@@ -146,10 +164,10 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'Mac向けで一番よいローカルAIワークフロー作成ツールは？', a: 'どうインストールしたいかで決まります。NodeToolはApple siliconとIntelのMacで使える無料のデスクトップアプリ、n8nとDifyはDocker Desktopで動かすプラットフォーム、Langflow DesktopはPython利用者向け、Simにはエージェント向けワークフローのmacOS用デスクトップアプリがあり、DaguはHomebrewで入れます。上の推奨で各アプリの理由を説明しています。' },
-      { q: 'MacでワークフローツールにDockerは必要ですか？', a: 'すべてに必要なわけではありません。メーカーによると、NodeTool、Langflow Desktop、LoorsはMacアプリまたはターミナルのスクリプトで、DaguはHomebrewで入り、n8n、Dify、AI Starter KitはDockerで動き、SimのセルフホストにはNode.jsとDockerが必要です。MacでDockerを動かすには、通常Docker Desktopを使います。' },
+      { q: 'MacでワークフローツールにDockerは必要ですか？', a: 'すべてに必要なわけではありません。メーカーによると、NodeTool、Langflow Desktop、LoorsはMacアプリまたはターミナルのスクリプトで、DaguはHomebrewで入り、n8n、Dify、AI Starter KitはDockerで動き、SimのセルフホストにはNode.jsとDockerが必要です。MacでDockerを動かすには、通常Docker Desktopを使います。開発元によれば、Agency OrchestratorにはMac用のDMGがあり、SynapseOrchはターミナルのスクリプトでインストールします。' },
       { q: 'Docker内のワークフローは、自分のMacで動くOllamaを使えますか？', a: 'はい。コンテナではなくMacに向ければ使えます。AI Starter KitのREADMEは、M1以降のチップのMacではDockerからGPUを使えないため、OllamaをMacで動かしてOLLAMA_HOSTをhost.docker.internalのポート11434に設定するよう述べています。お使いのツールのドキュメントで同等の設定を探してください。PromptQuorumはこれらの接続をテストしていません。' },
-      { q: 'IntelのMacで動くワークフロー作成ツールはどれですか？', a: 'NodeToolのインストールガイドはApple siliconとIntelのビルドを挙げ、SimのREADMEはmacOS用デスクトップアプリを両方向けに挙げています。LoorsのサイトはApple siliconのみです。Dockerベースの推奨アプリについては、このリストのために読んだページにチップの記載がないため、DockerのMac向け要件を確認してください。' },
-      { q: 'どのツールが無料のオープンソースですか？', a: 'メーカーの記載では、ライセンスはAGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、エンタープライズ機能を除くApache-2.0（Sim）、Apache-2.0（AI Starter Kit）、Sustainable Use Licenseのfair-code（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loors、AI Starter Kitは無料、ほかの4本はフリーミアムです。ライセンスの詳細は[オープンソースのリスト](/power-local-llm/best-local-ai-workflow-builders-open-source)をご覧ください。' },
+      { q: 'IntelのMacで動くワークフロー作成ツールはどれですか？', a: 'NodeToolのインストールガイドはApple siliconとIntelのビルドを挙げ、SimのREADMEはmacOS用デスクトップアプリを両方向けに挙げています。LoorsのサイトはApple siliconのみです。Dockerベースの推奨アプリについては、このリストのために読んだページにチップの記載がないため、DockerのMac向け要件を確認してください。Agency OrchestratorのリリースにはAppleシリコン版とIntel版のDMGがあります。' },
+      { q: 'どのツールが無料のオープンソースですか？', a: 'メーカーの記載では、ライセンスはAGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0以降（Dagu）、エンタープライズ機能を除くApache-2.0（Sim）、Apache-2.0（AI Starter Kit）、Sustainable Use Licenseのfair-code（n8n）、追加条件付きのApache 2.0（Dify）、ソース公開型のFSL-1.1-MIT（Loors）です。NodeTool、Langflow、Loors、AI Starter Kitは無料、ほかに4本はフリーミアムです。ライセンスの詳細は[オープンソースのリスト](/power-local-llm/best-local-ai-workflow-builders-open-source)をご覧ください。追加した2つのうち、SynapseOrch（AGPL-3.0）はフリーミアム、Agency Orchestrator（Apache-2.0）は無料に分類されています。' },
       { q: 'MacでDocker Desktopに何GiBのメモリを割り当てるべきですか？', a: 'メーカーの指示に従ってください。Difyのガイドは、Docker Desktopの仮想マシンに少なくとも2仮想CPUと8 GiBのメモリを、SimのDockerガイドは少なくとも8 GiBを求めています。同じMacでOllamaが提供するモデルにも別にメモリが必要で、その量はモデルによります。' },
       { q: 'これらのワークフローツールはMac App Storeにありますか？', a: 'このリストのために読んだメーカーのページは、DMG、ターミナルのインストールスクリプト、Homebrew、Dockerを挙げており、Mac App Storeには触れていません。ストアの掲載は変わるため、各推奨にリンクしたメーカーのページで最新のインストール方法を確認してください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: '本稿執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクは手数料を生みません。' },

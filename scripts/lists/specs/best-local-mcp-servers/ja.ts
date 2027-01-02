@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI向けMCPサーバーとスキルおすすめ10選：ファイル・メール・コード・ブラウザをつなぐ',
-  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ10選',
-  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール10つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
-  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの10つを、価格・対応OS・ライセンス付きで紹介します。',
-  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の10つでおおむねカバーできます：{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI向けMCPサーバーとスキルおすすめ11選：ファイル・メール・コード・ブラウザをつなぐ',
+  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ11選',
+  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール11つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
+  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの11つを、価格・対応OS・ライセンス付きで紹介します。',
+  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の11つでおおむねカバーできます：{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
   audience: 'ローカルAIアプリやコーディングエージェントを使い、ファイル、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与えたい人、読み込むスキルを確かめたい人',
   readTime: '10分で読める',
   primaryTerm: 'ローカルAI向けMCPサーバー',
@@ -25,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール10つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール11つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。スキルは、コーディングエージェントが読み込む指示（場合によってはコードも）をまとめたパッケージです。どちらも与えたアクセス権で動くため、名前よりも何に届くかが重要です。',
     items: [
       'データ：メモと文書は{app:qmd}、Macのメールと予定は{app:localmcp}、セッションをまたぐ記憶は{app:basic-memory}。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'スキル：{app:ecc}はコーディングエージェントにツール一式を入れ、{app:skillspector}はインストール前にスキルを検査します。',
       'サーバーの実行：{app:toolhive}は各サーバーを専用のコンテナで起動します。',
       'どのサーバーも与えたアクセス権で動くため、接続する前に何に届くかを確認してください。',
+      'APIキー不要のWeb検索：{app:wigolo}。',
     ],
   },
   which: {
@@ -48,6 +49,7 @@ export const copy: ListCopy = {
       '**サーバーを別々のコンテナで動かす：**{app:toolhive}。**多数のサーバーを1つの窓口にまとめる：**{app:mcphub}または{app:agentgateway}。',
       '**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/power-local-llm/web-search-mcp-review)を参照してください。[GitHubリポジトリ](https://github.com/mrkrsl/web-search-mcp)では最後のコミットが2025年8月のため、頼る前にプロジェクトの状況を確認してください。',
       '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[オフラインでの利用](/power-local-llm/best-local-mcp-servers-offline)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。',
+      '**エージェントに最新のWeb検索とページ取得を持たせたい：**{app:wigolo}。',
     ],
   },
   picks: [
@@ -121,9 +123,16 @@ export const copy: ListCopy = {
       why: '**Tabroostはタブを解放するツールで、Windows用ヘルパーはMCPサーバーでもあります。AIクライアントはモデルやレンダリングの開始前に空きRAMを要求できます。** [開発元のAIツール向けページ](https://ohteq.com/tabroost/ai-tools/)には5つのツールとClaude Code向けの1行設定が載っています。解放したタブはクリックで戻ります。',
       skip: 'GPUメモリが足りない人やWindows以外の人には向きません。TabroostはGPUメモリを解放せず、ヘルパーはWindows専用で、読み込み済みタブの圧縮は有料、ソースコードは非公開です。',
     },
+    {
+      slug: 'wigolo',
+      role: 'APIキー不要のエージェント向けWeb検索・取得',
+      bestFor: 'AIエージェントに最新のWeb検索を持たせる',
+      why: '**Wigoloは、APIキーなしで、AIエージェントに手元のPCからのWeb検索、ページ取得、クロールを提供する無料のAGPL-3.0のMCPサーバーです。**[README](https://github.com/KnockOutEZ/wigolo#readme)によると、検索結果の順位付け、埋め込み、キャッシュは手元のPCに残り、Ollamaのローカルモデルは任意で、Node.js 22以降で `npx wigolo init` により導入します。',
+      skip: 'オフラインで作業する必要がある場合は向きません。検索内容は公開検索エンジンや対象サイトに届きます。プロジェクトは開発者1人が保守する公開ベータ版だと説明しており、企業や商用利用者には商用ライセンスの取得かスポンサー支援を求めています。',
+    },
   ],
   table: {
-    title: '10つの候補の比較',
+    title: '11つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -168,7 +177,7 @@ export const copy: ListCopy = {
       { q: 'スキルとMCPサーバーは何が違いますか。', a: 'スキルは、Claude CodeやCodexなどのコーディングエージェントが手順に従うために読み込む、指示（場合によってはコードも）をまとめたパッケージです。一方MCPサーバーは、エージェントが呼び出すツールとデータを提供します。どちらも与えたアクセス権で動くため、SkillSpectorがスキルを検査し、ToolHiveがサーバーを隔離します。' },
       { q: 'MCPサーバーのインストールは安全ですか。', a: '自動的に安全とは言えません。ローカルのMCPサーバーはあなたのアカウントの権限で動くため、不具合のあるものや悪意のあるものは、ファイルを読んだりコマンドを実行したりできる可能性があります。公式のMCPセキュリティ指針は、アクセスの制限と、コマンド実行前の同意を勧めています。提供元のページからインストールし、サーバーが何に届くかを読み、足りる範囲で最小のアクセスを与えてください。' },
       { q: 'MCPサーバーは私のデータをどこかに送りますか。', a: 'ローカルサーバーは自分のパソコンで動きますが、接続したAIクライアントはサーバーが返した内容を受け取り、ホスト型モデルへ渡すことがあります。「動作環境」列にはローカルまたはハイブリッドが表示され、ハイブリッドのアプリは一部の機能でクラウドサービスを使うことがあります。' },
-      { q: 'ローカルモデルにWeb検索を与えるMCPサーバーはどれですか。', a: 'ディレクトリには、この用途のweb-search-mcpが載っています。[README](https://github.com/mrkrsl/web-search-mcp#readme)は、ローカルモデル向けにWeb検索とページ内容の取得を提供する、ローカルでホストするMCPサーバーと説明し、LM StudioとLibreChatで開発・テストされたとしています。リポジトリでは最後のコミットが2025年8月のため、[レビュー](/power-local-llm/web-search-mcp-review)を読み、頼る前にプロジェクトの状況を確認してください。Browser MCPでも、ログイン済みのブラウザで作業できます。' },
+      { q: 'ローカルモデルにWeb検索を与えるMCPサーバーはどれですか。', a: 'ディレクトリには、この用途のweb-search-mcpが載っています。[README](https://github.com/mrkrsl/web-search-mcp#readme)は、ローカルモデル向けにWeb検索とページ内容の取得を提供する、ローカルでホストするMCPサーバーと説明し、LM StudioとLibreChatで開発・テストされたとしています。リポジトリでは最後のコミットが2025年8月のため、[レビュー](/power-local-llm/web-search-mcp-review)を読み、頼る前にプロジェクトの状況を確認してください。Browser MCPでも、ログイン済みのブラウザで作業できます。推奨の一つであるWigoloも、READMEによればAPIキーなしでWeb検索を提供します。' },
       { q: 'OllamaやLM Studioなどのローカルモデルで使えるサーバーはどれですか。', a: 'モデルが動くのはサーバーではなく接続したクライアントなので、MCPと自分のローカルモデルに対応したクライアントを選んでください。ToolHiveは設定できるクライアントとしてLM Studioを挙げており、[OllamaとMCPのセットアップガイド](/power-local-llm/local-ai-agents-with-mcp)ではOllama用のクライアントを扱っています。SkillSpectorのように、自身の分析にローカルモデルを呼び出せるサーバーもあります。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクは手数料を生みません。' },
     ],

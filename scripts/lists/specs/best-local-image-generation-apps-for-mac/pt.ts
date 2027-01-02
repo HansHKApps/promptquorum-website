@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de geração de imagens com IA local para Mac: 8 opções por chip e versão do macOS',
-  seoTitle: 'Melhores geradores de imagens com IA local para Mac: 8',
-  metaDescription: 'Oito apps de imagens para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI e mais. Com versão do macOS, forma de instalar e licença de cada app.',
-  twitterDescription: 'Qual app de geração de imagens escolher no Mac? Oito apps organizados por chip, versão do macOS e forma de instalação, com dados dos desenvolvedores e dos registros.',
-  intro: 'Oito apps cobrem as principais formas de gerar imagens com IA local em um Mac: {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion} e {app:mold}. Esta lista os organiza pelo que o Mac define: o chip, a versão do macOS e a forma de instalação de cada app. Para Windows e Linux, a [lista de geradores de imagens para todos os sistemas](/power-local-llm/best-local-image-generation-apps) tem um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps para Mac com a etiqueta de geração de imagens.',
+  title: 'Melhores apps de geração de imagens com IA local para Mac: 9 opções por chip e versão do macOS',
+  seoTitle: 'Melhores geradores de imagens com IA local para Mac: 9',
+  metaDescription: 'Nove apps de imagens para Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI e mais. Com versão do macOS, forma de instalar e licença de cada app.',
+  twitterDescription: 'Qual app de geração de imagens escolher no Mac? Nove apps organizados por chip, versão do macOS e forma de instalação, com dados dos desenvolvedores e dos registros.',
+  intro: 'Nove apps cobrem as principais formas de gerar imagens com IA local em um Mac: {app:sdnext}, {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion} e {app:mold}. Esta lista os organiza pelo que o Mac define: o chip, a versão do macOS e a forma de instalação de cada app. Para Windows e Linux, a [lista de geradores de imagens para todos os sistemas](/power-local-llm/best-local-image-generation-apps) tem um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps para Mac com a etiqueta de geração de imagens.',
   audience: 'Usuários de Mac que querem gerar imagens a partir de texto no próprio Mac e precisam de um app que combine com o chip, a versão do macOS e o esforço de configuração que aceitam',
   readTime: '8 min de leitura',
   primaryTerm: 'gerador de imagens com IA local para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de geração de imagens para Mac, escolhidos por chip, versão do macOS e forma de instalação; preço, plataformas e licença vêm do registro de cada app.',
+    one: 'Nove apps de geração de imagens para Mac, escolhidos por chip, versão do macOS e forma de instalação; preço, plataformas e licença vêm do registro de cada app.',
     plain: 'Gerar imagens em local significa que um app no seu Mac transforma um texto em imagem com um modelo de imagem que você baixa uma vez. O app e o modelo são coisas diferentes, e cada modelo tem a própria licença. “Local” significa que o trabalho roda no seu próprio Mac; alguns apps também oferecem recursos on-line opcionais, então confira a coluna “Execução”.',
     items: [
       'Gratuito, código aberto, Apple silicon: {app:diffusionbear}. A Mac App Store com nível gratuito: {app:radiant-canvas}. Chat e imagens em um app: {app:nativ}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Mais controle: {app:comfyui} para grafos de nós, {app:invoke-ai} para uma tela com camadas e {app:krita-ai-diffusion} dentro do Krita.',
       'Início por script ou terminal: {app:easy-diffusion} a partir de um ZIP e {app:mold} como ferramenta de linha de comando com apps de desktop para Mac.',
       'A PromptQuorum não executou nem mediu estes apps, então a lista não diz nada sobre qualidade de imagem ou velocidade.',
+      'Uma interface no navegador para imagens e vídeo, iniciada por script: {app:sdnext}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Início por script ou terminal:** {app:easy-diffusion} a partir de um ZIP com script de início, ou {app:mold} como ferramenta de linha de comando. **Várias interfaces a partir de um só iniciador:** {app:stability-matrix}, cujo README indica um download para Apple silicon.',
       '**Outros apps de imagens para Mac na tabela, como DiffusionBee (um projeto diferente do DiffusionBear), AUTOMATIC1111 e Fooocus:** {app:diffusionbee}, {app:automatic1111-webui} e {app:fooocus} ainda indicam uma versão para Mac; a tabela mostra a última atualização de cada um e um aviso quando passa de três meses.',
       '**Outro sistema ou outra tarefa:** a [lista de geradores de imagens para todos os sistemas](/power-local-llm/best-local-image-generation-apps), a [edição de fotos e ampliação no Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) para alterar uma foto que você já tem, e a [geração de vídeo](/power-local-llm/best-local-video-generation-apps) para imagens em movimento.',
+      '**Uma interface no navegador para imagens e vídeo a partir de um repositório clonado:** {app:sdnext}.',
     ],
   },
   picks: [
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**O Mold é um gerador gratuito de imagens e vídeo, escrito em Rust e com licença MIT, que usa o Metal em Apple silicon.** Segundo [a página do desenvolvedor](https://utensils.io/mold), ele oferece dois apps para Mac em DMG, o Mold Studio para macOS 26 ou posterior e o Mold Desktop para macOS 12 ou posterior, e [o README](https://github.com/utensils/mold) acrescenta uma ferramenta de linha de comando e cita FLUX, Stable Diffusion, Z-Image e Qwen-Image entre os modelos compatíveis.',
       skip: 'Descarte se você quer um tutorial passo a passo ou tem um Mac com Intel: os downloads para Mac são versões para Apple silicon, e o README diz que os modelos são baixados automaticamente no primeiro uso e remete ao catálogo de modelos para as necessidades de hardware. Ele também descreve hosts remotos (LAN, Tailscale, RunPod); deixe-os sem configurar se as imagens precisam ficar no seu Mac.',
     },
+    {
+      slug: 'sdnext',
+      role: 'Interface web para imagens e vídeo iniciada por script',
+      bestFor: 'Uma interface no navegador no Mac',
+      why: '**O SD.Next é uma interface web gratuita e de código aberto que cria e edita imagens e vídeo com modelos de difusão locais; o [repositório](https://github.com/vladmandic/sdnext) lista o Apple MPS entre os backends.** No Mac você clona o repositório, roda `./webui.sh` e usa no navegador. O arquivo de licença indica Apache-2.0.',
+      skip: 'Pule se você quer um app de Mac em imagem de disco ou pela App Store: a instalação é coisa de desenvolvedor. A documentação não informa memória mínima e cada modelo tem a própria licença.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       '[README do Easy Diffusion](https://github.com/easydiffusion/easydiffusion): download para Mac, lista de hardware e restrições de uso.',
       '[Site do Mold](https://utensils.io/mold) e [README do Mold](https://github.com/utensils/mold): apps para Mac, Metal, modelos e hosts remotos.',
       '[Diretório de apps de IA local da PromptQuorum](/directory): os registros que esta página lê.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README e site do projeto: plataformas, hardware, instalação e licença.',
     ],
   },
   related: {

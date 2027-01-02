@@ -13,21 +13,21 @@ import { copy as ko } from './best-local-terminal-coding-agents-open-source/ko'
 // Picks chosen by licence family: Apache-2.0 (Codex CLI, Mercury CLI), MIT (Nanocoder, Oh My Pi, Devo, gptme), MIT and Apache-2.0 dual (thClaws), AGPL-3.0 (OpenJet).
 // Each licence was read in the LICENSE file of the maker's own repository on 2026-12-26 (not only the record label). Crush (FSL-1.1-MIT) and Autohand Code CLI (Apache-2.0 plus a commercial-use condition) are not plain open source and stay off this page.
 export const en: ListCopy = {
-  title: 'Best Open-Source Terminal Coding Agents: 8 Picks for Local Models',
-  seoTitle: 'Best Open-Source Terminal Coding Agents: 8 Picks to Try',
-  metaDescription: 'Eight open-source terminal coding agents that work with local models, with the licence named from each maker’s repository plus install route and price.',
-  twitterDescription: 'MIT, Apache-2.0 or AGPL-3.0? Eight open-source terminal coding agents for local models, with the licence named from each maker’s own LICENSE file.',
-  intro: 'Eight agents cover the licence types you meet most often among open-source terminal coding agents for local models: {app:codex-cli}, {app:mercury-cli}, {app:nanocoder}, {app:oh-my-pi}, {app:devo}, {app:gptme}, {app:thclaws} and {app:openjet}. Each pick names its licence from the LICENSE file in the maker’s own repository, not only from the directory record; for a list by computer see the [terminal coding agents list](/power-local-llm/best-local-terminal-coding-agents). Price, platforms and last update come from each app’s directory record, and the table at the end lists all {N} open-source apps in the category.',
+  title: 'Best Open-Source Terminal Coding Agents: 10 Picks for Local Models',
+  seoTitle: 'Best Open-Source Terminal Coding Agents: 10 Picks to Try',
+  metaDescription: 'Ten open-source terminal coding agents that work with local models, with the licence named from each maker’s repository plus install route and price.',
+  twitterDescription: 'MIT, Apache-2.0 or AGPL-3.0? Ten open-source terminal coding agents for local models, with the licence named from each maker’s own LICENSE file.',
+  intro: 'Ten agents cover the licence types you meet most often among open-source terminal coding agents for local models: {app:codex-cli}, {app:mercury-cli}, {app:nanocoder}, {app:oh-my-pi}, {app:devo}, {app:gptme}, {app:thclaws} and {app:openjet}. Each pick names its licence from the LICENSE file in the maker’s own repository, not only from the directory record; for a list by computer see the [terminal coding agents list](/power-local-llm/best-local-terminal-coding-agents). Price, platforms and last update come from each app’s directory record, and the table at the end lists all {N} open-source apps in the category. {app:fast-agent} is another pick, for MCP tools and a short route to llama.cpp. {app:fx} is also a pick, for a small native binary that can use Ollama.',
   audience: 'Developers who want a command-line coding agent with published source code that can work with a model running on their own computer',
   readTime: '8 min read',
   primaryTerm: 'open-source terminal coding agents',
   targetKeywords: ['open source terminal coding agent', 'open source coding agent cli', 'best open source coding agent', 'open source claude code alternative', 'local open source coding agent', 'mit licensed coding agent', 'apache 2.0 coding agent', 'open source codex alternative'],
-  leadAnswerBlock: '**These eight open-source terminal coding agents use different licences: Codex CLI and Mercury CLI use Apache-2.0, Nanocoder, Oh My Pi, Devo and gptme use MIT, thClaws is dual-licensed under MIT and Apache-2.0, and OpenJet uses AGPL-3.0.**',
+  leadAnswerBlock: '**These ten open-source terminal coding agents use different licences: Codex CLI and Mercury CLI use Apache-2.0, Nanocoder, Oh My Pi, Devo and gptme use MIT, thClaws is dual-licensed under MIT and Apache-2.0, and OpenJet uses AGPL-3.0.** fast-agent and fx also use Apache-2.0.',
   quickAnswer: {
     question: 'What are the best open-source terminal coding agents?',
-    answer: 'It depends on the licence terms your project can accept. Codex CLI and Mercury CLI use Apache-2.0, Nanocoder, Oh My Pi, Devo and gptme use MIT, thClaws is dual-licensed under MIT and Apache-2.0, and OpenJet uses AGPL-3.0, a copyleft licence; each licence below is named from the maker’s own LICENSE file.',
+    answer: 'It depends on the licence terms your project can accept. Codex CLI and Mercury CLI use Apache-2.0, Nanocoder, Oh My Pi, Devo and gptme use MIT, thClaws is dual-licensed under MIT and Apache-2.0, and OpenJet uses AGPL-3.0, a copyleft licence; each licence below is named from the maker’s own LICENSE file. fast-agent and fx also use Apache-2.0.',
     bullets: [
-      'Apache-2.0: Codex CLI from OpenAI and Mercury CLI.',
+      'Apache-2.0: Codex CLI from OpenAI and Mercury CLI. fast-agent and fx also use Apache-2.0.',
       'MIT: Nanocoder, built by a community collective, Oh My Pi, a fork of Pi, Devo and gptme.',
       'Dual-licensed under MIT and Apache-2.0: thClaws, one binary with a desktop app and a command-line mode.',
       'AGPL-3.0, a copyleft licence: OpenJet, which also sets up a local model for you.',
@@ -36,23 +36,27 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight open-source terminal coding agents are picked by licence, with each licence named from the maker’s own LICENSE file and price, platforms and last update read from each app’s directory record.',
+    one: 'Ten open-source terminal coding agents are picked by licence, with each licence named from the maker’s own LICENSE file and price, platforms and last update read from each app’s directory record.',
     plain: 'An open-source terminal coding agent is a program you run in a command line that reads your project, edits files and runs commands for you using an AI model, and whose source code is published under a licence. “Local” means the model runs on your own computer, for example through Ollama. Open source covers the agent, not the model or any hosted plan you connect to it.',
     items: [
-      'Apache-2.0: {app:codex-cli} and {app:mercury-cli}.',
+      'Apache-2.0: {app:codex-cli} and {app:mercury-cli}. fast-agent and fx also use Apache-2.0.',
       'MIT: {app:nanocoder}, {app:oh-my-pi}, {app:devo} and {app:gptme}.',
       'Dual-licensed under MIT and Apache-2.0: {app:thclaws}. AGPL-3.0, a copyleft licence: {app:openjet}.',
       'Open source covers the agent’s code, not the models you run with it or a hosted plan you sign in to.',
       'Agents edit files and run commands: start in a project folder under version control and read each tool’s approval modes.',
+      'MCP tools and a one-command connection to llama.cpp: {app:fast-agent}.',
+      'A small native binary that can use Ollama: {app:fx}.',
     ],
   },
   which: {
     title: 'Pick by Licence First, Then by Install Route and Model Setup',
     text: '**Decide first which licence terms your project can accept, then choose by install route and by the way you prefer to run the model.** The licence covers the agent’s code only, and this page names it from each maker’s repository as general information, not legal advice. Each line below names the agent to try first.',
     items: [
-      '**Apache-2.0:** {app:codex-cli} from OpenAI and {app:mercury-cli}.',
+      '**Apache-2.0:** {app:codex-cli} from OpenAI and {app:mercury-cli}. fast-agent and fx also use Apache-2.0.',
       '**MIT:** {app:nanocoder}, built by a community collective, {app:oh-my-pi}, a fork of Pi, {app:devo} and {app:gptme}.',
       '**Dual-licensed under MIT and Apache-2.0:** {app:thclaws}. **AGPL-3.0, a copyleft licence:** {app:openjet}.',
+      '**MCP tools and a running llama.cpp server:** {app:fast-agent}.',
+      '**A small native agent with no runtime to install:** {app:fx}.',
       '**Source-available and other conditional licences are not on this list:** Crush, for example, lists FSL-1.1-MIT, and it is a pick on the [Mac list](/power-local-llm/best-local-terminal-coding-agents-for-mac) and the [Windows list](/power-local-llm/best-local-terminal-coding-agents-for-windows).',
       '**Install steps for one computer:** the [Mac list](/power-local-llm/best-local-terminal-coding-agents-for-mac) and the [Windows list](/power-local-llm/best-local-terminal-coding-agents-for-windows).',
       '**Editor plugins or general-purpose agents:** the [local AI code assistants list](/power-local-llm/best-local-ai-code-assistants) and the [local AI agents list](/power-local-llm/best-local-ai-agents).',
@@ -115,9 +119,23 @@ export const en: ListCopy = {
       why: '**OpenJet is a terminal coding agent under AGPL-3.0, and its [LICENSE file](https://github.com/L-Forster/open-jet/blob/master/LICENSE) is the GNU Affero General Public License, which its own text calls a copyleft licence designed for network server software.** The [README](https://github.com/L-Forster/open-jet#readme) says `openjet setup` finds your GPU and downloads a model after `pip install open-jet`, and that Windows, Apple silicon and CPU-only machines use llama.cpp.',
       skip: 'Skip it if the AGPL-3.0 terms do not fit your project: read the licence before you embed or host a modified version. The README documents its own engine for NVIDIA RTX cards on Linux and uses llama.cpp on other setups.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'Apache-2.0 Agent With MCP and a llama.cpp Route',
+      bestFor: 'MCP tools, llama.cpp users',
+      why: '**fast-agent is an Apache-2.0 terminal agent and MCP client, and its [LICENSE file](https://github.com/evalstate/fast-agent/blob/main/LICENSE) carries the Apache text.** According to its [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), `fast-agent local` connects to a running llama.cpp server with one command.',
+      skip: 'Skip it if you do not want a Python tool, or if you want a documented permission barrier: the [installation guide](https://fast-agent.ai/getting_started/installation/) asks for Python 3.12 or newer and uv, and the [configuration reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) says Code Mode sandbox file operations with local shell access run without tool permission prompts.',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs’ Small Native Agent',
+      bestFor: 'Small binary, Ollama users',
+      why: '**fx is an Apache-2.0 coding agent from Vercel Labs, and its [LICENSE file](https://github.com/vercel-labs/fx/blob/main/LICENSE) carries the Apache text.** The [README](https://github.com/vercel-labs/fx#readme) says it is one native binary written in Zig, and the [connection guide](https://fx.sh/docs/configure-fx/custom-model-connections) shows an Ollama setup.',
+      skip: 'Skip it if you need a stable release or want to approve every action: the project marks fx as experimental, and its default `auto` mode runs routine work without asking and has a model check other actions. The [permissions page](https://fx.sh/docs/configure-fx/permissions) describes the `ask` mode.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -140,7 +158,7 @@ export const en: ListCopy = {
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record, and the table reads them from there. A licence named here covers the agent itself; the models you run with it carry their own licences.',
       'For each pick the licence was read in the LICENSE file of the maker’s own repository, linked in the pick, and the other facts follow the maker’s README, site or documentation. PromptQuorum did not run or benchmark these agents for this list, so it makes no claim about answer quality, speed or how well an agent works with a given model.',
-      'An app is only listed with its own PromptQuorum review. The eight picks were chosen from reviewed, non-archived apps with a standard open-source licence and a dated update in the three months before this list was written; apps with no dated update are shown without a date, never as “no update”.',
+      'An app is only listed with its own PromptQuorum review. The ten picks were chosen from reviewed, non-archived apps with a standard open-source licence and a dated update in the three months before this list was written; apps with no dated update are shown without a date, never as “no update”.',
     ],
   },
   mistakes: {
@@ -157,12 +175,12 @@ export const en: ListCopy = {
   faq: {
     title: 'Frequently Asked Questions',
     faqs: [
-      { q: 'What are the best open-source terminal coding agents?', a: 'It depends on the licence terms you need. Codex CLI and Mercury CLI use Apache-2.0, Nanocoder, Oh My Pi, Devo and gptme use MIT, thClaws is dual-licensed under MIT and Apache-2.0, and OpenJet uses AGPL-3.0. PromptQuorum has not benchmarked them, so there is no single winner.' },
+      { q: 'What are the best open-source terminal coding agents?', a: 'It depends on the licence terms you need. Codex CLI and Mercury CLI use Apache-2.0, Nanocoder, Oh My Pi, Devo and gptme use MIT, thClaws is dual-licensed under MIT and Apache-2.0, and OpenJet uses AGPL-3.0. PromptQuorum has not benchmarked them, so there is no single winner. fast-agent and fx also use Apache-2.0.' },
       { q: 'What does open source mean for a terminal coding agent?', a: 'It means the agent’s code is published under a licence that lets you read it and, under that licence’s conditions, run, change and share it. It does not cover the model you connect, a hosted plan you sign in to or whether the project is maintained; read each LICENSE file and ask a lawyer for legal questions.' },
       { q: 'What is the difference between MIT, Apache-2.0 and AGPL-3.0?', a: 'MIT and Apache-2.0 are permissive licences, and the Apache-2.0 text adds an explicit patent licence and more detailed conditions. The AGPL-3.0 text calls itself a copyleft licence designed for network server software, which adds duties for modified versions offered to others over a network. Read the full texts: [MIT](https://opensource.org/license/mit), [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) and OpenJet’s [AGPL-3.0 LICENSE file](https://github.com/L-Forster/open-jet/blob/master/LICENSE).' },
-      { q: 'Can I run an open-source terminal coding agent with a local model?', a: 'Yes, according to the makers’ pages and Ollama’s documentation each of the eight can be pointed at a local model: Codex CLI with its `--oss` flag, Mercury CLI with `/localsetup`, gptme with `-m local/<model>`, OpenJet by setting one up for you. How large a model your computer can hold depends on its memory and graphics card, and PromptQuorum has not measured speed.' },
+      { q: 'Can I run an open-source terminal coding agent with a local model?', a: 'Yes, according to the makers’ pages and Ollama’s documentation each of the ten can be pointed at a local model: Codex CLI with its `--oss` flag, Mercury CLI with `/localsetup`, gptme with `-m local/<model>`, OpenJet by setting one up for you. How large a model your computer can hold depends on its memory and graphics card, and PromptQuorum has not measured speed.' },
       { q: 'Why is Crush not on this list?', a: 'Crush’s record lists FSL-1.1-MIT, which is not one of the standard open-source licence labels this table uses, so it is not in the table. It is a pick on the [Mac list](/power-local-llm/best-local-terminal-coding-agents-for-mac) and the [Windows list](/power-local-llm/best-local-terminal-coding-agents-for-windows).' },
-      { q: 'Where are OpenCode and Aider?', a: 'Both have their own PromptQuorum reviews, OpenCode and [Aider](/power-local-llm/aider-review), and a row in the table with the licence label and last update date from the directory. The eight picks are a selection, not a ranking of every agent in the category.' },
+      { q: 'Where are OpenCode and Aider?', a: 'Both have their own PromptQuorum reviews, OpenCode and [Aider](/power-local-llm/aider-review), and a row in the table with the licence label and last update date from the directory. The ten picks are a selection, not a ranking of every agent in the category.' },
       { q: 'Does open source mean the agent costs nothing?', a: 'Not always. The licence covers the code, Codex CLI’s README describes signing in with a ChatGPT plan, and the models behind a hosted provider have their own prices. The price labels in the table come from the directory records and describe the agent, not hosted models or plans.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
@@ -175,6 +193,8 @@ export const en: ListCopy = {
       'Other primary pages cited in the picks: [Codex CLI README](https://github.com/openai/codex#readme), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme), [Oh My Pi README](https://github.com/can1357/oh-my-pi#readme), [Devo README](https://github.com/7df-lab/devo#readme), [gptme README](https://github.com/gptme/gptme#readme), [thClaws site](https://thclaws.ai) and [OpenJet README](https://github.com/L-Forster/open-jet#readme).',
       'Licence texts for general reading: [MIT](https://opensource.org/license/mit) and [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

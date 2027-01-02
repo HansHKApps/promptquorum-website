@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地终端编程智能体：8款适合命令行的推荐',
-  seoTitle: '最佳本地终端编程智能体推荐：8款适合命令行使用的工具',
-  metaDescription: '8款可搭配本地模型的终端编程智能体：Nanocoder、Codex CLI、Crush、Pi、GitHub Copilot CLI 等。附价格、平台与许可证。',
-  twitterDescription: '本地模型该配哪款终端编程智能体？按你已在使用的服务和需求推荐8款，价格、平台和许可证均来自应用记录。',
-  intro: '在命令行里用本地模型运行编程智能体，主要有8种选择：{app:nanocoder}、{app:codex-cli}、{app:crush}、{app:pi-coding-agent}、{app:github-copilot-cli-local}、{app:openjet}、{app:mercury-cli} 和 {app:gptme}。这份清单会告诉你，结合你已在使用的服务，以及你希望对智能体权限保留多少控制，该选哪一款。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了终端编程智能体类别下的全部 {N} 款应用。编辑器插件另有专门的清单。',
+  title: '最佳本地终端编程智能体：10款适合命令行的推荐',
+  seoTitle: '最佳本地终端编程智能体推荐：10款适合命令行使用的工具',
+  metaDescription: '10款可搭配本地模型的终端编程智能体：Nanocoder、Codex CLI、Crush、Pi、GitHub Copilot CLI 等。附价格、平台与许可证。',
+  twitterDescription: '本地模型该配哪款终端编程智能体？按你已在使用的服务和需求推荐10款，价格、平台和许可证均来自应用记录。',
+  intro: '在命令行里用本地模型运行编程智能体，主要有10种选择：{app:nanocoder}、{app:codex-cli}、{app:crush}、{app:pi-coding-agent}、{app:github-copilot-cli-local}、{app:openjet}、{app:mercury-cli} 和 {app:gptme}。这份清单会告诉你，结合你已在使用的服务，以及你希望对智能体权限保留多少控制，该选哪一款。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了终端编程智能体类别下的全部 {N} 款应用。编辑器插件另有专门的清单。如果需要 MCP 工具和连接 llama.cpp 的捷径，{app:fast-agent} 也是推荐之一。{app:fx} 也在推荐之列，它是一个可以使用 Ollama 的小型原生二进制程序。',
   audience: '想在命令行里使用编程智能体，并希望它能搭配自己电脑上的模型、而不只依赖托管服务的开发者',
   readTime: '阅读约8分钟',
   primaryTerm: '本地终端编程智能体',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款能使用本地模型的终端编程智能体，按已用服务和需求挑选；价格、平台和许可证来自各应用的目录记录。',
+    one: '10款能使用本地模型的终端编程智能体，按已用服务和需求挑选；价格、平台和许可证来自各应用的目录记录。',
     plain: '终端编程智能体是在命令行窗口里运行的程序：它借助 AI 模型读取你的项目、编辑文件并执行命令。“本地”指模型运行在你自己的电脑上，例如通过 Ollama；其中多数智能体也能使用托管模型，所以请看“运行方式”一列。',
     items: [
       '为本地模型而设计、免费且采用 MIT 许可证：{app:nanocoder}。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       '带项目级模式的终端应用：{app:crush}。自己扩展的极简智能体：{app:pi-coding-agent}。',
       '把本地模型提供给其他智能体：{app:openjet}。内置本地引擎、无需账号：{app:mercury-cli}。还能操作浏览器的终端智能体：{app:gptme}。',
       '智能体会编辑文件并执行命令：请在项目文件夹或容器里开始，并先读懂各工具的审批模式。',
+      'MCP 工具，以及一条命令连接 llama.cpp：{app:fast-agent}。',
+      '可以使用 Ollama 的小型原生二进制：{app:fx}。',
     ],
   },
   which: {
@@ -43,6 +45,8 @@ export const copy: ListCopy = {
       '**带项目级模式的终端应用：**{app:crush}。**自己扩展的极简智能体：**{app:pi-coding-agent}。',
       '**为 Claude Code 或 Codex 提供本地模型：**{app:openjet}。**内置 llama.cpp 引擎、无需账号：**{app:mercury-cli}。',
       '**一个智能体搞定代码、Shell 命令和浏览器：**{app:gptme}。',
+      '**MCP 工具加正在运行的 llama.cpp 服务器：**{app:fast-agent}。',
+      '**无需安装运行时的小型原生智能体：**{app:fx}。',
       '**更细分的清单：**[Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac)、[Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows)和[开源工具](/power-local-llm/best-local-terminal-coding-agents-open-source)各有一份单独的清单，附有各自的推荐。',
     ],
   },
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**gptme 是一款免费、采用 MIT 许可证的智能体，运行在终端里，能编辑代码、执行 Shell 命令，还可以操作浏览器。** 其[网站](https://gptme.org)列出终端界面、网页界面、桌面应用和编辑器集成，并称可以让它指向本地模型。',
       skip: '如果你需要强隔离，可以跳过：据其[安全页面](https://gptme.org/docs/security.html)，gptme 默认会在使用工具前询问，但可选的系统沙箱尚未被广泛使用，使用 `-y` 参数或非交互运行时不会再询问。',
     },
+      {
+      slug: 'fast-agent',
+      role: '支持 MCP、可连接 llama.cpp 的 Apache-2.0 智能体',
+      bestFor: 'MCP 工具、llama.cpp 用户',
+      why: '**fast-agent 是免费、采用 Apache-2.0 许可的终端智能体兼 MCP 客户端，一条命令即可连接正在运行的 llama.cpp 服务器。** 据其 [llama.cpp 指南](https://fast-agent.ai/models/providers/llamacpp/)，`fast-agent local` 会找到服务器，无需配置文件即可连接已加载的模型。',
+      skip: '如果不想用 Python 工具，或需要有文档说明的权限拦截，请跳过：[安装指南](https://fast-agent.ai/getting_started/installation/)要求 Python 3.12 或更高版本和 uv；[配置参考](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs 的小型原生智能体',
+      bestFor: '小体积二进制、Ollama 用户',
+      why: '**fx 是 Vercel Labs 推出的免费编程智能体，采用 Apache-2.0 许可，以单一原生二进制发布，可通过 Ollama 使用本地模型。** 其 [README](https://github.com/vercel-labs/fx#readme) 称它用 Zig 编写、无需安装运行时，[连接指南](https://fx.sh/docs/configure-fx/custom-model-connections)给出了 Ollama 配置示例。',
+      skip: '如果需要稳定版本，或想亲自批准每一步操作，请跳过：项目将 fx 标注为实验性质，默认的 `auto` 模式对常规操作不询问直接执行，其他操作交由模型检查。[权限页面](https://fx.sh/docs/configure-fx/permissions)介绍了 `ask` 模式。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开其 PromptQuorum 点评。所有信息均来自目录记录。',
   },
   how: {
@@ -127,7 +145,7 @@ export const copy: ListCopy = {
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次，表格从那里读取。每款推荐的正文，对本地模型支持、权限和使用指标等重要说法，都会指向厂商自己的页面。',
       'PromptQuorum 没有为这份清单运行或测试这些智能体，因此不对回答质量、速度，或某个智能体与特定模型的配合效果作任何说明。配置细节来自各厂商的 README、网站或文档。',
-      '只有拥有 PromptQuorum 自己点评的应用才会列入。8款推荐选自已有点评、未归档、且在撰写时三个月内有更新的应用；没有带日期更新的应用只显示为无日期，绝不标成“没有更新”。',
+      '只有拥有 PromptQuorum 自己点评的应用才会列入。10款推荐选自已有点评、未归档、且在撰写时三个月内有更新的应用；没有带日期更新的应用只显示为无日期，绝不标成“没有更新”。',
     ],
   },
   mistakes: {
@@ -145,11 +163,11 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '最好的本地终端编程智能体是哪一款？', a: '取决于你已在使用的服务。Nanocoder 是搭配本地模型的免费 MIT 许可证智能体；Codex CLI 和 GitHub Copilot CLI 适合已在使用这些服务的人；Crush、Pi、OpenJet、Mercury CLI 和 gptme 满足其他需求。PromptQuorum 没有对它们做过测试，所以没有唯一的赢家。' },
-      { q: '这些智能体中哪些是免费的？', a: 'Nanocoder、Crush、Pi、OpenJet、Mercury CLI 和 gptme 记录为免费。Codex CLI 和 GitHub Copilot CLI 记录为免费增值：使用托管模型需要 ChatGPT 套餐、API 密钥或 Copilot 订阅。限制和可选付费部分请查看各自的点评。' },
-      { q: '这些智能体能搭配本地模型运行吗？', a: '可以，据各厂商的页面介绍，8款都能指向本地模型，方法如下：Codex CLI 使用 `--oss` 参数，GitHub Copilot CLI 使用自带密钥的设置，Mercury CLI 使用内置的 llama.cpp 引擎。当智能体也能使用托管模型时，“运行方式”一列会显示混合。' },
+      { q: '这些智能体中哪些是免费的？', a: 'Nanocoder、Crush、Pi、OpenJet、Mercury CLI 和 gptme 记录为免费。Codex CLI 和 GitHub Copilot CLI 记录为免费增值：使用托管模型需要 ChatGPT 套餐、API 密钥或 Copilot 订阅。限制和可选付费部分请查看各自的点评。fast-agent 和 fx 同样标为免费。' },
+      { q: '这些智能体能搭配本地模型运行吗？', a: '可以，据各厂商的页面介绍，10款都能指向本地模型，方法如下：Codex CLI 使用 `--oss` 参数，GitHub Copilot CLI 使用自带密钥的设置，Mercury CLI 使用内置的 llama.cpp 引擎。当智能体也能使用托管模型时，“运行方式”一列会显示混合。' },
       { q: '终端编程智能体和编辑器插件有什么区别？', a: '终端智能体在命令行窗口里处理你的项目文件夹：读取文件、编辑文件并执行命令。编辑器插件则运行在 VS Code、JetBrains 或其他编辑器内部，提供补全、聊天或智能体面板。编辑器一侧请看[最佳本地 AI 代码助手](/power-local-llm/best-local-ai-code-assistants)。' },
       { q: '我能用本地模型运行 Claude Code 吗？', a: 'Claude Code 不在推荐之列。据 OpenJet 的网站，其服务器实现了 Claude Code 使用的 Anthropic Messages API；[claude-code-local 点评](/power-local-llm/claude-code-local-review)则介绍了另一个为 Claude Code 提供本地服务的项目。兼容性取决于版本，请先阅读各项目的页面。' },
-      { q: 'Aider 在哪里？', a: 'Aider 有自己的[点评](/power-local-llm/aider-review)，在表格中也有一行；表格会显示它的最近更新日期，日期超过三个月时还会显示警告。它不在8款推荐之列，这8款是从撰写时三个月内有更新的应用中选出的。' },
+      { q: 'Aider 在哪里？', a: 'Aider 有自己的[点评](/power-local-llm/aider-review)，在表格中也有一行；表格会显示它的最近更新日期，日期超过三个月时还会显示警告。它不在10款推荐之列，这10款是从撰写时三个月内有更新的应用中选出的。' },
       { q: '让智能体在我的电脑上执行命令安全吗？', a: '取决于你的设置。这些智能体会编辑文件并执行 Shell 命令，因此请选择会先询问的审批模式，在项目文件夹或容器里工作，让项目处于版本控制之下，并阅读各智能体自己的安全说明。这只是一般性信息，并非安全保证。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会带来佣金。' },
     ],
@@ -160,6 +178,8 @@ export const copy: ListCopy = {
       '各应用的官方网站、README 或文档，可从其 PromptQuorum 点评中进入。',
       '推荐和常见错误中引用的一手页面：[Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme)、[Codex CLI README](https://github.com/openai/codex#readme)、[Ollama：Codex](https://docs.ollama.com/integrations/codex)、[Crush README](https://github.com/charmbracelet/crush#readme)、[Crush 使用指标](https://next-docs.charm.land/crush/advanced/metrics.html)、[Pi 网站](https://pi.dev)、[Pi README](https://github.com/earendil-works/pi#readme)、[Ollama：Pi](https://docs.ollama.com/integrations/pi)、[GitHub Copilot CLI 自带密钥文档](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models)、[GitHub Copilot CLI README](https://github.com/github/copilot-cli#readme)、[OpenJet 网站](https://www.openjet.dev)、[Mercury CLI 网站](https://mercury-cli.ai)、[Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme)、[gptme 网站](https://gptme.org)、[gptme 安全页面](https://gptme.org/docs/security.html)。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

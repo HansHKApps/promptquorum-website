@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications OCR locales : 8 choix pour scans, captures d’écran et PDF',
+  title: 'Meilleures applications OCR locales : 9 choix pour scans, captures d’écran et PDF',
   seoTitle: 'Meilleures applications OCR locales : scans, écran, PDF',
-  metaDescription: 'Huit applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.',
-  twitterDescription: 'Quelle application OCR choisir pour transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ? Huit choix avec plateformes, licence et dernière mise à jour tirés des fiches.',
-  intro: 'Huit applications couvrent la plupart des façons de transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ou smartphone : {app:trex}, {app:text-grab}, {app:ocrmypdf}, {app:stirling-pdf}, {app:paperless-ngx}, {app:docling}, {app:paddleocr} et {app:scanly}. Cette liste vous dit laquelle choisir selon votre appareil, vos documents et la forme de texte que vous voulez obtenir. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} applications avec avis qui lisent du texte dans des images et des documents.',
+  metaDescription: 'Neuf applications OCR locales pour scans, captures d’écran et PDF : TRex, Text Grab, OCRmyPDF, Stirling PDF, Paperless-ngx, Docling, etc., par plateforme.',
+  twitterDescription: 'Quelle application OCR choisir pour transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ? Neuf choix avec plateformes, licence et dernière mise à jour tirés des fiches.',
+  intro: 'Neuf applications couvrent la plupart des façons de transformer scans, captures d’écran et PDF en texte sur votre propre ordinateur ou smartphone : {app:trex}, {app:text-grab}, {app:ocrmypdf}, {app:stirling-pdf}, {app:paperless-ngx}, {app:docling}, {app:paddleocr} et {app:scanly}. Cette liste vous dit laquelle choisir selon votre appareil, vos documents et la forme de texte que vous voulez obtenir. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} applications avec avis qui lisent du texte dans des images et des documents. {app:escriptorium} est aussi retenu, pour transcrire des manuscrits anciens.',
   audience: 'Les personnes qui veulent transformer pages numérisées, photos de documents, captures d’écran et PDF en texte consultable ou modifiable avec un logiciel qui s’exécute sur leur propre ordinateur ou smartphone',
   readTime: '8 min de lecture',
   primaryTerm: 'applications OCR locales',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications OCR choisies selon votre point de départ (écran, PDF numérisé, archive, code, smartphone), avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Neuf applications OCR choisies selon votre point de départ (écran, PDF numérisé, archive, code, smartphone), avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'L’OCR (reconnaissance optique de caractères) transforme l’image d’un texte, dans un scan, une photo ou une capture d’écran, en texte qu’un ordinateur peut rechercher et copier. « Local » signifie que l’application s’en charge sur votre propre ordinateur ou smartphone au lieu d’envoyer la page à un service web. Certaines applications proposent aussi des fonctions en ligne facultatives : consultez la colonne Exécution.',
     items: [
       'Texte à l’écran : {app:trex} sur Mac, {app:text-grab} sous Windows.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Une archive consultable de vos documents papier : {app:paperless-ngx}, exécuté sur votre propre serveur.',
       'Pour votre propre code : {app:docling} (du PDF vers Markdown ou JSON) ou {app:paddleocr}. Sur un smartphone Android : {app:scanly}.',
       'PromptQuorum n’a ni exécuté ni évalué ces applications ; la liste ne dit donc rien de leur précision ni de leur vitesse.',
+      'Manuscrits anciens transcrits et modèles entraînés dans le navigateur : {app:escriptorium}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Une boîte à outils ou une bibliothèque OCR pour images et PDF :** {app:paddleocr}. {app:rapidocr} est une bibliothèque hors ligne avec outil en ligne de commande pour les images, et {app:kraken} est un moteur OCR pour les écritures historiques et non latines sous Linux et macOS.',
       '**Numériser avec un smartphone Android :** {app:scanly}.',
       '**Un modèle de vision plutôt qu’une application OCR :** {app:ollama-vision-models} regroupe des modèles de vision que vous exécutez avec Ollama. PromptQuorum n’a pas comparé leur qualité de lecture du texte.',
+      '**Transcrire des manuscrits anciens et entraîner ses propres modèles :** {app:escriptorium}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ocr-apps-for-mac) et [Windows](/power-local-llm/best-local-ocr-apps-for-windows).',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Scanly est un scanner et éditeur de PDF pour Android dont la reconnaissance de texte s’exécute sur le smartphone.** Le README cite la numérisation de documents, l’OCR hors ligne avec des paquets d’écritures, des outils PDF et la lecture de codes-barres, qui fonctionnent sans compte. Le code source est sous Apache-2.0 ; le nom et le logo ne sont pas couverts par cette licence.',
       skip: 'Passez votre chemin si vous utilisez un iPhone ou un ordinateur, ou si tout doit rester sur le smartphone : ses fonctions Scan IA et Audio vers texte demandent une connexion et un service hébergé, selon le README.',
     },
+      {
+      slug: 'escriptorium',
+      role: 'Plateforme web pour manuscrits anciens',
+      bestFor: 'Projets sur manuscrits',
+      why: '**eScriptorium est, selon la [page du projet](https://escriptorium.eu/about/), une plateforme web gratuite sous licence MIT pour transcrire des manuscrits anciens et entraîner des modèles Kraken à partir de vos corrections.** Vous segmentez les pages, corrigez le texte dans le navigateur et exportez en ALTO ou PAGE XML depuis votre propre installation.',
+      skip: 'Passez pour quelques numérisations isolées : c’est une installation Docker à plusieurs services, et le [guide Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) part d’une clé factice et d’un compte admin/admin qu’il faut changer.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     title: 'Questions fréquentes',
     faqs: [
       { q: 'Quelle est la meilleure application OCR locale ?', a: 'Il n’y en a pas une seule : cela dépend de votre point de départ. TRex (Mac) et Text Grab (Windows) copient le texte de votre écran, OCRmyPDF rend les PDF numérisés consultables en ligne de commande, Paperless-ngx archive les scans sur un serveur et Scanly numérise sur Android. Les développeurs peuvent utiliser Docling ou PaddleOCR.' },
-      { q: 'Lesquelles de ces applications OCR sont gratuites ?', a: 'OCRmyPDF, Paperless-ngx, Docling et PaddleOCR sont classés comme gratuits. Text Grab, Stirling PDF et Scanly sont en freemium. Selon le fabricant, TRex a une version open source gratuite sur GitHub et une version payante sur le Mac App Store. Consultez chaque avis pour les limites et les parties payantes facultatives.' },
+      { q: 'Lesquelles de ces applications OCR sont gratuites ?', a: 'OCRmyPDF, Paperless-ngx, Docling et PaddleOCR sont classés comme gratuits. Text Grab, Stirling PDF et Scanly sont en freemium. Selon le fabricant, TRex a une version open source gratuite sur GitHub et une version payante sur le Mac App Store. Consultez chaque avis pour les limites et les parties payantes facultatives. eScriptorium est aussi gratuit.' },
       { q: 'Comment rendre un PDF numérisé consultable ?', a: 'OCRmyPDF ajoute une couche de texte aux PDF numérisés en ligne de commande et écrit du PDF/A par défaut. Stirling PDF cite l’OCR parmi ses outils PDF et fonctionne en application de bureau, sur une page de navigateur ou en serveur. Paperless-ngx applique l’OCR aux scans que vous ajoutez à son archive.' },
       { q: 'Comment copier le texte d’une capture d’écran ou d’une image ?', a: 'Sur Mac, utilisez TRex ; sous Windows, Text Grab : tous deux copient le texte de votre écran. eSearch (Windows, macOS, Linux) et Snow Shot (Windows, macOS) sont des outils de capture avec OCR, tous deux classés Hybride dans le tableau.' },
       { q: 'Quelles applications OCR fonctionnent sur un smartphone ?', a: 'Scanly est le choix Android de cette page ; sa reconnaissance de texte hors ligne s’exécute sur le smartphone, alors que ses fonctions d’IA demandent une connexion et un service hébergé. Le tableau liste toutes les applications concernées qui affichent Android ou iOS dans Plateformes.' },
@@ -168,6 +177,7 @@ export const copy: ListCopy = {
       'PaddleOCR : [README GitHub](https://github.com/PaddlePaddle/PaddleOCR).',
       'Scanly : [README GitHub](https://github.com/Azyrn/Scanly).',
       '[Répertoire PromptQuorum des applications d’IA locale](/directory) : les fiches que cette page lit.',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

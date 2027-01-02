@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 AI 영상 생성 앱 추천 9선: GPU와 VRAM 기준',
-  seoTitle: 'Windows용 로컬 AI 영상 생성 앱 9선: GPU·VRAM 기준',
-  metaDescription: 'Windows PC에서 쓸 로컬 AI 영상 생성 앱 9개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.',
-  twitterDescription: 'Windows PC에서 영상을 만들려면 어떤 앱을 골라야 할까요? 그래픽카드, VRAM, 설치 방식에 따라 고른 9개 앱과 개발사가 밝힌 조건, 앱 기록의 정보를 정리했습니다.',
-  intro: 'Windows PC에서 영상 클립을 만드는 주요 방법은 9개 앱으로 정리됩니다. {app:ia-locale-facile-studio}, {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark}, {app:friedrichai}입니다. 이 목록은 그래픽카드, 그 VRAM, 설치 방식에 맞는 앱을 안내하며, 자체 최소 사양 대신 각 개발사가 밝힌 조건을 그대로 인용합니다. 다른 운영체제는 [전체 운영체제용 목록](/power-local-llm/best-local-video-generation-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 디렉터리의 각 앱 기록에서 가져왔으며, 마지막 표에는 온라인 모델을 호출하는 앱을 포함해 리뷰가 있는 영상 생성용 Windows 앱 {N}개가 정리되어 있습니다.',
+  title: 'Windows용 로컬 AI 영상 생성 앱 추천 11선: GPU와 VRAM 기준',
+  seoTitle: 'Windows용 로컬 AI 영상 생성 앱 11선: GPU·VRAM별',
+  metaDescription: 'Windows PC에서 쓸 로컬 AI 영상 생성 앱 11개를 소개합니다. Amuse, ComfyUI, LTX Desktop 등 개발사가 밝힌 GPU와 VRAM 조건을 정리했습니다.',
+  twitterDescription: 'Windows PC에서 영상을 만들려면 어떤 앱을 골라야 할까요? 그래픽카드, VRAM, 설치 방식에 따라 고른 11개 앱과 개발사가 밝힌 조건, 앱 기록의 정보를 정리했습니다.',
+  intro: 'Windows PC에서 영상 클립을 만드는 주요 방법은 11개 앱으로 정리됩니다. {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark}, {app:friedrichai}입니다. 이 목록은 그래픽카드, 그 VRAM, 설치 방식에 맞는 앱을 안내하며, 자체 최소 사양 대신 각 개발사가 밝힌 조건을 그대로 인용합니다. 다른 운영체제는 [전체 운영체제용 목록](/power-local-llm/best-local-video-generation-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 디렉터리의 각 앱 기록에서 가져왔으며, 마지막 표에는 온라인 모델을 호출하는 앱을 포함해 리뷰가 있는 영상 생성용 Windows 앱 {N}개가 정리되어 있습니다.',
   audience: '텍스트나 정지 이미지에서 짧은 영상 클립을 만들고 싶고, 자신의 그래픽카드, VRAM, 설치 방식에 맞는 앱이 필요한 Windows PC 사용자',
   readTime: '9분 읽기',
   primaryTerm: 'Windows용 로컬 AI 영상 생성 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '그래픽카드, VRAM, 설치 방식에 따라 고른 영상 생성 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 기록에서, 조건은 개발사의 자체 페이지에서 가져왔습니다.',
+    one: '그래픽카드, VRAM, 설치 방식에 따라 고른 영상 생성 앱 11개이며, 가격, 플랫폼, 라이선스는 각 앱의 기록에서, 조건은 개발사의 자체 페이지에서 가져왔습니다.',
     plain: '로컬 영상 생성이란 PC의 앱이 한 번 내려받은 영상 모델로 텍스트나 정지 이미지를 짧은 클립으로 바꾸는 것을 뜻합니다. 영상 모델은 가능하면 그래픽카드 자체의 메모리(VRAM)에 올라가므로 VRAM이 앱이 제공하는 모델을 크게 좌우하며, 개발사가 각자의 수치를 밝힙니다. “로컬”은 작업이 내 하드웨어에서 실행된다는 뜻이며, 일부 앱은 온라인 옵션도 제공하므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '여러 GPU 제조사를 지원하는 Windows 네이티브 앱: {app:amuse}. 노드 그래프: {app:comfyui}. ComfyUI 위의 더 단순한 인터페이스: {app:mix-studio}.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Windows 11에서 WSL2나 Docker Desktop으로 실행되는 스튜디오: {app:guaardvark}. 영상 애드온이 있는 Steam 앱: {app:friedrichai}.',
       'PromptQuorum은 이 앱들을 실행하거나 성능을 측정하지 않았으므로, 이 목록은 영상 품질이나 속도에 대해 아무것도 말하지 않습니다.',
       'Windows에서 노드 연결 없이: {app:ia-locale-facile-studio}.',
+      '여러 그래픽 카드에서 이미지와 영상을 다루는 하나의 브라우저 화면: {app:sdnext}.',
+      'Intel Core Ultra 또는 Arc PC: {app:ai-playground}.',
     ],
   },
   which: {
@@ -46,6 +48,8 @@ export const copy: ListCopy = {
       '**WSL2로 쓰는 풀 스튜디오:** {app:guaardvark}. 설치 가이드에 따르면 Windows 11의 WSL2 안이나 Docker Desktop으로 실행됩니다. **영상 애드온이 있는 Steam 앱:** {app:friedrichai}. 스토어 페이지는 영상 생성을 실험적이며 하드웨어 부담이 크다고 설명합니다.',
       '**PC에서 지휘하는 온라인 영상 모델:** README에 따르면 {app:arcreel}은 온라인 모델 제공업체를 관리하고 {app:cozyclay}는 영상 모델의 참고용으로 3D 장면을 구성합니다. 둘 다 로컬 생성기가 아니며 추천 앱도 아닙니다. **정지 이미지, 클립 편집, 음악이 필요하다면:** [이미지 목록](/power-local-llm/best-local-image-generation-apps), [Windows용 영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps-for-windows), [Windows용 음악·오디오 목록](/power-local-llm/best-local-ai-music-audio-apps-for-windows)을 보십시오.',
       '**NVIDIA나 Intel Arc 카드가 있고 노드를 연결하고 싶지 않은 Windows PC:** {app:ia-locale-facile-studio}.',
+      '**NVIDIA, AMD, Intel, Apple 그래픽에서 하나의 브라우저 화면으로 이미지와 영상을 만들려면:** {app:sdnext}.',
+      '**Intel Core Ultra 또는 Arc PC에서 이미지, 영상, 채팅을 한 앱으로:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -112,9 +116,23 @@ export const copy: ListCopy = {
       why: '**IA Locale Facile Studio는 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)에 따르면 ComfyUI 엔진과 모델을 자체 폴더에 설치하며 노드를 연결할 필요가 없는 Windows 앱입니다.** 이미지, Wan 2.2 짧은 영상, 오디오, 채팅을 지원하고 무료판과 일회성 Premium 라이선스가 있습니다.',
       skip: 'AMD 그래픽카드, Mac, Linux를 쓰거나 오픈소스가 필수라면 적합하지 않습니다. 개발사는 최소 VRAM 6 GB, RAM 16 GB, 디스크 40 GB를 제시합니다. 매우 새로운 앱으로 한 사람이 만들며, 무료판은 라이선스 서버에 접속합니다.',
     },
+    {
+      slug: 'sdnext',
+      role: '다양한 GPU에서 쓰는 이미지·영상 브라우저 인터페이스',
+      bestFor: 'NVIDIA·AMD·Intel·Apple에서 하나의 웹 화면',
+      why: '**SD.Next는 확산 모델로 내 하드웨어에서 이미지와 영상을 만들고 편집하는 무료 오픈 소스 웹 인터페이스입니다.** [저장소](https://github.com/vladmandic/sdnext)에 따르면 NVIDIA, AMD, Intel, Apple 하드웨어를 지원하고, 2026년 12월에 Vulkan 백엔드를 추가했으며, 인페인팅, ControlNet, LoRA를 제공합니다. Windows에서는 런처가 설치를 맡고, 라이선스 파일은 Apache-2.0입니다.',
+      skip: '아주 단순한 앱을 원한다면 건너뛰십시오. 기능이 많은 웹 인터페이스이며 Linux와 macOS에서는 저장소를 복제해 스크립트를 실행해야 합니다. 문서에는 최소 VRAM이 명시되어 있지 않고, Windows 런처는 모델을 제외하고 6 GB 이상의 디스크 여유 공간이 필요하며, 모델마다 라이선스가 따로 있습니다.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel의 로컬 이미지·영상·채팅 설치 프로그램',
+      bestFor: 'Intel Core Ultra 또는 Arc PC',
+      why: '**AI Playground는 내 PC에서 이미지와 영상을 만들고 채팅을 실행하는 Intel의 MIT 라이선스 무료 데스크톱 앱입니다.** [README](https://github.com/intel/AI-Playground)에 따르면 Windows 설치 프로그램으로 설치하며 Linux 패키지는 실험 단계이고, SDXL, Flux.1, Z-Image 같은 이미지 모델과 LTX, Wan 같은 영상 모델을 제공합니다.',
+      skip: '지원되는 Intel 하드웨어가 없다면 건너뛰십시오. README는 Essentials 모드에 12 GB 메모리의 Core Series 3 칩을, Studio 모드에 Core Ultra 프로세서 또는 VRAM 8 GB 이상의 Arc 카드를 적고 있습니다. 베타 소프트웨어이며 82 GB 이상의 디스크 공간을 권장하고, 자신의 키로 추가하는 선택형 클라우드 모델이 있으며, 모델마다 라이선스가 따로 있습니다.',
+    },
   ],
   table: {
-    title: '추천 앱 9개 비교',
+    title: '추천 앱 11개 비교',
     text: '한 앱을 비교하려면 행을, 한 항목을 비교하려면 열을 읽으십시오. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -180,6 +198,8 @@ export const copy: ListCopy = {
       '[FriedrichAI Steam 페이지](https://store.steampowered.com/app/4111530): 시스템 요구 사항, 영상 애드온과 그 한계.',
       '[Mold](https://github.com/utensils/mold), [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI), [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [CozyClay](https://github.com/HaD0Yun/CozyClay), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage)의 README와 AnimateDiff의 [README](https://github.com/guoyww/AnimateDiff) 및 [커밋 기록](https://github.com/guoyww/AnimateDiff/commits/main): 이 앱들이 Windows 추천 앱이 아닌 이유.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽어 오는 기록.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
     ],
   },
   related: {

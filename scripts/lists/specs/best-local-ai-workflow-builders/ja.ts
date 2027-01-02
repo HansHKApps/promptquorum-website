@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI向けワークフロービルダーおすすめ8選：タスクを自動化',
-  seoTitle: 'ローカルAI向けワークフロービルダー8選：タスク自動化',
-  metaDescription: 'ローカルAIモデルで使えるワークフロービルダー8つを紹介します。n8n、Dify、Langflow、Activepieces、Sim、Kestraなど。価格、対応環境、ライセンス、ローカルモデル対応を比較。',
-  twitterDescription: 'ローカルAIにはどのワークフロービルダーを選ぶべき？ 用途と動かし方で選んだ8つのアプリを、価格、プラットフォーム、ライセンス、ローカルモデルとの接続方法つきで紹介します。',
-  intro: '自分でホストするモデルとワークフロービルダーでタスクを自動化する方法は、おおむね次の8つのアプリでカバーできます：{app:n8n}、{app:dify}、{app:langflow}、{app:activepieces}、{app:sim}、{app:kestra}、{app:nodetool}、{app:self-hosted-ai-starter-kit}。このリストでは、用途に合うもの、動かす場所、モデルとの接続方法を説明します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはワークフロー／ノードビルダーのタグが付いた{N}個すべてのアプリを掲載しています。',
+  title: 'ローカルAI向けワークフロービルダーおすすめ10選：タスクを自動化',
+  seoTitle: 'ローカルAI向けワークフロービルダー10選：タスク自動化',
+  metaDescription: 'ローカルAIモデルで使えるワークフロービルダー10個を紹介します。n8n、Dify、Langflow、Activepieces、Sim、Kestraなど。価格、対応環境、ライセンス、ローカルモデル対応を比較。',
+  twitterDescription: 'ローカルAIにはどのワークフロービルダーを選ぶべき？ 用途と動かし方で選んだ10個のアプリを、価格、プラットフォーム、ライセンス、ローカルモデルとの接続方法つきで紹介します。',
+  intro: '自分でホストするモデルとワークフロービルダーでタスクを自動化する方法は、おおむね次の10個のアプリでカバーできます：{app:synapseorch}、{app:agency-orchestrator}、{app:n8n}、{app:dify}、{app:langflow}、{app:activepieces}、{app:sim}、{app:kestra}、{app:nodetool}、{app:self-hosted-ai-starter-kit}。このリストでは、用途に合うもの、動かす場所、モデルとの接続方法を説明します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表にはワークフロー／ノードビルダーのタグが付いた{N}個すべてのアプリを掲載しています。',
   audience: '視覚的またはノードベースのワークフローと自分でホストするモデルでタスクを自動化したく、各ビルダーの動かし方と接続先を知りたい人',
   readTime: '9分で読める',
   primaryTerm: 'ローカルAI向けワークフロービルダー',
@@ -18,12 +18,12 @@ export const copy: ListCopy = {
       'アプリ間の自動化：n8n（フリーミアム、フェアコードライセンス）またはActivepieces（フリーミアム、コアはMIT）。',
       '文書に質問できるAIアプリ：Dify（フリーミアム、追加条件つきApache 2.0）。Pythonで使う視覚的なフロー：Langflow（無料、MIT）。',
       'チャットで説明するエージェントのワークフロー：Sim（フリーミアム、Apache-2.0）。YAMLのパイプライン：Kestra（フリーミアム、Apache-2.0）。',
-      'デスクトップアプリ：NodeTool（無料、AGPL-3.0）。構成済みのローカル環境：AI Starter Kit（無料、Apache-2.0）。',
+      'デスクトップアプリ：NodeTool（無料、AGPL-3.0）。構成済みのローカル環境：AI Starter Kit（無料、Apache-2.0）。説明文から作り承認ステップを持つのはSynapseOrch（フリーミアム、AGPL-3.0）、AIロールのチームはAgency Orchestrator（無料、Apache-2.0）。',
     ],
   },
   tldr: {
     title: '重要ポイント',
-    one: '自動化する用途と動かし方で選んだ8つのワークフロービルダーです。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: '自動化する用途と動かし方で選んだ10個のワークフロービルダーです。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: 'ワークフロービルダーは、トリガー、モデル呼び出し、アクションといった手順を、コードではなくエディタでつなぎます。「ローカル」とは、ビルダーを自分のPCやサーバーで動かし、モデルの手順を自分でホストするモデルに向けられるという意味です。多くはハイブリッドでオンラインのサービスも呼び出せるため、「動作環境」の列を確認してください。',
     items: [
       '業務アプリ間の自動化：{app:n8n}または{app:activepieces}。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'YAMLのパイプラインと定期ジョブ：{app:kestra}。Mac・Windows・Linux向けのデスクトップアプリ：{app:nodetool}。',
       '構成済みのローカル環境：{app:self-hosted-ai-starter-kit}。n8n、Ollama、Qdrant、PostgreSQLをDockerでまとめています。',
       'ワークフロービルダーは自分で決めた手順を実行します。手順を自分で決めるのはエージェントで、別のリストがあります。',
+      '説明文から作る承認ステップ付きワークフロー：{app:synapseorch}。',
+      '1文の依頼からAIロールのチームを作る：{app:agency-orchestrator}。',
     ],
   },
   which: {
@@ -45,6 +47,8 @@ export const copy: ListCopy = {
       '**n8n、Ollama、ベクトルデータベースをDockerでまとめた構成済みのローカル環境：**{app:self-hosted-ai-starter-kit}。',
       '**手順を自分で決めるエージェント：**[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)を参照してください。**モデルにツールを渡すサーバー：**[MCPサーバーのリスト](/power-local-llm/best-local-mcp-servers)を参照してください。',
       '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)、[Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows)、[オープンソースのツール](/power-local-llm/best-local-ai-workflow-builders-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
+      '**承認を待ち、実行ごとの支出上限があるワークフロー：**{app:synapseorch}。',
+      '**複数のAIロールがキャンバス上で1つの作業を進める：**{app:agency-orchestrator}。',
     ],
   },
   picks: [
@@ -104,16 +108,30 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kitは、n8n、Ollama、Qdrant、PostgreSQLをまとめた、n8n提供の無料のDocker Composeテンプレートです。** [README](https://github.com/n8n-io/self-hosted-ai-starter-kit)はApache-2.0ライセンスで、Nvidia GPU、LinuxのAMD GPU、CPU用のComposeプロファイルを示し、MacではこのスタックがGPUにアクセスせずに動くため、代わりにOllamaをネイティブで動かせると説明しています。中に含まれるn8nには上で説明したライセンスが適用されます。',
       skip: '本番環境が必要なら見送ってください。READMEによると、このキットは本番環境向けに十分最適化されておらず、概念実証のプロジェクト向けで、起動前に.envファイルの既定のシークレットとパスワードを変更する必要があります。',
     },
+    {
+      slug: 'synapseorch',
+      role: '承認ステップ付きのセルフホスト型ワークフロー',
+      bestFor: '承認とコスト上限のあるエージェント作業',
+      why: '**SynapseOrchはセルフホスト型のワークフロー・エージェント作成ツールで、[README](https://github.com/synapseorch-ai/synapse-ai)によれば、普段の言葉の説明を手順に変え、承認する箇所を示し、承認した経路どおりに実行します。** キャンバス上でワークフローを描くこともでき、実行ごとに支出の上限を設定し、Ollamaや自分のモデルのAPIキーを使えます。エンジンはAGPL-3.0でセルフホストは無料、開発元は無料と有料プランのあるクラウド版も販売しています。',
+      skip: '小さなローカルモデルだけで、説明文からワークフローを組み立てたい場合は向きません。READMEは、それはまだうまくいかないと述べています。Dockerのコマンドはすべてのネットワークインターフェースにwebポートを公開し、Dockerソケットをマウントするため、コピーする前にこの2行を確認してください。',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '1文の依頼から作るAIロールのチーム',
+      bestFor: 'キャンバスで使える役割チーム',
+      why: '**Agency OrchestratorはApache-2.0の無料ツールで、[README](https://github.com/jnMetaCode/agency-orchestrator)によれば、1文の依頼をAIロールのワークフローに変え、ビジュアルキャンバス上で進行を追って編集できます。** macOS、Windows、Linux向けのデスクトップインストーラー、npmコマンド、Dockerイメージがあり、Ollamaやホスト型の提供元と連携します。重要な手順はあなたの承認を待たせることができます。',
+      skip: '小さなローカルモデルしかない場合や、署名付きのWindows版が必要な場合は向きません。開発元は、8B前後のモデルは1回の呼び出しより劣ることがあると報告しており、Windows版は未署名です。Dockerイメージにはログインがないため、信頼できるネットワーク内で使ってください。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取っています。',
   },
   how: {
     title: '選び方',
     items: [
       '**まず用途から決めます。** 業務アプリ間の自動化（{app:n8n}、{app:activepieces}、{app:kestra}）、文書とエージェントを使うAIアプリ（{app:dify}、{app:langflow}、{app:sim}）、デスクトップスタジオ（{app:nodetool}）は別の用途で、各候補の行にどれ向けかが書かれています。',
-      '**動かし方を決めます。** ほとんどの候補はサーバーまたはDockerで動くため、更新と保護は自分で行います。NodeToolはデスクトップアプリとして入れられ、AI Starter Kitは出発点となるComposeファイルを1つ提供します。',
+      '**動かし方を決めます。** ほとんどの候補はサーバーまたはDockerで動くため、更新と保護は自分で行います。NodeToolはデスクトップアプリとして入れられ、AI Starter Kitは出発点となるComposeファイルを1つ提供します。Agency Orchestratorにもデスクトップインストーラーがあります。',
       '**モデルの接続方法を確認します。** 開発元のドキュメントでOllamaまたはOpenAI互換のオプションを探し、次に「動作環境」の列を読んでください。ハイブリッドのビルダーはホスト型のモデルやオンラインのサービスも呼び出せます。',
       '**ライセンスを読みます。** 候補のライセンスはMITやApache-2.0から、フェアコード、追加条件つきApache 2.0、AGPL-3.0まで幅があり、条件によっては商用利用や他者向けのホスティングが制限されることがあります。製品を作る前に読んでください。',
       '**更新日と成熟度を見ます。** 3か月以上更新のないアプリには、ディレクトリのタイルと、候補についてはこのページに警告が付きます。AI Starter KitのREADMEは本番環境向けではないと述べています。',
@@ -147,8 +165,8 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ローカルAIに最適なワークフロービルダーは？', a: '多くの人には、アプリ間のタスク自動化ならn8n、自分でホストするモデルを使うチャットや文書アプリならDifyです。LangflowはPythonを使う人、ActivepiecesとKestraはオープンソースやYAMLでの自動化、Simはチャットで説明するエージェントのワークフロー、NodeToolはデスクトップアプリに向き、AI Starter Kitは構成済みのローカル環境です。最適な選択は用途、動かし方、受け入れられるライセンスで決まります。' },
       { q: 'ワークフロー自動化ツールとAIアプリビルダーの違いは？', a: 'n8n、Activepieces、Kestraのようなワークフロー自動化ツールは、サービス間のトリガーとアクションをつなぎ、モデル呼び出しは手順の一つです。DifyやLangflowのようなAIアプリビルダーは、プロンプト、文書への質問（RAG）、エージェントなど、モデルを中心に据えます。多くのアプリが両方を備えるため、境界は曖昧です。' },
-      { q: 'これらのワークフロービルダーのうち、無料でオープンソースなのはどれ？', a: 'Langflow、NodeTool、AI Starter Kitは無料、残りの5つはフリーミアムと表示されているため、有料になる部分は各レビューで確認してください。開発元のREADMEによるライセンスは、MIT（Langflow）、商用のエンタープライズ機能つきMIT（Activepieces）、Apache-2.0（KestraとAI Starter Kit）、別ライセンスのエンタープライズ機能つきApache-2.0（Sim）、AGPL-3.0（NodeTool）、追加条件つきApache 2.0（Dify）、Sustainable Use Licenseのフェアコード（n8n）です。' },
-      { q: 'これらのビルダーはOllamaのようなローカルモデルを使えますか？', a: '開発元のドキュメントによると、8つすべてで可能です。n8nにはOllama Chat Modelノード、DifyにはOllamaプラグイン、LangflowにはOllamaコンポーネントがあり、Simのエージェントブロックは自分で動かすモデルサーバーを使え、KestraのREADMEはOllamaをプロバイダーとして挙げ、NodeToolのREADMEはOllamaとMLXを挙げ、AI Starter KitにはOllamaが含まれます。ActivepiecesにはベースURLを指定できるOpenAI互換のプロバイダーがあります。PromptQuorumはこれらの接続をテストしていません。' },
+      { q: 'これらのワークフロービルダーのうち、無料でオープンソースなのはどれ？', a: 'Langflow、NodeTool、AI Starter Kitは無料、ほかに5つはフリーミアムと表示されているため、有料になる部分は各レビューで確認してください。開発元のREADMEによるライセンスは、MIT（Langflow）、商用のエンタープライズ機能つきMIT（Activepieces）、Apache-2.0（KestraとAI Starter Kit）、別ライセンスのエンタープライズ機能つきApache-2.0（Sim）、AGPL-3.0（NodeTool）、追加条件つきApache 2.0（Dify）、Sustainable Use Licenseのフェアコード（n8n）です。追加した2つのうち、SynapseOrch（AGPL-3.0）はフリーミアム、Agency Orchestrator（Apache-2.0）は無料に分類されています。' },
+      { q: 'これらのビルダーはOllamaのようなローカルモデルを使えますか？', a: '開発元のドキュメントによると、10個すべてで可能です。n8nにはOllama Chat Modelノード、DifyにはOllamaプラグイン、LangflowにはOllamaコンポーネントがあり、Simのエージェントブロックは自分で動かすモデルサーバーを使え、KestraのREADMEはOllamaをプロバイダーとして挙げ、NodeToolのREADMEはOllamaとMLXを挙げ、AI Starter KitにはOllamaが含まれます。ActivepiecesにはベースURLを指定できるOpenAI互換のプロバイダーがあります。PromptQuorumはこれらの接続をテストしていません。SynapseOrchとAgency OrchestratorもOllamaを挙げています。' },
       { q: 'ローカルモデルで作ったワークフローはデータをどこかに送りますか？', a: '送ることがあります。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのビルダーはホスト型のモデルやオンラインのサービスも使えます。外部のアプリやAPIを呼び出す手順は、そこへデータを送ります。実際のアカウントを接続する前に、レビューのデータの項目を読んでください。' },
       { q: 'Flowiseはどうですか？', a: 'Flowiseの[GitHubページ](https://github.com/FlowiseAI/Flowise)には、リポジトリが所有者によってアーカイブされ、読み取り専用だと書かれているため、候補にも表にも入れていません。[PromptQuorumのレビュー](/power-local-llm/flowise-ai-visual-workflow-builder-review)でその意味を説明しています。Dify、Langflow、n8nは表に掲載しています。' },
       { q: 'ワークフロービルダーはAIエージェントと同じですか？ MCPサーバーは必要ですか？', a: 'いいえ。ワークフローは自分で決めた手順を実行し、エージェントは手順を自分で決めます。ただし、エージェントの手順を備えるビルダーも増えています。Activepieces、Kestra、LangflowのREADMEはMCP対応（MCPサーバーとして使えるpieces、組み込みのMCPサーバー、MCPサーバーとして公開するフロー）を説明しており、MCPクライアントからフローをツールとして呼び出せます。エージェントは[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)、MCPサーバーは[MCPサーバーのリスト](/power-local-llm/best-local-mcp-servers)を参照してください。' },

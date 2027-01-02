@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل وكلاء البرمجة المحليين في الطرفية لنظام Windows: 8 خيارات لـPowerShell وWSL',
-  seoTitle: 'أفضل وكلاء البرمجة في الطرفية لنظام Windows: 8 خيارات',
-  metaDescription: 'ثمانية وكلاء برمجة في الطرفية لنظام Windows مع نماذج محلية: أصلي في PowerShell أو عبر WSL كما يذكر كل مطوِّر، مع طريقة التثبيت والترخيص.',
-  twitterDescription: 'أصلي أم WSL؟ ثمانية وكلاء برمجة في الطرفية لنظام Windows مع ما يذكره كل مطوِّر عن PowerShell وWSL وبيئة العزل، إضافة إلى السعر والمنصات والترخيص.',
-  intro: 'ثمانية وكلاء تغطي الطرق الرئيسية لتشغيل وكيل برمجة من سطر الأوامر على نظام Windows مع نموذج على جهازك: {app:codex-cli} و{app:mercury-cli} و{app:oh-my-pi} و{app:crush} و{app:github-copilot-cli-local} و{app:devo} و{app:gptme} و{app:codewhale}. هذه القائمة خاصة بنظام Windows، لذا يذكر كل خيار ما إذا كانت الجهة المطوِّرة تصف تثبيتًا أصليًا أو WSL أو كليهما؛ وللأجهزة كلها راجع [قائمة وكلاء البرمجة في الطرفية](/power-local-llm/best-local-terminal-coding-agents). يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات Windows الـ{N} في هذه الفئة.',
+  title: 'أفضل وكلاء البرمجة المحليين في الطرفية لنظام Windows: 9 خيارات لـPowerShell وWSL',
+  seoTitle: 'أفضل وكلاء البرمجة في الطرفية لنظام Windows: 9 خيارات',
+  metaDescription: 'تسعة وكلاء برمجة في الطرفية لنظام Windows مع نماذج محلية: أصلي في PowerShell أو عبر WSL كما يذكر كل مطوِّر، مع طريقة التثبيت والترخيص.',
+  twitterDescription: 'أصلي أم WSL؟ تسعة وكلاء برمجة في الطرفية لنظام Windows مع ما يذكره كل مطوِّر عن PowerShell وWSL وبيئة العزل، إضافة إلى السعر والمنصات والترخيص.',
+  intro: 'تسعة وكلاء تغطي الطرق الرئيسية لتشغيل وكيل برمجة من سطر الأوامر على نظام Windows مع نموذج على جهازك: {app:codex-cli} و{app:mercury-cli} و{app:oh-my-pi} و{app:crush} و{app:github-copilot-cli-local} و{app:devo} و{app:gptme} و{app:codewhale}. هذه القائمة خاصة بنظام Windows، لذا يذكر كل خيار ما إذا كانت الجهة المطوِّرة تصف تثبيتًا أصليًا أو WSL أو كليهما؛ وللأجهزة كلها راجع [قائمة وكلاء البرمجة في الطرفية](/power-local-llm/best-local-terminal-coding-agents). يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع تطبيقات Windows الـ{N} في هذه الفئة. ويُعد {app:fast-agent} خيارًا إضافيًا لأدوات MCP ولطريق قصير إلى llama.cpp.',
   audience: 'مستخدمو Windows الذين يريدون وكيل برمجة لسطر الأوامر يعمل مع نموذج يعمل على حاسوبهم نفسه',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'وكلاء البرمجة في الطرفية لنظام Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية وكلاء برمجة في الطرفية لنظام Windows اختيروا حسب الدعم الأصلي أو دعم WSL وطريقة التثبيت وبيئة العزل، وتأتي المنصات والسعر والترخيص من سجل كل تطبيق.',
+    one: 'تسعة وكلاء برمجة في الطرفية لنظام Windows اختيروا حسب الدعم الأصلي أو دعم WSL وطريقة التثبيت وبيئة العزل، وتأتي المنصات والسعر والترخيص من سجل كل تطبيق.',
     plain: 'وكيل البرمجة في الطرفية برنامج تشغّله في PowerShell أو في Windows Terminal أو في أي تطبيق لسطر الأوامر: يقرأ مشروعك ويعدّل الملفات وينفّذ الأوامر بمساعدة نموذج ذكاء اصطناعي. «محلي» يعني أن النموذج يعمل على حاسوبك نفسه، مثلًا عبر Ollama؛ ويمكن لمعظم هؤلاء الوكلاء استخدام نماذج مستضافة أيضًا، فراجع عمود «التشغيل».',
     items: [
       'بيئة عزل أصلية في Windows افتراضيًا وWSL بديلًا: {app:codex-cli}. نسخ أصلية لمعماريتي x64 وArm64: {app:mercury-cli}. ملف تنفيذي أصلي دون جسر WSL: {app:oh-my-pi}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'مثبّت PowerShell مع Git for Windows: {app:devo}. تطبيق سطح مكتب في Windows وسطر الأوامر داخل WSL أو Docker: {app:gptme}.',
       'تطبيق طرفية عبر winget وبلا بيئة عزل على مستوى النظام في Windows حتى الآن: {app:codewhale}.',
       'الوكلاء يعدّلون الملفات وينفّذون الأوامر: ابدأ في مجلد مشروع خاضع لإدارة الإصدارات واقرأ أوضاع الموافقة في كل أداة.',
+      'أدوات MCP واتصال بخادم llama.cpp بأمر واحد: {app:fast-agent}.',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**ذِكر PowerShell وWSL معًا من الجهة المطوِّرة:** {app:crush}. **تثبيت عبر winget ونماذج محلية عبر Ollama:** {app:github-copilot-cli-local}.',
       '**مثبّت PowerShell مع Git for Windows:** {app:devo}. **تطبيق سطح مكتب في Windows وسطر الأوامر داخل WSL أو Docker:** {app:gptme}.',
       '**تطبيق طرفية عبر winget:** {app:codewhale}، وبحسب README لا توجد فيه بيئة عزل على مستوى النظام في Windows حتى الآن.',
+      '**أدوات MCP وخادم llama.cpp قيد التشغيل:** {app:fast-agent}.',
       '**جهاز آخر أو تراخيص مفتوحة المصدر فقط:** [قائمة Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) و[قائمة المصادر المفتوحة](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**إضافات المحررات أو الوكلاء العامون على Windows:** [قائمة مساعدي الأكواد لنظام Windows](/power-local-llm/best-local-ai-code-assistants-for-windows) و[قائمة الوكلاء لنظام Windows](/power-local-llm/best-local-ai-agents-for-windows).',
     ],
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Codewhale وكيل مكتوب بلغة Rust بترخيص MIT، ويقول [ملف README](https://github.com/codewhale-hq/Codewhale#readme) أن تثبّت تطبيق الطرفية على Windows بالأمر winget، مع ملفات تنفيذية مُجمَّعة مسبقًا لمعماريتي x64 وarm64.** ويذكر README أن تطبيق سطح المكتب لا يتوفر له تنزيل لنظام Windows وأن بيئات التشغيل المحلية تعمل عبر Ollama أو vLLM أو SGLang.',
       skip: 'تجنّبه إن أردت أن تعمل الأوامر داخل بيئة عزل على مستوى النظام في Windows: يقول README إن Windows لا يملك بيئة عزل للنظام حتى الآن، وإن وضع Full Access يتخطى طلبات الموافقة. ويذكر أيضًا قياسًا عن بُعد مجمّعًا مفعّلًا افتراضيًا يمكن إيقافه بإعداد في التهيئة.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'وكيل بترخيص Apache-2.0 يدعم MCP ويتصل بـ llama.cpp',
+      bestFor: 'أدوات MCP ومستخدمو llama.cpp',
+      why: '**fast-agent وكيل طرفية مجاني بترخيص Apache-2.0 مكتوب بلغة Python، ويصف [مرجع الأوامر](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/go_command.md) صدفة محلية عبر bash أو PowerShell (`pwsh`).** وفق [دليل llama.cpp](https://fast-agent.ai/models/providers/llamacpp/) يتصل `fast-agent local` بخادم llama.cpp دون ملف إعدادات.',
+      skip: 'تجاوزه على Windows الأصلي إذا كنت تريد Code Mode: يذكر [مرجع الإعدادات](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) أن هذا الوضع يدعم أنظمة POSIX المحلية فقط وليس Windows الأصلي، حيث يعود إلى الأدوات المباشرة. وتحتاج أيضًا إلى Python 3.12 أو أحدث و uv.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. جميع المعلومات من سجلات الدليل.',
   },
   how: {
@@ -115,7 +124,7 @@ export const copy: ListCopy = {
       '**تحقق من المتطلبات المسبقة.** يذكر GitHub Copilot CLI أن PowerShell بالإصدار 6 أو أحدث شرط، ويحتاج Mercury CLI إلى Git مثبّت بشكل منفصل، ويطلب Devo وجود Git for Windows والموافقة على إعداد بيئة عزل لمرة واحدة.',
       '**اختر طريقة تثبيت يمكنك التراجع عنها.** تذكر الجهات المطوِّرة winget وnpm وسكربتات PowerShell وملفات الإعداد؛ ومع winget تحدّث الأداة وتزيلها عبر winget نفسه.',
       '**افصل الوكيل عن النموذج.** الوكيل هو البرنامج في سطر الأوامر، أما النموذج فهو من «يفكّر» ويعمل عبر Ollama أو llama.cpp أو LM Studio أو خدمة مستضافة؛ وإن كان الوكيل يعمل داخل WSL وخادم النموذج يعمل في Windows فتحقق من كيفية وصول كل منهما إلى الآخر. لم تقارن PromptQuorum بين النماذج.',
-      '**اقرأ أوضاع بيئة العزل والموافقة.** يوثّق Codex CLI بيئة عزل أصلية في Windows، ويطلب Devo الموافقة على إعداد بيئة العزل، ويقول README الخاص بـCodewhale إن Windows لا يملك بيئة عزل للنظام حتى الآن؛ وتصف الجهات الأخرى أوضاع موافقة أو أذونات، فاقرأ ما يتحكم به كل وضع.',
+      '**اقرأ أوضاع بيئة العزل والموافقة.** يوثّق Codex CLI بيئة عزل أصلية في Windows، ويطلب Devo الموافقة على إعداد بيئة العزل، ويقول README الخاص بـCodewhale إن Windows لا يملك بيئة عزل للنظام حتى الآن؛ وتصف الجهات الأخرى أوضاع موافقة أو أذونات، فاقرأ ما يتحكم به كل وضع. أما مرجع إعدادات fast-agent فيذكر أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة.',
       '**انظر إلى الترخيص وتاريخ التحديث.** تتراوح التراخيص بين MIT وApache-2.0 وFSL-1.1-MIT، ويُسجَّل GitHub Copilot CLI برمجية مملوكة، ويحمل التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته في الدليل.',
     ],
   },
@@ -128,7 +137,7 @@ export const copy: ListCopy = {
     content: [
       'يُخزَّن السعر والترخيص والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق، ويقرأها الجدول من هناك. الترخيص المذكور هنا يخص الوكيل نفسه؛ أما النماذج التي تشغّلها معه فلها تراخيصها الخاصة.',
       'تتبع الخيارات ملف README أو موقع كل جهة مطوِّرة أو وثائقها، وروابطها في الخيارات، بما فيها ما تذكره عن الأصلي أو WSL وطرق التثبيت وسلوك بيئة العزل. لم تشغّل PromptQuorum هؤلاء الوكلاء ولم تقِس أداءهم لهذه القائمة، فلا تدّعي شيئًا عن جودة الإجابات أو السرعة أو مدى عمل وكيل ما مع نموذج معيّن.',
-      'لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة في PromptQuorum. اختيرت الخيارات الثمانية من تطبيقات مراجَعة وغير مؤرشفة لها تحديث مؤرَّخ خلال الأشهر الثلاثة السابقة لكتابة هذه القائمة؛ وتظهر التطبيقات بلا تحديث مؤرَّخ دون تاريخ، ولا توصف أبدًا بأنها «بلا تحديث».',
+      'لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة في PromptQuorum. اختيرت الخيارات التسعة من تطبيقات مراجَعة وغير مؤرشفة لها تحديث مؤرَّخ خلال الأشهر الثلاثة السابقة لكتابة هذه القائمة؛ وتظهر التطبيقات بلا تحديث مؤرَّخ دون تاريخ، ولا توصف أبدًا بأنها «بلا تحديث».',
     ],
   },
   mistakes: {
@@ -147,11 +156,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ما أفضل وكيل برمجة في الطرفية لنظام Windows؟', a: 'يتوقف ذلك على ما إذا كنت تريد العمل بشكل أصلي في PowerShell أم داخل WSL. يوثّق Codex CLI بيئة عزل أصلية في Windows مع WSL بديلًا، ويذكر Mercury CLI وOh My Pi نسخًا أصلية، وتعمل واجهة سطر الأوامر في gptme داخل WSL أو Docker. لم تقِس PromptQuorum أداءها، فلا يوجد فائز وحيد.' },
       { q: 'هل أشغّل وكيل البرمجة في الطرفية بشكل أصلي أم داخل WSL؟', a: 'اتبع ما تقوله الجهة المطوِّرة. تقول وثائق Codex من OpenAI أن تستخدم بيئة العزل الأصلية في Windows افتراضيًا وأن تختار WSL لأدوات Linux الأصلية أو لسير عمل قائم في WSL2، ويقول README الخاص بـOh My Pi إنه لا يحتاج جسر WSL، ويذكر Crush كلًّا من PowerShell وWSL، وتقول صفحة البدء في gptme إن سطر الأوامر على Windows يعمل داخل WSL أو Docker.' },
-      { q: 'كيف أثبّت وكيل برمجة في الطرفية على Windows؟', a: 'تذكر الجهات المطوِّرة winget لكل من Crush وGitHub Copilot CLI وCodewhale، وسكربتات تثبيت PowerShell لكل من Codex CLI وMercury CLI وOh My Pi وDevo، وnpm لعدد منها، وملف إعداد لتطبيق سطح المكتب في gptme. الأمر الدقيق موجود في README المرتبط بكل خيار.' },
+      { q: 'كيف أثبّت وكيل برمجة في الطرفية على Windows؟', a: 'تذكر الجهات المطوِّرة winget لكل من Crush وGitHub Copilot CLI وCodewhale، وسكربتات تثبيت PowerShell لكل من Codex CLI وMercury CLI وOh My Pi وDevo، وnpm لعدد منها، وملف إعداد لتطبيق سطح المكتب في gptme. الأمر الدقيق موجود في README المرتبط بكل خيار. ويُثبَّت fast-agent عبر uv.' },
       { q: 'هل يستطيع وكيل داخل WSL استخدام Ollama الذي يعمل على Windows؟', a: 'تقول [صفحة شبكات WSL](https://learn.microsoft.com/en-us/windows/wsl/networking) من Microsoft إنك في وضع NAT الافتراضي تصل إلى تطبيق Windows من Linux عبر عنوان IP الخاص بالمضيف، وإنه في Windows 11 الإصدار 22H2 أو أحدث يمكنك تفعيل الوضع المعكوس (mirrored) وبعدها يستطيع الطرفان استخدام localhost. اقرأ الخطوات في تلك الصفحة قبل توجيه الوكيل إلى الخادم.' },
-      { q: 'هل توجد بيئة عزل لأوامر الوكلاء في Windows؟', a: 'يتوقف ذلك على الوكيل. توثّق OpenAI بيئة عزل أصلية في Windows لـCodex، ويطلب Devo الموافقة على إعداد بيئة عزل لمرة واحدة، ويقول README الخاص بـCodewhale إن Windows لا يملك بيئة عزل للنظام حتى الآن. وفي بقية الخيارات تصف الجهات المطوِّرة أوضاع موافقة أو أذونات، فاقرأها قبل الاستخدام.' },
-      { q: 'هل أستطيع تشغيل وكيل برمجة في الطرفية بنموذج محلي على Windows؟', a: 'نعم، فبحسب صفحات الجهات المطوِّرة وصفحة Ollama عن Codex يمكن توجيه كل واحد من الثمانية إلى نموذج محلي: Codex CLI بالخيار `--oss`، وMercury CLI بالأمر `/localsetup`، وGitHub Copilot CLI مع نماذج يقدّمها Ollama، وgptme مع `-m local/<model>`. وحجم النموذج الذي يتسع له حاسوبك يتوقف على ذاكرته وبطاقته الرسومية، ولم تقِس PromptQuorum السرعة.' },
-      { q: 'أين OpenCode وAider؟', a: 'لكل منهما مراجعة خاصة في PromptQuorum، OpenCode و[Aider](/power-local-llm/aider-review)، وصف في الجدول مع تاريخ آخر تحديث؛ وتُفتح مراجعة OpenCode من صفّها. الخيارات الثمانية انتقاء وليست ترتيبًا لكل وكلاء هذه الفئة.' },
+      { q: 'هل توجد بيئة عزل لأوامر الوكلاء في Windows؟', a: 'يتوقف ذلك على الوكيل. توثّق OpenAI بيئة عزل أصلية في Windows لـCodex، ويطلب Devo الموافقة على إعداد بيئة عزل لمرة واحدة، ويقول README الخاص بـCodewhale إن Windows لا يملك بيئة عزل للنظام حتى الآن. وفي بقية الخيارات تصف الجهات المطوِّرة أوضاع موافقة أو أذونات، فاقرأها قبل الاستخدام. أما مرجع إعدادات fast-agent فيذكر أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة.' },
+      { q: 'هل أستطيع تشغيل وكيل برمجة في الطرفية بنموذج محلي على Windows؟', a: 'نعم، فبحسب صفحات الجهات المطوِّرة وصفحة Ollama عن Codex يمكن توجيه كل واحد من التسعة إلى نموذج محلي: Codex CLI بالخيار `--oss`، وMercury CLI بالأمر `/localsetup`، وGitHub Copilot CLI مع نماذج يقدّمها Ollama، وgptme مع `-m local/<model>`. وحجم النموذج الذي يتسع له حاسوبك يتوقف على ذاكرته وبطاقته الرسومية، ولم تقِس PromptQuorum السرعة.' },
+      { q: 'أين OpenCode وAider؟', a: 'لكل منهما مراجعة خاصة في PromptQuorum، OpenCode و[Aider](/power-local-llm/aider-review)، وصف في الجدول مع تاريخ آخر تحديث؛ وتُفتح مراجعة OpenCode من صفّها. الخيارات التسعة انتقاء وليست ترتيبًا لكل وكلاء هذه الفئة.' },
       { q: 'هل تربح PromptQuorum من هذه الروابط؟', a: 'لا تربطها بتطبيقات هذه الصفحة أي علاقة تسويق بالعمولة وقت الكتابة، ولا يدرّ أي رابط هنا عمولة.' },
     ],
   },
@@ -161,6 +170,7 @@ export const copy: ListCopy = {
       'الموقع الرسمي لكل تطبيق أو ملف README أو وثائقه، مرتبطة من خياره ومن مراجعته في PromptQuorum.',
       'الصفحات الأولية المستشهد بها في الخيارات: [README لـCodex CLI](https://github.com/openai/codex#readme)، [OpenAI: بيئة العزل في Windows](https://learn.chatgpt.com/docs/windows/windows-sandbox)، [Ollama: Codex](https://docs.ollama.com/integrations/codex)، [README لـMercury CLI](https://github.com/Whq02/MercuryCLI#readme)، [README لـOh My Pi](https://github.com/can1357/oh-my-pi#readme)، [README لـCrush](https://github.com/charmbracelet/crush#readme)، [مقاييس استخدام Crush](https://next-docs.charm.land/crush/advanced/metrics.html)، [README لـGitHub Copilot CLI](https://github.com/github/copilot-cli#readme)، [GitHub: إضافة نماذج إلى Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models)، [README لـDevo](https://github.com/7df-lab/devo#readme)، [البدء مع gptme](https://gptme.org/docs/getting-started.html)، [README لـgptme](https://github.com/gptme/gptme#readme)، [README لـCodewhale](https://github.com/codewhale-hq/Codewhale#readme)، [Microsoft: شبكات WSL](https://learn.microsoft.com/en-us/windows/wsl/networking).',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرؤها هذه الصفحة.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
     ],
   },
   related: {

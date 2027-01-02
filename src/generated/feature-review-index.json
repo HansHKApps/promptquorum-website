@@ -6263,5 +6263,155 @@
     "cluster": "power-local-llm",
     "urlSlug": "x-anylabeling-review",
     "url": "/power-local-llm/x-anylabeling-review"
+  },
+  "sdnext": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sdnext-review",
+    "url": "/power-local-llm/sdnext-review"
+  },
+  "paritok": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paritok-review",
+    "url": "/power-local-llm/paritok-review"
+  },
+  "wigolo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wigolo-review",
+    "url": "/power-local-llm/wigolo-review"
+  },
+  "agentfield": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agentfield-review",
+    "url": "/power-local-llm/agentfield-review"
+  },
+  "laminar": {
+    "cluster": "power-local-llm",
+    "urlSlug": "laminar-review",
+    "url": "/power-local-llm/laminar-review"
+  },
+  "areno": {
+    "cluster": "power-local-llm",
+    "urlSlug": "areno-review",
+    "url": "/power-local-llm/areno-review"
+  },
+  "fast-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fast-agent-review",
+    "url": "/power-local-llm/fast-agent-review"
+  },
+  "okf-agent-memory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "okf-agent-memory-review",
+    "url": "/power-local-llm/okf-agent-memory-review"
+  },
+  "opensre": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opensre-review",
+    "url": "/power-local-llm/opensre-review"
+  },
+  "synapseorch": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synapseorch-review",
+    "url": "/power-local-llm/synapseorch-review"
+  },
+  "ai-playground": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ai-playground-review",
+    "url": "/power-local-llm/ai-playground-review"
+  },
+  "fastsurfer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fastsurfer-review",
+    "url": "/power-local-llm/fastsurfer-review"
+  },
+  "fx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fx-review",
+    "url": "/power-local-llm/fx-review"
+  },
+  "mcpjam": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mcpjam-review",
+    "url": "/power-local-llm/mcpjam-review"
+  },
+  "reef": {
+    "cluster": "power-local-llm",
+    "urlSlug": "reef-review",
+    "url": "/power-local-llm/reef-review"
+  },
+  "agent-qa": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agent-qa-review",
+    "url": "/power-local-llm/agent-qa-review"
+  },
+  "archestra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "archestra-review",
+    "url": "/power-local-llm/archestra-review"
+  },
+  "elephas": {
+    "cluster": "power-local-llm",
+    "urlSlug": "elephas-review",
+    "url": "/power-local-llm/elephas-review"
+  },
+  "sandboxd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sandboxd-review",
+    "url": "/power-local-llm/sandboxd-review"
+  },
+  "zinc": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zinc-review",
+    "url": "/power-local-llm/zinc-review"
+  },
+  "darkmoon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "darkmoon-review",
+    "url": "/power-local-llm/darkmoon-review"
+  },
+  "dstack": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dstack-review",
+    "url": "/power-local-llm/dstack-review"
+  },
+  "geti": {
+    "cluster": "power-local-llm",
+    "urlSlug": "geti-review",
+    "url": "/power-local-llm/geti-review"
+  },
+  "kagent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kagent-review",
+    "url": "/power-local-llm/kagent-review"
+  },
+  "versus-incident": {
+    "cluster": "power-local-llm",
+    "urlSlug": "versus-incident-review",
+    "url": "/power-local-llm/versus-incident-review"
+  },
+  "agency-orchestrator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agency-orchestrator-review",
+    "url": "/power-local-llm/agency-orchestrator-review"
+  },
+  "baml": {
+    "cluster": "power-local-llm",
+    "urlSlug": "baml-review",
+    "url": "/power-local-llm/baml-review"
+  },
+  "escriptorium": {
+    "cluster": "power-local-llm",
+    "urlSlug": "escriptorium-review",
+    "url": "/power-local-llm/escriptorium-review"
+  },
+  "google-ai-edge-eloquent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "google-ai-edge-eloquent-review",
+    "url": "/power-local-llm/google-ai-edge-eloquent-review"
+  },
+  "swanlab": {
+    "cluster": "power-local-llm",
+    "urlSlug": "swanlab-review",
+    "url": "/power-local-llm/swanlab-review"
   }
 }

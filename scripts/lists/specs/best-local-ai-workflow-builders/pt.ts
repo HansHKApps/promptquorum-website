@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores construtores de workflow para IA local: 8 opções para automatizar',
-  seoTitle: 'Melhores construtores de workflow para IA local: 8 apps',
-  metaDescription: 'Oito construtores de workflow para IA local: n8n, Dify, Langflow, Activepieces, Sim, Kestra e mais. Preço, plataformas, licença e modelos locais.',
-  twitterDescription: 'Qual construtor de workflow escolher para IA local? Oito apps por tarefa e forma de execução, com preço, plataformas, licença e como cada um se conecta a um modelo local.',
-  intro: 'Oito apps cobrem a maioria das formas de automatizar tarefas com um construtor de workflow e um modelo que você mesmo hospeda: {app:n8n}, {app:dify}, {app:langflow}, {app:activepieces}, {app:sim}, {app:kestra}, {app:nodetool} e {app:self-hosted-ai-starter-kit}. Esta lista diz qual escolher para a sua tarefa, onde ele roda e como se conecta a um modelo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final reúne os {N} apps com a etiqueta de workflow e nós.',
+  title: 'Melhores construtores de workflow para IA local: 10 opções para automatizar',
+  seoTitle: 'Melhores construtores de workflow para IA local: 10 apps',
+  metaDescription: 'Dez construtores de workflow para IA local: n8n, Dify, Langflow, Activepieces, Sim, Kestra e mais. Preço, plataformas, licença e modelos locais.',
+  twitterDescription: 'Qual construtor de workflow escolher para IA local? Dez apps por tarefa e forma de execução, com preço, plataformas, licença e como cada um se conecta a um modelo local.',
+  intro: 'Dez apps cobrem a maioria das formas de automatizar tarefas com um construtor de workflow e um modelo que você mesmo hospeda: {app:synapseorch}, {app:agency-orchestrator}, {app:n8n}, {app:dify}, {app:langflow}, {app:activepieces}, {app:sim}, {app:kestra}, {app:nodetool} e {app:self-hosted-ai-starter-kit}. Esta lista diz qual escolher para a sua tarefa, onde ele roda e como se conecta a um modelo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final reúne os {N} apps com a etiqueta de workflow e nós.',
   audience: 'Pessoas que querem automatizar tarefas com workflows visuais ou baseados em nós e um modelo que elas mesmas hospedam, e querem saber como cada construtor roda e ao que ele se conecta',
   readTime: '9 min de leitura',
   primaryTerm: 'construtores de workflow para IA local',
@@ -18,12 +18,12 @@ export const copy: ListCopy = {
       'Automação entre apps: n8n (freemium, licença fair-code) ou Activepieces (freemium, núcleo MIT).',
       'Apps de IA com perguntas sobre documentos: Dify (freemium, Apache 2.0 com condições adicionais). Fluxos visuais com Python: Langflow (grátis, MIT).',
       'Workflows de agentes que você descreve no chat: Sim (freemium, Apache-2.0). Pipelines em YAML: Kestra (freemium, Apache-2.0).',
-      'Um app de desktop: NodeTool (grátis, AGPL-3.0). Um stack local pronto para usar: o AI Starter Kit (grátis, Apache-2.0).',
+      'Um app de desktop: NodeTool (grátis, AGPL-3.0). Um stack local pronto para usar: o AI Starter Kit (grátis, Apache-2.0). Criados a partir de uma descrição, com aprovações: SynapseOrch (freemium, AGPL-3.0). Equipes de papéis de IA: Agency Orchestrator (grátis, Apache-2.0).',
     ],
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito construtores de workflow escolhidos pela tarefa que automatizam e pela forma como rodam, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Dez construtores de workflow escolhidos pela tarefa que automatizam e pela forma como rodam, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um construtor de workflow encadeia etapas, como um gatilho, uma chamada a um modelo e uma ação, em um editor em vez de em código. “Local” significa que você roda o construtor no seu próprio computador ou servidor e pode apontar a etapa de modelo para um modelo que você hospeda. A maioria é híbrida e também pode chamar serviços online, então confira a coluna Execução.',
     items: [
       'Automação entre apps de trabalho: {app:n8n} ou {app:activepieces}.',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'Pipelines em YAML e tarefas agendadas: {app:kestra}. Um app de desktop para Mac, Windows e Linux: {app:nodetool}.',
       'Um stack local pronto para usar: {app:self-hosted-ai-starter-kit}, que reúne n8n, Ollama, Qdrant e PostgreSQL no Docker.',
       'Um construtor de workflow executa as etapas que você define; um agente decide as próprias etapas e tem uma lista própria.',
+      'Workflows criados a partir de uma descrição, com etapas de aprovação: {app:synapseorch}.',
+      'Uma equipe de papéis de IA a partir de uma frase: {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -45,6 +47,8 @@ export const copy: ListCopy = {
       '**Um stack local pronto para usar, com n8n, Ollama e um banco vetorial no Docker:** {app:self-hosted-ai-starter-kit}.',
       '**Um agente que decide as próprias etapas:** veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents). **Servidores que dão ferramentas a um modelo:** veja a [lista de servidores MCP](/power-local-llm/best-local-mcp-servers).',
       '**Uma lista mais específica:** existe uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows) e as [ferramentas de código aberto](/power-local-llm/best-local-ai-workflow-builders-open-source).',
+      '**Um workflow que espera a sua aprovação e tem limite de gasto por execução:** {app:synapseorch}.',
+      '**Vários papéis de IA resolvendo uma tarefa numa tela visual:** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -104,16 +108,30 @@ export const copy: ListCopy = {
       why: '**O Self-hosted AI Starter Kit é um modelo gratuito de Docker Compose, criado pelo n8n, que reúne n8n, Ollama, Qdrant e PostgreSQL.** O [README](https://github.com/n8n-io/self-hosted-ai-starter-kit) tem licença Apache-2.0, traz perfis do Compose para GPUs Nvidia, GPUs AMD no Linux e CPU, e diz que no Mac a pilha roda sem acesso à GPU, então você pode rodar o Ollama de forma nativa; o n8n incluído mantém a licença descrita acima.',
       skip: 'Descarte-o se você precisa de uma instalação de produção: segundo o README, o kit não está totalmente otimizado para produção e serve a projetos de prova de conceito, e você precisa trocar os segredos e senhas padrão do arquivo .env antes de começar.',
     },
+    {
+      slug: 'synapseorch',
+      role: 'Workflows auto-hospedados com etapas de aprovação',
+      bestFor: 'Workflows de agentes aprovados com limite de gasto',
+      why: '**O SynapseOrch é um construtor auto-hospedado de workflows e agentes que, segundo o [README](https://github.com/synapseorch-ai/synapse-ai), transforma uma descrição em etapas, marca onde você aprova e segue o caminho aprovado.** Também dá para desenhar um workflow numa tela, definir um limite de gasto por execução e usar o Ollama ou suas próprias chaves de modelo. O motor é AGPL-3.0 e gratuito para auto-hospedar, e o criador também vende uma nuvem hospedada com planos gratuito e pagos.',
+      skip: 'Deixe de lado se você quer criar a partir de uma descrição só com um modelo local pequeno: o README diz que isso ainda não funciona bem. O comando Docker publica a porta web em todas as interfaces de rede e monta o socket do Docker, então revise as duas linhas antes de copiar.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: 'Equipes de papéis de IA a partir de uma frase',
+      bestFor: 'Equipes de papéis prontas numa tela',
+      why: '**O Agency Orchestrator é uma ferramenta gratuita com licença Apache-2.0 que, segundo o [README](https://github.com/jnMetaCode/agency-orchestrator), transforma uma tarefa de uma frase em um workflow de papéis de IA que você acompanha e edita numa tela visual.** Oferece instaladores de desktop para macOS, Windows e Linux, um comando npm e uma imagem Docker, e funciona com o Ollama ou provedores hospedados. Etapas importantes podem aguardar a sua aprovação.',
+      skip: 'Deixe de lado se você só tem um modelo local pequeno ou precisa de versões assinadas para Windows: o criador relata que modelos em torno de 8B podem render menos que uma única chamada, e as versões para Windows não são assinadas. A imagem Docker não tem login, então mantenha-a numa rede confiável.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Como escolher',
     items: [
       '**Comece pela tarefa.** Automação entre apps de trabalho ({app:n8n}, {app:activepieces}, {app:kestra}), apps de IA com documentos e agentes ({app:dify}, {app:langflow}, {app:sim}) e um estúdio de desktop ({app:nodetool}) são tarefas diferentes, e a linha de cada opção diz para qual ela foi feita.',
-      '**Decida como você vai rodar.** A maioria das opções roda em um servidor ou no Docker, então você cuida das atualizações e da segurança; o NodeTool se instala como app de desktop, e o AI Starter Kit dá um arquivo Compose como ponto de partida.',
+      '**Decida como você vai rodar.** A maioria das opções roda em um servidor ou no Docker, então você cuida das atualizações e da segurança; o NodeTool se instala como app de desktop, e o AI Starter Kit dá um arquivo Compose como ponto de partida. O Agency Orchestrator também tem instaladores de desktop.',
       '**Confira como o modelo se conecta.** Procure na documentação do criador uma opção do Ollama ou compatível com a OpenAI e leia depois a coluna Execução: construtores híbridos também podem chamar modelos hospedados e serviços online.',
       '**Leia a licença.** As opções vão de MIT e Apache-2.0 a fair-code, Apache 2.0 com condições adicionais e AGPL-3.0, e os termos podem limitar o uso comercial ou a hospedagem para terceiros; leia-os antes de construir um produto em cima de uma delas.',
       '**Olhe a data de atualização e a maturidade.** Um app sem atualização há mais de três meses leva um aviso no cartão do diretório e, nas opções, nesta página; o README do AI Starter Kit diz que ele não foi feito para produção.',
@@ -147,8 +165,8 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Qual é o melhor construtor de workflow para IA local?', a: 'Para a maioria, o n8n se a tarefa é automatizar tarefas entre apps, ou o Dify se é um app de chat ou de documentos com um modelo que você hospeda. O Langflow serve a quem usa Python, Activepieces e Kestra à automação open source e em YAML, o Sim a workflows de agentes que você descreve no chat, o NodeTool a um app de desktop, e o AI Starter Kit é um stack local pronto para usar. A escolha certa depende da tarefa, de como ele roda e da licença que você pode aceitar.' },
       { q: 'Qual é a diferença entre uma ferramenta de automação de workflow e um construtor de apps de IA?', a: 'Uma ferramenta de automação como n8n, Activepieces ou Kestra encadeia gatilhos e ações entre serviços, e a chamada ao modelo é apenas uma etapa. Um construtor de apps de IA como Dify ou Langflow coloca o modelo no centro: prompts, perguntas sobre documentos (RAG) e agentes. A fronteira é difusa, porque vários desses apps fazem as duas coisas.' },
-      { q: 'Quais desses construtores de workflow são gratuitos e open source?', a: 'Langflow, NodeTool e o AI Starter Kit constam como gratuitos; os outros cinco, como freemium, então leia cada análise para saber quais partes são pagas. Segundo os READMEs dos criadores, as licenças são: MIT (Langflow), MIT com recursos corporativos comerciais (Activepieces), Apache-2.0 (Kestra e AI Starter Kit), Apache-2.0 com recursos corporativos sob licença separada (Sim), AGPL-3.0 (NodeTool), Apache 2.0 com condições adicionais (Dify) e fair-code sob a Sustainable Use License (n8n).' },
-      { q: 'Esses construtores conseguem usar um modelo local como o Ollama?', a: 'Segundo a documentação dos criadores, sim, os oito: o n8n tem um nó Ollama Chat Model, o Dify tem um plugin do Ollama, o Langflow tem componentes do Ollama, os blocos de agente do Sim podem usar um servidor de modelos que você mesmo roda, o README do Kestra cita o Ollama como provedor, o do NodeTool cita Ollama e MLX, e o AI Starter Kit inclui o Ollama. O Activepieces oferece um provedor compatível com a OpenAI com a sua própria URL base. O PromptQuorum não testou essas conexões.' },
+      { q: 'Quais desses construtores de workflow são gratuitos e open source?', a: 'Langflow, NodeTool e o AI Starter Kit constam como gratuitos; outros cinco, como freemium, então leia cada análise para saber quais partes são pagas. Segundo os READMEs dos criadores, as licenças são: MIT (Langflow), MIT com recursos corporativos comerciais (Activepieces), Apache-2.0 (Kestra e AI Starter Kit), Apache-2.0 com recursos corporativos sob licença separada (Sim), AGPL-3.0 (NodeTool), Apache 2.0 com condições adicionais (Dify) e fair-code sob a Sustainable Use License (n8n). Das outras duas opções, o SynapseOrch (AGPL-3.0) consta como freemium e o Agency Orchestrator (Apache-2.0) como gratuito.' },
+      { q: 'Esses construtores conseguem usar um modelo local como o Ollama?', a: 'Segundo a documentação dos criadores, sim, os dez: o n8n tem um nó Ollama Chat Model, o Dify tem um plugin do Ollama, o Langflow tem componentes do Ollama, os blocos de agente do Sim podem usar um servidor de modelos que você mesmo roda, o README do Kestra cita o Ollama como provedor, o do NodeTool cita Ollama e MLX, e o AI Starter Kit inclui o Ollama. O Activepieces oferece um provedor compatível com a OpenAI com a sua própria URL base. O PromptQuorum não testou essas conexões. SynapseOrch e Agency Orchestrator também citam o Ollama.' },
       { q: 'Um workflow feito com um modelo local envia meus dados para algum lugar?', a: 'Pode enviar. A coluna Execução mostra Local ou Híbrido, e um construtor híbrido também pode usar modelos hospedados e serviços online. Toda etapa que chama um app ou uma API externa envia dados para lá; por isso, leia a seção de dados da análise antes de conectar contas reais.' },
       { q: 'E o Flowise?', a: 'A [página do GitHub](https://github.com/FlowiseAI/Flowise) do Flowise diz que o repositório foi arquivado pelo proprietário e está somente para leitura, então ele não é uma das opções nem aparece na tabela. A [análise do PromptQuorum](/power-local-llm/flowise-ai-visual-workflow-builder-review) explica o que isso significa; Dify, Langflow e n8n estão na tabela.' },
       { q: 'Um construtor de workflow é a mesma coisa que um agente de IA, e preciso de um servidor MCP?', a: 'Não. Um workflow executa as etapas que você define, enquanto um agente decide as próprias etapas, embora vários construtores já ofereçam etapas de agente. Os READMEs de Activepieces, Kestra e Langflow descrevem suporte a MCP (pieces como servidores MCP, um servidor MCP embutido e fluxos publicados como servidores MCP), o que permite que um cliente MCP chame um fluxo como ferramenta. Para agentes, veja a [lista de agentes de IA local](/power-local-llm/best-local-ai-agents) e, para servidores MCP, a [lista de servidores MCP](/power-local-llm/best-local-mcp-servers).' },

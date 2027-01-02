@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 로컬 AI 워크플로 빌더 추천 8선: 라이선스별로 무엇이 다른지',
-  seoTitle: '오픈소스 로컬 AI 워크플로 빌더 추천 8선과 라이선스',
-  metaDescription: '로컬 모델과 쓸 수 있는 오픈소스 워크플로 빌더 8종: Langflow, Kestra, Activepieces, NodeTool, Sim 등. 라이선스와 별도 조건 부분, 설치 방법을 정리했습니다.',
-  twitterDescription: '어떤 워크플로 빌더가 오픈소스일까요? 제작사가 밝힌 라이선스(MIT, Apache 2.0, AGPL, GPL)와 다른 조건이 붙는 부분을 함께 8가지로 정리하고, n8n이 빠진 이유도 설명합니다.',
-  intro: '오픈소스 라이선스와 직접 실행하는 모델을 쓰는 방법을 함께 갖춘 앱은 {app:langflow}, {app:kestra}, {app:activepieces}, {app:nodetool}, {app:sim}, {app:dagu}, {app:windmill}, {app:self-hosted-ai-starter-kit} 8개입니다. 이 목록은 라이선스에 초점을 맞춥니다. 각 추천은 제작사가 밝힌 라이선스와 다른 조건이 붙는 부분을 알려 줍니다. 모든 기기용은 [워크플로 빌더 목록](/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 디렉터리에 있는 오픈소스 라이선스의 워크플로 빌더 앱 {N}개를 모두 실었습니다.',
+  title: '오픈소스 로컬 AI 워크플로 빌더 추천 10선: 라이선스별로 무엇이 다른지',
+  seoTitle: '오픈소스 로컬 AI 워크플로 빌더 추천 10선과 라이선스',
+  metaDescription: '로컬 모델과 쓸 수 있는 오픈소스 워크플로 빌더 10종: Langflow, Kestra, Activepieces, NodeTool, Sim 등. 라이선스와 별도 조건, 설치법을 정리했습니다.',
+  twitterDescription: '어떤 워크플로 빌더가 오픈소스일까요? 제작사가 밝힌 라이선스(MIT, Apache 2.0, AGPL, GPL)와 다른 조건이 붙는 부분을 함께 10가지로 정리하고, n8n이 빠진 이유도 설명합니다.',
+  intro: '오픈소스 라이선스와 직접 실행하는 모델을 쓰는 방법을 함께 갖춘 앱은 {app:synapseorch}, {app:agency-orchestrator}, {app:langflow}, {app:kestra}, {app:activepieces}, {app:nodetool}, {app:sim}, {app:dagu}, {app:windmill}, {app:self-hosted-ai-starter-kit} 10개입니다. 이 목록은 라이선스에 초점을 맞춥니다. 각 추천은 제작사가 밝힌 라이선스와 다른 조건이 붙는 부분을 알려 줍니다. 모든 기기용은 [워크플로 빌더 목록](/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 디렉터리에 있는 오픈소스 라이선스의 워크플로 빌더 앱 {N}개를 모두 실었습니다.',
   audience: '내용을 읽을 수 있는 라이선스로, 코드를 대체로 재사용하거나 수정할 수 있는 워크플로 빌더를 찾고, 널리 알려진 도구 가운데 무엇이 해당하지 않는지 알고 싶은 독자',
   readTime: '8분 읽기',
   primaryTerm: '오픈소스 로컬 AI 워크플로 빌더',
@@ -13,23 +13,25 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**허용적 라이선스를 원하면 Langflow(MIT), Kestra(Apache 2.0), Activepieces(커뮤니티 에디션은 MIT)로, 카피레프트도 괜찮다면 NodeTool(AGPL-3.0), Dagu(GPL-3.0 이상), Windmill(AGPLv3, 단 재판매에는 상용 라이선스 필요)로 시작하십시오. n8n과 Dify는 제작사가 다른 조건을 밝히고 있어 이 목록에 없습니다.**',
   quickAnswer: {
     question: '가장 좋은 오픈소스 로컬 AI 워크플로 빌더는 무엇입니까?',
-    answer: '필요한 라이선스에 따라 다릅니다. Langflow, Kestra, Activepieces(커뮤니티 에디션), Sim, Self-hosted AI Starter Kit은 MIT나 Apache 2.0이고, NodeTool, Dagu, Windmill은 AGPL이나 GPL의 카피레프트입니다.',
+    answer: '필요한 라이선스에 따라 다릅니다. Langflow, Kestra, Activepieces(커뮤니티 에디션), Sim, Self-hosted AI Starter Kit은 MIT나 Apache 2.0이고, NodeTool, Dagu, Windmill은 AGPL이나 GPL의 카피레프트입니다. SynapseOrch는 AGPL-3.0, Agency Orchestrator는 Apache-2.0입니다.',
     bullets: [
       'MIT: Langflow(무료)와 Activepieces 커뮤니티 에디션(프리미엄, 엔터프라이즈 기능은 별도 라이선스).',
-      'Apache 2.0: Kestra(프리미엄, Enterprise Edition이 있음), Sim(프리미엄, 엔터프라이즈 폴더는 별도 라이선스), Self-hosted AI Starter Kit(무료, 다만 n8n을 실행함).',
-      '카피레프트: NodeTool(무료, AGPL-3.0), Dagu(프리미엄, GPL-3.0 이상), Windmill(프리미엄, 엔터프라이즈 기능 없이 빌드한 것은 AGPLv3).',
+      'Apache 2.0: Kestra(프리미엄, Enterprise Edition이 있음), Sim(프리미엄, 엔터프라이즈 폴더는 별도 라이선스), Self-hosted AI Starter Kit(무료, 다만 n8n을 실행함). Agency Orchestrator(무료)는 Apache-2.0입니다.',
+      '카피레프트: NodeTool(무료, AGPL-3.0), Dagu(프리미엄, GPL-3.0 이상), Windmill(프리미엄, 엔터프라이즈 기능 없이 빌드한 것은 AGPLv3). SynapseOrch(프리미엄)는 AGPL-3.0입니다.',
       '오픈소스로 세지 않은 것: n8n(fair-code), Dify(추가 조건이 붙은 Apache 2.0), Loors(소스 공개형).',
     ],
   },
   tldr: {
     title: '핵심 내용',
-    one: '제작사가 오픈소스 라이선스와 직접 실행하는 모델을 쓰는 방법을 밝힌 워크플로 빌더 8개를, 라이선스 종류와 엔터프라이즈 부분, 가격과 함께 제작사 페이지와 앱 기록에서 가져와 정리했습니다.',
+    one: '제작사가 오픈소스 라이선스와 직접 실행하는 모델을 쓰는 방법을 밝힌 워크플로 빌더 10개를, 라이선스 종류와 엔터프라이즈 부분, 가격과 함께 제작사 페이지와 앱 기록에서 가져와 정리했습니다.',
     plain: '여기서 오픈소스는 [오픈소스 정의(Open Source Definition)](https://opensource.org/osd)를 따릅니다. 이 정의는 자유로운 재배포와 소스 코드 포함 등을 요구합니다. 상업적 사용이나 호스팅을 제한하는 라이선스(fair-code나 소스 공개형 등)는 세지 않으며, Windmill은 README가 오픈소스 빌드에 AGPLv3를 명시하지만 Community Edition의 재판매나 관리형 서비스 제공을 제한하므로 그 점을 밝히고 목록에 남겼습니다. “로컬”은 빌더를 자신의 기기에서 실행하고, 모델 단계를 같은 기기에서 실행되는 모델로 향하게 할 수 있다는 뜻입니다. 대부분 하이브리드라서 온라인 서비스도 호출할 수 있습니다.',
     items: [
       '허용적 라이선스(MIT, Apache 2.0): {app:langflow}, {app:kestra}, {app:activepieces}, {app:sim}, {app:self-hosted-ai-starter-kit}.',
       '카피레프트 라이선스(AGPL, GPL): {app:nodetool}, {app:dagu}, {app:windmill}.',
       '오픈코어: {app:kestra}, {app:activepieces}, {app:sim}, {app:dagu}, {app:windmill}은 별도 조건의 엔터프라이즈 에디션, 엔터프라이즈 기능 또는 셀프호스팅 라이선스도 밝힙니다.',
       '목록에 없는 것: {app:n8n}(fair-code), {app:dify}(추가 조건이 붙은 Apache 2.0), {app:loors}(소스 공개형). Mac용과 Windows용 목록에 있습니다.',
+      '설명문에서 만드는 승인 단계 워크플로: {app:synapseorch}.',
+      '한 문장 과제로 AI 역할 팀 구성: {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -41,6 +43,8 @@ export const copy: ListCopy = {
       '**n8n의 fair-code 조건 없이 앱 간 자동화를 원한다면:** {app:activepieces}, {app:windmill}, {app:kestra}. n8n 자체의 조건은 [n8n 리뷰](/power-local-llm/n8n-review)에서 다룹니다.',
       '**바로 써 볼 수 있는 로컬 스택을 원한다면:** {app:self-hosted-ai-starter-kit}. Apache 2.0의 Docker Compose 템플릿으로, n8n, Ollama, Qdrant, PostgreSQL을 실행합니다. 포함된 n8n은 자체 라이선스를 유지합니다.',
       '**워크플로 대신 에이전트나 앱 전체라면:** [오픈소스 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-open-source)과 [무료 오픈소스 로컬 AI 앱 목록](/power-local-llm/best-free-open-source-local-ai-apps).',
+      '**승인을 기다리고 실행마다 지출 한도가 있는 워크플로:** {app:synapseorch}.',
+      '**시각 캔버스에서 여러 AI 역할이 하나의 작업 처리:** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -100,9 +104,23 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kit은 n8n, Ollama, Qdrant, PostgreSQL을 묶은 n8n 제공의 무료 오픈소스 Docker Compose 템플릿입니다.** [README](https://github.com/n8n-io/self-hosted-ai-starter-kit)는 프로젝트가 Apache License 2.0으로 라이선스된다고 밝히고, NVIDIA GPU용, CPU 전용, Linux 전용 AMD GPU용으로 나뉜 Docker Compose 프로필을 제공합니다.',
       skip: '스택의 모든 부분이 오픈소스여야 한다면 맞지 않습니다. 이 키트는 n8n을 실행하며, n8n의 [README](https://github.com/n8n-io/n8n)는 라이선스를 fair-code로 부릅니다. 키트의 README도 프로덕션 환경에는 완전히 최적화되어 있지 않다고 밝힙니다.',
     },
+    {
+      slug: 'synapseorch',
+      role: '승인 단계를 갖춘 자체 호스팅 워크플로',
+      bestFor: '승인과 비용 한도가 있는 에이전트 워크플로',
+      why: '**SynapseOrch는 자체 호스팅 워크플로·에이전트 빌더이며, [README](https://github.com/synapseorch-ai/synapse-ai)에 따르면 일상어 설명을 단계로 바꾸고 승인할 지점을 표시한 뒤 승인한 경로대로 실행합니다.** 캔버스에 워크플로를 직접 그릴 수도 있고, 실행마다 지출 한도를 정하며 Ollama나 자체 모델 키를 쓸 수 있습니다. 엔진은 AGPL-3.0이며 자체 호스팅은 무료이고, 개발사는 무료 및 유료 요금제가 있는 호스팅 클라우드도 판매합니다.',
+      skip: '작은 로컬 모델만으로 설명문에서 워크플로를 만들고 싶다면 맞지 않습니다. README는 아직 잘 동작하지 않는다고 말합니다. Docker 명령은 모든 네트워크 인터페이스에 웹 포트를 공개하고 Docker 소켓을 마운트하므로, 복사하기 전에 두 줄을 확인하십시오.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '한 문장 과제로 구성하는 AI 역할 팀',
+      bestFor: '캔버스에서 쓰는 준비된 역할 팀',
+      why: '**Agency Orchestrator는 Apache-2.0 라이선스의 무료 도구이며, [README](https://github.com/jnMetaCode/agency-orchestrator)에 따르면 한 문장 과제를 AI 역할 워크플로로 바꾸고 시각 캔버스에서 진행을 보며 편집할 수 있습니다.** macOS, Windows, Linux용 데스크톱 설치 파일, npm 명령, Docker 이미지를 제공하며 Ollama나 호스팅 제공업체와 함께 씁니다. 중요한 단계는 승인을 기다리게 할 수 있습니다.',
+      skip: '작은 로컬 모델만 있거나 서명된 Windows 빌드가 필요하다면 맞지 않습니다. 개발사는 8B 안팎의 모델이 단일 호출보다 못할 수 있다고 밝히며, Windows 릴리스는 서명되지 않았습니다. Docker 이미지에는 로그인이 없으므로 신뢰할 수 있는 네트워크에서만 쓰십시오.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -118,14 +136,14 @@ export const copy: ListCopy = {
   },
   all: {
     title: '디렉터리의 오픈소스 워크플로 빌더 앱 전체 {N}개',
-    text: '이 표에는 워크플로 및 노드 빌더 카테고리에서 PromptQuorum 리뷰가 있고 기록의 가격이 무료이며 라이선스가 단순한 오픈소스인 앱을 실었습니다. 여기에 기록이 프리미엄 가격이나 엔터프라이즈 추가 부분을 보여 주는 {app:sim}, {app:dagu}, {app:kestra}, {app:activepieces}, {app:windmill}을 더했습니다. YAML 워크플로로 코딩 에이전트를 실행하는 {app:archon}도 들어 있으므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 이미지 생성용 노드 편집기인 {app:comfyui}, n8n을 실행하는 {app:lonelynathan}, 기록이 추가 조건, fair-code, 소스 공개형을 밝히는 {app:n8n}, {app:dify}, {app:loors} 같은 앱은 제외했습니다. 표에는 기록이 무료 가격과 단순한 오픈소스 라이선스 표기를 보여 주는 앱과, 위에서 추가로 언급한 앱을 담았습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 수정 없이 나타납니다.',
+    text: '이 표에는 워크플로 및 노드 빌더 카테고리에서 PromptQuorum 리뷰가 있고 기록의 가격이 무료이며 라이선스가 단순한 오픈소스인 앱을 실었습니다. 여기에 기록이 프리미엄 가격이나 엔터프라이즈 추가 부분을 보여 주는 {app:sim}, {app:dagu}, {app:kestra}, {app:activepieces}, {app:windmill}을 더했습니다. YAML 워크플로로 코딩 에이전트를 실행하는 {app:archon}도 들어 있으므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 이미지 생성용 노드 편집기인 {app:comfyui}, n8n을 실행하는 {app:lonelynathan}, 기록이 추가 조건, fair-code, 소스 공개형을 밝히는 {app:n8n}, {app:dify}, {app:loors} 같은 앱은 제외했습니다. 표에는 기록이 무료 가격과 단순한 오픈소스 라이선스 표기를 보여 주는 앱과, 위에서 추가로 언급한 앱을 담았습니다. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에서 가져왔고, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 수정 없이 나타납니다. SynapseOrch도 수동으로 추가했습니다. 호스팅 클라우드 때문에 기록상 가격이 프리미엄입니다.',
   },
   method: {
     title: '선정 방법',
     content: [
       '가격, 라이선스, 플랫폼, 작업이 실행되는 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱의 리뷰와 어긋날 수 없습니다. 여기에 적힌 라이선스는 앱 자체에 해당하며, 앱이 연결하는 모델에는 각각 별도의 라이선스가 있습니다.',
       '각 추천의 라이선스와 엔터프라이즈 부분은 제작사의 README나 문서를 따랐으며, 추천 항목에 링크를 달았고 이 목록을 위해 읽었습니다. PromptQuorum은 이 목록을 위해 이 앱들을 실행하거나 측정하지 않았으므로, 워크플로가 얼마나 잘 동작하는지, 얼마나 빠른지, 얼마나 안정적인지에 대해 어떤 주장도 하지 않으며 어떤 라이선스에 대해서도 법률 자문을 하지 않습니다.',
-      '앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실었고 보관 처리된 프로젝트는 제외했습니다. 추천은 제작사 페이지에서 커뮤니티 빌드의 오픈소스 라이선스와 직접 호스팅하는 모델을 쓰는 방법을 밝혀야 했으므로, fair-code나 소스 공개형, 추가 조건이 붙은 앱은 디렉터리에는 있지만 8개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
+      '앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실었고 보관 처리된 프로젝트는 제외했습니다. 추천은 제작사 페이지에서 커뮤니티 빌드의 오픈소스 라이선스와 직접 호스팅하는 모델을 쓰는 방법을 밝혀야 했으므로, fair-code나 소스 공개형, 추가 조건이 붙은 앱은 디렉터리에는 있지만 10개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -142,13 +160,13 @@ export const copy: ListCopy = {
   faq: {
     title: '자주 묻는 질문',
     faqs: [
-      { q: '가장 좋은 오픈소스 로컬 AI 워크플로 빌더는 무엇입니까?', a: '필요한 라이선스에 따라 다릅니다. Langflow(MIT), Kestra(Apache 2.0), Activepieces 커뮤니티 에디션(MIT), Sim(엔터프라이즈 폴더 밖은 Apache 2.0)은 허용적이고, NodeTool(AGPL-3.0), Dagu(GPL-3.0 이상), Windmill(AGPLv3)은 카피레프트입니다. 위 추천에 각각의 이유가 있습니다.' },
+      { q: '가장 좋은 오픈소스 로컬 AI 워크플로 빌더는 무엇입니까?', a: '필요한 라이선스에 따라 다릅니다. Langflow(MIT), Kestra(Apache 2.0), Activepieces 커뮤니티 에디션(MIT), Sim(엔터프라이즈 폴더 밖은 Apache 2.0)은 허용적이고, NodeTool(AGPL-3.0), Dagu(GPL-3.0 이상), Windmill(AGPLv3)은 카피레프트입니다. 위 추천에 각각의 이유가 있습니다. SynapseOrch는 AGPL-3.0, Agency Orchestrator는 Apache-2.0입니다.' },
       { q: 'n8n은 오픈소스입니까?', a: 'n8n의 README는 라이선스를 fair-code로 부르며 Sustainable Use License와 n8n Enterprise License로 배포된다고 밝히고, 특징에 “Source Available”을 꼽습니다. 이 목록은 n8n을 [오픈소스 정의](https://opensource.org/osd)에 따른 오픈소스로 세지 않습니다. 조건은 [n8n 리뷰](/power-local-llm/n8n-review)에서 다루며, 결정하기 전에 라이선스 본문을 읽으십시오. 이는 법률 자문이 아닙니다.' },
       { q: '로컬 모델에 쓸 수 있는 n8n의 오픈소스 대안에는 무엇이 있습니까?', a: 'Activepieces(커뮤니티 에디션은 MIT), Kestra(Apache 2.0), Windmill(AGPLv3)은 제작사가 직접 호스팅하는 모델을 쓰는 방법을 밝힌 자동화 플랫폼입니다. Activepieces는 OpenAI 호환 제공자를, Kestra는 Ollama를 호출할 수 있는 AI 작업을, Windmill은 Custom AI의 기본 URL을 사용합니다. 어느 것이 맞는지는 시각적 편집기, YAML, 스크립트 중 무엇을 원하는지에 달려 있으며, PromptQuorum은 이들의 기능을 n8n과 비교하지 않았습니다.' },
       { q: 'Self-hosted AI Starter Kit은 오픈소스입니까?', a: '키트의 README는 프로젝트가 Apache License 2.0으로 라이선스된다고 밝힙니다. 다만 실행되는 n8n에는 자체 fair-code 라이선스가 있으므로 스택 전체가 오픈소스는 아닙니다. Ollama, Qdrant, PostgreSQL에는 각각 별도의 라이선스가 있으며, 이 페이지에서는 확인하지 않았습니다.' },
       { q: '워크플로 빌더에서 MIT, Apache 2.0, AGPL은 무엇이 다릅니까?', a: 'MIT와 Apache 2.0은 적은 조건으로 코드를 재사용하고 수정할 수 있는 허용적 라이선스이고, GPL과 AGPL은 수정본 배포에 조건을 정하는 카피레프트 라이선스이며, AGPL은 그 조건을 수정본을 네트워크로 제공하는 경우까지 넓힙니다. 일반적인 정보이며 법률 자문이 아닙니다. 제품을 만들기 전에 각 라이선스 본문을 읽거나 변호사와 상담하십시오.' },
       { q: '오픈소스 워크플로 빌더는 데이터를 내 컴퓨터에 머물게 합니까?', a: '그것만으로는 아닙니다. 라이선스는 코드로 무엇을 할 수 있는지를 정할 뿐 데이터가 어디로 가는지를 정하지 않습니다. Sim의 Chat 어시스턴트에는 Sim Cloud의 키가 필요하며, 온라인 서비스를 호출하는 단계는 그곳으로 데이터를 보냅니다. 플로가 기기 안에 머문다고 믿기 전에 각 단계와 “실행 방식” 열을 확인하십시오.' },
-      { q: '이 오픈소스 도구 중 Mac이나 Windows PC에서 실행되는 것은 무엇입니까?', a: '디렉터리 기록에 따르면 NodeTool, Dagu, Kestra, Windmill은 Mac, Windows, Linux를, Sim은 Mac과 Linux를, Langflow, Activepieces, Starter Kit은 웹 또는 자체 호스팅 플랫폼을 밝힙니다. [Mac용 목록](/power-local-llm/best-local-ai-workflow-builders-for-mac)과 [Windows용 목록](/power-local-llm/best-local-ai-workflow-builders-for-windows)에 Langflow Desktop을 포함해 제작사가 설명하는 설치 방법이 있습니다.' },
+      { q: '이 오픈소스 도구 중 Mac이나 Windows PC에서 실행되는 것은 무엇입니까?', a: '디렉터리 기록에 따르면 NodeTool, Dagu, Kestra, Windmill은 Mac, Windows, Linux를, Sim은 Mac과 Linux를, Langflow, Activepieces, Starter Kit은 웹 또는 자체 호스팅 플랫폼을 밝힙니다. [Mac용 목록](/power-local-llm/best-local-ai-workflow-builders-for-mac)과 [Windows용 목록](/power-local-llm/best-local-ai-workflow-builders-for-windows)에 Langflow Desktop을 포함해 제작사가 설명하는 설치 방법이 있습니다. SynapseOrch와 Agency Orchestrator는 Mac, Windows, Linux를 나열합니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
   },
@@ -168,8 +186,8 @@ export const copy: ListCopy = {
       '[로컬 코딩 어시스턴트, 에이전트, 워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 자율 에이전트, 워크플로 빌더를 나란히 비교하는 가이드입니다.',
       '[로컬 AI 워크플로 빌더 추천](/power-local-llm/best-local-ai-workflow-builders): 모든 기기용 추천이 있는 상위 목록입니다.',
       '[Mac용 로컬 AI 워크플로 빌더 추천](/power-local-llm/best-local-ai-workflow-builders-for-mac)과 [Windows용 로컬 AI 워크플로 빌더 추천](/power-local-llm/best-local-ai-workflow-builders-for-windows): n8n, Dify, Loors가 있는 기기별 자매 목록입니다.',
-      '[오픈소스 로컬 AI 에이전트 추천 8선](/power-local-llm/best-local-ai-agents-open-source)과 [로컬 AI 에이전트 비교](/power-local-llm/local-ai-agents-compared): 스스로 단계를 정하는 에이전트를 위한 인접 목록과 가이드입니다.',
-      '[무료 오픈소스 로컬 AI 앱 8선](/power-local-llm/best-free-open-source-local-ai-apps): 채팅, 음성, 이미지, 코드용 무료 앱입니다.',
+      '[오픈소스 로컬 AI 에이전트 추천 10선](/power-local-llm/best-local-ai-agents-open-source)과 [로컬 AI 에이전트 비교](/power-local-llm/local-ai-agents-compared): 스스로 단계를 정하는 에이전트를 위한 인접 목록과 가이드입니다.',
+      '[무료 오픈소스 로컬 AI 앱 10선](/power-local-llm/best-free-open-source-local-ai-apps): 채팅, 음성, 이미지, 코드용 무료 앱입니다.',
       '[n8n 리뷰](/power-local-llm/n8n-review): n8n의 라이선스와 Ollama 설정을 다루는 리뷰입니다.',
       '[Zapier를 로컬 AI 에이전트로 대체하기](/power-local-llm/replace-zapier-with-local-ai-agents): 자주 쓰는 Zapier 워크플로 다섯 가지를 n8n과 로컬 모델로 다시 만드는 안내서입니다.',
     ],

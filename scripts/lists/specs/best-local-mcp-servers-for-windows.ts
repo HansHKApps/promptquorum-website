@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-mcp-servers-for-windows/ko'
 // Own picks for Windows: install route (PowerShell script, setup file, zip, uv, npm), signing and antivirus notes the makers state, which clients each maker names, elevated apps and permission modes.
 // Each pick verified on the maker's own page, README or docs on 2026-12-26; Windows details read from the Windows sections of those pages.
 export const en: ListCopy = {
-  title: 'Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers',
-  seoTitle: 'Best MCP Servers for Windows: 10 Picks for Local AI',
-  metaDescription: 'Ten MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.',
-  twitterDescription: 'Which MCP servers should you pick on Windows? Ten tools for desktop control, memory, notes, code, meetings and containers, by install route, signing and the clients each maker names.',
-  intro: 'Ten tools cover the main ways to connect an AI client on Windows to your desktop apps, memory, notes, code, meetings and containers: {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} and {app:toolhive}. This list is for Windows installs, so it goes by install route, the signing and security notes the makers state and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged MCP servers and skills.',
+  title: 'Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers',
+  seoTitle: 'Best MCP Servers for Windows: 11 Picks for Local AI',
+  metaDescription: 'Eleven MCP servers for Windows: DeskDive, Cua, Engram, Basic Memory, Codanna and more, by Windows install route, signing notes, clients and licence.',
+  twitterDescription: 'Which MCP servers should you pick on Windows? Eleven tools for desktop control, memory, notes, code, meetings and containers, by install route, signing and the clients each maker names.',
+  intro: 'Eleven tools cover the main ways to connect an AI client on Windows to your desktop apps, memory, notes, code, meetings and containers: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes} and {app:toolhive}. This list is for Windows installs, so it goes by install route, the signing and security notes the makers state and the clients each maker names; the [list for all systems](/power-local-llm/best-local-mcp-servers) covers the wider field. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged MCP servers and skills.',
   audience: 'Windows users who run a local AI app or a coding agent and want to give it access to desktop apps, memory, notes, code or meetings',
   readTime: '10 min read',
   primaryTerm: 'best mcp servers for windows',
@@ -37,7 +37,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten MCP servers are picked for Windows by install route, the signing and security notes the makers state and the clients each maker names, with price, platforms and licence read from each app’s directory record.',
+    one: 'Eleven MCP servers are picked for Windows by install route, the signing and security notes the makers state and the clients each maker names, with price, platforms and licence read from each app’s directory record.',
     plain: 'MCP (Model Context Protocol) is an open standard that lets an AI app use outside tools and data, and an MCP server is the program that offers them. On Windows the same kind of server can come from a PowerShell script, a setup file, a zip with an exe, uv or npm, and Windows may ask you to allow a firewall rule or may block an unsigned launcher. A server runs with the access you give it, so what it can reach matters more than its name.',
     items: [
       'Windows apps: {app:deskdive} and {app:cua} let an agent see and operate them; {app:minutes} records meetings and memos.',
@@ -45,6 +45,7 @@ export const en: ListCopy = {
       'Containers: {app:toolhive} starts each server in its own container and needs a container runtime.',
       'Check the install route and the signing note first: the makers of DeskDive and Engram say production signing of their Windows builds is still pending, and Basic Memory documents a Smart App Control case.',
       'Every server runs with the access you give it, so read what it can reach before you connect it.',
+      'Web search without an API key: {app:wigolo}.',
     ],
   },
   which: {
@@ -59,6 +60,7 @@ export const en: ListCopy = {
       '**Code search and call graphs:** {app:codanna}, whose README calls Windows support experimental. **A repository packed into one file for a model:** {app:repomix}, installed with npx or npm.',
       '**Meetings and voice memos as Markdown files:** {app:minutes}. **Servers kept in separate containers:** {app:toolhive}, which needs Docker Desktop, Podman Desktop or Rancher Desktop.',
       '**Another system or condition:** the lists for [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) and [servers that work without internet](/power-local-llm/best-local-mcp-servers-offline).',
+      '**Live web search and page fetching for your agent:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -132,15 +134,22 @@ export const en: ListCopy = {
       why: '**Tabroost is a tab suspender whose Windows helper is also an MCP server, so an AI client can ask for free RAM before it starts a model or a render.** The [maker’s AI tools page](https://ohteq.com/tabroost/ai-tools/) describes five tools and a one-line setup for Claude Code; idle tabs are unloaded and load again on click.',
       skip: 'Skip it if you are short of graphics memory or use no Windows PC: Tabroost does not free GPU memory, the helper is Windows only, trimming loaded tabs is paid and no source code is published.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Web Search and Fetch for Agents Without an API Key',
+      bestFor: 'Live web search for your AI agent',
+      why: '**Wigolo is a free, AGPL-3.0 MCP server that gives an AI agent web search, page fetching and crawling from your own computer, with no API key.** According to its [README](https://github.com/KnockOutEZ/wigolo#readme), search ranking, embeddings and the cache stay on your machine, a local model through Ollama is optional, and it installs with `npx wigolo init` on Node.js 22 or later.',
+      skip: 'Skip it if you need to work offline: your queries reach the public search engines and sites you target. The project calls itself a public beta maintained by one developer, and companies and commercial users are asked to take a commercial licence or sponsor it.',
+    },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
     title: 'Choose by Install Route, Signing Note, Client and Access',
     items: [
-      '**Check the install route first.** The routes on this page are a PowerShell script (DeskDive, Cua, Codanna), a setup file (ToolHive, Minutes), a zip with an exe (Engram, DeskDive), `uv tool install` (Basic Memory) and npx or npm (Repomix); the npm and npx routes use Node.js.',
+      '**Check the install route first.** The routes on this page are a PowerShell script (DeskDive, Cua, Codanna), a setup file (ToolHive, Minutes), a zip with an exe (Engram, DeskDive), `uv tool install` (Basic Memory) and npx or npm (Repomix, Wigolo); the npm and npx routes use Node.js.',
       '**Read a PowerShell one-liner before you run it.** A command such as `irm https://… | iex` downloads a script and runs it at once, so open the script first or use the release archive and its checksums where the maker offers one, as DeskDive and Engram do.',
       '**Expect signing and security notes.** DeskDive says production signing of its Windows builds is pending, Engram says its binaries are unsigned and that antivirus tools have flagged some, and Basic Memory describes a Smart App Control case; keep protections on and ask your administrator.',
       '**Pick the client before the server.** The makers name the clients they work with, such as Claude Desktop, Claude Code, Cursor, Codex, VS Code or LM Studio, ToolHive’s table lists Claude Desktop as not auto-configurable and Cua’s client guide does not mention it, so check that your client is on the maker’s list.',
@@ -178,10 +187,10 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What are the best MCP servers for Windows?', a: 'It depends on what your AI client has to reach. DeskDive and Cua let an agent operate Windows apps, Engram, Basic Memory, Codanna and Repomix cover memory, notes and code, Minutes covers meetings, and ToolHive runs servers in containers. Start with one and add another only when you need it.' },
       { q: 'Which AI apps on Windows work with these servers?', a: 'The makers name different clients: Claude Code appears on the DeskDive, Cua, Engram and Codanna pages, Claude Desktop on the Basic Memory and Repomix pages, and Cursor and Codex on several others. DeskDive also names GitHub Copilot CLI and ToolHive lists LM Studio. Check your client on the maker’s page before you install.' },
-      { q: 'Do I need Node.js, Python or Go to install them?', a: 'Not for all of them. DeskDive, Cua and Codanna offer a PowerShell script, Engram offers a prebuilt zip, and ToolHive and Minutes offer a Windows download. Basic Memory needs Python through uv, Repomix uses npx or npm, and Engram needs Go only for `go install`.' },
+      { q: 'Do I need Node.js, Python or Go to install them?', a: 'Not for all of them. DeskDive, Cua and Codanna offer a PowerShell script, Engram offers a prebuilt zip, and ToolHive and Minutes offer a Windows download. Basic Memory needs Python through uv, Repomix uses npx or npm, and Engram needs Go only for `go install`. Wigolo’s `npx` route needs Node.js 22 or later.' },
       { q: 'Do I need WSL to run them?', a: 'The pages read for this list do not require it for the picks. Codanna lists WSL next to its macOS and Linux install and gives a separate PowerShell route for Windows, and ToolHive’s install guide does not mention WSL. Check the maker’s page for your setup before you install.' },
       { q: 'Which Windows security prompts should I expect?', a: 'The pages read name several. ToolHive says Windows may ask you to allow firewall access, Basic Memory describes Smart App Control blocking a launcher, Engram says antivirus tools have flagged its unsigned binaries, and Cua says input cannot reach elevated apps. Read every prompt before you allow it, and use only downloads from the maker’s own page.' },
-      { q: 'Do these servers work on Windows on ARM?', a: 'It depends. Engram offers an arm64 zip, ToolHive, DeskDive and Minutes list x64 builds, and the pages read for the other picks name no chip. Check your processor under System information and the maker’s page before you install.' },
+      { q: 'Do these servers work on Windows on ARM?', a: 'It depends. Engram offers an arm64 zip, ToolHive, DeskDive and Minutes list x64 builds, and the pages read for the other picks name no chip. Check your processor under System information and the maker’s page before you install. One exception is Wigolo: its [releases page](https://github.com/KnockOutEZ/wigolo/releases) lists an x64 Windows file.' },
       { q: 'Do MCP servers send my data online?', a: 'A server runs on your PC, but the AI client you connect receives what the server returns and may pass it to a hosted model. The Runs column shows Local or Hybrid, and a hybrid app can use cloud services for some features, such as the optional summaries in Minutes or the model providers you configure in DeskDive.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],

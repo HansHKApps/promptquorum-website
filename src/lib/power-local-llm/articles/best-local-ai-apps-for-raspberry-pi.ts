@@ -2753,11 +2753,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `용도별로 고르는 앱`,
         content: `**먼저 용도를 고른 다음, 제작사가 보드에 대해 밝힌 내용을 읽으십시오.** 각 줄에는 가장 먼저 써 볼 앱과 해당 용도의 전용 페이지 링크가 있습니다.`,
         items: [
-          `**보드에서 모델 실행:** ${reviewLink('litert-lm', 'ko')}. 다른 엔진은 [로컬 LLM 추론 엔진 추천 8선](/ko/power-local-llm/best-local-inference-engines)에서 볼 수 있습니다. Raspberry Pi 5에서 Ollama로 모델을 실행하는 방법은 [Raspberry Pi 5에서 로컬 LLM을 구동할 수 있는가?](/ko/prompt-bites/local-llm-raspberry-pi-5)를 참고하십시오.`,
+          `**보드에서 모델 실행:** ${reviewLink('litert-lm', 'ko')}. 다른 엔진은 [로컬 LLM 추론 엔진 추천 9선](/ko/power-local-llm/best-local-inference-engines)에서 볼 수 있습니다. Raspberry Pi 5에서 Ollama로 모델을 실행하는 방법은 [Raspberry Pi 5에서 로컬 LLM을 구동할 수 있는가?](/ko/prompt-bites/local-llm-raspberry-pi-5)를 참고하십시오.`,
           `**나 대신 작업하는 비서:** ${reviewLink('zeroclaw', 'ko')}. 다른 앱은 [로컬 AI 에이전트 추천 9선](/ko/power-local-llm/best-local-ai-agents)과 [로컬 AI 개인 비서 추천 9선](/ko/power-local-llm/best-local-ai-personal-assistants)에서 볼 수 있습니다.`,
           `**음성 비서:** ${reviewLink('openvoiceos', 'ko')}. 녹음과 명령의 텍스트 변환은 ${reviewLink('whisper-cpp', 'ko')}, 다른 앱은 [오프라인 음성 텍스트 변환 앱 추천](/ko/power-local-llm/best-offline-speech-to-text-apps)에서 볼 수 있습니다.`,
           `**텍스트 읽어 주기:** 전용 페이지가 있어 여기서는 고르지 않았습니다: [Raspberry Pi를 위한 최고의 로컬 TTS 엔진](/ko/power-local-llm/best-local-tts-raspberry-pi). 다른 기기용 앱은 [로컬 TTS 앱 추천](/ko/power-local-llm/best-local-text-to-speech-apps)에서 볼 수 있습니다.`,
-          `**스캔한 문서 정리:** ${reviewLink('paperless-ngx', 'ko')}. 다른 앱은 [로컬 OCR 앱 추천 8선](/ko/power-local-llm/best-local-ocr-apps)과 [로컬 AI 검색 앱 추천 8선](/ko/power-local-llm/best-local-ai-search-apps)에서 볼 수 있습니다.`,
+          `**스캔한 문서 정리:** ${reviewLink('paperless-ngx', 'ko')}. 다른 앱은 [로컬 OCR 앱 추천 9선](/ko/power-local-llm/best-local-ocr-apps)과 [로컬 AI 검색 앱 추천 8선](/ko/power-local-llm/best-local-ai-search-apps)에서 볼 수 있습니다.`,
           `**사진 정리:** ${reviewLink('photonix', 'ko')}. 다른 앱은 [로컬 AI 사진 관리 앱 추천](/ko/power-local-llm/best-local-ai-photo-libraries)에서 볼 수 있습니다.`,
           `**이미지 편집과 업스케일링:** ${reviewLink('snapotter', 'ko')}. 다른 앱은 [로컬 AI 사진 편집·업스케일링 앱 추천 8선](/ko/power-local-llm/best-local-photo-editing-upscaling-apps)에서 볼 수 있습니다.`,
           `**카메라 감시:** ${reviewLink('ambersight', 'ko')}. 다른 앱은 [로컬 AI 보안 카메라 앱 추천 8선](/ko/power-local-llm/best-local-ai-security-camera-apps)에서 볼 수 있습니다.`,

@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-chat-with-documents-apps-for-mac/ko'
 
 export const copy: ListCopy = {
-  title: '문서와 대화하는 로컬 앱 추천: 컴퓨터와 스마트폰용 12선',
-  seoTitle: '문서와 대화하는 로컬 AI 앱: PC·Mac·스마트폰 12선',
-  metaDescription: '내 기기에서 PDF와 파일에 질문하는 앱 12개. Windows, Mac, Linux, iPhone, Android를 지원 OS, 가격, 실행 위치로 비교하고 파일 형식과 주의점도 정리했습니다.',
-  twitterDescription: '내 파일에 대한 질문에 답하는 완성형 앱 12개를 Windows, Mac, Linux, iPhone, Android별 지원 OS, 가격, 라이선스와 함께 소개합니다.',
-  intro: '내 기기에서 파일에 대해 질문할 수 있는 완성형 앱 12개를 소개합니다: {app:anythingllm}, {app:erudi}, {app:qube}, {app:hilbertraum}, {app:dognugget}, {app:compunity}, {app:mortise}, {app:knovum}, {app:surfsense}, {app:private-mind}, {app:anythingllm-mobile}, {app:off-grid-ai}. 이 페이지는 모든 플랫폼을 다룹니다. 설치 세부 사항은 [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) 전용 목록에 있습니다. 개발에 쓰는 라이브러리와 서버는 [로컬 RAG 프레임워크](/power-local-llm/best-local-rag-frameworks)를 참고하십시오. 끝의 표에는 디렉터리에서 문서 대화로 분류된 앱 {N}개가 모두 있습니다.',
+  title: '문서와 대화하는 로컬 앱 추천: 컴퓨터와 스마트폰용 13선',
+  seoTitle: '문서와 대화하는 로컬 AI 앱: PC·Mac·스마트폰 13선',
+  metaDescription: '내 기기에서 PDF와 파일에 질문하는 앱 13개. Windows, Mac, Linux, iPhone, Android를 지원 OS, 가격, 실행 위치로 비교하고 파일 형식과 주의점도 정리했습니다.',
+  twitterDescription: '내 파일에 대한 질문에 답하는 완성형 앱 13개를 Windows, Mac, Linux, iPhone, Android별 지원 OS, 가격, 라이선스와 함께 소개합니다.',
+  intro: '내 기기에서 파일에 대해 질문할 수 있는 완성형 앱 13개를 소개합니다: {app:anythingllm}, {app:erudi}, {app:qube}, {app:hilbertraum}, {app:dognugget}, {app:compunity}, {app:mortise}, {app:knovum}, {app:surfsense}, {app:private-mind}, {app:anythingllm-mobile}, {app:off-grid-ai}. 이 페이지는 모든 플랫폼을 다룹니다. 설치 세부 사항은 [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac), [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android) 전용 목록에 있습니다. 개발에 쓰는 라이브러리와 서버는 [로컬 RAG 프레임워크](/power-local-llm/best-local-rag-frameworks)를 참고하십시오. 끝의 표에는 디렉터리에서 문서 대화로 분류된 앱 {N}개가 모두 있습니다. {app:elephas}도 추천합니다. 페이지 인용을 제공하는 유료 앱이며, 기본 모드는 개발사의 클라우드를 사용합니다.',
   audience: '코딩 없이 컴퓨터나 스마트폰에서 자신의 파일에 질문하려는 분',
   readTime: '9분 읽기',
   primaryTerm: '로컬 문서 대화 앱',
@@ -25,13 +25,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '내 파일에 대한 질문에 답하는 앱 12개를 플랫폼, 파일 형식, 가격, 실행 위치로 골랐습니다.',
+    one: '내 파일에 대한 질문에 답하는 앱 13개를 플랫폼, 파일 형식, 가격, 실행 위치로 골랐습니다.',
     plain: '“문서와 대화”란 앱에 파일을 주면 질문에 맞는 구절을 찾고 모델이 그 내용으로 답하는 것입니다. “로컬”은 모델이 내 컴퓨터나 스마트폰에서 실행된다는 뜻입니다. 온라인 모델도 호출할 수 있는 앱에서는 보낸 텍스트가 기기 밖으로 나갑니다.',
     items: [
       '컴퓨터용 무료 오픈 소스: {app:anythingllm}, {app:erudi}, {app:hilbertraum}, {app:surfsense}.',
       '노트·리서치 작업 공간: {app:knovum}, {app:qube}. 유료 또는 유료 요금제: {app:dognugget}, {app:compunity}, {app:mortise}.',
       '스마트폰: {app:private-mind}, {app:anythingllm-mobile}, {app:off-grid-ai}. {app:mortise}는 iPhone과 iPad에서도 동작합니다.',
       '플랫폼, 메모리, 파일 형식은 앱마다 다르므로 설치 전에 확인하십시오.',
+      '페이지 인용을 제공하는 유료 앱. 기본은 클라우드 AI이며 로컬 AI를 선택할 수 있습니다: {app:elephas}.',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       'Android 스마트폰: {app:private-mind}, {app:anythingllm-mobile}, {app:off-grid-ai}.',
       'iPhone 또는 iPad: {app:private-mind}, {app:mortise}, {app:off-grid-ai}.',
       '스캔 PDF와 페이지 사진: OCR 또는 이미지 읽기를 명시한 {app:hilbertraum}, {app:knovum}, {app:surfsense}.',
+      '**Mac 또는 Windows에서 페이지 인용을 제공하는 유료 앱:** {app:elephas}. 기본값이 개발사 클라우드이므로 Local AI로 바꾸십시오.',
     ],
   },
   picks: [
@@ -81,8 +83,15 @@ export const copy: ListCopy = {
     { slug: 'off-grid-ai', role: '스마트폰과 컴퓨터를 위한 하나의 앱', bestFor: '모든 기기에서 같은 앱',
       why: '**Off Grid AI는 PDF와 텍스트를 프로젝트 지식 베이스에 올리는 Android, iPhone, Mac, Windows, Linux용 로컬 AI 앱입니다.** [README](https://github.com/alichherawalla/off-grid-mobile-ai)에 따르면 모바일 앱은 문서 분할과 임베딩을 기기에서 처리합니다.',
       skip: '유료 요금제가 없기를 바라면 맞지 않습니다([공식 사이트](https://getoffgridai.co)에 Pro 옵션이 있습니다). 사용하는 플랫폼의 문서 기능은 앱에서 확인하십시오.' },
+      {
+      slug: 'elephas',
+      role: '페이지 인용 유료 앱, 기본값은 클라우드',
+      bestFor: '출처 있는 답변, 유료 앱',
+      why: '**Elephas는 Mac과 Windows용 비공개 소스 유료 앱으로, [개발사](https://elephas.app)에 따르면 파일에 관한 질문에 답하고 해당 구절을 페이지, 슬라이드 또는 시트와 함께 인용합니다.** [문서](https://elephas.app/docs/ai-options/choose-a-local-model)에는 설정에서 선택하는 Qwen 모델 기반 로컬 AI 모드가 설명되어 있습니다.',
+      skip: '기본값은 개발사의 클라우드 AI이며, 이 모드에서는 질문과 관련 구절이 전송됩니다. 비공개 파일이 컴퓨터에 남아야 한다면 추가하기 전에 Settings > AI에서 Local AI를 선택하십시오. 무료나 오픈 소스 앱, 또는 인터넷이 전혀 필요 없는 앱을 원하면 건너뛰십시오. 로그인과 요금제 확인에는 연결이 필요합니다.',
+    },
   ],
-  table: { title: '12개 앱 비교', text: '각 앱의 디렉터리 기록에서 읽은 플랫폼, 가격, 라이선스, 최종 업데이트입니다.' },
+  table: { title: '13개 앱 비교', text: '각 앱의 디렉터리 기록에서 읽은 플랫폼, 가격, 라이선스, 최종 업데이트입니다.' },
   how: {
     title: '고르는 방법',
     items: [
@@ -97,7 +106,7 @@ export const copy: ListCopy = {
     title: '선정 방법',
     content: [
       '추천 앱은 PromptQuorum 개별 리뷰가 있고, 내 파일을 추가할 수 있으며, 로컬 모델을 사용하고, 최근 3개월 안에 개발사 업데이트가 있어야 합니다. 기기와 파일 유형별 편집부 선택이며 측정 순위가 아닙니다. 가격, 라이선스, 플랫폼, 최종 업데이트는 디렉터리 기록에서 읽습니다.',
-      '설치 정보는 각 개발사의 웹사이트, README, 문서, App Store 페이지에서 가져왔으며 추천 항목에 링크했고 2026년 12월 26일에 확인했습니다. PromptQuorum은 이 목록을 위해 앱을 실행하거나 측정하지 않았으므로 답변 품질이나 속도에 대해 주장하지 않습니다.',
+      '설치 정보는 각 개발사의 웹사이트, README, 문서, App Store 페이지에서 가져왔으며 추천 항목에 링크했고 2026년 13월 26일에 확인했습니다. PromptQuorum은 이 목록을 위해 앱을 실행하거나 측정하지 않았으므로 답변 품질이나 속도에 대해 주장하지 않습니다. Elephas 페이지는 2027년 1월 2일에 확인했습니다.',
     ],
   },
   mistakes: {
@@ -112,8 +121,8 @@ export const copy: ListCopy = {
   faq: {
     title: '자주 묻는 질문',
     faqs: [
-      { q: '인터넷 없이 PDF와 대화할 수 있습니까?', a: '로컬 모델을 쓰면 가능합니다. 앱과 모델을 내려받을 때는 인터넷이 필요하고, 일부 앱은 업데이트나 라이선스도 확인하므로 각 항목의 설명을 읽어 보십시오.' },
-      { q: '어떤 앱이 무료입니까?', a: 'AnythingLLM, Erudi, HilbertRaum, Knovum, SurfSense, Private Mind, AnythingLLM Mobile은 무료로 등록되어 있습니다. Qube, Compunity, Off Grid AI는 유료 요금제가 있고 DogNugget과 Mortise는 유료입니다.' },
+      { q: '인터넷 없이 PDF와 대화할 수 있습니까?', a: '로컬 모델을 쓰면 가능합니다. 앱과 모델을 내려받을 때는 인터넷이 필요하고, 일부 앱은 업데이트나 라이선스도 확인하므로 각 항목의 설명을 읽어 보십시오. Elephas는 로그인과 요금제 확인에 연결이 필요하며, 기본 모드는 개발사 클라우드를 사용합니다.' },
+      { q: '어떤 앱이 무료입니까?', a: 'AnythingLLM, Erudi, HilbertRaum, Knovum, SurfSense, Private Mind, AnythingLLM Mobile은 무료로 등록되어 있습니다. Qube, Compunity, Off Grid AI는 유료 요금제가 있고 DogNugget과 Mortise는 유료입니다. Elephas는 유료 앱입니다.' },
       { q: 'Android나 iPhone에서 되는 앱은 무엇입니까?', a: 'Private Mind와 Off Grid AI는 Android와 iPhone, AnythingLLM Mobile은 Android, Mortise는 iPhone, iPad, Mac에서 동작합니다.' },
       { q: '메모리는 얼마나 필요합니까?', a: 'HilbertRaum은 최소 8GB, Qube는 16GB를 안내합니다. 큰 모델은 더 필요하며 스마트폰은 컴퓨터보다 작은 모델을 실행합니다.' },
       { q: 'RAG 프레임워크와 무엇이 다릅니까?', a: '이 앱들은 화면이 있는 완성품입니다. [RAG 프레임워크](/power-local-llm/best-local-rag-frameworks)는 개발에 쓰는 라이브러리나 서버입니다. 검색 기능을 내장한 데스크톱 앱 3개는 [RAG 내장 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag)을 보십시오.' },
@@ -123,8 +132,9 @@ export const copy: ListCopy = {
   sources: {
     title: '출처',
     items: [
-      '각 앱의 웹사이트, README, 문서, App Store 페이지(항목별 링크, 2026년 12월 26일 확인).',
+      '각 앱의 웹사이트, README, 문서, App Store 페이지(항목별 링크, 2026년 13월 26일 확인). Elephas 페이지는 2027년 1월 2일에 확인했습니다.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록입니다.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {

@@ -178,6 +178,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "No node wiring, Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "One web interface on NVIDIA, AMD, Intel or Apple"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "Intel Core Ultra or Arc PCs"
     }
   ],
   "de": [
@@ -216,6 +224,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "Ohne Knotengraph, Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Eine Weboberfläche auf NVIDIA, AMD, Intel oder Apple"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "PCs mit Intel Core Ultra oder Arc"
     }
   ],
   "fr": [
@@ -254,6 +270,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "Sans câblage de nœuds, Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Une interface web sur NVIDIA, AMD, Intel ou Apple"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "PC Intel Core Ultra ou Arc"
     }
   ],
   "ja": [
@@ -292,6 +316,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "ノード接続不要、Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "NVIDIA・AMD・Intel・Appleで1つのWeb画面"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "Intel Core UltraまたはArc搭載PC"
     }
   ],
   "zh": [
@@ -330,6 +362,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "无需连接节点，Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "在 NVIDIA、AMD、Intel 或 Apple 上使用同一网页界面"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "搭载 Intel Core Ultra 或 Arc 的电脑"
     }
   ],
   "es": [
@@ -368,6 +408,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "Sin conectar nodos, Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Una interfaz web en NVIDIA, AMD, Intel o Apple"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "PC con Intel Core Ultra o Arc"
     }
   ],
   "pt": [
@@ -406,6 +454,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "Sem ligar nós, Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "Uma interface web em NVIDIA, AMD, Intel ou Apple"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "PCs com Intel Core Ultra ou Arc"
     }
   ],
   "ar": [
@@ -444,6 +500,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "دون ربط عُقد، على Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "واجهة ويب واحدة على NVIDIA أو AMD أو Intel أو Apple"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "حواسيب Intel Core Ultra أو Arc"
     }
   ],
   "ko": [
@@ -482,6 +546,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "ia-locale-facile-studio",
       "bestFor": "노드 연결 없음, Windows"
+    },
+    {
+      "slug": "sdnext",
+      "bestFor": "NVIDIA·AMD·Intel·Apple에서 하나의 웹 화면"
+    },
+    {
+      "slug": "ai-playground",
+      "bestFor": "Intel Core Ultra 또는 Arc PC"
     }
   ]
 }
@@ -498,11 +570,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux`,
-    seoTitle: `Best Local AI Video Generator Apps: 9 Picks for PC and Mac`,
-    intro: `Nine apps cover the main ways to generate video clips from text or images on your own computer: ${reviewLink('ia-locale-facile-studio', 'en')}, ${reviewLink('amuse', 'en')}, ${reviewLink('ltx-desktop', 'en')}, ${reviewLink('phosphene', 'en')}, ${reviewLink('phasyn-studio', 'en')}, ${reviewLink('mold', 'en')}, ${reviewLink('guaardvark', 'en')}, ${reviewLink('mix-studio', 'en')} and ${reviewLink('iv-studio', 'en')}. This list tells you which one to pick for your operating system and your graphics card or chip, and it quotes each maker’s own hardware requirements instead of a minimum of its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged video generation.`,
-    metaDescription: `Nine local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.`,
-    twitterDescription: `Which app should you pick to generate video clips on your own computer? Nine picks for Windows, Mac and Linux, with platforms, licence and the makers’ stated hardware needs.`,
+    title: `Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux`,
+    seoTitle: `Best Local AI Video Generator Apps: 11 for PC and Mac`,
+    intro: `Eleven apps cover the main ways to generate video clips from text or images on your own computer: ${reviewLink('sdnext', 'en')}, ${reviewLink('ai-playground', 'en')}, ${reviewLink('ia-locale-facile-studio', 'en')}, ${reviewLink('amuse', 'en')}, ${reviewLink('ltx-desktop', 'en')}, ${reviewLink('phosphene', 'en')}, ${reviewLink('phasyn-studio', 'en')}, ${reviewLink('mold', 'en')}, ${reviewLink('guaardvark', 'en')}, ${reviewLink('mix-studio', 'en')} and ${reviewLink('iv-studio', 'en')}. This list tells you which one to pick for your operating system and your graphics card or chip, and it quotes each maker’s own hardware requirements instead of a minimum of its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged video generation.`,
+    metaDescription: `Eleven local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.`,
+    twitterDescription: `Which app should you pick to generate video clips on your own computer? Eleven picks for Windows, Mac and Linux, with platforms, licence and the makers’ stated hardware needs.`,
     audience: `People who want to generate short video clips from text or still images on their own Windows PC, Mac or Linux computer and need an app that fits their graphics card or chip and the amount of setup they accept`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -544,7 +616,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: Simple Web Interface for Video Workflows on ComfyUI`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: Desktop Film Studio With Recurring Characters`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: Windows Studio for Images and Video Without Nodes`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Browser Interface for Images and Video Across Many GPU Types`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: Intel’s Installer for Local Images, Video and Chat`, anchor: 'pick-ai-playground' },
+      { label: `Comparison of the 11 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Video Generation Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -559,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine video generation apps are picked by operating system and graphics hardware, with price, platforms and licence read from each app’s directory record and hardware figures taken from the makers’ own pages.` },
+          { type: 'one-sentence', text: `Eleven video generation apps are picked by operating system and graphics hardware, with price, platforms and licence read from each app’s directory record and hardware figures taken from the makers’ own pages.` },
           { type: 'plain-terms', text: `Local video generation means an app on your computer turns a text prompt or a still image into a short clip with a video model that you download once. The app and the model are two different things, and each model carries its own licence, which can limit commercial use or even where a clip may be used. “Local” means the work runs on your own graphics card or chip; some apps in the table call online video models instead, so check the Runs column.` },
         ],
         items: [
@@ -569,6 +643,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Video asks for a lot of graphics memory and disk space, so this list quotes the makers’ own requirements and invents no minimum.`,
           `PromptQuorum did not run or benchmark these apps, so the list says nothing about video quality or speed.`,
           `Windows with no node wiring: ${reviewLink('ia-locale-facile-studio', 'en')}.`,
+          `One browser interface for images and video across many graphics cards: ${reviewLink('sdnext', 'en')}.`,
+          `Intel Core Ultra or Arc PC: ${reviewLink('ai-playground', 'en')}.`,
         ],
       },
       whichApp: {
@@ -586,6 +662,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A model rather than an app (Wan, LTX, HunyuanVideo):** see [Invideo vs Local AI Video](/power-local-llm/local-ai-video-generation-vs-cloud), which compares local video models with a cloud service.`,
           `**Windows PC with an NVIDIA or Intel Arc card and no wish to wire nodes:** ${reviewLink('ia-locale-facile-studio', 'en')}.`,
           `**One device only:** a separate list with its own picks exists for [Windows](/power-local-llm/best-local-video-generation-apps-for-windows).`,
+          `**NVIDIA, AMD, Intel or Apple graphics and one browser interface for images and video:** ${reviewLink('sdnext', 'en')}.`,
+          `**Intel Core Ultra or Arc PC with images, video and chat in one app:** ${reviewLink('ai-playground', 'en')}.`,
         ],
       },
       pick_amuse: {
@@ -669,9 +747,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you have an AMD graphics card, a Mac or Linux, or if you require open source. The maker names 6 GB of video memory, 16 GB of RAM and 40 GB of disk as the minimum. The app is very new, made by one person, and the free edition contacts a licence server.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Browser Interface for Images and Video Across Many GPU Types`,
+        content: [
+          `**SD.Next is a free, open-source web interface that creates and edits images and video with diffusion models on your own hardware.** According to its [repository](https://github.com/vladmandic/sdnext) it covers NVIDIA, AMD, Intel and Apple hardware, added a Vulkan backend in December 2026 and includes inpainting, ControlNet and LoRA. A launcher installs it on Windows; the licence file is Apache-2.0.`,
+          `${factsLine('sdnext', 'en', LABELS.en)}`,
+          `Skip it if you want a very simple app: it is a full web interface, and on Linux and macOS you clone the repository and run a script. The documentation names no minimum video memory, the Windows launcher needs 6 GB or more of free disk space before any models, and each model carries its own licence.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: Intel’s Installer for Local Images, Video and Chat`,
+        content: [
+          `**AI Playground is Intel’s free, MIT-licensed desktop app that creates images and video and runs chat on your own PC.** According to its [README](https://github.com/intel/AI-Playground) it installs from a Windows installer, with an experimental Linux package, and offers image models such as SDXL, Flux.1 and Z-Image and video models such as LTX and Wan.`,
+          `${factsLine('ai-playground', 'en', LABELS.en)}`,
+          `Skip it if you do not have supported Intel hardware: the README names a Core Series 3 chip with 12 GB of memory for Essentials mode, and a Core Ultra processor or an Arc card with at least 8 GB of video memory for Studio mode. It is beta software, recommends 82 GB or more of disk space, has optional cloud models you add with your own keys, and each model carries its own licence.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 11 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -745,6 +841,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[IV Studio README](https://github.com/hollisorg/iv-studio): platforms, hardware, cloud rendering and MiniMax terms.`,
           `The READMEs of [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) and [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): online providers, provider keys and optional local engines.`,
           `[PromptQuorum local AI app directory](/directory): the records this page reads.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README and project site: platforms, hardware, install method and licence.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground): README and project site: platforms, hardware, install method and licence.`,
         ],
       },
       relatedReading: {
@@ -763,8 +861,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux`,
-      description: `Nine local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.`,
+      headline: `Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux`,
+      description: `Eleven local AI video generator apps for Windows, Mac and Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark and more, with platforms and hardware.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -784,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux`, item: 'https://www.promptquorum.com/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux`, item: 'https://www.promptquorum.com/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -796,11 +894,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Beste lokale KI-Videogenerator-Apps: 9 Empfehlungen für Windows, Mac und Linux`,
-    seoTitle: `Beste lokale KI-Videogeneratoren: 9 Apps für PC und Mac`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, auf dem eigenen Computer Videoclips aus Text oder Bildern zu erzeugen: ${reviewLink('ia-locale-facile-studio', 'de')}, ${reviewLink('amuse', 'de')}, ${reviewLink('ltx-desktop', 'de')}, ${reviewLink('phosphene', 'de')}, ${reviewLink('phasyn-studio', 'de')}, ${reviewLink('mold', 'de')}, ${reviewLink('guaardvark', 'de')}, ${reviewLink('mix-studio', 'de')} und ${reviewLink('iv-studio', 'de')}. Diese Liste sagt Ihnen, welche Sie wählen sollten, je nach Betriebssystem und Grafikkarte oder Chip, und sie nennt die Hardware-Anforderungen der jeweiligen Hersteller statt eines eigenen Minimums. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Videogenerierung“ auf.`,
-    metaDescription: `Neun Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.`,
-    twitterDescription: `Welche App eignet sich, um Videoclips auf dem eigenen Computer zu erzeugen? Neun Empfehlungen für Windows, Mac und Linux, mit Plattformen, Lizenz und den Hardware-Angaben der Hersteller.`,
+    title: `Beste lokale KI-Videogenerator-Apps: 11 Empfehlungen für Windows, Mac und Linux`,
+    seoTitle: `Beste lokale KI-Videogeneratoren: 11 Apps für PC und Mac`,
+    intro: `Elf Apps decken die wichtigsten Wege ab, auf dem eigenen Computer Videoclips aus Text oder Bildern zu erzeugen: ${reviewLink('sdnext', 'de')}, ${reviewLink('ai-playground', 'de')}, ${reviewLink('ia-locale-facile-studio', 'de')}, ${reviewLink('amuse', 'de')}, ${reviewLink('ltx-desktop', 'de')}, ${reviewLink('phosphene', 'de')}, ${reviewLink('phasyn-studio', 'de')}, ${reviewLink('mold', 'de')}, ${reviewLink('guaardvark', 'de')}, ${reviewLink('mix-studio', 'de')} und ${reviewLink('iv-studio', 'de')}. Diese Liste sagt Ihnen, welche Sie wählen sollten, je nach Betriebssystem und Grafikkarte oder Chip, und sie nennt die Hardware-Anforderungen der jeweiligen Hersteller statt eines eigenen Minimums. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Videogenerierung“ auf.`,
+    metaDescription: `Elf Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.`,
+    twitterDescription: `Welche App eignet sich, um Videoclips auf dem eigenen Computer zu erzeugen? Elf Empfehlungen für Windows, Mac und Linux, mit Plattformen, Lizenz und den Hardware-Angaben der Hersteller.`,
     audience: `Menschen, die auf ihrem eigenen Windows-PC, Mac oder Linux-Rechner kurze Videoclips aus Text oder Standbildern erzeugen möchten und eine App suchen, die zu ihrer Grafikkarte oder ihrem Chip und zum gewünschten Einrichtungsaufwand passt`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -842,7 +940,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: Einfache Web-Oberfläche für Video-Workflows auf ComfyUI`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: Desktop-Filmstudio mit wiederkehrenden Figuren`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: Windows-Studio für Bilder und Video ohne Knoten`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Browser-Oberfläche für Bilder und Videos auf vielen GPU-Typen`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: Intels Installer für lokale Bilder, Videos und Chat`, anchor: 'pick-ai-playground' },
+      { label: `Vergleich der 11 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Apps zur Videogenerierung im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -857,7 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun Apps zur Videogenerierung, ausgewählt nach Betriebssystem und Grafik-Hardware; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App, die Hardware-Angaben von den Seiten der Hersteller.` },
+          { type: 'one-sentence', text: `Elf Apps zur Videogenerierung, ausgewählt nach Betriebssystem und Grafik-Hardware; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App, die Hardware-Angaben von den Seiten der Hersteller.` },
           { type: 'plain-terms', text: `Lokale Videogenerierung heißt: Eine App auf Ihrem Computer macht aus einem Text-Prompt oder einem Standbild einen kurzen Clip, mithilfe eines Videomodells, das Sie einmal herunterladen. App und Modell sind zwei verschiedene Dinge, und jedes Modell hat seine eigene Lizenz, die die kommerzielle Nutzung oder sogar den Ort der Nutzung eines Clips einschränken kann. „Lokal“ bedeutet, dass die Arbeit auf Ihrer eigenen Grafikkarte oder Ihrem eigenen Chip läuft; einige Apps in der Tabelle rufen stattdessen Online-Videomodelle auf, prüfen Sie also die Spalte „Ausführung“.` },
         ],
         items: [
@@ -867,6 +967,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Video braucht viel Grafikspeicher und Speicherplatz; diese Liste nennt deshalb die Anforderungen der Hersteller und erfindet kein Minimum.`,
           `PromptQuorum hat diese Apps weder ausgeführt noch verglichen; die Liste sagt daher nichts über Videoqualität oder Geschwindigkeit.`,
           `Windows ohne Knoten verdrahten: ${reviewLink('ia-locale-facile-studio', 'de')}.`,
+          `Eine Browser-Oberfläche für Bilder und Videos auf vielen Grafikkarten: ${reviewLink('sdnext', 'de')}.`,
+          `PC mit Intel Core Ultra oder Arc: ${reviewLink('ai-playground', 'de')}.`,
         ],
       },
       whichApp: {
@@ -884,6 +986,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ein Modell statt einer App (Wan, LTX, HunyuanVideo):** siehe [Invideo vs. lokale KI-Videoerzeugung](/de/power-local-llm/local-ai-video-generation-vs-cloud), das lokale Videomodelle mit einem Cloud-Dienst vergleicht.`,
           `**Windows-PC mit NVIDIA- oder Intel-Arc-Karte, ohne Knoten zu verdrahten:** ${reviewLink('ia-locale-facile-studio', 'de')}.`,
           `**Nur ein bestimmtes Gerät:** Für [Windows](/de/power-local-llm/best-local-video-generation-apps-for-windows) gibt es eine eigene Liste mit eigenen Empfehlungen.`,
+          `**Grafik von NVIDIA, AMD, Intel oder Apple und eine Browser-Oberfläche für Bilder und Videos:** ${reviewLink('sdnext', 'de')}.`,
+          `**PC mit Intel Core Ultra oder Arc, Bilder, Videos und Chat in einer App:** ${reviewLink('ai-playground', 'de')}.`,
         ],
       },
       pick_amuse: {
@@ -967,9 +1071,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine AMD-Grafikkarte, einen Mac oder Linux haben oder Open Source verlangen. Der Hersteller nennt mindestens 6 GB Grafikspeicher, 16 GB RAM und 40 GB Festplatte. Die App ist sehr neu, stammt von einer einzelnen Person, und die kostenlose Ausgabe kontaktiert einen Lizenzserver.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Browser-Oberfläche für Bilder und Videos auf vielen GPU-Typen`,
+        content: [
+          `**SD.Next ist eine kostenlose Open-Source-Weboberfläche, die mit Diffusionsmodellen Bilder und Videos auf Ihrer eigenen Hardware erzeugt und bearbeitet.** Laut [Repository](https://github.com/vladmandic/sdnext) unterstützt sie Hardware von NVIDIA, AMD, Intel und Apple, hat im Dezember 2026 ein Vulkan-Backend ergänzt und bietet Inpainting, ControlNet und LoRA. Unter Windows installiert sie ein Launcher; die Lizenzdatei nennt Apache-2.0.`,
+          `${factsLine('sdnext', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine sehr einfache App suchen: Es ist eine vollständige Weboberfläche, und unter Linux und macOS klonen Sie das Repository und starten ein Skript. Die Dokumentation nennt keinen Mindestwert für den Grafikspeicher, der Windows-Launcher braucht vor dem ersten Modell 6 GB oder mehr freien Speicherplatz, und jedes Modell hat eine eigene Lizenz.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: Intels Installer für lokale Bilder, Videos und Chat`,
+        content: [
+          `**AI Playground ist Intels kostenlose Desktop-App unter MIT-Lizenz, die Bilder und Videos erzeugt und Chat auf Ihrem eigenen PC ausführt.** Laut [README](https://github.com/intel/AI-Playground) wird sie mit einem Windows-Installer eingerichtet, dazu gibt es ein experimentelles Linux-Paket; zur Wahl stehen Bildmodelle wie SDXL, Flux.1 und Z-Image und Videomodelle wie LTX und Wan.`,
+          `${factsLine('ai-playground', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf ohne unterstützte Intel-Hardware: Das README nennt für den Essentials-Modus einen Core-Series-3-Chip mit 12 GB Arbeitsspeicher und für den Studio-Modus einen Core-Ultra-Prozessor oder eine Arc-Karte mit mindestens 8 GB Grafikspeicher. Die Software ist eine Beta, empfiehlt 82 GB oder mehr Speicherplatz, bietet optionale Cloud-Modelle mit eigenen Schlüsseln, und jedes Modell hat eine eigene Lizenz.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 11 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1043,6 +1165,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README von IV Studio](https://github.com/hollisorg/iv-studio): Plattformen, Hardware, Cloud-Rendering und MiniMax-Bedingungen.`,
           `Die READMEs von [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) und [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): Online-Anbieter, Anbieter-Schlüssel und optionale lokale Engines.`,
           `[PromptQuorum-Verzeichnis lokaler KI-Apps](/de/directory): die Einträge, die diese Seite liest.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.`,
         ],
       },
       relatedReading: {
@@ -1061,8 +1185,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Videogenerator-Apps: 9 Empfehlungen für Windows, Mac und Linux`,
-      description: `Neun Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.`,
+      headline: `Beste lokale KI-Videogenerator-Apps: 11 Empfehlungen für Windows, Mac und Linux`,
+      description: `Elf Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1082,7 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Videogenerator-Apps: 9 Empfehlungen für Windows, Mac und Linux`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Videogenerator-Apps: 11 Empfehlungen für Windows, Mac und Linux`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -1094,11 +1218,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Meilleurs générateurs de vidéo IA locaux : 9 applications pour Windows, Mac et Linux`,
-    seoTitle: `Meilleurs générateurs de vidéo IA locaux : 9 choix`,
-    intro: `Neuf applications couvrent les principales façons de générer des clips vidéo à partir de texte ou d’images sur votre propre ordinateur : ${reviewLink('ia-locale-facile-studio', 'fr')}, ${reviewLink('amuse', 'fr')}, ${reviewLink('ltx-desktop', 'fr')}, ${reviewLink('phosphene', 'fr')}, ${reviewLink('phasyn-studio', 'fr')}, ${reviewLink('mold', 'fr')}, ${reviewLink('guaardvark', 'fr')}, ${reviewLink('mix-studio', 'fr')} et ${reviewLink('iv-studio', 'fr')}. Cette liste vous dit laquelle choisir selon votre système et votre carte graphique ou votre puce, et elle reprend la configuration matérielle indiquée par chaque éditeur au lieu d’imposer un minimum propre. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications étiquetées génération de vidéo.`,
-    metaDescription: `Neuf applications pour générer des vidéos avec une IA locale sur Windows, Mac et Linux : Amuse, LTX Desktop, Phosphene, Mold. Plateformes et matériel.`,
-    twitterDescription: `Quelle application choisir pour générer des clips vidéo sur votre propre ordinateur ? Neuf choix pour Windows, Mac et Linux, avec plateformes, licence et le matériel indiqué par les éditeurs.`,
+    title: `Meilleurs générateurs de vidéo IA locaux : 11 applications pour Windows, Mac et Linux`,
+    seoTitle: `Meilleurs générateurs de vidéo IA locaux : 11 choix`,
+    intro: `Onze applications couvrent les principales façons de générer des clips vidéo à partir de texte ou d’images sur votre propre ordinateur : ${reviewLink('sdnext', 'fr')}, ${reviewLink('ai-playground', 'fr')}, ${reviewLink('ia-locale-facile-studio', 'fr')}, ${reviewLink('amuse', 'fr')}, ${reviewLink('ltx-desktop', 'fr')}, ${reviewLink('phosphene', 'fr')}, ${reviewLink('phasyn-studio', 'fr')}, ${reviewLink('mold', 'fr')}, ${reviewLink('guaardvark', 'fr')}, ${reviewLink('mix-studio', 'fr')} et ${reviewLink('iv-studio', 'fr')}. Cette liste vous dit laquelle choisir selon votre système et votre carte graphique ou votre puce, et elle reprend la configuration matérielle indiquée par chaque éditeur au lieu d’imposer un minimum propre. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications étiquetées génération de vidéo.`,
+    metaDescription: `Onze applications pour générer des vidéos avec une IA locale sur Windows, Mac et Linux : Amuse, LTX Desktop, Phosphene, Mold. Plateformes et matériel.`,
+    twitterDescription: `Quelle application choisir pour générer des clips vidéo sur votre propre ordinateur ? Onze choix pour Windows, Mac et Linux, avec plateformes, licence et le matériel indiqué par les éditeurs.`,
     audience: `Les personnes qui veulent générer de courts clips vidéo à partir de texte ou d’images fixes sur leur propre PC Windows, Mac ou Linux et qui cherchent une application adaptée à leur carte graphique ou à leur puce et au temps de configuration qu’elles acceptent`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1140,7 +1264,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: Interface web simple pour des flux vidéo sur ComfyUI`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: Studio de cinéma de bureau avec personnages récurrents`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: Studio Windows pour images et vidéo sans nœuds`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Interface web pour images et vidéos sur de nombreux GPU`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: L’installeur d’Intel pour images, vidéos et chat en local`, anchor: 'pick-ai-playground' },
+      { label: `Comparaison des 11 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de génération de vidéo du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1155,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applications de génération de vidéo choisies selon le système et le matériel graphique ; prix, plateformes et licence viennent de la fiche de chaque application, les données matérielles des pages des éditeurs.` },
+          { type: 'one-sentence', text: `Onze applications de génération de vidéo choisies selon le système et le matériel graphique ; prix, plateformes et licence viennent de la fiche de chaque application, les données matérielles des pages des éditeurs.` },
           { type: 'plain-terms', text: `Générer de la vidéo en local signifie qu’une application sur votre ordinateur transforme une consigne texte ou une image fixe en court clip, à l’aide d’un modèle vidéo que vous téléchargez une fois. L’application et le modèle sont deux choses distinctes, et chaque modèle a sa propre licence, qui peut limiter l’usage commercial, voire les pays où un clip peut être utilisé. « Local » signifie que le travail s’exécute sur votre propre carte graphique ou puce ; certaines applications du tableau appellent des modèles vidéo en ligne, vérifiez donc la colonne Exécution.` },
         ],
         items: [
@@ -1165,6 +1291,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `La vidéo demande beaucoup de mémoire graphique et d’espace disque ; cette liste reprend donc les exigences des éditeurs et n’invente aucun minimum.`,
           `PromptQuorum n’a ni exécuté ni comparé ces applications ; la liste ne dit donc rien de la qualité ni de la vitesse des vidéos.`,
           `Windows sans relier de nœuds : ${reviewLink('ia-locale-facile-studio', 'fr')}.`,
+          `Une interface dans le navigateur pour images et vidéos sur de nombreuses cartes graphiques : ${reviewLink('sdnext', 'fr')}.`,
+          `PC Intel Core Ultra ou Arc : ${reviewLink('ai-playground', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1182,6 +1310,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un modèle plutôt qu’une application (Wan, LTX, HunyuanVideo) :** voir [Invideo contre la vidéo IA locale](/fr/power-local-llm/local-ai-video-generation-vs-cloud), qui compare des modèles vidéo locaux à un service cloud.`,
           `**PC Windows avec carte NVIDIA ou Intel Arc, sans relier de nœuds :** ${reviewLink('ia-locale-facile-studio', 'fr')}.`,
           `**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Windows](/fr/power-local-llm/best-local-video-generation-apps-for-windows).`,
+          `**Carte ou puce NVIDIA, AMD, Intel ou Apple et une seule interface web pour images et vidéos :** ${reviewLink('sdnext', 'fr')}.`,
+          `**PC Intel Core Ultra ou Arc avec images, vidéos et chat dans une seule application :** ${reviewLink('ai-playground', 'fr')}.`,
         ],
       },
       pick_amuse: {
@@ -1265,9 +1395,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin avec une carte AMD, un Mac ou Linux, ou si vous exigez un logiciel libre. L’éditeur indique au minimum 6 Go de mémoire vidéo, 16 Go de RAM et 40 Go de disque. L’application est très récente, réalisée par une seule personne, et l’édition gratuite contacte un serveur de licence.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Interface web pour images et vidéos sur de nombreux GPU`,
+        content: [
+          `**SD.Next est une interface web libre et gratuite qui crée et retouche des images et des vidéos avec des modèles de diffusion sur votre propre matériel.** Selon son [dépôt](https://github.com/vladmandic/sdnext), elle couvre le matériel NVIDIA, AMD, Intel et Apple, a ajouté un moteur Vulkan en décembre 2026 et propose l’inpainting, ControlNet et LoRA. Un lanceur l’installe sous Windows ; le fichier de licence indique Apache-2.0.`,
+          `${factsLine('sdnext', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application très simple : c’est une interface web complète, et sous Linux et macOS vous clonez le dépôt puis lancez un script. La documentation n’indique aucune mémoire vidéo minimale, le lanceur Windows demande 6 Go ou plus d’espace disque libre avant tout modèle, et chaque modèle a sa propre licence.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: L’installeur d’Intel pour images, vidéos et chat en local`,
+        content: [
+          `**AI Playground est l’application de bureau gratuite d’Intel, sous licence MIT, qui crée des images et des vidéos et fait tourner un chat sur votre PC.** Selon son [README](https://github.com/intel/AI-Playground), elle s’installe avec un programme Windows, avec un paquet Linux expérimental, et propose des modèles d’image comme SDXL, Flux.1 et Z-Image et des modèles vidéo comme LTX et Wan.`,
+          `${factsLine('ai-playground', 'fr', LABELS.fr)}`,
+          `Passez votre chemin sans matériel Intel pris en charge : le README cite une puce Core Series 3 avec 12 Go de mémoire pour le mode Essentials, et un processeur Core Ultra ou une carte Arc avec au moins 8 Go de mémoire vidéo pour le mode Studio. Le logiciel est en bêta, recommande 82 Go ou plus d’espace disque, propose des modèles cloud facultatifs avec vos propres clés, et chaque modèle a sa licence.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 11 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1341,6 +1489,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README d’IV Studio](https://github.com/hollisorg/iv-studio) : plateformes, matériel, calcul cloud et conditions MiniMax.`,
           `Les README de [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) et [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) : fournisseurs en ligne, clés de fournisseur et moteurs locaux facultatifs.`,
           `[Répertoire PromptQuorum des applications d’IA locale](/fr/directory) : les fiches que lit cette page.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext) : README et site du projet : plateformes, matériel, installation et licence.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground) : README et site du projet : plateformes, matériel, installation et licence.`,
         ],
       },
       relatedReading: {
@@ -1359,8 +1509,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs générateurs de vidéo IA locaux : 9 applications pour Windows, Mac et Linux`,
-      description: `Neuf applications pour générer des vidéos avec une IA locale sur Windows, Mac et Linux : Amuse, LTX Desktop, Phosphene, Mold. Plateformes et matériel.`,
+      headline: `Meilleurs générateurs de vidéo IA locaux : 11 applications pour Windows, Mac et Linux`,
+      description: `Onze applications pour générer des vidéos avec une IA locale sur Windows, Mac et Linux : Amuse, LTX Desktop, Phosphene, Mold. Plateformes et matériel.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1380,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs générateurs de vidéo IA locaux : 9 applications pour Windows, Mac et Linux`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs générateurs de vidéo IA locaux : 11 applications pour Windows, Mac et Linux`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -1392,11 +1542,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `ローカル動画生成AIアプリおすすめ9選：Windows・Mac・Linux向け`,
-    seoTitle: `ローカル動画生成AIアプリおすすめ9選｜PC・Mac対応`,
-    intro: `自分のパソコンでテキストや画像から動画クリップを生成する主な方法は、次の9つのアプリでカバーできます。${reviewLink('ia-locale-facile-studio', 'ja')}、${reviewLink('amuse', 'ja')}、${reviewLink('ltx-desktop', 'ja')}、${reviewLink('phosphene', 'ja')}、${reviewLink('phasyn-studio', 'ja')}、${reviewLink('mold', 'ja')}、${reviewLink('guaardvark', 'ja')}、${reviewLink('mix-studio', 'ja')}、${reviewLink('iv-studio', 'ja')}です。このリストでは、OSとグラフィックボードやチップに応じて、どれを選ぶべきかを説明します。最低要件は当サイト独自には示さず、各開発元が自ら示すハードウェア要件を引用します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には動画生成のタグが付いたアプリ${N}個がすべて載っています。`,
-    metaDescription: `自分のパソコンで動画を生成できるローカルAIアプリ9つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。`,
-    twitterDescription: `自分のパソコンで動画クリップを生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの9つを、プラットフォーム、ライセンス、各開発元が示すハードウェア要件とともに紹介します。`,
+    title: `ローカル動画生成AIアプリおすすめ11選：Windows・Mac・Linux向け`,
+    seoTitle: `ローカル動画生成AIアプリおすすめ11選｜PC・Mac対応`,
+    intro: `自分のパソコンでテキストや画像から動画クリップを生成する主な方法は、次の11つのアプリでカバーできます。${reviewLink('sdnext', 'ja')}、${reviewLink('ai-playground', 'ja')}、${reviewLink('ia-locale-facile-studio', 'ja')}、${reviewLink('amuse', 'ja')}、${reviewLink('ltx-desktop', 'ja')}、${reviewLink('phosphene', 'ja')}、${reviewLink('phasyn-studio', 'ja')}、${reviewLink('mold', 'ja')}、${reviewLink('guaardvark', 'ja')}、${reviewLink('mix-studio', 'ja')}、${reviewLink('iv-studio', 'ja')}です。このリストでは、OSとグラフィックボードやチップに応じて、どれを選ぶべきかを説明します。最低要件は当サイト独自には示さず、各開発元が自ら示すハードウェア要件を引用します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には動画生成のタグが付いたアプリ${N}個がすべて載っています。`,
+    metaDescription: `自分のパソコンで動画を生成できるローカルAIアプリ11つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。`,
+    twitterDescription: `自分のパソコンで動画クリップを生成するなら、どのアプリを選ぶべきでしょうか。Windows、Mac、Linux向けの11つを、プラットフォーム、ライセンス、各開発元が示すハードウェア要件とともに紹介します。`,
     audience: `自分のWindows PC、Mac、Linuxパソコンで、テキストや静止画から短い動画クリップを生成したく、グラフィックボードやチップと許容できるセットアップの手間に合うアプリを探している方`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1438,7 +1588,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: ComfyUIの上で動画ワークフローを動かすシンプルなWeb画面`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: キャラクターが繰り返し登場するデスクトップ映画スタジオ`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: ノードなしで画像と動画を作るWindows向けスタジオ`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `9つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: 幅広いGPUで使える画像・動画のブラウザ画面`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: 画像・動画・チャットをローカルで使うIntel製インストーラー`, anchor: 'pick-ai-playground' },
+      { label: `11つの候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の動画生成アプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1453,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `動画生成アプリ9つを、OSとグラフィックハードウェアに応じて選びました。価格・プラットフォーム・ライセンスは各アプリのディレクトリ記録から、ハードウェアの数値は各開発元のページから取っています。` },
+          { type: 'one-sentence', text: `動画生成アプリ11つを、OSとグラフィックハードウェアに応じて選びました。価格・プラットフォーム・ライセンスは各アプリのディレクトリ記録から、ハードウェアの数値は各開発元のページから取っています。` },
           { type: 'plain-terms', text: `ローカルでの動画生成とは、パソコン上のアプリが、一度ダウンロードした動画モデルを使って、テキストのプロンプトや静止画から短いクリップを作ることです。アプリとモデルは別のもので、モデルにはそれぞれライセンスがあり、商用利用や、クリップを使える地域が制限されることもあります。「ローカル」とは処理が自分のグラフィックボードやチップで動くことを指します。表にはオンラインの動画モデルを呼び出すアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1463,6 +1615,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `動画は多くのグラフィックメモリとディスク容量を必要とするため、このリストは各開発元の要件を引用し、独自の最低要件は作りません。`,
           `PromptQuorumはこれらのアプリを実行も比較もしていないため、動画の品質や速度については何も述べません。`,
           `Windowsでノード接続なし：${reviewLink('ia-locale-facile-studio', 'ja')}。`,
+          `幅広いグラフィックスで画像と動画を扱う1つのブラウザ画面：${reviewLink('sdnext', 'ja')}。`,
+          `Intel Core UltraまたはArc搭載PC：${reviewLink('ai-playground', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1480,6 +1634,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**アプリではなくモデル（Wan、LTX、HunyuanVideo）：**ローカルの動画モデルとクラウドサービスを比較した[Invideo対ローカルAI動画](/ja/power-local-llm/local-ai-video-generation-vs-cloud)を参照してください。`,
           `**NVIDIAまたはIntel Arcを搭載し、ノードをつなぎたくないWindows PC：** ${reviewLink('ia-locale-facile-studio', 'ja')}。`,
           `**特定の端末だけ：**[Windows](/ja/power-local-llm/best-local-video-generation-apps-for-windows)には、独自のおすすめを載せた別リストがあります。`,
+          `**NVIDIA、AMD、Intel、Appleのいずれかで、画像と動画をブラウザの1画面で扱いたい：**${reviewLink('sdnext', 'ja')}。`,
+          `**Intel Core UltraまたはArc搭載PCで、画像・動画・チャットを1つのアプリにまとめたい：**${reviewLink('ai-playground', 'ja')}。`,
         ],
       },
       pick_amuse: {
@@ -1563,9 +1719,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `AMD製グラフィックボード、Mac、Linuxの場合や、オープンソースが必須の場合は見送ってください。開発元はVRAM 6 GB、RAM 16 GB、ディスク40 GBを最低条件としています。非常に新しく1人で開発されており、無料版はライセンスサーバーに接続します。`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: 幅広いGPUで使える画像・動画のブラウザ画面`,
+        content: [
+          `**SD.Nextは、拡散モデルを使って手元の環境で画像と動画を生成・編集できる、無料のオープンソースWebインターフェースです。**[リポジトリ](https://github.com/vladmandic/sdnext)によると、NVIDIA、AMD、Intel、Appleのハードウェアに対応し、2026年12月にVulkanバックエンドを追加しており、インペインティング、ControlNet、LoRAも使えます。Windowsではランチャーが導入を行います。ライセンスファイルはApache-2.0です。`,
+          `${factsLine('sdnext', 'ja', LABELS.ja)}`,
+          `ごく簡単なアプリを求める場合は向きません。機能の多いWeb画面で、LinuxとmacOSではリポジトリを複製してスクリプトを実行します。ドキュメントに最低限のVRAMの記載はなく、Windowsランチャーはモデルを除いて6 GB以上の空き容量が必要で、モデルごとにライセンスが異なります。`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: 画像・動画・チャットをローカルで使うIntel製インストーラー`,
+        content: [
+          `**AI Playgroundは、画像と動画の生成とチャットを自分のPCで実行できる、IntelのMITライセンスの無料デスクトップアプリです。**[README](https://github.com/intel/AI-Playground)によると、Windows用インストーラーで導入でき、Linux用パッケージは実験的な扱いです。画像はSDXL、Flux.1、Z-Imageなど、動画はLTXやWanなどのモデルを使えます。`,
+          `${factsLine('ai-playground', 'ja', LABELS.ja)}`,
+          `対応するIntelのハードウェアがない場合は向きません。READMEはEssentialsモードに12 GBメモリーのCore Series 3、StudioモードにCore Ultraプロセッサーか8 GB以上のVRAMを持つArcカードを挙げています。ベータ版で、空き容量は82 GB以上が推奨され、自分のAPIキーで追加するクラウドモデルもあり、モデルごとにライセンスが異なります。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの候補の比較`,
+        title: `11つの候補の比較`,
         content: `行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録によるものです。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1639,6 +1813,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[IV StudioのREADME](https://github.com/hollisorg/iv-studio)：プラットフォーム、ハードウェア、クラウドでのレンダリング、MiniMaxの条件。`,
           `[NodeTool](https://github.com/nodetool-ai/nodetool)、[ArcReel](https://github.com/ArcReel/ArcReel)、[LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama)、[CozyClay](https://github.com/HaD0Yun/CozyClay)、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)、[Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI)のREADME：オンライン事業者、事業者キー、任意のローカルエンジン。`,
           `[PromptQuorumローカルAIアプリディレクトリ](/ja/directory)：このページが読み込む記録。`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext)：READMEとプロジェクトサイト：対応OS、ハードウェア、導入方法、ライセンス。`,
+          `[AI Playground README](https://github.com/intel/AI-Playground)：READMEとプロジェクトサイト：対応OS、ハードウェア、導入方法、ライセンス。`,
         ],
       },
       relatedReading: {
@@ -1657,8 +1833,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカル動画生成AIアプリおすすめ9選：Windows・Mac・Linux向け`,
-      description: `自分のパソコンで動画を生成できるローカルAIアプリ9つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。`,
+      headline: `ローカル動画生成AIアプリおすすめ11選：Windows・Mac・Linux向け`,
+      description: `自分のパソコンで動画を生成できるローカルAIアプリ11つ。Amuse、LTX Desktop、Phosphene、Mold、Guaardvarkなどをプラットフォームとハードウェア要件で比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1678,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカル動画生成AIアプリおすすめ9選：Windows・Mac・Linux向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカル動画生成AIアプリおすすめ11選：Windows・Mac・Linux向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -1690,11 +1866,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 9 个选择`,
-    seoTitle: `本地 AI 视频生成应用推荐：9 款 PC 与 Mac 之选`,
-    intro: `9 款应用涵盖了在自己的电脑上用文字或图片生成视频片段的主要方式：${reviewLink('ia-locale-facile-studio', 'zh')}、${reviewLink('amuse', 'zh')}、${reviewLink('ltx-desktop', 'zh')}、${reviewLink('phosphene', 'zh')}、${reviewLink('phasyn-studio', 'zh')}、${reviewLink('mold', 'zh')}、${reviewLink('guaardvark', 'zh')}、${reviewLink('mix-studio', 'zh')} 和 ${reviewLink('iv-studio', 'zh')}。本列表按操作系统和显卡或芯片告诉你该选哪一款，并引用各开发者自己给出的硬件要求，而不是自行设定最低配置。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带视频生成标签的 ${N} 款应用。`,
-    metaDescription: `9 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。`,
-    twitterDescription: `想在自己的电脑上生成视频片段，该选哪款应用？9 个适用于 Windows、Mac 和 Linux 的选择，附平台、许可证和各开发者给出的硬件要求。`,
+    title: `本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 11 个选择`,
+    seoTitle: `本地 AI 视频生成应用推荐：11 款 PC 与 Mac 之选`,
+    intro: `11 款应用涵盖了在自己的电脑上用文字或图片生成视频片段的主要方式：${reviewLink('sdnext', 'zh')}、${reviewLink('ai-playground', 'zh')}、${reviewLink('ia-locale-facile-studio', 'zh')}、${reviewLink('amuse', 'zh')}、${reviewLink('ltx-desktop', 'zh')}、${reviewLink('phosphene', 'zh')}、${reviewLink('phasyn-studio', 'zh')}、${reviewLink('mold', 'zh')}、${reviewLink('guaardvark', 'zh')}、${reviewLink('mix-studio', 'zh')} 和 ${reviewLink('iv-studio', 'zh')}。本列表按操作系统和显卡或芯片告诉你该选哪一款，并引用各开发者自己给出的硬件要求，而不是自行设定最低配置。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带视频生成标签的 ${N} 款应用。`,
+    metaDescription: `11 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。`,
+    twitterDescription: `想在自己的电脑上生成视频片段，该选哪款应用？11 个适用于 Windows、Mac 和 Linux 的选择，附平台、许可证和各开发者给出的硬件要求。`,
     audience: `想在自己的 Windows PC、Mac 或 Linux 电脑上，用文字或静态图片生成短视频片段，并需要一款适配自己显卡或芯片、且配置难度可接受的应用的人`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1736,7 +1912,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: 在 ComfyUI 之上运行视频工作流的简易网页界面`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: 带有固定角色的桌面电影工作室`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: 无需节点的 Windows 图像与视频工作室`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `9 款推荐对比`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: 支持多类 GPU 的图像与视频浏览器界面`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: Intel 推出的本地图像、视频与聊天安装程序`, anchor: 'pick-ai-playground' },
+      { label: `11 款推荐对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款视频生成应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1751,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9 款视频生成应用按操作系统和显卡硬件挑选；价格、平台和许可证来自每款应用的目录记录，硬件数据来自各开发者自己的页面。` },
+          { type: 'one-sentence', text: `11 款视频生成应用按操作系统和显卡硬件挑选；价格、平台和许可证来自每款应用的目录记录，硬件数据来自各开发者自己的页面。` },
           { type: 'plain-terms', text: `本地视频生成是指电脑上的应用借助你下载一次的视频模型，把文字提示词或静态图片变成短片段。应用和模型是两回事，每个模型都有自己的许可证，可能限制商业使用，甚至限制片段可使用的地区。“本地”是指运算在你自己的显卡或芯片上进行；表格中有些应用会调用在线视频模型，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1761,6 +1939,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `视频需要大量显存和磁盘空间，所以本列表引用各开发者自己的要求，不另设最低配置。`,
           `PromptQuorum 没有运行或测试这些应用，因此本列表不涉及视频质量或速度。`,
           `Windows 上无需连接节点：${reviewLink('ia-locale-facile-studio', 'zh')}。`,
+          `一个浏览器界面在多种显卡上处理图像与视频：${reviewLink('sdnext', 'zh')}。`,
+          `Intel Core Ultra 或 Arc 电脑：${reviewLink('ai-playground', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1778,6 +1958,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**要找模型而不是应用（Wan、LTX、HunyuanVideo）：**请看[Invideo 与本地 AI 视频对比](/zh/power-local-llm/local-ai-video-generation-vs-cloud)，它把本地视频模型与云服务做了比较。`,
           `**配备 NVIDIA 或 Intel Arc 显卡、不想连节点的 Windows 电脑：** ${reviewLink('ia-locale-facile-studio', 'zh')}。`,
           `**只看某一种设备：**[Windows](/zh/power-local-llm/best-local-video-generation-apps-for-windows) 有一份单独的列表，有各自的推荐。`,
+          `**使用 NVIDIA、AMD、Intel 或 Apple 图形硬件，想在一个浏览器界面里做图像和视频：**${reviewLink('sdnext', 'zh')}。`,
+          `**Intel Core Ultra 或 Arc 电脑，想在一个应用里做图像、视频和聊天：**${reviewLink('ai-playground', 'zh')}。`,
         ],
       },
       pick_amuse: {
@@ -1861,9 +2043,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你使用 AMD 显卡、Mac 或 Linux，或要求开源，请跳过。开发者称最低需要 6 GB 显存、16 GB 内存和 40 GB 磁盘空间。应用非常新，由一人开发，免费版会连接许可服务器。`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: 支持多类 GPU 的图像与视频浏览器界面`,
+        content: [
+          `**SD.Next 是一款免费开源的网页界面，用扩散模型在你自己的硬件上生成和编辑图像与视频。**据其[代码仓库](https://github.com/vladmandic/sdnext)介绍，它支持 NVIDIA、AMD、Intel 和 Apple 硬件，2026 年 12 月加入了 Vulkan 后端，并提供局部重绘、ControlNet 和 LoRA。Windows 上由启动器完成安装；许可证文件为 Apache-2.0。`,
+          `${factsLine('sdnext', 'zh', LABELS.zh)}`,
+          `如果你想要非常简单的应用，可以跳过：它是功能完整的网页界面，在 Linux 和 macOS 上需要克隆仓库并运行脚本。文档未给出最低显存，Windows 启动器在下载模型之前需要 6 GB 或以上的可用磁盘空间，每个模型另有自己的许可证。`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: Intel 推出的本地图像、视频与聊天安装程序`,
+        content: [
+          `**AI Playground 是 Intel 推出的 MIT 许可免费桌面应用，可在自己的电脑上生成图像和视频并运行聊天。**据其 [README](https://github.com/intel/AI-Playground) 介绍，它通过 Windows 安装程序安装，另有实验性的 Linux 软件包，提供 SDXL、Flux.1、Z-Image 等图像模型和 LTX、Wan 等视频模型。`,
+          `${factsLine('ai-playground', 'zh', LABELS.zh)}`,
+          `如果没有受支持的 Intel 硬件，可以跳过：README 为 Essentials 模式列出配 12 GB 内存的 Core Series 3 芯片，为 Studio 模式列出 Core Ultra 处理器或至少 8 GB 显存的 Arc 显卡。它是测试版软件，建议预留 82 GB 或以上磁盘空间，可用自己的密钥添加可选的云端模型，每个模型另有自己的许可证。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9 款推荐对比`,
+        title: `11 款推荐对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1937,6 +2137,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[IV Studio README](https://github.com/hollisorg/iv-studio)：平台、硬件、云端渲染和 MiniMax 条款。`,
           `[NodeTool](https://github.com/nodetool-ai/nodetool)、[ArcReel](https://github.com/ArcReel/ArcReel)、[LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama)、[CozyClay](https://github.com/HaD0Yun/CozyClay)、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) 和 [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) 的 README：在线服务商、服务商密钥和可选的本地引擎。`,
           `[PromptQuorum 本地 AI 应用目录](/zh/directory)：本页所读取的记录。`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext)：README 与项目网站：平台、硬件、安装方式和许可证。`,
+          `[AI Playground README](https://github.com/intel/AI-Playground)：README 与项目网站：平台、硬件、安装方式和许可证。`,
         ],
       },
       relatedReading: {
@@ -1955,8 +2157,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 9 个选择`,
-      description: `9 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。`,
+      headline: `本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 11 个选择`,
+      description: `11 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1976,7 +2178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 9 个选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 11 个选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -1988,11 +2190,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mejores apps locales de generación de video con IA: 9 opciones para Windows, Mac y Linux`,
-    seoTitle: `Mejores apps locales de video con IA: 9 opciones para PC`,
-    intro: `Nueve apps cubren las principales formas de generar clips de video a partir de texto o imágenes en tu propio ordenador: ${reviewLink('ia-locale-facile-studio', 'es')}, ${reviewLink('amuse', 'es')}, ${reviewLink('ltx-desktop', 'es')}, ${reviewLink('phosphene', 'es')}, ${reviewLink('phasyn-studio', 'es')}, ${reviewLink('mold', 'es')}, ${reviewLink('guaardvark', 'es')}, ${reviewLink('mix-studio', 'es')} y ${reviewLink('iv-studio', 'es')}. Esta lista te dice cuál elegir según tu sistema operativo y tu tarjeta gráfica o chip, y cita los requisitos de hardware que indica cada fabricante en lugar de un mínimo propio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps con la etiqueta de generación de video.`,
-    metaDescription: `Nueve apps para generar video con IA en local en Windows, Mac y Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark y más, con plataformas y requisitos.`,
-    twitterDescription: `¿Qué app elegir para generar clips de video en tu propio ordenador? Nueve opciones para Windows, Mac y Linux, con plataformas, licencia y los requisitos de hardware que indican los fabricantes.`,
+    title: `Mejores apps locales de generación de video con IA: 11 opciones para Windows, Mac y Linux`,
+    seoTitle: `Mejores apps locales de video con IA: 11 opciones para PC`,
+    intro: `Once apps cubren las principales formas de generar clips de video a partir de texto o imágenes en tu propio ordenador: ${reviewLink('sdnext', 'es')}, ${reviewLink('ai-playground', 'es')}, ${reviewLink('ia-locale-facile-studio', 'es')}, ${reviewLink('amuse', 'es')}, ${reviewLink('ltx-desktop', 'es')}, ${reviewLink('phosphene', 'es')}, ${reviewLink('phasyn-studio', 'es')}, ${reviewLink('mold', 'es')}, ${reviewLink('guaardvark', 'es')}, ${reviewLink('mix-studio', 'es')} y ${reviewLink('iv-studio', 'es')}. Esta lista te dice cuál elegir según tu sistema operativo y tu tarjeta gráfica o chip, y cita los requisitos de hardware que indica cada fabricante en lugar de un mínimo propio. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las ${N} apps con la etiqueta de generación de video.`,
+    metaDescription: `Once apps para generar video con IA en local en Windows, Mac y Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark y más, con plataformas y requisitos.`,
+    twitterDescription: `¿Qué app elegir para generar clips de video en tu propio ordenador? Once opciones para Windows, Mac y Linux, con plataformas, licencia y los requisitos de hardware que indican los fabricantes.`,
     audience: `Personas que quieren generar clips de video cortos a partir de texto o imágenes fijas en su propio PC con Windows, Mac o Linux y necesitan una app que encaje con su tarjeta gráfica o chip y con la configuración que están dispuestas a hacer`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2034,7 +2236,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: Interfaz web sencilla para flujos de video sobre ComfyUI`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: Estudio de cine de escritorio con personajes recurrentes`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: Estudio para Windows de imagen y vídeo sin nodos`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Interfaz de navegador para imágenes y vídeo en muchas GPU`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: El instalador de Intel para imagen, vídeo y chat locales`, anchor: 'pick-ai-playground' },
+      { label: `Comparación de las 11 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de generación de video del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2049,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de generación de video elegidas según el sistema operativo y el hardware gráfico; el precio, las plataformas y la licencia salen del registro de cada app, y los datos de hardware, de las páginas de los fabricantes.` },
+          { type: 'one-sentence', text: `Once apps de generación de video elegidas según el sistema operativo y el hardware gráfico; el precio, las plataformas y la licencia salen del registro de cada app, y los datos de hardware, de las páginas de los fabricantes.` },
           { type: 'plain-terms', text: `Generar video en local significa que una app de tu ordenador convierte un prompt de texto o una imagen fija en un clip corto con un modelo de video que descargas una vez. La app y el modelo son cosas distintas, y cada modelo tiene su propia licencia, que puede limitar el uso comercial o incluso dónde se puede usar un clip. «Local» significa que el trabajo se ejecuta en tu propia tarjeta gráfica o chip; algunas apps de la tabla llaman a modelos de video en línea, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -2059,6 +2263,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `El video necesita mucha memoria gráfica y espacio en disco, así que esta lista cita los requisitos de los fabricantes y no inventa ningún mínimo.`,
           `PromptQuorum no ejecutó ni comparó estas apps, así que la lista no dice nada sobre la calidad ni la velocidad del video.`,
           `Windows sin conectar nodos: ${reviewLink('ia-locale-facile-studio', 'es')}.`,
+          `Una sola interfaz de navegador para imágenes y vídeo en muchas tarjetas gráficas: ${reviewLink('sdnext', 'es')}.`,
+          `PC con Intel Core Ultra o Arc: ${reviewLink('ai-playground', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2076,6 +2282,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un modelo en lugar de una app (Wan, LTX, HunyuanVideo):** consulta [Invideo frente a video con IA local](/es/power-local-llm/local-ai-video-generation-vs-cloud), que compara modelos de video locales con un servicio en la nube.`,
           `**PC con Windows y tarjeta NVIDIA o Intel Arc, sin conectar nodos:** ${reviewLink('ia-locale-facile-studio', 'es')}.`,
           `**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Windows](/es/power-local-llm/best-local-video-generation-apps-for-windows).`,
+          `**Gráficos NVIDIA, AMD, Intel o Apple y una interfaz de navegador para imágenes y vídeo:** ${reviewLink('sdnext', 'es')}.`,
+          `**PC con Intel Core Ultra o Arc con imágenes, vídeo y chat en una sola app:** ${reviewLink('ai-playground', 'es')}.`,
         ],
       },
       pick_amuse: {
@@ -2159,9 +2367,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si tienes una tarjeta AMD, un Mac o Linux, o si exiges código abierto. El desarrollador indica como mínimo 6 GB de memoria de vídeo, 16 GB de RAM y 40 GB de disco. La app es muy nueva, la hace una sola persona y la edición gratuita contacta con un servidor de licencias.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Interfaz de navegador para imágenes y vídeo en muchas GPU`,
+        content: [
+          `**SD.Next es una interfaz web gratuita y de código abierto que crea y edita imágenes y vídeo con modelos de difusión en tu propio equipo.** Según su [repositorio](https://github.com/vladmandic/sdnext), cubre hardware de NVIDIA, AMD, Intel y Apple, añadió un backend Vulkan en diciembre de 2026 e incluye inpainting, ControlNet y LoRA. En Windows la instala un lanzador; el archivo de licencia indica Apache-2.0.`,
+          `${factsLine('sdnext', 'es', LABELS.es)}`,
+          `Descártala si buscas una app muy sencilla: es una interfaz web completa, y en Linux y macOS clonas el repositorio y ejecutas un script. La documentación no indica una memoria de vídeo mínima, el lanzador de Windows necesita 6 GB o más de disco libre antes de los modelos y cada modelo tiene su propia licencia.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: El instalador de Intel para imagen, vídeo y chat locales`,
+        content: [
+          `**AI Playground es la app de escritorio gratuita de Intel, con licencia MIT, que crea imágenes y vídeo y ejecuta un chat en tu propio PC.** Según su [README](https://github.com/intel/AI-Playground), se instala con un instalador de Windows, con un paquete experimental para Linux, y ofrece modelos de imagen como SDXL, Flux.1 y Z-Image y de vídeo como LTX y Wan.`,
+          `${factsLine('ai-playground', 'es', LABELS.es)}`,
+          `Descártala si no tienes hardware Intel compatible: el README indica un chip Core Series 3 con 12 GB de memoria para el modo Essentials, y un procesador Core Ultra o una tarjeta Arc con al menos 8 GB de memoria de vídeo para el modo Studio. Es software beta, recomienda 82 GB o más de disco, tiene modelos en la nube opcionales con tus propias claves y cada modelo tiene su licencia.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 11 opciones`,
         content: `Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en el nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2235,6 +2461,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README de IV Studio](https://github.com/hollisorg/iv-studio): plataformas, hardware, renderizado en la nube y términos de MiniMax.`,
           `Los README de [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) y [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): proveedores en línea, claves de proveedor y motores locales opcionales.`,
           `[Directorio de apps de IA local de PromptQuorum](/es/directory): los registros que lee esta página.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README y web del proyecto: plataformas, hardware, instalación y licencia.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground): README y web del proyecto: plataformas, hardware, instalación y licencia.`,
         ],
       },
       relatedReading: {
@@ -2253,8 +2481,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps locales de generación de video con IA: 9 opciones para Windows, Mac y Linux`,
-      description: `Nueve apps para generar video con IA en local en Windows, Mac y Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark y más, con plataformas y requisitos.`,
+      headline: `Mejores apps locales de generación de video con IA: 11 opciones para Windows, Mac y Linux`,
+      description: `Once apps para generar video con IA en local en Windows, Mac y Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark y más, con plataformas y requisitos.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2274,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps locales de generación de video con IA: 9 opciones para Windows, Mac y Linux`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps locales de generación de video con IA: 11 opciones para Windows, Mac y Linux`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -2286,11 +2514,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Melhores apps locais de geração de vídeo com IA: 9 opções para Windows, Mac e Linux`,
-    seoTitle: `Melhores apps locais de vídeo com IA: 9 opções para PC`,
-    intro: `Nove apps cobrem as principais formas de gerar clipes de vídeo a partir de texto ou imagens no seu próprio computador: ${reviewLink('ia-locale-facile-studio', 'pt')}, ${reviewLink('amuse', 'pt')}, ${reviewLink('ltx-desktop', 'pt')}, ${reviewLink('phosphene', 'pt')}, ${reviewLink('phasyn-studio', 'pt')}, ${reviewLink('mold', 'pt')}, ${reviewLink('guaardvark', 'pt')}, ${reviewLink('mix-studio', 'pt')} e ${reviewLink('iv-studio', 'pt')}. Esta lista diz qual escolher conforme o seu sistema operacional e a sua placa de vídeo ou chip, e cita os requisitos de hardware informados por cada fabricante em vez de um mínimo próprio. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps com a etiqueta de geração de vídeo.`,
-    metaDescription: `Nove apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.`,
-    twitterDescription: `Qual app escolher para gerar clipes de vídeo no seu próprio computador? Nove opções para Windows, Mac e Linux, com plataformas, licença e os requisitos de hardware informados pelos fabricantes.`,
+    title: `Melhores apps locais de geração de vídeo com IA: 11 opções para Windows, Mac e Linux`,
+    seoTitle: `Melhores apps locais de vídeo com IA: 11 opções para PC`,
+    intro: `Onze apps cobrem as principais formas de gerar clipes de vídeo a partir de texto ou imagens no seu próprio computador: ${reviewLink('sdnext', 'pt')}, ${reviewLink('ai-playground', 'pt')}, ${reviewLink('ia-locale-facile-studio', 'pt')}, ${reviewLink('amuse', 'pt')}, ${reviewLink('ltx-desktop', 'pt')}, ${reviewLink('phosphene', 'pt')}, ${reviewLink('phasyn-studio', 'pt')}, ${reviewLink('mold', 'pt')}, ${reviewLink('guaardvark', 'pt')}, ${reviewLink('mix-studio', 'pt')} e ${reviewLink('iv-studio', 'pt')}. Esta lista diz qual escolher conforme o seu sistema operacional e a sua placa de vídeo ou chip, e cita os requisitos de hardware informados por cada fabricante em vez de um mínimo próprio. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final reúne os ${N} apps com a etiqueta de geração de vídeo.`,
+    metaDescription: `Onze apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.`,
+    twitterDescription: `Qual app escolher para gerar clipes de vídeo no seu próprio computador? Onze opções para Windows, Mac e Linux, com plataformas, licença e os requisitos de hardware informados pelos fabricantes.`,
     audience: `Pessoas que querem gerar clipes de vídeo curtos a partir de texto ou imagens estáticas no próprio PC com Windows, Mac ou Linux e precisam de um app que combine com a placa de vídeo ou o chip e com a quantidade de configuração que aceitam fazer`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2332,7 +2560,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: Interface web simples para fluxos de vídeo sobre o ComfyUI`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: Estúdio de cinema de desktop com personagens recorrentes`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: Estúdio para Windows de imagens e vídeo sem nós`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: Interface no navegador para imagens e vídeo em muitas GPUs`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: O instalador da Intel para imagem, vídeo e chat locais`, anchor: 'pick-ai-playground' },
+      { label: `Comparação das 11 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de geração de vídeo do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2347,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de geração de vídeo escolhidos pelo sistema operacional e pelo hardware gráfico; preço, plataformas e licença vêm do registro de cada app, e os dados de hardware vêm das páginas dos fabricantes.` },
+          { type: 'one-sentence', text: `Onze apps de geração de vídeo escolhidos pelo sistema operacional e pelo hardware gráfico; preço, plataformas e licença vêm do registro de cada app, e os dados de hardware vêm das páginas dos fabricantes.` },
           { type: 'plain-terms', text: `Gerar vídeo localmente significa que um app no seu computador transforma um prompt de texto ou uma imagem estática em um clipe curto, usando um modelo de vídeo que você baixa uma vez. O app e o modelo são coisas diferentes, e cada modelo tem a sua própria licença, que pode limitar o uso comercial ou até onde um clipe pode ser usado. “Local” significa que o trabalho roda na sua própria placa de vídeo ou chip; alguns apps da tabela chamam modelos de vídeo online, então confira a coluna Execução.` },
         ],
         items: [
@@ -2357,6 +2587,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Vídeo exige muita memória gráfica e espaço em disco, por isso esta lista cita os requisitos dos fabricantes e não inventa nenhum mínimo.`,
           `A PromptQuorum não executou nem comparou estes apps, então a lista não diz nada sobre qualidade ou velocidade do vídeo.`,
           `Windows sem ligar nós: ${reviewLink('ia-locale-facile-studio', 'pt')}.`,
+          `Uma só interface no navegador para imagens e vídeo em muitas placas de vídeo: ${reviewLink('sdnext', 'pt')}.`,
+          `PC com Intel Core Ultra ou Arc: ${reviewLink('ai-playground', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2374,6 +2606,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um modelo em vez de um app (Wan, LTX, HunyuanVideo):** veja [Invideo versus vídeo com IA local](/pt/power-local-llm/local-ai-video-generation-vs-cloud), que compara modelos de vídeo locais com um serviço na nuvem.`,
           `**PC com Windows e placa NVIDIA ou Intel Arc, sem ligar nós:** ${reviewLink('ia-locale-facile-studio', 'pt')}.`,
           `**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Windows](/pt/power-local-llm/best-local-video-generation-apps-for-windows).`,
+          `**Placa ou chip NVIDIA, AMD, Intel ou Apple e uma interface no navegador para imagens e vídeo:** ${reviewLink('sdnext', 'pt')}.`,
+          `**PC com Intel Core Ultra ou Arc, com imagens, vídeo e chat em um só app:** ${reviewLink('ai-playground', 'pt')}.`,
         ],
       },
       pick_amuse: {
@@ -2457,9 +2691,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dispense se você tem placa AMD, Mac ou Linux, ou se exige código aberto. O desenvolvedor indica no mínimo 6 GB de memória de vídeo, 16 GB de RAM e 40 GB de disco. O app é muito novo, feito por uma única pessoa, e a edição gratuita contata um servidor de licenças.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: Interface no navegador para imagens e vídeo em muitas GPUs`,
+        content: [
+          `**O SD.Next é uma interface web gratuita e de código aberto que cria e edita imagens e vídeo com modelos de difusão no seu próprio equipamento.** Segundo o [repositório](https://github.com/vladmandic/sdnext), ele cobre hardware NVIDIA, AMD, Intel e Apple, ganhou um backend Vulkan em dezembro de 2026 e inclui inpainting, ControlNet e LoRA. No Windows um inicializador faz a instalação; o arquivo de licença indica Apache-2.0.`,
+          `${factsLine('sdnext', 'pt', LABELS.pt)}`,
+          `Pule se você quer um app bem simples: é uma interface web completa, e no Linux e no macOS você clona o repositório e roda um script. A documentação não informa memória de vídeo mínima, o inicializador do Windows precisa de 6 GB ou mais de espaço livre antes dos modelos e cada modelo tem a própria licença.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: O instalador da Intel para imagem, vídeo e chat locais`,
+        content: [
+          `**O AI Playground é o app de desktop gratuito da Intel, sob licença MIT, que cria imagens e vídeo e roda chat no seu próprio PC.** Segundo o [README](https://github.com/intel/AI-Playground), ele é instalado por um instalador do Windows, com um pacote experimental para Linux, e oferece modelos de imagem como SDXL, Flux.1 e Z-Image e de vídeo como LTX e Wan.`,
+          `${factsLine('ai-playground', 'pt', LABELS.pt)}`,
+          `Pule se você não tem hardware Intel compatível: o README cita um chip Core Series 3 com 12 GB de memória para o modo Essentials, e um processador Core Ultra ou uma placa Arc com pelo menos 8 GB de memória de vídeo para o modo Studio. É um software beta, recomenda 82 GB ou mais de disco, tem modelos em nuvem opcionais com suas próprias chaves e cada modelo tem a própria licença.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 11 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique no nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2533,6 +2785,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README do IV Studio](https://github.com/hollisorg/iv-studio): plataformas, hardware, renderização na nuvem e termos da MiniMax.`,
           `Os READMEs de [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) e [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): provedores online, chaves de provedor e motores locais opcionais.`,
           `[Diretório de apps de IA local da PromptQuorum](/pt/directory): os registros que esta página lê.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README e site do projeto: plataformas, hardware, instalação e licença.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground): README e site do projeto: plataformas, hardware, instalação e licença.`,
         ],
       },
       relatedReading: {
@@ -2551,8 +2805,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps locais de geração de vídeo com IA: 9 opções para Windows, Mac e Linux`,
-      description: `Nove apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.`,
+      headline: `Melhores apps locais de geração de vídeo com IA: 11 opções para Windows, Mac e Linux`,
+      description: `Onze apps para gerar vídeo com IA localmente no Windows, Mac e Linux: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark e mais, com plataformas e requisitos.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2572,7 +2826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de geração de vídeo com IA: 9 opções para Windows, Mac e Linux`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de geração de vídeo com IA: 11 opções para Windows, Mac e Linux`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -2584,11 +2838,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات لأنظمة Windows وMac وLinux`,
-    seoTitle: `أفضل 9 تطبيقات لتوليد الفيديو بالذكاء الاصطناعي المحلي`,
-    intro: `تغطي 9 تطبيقات الطرق الرئيسية لتوليد مقاطع الفيديو من النصوص أو الصور على حاسوبك: ${reviewLink('ia-locale-facile-studio', 'ar')} و${reviewLink('amuse', 'ar')} و${reviewLink('ltx-desktop', 'ar')} و${reviewLink('phosphene', 'ar')} و${reviewLink('phasyn-studio', 'ar')} و${reviewLink('mold', 'ar')} و${reviewLink('guaardvark', 'ar')} و${reviewLink('mix-studio', 'ar')} و${reviewLink('iv-studio', 'ar')}. تخبرك هذه القائمة أيها تختار بحسب نظام التشغيل وبطاقة الرسوميات أو الشريحة، وهي تنقل متطلبات العتاد كما تذكرها كل جهة مطوِّرة بدلًا من حدّ أدنى من عندنا. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بتوليد الفيديو.`,
-    metaDescription: `9 تطبيقات لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.`,
-    twitterDescription: `أي تطبيق تختار لتوليد مقاطع فيديو على حاسوبك؟ 9 خيارات لأنظمة Windows وMac وLinux، مع المنصات والرخصة ومتطلبات العتاد كما تذكرها الجهات المطوِّرة.`,
+    title: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 11 خيارًا لأنظمة Windows وMac وLinux`,
+    seoTitle: `أفضل 11 تطبيقًا لتوليد الفيديو بالذكاء الاصطناعي المحلي`,
+    intro: `تغطي 11 تطبيقًا الطرق الرئيسية لتوليد مقاطع الفيديو من النصوص أو الصور على حاسوبك: ${reviewLink('sdnext', 'ar')}، ${reviewLink('ai-playground', 'ar')}، ${reviewLink('ia-locale-facile-studio', 'ar')} و${reviewLink('amuse', 'ar')} و${reviewLink('ltx-desktop', 'ar')} و${reviewLink('phosphene', 'ar')} و${reviewLink('phasyn-studio', 'ar')} و${reviewLink('mold', 'ar')} و${reviewLink('guaardvark', 'ar')} و${reviewLink('mix-studio', 'ar')} و${reviewLink('iv-studio', 'ar')}. تخبرك هذه القائمة أيها تختار بحسب نظام التشغيل وبطاقة الرسوميات أو الشريحة، وهي تنقل متطلبات العتاد كما تذكرها كل جهة مطوِّرة بدلًا من حدّ أدنى من عندنا. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بتوليد الفيديو.`,
+    metaDescription: `11 تطبيقًا لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.`,
+    twitterDescription: `أي تطبيق تختار لتوليد مقاطع فيديو على حاسوبك؟ 11 خيارًا لأنظمة Windows وMac وLinux، مع المنصات والرخصة ومتطلبات العتاد كما تذكرها الجهات المطوِّرة.`,
     audience: `من يريدون توليد مقاطع فيديو قصيرة من النصوص أو الصور الثابتة على حاسوب Windows أو Mac أو Linux الخاص بهم، ويحتاجون إلى تطبيق يناسب بطاقة الرسوميات أو الشريحة ومقدار الإعداد الذي يقبلونه`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2630,7 +2884,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: واجهة ويب بسيطة لمسارات الفيديو فوق ComfyUI`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: استوديو أفلام لسطح المكتب بشخصيات متكررة`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: استوديو Windows للصور والفيديو دون عُقد`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `مقارنة الخيارات 9`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: واجهة متصفح للصور والفيديو على أنواع كثيرة من المعالجات الرسومية`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: مثبّت Intel للصور والفيديو والدردشة محليًا`, anchor: 'pick-ai-playground' },
+      { label: `مقارنة الخيارات الـ11`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات توليد الفيديو الـ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2645,7 +2901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `9 تطبيقات لتوليد الفيديو اختيرت بحسب نظام التشغيل وعتاد الرسوميات؛ يُقرأ السعر والمنصات والرخصة من سجل كل تطبيق في الدليل، وتؤخذ أرقام العتاد من صفحات الجهات المطوِّرة نفسها.` },
+          { type: 'one-sentence', text: `11 تطبيقًا لتوليد الفيديو اختيرت بحسب نظام التشغيل وعتاد الرسوميات؛ يُقرأ السعر والمنصات والرخصة من سجل كل تطبيق في الدليل، وتؤخذ أرقام العتاد من صفحات الجهات المطوِّرة نفسها.` },
           { type: 'plain-terms', text: `توليد الفيديو محليًا يعني أن تطبيقًا على حاسوبك يحوّل وصفًا نصيًا أو صورة ثابتة إلى مقطع قصير بنموذج فيديو تنزّله مرة واحدة. التطبيق والنموذج شيئان مختلفان، ولكل نموذج رخصته الخاصة التي قد تقيّد الاستخدام التجاري أو حتى المكان الذي يجوز فيه استخدام المقطع. ويعني «محلي» أن العمل يجري على بطاقة الرسوميات أو الشريحة لديك؛ وبعض تطبيقات الجدول يستدعي نماذج فيديو عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -2655,6 +2911,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `يتطلب الفيديو ذاكرة رسوميات ومساحة قرص كبيرتين، لذلك تنقل هذه القائمة متطلبات الجهات المطوِّرة ولا تضع حدًّا أدنى من عندها.`,
           `لم تشغّل PromptQuorum هذه التطبيقات ولم تقِس أداءها، لذلك لا تقول القائمة شيئًا عن جودة الفيديو أو السرعة.`,
           `على Windows دون ربط عُقد: ${reviewLink('ia-locale-facile-studio', 'ar')}.`,
+          `واجهة متصفح واحدة للصور والفيديو على بطاقات رسوم كثيرة: ${reviewLink('sdnext', 'ar')}.`,
+          `حاسوب Intel Core Ultra أو Arc: ${reviewLink('ai-playground', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2672,6 +2930,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**نموذج لا تطبيق (Wan وLTX وHunyuanVideo):** راجع [Invideo مقابل الفيديو بالذكاء الاصطناعي المحلي](/ar/power-local-llm/local-ai-video-generation-vs-cloud) الذي يقارن نماذج الفيديو المحلية بخدمة سحابية.`,
           `**حاسوب Windows ببطاقة NVIDIA أو Intel Arc دون ربط عُقد:** ${reviewLink('ia-locale-facile-studio', 'ar')}.`,
           `**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لنظام [Windows](/ar/power-local-llm/best-local-video-generation-apps-for-windows).`,
+          `**رسوم NVIDIA أو AMD أو Intel أو Apple وواجهة متصفح واحدة للصور والفيديو:** ${reviewLink('sdnext', 'ar')}.`,
+          `**حاسوب Intel Core Ultra أو Arc مع الصور والفيديو والدردشة في تطبيق واحد:** ${reviewLink('ai-playground', 'ar')}.`,
         ],
       },
       pick_amuse: {
@@ -2755,9 +3015,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كانت بطاقتك من AMD أو كنت على Mac أو Linux، أو إن اشترطت المصدر المفتوح. يذكر المطوّر 6 GB من ذاكرة الفيديو و16 GB من الذاكرة و40 GB على القرص حدًا أدنى. التطبيق حديث جدًا ويطوّره شخص واحد، والإصدار المجاني يتصل بخادم تراخيص.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: واجهة متصفح للصور والفيديو على أنواع كثيرة من المعالجات الرسومية`,
+        content: [
+          `**SD.Next واجهة ويب مجانية ومفتوحة المصدر تنشئ الصور والفيديو وتعدّلها بنماذج الانتشار على جهازك.** بحسب [المستودع](https://github.com/vladmandic/sdnext) تغطي عتاد NVIDIA وAMD وIntel وApple، وأضافت خلفية Vulkan في ديسمبر 2026، وتشمل إعادة رسم أجزاء الصورة وControlNet وLoRA. يثبتها مشغّل على Windows، وملف الترخيص يذكر Apache-2.0.`,
+          `${factsLine('sdnext', 'ar', LABELS.ar)}`,
+          `تجاوزها إذا أردت تطبيقًا بسيطًا جدًا: فهي واجهة ويب كاملة، وعلى Linux وmacOS تستنسخ المستودع وتشغّل سكربتًا. لا تذكر الوثائق حدًا أدنى لذاكرة الفيديو، ويحتاج مشغّل Windows إلى 6 GB أو أكثر من المساحة الحرة قبل النماذج، ولكل نموذج ترخيصه.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: مثبّت Intel للصور والفيديو والدردشة محليًا`,
+        content: [
+          `**AI Playground تطبيق سطح مكتب مجاني من Intel بترخيص MIT ينشئ الصور والفيديو ويشغّل الدردشة على حاسوبك.** بحسب [README](https://github.com/intel/AI-Playground) يُثبَّت بمثبّت Windows، مع حزمة Linux تجريبية، ويوفر نماذج صور مثل SDXL وFlux.1 وZ-Image ونماذج فيديو مثل LTX وWan.`,
+          `${factsLine('ai-playground', 'ar', LABELS.ar)}`,
+          `تجاوزه إذا لم يكن لديك عتاد Intel مدعوم: يذكر README شريحة Core Series 3 بذاكرة 12 GB لوضع Essentials، ومعالج Core Ultra أو بطاقة Arc بذاكرة فيديو 8 GB على الأقل لوضع Studio. البرنامج في مرحلة تجريبية، ويوصى له بمساحة 82 GB أو أكثر، وفيه نماذج سحابية اختيارية تضيفها بمفاتيحك، ولكل نموذج ترخيصه.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات 9`,
+        title: `مقارنة الخيارات الـ11`,
         content: `اقرأ الصف لمقارنة تطبيق واحد، أو العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. تأتي جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2831,6 +3109,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ملف README الخاص بـIV Studio](https://github.com/hollisorg/iv-studio): المنصات والعتاد والتصيير السحابي وشروط MiniMax.`,
           `ملفات README الخاصة بـ[NodeTool](https://github.com/nodetool-ai/nodetool) و[ArcReel](https://github.com/ArcReel/ArcReel) و[LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) و[CozyClay](https://github.com/HaD0Yun/CozyClay) و[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) و[Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): المزوّدون عبر الإنترنت ومفاتيحهم والمحركات المحلية الاختيارية.`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي من PromptQuorum](/ar/directory): السجلات التي تقرؤها هذه الصفحة.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): ملف README وموقع المشروع: المنصات والعتاد وطريقة التثبيت والترخيص.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground): ملف README وموقع المشروع: المنصات والعتاد وطريقة التثبيت والترخيص.`,
         ],
       },
       relatedReading: {
@@ -2849,8 +3129,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات لأنظمة Windows وMac وLinux`,
-      description: `9 تطبيقات لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.`,
+      headline: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 11 خيارًا لأنظمة Windows وMac وLinux`,
+      description: `11 تطبيقًا لتوليد الفيديو بالذكاء الاصطناعي المحلي على Windows وMac وLinux: Amuse وLTX Desktop وPhosphene وMold. المنصات والرخصة والعتاد.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2870,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات لأنظمة Windows وMac وLinux`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات توليد الفيديو بالذكاء الاصطناعي المحلي: 11 خيارًا لأنظمة Windows وMac وLinux`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },
@@ -2882,11 +3162,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `로컬 AI 영상 생성 앱 추천 9선: Windows, Mac, Linux용`,
-    seoTitle: `로컬 AI 영상 생성 앱 추천 9선: PC와 Mac용`,
-    intro: `앱 9종이 텍스트나 이미지로 내 컴퓨터에서 영상 클립을 만드는 주요 방식을 다룹니다. ${reviewLink('ia-locale-facile-studio', 'ko')}, ${reviewLink('amuse', 'ko')}, ${reviewLink('ltx-desktop', 'ko')}, ${reviewLink('phosphene', 'ko')}, ${reviewLink('phasyn-studio', 'ko')}, ${reviewLink('mold', 'ko')}, ${reviewLink('guaardvark', 'ko')}, ${reviewLink('mix-studio', 'ko')}, ${reviewLink('iv-studio', 'ko')}입니다. 이 목록은 운영체제와 그래픽 카드나 칩에 따라 어떤 앱을 고를지 알려 드리며, 자체 최소 사양을 만들지 않고 각 제작사가 밝힌 하드웨어 요건을 그대로 옮깁니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 영상 생성 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
-    metaDescription: `내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 9종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.`,
-    twitterDescription: `내 컴퓨터에서 영상 클립을 만들려면 어떤 앱을 고를까요? Windows, Mac, Linux용 9종을 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건과 함께 정리했습니다.`,
+    title: `로컬 AI 영상 생성 앱 추천 11선: Windows, Mac, Linux용`,
+    seoTitle: `로컬 AI 영상 생성 앱 추천 11선: PC와 Mac용`,
+    intro: `앱 11종이 텍스트나 이미지로 내 컴퓨터에서 영상 클립을 만드는 주요 방식을 다룹니다. ${reviewLink('sdnext', 'ko')}, ${reviewLink('ai-playground', 'ko')}, ${reviewLink('ia-locale-facile-studio', 'ko')}, ${reviewLink('amuse', 'ko')}, ${reviewLink('ltx-desktop', 'ko')}, ${reviewLink('phosphene', 'ko')}, ${reviewLink('phasyn-studio', 'ko')}, ${reviewLink('mold', 'ko')}, ${reviewLink('guaardvark', 'ko')}, ${reviewLink('mix-studio', 'ko')}, ${reviewLink('iv-studio', 'ko')}입니다. 이 목록은 운영체제와 그래픽 카드나 칩에 따라 어떤 앱을 고를지 알려 드리며, 자체 최소 사양을 만들지 않고 각 제작사가 밝힌 하드웨어 요건을 그대로 옮깁니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 영상 생성 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
+    metaDescription: `내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 11종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.`,
+    twitterDescription: `내 컴퓨터에서 영상 클립을 만들려면 어떤 앱을 고를까요? Windows, Mac, Linux용 11종을 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건과 함께 정리했습니다.`,
     audience: `내 Windows PC, Mac, Linux 컴퓨터에서 텍스트나 정지 이미지로 짧은 영상 클립을 만들고 싶고, 내 그래픽 카드나 칩과 감수할 수 있는 설정의 양에 맞는 앱이 필요한 분`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -2928,7 +3208,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('mix-studio').name}: ComfyUI 위에서 영상 워크플로를 쓰는 간단한 웹 화면`, anchor: 'pick-mix-studio' },
       { label: `${toolOf('iv-studio').name}: 반복 등장하는 캐릭터를 쓰는 데스크톱 영화 스튜디오`, anchor: 'pick-iv-studio' },
       { label: `${toolOf('ia-locale-facile-studio').name}: 노드 없이 이미지와 영상을 만드는 Windows 스튜디오`, anchor: 'pick-ia-locale-facile-studio' },
-      { label: `추천 9선 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('sdnext').name}: 다양한 GPU에서 쓰는 이미지·영상 브라우저 인터페이스`, anchor: 'pick-sdnext' },
+      { label: `${toolOf('ai-playground').name}: Intel의 로컬 이미지·영상·채팅 설치 프로그램`, anchor: 'pick-ai-playground' },
+      { label: `추천 11선 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 영상 생성 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2943,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `영상 생성 앱 9종을 운영체제와 그래픽 하드웨어로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 오고 하드웨어 수치는 제작사의 페이지에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `영상 생성 앱 11종을 운영체제와 그래픽 하드웨어로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 오고 하드웨어 수치는 제작사의 페이지에서 가져왔습니다.` },
           { type: 'plain-terms', text: `로컬 영상 생성은 내 컴퓨터의 앱이 한 번 내려받은 영상 모델로 텍스트 프롬프트나 정지 이미지를 짧은 클립으로 바꾸는 것입니다. 앱과 모델은 서로 다른 것이며, 모델마다 고유한 라이선스가 있어 상업적 사용이나 클립을 쓸 수 있는 지역이 제한될 수 있습니다. “로컬”은 작업이 내 그래픽 카드나 칩에서 이루어진다는 뜻이고, 표의 일부 앱은 온라인 영상 모델을 호출하므로 실행 방식 열을 확인하십시오.` },
         ],
         items: [
@@ -2953,6 +3235,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `영상은 그래픽 메모리와 디스크 공간을 많이 쓰므로 이 목록은 제작사가 밝힌 요건을 옮길 뿐 자체 최소 사양을 만들지 않습니다.`,
           `PromptQuorum은 이 앱들을 실행하거나 성능을 측정하지 않았으므로 이 목록은 영상 품질이나 속도에 대해 아무 말도 하지 않습니다.`,
           `Windows에서 노드 연결 없이: ${reviewLink('ia-locale-facile-studio', 'ko')}.`,
+          `여러 그래픽 카드에서 이미지와 영상을 다루는 하나의 브라우저 화면: ${reviewLink('sdnext', 'ko')}.`,
+          `Intel Core Ultra 또는 Arc PC: ${reviewLink('ai-playground', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2970,6 +3254,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**앱이 아니라 모델(Wan, LTX, HunyuanVideo):** 로컬 영상 모델과 클라우드 서비스를 비교한 [Invideo 대 로컬 AI 영상](/ko/power-local-llm/local-ai-video-generation-vs-cloud)을 보십시오.`,
           `**NVIDIA나 Intel Arc 카드가 있고 노드를 연결하고 싶지 않은 Windows PC:** ${reviewLink('ia-locale-facile-studio', 'ko')}.`,
           `**한 가지 기기만 쓸 때:** [Windows](/ko/power-local-llm/best-local-video-generation-apps-for-windows)에는 자체 추천을 담은 별도 목록이 있습니다.`,
+          `**NVIDIA, AMD, Intel, Apple 그래픽에서 하나의 브라우저 화면으로 이미지와 영상을 만들려면:** ${reviewLink('sdnext', 'ko')}.`,
+          `**Intel Core Ultra 또는 Arc PC에서 이미지, 영상, 채팅을 한 앱으로:** ${reviewLink('ai-playground', 'ko')}.`,
         ],
       },
       pick_amuse: {
@@ -3053,9 +3339,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `AMD 그래픽카드, Mac, Linux를 쓰거나 오픈소스가 필수라면 적합하지 않습니다. 개발사는 최소 VRAM 6 GB, RAM 16 GB, 디스크 40 GB를 제시합니다. 매우 새로운 앱으로 한 사람이 만들며, 무료판은 라이선스 서버에 접속합니다.`,
         ],
       },
+      pick_sdnext: {
+        id: 'pick-sdnext',
+        title: `${toolOf('sdnext').name}: 다양한 GPU에서 쓰는 이미지·영상 브라우저 인터페이스`,
+        content: [
+          `**SD.Next는 확산 모델로 내 하드웨어에서 이미지와 영상을 만들고 편집하는 무료 오픈 소스 웹 인터페이스입니다.** [저장소](https://github.com/vladmandic/sdnext)에 따르면 NVIDIA, AMD, Intel, Apple 하드웨어를 지원하고, 2026년 12월에 Vulkan 백엔드를 추가했으며, 인페인팅, ControlNet, LoRA를 제공합니다. Windows에서는 런처가 설치를 맡고, 라이선스 파일은 Apache-2.0입니다.`,
+          `${factsLine('sdnext', 'ko', LABELS.ko)}`,
+          `아주 단순한 앱을 원한다면 건너뛰십시오. 기능이 많은 웹 인터페이스이며 Linux와 macOS에서는 저장소를 복제해 스크립트를 실행해야 합니다. 문서에는 최소 VRAM이 명시되어 있지 않고, Windows 런처는 모델을 제외하고 6 GB 이상의 디스크 여유 공간이 필요하며, 모델마다 라이선스가 따로 있습니다.`,
+        ],
+      },
+      pick_ai_playground: {
+        id: 'pick-ai-playground',
+        title: `${toolOf('ai-playground').name}: Intel의 로컬 이미지·영상·채팅 설치 프로그램`,
+        content: [
+          `**AI Playground는 내 PC에서 이미지와 영상을 만들고 채팅을 실행하는 Intel의 MIT 라이선스 무료 데스크톱 앱입니다.** [README](https://github.com/intel/AI-Playground)에 따르면 Windows 설치 프로그램으로 설치하며 Linux 패키지는 실험 단계이고, SDXL, Flux.1, Z-Image 같은 이미지 모델과 LTX, Wan 같은 영상 모델을 제공합니다.`,
+          `${factsLine('ai-playground', 'ko', LABELS.ko)}`,
+          `지원되는 Intel 하드웨어가 없다면 건너뛰십시오. README는 Essentials 모드에 12 GB 메모리의 Core Series 3 칩을, Studio 모드에 Core Ultra 프로세서 또는 VRAM 8 GB 이상의 Arc 카드를 적고 있습니다. 베타 소프트웨어이며 82 GB 이상의 디스크 공간을 권장하고, 자신의 키로 추가하는 선택형 클라우드 모델이 있으며, 모델마다 라이선스가 따로 있습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 9선 비교`,
+        title: `추천 11선 비교`,
         content: `한 앱을 비교하려면 행을, 한 항목을 비교하려면 열을 읽으십시오. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3129,6 +3433,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[IV Studio README](https://github.com/hollisorg/iv-studio): 플랫폼, 하드웨어, 클라우드 렌더링, MiniMax 약관.`,
           `[NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage), [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI)의 README: 온라인 제공업체, 제공업체 키, 선택적 로컬 엔진.`,
           `[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory): 이 페이지가 읽어 오는 기록.`,
+          `[SD.Next README](https://github.com/vladmandic/sdnext): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.`,
+          `[AI Playground README](https://github.com/intel/AI-Playground): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.`,
         ],
       },
       relatedReading: {
@@ -3147,8 +3453,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 영상 생성 앱 추천 9선: Windows, Mac, Linux용`,
-      description: `내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 9종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.`,
+      headline: `로컬 AI 영상 생성 앱 추천 11선: Windows, Mac, Linux용`,
+      description: `내 컴퓨터에서 영상을 만드는 로컬 AI 영상 생성 앱 11종: Amuse, LTX Desktop, Phosphene, Mold 등. 플랫폼, 라이선스, 제작사가 밝힌 하드웨어 요건을 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-video-generation-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3168,7 +3474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 영상 생성 앱 추천 9선: Windows, Mac, Linux용`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-video-generation-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 영상 생성 앱 추천 11선: Windows, Mac, Linux용`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-video-generation-apps' },
       ],
     },
   },

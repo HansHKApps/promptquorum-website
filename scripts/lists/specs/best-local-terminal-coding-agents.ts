@@ -11,11 +11,11 @@ import { copy as ko } from './best-local-terminal-coding-agents/ko'
 // List #20 (wave 1): terminal coding agents. Question answered: "which terminal / command-line coding agent do I pick to run with local models?"
 // Editor plugins (VS Code, JetBrains, Neovim) are the separate list best-local-ai-code-assistants; general-purpose agents are best-local-ai-agents.
 export const en: ListCopy = {
-  title: 'Best Local Terminal Coding Agents: 8 Picks for the Command Line',
-  seoTitle: 'Best Local Terminal Coding Agents: 8 Picks for the CLI',
-  metaDescription: 'Eight terminal coding agents that work with local models: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI and more. Price, platforms, licence.',
-  twitterDescription: 'Which terminal coding agent should you run with local models? Eight picks by ecosystem and need, with price, platforms and licence from the app records.',
-  intro: 'Eight terminal coding agents cover most ways to run an agent from the command line with a local model: {app:nanocoder}, {app:codex-cli}, {app:crush}, {app:pi-coding-agent}, {app:github-copilot-cli-local}, {app:openjet}, {app:mercury-cli} and {app:gptme}. This list tells you which one to pick for the ecosystem you already use and for how much control you want over what the agent may do. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps in the terminal coding agents category. Editor plugins have their own list.',
+  title: 'Best Local Terminal Coding Agents: 10 Picks for the Command Line',
+  seoTitle: 'Best Local Terminal Coding Agents: 10 Picks for the CLI',
+  metaDescription: 'Ten terminal coding agents that work with local models: Nanocoder, Codex CLI, Crush, Pi, GitHub Copilot CLI and more. Price, platforms, licence.',
+  twitterDescription: 'Which terminal coding agent should you run with local models? Ten picks by ecosystem and need, with price, platforms and licence from the app records.',
+  intro: 'Ten terminal coding agents cover most ways to run an agent from the command line with a local model: {app:nanocoder}, {app:codex-cli}, {app:crush}, {app:pi-coding-agent}, {app:github-copilot-cli-local}, {app:openjet}, {app:mercury-cli} and {app:gptme}. This list tells you which one to pick for the ecosystem you already use and for how much control you want over what the agent may do. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps in the terminal coding agents category. Editor plugins have their own list. {app:fast-agent} is another pick, for MCP tools and a short route to llama.cpp. {app:fx} is also a pick, for a small native binary that can use Ollama.',
   audience: 'Developers who want a command-line coding agent that can work with a model on their own computer instead of only a hosted service',
   readTime: '8 min read',
   primaryTerm: 'local terminal coding agents',
@@ -33,7 +33,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight terminal coding agents that can use local models are picked by ecosystem and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten terminal coding agents that can use local models are picked by ecosystem and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'A terminal coding agent is a program you run in a command-line window: it reads your project, edits files and runs commands for you, using an AI model. “Local” means the model runs on your own computer, for example through Ollama; most of these agents can also use hosted models, so check the Runs column.',
     items: [
       'Built around local models, free and MIT-licensed: {app:nanocoder}.',
@@ -41,6 +41,8 @@ export const en: ListCopy = {
       'Terminal app with project-wide modes: {app:crush}. Minimal agent you extend yourself: {app:pi-coding-agent}.',
       'Local model served to other agents: {app:openjet}. Built-in local engine and no account: {app:mercury-cli}. Terminal agent that also browses: {app:gptme}.',
       'Agents edit files and run commands: start in a project folder or container and read each tool’s approval modes.',
+      'MCP tools and a one-command connection to llama.cpp: {app:fast-agent}.',
+      'A small native binary that can use Ollama: {app:fx}.',
     ],
   },
   which: {
@@ -53,6 +55,8 @@ export const en: ListCopy = {
       '**A terminal app with project-wide modes:** {app:crush}. **A minimal agent you extend yourself:** {app:pi-coding-agent}.',
       '**A local model served to Claude Code or Codex:** {app:openjet}. **A built-in llama.cpp engine and no account:** {app:mercury-cli}.',
       '**One agent for code, shell commands and browsing:** {app:gptme}.',
+      '**MCP tools and a running llama.cpp server:** {app:fast-agent}.',
+      '**A small native agent with no runtime to install:** {app:fx}.',
       '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac), [Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows) and [open-source tools](/power-local-llm/best-local-terminal-coding-agents-open-source).',
     ],
   },
@@ -113,9 +117,23 @@ export const en: ListCopy = {
       why: '**gptme is a free, MIT-licensed agent that lives in your terminal, edits code, runs shell commands and can drive a browser.** Its [site](https://gptme.org) lists a terminal UI, a web UI, a desktop app and editor integration, and says you can point it at a local model.',
       skip: 'Skip it if you want strong isolation: its [security page](https://gptme.org/docs/security.html) says it asks before running tools by default but that the optional OS sandbox is not widely used yet, and that the `-y` flag and non-interactive runs skip the questions.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'Apache-2.0 Agent With MCP and a llama.cpp Route',
+      bestFor: 'MCP tools, llama.cpp users',
+      why: '**fast-agent is a free, Apache-2.0 terminal agent and MCP client that connects to a running llama.cpp server with one command.** According to its [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), `fast-agent local` finds the server and connects to the loaded model without a config file.',
+      skip: 'Skip it if you do not want a Python tool, or if you want a documented permission barrier: the [installation guide](https://fast-agent.ai/getting_started/installation/) asks for Python 3.12 or newer and uv, and the [configuration reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) says Code Mode sandbox file operations with local shell access run without tool permission prompts.',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs’ Small Native Agent',
+      bestFor: 'Small binary, Ollama users',
+      why: '**fx is a free, Apache-2.0 coding agent from Vercel Labs that ships as one native binary and can use local models through Ollama.** Its [README](https://github.com/vercel-labs/fx#readme) says it is written in Zig with no runtime to install, and the [connection guide](https://fx.sh/docs/configure-fx/custom-model-connections) shows an Ollama setup.',
+      skip: 'Skip it if you need a stable release or want to approve every action: the project marks fx as experimental, and its default `auto` mode runs routine work without asking and has a model check other actions. The [permissions page](https://fx.sh/docs/configure-fx/permissions) describes the `ask` mode.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -137,7 +155,7 @@ export const en: ListCopy = {
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record, and the table reads them from there. The text of each pick names the maker’s own page for the claims that matter, such as local-model support, permissions and usage metrics.',
       'PromptQuorum did not run or benchmark these agents for this list, so it makes no claim about answer quality, speed or how well an agent works with a given model. Setup details come from each maker’s README, site or documentation.',
-      'An app is only listed with its own PromptQuorum review. The eight picks were chosen from reviewed, non-archived apps with an update within three months of writing; apps with no dated update are shown without a date, never as “no update”.',
+      'An app is only listed with its own PromptQuorum review. The ten picks were chosen from reviewed, non-archived apps with an update within three months of writing; apps with no dated update are shown without a date, never as “no update”.',
     ],
   },
   mistakes: {
@@ -155,11 +173,11 @@ export const en: ListCopy = {
     title: 'Frequently Asked Questions',
     faqs: [
       { q: 'What is the best local terminal coding agent?', a: 'It depends on the ecosystem you already use. Nanocoder is the free, MIT-licensed agent that works with local models; Codex CLI and GitHub Copilot CLI suit people already on those services; Crush, Pi, OpenJet, Mercury CLI and gptme cover other needs. PromptQuorum has not benchmarked them, so there is no single winner.' },
-      { q: 'Which of these agents are free?', a: 'Nanocoder, Crush, Pi, OpenJet, Mercury CLI and gptme are listed as free. Codex CLI and GitHub Copilot CLI are listed as freemium: hosted use needs a ChatGPT plan, an API key or a Copilot subscription. Check each review for limits and optional paid parts.' },
-      { q: 'Can these agents run on local models?', a: 'Yes, according to the makers’ own pages each of the eight can be pointed at a local model, and they describe how: Codex CLI uses its `--oss` flag, GitHub Copilot CLI a bring-your-own-key setup, Mercury CLI a built-in llama.cpp engine. The Runs column shows Hybrid when an agent can also use hosted models.' },
+      { q: 'Which of these agents are free?', a: 'Nanocoder, Crush, Pi, OpenJet, Mercury CLI and gptme are listed as free. Codex CLI and GitHub Copilot CLI are listed as freemium: hosted use needs a ChatGPT plan, an API key or a Copilot subscription. Check each review for limits and optional paid parts. fast-agent and fx are listed as free too.' },
+      { q: 'Can these agents run on local models?', a: 'Yes, according to the makers’ own pages each of the ten can be pointed at a local model, and they describe how: Codex CLI uses its `--oss` flag, GitHub Copilot CLI a bring-your-own-key setup, Mercury CLI a built-in llama.cpp engine. The Runs column shows Hybrid when an agent can also use hosted models.' },
       { q: 'What is the difference between a terminal coding agent and an editor plugin?', a: 'A terminal agent works from a command-line window on your project folder: it reads files, edits them and runs commands. An editor plugin lives inside VS Code, JetBrains or another editor and adds completion, chat or an agent panel. See [Best Local AI Code Assistants](/power-local-llm/best-local-ai-code-assistants) for the editor side.' },
       { q: 'Can I run Claude Code with a local model?', a: 'Claude Code is not one of the picks. OpenJet’s site says its server implements the Anthropic Messages API that Claude Code uses, and the [claude-code-local review](/power-local-llm/claude-code-local-review) covers a separate local server for Claude Code. Compatibility depends on versions, so read each project’s page first.' },
-      { q: 'Where is Aider?', a: 'Aider has its own [review](/power-local-llm/aider-review) and a row in the table, which shows its last update date and a warning when that date is more than three months old. It is not one of the eight picks, which were chosen from apps with an update within three months of writing.' },
+      { q: 'Where is Aider?', a: 'Aider has its own [review](/power-local-llm/aider-review) and a row in the table, which shows its last update date and a warning when that date is more than three months old. It is not one of the ten picks, which were chosen from apps with an update within three months of writing.' },
       { q: 'Is it safe to let an agent run commands on my computer?', a: 'It depends on how you set it up. These agents edit files and run shell commands, so choose an approval mode that asks first, work in a project folder or container, keep the project under version control and read each agent’s own security notes. This is general information, not a guarantee of safety.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
@@ -170,6 +188,8 @@ export const en: ListCopy = {
       'Each app’s official website, README or documentation, linked from its PromptQuorum review.',
       'Primary pages cited in the picks and mistakes: [Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme), [Codex CLI README](https://github.com/openai/codex#readme), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Crush README](https://github.com/charmbracelet/crush#readme), [Crush usage metrics](https://next-docs.charm.land/crush/advanced/metrics.html), [Pi site](https://pi.dev), [Pi README](https://github.com/earendil-works/pi#readme), [Ollama: Pi](https://docs.ollama.com/integrations/pi), [GitHub Copilot CLI bring-your-own-key docs](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/use-byok-models), [GitHub Copilot CLI README](https://github.com/github/copilot-cli#readme), [OpenJet site](https://www.openjet.dev), [Mercury CLI site](https://mercury-cli.ai), [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [gptme site](https://gptme.org), [gptme security page](https://gptme.org/docs/security.html).',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

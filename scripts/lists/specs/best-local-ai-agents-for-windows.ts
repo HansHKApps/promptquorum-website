@@ -145,7 +145,7 @@ export const en: ListCopy = {
       '**Read a PowerShell one-liner before you run it.** Atomic Agent, Local Operator and CoWork OS document commands that download and run a script; open the script first, or use the release download instead.',
       '**Decide how much it may do on its own.** Compare the permission settings: Abu’s Request Approval default, Atomic Agent’s approval ladder and bypass mode, Local Operator’s Ask and Auto modes, CoWork OS’s four access profiles, Zeraix’s four approval modes and Aiden’s risk-tiered approvals.',
       '**Check where the model runs.** The Runs column shows Local or Hybrid, and a hybrid agent can send your text to a hosted model; Zeraix’s README recommends 16 GB or more, and Atomic Agent’s README says anonymous usage analytics is on by default.',
-      '**Read the update date and the licence.** An app with no update for more than three months carries a warning on its tile and, for the picks, on this page; licences range from Apache-2.0 and MIT to AGPL-3.0, and two picks are closed source.',
+      '**Read the update date and the licence.** An app with no update for more than three months carries a warning on its tile and, for the picks, on this page; licences range from Apache-2.0 and MIT to AGPL-3.0, and three picks are closed source.',
     ],
   },
   all: {

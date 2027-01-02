@@ -182,6 +182,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "Building and running your own agents"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "Agents and small apps in containers"
     }
   ],
   "de": [
@@ -224,6 +228,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "Eigene Agenten bauen und ausführen"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "Agenten und kleine Apps in Containern"
     }
   ],
   "fr": [
@@ -266,6 +274,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "Créer et exécuter vos propres agents"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "Agents et petites applis en conteneurs"
     }
   ],
   "ja": [
@@ -308,6 +320,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "自分のエージェントを作って実行"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "コンテナで動くエージェントと小さなアプリ"
     }
   ],
   "zh": [
@@ -350,6 +366,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "搭建并运行自己的智能体"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "在容器中运行智能体和小应用"
     }
   ],
   "es": [
@@ -392,6 +412,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "Crear y ejecutar tus agentes"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "Agentes y apps pequeñas en contenedores"
     }
   ],
   "pt": [
@@ -434,6 +458,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "Criar e rodar seus agentes"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "Agentes e pequenos apps em contêineres"
     }
   ],
   "ar": [
@@ -476,6 +504,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "بناء وكلائك وتشغيلهم"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "وكلاء وتطبيقات صغيرة داخل حاويات"
     }
   ],
   "ko": [
@@ -518,6 +550,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "penguinharness",
       "bestFor": "나만의 에이전트 만들고 실행"
+    },
+    {
+      "slug": "sandboxd",
+      "bestFor": "컨테이너에서 에이전트와 작은 앱 실행"
     }
   ]
 }
@@ -534,11 +570,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation`,
-    seoTitle: `Best Local AI Agents: 10 Picks for Tasks and Automation`,
-    intro: `Ten apps cover most ways to let a local AI agent do multi-step tasks on your own computer or server: ${reviewLink('penguinharness', 'en')}, ${reviewLink('voik', 'en')}, ${reviewLink('kruvo', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('eigent', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('agenvoy', 'en')}, ${reviewLink('agent-zero', 'en')}, ${reviewLink('capka', 'en')} and ${reviewLink('deerflow', 'en')}. This list tells you which one to pick, where it runs and how much it may do on its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged autonomous agents.`,
-    metaDescription: `Ten local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.`,
-    twitterDescription: `Which local AI agent should you pick? Ten apps for multi-step tasks on your computer or server, with platforms, price, licence and the approval and sandbox behaviour the makers document.`,
+    title: `Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation`,
+    seoTitle: `Best Local AI Agents: 11 Picks for Tasks and Automation`,
+    intro: `Eleven apps cover most ways to let a local AI agent do multi-step tasks on your own computer or server: ${reviewLink('sandboxd', 'en')}, ${reviewLink('penguinharness', 'en')}, ${reviewLink('voik', 'en')}, ${reviewLink('kruvo', 'en')}, ${reviewLink('abu', 'en')}, ${reviewLink('eigent', 'en')}, ${reviewLink('local-by-base-compute', 'en')}, ${reviewLink('agenvoy', 'en')}, ${reviewLink('agent-zero', 'en')}, ${reviewLink('capka', 'en')} and ${reviewLink('deerflow', 'en')}. This list tells you which one to pick, where it runs and how much it may do on its own. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged autonomous agents.`,
+    metaDescription: `Eleven local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.`,
+    twitterDescription: `Which local AI agent should you pick? Eleven apps for multi-step tasks on your computer or server, with platforms, price, licence and the approval and sandbox behaviour the makers document.`,
     audience: `People who want an agent that carries out multi-step tasks on their own computer or server, and want to know what each one may touch`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -581,7 +617,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: Long-Task Agent Harness With Sub-Agents`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: Voice Agent That Works With Your Own Ollama Model or Cloud Key`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: Open Agent Workbench for Your Own or Cloud Models`, anchor: 'pick-penguinharness' },
-      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: Self-Hosted Agents and Apps in Separate Containers`, anchor: 'pick-sandboxd' },
+      { label: `Comparison of the 11 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Local AI Agent Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -596,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ten local AI agents are picked by where they run and how much they may do on their own, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Eleven local AI agents are picked by where they run and how much they may do on their own, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. “Local” means the app runs on your own computer or server and can use a model you host. Many also offer hosted models, so check the Runs column.` },
         ],
         items: [
@@ -607,6 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Operating apps by voice with your own Ollama model or cloud key: ${reviewLink('voik', 'en')} (closed source, paid after 7 days).`,
           `Coding agents, browser agents and personal assistants are separate jobs; the code guide and the assistants list cover them.`,
           `Building your own agents on a model you choose: ${reviewLink('penguinharness', 'en')}.`,
+          `Scheduled agents and small apps, each in its own container: ${reviewLink('sandboxd', 'en')}.`,
         ],
       },
       whichApp: {
@@ -623,6 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**You want to speak a task and choose the model yourself, including a local Ollama model:** ${reviewLink('voik', 'en')}.`,
           `**Your own agents with browser and desktop control:** ${reviewLink('penguinharness', 'en')}.`,
           `**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) and [open-source agents](/power-local-llm/best-local-ai-agents-open-source).`,
+          `**Agents and small apps that each run in their own Docker container:** ${reviewLink('sandboxd', 'en')}.`,
         ],
       },
       pick_kruvo: {
@@ -715,9 +754,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy on the maker’s site or repository (read on 2 January 2027), and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: Self-Hosted Agents and Apps in Separate Containers`,
+        content: [
+          `**sandboxd is a free, MIT-licensed tool that, according to its [README](https://github.com/tastyeffectco/sandboxd), runs AI agents and builds apps in separate containers on your own computer or server.** Agents can run jobs on a schedule, and you can connect Ollama, LM Studio or other compatible endpoints. The one-command install needs Docker with Compose and git, and there are desktop preview builds for macOS and Windows.`,
+          `${factsLine('sandboxd', 'en', LABELS.en)}`,
+          `Skip it if you do not want Docker or need a locked-down setup out of the box: the README says API authentication is off by default and the isolation is by containers, not virtual machines. The engine mounts the Docker socket, self-hosted installs send anonymous telemetry unless you switch it off, and the project calls its desktop builds unsigned previews.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 10 Picks`,
+        title: `Comparison of the 11 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -771,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `How should I handle API keys for a local AI agent?`, a: `Where the provider allows it, use a separate key with a spending limit for each agent, and never paste a key that also protects other services. Agenvoy’s README says keys sit in the operating system keychain, and Kruvo’s privacy policy says model keys stay in a local store on your computer; these are the makers’ statements, and PromptQuorum has not checked them. A hosted model still receives the text, and sometimes screenshots, that you send it.` },
           { q: `Can I run a local AI agent on my own server, and what hardware does it need?`, a: `Yes: Agent Zero and DeerFlow run in Docker, Capka needs a Linux server with Docker, and Agenvoy runs as one binary on macOS or Linux. Most picks state no fixed minimum because the model you choose decides it, and DeerFlow’s and Capka’s documentation list server sizes. If you connect a hosted model with your own key, the model work moves to that provider.` },
           { q: `Does a local AI agent send my data anywhere?`, a: `It can. The Runs column shows Local or Hybrid; among the picks only Local by Base Compute is listed as Local, and even it offers optional cloud models and a web search that goes through a third party. A hybrid agent can use a hosted model, which receives the text you send it, and web search, chat channels and connected accounts send data to those services, so read the data section of an app’s review before you connect real files.` },
-          { q: `Do local AI agents cost money, and does PromptQuorum earn from these links?`, a: `Nine of the ten picks show a free or free-to-start price in the facts under each pick. Kruvo’s maker says the local app is free, Local by Base Compute’s maker says it has no account and no per-token cost, and the other seven carry open-source licences (MIT, Apache-2.0 or AGPL-3.0). A hosted model bills by use, a server costs money, and Kruvo and Eigent offer paid plans, while Abu’s README says its Enterprise edition requires a licence. PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission. Voik is closed source and, with your own AI, is paid after 7 free days.` },
+          { q: `Do local AI agents cost money, and does PromptQuorum earn from these links?`, a: `Ten of the eleven picks show a free or free-to-start price in the facts under each pick. Kruvo’s maker says the local app is free, Local by Base Compute’s maker says it has no account and no per-token cost, and the other eight carry open-source licences (MIT, Apache-2.0 or AGPL-3.0). A hosted model bills by use, a server costs money, and Kruvo and Eigent offer paid plans, while Abu’s README says its Enterprise edition requires a licence. PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission. Voik is closed source and, with your own AI, is paid after 7 free days.` },
         ],
       },
       sources: {
@@ -805,8 +853,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation`,
-      description: `Ten local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.`,
+      headline: `Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation`,
+      description: `Eleven local AI agents that do multi-step tasks on your computer or server: Kruvo, Abu, Eigent, Agent Zero, Capka and more. Platforms, price, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -826,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -838,11 +886,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Beste lokale KI-Agenten: 10 Empfehlungen für mehrstufige Aufgaben und Automatisierung`,
-    seoTitle: `Beste lokale KI-Agenten: 10 Empfehlungen für Aufgaben`,
-    intro: `Zehn Apps decken die meisten Wege ab, einen lokalen KI-Agenten mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigen zu lassen: ${reviewLink('penguinharness', 'de')}, ${reviewLink('voik', 'de')}, ${reviewLink('kruvo', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('eigent', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('agenvoy', 'de')}, ${reviewLink('agent-zero', 'de')}, ${reviewLink('capka', 'de')} und ${reviewLink('deerflow', 'de')}. Diese Liste sagt Ihnen, welchen Agenten Sie wählen sollten, wo er läuft und wie viel er allein tun darf. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Autonome Agenten“ auf.`,
-    metaDescription: `Zehn lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.`,
-    twitterDescription: `Welchen lokalen KI-Agenten sollten Sie wählen? Zehn Apps für mehrstufige Aufgaben auf Ihrem Computer oder Server, mit Plattformen, Preis, Lizenz sowie dem Freigabe- und Sandbox-Verhalten laut Herstellerdokumentation.`,
+    title: `Beste lokale KI-Agenten: 11 Empfehlungen für mehrstufige Aufgaben und Automatisierung`,
+    seoTitle: `Beste lokale KI-Agenten: 11 Empfehlungen für Aufgaben`,
+    intro: `Elf Apps decken die meisten Wege ab, einen lokalen KI-Agenten mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigen zu lassen: ${reviewLink('sandboxd', 'de')}, ${reviewLink('penguinharness', 'de')}, ${reviewLink('voik', 'de')}, ${reviewLink('kruvo', 'de')}, ${reviewLink('abu', 'de')}, ${reviewLink('eigent', 'de')}, ${reviewLink('local-by-base-compute', 'de')}, ${reviewLink('agenvoy', 'de')}, ${reviewLink('agent-zero', 'de')}, ${reviewLink('capka', 'de')} und ${reviewLink('deerflow', 'de')}. Diese Liste sagt Ihnen, welchen Agenten Sie wählen sollten, wo er läuft und wie viel er allein tun darf. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag „Autonome Agenten“ auf.`,
+    metaDescription: `Elf lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.`,
+    twitterDescription: `Welchen lokalen KI-Agenten sollten Sie wählen? Elf Apps für mehrstufige Aufgaben auf Ihrem Computer oder Server, mit Plattformen, Preis, Lizenz sowie dem Freigabe- und Sandbox-Verhalten laut Herstellerdokumentation.`,
     audience: `Menschen, die einen Agenten suchen, der mehrstufige Aufgaben auf dem eigenen Computer oder Server erledigt, und wissen wollen, worauf er zugreifen darf`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -885,7 +933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: Agenten-Rahmen für lange Aufgaben mit Unteragenten`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: Sprachagent für Ihr eigenes Ollama-Modell oder Ihren Cloud-Schlüssel`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: Offene Agenten-Werkbank für eigene oder Cloud-Modelle`, anchor: 'pick-penguinharness' },
-      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: Selbst gehostete Agenten und Apps in getrennten Containern`, anchor: 'pick-sandboxd' },
+      { label: `Vergleich der 11 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Apps für lokale KI-Agenten im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -900,7 +949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Zehn lokale KI-Agenten, ausgewählt danach, wo sie laufen und wie viel sie allein tun dürfen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Elf lokale KI-Agenten, ausgewählt danach, wo sie laufen und wie viel sie allein tun dürfen; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und arbeitet weiter, bis die Aufgabe erledigt ist, was ein Chatfenster nicht tut. „Lokal“ heißt, dass die App auf Ihrem eigenen Computer oder Server läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle an; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -911,6 +960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Apps per Sprache bedienen mit eigenem Ollama-Modell oder Cloud-Schlüssel: ${reviewLink('voik', 'de')} (Closed Source, nach 7 Tagen kostenpflichtig).`,
           `Coding-Agenten, Browser-Agenten und persönliche Assistenten sind andere Aufgaben; der Code-Leitfaden und die Assistenten-Liste decken sie ab.`,
           `Eigene Agenten mit einem Modell Ihrer Wahl bauen: ${reviewLink('penguinharness', 'de')}.`,
+          `Agenten nach Zeitplan und kleine Apps, jeweils im eigenen Container: ${reviewLink('sandboxd', 'de')}.`,
         ],
       },
       whichApp: {
@@ -927,6 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Sie wollen Aufgaben sprechen und das Modell selbst wählen, auch ein lokales Ollama-Modell:** ${reviewLink('voik', 'de')}.`,
           `**Eigene Agenten mit Browser- und Desktop-Steuerung:** ${reviewLink('penguinharness', 'de')}.`,
           `**Eine engere Liste:** Für [Mac](/de/power-local-llm/best-local-ai-agents-for-mac), [Windows](/de/power-local-llm/best-local-ai-agents-for-windows) und [Open-Source-Agenten](/de/power-local-llm/best-local-ai-agents-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
+          `**Agenten und kleine Apps, die jeweils im eigenen Docker-Container laufen:** ${reviewLink('sandboxd', 'de')}.`,
         ],
       },
       pick_kruvo: {
@@ -1019,9 +1070,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand auf der Website und im Repository des Herstellers keine Datenschutzerklärung (gelesen am 2. Januar 2027), und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: Selbst gehostete Agenten und Apps in getrennten Containern`,
+        content: [
+          `**sandboxd ist ein kostenloses Werkzeug unter MIT-Lizenz, das laut [README](https://github.com/tastyeffectco/sandboxd) KI-Agenten ausführt und Apps baut, jeweils in getrennten Containern auf Ihrem eigenen Computer oder Server.** Agenten können Aufgaben nach Zeitplan erledigen, und Sie können Ollama, LM Studio oder andere kompatible Endpunkte anbinden. Die Installation mit einem Befehl braucht Docker mit Compose und git; für macOS und Windows gibt es Desktop-Vorabversionen.`,
+          `${factsLine('sandboxd', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie kein Docker möchten oder von Beginn an ein abgesichertes Setup brauchen: Laut README ist die API-Anmeldung standardmäßig ausgeschaltet, und die Trennung erfolgt über Container, nicht über virtuelle Maschinen. Die Engine bindet den Docker-Socket ein, selbst gehostete Installationen senden anonyme Telemetrie, solange Sie sie nicht abschalten, und das Projekt bezeichnet seine Desktop-Versionen als unsignierte Vorabversionen.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 10 Empfehlungen`,
+        title: `Vergleich der 11 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1075,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Wie gehe ich mit API-Schlüsseln für einen lokalen KI-Agenten um?`, a: `Nutzen Sie, wo der Anbieter es erlaubt, für jeden Agenten einen eigenen Schlüssel mit Ausgabenlimit, und fügen Sie nie einen Schlüssel ein, der auch andere Dienste schützt. Laut README von Agenvoy liegen die Schlüssel im Schlüsselbund des Betriebssystems, und laut Datenschutzerklärung von Kruvo bleiben Modellschlüssel in einem lokalen Speicher auf Ihrem Computer; das sind Aussagen der Hersteller, die PromptQuorum nicht geprüft hat. Ein gehostetes Modell erhält trotzdem den Text, und manchmal Screenshots, die Sie ihm senden.` },
           { q: `Kann ich einen lokalen KI-Agenten auf meinem eigenen Server betreiben, und welche Hardware braucht er?`, a: `Ja: Agent Zero und DeerFlow laufen in Docker, Capka braucht einen Linux-Server mit Docker, und Agenvoy läuft als einzelne Binärdatei unter macOS oder Linux. Die meisten Empfehlungen nennen kein festes Minimum, weil das gewählte Modell es bestimmt; die Dokumentation von DeerFlow und Capka nennt Servergrößen. Binden Sie mit eigenem Schlüssel ein gehostetes Modell an, verlagert sich die Modellarbeit zu diesem Anbieter.` },
           { q: `Schickt ein lokaler KI-Agent meine Daten irgendwohin?`, a: `Das kann vorkommen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; unter den Empfehlungen ist nur Local by Base Compute als Lokal geführt, und auch diese App bietet optionale Cloud-Modelle und eine Websuche über einen Dritten. Ein hybrider Agent kann ein gehostetes Modell nutzen, das den gesendeten Text erhält, und Websuche, Chat-Kanäle und verbundene Konten senden Daten an diese Dienste; lesen Sie daher den Datenabschnitt der Rezension, bevor Sie echte Dateien anbinden.` },
-          { q: `Kosten lokale KI-Agenten Geld, und verdient PromptQuorum an diesen Links?`, a: `Neun der zehn Empfehlungen zeigen in den Angaben unter jeder Empfehlung einen kostenlosen oder kostenlos startbaren Preis. Laut Hersteller von Kruvo ist die lokale App kostenlos, laut Hersteller von Local by Base Compute gibt es kein Konto und keine Kosten pro Token, und die übrigen sieben stehen unter Open-Source-Lizenzen (MIT, Apache-2.0 oder AGPL-3.0). Ein gehostetes Modell wird nach Nutzung abgerechnet, ein Server kostet Geld, und Kruvo und Eigent bieten bezahlte Tarife an, während laut Abus README die Enterprise-Edition eine Lizenz erfordert. PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision. Voik ist Closed Source und ist mit eigener KI nach 7 Gratistagen kostenpflichtig.` },
+          { q: `Kosten lokale KI-Agenten Geld, und verdient PromptQuorum an diesen Links?`, a: `Elf der elf Empfehlungen zeigen in den Angaben unter jeder Empfehlung einen kostenlosen oder kostenlos startbaren Preis. Laut Hersteller von Kruvo ist die lokale App kostenlos, laut Hersteller von Local by Base Compute gibt es kein Konto und keine Kosten pro Token, und die übrigen acht stehen unter Open-Source-Lizenzen (MIT, Apache-2.0 oder AGPL-3.0). Ein gehostetes Modell wird nach Nutzung abgerechnet, ein Server kostet Geld, und Kruvo und Eigent bieten bezahlte Tarife an, während laut Abus README die Enterprise-Edition eine Lizenz erfordert. PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision. Voik ist Closed Source und ist mit eigener KI nach 7 Gratistagen kostenpflichtig.` },
         ],
       },
       sources: {
@@ -1109,8 +1169,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Agenten: 10 Empfehlungen für mehrstufige Aufgaben und Automatisierung`,
-      description: `Zehn lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.`,
+      headline: `Beste lokale KI-Agenten: 11 Empfehlungen für mehrstufige Aufgaben und Automatisierung`,
+      description: `Elf lokale KI-Agenten für mehrstufige Aufgaben auf Ihrem Computer oder Server: Kruvo, Abu, Eigent, Agent Zero, Capka u. a. Plattformen, Preis, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1130,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten: 10 Empfehlungen für mehrstufige Aufgaben und Automatisierung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Agenten: 11 Empfehlungen für mehrstufige Aufgaben und Automatisierung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -1142,11 +1202,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Meilleurs agents IA locaux : 10 choix pour les tâches en plusieurs étapes et l’automatisation`,
-    seoTitle: `Meilleurs agents IA locaux : 10 choix pour vos tâches`,
-    intro: `Dix applications couvrent la plupart des façons de confier des tâches en plusieurs étapes à un agent IA local sur votre propre ordinateur ou serveur : ${reviewLink('penguinharness', 'fr')}, ${reviewLink('voik', 'fr')}, ${reviewLink('kruvo', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('eigent', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('agenvoy', 'fr')}, ${reviewLink('agent-zero', 'fr')}, ${reviewLink('capka', 'fr')} et ${reviewLink('deerflow', 'fr')}. Cette liste vous dit lequel choisir, où il tourne et ce qu’il peut faire seul. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final réunit les ${N} applications marquées agents autonomes.`,
-    metaDescription: `Dix agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.`,
-    twitterDescription: `Quel agent IA local choisir ? Dix applications pour des tâches en plusieurs étapes sur votre ordinateur ou serveur, avec plateformes, prix, licence et le comportement de validation et de bac à sable décrit par les éditeurs.`,
+    title: `Meilleurs agents IA locaux : 11 choix pour les tâches en plusieurs étapes et l’automatisation`,
+    seoTitle: `Meilleurs agents IA locaux : 11 choix pour vos tâches`,
+    intro: `Onze applications couvrent la plupart des façons de confier des tâches en plusieurs étapes à un agent IA local sur votre propre ordinateur ou serveur : ${reviewLink('sandboxd', 'fr')}, ${reviewLink('penguinharness', 'fr')}, ${reviewLink('voik', 'fr')}, ${reviewLink('kruvo', 'fr')}, ${reviewLink('abu', 'fr')}, ${reviewLink('eigent', 'fr')}, ${reviewLink('local-by-base-compute', 'fr')}, ${reviewLink('agenvoy', 'fr')}, ${reviewLink('agent-zero', 'fr')}, ${reviewLink('capka', 'fr')} et ${reviewLink('deerflow', 'fr')}. Cette liste vous dit lequel choisir, où il tourne et ce qu’il peut faire seul. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final réunit les ${N} applications marquées agents autonomes.`,
+    metaDescription: `Onze agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.`,
+    twitterDescription: `Quel agent IA local choisir ? Onze applications pour des tâches en plusieurs étapes sur votre ordinateur ou serveur, avec plateformes, prix, licence et le comportement de validation et de bac à sable décrit par les éditeurs.`,
     audience: `Les personnes qui veulent un agent qui mène des tâches en plusieurs étapes sur leur propre ordinateur ou serveur, et qui veulent savoir à quoi chacun peut accéder`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1189,7 +1249,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: Cadre d’agents pour longs travaux avec sous-agents`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: Agent vocal compatible avec votre modèle Ollama ou votre clé cloud`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: Atelier d’agents ouvert, pour vos modèles ou le cloud`, anchor: 'pick-penguinharness' },
-      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: Agents et applications auto-hébergés dans des conteneurs séparés`, anchor: 'pick-sandboxd' },
+      { label: `Comparaison des 11 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications d’agent IA local du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1204,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Dix agents IA locaux choisis selon l’endroit où ils tournent et ce qu’ils peuvent faire seuls ; prix, plateformes et licence sont lus dans la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Onze agents IA locaux choisis selon l’endroit où ils tournent et ce qu’ils peuvent faire seuls ; prix, plateformes et licence sont lus dans la fiche de chaque application.` },
           { type: 'plain-terms', text: `Un agent IA local reçoit un objectif, planifie les étapes, utilise des outils comme des fichiers, un shell ou un navigateur et continue jusqu’à la fin du travail, ce qu’une fenêtre de chat ne fait pas. « Local » signifie que l’application tourne sur votre propre ordinateur ou serveur et peut utiliser un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés : vérifiez la colonne Exécution.` },
         ],
         items: [
@@ -1215,6 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : ${reviewLink('voik', 'fr')} (code fermé, payant après 7 jours).`,
           `Les agents de code, les agents de navigateur et les assistants personnels sont d’autres usages ; le guide du code et la liste des assistants les couvrent.`,
           `Créer vos agents sur le modèle de votre choix : ${reviewLink('penguinharness', 'fr')}.`,
+          `Des agents planifiés et de petites applis, chacun dans son conteneur : ${reviewLink('sandboxd', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1231,6 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** ${reviewLink('voik', 'fr')}.`,
           `**Vos propres agents avec pilotage du navigateur et du bureau :** ${reviewLink('penguinharness', 'fr')}.`,
           `**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-ai-agents-for-mac), [Windows](/fr/power-local-llm/best-local-ai-agents-for-windows) et [les agents open source](/fr/power-local-llm/best-local-ai-agents-open-source).`,
+          `**Des agents et de petites applis qui tournent chacun dans leur conteneur Docker :** ${reviewLink('sandboxd', 'fr')}.`,
         ],
       },
       pick_kruvo: {
@@ -1323,9 +1386,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin s’il vous faut une politique de confidentialité publiée ou une version stable : PromptQuorum n’a trouvé aucune politique de confidentialité sur le site ni dans le dépôt de l’éditeur (consultés le 2 janvier 2027), et selon la politique de sécurité le projet n’a pas atteint la version 1.0. Les agents peuvent exécuter des commandes, vérifiez donc d’abord le bac à sable et le mode d’autorisation. Un modèle cloud reçoit vos requêtes et les fichiers lus par un agent.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: Agents et applications auto-hébergés dans des conteneurs séparés`,
+        content: [
+          `**sandboxd est un outil gratuit sous licence MIT qui, d’après son [README](https://github.com/tastyeffectco/sandboxd), exécute des agents IA et construit des applications dans des conteneurs séparés sur votre ordinateur ou serveur.** Les agents peuvent exécuter des tâches planifiées, et vous pouvez connecter Ollama, LM Studio ou d’autres points d’accès compatibles. L’installation en une commande demande Docker avec Compose et git, et des préversions de bureau existent pour macOS et Windows.`,
+          `${factsLine('sandboxd', 'fr', LABELS.fr)}`,
+          `À éviter si vous ne voulez pas de Docker ou s’il vous faut une installation verrouillée d’emblée : le README indique que l’authentification de l’API est désactivée par défaut et que l’isolation repose sur des conteneurs, pas sur des machines virtuelles. Le moteur monte le socket Docker, les installations auto-hébergées envoient une télémétrie anonyme sauf si vous la désactivez, et le projet présente ses versions de bureau comme des préversions non signées.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 10 choix`,
+        title: `Comparaison des 11 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1379,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Comment gérer les clés d’API d’un agent IA local ?`, a: `Là où le fournisseur le permet, utilisez une clé distincte avec un plafond de dépenses pour chaque agent, et ne collez jamais une clé qui protège aussi d’autres services. Selon le README d’Agenvoy, les clés sont dans le trousseau du système, et selon la politique de confidentialité de Kruvo, les clés de modèle restent dans un coffre local sur votre ordinateur ; ce sont des déclarations des éditeurs, que PromptQuorum n’a pas vérifiées. Un modèle hébergé reçoit tout de même le texte, et parfois des captures d’écran, que vous lui envoyez.` },
           { q: `Puis-je faire tourner un agent IA local sur mon propre serveur, et de quel matériel a-t-il besoin ?`, a: `Oui : Agent Zero et DeerFlow tournent sous Docker, Capka demande un serveur Linux avec Docker, et Agenvoy tourne comme un seul binaire sous macOS ou Linux. La plupart des choix n’indiquent pas de minimum fixe, car le modèle choisi le décide ; la documentation de DeerFlow et de Capka indique des tailles de serveur. Si vous connectez un modèle hébergé avec votre propre clé, le travail du modèle passe chez ce fournisseur.` },
           { q: `Un agent IA local envoie-t-il mes données quelque part ?`, a: `Cela peut arriver. La colonne Exécution indique Local ou Hybride ; parmi les choix, seul Local by Base Compute est classé Local, et même lui propose des modèles cloud optionnels et une recherche web qui passe par un tiers. Un agent hybride peut utiliser un modèle hébergé, qui reçoit le texte envoyé, et la recherche web, les canaux de discussion et les comptes connectés envoient des données à ces services ; lisez donc la section sur les données de l’avis avant de connecter de vrais fichiers.` },
-          { q: `Les agents IA locaux coûtent-ils de l’argent, et PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `Neuf des dix choix affichent un prix gratuit ou gratuit pour commencer dans les informations sous chaque choix. Selon l’éditeur de Kruvo, l’application locale est gratuite ; selon l’éditeur de Local by Base Compute, il n’y a ni compte ni frais par jeton ; les sept autres sont sous licence open source (MIT, Apache-2.0 ou AGPL-3.0). Un modèle hébergé est facturé à l’usage, un serveur a un coût, et Kruvo et Eigent proposent des offres payantes, tandis que selon le README d’Abu son édition Enterprise nécessite une licence. PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission. Voik est à code fermé et, avec votre IA, est payant après 7 jours gratuits.` },
+          { q: `Les agents IA locaux coûtent-ils de l’argent, et PromptQuorum gagne-t-il de l’argent avec ces liens ?`, a: `Onze des onze choix affichent un prix gratuit ou gratuit pour commencer dans les informations sous chaque choix. Selon l’éditeur de Kruvo, l’application locale est gratuite ; selon l’éditeur de Local by Base Compute, il n’y a ni compte ni frais par jeton ; les huit autres sont sous licence open source (MIT, Apache-2.0 ou AGPL-3.0). Un modèle hébergé est facturé à l’usage, un serveur a un coût, et Kruvo et Eigent proposent des offres payantes, tandis que selon le README d’Abu son édition Enterprise nécessite une licence. PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission. Voik est à code fermé et, avec votre IA, est payant après 7 jours gratuits.` },
         ],
       },
       sources: {
@@ -1413,8 +1485,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs agents IA locaux : 10 choix pour les tâches en plusieurs étapes et l’automatisation`,
-      description: `Dix agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.`,
+      headline: `Meilleurs agents IA locaux : 11 choix pour les tâches en plusieurs étapes et l’automatisation`,
+      description: `Onze agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1434,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs agents IA locaux : 10 choix pour les tâches en plusieurs étapes et l’automatisation`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs agents IA locaux : 11 choix pour les tâches en plusieurs étapes et l’automatisation`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -1446,11 +1518,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `ローカルAIエージェントおすすめ10選：複数ステップの作業と自動化向け`,
-    seoTitle: `ローカルAIエージェントおすすめ10選｜作業と自動化向け`,
-    intro: `自分のパソコンやサーバーで、ローカルAIエージェントに複数ステップの作業を任せる方法は、次の10個のアプリでほぼ網羅できます。${reviewLink('penguinharness', 'ja')}、${reviewLink('voik', 'ja')}、${reviewLink('kruvo', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('eigent', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('agenvoy', 'ja')}、${reviewLink('agent-zero', 'ja')}、${reviewLink('capka', 'ja')}、${reviewLink('deerflow', 'ja')}です。このリストでは、どれを選ぶべきか、どこで動くか、どこまで自分で動かせるかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には自律エージェントのタグが付いたアプリ${N}個がすべて載っています。`,
-    metaDescription: `自分のパソコンやサーバーで複数ステップの作業をこなすローカルAIエージェント10個。Kruvo、Abu、Eigent、Agent Zero、Capkaなどをプラットフォーム、価格、ライセンスで比較します。`,
-    twitterDescription: `どのローカルAIエージェントを選ぶべきでしょうか。自分のパソコンやサーバーで複数ステップの作業を任せられる10個のアプリを、プラットフォーム、価格、ライセンス、開発元が文書化している承認とサンドボックスの挙動とともに紹介します。`,
+    title: `ローカルAIエージェントおすすめ11選：複数ステップの作業と自動化向け`,
+    seoTitle: `ローカルAIエージェントおすすめ11選｜作業と自動化向け`,
+    intro: `自分のパソコンやサーバーで、ローカルAIエージェントに複数ステップの作業を任せる方法は、次の11個のアプリでほぼ網羅できます。${reviewLink('sandboxd', 'ja')}、${reviewLink('penguinharness', 'ja')}、${reviewLink('voik', 'ja')}、${reviewLink('kruvo', 'ja')}、${reviewLink('abu', 'ja')}、${reviewLink('eigent', 'ja')}、${reviewLink('local-by-base-compute', 'ja')}、${reviewLink('agenvoy', 'ja')}、${reviewLink('agent-zero', 'ja')}、${reviewLink('capka', 'ja')}、${reviewLink('deerflow', 'ja')}です。このリストでは、どれを選ぶべきか、どこで動くか、どこまで自分で動かせるかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には自律エージェントのタグが付いたアプリ${N}個がすべて載っています。`,
+    metaDescription: `自分のパソコンやサーバーで複数ステップの作業をこなすローカルAIエージェント11個。Kruvo、Abu、Eigent、Agent Zero、Capkaなどをプラットフォーム、価格、ライセンスで比較します。`,
+    twitterDescription: `どのローカルAIエージェントを選ぶべきでしょうか。自分のパソコンやサーバーで複数ステップの作業を任せられる11個のアプリを、プラットフォーム、価格、ライセンス、開発元が文書化している承認とサンドボックスの挙動とともに紹介します。`,
     audience: `自分のパソコンやサーバーで複数ステップの作業を実行するエージェントを探していて、各アプリが何に触れられるかを知りたい方`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1492,7 +1564,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: サブエージェントを使う長時間作業向けのエージェント基盤`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: 自分のOllamaモデルやクラウドキーで使える音声エージェント`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: 自前モデルにもクラウドにも対応するオープンなエージェント作業環境`, anchor: 'pick-penguinharness' },
-      { label: `10個の候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: コンテナを分けて動かすセルフホスト型エージェントとアプリ`, anchor: 'pick-sandboxd' },
+      { label: `11個の候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個のローカルAIエージェントアプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1507,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ローカルAIエージェント10個を、動かす場所と自分でどこまで動かせるかで選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。` },
+          { type: 'one-sentence', text: `ローカルAIエージェント11個を、動かす場所と自分でどこまで動かせるかで選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。` },
           { type: 'plain-terms', text: `ローカルAIエージェントは、目標を受け取り、手順を計画し、ファイル、シェル、ブラウザなどのツールを使って作業が終わるまで続けます。通常のチャット画面にはこれができません。「ローカル」とは、アプリが自分のパソコンやサーバーで動き、自分でホストしたモデルを使えるという意味です。ホスト型モデルも選べるアプリが多いので、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1518,6 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `自分のOllamaモデルやクラウドキーで、音声でアプリを操作：${reviewLink('voik', 'ja')}（クローズドソース、7日後は有料）。`,
           `コーディング用エージェント、ブラウザ操作エージェント、パーソナルアシスタントは別の用途です。コードのガイドとアシスタントのリストで扱っています。`,
           `選んだモデルで自分のエージェントを作る：${reviewLink('penguinharness', 'ja')}。`,
+          `定期実行のエージェントと小さなアプリを個別のコンテナで：${reviewLink('sandboxd', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1534,6 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**${reviewLink('voik', 'ja')}。`,
           `**ブラウザーやデスクトップも操作する自作エージェント：** ${reviewLink('penguinharness', 'ja')}。`,
           `**さらに絞り込むなら：**[Mac](/ja/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/ja/power-local-llm/best-local-ai-agents-for-windows)、[オープンソース](/ja/power-local-llm/best-local-ai-agents-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。`,
+          `**それぞれ専用のDockerコンテナで動くエージェントと小さなアプリ：**${reviewLink('sandboxd', 'ja')}。`,
         ],
       },
       pick_kruvo: {
@@ -1626,9 +1701,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumは開発元のサイトとリポジトリでプライバシーポリシーを確認できず（2027年1月2日閲覧）、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: コンテナを分けて動かすセルフホスト型エージェントとアプリ`,
+        content: [
+          `**sandboxdはMITライセンスの無料ツールで、[README](https://github.com/tastyeffectco/sandboxd)によれば、自分のパソコンやサーバー上の分離されたコンテナでAIエージェントを動かし、アプリを作ります。** エージェントはスケジュールに沿って作業でき、Ollama、LM Studio、その他の互換エンドポイントに接続できます。1コマンドのインストールにはDocker（Compose）とgitが必要で、macOSとWindows向けのデスクトップ版プレビューもあります。`,
+          `${factsLine('sandboxd', 'ja', LABELS.ja)}`,
+          `Dockerを使いたくない場合や、最初から堅く締めた構成が必要な場合は向きません。READMEによれば、APIの認証は既定で無効で、分離は仮想マシンではなくコンテナによるものです。エンジンはDockerソケットをマウントし、セルフホスト環境は無効にしない限り匿名の利用情報を送信します。デスクトップ版は未署名のプレビューとされています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `10個の候補の比較`,
+        title: `11個の候補の比較`,
         content: `1つのアプリを見るなら行を、1つの項目を比べるなら列を読んでください。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1682,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `ローカルAIエージェントのAPIキーはどう扱えばよいですか。`, a: `プロバイダーが対応していれば、エージェントごとに利用上限を付けた別のキーを使い、他のサービスも守っているキーは貼り付けないでください。AgenvoyのREADMEによるとキーはOSのキーチェーンに保存され、Kruvoのプライバシーポリシーによるとモデルのキーはパソコン上のローカルな保管場所にとどまります。これらは提供元の説明で、PromptQuorumは確認していません。ホスト型モデルには、送ったテキストと、場合によってはスクリーンショットが渡ります。` },
           { q: `ローカルAIエージェントは自分のサーバーで動かせますか。必要なハードウェアは何ですか。`, a: `動かせます。Agent ZeroとDeerFlowはDockerで動き、CapkaはDockerのあるLinuxサーバーが必要で、AgenvoyはmacOSまたはLinuxで単一のバイナリとして動きます。候補の多くは固定の最小要件を示していません。選んだモデルで決まるためです。DeerFlowとCapkaのドキュメントにはサーバーの規模が載っています。自分のキーでホスト型モデルを接続する場合、モデルの処理はその提供元に移ります。` },
           { q: `ローカルAIエージェントはデータをどこかに送りますか。`, a: `送る場合があります。「動作環境」の列にローカルかハイブリッドかが出ます。候補のうちローカルとされているのはLocal by Base Computeだけですが、これもクラウドモデルを任意で使え、Web検索は第三者を経由します。ハイブリッドのエージェントは、送ったテキストを受け取るホスト型モデルを使えます。また、Web検索、チャットチャンネル、接続したアカウントは、それぞれのサービスにデータを送ります。実際のファイルを接続する前に、アプリのレビューのデータの項目を読んでください。` },
-          { q: `ローカルAIエージェントには費用がかかりますか。PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `10個の候補のうち9個は、各候補の下の情報で価格が無料または無料で始められると表示されます。Kruvoの開発元はローカルアプリは無料だとし、Local by Base Computeの開発元はアカウント不要でトークン単位の費用はないとしており、残りの7つはオープンソースライセンス（MIT、Apache-2.0、AGPL-3.0）です。ホスト型モデルは使用量に応じて課金され、サーバーにも費用がかかり、KruvoとEigentは有料プランを提供しており、AbuのREADMEはEnterprise版にライセンスが必要だとしています。執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。` },
+          { q: `ローカルAIエージェントには費用がかかりますか。PromptQuorumはこれらのリンクで収益を得ていますか。`, a: `11個の候補のうち11個は、各候補の下の情報で価格が無料または無料で始められると表示されます。Kruvoの開発元はローカルアプリは無料だとし、Local by Base Computeの開発元はアカウント不要でトークン単位の費用はないとしており、残りの8つはオープンソースライセンス（MIT、Apache-2.0、AGPL-3.0）です。ホスト型モデルは使用量に応じて課金され、サーバーにも費用がかかり、KruvoとEigentは有料プランを提供しており、AbuのREADMEはEnterprise版にライセンスが必要だとしています。執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。` },
         ],
       },
       sources: {
@@ -1716,8 +1800,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIエージェントおすすめ10選：複数ステップの作業と自動化向け`,
-      description: `自分のパソコンやサーバーで複数ステップの作業をこなすローカルAIエージェント10個。Kruvo、Abu、Eigent、Agent Zero、Capkaなどをプラットフォーム、価格、ライセンスで比較します。`,
+      headline: `ローカルAIエージェントおすすめ11選：複数ステップの作業と自動化向け`,
+      description: `自分のパソコンやサーバーで複数ステップの作業をこなすローカルAIエージェント11個。Kruvo、Abu、Eigent、Agent Zero、Capkaなどをプラットフォーム、価格、ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1737,7 +1821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIエージェントおすすめ10選：複数ステップの作業と自動化向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIエージェントおすすめ11選：複数ステップの作業と自動化向け`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -1749,11 +1833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `本地 AI 智能体推荐 10 款：适合多步骤任务与自动化`,
-    seoTitle: `本地 AI 智能体推荐：10 款多步骤任务与自动化`,
-    intro: `要让本地 AI 智能体在你自己的电脑或服务器上完成多步骤任务，下面 10 款应用基本涵盖了常见做法：${reviewLink('penguinharness', 'zh')}、${reviewLink('voik', 'zh')}、${reviewLink('kruvo', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('eigent', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('agenvoy', 'zh')}、${reviewLink('agent-zero', 'zh')}、${reviewLink('capka', 'zh')} 和 ${reviewLink('deerflow', 'zh')}。这份清单告诉你该选哪一款、它在哪里运行，以及它能自己做多少事。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“自主智能体”标签的 ${N} 款应用。`,
-    metaDescription: `10 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。`,
-    twitterDescription: `该选哪款本地 AI 智能体？10 款可在你自己的电脑或服务器上完成多步骤任务的应用，附平台、价格、许可证，以及开发方文档中的审批和沙盒行为说明。`,
+    title: `本地 AI 智能体推荐 11 款：适合多步骤任务与自动化`,
+    seoTitle: `本地 AI 智能体推荐：11 款多步骤任务与自动化`,
+    intro: `要让本地 AI 智能体在你自己的电脑或服务器上完成多步骤任务，下面 11 款应用基本涵盖了常见做法：${reviewLink('sandboxd', 'zh')}、${reviewLink('penguinharness', 'zh')}、${reviewLink('voik', 'zh')}、${reviewLink('kruvo', 'zh')}、${reviewLink('abu', 'zh')}、${reviewLink('eigent', 'zh')}、${reviewLink('local-by-base-compute', 'zh')}、${reviewLink('agenvoy', 'zh')}、${reviewLink('agent-zero', 'zh')}、${reviewLink('capka', 'zh')} 和 ${reviewLink('deerflow', 'zh')}。这份清单告诉你该选哪一款、它在哪里运行，以及它能自己做多少事。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有带“自主智能体”标签的 ${N} 款应用。`,
+    metaDescription: `11 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。`,
+    twitterDescription: `该选哪款本地 AI 智能体？11 款可在你自己的电脑或服务器上完成多步骤任务的应用，附平台、价格、许可证，以及开发方文档中的审批和沙盒行为说明。`,
     audience: `想找一个能在自己的电脑或服务器上完成多步骤任务的智能体，并想知道每款应用能接触哪些内容的人`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -1795,7 +1879,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: 带子智能体的长任务智能体框架`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: 可用自己的 Ollama 模型或云端密钥的语音智能体`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: 支持自有模型或云端模型的开放智能体工作台`, anchor: 'pick-penguinharness' },
-      { label: `10 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: 自托管智能体与应用，各自运行在独立容器中`, anchor: 'pick-sandboxd' },
+      { label: `11 款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款本地 AI 智能体应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1810,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `10 款本地 AI 智能体按运行位置和能自己做多少事来挑选，价格、平台和许可证均来自各应用的目录记录。` },
+          { type: 'one-sentence', text: `11 款本地 AI 智能体按运行位置和能自己做多少事来挑选，价格、平台和许可证均来自各应用的目录记录。` },
           { type: 'plain-terms', text: `本地 AI 智能体会接收一个目标，规划步骤，使用文件、命令行或浏览器等工具，一直做到任务完成，这是普通聊天窗口做不到的。“本地”指应用运行在你自己的电脑或服务器上，并能使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1821,6 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `用自己的 Ollama 模型或云端密钥语音操作应用：${reviewLink('voik', 'zh')}（闭源，7 天后收费）。`,
           `编程智能体、浏览器智能体和个人助手是另外的用途，代码指南和助手清单已分别介绍。`,
           `用自选模型搭建自己的智能体：${reviewLink('penguinharness', 'zh')}。`,
+          `按计划运行的智能体和小应用，各在独立容器中：${reviewLink('sandboxd', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1837,6 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**${reviewLink('voik', 'zh')}。`,
           `**能控制浏览器和桌面的自建智能体：** ${reviewLink('penguinharness', 'zh')}。`,
           `**想缩小范围：**[Mac](/zh/power-local-llm/best-local-ai-agents-for-mac)、[Windows](/zh/power-local-llm/best-local-ai-agents-for-windows) 和[开源智能体](/zh/power-local-llm/best-local-ai-agents-open-source)各有一份单独的列表，有各自的推荐。`,
+          `**各自运行在独立 Docker 容器中的智能体和小应用：**${reviewLink('sandboxd', 'zh')}。`,
         ],
       },
       pick_kruvo: {
@@ -1929,9 +2016,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: 自托管智能体与应用，各自运行在独立容器中`,
+        content: [
+          `**sandboxd 是一款采用 MIT 许可证的免费工具，其 [README](https://github.com/tastyeffectco/sandboxd) 称它在你自己的电脑或服务器上用独立容器运行 AI 智能体并生成应用。** 智能体可以按计划执行任务，你可以连接 Ollama、LM Studio 或其他兼容端点。一条命令的安装需要带 Compose 的 Docker 和 git，另有 macOS 和 Windows 的桌面预览版。`,
+          `${factsLine('sandboxd', 'zh', LABELS.zh)}`,
+          `如果你不想用 Docker，或需要开箱即用的严格加固配置，就不适合：README 称 API 认证默认关闭，隔离依靠容器而不是虚拟机。引擎会挂载 Docker 套接字，自托管安装默认发送匿名遥测（可关闭），项目称其桌面版是未签名的预览版。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `10 款推荐应用对比`,
+        title: `11 款推荐应用对比`,
         content: `横向读一行可了解一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1985,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `本地 AI 智能体的 API 密钥该怎么处理？`, a: `在服务商允许的情况下，为每个智能体使用单独的、设有支出上限的密钥，也不要粘贴同时保护其他服务的密钥。Agenvoy 的 README 称密钥保存在操作系统的钥匙串中，Kruvo 的隐私政策称模型密钥保存在你电脑上的本地存储里；这些是厂商的说法，PromptQuorum 没有核实。托管模型仍会收到你发送的文本，有时还包括截图。` },
           { q: `我能在自己的服务器上运行本地 AI 智能体吗？需要什么硬件？`, a: `可以：Agent Zero 和 DeerFlow 在 Docker 中运行，Capka 需要带 Docker 的 Linux 服务器，Agenvoy 在 macOS 或 Linux 上以单个二进制文件运行。多数推荐没有给出固定的最低要求，因为这取决于你选的模型；DeerFlow 和 Capka 的文档列出了服务器规格。如果你用自己的密钥连接托管模型，模型的运算就转移到那家服务商。` },
           { q: `本地 AI 智能体会把我的数据发到别处吗？`, a: `有可能。“运行方式”一列显示本地或混合；在这些推荐中，只有 Local by Base Compute 被列为本地，而它也提供可选的云端模型，网页搜索也经由第三方。混合型智能体可以使用会收到所发文本的托管模型，网页搜索、聊天渠道和已连接的账户也会把数据发给相应服务；连接真实文件之前，请先读应用评测中的数据部分。` },
-          { q: `本地 AI 智能体要花钱吗？PromptQuorum 会从这些链接赚钱吗？`, a: `10 款推荐中有 9 款在各自下方的信息中都显示为免费或可免费起步。Kruvo 的开发方称本地应用免费，Local by Base Compute 的开发方称无需账户、不按 token 收费，其余 7 款采用开源许可证（MIT、Apache-2.0 或 AGPL-3.0）。托管模型按用量计费，服务器也有成本，Kruvo 和 Eigent 提供付费方案，Abu 的 README 称其 Enterprise 版需要许可。截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。Voik 为闭源软件，自带 AI 时免费 7 天后收费。` },
+          { q: `本地 AI 智能体要花钱吗？PromptQuorum 会从这些链接赚钱吗？`, a: `11 款推荐中有 11 款在各自下方的信息中都显示为免费或可免费起步。Kruvo 的开发方称本地应用免费，Local by Base Compute 的开发方称无需账户、不按 token 收费，其余 8 款采用开源许可证（MIT、Apache-2.0 或 AGPL-3.0）。托管模型按用量计费，服务器也有成本，Kruvo 和 Eigent 提供付费方案，Abu 的 README 称其 Enterprise 版需要许可。截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。Voik 为闭源软件，自带 AI 时免费 7 天后收费。` },
         ],
       },
       sources: {
@@ -2019,8 +2115,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `本地 AI 智能体推荐 10 款：适合多步骤任务与自动化`,
-      description: `10 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。`,
+      headline: `本地 AI 智能体推荐 11 款：适合多步骤任务与自动化`,
+      description: `11 款能在你自己的电脑或服务器上完成多步骤任务的本地 AI 智能体：Kruvo、Abu、Eigent、Agent Zero、Capka 等，按平台、价格和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -2040,7 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `本地 AI 智能体推荐 10 款：适合多步骤任务与自动化`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `本地 AI 智能体推荐 11 款：适合多步骤任务与自动化`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -2052,11 +2148,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Mejores agentes de IA local: 10 opciones para tareas de varios pasos y automatización`,
-    seoTitle: `Mejores agentes de IA local: 10 opciones para tareas`,
-    intro: `Diez apps cubren casi todas las formas de dejar que un agente de IA local haga tareas de varios pasos en tu propio ordenador o servidor: ${reviewLink('penguinharness', 'es')}, ${reviewLink('voik', 'es')}, ${reviewLink('kruvo', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('eigent', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('agenvoy', 'es')}, ${reviewLink('agent-zero', 'es')}, ${reviewLink('capka', 'es')} y ${reviewLink('deerflow', 'es')}. Esta lista te dice cuál elegir, dónde funciona y cuánto puede hacer por su cuenta. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta de agentes autónomos.`,
-    metaDescription: `Diez agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.`,
-    twitterDescription: `¿Qué agente de IA local elegir? Diez apps para tareas de varios pasos en tu ordenador o servidor, con plataformas, precio, licencia y el comportamiento de aprobación y sandbox que documentan sus creadores.`,
+    title: `Mejores agentes de IA local: 11 opciones para tareas de varios pasos y automatización`,
+    seoTitle: `Mejores agentes de IA local: 11 opciones para tareas`,
+    intro: `Once apps cubren casi todas las formas de dejar que un agente de IA local haga tareas de varios pasos en tu propio ordenador o servidor: ${reviewLink('sandboxd', 'es')}, ${reviewLink('penguinharness', 'es')}, ${reviewLink('voik', 'es')}, ${reviewLink('kruvo', 'es')}, ${reviewLink('abu', 'es')}, ${reviewLink('eigent', 'es')}, ${reviewLink('local-by-base-compute', 'es')}, ${reviewLink('agenvoy', 'es')}, ${reviewLink('agent-zero', 'es')}, ${reviewLink('capka', 'es')} y ${reviewLink('deerflow', 'es')}. Esta lista te dice cuál elegir, dónde funciona y cuánto puede hacer por su cuenta. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps con la etiqueta de agentes autónomos.`,
+    metaDescription: `Once agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.`,
+    twitterDescription: `¿Qué agente de IA local elegir? Once apps para tareas de varios pasos en tu ordenador o servidor, con plataformas, precio, licencia y el comportamiento de aprobación y sandbox que documentan sus creadores.`,
     audience: `Personas que quieren un agente que haga tareas de varios pasos en su propio ordenador o servidor y quieren saber a qué puede acceder cada uno`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2098,7 +2194,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: Marco de agentes para trabajos largos con subagentes`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: Agente de voz que funciona con tu modelo de Ollama o tu clave en la nube`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: Banco de trabajo abierto para agentes con modelos propios o en la nube`, anchor: 'pick-penguinharness' },
-      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: Agentes y apps autoalojados en contenedores separados`, anchor: 'pick-sandboxd' },
+      { label: `Comparación de las 11 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de agentes de IA local del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2113,7 +2210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Diez agentes de IA local elegidos por dónde funcionan y cuánto pueden hacer por su cuenta; el precio, las plataformas y la licencia se leen del registro de cada app.` },
+          { type: 'one-sentence', text: `Once agentes de IA local elegidos por dónde funcionan y cuánto pueden hacer por su cuenta; el precio, las plataformas y la licencia se leen del registro de cada app.` },
           { type: 'plain-terms', text: `Un agente de IA local recibe un objetivo, planifica los pasos, usa herramientas como archivos, una shell o un navegador y sigue hasta terminar el trabajo, algo que una ventana de chat no hace. «Local» significa que la app funciona en tu propio ordenador o servidor y puede usar un modelo que tú alojas. Muchas también ofrecen modelos alojados, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2124,6 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Manejar apps por voz con tu modelo de Ollama o tu clave: ${reviewLink('voik', 'es')} (código cerrado, de pago tras 7 días).`,
           `Los agentes de código, los agentes de navegador y los asistentes personales son otros trabajos; la guía de código y la lista de asistentes los cubren.`,
           `Crear tus propios agentes con el modelo que elijas: ${reviewLink('penguinharness', 'es')}.`,
+          `Agentes programados y apps pequeñas, cada uno en su contenedor: ${reviewLink('sandboxd', 'es')}.`,
         ],
       },
       whichApp: {
@@ -2140,6 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Quieres decir la tarea en voz alta y elegir el modelo, incluido uno local de Ollama:** ${reviewLink('voik', 'es')}.`,
           `**Agentes propios con control del navegador y del escritorio:** ${reviewLink('penguinharness', 'es')}.`,
           `**Una lista más acotada:** hay una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-ai-agents-for-mac), [Windows](/es/power-local-llm/best-local-ai-agents-for-windows) y [agentes de código abierto](/es/power-local-llm/best-local-ai-agents-open-source).`,
+          `**Agentes y apps pequeñas que se ejecutan cada uno en su propio contenedor Docker:** ${reviewLink('sandboxd', 'es')}.`,
         ],
       },
       pick_kruvo: {
@@ -2232,9 +2331,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si necesitas una política de privacidad publicada o una versión estable: PromptQuorum no encontró política de privacidad en la web ni en el repositorio del fabricante (consultados el 2 de enero de 2027), y la política de seguridad dice que el proyecto aún no llega a la versión 1.0. Los agentes pueden ejecutar comandos, así que revisa primero el sandbox y el modo de permisos. Un modelo en la nube recibe tus peticiones y los archivos que lea un agente.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: Agentes y apps autoalojados en contenedores separados`,
+        content: [
+          `**sandboxd es una herramienta gratuita con licencia MIT que, según su [README](https://github.com/tastyeffectco/sandboxd), ejecuta agentes de IA y crea apps en contenedores separados en tu propio ordenador o servidor.** Los agentes pueden ejecutar trabajos programados, y puedes conectar Ollama, LM Studio u otros endpoints compatibles. La instalación con un comando requiere Docker con Compose y git, y hay versiones preliminares de escritorio para macOS y Windows.`,
+          `${factsLine('sandboxd', 'es', LABELS.es)}`,
+          `Descártalo si no quieres Docker o necesitas una configuración blindada desde el principio: el README dice que la autenticación de la API está desactivada por defecto y que el aislamiento es mediante contenedores, no máquinas virtuales. El motor monta el socket de Docker, las instalaciones autoalojadas envían telemetría anónima salvo que la desactives y el proyecto describe sus versiones de escritorio como previas sin firmar.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 10 opciones`,
+        title: `Comparación de las 11 opciones`,
         content: `Lee una fila para valorar una app o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2288,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Cómo debo manejar las claves de API de un agente de IA local?`, a: `Donde el proveedor lo permita, usa una clave distinta con límite de gasto para cada agente y nunca pegues una clave que también proteja otros servicios. El README de Agenvoy dice que las claves están en el llavero del sistema operativo, y la política de privacidad de Kruvo dice que las claves de modelo se quedan en un almacén local de tu ordenador; son afirmaciones de los fabricantes que PromptQuorum no ha comprobado. Un modelo alojado sigue recibiendo el texto, y a veces capturas de pantalla, que le envías.` },
           { q: `¿Puedo ejecutar un agente de IA local en mi propio servidor y qué hardware necesita?`, a: `Sí: Agent Zero y DeerFlow funcionan en Docker, Capka necesita un servidor Linux con Docker y Agenvoy funciona como un único binario en macOS o Linux. La mayoría de las opciones no indican un mínimo fijo, porque lo decide el modelo que elijas; la documentación de DeerFlow y de Capka indica tamaños de servidor. Si conectas un modelo alojado con tu propia clave, el trabajo del modelo pasa a ese proveedor.` },
           { q: `¿Un agente de IA local envía mis datos a algún sitio?`, a: `Puede hacerlo. La columna «Ejecución» muestra Local o Híbrido; entre las opciones solo Local by Base Compute figura como Local, y aun así ofrece modelos en la nube opcionales y una búsqueda web que pasa por un tercero. Un agente híbrido puede usar un modelo alojado, que recibe el texto que envías, y la búsqueda web, los canales de chat y las cuentas conectadas envían datos a esos servicios; lee la sección de datos de la reseña de la app antes de conectar archivos reales.` },
-          { q: `¿Cuestan dinero los agentes de IA local y gana dinero PromptQuorum con estos enlaces?`, a: `Nueve de las diez opciones muestran un precio gratuito o gratis para empezar en los datos bajo cada opción. Según el creador de Kruvo, la app local es gratuita; según el creador de Local by Base Compute, no hay cuenta ni coste por token; las otras siete tienen licencias de código abierto (MIT, Apache-2.0 o AGPL-3.0). Un modelo alojado se factura por uso, un servidor cuesta dinero y Kruvo y Eigent ofrecen planes de pago, mientras que según el README de Abu su edición Enterprise requiere una licencia. PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión. Voik es de código cerrado y, con tu IA, es de pago tras 7 días gratis.` },
+          { q: `¿Cuestan dinero los agentes de IA local y gana dinero PromptQuorum con estos enlaces?`, a: `Once de las once opciones muestran un precio gratuito o gratis para empezar en los datos bajo cada opción. Según el creador de Kruvo, la app local es gratuita; según el creador de Local by Base Compute, no hay cuenta ni coste por token; las otras ocho tienen licencias de código abierto (MIT, Apache-2.0 o AGPL-3.0). Un modelo alojado se factura por uso, un servidor cuesta dinero y Kruvo y Eigent ofrecen planes de pago, mientras que según el README de Abu su edición Enterprise requiere una licencia. PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera comisión. Voik es de código cerrado y, con tu IA, es de pago tras 7 días gratis.` },
         ],
       },
       sources: {
@@ -2322,8 +2430,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores agentes de IA local: 10 opciones para tareas de varios pasos y automatización`,
-      description: `Diez agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.`,
+      headline: `Mejores agentes de IA local: 11 opciones para tareas de varios pasos y automatización`,
+      description: `Once agentes de IA local para tareas de varios pasos en tu ordenador o servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2343,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local: 10 opciones para tareas de varios pasos y automatización`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `Mejores agentes de IA local: 11 opciones para tareas de varios pasos y automatización`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -2355,11 +2463,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `Melhores agentes de IA local: 10 opções para tarefas em várias etapas e automação`,
-    seoTitle: `Melhores agentes de IA local: 10 opções para tarefas`,
-    intro: `Dez apps cobrem a maioria das formas de deixar um agente de IA local fazer tarefas em várias etapas no seu próprio computador ou servidor: ${reviewLink('penguinharness', 'pt')}, ${reviewLink('voik', 'pt')}, ${reviewLink('kruvo', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('eigent', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('agenvoy', 'pt')}, ${reviewLink('agent-zero', 'pt')}, ${reviewLink('capka', 'pt')} e ${reviewLink('deerflow', 'pt')}. Esta lista diz qual escolher, onde ele roda e quanto pode fazer sozinho. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps com a etiqueta de agentes autônomos.`,
-    metaDescription: `Dez agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.`,
-    twitterDescription: `Qual agente de IA local escolher? Dez apps para tarefas em várias etapas no seu computador ou servidor, com plataformas, preço, licença e o comportamento de aprovação e sandbox que os criadores documentam.`,
+    title: `Melhores agentes de IA local: 11 opções para tarefas em várias etapas e automação`,
+    seoTitle: `Melhores agentes de IA local: 11 opções para tarefas`,
+    intro: `Onze apps cobrem a maioria das formas de deixar um agente de IA local fazer tarefas em várias etapas no seu próprio computador ou servidor: ${reviewLink('sandboxd', 'pt')}, ${reviewLink('penguinharness', 'pt')}, ${reviewLink('voik', 'pt')}, ${reviewLink('kruvo', 'pt')}, ${reviewLink('abu', 'pt')}, ${reviewLink('eigent', 'pt')}, ${reviewLink('local-by-base-compute', 'pt')}, ${reviewLink('agenvoy', 'pt')}, ${reviewLink('agent-zero', 'pt')}, ${reviewLink('capka', 'pt')} e ${reviewLink('deerflow', 'pt')}. Esta lista diz qual escolher, onde ele roda e quanto pode fazer sozinho. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps com a etiqueta de agentes autônomos.`,
+    metaDescription: `Onze agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.`,
+    twitterDescription: `Qual agente de IA local escolher? Onze apps para tarefas em várias etapas no seu computador ou servidor, com plataformas, preço, licença e o comportamento de aprovação e sandbox que os criadores documentam.`,
     audience: `Pessoas que querem um agente que faça tarefas em várias etapas no próprio computador ou servidor e querem saber a que cada um pode ter acesso`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2401,7 +2509,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: Estrutura de agentes para trabalhos longos com subagentes`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: Agente de voz que funciona com seu modelo do Ollama ou sua chave na nuvem`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: Bancada aberta de agentes para modelos próprios ou na nuvem`, anchor: 'pick-penguinharness' },
-      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: Agentes e apps auto-hospedados em contêineres separados`, anchor: 'pick-sandboxd' },
+      { label: `Comparação das 11 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de agentes de IA local do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2416,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Dez agentes de IA local escolhidos por onde rodam e quanto podem fazer sozinhos; preço, plataformas e licença são lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Onze agentes de IA local escolhidos por onde rodam e quanto podem fazer sozinhos; preço, plataformas e licença são lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Um agente de IA local recebe um objetivo, planeja as etapas, usa ferramentas como arquivos, um shell ou um navegador e continua até terminar o trabalho, o que uma janela de chat não faz. “Local” significa que o app roda no seu próprio computador ou servidor e pode usar um modelo que você hospeda. Muitos também oferecem modelos hospedados, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2427,6 +2536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Operar apps por voz com seu modelo do Ollama ou sua chave: ${reviewLink('voik', 'pt')} (código fechado, pago após 7 dias).`,
           `Agentes de código, agentes de navegador e assistentes pessoais são outros trabalhos; o guia de código e a lista de assistentes cobrem esses casos.`,
           `Criar seus próprios agentes com o modelo que você escolher: ${reviewLink('penguinharness', 'pt')}.`,
+          `Agentes agendados e pequenos apps, cada um no seu contêiner: ${reviewLink('sandboxd', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2443,6 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Você quer falar a tarefa e escolher o modelo, inclusive um modelo local do Ollama:** ${reviewLink('voik', 'pt')}.`,
           `**Agentes próprios com controle de navegador e desktop:** ${reviewLink('penguinharness', 'pt')}.`,
           `**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-ai-agents-for-mac), [Windows](/pt/power-local-llm/best-local-ai-agents-for-windows) e [agentes de código aberto](/pt/power-local-llm/best-local-ai-agents-open-source).`,
+          `**Agentes e pequenos apps que rodam cada um no próprio contêiner Docker:** ${reviewLink('sandboxd', 'pt')}.`,
         ],
       },
       pick_kruvo: {
@@ -2535,9 +2646,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dispense se você precisa de uma política de privacidade publicada ou de uma versão estável: a PromptQuorum não encontrou política de privacidade no site nem no repositório do fabricante (consultados em 2 de janeiro de 2027), e a política de segurança diz que o projeto ainda não chegou à versão 1.0. Agentes podem executar comandos; confira primeiro o sandbox e o modo de permissão. Um modelo na nuvem recebe seus pedidos e os arquivos lidos por um agente.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: Agentes e apps auto-hospedados em contêineres separados`,
+        content: [
+          `**O sandboxd é uma ferramenta gratuita com licença MIT que, segundo o [README](https://github.com/tastyeffectco/sandboxd), executa agentes de IA e cria apps em contêineres separados no seu próprio computador ou servidor.** Os agentes podem executar trabalhos agendados, e você pode conectar Ollama, LM Studio ou outros endpoints compatíveis. A instalação com um comando exige Docker com Compose e git, e há prévias de desktop para macOS e Windows.`,
+          `${factsLine('sandboxd', 'pt', LABELS.pt)}`,
+          `Deixe de lado se você não quer Docker ou precisa de uma instalação já blindada: o README diz que a autenticação da API vem desativada e que o isolamento é feito por contêineres, não por máquinas virtuais. O motor monta o socket do Docker, as instalações auto-hospedadas enviam telemetria anônima a menos que você a desligue, e o projeto descreve suas versões de desktop como prévias sem assinatura.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 10 opções`,
+        title: `Comparação das 11 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2591,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Como devo lidar com as chaves de API de um agente de IA local?`, a: `Onde o provedor permitir, use uma chave separada com limite de gastos para cada agente e nunca cole uma chave que também proteja outros serviços. O README do Agenvoy diz que as chaves ficam no chaveiro do sistema operacional, e a política de privacidade do Kruvo diz que as chaves de modelo ficam num armazenamento local no seu computador; são afirmações dos fabricantes, que a PromptQuorum não verificou. Um modelo hospedado ainda recebe o texto, e às vezes capturas de tela, que você envia a ele.` },
           { q: `Posso rodar um agente de IA local no meu próprio servidor e de que hardware ele precisa?`, a: `Sim: Agent Zero e DeerFlow rodam no Docker, o Capka precisa de um servidor Linux com Docker e o Agenvoy roda como um único binário no macOS ou Linux. A maioria das opções não indica um mínimo fixo, porque o modelo escolhido é que decide; a documentação do DeerFlow e do Capka informa tamanhos de servidor. Se você conectar um modelo hospedado com sua própria chave, o trabalho do modelo passa para esse provedor.` },
           { q: `Um agente de IA local envia meus dados para algum lugar?`, a: `Pode enviar. A coluna “Execução” mostra Local ou Híbrido; entre as opções, só o Local by Base Compute aparece como Local, e mesmo ele oferece modelos opcionais na nuvem e uma busca na web que passa por um terceiro. Um agente híbrido pode usar um modelo hospedado, que recebe o texto enviado, e busca na web, canais de chat e contas conectadas enviam dados a esses serviços; leia a seção de dados da análise do app antes de conectar arquivos reais.` },
-          { q: `Agentes de IA local custam dinheiro, e a PromptQuorum ganha com estes links?`, a: `Nove das dez opções mostram um preço gratuito ou grátis para começar nos dados abaixo de cada opção. Segundo o criador do Kruvo, o app local é gratuito; segundo o criador do Local by Base Compute, não há conta nem custo por token; as outras sete têm licenças de código aberto (MIT, Apache-2.0 ou AGPL-3.0). Um modelo hospedado é cobrado por uso, um servidor tem custo, e Kruvo e Eigent oferecem planos pagos, enquanto segundo o README do Abu a edição Enterprise exige uma licença. A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão. O Voik é de código fechado e, com sua IA, é pago após 7 dias grátis.` },
+          { q: `Agentes de IA local custam dinheiro, e a PromptQuorum ganha com estes links?`, a: `Onze das onze opções mostram um preço gratuito ou grátis para começar nos dados abaixo de cada opção. Segundo o criador do Kruvo, o app local é gratuito; segundo o criador do Local by Base Compute, não há conta nem custo por token; as outras oito têm licenças de código aberto (MIT, Apache-2.0 ou AGPL-3.0). Um modelo hospedado é cobrado por uso, um servidor tem custo, e Kruvo e Eigent oferecem planos pagos, enquanto segundo o README do Abu a edição Enterprise exige uma licença. A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão. O Voik é de código fechado e, com sua IA, é pago após 7 dias grátis.` },
         ],
       },
       sources: {
@@ -2625,8 +2745,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores agentes de IA local: 10 opções para tarefas em várias etapas e automação`,
-      description: `Dez agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.`,
+      headline: `Melhores agentes de IA local: 11 opções para tarefas em várias etapas e automação`,
+      description: `Onze agentes de IA local para tarefas em várias etapas no seu computador ou servidor: Kruvo, Abu, Eigent, Agent Zero, Capka. Plataformas, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2646,7 +2766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local: 10 opções para tarefas em várias etapas e automação`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `Melhores agentes de IA local: 11 opções para tarefas em várias etapas e automação`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -2658,11 +2778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `أفضل وكلاء الذكاء الاصطناعي المحلي: 10 خيارات للمهام متعددة الخطوات والأتمتة`,
-    seoTitle: `أفضل 10 وكلاء بالذكاء الاصطناعي المحلي للمهام والأتمتة`,
-    intro: `تغطي 10 تطبيقات معظم الطرق لترك وكيل ذكاء اصطناعي محلي ينفذ مهامًا متعددة الخطوات على حاسوبك أو خادمك: ${reviewLink('penguinharness', 'ar')} و${reviewLink('voik', 'ar')}، ${reviewLink('kruvo', 'ar')} و${reviewLink('abu', 'ar')} و${reviewLink('eigent', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('agenvoy', 'ar')} و${reviewLink('agent-zero', 'ar')} و${reviewLink('capka', 'ar')} و${reviewLink('deerflow', 'ar')}. تخبرك هذه القائمة أيها تختار، وأين يعمل، وكم يستطيع أن يفعل بمفرده. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بالوكلاء المستقلين.`,
-    metaDescription: `10 وكلاء بالذكاء الاصطناعي المحلي ينفذون مهامًا متعددة الخطوات على حاسوبك أو خادمك: Kruvo وAbu وEigent وAgent Zero. المنصات والسعر والترخيص.`,
-    twitterDescription: `أي وكيل بالذكاء الاصطناعي المحلي تختار؟ 10 تطبيقات لتنفيذ مهام متعددة الخطوات على حاسوبك أو خادمك، مع المنصات والسعر والترخيص وسلوك الموافقة والعزل كما توثّقه الجهات المطوّرة.`,
+    title: `أفضل وكلاء الذكاء الاصطناعي المحلي: 11 خيارًا للمهام متعددة الخطوات والأتمتة`,
+    seoTitle: `أفضل 11 وكيلًا بالذكاء الاصطناعي المحلي للمهام والأتمتة`,
+    intro: `تغطي 11 تطبيقًا معظم الطرق لترك وكيل ذكاء اصطناعي محلي ينفذ مهامًا متعددة الخطوات على حاسوبك أو خادمك: ${reviewLink('sandboxd', 'ar')} و${reviewLink('penguinharness', 'ar')} و${reviewLink('voik', 'ar')}، ${reviewLink('kruvo', 'ar')} و${reviewLink('abu', 'ar')} و${reviewLink('eigent', 'ar')} و${reviewLink('local-by-base-compute', 'ar')} و${reviewLink('agenvoy', 'ar')} و${reviewLink('agent-zero', 'ar')} و${reviewLink('capka', 'ar')} و${reviewLink('deerflow', 'ar')}. تخبرك هذه القائمة أيها تختار، وأين يعمل، وكم يستطيع أن يفعل بمفرده. يأتي السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ${N} الموسومة بالوكلاء المستقلين.`,
+    metaDescription: `11 وكيلًا بالذكاء الاصطناعي المحلي ينفذون مهامًا متعددة الخطوات على حاسوبك أو خادمك: Kruvo وAbu وEigent وAgent Zero. المنصات والسعر والترخيص.`,
+    twitterDescription: `أي وكيل بالذكاء الاصطناعي المحلي تختار؟ 11 تطبيقًا لتنفيذ مهام متعددة الخطوات على حاسوبك أو خادمك، مع المنصات والسعر والترخيص وسلوك الموافقة والعزل كما توثّقه الجهات المطوّرة.`,
     audience: `من يريدون وكيلًا ينفذ مهامًا متعددة الخطوات على حاسوبهم أو خادمهم، ويريدون معرفة ما يمكن لكل وكيل الوصول إليه`,
     readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2704,7 +2824,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: إطار وكلاء للمهام الطويلة مع وكلاء فرعيين`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: وكيل صوتي يعمل بنموذج Ollama الخاص بك أو بمفتاحك السحابي`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: منصة وكلاء مفتوحة لنماذجك أو للنماذج السحابية`, anchor: 'pick-penguinharness' },
-      { label: `مقارنة الخيارات 10`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: وكلاء وتطبيقات مستضافة ذاتيًا في حاويات منفصلة`, anchor: 'pick-sandboxd' },
+      { label: `مقارنة الخيارات 11`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات وكلاء الذكاء الاصطناعي المحلي الـ${N} في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2719,7 +2840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `10 وكلاء بالذكاء الاصطناعي المحلي اخترناهم بحسب مكان تشغيلهم ومقدار ما يفعلونه بمفردهم، ويُقرأ السعر والمنصات والترخيص من سجل كل تطبيق.` },
+          { type: 'one-sentence', text: `11 وكيلًا بالذكاء الاصطناعي المحلي اخترناهم بحسب مكان تشغيلهم ومقدار ما يفعلونه بمفردهم، ويُقرأ السعر والمنصات والترخيص من سجل كل تطبيق.` },
           { type: 'plain-terms', text: `يتلقى وكيل الذكاء الاصطناعي المحلي هدفًا ويخطط الخطوات ويستخدم أدوات مثل الملفات أو سطر الأوامر أو المتصفح ويواصل حتى تنتهي المهمة، وهذا ما لا تفعله نافذة محادثة عادية. «محلي» يعني أن التطبيق يعمل على حاسوبك أو خادمك ويمكنه استخدام نموذج تستضيفه بنفسك. كثير منها يقدّم أيضًا نماذج مستضافة، فتحقق من عمود التشغيل.` },
         ],
         items: [
@@ -2730,6 +2851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تشغيل التطبيقات بالصوت بنموذج Ollama أو مفتاحك: ${reviewLink('voik', 'ar')} (مغلق المصدر، مدفوع بعد 7 أيام).`,
           `وكلاء البرمجة ووكلاء المتصفح والمساعدون الشخصيون مهام أخرى؛ ويغطيها دليل البرمجة وقائمة المساعدين.`,
           `بناء وكلائك على نموذج تختاره: ${reviewLink('penguinharness', 'ar')}.`,
+          `وكلاء مجدولون وتطبيقات صغيرة، كلٌّ في حاويته: ${reviewLink('sandboxd', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2746,6 +2868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تريد نطق المهمة واختيار النموذج بنفسك، بما فيه نموذج Ollama محلي:** ${reviewLink('voik', 'ar')}.`,
           `**وكلاؤك الخاصون مع التحكم في المتصفح وسطح المكتب:** ${reviewLink('penguinharness', 'ar')}.`,
           `**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-ai-agents-for-mac) و[Windows](/ar/power-local-llm/best-local-ai-agents-for-windows) و[الوكلاء مفتوحي المصدر](/ar/power-local-llm/best-local-ai-agents-open-source).`,
+          `**وكلاء وتطبيقات صغيرة يعمل كلٌّ منها في حاوية Docker خاصة:** ${reviewLink('sandboxd', 'ar')}.`,
         ],
       },
       pick_kruvo: {
@@ -2838,9 +2961,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزها إن احتجت إلى سياسة خصوصية منشورة أو إصدار مستقر: لم يجد PromptQuorum سياسة خصوصية في موقع الجهة المطوّرة أو مستودعها (اطّلع عليهما في 2 يناير 2027)، وتقول سياسة الأمان إن المشروع قبل الإصدار 1.0. يمكن للوكلاء تنفيذ الأوامر، فتحقق أولًا من بيئة العزل ووضع الأذونات. النموذج السحابي يستقبل طلباتك والملفات التي يقرؤها الوكيل.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: وكلاء وتطبيقات مستضافة ذاتيًا في حاويات منفصلة`,
+        content: [
+          `**sandboxd أداة مجانية برخصة MIT، وبحسب [README](https://github.com/tastyeffectco/sandboxd) تشغّل وكلاء ذكاء اصطناعي وتبني تطبيقات داخل حاويات منفصلة على حاسوبك أو خادمك.** يمكن للوكلاء تنفيذ مهام مجدولة، ويمكنك ربط Ollama أو LM Studio أو نقاط وصول متوافقة أخرى. يتطلب التثبيت بأمر واحد Docker مع Compose وgit، وتتوفر نسخ مكتبية تجريبية لنظامي macOS وWindows.`,
+          `${factsLine('sandboxd', 'ar', LABELS.ar)}`,
+          `تجاوزه إن كنت لا تريد Docker أو تحتاج إعدادًا محصّنًا من البداية: يذكر README أن مصادقة واجهة API معطّلة افتراضيًا وأن العزل يتم بالحاويات لا بالأجهزة الافتراضية. يربط المحرك مقبس Docker، وترسل عمليات التثبيت المستضافة ذاتيًا بيانات قياس مجهولة ما لم توقفها، ويصف المشروع نسخه المكتبية بأنها تجريبية غير موقّعة.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات 10`,
+        title: `مقارنة الخيارات 11`,
         content: `اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. اضغط على الاسم لفتح مراجعته في PromptQuorum. جميع المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2894,7 +3026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `كيف أتعامل مع مفاتيح API لوكيل ذكاء اصطناعي محلي؟`, a: `حيثما يسمح المزوّد، استخدم مفتاحًا منفصلًا بحد إنفاق لكل وكيل، ولا تلصق مفتاحًا يحمي خدمات أخرى أيضًا. يقول README الخاص بـAgenvoy إن المفاتيح تُحفظ في سلسلة مفاتيح نظام التشغيل، وتقول سياسة الخصوصية في Kruvo إن مفاتيح النماذج تبقى في مخزن محلي على حاسوبك؛ وهذه أقوال الجهات المطوّرة ولم تتحقق منها PromptQuorum. ويظل النموذج المستضاف يتلقى النص، وأحيانًا لقطات الشاشة، التي ترسلها إليه.` },
           { q: `هل أستطيع تشغيل وكيل ذكاء اصطناعي محلي على خادمي، وما العتاد الذي يحتاجه؟`, a: `نعم: يعمل Agent Zero وDeerFlow داخل Docker، ويحتاج Capka إلى خادم Linux مع Docker، ويعمل Agenvoy كملف تنفيذي واحد على macOS أو Linux. لا تذكر معظم الخيارات حدًا أدنى ثابتًا لأن النموذج الذي تختاره هو الذي يحدده؛ وتذكر وثائق DeerFlow وCapka أحجام الخوادم. وإذا ربطت نموذجًا مستضافًا بمفتاحك الخاص فإن عمل النموذج ينتقل إلى ذلك المزوّد.` },
           { q: `هل يرسل وكيل الذكاء الاصطناعي المحلي بياناتي إلى مكان ما؟`, a: `قد يفعل. يعرض عمود التشغيل «محلي» أو «هجين»؛ ومن بين الخيارات يُصنَّف Local by Base Compute وحده «محليًا»، ومع ذلك يقدّم نماذج سحابية اختيارية وبحثًا في الويب يمر عبر طرف ثالث. وقد يستخدم الوكيل الهجين نموذجًا مستضافًا يتلقى النص الذي ترسله، كما يرسل البحث في الويب وقنوات المحادثة والحسابات المربوطة بيانات إلى تلك الخدمات؛ فاقرأ قسم البيانات في مراجعة التطبيق قبل ربط ملفات حقيقية.` },
-          { q: `هل تكلّف وكلاء الذكاء الاصطناعي المحلي مالًا، وهل تربح PromptQuorum من هذه الروابط؟`, a: `تعرض تسعة من الخيارات الـ10 سعرًا مجانيًا أو مجانيًا للبدء في البيانات أسفل كل خيار. وبحسب الجهة المطوّرة لـKruvo فالتطبيق المحلي مجاني، وبحسب الجهة المطوّرة لـLocal by Base Compute لا حساب ولا رسوم لكل رمز، والستة الباقية بتراخيص مفتوحة المصدر (MIT أو Apache-2.0 أو AGPL-3.0). النموذج المستضاف يُحاسَب بحسب الاستخدام والخادم له تكلفة، ويقدّم Kruvo وEigent خططًا مدفوعة، بينما يذكر README الخاص بـAbu أن نسخة Enterprise تتطلب ترخيصًا. ليست لدى PromptQuorum علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة وقت كتابتها، ولا يدرّ أي رابط هنا عمولة. أما Voik فمغلق المصدر، ويصبح مع ذكائك الخاص مدفوعاً بعد 7 أيام مجانية.` },
+          { q: `هل تكلّف وكلاء الذكاء الاصطناعي المحلي مالًا، وهل تربح PromptQuorum من هذه الروابط؟`, a: `تعرض عشرة من الخيارات الـ11 سعرًا مجانيًا أو مجانيًا للبدء في البيانات أسفل كل خيار. وبحسب الجهة المطوّرة لـKruvo فالتطبيق المحلي مجاني، وبحسب الجهة المطوّرة لـLocal by Base Compute لا حساب ولا رسوم لكل رمز، والستة الباقية بتراخيص مفتوحة المصدر (MIT أو Apache-2.0 أو AGPL-3.0). النموذج المستضاف يُحاسَب بحسب الاستخدام والخادم له تكلفة، ويقدّم Kruvo وEigent خططًا مدفوعة، بينما يذكر README الخاص بـAbu أن نسخة Enterprise تتطلب ترخيصًا. ليست لدى PromptQuorum علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة وقت كتابتها، ولا يدرّ أي رابط هنا عمولة. أما Voik فمغلق المصدر، ويصبح مع ذكائك الخاص مدفوعاً بعد 7 أيام مجانية.` },
         ],
       },
       sources: {
@@ -2928,8 +3060,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل وكلاء الذكاء الاصطناعي المحلي: 10 خيارات للمهام متعددة الخطوات والأتمتة`,
-      description: `10 وكلاء بالذكاء الاصطناعي المحلي ينفذون مهامًا متعددة الخطوات على حاسوبك أو خادمك: Kruvo وAbu وEigent وAgent Zero. المنصات والسعر والترخيص.`,
+      headline: `أفضل وكلاء الذكاء الاصطناعي المحلي: 11 خيارًا للمهام متعددة الخطوات والأتمتة`,
+      description: `11 وكيلًا بالذكاء الاصطناعي المحلي ينفذون مهامًا متعددة الخطوات على حاسوبك أو خادمك: Kruvo وAbu وEigent وAgent Zero. المنصات والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2949,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحلي: 10 خيارات للمهام متعددة الخطوات والأتمتة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `أفضل وكلاء الذكاء الاصطناعي المحلي: 11 خيارًا للمهام متعددة الخطوات والأتمتة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-agents' },
       ],
     },
   },
@@ -2961,11 +3093,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Coding Assistants',
-    title: `로컬 AI 에이전트 추천 10선: 여러 단계 작업과 자동화에 맞는 앱`,
-    seoTitle: `로컬 AI 에이전트 추천 10선: 작업과 자동화용 앱`,
-    intro: `앱 10종이 내 컴퓨터나 서버에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 대부분의 방식을 다룹니다. ${reviewLink('penguinharness', 'ko')}, ${reviewLink('voik', 'ko')}, ${reviewLink('kruvo', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('eigent', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('agenvoy', 'ko')}, ${reviewLink('agent-zero', 'ko')}, ${reviewLink('capka', 'ko')}, ${reviewLink('deerflow', 'ko')}입니다. 이 목록은 어떤 앱을 고를지, 어디서 실행되는지, 에이전트가 스스로 얼마나 할 수 있는지를 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
-    metaDescription: `내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 10종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.`,
-    twitterDescription: `어떤 로컬 AI 에이전트를 고를까요? 내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 앱 10종을 플랫폼, 가격, 라이선스, 개발사가 문서로 밝힌 승인과 샌드박스 동작과 함께 정리했습니다.`,
+    title: `로컬 AI 에이전트 추천 11선: 여러 단계 작업과 자동화에 맞는 앱`,
+    seoTitle: `로컬 AI 에이전트 추천 11선: 작업과 자동화용 앱`,
+    intro: `앱 11종이 내 컴퓨터나 서버에서 로컬 AI 에이전트에게 여러 단계 작업을 맡기는 대부분의 방식을 다룹니다. ${reviewLink('sandboxd', 'ko')}, ${reviewLink('penguinharness', 'ko')}, ${reviewLink('voik', 'ko')}, ${reviewLink('kruvo', 'ko')}, ${reviewLink('abu', 'ko')}, ${reviewLink('eigent', 'ko')}, ${reviewLink('local-by-base-compute', 'ko')}, ${reviewLink('agenvoy', 'ko')}, ${reviewLink('agent-zero', 'ko')}, ${reviewLink('capka', 'ko')}, ${reviewLink('deerflow', 'ko')}입니다. 이 목록은 어떤 앱을 고를지, 어디서 실행되는지, 에이전트가 스스로 얼마나 할 수 있는지를 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 자율 에이전트 태그가 붙은 앱 ${N}개가 모두 나옵니다.`,
+    metaDescription: `내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 11종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.`,
+    twitterDescription: `어떤 로컬 AI 에이전트를 고를까요? 내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 앱 11종을 플랫폼, 가격, 라이선스, 개발사가 문서로 밝힌 승인과 샌드박스 동작과 함께 정리했습니다.`,
     audience: `내 컴퓨터나 서버에서 여러 단계 작업을 직접 처리하는 에이전트를 원하고, 각 에이전트가 무엇에 접근하는지 알고 싶은 분`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -3008,7 +3140,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('deerflow').name}: 하위 에이전트로 긴 작업을 처리하는 하니스`, anchor: 'pick-deerflow' },
       { label: `${toolOf('voik').name}: 내 Ollama 모델이나 클라우드 키로 쓰는 음성 에이전트`, anchor: 'pick-voik' },
       { label: `${toolOf('penguinharness').name}: 자체 모델과 클라우드 모델을 쓰는 개방형 에이전트 작업대`, anchor: 'pick-penguinharness' },
-      { label: `추천 10선 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('sandboxd').name}: 컨테이너를 나눠 실행하는 자체 호스팅 에이전트와 앱`, anchor: 'pick-sandboxd' },
+      { label: `추천 11선 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 로컬 AI 에이전트 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -3023,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `로컬 AI 에이전트 10종을 실행 위치와 스스로 할 수 있는 범위로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.` },
+          { type: 'one-sentence', text: `로컬 AI 에이전트 11종을 실행 위치와 스스로 할 수 있는 범위로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.` },
           { type: 'plain-terms', text: `로컬 AI 에이전트는 목표를 받아 단계를 계획하고, 파일, 셸, 브라우저 같은 도구를 쓰며 작업이 끝날 때까지 이어 갑니다. 채팅 창은 이렇게 하지 못합니다. 여기서 “로컬”은 앱이 내 컴퓨터나 서버에서 실행되고, 직접 호스팅하는 모델을 쓸 수 있다는 뜻입니다. 호스팅 모델도 함께 제공하는 앱이 많으니 실행 방식 열을 확인하십시오.` },
         ],
         items: [
@@ -3034,6 +3167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `내 Ollama 모델이나 클라우드 키로 음성으로 앱 조작: ${reviewLink('voik', 'ko')}(비공개 소스, 7일 후 유료).`,
           `코딩 에이전트, 브라우저 에이전트, 개인 비서는 다른 용도이며, 코드 가이드와 비서 목록에서 다룹니다.`,
           `원하는 모델로 나만의 에이전트 만들기: ${reviewLink('penguinharness', 'ko')}.`,
+          `예약 실행 에이전트와 작은 앱을 각각의 컨테이너에서: ${reviewLink('sandboxd', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -3050,6 +3184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**말로 작업을 맡기고 로컬 Ollama 모델을 포함해 모델을 직접 고르려는 경우:** ${reviewLink('voik', 'ko')}.`,
           `**브라우저와 데스크톱을 제어하는 자체 에이전트:** ${reviewLink('penguinharness', 'ko')}.`,
           `**범위를 좁히려면:** [Mac](/ko/power-local-llm/best-local-ai-agents-for-mac), [Windows](/ko/power-local-llm/best-local-ai-agents-for-windows), [오픈소스 에이전트](/ko/power-local-llm/best-local-ai-agents-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
+          `**각자 자체 Docker 컨테이너에서 실행되는 에이전트와 작은 앱:** ${reviewLink('sandboxd', 'ko')}.`,
         ],
       },
       pick_kruvo: {
@@ -3142,9 +3277,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `공개된 개인정보 처리방침이나 안정 버전이 필요하다면 적합하지 않습니다. PromptQuorum은 제작사 사이트와 저장소에서 개인정보 처리방침을 찾지 못했고(2027년 1월 2일 확인), 보안 정책에 따르면 프로젝트는 1.0 이전입니다. 에이전트는 명령을 실행할 수 있으므로 먼저 샌드박스와 권한 모드를 확인하십시오. 클라우드 모델에는 입력과 에이전트가 읽는 파일이 전송됩니다.`,
         ],
       },
+      pick_sandboxd: {
+        id: 'pick-sandboxd',
+        title: `${toolOf('sandboxd').name}: 컨테이너를 나눠 실행하는 자체 호스팅 에이전트와 앱`,
+        content: [
+          `**sandboxd는 MIT 라이선스의 무료 도구이며, [README](https://github.com/tastyeffectco/sandboxd)에 따르면 내 컴퓨터나 서버에서 분리된 컨테이너로 AI 에이전트를 실행하고 앱을 만듭니다.** 에이전트는 예약된 작업을 실행할 수 있고, Ollama, LM Studio 또는 기타 호환 엔드포인트를 연결할 수 있습니다. 명령 한 줄 설치에는 Compose를 포함한 Docker와 git이 필요하며, macOS와 Windows용 데스크톱 프리뷰 빌드가 있습니다.`,
+          `${factsLine('sandboxd', 'ko', LABELS.ko)}`,
+          `Docker를 쓰고 싶지 않거나 처음부터 강하게 잠긴 구성이 필요하다면 맞지 않습니다. README에 따르면 API 인증은 기본적으로 꺼져 있고, 격리는 가상 머신이 아니라 컨테이너 방식입니다. 엔진은 Docker 소켓을 마운트하고, 자체 호스팅 설치는 끄지 않으면 익명 사용 데이터를 보내며, 프로젝트는 데스크톱 빌드를 서명되지 않은 프리뷰라고 설명합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 10선 비교`,
+        title: `추천 11선 비교`,
         content: `행을 따라가면 앱 하나를, 열을 따라가면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3198,7 +3342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `로컬 AI 에이전트의 API 키는 어떻게 다뤄야 합니까?`, a: `제공업체가 허용하면 에이전트마다 사용 한도를 건 별도 키를 쓰고, 다른 서비스도 보호하는 키는 붙여 넣지 마십시오. Agenvoy의 README는 키가 운영체제 키체인에 저장된다고 하고, Kruvo의 개인정보 처리방침은 모델 키가 내 컴퓨터의 로컬 저장소에 남는다고 합니다. 이는 개발사의 설명이며 PromptQuorum이 확인하지 않았습니다. 호스팅 모델은 여전히 사용자가 보내는 텍스트와 때로는 스크린샷을 받습니다.` },
           { q: `내 서버에서 로컬 AI 에이전트를 실행할 수 있습니까? 어떤 하드웨어가 필요합니까?`, a: `네. Agent Zero와 DeerFlow는 Docker에서 실행되고, Capka는 Docker가 있는 Linux 서버가 필요하며, Agenvoy는 macOS나 Linux에서 바이너리 하나로 실행됩니다. 고른 모델이 사양을 정하므로 추천 항목 대부분은 고정된 최소 사양을 밝히지 않으며, DeerFlow와 Capka 문서는 서버 크기를 안내합니다. 자체 키로 호스팅 모델을 연결하면 모델 작업은 그 제공업체로 넘어갑니다.` },
           { q: `로컬 AI 에이전트가 내 데이터를 어딘가로 보냅니까?`, a: `보낼 수 있습니다. 실행 방식 열에 로컬 또는 하이브리드가 표시되며, 추천 항목 중 로컬로 분류된 것은 Local by Base Compute뿐이지만 이 앱도 선택 사항인 클라우드 모델과 제3자를 거치는 웹 검색을 제공합니다. 하이브리드 에이전트는 보내는 텍스트를 받는 호스팅 모델을 쓸 수 있고, 웹 검색, 채팅 채널, 연결된 계정도 해당 서비스로 데이터를 보내므로 실제 파일을 연결하기 전에 앱 리뷰의 데이터 항목을 읽으십시오.` },
-          { q: `로컬 AI 에이전트는 비용이 듭니까? PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `추천 10종 중 9종은 각 추천 아래 정보에서 가격이 무료 또는 무료로 시작으로 표시됩니다. Kruvo 개발사는 로컬 앱이 무료라고 하고, Local by Base Compute 개발사는 계정이 필요 없고 토큰당 비용이 없다고 하며, 나머지 7종은 오픈소스 라이선스(MIT, Apache-2.0 또는 AGPL-3.0)를 따릅니다. 호스팅 모델은 사용량만큼 과금되고 서버에도 비용이 들며, Kruvo와 Eigent는 유료 플랜을 제공하며, Abu의 README는 엔터프라이즈 에디션에 라이선스가 필요하다고 밝힙니다. 작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 이곳의 어떤 링크로도 수수료를 받지 않습니다. Voik는 비공개 소스이며 본인 AI를 쓰면 7일 무료 후 유료입니다.` },
+          { q: `로컬 AI 에이전트는 비용이 듭니까? PromptQuorum은 이 링크로 수익을 얻습니까?`, a: `추천 11종 중 11종은 각 추천 아래 정보에서 가격이 무료 또는 무료로 시작으로 표시됩니다. Kruvo 개발사는 로컬 앱이 무료라고 하고, Local by Base Compute 개발사는 계정이 필요 없고 토큰당 비용이 없다고 하며, 나머지 8종은 오픈소스 라이선스(MIT, Apache-2.0 또는 AGPL-3.0)를 따릅니다. 호스팅 모델은 사용량만큼 과금되고 서버에도 비용이 들며, Kruvo와 Eigent는 유료 플랜을 제공하며, Abu의 README는 엔터프라이즈 에디션에 라이선스가 필요하다고 밝힙니다. 작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 이곳의 어떤 링크로도 수수료를 받지 않습니다. Voik는 비공개 소스이며 본인 AI를 쓰면 7일 무료 후 유료입니다.` },
         ],
       },
       sources: {
@@ -3232,8 +3376,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 에이전트 추천 10선: 여러 단계 작업과 자동화에 맞는 앱`,
-      description: `내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 10종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.`,
+      headline: `로컬 AI 에이전트 추천 11선: 여러 단계 작업과 자동화에 맞는 앱`,
+      description: `내 컴퓨터나 서버에서 여러 단계 작업을 처리하는 로컬 AI 에이전트 11종: Kruvo, Abu, Eigent, Agent Zero, Capka 등. 플랫폼, 가격, 라이선스를 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3253,7 +3397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 에이전트 추천 10선: 여러 단계 작업과 자동화에 맞는 앱`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 에이전트 추천 11선: 여러 단계 작업과 자동화에 맞는 앱`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-agents' },
       ],
     },
   },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルOCRアプリおすすめ8選：スキャン・スクリーンショット・PDF向け',
-  seoTitle: 'ローカルOCRアプリおすすめ8選｜スキャン・PDF対応',
-  metaDescription: 'スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ8つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。',
-  twitterDescription: 'スキャン、スクリーンショット、PDFを自分のパソコンで文字に変えるなら、どのOCRアプリを選ぶべきでしょうか。8つの候補を、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。',
-  intro: 'スキャン、スクリーンショット、PDFを自分のパソコンやスマートフォンで文字に変える主な方法は、次の8つのアプリでカバーできます。{app:trex}、{app:text-grab}、{app:ocrmypdf}、{app:stirling-pdf}、{app:paperless-ngx}、{app:docling}、{app:paddleocr}、{app:scanly}です。このリストでは、お使いの端末、扱う書類、必要な文字データの形に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や書類から文字を読み取るレビュー済みアプリ{N}個がすべて載っています。',
+  title: 'ローカルOCRアプリおすすめ9選：スキャン・スクリーンショット・PDF向け',
+  seoTitle: 'ローカルOCRアプリおすすめ9選｜スキャン・PDF対応',
+  metaDescription: 'スキャン、スクリーンショット、PDFを文字に変えるローカルOCRアプリ9つ。TRex、Text Grab、OCRmyPDF、Stirling PDFなどをプラットフォームとライセンスで比較します。',
+  twitterDescription: 'スキャン、スクリーンショット、PDFを自分のパソコンで文字に変えるなら、どのOCRアプリを選ぶべきでしょうか。9つの候補を、プラットフォーム、ライセンス、最終更新とともにアプリ記録から紹介します。',
+  intro: 'スキャン、スクリーンショット、PDFを自分のパソコンやスマートフォンで文字に変える主な方法は、次の9つのアプリでカバーできます。{app:trex}、{app:text-grab}、{app:ocrmypdf}、{app:stirling-pdf}、{app:paperless-ngx}、{app:docling}、{app:paddleocr}、{app:scanly}です。このリストでは、お使いの端末、扱う書類、必要な文字データの形に応じて、どれを選ぶべきかを説明します。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には、画像や書類から文字を読み取るレビュー済みアプリ{N}個がすべて載っています。歴史的な手稿の翻刻には{app:escriptorium}も候補です。',
   audience: 'スキャンしたページ、書類の写真、スクリーンショット、PDFを、自分のパソコンやスマートフォンで動くソフトで、検索や編集のできる文字に変えたい方',
   readTime: '8分で読める',
   primaryTerm: 'ローカルOCRアプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'OCRアプリ8つを、何から始めるか（画面、スキャンしたPDF、保管庫、コード、スマートフォン）で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: 'OCRアプリ9つを、何から始めるか（画面、スキャンしたPDF、保管庫、コード、スマートフォン）で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'OCR（光学文字認識）とは、スキャン、写真、スクリーンショットの中にある文字の画像を、コンピューターが検索やコピーできる文字データに変えることです。「ローカル」とは、ページをウェブサービスに送るのではなく、自分のパソコンやスマートフォン上でアプリが処理するという意味です。一部のアプリにはオプションのオンライン機能もあるため、「動作環境」の列を確認してください。',
     items: [
       '画面上の文字：Macは{app:trex}、Windowsは{app:text-grab}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '紙の書類の検索できる保管庫：自分のサーバーで動かす{app:paperless-ngx}。',
       '自分のコードで使う：{app:docling}（PDFからMarkdownやJSONへ）または{app:paddleocr}。Androidスマートフォンなら{app:scanly}。',
       'PromptQuorumはこれらのアプリを実行も比較もしていないため、このリストは精度や速度について何も述べていません。',
+      '歴史的な手稿をブラウザで翻刻し、モデルを学習：{app:escriptorium}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**画像やPDFのOCRツールキットやライブラリ：**{app:paddleocr}。{app:rapidocr}は画像向けのオフラインライブラリでコマンドラインツールも備え、{app:kraken}はLinuxとmacOSで使える、歴史的な文字や非ラテン文字向けのOCRエンジンです。',
       '**Androidスマートフォンでスキャン：**{app:scanly}。',
       '**OCRアプリではなくビジョンモデル：**{app:ollama-vision-models}は、Ollamaで動かすビジョンモデルを扱います。文字をどれだけ読めるかはPromptQuorumでは比較していません。',
+      '**歴史的な手稿の翻刻と独自モデルの学習：** {app:escriptorium}。',
       '**特定の端末だけ：**[Mac](/power-local-llm/best-local-ocr-apps-for-mac)と[Windows](/power-local-llm/best-local-ocr-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Scanlyは、文字認識がスマートフォン上で動くAndroid用のスキャナー兼PDFエディターです。** READMEには、書類のスキャン、文字パックを使うオフラインOCR、PDFツール、バーコードのスキャンが、アカウントなしで使えると書かれています。ソースコードはApache-2.0で、名称とロゴはこのライセンスの対象外です。',
       skip: 'iPhoneやパソコンをお使いの場合や、すべてをスマートフォンの中にとどめたい場合は見送ってください。READMEによると、AIスキャンと音声の文字起こしにはサインインとホスト型サービスが必要です。',
     },
+      {
+      slug: 'escriptorium',
+      role: '歴史的手稿向けのWebプラットフォーム',
+      bestFor: '手稿のプロジェクト',
+      why: '**eScriptoriumは、[プロジェクトページ](https://escriptorium.eu/about/)によると、歴史的な手稿を翻刻し、自分の修正でKrakenモデルを学習できる無料のMITライセンスのWebプラットフォームです。** ページを領域分割し、ブラウザで本文を修正して、自分の環境からALTOやPAGE XMLで書き出します。',
+      skip: '数枚のスキャンを一度だけ読み取りたい場合は見送ってください。複数サービスのDocker構成で、[Dockerガイド](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)の初期設定は仮の秘密鍵とadmin/adminアカウントなので、変更が必要です。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックすると、PromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取得しています。',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     title: 'よくある質問',
     faqs: [
       { q: 'ローカルで使える最良のOCRアプリはどれですか。', a: '唯一の最良はなく、何から始めるかで変わります。TRex（Mac）とText Grab（Windows）は画面の文字をコピーし、OCRmyPDFはコマンドラインでスキャンしたPDFを検索できるようにし、Paperless-ngxはスキャンをサーバーに保管し、ScanlyはAndroidでスキャンします。開発者にはDoclingやPaddleOCRが向いています。' },
-      { q: 'これらのOCRアプリのうち、無料なのはどれですか。', a: 'OCRmyPDF、Paperless-ngx、Docling、PaddleOCRは無料と記録されています。Text Grab、Stirling PDF、Scanlyはフリーミアムです。TRexは、開発元によるとGitHubに無料のオープンソース版があり、Mac App Storeには有料版があります。制限やオプションの有料部分は、各レビューで確認してください。' },
+      { q: 'これらのOCRアプリのうち、無料なのはどれですか。', a: 'OCRmyPDF、Paperless-ngx、Docling、PaddleOCRは無料と記録されています。Text Grab、Stirling PDF、Scanlyはフリーミアムです。TRexは、開発元によるとGitHubに無料のオープンソース版があり、Mac App Storeには有料版があります。制限やオプションの有料部分は、各レビューで確認してください。eScriptoriumも無料です。' },
       { q: 'スキャンしたPDFを検索できるようにするには、どうすればよいですか。', a: 'OCRmyPDFは、コマンドラインでスキャンしたPDFにテキスト層を追加し、標準でPDF/Aを書き出します。Stirling PDFはPDFツールの一つとしてOCRを挙げており、デスクトップアプリ、ブラウザのページ、サーバーで使えます。Paperless-ngxは、保管庫に追加したスキャンにOCRをかけます。' },
       { q: 'スクリーンショットや画像から文字をコピーするには、どうすればよいですか。', a: 'MacならTRex、WindowsならText Grabを使うと、画面の文字をコピーできます。eSearch（Windows、macOS、Linux）とSnow Shot（Windows、macOS）はOCR付きのスクリーンショットツールで、どちらも表ではハイブリッドです。' },
       { q: 'スマートフォンで使えるOCRアプリはどれですか。', a: 'このページのAndroid向けはScanlyです。オフラインの文字認識はスマートフォン上で動き、AI機能にはサインインとホスト型サービスが必要です。表には、プラットフォームにAndroidまたはiOSが表示されるタグ付きアプリがすべて載っています。' },
@@ -168,6 +177,7 @@ export const copy: ListCopy = {
       'PaddleOCR：[GitHubのREADME](https://github.com/PaddlePaddle/PaddleOCR)。',
       'Scanly：[GitHubのREADME](https://github.com/Azyrn/Scanly)。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み込む記録。',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

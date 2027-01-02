@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 8가지',
-  seoTitle: 'Windows용 로컬 AI 워크플로 빌더 추천: 8가지 선택',
-  metaDescription: 'Windows에서 로컬 모델과 쓸 수 있는 워크플로 빌더 8종: NodeTool, Dagu, Langflow, Kestra, n8n 등. 설치 방법과 가격, 라이선스를 정리했습니다.',
-  twitterDescription: 'Windows에서는 어떤 워크플로 빌더를 골라야 할까요? 설치 방법(설치 프로그램, Scoop, Java JAR, WSL 2의 Docker Desktop)에 따라 앱 8개를 정리하고 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: 'Windows PC에서 로컬 모델로 워크플로를 만드는 주요 방법은 {app:nodetool}, {app:dagu}, {app:langflow}, {app:loors}, {app:kestra}, {app:n8n}, {app:dify}, {app:activepieces} 8개 앱으로 충분히 다룰 수 있습니다. 이 목록은 각 앱이 Windows에서 어떻게 설치되고 동작하는지에 초점을 맞춥니다. 모든 기기용은 [워크플로 빌더 목록](/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 워크플로 및 노드 빌더 태그가 붙은 Windows 앱 {N}개를 모두 실었습니다.',
+  title: 'Windows용 로컬 AI 워크플로 빌더 추천: PC에서 작업을 자동화하는 10가지',
+  seoTitle: 'Windows용 로컬 AI 워크플로 빌더 추천: 10가지 선택',
+  metaDescription: 'Windows에서 로컬 모델과 쓸 수 있는 워크플로 빌더 10종: NodeTool, Dagu, Langflow, Kestra, n8n 등. 설치 방법과 가격, 라이선스를 정리했습니다.',
+  twitterDescription: 'Windows에서는 어떤 워크플로 빌더를 골라야 할까요? 설치 방법(설치 프로그램, Scoop, Java JAR, WSL 2의 Docker Desktop)에 따라 앱 10개를 정리하고 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: 'Windows PC에서 로컬 모델로 워크플로를 만드는 주요 방법은 {app:synapseorch}, {app:agency-orchestrator}, {app:nodetool}, {app:dagu}, {app:langflow}, {app:loors}, {app:kestra}, {app:n8n}, {app:dify}, {app:activepieces} 10개 앱으로 충분히 다룰 수 있습니다. 이 목록은 각 앱이 Windows에서 어떻게 설치되고 동작하는지에 초점을 맞춥니다. 모든 기기용은 [워크플로 빌더 목록](/power-local-llm/best-local-ai-workflow-builders)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 워크플로 및 노드 빌더 태그가 붙은 Windows 앱 {N}개를 모두 실었습니다.',
   audience: '시각적 또는 코드 기반 워크플로와 자신의 PC에서 실행되는 모델로 작업을 자동화하려 하고, 각 빌더의 설치 방법과 제한을 알고 싶은 Windows 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Windows용 로컬 AI 워크플로 빌더',
@@ -23,13 +23,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows에서의 설치 방법, Docker, WSL 2, Java 필요 여부, 모델에 연결하는 방식에 따라 워크플로 빌더 8개를 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Windows에서의 설치 방법, Docker, WSL 2, Java 필요 여부, 모델에 연결하는 방식에 따라 워크플로 빌더 10개를 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '워크플로 빌더는 트리거, 모델 호출, 동작 같은 단계를 코드 대신 편집기에서 연결합니다. “로컬”은 빌더를 자신의 PC에서 실행하고, 모델 단계를 같은 PC에서 실행되는 모델로 향하게 할 수 있다는 뜻입니다. 대부분 하이브리드라서 온라인 서비스도 호출할 수 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       'Docker 없이 쓰는 Windows 앱: {app:nodetool}, Langflow Desktop({app:langflow}), 아직 알파 단계인 {app:loors}.',
       '패키지로 설치하는 프로그램: 설치 프로그램, PowerShell, Scoop으로 설치하는 {app:dagu}와 Java JAR인 {app:kestra}.',
       'Docker Desktop이나 WSL 2에서 실행하는 플랫폼: 앱 간 자동화는 {app:n8n}, 문서가 있는 AI 앱은 {app:dify}, 오픈소스 자동화는 {app:activepieces}.',
       '워크플로 빌더는 사용자가 정한 단계를 실행하고, 에이전트는 스스로 단계를 정하며 별도의 목록이 있습니다.',
+      '설명문에서 만드는 승인 단계 워크플로: {app:synapseorch}.',
+      '한 문장 과제로 AI 역할 팀 구성: {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -41,6 +43,8 @@ export const copy: ListCopy = {
       '**WSL 2의 Docker Desktop이 괜찮고 업무 앱 간 자동화를 원한다면:** {app:n8n}. **문서와 에이전트가 있는 AI 앱:** {app:dify}. **오픈소스 자동화:** {app:activepieces}.',
       '**NVIDIA 그래픽 카드가 있고 앱 안에서 이미지나 영상을 생성하려면:** {app:nodetool}의 가이드는 그 작업에 그래픽 카드가 필요하다고 밝힙니다. 나머지 추천 앱은 Ollama 같은 별도 서버에서 모델을 실행합니다.',
       '**스스로 단계를 정하는 에이전트:** [Windows용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-windows). **모델에 도구를 제공하는 서버:** [Windows용 MCP 서버 목록](/power-local-llm/best-local-mcp-servers-for-windows).',
+      '**승인을 기다리고 실행마다 지출 한도가 있는 워크플로:** {app:synapseorch}.',
+      '**시각 캔버스에서 여러 AI 역할이 하나의 작업 처리:** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -100,15 +104,29 @@ export const copy: ListCopy = {
       why: '**Activepieces는 워크플로 자동화 도구이며, 커뮤니티 에디션은 MIT 라이선스의 오픈소스입니다.** [Docker Compose 가이드](https://www.activepieces.com/docs/install/options/docker-compose)는 Windows에서는 WSL 2를 사용해 그 안에서 설치 명령을 실행하고, Docker Compose v2와 최소 2 vCPU, 4 GB RAM이 필요하다고 밝히며, [AI 제공자 가이드](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)는 OpenAI Compatible 제공자가 Ollama, LM Studio 같은 자체 호스팅 모델에서 동작한다고 밝힙니다.',
       skip: 'Windows 네이티브 설치 프로그램을 원한다면 맞지 않습니다. 문서에 있는 방법은 WSL 2 안의 Docker입니다. [README](https://github.com/activepieces/activepieces)는 엔터프라이즈 기능이 별도의 상용 라이선스에 속한다고도 밝힙니다.',
     },
+    {
+      slug: 'synapseorch',
+      role: '승인 단계를 갖춘 자체 호스팅 워크플로',
+      bestFor: '승인과 비용 한도가 있는 에이전트 워크플로',
+      why: '**SynapseOrch는 자체 호스팅 워크플로·에이전트 빌더이며, [README](https://github.com/synapseorch-ai/synapse-ai)에 따르면 일상어 설명을 단계로 바꾸고 승인할 지점을 표시한 뒤 승인한 경로대로 실행합니다.** 캔버스에 워크플로를 직접 그릴 수도 있고, 실행마다 지출 한도를 정하며 Ollama나 자체 모델 키를 쓸 수 있습니다. 엔진은 AGPL-3.0이며 자체 호스팅은 무료이고, 개발사는 무료 및 유료 요금제가 있는 호스팅 클라우드도 판매합니다.',
+      skip: '작은 로컬 모델만으로 설명문에서 워크플로를 만들고 싶다면 맞지 않습니다. README는 아직 잘 동작하지 않는다고 말합니다. Docker 명령은 모든 네트워크 인터페이스에 웹 포트를 공개하고 Docker 소켓을 마운트하므로, 복사하기 전에 두 줄을 확인하십시오.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '한 문장 과제로 구성하는 AI 역할 팀',
+      bestFor: '캔버스에서 쓰는 준비된 역할 팀',
+      why: '**Agency Orchestrator는 Apache-2.0 라이선스의 무료 도구이며, [README](https://github.com/jnMetaCode/agency-orchestrator)에 따르면 한 문장 과제를 AI 역할 워크플로로 바꾸고 시각 캔버스에서 진행을 보며 편집할 수 있습니다.** macOS, Windows, Linux용 데스크톱 설치 파일, npm 명령, Docker 이미지를 제공하며 Ollama나 호스팅 제공업체와 함께 씁니다. 중요한 단계는 승인을 기다리게 할 수 있습니다.',
+      skip: '작은 로컬 모델만 있거나 서명된 Windows 빌드가 필요하다면 맞지 않습니다. 개발사는 8B 안팎의 모델이 단일 호출보다 못할 수 있다고 밝히며, Windows 릴리스는 서명되지 않았습니다. Docker 이미지에는 로그인이 없으므로 신뢰할 수 있는 네트워크에서만 쓰십시오.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '설치 방법, WSL 2, 메모리, 모델 실행 위치로 고르십시오',
     items: [
-      '**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Windows 앱으로, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하고, Kestra는 JAR 또는 Docker로 실행하며, n8n, Dify, Activepieces는 Docker에서 실행합니다. Windows에서는 보통 Docker Desktop이나 WSL 2를 뜻합니다.',
+      '**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Windows 앱으로, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하고, Kestra는 JAR 또는 Docker로 실행하며, n8n, Dify, Activepieces는 Docker에서 실행합니다. Windows에서는 보통 Docker Desktop이나 WSL 2를 뜻합니다. 개발사에 따르면 Agency Orchestrator는 서명되지 않은 Windows 설치용 EXE가 있고, SynapseOrch는 PowerShell 명령으로 설치합니다.',
       '**설치가 PC에 요구하는 조건을 확인하십시오.** 제한은 각 제작사가 직접 밝힙니다. Loors는 x64의 Windows 10/11, Langflow Desktop은 Microsoft C++ Build Tools가 필요할 수 있고, Kestra의 JAR에는 Java 런타임이 필요하며, Activepieces는 WSL 2 안의 Docker Compose v2를 요구합니다.',
       '**Docker용 메모리를 계획하십시오.** Dify 가이드는 최소 4 GiB RAM을, Activepieces는 최소 4 GB RAM을, Kestra의 페이지는 최소 2 vCPU와 4 GiB를 요구하며, 옆에서 실행되는 모델이 쓰는 몫은 그 외의 부분입니다.',
       '**모델이 어디서 실행되는지 정하십시오.** n8n과 Langflow의 Ollama 페이지는 localhost 주소를 제시하는데, Docker 컨테이너 안에서 localhost는 컨테이너 자신입니다. Docker 밖의 Windows에서 실행되는 모델에는 컨테이너가 닿을 수 있는 주소가 필요합니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 빌더는 호스팅 모델과 온라인 서비스도 호출할 수 있습니다.',
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 오므로 앱의 리뷰와 어긋날 수 없습니다. 여기에 적힌 라이선스는 앱 자체에 해당하며, 앱이 연결하는 모델에는 각자의 라이선스가 있습니다.',
       '추천은 각 제작사의 웹사이트, README, 문서를 따르며 추천 항목에 링크했고, 그들이 밝히는 Windows 설치 방법과 요구 사항도 포함합니다. PromptQuorum은 이 목록을 위해 이 앱들을 실행하거나 벤치마크하지 않았으므로 워크플로가 얼마나 잘, 빠르게, 안정적으로 동작하는지는 주장하지 않습니다.',
-      '앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실리며 보관 처리된 프로젝트는 제외합니다. 추천 앱은 제작사 페이지에서 Windows 설치 방법과 직접 호스팅하는 모델을 쓰는 방법이 확인되어야 했으며, 둘 중 하나라도 없는 앱은 표에는 있지만 8개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
+      '앱은 PromptQuorum 자체 리뷰가 있는 경우에만 실리며 보관 처리된 프로젝트는 제외합니다. 추천 앱은 제작사 페이지에서 Windows 설치 방법과 직접 호스팅하는 모델을 쓰는 방법이 확인되어야 했으며, 둘 중 하나라도 없는 앱은 표에는 있지만 10개에는 들지 않았습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -143,10 +161,10 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Windows에서 가장 좋은 로컬 AI 워크플로 빌더는 무엇입니까?', a: '원하는 설치 방법에 따라 다릅니다. NodeTool과 Langflow Desktop은 Windows에 설치하는 앱이고, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하며, Kestra는 Java JAR 또는 Docker로 실행하고, n8n, Dify, Activepieces는 Docker Desktop이나 WSL 2에서 실행합니다. 위 추천에서 각각의 이유를 설명했습니다.' },
-      { q: 'Windows에서 워크플로 빌더를 실행하려면 Docker나 WSL 2가 필요합니까?', a: '모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Windows 앱으로 설치하고, Dagu에는 설치 프로그램, PowerShell, Scoop 방법이 있으며, Kestra에는 독립 실행형 JAR이 있습니다. 반면 Dify는 WSL 2의 Docker Desktop을, Activepieces는 WSL 2를 언급하고, n8n은 Docker에서 실행합니다.' },
+      { q: 'Windows에서 워크플로 빌더를 실행하려면 Docker나 WSL 2가 필요합니까?', a: '모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Windows 앱으로 설치하고, Dagu에는 설치 프로그램, PowerShell, Scoop 방법이 있으며, Kestra에는 독립 실행형 JAR이 있습니다. 반면 Dify는 WSL 2의 Docker Desktop을, Activepieces는 WSL 2를 언급하고, n8n은 Docker에서 실행합니다. 개발사에 따르면 Agency Orchestrator는 서명되지 않은 Windows 설치용 EXE가 있고, SynapseOrch는 PowerShell 명령으로 설치합니다.' },
       { q: 'Docker 안의 워크플로가 내 PC에서 실행 중인 Ollama를 쓸 수 있습니까?', a: '컨테이너가 PC에 닿을 수 있을 때만 가능합니다. 컨테이너 안에서 localhost는 컨테이너 자신이므로 n8n의 기본 주소 http://localhost:11434 같은 주소는 Windows의 Ollama를 가리키지 않습니다. 컨테이너가 닿을 수 있는 주소를 사용하고 도구의 문서에서 해당 설정을 찾으십시오. PromptQuorum은 이 연결들을 테스트하지 않았습니다.' },
       { q: '이 워크플로 빌더 중 NVIDIA GPU 없이 동작하는 것은 무엇입니까?', a: '이 목록을 위해 읽은 페이지는 워크플로 빌더 자체의 GPU 요구 사항을 밝히지 않으며, NodeTool 가이드만 내 기기에서 이미지·영상을 생성하려면 그래픽 카드가 필요하다고 밝히고, GPU 표는 Windows에서 NVIDIA 카드에는 CUDA 빌드를, AMD 카드에는 CPU를 제시합니다. 모델의 속도는 연결하는 Ollama 같은 모델 서버에 달려 있으며 PromptQuorum은 측정하지 않았습니다.' },
-      { q: '이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?', a: '제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), Apache 2.0(Kestra), 커뮤니티 에디션의 MIT(Activepieces), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors는 무료로, 나머지 다섯은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다.' },
+      { q: '이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?', a: '제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), Apache 2.0(Kestra), 커뮤니티 에디션의 MIT(Activepieces), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors는 무료로, 다른 다섯은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다. 추가된 두 앱 중 SynapseOrch(AGPL-3.0)는 프리미엄, Agency Orchestrator(Apache-2.0)는 무료로 분류됩니다.' },
       { q: 'Windows에서 Docker에 메모리를 얼마나 줘야 합니까?', a: '제작사의 안내를 따르십시오. Dify 가이드는 최소 CPU 코어 2개와 RAM 4 GiB를, Activepieces는 최소 2 vCPU와 4 GB RAM을 요구합니다. 같은 PC에서 Ollama가 제공하는 모델에는 별도의 메모리가 필요하며 그 양은 모델에 따라 다릅니다.' },
       { q: 'n8n에는 Windows 설치 프로그램이 있습니까?', a: '이 목록을 위해 읽은 페이지는 Windows에서의 n8n을 Docker Desktop을 통한 방식으로 설명하며, npm 가이드는 3.0 이후 버전이 npm에 게시되지 않는다고 밝힙니다. 방법은 바뀔 수 있으므로 제작사의 설치 페이지에서 현재 방법을 확인하십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
