@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de IA local para editar e ampliar fotos: 8 opções para PC e Mac',
+  title: 'Melhores apps de IA local para editar e ampliar fotos: 9 opções para PC e Mac',
   seoTitle: 'Melhores apps de IA local para editar e ampliar fotos',
-  metaDescription: 'Oito apps de IA local para editar, restaurar e ampliar fotos no seu computador: Upscayl, darktable, Kokon, chaiNNer e mais. Preço e licença de cada um.',
-  twitterDescription: 'Qual app escolher para editar, restaurar ou ampliar fotos no seu próprio computador? Oito opções por tarefa e plataforma, com preço e licença tirados dos registros dos apps.',
-  intro: 'Oito apps cobrem as principais formas de editar, restaurar e ampliar fotos com IA local no seu próprio computador: {app:upscayl}, {app:topaz-photo}, {app:darktable}, {app:calibraw}, {app:kokon}, {app:chainner}, {app:pixelmator-pro} e {app:unbagrnd}. Esta lista diz qual escolher conforme o seu sistema operacional, a sua placa de vídeo e a tarefa: ampliar uma imagem pequena, revelar um arquivo RAW, reparar rostos e arranhões, mudar uma parte de uma foto ou recortar um fundo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final lista os {N} apps de fotos marcados como edição e upscaling.',
+  metaDescription: 'Nove apps de IA local para editar, restaurar e ampliar fotos no seu computador: Upscayl, darktable, Kokon, chaiNNer e mais. Preço e licença de cada um.',
+  twitterDescription: 'Qual app escolher para editar, restaurar ou ampliar fotos no seu próprio computador? Nove opções por tarefa e plataforma, com preço e licença tirados dos registros dos apps.',
+  intro: 'Nove apps cobrem as principais formas de editar, restaurar e ampliar fotos com IA local no seu próprio computador: {app:upscayl}, {app:crisp-video}, {app:topaz-photo}, {app:darktable}, {app:calibraw}, {app:kokon}, {app:chainner}, {app:pixelmator-pro} e {app:unbagrnd}. Esta lista diz qual escolher conforme o seu sistema operacional, a sua placa de vídeo e a tarefa: ampliar uma imagem pequena, revelar um arquivo RAW, reparar rostos e arranhões, mudar uma parte de uma foto ou recortar um fundo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final lista os {N} apps de fotos marcados como edição e upscaling.',
   audience: 'Pessoas que querem editar, restaurar ou ampliar fotos no próprio computador e precisam de um app que combine com o sistema operacional, a placa de vídeo e o orçamento',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de IA local para editar e ampliar fotos',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: 'Qual app escolher para editar, restaurar ou ampliar fotos no meu computador?',
     answer: 'Depende da tarefa e da sua placa de vídeo. O Upscayl é a opção gratuita para ampliar imagens, darktable e CalibRaw são editores RAW gratuitos, e o Kokon muda uma parte de uma foto a partir de uma descrição escrita. O Topaz Photo é o app pago, o Pixelmator Pro o editor para Mac e iPad, o chaiNNer o montador de fluxos e o unbagrnd o removedor de fundo.',
     bullets: [
-      'Ampliar imagens de graça: Upscayl (Windows, macOS, Linux; grátis, AGPL-3.0).',
+      'Ampliar imagens de graça: Upscayl (Windows, macOS, Linux; grátis, AGPL-3.0). O Crisp Video também amplia fotos no Apple Silicon a partir do macOS 14, grátis uma foto por vez.',
       'Revelar arquivos RAW de graça: darktable (GPL-3.0) ou CalibRaw (GPL-3.0-or-later, computador e Android).',
       'Mudar uma parte de uma foto com uma descrição: Kokon (grátis, AGPL-3.0). Recortar fundos: unbagrnd (grátis, MIT).',
       'Pagos: Topaz Photo para ruído, nitidez, upscaling e rostos (Mac, Windows); Pixelmator Pro para Mac e iPad.',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de fotos escolhidos por tarefa e plataforma; preço, plataformas e licença são lidos do registro de cada app.',
+    one: 'Nove apps de fotos escolhidos por tarefa e plataforma; preço, plataformas e licença são lidos do registro de cada app.',
     plain: 'O upscaling amplia uma imagem e deixa um modelo preencher o detalhe extra; restaurar limpa ruído, arranhões ou rostos; editar muda luz, cor ou conteúdo. “Local” significa que o app faz o trabalho no seu próprio computador, e não em um serviço web. Alguns apps também oferecem recursos opcionais na nuvem, então confira a coluna Execução.',
     items: [
-      'Ampliar imagens de graça: {app:upscayl} (Windows, macOS, Linux).',
+      'Ampliar imagens de graça: {app:upscayl} (Windows, macOS, Linux). Fotos e vídeo: {app:crisp-video} tem, no Mac, versão grátis para uma foto por vez e licença Pro de pagamento único.',
       'Revelar arquivos RAW de graça: {app:darktable} no computador, {app:calibraw} no computador ou no Android.',
       'Mudar uma parte de uma foto com uma descrição: {app:kokon}. Recortar um fundo: {app:unbagrnd}.',
       'Pagos: {app:topaz-photo} (Mac, Windows) e {app:pixelmator-pro} (Mac, iPad).',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     title: 'Qual app para cada tarefa',
     text: '**Escolha primeiro pela tarefa, depois pelo seu computador.** Cada linha indica o app que vale testar primeiro.',
     items: [
-      '**Ampliar uma imagem pequena, de graça:** {app:upscayl}.',
+      '**Ampliar uma imagem pequena, de graça:** {app:upscayl}. {app:crisp-video} também cobre vídeo, a partir do macOS 14 no Apple Silicon.',
       '**Tirar ruído, dar nitidez, recuperar rostos ou reparar poeira e arranhões, pago:** {app:topaz-photo}.',
       '**Revelar arquivos RAW, de graça:** {app:darktable} no computador; {app:calibraw} se você também quer um app para Android.',
       '**Mudar, remover ou substituir uma parte de uma foto descrevendo-a:** {app:kokon}, em um computador com uma placa de vídeo capaz.',
@@ -106,16 +106,23 @@ export const copy: ListCopy = {
       why: '**O unbagrnd é um removedor de fundo gratuito, com licença MIT, para macOS, Windows, Linux e Android.** O README dele descreve uma rede neural que roda na sua máquina, sem conta nem API na nuvem, e que não precisa de internet depois de uma etapa de configuração única; as versões de desktop consultam o GitHub para ver se há versões novas.',
       skip: 'Pule se você quer um editor completo: o app se concentra em recortes. No Mac ele exige Apple silicon, e o app de Android mostra anúncios, segundo o README.',
     },
+    {
+      slug: 'crisp-video',
+      role: 'Ampliador de fotos e vídeo com versão grátis para Mac',
+      bestFor: 'Fotos e vídeo no Mac',
+      why: '**O Crisp Video amplia e restaura fotos e vídeos no Mac, e o desenvolvedor afirma que as fotos ampliadas nunca levam marca.** Segundo a [página inicial](https://crispvideo.app/), você solta um arquivo JPEG, PNG ou HEIC e o trabalho é feito no seu próprio computador; segundo a [página de preços](https://crispvideo.app/pricing/), a versão grátis processa uma foto por vez, e o Pro é uma compra única que acrescenta processamento em lote e o modo generativo Photo Max.',
+      skip: 'Para fotos no Windows, escolha outro app: o desenvolvedor descreve a ampliação de fotos só para o Mac. Descarte em um Mac com Intel ou com macOS anterior ao 14: o desenvolvedor indica Apple Silicon (M1 ou posterior) e macOS 14.0 ou posterior. O Photo Max usa um download opcional de cerca de 4,6 GB, ativar e verificar a licença Pro exige internet, o app não é de código aberto e o PromptQuorum não testou os resultados.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise dele da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Como escolher',
     items: [
       '**Comece pela tarefa.** Ampliar uma imagem, revelar um arquivo RAW, reparar rostos e recortar um fundo são recursos diferentes, e as opções acima estão agrupadas assim.',
-      '**Confira os requisitos de hardware na página do app.** O Upscayl cita uma placa de vídeo compatível com Vulkan e o Kokon a memória gráfica necessária, enquanto o chaiNNer diz que os motores dele recorrem à CPU.',
+      '**Confira os requisitos de hardware na página do app.** O Upscayl cita uma placa de vídeo compatível com Vulkan e o Kokon a memória gráfica necessária, enquanto o chaiNNer diz que os motores dele recorrem à CPU. O Crisp Video indica Apple Silicon e macOS 14 ou posterior.',
       '**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido. Apps híbridos como o Topaz Photo (renderização opcional na nuvem) e o Pixelmator Pro (alguns recursos exigem internet, segundo a Apple) também podem usar serviços online.',
       '**Leia a licença e os termos do modelo.** Um app gratuito não torna todo resultado livre para uso comercial: o site do Kokon diz que as imagens do modelo padrão são para uso não comercial.',
       '**Olhe a data da atualização.** Um app sem atualização há mais de três meses leva um aviso na ficha do diretório e, no caso das opções, nesta página.',
@@ -147,13 +154,13 @@ export const copy: ListCopy = {
   faq: {
     title: 'Perguntas frequentes',
     faqs: [
-      { q: 'Qual app local experimentar primeiro para ampliar fotos?', a: 'O Upscayl é uma boa primeira escolha: é gratuito, tem licença AGPL-3.0 e roda em Windows, macOS e Linux. O Topaz Photo é a opção paga, e o chaiNNer serve se você quer encadear o upscaling com outras etapas. Segundo a página dele no GitHub, o Upscayl precisa de uma placa de vídeo compatível com Vulkan.' },
+      { q: 'Qual app local experimentar primeiro para ampliar fotos?', a: 'O Upscayl é uma boa primeira escolha: é gratuito, tem licença AGPL-3.0 e roda em Windows, macOS e Linux. O Topaz Photo é a opção paga, e o chaiNNer serve se você quer encadear o upscaling com outras etapas. Segundo a página dele no GitHub, o Upscayl precisa de uma placa de vídeo compatível com Vulkan. O Crisp Video também amplia fotos no Apple Silicon a partir do macOS 14, grátis uma foto por vez.' },
       { q: 'Qual app restaura fotos antigas ou danificadas?', a: 'O Topaz Photo lista na página dele a recuperação de rostos e o reparo de poeira e arranhões, e o chaiNNer tem nós para restauração de rostos. O {app:pcai-photo-retouch} lista a restauração de fotos antigas para iPhone, iPad e Mac; confira na tabela a data da última atualização antes de depender dele. Compare o resultado com o original, porque um modelo apenas deduz o detalhe que acrescenta.' },
       { q: 'Qual app consegue revelar arquivos RAW?', a: 'darktable e CalibRaw são os dois editores RAW entre as opções, e os dois são gratuitos; o CalibRaw também roda no Android. A tabela final lista mais editores RAW com ferramentas de IA, como {app:rembrandt} e {app:rapidraw}.' },
       { q: 'Preciso de uma placa de vídeo?', a: 'Depende do app. Segundo a página dele no GitHub, o Upscayl precisa de uma placa de vídeo compatível com Vulkan, o site do Kokon informa a memória gráfica necessária e o do chaiNNer diz que os motores dele recorrem à CPU. Segundo as notas de versão do darktable, o programa tenta de novo na CPU quando a inferência na GPU falha; confira o requisito atual na página do app.' },
-      { q: 'Quais apps rodam no Mac, no iPhone ou em um celular Android?', a: 'As oito opções listam uma versão para Mac, mas confira os requisitos: o site do Kokon cita Apple silicon e uma versão mínima do macOS e marca a versão de Mac como beta, e o README do unbagrnd diz que só funciona com Apple silicon. O Pixelmator Pro também roda no iPad, e CalibRaw e unbagrnd no Android; para iPhone, a tabela lista apps como {app:ai-cutoutwerk} para fundos e {app:localsr} para upscaling.' },
+      { q: 'Quais apps rodam no Mac, no iPhone ou em um celular Android?', a: 'As nove opções listam uma versão para Mac, mas confira os requisitos: o site do Kokon cita Apple silicon e uma versão mínima do macOS e marca a versão de Mac como beta, e o README do unbagrnd diz que só funciona com Apple silicon. O Pixelmator Pro também roda no iPad, e CalibRaw e unbagrnd no Android; para iPhone, a tabela lista apps como {app:ai-cutoutwerk} para fundos e {app:localsr} para upscaling.' },
       { q: 'O upscaling com IA consegue restaurar detalhes que faltam?', a: 'Um upscaler acrescenta detalhes que um modelo deduz, e não detalhes que a câmera captou; por isso rostos, texto e padrões finos podem diferir do original. Guarde o arquivo original e compare os dois antes de usar o resultado em algo que precise ser exato.' },
-      { q: 'Posso usar os resultados comercialmente?', a: 'Depende da licença do app e da do modelo que ele carrega. Upscayl, darktable, CalibRaw, Kokon, chaiNNer e unbagrnd constam como gratuitos e Topaz Photo e Pixelmator Pro como pagos, mas o site do Kokon diz que as imagens do modelo padrão são para uso não comercial. Leia os termos antes de vender ou publicar resultados; é informação geral, não aconselhamento jurídico.' },
+      { q: 'Posso usar os resultados comercialmente?', a: 'Depende da licença do app e da do modelo que ele carrega. Upscayl, darktable, CalibRaw, Kokon, chaiNNer e unbagrnd constam como gratuitos e Topaz Photo e Pixelmator Pro como pagos, mas o site do Kokon diz que as imagens do modelo padrão são para uso não comercial. O Crisp Video tem versão grátis e licença Pro paga. Leia os termos antes de vender ou publicar resultados; é informação geral, não aconselhamento jurídico.' },
       { q: 'A PromptQuorum ganha dinheiro com estes links?', a: 'No momento da redação, a PromptQuorum não tem nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.' },
     ],
   },

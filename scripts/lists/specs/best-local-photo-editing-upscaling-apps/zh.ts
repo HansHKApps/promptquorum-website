@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 照片编辑与画质放大应用推荐 8 款：适合 PC 和 Mac',
-  seoTitle: '本地 AI 照片编辑与画质放大应用推荐 8 款：PC 和 Mac',
-  metaDescription: '为在自己电脑上编辑、修复和放大照片挑选的 8 款本地 AI 应用：Upscayl、darktable、Kokon、chaiNNer、Topaz Photo 等，附价格和许可证。',
-  twitterDescription: '想在自己的电脑上编辑、修复或放大照片，该选哪款应用？按用途和平台挑选的 8 款推荐，价格和许可证取自应用记录。',
-  intro: '8 款应用覆盖了在自己电脑上用本地 AI 编辑、修复和放大照片的主要方式：{app:upscayl}、{app:topaz-photo}、{app:darktable}、{app:calibraw}、{app:kokon}、{app:chainner}、{app:pixelmator-pro} 和 {app:unbagrnd}。这份清单按操作系统、显卡和用途告诉你该选哪一款：放大小图、处理 RAW 文件、修复人脸和划痕、修改照片的一部分，或抠出背景。价格、平台、许可证和最近更新日期都来自每款应用的目录记录，文末的表格列出了目录中标为编辑与放大的全部 {N} 款照片应用。',
+  title: '本地 AI 照片编辑与画质放大应用推荐 9 款：适合 PC 和 Mac',
+  seoTitle: '本地 AI 照片编辑与画质放大应用推荐 9 款：PC 和 Mac',
+  metaDescription: '为在自己电脑上编辑、修复和放大照片挑选的 9 款本地 AI 应用：Upscayl、darktable、Kokon、chaiNNer、Topaz Photo 等，附价格和许可证。',
+  twitterDescription: '想在自己的电脑上编辑、修复或放大照片，该选哪款应用？按用途和平台挑选的 9 款推荐，价格和许可证取自应用记录。',
+  intro: '9 款应用覆盖了在自己电脑上用本地 AI 编辑、修复和放大照片的主要方式：{app:upscayl}、{app:crisp-video}、{app:topaz-photo}、{app:darktable}、{app:calibraw}、{app:kokon}、{app:chainner}、{app:pixelmator-pro} 和 {app:unbagrnd}。这份清单按操作系统、显卡和用途告诉你该选哪一款：放大小图、处理 RAW 文件、修复人脸和划痕、修改照片的一部分，或抠出背景。价格、平台、许可证和最近更新日期都来自每款应用的目录记录，文末的表格列出了目录中标为编辑与放大的全部 {N} 款照片应用。',
   audience: '想在自己的电脑上编辑、修复或放大照片，并且需要一款适合自己操作系统、显卡和预算的应用的用户',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 照片编辑与画质放大应用',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: '想在自己的电脑上编辑、修复或放大照片，该选哪款应用？',
     answer: '这取决于用途和你的显卡。Upscayl 是免费的图片放大首选，darktable 和 CalibRaw 是免费的 RAW 编辑器，Kokon 可以按文字描述修改照片的一部分。Topaz Photo 是付费增强工具，Pixelmator Pro 是 Mac 和 iPad 编辑器，chaiNNer 用来搭建处理流程，unbagrnd 用来去除背景。',
     bullets: [
-      '免费放大图片：Upscayl（Windows、macOS、Linux；免费，AGPL-3.0）。',
+      '免费放大图片：Upscayl（Windows、macOS、Linux；免费，AGPL-3.0）。Crisp Video 也能在 macOS 14 及以上的 Apple 芯片 Mac 上放大照片，一次一张免费。',
       '免费处理 RAW 文件：darktable（GPL-3.0）或 CalibRaw（GPL-3.0-or-later，电脑和 Android）。',
       '按描述修改照片局部：Kokon（免费，AGPL-3.0）。抠出背景：unbagrnd（免费，MIT）。',
       '付费：Topaz Photo 处理噪点、锐度、放大和人脸（Mac、Windows）；Pixelmator Pro 面向 Mac 和 iPad。',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按用途和平台挑选了 8 款照片应用，价格、平台和许可证均取自每款应用的目录记录。',
+    one: '按用途和平台挑选了 9 款照片应用，价格、平台和许可证均取自每款应用的目录记录。',
     plain: '放大是把图片变大，并由模型补上多出来的细节；修复是清理噪点、划痕或人脸；编辑是改变光线、色彩或内容。“本地”是指应用在你自己的电脑上完成处理，而不是交给网络服务。有些应用还提供可选的云端功能，请查看“运行方式”一列。',
     items: [
-      '免费放大图片：{app:upscayl}（Windows、macOS、Linux）。',
+      '免费放大图片：{app:upscayl}（Windows、macOS、Linux）。照片和视频：{app:crisp-video} 在 Mac 上提供一次处理一张照片的免费版和一次性购买的 Pro 许可证。',
       '免费处理 RAW 文件：电脑上用 {app:darktable}，电脑或 Android 上用 {app:calibraw}。',
       '按描述修改照片局部：{app:kokon}。抠出背景：{app:unbagrnd}。',
       '付费：{app:topaz-photo}（Mac、Windows）和 {app:pixelmator-pro}（Mac、iPad）。',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     title: '按用途选择应用',
     text: '**先看用途，再看你的电脑。** 每一行给出建议最先尝试的应用。',
     items: [
-      '**免费放大小图：**{app:upscayl}。',
+      '**免费放大小图：**{app:upscayl}。{app:crisp-video} 还支持视频（Apple 芯片，macOS 14 及以上）。',
       '**去噪点、锐化、恢复人脸或修复灰尘划痕（付费）：**{app:topaz-photo}。',
       '**免费处理 RAW 文件：**电脑上用 {app:darktable}；还想要 Android 应用就用 {app:calibraw}。',
       '**用文字描述来修改、删除或替换照片局部：**{app:kokon}，需要一台显卡性能够用的电脑。',
@@ -106,16 +106,23 @@ export const copy: ListCopy = {
       why: '**unbagrnd 是适用于 macOS、Windows、Linux 和 Android 的免费去背景工具，采用 MIT 许可证。**其 README 称神经网络在你的设备上运行，无需账号和云端 API，完成一次性设置后无需联网；桌面版会到 GitHub 检查有没有新版本。',
       skip: '如果你想要功能完整的编辑器，就不必选它：它专注于抠图。在 Mac 上需要 Apple 芯片，而且根据其 README，Android 版会显示广告。',
     },
+    {
+      slug: 'crisp-video',
+      role: '面向 Mac、提供免费版的照片与视频放大应用',
+      bestFor: '在 Mac 上处理照片和视频',
+      why: '**Crisp Video 可在 Mac 上放大和修复照片与视频，开发者称放大后的照片不带任何标记。** 据其[首页](https://crispvideo.app/)，拖入 JPEG、PNG 或 HEIC 文件即可，处理在你自己的电脑上完成；据其[价格页面](https://crispvideo.app/pricing/)，免费版一次处理一张照片，Pro 版一次性购买，增加批量处理和生成式 Photo Max 模式。',
+      skip: '如果要在 Windows 上处理照片，请选择其他应用：开发者只针对 Mac 介绍了照片放大功能。如果你用 Intel Mac 或 macOS 14 之前的系统，请跳过：开发者列出 Apple 芯片（M1 或更新）和 macOS 14.0 或更高版本。Photo Max 需要约 4.6 GB 的可选下载，Pro 许可证的激活和校验需要联网，该应用不开源，PromptQuorum 未测试其输出效果。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称即可打开它的 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
     title: '如何选择',
     items: [
       '**先确定用途。**放大图片、处理 RAW 文件、修复人脸和抠出背景是不同的功能，上面的推荐也是按这个方式分组的。',
-      '**查看应用页面上的硬件要求。**Upscayl 需要支持 Vulkan 的显卡，Kokon 列出了所需的显存，而 chaiNNer 称其后端会回退到 CPU。',
+      '**查看应用页面上的硬件要求。**Upscayl 需要支持 Vulkan 的显卡，Kokon 列出了所需的显存，而 chaiNNer 称其后端会回退到 CPU。Crisp Video 列出 Apple 芯片和 macOS 14 或更高版本。',
       '**确认处理在哪里完成。**“运行方式”一列显示本地或混合。像 Topaz Photo（云端渲染为可选）和 Pixelmator Pro（据 Apple 说明部分功能需要联网）这样的混合应用也可能使用在线服务。',
       '**阅读许可证和模型条款。**免费应用并不意味着所有成果都能随意商用：Kokon 官网称其默认模型生成的图片仅限非商业用途。',
       '**查看更新日期。**超过三个月没有更新的应用，其目录卡片上会显示警告；对于推荐的应用，本页也会显示。',
@@ -147,13 +154,13 @@ export const copy: ListCopy = {
   faq: {
     title: '常见问题',
     faqs: [
-      { q: '放大照片应该先试哪款本地应用？', a: '可以先试 Upscayl：免费，采用 AGPL-3.0 许可证，可在 Windows、macOS 和 Linux 上运行。Topaz Photo 是付费选择，想把放大和其他步骤串起来则适合 chaiNNer。根据其 GitHub 页面，Upscayl 需要支持 Vulkan 的显卡。' },
+      { q: '放大照片应该先试哪款本地应用？', a: '可以先试 Upscayl：免费，采用 AGPL-3.0 许可证，可在 Windows、macOS 和 Linux 上运行。Topaz Photo 是付费选择，想把放大和其他步骤串起来则适合 chaiNNer。根据其 GitHub 页面，Upscayl 需要支持 Vulkan 的显卡。Crisp Video 也能在 macOS 14 及以上的 Apple 芯片 Mac 上放大照片，一次一张免费。' },
       { q: '哪款应用能修复老照片或受损照片？', a: 'Topaz Photo 在页面上列出了人脸恢复以及灰尘和划痕修复，chaiNNer 有用于人脸修复的节点。{app:pcai-photo-retouch} 列出了在 iPhone、iPad 和 Mac 上修复老照片的功能；依赖它之前，请先在表中查看它的最近更新日期。请把结果与原图对比，因为模型补上的细节只是推测。' },
       { q: '哪款应用可以处理 RAW 文件？', a: '推荐中的 RAW 编辑器是 darktable 和 CalibRaw，两者都免费；CalibRaw 还能在 Android 上运行。文末的表格列出了更多带 AI 工具的 RAW 编辑器，例如 {app:rembrandt} 和 {app:rapidraw}。' },
       { q: '我需要显卡吗？', a: '这取决于应用。根据其 GitHub 页面，Upscayl 需要支持 Vulkan 的显卡；Kokon 官网列出了所需的显存；chaiNNer 官网称其后端会回退到 CPU。根据 darktable 的发布说明，GPU 推理失败时它会改用 CPU 重试；最新要求请以应用页面为准。' },
-      { q: '哪些应用能在 Mac、iPhone 或 Android 手机上运行？', a: '8 款推荐都列有 Mac 版，但请核对要求：Kokon 官网写明需要 Apple 芯片和最低 macOS 版本，并把 Mac 版标为测试版；unbagrnd 的 README 称仅支持 Apple 芯片。Pixelmator Pro 还能在 iPad 上运行，CalibRaw 和 unbagrnd 能在 Android 上运行；iPhone 方面，表格列出了去背景的 {app:ai-cutoutwerk} 和放大的 {app:localsr} 等应用。' },
+      { q: '哪些应用能在 Mac、iPhone 或 Android 手机上运行？', a: '9 款推荐都列有 Mac 版，但请核对要求：Kokon 官网写明需要 Apple 芯片和最低 macOS 版本，并把 Mac 版标为测试版；unbagrnd 的 README 称仅支持 Apple 芯片。Pixelmator Pro 还能在 iPad 上运行，CalibRaw 和 unbagrnd 能在 Android 上运行；iPhone 方面，表格列出了去背景的 {app:ai-cutoutwerk} 和放大的 {app:localsr} 等应用。' },
       { q: 'AI 放大能找回缺失的细节吗？', a: '放大工具补上的是模型推测的细节，而不是相机拍到的细节，所以人脸、文字和细小纹理可能与原图不同。请保留原始文件，在把结果用于必须准确的场合之前先对比两者。' },
-      { q: '成果可以商用吗？', a: '这取决于应用的许可证以及它所加载模型的许可证。记录中 Upscayl、darktable、CalibRaw、Kokon、chaiNNer 和 unbagrnd 为免费，Topaz Photo 和 Pixelmator Pro 为付费，但 Kokon 官网称其默认模型生成的图片仅限非商业用途。出售或发布成果之前请先阅读条款；以上为一般信息，不构成法律意见。' },
+      { q: '成果可以商用吗？', a: '这取决于应用的许可证以及它所加载模型的许可证。记录中 Upscayl、darktable、CalibRaw、Kokon、chaiNNer 和 unbagrnd 为免费，Topaz Photo 和 Pixelmator Pro 为付费，但 Kokon 官网称其默认模型生成的图片仅限非商业用途。Crisp Video 提供免费版和付费的 Pro 许可证。出售或发布成果之前请先阅读条款；以上为一般信息，不构成法律意见。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟推广关系，这里的任何链接都不会带来佣金。' },
     ],
   },

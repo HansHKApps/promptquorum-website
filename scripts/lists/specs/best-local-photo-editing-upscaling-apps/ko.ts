@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 사진 편집·업스케일링 앱 추천 8선: PC·Mac용',
-  seoTitle: '로컬 AI 사진 편집·업스케일링 앱 추천 8선: PC·Mac용',
-  metaDescription: '내 컴퓨터에서 사진을 편집·복원·확대하는 로컬 AI 앱 8선. Upscayl, darktable, Kokon, chaiNNer, Topaz Photo 등을 가격과 라이선스와 함께 소개합니다.',
-  twitterDescription: '내 컴퓨터에서 사진을 편집하거나 복원하거나 확대하려면 어떤 앱을 골라야 할까요? 용도와 플랫폼별 8개 추천과 앱 기록에 따른 가격·라이선스를 정리했습니다.',
-  intro: '내 컴퓨터에서 로컬 AI로 사진을 편집·복원·확대하는 주요 방법은 다음 8개 앱으로 대부분 해결됩니다: {app:upscayl}, {app:topaz-photo}, {app:darktable}, {app:calibraw}, {app:kokon}, {app:chainner}, {app:pixelmator-pro}, {app:unbagrnd}. 이 목록은 운영체제, 그래픽카드, 작업 종류(작은 이미지 확대, RAW 파일 현상, 얼굴과 흠집 복원, 사진 일부 수정, 배경 제거)에 맞춰 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 편집·업스케일링 태그가 붙은 사진 앱 {N}개가 모두 나와 있습니다.',
+  title: '로컬 AI 사진 편집·업스케일링 앱 추천 9선: PC·Mac용',
+  seoTitle: '로컬 AI 사진 편집·업스케일링 앱 추천 9선: PC·Mac용',
+  metaDescription: '내 컴퓨터에서 사진을 편집·복원·확대하는 로컬 AI 앱 9선. Upscayl, darktable, Kokon, chaiNNer, Topaz Photo 등을 가격과 라이선스와 함께 소개합니다.',
+  twitterDescription: '내 컴퓨터에서 사진을 편집하거나 복원하거나 확대하려면 어떤 앱을 골라야 할까요? 용도와 플랫폼별 9개 추천과 앱 기록에 따른 가격·라이선스를 정리했습니다.',
+  intro: '내 컴퓨터에서 로컬 AI로 사진을 편집·복원·확대하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다: {app:upscayl}, {app:crisp-video}, {app:topaz-photo}, {app:darktable}, {app:calibraw}, {app:kokon}, {app:chainner}, {app:pixelmator-pro}, {app:unbagrnd}. 이 목록은 운영체제, 그래픽카드, 작업 종류(작은 이미지 확대, RAW 파일 현상, 얼굴과 흠집 복원, 사진 일부 수정, 배경 제거)에 맞춰 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 편집·업스케일링 태그가 붙은 사진 앱 {N}개가 모두 나와 있습니다.',
   audience: '내 컴퓨터에서 사진을 편집·복원·확대하려 하며, 운영체제·그래픽카드·예산에 맞는 앱이 필요한 분',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 사진 편집·업스케일링 앱',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: '내 컴퓨터에서 사진을 편집·복원·확대하려면 어떤 앱을 골라야 합니까?',
     answer: '작업 종류와 그래픽카드에 따라 다릅니다. Upscayl은 이미지 확대용 무료 앱이고, darktable과 CalibRaw는 무료 RAW 편집기이며, Kokon은 글로 설명한 대로 사진 일부를 바꿉니다. Topaz Photo는 유료 보정 앱, Pixelmator Pro는 Mac·iPad용 편집기, chaiNNer는 처리 파이프라인 도구, unbagrnd는 배경 제거 도구입니다.',
     bullets: [
-      '이미지를 무료로 확대: Upscayl(Windows, macOS, Linux, 무료, AGPL-3.0).',
+      '이미지를 무료로 확대: Upscayl(Windows, macOS, Linux, 무료, AGPL-3.0). Crisp Video도 macOS 14 이상의 Apple 실리콘에서 사진을 업스케일하며 한 장씩은 무료입니다.',
       'RAW 파일을 무료로 현상: darktable(GPL-3.0) 또는 CalibRaw(GPL-3.0-or-later, PC와 Android).',
       '설명으로 사진 일부 수정: Kokon(무료, AGPL-3.0). 배경 제거: unbagrnd(무료, MIT).',
       '유료: 노이즈·선명도·확대·얼굴 보정은 Topaz Photo(Mac, Windows), Mac·iPad용은 Pixelmator Pro.',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '사진 앱 8개를 작업과 플랫폼별로 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
+    one: '사진 앱 9개를 작업과 플랫폼별로 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
     plain: '업스케일링은 이미지를 키우고 부족한 디테일을 모델이 채우는 처리입니다. 복원은 노이즈, 흠집, 얼굴을 정리하는 작업이고, 편집은 빛, 색, 내용을 바꾸는 작업입니다. "로컬"은 웹 서비스가 아니라 내 컴퓨터에서 앱이 직접 처리한다는 뜻입니다. 선택 사항인 클라우드 기능을 제공하는 앱도 있으니 "실행 방식" 열을 확인하십시오.',
     items: [
-      '이미지를 무료로 확대: {app:upscayl}(Windows, macOS, Linux).',
+      '이미지를 무료로 확대: {app:upscayl}(Windows, macOS, Linux). 사진과 영상: {app:crisp-video}에는 Mac에서 사진을 한 장씩 처리하는 무료 버전과 1회 구매 Pro 라이선스가 있습니다.',
       'RAW 파일을 무료로 현상: PC에서는 {app:darktable}, PC 또는 Android에서는 {app:calibraw}.',
       '설명으로 사진 일부 수정: {app:kokon}. 배경 제거: {app:unbagrnd}.',
       '유료: {app:topaz-photo}(Mac, Windows)와 {app:pixelmator-pro}(Mac, iPad).',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     title: '용도별로 고르는 앱',
     text: '**먼저 작업 종류로, 그다음 내 컴퓨터에 맞춰 고르십시오.** 각 줄에는 가장 먼저 써 볼 앱이 나와 있습니다.',
     items: [
-      '**작은 이미지를 무료로 확대:** {app:upscayl}.',
+      '**작은 이미지를 무료로 확대:** {app:upscayl}. {app:crisp-video}는 영상도 다룹니다(Apple 실리콘, macOS 14 이상).',
       '**노이즈 제거, 선명하게 보정, 얼굴 복원, 먼지와 흠집 수정(유료):** {app:topaz-photo}.',
       '**RAW 파일을 무료로 현상:** PC에서는 {app:darktable}, Android 앱도 필요하면 {app:calibraw}.',
       '**사진 일부를 설명해 바꾸거나 지우거나 교체:** {app:kokon}(성능이 충분한 그래픽카드가 있는 컴퓨터용).',
@@ -106,16 +106,23 @@ export const copy: ListCopy = {
       why: '**unbagrnd는 macOS, Windows, Linux, Android용 무료 배경 제거 도구이며 MIT 라이선스입니다.** README에 따르면 신경망이 내 기기에서 실행되며 계정이나 클라우드 API가 필요 없고, 한 번의 초기 설정 뒤에는 인터넷이 필요 없습니다. 데스크톱 버전은 GitHub에서 새 릴리스가 있는지 확인합니다.',
       skip: '완전한 편집기를 원한다면 맞지 않습니다. 배경 제거에 집중한 앱입니다. Mac에서는 Apple silicon이 필요하고, README에 따르면 Android 앱에는 광고가 표시됩니다.',
     },
+    {
+      slug: 'crisp-video',
+      role: '무료 버전이 있는 Mac용 사진·영상 업스케일 앱',
+      bestFor: 'Mac에서 사진과 영상 작업',
+      why: '**Crisp Video는 Mac에서 사진과 영상을 업스케일하고 복원하며, 개발사는 업스케일한 사진에는 표시가 붙지 않는다고 밝힙니다.** [홈페이지](https://crispvideo.app/)에 따르면 JPEG, PNG, HEIC 파일을 끌어다 놓으면 내 컴퓨터에서 처리되고, [가격 페이지](https://crispvideo.app/pricing/)에 따르면 무료 버전은 사진을 한 장씩 처리하며 1회 구매하는 Pro에는 일괄 처리와 생성형 Photo Max 모드가 추가됩니다.',
+      skip: 'Windows에서 사진을 작업하려면 다른 앱을 고르십시오. 개발사는 사진 업스케일을 Mac에 대해서만 설명합니다. Intel Mac이나 macOS 14 이전이라면 맞지 않습니다. 개발사는 Apple 실리콘(M1 이상)과 macOS 14.0 이상을 명시합니다. Photo Max는 약 4.6 GB의 선택 다운로드를 사용하고, Pro 라이선스의 활성화와 확인에는 인터넷이 필요하며, 앱은 오픈 소스가 아니고 PromptQuorum은 결과물을 테스트하지 않았습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {
     title: '고르는 방법',
     items: [
       '**먼저 작업 종류를 정하십시오.** 이미지 확대, RAW 현상, 얼굴 복원, 배경 제거는 서로 다른 기능이며, 위 추천도 그렇게 나누었습니다.',
-      '**앱 페이지에서 하드웨어 요건을 확인하십시오.** Upscayl은 Vulkan 지원 그래픽카드를, Kokon은 필요한 그래픽 메모리를 밝히고 있으며, chaiNNer는 백엔드가 CPU로 전환된다고 설명합니다.',
+      '**앱 페이지에서 하드웨어 요건을 확인하십시오.** Upscayl은 Vulkan 지원 그래픽카드를, Kokon은 필요한 그래픽 메모리를 밝히고 있으며, chaiNNer는 백엔드가 CPU로 전환된다고 설명합니다. Crisp Video는 Apple 실리콘과 macOS 14 이상을 명시합니다.',
       '**처리가 어디서 이루어지는지 확인하십시오.** "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다. Topaz Photo(클라우드 렌더링은 선택 사항)나 Pixelmator Pro(Apple에 따르면 일부 기능은 인터넷 필요) 같은 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다.',
       '**라이선스와 모델 약관을 읽으십시오.** 무료 앱이라고 해서 결과물을 모두 상업적으로 쓸 수 있는 것은 아닙니다. Kokon 공식 사이트는 기본 모델이 만든 이미지를 비상업적 용도용이라고 밝힙니다.',
       '**업데이트 날짜를 확인하십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일에, 추천 앱의 경우 이 페이지에도 경고가 표시됩니다.',
@@ -147,13 +154,13 @@ export const copy: ListCopy = {
   faq: {
     title: '자주 묻는 질문',
     faqs: [
-      { q: '사진을 확대할 때 어떤 로컬 앱으로 먼저 시작하면 됩니까?', a: 'Upscayl로 시작하기 좋습니다. 무료이고 AGPL-3.0 라이선스이며 Windows, macOS, Linux에서 실행됩니다. 유료 선택지는 Topaz Photo이고, 확대를 다른 단계와 이어 붙이려면 chaiNNer가 맞습니다. GitHub 페이지에 따르면 Upscayl에는 Vulkan을 지원하는 그래픽카드가 필요합니다.' },
+      { q: '사진을 확대할 때 어떤 로컬 앱으로 먼저 시작하면 됩니까?', a: 'Upscayl로 시작하기 좋습니다. 무료이고 AGPL-3.0 라이선스이며 Windows, macOS, Linux에서 실행됩니다. 유료 선택지는 Topaz Photo이고, 확대를 다른 단계와 이어 붙이려면 chaiNNer가 맞습니다. GitHub 페이지에 따르면 Upscayl에는 Vulkan을 지원하는 그래픽카드가 필요합니다. Crisp Video도 macOS 14 이상의 Apple 실리콘에서 사진을 업스케일하며 한 장씩은 무료입니다.' },
       { q: '오래되거나 손상된 사진을 복원해 주는 앱은 무엇입니까?', a: 'Topaz Photo는 페이지에서 얼굴 복원과 먼지·흠집 수정을 밝히고 있고, chaiNNer에는 얼굴 복원용 노드가 있습니다. {app:pcai-photo-retouch}는 iPhone, iPad, Mac에서의 오래된 사진 복원을 내세우는데, 의존하기 전에 표에서 마지막 업데이트 날짜를 확인하십시오. 모델이 덧붙이는 디테일은 추정이므로 결과를 원본과 비교하십시오.' },
       { q: 'RAW 파일을 현상할 수 있는 앱은 무엇입니까?', a: '추천 앱 중 RAW 편집기는 darktable과 CalibRaw이며 둘 다 무료입니다. CalibRaw는 Android에서도 실행됩니다. 끝의 표에는 {app:rembrandt}, {app:rapidraw}처럼 AI 도구를 갖춘 RAW 편집기가 더 나와 있습니다.' },
       { q: '그래픽카드가 필요합니까?', a: '앱마다 다릅니다. GitHub 페이지에 따르면 Upscayl에는 Vulkan 지원 그래픽카드가 필요하고, Kokon 공식 사이트에는 필요한 그래픽 메모리가 나와 있으며, chaiNNer 공식 사이트는 백엔드가 CPU로 전환된다고 설명합니다. darktable 릴리스 노트에 따르면 GPU 추론이 실패하면 CPU로 다시 시도합니다. 최신 요건은 각 앱 페이지에서 확인하십시오.' },
-      { q: 'Mac, iPhone, Android 스마트폰에서 실행되는 앱은 무엇입니까?', a: '추천 8개 앱은 모두 Mac 버전이 있지만 요건은 확인하십시오. Kokon 공식 사이트는 Apple silicon과 최소 macOS 버전을 명시하고 Mac 버전을 베타로 표시하며, unbagrnd README는 Apple silicon만 지원한다고 밝힙니다. Pixelmator Pro는 iPad에서도, CalibRaw와 unbagrnd는 Android에서도 실행됩니다. iPhone용으로는 배경 제거용 {app:ai-cutoutwerk}, 확대용 {app:localsr} 같은 앱이 표에 나와 있습니다.' },
+      { q: 'Mac, iPhone, Android 스마트폰에서 실행되는 앱은 무엇입니까?', a: '추천 9개 앱은 모두 Mac 버전이 있지만 요건은 확인하십시오. Kokon 공식 사이트는 Apple silicon과 최소 macOS 버전을 명시하고 Mac 버전을 베타로 표시하며, unbagrnd README는 Apple silicon만 지원한다고 밝힙니다. Pixelmator Pro는 iPad에서도, CalibRaw와 unbagrnd는 Android에서도 실행됩니다. iPhone용으로는 배경 제거용 {app:ai-cutoutwerk}, 확대용 {app:localsr} 같은 앱이 표에 나와 있습니다.' },
       { q: 'AI 업스케일링으로 사라진 디테일을 되살릴 수 있습니까?', a: '업스케일러가 덧붙이는 것은 모델이 추정한 디테일이지 카메라가 담은 디테일이 아닙니다. 그래서 얼굴, 글자, 미세한 무늬가 원본과 다를 수 있습니다. 원본 파일을 보관하고, 정확해야 하는 용도에 결과를 쓰기 전에 둘을 비교하십시오.' },
-      { q: '결과물을 상업적으로 사용할 수 있습니까?', a: '앱의 라이선스와 앱이 불러오는 모델의 라이선스에 따라 다릅니다. 기록상 Upscayl, darktable, CalibRaw, Kokon, chaiNNer, unbagrnd는 무료이고 Topaz Photo와 Pixelmator Pro는 유료이지만, Kokon 공식 사이트는 기본 모델이 만든 이미지를 비상업적 용도용이라고 밝힙니다. 결과물을 판매하거나 게시하기 전에 약관을 읽으십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
+      { q: '결과물을 상업적으로 사용할 수 있습니까?', a: '앱의 라이선스와 앱이 불러오는 모델의 라이선스에 따라 다릅니다. 기록상 Upscayl, darktable, CalibRaw, Kokon, chaiNNer, unbagrnd는 무료이고 Topaz Photo와 Pixelmator Pro는 유료이지만, Kokon 공식 사이트는 기본 모델이 만든 이미지를 비상업적 용도용이라고 밝힙니다. 결과물을 판매하거나 게시하기 전에 약관을 읽으십시오. Crisp Video에는 무료 버전과 유료 Pro 라이선스가 있습니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
   },
