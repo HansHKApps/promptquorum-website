@@ -67,6 +67,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "opensre-review",
         "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
         "url": "/power-local-llm/opensre-review",
@@ -20177,6 +20185,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -20214,17 +20230,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 639,
+    "totalCount": 640,
     "capped": true
   },
   "Qdrant": {
@@ -57663,6 +57671,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Open Accountant": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

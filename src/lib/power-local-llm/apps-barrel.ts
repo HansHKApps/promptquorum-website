@@ -1307,6 +1307,7 @@ import { app as app_resuma } from './apps/resuma'
 import { app as app_applire } from './apps/applire'
 import { app as app_destbreso_cv_generator } from './apps/destbreso-cv-generator'
 import { app as app_applyjin } from './apps/applyjin'
+import { app as app_open_accountant } from './apps/open-accountant'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2602,6 +2603,7 @@ export const localAiApps: ToolRecord[] = [
   app_applire,
   app_destbreso_cv_generator,
   app_applyjin,
+  app_open_accountant,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
