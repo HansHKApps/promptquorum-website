@@ -1844,6 +1844,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'siliconscope-review',
   'x-anylabeling-review',
   'geti-review',
+  'dstack-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

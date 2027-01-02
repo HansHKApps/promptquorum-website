@@ -6268,5 +6268,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "geti-review",
     "url": "/power-local-llm/geti-review"
+  },
+  "dstack": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dstack-review",
+    "url": "/power-local-llm/dstack-review"
   }
 }

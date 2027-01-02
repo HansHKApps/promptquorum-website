@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 266,
+    "totalCount": 267,
     "capped": true
   },
   "LocalAI": {
@@ -598,7 +598,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 46,
+    "totalCount": 47,
     "capped": true
   },
   "ExLlamaV2": {
@@ -51227,6 +51227,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dstack-review",
+        "title": "dstack Review: Serve Models on Your Own GPU Servers",
+        "url": "/power-local-llm/dstack-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "geti-review",
         "title": "Geti Review: Train Computer Vision Models on Your Own PC",
         "url": "/power-local-llm/geti-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1095,
+    "totalCount": 1096,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56025,6 +56025,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "dstack": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dstack-review",
+        "title": "dstack Review: Serve Models on Your Own GPU Servers",
+        "url": "/power-local-llm/dstack-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }
