@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ja', SRC, {
+  title: 'ローカルAIエージェント向けメモリツールのおすすめ：記憶を持たせる6選',
+  seo: 'ローカルAIエージェントの記憶ツールおすすめ6選を比較',
+  meta: '自分で管理できるエージェントの記憶。Basic Memory、Engram、Hindsight、Mem0、cognee、mcp-memory-serviceを用途、保存先、ライセンス、初期設定で比較。',
+  tw: '自分で運用できるAIエージェント向けメモリツール6種と選び方。',
+  intro: 'Markdownファイルの記憶なら{app:basic-memory}、複数のコーディングエージェントで共有するなら{app:engram}、メモリサーバーなら{app:hindsight}、自作エージェントに記憶を足すなら{app:mem0}、知識グラフなら{app:cognee}、MCPとRESTで共有するなら{app:mcp-memory-service}です。保存場所はプライバシーの半分にすぎません。記憶を読むクラウドモデルには内容が渡ります。末尾の表は、エージェントメモリに分類した当ディレクトリのレビュー済みアプリ{N}件です。',
+  audience: 'セッションをまたぐ記憶を持たせつつ、保存先は自分のPCにしたい開発者とエージェント利用者',
+  term: 'ローカル AIエージェント メモリ',
+  kw: ['AIエージェント メモリ ローカル', 'MCP メモリサーバー', 'Claude Code 記憶', 'エージェントメモリ セルフホスト', 'Mem0 代替', 'Ollama 記憶', 'オープンソース エージェントメモリ'],
+  lead: '**最適なローカルの記憶ツールは働き方で変わります。読めるMarkdownならBasic Memory、コーディングエージェントならEngram、ローカルモデルで動くメモリサーバーならHindsightです。**',
+  q: 'ローカルAIエージェントの記憶ツールはどれがおすすめですか？',
+  a: '読めるMarkdownの記憶ならBasic Memory、コーディングエージェントならEngram、セルフホストのサーバーならHindsightです。Mem0は自作エージェント向け、cogneeは知識グラフ、mcp-memory-serviceはMCPとRESTで共有します。',
+  one: 'Basic MemoryはMarkdown、Engramはコーディングエージェント、Hindsightはサーバー、Mem0はライブラリ、cogneeはグラフ、mcp-memory-serviceはMCP共有です。',
+  plain: 'メモリツールはAIアシスタントが学んだことを保存し、次のセッションでゼロからではなく参照できるようにします。',
+  caveat: 'クラウドモデルは、エージェントが記憶から取り出した内容を受け取ります。',
+  picks: [
+    ['Markdownファイルの記憶', '読んで編集できるノート', '**Basic MemoryはAIアシスタントの記憶をディスク上のMarkdownファイルとして保持し、MCPで提供します。**[リポジトリ](https://github.com/basicmachines-co/basic-memory)によると、ノート内のリンクから知識グラフを作ります。', 'まず更新方法を決めてください。[README](https://github.com/basicmachines-co/basic-memory#readme)によるとuvやHomebrewの導入は既定で自動更新します。有料クラウドもあります。'],
+    ['コーディングエージェント共有の記憶', '複数エージェントで1つの保存先', '**Engramは、単一のGoプログラムで、PC上のSQLiteファイルをコーディングエージェント共通の記憶にします。**[リポジトリ](https://github.com/Gentleman-Programming/engram)にClaude Code、Codex、OpenCodeなどの設定コマンドがあります。', '保存内容はモデル提供元に渡り得ます。[プライバシー文書](https://github.com/Gentleman-Programming/engram/blob/main/docs/privacy.md)は、接続したエージェントが記憶を送る可能性を明記しています。'],
+    ['セルフホスト型メモリサーバー', 'ローカルモデルで動くサーバー', '**Hindsightは、エージェントが送る内容を事実にまとめ、API、SDK、MCPで返すMITライセンスの無料メモリサーバーです。**[ドキュメント](https://hindsight.ai/oss/developer/configuration)はOllama、LM Studio、llama.cppを扱います。', '認証を有効にしてください。設定リファレンスによると既定では無効です。ポートは自分のPCに限定します。'],
+    ['自作エージェント向け記憶レイヤー', '自分のコードに記憶を追加', '**Mem0は、ライブラリまたはセルフホストサーバーとして使うApache-2.0の記憶レイヤーです。**[リポジトリ](https://github.com/mem0ai/mem0)によると、ライブラリはモデルと埋め込みの両方をOllamaで動かせます。当サイトのレビューでは、セルフホストサーバーにOllamaプロバイダーは見つかりませんでした。', '使う前に設定が必要です。ライブラリは既定でOpenAIを呼び、[テレメトリ](https://github.com/mem0ai/mem0/blob/main/mem0/memory/telemetry.py)は`MEM0_TELEMETRY=False`にするまで有効です。'],
+    ['知識グラフ型の記憶', '文書やコードから記憶を作る', '**cogneeは、文書、コード、会話からセルフホストの知識グラフを作るApache-2.0の無料Pythonライブラリです。**導入は[リポジトリ](https://github.com/topoteretes/cognee)にあります。', 'モデル設定を確認してください。既定ではテキストが外部のモデルに送られます。手元に残すならローカルモデルを設定します。'],
+    ['MCPとRESTで共有する記憶', '複数のエージェントとアプリで共有', '**mcp-memory-serviceは、複数のエージェントがMCPとRESTで共有できるApache-2.0の無料メモリサーバーです。**[リポジトリ](https://github.com/doobidoo/mcp-memory-service)によるとHTTPサーバーは既定で自分のPCのみで待ち受けます。', '最新版を入れ、認証を保ってください。[セキュリティ勧告](https://github.com/doobidoo/mcp-memory-service/security/advisories)には旧版の重大な欠陥が載っています。'],
+  ],
+  how: ['**形を選びます。**読めるファイル、共有データベース、サーバー、ライブラリのどれかです。', '**テキストの行き先を追います。**どのモデルが記憶を読み、どこで動くかを確認します。', '**ポートで待ち受けるものは保護します。**', '**整理を計画します。**誤りや古い記憶は後のセッションを惑わせます。'],
+  allTitle: 'ディレクトリのエージェントメモリツール一覧',
+  allText: '表は、エージェントメモリに分類したレビュー済みアプリ{N}件をアルファベット順に並べています。セッション記録ツールや画面記憶アプリも含まれます。',
+  mistakes: ['**ローカル保存なら非公開だと考える。**クラウドモデルは取り出した記憶を読みます。', '**秘密情報を記憶に保存する。**キーやパスワードは入れないでください。', '**ログインなしのメモリサーバー**を共有ネットワークで動かす。'],
+  faqs: [
+    ['ローカルの記憶ツールはどれがおすすめですか？', 'MarkdownならBasic Memory、コーディングエージェントならEngram、サーバーならHindsightです。ライブラリ、グラフ、共有にはMem0、cognee、mcp-memory-serviceがあります。'],
+    ['記憶は完全にローカルで動きますか？', '保存先は6つともローカルにできます。モデルはHindsight、Mem0、cogneeでローカルに設定できます。詳しくは各レビューをご覧ください。'],
+    ['Claude Codeで使えるのは？', 'EngramやBasic Memoryなど、MCPや設定コマンドで複数が使えます。Claude Codeはクラウドモデルを使うため、取り出した記憶はそこに渡ります。'],
+    ['無料ですか？', '自分で運用すれば6つとも無料です。Basic MemoryとMem0には有料サービスもあります。'],
+    ['RAGと同じですか？', '重なる部分があります。RAGは用意した文書を検索し、記憶はセッション中の出来事も保存します。'],
+    ['間違った記憶を消すには？', 'ツール次第です。Markdown型はファイルを編集し、他は画面やAPIを使います。'],
+  ],
+  about: ['エージェントメモリ', 'MCP', 'ローカルAI'],
+  guides: ['[ローカルAIエージェントの記憶ツール比較](/power-local-llm/local-ai-agent-memory-compared)：種類、保存先、ライセンス。', '[ローカルMCPサーバーのおすすめ](/power-local-llm/best-local-mcp-servers)：エージェントにつなぐ他のツール。'],
+})

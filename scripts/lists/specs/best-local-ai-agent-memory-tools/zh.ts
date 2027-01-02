@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('zh', SRC, {
+  title: '本地 AI 智能体记忆工具精选：让智能体记住内容的6款工具',
+  seo: '本地 AI 智能体记忆工具精选：6款按任务对比与选择指南',
+  meta: '自己掌控的智能体记忆：Basic Memory、Engram、Hindsight、Mem0、cognee 与 mcp-memory-service，按任务、存储方式、许可证和默认设置对比。',
+  tw: '六款可自行托管的 AI 智能体记忆工具，以及如何选择。',
+  intro: '以 Markdown 文件保存记忆选 {app:basic-memory}，多个编程智能体共用一份记忆选 {app:engram}，需要记忆服务器选 {app:hindsight}，给自己的智能体添加记忆选 {app:mem0}，想要知识图谱选 {app:cognee}，通过 MCP 和 REST 共享记忆选 {app:mcp-memory-service}。存在哪里只是隐私问题的一半：读取记忆的云端模型同样会拿到内容。文末表格列出目录中标记为智能体记忆的 {N} 款已评测应用。',
+  audience: '希望 AI 助手跨会话记住内容、同时把数据留在自己电脑上的开发者和智能体用户',
+  term: '本地 AI 智能体记忆',
+  kw: ['本地 AI 智能体记忆', 'MCP 记忆服务器', 'Claude Code 记忆', '自托管智能体记忆', 'Mem0 替代', 'Ollama 记忆', '开源智能体记忆'],
+  lead: '**最合适的本地记忆工具取决于你的工作方式：要可读的 Markdown 文件选 Basic Memory，编程智能体选 Engram，要配本地模型的记忆服务器选 Hindsight。**',
+  q: '本地 AI 智能体记忆工具哪个好？',
+  a: '可读的 Markdown 记忆首选 Basic Memory，编程智能体用 Engram，自托管服务器用 Hindsight。Mem0 适合自建智能体，cognee 构建知识图谱，mcp-memory-service 通过 MCP 和 REST 共享记忆。',
+  one: 'Basic Memory 存 Markdown，Engram 服务编程智能体，Hindsight 是服务器，Mem0 是库，cognee 建图谱，mcp-memory-service 经 MCP 共享。',
+  plain: '记忆工具把 AI 助手学到的内容保存下来，让下一次会话直接查阅，而不是从零开始。',
+  caveat: '云端模型会收到智能体从记忆中为它取出的内容。',
+  picks: [
+    ['以 Markdown 文件保存记忆', '可阅读和编辑的笔记', '**Basic Memory 把 AI 助手的记忆以 Markdown 文件保存在你的磁盘上，并通过 MCP 提供。**据其[仓库](https://github.com/basicmachines-co/basic-memory)，它从笔记中的链接构建知识图谱。', '先决定如何更新：[README](https://github.com/basicmachines-co/basic-memory#readme) 说明 uv 和 Homebrew 安装默认自动更新。另有付费云服务。'],
+    ['编程智能体共享记忆', '多个编程智能体共用一份记忆', '**Engram 以单个 Go 程序，把电脑上的 SQLite 文件作为编程智能体的共享记忆。**其[仓库](https://github.com/Gentleman-Programming/engram)提供 Claude Code、Codex、OpenCode 等的配置命令。', '保存的内容可能到达模型服务商：[隐私文档](https://github.com/Gentleman-Programming/engram/blob/main/docs/privacy.md)指出所连接的智能体可能把记忆发给它。'],
+    ['自托管记忆服务器', '配本地模型的记忆服务器', '**Hindsight 是 MIT 许可的免费记忆服务器，把智能体发来的内容整理成事实，并通过 API、SDK 或 MCP 返回。**其[文档](https://hindsight.ai/oss/developer/configuration)涵盖 Ollama、LM Studio 和 llama.cpp。', '请开启认证：配置参考说明默认关闭。端口只绑定本机。'],
+    ['给自己智能体的记忆层', '在自己的代码中加入记忆', '**Mem0 是 Apache-2.0 记忆层，可作为库或自托管服务器使用。**据其[仓库](https://github.com/mem0ai/mem0)，作为库使用时，模型和嵌入都可以用 Ollama；我们的评测未在自托管服务器中发现 Ollama 提供方。', '使用前先配置：库默认调用 OpenAI，[遥测](https://github.com/mem0ai/mem0/blob/main/mem0/memory/telemetry.py)默认开启，需设置 `MEM0_TELEMETRY=False`。'],
+    ['知识图谱式记忆', '从文档和代码构建记忆', '**cognee 是 Apache-2.0 的免费 Python 库，用你的文档、代码和对话构建自托管知识图谱。**安装方法见[仓库](https://github.com/topoteretes/cognee)。', '检查模型设置：默认会把文本发给外部语言模型；内容必须留在本地时请改用本地模型。'],
+    ['经 MCP 和 REST 共享记忆', '多个智能体和应用共用', '**mcp-memory-service 是 Apache-2.0 免费记忆服务器，多个智能体可经 MCP 和 REST 共享。**据[仓库](https://github.com/doobidoo/mcp-memory-service)，其 HTTP 服务默认只监听本机。', '请安装当前版本并保持认证开启：[安全公告](https://github.com/doobidoo/mcp-memory-service/security/advisories)列出了旧版本的严重漏洞。'],
+  ],
+  how: ['**先选形态：**可读文件、共享数据库、服务器还是库。', '**追踪文本去向：**哪个模型读取记忆，它运行在哪里。', '**凡是监听端口的都要保护。**', '**规划清理。**错误或过时的记忆会误导之后的会话。'],
+  allTitle: '目录中的全部智能体记忆工具',
+  allText: '表格按字母顺序列出标记为智能体记忆的 {N} 款已评测应用，其中包括会话记录工具和屏幕记忆应用。',
+  mistakes: ['**以为本地存储就等于私密。**云端模型能看到取出的记忆。', '**把机密写进记忆。**密钥和密码不要放进去。', '**在共享网络上运行无登录的记忆服务器。**'],
+  faqs: [
+    ['本地 AI 智能体记忆工具哪个好？', 'Markdown 文件选 Basic Memory，编程智能体选 Engram，服务器选 Hindsight。库、图谱和共享访问分别看 Mem0、cognee 和 mcp-memory-service。'],
+    ['记忆能完全在本地运行吗？', '六款的存储都可以留在本地。模型方面，Hindsight、Mem0 和 cognee 可设为本地模型，详见各评测。'],
+    ['哪些能配合 Claude Code？', '多款可通过 MCP 或配置命令接入，例如 Engram 和 Basic Memory。Claude Code 使用云端模型，取出的记忆会发给它。'],
+    ['它们免费吗？', '自行运行时六款都免费。Basic Memory 和 Mem0 另有付费服务。'],
+    ['智能体记忆等于 RAG 吗？', '两者有重叠。RAG 检索你提供的文档，记忆还会保存会话中发生的事。'],
+    ['怎样删除错误记忆？', '因工具而异。Markdown 记忆直接改文件，其他用界面或 API。'],
+  ],
+  about: ['智能体记忆', 'MCP', '本地 AI'],
+  guides: ['[本地 AI 智能体记忆工具对比](/power-local-llm/local-ai-agent-memory-compared)：类型、存储与许可证。', '[本地 MCP 服务器精选](/power-local-llm/best-local-mcp-servers)：智能体可连接的其他工具。'],
+})
