@@ -1092,11 +1092,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'voik-review': 'voik-review',
   'prokoll-review': 'prokoll-review',
   'respectaso-review': 'respectaso-review',
-<<<<<<< HEAD
-  'respectaso-review': 'respectaso-review',
-=======
   'akatheon-review': 'akatheon-review',
->>>>>>> origin/main
   'timesheetme-review': 'timesheetme-review',
   'caretaky-review': 'caretaky-review',
   'tabroost-review': 'tabroost-review',
