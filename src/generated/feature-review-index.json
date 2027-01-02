@@ -6464,6 +6464,11 @@
     "urlSlug": "ofintech-desk-review",
     "url": "/power-local-llm/ofintech-desk-review"
   },
+  "ai-agent-vision": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ai-agent-vision-review",
+    "url": "/power-local-llm/ai-agent-vision-review"
+  },
   "rechly": {
     "cluster": "power-local-llm",
     "urlSlug": "rechly-review",

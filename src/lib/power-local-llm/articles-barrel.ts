@@ -1570,6 +1570,7 @@ import { article as a_ofintech_desk_review } from './articles/ofintech-desk-revi
 import { article as a_rechly_review } from './articles/rechly-review'
 import { article as a_boki_review } from './articles/boki-review'
 import { article as a_ragleap_core_review } from './articles/ragleap-core-review'
+import { article as a_ai_agent_vision_review } from './articles/ai-agent-vision-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3174,6 +3175,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'applyjin-review': a_applyjin_review,
   'open-accountant-review': a_open_accountant_review,
   'ofintech-desk-review': a_ofintech_desk_review,
+  'ai-agent-vision-review': a_ai_agent_vision_review,
   'rechly-review': a_rechly_review,
   'boki-review': a_boki_review,
   'ragleap-core-review': a_ragleap_core_review,

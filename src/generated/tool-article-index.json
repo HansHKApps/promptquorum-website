@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 405,
+    "totalCount": 406,
     "capped": true
   },
   "vLLM": {
@@ -6307,6 +6307,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-agent-vision-review",
+        "title": "AI Agent Vision Review: Find Actions in Your Videos on Your Own PC",
+        "url": "/power-local-llm/ai-agent-vision-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ai-playground-review",
         "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
         "url": "/power-local-llm/ai-playground-review",
@@ -6368,17 +6376,9 @@
         "url": "/power-local-llm/sandboxd-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ai-go-review",
-        "title": "AI:GO Review: Split Big Models Across Your Macs",
-        "url": "/power-local-llm/ai-go-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 611,
+    "totalCount": 612,
     "capped": true
   },
   "Piper TTS": {
@@ -8936,7 +8936,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10778,7 +10778,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12072,7 +12072,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14290,7 +14290,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -14298,7 +14298,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -15866,7 +15866,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 214,
+    "totalCount": 217,
     "capped": true
   },
   "DoodleNote": {
@@ -16416,7 +16416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -16492,7 +16492,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20273,6 +20273,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-agent-vision-review",
+        "title": "AI Agent Vision Review: Find Actions in Your Videos on Your Own PC",
+        "url": "/power-local-llm/ai-agent-vision-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-observability-tools",
         "title": "Best Local LLM Observability Tools: 7 Picks for Tracing and Cost",
         "url": "/power-local-llm/best-local-llm-observability-tools",
@@ -20310,17 +20318,9 @@
         "url": "/power-local-llm/resume-matcher-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sdnext-review",
-        "title": "SD.Next Review: Image and Video Generation on Many GPUs",
-        "url": "/power-local-llm/sdnext-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 641,
+    "totalCount": 642,
     "capped": true
   },
   "Qdrant": {
@@ -27482,7 +27482,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29226,7 +29226,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29402,7 +29402,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29410,7 +29410,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29496,7 +29496,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29504,7 +29504,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29906,7 +29906,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -31008,7 +31008,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32106,7 +32106,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -34680,7 +34680,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -39842,7 +39842,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39890,7 +39890,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -42534,7 +42534,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42692,7 +42692,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42740,7 +42740,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -45252,7 +45252,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45268,7 +45268,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46977,6 +46977,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-agent-vision-review",
+        "title": "AI Agent Vision Review: Find Actions in Your Videos on Your Own PC",
+        "url": "/power-local-llm/ai-agent-vision-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-agent-sandboxes",
         "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
         "url": "/power-local-llm/best-local-ai-agent-sandboxes",
@@ -47006,17 +47014,9 @@
         "url": "/power-local-llm/geti-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-studio-review",
-        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
-        "url": "/power-local-llm/local-studio-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 415,
+    "totalCount": 416,
     "capped": true
   },
   "AutoRAG": {
@@ -47040,7 +47040,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47064,7 +47064,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -50548,7 +50548,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51839,6 +51839,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-agent-vision-review",
+        "title": "AI Agent Vision Review: Find Actions in Your Videos on Your Own PC",
+        "url": "/power-local-llm/ai-agent-vision-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ai-playground-review",
         "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
         "url": "/power-local-llm/ai-playground-review",
@@ -51876,17 +51884,9 @@
         "url": "/power-local-llm/areno-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "baml-review",
-        "title": "BAML Review: Typed AI Functions That Work With Local Models",
-        "url": "/power-local-llm/baml-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 1137,
+    "totalCount": 1138,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -52046,7 +52046,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-for-windows",
-        "title": "Best Local AI Search Apps for Windows: 9 Picks for Finding Files and Documents on a PC",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
         "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52062,7 +52062,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53740,7 +53740,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
-        "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -58227,6 +58227,44 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "AI Agent Vision": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ai-agent-vision-review",
+        "title": "AI Agent Vision Review: Find Actions in Your Videos on Your Own PC",
+        "url": "/power-local-llm/ai-agent-vision-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-search-apps-for-windows",
+        "title": "Best Local AI Search Apps for Windows: 10 Picks for Finding Files and Documents on a PC",
+        "url": "/power-local-llm/best-local-ai-search-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-search-apps",
+        "title": "Best Local AI Search Apps: 10 Picks for Files, Notes and the Web",
+        "url": "/power-local-llm/best-local-ai-search-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
     "capped": false
   },
   "Rechly Desktop": {

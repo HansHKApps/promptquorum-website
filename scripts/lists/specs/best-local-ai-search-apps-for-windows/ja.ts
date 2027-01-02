@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAI検索アプリおすすめ9選：ファイルとドキュメントをPCの中で探す',
-  seoTitle: 'Windows向けローカルAI検索アプリおすすめ9選と選び方',
-  metaDescription: 'Windowsでファイルやドキュメントを意味で探せるローカルAI検索アプリ9本。PixaFind、Vow、DigUp、StratoSort他。Windowsのバージョン、価格、ライセンスも掲載。',
-  twitterDescription: 'Windows PCで使うローカルAI検索アプリはどれがよいか。ファイルとドキュメントを意味で探せる9本を、Windowsのバージョン、入手方法、ライセンス別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'WindowsのPCで自分のファイルをローカルAIで検索する主な方法は、{app:pixafind}、{app:vow-ask-your-files}、{app:digup}、{app:stratosort}、{app:autorag}、{app:rag-assistant-for-zotero}、{app:gno}、{app:refto}、{app:xerj}の9つのアプリでカバーできます。このリストはWindows PC上での検索、つまりドキュメントのフォルダーからZoteroのライブラリまでを対象にしています。ほかのOSでの同じ用途は[全システム向けリスト](/power-local-llm/best-local-ai-search-apps)を、少数のドキュメントに質問したい場合は[Windows向けドキュメントチャットのリスト](/power-local-llm/best-local-chat-with-documents-apps-for-windows)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、最後の表にはローカル検索に分類されたWindows向けアプリ{N}本をすべて載せています。',
+  title: 'Windows向けローカルAI検索アプリおすすめ10選：ファイルとドキュメントをPCの中で探す',
+  seoTitle: 'Windows向けローカルAI検索アプリおすすめ10選と選び方',
+  metaDescription: 'Windowsでファイルやドキュメントを意味で探せるローカルAI検索アプリ10本。PixaFind、Vow、DigUp、StratoSort他。Windowsのバージョン、価格、ライセンスも掲載。',
+  twitterDescription: 'Windows PCで使うローカルAI検索アプリはどれがよいか。ファイルとドキュメントを意味で探せる10本を、Windowsのバージョン、入手方法、ライセンス別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'WindowsのPCで自分のファイルをローカルAIで検索する主な方法は、{app:pixafind}、{app:vow-ask-your-files}、{app:digup}、{app:stratosort}、{app:autorag}、{app:rag-assistant-for-zotero}、{app:gno}、{app:ai-agent-vision}、{app:refto}、{app:xerj}の10個のアプリでカバーできます。このリストはWindows PC上での検索、つまりドキュメントのフォルダーからZoteroのライブラリまでを対象にしています。ほかのOSでの同じ用途は[全システム向けリスト](/power-local-llm/best-local-ai-search-apps)を、少数のドキュメントに質問したい場合は[Windows向けドキュメントチャットのリスト](/power-local-llm/best-local-chat-with-documents-apps-for-windows)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、最後の表にはローカル検索に分類されたWindows向けアプリ{N}本をすべて載せています。',
   audience: '自分のPC上で動くアプリで、ファイルとドキュメントを意味で探したいWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けローカルAI検索アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windowsのバージョン、入手方法、ライセンス、探す対象で選んだ9つのWindows向けローカルAI検索アプリです。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Windowsのバージョン、入手方法、ライセンス、探す対象で選んだ10個のWindows向けローカルAI検索アプリです。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'ローカルAI検索アプリは、ファイルやドキュメントの索引を作り、正確な単語だけでなく意味でも探せるようにします。「ローカル」とは、アプリと索引が自分のPC上で動き、PC上で動くモデルも使えることを指します。ホスト型モデルを使うアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '通常のインストーラー：無料プランのある{app:pixafind}、ファイルとページを引用して答える{app:vow-ask-your-files}、整理と検索を一緒に行う{app:stratosort}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Zoteroライブラリ：{app:rag-assistant-for-zotero}。ファイル、メール、チャットの履歴を1つのエージェントで：{app:autorag}。',
       'ターミナルで：ノート、コード、ドキュメントは{app:gno}、コード、ドキュメント、ログは{app:xerj}。',
       '保存した画像、PDF、Webページを1つのライブラリに（Windows版はベータ）：{app:refto}。',
+      "動画内の物体や動作を検索（Windows＋NVIDIA GPU）：{app:ai-agent-vision}。",
       '少数のドキュメントとチャットする用途は別で、Windows向けドキュメントチャットのリストで扱っています。',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Zoteroライブラリを意味で検索：**{app:rag-assistant-for-zotero}。**ファイル、メール、チャットの履歴を1つのエージェントで：**{app:autorag}。デスクトップアプリのDazziはWindows 10または11と記載しています。',
       '**ターミナルとスクリプトでのインストール：**ノート、コード、ドキュメントは{app:gno}、コード、ドキュメント、ログ向けの単一バイナリは{app:xerj}です。',
       '**保存した画像、PDF、Webページを1つのライブラリに（Windows版はベータ）：**{app:refto}。',
+      "**動画ファイル内の場面を探す（Windows＋NVIDIA GPU）：**{app:ai-agent-vision}。",
       '**選外：**{app:qmd}はREADMEでWindows対応を示していません。{app:compunity}はWindows向けドキュメントチャットのリストで扱っています。{app:smart-connections}はObsidianのプラグインです。{app:screenpipe}と{app:perfect-memory}は画面の記録を検索するもので、用途が異なります。',
       '**少数のドキュメントとチャット：**[Windows向けドキュメントチャットのリスト](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。**別のシステム：**[Mac向け](/power-local-llm/best-local-ai-search-apps-for-mac)と[オープンソース](/power-local-llm/best-local-ai-search-apps-open-source)の検索リスト。',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Reftoは、画像、動画、音声、PDF、書類、Webページを1つのライブラリにまとめ、写っているものや語られている内容から探せる、有料・クローズドソースのアプリです。**[ダウンロードページ](https://refto.one/app/download)には、64ビット（x64またはArm64）のWindows 10（2004以降）または11向けのベータ版が、インストーラーまたはポータブル版ZIPとして掲載されています。[提供元のサイト](https://refto.one)によると、AIは標準でお使いのコンピュータ上で動き、ライブラリもそこに残ります。[ドキュメント](https://refto.one/app/docs/for-agents)には、標準ではオフになっている内蔵のローカルMCPサーバーが説明されています。[料金ページ](https://refto.one/app/pricing)には、コンピュータごとの15日間の無料体験のあと、アップデート込みの買い切りになると書かれています。',
       skip: '無料またはオープンソースのアプリ、あるいはWindowsでの安定版が欲しい場合は避けてください。Windowsベータ版には音声の文字起こしがまだなく、Mac版の一部の機能もありません。提供元によるとWindows版インストーラーはまだコード署名されていないため、Windowsが警告を出すことがあります。ダウンロードには無料アカウントが必要です。[プライバシーポリシー](https://refto.one/privacy)には、オンにするまで無効な任意のCloud AI（ベータ）があり、オンにすると選んだアイテムの縮小コピーがクラウドサービスに送られると書かれています。機密性のあるファイルを索引に入れる前に、プライバシーポリシーをお読みください。',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "NVIDIA搭載PCで動画の中身を検索",
+      bestFor: "手元の録画から物体や動作を探す",
+      why: "**AI Agent Visionは、説明文、参照画像、動作の順序で動画を検索し、画像モデルをPC内で動かすWindowsアプリです。**[製品ページ](https://oxsionsoft.com/ai-agent-vision.html)は、64ビットのWindows 10または11と、VRAM 6 GB以上のNVIDIA RTX 20～50シリーズを挙げています。無料版は5分以内の動画を1本ずつ検索でき、Pro版でフォルダー検索とレポートが加わります。",
+      skip: "文書を検索したい場合や、対応するNVIDIA GPUがない場合は避けてください。解析するのは映像だけで、音声は認識しません。ソースは非公開で、2027年1月2日時点でPro版の価格は記載がなく、[利用ガイド](https://oxsionsoft.com/ai-agent-vision-docs.html)によるとライセンス確認には通信が必要です。",
+    },
   ],
   table: {
-    title: '9つの選択肢の比較',
+    title: '10個の選択肢の比較',
     text: '1行を横に読むとアプリ1つを、1列を縦に読むと項目1つを比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によるものです。',
   },
   how: {
@@ -157,11 +166,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windowsで使えるおすすめのローカルAI検索アプリは？', a: 'Windowsのバージョンと探したいものによって変わります。PixaFindは無料プランのある通常のインストーラー、Vow Ask Your Filesはファイルとページを引用して答えるアプリ、DigUpは無料のタスクトレイアプリ、StratoSortはファイルの整理と検索を一緒に行うアプリ、GNOとXERJはターミナル向けです。それぞれの理由は上の選択肢に書いています。' },
       { q: 'Windowsにはもともと検索がありませんか？', a: 'あります。Microsoftの[Learning Centerのページ](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)は、自分の言葉で説明して探せる検索をCopilot+ PCの機能として紹介し、PCのニューラルプロセッシングユニットに結びつけており、ほかのWindows 11のPCで使えるかどうかは記載していません。このリストのアプリは別のプログラムで、PromptQuorumはWindowsの検索とは比較していません。' },
-      { q: 'この検索アプリのうち、Windows 10で動くのは？', a: '提供元によると、PixaFindとXERJはWindows 10以降、Vow Ask Your FilesはWindows 10（1809以降）、DigUpは64ビットのWindows 10または11、StratoSortはWindows 10（22H2）、DazziアプリはWindows 10または11と記載しています。GNOのWindowsガイドはx64のみでバージョンは書かれておらず、RAG Assistant for ZoteroのREADMEにもWindowsのバージョンの記載はありません。Reftoは64ビットのWindows 10（2004以降）または11を挙げています。' },
-      { q: 'これらのWindows向け検索アプリのうち、無料なのは？', a: 'DigUp、GNO、XERJ、RAG Assistant for Zoteroは無料として記録されています。PixaFindは無料プランと有料プラン、Vow Ask Your Filesは1日の質問数に上限のある無料版と買い切りの有料アンロック、StratoSortはサイトによると個人利用などの非商用利用は無料です。AutoRAGのエンジンはApache-2.0で、Dazziアプリは自社モデル向けの無料プランと有料プランを示しています。制限や任意の有料部分は各レビューで確認してください。Reftoも有料で、サイトによると15日間の無料体験のあと買い切りです。' },
+      { q: 'この検索アプリのうち、Windows 10で動くのは？', a: '提供元によると、PixaFindとXERJはWindows 10以降、Vow Ask Your FilesはWindows 10（1809以降）、DigUpは64ビットのWindows 10または11、StratoSortはWindows 10（22H2）、DazziアプリはWindows 10または11と記載しています。GNOのWindowsガイドはx64のみでバージョンは書かれておらず、RAG Assistant for ZoteroのREADMEにもWindowsのバージョンの記載はありません。Reftoは64ビットのWindows 10（2004以降）または11を挙げています。AI Agent Visionは64ビットのWindows 10または11を挙げ、対応するNVIDIA GPUが必要です。' },
+      { q: 'これらのWindows向け検索アプリのうち、無料なのは？', a: 'DigUp、GNO、XERJ、RAG Assistant for Zoteroは無料として記録されています。PixaFindは無料プランと有料プラン、Vow Ask Your Filesは1日の質問数に上限のある無料版と買い切りの有料アンロック、StratoSortはサイトによると個人利用などの非商用利用は無料です。AutoRAGのエンジンはApache-2.0で、Dazziアプリは自社モデル向けの無料プランと有料プランを示しています。制限や任意の有料部分は各レビューで確認してください。Reftoも有料で、サイトによると15日間の無料体験のあと買い切りです。AI Agent Visionには無料版があり、1回の検索は5分以内の動画1本までです。' },
       { q: 'これらのアプリを初めて開くと何が起こりますか？', a: '多くは、選んだフォルダーの索引を作り、先にモデルをダウンロードするものもあります。DigUpはモデルを一度ダウンロードし、StratoSortはモデルを一度ダウンロードしてサイトでは約7〜10GBとされ、Vowはプロセッサー上で動く小さなモデル2つを同梱し、GNOは初回利用時にモデルを取得します。大きなフォルダーの最初の索引作成には時間がかかるので、その間はPCを電源につないだまま起動しておいてください。Reftoはモデルパックを一度ダウンロードします。ドキュメントによるとWindowsでは約0.9GBです。' },
       { q: 'これらのアプリはClaudeのようなAIアシスタントと連携できますか？', a: '連携できるものがあります。GNOとAutoRAGはMCPサーバーを記載し、XERJは検索エンジンとMCPサーバーを1つのバイナリにまとめています。アシスタントがホスト型の場合、索引を通じて読んだ内容はそのサービスに送られます。Reftoのドキュメントには、標準ではオフの内蔵ローカルMCPサーバーが説明されています。' },
-      { q: 'これらのアプリはWindowsにどうやってインストールしますか？', a: '選択肢ごとに方法が違います。インストーラー（PixaFind、Vow、StratoSort、RAG Assistant for ZoteroはReleasesまたはwinget）、ユーザーごとのセットアップ（DigUp）、Bun（GNO）、PowerShellのスクリプト（XERJ）で、Vowにはポータブル版のZIPもあります。現在のインストール方法は、各選択肢にリンクした提供元のページで確認してください。Reftoはインストーラーまたはポータブル版ZIPを用意しています。' },
+      { q: 'これらのアプリはWindowsにどうやってインストールしますか？', a: '選択肢ごとに方法が違います。インストーラー（PixaFind、Vow、StratoSort、RAG Assistant for ZoteroはReleasesまたはwinget）、ユーザーごとのセットアップ（DigUp）、Bun（GNO）、PowerShellのスクリプト（XERJ）で、Vowにはポータブル版のZIPもあります。現在のインストール方法は、各選択肢にリンクした提供元のページで確認してください。Reftoはインストーラーまたはポータブル版ZIPを用意しています。AI Agent Visionは.exeでインストールし、その後エンジンとモデルをダウンロードします。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリとアフィリエイト関係はなく、ここにあるどのリンクにも手数料は発生しません。' },
     ],
   },

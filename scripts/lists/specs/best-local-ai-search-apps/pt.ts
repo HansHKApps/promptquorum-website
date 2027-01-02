@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de busca com IA local: 9 opções para arquivos, notas e a web',
+  title: 'Melhores apps de busca com IA local: 10 opções para arquivos, notas e a web',
   seoTitle: 'Melhores apps de busca com IA local: arquivos e notas',
-  metaDescription: 'Nove apps de busca com IA local para arquivos, notas e web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane e mais. Plataformas, preço e licença.',
-  twitterDescription: 'Qual app de busca com IA local escolher? Nove apps que buscam em seus arquivos, notas, celular ou na web, com preço, plataformas e licença dos registros.',
-  intro: 'Nove apps cobrem quase todas as formas de buscar em seus próprios arquivos, notas e documentos com IA local, ou de obter respostas com fontes da web: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto} e {app:media-search}. Esta lista diz qual escolher para o seu computador, as suas notas ou o seu celular. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta de busca local.',
+  metaDescription: 'Dez apps de busca com IA local para arquivos, notas e web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane e mais. Plataformas, preço e licença.',
+  twitterDescription: 'Qual app de busca com IA local escolher? Dez apps que buscam em seus arquivos, notas, celular ou na web, com preço, plataformas e licença dos registros.',
+  intro: 'Dez apps cobrem quase todas as formas de buscar em seus próprios arquivos, notas e documentos com IA local, ou de obter respostas com fontes da web: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:ai-agent-vision}, {app:refto} e {app:media-search}. Esta lista diz qual escolher para o seu computador, as suas notas ou o seu celular. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta de busca local.',
   audience: 'Pessoas que querem encontrar coisas em seus próprios arquivos, notas e documentos, ou receber respostas com fontes da web, com um app que roda no próprio computador, celular ou servidor',
   readTime: '8 min de leitura',
   primaryTerm: 'busca com IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de busca com IA local, escolhidos pelo que você busca e por onde rodam, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Dez apps de busca com IA local, escolhidos pelo que você busca e por onde rodam, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um app de busca com IA local cria um índice dos seus arquivos, notas ou fontes e encontra coisas pelo significado, e não só por palavras exatas, às vezes com uma resposta que cita suas fontes. “Local” significa que o app e o índice rodam no seu computador, celular ou servidor e podem usar um modelo que você hospeda. Alguns também usam modelos hospedados ou a busca na web, então confira a coluna Execução.',
     items: [
       'Arquivos pelo significado: {app:omni} no Mac, {app:pixafind} no Windows, Mac ou Linux, {app:media-search} no Android.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Dentro do Obsidian: {app:smart-connections}. Respostas da web com fontes a partir do seu próprio servidor: {app:vane}.',
       'Uma equipe que busca no Slack, no Drive e em apps de trabalho parecidos: {app:onyx}.',
       'Imagens, PDFs e páginas salvas em uma biblioteca, no Mac ou no Windows (beta): {app:refto}.',
+      "Procurar objetos e ações em vídeos, no Windows com placa NVIDIA: {app:ai-agent-vision}.",
       'Conversar com poucos documentos é outra tarefa; a página de conversar com seus dados cobre isso.',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Arquivos, e-mails e chats com um único agente de busca:** {app:autorag}; segundo o [site](https://dazziapp.com/) dele, sua consulta e os trechos recuperados vão para o provedor de modelo que você escolher, que pode ser um endpoint local do Ollama.',
       '**Os apps de trabalho de uma equipe, como Slack e Drive:** {app:onyx}. **Um celular Android:** {app:media-search}.',
       '**Imagens, PDFs e páginas web salvas em uma biblioteca:** {app:refto}, um app pago para Mac e, em beta, Windows.',
+      "**Achar um momento dentro de arquivos de vídeo, no Windows com placa NVIDIA:** {app:ai-agent-vision}.",
       '**Conversar com poucos documentos, em vez de buscar em uma biblioteca inteira:** veja [IA local para conversar com seus dados: apps comparados](/power-local-llm/local-ai-chat-with-data-compared). **Buscar no histórico da sua tela:** {app:screenpipe} e {app:screenmind} mantêm um histórico pesquisável da sua tela, o que é outra tarefa.',
       '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**O Refto é um app pago e de código fechado que reúne imagens, vídeos, áudio, PDFs, documentos e páginas web em uma biblioteca e os acha pelo que mostram e dizem.** A [página de download](https://refto.one/app/download) indica macOS 15 ou posterior em Apple silicon e, em beta, Windows 10 (2004 ou posterior) ou 11 de 64 bits. Segundo o [site do desenvolvedor](https://refto.one), a IA roda no seu computador por padrão e a biblioteca fica nele. A [documentação](https://refto.one/app/docs/for-agents) descreve um servidor MCP local integrado, desativado por padrão. A [página de preços](https://refto.one/app/pricing) cita um teste gratuito de 15 dias em cada computador e, depois, uma compra única com atualizações incluídas.',
       skip: 'Pule se você quer um app gratuito ou de código aberto, Linux ou um Mac Intel: a versão para Windows é uma beta, ainda sem transcrição de fala e sem alguns recursos do Mac. O desenvolvedor diz que o instalador para Windows ainda não é assinado, então o Windows pode avisar, e o download exige uma conta gratuita. A [política de privacidade](https://refto.one/privacy) descreve o recurso opcional Cloud AI (beta), desativado até você ativá-lo, que então envia cópias reduzidas dos itens escolhidos a um serviço em nuvem. Leia a política de privacidade antes de indexar arquivos sensíveis.',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "Busca dentro de vídeos em um PC com NVIDIA",
+      bestFor: "Achar objetos e ações nas próprias gravações",
+      why: "**O AI Agent Vision é um app Windows que pesquisa vídeos por descrição, imagem de referência ou sequência de ações com um modelo de visão no seu PC.** [A página dele](https://oxsionsoft.com/ai-agent-vision.html) lista Windows 10 ou 11 de 64 bits e uma placa NVIDIA RTX das séries 20 a 50 com pelo menos 6 GB de memória de vídeo. A edição gratuita analisa um vídeo de até 5 minutos por vez; o Pro adiciona pastas e relatórios.",
+      skip: "Deixe de lado se você pesquisa documentos ou não tem uma placa NVIDIA adequada: ele analisa apenas a imagem e não reconhece fala. É software proprietário, o preço Pro não estava informado em 2 de janeiro de 2027 e o [guia](https://oxsionsoft.com/ai-agent-vision-docs.html) diz que a verificação de licença exige internet.",
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

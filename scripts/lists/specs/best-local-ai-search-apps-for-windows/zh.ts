@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 搜索应用推荐：在电脑上查找文件和文档的 9 个选择',
-  seoTitle: 'Windows 本地 AI 搜索应用推荐 9 款：找文件和文档',
-  metaDescription: '9 款能按含义查找文件和文档的 Windows 本地 AI 搜索应用：PixaFind、Vow、DigUp、StratoSort 等。附 Windows 版本要求、价格和许可证。',
-  twitterDescription: 'Windows 电脑上该选哪款本地 AI 搜索应用？9 款能按含义查找文件和文档的应用，按 Windows 版本、安装方式和许可证整理，信息来自应用记录。',
-  intro: '在 Windows 电脑上用本地 AI 搜索自己的文件，主要方式由 9 款应用覆盖：{app:pixafind}、{app:vow-ask-your-files}、{app:digup}、{app:stratosort}、{app:autorag}、{app:rag-assistant-for-zotero}、{app:gno}、{app:refto} 和 {app:xerj}。这份清单针对 Windows 电脑上的查找，从文档文件夹到 Zotero 文献库；在其他系统上做同样的事，请看[全系统清单](/power-local-llm/best-local-ai-search-apps)；想向少量文档提问，请看 [Windows 文档对话清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。价格、平台、许可证和最近更新都来自各应用在目录中的记录，末尾的表格列出所有标为本地搜索的 {N} 款 Windows 应用。',
+  title: 'Windows 本地 AI 搜索应用推荐：在电脑上查找文件和文档的 10 个选择',
+  seoTitle: 'Windows 本地 AI 搜索应用推荐 10 款：找文件和文档',
+  metaDescription: '10 款能按含义查找文件和文档的 Windows 本地 AI 搜索应用：PixaFind、Vow、DigUp、StratoSort 等。附 Windows 版本要求、价格和许可证。',
+  twitterDescription: 'Windows 电脑上该选哪款本地 AI 搜索应用？10 款能按含义查找文件和文档的应用，按 Windows 版本、安装方式和许可证整理，信息来自应用记录。',
+  intro: '在 Windows 电脑上用本地 AI 搜索自己的文件，主要方式由 10 款应用覆盖：{app:pixafind}、{app:vow-ask-your-files}、{app:digup}、{app:stratosort}、{app:autorag}、{app:rag-assistant-for-zotero}、{app:gno}、{app:ai-agent-vision}、{app:refto} 和 {app:xerj}。这份清单针对 Windows 电脑上的查找，从文档文件夹到 Zotero 文献库；在其他系统上做同样的事，请看[全系统清单](/power-local-llm/best-local-ai-search-apps)；想向少量文档提问，请看 [Windows 文档对话清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。价格、平台、许可证和最近更新都来自各应用在目录中的记录，末尾的表格列出所有标为本地搜索的 {N} 款 Windows 应用。',
   audience: '想用运行在自己电脑上的应用，按含义查找文件和文档的 Windows 用户',
   readTime: '阅读约 8 分钟',
   primaryTerm: 'Windows 本地 AI 搜索应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9 款 Windows 本地 AI 搜索应用，按 Windows 版本、安装方式、许可证和搜索对象挑选，价格、平台和许可证均读取自各应用在目录中的记录。',
+    one: '10 款 Windows 本地 AI 搜索应用，按 Windows 版本、安装方式、许可证和搜索对象挑选，价格、平台和许可证均读取自各应用在目录中的记录。',
     plain: '本地 AI 搜索应用会为你的文件和文档建立索引，不仅按准确的字词，也按含义查找。“本地”是指应用和索引运行在你自己的电脑上，并可使用在电脑上运行的模型。有些应用还会使用托管模型，所以请查看“运行方式”一列。',
     items: [
       '常规安装程序：带免费档的 {app:pixafind}，回答时引用文件和页码的 {app:vow-ask-your-files}，整理和搜索一起做的 {app:stratosort}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Zotero 文献库：{app:rag-assistant-for-zotero}。文件、邮件和聊天记录用一个智能体：{app:autorag}。',
       '在终端里：笔记、代码和文档用 {app:gno}，代码、文档和日志用 {app:xerj}。',
       '把保存的图片、PDF和网页放进一个资料库（Windows版为测试版）：{app:refto}。',
+      "在视频中查找物体和动作（Windows + NVIDIA 显卡）：{app:ai-agent-vision}。",
       '与少量文档对话是另一类任务，由 Windows 文档对话清单负责。',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**按含义搜索 Zotero 文献库：**{app:rag-assistant-for-zotero}。**用一个智能体搜索文件、邮件和聊天记录：**{app:autorag}，其桌面应用 Dazzi 列出 Windows 10 或 11。',
       '**终端与脚本安装：**笔记、代码和文档用 {app:gno}，代码、文档和日志的单文件程序是 {app:xerj}。',
       '**把保存的图片、PDF和网页放进一个资料库（Windows版为测试版）：**{app:refto}。',
+      "**在视频文件里找某个片段（Windows + NVIDIA 显卡）：**{app:ai-agent-vision}。",
       '**未入选：**{app:qmd} 的 README 没有说明支持 Windows；{app:compunity} 由 Windows 文档对话清单涵盖；{app:smart-connections} 是 Obsidian 插件；{app:screenpipe} 和 {app:perfect-memory} 搜索的是屏幕录制，属于另一类任务。',
       '**与少量文档对话：**[Windows 文档对话清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。**其他系统：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac) 和[开源](/power-local-llm/best-local-ai-search-apps-open-source)搜索清单。',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Refto 是一款付费、闭源的应用，把图片、视频、音频、PDF、文档和网页集中放进一个资料库，并按内容所呈现和所讲述的内容来查找。**[下载页面](https://refto.one/app/download)列出面向64位（x64或Arm64）Windows 10（2004或更新）或11的测试版，提供安装程序或便携ZIP。据[开发者官网](https://refto.one)介绍，AI默认在你的电脑上运行，资料库也留在本机。其[文档](https://refto.one/app/docs/for-agents)介绍了内置的本地MCP服务器，默认关闭。[价格页面](https://refto.one/app/pricing)写明每台电脑可免费试用15天，之后一次性购买并包含更新。',
       skip: '想要免费或开源应用，或需要Windows稳定版的人请跳过：Windows测试版暂无语音转文字，也缺少部分Mac功能。开发者称Windows安装程序尚未进行代码签名，因此Windows可能会发出警告；下载需要注册免费账号。其[隐私政策](https://refto.one/privacy)说明了可选的Cloud AI（测试版）：开启前一直关闭，开启后会把你所选项目的缩小副本发送到云服务。索引敏感文件前，请先阅读隐私政策。',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "在 NVIDIA 电脑上搜索视频内容",
+      bestFor: "在自己的录像中查找物体和动作",
+      why: "**AI Agent Vision 是一款 Windows 应用，可按文字描述、参考图片或动作顺序搜索视频，视觉模型在本机运行。**[产品页面](https://oxsionsoft.com/ai-agent-vision.html)列明需要 64 位 Windows 10 或 11，以及显存至少 6 GB 的 NVIDIA RTX 20 至 50 系列显卡。免费版每次搜索一个不超过 5 分钟的视频；Pro 版增加文件夹搜索和报告。",
+      skip: "如果你要搜索的是文档，或没有合适的 NVIDIA 显卡，就不适合：它只分析画面，不识别语音。软件不开源，2027年1月2日时未标出 Pro 版价格，[用户指南](https://oxsionsoft.com/ai-agent-vision-docs.html)称许可证验证需要联网。",
+    },
   ],
   table: {
-    title: '9 个选择的对比',
+    title: '10 个选择的对比',
     text: '横向读一行可以评估一款应用，纵向读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录中的记录。',
   },
   how: {
@@ -157,11 +166,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows 上最好的本地 AI 搜索应用是什么？', a: '这取决于你的 Windows 版本和要搜索的内容。PixaFind 是带免费档的常规安装程序，Vow Ask Your Files 会引用文件和页码，DigUp 是免费的托盘应用，StratoSort 把整理和搜索文件放在一起，GNO 和 XERJ 适合终端。上面各个选择都写明了理由。' },
       { q: 'Windows 不是已经有搜索了吗？', a: '有：Microsoft 的[学习中心页面](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)把一种可以用自己的话描述来查找的搜索介绍为 Copilot+ PC 的功能，并与电脑的神经处理单元挂钩，没有说明其他 Windows 11 电脑是否也有。本清单中的应用是独立程序；PromptQuorum 没有把它们与 Windows 搜索作比较。' },
-      { q: '这些搜索应用里哪些能在 Windows 10 上运行？', a: '据各开发者，PixaFind 和 XERJ 列出 Windows 10 或更新版本，Vow Ask Your Files 列出 Windows 10（1809 或更新），DigUp 列出 64 位 Windows 10 或 11，StratoSort 列出 Windows 10（22H2），Dazzi 应用列出 Windows 10 或 11。GNO 的 Windows 指南只写了 x64 而没有版本，RAG Assistant for Zotero 的 README 也没有列出 Windows 版本。Refto 列出 64 位 Windows 10（2004 或更新）或 11。' },
-      { q: '这些 Windows 搜索应用里哪些是免费的？', a: 'DigUp、GNO、XERJ 和 RAG Assistant for Zotero 记录为免费。PixaFind 有免费档和付费档，Vow Ask Your Files 有每天提问数量有限的免费版和一次性付费解锁，StratoSort 称个人及其他非商业使用免费，AutoRAG 的引擎采用 Apache-2.0，而 Dazzi 应用为自家模型列出免费档和付费档。限制和可选的付费部分请查看各应用的评测。Refto同样为付费软件，据其官网可免费试用15天，之后买断。' },
+      { q: '这些搜索应用里哪些能在 Windows 10 上运行？', a: '据各开发者，PixaFind 和 XERJ 列出 Windows 10 或更新版本，Vow Ask Your Files 列出 Windows 10（1809 或更新），DigUp 列出 64 位 Windows 10 或 11，StratoSort 列出 Windows 10（22H2），Dazzi 应用列出 Windows 10 或 11。GNO 的 Windows 指南只写了 x64 而没有版本，RAG Assistant for Zotero 的 README 也没有列出 Windows 版本。Refto 列出 64 位 Windows 10（2004 或更新）或 11。AI Agent Vision 列明支持 64 位 Windows 10 或 11，并需要受支持的 NVIDIA 显卡。' },
+      { q: '这些 Windows 搜索应用里哪些是免费的？', a: 'DigUp、GNO、XERJ 和 RAG Assistant for Zotero 记录为免费。PixaFind 有免费档和付费档，Vow Ask Your Files 有每天提问数量有限的免费版和一次性付费解锁，StratoSort 称个人及其他非商业使用免费，AutoRAG 的引擎采用 Apache-2.0，而 Dazzi 应用为自家模型列出免费档和付费档。限制和可选的付费部分请查看各应用的评测。Refto同样为付费软件，据其官网可免费试用15天，之后买断。AI Agent Vision 提供免费版，每次搜索限一个不超过 5 分钟的视频。' },
       { q: '第一次打开这些应用会发生什么？', a: '多数会为你选择的文件夹建立索引，有些会先下载模型。DigUp 只下载一次模型，StratoSort 只下载一次模型，其官网称约 7 到 10 GB，Vow 自带两个运行在处理器上的小模型，GNO 首次使用时获取模型。大文件夹的首次索引要花一些时间，期间请让电脑保持接通电源并处于开机状态。Refto 只下载一次模型包，据其文档在 Windows 上约 0.9 GB。' },
       { q: '这些应用能和 Claude 这样的 AI 助手配合使用吗？', a: '有几款可以。GNO 和 AutoRAG 提到了 MCP 服务器，XERJ 把搜索引擎和 MCP 服务器放在一个程序里。如果助手是托管的，它通过索引读取的内容会发送到它自己的服务。Refto 的文档介绍了内置的本地 MCP 服务器，默认关闭。' },
-      { q: '这些应用在 Windows 上怎么安装？', a: '各个选择的途径不同：安装程序（PixaFind、Vow、StratoSort，以及从 Releases 或用 winget 安装的 RAG Assistant for Zotero）、按用户安装的程序（DigUp）、Bun（GNO）和 PowerShell 脚本（XERJ），Vow 还提供便携 ZIP。请打开各选择中链接的开发者页面，查看当前的安装方式。Refto 提供安装程序或便携 ZIP。' },
+      { q: '这些应用在 Windows 上怎么安装？', a: '各个选择的途径不同：安装程序（PixaFind、Vow、StratoSort，以及从 Releases 或用 winget 安装的 RAG Assistant for Zotero）、按用户安装的程序（DigUp）、Bun（GNO）和 PowerShell 脚本（XERJ），Vow 还提供便携 ZIP。请打开各选择中链接的开发者页面，查看当前的安装方式。Refto 提供安装程序或便携 ZIP。AI Agent Vision 用 .exe 安装，之后下载引擎和模型。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会带来佣金。' },
     ],
   },

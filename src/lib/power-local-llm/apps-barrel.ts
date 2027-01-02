@@ -1312,6 +1312,7 @@ import { app as app_ofintech_desk } from './apps/ofintech-desk'
 import { app as app_rechly } from './apps/rechly'
 import { app as app_boki } from './apps/boki'
 import { app as app_ragleap_core } from './apps/ragleap-core'
+import { app as app_ai_agent_vision } from './apps/ai-agent-vision'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2609,6 +2610,7 @@ export const localAiApps: ToolRecord[] = [
   app_applyjin,
   app_open_accountant,
   app_ofintech_desk,
+  app_ai_agent_vision,
   app_rechly,
   app_boki,
   app_ragleap_core,

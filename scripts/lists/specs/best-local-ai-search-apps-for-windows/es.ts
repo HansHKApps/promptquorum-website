@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de búsqueda con IA local para Windows: 9 opciones para encontrar archivos y documentos en un PC',
-  seoTitle: 'Mejores apps de búsqueda con IA local en Windows: 9',
-  metaDescription: 'Nueve apps de búsqueda con IA local para Windows que encuentran archivos y documentos por significado: PixaFind, Vow, DigUp, StratoSort y más.',
-  twitterDescription: '¿Qué app de búsqueda con IA local elegir en un PC con Windows? Nueve apps que encuentran archivos y documentos por significado, según versión de Windows, instalación y licencia, con datos de los registros.',
-  intro: 'Nueve apps cubren las formas principales de buscar tus propios archivos en un PC con Windows con IA local: {app:pixafind}, {app:vow-ask-your-files}, {app:digup}, {app:stratosort}, {app:autorag}, {app:rag-assistant-for-zotero}, {app:gno}, {app:refto} y {app:xerj}. Esta lista es para encontrar cosas en un PC con Windows, desde carpetas de documentos hasta una biblioteca de Zotero; para lo mismo en otros sistemas mira la [lista para todos los sistemas](/power-local-llm/best-local-ai-search-apps), y para hacer preguntas a unos pocos documentos mira la [lista de Windows para chatear con documentos](/power-local-llm/best-local-chat-with-documents-apps-for-windows). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final enumera las {N} apps de Windows etiquetadas como búsqueda local.',
+  title: 'Mejores apps de búsqueda con IA local para Windows: 10 opciones para encontrar archivos y documentos en un PC',
+  seoTitle: 'Mejores apps de búsqueda con IA local en Windows: 10',
+  metaDescription: 'Diez apps de búsqueda con IA local para Windows que encuentran archivos y documentos por significado: PixaFind, Vow, DigUp, StratoSort y más.',
+  twitterDescription: '¿Qué app de búsqueda con IA local elegir en un PC con Windows? Diez apps que encuentran archivos y documentos por significado, según versión de Windows, instalación y licencia, con datos de los registros.',
+  intro: 'Diez apps cubren las formas principales de buscar tus propios archivos en un PC con Windows con IA local: {app:pixafind}, {app:vow-ask-your-files}, {app:digup}, {app:stratosort}, {app:autorag}, {app:rag-assistant-for-zotero}, {app:gno}, {app:ai-agent-vision}, {app:refto} y {app:xerj}. Esta lista es para encontrar cosas en un PC con Windows, desde carpetas de documentos hasta una biblioteca de Zotero; para lo mismo en otros sistemas mira la [lista para todos los sistemas](/power-local-llm/best-local-ai-search-apps), y para hacer preguntas a unos pocos documentos mira la [lista de Windows para chatear con documentos](/power-local-llm/best-local-chat-with-documents-apps-for-windows). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final enumera las {N} apps de Windows etiquetadas como búsqueda local.',
   audience: 'Usuarios de Windows que quieren encontrar archivos y documentos por significado con una app que se ejecuta en su propio PC',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de búsqueda con IA local para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Resumen',
-    one: 'Nueve apps de búsqueda con IA local para Windows, elegidas por versión de Windows, forma de instalación, licencia y lo que buscan, con el precio, las plataformas y la licencia leídos del registro de cada app.',
+    one: 'Diez apps de búsqueda con IA local para Windows, elegidas por versión de Windows, forma de instalación, licencia y lo que buscan, con el precio, las plataformas y la licencia leídos del registro de cada app.',
     plain: 'Una app de búsqueda con IA local crea un índice de tus archivos y documentos y los encuentra por significado, además de por palabras exactas. «Local» significa que la app y su índice se ejecutan en tu propio PC y pueden usar un modelo que corre allí. Algunas apps también usan un modelo alojado, así que revisa la columna Ejecución.',
     items: [
       'Instaladores normales: {app:pixafind} con plan gratuito, {app:vow-ask-your-files} con respuestas que citan el archivo y la página, {app:stratosort} para organizar y buscar a la vez.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Una biblioteca de Zotero: {app:rag-assistant-for-zotero}. Archivos, correo y chats en un solo agente: {app:autorag}.',
       'En una terminal: {app:gno} para notas, código y documentos, {app:xerj} para código, documentos y registros.',
       'Imágenes, PDF y páginas web guardadas en una biblioteca, en beta en Windows: {app:refto}.',
+      "Buscar objetos y acciones en vídeos, en Windows con tarjeta NVIDIA: {app:ai-agent-vision}.",
       'Chatear con unos pocos documentos es otra tarea; la lista de Windows para chatear con documentos la cubre.',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Una biblioteca de Zotero buscada por significado:** {app:rag-assistant-for-zotero}. **Archivos, correo y chats con un solo agente:** {app:autorag}, cuya app de escritorio Dazzi indica Windows 10 u 11.',
       '**Una terminal y una instalación por script:** {app:gno} para notas, código y documentos, y {app:xerj} como binario único para código, documentos y registros.',
       '**Imágenes, PDF y páginas web guardadas en una biblioteca, en beta en Windows:** {app:refto}.',
+      "**Encontrar un momento dentro de archivos de vídeo, en Windows con tarjeta NVIDIA:** {app:ai-agent-vision}.",
       '**Fuera de las elecciones:** el README de {app:qmd} no indica compatibilidad con Windows, {app:compunity} lo cubre la lista de Windows para chatear con documentos, {app:smart-connections} es un plugin de Obsidian, y {app:screenpipe} y {app:perfect-memory} buscan en una grabación de tu pantalla, que es otra tarea.',
       '**Chatear con unos pocos documentos:** la [lista de Windows para chatear con documentos](/power-local-llm/best-local-chat-with-documents-apps-for-windows). **Otro sistema:** las listas de búsqueda para [Mac](/power-local-llm/best-local-ai-search-apps-for-mac) y de [código abierto](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Refto es una app de pago y código cerrado que reúne imágenes, vídeos, audio, PDF, documentos y páginas web en una biblioteca y los encuentra por lo que muestran y dicen.** La [página de descarga](https://refto.one/app/download) indica una beta para Windows 10 (2004 o posterior) u 11 de 64 bits (x64 o Arm64), como instalador o zip portátil. Según el [sitio del desarrollador](https://refto.one), la IA se ejecuta por defecto en tu equipo y la biblioteca se queda allí. Su [documentación](https://refto.one/app/docs/for-agents) describe un servidor MCP local integrado, desactivado por defecto. La [página de precios](https://refto.one/app/pricing) indica una prueba gratuita de 15 días en cada equipo y después una compra única con las actualizaciones incluidas.',
       skip: 'Descártala si quieres una app gratuita o de código abierto, o una versión estable en Windows: la beta de Windows aún no tiene voz a texto ni algunas funciones del Mac. El desarrollador dice que el instalador de Windows aún no está firmado, así que Windows puede avisarte, y la descarga requiere una cuenta gratuita. Su [política de privacidad](https://refto.one/privacy) describe una Cloud AI opcional (beta) que está desactivada hasta que la activas y que entonces envía copias reducidas de los elementos que eliges a un servicio en la nube. Lee la política de privacidad antes de indexar archivos sensibles.',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "Búsqueda dentro de vídeos en un PC con NVIDIA",
+      bestFor: "Encontrar objetos y acciones en tus grabaciones",
+      why: "**AI Agent Vision es una app de Windows que busca en vídeos por descripción, imagen de referencia o secuencia de acciones con un modelo de visión en tu PC.** [Su página](https://oxsionsoft.com/ai-agent-vision.html) indica Windows 10 u 11 de 64 bits y una tarjeta NVIDIA RTX de las series 20 a 50 con al menos 6 GB de memoria de vídeo. La edición gratuita analiza un vídeo de hasta 5 minutos cada vez; Pro añade carpetas e informes.",
+      skip: "Descártala si buscas en documentos o no tienes una tarjeta NVIDIA adecuada: solo analiza la imagen y no reconoce la voz. Es software propietario, el precio Pro no figuraba el 2 de enero de 2027 y la [guía](https://oxsionsoft.com/ai-agent-vision-docs.html) dice que la comprobación de la licencia necesita internet.",
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {
@@ -157,11 +166,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: '¿Cuál es la mejor app de búsqueda con IA local para Windows?', a: 'Depende de tu versión de Windows y de lo que busques. PixaFind es el instalador normal con plan gratuito, Vow Ask Your Files cita el archivo y la página, DigUp es una app gratuita de bandeja, StratoSort organiza y busca los archivos a la vez, y GNO y XERJ son para la terminal. Las elecciones de arriba dan el motivo de cada una.' },
       { q: '¿Windows no tiene ya una búsqueda?', a: 'Sí: la [página del Learning Center](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) de Microsoft presenta una búsqueda que puedes describir con tus propias palabras como una función de los PC Copilot+ y la vincula a la unidad de procesamiento neuronal del PC, y no indica si otros PC con Windows 11 la reciben. Las apps de esta lista son programas aparte; PromptQuorum no las comparó con la búsqueda de Windows.' },
-      { q: '¿Cuáles de estas apps de búsqueda funcionan en Windows 10?', a: 'Según los creadores, PixaFind y XERJ indican Windows 10 o posterior, Vow Ask Your Files indica Windows 10 (1809 o posterior), DigUp indica Windows 10 u 11 de 64 bits, StratoSort indica Windows 10 (22H2) y la app Dazzi indica Windows 10 u 11. La guía de Windows de GNO nombra x64 pero ninguna versión, y el README de RAG Assistant for Zotero no nombra versiones de Windows. Refto indica Windows 10 (2004 o posterior) u 11 de 64 bits.' },
-      { q: '¿Cuáles de estas apps de búsqueda para Windows son gratuitas?', a: 'DigUp, GNO, XERJ y RAG Assistant for Zotero figuran como gratuitas. PixaFind tiene un plan gratuito y planes de pago, Vow Ask Your Files tiene una versión gratuita con un límite diario de preguntas y un desbloqueo de pago único, StratoSort dice que el uso personal y otro uso no comercial es gratuito, y el motor de AutoRAG es Apache-2.0 mientras que su app Dazzi indica un plan gratuito y planes de pago para los modelos propios de Dazzi. Consulta cada reseña para ver los límites y las partes de pago opcionales. Refto también es de pago, con 15 días de prueba gratuita y después una compra única, según su sitio.' },
+      { q: '¿Cuáles de estas apps de búsqueda funcionan en Windows 10?', a: 'Según los creadores, PixaFind y XERJ indican Windows 10 o posterior, Vow Ask Your Files indica Windows 10 (1809 o posterior), DigUp indica Windows 10 u 11 de 64 bits, StratoSort indica Windows 10 (22H2) y la app Dazzi indica Windows 10 u 11. La guía de Windows de GNO nombra x64 pero ninguna versión, y el README de RAG Assistant for Zotero no nombra versiones de Windows. Refto indica Windows 10 (2004 o posterior) u 11 de 64 bits. AI Agent Vision indica Windows 10 u 11 de 64 bits y necesita una tarjeta NVIDIA compatible.' },
+      { q: '¿Cuáles de estas apps de búsqueda para Windows son gratuitas?', a: 'DigUp, GNO, XERJ y RAG Assistant for Zotero figuran como gratuitas. PixaFind tiene un plan gratuito y planes de pago, Vow Ask Your Files tiene una versión gratuita con un límite diario de preguntas y un desbloqueo de pago único, StratoSort dice que el uso personal y otro uso no comercial es gratuito, y el motor de AutoRAG es Apache-2.0 mientras que su app Dazzi indica un plan gratuito y planes de pago para los modelos propios de Dazzi. Consulta cada reseña para ver los límites y las partes de pago opcionales. Refto también es de pago, con 15 días de prueba gratuita y después una compra única, según su sitio. AI Agent Vision tiene una edición gratuita limitada a un vídeo de hasta 5 minutos por búsqueda.' },
       { q: '¿Qué pasa la primera vez que abro una de estas apps?', a: 'La mayoría crea un índice de las carpetas que elijas y algunas descargan antes un modelo. DigUp descarga un modelo una sola vez, StratoSort descarga sus modelos una sola vez y su web los cifra en unos 7 a 10 GB, Vow incluye dos modelos pequeños que se ejecutan en el procesador y GNO obtiene los suyos en el primer uso. Cuenta con que el primer índice de una carpeta grande tarde un rato, y deja el PC enchufado y activo mientras tanto. Refto descarga su paquete de modelos una sola vez, unos 0,9 GB en Windows según su documentación.' },
       { q: '¿Pueden estas apps trabajar con un asistente de IA como Claude?', a: 'Varias sí. GNO y AutoRAG describen un servidor MCP, y XERJ es un motor de búsqueda y servidor MCP en un solo binario. Si el asistente está alojado, lo que lee a través del índice va a su propio servicio. La documentación de Refto describe un servidor MCP local integrado, desactivado por defecto.' },
-      { q: '¿Cómo instalo estas apps en Windows?', a: 'Las elecciones usan vías distintas: un instalador (PixaFind, Vow, StratoSort y RAG Assistant for Zotero desde sus releases o con winget), una instalación por usuario (DigUp), Bun (GNO) y un script de PowerShell (XERJ), y Vow también ofrece un zip portátil. Abre la página del creador enlazada en cada elección para ver la forma actual de instalarla. Refto ofrece un instalador o un zip portátil.' },
+      { q: '¿Cómo instalo estas apps en Windows?', a: 'Las elecciones usan vías distintas: un instalador (PixaFind, Vow, StratoSort y RAG Assistant for Zotero desde sus releases o con winget), una instalación por usuario (DigUp), Bun (GNO) y un script de PowerShell (XERJ), y Vow también ofrece un zip portátil. Abre la página del creador enlazada en cada elección para ver la forma actual de instalarla. Refto ofrece un instalador o un zip portátil. AI Agent Vision se instala con un .exe y después descarga su motor y un modelo.' },
       { q: '¿Gana dinero PromptQuorum con estos enlaces?', a: 'PromptQuorum no tiene relación de afiliación con las apps de esta página en el momento de escribirla, y ningún enlace de aquí genera una comisión.' },
     ],
   },

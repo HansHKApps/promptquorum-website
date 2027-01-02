@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 검색 앱 추천 9선: 파일·노트·웹 검색용',
-  seoTitle: '로컬 AI 검색 앱 추천 9선: 파일·노트·웹 검색',
-  metaDescription: '파일, 노트, 웹을 검색하는 로컬 AI 검색 앱 9선: GNO, Omni, PixaFind, QMD, Smart Connections, Vane 등. 플랫폼, 가격, 라이선스를 비교합니다.',
-  twitterDescription: '어떤 로컬 AI 검색 앱을 골라야 할까요? 파일, 노트, 스마트폰, 웹을 검색하는 앱 9개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
-  intro: '내 파일, 노트, 문서를 로컬 AI로 검색하거나 출처가 붙은 웹 답변을 받는 방법은 다음 9개 앱으로 대부분 해결됩니다. {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto}, {app:media-search}입니다. 이 목록은 내 컴퓨터, 노트, 스마트폰에 맞는 앱을 고르는 데 도움이 됩니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 로컬 검색 태그가 붙은 {N}개 앱이 모두 나옵니다.',
+  title: '로컬 AI 검색 앱 추천 10선: 파일·노트·웹 검색용',
+  seoTitle: '로컬 AI 검색 앱 추천 10선: 파일·노트·웹 검색',
+  metaDescription: '파일, 노트, 웹을 검색하는 로컬 AI 검색 앱 10선: GNO, Omni, PixaFind, QMD, Smart Connections, Vane 등. 플랫폼, 가격, 라이선스를 비교합니다.',
+  twitterDescription: '어떤 로컬 AI 검색 앱을 골라야 할까요? 파일, 노트, 스마트폰, 웹을 검색하는 앱 10개를 앱 기록의 가격, 플랫폼, 라이선스와 함께 소개합니다.',
+  intro: '내 파일, 노트, 문서를 로컬 AI로 검색하거나 출처가 붙은 웹 답변을 받는 방법은 다음 10개 앱으로 대부분 해결됩니다. {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:ai-agent-vision}, {app:refto}, {app:media-search}입니다. 이 목록은 내 컴퓨터, 노트, 스마트폰에 맞는 앱을 고르는 데 도움이 됩니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 로컬 검색 태그가 붙은 {N}개 앱이 모두 나옵니다.',
   audience: '내 컴퓨터, 스마트폰, 서버에서 실행되는 앱으로 내 파일, 노트, 문서를 찾거나 출처가 붙은 웹 답변을 받고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 검색',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '로컬 AI 검색 앱 9개를 무엇을 검색하는지와 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '로컬 AI 검색 앱 10개를 무엇을 검색하는지와 실행 위치에 따라 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '로컬 AI 검색 앱은 내 파일, 노트, 자료의 색인을 만들어 정확한 단어뿐 아니라 의미로도 찾아 주며, 출처를 밝힌 답변을 주는 앱도 있습니다. “로컬”은 앱과 색인이 내 컴퓨터, 스마트폰, 서버에서 실행되고, 직접 호스팅하는 모델을 쓸 수 있다는 뜻입니다. 호스팅 모델이나 웹 검색을 함께 쓰는 앱도 있으므로 실행 방식 열을 확인하십시오.',
     items: [
       '의미로 파일 찾기: Mac은 {app:omni}, Windows, Mac, Linux는 {app:pixafind}, Android는 {app:media-search}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Obsidian 안에서는 {app:smart-connections}. 내 서버에서 출처가 붙은 웹 답변을 받으려면 {app:vane}.',
       'Slack, Drive 같은 업무 앱을 함께 검색하는 팀에는 {app:onyx}.',
       '저장한 이미지, PDF, 웹 페이지를 라이브러리 하나에(Mac, Windows는 베타): {app:refto}.',
+      "영상 속 사물과 동작 검색(Windows, NVIDIA 그래픽카드): {app:ai-agent-vision}.",
       '소수의 문서와 대화하는 것은 다른 용도이며, 데이터와 채팅 페이지에서 다룹니다.',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**파일, 메일, 채팅을 하나의 검색 에이전트로:** {app:autorag}. [공식 사이트](https://dazziapp.com/)에 따르면 질의와 찾은 발췌문은 내가 고른 모델 제공업체로 전달되며, 로컬 Ollama 엔드포인트도 고를 수 있습니다.',
       '**Slack, Drive 같은 팀의 업무 앱:** {app:onyx}. **Android 스마트폰:** {app:media-search}.',
       '**저장한 이미지, PDF, 웹 페이지를 라이브러리 하나에:** {app:refto}. Mac과 베타 Windows용 유료 앱입니다.',
+      "**영상 파일 속 장면 찾기(Windows, NVIDIA 그래픽카드):** {app:ai-agent-vision}.",
       '**라이브러리 전체를 검색하는 대신 소수의 문서와 대화하기:** [로컬 AI로 내 데이터와 채팅: 앱 비교](/power-local-llm/local-ai-chat-with-data-compared)를 보십시오. **화면 기록 검색:** {app:screenpipe}와 {app:screenmind}는 검색할 수 있는 화면 기록을 남기며, 다른 용도입니다.',
       '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-search-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Refto는 이미지, 영상, 오디오, PDF, 문서, 웹 페이지를 라이브러리 하나에 모아 두고 보이는 것과 말한 내용으로 찾아 주는 유료 비공개 소스 앱입니다.** [다운로드 페이지](https://refto.one/app/download)에는 Apple 실리콘의 macOS 15 이상과, 베타로 64비트 Windows 10(2004 이상) 또는 11이 나와 있습니다. [제작사 사이트](https://refto.one)에 따르면 AI는 기본적으로 사용자의 컴퓨터에서 실행되고 라이브러리도 그곳에 남습니다. [문서](https://refto.one/app/docs/for-agents)에는 기본적으로 꺼져 있는 내장 로컬 MCP 서버가 설명되어 있습니다. [가격 페이지](https://refto.one/app/pricing)에는 컴퓨터마다 15일 무료 체험이 있고, 이후 업데이트가 포함된 한 번 결제 방식이라고 나와 있습니다.',
       skip: '무료 앱이나 오픈소스 앱, Linux, Intel Mac이 필요하면 건너뛰십시오. Windows 버전은 베타이며 아직 음성 받아쓰기 기능과 Mac의 일부 기능이 없습니다. 제작사에 따르면 Windows 설치 파일은 아직 코드 서명이 되어 있지 않아 Windows가 경고할 수 있고, 내려받으려면 무료 계정이 필요합니다. [개인정보 처리방침](https://refto.one/privacy)에는 켜기 전까지 꺼져 있는 선택 기능 Cloud AI(베타)가 있으며, 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송된다고 나와 있습니다. 민감한 파일을 색인하기 전에 개인정보 처리방침을 읽으십시오.',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "NVIDIA PC에서 영상 내용 검색",
+      bestFor: "내 녹화 영상에서 사물과 동작 찾기",
+      why: "**AI Agent Vision은 설명, 참조 이미지, 동작 순서로 영상을 검색하며 비전 모델을 PC에서 실행하는 Windows 앱입니다.** [제품 페이지](https://oxsionsoft.com/ai-agent-vision.html)는 64비트 Windows 10 또는 11과 VRAM 6 GB 이상의 NVIDIA RTX 20~50 시리즈를 명시합니다. 무료 버전은 5분 이하 영상을 한 번에 1개 검색하고, Pro는 폴더 검색과 보고서를 추가합니다.",
+      skip: "문서를 검색하거나 적합한 NVIDIA 그래픽카드가 없다면 건너뛰세요. 화면만 분석하며 음성은 인식하지 않습니다. 소스가 공개되지 않았고, 2027년 1월 2일 기준 Pro 가격이 표시되지 않았으며, [사용 설명서](https://oxsionsoft.com/ai-agent-vision-docs.html)에 따르면 라이선스 확인에는 인터넷이 필요합니다.",
+    },
   ],
   table: {
-    title: '추천 9선 비교',
+    title: '추천 10선 비교',
     text: '행을 따라 읽으면 앱 하나를 파악할 수 있고, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

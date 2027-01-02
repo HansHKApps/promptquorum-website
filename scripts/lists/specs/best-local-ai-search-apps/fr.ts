@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de recherche IA locale : 9 choix pour vos fichiers, notes et le web',
+  title: 'Meilleures applications de recherche IA locale : 10 choix pour vos fichiers, notes et le web',
   seoTitle: 'Meilleures apps de recherche IA locale : fichiers et notes',
-  metaDescription: 'Neuf applications de recherche IA locale pour fichiers, notes et web : GNO, Omni, PixaFind, QMD, Smart Connections, Vane, etc. Plateformes, prix, licence.',
-  twitterDescription: 'Quelle application de recherche IA locale choisir ? Neuf applications qui fouillent vos fichiers, vos notes, votre téléphone ou le web, avec prix, plateformes et licence tirés des fiches.',
-  intro: 'Neuf applications couvrent l’essentiel des façons de chercher dans vos fichiers, notes et documents avec une IA locale, ou d’obtenir des réponses sourcées issues du web : {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto} et {app:media-search}. Cette liste vous dit laquelle choisir pour votre ordinateur, vos notes ou votre téléphone. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette recherche locale.',
+  metaDescription: 'Dix applications de recherche IA locale pour fichiers, notes et web : GNO, Omni, PixaFind, QMD, Smart Connections, Vane, etc. Plateformes, prix, licence.',
+  twitterDescription: 'Quelle application de recherche IA locale choisir ? Dix applications qui fouillent vos fichiers, vos notes, votre téléphone ou le web, avec prix, plateformes et licence tirés des fiches.',
+  intro: 'Dix applications couvrent l’essentiel des façons de chercher dans vos fichiers, notes et documents avec une IA locale, ou d’obtenir des réponses sourcées issues du web : {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:ai-agent-vision}, {app:refto} et {app:media-search}. Cette liste vous dit laquelle choisir pour votre ordinateur, vos notes ou votre téléphone. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette recherche locale.',
   audience: 'Personnes qui veulent retrouver quelque chose dans leurs propres fichiers, notes et documents, ou obtenir des réponses sourcées du web, avec une application qui tourne sur leur ordinateur, leur téléphone ou leur serveur',
   readTime: '8 min de lecture',
   primaryTerm: 'recherche IA locale',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applications de recherche IA locale, choisies selon ce que vous cherchez et l’endroit où elles tournent, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Dix applications de recherche IA locale, choisies selon ce que vous cherchez et l’endroit où elles tournent, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'Une application de recherche IA locale construit un index de vos fichiers, notes ou sources et retrouve les éléments par le sens, pas seulement par les mots exacts, parfois avec une réponse qui cite ses sources. « Locale » signifie que l’application et son index tournent sur votre ordinateur, votre téléphone ou votre serveur et peuvent utiliser un modèle que vous hébergez. Certaines utilisent aussi des modèles hébergés ou la recherche web : vérifiez la colonne Exécution.',
     items: [
       'Fichiers par le sens : {app:omni} sur Mac, {app:pixafind} sous Windows, Mac ou Linux, {app:media-search} sous Android.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Dans Obsidian : {app:smart-connections}. Réponses web sourcées depuis votre propre serveur : {app:vane}.',
       'Une équipe qui fouille Slack, Drive et des applications de travail similaires : {app:onyx}.',
       'Images, PDF et pages web enregistrées dans une bibliothèque, sur Mac ou Windows (bêta) : {app:refto}.',
+      "Chercher des objets et des actions dans des vidéos, sous Windows avec une carte NVIDIA : {app:ai-agent-vision}.",
       'Discuter avec quelques documents est une autre tâche ; la page « discuter avec vos données » la traite.',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Fichiers, courriels et discussions via un seul agent de recherche :** {app:autorag} ; selon son [site](https://dazziapp.com/), votre requête et les extraits retrouvés partent vers le fournisseur de modèle que vous choisissez, qui peut être un point d’accès Ollama local.',
       '**Les applications de travail d’une équipe, comme Slack et Drive :** {app:onyx}. **Un téléphone Android :** {app:media-search}.',
       '**Images, PDF et pages web enregistrées dans une bibliothèque :** {app:refto}, une application payante pour Mac et, en bêta, Windows.',
+      "**Retrouver un moment dans des vidéos, sous Windows avec une carte NVIDIA :** {app:ai-agent-vision}.",
       '**Discuter avec quelques documents plutôt que chercher dans toute une bibliothèque :** voir [Discuter avec vos données en IA locale : applications comparées](/power-local-llm/local-ai-chat-with-data-compared). **Chercher dans l’historique de votre écran :** {app:screenpipe} et {app:screenmind} tiennent un historique consultable de votre écran, ce qui est une autre tâche.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) et [les applications open source](/power-local-llm/best-local-ai-search-apps-open-source).',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Refto est une application payante à code fermé qui réunit images, vidéos, audio, PDF, documents et pages web dans une bibliothèque et les retrouve par ce qu’ils montrent et disent.** La [page de téléchargement](https://refto.one/app/download) indique macOS 15 ou ultérieur sur puce Apple et, en bêta, Windows 10 (à partir de la 2004) ou 11 en 64 bits. Selon le [site de l’éditeur](https://refto.one), l’IA s’exécute par défaut sur votre ordinateur et la bibliothèque y reste. Sa [documentation](https://refto.one/app/docs/for-agents) décrit un serveur MCP local intégré, désactivé par défaut. La [page des tarifs](https://refto.one/app/pricing) mentionne un essai gratuit de 15 jours par ordinateur, puis un achat unique avec mises à jour incluses.',
       skip: 'Passez votre chemin si vous voulez une application gratuite ou open source, Linux ou un Mac Intel : la version Windows est une bêta, encore sans transcription vocale et sans certaines fonctions du Mac. L’éditeur indique que l’installeur Windows n’est pas encore signé, si bien que Windows peut vous avertir, et le téléchargement demande un compte gratuit. Sa [politique de confidentialité](https://refto.one/privacy) décrit une Cloud AI facultative (bêta), désactivée tant que vous ne l’activez pas, qui envoie alors des copies réduites des éléments choisis à un service cloud. Lisez la politique de confidentialité avant d’indexer des fichiers sensibles.',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "Recherche dans les vidéos sur un PC NVIDIA",
+      bestFor: "Retrouver objets et actions dans ses enregistrements",
+      why: "**AI Agent Vision est une application Windows qui cherche dans des vidéos par description, image de référence ou suite d’actions, avec un modèle de vision sur votre PC.** La [page de l’éditeur](https://oxsionsoft.com/ai-agent-vision.html) indique Windows 10 ou 11 en 64 bits et une carte NVIDIA RTX série 20 à 50 avec au moins 6 Go de mémoire vidéo. La version gratuite traite une vidéo de 5 minutes maximum ; Pro ajoute les dossiers et les rapports.",
+      skip: "Passez votre chemin si vous cherchez dans des documents ou n’avez pas de carte NVIDIA adaptée : l’application n’analyse que l’image et ne reconnaît pas la parole. Elle est propriétaire, aucun prix Pro n’était indiqué le 2 janvier 2027 et le [guide](https://oxsionsoft.com/ai-agent-vision-docs.html) précise que la vérification de licence exige une connexion.",
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
