@@ -6283,5 +6283,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "reef-review",
     "url": "/power-local-llm/reef-review"
+  },
+  "fx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fx-review",
+    "url": "/power-local-llm/fx-review"
   }
 }

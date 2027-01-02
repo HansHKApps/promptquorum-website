@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fx-review",
+        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
+        "url": "/power-local-llm/fx-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 954,
+    "totalCount": 955,
     "capped": true
   },
   "llama.cpp": {
@@ -15794,7 +15794,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 209,
+    "totalCount": 210,
     "capped": true
   },
   "DoodleNote": {
@@ -51243,6 +51243,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fx-review",
+        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
+        "url": "/power-local-llm/fx-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/resume-matcher-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agent-safehouse-review",
-        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
-        "url": "/power-local-llm/agent-safehouse-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1098,
+    "totalCount": 1099,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56075,6 +56075,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "fx (Vercel Labs)": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fx-review",
+        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
+        "url": "/power-local-llm/fx-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

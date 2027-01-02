@@ -1681,4 +1681,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'fastsurfer-review': 'fastsurfer-review',
   'mcpjam-review': 'mcpjam-review',
   'reef-review': 'reef-review',
+  'fx-review': 'fx-review',
 }

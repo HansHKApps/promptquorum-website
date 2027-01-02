@@ -1273,6 +1273,7 @@ import { app as app_ai_playground } from './apps/ai-playground'
 import { app as app_fastsurfer } from './apps/fastsurfer'
 import { app as app_mcpjam } from './apps/mcpjam'
 import { app as app_reef } from './apps/reef'
+import { app as app_fx } from './apps/fx'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2534,6 +2535,7 @@ export const localAiApps: ToolRecord[] = [
   app_fastsurfer,
   app_mcpjam,
   app_reef,
+  app_fx,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
