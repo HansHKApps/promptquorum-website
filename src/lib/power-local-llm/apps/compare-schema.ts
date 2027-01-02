@@ -140,7 +140,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Writing, email and documents',
       subs: ['writing-email'],
       article: 'local-ai-writing-document-apps-compared',
-      tools: ['dossier', 'gptlocalhost', 'onlyoffice-docs', 'ranuts-document', 'reactive-resume', 'thunderai', 'agentic-inbox', 'flymd', 'genoffice', 'inbox-zero', 'inboxly', 'kerlig', 'lexicon', 'local-ai-mail', 'markra', 'oleafly', 'pagekin', 'reply-better-ai', 'resume-matcher'],
+      tools: ['dossier', 'gptlocalhost', 'onlyoffice-docs', 'ranuts-document', 'reactive-resume', 'thunderai', 'agentic-inbox', 'flymd', 'genoffice', 'inbox-zero', 'inboxly', 'kerlig', 'lexicon', 'local-ai-mail', 'markra', 'oleafly', 'pagekin', 'reply-better-ai', 'resume-matcher', 'resuma'],
       labelKey: 'segWriting',
       attributes: [
         { key: 'documentEditor', label: 'Edits office documents', kind: 'boolean' },
