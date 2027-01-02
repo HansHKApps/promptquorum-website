@@ -1272,6 +1272,7 @@ import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_sdnext } from './apps/sdnext'
 import { app as app_paritok } from './apps/paritok'
 import { app as app_wigolo } from './apps/wigolo'
+import { app as app_agentfield } from './apps/agentfield'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
