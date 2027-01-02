@@ -6273,5 +6273,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "synapseorch-review",
     "url": "/power-local-llm/synapseorch-review"
+  },
+  "fast-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fast-agent-review",
+    "url": "/power-local-llm/fast-agent-review"
   }
 }

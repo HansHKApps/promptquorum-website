@@ -1271,6 +1271,7 @@ import { app as app_siliconscope } from './apps/siliconscope'
 import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_opensre } from './apps/opensre'
 import { app as app_synapseorch } from './apps/synapseorch'
+import { app as app_fast_agent } from './apps/fast-agent'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2530,6 +2531,7 @@ export const localAiApps: ToolRecord[] = [
   app_x_anylabeling,
   app_opensre,
   app_synapseorch,
+  app_fast_agent,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 954,
+    "totalCount": 955,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "fast-agent-review",
+        "title": "fast-agent Review: One Command to an Agent on llama.cpp",
+        "url": "/power-local-llm/fast-agent-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants",
-        "title": "Best Local AI Code Assistants: 8 Picks for VS Code, JetBrains and More",
-        "url": "/power-local-llm/best-local-ai-code-assistants",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 393,
+    "totalCount": 394,
     "capped": true
   },
   "vLLM": {
@@ -51227,6 +51227,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fast-agent-review",
+        "title": "fast-agent Review: One Command to an Agent on llama.cpp",
+        "url": "/power-local-llm/fast-agent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/ai-go-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1096,
+    "totalCount": 1097,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56042,6 +56042,28 @@
         "slug": "synapseorch-review",
         "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
         "url": "/power-local-llm/synapseorch-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "fast-agent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fast-agent-review",
+        "title": "fast-agent Review: One Command to an Agent on llama.cpp",
+        "url": "/power-local-llm/fast-agent-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
