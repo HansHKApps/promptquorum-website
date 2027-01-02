@@ -9283,7 +9283,7 @@
       ],
       "images": []
     },
-    "best-local-data-labeling-tools": {
+    "best-local-ai-deep-research-tools": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9301,7 +9301,7 @@
       ],
       "images": []
     },
-    "best-local-llm-gpu-monitoring-apps": {
+    "best-local-ai-smart-home-apps": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9319,7 +9319,61 @@
       ],
       "images": []
     },
-    "best-local-ai-agent-sandboxes": {
+    "best-local-ai-developer-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-fine-tuning-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-sdks": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-agent-frameworks": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -28421,24 +28475,6 @@
       "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2027-01-01",
-      "hasSections": true,
-      "langs": [
-        "en",
-        "de",
-        "fr",
-        "ja",
-        "zh",
-        "es",
-        "pt",
-        "ar",
-        "ko"
-      ],
-      "images": []
-    },
-    "harly-review": {
-      "dateModified": "2027-01-02",
-      "lastFactChecked": null,
-      "publishDate": "2027-01-02",
       "hasSections": true,
       "langs": [
         "en",
