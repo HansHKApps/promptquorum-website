@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的9款推荐',
-  seoTitle: '最佳离线语音输入应用：适用于电脑和手机的9款推荐',
-  metaDescription: '9款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。',
-  twitterDescription: '该选哪款语音输入（听写）应用？9款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。',
-  intro: '在自己的设备上用语音打字，大多数方式都能由这9款应用覆盖：{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex} 和 {app:heynixi}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 {N} 款应用。',
+  title: '最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的10款推荐',
+  seoTitle: '最佳离线语音输入应用：适用于电脑和手机的10款推荐',
+  metaDescription: '10款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。',
+  twitterDescription: '该选哪款语音输入（听写）应用？10款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。',
+  intro: '在自己的设备上用语音打字，大多数方式都能由这10款应用覆盖：{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex} 和 {app:heynixi}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 {N} 款应用。',
   audience: '想在电脑或手机上对任意应用语音输入，并且希望语音模型运行在自己设备上的人',
   readTime: '阅读约7分钟',
   primaryTerm: '离线语音输入应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑选的9款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑选的10款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。',
     plain: '听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的电脑或手机上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。',
     items: [
       '适合大多数人的免费桌面应用：{app:handy}（Windows、macOS、Linux）。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '手机：iPhone 用 {app:blitztext}，安卓用 {app:futo-voice-input}，两者都能用的是 {app:hex}。',
       '在 Windows 或 Mac 上带语音命令的免费语音输入：{app:heynixi}。',
       '录音和视频文件是另一类任务，有单独的列表：请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。',
+      '终端里可脚本化的快捷键听写：{app:ostt}（Linux、macOS）。',
     ],
   },
   which: {
@@ -46,6 +47,7 @@ export const copy: ListCopy = {
       '**安卓键盘或语音输入：**{app:futo-voice-input}。',
       '**电脑和手机用同一个应用：**{app:hex}，其安卓版是预览版。',
       '**在 Windows 或 Mac 上带语音命令的免费语音输入（测试版）：**{app:heynixi}。',
+      '**在终端听写并把文字交给自己的命令：**{app:ostt}。',
       '**只看某一种设备：**[安卓](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac) 和 [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**HeyNixi 是一款适用于 Windows 和 Mac 的免费测试版语音助手，会把你说的话输入到当前输入框，还能打开应用、设置计时器和查找文件。**据[开发者网站](https://heynixi.app)，语音识别和内置 AI 都在你的电脑上运行，听写免费且不限字数，主要功能在设置完成后可离线使用。',
       skip: '如果你用 Linux 或手机，或想要开源软件、已签名的安装程序，就不要选它：它只支持 Windows 和 Mac，是闭源软件，附有[许可协议](https://heynixi.app/eula)，开发者确认目前两个安装程序都没有代码签名。[隐私页面](https://heynixi.app/privacy)称，应用每天都会进行一次检查，发送版本和系统信息，不含用户 ID。',
     },
+    {
+      slug: 'ostt',
+      role: 'Linux 与 Mac 终端里的快捷键听写',
+      bestFor: '可脚本化，终端',
+      why: '**OSTT 是一款免费的 MIT 许可工具，据其 [README](https://github.com/kristoferlund/ostt) 称，按快捷键开始录音，用本机模型转写，并把文字粘贴到当前应用。** 也可以在输出前把文字交给文件、shell 命令或 AI 代理。支持 Linux 和 macOS。',
+      skip: '如果你不想用终端或自己设置全局快捷键，或需要 Windows 或手机版，请跳过。接入云端模型或云端代理后，音频或文字会发送到那里。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: '最好的离线语音输入应用是哪一款？', a: '对大多数在电脑上使用的人来说是 Handy：免费，采用 MIT 许可证，支持 Windows、macOS 和 Linux。想在 Mac 上一次性买断选 VoiceInk，iPhone 选 Blitztext，安卓选 FUTO Voice Input，Linux 选 hyprwhspr。合适的选择取决于你的设备，以及你想要免费应用还是一次性买断。' },
       { q: '听写和语音转文字有什么区别？', a: '听写是在你说话的同时，把内容输入到你正在使用的应用里。语音转文字是把已有的录音或实时音频流转成文字稿。许多应用两者都能做；录音和视频文件请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)。' },
       { q: '哪些听写应用能在 iPhone 或安卓手机上用？', a: '据[开发者网站](https://blitztext.de)介绍，Blitztext 有 iPhone 听写键盘，[Hex 官网](https://anoma.ly/hex)列出 iOS 和安卓预览版 APK。在安卓上，据其 [README](https://github.com/futo-org/voice-input)，FUTO Voice Input 可为其他键盘增加语音转文字。文末的表格列出了所有在“平台”中显示 iOS 或安卓的带标签应用。' },
-      { q: '这些听写应用中哪些是免费的？', a: 'Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input 和 Hex 被记录为免费，不过 FUTO Voice Input 的开发者也出售一次性付费的许可证。VoiceInk 和 SpeechPulse 是一次性买断的付费应用。有关限制和可选的付费部分，请阅读各应用的评测。HeyNixi 也记录为免费，但它是测试版。' },
+      { q: '这些听写应用中哪些是免费的？', a: 'Handy、Murmure、hyprwhspr、Blitztext、FUTO Voice Input 和 Hex 被记录为免费，不过 FUTO Voice Input 的开发者也出售一次性付费的许可证。VoiceInk 和 SpeechPulse 是一次性买断的付费应用。有关限制和可选的付费部分，请阅读各应用的评测。HeyNixi 也记录为免费，但它是测试版。OSTT 也标注为免费。' },
       { q: '离线听写还需要联网吗？', a: '通常只需要一次：本地应用在首次使用时下载语音模型，之后听写可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，混合型应用也可能使用在线服务。想检查自己的设置，可以在下载完成后断网并听写一次。' },
       { q: '哪些听写应用可以在 Linux 上用？', a: '据 [hyprwhspr 的 README](https://github.com/goodroot/hyprwhspr)，它专为 Linux 打造，支持 Wayland 和 X11。Handy、Murmure 和 Hex 的 README 也提到 Linux；据 [Handy 的 README](https://github.com/cjpais/Handy)，对 Wayland 的支持有限，文字输入可能需要 wtype 或 dotool 等额外工具。' },
       { q: '本地听写需要独立显卡吗？', a: '不一定：据 [Murmure 的 README](https://github.com/Kieirra/murmure)，它在 CPU 上运行，不需要独立显卡；[Handy 的 README](https://github.com/cjpais/Handy) 称其 Parakeet 模型针对 CPU 做了优化。其他推荐请查看开发者的页面；PromptQuorum 没有测试其中任何一款。' },

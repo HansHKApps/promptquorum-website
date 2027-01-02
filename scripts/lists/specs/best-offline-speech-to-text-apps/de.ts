@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Speech-to-Text-Apps: 9 Empfehlungen für Audio und Video',
+  title: 'Beste Offline-Speech-to-Text-Apps: 11 Empfehlungen für Audio und Video',
   seoTitle: 'Beste Offline-Speech-to-Text-Apps für Audio und Video',
-  metaDescription: 'Neun Speech-to-Text-Apps, die Audio und Video auf Ihrem eigenen Gerät transkribieren: Vibe, Buzz, OpenASR, Aiko, WhisperX u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche Speech-to-Text-App passt zu Ihnen? Neun Apps, die auf Ihrem eigenen Gerät transkribieren, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Neun Apps decken die meisten Wege ab, eine Aufnahme auf dem eigenen Gerät in Text zu verwandeln: {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} und {app:whisper-cpp}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer, Ihr Smartphone oder Ihren eigenen Code wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Speech-to-Text auf.',
+  metaDescription: 'Elf Speech-to-Text-Apps, die Audio und Video auf Ihrem eigenen Gerät transkribieren: Vibe, Buzz, OpenASR, Aiko, WhisperX u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche Speech-to-Text-App passt zu Ihnen? Elf Apps, die auf Ihrem eigenen Gerät transkribieren, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Elf Apps decken die meisten Wege ab, eine Aufnahme auf dem eigenen Gerät in Text zu verwandeln: {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} und {app:whisper-cpp}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer, Ihr Smartphone oder Ihren eigenen Code wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Speech-to-Text auf.',
   audience: 'Menschen, die Interviews, Vorlesungen, Gespräche und Videos in Text umwandeln möchten, ohne die Audiodatei zu einem Transkriptionsdienst hochzuladen',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Speech-to-Text-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun Speech-to-Text-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Elf Speech-to-Text-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Speech-to-Text wandelt gesprochene Sprache in geschriebenen Text um. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt die Audiodatei an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Desktop-App für die meisten: {app:vibe-transcribe} (Windows, macOS, Linux).',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       'Für eigenen Code: {app:whisperx} oder {app:whisper-cpp}.',
       'Ordner mit Aufnahmen und SRT-Dateien, drei pro Tag kostenlos: {app:transcribeit}.',
       'Diktat (Tippen per Sprache) und Meeting-Notizen sind andere Aufgaben und haben eigene Listen.',
+      'Dateien und Live-Untertitel mit Sprechern: {app:huiyi}.',
+      'Dateien aus Terminal oder Skript: {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -45,6 +47,8 @@ export const copy: ListCopy = {
       '**Linux, mit Sprecherkennzeichnung und Transkript-Editor:** {app:transcribe-offline}.',
       '**Eigene Skripte und Pipelines:** {app:whisperx} für Wort-Zeitstempel und Sprecherkennzeichnung, {app:whisper-cpp} für eine lokale Engine mit Server-Option.',
       '**Ein Ordner mit Interviews oder Vorlesungen als Text- und SRT-Dateien, mit Fensteroberfläche:** {app:transcribeit}, kostenlos für drei Dateien pro Tag.',
+      '**Aufnahmen mit Sprechernamen, mit Oberfläche:** {app:huiyi}.',
+      '**Dateien im Terminal unter Linux oder auf dem Mac transkribieren:** {app:ostt}.',
       '**Nur ein bestimmtes Gerät:** Für [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) und [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -112,9 +116,23 @@ export const copy: ListCopy = {
       why: '**TranscribeIt wandelt eine Warteschlange oder einen ganzen Ordner mit Audio- und Videodateien auf einem Windows-PC in Text um.** Laut [SoftOrbits](https://www.softorbits.de/audio-video-to-text-transcriber/) arbeitet die App offline mit einem lokalen Modell, braucht keine GPU und exportiert .txt- und zeitcodierte .srt-Dateien; die [winget-Beschreibung](https://github.com/microsoft/winget-pkgs/pull/517048) des Herstellers nennt das Modell Parakeet V3 (rund 400 MB, einmalig heruntergeladen), und die [Software-Übersicht des Herstellers](https://www.softorbits.net/how-to/best-audio-transcription-software.html) beschreibt Sprecherkennzeichnung und 25 Sprachen.',
       skip: 'Verzichten Sie darauf, wenn Sie Live-Diktat, Open Source oder unbegrenzte kostenlose Nutzung brauchen: Die App transkribiert aufgezeichnete Dateien, ist Closed Source, und der kostenlose Modus endet laut Hersteller bei drei Dateien pro Tag. Prüfen Sie zuerst Ihre Sprache: Die Produktseite nennt Japanisch unter den 25, die 25er-Liste der Übersicht enthält es nicht.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Dateiimport, Sprechertrennung und Untertitel-Export, kostenlos',
+      bestFor: 'Dateien mit Sprechern',
+      why: '**HuiYi ist eine kostenlose App unter Apache-2.0, die laut [README](https://github.com/LingyiChen-AI/huiyi) Audio- und Videodateien importiert und auf dem Gerät mit SenseVoice oder Whisper transkribiert und Meetings live untertitelt.** Sie kennzeichnet Sprecher und exportiert Text, Word, Markdown und SRT- oder VTT-Untertitel. Es läuft unter macOS, Windows und Android.',
+      skip: 'Verzichten Sie darauf, wenn Sie nur ein einfaches Transkript mit wenig Einrichtung brauchen; Vibe ist direkter. Laut Hersteller ist die Mac-Version nicht notarisiert, und mit Soniox oder einer Cloud-Engine geht das Audio an diesen Dienst.',
+    },
+    {
+      slug: 'ostt',
+      role: 'Terminal-Werkzeug für Dateien und Skripte',
+      bestFor: 'Dateien per Skript',
+      why: '**OSTT ist ein kostenloses Kommandozeilenwerkzeug unter MIT-Lizenz, das laut [README](https://github.com/kristoferlund/ostt) Audiodateien mit lokalen Parakeet-, Whisper-, Moonshine- oder Voxtral-Modellen transkribiert.** Es liest WAV, MP3, M4A und weitere Formate ohne ffmpeg, wiederholt eine Aufnahme mit anderem Modell und gibt JSON für Skripte aus. Es läuft unter Linux und macOS.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine Oberfläche mit Schaltflächen, eine Handy-App oder Windows brauchen: Es wird im Terminal unter Linux und macOS genutzt. Mit einem Cloud-Modell geht das Audio an diesen Anbieter.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -123,7 +141,7 @@ export const copy: ListCopy = {
       '**Beginnen Sie mit Ihrem Gerät.** Die meisten Empfehlungen sind Desktop-Apps; nur Aiko und Private Transcriber Offline laufen auf dem iPhone.',
       '**Klären Sie, was Sie zurückbekommen möchten.** Ein schlichtes Transkript, Untertiteldateien, Sprecherkennzeichnung und Wort-Zeitstempel sind verschiedene Funktionen: Lesen Sie die Zeile der jeweiligen Empfehlung.',
       '**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid. Hybride Apps können zusätzlich Online-Dienste nutzen.',
-      '**Neunen Sie auf das Update-Datum.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite.',
+      '**Achten Sie auf das Update-Datum.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite.',
       '**Verstehen Sie die Sprachzahl als Angabe des Herstellers.** Sie sagt, welche Sprachen eine App unterstützt, nicht, wie gut sie jede einzelne transkribiert.',
     ],
   },
@@ -135,7 +153,7 @@ export const copy: ListCopy = {
     title: 'So haben wir ausgewählt',
     content: [
       'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen. Eine hier genannte Lizenz gilt für die App selbst; die Sprachmodelle, die eine App herunterlädt, haben eigene Lizenzen.',
-      'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und mneun deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
+      'Die Empfehlungen folgen der Website, der README oder dem Store-Eintrag des jeweiligen Herstellers. PromptQuorum hat diese Apps für diese Liste weder ausgeführt noch gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
       'Eine App erscheint nur mit eigener PromptQuorum-Rezension. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
     ],
   },
@@ -154,7 +172,7 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welche ist die beste Offline-Speech-to-Text-App?', a: 'Für die meisten Menschen am Computer ist es Vibe: kostenlos, MIT-lizenziert und für Windows, macOS und Linux verfügbar. Auf dem iPhone sind es Aiko (kostenpflichtig, Einmalpreis) oder Private Transcriber Offline (kostenlos). Die richtige Wahl hängt vom Gerät ab und davon, ob Sie Untertitel, Sprecherkennzeichnung oder Zugriff per Code brauchen.' },
-      { q: 'Welche dieser Apps sind kostenlos?', a: 'Vibe, Buzz (die Open-Source-Version), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. TranscribeIt ist als Freemium eingetragen: Drei Dateien pro Tag sind kostenlos, eine kostenpflichtige Lizenz hebt diese Grenze auf.' },
+      { q: 'Welche dieser Apps sind kostenlos?', a: 'Vibe, Buzz (die Open-Source-Version), OpenASR, Private Transcriber Offline, Transcribe Offline, WhisperX und Whisper.cpp sind als kostenlos eingetragen. Aiko ist kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. TranscribeIt ist als Freemium eingetragen: Drei Dateien pro Tag sind kostenlos, eine kostenpflichtige Lizenz hebt diese Grenze auf. HuiYi und OSTT sind ebenfalls als kostenlos geführt.' },
       { q: 'Welche Apps laufen auf dem iPhone?', a: 'Aiko und Private Transcriber Offline sind die beiden iPhone-Empfehlungen dieser Seite. Die Tabelle am Ende führt jede markierte App auf, die unter „Plattformen“ iOS nennt.' },
       { q: 'Welche Apps kennzeichnen verschiedene Sprecher?', a: 'Die READMEs von Vibe, Buzz, OpenASR, Transcribe Offline und WhisperX beschreiben Sprecherkennzeichnung (Diarisierung, Sprecheridentifikation oder Sprechertrennung). Beim Hersteller von Aiko heißt es, Sprechererkennung werde noch nicht unterstützt. Prüfen Sie bei Private Transcriber Offline und Whisper.cpp die Herstellerseite, bevor Sie sich darauf verlassen.' },
       { q: 'Was ist der Unterschied zwischen Speech-to-Text und Diktat?', a: 'Speech-to-Text verwandelt eine vorhandene Aufnahme oder einen Live-Strom in ein Transkript. Diktat tippt das Gesagte in die App, die Sie gerade benutzen. Viele Apps können beides, sind aber überwiegend auf eines ausgelegt.' },

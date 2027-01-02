@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de ditado por voz offline: 9 opções para Mac, Windows, Linux e celular',
+  title: 'Melhores apps de ditado por voz offline: 10 opções para Mac, Windows, Linux e celular',
   seoTitle: 'Melhores apps de ditado por voz offline para Mac e celular',
-  metaDescription: 'Nove apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.',
-  twitterDescription: 'Qual app de ditado por voz escolher? Nove apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
-  intro: 'Nove apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} e {app:heynixi}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como ditado.',
+  metaDescription: 'Dez apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.',
+  twitterDescription: 'Qual app de ditado por voz escolher? Dez apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
+  intro: 'Dez apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} e {app:heynixi}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como ditado.',
   audience: 'Pessoas que querem ditar em qualquer app do computador ou do celular e preferem um modelo de voz que rode no próprio dispositivo',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de ditado por voz offline',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
+    one: 'Dez apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
     plain: 'Ditar é falar e ver o texto digitado no app que você está usando. “Local” significa que o app faz o trabalho no seu próprio computador ou celular, em vez de enviar a sua voz para um serviço na web. Alguns apps também oferecem motores online opcionais, então confira a coluna “Execução”.',
     items: [
       'App de desktop gratuito para a maioria: {app:handy} (Windows, macOS, Linux).',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       'Celulares: {app:blitztext} no iPhone, {app:futo-voice-input} no Android, {app:hex} nos dois.',
       'Ditado grátis com comandos de voz no Windows ou Mac: {app:heynixi}.',
       'Gravações e arquivos de vídeo são outra tarefa e têm lista própria: veja a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).',
+      'Ditado programável por atalho no terminal: {app:ostt} (Linux, macOS).',
     ],
   },
   which: {
@@ -46,6 +47,7 @@ export const copy: ListCopy = {
       '**Teclado ou entrada de voz no Android:** {app:futo-voice-input}.',
       '**O mesmo app no computador e no celular:** {app:hex}, cuja versão para Android é uma prévia.',
       '**Ditado grátis e comandos de voz no Windows ou Mac, em beta:** {app:heynixi}.',
+      '**Ditar pelo terminal e mandar o texto para seus comandos:** {app:ostt}.',
       '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) e [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
     ],
   },
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**O HeyNixi é um assistente de voz gratuito em beta para Windows e Mac que digita o que você diz no campo ativo e também pode abrir apps, definir timers e procurar arquivos.** Segundo [o site do desenvolvedor](https://heynixi.app), o reconhecimento de voz e a IA integrada rodam no seu computador, o ditado é grátis e sem limite de palavras, e os recursos principais funcionam offline após a configuração.',
       skip: 'Descarte se você usa Linux ou um celular, ou quer código aberto ou um instalador assinado: ele cobre só Windows e Mac, é de código fechado com um [contrato de licença](https://heynixi.app/eula), e o desenvolvedor confirma que nenhum instalador é assinado ainda. A [página de privacidade](https://heynixi.app/privacy) diz que uma verificação diária sempre roda e envia a versão e o sistema, sem identificador.',
     },
+    {
+      slug: 'ostt',
+      role: 'Ditado por atalho no terminal em Linux e Mac',
+      bestFor: 'Programável, terminal',
+      why: '**O OSTT é uma ferramenta gratuita sob licença MIT que, segundo o [README](https://github.com/kristoferlund/ostt), grava ao apertar um atalho, transcreve com um modelo no seu computador e cola o texto no app em uso.** Também dá para enviar o texto a um arquivo, comando de shell ou agente de IA antes da entrega. Funciona no Linux e no macOS.',
+      skip: 'Pule se você não quer usar o terminal nem configurar o atalho global, ou se precisa de Windows ou celular. Com modelo ou agente na nuvem, seu áudio ou texto é enviado para lá.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: 'Qual é o melhor app de ditado por voz offline?', a: 'Para a maioria das pessoas no computador, o Handy: é gratuito, tem licença MIT e roda no Windows, no macOS e no Linux. No Mac com preço único, o VoiceInk; no iPhone, o Blitztext; no Android, o FUTO Voice Input; no Linux, o hyprwhspr. A escolha depende do seu dispositivo e de você preferir um app gratuito ou uma compra única.' },
       { q: 'Qual é a diferença entre ditado e voz para texto?', a: 'O ditado digita o que você fala, enquanto fala, no app que você está usando. Voz para texto transforma uma gravação existente ou uma transmissão ao vivo em uma transcrição. Muitos apps fazem as duas coisas; para gravações e arquivos de vídeo, veja a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps).' },
       { q: 'Quais apps de ditado funcionam no iPhone ou no Android?', a: 'Segundo [o site do desenvolvedor](https://blitztext.de), o Blitztext tem um teclado de ditado para iPhone, e [o site do Hex](https://anoma.ly/hex) cita iOS e um APK de prévia para Android. No Android, o FUTO Voice Input adiciona voz para texto a outros teclados, segundo o [README](https://github.com/futo-org/voice-input). A tabela no fim reúne todos os apps marcados que mostram iOS ou Android em “Plataformas”.' },
-      { q: 'Quais destes apps de ditado são gratuitos?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input e Hex constam como gratuitos, embora o desenvolvedor do FUTO Voice Input também venda uma licença de pagamento único. VoiceInk e SpeechPulse são pagos, com preço único. Leia a análise de cada um para ver os limites e as partes pagas opcionais. O HeyNixi também consta como grátis; é uma beta.' },
+      { q: 'Quais destes apps de ditado são gratuitos?', a: 'Handy, Murmure, hyprwhspr, Blitztext, FUTO Voice Input e Hex constam como gratuitos, embora o desenvolvedor do FUTO Voice Input também venda uma licença de pagamento único. VoiceInk e SpeechPulse são pagos, com preço único. Leia a análise de cada um para ver os limites e as partes pagas opcionais. O HeyNixi também consta como grátis; é uma beta. O OSTT também consta como gratuito.' },
       { q: 'O ditado offline precisa de internet?', a: 'Normalmente uma vez: apps locais baixam um modelo de voz no primeiro uso e, depois, o ditado pode funcionar sem conexão. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online. Para checar a sua própria configuração, desligue a rede depois do download e dite uma vez.' },
       { q: 'Quais apps de ditado funcionam no Linux?', a: 'Segundo o [README do hyprwhspr](https://github.com/goodroot/hyprwhspr), ele foi feito para Linux e aceita Wayland e X11. Os README do Handy, do Murmure e do Hex também citam Linux; segundo o [README do Handy](https://github.com/cjpais/Handy), o suporte a Wayland é limitado e a digitação do texto pode exigir ferramentas extras como wtype ou dotool.' },
       { q: 'Preciso de placa de vídeo para ditar localmente?', a: 'Não necessariamente: segundo o [README do Murmure](https://github.com/Kieirra/murmure), ele roda na CPU e não precisa de placa de vídeo, e o [README do Handy](https://github.com/cjpais/Handy) descreve o modelo Parakeet dele como otimizado para CPU. Para as outras opções, consulte a página do desenvolvedor; o PromptQuorum não mediu nenhuma delas.' },

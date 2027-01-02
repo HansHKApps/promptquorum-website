@@ -964,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Beginnen Sie mit der Aufgabe.** Mail und Meetings, Notizen, eine Aufgabenliste, ein Assistent in Chat-Apps und ein Smartphone-Agent sind verschiedene Apps; die Zeile jeder Empfehlung sagt, was sie liest und worauf sie reagiert.`,
           `**Entscheiden Sie, wo der Assistent laufen soll.** Eine Desktop-App braucht nur eine Installation, ein Server oder ein Heim-Assistent muss von Ihnen abgesichert und aktualisiert werden.`,
           `**Prüfen Sie, wo das Modell läuft.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; eine hybride App kann Ihren Text an ein gehostetes Modell senden.`,
-          `**Neunen Sie darauf, worauf der Assistent zugreifen kann.** Ein Assistent, der auf Mails, Kalender oder Dateien wirkt, hat Zugang zu Ihren Konten; lesen Sie seine Berechtigungs- und Freigabe-Einstellungen, bevor Sie echte Konten anbinden.`,
+          `**Achten Sie darauf, worauf der Assistent zugreifen kann.** Ein Assistent, der auf Mails, Kalender oder Dateien wirkt, hat Zugang zu Ihren Konten; lesen Sie seine Berechtigungs- und Freigabe-Einstellungen, bevor Sie echte Konten anbinden.`,
           `**Prüfen Sie Update-Datum und Lizenz.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite; die meisten Empfehlungen sind quelloffen, von MIT bis AGPL-3.0, Akatheon ist es nicht; Modelle haben eigene Lizenzen.`,
         ],
       },

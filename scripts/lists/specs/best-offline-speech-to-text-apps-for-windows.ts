@@ -13,11 +13,11 @@ import { copy as ko } from './best-offline-speech-to-text-apps-for-windows/ko'
 // Windows: how each one installs, which graphics cards its maker names, what it outputs, and live captions of audio the PC plays.
 // TranscribeIt pick added 2027-01-01 (softorbits.net product page, maker roundup and winget description read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Speech-to-Text Apps for Windows: 9 Picks for Files and Live Captions',
-  seoTitle: 'Best Offline Speech-to-Text Apps for Windows: 9 Picks',
-  metaDescription: 'Nine offline speech-to-text apps for a Windows PC: Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy and more. Installers, GPUs, live captions.',
-  twitterDescription: 'Which speech-to-text app should you install on Windows? Nine picks for files, subtitles and live captions, with price and licence from the app records.',
-  intro: 'Nine apps cover the main ways to turn audio into text on a Windows PC: {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} and {app:faster-whisper}. This list tells you which one to install for files, subtitle files, live captions or your own scripts, and what each maker says about installing it and using your graphics card. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged speech-to-text that name Windows.',
+  title: 'Best Offline Speech-to-Text Apps for Windows: 10 Picks for Files and Live Captions',
+  seoTitle: 'Best Offline Speech-to-Text Apps for Windows: 10 Picks',
+  metaDescription: 'Ten offline speech-to-text apps for a Windows PC: Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whispy and more. Installers, GPUs, live captions.',
+  twitterDescription: 'Which speech-to-text app should you install on Windows? Ten picks for files, subtitles and live captions, with price and licence from the app records.',
+  intro: 'Ten apps cover the main ways to turn audio into text on a Windows PC: {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp} and {app:faster-whisper}. This list tells you which one to install for files, subtitle files, live captions or your own scripts, and what each maker says about installing it and using your graphics card. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged speech-to-text that name Windows.',
   audience: 'People with a Windows PC who want to turn recordings, videos and live audio into text without uploading the audio to a transcription service',
   readTime: '7 min read',
   primaryTerm: 'offline speech to text windows',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine speech-to-text apps are picked for a Windows PC by how they install, which graphics cards their makers name and what they output, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten speech-to-text apps are picked for a Windows PC by how they install, which graphics cards their makers name and what they output, with price, platforms and licence read from each app’s directory record.',
     plain: 'Speech-to-text turns spoken audio into written text. “Local” means the app does the work on your own PC instead of sending the audio to a web service. Some apps also offer online engines, so check the Runs column.',
     items: [
       'Free all-round app with a Windows installer: {app:vibe-transcribe}.',
@@ -44,6 +44,7 @@ export const en: ListCopy = {
       'Paid tier with batch jobs: {app:whispy}. For your own code: {app:whisper-cpp} or {app:faster-whisper}.',
       'Folders of recordings with SRT files, three free a day: {app:transcribeit}.',
       'Typing by voice and meeting notes are different jobs and have their own lists.',
+      'Files and live captions with speaker labels: {app:huiyi}.',
     ],
   },
   which: {
@@ -57,6 +58,7 @@ export const en: ListCopy = {
       '**An NVIDIA card and your own scripts:** {app:faster-whisper}. **A build with CPU, CUDA or Vulkan and a local server:** {app:whisper-cpp}.',
       '**A folder of interviews or lectures turned into text and SRT files, in a window:** {app:transcribeit}, free for three files a day.',
       '**A Windows on ARM PC:** read the download list first. Subtitle Edit lists an ARM64 zip, while Vibe, OpenASR, AudioScript and Whispy name x64.',
+      '**Recordings with speaker names, in a window:** {app:huiyi}.',
     ],
   },
   picks: [
@@ -123,9 +125,16 @@ export const en: ListCopy = {
       why: '**TranscribeIt turns a queue or a whole folder of audio and video files into text on a Windows PC.** [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/) says it works offline with a local model, needs no GPU and exports .txt and timed .srt files; the maker’s [winget description](https://github.com/microsoft/winget-pkgs/pull/517048) names the Parakeet V3 model (about 400 MB, downloaded once), and the maker’s [software roundup](https://www.softorbits.net/how-to/best-audio-transcription-software.html) describes speaker labels and 25 languages.',
       skip: 'Skip it if you need live dictation, open source or unlimited free use: it transcribes recorded files, is closed source, and the maker’s free mode stops at three files a day. Check your language first: the product page names Japanese among the 25, but the roundup’s list of 25 does not include it.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Free File Import, Speaker Labels and Subtitle Export',
+      bestFor: 'Files with speaker labels',
+      why: '**HuiYi is a free, Apache-2.0 app that, according to its [README](https://github.com/LingyiChen-AI/huiyi), imports audio and video files and transcribes them on the device with SenseVoice or Whisper, and also captions meetings live.** It labels speakers and exports text, Word, Markdown and SRT or VTT subtitle files. The README lists Windows 10 or 11, a setup file and 1 to 8 processor threads for recognition, and names no graphics card.',
+      skip: 'Skip it if you only need a plain transcript with the least setup; Vibe is the more direct choice. The maker says the Mac build is not notarised, and with a Soniox or cloud engine selected the audio is sent to that service.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -146,7 +155,7 @@ export const en: ListCopy = {
     title: 'How We Chose',
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there, so it cannot disagree with the app’s review. A licence named here covers the app itself; the speech models an app downloads carry their own licences.',
-      'The nine picks were chosen from the {N} apps in the table for Windows needs: how each one installs, which graphics cards its maker names and what it outputs. Each pick’s Windows details come from the maker’s README, release page or website, linked in its line. PromptQuorum did not run these apps for this list, so it makes no claim about accuracy or speed.',
+      'The ten picks were chosen from the {N} apps in the table for Windows needs: how each one installs, which graphics cards its maker names and what it outputs. Each pick’s Windows details come from the maker’s README, release page or website, linked in its line. PromptQuorum did not run these apps for this list, so it makes no claim about accuracy or speed.',
       'An app is only listed with its own PromptQuorum review. Apps with no dated update are shown without a date, never as “no update”.',
     ],
   },
@@ -168,7 +177,7 @@ export const en: ListCopy = {
       { q: 'Which of these apps need an NVIDIA graphics card?', a: 'Only faster-whisper’s documented GPU route is NVIDIA-specific. OpenASR’s README names the processor as the baseline, Whisper.cpp’s README lists CPU-only inference, Vibe’s README names Vulkan for NVIDIA, AMD and Intel cards, and Subtitle Edit’s documentation lists processor engines. How fast each one runs on your PC was not measured for this list.' },
       { q: 'Which apps show live captions on Windows?', a: 'AudioScript captions system audio, one app’s audio or the microphone, according to its maker. OpenASR describes a live-caption overlay, and Buzz’s README describes live transcription from the microphone. The other picks work on files.' },
       { q: 'Which apps export subtitle files?', a: 'Buzz exports TXT, SRT and VTT. Vibe’s README lists SRT, VTT, TXT, HTML, PDF, JSON and DOCX, OpenASR’s README lists plain text, SRT, VTT and JSON, and Whispy’s site lists TXT, SRT, Word and PDF in its free core. Subtitle Edit is a subtitle editor, and AudioScript’s page describes Markdown export.' },
-      { q: 'Which of these apps are free?', a: 'Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whisper.cpp and faster-whisper are listed as free. Whispy has a free core and a paid Pro plan, and its maker puts batch processing and speaker detection in Pro. Check each review for limits and optional paid parts. TranscribeIt is listed as freemium: three files a day are free, and a paid licence removes that cap.' },
+      { q: 'Which of these apps are free?', a: 'Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whisper.cpp and faster-whisper are listed as free. Whispy has a free core and a paid Pro plan, and its maker puts batch processing and speaker detection in Pro. Check each review for limits and optional paid parts. TranscribeIt is listed as freemium: three files a day are free, and a paid licence removes that cap. HuiYi is also listed as free.' },
       { q: 'What is the difference between speech to text and dictation on Windows?', a: 'Speech to text turns a recording or a live stream into a transcript, while dictation types what you say into the Windows app you are using. Many apps do both, but each is built mainly for one. The [Windows dictation list](/power-local-llm/best-offline-dictation-apps-for-windows) covers the second job.' },
       { q: 'Does local transcription send my audio anywhere?', a: 'It depends on the app and the engine setting: the Runs column shows Local or Hybrid, and Buzz and Subtitle Edit describe optional online engines. Whispy’s download page asks for a free-account sign-in before the model download, and AudioScript’s page says recognition runs locally with bundled models. Read the data section of an app’s review before you process sensitive recordings.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications locales de notes de réunion pour Windows : 8 choix pour les appels sur un PC Windows',
-  seoTitle: 'Notes de réunion IA locales sur Windows : 8 applications',
-  metaDescription: 'Huit applications de notes de réunion pour Windows qui enregistrent vos appels et écrivent les notes sur le PC : Yogurt, AutoDoc, Meetily. Prix, licence.',
-  twitterDescription: 'Quelle application de notes de réunion choisir sur un PC Windows ? Huit applications qui enregistrent un appel et rédigent les notes sur votre propre PC, selon l’installeur, les applications d’appel citées et le prix, avec les informations des fiches.',
-  intro: 'Huit applications couvrent les principales façons de transformer un appel sur un PC Windows en transcription et en notes : {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} et {app:wafflenote}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel et recevoir des notes en retour ; pour taper à la voix, voyez la [liste de dictée pour Windows](/power-local-llm/best-offline-dictation-apps-for-windows), et pour transformer des enregistrements en texte la [liste de transcription pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final présente les {N} applications Windows classées dans les notes de réunion.',
+  title: 'Meilleures applications locales de notes de réunion pour Windows : 9 choix pour les appels sur un PC Windows',
+  seoTitle: 'Notes de réunion IA locales sur Windows : 9 applications',
+  metaDescription: 'Neuf applications de notes de réunion pour Windows qui enregistrent vos appels et écrivent les notes sur le PC : Yogurt, AutoDoc, Meetily. Prix, licence.',
+  twitterDescription: 'Quelle application de notes de réunion choisir sur un PC Windows ? Neuf applications qui enregistrent un appel et rédigent les notes sur votre propre PC, selon l’installeur, les applications d’appel citées et le prix, avec les informations des fiches.',
+  intro: 'Neuf applications couvrent les principales façons de transformer un appel sur un PC Windows en transcription et en notes : {app:huiyi}, {app:yogurt}, {app:autodoc}, {app:meetily}, {app:scrieb}, {app:aloe-scribe}, {app:talat}, {app:clearminutes} et {app:wafflenote}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel et recevoir des notes en retour ; pour taper à la voix, voyez la [liste de dictée pour Windows](/power-local-llm/best-offline-dictation-apps-for-windows), et pour transformer des enregistrements en texte la [liste de transcription pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final présente les {N} applications Windows classées dans les notes de réunion.',
   audience: 'Les utilisateurs de Windows qui veulent enregistrer des appels et des réunions et obtenir une transcription et un résumé sans envoyer l’audio à un service de notes dans le cloud',
   readTime: '8 min de lecture',
   primaryTerm: 'applications locales de notes de réunion pour Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de notes de réunion pour Windows, choisies selon l’installeur, la configuration requise, les applications d’appel citées et le prix ; plateformes, prix et licence proviennent de la fiche de chaque application.',
+    one: 'Neuf applications de notes de réunion pour Windows, choisies selon l’installeur, la configuration requise, les applications d’appel citées et le prix ; plateformes, prix et licence proviennent de la fiche de chaque application.',
     plain: 'Une application de notes de réunion enregistre un appel, rédige une transcription puis un résumé avec des notes ou des actions à mener. « Local » signifie que l’application fait ce travail sur votre propre PC plutôt que dans un service web, tandis que « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applications proposent aussi des moteurs en ligne optionnels ; consultez donc la colonne Exécution.',
     items: [
       'Gratuit, open source : {app:yogurt} (MIT) et {app:autodoc} (AGPL-3.0, enregistre aussi l’écran). Édition gratuite avec formule payante : {app:meetily}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Payer une fois : {app:aloe-scribe} et {app:talat}, toutes deux avec un essai gratuit.',
       'Fiche sur le Microsoft Store : {app:clearminutes}. Local ou cloud choisi à chaque étape : {app:wafflenote}.',
       'Taper à la voix et transcrire des enregistrements sont d’autres tâches qui ont leurs propres listes : voyez la [liste de dictée pour Windows](/power-local-llm/best-offline-dictation-apps-for-windows) et la [liste de transcription pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Sous-titres avec noms des intervenants sur Mac, Windows et Android : {app:huiyi} (gratuit, Apache-2.0).',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Une offre gratuite avec limite quotidienne, ou un portable Snapdragon :** {app:scrieb}. **Payer une fois après un essai gratuit :** {app:aloe-scribe} ou {app:talat}.',
       '**Installer depuis le Microsoft Store sans droits d’administrateur :** {app:clearminutes}. **Appels dans Slack, Discord, WhatsApp ou Telegram, local ou cloud à chaque étape :** {app:wafflenote}.',
       '**À regarder aussi :** {app:phorminx}, une application open source réservée à Windows dans ses premières versions, {app:note67} pour des notes avec Whisper et Ollama, et {app:minutes} pour des réunions enregistrées en fichiers Markdown ; la [liste open source](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) les compare.',
+      '**Sous-titres en direct gratuits avec noms des voix :** {app:huiyi}.',
       '**Un autre appareil :** les listes de notes de réunion pour [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) et pour [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac).',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Wafflenote enregistre le son d’un appel sur votre PC sans bot, et selon [le site de l’éditeur](https://www.wafflenote.com) vous choisissez séparément « Cet ordinateur » ou « Cloud » pour la transcription, les notes et Ask.** Il propose un installeur signé pour Windows 10 et 11 et cite Zoom, Google Meet, Microsoft Teams, Slack, Webex, Discord, WhatsApp et Telegram.',
       skip: 'Passez votre chemin si vous voulez que chaque étape reste sur le PC sans vérifier les réglages : le site ne précise pas le réglage par défaut et indique que le mode cloud envoie le son pour la transcription. Il ne cite aucune licence logicielle, et son offre gratuite ne couvre que les premières réunions avant de passer à un forfait Pro.',
     },
+    {
+      slug: 'huiyi',
+      role: 'Sous-titres gratuits sans bot sous Windows',
+      bestFor: 'Sous-titres sous Windows',
+      why: '**HuiYi est un assistant de réunion gratuit sous Apache-2.0 qui, selon son [README](https://github.com/LingyiChen-AI/huiyi), capte le micro et le son de l’ordinateur sans bot et exécute par défaut la reconnaissance vocale et la séparation des voix sur l’appareil.** Il affiche des sous-titres en direct et rédige les notes via un service d’IA que vous connectez, par exemple un serveur Ollama local. Le README indique Windows 10 ou 11 en x64, avec un programme d’installation sans droits d’administrateur et un zip portable.',
+      skip: 'Passez votre chemin si vous voulez une application iPhone ou Linux, que le [README](https://github.com/LingyiChen-AI/huiyi) ne cite pas, ou aucune alerte de sécurité sur Mac : l’éditeur indique que la version Mac n’est pas notariée. Vérifiez aussi les réglages, car la reconnaissance distante, la traduction et les notes par IA envoient l’audio ou le texte au service choisi.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour évaluer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Quelle est la meilleure application locale de notes de réunion pour Windows ?', a: 'Cela dépend de la façon dont vous voulez installer et payer. Yogurt est le choix gratuit sous licence MIT, AutoDoc l’application open source gratuite qui enregistre aussi l’écran, Meetily celle avec des résumés Ollama locaux, et Aloe Scribe et talat les applications payantes avec une option à paiement unique. Les choix ci-dessus donnent la raison de chacun.' },
       { q: 'Lesquelles de ces applications fonctionnent avec Teams, Zoom et Google Meet ?', a: 'Selon leurs éditeurs, Yogurt détecte les appels Zoom, Teams et Google Meet, et AutoDoc, Scrieb, Aloe Scribe, talat, Clearminutes et Wafflenote citent eux aussi ces trois-là, plusieurs y ajoutant Webex, Slack ou Discord. Le README de Meetily dit qu’il prend en charge plusieurs plateformes de réunion sans en nommer aucune ; testez donc un appel avant de vous y fier.' },
-      { q: 'Lesquelles de ces applications de notes de réunion sont gratuites sous Windows ?', a: 'Yogurt et AutoDoc sont gratuites selon leurs éditeurs, et Meetily a une édition gratuite avec une formule Pro payante. Scrieb, Clearminutes et Wafflenote ont des offres ou niveaux gratuits avec des limites, Aloe Scribe et talat commencent par un essai gratuit, et la colonne Prix indique gratuit, freemium ou payant pour chaque application. Consultez chaque avis pour connaître les limites.' },
+      { q: 'Lesquelles de ces applications de notes de réunion sont gratuites sous Windows ?', a: 'Yogurt et AutoDoc sont gratuites selon leurs éditeurs, et Meetily a une édition gratuite avec une formule Pro payante. Scrieb, Clearminutes et Wafflenote ont des offres ou niveaux gratuits avec des limites, Aloe Scribe et talat commencent par un essai gratuit, et la colonne Prix indique gratuit, freemium ou payant pour chaque application. Consultez chaque avis pour connaître les limites. HuiYi est aussi indiqué comme gratuit.' },
       { q: 'Faut-il une carte graphique ou un processeur particulier ?', a: 'Pas toujours. Le README de Yogurt dit qu’il tourne sur le processeur sans carte graphique, et Aloe Scribe et Meetily citent un processeur avec AVX2. Scrieb indique que son modèle par défaut dépend de la présence d’une carte graphique de 6 Go et propose une version native pour les portables Snapdragon ; pour les autres, les éditeurs citent x64 ou Windows 64 bits, vérifiez donc sur la page de l’éditeur que l’application convient à votre PC.' },
       { q: 'Ces applications fonctionnent-elles sans internet sous Windows ?', a: 'En général, une fois les modèles téléchargés, selon les éditeurs. Aloe Scribe et Scrieb disent fonctionner hors ligne après la configuration, AutoDoc se décrit comme hors ligne après la configuration, et talat indique que la transcription et les résumés fonctionnent hors ligne tandis que la licence est vérifiée en arrière-plan. La colonne Exécution indique Local ou Hybride ; pour vérifier votre propre installation, coupez le réseau après le téléchargement et enregistrez un court appel de test.' },
       { q: 'Faut-il une application distincte si Teams, Zoom ou Meet proposent déjà des notes ?', a: 'Ces fonctions relèvent du logiciel d’appel et de ses réglages, et ne figurent pas dans le répertoire ; PromptQuorum ne les a donc pas comparées. Les applications présentées ici s’exécutent sur votre propre PC en dehors du logiciel d’appel, sans bot qui rejoint l’appel, et fonctionnent avec toute application d’appel prise en charge par l’éditeur. Taper à la voix est une autre tâche : voyez la [liste de dictée pour Windows](/power-local-llm/best-offline-dictation-apps-for-windows).' },

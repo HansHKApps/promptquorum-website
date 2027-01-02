@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 最佳离线语音转文字应用：8款文件、字幕与实时字幕转写工具推荐',
-  seoTitle: 'Mac离线语音转文字应用推荐：8款文件与字幕转写工具',
-  metaDescription: 'Mac 上可离线使用的 8 款语音转文字应用：Vibe、Aiko、MacParakeet、AudioScript、Whisper.cpp 等，按价格、芯片和许可证对比，帮你选出合适的一款。',
-  twitterDescription: 'Mac 上该选哪款语音转文字应用？8 款适合文件、字幕和实时字幕的应用，按芯片和需求分类，价格与许可证取自应用记录。',
-  intro: '在 Mac 上把录音转成文字，大多数情况可以用这 8 款应用解决：{app:vibe-transcribe}、{app:aiko}、{app:weesper-transcribe}、{app:whisper-mate}、{app:macparakeet}、{app:audioscript}、{app:mlx-audio} 和 {app:whisper-cpp}。这是[离线语音转文字应用榜单](/power-local-llm/best-offline-speech-to-text-apps)的 Mac 版，入选依据是应用在 macOS 上的安装和运行方式。价格、平台、许可证和最近更新来自各应用的目录记录，文末的长表格列出了记录中支持 macOS 的全部 {N} 款已评测应用。',
+  title: 'Mac 最佳离线语音转文字应用：10款文件、字幕与实时字幕转写工具推荐',
+  seoTitle: 'Mac离线语音转文字应用推荐：10款文件与字幕转写工具',
+  metaDescription: 'Mac 上可离线使用的 10 款语音转文字应用：Vibe、Aiko、MacParakeet、AudioScript、Whisper.cpp 等，按价格、芯片和许可证对比，帮你选出合适的一款。',
+  twitterDescription: 'Mac 上该选哪款语音转文字应用？10 款适合文件、字幕和实时字幕的应用，按芯片和需求分类，价格与许可证取自应用记录。',
+  intro: '在 Mac 上把录音转成文字，大多数情况可以用这 10 款应用解决：{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:aiko}、{app:weesper-transcribe}、{app:whisper-mate}、{app:macparakeet}、{app:audioscript}、{app:mlx-audio} 和 {app:whisper-cpp}。这是[离线语音转文字应用榜单](/power-local-llm/best-offline-speech-to-text-apps)的 Mac 版，入选依据是应用在 macOS 上的安装和运行方式。价格、平台、许可证和最近更新来自各应用的目录记录，文末的长表格列出了记录中支持 macOS 的全部 {N} 款已评测应用。',
   audience: '想把采访、课程、通话和视频转成文字，或给 Mac 正在播放的声音加字幕，又不想把音频上传到转写服务的 Mac 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Mac 离线语音转文字应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按芯片和需求为 Mac 挑选的 8 款语音转文字应用，价格、平台和许可证取自各应用的目录记录。',
+    one: '按芯片和需求为 Mac 挑选的 10 款语音转文字应用，价格、平台和许可证取自各应用的目录记录。',
     plain: '语音转文字就是把语音变成文字。“本地”指应用在你自己的 Mac 上处理，而不是把音频发给网络服务。有些应用还提供可选的在线引擎或翻译服务，请查看“运行方式”一列。',
     items: [
       '{app:vibe-transcribe}：免费的直接下载版，适合文件和系统声音。{app:macparakeet}：免费，仅限 Apple 芯片，适合文件、链接和会议。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       '{app:audioscript}：为系统声音、指定应用或麦克风生成双语实时字幕。',
       '{app:mlx-audio} 和 {app:whisper-cpp}：面向 Apple 芯片的 Python 库和命令行引擎，都带本地服务器。',
       '用语音在其他 Mac 应用里打字是另一类用途，有单独的榜单：[Mac 离线听写应用](/power-local-llm/best-offline-dictation-apps-for-mac)。',
+      '带说话人的文件转写与实时字幕：{app:huiyi}。',
+      '用终端或脚本转写文件：{app:ostt}（Linux、macOS）。',
     ],
   },
   which: {
@@ -43,6 +45,8 @@ export const copy: ListCopy = {
       '**导出前要编辑的字幕，或通话、视频应用的声音：**{app:whisper-mate}。',
       '**Apple 芯片 Mac 上处理文件、视频链接和会议的免费应用：**{app:macparakeet}。**Mac 正在播放的声音的实时字幕：**{app:audioscript}。',
       '**Apple 芯片上的脚本和本地服务器：**Python 用 {app:mlx-audio}，命令行和 HTTP 服务器用 {app:whisper-cpp}。',
+      '**带说话人姓名的录音转写（图形界面）：**{app:huiyi}。',
+      '**在 Linux 或 Mac 终端转写文件：**{app:ostt}。',
     ],
   },
   picks: [
@@ -102,9 +106,23 @@ export const copy: ListCopy = {
       why: '**Whisper.cpp 是一款免费的 MIT 许可证本地语音识别引擎，其 README 称 Apple 芯片是一等公民平台。**其 [README](https://github.com/ggml-org/whisper.cpp) 列出了对 Metal 和 Core ML 的支持、命令行工具、用麦克风实时转写的示例，以及可供其他工具调用的 HTTP 转写服务器。README 还写明命令行工具读取 16 位 WAV，所以其他音频格式要先转换，例如用 ffmpeg。',
       skip: '如果你不想使用终端，可以跳过：想用窗口运行同类模型，可选 Vibe 或 Aiko。',
     },
+    {
+      slug: 'huiyi',
+      role: '免费导入文件、区分说话人并导出字幕',
+      bestFor: '带说话人的文件转写',
+      why: '**HuiYi 是一款免费的 Apache-2.0 应用，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，可导入音频和视频文件，用 SenseVoice 或 Whisper 在设备上转写，也能为会议提供实时字幕。** 它区分说话人，可导出文本、Word、Markdown 以及 SRT 或 VTT 字幕。README 列出 Apple 芯片和 Intel 上的 macOS 14.2 及以上。',
+      skip: '如果只需要省事的纯文本转写，请跳过，Vibe 更直接。开发者称 Mac 版本未经公证；选择 Soniox 或云端引擎时，音频会发送给该服务。',
+    },
+    {
+      slug: 'ostt',
+      role: '用于文件转写与脚本的终端工具',
+      bestFor: '脚本化文件转写',
+      why: '**OSTT 是一款免费的 MIT 许可命令行工具，据其 [README](https://github.com/kristoferlund/ostt) 称，用本地的 Parakeet、Whisper、Moonshine 或 Voxtral 模型转写音频文件。** 无需 ffmpeg 即可读取 WAV、MP3、M4A 等格式，可换模型重新转写，并为脚本输出 JSON。在 Mac 上通过 Metal 使用 GPU，0.0.40 版提供 Apple 芯片和 Intel 的文件。',
+      skip: '如果你需要带按钮的窗口、手机应用或 Windows 版，请跳过：它在 Linux 和 macOS 的终端中使用。选择云端模型时，音频会发送给该服务商。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可了解一款应用，纵向阅读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
     title: '我们如何挑选',
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次。本页从那里读取，因此不会与应用的评测互相矛盾。这里写出的许可证指应用本身；应用下载的语音模型有各自的许可证。',
-      '这 8 款应用是针对 Mac 挑选的，依据各开发者的网站、README 或 App Store 页面，并在每个推荐里附有链接。PromptQuorum 没有为这份榜单在 Mac 上运行或测量这些应用，因此不对准确率或速度作任何说明。',
+      '这 10 款应用是针对 Mac 挑选的，依据各开发者的网站、README 或 App Store 页面，并在每个推荐里附有链接。PromptQuorum 没有为这份榜单在 Mac 上运行或测量这些应用，因此不对准确率或速度作任何说明。',
       '应用只有在拥有 PromptQuorum 自己的评测时才会列出，并且只有记录中带有日期的更新时才会入选。没有带日期更新的应用会显示为无日期，绝不会写成“没有更新”。',
     ],
   },
@@ -148,7 +166,7 @@ export const copy: ListCopy = {
       { q: '这些应用里哪些能在 Intel 芯片的 Mac 上用？', a: 'Weesper Transcribe 的页面写明是通用应用，也能在支持 AVX2 的 Intel Mac 上运行；Aiko 的页面称在 Intel Mac 上转写非常慢。MacParakeet 的网站写明不支持 Intel Mac，AudioScript 的页面称目前没有 Intel 版本，mlx-audio 的 README 只描述了 Apple 芯片。Vibe、Whisper Mate 和 Whisper.cpp 请在安装前到开发者页面确认是否支持你的 Mac。' },
       { q: '哪些应用能给我的 Mac 正在播放的声音加字幕？', a: 'AudioScript 为系统声音、指定应用或麦克风显示双语实时字幕。Whisper Mate 可捕获通话或视频等其他应用的声音，Vibe 的 README 列出了系统声音输入和实时预览，MacParakeet 的网站介绍了录制系统声音和麦克风的会议并生成实时转写。上文提到的 Apple 实时字幕也能在搭载 Apple 芯片的 Mac 上转写电脑播放的声音。' },
       { q: '哪些应用能导出 SRT 和 VTT 之类的字幕文件？', a: 'Aiko、Weesper Transcribe、Whisper Mate、MacParakeet 和 Vibe 在各自开发者的页面、商店页面或 README 中都列出了 SRT 和 VTT 导出。AudioScript 的页面只提到 Markdown 导出。mlx-audio 和 Whisper.cpp 属于开发者工具，请先阅读 README，再决定是否依赖某种字幕格式。' },
-      { q: '这些应用里哪些是免费的？', a: 'Vibe、MacParakeet、AudioScript、mlx-audio 和 Whisper.cpp 标注为免费。Aiko 是付费的一次性买断。Weesper Transcribe 和 Whisper Mate 可免费安装，含应用内购买，限制请查看它们的 App Store 页面。' },
+      { q: '这些应用里哪些是免费的？', a: 'Vibe、MacParakeet、AudioScript、mlx-audio 和 Whisper.cpp 标注为免费。Aiko 是付费的一次性买断。Weesper Transcribe 和 Whisper Mate 可免费安装，含应用内购买，限制请查看它们的 App Store 页面。HuiYi 和 OSTT 也标注为免费。' },
       { q: '哪些应用能区分不同的说话人？', a: 'Vibe 的 README 和 MacParakeet 的网站介绍了说话人区分（diarization）。Whisper Mate 的页面介绍了可为每条字幕设置说话人，AudioScript 的页面介绍了会议模式下的说话人分离。Aiko 的开发者表示目前尚不支持识别说话人，Weesper Transcribe 的页面没有提到说话人标签。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会产生佣金。' },
     ],

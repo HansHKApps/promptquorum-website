@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 离线语音听写应用推荐：9 款可在任意 Mac 应用中语音输入的选择',
-  seoTitle: 'Mac 离线语音听写应用推荐：9 款可在任意应用输入',
-  metaDescription: '9 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。',
-  twitterDescription: '在 Mac 上该选哪款听写应用？9 款能在你自己的 Mac 上把语音输入到任意应用的应用，按芯片、macOS 版本和价格分类，信息来自应用记录。',
-  intro: '在 Mac 上用语音输入文字，主要有 9 款应用可选：{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper} 和 {app:heynixi}。这份清单针对听写，也就是对着 Mac 上的任意应用说话输入；若要把录音转成文字，请使用 [Mac 版语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-mac)，其他设备请看[全设备听写列表](/power-local-llm/best-offline-dictation-apps)。价格、平台、许可证和最近更新均读取自各应用的目录记录，文末表格列出了所有 {N} 款支持 Mac 且带有“听写”标签的应用。',
+  title: 'Mac 离线语音听写应用推荐：10 款可在任意 Mac 应用中语音输入的选择',
+  seoTitle: 'Mac 离线语音听写应用推荐：10 款可在任意应用输入',
+  metaDescription: '10 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。',
+  twitterDescription: '在 Mac 上该选哪款听写应用？10 款能在你自己的 Mac 上把语音输入到任意应用的应用，按芯片、macOS 版本和价格分类，信息来自应用记录。',
+  intro: '在 Mac 上用语音输入文字，主要有 10 款应用可选：{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper} 和 {app:heynixi}。这份清单针对听写，也就是对着 Mac 上的任意应用说话输入；若要把录音转成文字，请使用 [Mac 版语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-mac)，其他设备请看[全设备听写列表](/power-local-llm/best-offline-dictation-apps)。价格、平台、许可证和最近更新均读取自各应用的目录记录，文末表格列出了所有 {N} 款支持 Mac 且带有“听写”标签的应用。',
   audience: '想在任意应用中语音输入、并更愿意使用在自己 Mac 上运行的语音模型的 Mac 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Mac 离线听写应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按芯片、macOS 版本、价格和附加功能挑选的 9 款 Mac 听写应用，平台、价格和许可证均读取自各应用的目录记录。',
+    one: '按芯片、macOS 版本、价格和附加功能挑选的 10 款 Mac 听写应用，平台、价格和许可证均读取自各应用的目录记录。',
     plain: '听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的 Mac 上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。',
     items: [
       '面向 Apple 芯片 Mac 的免费菜单栏应用：{app:vocamac}。也能在 Windows 和 Linux 上用的免费应用：{app:handy}。',
@@ -33,6 +33,7 @@ export const copy: ListCopy = {
       '听写加会议笔记：{app:muesli}。带模式和手机应用的免费套餐：{app:superwhisper}。',
       '在 Mac 上带语音命令的免费语音输入：{app:heynixi}。',
       '录音和视频文件是另一项任务，有单独的列表：请看 [Mac 版语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-mac)。',
+      '终端里可脚本化的快捷键听写：{app:ostt}（Linux、macOS）。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**macOS 26 和苹果自家语音引擎：**{app:talkify}。**用 Homebrew 安装并编辑配置文件：**{app:open-wispr}。',
       '**一个应用同时做听写和会议笔记：**{app:muesli}。**带模式和手机应用的免费套餐：**{app:superwhisper}。',
       '**在 Mac 上带语音命令的免费语音输入（测试版）：**{app:heynixi}。',
+      '**在终端听写并把文字交给自己的命令：**{app:ostt}。',
       '**德语听写，且在 Mac 上有本地模式：**{app:sprich}。**其他设备：**请看 [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows) 和 [Android](/power-local-llm/best-offline-dictation-apps-for-android) 听写列表。',
     ],
   },
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**HeyNixi 是一款适用于 Windows 和 Mac 的免费测试版语音助手，其 Mac 版是面向 Apple silicon（M1 或更新）的测试版。**据[开发者网站](https://heynixi.app)，语音识别和内置 AI 都在你的电脑上运行，听写免费且不限字数，主要功能在设置完成后可离线使用。[版本说明](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)列出了面向 Apple silicon Mac（M1 或更新）的 .dmg 下载。',
       skip: '如果你用的是 Intel Mac，或想要开源软件、已签名的应用，就不要选它：Mac 测试版需要 Apple silicon，它是闭源软件，附有[许可协议](https://heynixi.app/eula)，版本说明称其未签名，需在“系统设置”的“隐私与安全性”中点“仍要打开”。[隐私页面](https://heynixi.app/privacy)称，应用每天都会进行一次检查，发送版本和系统信息，不含用户 ID。',
     },
+    {
+      slug: 'ostt',
+      role: '面向终端用户的可脚本化听写',
+      bestFor: '可脚本化，终端',
+      why: '**OSTT 是一款免费的 MIT 许可工具，据其 [README](https://github.com/kristoferlund/ostt) 称，按快捷键开始录音，用本机模型转写，并把文字粘贴到当前应用。** 也可以在输出前把文字交给文件、shell 命令或 AI 代理。0.0.40 版提供 Apple 芯片和 Intel 的文件，[ostt.ai/macos](https://ostt.ai/macos) 另有适用于 macOS 15 及以上的测试版菜单栏应用。',
+      skip: '如果你不想用终端或自己设置全局快捷键，或需要 Windows 或手机版，请跳过。接入云端模型或云端代理后，音频或文字会发送到那里。',
+    },
   ],
   table: {
-    title: '9 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -157,7 +166,7 @@ export const copy: ListCopy = {
       { q: 'Mac 上最好的离线听写应用是哪一款？', a: '这取决于你的 Mac 和付费方式。VocaMac 是面向 Apple 芯片 Mac 的免费菜单栏之选，VoiceInk 是一次性付费的那款，Blitztext 的开发者表示其中一个模型可在任何 Mac 上运行，Talkify 则在 macOS 26 上使用苹果自家语音引擎。上文的各项推荐都说明了理由。' },
       { q: 'Mac 不是已经内置听写了吗？', a: '是的：据苹果的 [Mac 使用手册](https://support.apple.com/zh-cn/guide/mac-help/mh40584/mac)，你可在“系统设置”的“键盘”中打开“听写”，也可以在“键盘”设置里查看听写的文字是否在设备上处理、没有发送到 Siri 服务器。本页讨论的是独立应用，其开发者介绍了可选语音模型、按应用切换的模式和自定义词典等附加功能；PromptQuorum 没有把它们与内置功能作比较。' },
       { q: '这些听写应用中，哪些能在 Intel 芯片的 Mac 上使用？', a: '要看具体应用。据开发者说明，VocaMac 没有受支持的 Intel 版本，Talkify 和 Muesli 写明 Apple 芯片，VoiceInk 称本地模型在 Intel 芯片的 Mac 上并不可靠，Superwhisper 则称离线模型只在 Apple 芯片上运行良好。据 [Blitztext 网站](https://blitztext.de)，其 Parakeet Ultra 模型可在任何 Mac 上运行，所以在 Intel 芯片的 Mac 上建议先试它。' },
-      { q: '这些 Mac 听写应用中哪些是免费的？', a: 'VocaMac、Handy、Blitztext、Talkify、open-wispr 和 Muesli 记录为免费。Superwhisper 有免费套餐和付费套餐，而据网站，VoiceInk 是一次性付费的应用。限制和可选的付费部分请查看各应用的评测。HeyNixi 也记录为免费，但它是测试版。' },
+      { q: '这些 Mac 听写应用中哪些是免费的？', a: 'VocaMac、Handy、Blitztext、Talkify、open-wispr 和 Muesli 记录为免费。Superwhisper 有免费套餐和付费套餐，而据网站，VoiceInk 是一次性付费的应用。限制和可选的付费部分请查看各应用的评测。HeyNixi 也记录为免费，但它是测试版。OSTT 也标注为免费。' },
       { q: 'Mac 上的离线听写需要联网吗？', a: '通常需要一次：本地应用在首次使用时下载语音模型，之后听写可以在没有网络的情况下运行。“运行方式”一列显示本地或混合，混合型应用也可能使用在线服务。想验证自己的设置，可在下载完成后关闭 Wi-Fi，再听写一次。' },
       { q: '这些听写应用在 Mac App Store 里有吗？', a: '为这份清单查阅的开发者页面介绍的是直接下载、GitHub 上的 DMG 或 Homebrew 安装，没有提到 Mac App Store。商店页面会变化，请打开每个推荐中链接的开发者页面，查看当前的安装方式。' },
       { q: 'Mac 听写应用会请求哪些 macOS 权限？', a: '开发者提到麦克风和辅助功能权限，[VocaMac](https://vocamac.com) 和 [Talkify](https://usetalkify.app) 的网站还提到输入监控权限；Talkify 另外需要语音识别权限。同意之前请阅读每条提示，并且只向你从开发者官方页面安装的应用授予权限。' },

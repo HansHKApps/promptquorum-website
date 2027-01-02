@@ -1172,6 +1172,10 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'tabroost': 'tabroost',
   'dognugget': 'dognugget',
   'cedesk': 'cedesk',
+  'huiyi': 'huiyi',
+  'resume-matcher': 'resume-matcher',
+  'ostt': 'ostt',
+  'local-studio': 'local-studio',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

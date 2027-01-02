@@ -6077,7 +6077,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2027-01-01",
+      "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6095,7 +6095,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1239 listed projects."
+          "title": "The 14 categories of the directory, covering 1243 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -28796,7 +28796,7 @@
       "images": []
     },
     "meeting-transcriber-review": {
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-30",
       "lastFactChecked": null,
       "publishDate": "2026-12-25",
       "hasSections": true,
@@ -32309,6 +32309,78 @@
       "dateModified": "2026-12-29",
       "lastFactChecked": null,
       "publishDate": "2026-12-29",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "huiyi-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "resume-matcher-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ostt-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-studio-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
       "hasSections": true,
       "langs": [
         "en",

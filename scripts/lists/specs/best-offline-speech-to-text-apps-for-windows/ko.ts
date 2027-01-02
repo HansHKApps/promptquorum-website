@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 오프라인 음성 텍스트 변환 프로그램 추천: 파일·실시간 자막 9선',
-  seoTitle: 'Windows 오프라인 음성 텍스트 변환 앱 추천 9선',
-  metaDescription: 'Windows PC에서 오프라인으로 쓰는 음성 텍스트 변환 앱 9개를 소개합니다. Vibe, Buzz, Subtitle Edit 등을 설치 방식, GPU, 실시간 자막 기준으로 비교합니다.',
-  twitterDescription: 'Windows에 어떤 음성 텍스트 변환 앱을 설치해야 할까요? 파일, 자막, 실시간 자막용 9개를 소개하며 가격과 라이선스는 앱 기록을 따릅니다.',
-  intro: 'Windows PC에서 오디오를 텍스트로 바꾸는 방법은 대부분 다음 9개 앱으로 다룰 수 있습니다. {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp}, {app:faster-whisper}입니다. 이 목록은 파일, 자막 파일, 실시간 자막, 직접 만든 스크립트 가운데 무엇에 어느 앱을 설치해야 하는지와, 각 제작사가 설치 방식과 그래픽카드에 대해 밝힌 내용을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Windows를 명시한 음성 텍스트 변환 태그 앱 {N}개를 모두 실었습니다.',
+  title: 'Windows 오프라인 음성 텍스트 변환 프로그램 추천: 파일·실시간 자막 10선',
+  seoTitle: 'Windows 오프라인 음성 텍스트 변환 앱 추천 10선',
+  metaDescription: 'Windows PC에서 오프라인으로 쓰는 음성 텍스트 변환 앱 10개를 소개합니다. Vibe, Buzz, Subtitle Edit 등을 설치 방식, GPU, 실시간 자막 기준으로 비교합니다.',
+  twitterDescription: 'Windows에 어떤 음성 텍스트 변환 앱을 설치해야 할까요? 파일, 자막, 실시간 자막용 10개를 소개하며 가격과 라이선스는 앱 기록을 따릅니다.',
+  intro: 'Windows PC에서 오디오를 텍스트로 바꾸는 방법은 대부분 다음 10개 앱으로 다룰 수 있습니다. {app:huiyi}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:subtitle-edit}, {app:openasr}, {app:audioscript}, {app:whispy}, {app:whisper-cpp}, {app:faster-whisper}입니다. 이 목록은 파일, 자막 파일, 실시간 자막, 직접 만든 스크립트 가운데 무엇에 어느 앱을 설치해야 하는지와, 각 제작사가 설치 방식과 그래픽카드에 대해 밝힌 내용을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Windows를 명시한 음성 텍스트 변환 태그 앱 {N}개를 모두 실었습니다.',
   audience: '오디오를 전사 서비스에 올리지 않고 녹음, 영상, 실시간 오디오를 텍스트로 바꾸고 싶은 Windows PC 사용자',
   readTime: '7분 읽기',
   primaryTerm: 'Windows 오프라인 음성 텍스트 변환',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '설치 방식, 제작사가 밝힌 그래픽카드, 출력 형식을 기준으로 Windows PC용으로 고른 음성 텍스트 변환 앱 9개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '설치 방식, 제작사가 밝힌 그래픽카드, 출력 형식을 기준으로 Windows PC용으로 고른 음성 텍스트 변환 앱 10개입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '음성 텍스트 변환은 말을 글로 바꾸는 기술입니다. "로컬"은 앱이 오디오를 웹 서비스로 보내지 않고 내 PC에서 처리한다는 뜻입니다. 온라인 엔진을 함께 제공하는 앱도 있으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Windows 설치 프로그램이 있는 무료 범용 앱: {app:vibe-transcribe}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '일괄 처리가 유료 요금제에 있는 앱: {app:whispy}. 직접 만든 코드용: {app:whisper-cpp} 또는 {app:faster-whisper}.',
       '녹음 폴더를 SRT 파일까지, 하루 3개 무료: {app:transcribeit}.',
       '음성 입력(말로 타이핑)과 회의 노트는 다른 용도이며 각각 별도의 목록이 있습니다.',
+      '화자 구분 파일 전사와 실시간 자막: {app:huiyi}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**NVIDIA 카드와 직접 만든 스크립트:** {app:faster-whisper}. **CPU, CUDA, Vulkan 빌드와 로컬 서버:** {app:whisper-cpp}.',
       '**인터뷰나 강의 녹음 폴더를 화면에서 텍스트와 SRT 파일로 만들기:** {app:transcribeit}, 하루 3개 파일 무료.',
       '**ARM 기반 Windows PC:** 먼저 다운로드 목록을 읽어 보십시오. Subtitle Edit은 ARM64 zip을 제공하고, Vibe, OpenASR, AudioScript, Whispy는 x64를 명시합니다.',
+      '**화자 이름이 붙는 녹음 전사(창 방식):** {app:huiyi}.',
     ],
   },
   picks: [
@@ -111,9 +113,16 @@ export const copy: ListCopy = {
       why: '**TranscribeIt는 Windows PC에서 여러 오디오·영상 파일이나 폴더 전체를 텍스트로 바꿉니다.** [SoftOrbits](https://www.softorbits.net/audio-video-to-text-transcriber/)에 따르면 로컬 모델로 오프라인에서 작동하고 GPU가 필요 없으며 .txt와 타임코드가 있는 .srt 파일을 내보냅니다. 제작사의 [winget 설명](https://github.com/microsoft/winget-pkgs/pull/517048)은 Parakeet V3 모델(약 400 MB, 한 번만 내려받음)을 밝히고, 제작사의 [프로그램 비교 글](https://www.softorbits.net/how-to/best-audio-transcription-software.html)은 화자 구분과 25개 언어를 설명합니다.',
       skip: '실시간 받아쓰기, 오픈 소스, 무제한 무료 사용이 필요하다면 건너뛰세요. 녹음된 파일을 변환하는 앱이고 소스는 비공개이며, 제작사에 따르면 무료 모드는 하루 3개 파일까지입니다. 언어를 먼저 확인하세요. 제품 페이지는 25개 언어에 일본어를 넣었지만 비교 글의 25개 언어 목록에는 일본어가 없습니다.',
     },
+    {
+      slug: 'huiyi',
+      role: '파일 가져오기, 화자 구분, 자막 내보내기 무료',
+      bestFor: '화자 구분 파일 전사',
+      why: '**HuiYi는 Apache-2.0 라이선스의 무료 앱으로, [README](https://github.com/LingyiChen-AI/huiyi)에 따르면 음성·영상 파일을 가져와 SenseVoice나 Whisper로 기기에서 받아 적고 회의 실시간 자막도 제공합니다.** 화자를 구분하고 텍스트, Word, Markdown, SRT·VTT 자막으로 내보냅니다. README는 Windows 10·11, 설치 파일, 인식용 프로세서 스레드 1~8개를 명시하며 그래픽 카드는 언급하지 않습니다.',
+      skip: '설정이 적은 단순 전사만 필요하면 Vibe가 더 간단합니다. 개발사에 따르면 Mac 빌드는 공증되지 않았으며, Soniox나 클라우드 엔진을 선택하면 음성이 해당 서비스로 전송됩니다.',
+    },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -134,7 +143,7 @@ export const copy: ListCopy = {
     title: '선정 방법',
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 거기서 읽어 오므로 앱의 리뷰와 어긋날 수 없습니다. 여기에 적은 라이선스는 앱 자체에 해당하며, 앱이 내려받는 음성 모델에는 각각 별도의 라이선스가 있습니다.',
-      '추천 9개는 표의 {N}개 앱 가운데 Windows 기준으로 골랐습니다. 설치 방식, 제작사가 밝힌 그래픽카드, 출력 결과가 기준입니다. 각 추천 앱의 Windows 관련 정보는 제작사의 README, 릴리스 페이지, 웹사이트에서 가져왔으며 해당 줄에 링크했습니다. PromptQuorum은 이 목록을 위해 앱을 실행하거나 측정하지 않았으므로 정확도나 속도에 대해 아무 주장도 하지 않습니다.',
+      '추천 10개는 표의 {N}개 앱 가운데 Windows 기준으로 골랐습니다. 설치 방식, 제작사가 밝힌 그래픽카드, 출력 결과가 기준입니다. 각 추천 앱의 Windows 관련 정보는 제작사의 README, 릴리스 페이지, 웹사이트에서 가져왔으며 해당 줄에 링크했습니다. PromptQuorum은 이 목록을 위해 앱을 실행하거나 측정하지 않았으므로 정확도나 속도에 대해 아무 주장도 하지 않습니다.',
       '앱은 PromptQuorum 리뷰가 있을 때만 실립니다. 날짜가 있는 업데이트가 없는 앱은 날짜 없이 표시하며, "업데이트 없음"으로 표시하지 않습니다.',
     ],
   },
@@ -156,7 +165,7 @@ export const copy: ListCopy = {
       { q: '이 앱들 가운데 NVIDIA 그래픽카드가 필요한 것은 무엇입니까?', a: 'NVIDIA 전용인 것은 faster-whisper의 문서화된 GPU 경로뿐입니다. OpenASR의 README는 프로세서를 기본으로 두고, Whisper.cpp의 README는 CPU 전용 추론을 나열하며, Vibe의 README는 NVIDIA, AMD, Intel 카드에 Vulkan을 언급하고, Subtitle Edit의 문서는 프로세서용 엔진을 나열합니다. 각 앱이 내 PC에서 얼마나 빠른지는 이 목록을 위해 측정하지 않았습니다.' },
       { q: 'Windows에서 실시간 자막을 보여 주는 앱은 무엇입니까?', a: '제작사에 따르면 AudioScript는 시스템 소리, 앱 하나의 소리, 마이크에 자막을 답니다. OpenASR는 실시간 자막 오버레이를 설명하고, Buzz의 README는 마이크 실시간 전사를 설명합니다. 나머지 추천 앱은 파일을 대상으로 합니다.' },
       { q: '자막 파일로 내보낼 수 있는 앱은 무엇입니까?', a: 'Buzz는 TXT, SRT, VTT로 내보냅니다. Vibe의 README는 SRT, VTT, TXT, HTML, PDF, JSON, DOCX를, OpenASR의 README는 일반 텍스트, SRT, VTT, JSON을, Whispy의 사이트는 무료 기본 기능에 TXT, SRT, Word, PDF를 나열합니다. Subtitle Edit은 자체가 자막 편집기이고, AudioScript의 페이지는 Markdown 내보내기를 설명합니다.' },
-      { q: '이 앱들 가운데 무료인 것은 무엇입니까?', a: 'Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whisper.cpp, faster-whisper는 무료로 기록되어 있습니다. Whispy는 기본 기능이 무료이고 유료 Pro 요금제가 있으며, 제작사는 일괄 처리와 화자 감지를 Pro에 두었습니다. 제한과 선택적 유료 기능은 각 앱의 리뷰에서 확인하십시오. TranscribeIt는 프리미엄(freemium)으로 등록되어 있습니다. 하루 3개 파일은 무료이며 유료 라이선스를 구매하면 이 제한이 없어집니다.' },
+      { q: '이 앱들 가운데 무료인 것은 무엇입니까?', a: 'Vibe, Buzz, Subtitle Edit, OpenASR, AudioScript, Whisper.cpp, faster-whisper는 무료로 기록되어 있습니다. Whispy는 기본 기능이 무료이고 유료 Pro 요금제가 있으며, 제작사는 일괄 처리와 화자 감지를 Pro에 두었습니다. 제한과 선택적 유료 기능은 각 앱의 리뷰에서 확인하십시오. TranscribeIt는 프리미엄(freemium)으로 등록되어 있습니다. 하루 3개 파일은 무료이며 유료 라이선스를 구매하면 이 제한이 없어집니다. HuiYi도 무료로 표시되어 있습니다.' },
       { q: 'Windows에서 음성 텍스트 변환과 음성 입력은 무엇이 다릅니까?', a: '음성 텍스트 변환은 기존 녹음이나 실시간 음성을 전사본으로 바꾸고, 음성 입력은 말한 내용을 지금 쓰는 Windows 앱에 입력합니다. 많은 앱이 둘 다 하지만 각각 주로 한쪽을 위해 만들어졌습니다. 후자의 용도는 [Windows용 음성 입력 앱 목록](/power-local-llm/best-offline-dictation-apps-for-windows)이 다룹니다.' },
       { q: '로컬 전사는 내 오디오를 어딘가로 보냅니까?', a: '앱과 엔진 설정에 따라 다릅니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되고, Buzz와 Subtitle Edit은 선택적 온라인 엔진을 설명합니다. Whispy의 다운로드 페이지는 모델을 내려받기 전에 무료 계정으로 로그인하라고 안내하고, AudioScript의 페이지는 인식이 포함된 모델로 로컬에서 실행된다고 밝힙니다. 민감한 녹음을 처리하기 전에 앱 리뷰의 데이터 항목을 읽으십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에서 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },

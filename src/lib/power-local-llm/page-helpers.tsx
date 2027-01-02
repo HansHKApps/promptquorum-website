@@ -1184,6 +1184,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'local-studio-review',
       'inferpal-review',
       'dodaios-review',
       'draggy-review',
@@ -1744,6 +1745,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'resume-matcher-review',
       'ultrajournal-review',
       'local-ai-notes-review',
       'cogitae-review',
@@ -1899,6 +1901,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'ostt-review',
+      'huiyi-review',
       'vocatim-review',
       'viska-review',
       'thoth-ai-scribe-review',

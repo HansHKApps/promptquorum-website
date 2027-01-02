@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 8 款选择',
-  seoTitle: 'Windows 本地 AI 会议纪要应用推荐，8 款可选',
-  metaDescription: '8 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。',
-  twitterDescription: 'Windows 电脑上该选哪款会议纪要应用？8 款可录制通话、在本机生成纪要的应用，按安装方式、开发者列出的通话应用和价格整理，信息来自应用记录。',
-  intro: '8 款应用基本涵盖了在 Windows 电脑上把通话变成文字记录和纪要的主要方式：{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes} 和 {app:wafflenote}。本列表针对会议，也就是录制通话并拿回纪要；如果想用语音打字，请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)，如果想把录音转成文字，请看 [Windows 语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有标记为会议纪要且支持 Windows 的 {N} 款应用。',
+  title: 'Windows 本地 AI 会议纪要应用推荐：适合 Windows 电脑通话的 9 款选择',
+  seoTitle: 'Windows 本地 AI 会议纪要应用推荐，9 款可选',
+  metaDescription: '9 款 Windows 会议纪要应用，可录制通话并在本机生成纪要：Yogurt、AutoDoc、Meetily 等。按安装方式、价格和许可证对比。',
+  twitterDescription: 'Windows 电脑上该选哪款会议纪要应用？9 款可录制通话、在本机生成纪要的应用，按安装方式、开发者列出的通话应用和价格整理，信息来自应用记录。',
+  intro: '9 款应用基本涵盖了在 Windows 电脑上把通话变成文字记录和纪要的主要方式：{app:huiyi}、{app:yogurt}、{app:autodoc}、{app:meetily}、{app:scrieb}、{app:aloe-scribe}、{app:talat}、{app:clearminutes} 和 {app:wafflenote}。本列表针对会议，也就是录制通话并拿回纪要；如果想用语音打字，请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)，如果想把录音转成文字，请看 [Windows 语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有标记为会议纪要且支持 Windows 的 {N} 款应用。',
   audience: '想录制通话和会议、获得文字记录与摘要，又不想把音频发送给云端纪要服务的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 本地 AI 会议纪要应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 Windows 会议纪要应用按安装方式、硬件要求、开发者列出的通话应用和价格挑选，平台、价格和许可证来自每款应用的目录记录。',
+    one: '9 款 Windows 会议纪要应用按安装方式、硬件要求、开发者列出的通话应用和价格挑选，平台、价格和许可证来自每款应用的目录记录。',
     plain: '会议纪要应用会录下通话，写出文字记录，再生成包含笔记或待办事项的摘要。“本地”指应用在你自己的电脑上完成这些工作，而不是交给网络服务；“无机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，所以请看“运行方式”一列。',
     items: [
       '免费且开源：{app:yogurt}（MIT）和 {app:autodoc}（AGPL-3.0，还能录屏）。免费版加付费档：{app:meetily}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '一次性付费：{app:aloe-scribe} 和 {app:talat}，两者都先提供免费试用。',
       '上架 Microsoft Store：{app:clearminutes}。每一步可选本地或云端：{app:wafflenote}。',
       '语音打字和录音转文字是另外的用途，各有专门的列表：请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)和 [Windows 语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-windows)。',
+      '在 Mac、Windows 和安卓上获得带发言人的字幕：{app:huiyi}（免费，Apache-2.0）。',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**每日有限额的免费方案，或骁龙笔记本：**{app:scrieb}。**先免费试用再一次性付费：**{app:aloe-scribe} 或 {app:talat}。',
       '**无需管理员权限，从 Microsoft Store 安装：**{app:clearminutes}。**Slack、Discord、WhatsApp 或 Telegram 里的通话，每一步可选本地或云端：**{app:wafflenote}。',
       '**也值得一看：**{app:phorminx}，仅限 Windows、处于早期版本的开源应用；{app:note67}，用 Whisper 和 Ollama 生成笔记；{app:minutes}，把会议保存为 Markdown 文件。[开源列表](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)对它们做了比较。',
+      '**免费的发言人实时字幕：**{app:huiyi}。',
       '**其他设备：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)和 [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 的会议纪要列表。',
     ],
   },
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Wafflenote 无需机器人，在你的电脑上录下通话的声音，据[开发者网站](https://www.wafflenote.com)，转写、笔记和 Ask 可以分别选择“这台电脑”或“云端”。** 它提供适用于 Windows 10 和 11 的已签名安装程序，列出了 Zoom、Google Meet、Microsoft Teams、Slack、Webex、Discord、WhatsApp 和 Telegram。',
       skip: '如果你希望每一步都留在电脑上、又不想去检查设置，请跳过：网站没有说明默认值，并称云端模式会发送声音用于转写。网站没有列出软件许可证，免费档只覆盖最初几次会议，之后需要 Pro 方案。',
     },
+    {
+      slug: 'huiyi',
+      role: 'Windows 上无机器人的免费发言人字幕',
+      bestFor: 'Windows 免费字幕',
+      why: '**HuiYi 是一款免费的 Apache-2.0 会议助手，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，无需机器人即可录制麦克风和电脑声音，语音识别和说话人分离默认在设备上运行。** 它显示实时字幕，并通过你接入的 AI 服务生成纪要，也可以是本地 Ollama 服务器。README 列出 x64 版 Windows 10 或 11，提供无需管理员权限的安装程序和便携 zip。',
+      skip: '如果你需要 iPhone 或 Linux 版（[README](https://github.com/LingyiChen-AI/huiyi) 未列出），或不想在 Mac 上遇到安全提示，请跳过：开发者称 Mac 版本未经公证。另请检查设置，因为远程识别、翻译和 AI 纪要会把音频或文字发送给所选服务。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向读一行可评估一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows 上最好的本地 AI 会议纪要应用是哪一款？', a: '取决于你想怎么安装、怎么付费。Yogurt 是免费且采用 MIT 许可证的选择，AutoDoc 是还能录屏的免费开源应用，Meetily 提供本地 Ollama 摘要，Aloe Scribe 和 talat 是提供一次性购买选项的付费应用。上面的推荐给出了各自的理由。' },
       { q: '这些应用里哪些能配合 Teams、Zoom 和 Google Meet 使用？', a: '据各开发者，Yogurt 能识别 Zoom、Teams 和 Google Meet 的通话；AutoDoc、Scrieb、Aloe Scribe、talat、Clearminutes 和 Wafflenote 也都列出了这三者，其中几款还加上了 Webex、Slack 或 Discord。Meetily 的 README 称支持多个会议平台，但没有点名任何一个，所以在依赖它之前先用一次通话测试。' },
-      { q: '这些会议纪要应用里哪些在 Windows 上免费？', a: '据开发者，Yogurt 和 AutoDoc 免费，Meetily 有免费版和付费 Pro 档。Scrieb、Clearminutes 和 Wafflenote 提供有限额的免费方案或免费档，Aloe Scribe 和 talat 从免费试用开始，“价格”一列为每款应用显示免费、免费增值或付费。限制请查看各自的评测。' },
+      { q: '这些会议纪要应用里哪些在 Windows 上免费？', a: '据开发者，Yogurt 和 AutoDoc 免费，Meetily 有免费版和付费 Pro 档。Scrieb、Clearminutes 和 Wafflenote 提供有限额的免费方案或免费档，Aloe Scribe 和 talat 从免费试用开始，“价格”一列为每款应用显示免费、免费增值或付费。限制请查看各自的评测。HuiYi 也标注为免费。' },
       { q: '需要显卡或特定的处理器吗？', a: '不一定。Yogurt 的 README 称它无需显卡，靠处理器运行；Aloe Scribe 和 Meetily 列出了支持 AVX2 的处理器。Scrieb 称其默认转写模型取决于电脑是否有 6 GB 显卡，并提供面向骁龙笔记本的原生版本；其余应用的开发者列出的是 x64 或 64 位 Windows，所以请到开发者页面确认是否适合你的电脑。' },
       { q: '这些应用在 Windows 上不联网也能用吗？', a: '据开发者，模型下载之后通常可以。Aloe Scribe 和 Scrieb 称设置完成后可离线工作，AutoDoc 称自己在设置后是离线的，talat 称转写和摘要可以离线进行，只是许可证会在后台检查。“运行方式”一列显示本地或混合；要检查你自己的环境，下载后断开网络，录一段简短的测试通话。' },
       { q: '如果 Teams、Zoom 或 Meet 已提供纪要，还需要另外的应用吗？', a: '这些功能属于通话软件及其设置，不在目录中，所以 PromptQuorum 没有对它们做比较。这里的应用运行在你自己的电脑上、通话软件之外，没有机器人加入，凡是开发者支持的通话应用都能用。语音打字是另一种用途：请看 [Windows 语音输入列表](/power-local-llm/best-offline-dictation-apps-for-windows)。' },

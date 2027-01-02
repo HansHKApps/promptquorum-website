@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '开源本地 AI 会议纪要应用推荐：8 款并标明许可证',
-  seoTitle: '开源本地 AI 会议纪要应用推荐：8 款并标明许可证',
-  metaDescription: '8 款开源会议纪要应用，可在你的电脑上录音，并附每个开发者仓库中核对过的许可证：Yogurt、Note67、AutoDoc、Minutes 等。',
-  twitterDescription: '该选哪款开源会议纪要应用？按系统和许可证类型（MIT 或 AGPL-3.0）挑出 8 款，每个许可证都在开发者自己的仓库中核对。',
-  intro: '有 8 款应用以常见的开源许可证公开代码，并在你自己的电脑上录制会议：{app:yogurt}、{app:note67}、{app:autodoc}、{app:minutes}、{app:stenoai}、{app:openoats}、{app:muesli} 和 {app:phorminx}。本列表关注许可证和应用的形态，所以每个推荐都写明开发者仓库给出的许可证、列出的系统和笔记的保存位置；只看某一种设备，请用 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 或 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 列表。价格、平台、许可证标注和最近更新来自每款应用的目录记录，文末表格列出了目录中全部 {N} 款开源会议纪要应用。',
+  title: '开源本地 AI 会议纪要应用推荐：9 款并标明许可证',
+  seoTitle: '开源本地 AI 会议纪要应用推荐：9 款并标明许可证',
+  metaDescription: '9 款开源会议纪要应用，可在你的电脑上录音，并附每个开发者仓库中核对过的许可证：Yogurt、Note67、AutoDoc、Minutes 等。',
+  twitterDescription: '该选哪款开源会议纪要应用？按系统和许可证类型（MIT、Apache-2.0 或 AGPL-3.0）挑出 9 款，每个许可证都在开发者自己的仓库中核对。',
+  intro: '有 9 款应用以常见的开源许可证公开代码，并在你自己的电脑上录制会议：{app:huiyi}、{app:yogurt}、{app:note67}、{app:autodoc}、{app:minutes}、{app:stenoai}、{app:openoats}、{app:muesli} 和 {app:phorminx}。本列表关注许可证和应用的形态，所以每个推荐都写明开发者仓库给出的许可证、列出的系统和笔记的保存位置；只看某一种设备，请用 [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 或 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 列表。价格、平台、许可证标注和最近更新来自每款应用的目录记录，文末表格列出了目录中全部 {N} 款开源会议纪要应用。',
   audience: '想录制会议并获得文字记录和摘要，希望用代码以开源许可证公开的应用，并想了解每款应用的许可证、系统和存储格式的人',
   readTime: '阅读约8分钟',
   primaryTerm: '开源本地 AI 会议纪要应用',
@@ -13,9 +13,9 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**建议先试 Yogurt：它的 README 称其免费并以 MIT 许可证开源，列出了 Mac、Windows 和 Linux。** 能接受 AGPL-3.0 就选 Note67 或 AutoDoc，想在 Apple 芯片 Mac 上每场会议得到一个 Markdown 文件就选 OpenOats。',
   quickAnswer: {
     question: '最好的开源本地 AI 会议纪要应用是哪一款？',
-    answer: '取决于你的系统和能接受的许可证类型。Yogurt（MIT）列出了 Mac、Windows 和 Linux，Note67 和 AutoDoc（AGPL-3.0）覆盖 Mac 和 Windows，Minutes（MIT）把会议保存为 Markdown 文件。OpenOats 和 Muesli（MIT）是 Apple 芯片 Mac 应用，StenoAI（MIT）把 Windows 和 Linux 列为 alpha 版，Phorminx（MIT）是处于 alpha 阶段的 Windows 应用。',
+    answer: '取决于你的系统和能接受的许可证类型。Yogurt（MIT）列出了 Mac、Windows 和 Linux，Note67 和 AutoDoc（AGPL-3.0）覆盖 Mac 和 Windows，Minutes（MIT）把会议保存为 Markdown 文件。OpenOats 和 Muesli（MIT）是 Apple 芯片 Mac 应用，StenoAI（MIT）把 Windows 和 Linux 列为 alpha 版，Phorminx（MIT）是处于 alpha 阶段的 Windows 应用。HuiYi（Apache-2.0）支持 Mac、Windows 和安卓。',
     bullets: [
-      '宽松型许可证（MIT）：Yogurt、Minutes、StenoAI、OpenOats、Muesli 和 Phorminx。Copyleft 许可证（AGPL-3.0）：Note67 和 AutoDoc。',
+      '宽松型许可证（MIT）：Yogurt、Minutes、StenoAI、OpenOats、Muesli 和 Phorminx。Copyleft 许可证（AGPL-3.0）：Note67 和 AutoDoc。含专利授权的宽松型许可证（Apache-2.0）：HuiYi。',
       'Mac、Windows 和 Linux 一个应用搞定：Yogurt。Mac 和 Windows：Note67 和 AutoDoc（AutoDoc 还会录屏）。',
       '会议保存为 Markdown 文件：Minutes 和 OpenOats。只支持 Apple 芯片 Mac：OpenOats 和 Muesli。',
       '只支持 Windows 且处于 alpha 阶段：Phorminx。除 Mac 应用外还有 alpha 版 Windows 和 Linux 构建：StenoAI。',
@@ -24,14 +24,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款开源会议纪要应用按系统、许可证类型和笔记保存方式挑选，每个许可证都在开发者自己的仓库中核对，价格、平台和更新日期来自应用记录。',
-    plain: '“开源”是指开发者以常见许可证公开代码。MIT 属于宽松型，AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码，包括用户通过网络使用的版本。许可证不说明代码是否经过审计，也不说明工作在哪里运行，应用下载的模型有各自的许可证。',
+    one: '9 款开源会议纪要应用按系统、许可证类型和笔记保存方式挑选，每个许可证都在开发者自己的仓库中核对，价格、平台和更新日期来自应用记录。',
+    plain: '“开源”是指开发者以常见许可证公开代码。MIT 属于宽松型，AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码，包括用户通过网络使用的版本。许可证不说明代码是否经过审计，也不说明工作在哪里运行，应用下载的模型有各自的许可证。Apache-2.0 同样属于宽松型，并附带专利授权。',
     items: [
       'Mac、Windows 和 Linux 上的 MIT：{app:yogurt}。Apple 芯片 Mac 上的 MIT：{app:openoats} 和 {app:muesli}。',
       'Mac 和 Windows 上的 AGPL-3.0：{app:note67}，以及还会录屏的 {app:autodoc}。',
       '把会议保存为 AI 助手可搜索的 Markdown 文件：{app:minutes}（MIT）。默认本地 AI，Windows 和 Linux 为 alpha 版：{app:stenoai}（MIT）。',
       '只支持 Windows 且处于 alpha 阶段：{app:phorminx}（MIT）。',
       '其他设备和用途：[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 和 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 会议纪要列表，以及用语音打字的[语音输入列表](/power-local-llm/best-offline-dictation-apps)。',
+      '在 Mac、Windows 和安卓上获得带发言人的字幕：{app:huiyi}（免费，Apache-2.0）。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**既能语音打字、又带命令行工具的 Mac 应用：**{app:muesli}（MIT）。**带 alpha 版 Windows 和 Linux 构建的 Mac 应用：**{app:stenoai}（MIT）。',
       '**只支持 Windows，处于 alpha 阶段：**{app:phorminx}（MIT）。',
       '**开源但有付费选项：**{app:meetily} 和 {app:anarlog} 是开源应用，记录中的价格为免费增值；[总列表](/power-local-llm/best-local-ai-meeting-notes-apps)对它们做了比较。',
+      '**Apache-2.0 许可的 Mac、Windows 和安卓应用：**{app:huiyi}。',
       '**其他设备或用途：**[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac) 和 [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone) 列表，处理录音请看[语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps)，用语音打字请看[语音输入列表](/power-local-llm/best-offline-dictation-apps)。',
     ],
   },
@@ -104,16 +106,23 @@ export const copy: ListCopy = {
       why: '**Phorminx 是一款 Windows 应用，其 [README](https://github.com/impossibleG/phorminx) 称原创源代码采用 MIT 许可证，第三方组件和下载的模型保留各自的条款。** README 列出 x64 的 Windows 10 和 11，并说电脑的声音和麦克风会一起采集；据[开发者网站](https://phorminx.net)，Vosk 提供实时文字，Whisper 提供更准确的最终转写，本地 Ollama 模型负责整理格式和翻译。',
       skip: '如果你需要正式版，请跳过：README 称 Phorminx 是 alpha 软件，说准确度、延迟和兼容性因设备而异，alpha 版尚未签名，所以 Windows SmartScreen 可能会警告。它没有列出通话应用，网站说当你把音频和文本发送给你连接的远程助手或操作，或作为反馈发送时，它们会离开这台电脑。',
     },
+    {
+      slug: 'huiyi',
+      role: '适用于 Mac、Windows 和安卓的 Apache-2.0 应用',
+      bestFor: 'Apache-2.0，三个系统',
+      why: '**HuiYi 是一款免费的 Apache-2.0 会议助手，据其 [README](https://github.com/LingyiChen-AI/huiyi) 称，无需机器人即可录制麦克风和电脑声音，语音识别和说话人分离默认在设备上运行。** 它显示实时字幕，并通过你接入的 AI 服务生成纪要，也可以是本地 Ollama 服务器。其[仓库](https://github.com/LingyiChen-AI/huiyi)标明 Apache-2.0 许可证，支持 macOS、Windows 和 Android。',
+      skip: '如果你需要 iPhone 或 Linux 版（[README](https://github.com/LingyiChen-AI/huiyi) 未列出），或不想在 Mac 上遇到安全提示，请跳过：开发者称 Mac 版本未经公证。另请检查设置，因为远程识别、翻译和 AI 纪要会把音频或文字发送给所选服务。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向读一行可评估一款应用，纵向读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '按系统、许可证类型、运行位置和笔记保存方式来选',
     items: [
-      '**先看你的系统。** Yogurt 列出 Mac、Windows 和 Linux；Note67 和 AutoDoc 列出 Mac 和 Windows；OpenOats 和 Muesli 只列出 Apple 芯片 Mac；Phorminx 只列出 Windows。StenoAI 的 README 把它的 Windows 和 Linux 构建称为 alpha 版。',
-      '**了解许可证类型的要求。** 据 [choosealicense.com](https://choosealicense.com/licenses/mit/)，MIT 许可证属于宽松型，只要求保留版权和许可证声明，而 [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) 属于 Copyleft，要求公开修改版的完整源代码，并把网络使用视为分发。修改应用或把它提供给他人之前，请先阅读许可证文本；这不构成法律意见。',
+      '**先看你的系统。** Yogurt 列出 Mac、Windows 和 Linux；Note67 和 AutoDoc 列出 Mac 和 Windows；OpenOats 和 Muesli 只列出 Apple 芯片 Mac；Phorminx 只列出 Windows。StenoAI 的 README 把它的 Windows 和 Linux 构建称为 alpha 版。HuiYi 的 README 列出 Mac、Windows 和安卓。',
+      '**了解许可证类型的要求。** 据 [choosealicense.com](https://choosealicense.com/licenses/mit/)，MIT 许可证属于宽松型，只要求保留版权和许可证声明，而 [AGPL-3.0](https://choosealicense.com/licenses/agpl-3.0/) 属于 Copyleft，要求公开修改版的完整源代码，并把网络使用视为分发。修改应用或把它提供给他人之前，请先阅读许可证文本；这不构成法律意见。[choosealicense.com](https://choosealicense.com/licenses/apache-2.0/) 将 Apache-2.0 也归为宽松型，包含贡献者的明确专利授权，并要求注明修改。',
       '**查看工作在哪里运行。** 开源并不说明处理在哪里进行。OpenOats、Muesli、Minutes 和 StenoAI 都描述了用于转写或摘要的可选云端引擎，所以请阅读每款推荐并查看“运行方式”一列。',
       '**决定笔记怎么保存。** OpenOats 和 Minutes 把每场会议写成 Markdown 文件，Minutes 还让 AI 助手通过 MCP 搜索，Muesli 自带命令行工具。',
       '**alpha 版会有毛病。** 据 README，Phorminx 以及 StenoAI 的 Windows 和 Linux 构建都是 alpha 版，未签名的安装包会让 Windows SmartScreen 警告，所以请只从开发者自己的页面下载。',
@@ -148,7 +157,7 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '最好的开源本地 AI 会议纪要应用是哪一款？', a: '取决于你的系统和许可证类型。Yogurt（MIT）列出了 Mac、Windows 和 Linux，Note67 和 AutoDoc（AGPL-3.0）覆盖 Mac 和 Windows，Minutes（MIT）把会议保存为 Markdown 文件，OpenOats 和 Muesli（MIT）是 Apple 芯片 Mac 应用。上面的推荐给出了每一款的理由。' },
-      { q: '这些应用使用哪些许可证？', a: '据它们的仓库，Yogurt、Minutes、StenoAI、OpenOats、Muesli 和 Phorminx 使用 MIT，Note67 和 AutoDoc 使用 AGPL-3.0。据 [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)，MIT 属于宽松型，AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码。应用下载的模型有各自的许可证。' },
+      { q: '这些应用使用哪些许可证？', a: '据它们的仓库，Yogurt、Minutes、StenoAI、OpenOats、Muesli 和 Phorminx 使用 MIT，Note67 和 AutoDoc 使用 AGPL-3.0。据 [choosealicense.com](https://choosealicense.com/licenses/agpl-3.0/)，MIT 属于宽松型，AGPL-3.0 属于 Copyleft，要求公开修改版的完整源代码。应用下载的模型有各自的许可证。HuiYi 使用 Apache-2.0，属于宽松型并附带专利授权。' },
       { q: '开源就等于私密吗？', a: '不等于。许可证涵盖的是代码，不是工作在哪里运行。OpenOats、Muesli、Minutes 和 StenoAI 描述了可选的云端引擎，Yogurt 和 AutoDoc 写明下载模型、更新或连接日历会用到网络，所以请查看每款推荐和“运行方式”一列。' },
       { q: '这些应用中哪些列出了 Zoom、Teams 和 Google Meet？', a: '据开发者，Yogurt 能检测 Zoom、Teams 和 Google Meet 通话，AutoDoc、StenoAI、OpenOats 和 Muesli 也列出这三个，有几款还加上 Slack 或 Webex。Minutes 的 README 在 macOS 的通话自动录制中列出 Teams 和 Zoom，Note67 和 Phorminx 没有列出通话应用，所以依赖它们之前请先试一次通话。' },
       { q: '生成摘要需要 Ollama 吗？', a: '并非每款应用都需要。Note67 通过 Ollama 生成摘要，Phorminx 列出本地 Ollama 模型，AutoDoc 在首次运行时下载本地模型，OpenOats、Muesli 和 StenoAI 把 Ollama 列在摘要选项中。Yogurt 列出本地开放权重模型，Ollama 则需要在它自己的网站上设置。' },

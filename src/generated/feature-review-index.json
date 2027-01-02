@@ -6178,5 +6178,25 @@
     "cluster": "power-local-llm",
     "urlSlug": "cedesk-review",
     "url": "/power-local-llm/cedesk-review"
+  },
+  "huiyi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "huiyi-review",
+    "url": "/power-local-llm/huiyi-review"
+  },
+  "resume-matcher": {
+    "cluster": "power-local-llm",
+    "urlSlug": "resume-matcher-review",
+    "url": "/power-local-llm/resume-matcher-review"
+  },
+  "ostt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ostt-review",
+    "url": "/power-local-llm/ostt-review"
+  },
+  "local-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-studio-review",
+    "url": "/power-local-llm/local-studio-review"
   }
 }
