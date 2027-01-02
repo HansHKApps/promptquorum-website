@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 写作应用推荐：8 款适合输入补全与写邮件的选择',
-  seoTitle: 'Mac 本地 AI 写作应用推荐：补全与邮件 8 款',
-  metaDescription: '8 款可在 Mac 上用本地模型写作的应用：Kerlig、Cotabby、Pretype、Lexicon、Inboxly、ThunderAI 等，按 macOS 版本、价格和许可证对比。',
-  twitterDescription: '在 Mac 上该选哪款本地 AI 写作应用？8 款应用覆盖输入补全、改写和邮件，按 macOS 版本、价格和许可证对比，信息来自应用记录。',
-  intro: '在自己的 Mac 上用模型写作，主要有 8 款应用可选：{app:kerlig}、{app:cotabby}、{app:pretype}、{app:lexicon}、{app:inboxly}、{app:thunderai}、{app:gptlocalhost} 和 {app:pagekin}。本页只讲 macOS 上的写作，其中几款应用能在其他 Mac 应用里直接使用；所有电脑的选择见[全平台列表](/power-local-llm/best-local-ai-writing-apps)，Windows 见 [Windows 列表](/power-local-llm/best-local-ai-writing-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末的表格列出了全部 {N} 款带“写作与邮件”标签的 Mac 应用。',
+  title: 'Mac 本地 AI 写作应用推荐：9 款适合输入补全与写邮件的选择',
+  seoTitle: 'Mac 本地 AI 写作应用推荐：补全与邮件 9 款',
+  metaDescription: '9 款可在 Mac 上用本地模型写作的应用：Kerlig、Cotabby、Pretype、Lexicon、Inboxly、ThunderAI 等，按 macOS 版本、价格和许可证对比。',
+  twitterDescription: '在 Mac 上该选哪款本地 AI 写作应用？9 款应用覆盖输入补全、改写和邮件，按 macOS 版本、价格和许可证对比，信息来自应用记录。',
+  intro: '在自己的 Mac 上用模型写作，主要有 9 款应用可选：{app:kerlig}、{app:cotabby}、{app:pretype}、{app:writeamp}、{app:lexicon}、{app:inboxly}、{app:thunderai}、{app:gptlocalhost} 和 {app:pagekin}。本页只讲 macOS 上的写作，其中几款应用能在其他 Mac 应用里直接使用；所有电脑的选择见[全平台列表](/power-local-llm/best-local-ai-writing-apps)，Windows 见 [Windows 列表](/power-local-llm/best-local-ai-writing-apps-for-windows)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末的表格列出了全部 {N} 款带“写作与邮件”标签的 Mac 应用。',
   audience: '想用自己 Mac 上的模型写作、改写、校对或起草邮件，而不是把文字粘贴到网页聊天机器人里的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 AI 写作应用',
@@ -23,10 +23,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 Mac 本地 AI 写作应用按写作位置、macOS 版本和价格挑选，平台、价格和许可证取自每款应用的目录记录。',
+    one: '9 款 Mac 本地 AI 写作应用按写作位置、macOS 版本和价格挑选，平台、价格和许可证取自每款应用的目录记录。',
     plain: '写作应用帮你写作、改写、校对或起草邮件。“本地”指模型在你自己的 Mac 上运行，或应用连接到你自己运行的模型服务器，而不是把文字发给网络服务。其中不少应用也能使用云端模型，所以请查看“运行方式”一列。',
     items: [
       '其他 Mac 应用里的免费输入补全：{app:cotabby}（macOS 14 或更高）或 {app:pretype}（macOS 26、Apple silicon）。',
+      '一次买断的自动补全：{app:writeamp}（macOS 14 及以上，Apple 芯片）。',
       '适用于其他应用的付费快捷键写作应用：{app:kerlig}。免费的校对和改写应用：{app:lexicon}。',
       '邮件：{app:inboxly}（Mac 邮件应用，测试版）或 {app:thunderai}（Thunderbird 附加组件）。',
       'Word：{app:gptlocalhost}。中文或英文长篇小说：{app:pagekin}。',
@@ -38,6 +39,7 @@ export const copy: ListCopy = {
     text: '**先决定应用要在其他 Mac 应用里也能用，还是只在某一处用，再确认 macOS 版本。** 本页只讲 Mac；其余设备见[全平台列表](/power-local-llm/best-local-ai-writing-apps)和 [Windows 列表](/power-local-llm/best-local-ai-writing-apps-for-windows)，下面每一行都给出建议最先试用的应用。',
     items: [
       '**在其他应用里免费补全正在输入的句子：**macOS 14 或更高选 {app:cotabby}；如果你用 macOS 26 的 Apple silicon，并希望建议能从你自己的文字中学习，选 {app:pretype}。',
+      '**一次付费使用可选本地模型大小的自动补全：**{app:writeamp}。',
       '**用快捷键在其他应用里改写、校对或回复选中的文字：**{app:kerlig}，一次付费。',
       '**在独立的免费编辑器里校对和改写：**{app:lexicon}，有 Apple silicon 和 Intel 两种 Mac 版本。',
       '**在较新的 Mac 上用专门的邮件应用起草回复：**{app:inboxly}。**在 Thunderbird 里写邮件和改写邮件：**{app:thunderai}。',
@@ -67,6 +69,13 @@ export const copy: ListCopy = {
       bestFor: 'macOS 26、贴合自己风格的建议',
       why: '**Pretype 是一款 MIT 许可证的免费 Mac 应用，在光标处显示幽灵文字，按 Tab 就接受下一个词。**其 [README](https://github.com/nikiomori/pretype) 要求 Apple silicon 上的 macOS 26 或更高，可用 Homebrew 或 ZIP 安装，并说明默认模型在 Mac 上运行，托管提供商或 Ollama 之类的本地服务器是可选项，默认关闭。',
       skip: '如果你的 Mac 无法运行 macOS 26 或使用 Intel 芯片，就跳过它。README 说明 Pretype 会从本地日记中学习，你可以清除或关闭；用于私人文字之前，请先看这项设置。',
+    },
+    {
+      slug: 'writeamp',
+      role: '使用本地模型或 Apple Intelligence 的付费 Mac 自动补全',
+      bestFor: 'Mac 付费补全，一次买断',
+      why: '**WriteAmp 是一款付费的 Mac 菜单栏应用，在其他应用中提示接下来的词语，按 Tab 采用。** 据[开发者网站](https://writeamp.site)介绍，提示由本地模型或 Apple Intelligence 在本机生成；要求 Apple 芯片和 macOS 14 或更高版本，30 天试用后为一次性许可，最多三台 Mac。',
+      skip: '如果你想要免费或开源应用，可以跳过。条款称源代码采用 MIT 许可，但我们未找到公开仓库。官网还说明屏幕上下文默认开启，请检查该设置和权限。',
     },
     {
       slug: 'lexicon',
@@ -105,13 +114,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
     title: '按写作位置、macOS 版本、权限和运行位置选择',
     items: [
-      '**先决定你在哪里写作。**Cotabby 和 Pretype 在其他应用里工作，Kerlig 用快捷键处理选中的文字，Lexicon 和 Pagekin 是独立窗口，Inboxly、ThunderAI 和 GPTLocalhost 分别在邮件应用、Thunderbird 或 Word 里。',
+      '**先决定你在哪里写作。**Cotabby 和 Pretype 在其他应用里工作，Kerlig 用快捷键处理选中的文字，Lexicon 和 Pagekin 是独立窗口，Inboxly、ThunderAI 和 GPTLocalhost 分别在邮件应用、Thunderbird 或 Word 里。据开发者介绍，WriteAmp 也能在其他应用中使用。',
       '**检查你的 macOS 版本和芯片。**厂商给出了各自的限制：Cotabby 需要 macOS 14 或更高，Inboxly 需要 Apple silicon 上的 macOS 15 或更高，Pretype 需要 Apple silicon 上的 macOS 26，Kerlig 写明 Apple silicon 和 Intel 上的 macOS 12 或更高。',
       '**看看怎么安装。**这些推荐以 DMG、Homebrew cask 或商店徽标的形式提供，Lexicon 和 Pagekin 的 README 说明它们的 Mac 版未签名或未公证，所以只从厂商页面上的链接下载。',
       '**阅读权限清单。**输入补全和快捷键类应用会请求辅助功能权限，Cotabby 的网站还列出了输入监控和屏幕录制；允许之前先读每个提示。',
@@ -148,9 +157,9 @@ export const copy: ListCopy = {
       { q: 'Mac 上最好的本地 AI 写作应用是什么？', a: '这取决于你在哪里写作以及 macOS 版本。Cotabby 是 macOS 14 或更高上的免费输入补全，Kerlig 是适用于其他应用的付费快捷键应用，Lexicon 是免费的校对应用，Inboxly、ThunderAI 和 GPTLocalhost 分别对应邮件应用、Thunderbird 和 Word。上面的每项推荐都写了理由。' },
       { q: 'Mac 不是已经自带写作工具了吗？', a: '确实有：根据 Apple 的 [Mac 指南](https://support.apple.com/guide/mac-help/use-writing-tools-mchldcd6c260/mac)，写作工具（Writing Tools）可以帮你撰写和改写选中的文字，以及校对和总结文档；它依赖 Apple Intelligence，而 Apple Intelligence 并非在所有语言或地区都可用。本列表讲的是独立应用，厂商介绍的额外功能包括选择本地模型、快捷键或邮件应用；PromptQuorum 没有把它们与内置功能做比较。' },
       { q: 'Mac 上有 Grammarly 的本地替代品吗？', a: 'Lexicon 内置了校对功能：其 [README](https://github.com/AashishH15/Lexicon) 介绍了用本地 LanguageTool 做的实时检查、改写工具和可下载的本地模型，并有 Apple silicon 和 Intel 的 Mac 版本。[Kerlig 的网站](https://kerlig.com)把“Fix spelling and grammar”列为任何应用里可用的操作。想知道哪些模型能做语法工作，请看[用本地 LLM 替代 Grammarly 和 Notion AI](/power-local-llm/replace-grammarly-notion-ai-with-local)。' },
-      { q: '这些应用中哪些需要 Apple silicon 的 Mac 或较新的 macOS？', a: '因应用而异。据厂商说明，Pretype 需要 Apple silicon 上的 macOS 26，Inboxly 需要 Apple silicon 上的 macOS 15 或更高，Cotabby 需要 macOS 14 或更高，推荐 Apple silicon，Apple Intelligence 引擎需要 macOS 26。Kerlig 写明 Apple silicon 和 Intel 上的 macOS 12 或更高，Lexicon 和 Pagekin 提供两种芯片的版本，GPTLocalhost 写明包括 Apple silicon 在内的 Word 2019 或 Microsoft 365。' },
-      { q: '这些应用中哪些能在其他 Mac 应用里使用？', a: '据厂商说明，Cotabby 和 Pretype 在其他应用的光标处显示建议，Kerlig 用快捷键在其他应用里处理选中的文字。Cotabby 的网站说明，它能在几乎所有可编辑的文本框中使用，但不会在密码框和终端里运行。Lexicon 和 Pagekin 是独立窗口，Inboxly、ThunderAI 和 GPTLocalhost 分别在邮件应用、Thunderbird 或 Word 里工作。能跨应用工作的应用会请求 macOS 权限，请阅读每个提示。' },
-      { q: '这些 Mac 写作应用中哪些是免费的？', a: 'Cotabby、Pretype、Lexicon、ThunderAI 和 Pagekin 标为免费。GPTLocalhost 是免费增值，Kerlig 和 Inboxly 是付费；厂商把 Kerlig 描述为一次买断，把 Inboxly 描述为免费试用后的一次性许可证。你连接的云端模型由各自的提供商计费。' },
+      { q: '这些应用中哪些需要 Apple silicon 的 Mac 或较新的 macOS？', a: '因应用而异。据厂商说明，Pretype 需要 Apple silicon 上的 macOS 26，Inboxly 需要 Apple silicon 上的 macOS 15 或更高，Cotabby 需要 macOS 14 或更高，推荐 Apple silicon，Apple Intelligence 引擎需要 macOS 26。Kerlig 写明 Apple silicon 和 Intel 上的 macOS 12 或更高，Lexicon 和 Pagekin 提供两种芯片的版本，GPTLocalhost 写明包括 Apple silicon 在内的 Word 2019 或 Microsoft 365。WriteAmp 需要 Apple 芯片和 macOS 14 或更高版本。' },
+      { q: '这些应用中哪些能在其他 Mac 应用里使用？', a: '据厂商说明，Cotabby 和 Pretype 在其他应用的光标处显示建议，Kerlig 用快捷键在其他应用里处理选中的文字。Cotabby 的网站说明，它能在几乎所有可编辑的文本框中使用，但不会在密码框和终端里运行。Lexicon 和 Pagekin 是独立窗口，Inboxly、ThunderAI 和 GPTLocalhost 分别在邮件应用、Thunderbird 或 Word 里工作。能跨应用工作的应用会请求 macOS 权限，请阅读每个提示。据开发者介绍，WriteAmp 也能在其他应用中使用。' },
+      { q: '这些 Mac 写作应用中哪些是免费的？', a: 'Cotabby、Pretype、Lexicon、ThunderAI 和 Pagekin 标为免费。GPTLocalhost 是免费增值，Kerlig 和 Inboxly 是付费；厂商把 Kerlig 描述为一次买断，把 Inboxly 描述为免费试用后的一次性许可证。你连接的云端模型由各自的提供商计费。WriteAmp 为付费应用，30 天试用后一次性购买许可。' },
       { q: '这些应用会把我的文字发到别处吗？需要我的邮箱账户吗？', a: '取决于应用和你选择的引擎。“运行方式”一列显示本地或混合，云端引擎会把你选中的文字发给你选的提供商，模型下载和检查更新也要联网。Inboxly 用应用专用密码或授权码连接你的邮箱账户，ThunderAI 在已经保存你账户的 Thunderbird 里工作，其余推荐的厂商描述的是处理你输入或选中的文字；用于私人邮件或文档之前，请先看各自的页面。这是一般性信息，不构成法律建议。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会带来佣金。' },
     ],

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAI文章作成アプリおすすめ8選｜入力補完・校正・メール',
-  seoTitle: 'Mac向けローカルAI文章作成アプリ8選｜入力補完・メール',
-  metaDescription: 'Macで使えるローカルAI文章作成アプリ8本を紹介します。Kerlig、Cotabby、Pretype、Lexicon、Inboxly、ThunderAIなどをmacOSのバージョン・価格・ライセンスで比較します。',
-  twitterDescription: 'MacでどのローカルAI文章作成アプリを選ぶべきか。入力補完・書き換え・メール向けの8本を、macOSのバージョン・価格・ライセンスで比較し、アプリ記録の情報を載せています。',
-  intro: '自分のMac上のモデルで文章を書く主な方法を、{app:kerlig}、{app:cotabby}、{app:pretype}、{app:lexicon}、{app:inboxly}、{app:thunderai}、{app:gptlocalhost}、{app:pagekin}の8本でカバーします。このリストはmacOSでの文章作成が対象で、他のMacアプリの中でそのまま使えるアプリもあります。すべてのパソコン向けは[全パソコン向けリスト](/power-local-llm/best-local-ai-writing-apps)、Windowsは[Windows向けリスト](/power-local-llm/best-local-ai-writing-apps-for-windows)をご覧ください。価格・対応プラットフォーム・ライセンス・最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表には「文章作成・メール」タグが付いたMacアプリ全{N}本を掲載しています。',
+  title: 'Mac向けローカルAI文章作成アプリおすすめ9選｜入力補完・校正・メール',
+  seoTitle: 'Mac向けローカルAI文章作成アプリ9選｜入力補完・メール',
+  metaDescription: 'Macで使えるローカルAI文章作成アプリ9本を紹介します。Kerlig、Cotabby、Pretype、Lexicon、Inboxly、ThunderAIなどをmacOSのバージョン・価格・ライセンスで比較します。',
+  twitterDescription: 'MacでどのローカルAI文章作成アプリを選ぶべきか。入力補完・書き換え・メール向けの9本を、macOSのバージョン・価格・ライセンスで比較し、アプリ記録の情報を載せています。',
+  intro: '自分のMac上のモデルで文章を書く主な方法を、{app:kerlig}、{app:cotabby}、{app:pretype}、{app:writeamp}、{app:lexicon}、{app:inboxly}、{app:thunderai}、{app:gptlocalhost}、{app:pagekin}の9本でカバーします。このリストはmacOSでの文章作成が対象で、他のMacアプリの中でそのまま使えるアプリもあります。すべてのパソコン向けは[全パソコン向けリスト](/power-local-llm/best-local-ai-writing-apps)、Windowsは[Windows向けリスト](/power-local-llm/best-local-ai-writing-apps-for-windows)をご覧ください。価格・対応プラットフォーム・ライセンス・最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表には「文章作成・メール」タグが付いたMacアプリ全{N}本を掲載しています。',
   audience: 'Webのチャットボットに文章を貼り付ける代わりに、自分のMac上のモデルで文章を書く、書き換える、校正する、メールを下書きしたいMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルAI文章作成アプリ',
@@ -23,10 +23,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けのローカルAI文章作成アプリ8本を、書く場所・macOSのバージョン・価格で選び、対応プラットフォーム・価格・ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Mac向けのローカルAI文章作成アプリ9本を、書く場所・macOSのバージョン・価格で選び、対応プラットフォーム・価格・ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '文章作成アプリは、文章を書く、書き換える、校正する、メールを下書きするのを助けます。「ローカル」とは、テキストをWebサービスに送らず、モデルが自分のMacで動く（または自分で動かすモデルサーバーに接続する）という意味です。クラウドモデルも使えるアプリが多いので、「動作環境」の列を確認してください。',
     items: [
       '他のMacアプリで使える無料の入力補完：{app:cotabby}（macOS 14以降）または{app:pretype}（macOS 26、Apple silicon）。',
+      '買い切りの入力補完：{app:writeamp}（macOS 14以降、Appleシリコン）。',
       '他のアプリで使える有料のショートカット式文章作成アプリ：{app:kerlig}。無料の校正・書き換えアプリ：{app:lexicon}。',
       'メール：{app:inboxly}（Macのメールアプリ、ベータ）または{app:thunderai}（Thunderbirdのアドオン）。',
       'Word：{app:gptlocalhost}。中国語または英語の長編小説：{app:pagekin}。',
@@ -38,6 +39,7 @@ export const copy: ListCopy = {
     text: '**まず、他のMacアプリの中で使いたいのか特定の場所だけなのかを決め、そのあとでmacOSのバージョンを確認してください。** このページはMacだけを扱います。それ以外は[全パソコン向けリスト](/power-local-llm/best-local-ai-writing-apps)と[Windows向けリスト](/power-local-llm/best-local-ai-writing-apps-for-windows)にあり、以下の各行には最初に試すアプリを挙げています。',
     items: [
       '**他のアプリで、入力しながら無料で文の続きを補完したい：**macOS 14以降なら{app:cotabby}、macOS 26のApple siliconで自分の文章を学習する候補が欲しいなら{app:pretype}。',
+      '**ローカルモデルの大きさを選べる入力補完を買い切りで使う：**{app:writeamp}。',
       '**選択したテキストを他のアプリでもショートカットで書き換え・校正・返信したい：**一度払えば使える{app:kerlig}。',
       '**専用の無料エディタで校正・書き換えしたい：**Apple silicon版とIntel版のMacビルドがある{app:lexicon}。',
       '**最近のMacで専用のメールアプリに返信を下書きしたい：**{app:inboxly}。**Thunderbirdの中でメールを書き換えたい：**{app:thunderai}。',
@@ -67,6 +69,13 @@ export const copy: ListCopy = {
       bestFor: 'macOS 26、自分の文体に合う提案',
       why: '**Pretypeは、カーソルの位置にゴーストテキストを表示し、Tabキーで次の単語を取り込める、MITライセンスの無料Macアプリです。**[README](https://github.com/nikiomori/pretype)には、Apple siliconのmacOS 26以降が必要で、Homebrewまたはzipでインストールでき、標準のモデルはMac上で動き、ホスト型のプロバイダーやOllamaなどのローカルサーバーは任意で初期状態ではオフだと書かれています。',
       skip: 'MacがmacOS 26を実行できない場合やIntelチップの場合は見送ってください。READMEによると、Pretypeはローカルのジャーナルから学習し、消去も無効化もできます。私的な文章に使う前にこの設定を確認してください。',
+    },
+    {
+      slug: 'writeamp',
+      role: 'ローカルモデルかApple Intelligenceで動く有料のMac入力補完',
+      bestFor: 'Mac、有料の入力補完、買い切り',
+      why: '**WriteAmpは、他のアプリで次の言葉を提案し、Tabキーで確定する有料のMacメニューバーアプリです。** [開発元サイト](https://writeamp.site)によると、候補はローカルモデルまたはApple IntelligenceによりMac内で生成されます。対応はAppleシリコンのmacOS 14以降で、30日間の試用後は最大3台で使える買い切りライセンスです。',
+      skip: '無料やオープンソースのアプリを求める場合は見送ってください。規約ではソースコードはMITライセンスとされていますが、公開リポジトリは確認できませんでした。画面の文脈は初期状態でオンと説明されているため、この設定と権限を確認してください。',
     },
     {
       slug: 'lexicon',
@@ -105,13 +114,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。',
   },
   how: {
     title: '書く場所、macOSのバージョン、権限、動作場所で選ぶ',
     items: [
-      '**まず書く場所を決めます。**CotabbyとPretypeは他のアプリの中で、Kerligは選択テキストにショートカットで、LexiconとPagekinは専用ウィンドウで動き、Inboxly・ThunderAI・GPTLocalhostはメールアプリ、Thunderbird、Wordの中で動きます。',
+      '**まず書く場所を決めます。**CotabbyとPretypeは他のアプリの中で、Kerligは選択テキストにショートカットで、LexiconとPagekinは専用ウィンドウで動き、Inboxly・ThunderAI・GPTLocalhostはメールアプリ、Thunderbird、Wordの中で動きます。開発元によると、WriteAmpも他のアプリ内で動作します。',
       '**macOSのバージョンとチップを確認します。**開発元が示す条件は、CotabbyがmacOS 14以降、InboxlyがApple siliconのmacOS 15以降、PretypeがApple siliconのmacOS 26、KerligがApple siliconとIntelのmacOS 12以降です。',
       '**インストール方法を確認します。**DMG、Homebrewのcask、ストアのバッジのいずれかで提供され、LexiconとPagekinのREADMEにはMac版が署名されていない、または公証されていないと書かれているため、開発元のページのリンクからだけダウンロードしてください。',
       '**権限の一覧を読みます。**入力補完やショートカット式のアプリはアクセシビリティの権限を求め、Cotabbyのサイトは入力監視と画面収録も挙げています。許可する前に各ダイアログを読んでください。',
@@ -148,9 +157,9 @@ export const copy: ListCopy = {
       { q: 'Mac向けのおすすめローカルAI文章作成アプリは？', a: '書く場所とmacOSのバージョンによって変わります。CotabbyはmacOS 14以降の無料の入力補完、Kerligは他のアプリで使える有料のショートカット式アプリ、Lexiconは無料の校正アプリで、InboxlyはメールアプリとThunderbird、GPTLocalhostはWordに対応します。上の各推奨アプリに理由を書いています。' },
       { q: 'Macにはもともと文章ツールが組み込まれていませんか？', a: 'あります。Appleの[Macガイド](https://support.apple.com/guide/mac-help/use-writing-tools-mchldcd6c260/mac)によると、「文章ツール」（Writing Tools）は選択したテキストの作成と書き換え、文書の校正と要約を助け、Apple Intelligenceで動作し、Apple Intelligenceはすべての言語や地域で使えるわけではありません。このリストは別のアプリを扱い、開発元はローカルモデルの選択、ショートカット、メールアプリなどの追加機能を説明していますが、PromptQuorumは組み込み機能との比較は行っていません。' },
       { q: 'MacでGrammarlyの代わりになるローカルのアプリはありますか？', a: 'Lexiconには校正機能が組み込まれています。[README](https://github.com/AashishH15/Lexicon)には、ローカルのLanguageToolによる入力中のチェック、書き換えツール、ダウンロードできるローカルモデルが書かれており、Apple silicon版とIntel版のMacビルドがあります。[Kerligのサイト](https://kerlig.com)には、どのアプリでも使えるアクションとして「Fix spelling and grammar」が挙げられています。文法の作業をどのモデルに任せるかは[GrammarlyとNotion AIをローカルLLMに置き換える](/power-local-llm/replace-grammarly-notion-ai-with-local)をご覧ください。' },
-      { q: 'これらのアプリのうち、Apple siliconのMacや新しいmacOSが必要なのはどれですか？', a: 'アプリによって異なります。開発元によると、PretypeはApple siliconのmacOS 26、InboxlyはApple siliconのmacOS 15以降、CotabbyはApple siliconを推奨するmacOS 14以降で、Apple IntelligenceにはmacOS 26が必要です。KerligはApple siliconとIntelのmacOS 12以降、LexiconとPagekinは両方のチップ向けのビルド、GPTLocalhostはApple siliconを含むWord 2019またはMicrosoft 365としています。' },
-      { q: 'これらのうち、他のMacアプリの中で使えるのはどれですか？', a: '開発元によると、CotabbyとPretypeは他のアプリのカーソル位置に提案を表示し、Kerligは他のアプリで選択テキストにショートカットで働きます。Cotabbyのサイトは、編集可能なほぼすべてのテキスト欄で動作し、パスワード欄とターミナルでは動作しないと説明しています。LexiconとPagekinは専用ウィンドウで、Inboxly・ThunderAI・GPTLocalhostはメールアプリ、Thunderbird、Wordの中で動きます。他のアプリの上で動くアプリはmacOSの権限を求めるので、各ダイアログを読んでください。' },
-      { q: 'これらのMac向け文章作成アプリのうち、無料なのはどれですか？', a: 'Cotabby、Pretype、Lexicon、ThunderAI、Pagekinが無料として掲載されています。GPTLocalhostはフリーミアム、KerligとInboxlyは有料で、開発元はKerligを買い切り、Inboxlyを無料トライアルのあとの買い切りライセンスと説明しています。接続するクラウドモデルの料金は、各プロバイダーから請求されます。' },
+      { q: 'これらのアプリのうち、Apple siliconのMacや新しいmacOSが必要なのはどれですか？', a: 'アプリによって異なります。開発元によると、PretypeはApple siliconのmacOS 26、InboxlyはApple siliconのmacOS 15以降、CotabbyはApple siliconを推奨するmacOS 14以降で、Apple IntelligenceにはmacOS 26が必要です。KerligはApple siliconとIntelのmacOS 12以降、LexiconとPagekinは両方のチップ向けのビルド、GPTLocalhostはApple siliconを含むWord 2019またはMicrosoft 365としています。WriteAmpはAppleシリコン搭載MacとmacOS 14以降が必要です。' },
+      { q: 'これらのうち、他のMacアプリの中で使えるのはどれですか？', a: '開発元によると、CotabbyとPretypeは他のアプリのカーソル位置に提案を表示し、Kerligは他のアプリで選択テキストにショートカットで働きます。Cotabbyのサイトは、編集可能なほぼすべてのテキスト欄で動作し、パスワード欄とターミナルでは動作しないと説明しています。LexiconとPagekinは専用ウィンドウで、Inboxly・ThunderAI・GPTLocalhostはメールアプリ、Thunderbird、Wordの中で動きます。他のアプリの上で動くアプリはmacOSの権限を求めるので、各ダイアログを読んでください。開発元によると、WriteAmpも他のアプリ内で動作します。' },
+      { q: 'これらのMac向け文章作成アプリのうち、無料なのはどれですか？', a: 'Cotabby、Pretype、Lexicon、ThunderAI、Pagekinが無料として掲載されています。GPTLocalhostはフリーミアム、KerligとInboxlyは有料で、開発元はKerligを買い切り、Inboxlyを無料トライアルのあとの買い切りライセンスと説明しています。接続するクラウドモデルの料金は、各プロバイダーから請求されます。WriteAmpは有料で、30日間の試用後は買い切りライセンスです。' },
       { q: 'これらのアプリはテキストをどこかに送りますか？ メールアカウントは必要ですか？', a: 'アプリと選ぶエンジンによって異なります。「動作環境」の列にはローカルまたはハイブリッドが表示され、クラウドのエンジンは選択したテキストを選んだプロバイダーに送り、モデルのダウンロードや更新の確認にはネットワークを使います。Inboxlyはアプリパスワードまたは認証コードでメールアカウントに接続し、ThunderAIはすでにアカウントを保持しているThunderbirdの中で動き、そのほかの推奨アプリの開発元は入力または選択したテキストへの作業を説明しています。個人のメールや文書で使う前に各ページを確認してください。これは一般的な情報であり、法律上の助言ではありません。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'このページの執筆時点で、PromptQuorumはここに載せたアプリとアフィリエイト関係になく、ここのどのリンクからも報酬は発生しません。' },
     ],

@@ -1311,6 +1311,7 @@ import { app as app_applyjin } from './apps/applyjin'
 import { app as app_open_accountant } from './apps/open-accountant'
 import { app as app_ofintech_desk } from './apps/ofintech-desk'
 import { app as app_rechly } from './apps/rechly'
+import { app as app_writeamp } from './apps/writeamp'
 import { app as app_boki } from './apps/boki'
 import { app as app_ragleap_core } from './apps/ragleap-core'
 export const localAiApps: ToolRecord[] = [
@@ -2612,6 +2613,7 @@ export const localAiApps: ToolRecord[] = [
   app_open_accountant,
   app_ofintech_desk,
   app_rechly,
+  app_writeamp,
   app_boki,
   app_ragleap_core,
 ]

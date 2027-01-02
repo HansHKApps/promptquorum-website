@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de escrita com IA local para Mac: 8 opções para autocompletar e redigir e-mails',
-  seoTitle: 'Melhores apps de escrita com IA local para Mac: 8 opções',
-  metaDescription: 'Oito apps de escrita para Mac com modelo local: Kerlig, Cotabby, Pretype, Lexicon, Inboxly, ThunderAI e mais. Versão do macOS, preço e licença de cada app.',
-  twitterDescription: 'Qual app de escrita com IA local escolher no Mac? Oito apps para autocompletar, reescrever e redigir e-mails, por versão do macOS, preço e licença, com dados dos registros.',
-  intro: 'Oito apps cobrem as principais formas de escrever com um modelo no seu próprio Mac: {app:kerlig}, {app:cotabby}, {app:pretype}, {app:lexicon}, {app:inboxly}, {app:thunderai}, {app:gptlocalhost} e {app:pagekin}. Esta lista trata de escrever no macOS, onde alguns apps funcionam dentro de outros apps do Mac; para todos os computadores veja a [lista para qualquer computador](/power-local-llm/best-local-ai-writing-apps), e para Windows a [lista do Windows](/power-local-llm/best-local-ai-writing-apps-for-windows). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps de Mac marcados como escrita e e-mail.',
+  title: 'Melhores apps de escrita com IA local para Mac: 9 opções para autocompletar e redigir e-mails',
+  seoTitle: 'Melhores apps de escrita com IA local para Mac: 9 opções',
+  metaDescription: 'Nove apps de escrita para Mac com modelo local: Kerlig, Cotabby, Pretype, Lexicon, Inboxly, ThunderAI e mais. Versão do macOS, preço e licença de cada app.',
+  twitterDescription: 'Qual app de escrita com IA local escolher no Mac? Nove apps para autocompletar, reescrever e redigir e-mails, por versão do macOS, preço e licença, com dados dos registros.',
+  intro: 'Nove apps cobrem as principais formas de escrever com um modelo no seu próprio Mac: {app:kerlig}, {app:cotabby}, {app:pretype}, {app:writeamp}, {app:lexicon}, {app:inboxly}, {app:thunderai}, {app:gptlocalhost} e {app:pagekin}. Esta lista trata de escrever no macOS, onde alguns apps funcionam dentro de outros apps do Mac; para todos os computadores veja a [lista para qualquer computador](/power-local-llm/best-local-ai-writing-apps), e para Windows a [lista do Windows](/power-local-llm/best-local-ai-writing-apps-for-windows). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps de Mac marcados como escrita e e-mail.',
   audience: 'Usuários de Mac que querem escrever, reescrever, revisar ou redigir e-mails com um modelo no próprio Mac, em vez de colar o texto em um chatbot na web',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de escrita com IA local para Mac',
@@ -23,10 +23,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de escrita com IA local para Mac, escolhidos por onde você escreve, versão do macOS e preço, com plataformas, preço e licença lidos do registro de cada app.',
+    one: 'Nove apps de escrita com IA local para Mac, escolhidos por onde você escreve, versão do macOS e preço, com plataformas, preço e licença lidos do registro de cada app.',
     plain: 'Um app de escrita ajuda a escrever, reescrever, revisar ou redigir e-mails. “Local” significa que o modelo roda no seu próprio Mac, ou que o app se conecta a um servidor de modelos que você mesmo executa, em vez de enviar seu texto a um serviço na web. Vários desses apps também podem usar modelos na nuvem, então confira a coluna Execução.',
     items: [
       'Autocompletar grátis em outros apps do Mac: {app:cotabby} (macOS 14 ou posterior) ou {app:pretype} (macOS 26, Apple silicon).',
+      'Autocompletar com pagamento único: {app:writeamp} (macOS 14 ou superior, chip Apple).',
       'Um app de escrita pago por atalho para outros apps: {app:kerlig}. Um revisor e reescritor gratuito: {app:lexicon}.',
       'E-mail: {app:inboxly} (um app de e-mail para Mac, beta) ou {app:thunderai} (um complemento do Thunderbird).',
       'Word: {app:gptlocalhost}. Romances longos em chinês ou inglês: {app:pagekin}.',
@@ -38,6 +39,7 @@ export const copy: ListCopy = {
     text: '**Decida primeiro se o app precisa funcionar dentro de outros apps do Mac ou só em um lugar e, depois, confira a versão do macOS.** Esta página trata só do Mac; a [lista para qualquer computador](/power-local-llm/best-local-ai-writing-apps) e a [lista do Windows](/power-local-llm/best-local-ai-writing-apps-for-windows) cobrem o resto, e cada linha abaixo nomeia o app para testar primeiro.',
     items: [
       '**Completar suas frases enquanto digita, em outros apps e de graça:** {app:cotabby} a partir do macOS 14, ou {app:pretype} se você usa o macOS 26 em Apple silicon e quer sugestões que aprendem com seus próprios textos.',
+      '**Pagar uma vez por autocompletar com vários tamanhos de modelo local:** {app:writeamp}.',
       '**Reescrever, revisar ou responder um texto selecionado em outros apps por atalho:** {app:kerlig}, que se paga uma vez.',
       '**Revisar e reescrever em um editor gratuito próprio:** {app:lexicon}, com versões para Mac com Apple silicon e Intel.',
       '**Redigir respostas em um app de e-mail próprio, em um Mac recente:** {app:inboxly}. **Escrever e reescrever e-mails dentro do Thunderbird:** {app:thunderai}.',
@@ -67,6 +69,13 @@ export const copy: ListCopy = {
       bestFor: 'macOS 26, sugestões no seu estilo',
       why: '**O Pretype é um app gratuito para Mac, com licença MIT, que mostra texto fantasma no cursor, e com Tab você aceita a próxima palavra.** O [README](https://github.com/nikiomori/pretype) exige macOS 26 ou posterior em Apple silicon, instala-se com Homebrew ou por um arquivo ZIP, e diz que o modelo padrão roda no Mac, enquanto provedores hospedados ou um servidor local como o Ollama são opcionais e vêm desativados por padrão.',
       skip: 'Pule se o seu Mac não roda o macOS 26 ou tem chip Intel. Segundo o README, o Pretype aprende com um diário local que você pode limpar ou desativar; veja essa configuração antes de usá-lo com textos privados.',
+    },
+    {
+      slug: 'writeamp',
+      role: 'Autocompletar pago para Mac com modelos locais ou Apple Intelligence',
+      bestFor: 'Mac, autocompletar, pagamento único',
+      why: '**O WriteAmp é um app pago da barra de menus do Mac que sugere as próximas palavras em outros apps; o Tab as aceita.** Segundo o [site do desenvolvedor](https://writeamp.site), as sugestões são geradas no Mac por um modelo local ou pelo Apple Intelligence. Ele indica macOS 14 ou superior com chip Apple e uma licença única para até três Macs após 30 dias de teste.',
+      skip: 'Deixe de lado se quiser um app gratuito ou de código aberto. Os termos dizem que o código tem licença MIT, mas não encontramos repositório público. O site informa ainda que o contexto de tela vem ligado; confira esse ajuste e as permissões.',
     },
     {
       slug: 'lexicon',
@@ -105,13 +114,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Escolha por onde você escreve, versão do macOS, permissões e onde o app roda',
     items: [
-      '**Decida onde você escreve.** Cotabby e Pretype funcionam dentro de outros apps, o Kerlig por atalho sobre o texto selecionado, Lexicon e Pagekin são janelas próprias, e Inboxly, ThunderAI e GPTLocalhost ficam em um app de e-mail, no Thunderbird ou no Word.',
+      '**Decida onde você escreve.** Cotabby e Pretype funcionam dentro de outros apps, o Kerlig por atalho sobre o texto selecionado, Lexicon e Pagekin são janelas próprias, e Inboxly, ThunderAI e GPTLocalhost ficam em um app de e-mail, no Thunderbird ou no Word. O WriteAmp também funciona dentro de outros apps, segundo o desenvolvedor.',
       '**Confira a versão do macOS e o chip.** Os fabricantes informam seus próprios limites: o Cotabby pede macOS 14 ou posterior, o Inboxly macOS 15 ou posterior em Apple silicon, o Pretype macOS 26 em Apple silicon, e o Kerlig indica macOS 12 ou posterior em Apple silicon e Intel.',
       '**Veja como o app se instala.** As opções vêm como DMG, cask do Homebrew ou selo de loja, e os READMEs de Lexicon e Pagekin dizem que suas versões para Mac não são assinadas ou não são notarizadas; baixe só pelos links das páginas dos fabricantes.',
       '**Leia a lista de permissões.** Apps de autocompletar e de atalho pedem acesso de Acessibilidade, e o site do Cotabby lista também Monitoramento de Entrada e Gravação de Tela; leia cada pedido antes de permitir.',
@@ -148,9 +157,9 @@ export const copy: ListCopy = {
       { q: 'Qual é o melhor app de escrita com IA local para Mac?', a: 'Depende de onde você escreve e de qual macOS usa. O Cotabby é a opção gratuita de autocompletar a partir do macOS 14, o Kerlig o app pago por atalho para outros apps, o Lexicon o revisor gratuito, e o Inboxly, o ThunderAI e o GPTLocalhost cobrem um app de e-mail, o Thunderbird e o Word. As opções acima dão o motivo de cada uma.' },
       { q: 'O Mac já não tem ferramentas de escrita integradas?', a: 'Tem: segundo o [guia do Mac da Apple](https://support.apple.com/guide/mac-help/use-writing-tools-mchldcd6c260/mac), as ferramentas de escrita (Writing Tools) ajudam a escrever e reescrever o texto selecionado e a revisar e resumir documentos, funcionam com o Apple Intelligence, e o Apple Intelligence não está disponível em todos os idiomas ou regiões. Esta lista trata de apps separados, cujos fabricantes descrevem extras como a escolha de modelos locais, atalhos ou um app de e-mail; a PromptQuorum não os comparou com o recurso integrado.' },
       { q: 'Existe uma alternativa local ao Grammarly no Mac?', a: 'O Lexicon tem um revisor integrado: o [README](https://github.com/AashishH15/Lexicon) descreve verificações no texto com um LanguageTool local, ferramentas de reescrita e modelos locais para baixar, com versões para Mac com Apple silicon e Intel. O [site do Kerlig](https://kerlig.com) lista “Fix spelling and grammar” como ação em qualquer app. Para saber quais modelos fazem o trabalho de gramática, veja [Substituir Grammarly e Notion AI por um LLM local](/power-local-llm/replace-grammarly-notion-ai-with-local).' },
-      { q: 'Quais destes apps exigem um Mac com Apple silicon ou um macOS recente?', a: 'Depende do app. Segundo os fabricantes, o Pretype exige macOS 26 em Apple silicon, o Inboxly macOS 15 ou posterior em Apple silicon e o Cotabby macOS 14 ou posterior, com Apple silicon recomendado e Apple Intelligence no macOS 26. O Kerlig indica macOS 12 ou posterior em Apple silicon e Intel, Lexicon e Pagekin oferecem versões para os dois chips, e o GPTLocalhost indica Word 2019 ou Microsoft 365, incluindo Apple silicon.' },
-      { q: 'Quais destes apps funcionam dentro de outros apps do Mac?', a: 'Segundo os fabricantes, Cotabby e Pretype mostram sugestões no cursor em outros apps, e o Kerlig age por atalho sobre o texto selecionado em outros apps. O site do Cotabby diz que ele funciona em quase qualquer campo de texto editável e fica fora de campos de senha e terminais. Lexicon e Pagekin são janelas próprias, e Inboxly, ThunderAI e GPTLocalhost funcionam em um app de e-mail, no Thunderbird ou no Word. Os apps que atuam sobre outros apps pedem permissões do macOS; leia cada pedido.' },
-      { q: 'Quais destes apps de escrita para Mac são gratuitos?', a: 'Cotabby, Pretype, Lexicon, ThunderAI e Pagekin constam como gratuitos. O GPTLocalhost é freemium, e Kerlig e Inboxly são pagos; os fabricantes descrevem o Kerlig como compra única e o Inboxly como licença única após um teste gratuito. Os modelos na nuvem que você conectar são cobrados por seus provedores.' },
+      { q: 'Quais destes apps exigem um Mac com Apple silicon ou um macOS recente?', a: 'Depende do app. Segundo os fabricantes, o Pretype exige macOS 26 em Apple silicon, o Inboxly macOS 15 ou posterior em Apple silicon e o Cotabby macOS 14 ou posterior, com Apple silicon recomendado e Apple Intelligence no macOS 26. O Kerlig indica macOS 12 ou posterior em Apple silicon e Intel, Lexicon e Pagekin oferecem versões para os dois chips, e o GPTLocalhost indica Word 2019 ou Microsoft 365, incluindo Apple silicon. O WriteAmp exige macOS 14 ou superior com chip Apple.' },
+      { q: 'Quais destes apps funcionam dentro de outros apps do Mac?', a: 'Segundo os fabricantes, Cotabby e Pretype mostram sugestões no cursor em outros apps, e o Kerlig age por atalho sobre o texto selecionado em outros apps. O site do Cotabby diz que ele funciona em quase qualquer campo de texto editável e fica fora de campos de senha e terminais. Lexicon e Pagekin são janelas próprias, e Inboxly, ThunderAI e GPTLocalhost funcionam em um app de e-mail, no Thunderbird ou no Word. Os apps que atuam sobre outros apps pedem permissões do macOS; leia cada pedido. O WriteAmp também funciona dentro de outros apps, segundo o desenvolvedor.' },
+      { q: 'Quais destes apps de escrita para Mac são gratuitos?', a: 'Cotabby, Pretype, Lexicon, ThunderAI e Pagekin constam como gratuitos. O GPTLocalhost é freemium, e Kerlig e Inboxly são pagos; os fabricantes descrevem o Kerlig como compra única e o Inboxly como licença única após um teste gratuito. Os modelos na nuvem que você conectar são cobrados por seus provedores. O WriteAmp é pago, com licença única após 30 dias de teste.' },
       { q: 'Esses apps enviam meu texto para algum lugar e precisam da minha conta de e-mail?', a: 'Depende do app e do mecanismo que você escolher. A coluna Execução mostra Local ou Híbrido, mecanismos na nuvem enviam o texto que você seleciona ao provedor escolhido, e downloads de modelos e verificações de atualização usam a rede. O Inboxly se conecta às suas contas de e-mail com uma senha de app ou um código de autorização, o ThunderAI funciona dentro do Thunderbird, que já guarda suas contas, e os fabricantes das demais opções descrevem um trabalho sobre o texto que você digita ou seleciona; confira cada página antes de usar e-mails ou documentos pessoais. Esta é uma informação geral, não aconselhamento jurídico.' },
       { q: 'A PromptQuorum ganha dinheiro com esses links?', a: 'A PromptQuorum não tem relação de afiliação com os apps desta página no momento da redação, e nenhum link aqui gera comissão.' },
     ],

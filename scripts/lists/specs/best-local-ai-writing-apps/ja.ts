@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI文章作成アプリおすすめ8選｜校正・書き換え・メール対応',
-  seoTitle: 'ローカルAI文章作成アプリおすすめ8選｜校正・メール',
-  metaDescription: '自分のパソコンで文章を書く・校正する・メールを下書きできる8つのアプリを紹介します。Lexicon、Cotabby、Kerligなどを対応OS・価格・ライセンスで比較します。',
-  twitterDescription: 'ローカルAIで文章を書く、書き換える、校正する、メールを下書きするには、どのアプリを選ぶべきか。8つのアプリを環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '自分のパソコン上のモデルで文章を書く、書き換える、校正する、メールを下書きする方法は、ほとんどが次の8つのアプリでカバーできます。{app:lexicon}、{app:cotabby}、{app:kerlig}、{app:gptlocalhost}、{app:thunderai}、{app:reply-better-ai}、{app:markra}、{app:inboxly}です。このリストは、独自のウィンドウを持つエディタ、任意のテキスト入力欄、Word、Thunderbird、ブラウザ、Mac用メールアプリのうち、どこで書くかに応じてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には文章作成・メールのタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI文章作成アプリおすすめ9選｜校正・書き換え・メール対応',
+  seoTitle: 'ローカルAI文章作成アプリおすすめ9選｜校正・メール',
+  metaDescription: '自分のパソコンで文章を書く・校正する・メールを下書きできる9つのアプリを紹介します。Lexicon、Cotabby、Kerligなどを対応OS・価格・ライセンスで比較します。',
+  twitterDescription: 'ローカルAIで文章を書く、書き換える、校正する、メールを下書きするには、どのアプリを選ぶべきか。9つのアプリを環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '自分のパソコン上のモデルで文章を書く、書き換える、校正する、メールを下書きする方法は、ほとんどが次の9つのアプリでカバーできます。{app:lexicon}、{app:cotabby}、{app:writeamp}、{app:kerlig}、{app:gptlocalhost}、{app:thunderai}、{app:reply-better-ai}、{app:markra}、{app:inboxly}です。このリストは、独自のウィンドウを持つエディタ、任意のテキスト入力欄、Word、Thunderbird、ブラウザ、Mac用メールアプリのうち、どこで書くかに応じてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には文章作成・メールのタグが付いた{N}個のアプリをすべて載せています。',
   audience: 'Webのチャットボットに文章を貼り付ける代わりに、自分のパソコン上のモデルで文章を書く、書き換える、校正する、メールを下書きしたい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI文章作成アプリ',
@@ -23,12 +23,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '書く場所別に選んだ8つのローカルAI文章作成アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '書く場所別に選んだ9つのローカルAI文章作成アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '文章作成アプリは、文章を書く、書き換える、校正する、メールを下書きする作業を助けます。「ローカル」とは、文章をウェブサービスに送らず、モデルが自分のパソコンの上で動くこと、または自分で動かしているモデルサーバーにアプリが接続することを指します。クラウドのモデルも使えるアプリが多いため、「動作環境」の列を確認してください。',
     items: [
       'Windows、Mac、Linuxで使える無料の万能アプリ：{app:lexicon}。',
       'メール：{app:thunderai}（Thunderbird）、{app:reply-better-ai}（ブラウザ）、{app:inboxly}（Mac用メールアプリ）。',
       'Mac、どのアプリでも：入力補完は{app:cotabby}、ショートカットで使う有料の文章作成アプリは{app:kerlig}。',
+      '買い切りの入力補完：{app:writeamp}（macOS 14以降、Appleシリコン）。',
       'Word：{app:gptlocalhost}。Markdownファイル：{app:markra}。',
       '一般的なチャットは別の用途で、専用のリストがあります。[ローカルAIチャットアプリのおすすめ](/power-local-llm/best-local-ai-chat-apps)。',
     ],
@@ -38,14 +39,15 @@ export const copy: ListCopy = {
     text: '**まず書く場所で選び、次に作業の内容で選びます。** 各行は、最初に試すべきアプリを示しています。',
     items: [
       '**無料のデスクトップエディタで校正と書き換え：**{app:lexicon}。',
-      '**Macの他のアプリで入力しながら文を補完：**{app:cotabby}。表にあるもう1つのMac向け入力補完アプリは{app:pretype}です。',
+      '**Macの他のアプリで入力しながら文を補完：**{app:cotabby}。表にある別のMac向け入力補完アプリは{app:pretype}です。',
+      '**ローカルモデルの大きさを選べる入力補完を買い切りで使う：**{app:writeamp}。',
       '**Macのどのアプリでもショートカットで書く、校正する、返信する：**{app:kerlig}。',
       '**自分のモデルサーバーでMicrosoft Wordの中で書く：**{app:gptlocalhost}。',
       '**Thunderbirdでメールに返信し、書き換える：**{app:thunderai}。',
       '**Webメールなどブラウザの入力欄で下書きを書き換え、返信を書く：**{app:reply-better-ai}。',
       '**Mac用メールアプリで読み、返信を下書きする：**{app:inboxly}。',
       '**AIの変更を確認して承認しながらMarkdownファイルを編集：**{app:markra}。',
-      '**スマートフォンやWebのメールアシスタント：**8つの候補はパソコンで動きます。{app:local-ai-mail}と{app:inbox-zero}については、表の「プラットフォーム」列を確認してください。',
+      '**スマートフォンやWebのメールアシスタント：**9つの候補はパソコンで動きます。{app:local-ai-mail}と{app:inbox-zero}については、表の「プラットフォーム」列を確認してください。',
       '**特定の端末だけ：**[Mac](/power-local-llm/best-local-ai-writing-apps-for-mac)と[Windows](/power-local-llm/best-local-ai-writing-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
@@ -63,6 +65,13 @@ export const copy: ListCopy = {
       bestFor: 'Macで入力しながら文を補完',
       why: '**Cotabbyは、他のアプリで次の語句を灰色の文字で提案する、Macのメニューバー向けの無料アプリです。** [提供元のサイト](https://cotabby.app)には、Tabキーで提案を受け入れること、Apple Intelligenceまたはローカルのオープンソースモデルを使えることが書かれています。[README](https://github.com/FuJacob/cotabby)にはAGPL-3.0ライセンスと、自分で設定したエンドポイント（たとえばローカルのOllama）に接続するオプションのエンジンが載っています。',
       skip: 'Macを使っていない場合や、書き終えた文章を校正・書き換えしたい場合は見送ってください。Cotabbyは入力中の文を補完するものです。READMEにはアクセシビリティの権限が挙げられているため、インストール前に必要な権限を確認してください。',
+    },
+    {
+      slug: 'writeamp',
+      role: 'ローカルモデルかApple Intelligenceで動く有料のMac入力補完',
+      bestFor: 'Mac、有料の入力補完、買い切り',
+      why: '**WriteAmpは、他のアプリで次の言葉を提案し、Tabキーで確定する有料のMacメニューバーアプリです。** [開発元サイト](https://writeamp.site)によると、候補はローカルモデルまたはApple IntelligenceによりMac内で生成されます。対応はAppleシリコンのmacOS 14以降で、30日間の試用後は最大3台で使える買い切りライセンスです。',
+      skip: '無料やオープンソースのアプリを求める場合は見送ってください。規約ではソースコードはMITライセンスとされていますが、公開リポジトリは確認できませんでした。画面の文脈は初期状態でオンと説明されているため、この設定と権限を確認してください。',
     },
     {
       slug: 'kerlig',
@@ -108,13 +117,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
     title: '選び方',
     items: [
-      '**まず書く場所で選びます。** LexiconとMarkraは独自のウィンドウを持つエディタです。Cotabby、Kerlig、Reply Better AIは他のアプリやウェブページの中で動き、ThunderAI、GPTLocalhost、InboxlyはメールソフトやWordの中に組み込まれます。',
+      '**まず書く場所で選びます。** LexiconとMarkraは独自のウィンドウを持つエディタです。Cotabby、Kerlig、Reply Better AIは他のアプリやウェブページの中で動き、ThunderAI、GPTLocalhost、InboxlyはメールソフトやWordの中に組み込まれます。開発元によると、WriteAmpも他のアプリ内で動作します。',
       '**作業の内容を決めます。** 入力補完は文の続きを出し、校正は誤りを示し、書き換えは選択範囲を変え、メール用のツールは返信を下書きします。候補はそれぞれ主に別の作業向けです。',
       '**モデルがどこで動くかを確認します。** 表の「動作環境」列にローカルかハイブリッドかが出ます。ハイブリッドのアプリは設定したクラウドのプロバイダーにテキストを送ることもでき、Ollamaのようなモデルサーバーが必要なものもあります。',
       '**権限を読みます。** 他のアプリの中で動くアプリやメールを読むアプリは、システムやアカウントへのアクセスを求めます。インストール前に一覧を確認してください。',
@@ -123,7 +132,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'ディレクトリにある{N}個の文章作成・メールアプリすべて',
-    text: 'この表には、PromptQuorumのレビューがあり、文章作成・メールのタグが付いたアプリをすべて載せています。オフィス系エディタ、履歴書作成ツール、8つの候補とは主な用途が異なる専用の文章作成ツールも含まれます。表はディレクトリから自動で作られるため、新しいアプリは手作業なしで追加されます。',
+    text: 'この表には、PromptQuorumのレビューがあり、文章作成・メールのタグが付いたアプリをすべて載せています。オフィス系エディタ、履歴書作成ツール、9つの候補とは主な用途が異なる専用の文章作成ツールも含まれます。表はディレクトリから自動で作られるため、新しいアプリは手作業なしで追加されます。',
   },
   method: {
     title: '選定方法',
@@ -150,8 +159,8 @@ export const copy: ListCopy = {
       { q: 'ローカルAIで使える最良の文章作成アプリはどれですか。', a: 'ほとんどの人にはLexiconです。無料でMITライセンスで、Windows、Mac、Linuxで校正と書き換えができます。メールならThunderAI（Thunderbird）かReply Better AI（ブラウザ）、MacならCotabbyかKerligです。最適な選択は、書く場所と必要な作業によって変わります。' },
       { q: 'Grammarlyのローカルな代わりはありますか。', a: '校正機能を内蔵しているのはLexiconです。提供元のサイトには、スペル、文法、文体のLanguageToolによるチェックと、ローカルモデルを使う書き換えツールが説明されています。Reply Better AIはブラウザの入力欄で下書きを書き換えます。Grammarlyの代わりにするモデル側の話は、[GrammarlyとNotion AIをローカルLLMに置き換える](/power-local-llm/replace-grammarly-notion-ai-with-local)を参照してください。' },
       { q: 'ローカルモデルでメールの返信を下書きできるアプリはどれですか。', a: 'ThunderAI（Thunderbird、OllamaまたはOpenAI互換サーバー）、Reply Better AI（ブラウザの入力欄、ChromeのオンデバイスGemini Nano、OllamaまたはLM Studio）、Kerlig（Mac、どのアプリでも、Apple Foundation Models、OllamaまたはLM Studio）、Inboxly（提供元がモデルはMac上で動くとしているMac用メールアプリ）です。どれもクラウドのプロバイダーに設定することもできるため、エンジンの設定を確認してください。' },
-      { q: 'これらのアプリのうち無料なのはどれで、アカウント不要なのはどれですか。', a: 'Lexicon、Cotabby、ThunderAI、Reply Better AI、Markraは無料と記録されています。GPTLocalhostはフリーミアム、KerligとInboxlyは有料です。提供元のページによれば、Lexicon、Cotabby、Reply Better AIはアカウント不要です。それ以外は、どこかに登録する前に各ページを確認してください。' },
-      { q: 'WindowsやLinuxで動くのはどれですか。', a: '「プラットフォーム」の列では、Lexicon、ThunderAI、Reply Better AI、MarkraにWindows、Mac、Linuxが表示され、GPTLocalhostにはWindowsとMacが表示されます。Cotabby、Kerlig、InboxlyはMacのみです。表には、Webアプリやスマートフォンアプリも含めてタグのあるすべてのアプリのプラットフォームが載っています。' },
+      { q: 'これらのアプリのうち無料なのはどれで、アカウント不要なのはどれですか。', a: 'Lexicon、Cotabby、ThunderAI、Reply Better AI、Markraは無料と記録されています。GPTLocalhostはフリーミアム、KerligとInboxlyは有料です。提供元のページによれば、Lexicon、Cotabby、Reply Better AIはアカウント不要です。それ以外は、どこかに登録する前に各ページを確認してください。WriteAmpは有料で、30日間の試用後は買い切りライセンスです。' },
+      { q: 'WindowsやLinuxで動くのはどれですか。', a: '「プラットフォーム」の列では、Lexicon、ThunderAI、Reply Better AI、MarkraにWindows、Mac、Linuxが表示され、GPTLocalhostにはWindowsとMacが表示されます。Cotabby、Kerlig、InboxlyはMacのみです。表には、Webアプリやスマートフォンアプリも含めてタグのあるすべてのアプリのプラットフォームが載っています。WriteAmpもMac専用です。' },
       { q: 'Ollamaなどのモデルサーバーは必要ですか。', a: 'すべての候補に必要なわけではありません。Lexiconは自前のモデルをダウンロードし、CotabbyはApple Intelligenceまたはダウンロードしたモデルを使え、Reply Better AIはChromeのオンデバイスGemini Nanoを使えます。GPTLocalhostは自分で動かすモデルサーバーかクラウドのエンドポイントに接続します。ThunderAI、Kerlig、MarkraはOllamaやクラウドのプロバイダーと連携します。' },
       { q: 'ローカルの文章作成ソフトはテキストをどこかに送りますか。', a: 'アプリと選ぶエンジンによって変わります。「動作環境」の列にローカルかハイブリッドかが出て、クラウドのエンジンは選択したテキストを選んだプロバイダーに送り、ダウンロードや更新の確認にもネットワークが使われます（LexiconとCotabbyの提供元がそう述べています）。個人のメールや文書で使う前に、アプリのデータと権限に関する説明を読んでください。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。' },
