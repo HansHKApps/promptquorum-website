@@ -1,0 +1,146 @@
+import type { ListCopy, ListSpec } from '../list-spec'
+import { copy as de } from './best-local-ai-resume-builders/de'
+import { copy as fr } from './best-local-ai-resume-builders/fr'
+import { copy as ja } from './best-local-ai-resume-builders/ja'
+import { copy as zh } from './best-local-ai-resume-builders/zh'
+import { copy as es } from './best-local-ai-resume-builders/es'
+import { copy as pt } from './best-local-ai-resume-builders/pt'
+import { copy as ar } from './best-local-ai-resume-builders/ar'
+import { copy as ko } from './best-local-ai-resume-builders/ko'
+
+// Resume builders (2027-01-02, owner request). Question answered: "which local AI resume builder do I pick?"
+// To add a tool: add a pick in all 9 copies, add its slug to roundup.include, move the count (3) up, regenerate.
+export const en: ListCopy = {
+  title: 'Best Local AI Resume Builders: 3 Picks for Writing and Tailoring',
+  seoTitle: 'Best Local AI Resume Builders: 3 Picks With Ollama',
+  metaDescription: 'Build and tailor your resume with a local model: Reactive Resume, Resume Matcher and Dossier compared by use, platforms, licence and data flow.',
+  twitterDescription: 'Three free resume builders that work with a local model through Ollama, and which one to pick.',
+  intro: 'Pick {app:reactive-resume} to design and write a resume, {app:resume-matcher} to tailor it to each job ad, and {app:dossier} to run a whole job search in one place. All three are free, open source and can use a model on your own computer through Ollama. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} resume builders in our directory.',
+  audience: 'Job seekers who want AI help with a resume or cover letter and want to keep the text on their own computer',
+  readTime: '6 min read',
+  primaryTerm: 'local AI resume builder',
+  targetKeywords: ['local ai resume builder', 'resume builder ollama', 'self-hosted resume builder', 'open source ai resume builder', 'free ai resume builder no cloud', 'local llm resume tailoring', 'offline resume builder'],
+  leadAnswerBlock: '**The best local AI resume builder for most people is Reactive Resume for writing and design. Pick Resume Matcher to tailor one master resume to each job ad, and Dossier to keep tailoring, cover letters and application tracking together.**',
+  quickAnswer: {
+    question: 'What is the best local AI resume builder?',
+    answer: 'Reactive Resume is our pick for building the resume itself, with templates and PDF or Word export. Resume Matcher is the pick for tailoring it to a job ad, and Dossier for managing a whole job search. Each can use a local model through Ollama.',
+    bullets: [
+      'Write and design a resume: Reactive Resume (free, MIT; online, iOS, Android or self-hosted).',
+      'Tailor it to each job ad: Resume Matcher (free, Apache-2.0; you run it yourself).',
+      'Run a job search: Dossier (free, AGPL-3.0; Windows, Linux or self-hosted).',
+      'To keep the text on your machine, self-host and connect a local model.',
+    ],
+  },
+  tldr: {
+    title: 'TL;DR',
+    one: 'Reactive Resume builds the resume, Resume Matcher tailors it to a job ad and Dossier manages the whole search; all three can use a local model.',
+    plain: 'A local AI resume builder helps you write or adapt a resume with a language model that runs on your own computer, so the text need not go to a cloud AI service. That holds only when you run the app yourself and connect a local model.',
+    items: [
+      'Writing, templates and export: {app:reactive-resume}.',
+      'One master resume, one tailored copy per job ad: {app:resume-matcher}.',
+      'Tailored documents plus application tracking: {app:dossier}.',
+      'With a cloud provider, your resume text is sent to that provider.',
+    ],
+  },
+  which: {
+    title: 'Which Resume Builder for Which Job',
+    text: '**Pick by the task that takes you the most time.** Each line names the app to try first.',
+    items: [
+      '**Making a good-looking resume from scratch:** {app:reactive-resume}.',
+      '**Adapting an existing resume to many job ads:** {app:resume-matcher}.',
+      '**Keeping postings, documents and application status together:** {app:dossier}.',
+      '**Working in a browser or on a phone without a server:** {app:reactive-resume} has a hosted service; it stores your documents on the operator’s servers.',
+    ],
+  },
+  picks: [
+    {
+      slug: 'reactive-resume',
+      role: 'Resume and Cover-Letter Builder With Templates',
+      bestFor: 'Writing and designing the resume',
+      why: '**Reactive Resume is a free, MIT-licensed builder for resumes and cover letters.** Its [README](https://github.com/reactive-resume/reactive-resume) lists live PDF preview, 18 templates, PDF, Word, Markdown and JSON export, job-posting keyword checks and an application tracker. The AI assistant is optional and can use Ollama or another provider you connect.',
+      skip: 'Skip it if you want AI built in: you connect a model yourself. For local use, self-host it, because the [privacy policy](https://docs.rxresu.me/legal/privacy-policy) (read 23 December 2026) describes a hosted service that stores your account and documents.',
+    },
+    {
+      slug: 'resume-matcher',
+      role: 'Tailoring One Resume to Each Job Ad',
+      bestFor: 'Tailoring to many job ads',
+      why: '**Resume Matcher rewrites a copy of your master resume for each job you apply to.** It also writes cover letters and exports PDF, according to its [repository](https://github.com/srbhr/Resume-Matcher). The [1.4.0 release notes](https://github.com/srbhr/Resume-Matcher/releases/tag/v1.4.0) describe a fact check that drops a rewrite which adds or loses a number, name, tool or skill.',
+      skip: 'Skip it if you do not want to use Docker or run from source. According to the [maker’s article](https://resumematcher.fyi/blog/local-ai-resume-tailoring-ollama/) (read 2 January 2027), resume content is stored unencrypted on your machine, and a cloud provider receives the whole resume including contact details.',
+    },
+    {
+      slug: 'dossier',
+      role: 'Job Search Workspace With Tailored Documents',
+      bestFor: 'Running a whole job search',
+      why: '**Dossier drafts tailored resumes and cover letters and tracks your applications.** According to the [project](https://github.com/AienTech/dossier), it shows which requirements of a posting your profile covers and drafts only from facts in your profile. It works with Ollama or LM Studio.',
+      skip: 'Skip it if you need a Mac desktop app or a non-English interface: the desktop app is for Windows and Linux. With a hosted model, [resume import sends the whole file text](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) to it.',
+    },
+  ],
+  table: { title: 'Comparison of the 3 Picks', text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.' },
+  how: {
+    title: 'How to Choose',
+    items: [
+      '**Decide where the text may go.** For a fully local setup, run the app yourself and connect Ollama or another local server.',
+      '**Check your computer.** The [Dossier provider guide](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) suggests a 7B model with about 6 GB of memory and calls its suggestions not yet benchmarked.',
+      '**Check the export format you need.** Some application forms ask for Word, not PDF.',
+      '**Read every AI edit.** Check dates, employers, numbers and skills before you send anything.',
+    ],
+  },
+  all: { title: 'All Resume Builders in the Directory', text: 'The table lists all {N} resume builders with a PromptQuorum review, in alphabetical order.' },
+  method: {
+    title: 'How We Chose',
+    content: [
+      'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there.',
+      'The picks follow each maker’s website, README or documentation, and are chosen by the task each app is built for. PromptQuorum did not install or test these apps, so it makes no claim about writing quality, hiring-software results or speed.',
+      'An app is only listed with its own PromptQuorum review. The picks are not ranked against each other.',
+    ],
+  },
+  mistakes: {
+    title: 'Common Mistakes',
+    items: [
+      '**Thinking a free app means a local model.** The model you connect decides where your text goes.',
+      '**Sending AI text unread.** A model can add skills or numbers that are not true.',
+      '**Putting a self-hosted tool on the open internet.** Resume Matcher has no login, according to its [1.4.0 notes](https://github.com/srbhr/Resume-Matcher/releases/tag/v1.4.0); keep it on your own machine.',
+    ],
+  },
+  faq: {
+    title: 'Frequently Asked Questions',
+    faqs: [
+      { q: 'What is the best local AI resume builder?', a: 'Reactive Resume for building and designing the resume, Resume Matcher for tailoring it to job ads and Dossier for managing a job search. The choice depends on which of these tasks you need most.' },
+      { q: 'Can I write a resume with AI without uploading it to a cloud?', a: 'Yes. Run one of these apps on your own computer or server and connect a local model such as one served by Ollama. If you choose a cloud provider or a hosted service, your text leaves your computer.' },
+      { q: 'Are these resume builders free?', a: 'All three are listed as free and open source. Hosting a server or using a paid AI provider can cost money.' },
+      { q: 'Which local model do I need?', a: 'Resume Matcher’s maker lists Llama 3.2 as one Ollama option, and Dossier’s provider guide suggests qwen2.5:7b with about 6 GB of memory. Neither is a tested minimum from PromptQuorum.' },
+      { q: 'Will an AI resume builder get me past hiring software?', a: 'No tool can promise that. Keyword checks show gaps between your resume and a job ad; the decision stays with the employer.' },
+    ],
+  },
+  sources: {
+    title: 'Sources',
+    items: [
+      '[Reactive Resume README](https://github.com/reactive-resume/reactive-resume): features, licence and AI providers.',
+      '[Resume Matcher repository](https://github.com/srbhr/Resume-Matcher): features, setup and licence.',
+      '[Dossier repository](https://github.com/AienTech/dossier): features, platforms and privacy notes.',
+    ],
+  },
+  related: {
+    title: 'Related Reading',
+    items: [
+      '[Local AI Writing, Email and Document Tools Compared](/power-local-llm/local-ai-writing-document-apps-compared): feature table for writing tools.',
+      '[Reactive Resume review](/power-local-llm/reactive-resume-review): setup, privacy and limits.',
+      '[Resume Matcher review](/power-local-llm/resume-matcher-review): data flow and setup.',
+      '[Dossier review](/power-local-llm/dossier-review): what to check before installing.',
+    ],
+  },
+  breadcrumbHome: 'Home',
+  aboutTerms: ['Resume builder', 'Local AI', 'Ollama'],
+  labels: { facts: 'Facts from the app record', price: 'Price', platforms: 'Platforms', licence: 'Licence', runs: 'Runs', lastUpdate: 'Last update', notDated: 'no dated update recorded', readReview: 'Read the review', selfHosted: 'Self-hosted', quietWarning: 'This app has had no update since {date}, so it may be unmaintained; check before relying on it.', colApp: 'App', colBestFor: 'Best for' },
+}
+
+export const spec: ListSpec = {
+  slug: 'best-local-ai-resume-builders',
+  theme: 'Productivity & Knowledge Tools',
+  publishDate: '2027-01-02',
+  nextRefreshDue: '2027-07-02',
+  hero: true,
+  roundup: { cats: [], include: ['reactive-resume', 'resume-matcher', 'dossier'] },
+  guideSlug: 'local-ai-writing-document-apps-compared',
+  copy: { en, de, fr, ja, zh, es, pt, ar, ko },
+}
