@@ -11,9 +11,41 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fx-review",
+        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
+        "url": "/power-local-llm/fx-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kagent-review",
+        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
+        "url": "/power-local-llm/kagent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opensre-review",
+        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
+        "url": "/power-local-llm/opensre-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "synapseorch-review",
+        "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
+        "url": "/power-local-llm/synapseorch-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -48,41 +80,9 @@
         "url": "/power-local-llm/timesheetme-review",
         "dateModified": "2026-12-29",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cline vs Grok Build (Cursor) vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-rag-tools",
-        "title": "Best Local RAG Tools: 10 Picks for Chat Apps, Frameworks and Vector Databases",
-        "url": "/local-llms/best-local-rag-tools",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-free-open-source-local-ai-apps",
-        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
-        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 952,
+    "totalCount": 964,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "fast-agent-review",
+        "title": "fast-agent Review: One Command to an Agent on llama.cpp",
+        "url": "/power-local-llm/fast-agent-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants",
-        "title": "Best Local AI Code Assistants: 8 Picks for VS Code, JetBrains and More",
-        "url": "/power-local-llm/best-local-ai-code-assistants",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 393,
+    "totalCount": 395,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 266,
+    "totalCount": 267,
     "capped": true
   },
   "LocalAI": {
@@ -598,7 +598,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 46,
+    "totalCount": 48,
     "capped": true
   },
   "ExLlamaV2": {
@@ -3639,6 +3639,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "paritok-review",
+        "title": "Paritok Review: Smaller Coding-Agent Context, Run Locally",
+        "url": "/power-local-llm/paritok-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "aiden-review",
         "title": "Aiden Review: Install aiden-runtime, Not npm aiden",
         "url": "/power-local-llm/aiden-review",
@@ -3676,17 +3684,9 @@
         "url": "/power-local-llm/little-coder-review",
         "dateModified": "2026-12-14",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atomic-agent-review",
-        "title": "Atomic Agent Review: Local AI Agent CLI, Free & MIT-Licensed",
-        "url": "/power-local-llm/atomic-agent-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "Cursor (local mode)": {
@@ -4982,7 +4982,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 56,
+    "totalCount": 57,
     "capped": true
   },
   "CrewAI": {
@@ -5902,7 +5902,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "OpenHuman": {
@@ -6283,9 +6283,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ai-playground-review",
+        "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
+        "url": "/power-local-llm/ai-playground-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
@@ -6336,25 +6352,9 @@
         "url": "/power-local-llm/refto-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "transcribeit-review",
-        "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
-        "url": "/power-local-llm/transcribeit-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vocal2midi-review",
-        "title": "Vocal2Midi Review: Turn Recorded Singing Into MIDI With Lyrics",
-        "url": "/power-local-llm/vocal2midi-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 604,
+    "totalCount": 606,
     "capped": true
   },
   "Piper TTS": {
@@ -8352,7 +8352,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "ComfyUI": {
@@ -8438,7 +8438,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -8725,6 +8725,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sdnext-review",
+        "title": "SD.Next Review: Image and Video Generation on Many GPUs",
+        "url": "/power-local-llm/sdnext-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "mold-review",
         "title": "Mold Review: Free Local Image and Video Generator",
         "url": "/power-local-llm/mold-review",
@@ -8738,17 +8746,9 @@
         "url": "/power-local-llm/amuse-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-image-generation-vs-cloud",
-        "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
-        "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Real-ESRGAN": {
@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 117,
+    "totalCount": 119,
     "capped": true
   },
   "MaxKB": {
@@ -10970,7 +10970,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "Docker Model Runner": {
@@ -13078,7 +13078,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 159,
+    "totalCount": 161,
     "capped": true
   },
   "FluidVoice": {
@@ -14040,6 +14040,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "paritok-review",
+        "title": "Paritok Review: Smaller Coding-Agent Context, Run Locally",
+        "url": "/power-local-llm/paritok-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "70b-models-consumer-hardware",
         "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
@@ -14056,7 +14064,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "LLM Vision": {
@@ -14709,6 +14717,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "laminar-review",
+        "title": "Laminar Review: Trace AI Agents on Your Own Servers",
+        "url": "/power-local-llm/laminar-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agents-compared",
         "title": "Local AI Agents Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-agents-compared",
@@ -14746,17 +14762,9 @@
         "url": "/power-local-llm/enconvo-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openwork-review",
-        "title": "OpenWork Review: Open-Source Desktop AI Agent for Your Files",
-        "url": "/power-local-llm/openwork-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Nanobrowser": {
@@ -15794,7 +15802,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 213,
+    "totalCount": 214,
     "capped": true
   },
   "DoodleNote": {
@@ -20129,6 +20137,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agency-orchestrator-review",
+        "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
+        "url": "/power-local-llm/agency-orchestrator-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "agentfield-review",
+        "title": "AgentField Review: AI Agents as Services With Signed Records",
+        "url": "/power-local-llm/agentfield-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -20140,6 +20164,14 @@
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sdnext-review",
+        "title": "SD.Next Review: Image and Video Generation on Many GPUs",
+        "url": "/power-local-llm/sdnext-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
@@ -20166,33 +20198,9 @@
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "inboxly-review",
-        "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
-        "url": "/power-local-llm/inboxly-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-transcriber-review",
-        "title": "Local Transcriber Review: Free Open Source With a Glossary",
-        "url": "/power-local-llm/local-transcriber-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 634,
+    "totalCount": 637,
     "capped": true
   },
   "Qdrant": {
@@ -26601,6 +26609,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swanlab-review",
+        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
+        "url": "/power-local-llm/swanlab-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agent-memory-compared",
         "title": "Local AI Agent Memory Compared: Kinds, Storage and Licences",
         "url": "/power-local-llm/local-ai-agent-memory-compared",
@@ -26654,17 +26670,9 @@
         "url": "/power-local-llm/hermes-agent-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "llama-factory-review",
-        "title": "LLaMA-Factory Review: Fine-Tune 100+ LLMs via Web UI",
-        "url": "/power-local-llm/llama-factory-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Grist": {
@@ -28965,6 +28973,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tecadrisebot-review",
         "title": "TecAdRiseBot Review: Free Windows Agent Desktop, Cursor or BYOK",
         "url": "/power-local-llm/tecadrisebot-review",
@@ -28972,7 +28988,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Stirling PDF": {
@@ -38609,6 +38625,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swanlab-review",
+        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
+        "url": "/power-local-llm/swanlab-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "appfl-review",
         "title": "APPFL Privacy: the Basic Sample Has DP and SSL Off",
         "url": "/power-local-llm/appfl-review",
@@ -38624,7 +38648,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Promptfoo": {
@@ -42635,6 +42659,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "areno-review",
+        "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
+        "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-raspberry-pi",
         "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
         "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
@@ -42696,17 +42728,9 @@
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-terminal-coding-agents-compared",
-        "title": "Local AI Terminal Coding Agents Compared: Kinds, Platforms and Licences",
-        "url": "/power-local-llm/local-ai-terminal-coding-agents-compared",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 216,
+    "totalCount": 220,
     "capped": true
   },
   "DeerFlow": {
@@ -45377,22 +45401,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "camera-ui-review",
-        "title": "camera.ui Review: Free On-Device Detection for IP Cameras",
-        "url": "/power-local-llm/camera-ui-review",
-        "dateModified": "2026-12-25",
+        "slug": "ai-playground-review",
+        "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
+        "url": "/power-local-llm/ai-playground-review",
+        "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "keystone-review",
-        "title": "Keystone Review: Free Virtual AI Key for UniFi Protect",
-        "url": "/power-local-llm/keystone-review",
-        "dateModified": "2026-12-25",
+        "slug": "sdnext-review",
+        "title": "SD.Next Review: Image and Video Generation on Many GPUs",
+        "url": "/power-local-llm/sdnext-review",
+        "dateModified": "2027-01-02",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 18,
     "capped": true
   },
   "Orkas": {
@@ -46467,9 +46491,33 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agent-qa-review",
+        "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
+        "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "geti-review",
+        "title": "Geti Review: Train Computer Vision Models on Your Own PC",
+        "url": "/power-local-llm/geti-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-studio-review",
         "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
         "url": "/power-local-llm/local-studio-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "okf-agent-memory-review",
+        "title": "OKF Agent Memory Review: Find the Rules for Any Source File",
+        "url": "/power-local-llm/okf-agent-memory-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
@@ -46483,46 +46531,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swanlab-review",
+        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
+        "url": "/power-local-llm/swanlab-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agent-safehouse-review",
         "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
         "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ai-go-review",
-        "title": "AI:GO Review: Split Big Models Across Your Macs",
-        "url": "/power-local-llm/ai-go-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
-        "url": "/power-local-llm/best-local-chat-with-documents-apps",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 405,
+    "totalCount": 409,
     "capped": true
   },
   "AutoRAG": {
@@ -49639,6 +49663,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "escriptorium-review",
+        "title": "eScriptorium Review: Train Models on Historical Manuscripts",
+        "url": "/power-local-llm/escriptorium-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-windows",
         "title": "Best Local LLM Inference Engines for Windows: 8 Picks by GPU and NPU",
         "url": "/power-local-llm/best-local-inference-engines-for-windows",
@@ -49654,7 +49686,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Kronk": {
@@ -51227,78 +51259,78 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "huiyi-review",
-        "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
-        "url": "/power-local-llm/huiyi-review",
+        "slug": "agency-orchestrator-review",
+        "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
+        "url": "/power-local-llm/agency-orchestrator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-studio-review",
-        "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
-        "url": "/power-local-llm/local-studio-review",
+        "slug": "agent-qa-review",
+        "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
+        "url": "/power-local-llm/agent-qa-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "ostt-review",
-        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
-        "url": "/power-local-llm/ostt-review",
+        "slug": "agentfield-review",
+        "title": "AgentField Review: AI Agents as Services With Signed Records",
+        "url": "/power-local-llm/agentfield-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "resume-matcher-review",
-        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
-        "url": "/power-local-llm/resume-matcher-review",
+        "slug": "ai-playground-review",
+        "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
+        "url": "/power-local-llm/ai-playground-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "agent-safehouse-review",
-        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
-        "url": "/power-local-llm/agent-safehouse-review",
-        "dateModified": "2027-01-01",
+        "slug": "archestra-review",
+        "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
+        "url": "/power-local-llm/archestra-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "ai-go-review",
-        "title": "AI:GO Review: Split Big Models Across Your Macs",
-        "url": "/power-local-llm/ai-go-review",
-        "dateModified": "2027-01-01",
+        "slug": "areno-review",
+        "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
+        "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
+        "slug": "baml-review",
+        "title": "BAML Review: Typed AI Functions That Work With Local Models",
+        "url": "/power-local-llm/baml-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
+        "slug": "darkmoon-review",
+        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
+        "url": "/power-local-llm/darkmoon-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "caretaky-review",
-        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
-        "url": "/power-local-llm/caretaky-review",
-        "dateModified": "2027-01-01",
+        "slug": "dstack-review",
+        "title": "dstack Review: Serve Models on Your Own GPU Servers",
+        "url": "/power-local-llm/dstack-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       }
     ],
-    "totalCount": 1094,
+    "totalCount": 1124,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -51733,6 +51765,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "baml-review",
+        "title": "BAML Review: Typed AI Functions That Work With Local Models",
+        "url": "/power-local-llm/baml-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alpaca-review",
         "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
         "url": "/power-local-llm/alpaca-review",
@@ -51764,7 +51804,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "lilbee": {
@@ -56359,6 +56399,618 @@
         "title": "X-AnyLabeling Review: YOLO and SAM Draft Your Labels for You",
         "url": "/power-local-llm/x-anylabeling-review",
         "dateModified": "2027-01-01",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SD.Next": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sdnext-review",
+        "title": "SD.Next Review: Image and Video Generation on Many GPUs",
+        "url": "/power-local-llm/sdnext-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: One Model Folder, Many UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "automatic1111-review",
+        "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
+        "url": "/power-local-llm/automatic1111-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "front-porch-ai-review",
+        "title": "Front Porch AI Review: Local Characters That Remember",
+        "url": "/power-local-llm/front-porch-ai-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 5,
+    "capped": false
+  },
+  "Paritok": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "paritok-review",
+        "title": "Paritok Review: Smaller Coding-Agent Context, Run Locally",
+        "url": "/power-local-llm/paritok-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Wigolo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "wigolo-review",
+        "title": "Wigolo Review: Web Search for AI Agents Without API Keys",
+        "url": "/power-local-llm/wigolo-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "AgentField": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "agentfield-review",
+        "title": "AgentField Review: AI Agents as Services With Signed Records",
+        "url": "/power-local-llm/agentfield-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Laminar": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "laminar-review",
+        "title": "Laminar Review: Trace AI Agents on Your Own Servers",
+        "url": "/power-local-llm/laminar-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ai-playground-review",
+        "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
+        "url": "/power-local-llm/ai-playground-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "AReno": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "areno-review",
+        "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
+        "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "fast-agent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fast-agent-review",
+        "title": "fast-agent Review: One Command to an Agent on llama.cpp",
+        "url": "/power-local-llm/fast-agent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OKF Agent Memory": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "okf-agent-memory-review",
+        "title": "OKF Agent Memory Review: Find the Rules for Any Source File",
+        "url": "/power-local-llm/okf-agent-memory-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "OpenSRE": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "opensre-review",
+        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
+        "url": "/power-local-llm/opensre-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "SynapseOrch": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "synapseorch-review",
+        "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
+        "url": "/power-local-llm/synapseorch-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "AI Playground": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ai-playground-review",
+        "title": "AI Playground Review: Local Images, Video and Chat on Your Intel PC",
+        "url": "/power-local-llm/ai-playground-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "FastSurfer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fastsurfer-review",
+        "title": "FastSurfer Review: FreeSurfer-Compatible Brain MRI Analysis for Research",
+        "url": "/power-local-llm/fastsurfer-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "fx (Vercel Labs)": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fx-review",
+        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
+        "url": "/power-local-llm/fx-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "MCPJam Inspector": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "mcpjam-review",
+        "title": "MCPJam Inspector Review: Test One MCP Server the Way Many Clients See It",
+        "url": "/power-local-llm/mcpjam-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Reef": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "reef-review",
+        "title": "Reef Review: Agents That Learn From Feedback, With or Without a GPU",
+        "url": "/power-local-llm/reef-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Agent QA": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "agent-qa-review",
+        "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
+        "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Archestra": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "archestra-review",
+        "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
+        "url": "/power-local-llm/archestra-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Elephas": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "elephas-review",
+        "title": "Elephas Review: Private Document Answers With Page Citations",
+        "url": "/power-local-llm/elephas-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "sandboxd": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sandboxd-review",
+        "title": "sandboxd Review: Self-Hosted AI Agents That Build Apps on Your Machine",
+        "url": "/power-local-llm/sandboxd-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "ZINC": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "zinc-review",
+        "title": "ZINC Review: One Binary to Run Large Local Models on AMD Radeon",
+        "url": "/power-local-llm/zinc-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Darkmoon": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "darkmoon-review",
+        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
+        "url": "/power-local-llm/darkmoon-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "dstack": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dstack-review",
+        "title": "dstack Review: Serve Models on Your Own GPU Servers",
+        "url": "/power-local-llm/dstack-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Geti": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "geti-review",
+        "title": "Geti Review: Train Computer Vision Models on Your Own PC",
+        "url": "/power-local-llm/geti-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "kagent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kagent-review",
+        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
+        "url": "/power-local-llm/kagent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Versus Incident": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "versus-incident-review",
+        "title": "Versus Incident Review: Self-Hosted AI SRE Agent",
+        "url": "/power-local-llm/versus-incident-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Agency Orchestrator": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "agency-orchestrator-review",
+        "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
+        "url": "/power-local-llm/agency-orchestrator-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "BAML": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "baml-review",
+        "title": "BAML Review: Typed AI Functions That Work With Local Models",
+        "url": "/power-local-llm/baml-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "eScriptorium": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "escriptorium-review",
+        "title": "eScriptorium Review: Train Models on Historical Manuscripts",
+        "url": "/power-local-llm/escriptorium-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kraken-review",
+        "title": "Kraken OCR Review: Trainable OCR for Historical Scripts",
+        "url": "/power-local-llm/kraken-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Google AI Edge Eloquent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "google-ai-edge-eloquent-review",
+        "title": "Google AI Edge Eloquent Review: Free On-Device Dictation",
+        "url": "/power-local-llm/google-ai-edge-eloquent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SwanLab": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "swanlab-review",
+        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
+        "url": "/power-local-llm/swanlab-review",
+        "dateModified": "2027-01-02",
         "tier": "about"
       }
     ],
