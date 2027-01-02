@@ -2,7 +2,7 @@
 // Added 2026-12-20. Facts read 2026-12-20 from github.com/LibrePhotos/librephotos (README, GitHub API, Releases v1.9.0) and docs.librephotos.com (download, Windows / Mac / Linux / single-container install pages, offline setup, error reporting, desktop privacy policy). Not hands-on tested by PromptQuorum.
 // locality local: models (InsightFace, OpenCLIP, LFM2.5-VL, PP-OCRv6) run on your own computer or server through ONNX Runtime; the docs say photos are not uploaded. Optional/default outbound: first-run model downloads (Hugging Face, GitHub), map tiles from cdn.photoprism.app (default map style), optional online geocoding providers.
 // HQ: no flag (not clear). Docs site has no privacy, imprint, terms, about or contact page for the server (404); the only privacy policy covers the separate LibrePhotos Viewer desktop app and names no country. Maintainer's GitHub profile shows a city, which is not a primary-source company statement and is not used.
-// Stale warning OFF: last push 2026-12-20, latest release 1.9.0 (2026-12-17).
+// Stale warning OFF: last push 2026-12-31 (checked 2027-01-01), latest release 1.9.0 (2026-12-17).
 
 import type { ToolRecord } from './types'
 
@@ -29,7 +29,7 @@ export const app: ToolRecord = {
   installEvidence: 'GitHub Releases 1.9.0 and docs.librephotos.com/download checked 2026-12-20: LibrePhotos-Setup.exe (Windows 10/11, no admin rights, installer not signed yet) and LibrePhotos-Server-macos-arm64.dmg (Apple silicon, macOS 14+) as drag-to-Applications installers. Linux is one pasted command (curl ... install-linux.sh | sh); Docker is a separate single-container route.',
   // Verified 2026-12-20 against the README (Machine Learning, API Documentation) and docs: text in photos is read by PP-OCRv6; Swagger/ReDoc API documented.
   compare: { ocr: true, apiServer: true },
-  lastUpstreamUpdate: '2026-12-20',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/LibrePhotos/librephotos',
   pqReview: { date: '2026-12-20', version: '1.9.0', versionSourceUrl: 'https://github.com/LibrePhotos/librephotos/releases' },
   tagline: {

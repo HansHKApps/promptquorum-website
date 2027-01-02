@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI용 워크플로 빌더 추천 8선: 작업 자동화',
-  seoTitle: '로컬 AI용 워크플로 빌더 추천 8선: 작업 자동화',
-  metaDescription: '로컬 AI용 워크플로 빌더 8가지: n8n, Dify, Langflow, Activepieces, Sim, Kestra 등의 가격, 플랫폼, 라이선스, 로컬 모델 연결을 비교합니다.',
-  twitterDescription: '로컬 AI에는 어떤 워크플로 빌더를 골라야 할까요? 용도와 실행 방식에 따라 고른 앱 8개를 가격, 플랫폼, 라이선스, 로컬 모델 연결 방식과 함께 소개합니다.',
-  intro: '직접 호스팅하는 모델과 워크플로 빌더로 작업을 자동화하는 방법은 대체로 다음 앱 8개로 정리됩니다: {app:n8n}, {app:dify}, {app:langflow}, {app:activepieces}, {app:sim}, {app:kestra}, {app:nodetool}, {app:self-hosted-ai-starter-kit}. 이 목록은 작업에 맞는 앱, 실행 위치, 모델 연결 방식을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 맨 아래 표에는 워크플로·노드 빌더 태그가 붙은 앱 {N}개가 모두 있습니다.',
+  title: '로컬 AI용 워크플로 빌더 추천 10선: 작업 자동화',
+  seoTitle: '로컬 AI용 워크플로 빌더 추천 10선: 작업 자동화',
+  metaDescription: '로컬 AI용 워크플로 빌더 10가지: n8n, Dify, Langflow, Activepieces, Sim, Kestra 등의 가격, 플랫폼, 라이선스, 로컬 모델 연결을 비교합니다.',
+  twitterDescription: '로컬 AI에는 어떤 워크플로 빌더를 골라야 할까요? 용도와 실행 방식에 따라 고른 앱 10개를 가격, 플랫폼, 라이선스, 로컬 모델 연결 방식과 함께 소개합니다.',
+  intro: '직접 호스팅하는 모델과 워크플로 빌더로 작업을 자동화하는 방법은 대체로 다음 앱 10개로 정리됩니다: {app:synapseorch}, {app:agency-orchestrator}, {app:n8n}, {app:dify}, {app:langflow}, {app:activepieces}, {app:sim}, {app:kestra}, {app:nodetool}, {app:self-hosted-ai-starter-kit}. 이 목록은 작업에 맞는 앱, 실행 위치, 모델 연결 방식을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 맨 아래 표에는 워크플로·노드 빌더 태그가 붙은 앱 {N}개가 모두 있습니다.',
   audience: '시각적이거나 노드 기반인 워크플로와 직접 호스팅하는 모델로 작업을 자동화하려 하며, 각 빌더가 어떻게 실행되고 무엇에 연결되는지 알고 싶은 사람',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI 워크플로 빌더',
@@ -18,12 +18,12 @@ export const copy: ListCopy = {
       '앱 사이의 자동화: n8n(프리미엄, 페어코드 라이선스) 또는 Activepieces(프리미엄, 코어는 MIT).',
       '문서에 질문하는 AI 앱: Dify(프리미엄, 추가 조건이 붙은 Apache 2.0). Python으로 쓰는 시각적 흐름: Langflow(무료, MIT).',
       '채팅으로 설명하는 에이전트 워크플로: Sim(프리미엄, Apache-2.0). YAML 파이프라인: Kestra(프리미엄, Apache-2.0).',
-      '데스크톱 앱: NodeTool(무료, AGPL-3.0). 바로 쓸 수 있는 로컬 구성: AI Starter Kit(무료, Apache-2.0).',
+      '데스크톱 앱: NodeTool(무료, AGPL-3.0). 바로 쓸 수 있는 로컬 구성: AI Starter Kit(무료, Apache-2.0). 설명문에서 만들고 승인 단계를 두는 SynapseOrch(프리미엄, AGPL-3.0). AI 역할 팀은 Agency Orchestrator(무료, Apache-2.0).',
     ],
   },
   tldr: {
     title: '핵심 내용',
-    one: '자동화하는 작업과 실행 방식으로 고른 워크플로 빌더 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '자동화하는 작업과 실행 방식으로 고른 워크플로 빌더 10개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '워크플로 빌더는 트리거, 모델 호출, 동작 같은 단계를 코드 대신 편집기에서 이어 붙입니다. “로컬”은 빌더를 내 컴퓨터나 서버에서 실행하고, 모델 단계가 직접 호스팅하는 모델을 가리키게 할 수 있다는 뜻입니다. 대부분 하이브리드라 온라인 서비스도 호출할 수 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '업무 앱 사이의 자동화: {app:n8n} 또는 {app:activepieces}.',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'YAML 파이프라인과 예약 작업: {app:kestra}. Mac, Windows, Linux용 데스크톱 앱: {app:nodetool}.',
       '바로 쓸 수 있는 로컬 구성: {app:self-hosted-ai-starter-kit}. n8n, Ollama, Qdrant, PostgreSQL을 Docker로 묶었습니다.',
       '워크플로 빌더는 사용자가 정한 단계를 실행합니다. 단계를 스스로 정하는 것은 에이전트이며 별도 목록이 있습니다.',
+      '설명문에서 만드는 승인 단계 워크플로: {app:synapseorch}.',
+      '한 문장 과제로 AI 역할 팀 구성: {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -45,6 +47,8 @@ export const copy: ListCopy = {
       '**n8n, Ollama, 벡터 데이터베이스를 Docker로 묶은 바로 쓸 수 있는 로컬 구성:** {app:self-hosted-ai-starter-kit}.',
       '**단계를 스스로 정하는 에이전트:** [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents)을 보십시오. **모델에 도구를 주는 서버:** [MCP 서버 목록](/power-local-llm/best-local-mcp-servers)을 보십시오.',
       '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac), [Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows), [오픈소스 도구](/power-local-llm/best-local-ai-workflow-builders-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
+      '**승인을 기다리고 실행마다 지출 한도가 있는 워크플로:** {app:synapseorch}.',
+      '**시각 캔버스에서 여러 AI 역할이 하나의 작업 처리:** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -104,16 +108,30 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kit는 n8n, Ollama, Qdrant, PostgreSQL을 묶은, n8n 제공의 무료 Docker Compose 템플릿입니다.** [README](https://github.com/n8n-io/self-hosted-ai-starter-kit)는 Apache-2.0 라이선스이고, Nvidia GPU, Linux의 AMD GPU, CPU용 Compose 프로필을 제시하며, Mac에서는 스택이 GPU 접근 없이 실행되므로 대신 Ollama를 네이티브로 실행할 수 있다고 설명합니다. 포함된 n8n에는 위에서 설명한 라이선스가 적용됩니다.',
       skip: '운영 환경이 필요하면 건너뛰십시오. README에 따르면 이 키트는 운영 환경에 맞게 완전히 최적화되어 있지 않고 개념 증명 프로젝트용이며, 시작하기 전에 .env 파일의 기본 비밀 값과 비밀번호를 바꿔야 합니다.',
     },
+    {
+      slug: 'synapseorch',
+      role: '승인 단계를 갖춘 자체 호스팅 워크플로',
+      bestFor: '승인과 비용 한도가 있는 에이전트 워크플로',
+      why: '**SynapseOrch는 자체 호스팅 워크플로·에이전트 빌더이며, [README](https://github.com/synapseorch-ai/synapse-ai)에 따르면 일상어 설명을 단계로 바꾸고 승인할 지점을 표시한 뒤 승인한 경로대로 실행합니다.** 캔버스에 워크플로를 직접 그릴 수도 있고, 실행마다 지출 한도를 정하며 Ollama나 자체 모델 키를 쓸 수 있습니다. 엔진은 AGPL-3.0이며 자체 호스팅은 무료이고, 개발사는 무료 및 유료 요금제가 있는 호스팅 클라우드도 판매합니다.',
+      skip: '작은 로컬 모델만으로 설명문에서 워크플로를 만들고 싶다면 맞지 않습니다. README는 아직 잘 동작하지 않는다고 말합니다. Docker 명령은 모든 네트워크 인터페이스에 웹 포트를 공개하고 Docker 소켓을 마운트하므로, 복사하기 전에 두 줄을 확인하십시오.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '한 문장 과제로 구성하는 AI 역할 팀',
+      bestFor: '캔버스에서 쓰는 준비된 역할 팀',
+      why: '**Agency Orchestrator는 Apache-2.0 라이선스의 무료 도구이며, [README](https://github.com/jnMetaCode/agency-orchestrator)에 따르면 한 문장 과제를 AI 역할 워크플로로 바꾸고 시각 캔버스에서 진행을 보며 편집할 수 있습니다.** macOS, Windows, Linux용 데스크톱 설치 파일, npm 명령, Docker 이미지를 제공하며 Ollama나 호스팅 제공업체와 함께 씁니다. 중요한 단계는 승인을 기다리게 할 수 있습니다.',
+      skip: '작은 로컬 모델만 있거나 서명된 Windows 빌드가 필요하다면 맞지 않습니다. 개발사는 8B 안팎의 모델이 단일 호출보다 못할 수 있다고 밝히며, Windows 릴리스는 서명되지 않았습니다. Docker 이미지에는 로그인이 없으므로 신뢰할 수 있는 네트워크에서만 쓰십시오.',
+    },
   ],
   table: {
-    title: '추천 8선 비교',
+    title: '추천 10선 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '고르는 방법',
     items: [
       '**작업부터 정하십시오.** 업무 앱 사이의 자동화({app:n8n}, {app:activepieces}, {app:kestra}), 문서와 에이전트를 쓰는 AI 앱({app:dify}, {app:langflow}, {app:sim}), 데스크톱 스튜디오({app:nodetool})는 서로 다른 작업이며, 각 추천의 줄에 어떤 용도로 만들어졌는지 적혀 있습니다.',
-      '**실행 방식을 정하십시오.** 대부분의 추천은 서버나 Docker에서 실행되므로 업데이트와 보안은 직접 챙겨야 합니다. NodeTool은 데스크톱 앱으로 설치하고, AI Starter Kit는 출발점이 되는 Compose 파일 하나를 줍니다.',
+      '**실행 방식을 정하십시오.** 대부분의 추천은 서버나 Docker에서 실행되므로 업데이트와 보안은 직접 챙겨야 합니다. NodeTool은 데스크톱 앱으로 설치하고, AI Starter Kit는 출발점이 되는 Compose 파일 하나를 줍니다. Agency Orchestrator에도 데스크톱 설치 파일이 있습니다.',
       '**모델 연결 방식을 확인하십시오.** 개발사 문서에서 Ollama 또는 OpenAI 호환 옵션을 찾고, 그다음 “실행 방식” 열을 읽으십시오. 하이브리드 빌더는 호스팅된 모델과 온라인 서비스도 호출할 수 있습니다.',
       '**라이선스를 읽으십시오.** 추천의 라이선스는 MIT와 Apache-2.0부터 페어코드, 추가 조건이 붙은 Apache 2.0, AGPL-3.0까지 다양하며, 조건에 따라 상업적 사용이나 타인을 위한 호스팅이 제한될 수 있으므로 제품을 만들기 전에 읽으십시오.',
       '**업데이트 날짜와 성숙도를 보십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일에, 추천 앱은 이 페이지에도 경고가 붙습니다. AI Starter Kit의 README는 운영 환경용이 아니라고 밝힙니다.',
@@ -147,8 +165,8 @@ export const copy: ListCopy = {
     faqs: [
       { q: '로컬 AI에 가장 좋은 워크플로 빌더는 무엇인가요?', a: '대부분의 경우, 앱 사이의 작업 자동화라면 n8n, 직접 호스팅하는 모델로 만드는 채팅·문서 앱이라면 Dify입니다. Langflow는 Python 사용자, Activepieces와 Kestra는 오픈소스와 YAML 기반 자동화, Sim은 채팅으로 설명하는 에이전트 워크플로, NodeTool은 데스크톱 앱에 맞고, AI Starter Kit는 바로 쓸 수 있는 로컬 구성입니다. 알맞은 선택은 작업, 실행 방식, 받아들일 수 있는 라이선스에 따라 달라집니다.' },
       { q: '워크플로 자동화 도구와 AI 앱 빌더는 무엇이 다른가요?', a: 'n8n, Activepieces, Kestra 같은 워크플로 자동화 도구는 서비스 사이의 트리거와 동작을 잇고, 모델 호출은 여러 단계 중 하나입니다. Dify나 Langflow 같은 AI 앱 빌더는 프롬프트, 문서 질의응답(RAG), 에이전트처럼 모델을 중심에 둡니다. 여러 앱이 둘 다 하기 때문에 경계는 흐릿합니다.' },
-      { q: '이 워크플로 빌더 중 무료이고 오픈소스인 것은 무엇인가요?', a: 'Langflow, NodeTool, AI Starter Kit는 무료로, 나머지 다섯은 프리미엄으로 표시되어 있으므로 어느 부분이 유료인지는 각 리뷰에서 확인하십시오. 개발사 README에 따른 라이선스는 MIT(Langflow), 상업용 엔터프라이즈 기능이 있는 MIT(Activepieces), Apache-2.0(Kestra와 AI Starter Kit), 별도 라이선스의 엔터프라이즈 기능이 있는 Apache-2.0(Sim), AGPL-3.0(NodeTool), 추가 조건이 붙은 Apache 2.0(Dify), Sustainable Use License 아래의 페어코드(n8n)입니다.' },
-      { q: '이 빌더들은 Ollama 같은 로컬 모델을 쓸 수 있나요?', a: '개발사 문서에 따르면 여덟 개 모두 가능합니다. n8n에는 Ollama Chat Model 노드, Dify에는 Ollama 플러그인, Langflow에는 Ollama 컴포넌트가 있고, Sim의 에이전트 블록은 직접 실행하는 모델 서버를 쓸 수 있으며, Kestra의 README는 Ollama를 제공자로 꼽고, NodeTool의 README는 Ollama와 MLX를 꼽으며, AI Starter Kit에는 Ollama가 들어 있습니다. Activepieces는 자체 기본 URL을 지정하는 OpenAI 호환 제공자를 제공합니다. PromptQuorum은 이 연결들을 테스트하지 않았습니다.' },
+      { q: '이 워크플로 빌더 중 무료이고 오픈소스인 것은 무엇인가요?', a: 'Langflow, NodeTool, AI Starter Kit는 무료로, 다른 다섯은 프리미엄으로 표시되어 있으므로 어느 부분이 유료인지는 각 리뷰에서 확인하십시오. 개발사 README에 따른 라이선스는 MIT(Langflow), 상업용 엔터프라이즈 기능이 있는 MIT(Activepieces), Apache-2.0(Kestra와 AI Starter Kit), 별도 라이선스의 엔터프라이즈 기능이 있는 Apache-2.0(Sim), AGPL-3.0(NodeTool), 추가 조건이 붙은 Apache 2.0(Dify), Sustainable Use License 아래의 페어코드(n8n)입니다. 추가된 두 앱 중 SynapseOrch(AGPL-3.0)는 프리미엄, Agency Orchestrator(Apache-2.0)는 무료로 분류됩니다.' },
+      { q: '이 빌더들은 Ollama 같은 로컬 모델을 쓸 수 있나요?', a: '개발사 문서에 따르면 열 개 모두 가능합니다. n8n에는 Ollama Chat Model 노드, Dify에는 Ollama 플러그인, Langflow에는 Ollama 컴포넌트가 있고, Sim의 에이전트 블록은 직접 실행하는 모델 서버를 쓸 수 있으며, Kestra의 README는 Ollama를 제공자로 꼽고, NodeTool의 README는 Ollama와 MLX를 꼽으며, AI Starter Kit에는 Ollama가 들어 있습니다. Activepieces는 자체 기본 URL을 지정하는 OpenAI 호환 제공자를 제공합니다. PromptQuorum은 이 연결들을 테스트하지 않았습니다. SynapseOrch와 Agency Orchestrator도 Ollama를 나열합니다.' },
       { q: '로컬 모델로 만든 워크플로가 내 데이터를 어딘가로 보내나요?', a: '보낼 수 있습니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 빌더는 호스팅된 모델과 온라인 서비스도 쓸 수 있습니다. 외부 앱이나 API를 호출하는 모든 단계는 그곳으로 데이터를 보내므로, 실제 계정을 연결하기 전에 리뷰의 데이터 항목을 읽으십시오.' },
       { q: 'Flowise는 어떤가요?', a: 'Flowise의 [GitHub 페이지](https://github.com/FlowiseAI/Flowise)는 저장소가 소유자에 의해 보관 처리되어 읽기 전용이라고 밝히므로, 추천에도 표에도 넣지 않았습니다. [PromptQuorum 리뷰](/power-local-llm/flowise-ai-visual-workflow-builder-review)가 그 의미를 설명합니다. Dify, Langflow, n8n은 표에 있습니다.' },
       { q: '워크플로 빌더는 AI 에이전트와 같은 것인가요? MCP 서버가 필요한가요?', a: '아닙니다. 워크플로는 사용자가 정한 단계를 실행하고 에이전트는 단계를 스스로 정하지만, 에이전트 단계를 제공하는 빌더도 늘고 있습니다. Activepieces, Kestra, Langflow의 README는 MCP 지원(MCP 서버로 쓰는 pieces, 내장 MCP 서버, MCP 서버로 배포하는 흐름)을 설명하며, 이를 통해 MCP 클라이언트가 흐름을 도구로 호출할 수 있습니다. 에이전트는 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents), MCP 서버는 [MCP 서버 목록](/power-local-llm/best-local-mcp-servers)을 보십시오.' },

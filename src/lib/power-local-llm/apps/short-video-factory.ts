@@ -8,7 +8,7 @@
 //   which are clients for Microsoft Edge's online text-to-speech service per their README). No network capture, not tested.
 // - Licence: AGPL-3.0 (LICENSE file, GitHub API). No price: donations only; Shengsuan Yun is a named sponsor and a built-in provider preset (README).
 // - HQ: UNSET. The website and README have no privacy policy, terms, imprint or company address (privacy/terms URLs return 404); developer is the individual YILS-LIN. Owner to decide.
-// - Version 1.5.0 (release 2026-12-12). Last upstream update 2026-12-18 (newest commit on main, GitHub API) -> NOT stale (3-month rule).
+// - Version 1.5.0 (release 2026-12-12). Last upstream update 2026-12-29 (newest commit, GitHub API, read 2027-01-01) -> NOT stale (3-month rule).
 // - No compare block: video-editing has no comparison segment in compare-schema.ts.
 
 import type { ToolRecord } from './types'
@@ -37,8 +37,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux'],
   installEvidence: 'GitHub Releases v1.5.0 (2026-12-12, latest, not a pre-release): short-video-factory-1.5.0-win-x64-setup.exe, -mac-universal-installer.dmg and -linux-x86_64.AppImage; the download page lists the same three files. Checked 2026-12-22.',
-  lastUpstreamUpdate: '2026-12-18',
-  lastUpstreamUpdateSource: 'https://github.com/YILS-LIN/short-video-factory/commits/main',
+  lastUpstreamUpdate: '2026-12-29',
+  lastUpstreamUpdateSource: 'https://github.com/YILS-LIN/short-video-factory/commits',
   pqReview: { date: '2026-12-22', version: '1.5.0', versionSourceUrl: 'https://github.com/YILS-LIN/short-video-factory/releases/tag/v1.5.0' },
   tagline: {
     en: 'Open-source desktop app (AGPL-3.0) that turns a prompt and your clips into short videos with script, voice-over and subtitles; the script LLM can be a cloud provider or a local Ollama or LM Studio model',

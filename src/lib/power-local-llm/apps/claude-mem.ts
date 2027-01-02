@@ -4,7 +4,7 @@
 // docs.claude-mem.ai (installation, configuration, openai-compatible provider, telemetry, auto-update) and cmem.ai
 // (home, pricing, privacy, terms, about). claude-mem.ai 308-redirects to cmem.ai; same project (the site links the repo).
 // HQ: privacy, terms and about name no country; cmem.ai/impressum is a 404; GitHub profile location empty -> no flag.
-// Vendor prices are billed in USD only (cmem.ai/pricing). Last upstream update: v17.20.5, 2026-12-25 -> NOT stale.
+// Vendor prices are billed in USD only (cmem.ai/pricing). Last upstream update: v18.4.0, 2026-12-31 -> NOT stale.
 // No comparison segment exists for the agent-memory / MCP sub-categories, so no `compare` block.
 
 import type { ToolRecord } from './types'
@@ -47,13 +47,13 @@ export const app: ToolRecord = {
   reviewSlug: 'claude-mem-review',
   pqReview: {
     date: '2026-12-25',
-    version: '17.20.5',
+    version: '18.4.0',
     versionSourceUrl: 'https://github.com/thedotmack/claude-mem/releases',
   },
   verdict: 'Best for daily users of coding agents who want project context to carry over between sessions and will review the settings; limited by a default that has a Claude model write the memory, analytics and self-updates switched on by default, terminal-only installation and a very fast release pace; not tested by PromptQuorum.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { mcp: true, ollama: true, captureHooks: true, managedCloud: true, webUi: true, cliTool: true, agentPlugin: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // GitHub release v17.20.5
+  lastUpstreamUpdate: '2026-12-31', // GitHub release v18.4.0
   lastUpstreamUpdateSource: 'https://github.com/thedotmack/claude-mem/releases',
 }

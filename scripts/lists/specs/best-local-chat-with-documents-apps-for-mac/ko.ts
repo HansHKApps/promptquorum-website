@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 문서 채팅 앱 추천 8선: Mac에서 내 파일에 질문하기',
-  seoTitle: 'Mac용 로컬 문서 채팅 앱 8선: 내 파일에 질문하기',
-  metaDescription: 'PDF와 내 파일에 대해 Mac에서 질문하는 앱 8개: AnythingLLM, Erudi, Mortise 등. Intel 또는 Apple 실리콘 지원, 파일 형식, 가격을 비교합니다.',
-  twitterDescription: '내 PDF와 파일과 채팅하려면 어떤 Mac 앱이 좋을까요? Intel 또는 Apple 실리콘, 파일 형식, 가격으로 비교한 앱 8개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.',
-  intro: 'Mac에서 내 파일에 질문하는 주요 방법을 앱 8개로 정리했습니다: {app:anythingllm}, {app:erudi}, {app:mortise}, {app:compunity}, {app:qube}, {app:knovum}, {app:hilbertraum}, {app:lyonesse}. 이 목록은 Mac용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag)과 [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드](/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Mac 앱 {N}개가 모두 있습니다.',
+  title: 'Mac용 로컬 문서 채팅 앱 추천 10선: Mac에서 내 파일에 질문하기',
+  seoTitle: 'Mac용 로컬 문서 채팅 앱 10선: 내 파일에 질문하기',
+  metaDescription: 'PDF와 내 파일에 대해 Mac에서 질문하는 앱 10개: AnythingLLM, Erudi, Mortise 등. Intel 또는 Apple 실리콘 지원, 파일 형식, 가격을 비교합니다.',
+  twitterDescription: '내 PDF와 파일과 채팅하려면 어떤 Mac 앱이 좋을까요? Intel 또는 Apple 실리콘, 파일 형식, 가격으로 비교한 앱 10개를 개발사 페이지와 앱 기록의 정보로 정리했습니다.',
+  intro: 'Mac에서 내 파일에 질문하는 주요 방법을 앱 10개로 정리했습니다: {app:anythingllm}, {app:erudi}, {app:mortise}, {app:compunity}, {app:qube}, {app:knovum}, {app:hilbertraum}, {app:lyonesse}. 이 목록은 Mac용입니다. 다른 기기에서 같은 방식을 쓰려면 [내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag)과 [Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows), [안드로이드](/power-local-llm/best-local-chat-with-documents-apps-for-android) 목록을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 문서 채팅 태그가 붙은 Mac 앱 {N}개가 모두 있습니다. 아홉 번째는 답변의 근거 페이지를 확인하려는 소규모 사무실용 {app:dognugget}입니다. {app:elephas}도 추천합니다. 페이지 인용을 제공하는 유료 앱이며, 기본 모드는 개발사의 클라우드를 사용합니다.',
   audience: '내 PDF와 파일에 대해 질문하고 싶고 컴퓨터에서 직접 실행되는 모델을 선호하는 Mac 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Mac 문서 채팅 앱',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: '문서와 로컬로 채팅하기에 가장 좋은 Mac 앱은 무엇입니까?',
     answer: '칩, 파일 형식, 결제 방식에 따라 다릅니다. AnythingLLM은 Intel과 Apple 실리콘 Mac에서 쓸 수 있는 무료 올인원 선택지이고, Erudi는 폴더 전체를 읽으며, Mortise는 한 번만 결제하는 앱입니다. Knovum과 HilbertRaum은 스캔한 파일용 OCR을 표기합니다.',
     bullets: [
-      'Intel 또는 Apple 실리콘 Mac: AnythingLLM, Qube, Knovum. Apple 실리콘 전용: Erudi, Mortise, Compunity, HilbertRaum, Lyonesse.',
+      'Intel 또는 Apple 실리콘 Mac: AnythingLLM, Qube, Knovum, DogNugget. Apple 실리콘 전용: Erudi, Mortise, Compunity, HilbertRaum, Lyonesse.',
       '무료이며 오픈소스: AnythingLLM, Erudi, Knovum, HilbertRaum. 구독 대신 한 번만 결제: Mortise.',
       '폴더 전체와 인용된 발췌: Erudi. 확인할 수 있는 번호 달린 답변: Qube.',
       '스캔한 PDF와 사진: Knovum과 HilbertRaum이 OCR을 표기합니다. macOS 26에서 받아쓰기와 PDF를 함께: Lyonesse.',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac 앱 8개를 칩 지원, 파일 형식, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac 앱 10개를 칩 지원, 파일 형식, 가격, 실행 위치로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '문서와 채팅한다는 것은 PDF나 다른 파일을 추가하고, 앱이 그 텍스트를 바탕으로 답하는 질문을 하는 것입니다. “로컬”은 파일을 웹 서비스로 보내는 대신 내려받은 모델로 내 Mac에서 그 작업을 처리한다는 뜻입니다. 일부 앱은 클라우드 제공업체에도 연결하므로 실행 방식 열을 확인하십시오.',
     items: [
       'Intel과 Apple 실리콘 Mac에서 쓸 수 있는 무료 올인원 앱: {app:anythingllm}. Intel Mac은 {app:qube}와 {app:knovum}도 표기합니다.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '내장 모델과 페이지 번호가 있는 출처: {app:compunity}. OCR로 스캔한 PDF와 사진: {app:hilbertraum}, {app:knovum}.',
       '받아쓰기와 문서를 한 앱에서, macOS 26용: {app:lyonesse}.',
       '다른 기기: [Windows 목록](/power-local-llm/best-local-chat-with-documents-apps-for-windows)과 [안드로이드 목록](/power-local-llm/best-local-chat-with-documents-apps-for-android)을 참고하십시오.',
+      '페이지 인용을 제공하는 유료 앱. 기본은 클라우드 AI이며 로컬 AI를 선택할 수 있습니다: {app:elephas}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Office 파일과 스프레드시트:** {app:erudi}는 .docx, .xlsx, .csv를 표기하고, {app:mortise}는 Word, PowerPoint, Excel, CSV 파일을 표기합니다.',
       '**스캔한 PDF와 사진:** {app:hilbertraum}과 {app:knovum}이 OCR을 표기합니다. 다른 앱은 의존하기 전에 스캔 파일 하나로 시험해 보십시오.',
       '**받아쓰기와 문서를 함께:** {app:lyonesse}. macOS 26 이상이 필요합니다.',
+      '**Mac 또는 Windows에서 페이지 인용을 제공하는 유료 앱:** {app:elephas}. 기본값이 개발사 클라우드이므로 Local AI로 바꾸십시오.',
       '**문서가 여러 기능 중 하나인 Mac 일반 채팅:** [Mac 앱 목록](/power-local-llm/best-local-llm-apps-mac).',
     ],
   },
@@ -103,18 +105,32 @@ export const copy: ListCopy = {
       why: '**Lyonesse는 iPhone, iPad, Mac용 오프라인 받아쓰기·메모 앱으로, PDF, Word, Excel, PowerPoint 파일과 이미지에 대한 질문에도 답합니다.** [App Store 페이지](https://apps.apple.com/us/app/id6754086711)는 메모, 받아쓰기 기록, PDF, 이미지를 인용과 함께 검색하는 기능과 Mac 앱의 macOS 26.0 이상 요건을 표기합니다.',
       skip: 'Mac의 macOS가 26보다 오래되었거나, 페이지가 기본값으로 켜져 있다고 밝힌 iCloud 동기화를 원하지 않는다면 건너뛰십시오. 페이지에 따르면 무료 등급과 함께 구독 또는 평생 구매가 있습니다.',
     },
+    {
+      slug: 'dognugget',
+      role: '답변의 근거 페이지를 여는 사무용 앱',
+      bestFor: '소규모 사무실 서류',
+      why: '**DogNugget은 부동산 관리, 시공, 회계 사무실용 비공개 소스 앱으로, 파일을 바탕으로 답하고 근거 페이지를 엽니다.** [개발사 사이트](https://dognugget.app/)는 Apple 칩 또는 Intel의 macOS 14 이상을 표기하고, AI가 내 컴퓨터에서 실행된다고 밝히며, 사무실 팩은 최대 10대에 199달러 일회 결제입니다.',
+      skip: '무료 또는 오픈소스 앱이나 체험판을 원하면 건너뛰십시오. [설치 문서](https://dognugget.app/docs)에 따르면 첫 실행 때와 이후 가끔 라이선스 코드를 온라인으로 확인하며, Intel Mac은 더 느립니다.',
+    },
+      {
+      slug: 'elephas',
+      role: '페이지 인용 유료 앱, 기본값은 클라우드',
+      bestFor: '출처 있는 답변, 유료 앱',
+      why: '**Elephas는 macOS 14 이상의 Apple silicon Mac에서 쓰는 비공개 소스 유료 앱으로, [개발사](https://elephas.app)에 따르면 파일에 관한 질문에 답하고 해당 구절을 페이지, 슬라이드 또는 시트와 함께 인용합니다.** [문서](https://elephas.app/docs/ai-options/choose-a-local-model)에는 설정에서 선택하는 Qwen 모델 기반 로컬 AI 모드가 설명되어 있습니다.',
+      skip: '기본값은 개발사의 클라우드 AI이며, 이 모드에서는 질문과 관련 구절이 전송됩니다. 비공개 파일이 컴퓨터에 남아야 한다면 추가하기 전에 Settings > AI에서 Local AI를 선택하십시오. 무료나 오픈 소스 앱, 또는 인터넷이 전혀 필요 없는 앱을 원하면 건너뛰십시오. 로그인과 요금제 확인에는 연결이 필요합니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '칩, 파일 형식, 가격, 실행 위치를 기준으로 고르십시오',
     items: [
-      '**칩을 먼저 확인하십시오.** 개발사가 직접 한계를 밝힙니다. AnythingLLM, Qube, Knovum은 Intel Mac을 표기하고, Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하며, Lyonesse는 macOS 26이 필요합니다.',
+      '**칩을 먼저 확인하십시오.** 개발사가 직접 한계를 밝힙니다. AnythingLLM, Qube, Knovum, DogNugget은 Intel Mac을 표기하고, Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하며, Lyonesse는 macOS 26이 필요합니다. Elephas는 macOS 14 이상의 Apple silicon을 명시합니다.',
       '**앱과 파일 형식을 맞춰 보십시오.** Erudi는 .pdf, .docx, .xlsx, .csv, .txt, .md 파일을, Mortise는 PDF, Word, PowerPoint, Excel, CSV를, Qube는 PDF, EPUB, 텍스트를 표기합니다.',
       '**어떻게 결제할지 정하십시오.** 가격 열에는 무료, freemium, 유료가 표시됩니다. Mortise는 App Store 페이지에 따르면 한 번 결제하는 앱입니다.',
-      '**작업이 어디서 이루어지는지 확인하십시오.** 실행 방식 열에는 로컬 또는 하이브리드가 표시되며, AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으므로 의존하기 전에 선택한 모델을 확인하십시오.',
+      '**작업이 어디서 이루어지는지 확인하십시오.** 실행 방식 열에는 로컬 또는 하이브리드가 표시되며, AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으므로 의존하기 전에 선택한 모델을 확인하십시오. Elephas는 기본적으로 개발사 클라우드를 사용하므로 Local AI를 선택하십시오.',
       '**첫 모델 내려받기와 메모리를 계획하십시오.** Erudi는 통합 메모리 16 GB를 권장하고, Qube는 최소 16 GB, HilbertRaum은 8 GB를 표기하므로 사용할 앱의 페이지를 확인하십시오.',
       '**업데이트 날짜를 신중히 보십시오.** 3개월 넘게 업데이트가 없는 앱은 카드에 경고가 표시되며, 추천 앱이라면 이 페이지에도 표시됩니다.',
     ],
@@ -137,7 +153,7 @@ export const copy: ListCopy = {
       '**모든 Mac 앱이 Intel Mac에서 실행된다고 가정하는 것.** Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하므로, 내려받기 전에 칩을 확인하십시오.',
       '**큰 모델이 적은 메모리에서도 실행될 것이라고 기대하는 것.** Erudi는 통합 메모리 16 GB를 권장하고 Qube는 최소 16 GB를 표기하므로, Mac의 메모리를 앱 페이지와 대조하십시오.',
       '**스캔한 PDF를 텍스트 PDF처럼 가정하는 것.** 스캔한 페이지는 이미지이고 Knovum과 HilbertRaum처럼 OCR을 표기하는 개발사는 일부뿐이므로, 스캔용으로 쓰기 전에 스캔 파일 하나로 시험해 보십시오.',
-      '**“로컬”이 모든 설정에 적용된다고 가정하는 것.** 실행 방식 열과 모델 설정을 확인하십시오. AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으며, 클라우드 모델은 보낸 텍스트를 받습니다.',
+      '**“로컬”이 모든 설정에 적용된다고 가정하는 것.** 실행 방식 열과 모델 설정을 확인하십시오. AnythingLLM과 Knovum은 클라우드 제공업체도 연결할 수 있으며, 클라우드 모델은 보낸 텍스트를 받습니다. Elephas는 기본적으로 개발사 클라우드를 사용하므로 Local AI를 선택하십시오.',
       '**원본 파일을 열어 보지 않고 답변을 믿는 것.** 페이지를 인용하는 앱도 표나 구절을 잘못 읽을 수 있으므로 중요한 숫자와 인용은 원본과 대조하고, 다른 사람의 개인정보가 담긴 문서는 신중히 다루십시오. 이 페이지는 일반 정보이며 법률 자문이 아닙니다.',
       '**서명되지 않은 앱에서 개발사의 안내를 건너뛰는 것.** 여러 개발사가 자사 Mac 빌드는 서명되거나 공증되지 않았다고 밝힙니다. 개발사 자신의 페이지나 저장소에서만 내려받고 앱을 여는 안내를 따르십시오.',
     ],
@@ -146,10 +162,10 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: '문서와 로컬로 채팅하기에 가장 좋은 Mac 앱은 무엇입니까?', a: '칩, 파일 형식, 결제 방식에 따라 다릅니다. AnythingLLM은 Intel과 Apple 실리콘 Mac에서 쓸 수 있는 무료 올인원 선택지이고, Erudi는 폴더 전체를 읽으며, Mortise는 한 번만 결제하는 앱이고, Knovum과 HilbertRaum은 OCR을 표기합니다. 위 추천 항목에 각각의 이유가 있습니다.' },
-      { q: '이 앱들은 인터넷 없이 동작합니까?', a: 'Erudi, Compunity, HilbertRaum의 개발사는 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다. 모델 내려받기, 업데이트 확인, 선택형 클라우드 제공업체에는 연결이 필요하며 실행 방식 열에는 로컬 또는 하이브리드가 표시됩니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 질문 하나를 해 보십시오.' },
-      { q: '이 Mac 앱 중 무료는 어느 것입니까?', a: 'AnythingLLM, Erudi, Knovum, HilbertRaum은 무료로 분류되어 있습니다. Compunity, Qube, Lyonesse는 freemium이고, Mortise는 유료로 한 번만 결제하는 앱입니다. 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오.' },
-      { q: '어떤 파일 형식에 질문할 수 있습니까?', a: '앱마다 다릅니다. Erudi는 .pdf, .docx, .xlsx, .csv, .txt, .md를, Mortise는 PDF, Word, PowerPoint, Excel, CSV를, Qube는 PDF, EPUB, 텍스트를, Lyonesse는 PDF, Word, Excel, PowerPoint, 이미지를 표기합니다. 내 파일이 해당되는지는 각 추천 항목의 개발사 페이지에서 확인하십시오.' },
-      { q: 'Intel Mac에서 실행되는 앱은 어느 것입니까?', a: 'AnythingLLM, Qube, Knovum이 Intel Mac을 표기합니다. Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하고, Lyonesse는 macOS 26 이상이 필요합니다. 지원 여부는 바뀔 수 있으므로 내려받기 전에 개발사 페이지를 다시 확인하십시오.' },
+      { q: '이 앱들은 인터넷 없이 동작합니까?', a: 'Erudi, Compunity, HilbertRaum의 개발사는 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다. 모델 내려받기, 업데이트 확인, 선택형 클라우드 제공업체에는 연결이 필요하며 실행 방식 열에는 로컬 또는 하이브리드가 표시됩니다. 내 환경을 확인하려면 내려받은 뒤 네트워크를 끄고 질문 하나를 해 보십시오. Elephas는 로그인과 요금제 확인에 연결이 필요하며, 기본 모드는 개발사 클라우드를 사용합니다.' },
+      { q: '이 Mac 앱 중 무료는 어느 것입니까?', a: 'AnythingLLM, Erudi, Knovum, HilbertRaum은 무료로 분류되어 있습니다. Compunity, Qube, Lyonesse는 freemium이고, Mortise는 유료로 한 번만 결제하는 앱입니다. 제한과 선택형 유료 기능은 각 리뷰에서 확인하십시오. DogNugget은 사무실 팩당 한 번 결제합니다. Elephas는 유료 앱입니다.' },
+      { q: '어떤 파일 형식에 질문할 수 있습니까?', a: '앱마다 다릅니다. Erudi는 .pdf, .docx, .xlsx, .csv, .txt, .md를, Mortise는 PDF, Word, PowerPoint, Excel, CSV를, Qube는 PDF, EPUB, 텍스트를, Lyonesse는 PDF, Word, Excel, PowerPoint, 이미지를 표기합니다. 내 파일이 해당되는지는 각 추천 항목의 개발사 페이지에서 확인하십시오. Elephas는 PDF, Office 파일, Markdown, 텍스트, CSV, HTML, EPUB, 글자가 있는 이미지를 명시합니다.' },
+      { q: 'Intel Mac에서 실행되는 앱은 어느 것입니까?', a: 'AnythingLLM, Qube, Knovum, DogNugget이 Intel Mac을 표기합니다. Erudi, Compunity, Mortise, HilbertRaum은 Apple 실리콘만 표기하고, Lyonesse는 macOS 26 이상이 필요합니다. 지원 여부는 바뀔 수 있으므로 내려받기 전에 개발사 페이지를 다시 확인하십시오. Elephas는 macOS 14 이상의 Apple silicon을 명시합니다.' },
       { q: '메모리는 얼마나 필요합니까?', a: '앱과 모델에 따라 다릅니다. Erudi는 통합 메모리 16 GB를 권장하고, Qube는 최소 16 GB, HilbertRaum은 8 GB를 표기합니다. 수치는 각 추천 항목에 링크된 개발사 페이지에 있습니다.' },
       { q: '상위 페이지의 데스크톱 앱과는 무엇이 다릅니까?', a: '상위 페이지인 [내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag)은 데스크톱 전반에서 AnythingLLM, LM Studio, Jan을 비교합니다. 이 페이지는 macOS 빌드를 밝힌 앱을 다루며, 두 페이지에 모두 나오는 앱은 AnythingLLM뿐입니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
@@ -160,11 +176,13 @@ export const copy: ListCopy = {
     items: [
       '각 앱의 공식 웹사이트, README, 문서, App Store 페이지. 추천 항목과 PromptQuorum 리뷰에서 링크로 연결됩니다.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽어 오는 기록입니다.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {
     title: '관련 글',
     items: [
+      '[로컬 문서 대화 앱 추천](/power-local-llm/best-local-chat-with-documents-apps): 컴퓨터와 휴대전화용 전체 목록.',
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 필터링할 수 있습니다.',
       '[로컬 지식·검색 도구 비교](/power-local-llm/local-llm-knowledge-retrieval-compared): RAG 도구, 문서 채팅 앱, 벡터 데이터베이스를 나란히 비교하는 가이드입니다.',
       '[내장 RAG가 있는 로컬 AI 앱](/power-local-llm/local-ai-app-with-built-in-rag): 상위 페이지로, 내 파일과 채팅하는 데스크톱 앱 세 개를 비교합니다.',

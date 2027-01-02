@@ -5,11 +5,11 @@
 // Notes:
 // - Locality 'local': voice conversion and training run on the user's machine; applio.org/security says "no account, no telemetry, and no cloud dependency for core features"
 //   (vendor claim). First-run setup, downloads and the Edge TTS text-to-speech voices need internet access (docs.applio.org installation page; rvc/lib/tools/tts.py imports edge_tts).
-// - Two interfaces share one engine: Applio Desktop (separate repo Applio-App, v1.1.1 on 2026-12-09, MIT) and the Python/Gradio app (engine repo, release 3.7.2 on 2026-11-19, MIT).
-// - The engine README says Applio will no longer receive frequent updates (security patches, dependency updates, occasional features).
+// - Two interfaces share one engine: Applio Desktop (separate repo Applio-App, v1.2.1 on 2026-12-30, MIT) and the Python/Gradio app (engine repo, release 3.8.1 on 2026-12-30, MIT).
+// - The engine README no longer says updates are reduced (checked 2027-01-01).
 // - Terms of Use (TERMS_OF_USE.md) prohibit harmful, deceptive and unauthorised uses; the official version must be used under them in addition to the MIT licence.
 // - HQ: UNSET. Footer "© 2026 IAHispano", independent community project; the Terms of Use and website name no country, address or governing law, and applio.org/privacy returns 404. Owner to decide.
-// Last upstream update: 2026-12-19 (newest commit on main of the engine repo; Desktop repo newest commit 2026-12-18, Desktop v1.1.1 on 2026-12-09) -> NOT stale.
+// Last upstream update: 2026-12-31 (newest commit on the engine and Desktop repos, read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -25,7 +25,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API spdx MIT for IAHispano/Applio and IAHispano/Applio-App, read 2026-12-22
   price: 'free', // "Free & open source" (applio.org); Ko-fi donations
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs name NVIDIA CUDA, supported AMD configurations and Apple MPS; no minimum stated
-  stars: 4215, // GitHub API (IAHispano/Applio), 2026-12-22
+  stars: 4273, // GitHub API (IAHispano/Applio), 2027-01-01
   addedDate: '2026-12-22',
   status: 'listed',
   uses: ['audio'],
@@ -36,11 +36,11 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux'],
-  installEvidence: 'applio.org/download (Desktop v1.1.1, read 2026-12-22): Windows x64 setup .exe, macOS Apple Silicon and Intel .dmg and portable .zip (not Apple-notarized), Linux AppImage and .deb; first-run setup installs the Python environment and needs internet. A compiled Windows Gradio package is on Hugging Face.',
+  installEvidence: 'applio.org/download (Desktop v1.2.1, read 2027-01-01): Windows x64 setup .exe, macOS Apple Silicon and Intel .dmg and portable .zip (ad-hoc signed, not Apple-notarized), Linux AppImage and .deb; first-run setup installs the Python environment and needs internet. A compiled Windows Gradio package is on Hugging Face.',
   compare: { voiceCloning: true }, // trains and applies voice models (voice conversion); languages and CPU use not stated, so left unset
-  lastUpstreamUpdate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/IAHispano/Applio/commits/main',
-  pqReview: { date: '2026-12-22', version: '1.1.1', versionSourceUrl: 'https://github.com/IAHispano/Applio-App/releases/tag/v1.1.1' },
+  pqReview: { date: '2027-01-01', version: '1.2.1', versionSourceUrl: 'https://github.com/IAHispano/Applio-App/releases/tag/v1.2.1' },
   tagline: {
     en: 'Free, open-source (MIT) voice conversion suite for Windows, macOS and Linux that converts audio to another voice, changes your voice in real time and trains custom voice models on your own machine',
     de: 'Kostenlose, quelloffene (MIT) Sprachkonvertierungs-Suite für Windows, macOS und Linux, die Audio in eine andere Stimme umwandelt, Ihre Stimme in Echtzeit verändert und eigene Stimmmodelle auf Ihrem Rechner trainiert',
@@ -53,5 +53,5 @@ export const app: ToolRecord = {
     ko: '오디오를 다른 목소리로 바꾸고, 실시간으로 목소리를 변조하며, 내 컴퓨터에서 맞춤 음성 모델을 학습하는 Windows·macOS·Linux용 무료 오픈소스(MIT) 음성 변환 스위트',
   },
   reviewSlug: 'applio-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

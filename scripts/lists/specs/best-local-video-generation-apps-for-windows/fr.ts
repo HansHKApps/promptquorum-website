@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications locales de génération vidéo par IA pour Windows : 8 choix selon le GPU et la VRAM',
-  seoTitle: 'Meilleures applis vidéo IA locales pour Windows : 8 choix',
-  metaDescription: 'Huit applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.',
-  twitterDescription: 'Quelle application choisir pour générer de la vidéo sur un PC Windows ? Huit choix selon la carte graphique, la VRAM et le mode d’installation, avec les limites des éditeurs et les fiches du répertoire.',
-  intro: 'Huit applications couvrent les principales façons de générer des clips vidéo sur un PC Windows : {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} et {app:friedrichai}. Cette liste vous indique laquelle choisir selon votre carte graphique, sa VRAM et votre mode d’installation, et cite les limites annoncées par chaque éditeur plutôt qu’un minimum maison ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/power-local-llm/best-local-video-generation-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} applications Windows dotées d’un avis PromptQuorum pour la génération vidéo, y compris celles qui appellent des modèles en ligne.',
+  title: 'Meilleures applications locales de génération vidéo par IA pour Windows : 11 choix selon le GPU et la VRAM',
+  seoTitle: 'Meilleures applis vidéo IA locales pour Windows : 11 choix',
+  metaDescription: 'Onze applis locales de vidéo par IA pour PC Windows : Amuse, ComfyUI, LTX Desktop, Mix Studio, avec les chiffres de GPU et de VRAM des éditeurs.',
+  twitterDescription: 'Quelle application choisir pour générer de la vidéo sur un PC Windows ? Onze choix selon la carte graphique, la VRAM et le mode d’installation, avec les limites des éditeurs et les fiches du répertoire.',
+  intro: 'Onze applications couvrent les principales façons de générer des clips vidéo sur un PC Windows : {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} et {app:friedrichai}. Cette liste vous indique laquelle choisir selon votre carte graphique, sa VRAM et votre mode d’installation, et cite les limites annoncées par chaque éditeur plutôt qu’un minimum maison ; pour les autres systèmes, voyez la [liste pour tous les systèmes](/power-local-llm/best-local-video-generation-apps). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final réunit les {N} applications Windows dotées d’un avis PromptQuorum pour la génération vidéo, y compris celles qui appellent des modèles en ligne.',
   audience: 'Utilisateurs de PC Windows qui veulent générer de courts clips vidéo à partir d’un texte ou d’une image fixe et cherchent une application adaptée à leur carte graphique, à sa VRAM et à leur mode d’installation',
   readTime: '9 min de lecture',
   primaryTerm: 'générateur vidéo IA local Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de génération vidéo choisies selon la carte graphique, la VRAM et le mode d’installation, avec le prix, les plateformes et la licence lus dans la fiche de chaque application et les limites tirées des pages des éditeurs.',
+    one: 'Onze applications de génération vidéo choisies selon la carte graphique, la VRAM et le mode d’installation, avec le prix, les plateformes et la licence lus dans la fiche de chaque application et les limites tirées des pages des éditeurs.',
     plain: 'La génération vidéo locale signifie qu’une application sur votre PC transforme un texte ou une image fixe en un court clip avec un modèle vidéo que vous téléchargez une fois. Les modèles vidéo se chargent, quand c’est possible, dans la mémoire propre de la carte graphique (VRAM), si bien que la VRAM décide en grande partie des modèles proposés par une application, et les éditeurs donnent leurs propres chiffres. « Local » signifie que le travail s’exécute sur votre propre matériel ; certaines applications proposent aussi des options en ligne, vérifiez donc la colonne « Exécution ».',
     items: [
       'Natif Windows avec plusieurs marques de GPU : {app:amuse}. Graphes de nœuds : {app:comfyui}. Une interface plus simple sur ComfyUI : {app:mix-studio}.',
@@ -32,6 +32,9 @@ export const copy: ListCopy = {
       'Un installateur qui configure ComfyUI : {app:locally-uncensored}. Un studio de film : {app:iv-studio}.',
       'Un studio qui tourne sous Windows 11 via WSL2 ou Docker Desktop : {app:guaardvark}. Une application Steam avec un module vidéo : {app:friedrichai}.',
       'PromptQuorum n’a ni exécuté ni mesuré ces applications ; la liste ne dit donc rien de la qualité vidéo ni de la vitesse.',
+      'Windows sans relier de nœuds : {app:ia-locale-facile-studio}.',
+      'Une interface dans le navigateur pour images et vidéos sur de nombreuses cartes graphiques : {app:sdnext}.',
+      'PC Intel Core Ultra ou Arc : {app:ai-playground}.',
     ],
   },
   which: {
@@ -44,6 +47,9 @@ export const copy: ListCopy = {
       '**Un studio de film piloté via votre propre ComfyUI ou un GPU cloud :** {app:iv-studio}, dont le README dit que MiniMax H3 et LTX 2.5 tournent gratuitement sur votre PC et que les autres modèles vidéo tournent en ligne. Vérifiez la licence H3 de MiniMax pour votre pays avant d’utiliser H3.',
       '**Un studio complet via WSL2 :** {app:guaardvark}, qui tourne d’après son guide d’installation sous Windows 11 dans WSL2 ou via Docker Desktop. **Une application Steam avec un module vidéo :** {app:friedrichai}, dont la page de la boutique qualifie la génération vidéo d’expérimentale et gourmande en matériel.',
       '**Des modèles vidéo en ligne pilotés depuis un PC :** {app:arcreel} gère des fournisseurs de modèles en ligne et {app:cozyclay} met en scène des plans en 3D comme référence pour un modèle vidéo, d’après leurs README ; aucune des deux n’est un générateur local et aucune n’est un choix recommandé. **Images fixes, montage ou musique à la place :** la [liste d’images](/power-local-llm/best-local-image-generation-apps), la [liste de montage vidéo pour Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) et la [liste musique et audio pour Windows](/power-local-llm/best-local-ai-music-audio-apps-for-windows).',
+      '**PC Windows avec carte NVIDIA ou Intel Arc, sans relier de nœuds :** {app:ia-locale-facile-studio}.',
+      '**Carte ou puce NVIDIA, AMD, Intel ou Apple et une seule interface web pour images et vidéos :** {app:sdnext}.',
+      '**PC Intel Core Ultra ou Arc avec images, vidéos et chat dans une seule application :** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -103,9 +109,30 @@ export const copy: ListCopy = {
       why: '**FriedrichAI est une application d’assistant pour Windows vendue sur Steam, avec un module gratuit nommé FriedrichAI Video Generation.** D’après sa [page Steam](https://store.steampowered.com/app/4111530), elle tourne sous Windows 10 et 11, indique une NVIDIA RTX 3080 avec 10 Go de VRAM ou plus comme minimum recommandé pour l’application et qualifie la génération vidéo, l’image vers vidéo et les workflows de morphing d’expérimentaux et gourmands en matériel. Pour la vidéo, la page recommande 12 Go de VRAM ou plus, et 16 Go ou plus pour des clips plus longs ou plus lourds.',
       skip: 'Écartez-la si vous voulez un logiciel open source ou une application de base gratuite : c’est une application Steam payante sous licence propriétaire. La page Steam dit que l’application elle-même fonctionne avec le Wi-Fi coupé mais ne dit pas si le module vidéo en fait autant, et elle qualifie la prise en charge des GPU AMD de bêta.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Studio Windows pour images et vidéo sans nœuds',
+      bestFor: 'Sans câblage de nœuds, Windows',
+      why: '**IA Locale Facile Studio est une application Windows qui, selon son [README](https://github.com/gm59110-blip/ia-locale-facile-studio), installe le moteur ComfyUI et les modèles dans son propre dossier, sans nœuds à relier.** Elle couvre les images, de courtes vidéos Wan 2.2, l’audio et le chat, avec une édition gratuite et une licence Premium à paiement unique.',
+      skip: 'Passez votre chemin avec une carte AMD, un Mac ou Linux, ou si vous exigez un logiciel libre. L’éditeur indique au minimum 6 Go de mémoire vidéo, 16 Go de RAM et 40 Go de disque. L’application est très récente, réalisée par une seule personne, et l’édition gratuite contacte un serveur de licence.',
+    },
+    {
+      slug: 'sdnext',
+      role: 'Interface web pour images et vidéos sur de nombreux GPU',
+      bestFor: 'Une interface web sur NVIDIA, AMD, Intel ou Apple',
+      why: '**SD.Next est une interface web libre et gratuite qui crée et retouche des images et des vidéos avec des modèles de diffusion sur votre propre matériel.** Selon son [dépôt](https://github.com/vladmandic/sdnext), elle couvre le matériel NVIDIA, AMD, Intel et Apple, a ajouté un moteur Vulkan en décembre 2026 et propose l’inpainting, ControlNet et LoRA. Un lanceur l’installe sous Windows ; le fichier de licence indique Apache-2.0.',
+      skip: 'Passez votre chemin si vous voulez une application très simple : c’est une interface web complète, et sous Linux et macOS vous clonez le dépôt puis lancez un script. La documentation n’indique aucune mémoire vidéo minimale, le lanceur Windows demande 6 Go ou plus d’espace disque libre avant tout modèle, et chaque modèle a sa propre licence.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'L’installeur d’Intel pour images, vidéos et chat en local',
+      bestFor: 'PC Intel Core Ultra ou Arc',
+      why: '**AI Playground est l’application de bureau gratuite d’Intel, sous licence MIT, qui crée des images et des vidéos et fait tourner un chat sur votre PC.** Selon son [README](https://github.com/intel/AI-Playground), elle s’installe avec un programme Windows, avec un paquet Linux expérimental, et propose des modèles d’image comme SDXL, Flux.1 et Z-Image et des modèles vidéo comme LTX et Wan.',
+      skip: 'Passez votre chemin sans matériel Intel pris en charge : le README cite une puce Core Series 3 avec 12 Go de mémoire pour le mode Essentials, et un processeur Core Ultra ou une carte Arc avec au moins 8 Go de mémoire vidéo pour le mode Studio. Le logiciel est en bêta, recommande 82 Go ou plus d’espace disque, propose des modèles cloud facultatifs avec vos propres clés, et chaque modèle a sa licence.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 11 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer un critère. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -171,6 +198,8 @@ export const copy: ListCopy = {
       '[Page Steam de FriedrichAI](https://store.steampowered.com/app/4111530) : configuration requise, le module vidéo et ses limites.',
       'Les README de [Mold](https://github.com/utensils/mold), d’[Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI), de [NodeTool](https://github.com/nodetool-ai/nodetool), d’[ArcReel](https://github.com/ArcReel/ArcReel), de [CozyClay](https://github.com/HaD0Yun/CozyClay), de [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) et d’[OpenMontage](https://github.com/OpenMontageInc/OpenMontage), ainsi que le [README](https://github.com/guoyww/AnimateDiff) et l’[historique des commits](https://github.com/guoyww/AnimateDiff/commits/main) d’AnimateDiff : pourquoi ces applications ne sont pas des choix recommandés pour Windows.',
       '[Répertoire d’applications d’IA locale de PromptQuorum](/directory) : les fiches que cette page lit.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext) : README et site du projet : plateformes, matériel, installation et licence.',
+      '[AI Playground README](https://github.com/intel/AI-Playground) : README et site du projet : plateformes, matériel, installation et licence.',
     ],
   },
   related: {

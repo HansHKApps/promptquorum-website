@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Videogenerator-Apps: 8 Empfehlungen für Windows, Mac und Linux',
-  seoTitle: 'Beste lokale KI-Videogeneratoren: 8 Apps für PC und Mac',
-  metaDescription: 'Acht Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.',
-  twitterDescription: 'Welche App eignet sich, um Videoclips auf dem eigenen Computer zu erzeugen? Acht Empfehlungen für Windows, Mac und Linux, mit Plattformen, Lizenz und den Hardware-Angaben der Hersteller.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf dem eigenen Computer Videoclips aus Text oder Bildern zu erzeugen: {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} und {app:iv-studio}. Diese Liste sagt Ihnen, welche Sie wählen sollten, je nach Betriebssystem und Grafikkarte oder Chip, und sie nennt die Hardware-Anforderungen der jeweiligen Hersteller statt eines eigenen Minimums. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Videogenerierung“ auf.',
+  title: 'Beste lokale KI-Videogenerator-Apps: 11 Empfehlungen für Windows, Mac und Linux',
+  seoTitle: 'Beste lokale KI-Videogeneratoren: 11 Apps für PC und Mac',
+  metaDescription: 'Elf Apps, mit denen Sie KI-Videos lokal auf Windows, Mac und Linux erzeugen: Amuse, LTX Desktop, Phosphene, Mold, Guaardvark. Plattform und Hardware.',
+  twitterDescription: 'Welche App eignet sich, um Videoclips auf dem eigenen Computer zu erzeugen? Elf Empfehlungen für Windows, Mac und Linux, mit Plattformen, Lizenz und den Hardware-Angaben der Hersteller.',
+  intro: 'Elf Apps decken die wichtigsten Wege ab, auf dem eigenen Computer Videoclips aus Text oder Bildern zu erzeugen: {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:ltx-desktop}, {app:phosphene}, {app:phasyn-studio}, {app:mold}, {app:guaardvark}, {app:mix-studio} und {app:iv-studio}. Diese Liste sagt Ihnen, welche Sie wählen sollten, je nach Betriebssystem und Grafikkarte oder Chip, und sie nennt die Hardware-Anforderungen der jeweiligen Hersteller statt eines eigenen Minimums. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Videogenerierung“ auf.',
   audience: 'Menschen, die auf ihrem eigenen Windows-PC, Mac oder Linux-Rechner kurze Videoclips aus Text oder Standbildern erzeugen möchten und eine App suchen, die zu ihrer Grafikkarte oder ihrem Chip und zum gewünschten Einrichtungsaufwand passt',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste lokale KI-Videogenerator-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Apps zur Videogenerierung, ausgewählt nach Betriebssystem und Grafik-Hardware; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App, die Hardware-Angaben von den Seiten der Hersteller.',
+    one: 'Elf Apps zur Videogenerierung, ausgewählt nach Betriebssystem und Grafik-Hardware; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App, die Hardware-Angaben von den Seiten der Hersteller.',
     plain: 'Lokale Videogenerierung heißt: Eine App auf Ihrem Computer macht aus einem Text-Prompt oder einem Standbild einen kurzen Clip, mithilfe eines Videomodells, das Sie einmal herunterladen. App und Modell sind zwei verschiedene Dinge, und jedes Modell hat seine eigene Lizenz, die die kommerzielle Nutzung oder sogar den Ort der Nutzung eines Clips einschränken kann. „Lokal“ bedeutet, dass die Arbeit auf Ihrer eigenen Grafikkarte oder Ihrem eigenen Chip läuft; einige Apps in der Tabelle rufen stattdessen Online-Videomodelle auf, prüfen Sie also die Spalte „Ausführung“.',
     items: [
       'Windows: {app:amuse}. Mac mit Apple Silicon: {app:phosphene}. LTX-Modelle unter Windows, Linux oder Mac: {app:ltx-desktop}.',
@@ -31,6 +31,9 @@ export const copy: ListCopy = {
       'Einfache Bedienelemente auf ComfyUI: {app:mix-studio}. Ein Filmstudio mit wiederkehrenden Figuren: {app:iv-studio}.',
       'Video braucht viel Grafikspeicher und Speicherplatz; diese Liste nennt deshalb die Anforderungen der Hersteller und erfindet kein Minimum.',
       'PromptQuorum hat diese Apps weder ausgeführt noch verglichen; die Liste sagt daher nichts über Videoqualität oder Geschwindigkeit.',
+      'Windows ohne Knoten verdrahten: {app:ia-locale-facile-studio}.',
+      'Eine Browser-Oberfläche für Bilder und Videos auf vielen Grafikkarten: {app:sdnext}.',
+      'PC mit Intel Core Ultra oder Arc: {app:ai-playground}.',
     ],
   },
   which: {
@@ -45,7 +48,10 @@ export const copy: ListCopy = {
       '**Ein KI-Coding-Assistent, der ganze Videos produziert:** {app:openmontage}; laut README nutzt es Online-Anbieter-Schlüssel und bietet eine optionale lokale Videoeinrichtung für Besitzer einer GPU. **Zuerst Cloud-Modelle, eine lokale Engine als Option:** {app:open-generative-ai}, dessen README eine Desktop-App beschreibt, die eine Wan2GP-Installation für lokales Video ansteuern kann.',
       '**AnimateDiff:** {app:animatediff} ist aus älteren Anleitungen weiterhin ein bekannter Name, doch laut Verzeichnis gab es seit mehr als drei Monaten kein Update, deshalb trägt die Tabelle eine Warnung; der [AnimateDiff-Leitfaden](/power-local-llm/animatediff-video-generation-guide) erklärt, was es leistet.',
       '**Ein Modell statt einer App (Wan, LTX, HunyuanVideo):** siehe [Invideo vs. lokale KI-Videoerzeugung](/power-local-llm/local-ai-video-generation-vs-cloud), das lokale Videomodelle mit einem Cloud-Dienst vergleicht.',
+      '**Windows-PC mit NVIDIA- oder Intel-Arc-Karte, ohne Knoten zu verdrahten:** {app:ia-locale-facile-studio}.',
       '**Nur ein bestimmtes Gerät:** Für [Windows](/power-local-llm/best-local-video-generation-apps-for-windows) gibt es eine eigene Liste mit eigenen Empfehlungen.',
+      '**Grafik von NVIDIA, AMD, Intel oder Apple und eine Browser-Oberfläche für Bilder und Videos:** {app:sdnext}.',
+      '**PC mit Intel Core Ultra oder Arc, Bilder, Videos und Chat in einer App:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -105,15 +111,36 @@ export const copy: ListCopy = {
       why: '**IV Studio ist ein kostenloses Desktop-Filmstudio, das laut README Figuren, Gesichter und Stimmen von Einstellung zu Einstellung konsistent hält und Bilder, Musik und einen Editor hinzufügt.** Es arbeitet über Ihr eigenes ComfyUI unter Windows 10 oder 11 und Linux, bietet sieben Videomodelle in einer Auswahl, von denen einige auf Ihrem PC laufen und andere über Ihre eigenen Online-Konten, und kann auf einer GPU in Ihrem eigenen RunPod- oder Modal-Konto rendern, wenn Sie keine starke Karte haben.',
       skip: 'Verzichten Sie darauf, wenn alles auf Ihrem eigenen Computer laufen soll oder Sie einen Mac nutzen: Laut README rendern Macs in der Cloud. Es empfiehlt eine NVIDIA-Karte mit 24 GB VRAM (16 GB funktionieren), ComfyUI 0.33 oder neuer und 64 GB Arbeitsspeicher und sagt, dass die Nutzung von MiniMax H3 über IV Studio die Zustimmung zu Bedingungen bedeutet, die die Nutzungsbeschränkungen von MiniMax enthalten.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Windows-Studio für Bilder und Video ohne Knoten',
+      bestFor: 'Ohne Knotengraph, Windows',
+      why: '**IA Locale Facile Studio ist eine Windows-App, die laut [README](https://github.com/gm59110-blip/ia-locale-facile-studio) die ComfyUI-Engine und Modelle in ihren eigenen Ordner installiert und kein Verdrahten von Knoten verlangt.** Sie deckt Bilder, kurze Wan-2.2-Videoclips, Audio und Chat ab, mit kostenloser Ausgabe und einmaliger Premium-Lizenz.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine AMD-Grafikkarte, einen Mac oder Linux haben oder Open Source verlangen. Der Hersteller nennt mindestens 6 GB Grafikspeicher, 16 GB RAM und 40 GB Festplatte. Die App ist sehr neu, stammt von einer einzelnen Person, und die kostenlose Ausgabe kontaktiert einen Lizenzserver.',
+    },
+    {
+      slug: 'sdnext',
+      role: 'Browser-Oberfläche für Bilder und Videos auf vielen GPU-Typen',
+      bestFor: 'Eine Weboberfläche auf NVIDIA, AMD, Intel oder Apple',
+      why: '**SD.Next ist eine kostenlose Open-Source-Weboberfläche, die mit Diffusionsmodellen Bilder und Videos auf Ihrer eigenen Hardware erzeugt und bearbeitet.** Laut [Repository](https://github.com/vladmandic/sdnext) unterstützt sie Hardware von NVIDIA, AMD, Intel und Apple, hat im Dezember 2026 ein Vulkan-Backend ergänzt und bietet Inpainting, ControlNet und LoRA. Unter Windows installiert sie ein Launcher; die Lizenzdatei nennt Apache-2.0.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine sehr einfache App suchen: Es ist eine vollständige Weboberfläche, und unter Linux und macOS klonen Sie das Repository und starten ein Skript. Die Dokumentation nennt keinen Mindestwert für den Grafikspeicher, der Windows-Launcher braucht vor dem ersten Modell 6 GB oder mehr freien Speicherplatz, und jedes Modell hat eine eigene Lizenz.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intels Installer für lokale Bilder, Videos und Chat',
+      bestFor: 'PCs mit Intel Core Ultra oder Arc',
+      why: '**AI Playground ist Intels kostenlose Desktop-App unter MIT-Lizenz, die Bilder und Videos erzeugt und Chat auf Ihrem eigenen PC ausführt.** Laut [README](https://github.com/intel/AI-Playground) wird sie mit einem Windows-Installer eingerichtet, dazu gibt es ein experimentelles Linux-Paket; zur Wahl stehen Bildmodelle wie SDXL, Flux.1 und Z-Image und Videomodelle wie LTX und Wan.',
+      skip: 'Verzichten Sie darauf ohne unterstützte Intel-Hardware: Das README nennt für den Essentials-Modus einen Core-Series-3-Chip mit 12 GB Arbeitsspeicher und für den Studio-Modus einen Core-Ultra-Prozessor oder eine Arc-Karte mit mindestens 8 GB Grafikspeicher. Die Software ist eine Beta, empfiehlt 82 GB oder mehr Speicherplatz, bietet optionale Cloud-Modelle mit eigenen Schlüsseln, und jedes Modell hat eine eigene Lizenz.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'So wählen Sie',
     items: [
-      '**Beginnen Sie mit Ihrem Computer.** Amuse läuft nur unter Windows, Phosphene nur auf Macs mit Apple Silicon und Phasyn Studio nur unter Linux; die übrigen Empfehlungen nennen mehrere Systeme, doch ein Build kann auf einem davon weniger leisten, etwa die veröffentlichte Windows-Version von Mold (nur CPU und entfernte Hosts) oder IV Studio auf einem Mac (Rendern in der Cloud).',
+      '**Beginnen Sie mit Ihrem Computer.** Amuse und IA Locale Facile Studio laufen nur unter Windows, Phosphene nur auf Macs mit Apple Silicon und Phasyn Studio nur unter Linux; die übrigen Empfehlungen nennen mehrere Systeme, doch ein Build kann auf einem davon weniger leisten, etwa die veröffentlichte Windows-Version von Mold (nur CPU und entfernte Hosts) oder IV Studio auf einem Mac (Rendern in der Cloud).',
       '**Vergleichen Sie die Hardware-Angaben der Hersteller mit Ihrer Karte oder Ihrem Chip.** Die Angaben unterscheiden sich stark: Die Website von Amuse empfiehlt für Video 16 GB oder mehr Grafikspeicher, das README von Guaardvark nennt sein Standardmodell Wan 2.2 ab 6 GB, und das README von LTX Desktop nennt unter Windows und Linux 24 GB oder mehr VRAM. PromptQuorum hat kein eigenes Minimum.',
       '**Planen Sie den Speicherplatz ein.** Videomodelle sind große Downloads: Das README von LTX Desktop verlangt 100 GB oder mehr freien Speicherplatz, das von Phasyn Studio rund 200 GB für Video-Gewichte.',
       '**Entscheiden Sie, wie viel Einrichtung Sie in Kauf nehmen.** Amuse, LTX Desktop und Phosphene starten mit einem Installer, Phasyn Studio und Guaardvark mit einem Skript, Mix Studio und IV Studio arbeiten beide über ComfyUI, und Mold bringt neben seinen Apps eine Kommandozeile mit.',
@@ -172,6 +199,8 @@ export const copy: ListCopy = {
       '[README von IV Studio](https://github.com/hollisorg/iv-studio): Plattformen, Hardware, Cloud-Rendering und MiniMax-Bedingungen.',
       'Die READMEs von [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama), [CozyClay](https://github.com/HaD0Yun/CozyClay), [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) und [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI): Online-Anbieter, Anbieter-Schlüssel und optionale lokale Engines.',
       '[PromptQuorum-Verzeichnis lokaler KI-Apps](/directory): die Einträge, die diese Seite liest.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.',
     ],
   },
   related: {

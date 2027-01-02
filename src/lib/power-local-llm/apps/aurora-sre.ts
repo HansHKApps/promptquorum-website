@@ -46,6 +46,6 @@ export const app: ToolRecord = {
   hqCountry: 'CA',
   hqCountrySource: 'https://www.aurorasre.ai/privacy-policy', // Arvo AI Ltd., Montreal, Quebec
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/Arvo-AI/aurora/commits/main',
 }

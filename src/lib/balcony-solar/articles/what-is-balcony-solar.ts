@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'United States: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page dated 9 November 2026) puts a 400–800 W kit at $500–1,500 and savings at typically about $13–21 a month, up to $50 in high-rate states.',
         ],
         links: [
-          { url: '/balcony-solar/best-balcony-solar-kits-2026', title: 'Best Balcony Solar Kits', description: 'Current buyer\'s guide with pricing by category' },
+          { url: '/balcony-solar/best-balcony-solar-kits', title: 'Best Balcony Solar Kits', description: 'Current buyer\'s guide with pricing by category' },
           { url: '/balcony-solar/balcony-solar-payback-worth-it', title: 'Is Balcony Solar Worth It? Payback Explained', description: 'Country-by-country payback estimates' },
         ],
       },
@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EE. UU.: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página del 9 de noviembre de 2026) sitúa un kit de 400–800 W entre 500 y 1.500 dólares y el ahorro, por lo general, en unos 13–21 dólares al mes y hasta 50 dólares en estados con tarifas altas. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
         links: [
-          { url: '/es/balcony-solar/best-balcony-solar-kits-2026', title: 'Los mejores kits de energía solar de balcón', description: 'Guía de compra actualizada con precios por categoría' },
+          { url: '/es/balcony-solar/best-balcony-solar-kits', title: 'Los mejores kits de energía solar de balcón', description: 'Guía de compra actualizada con precios por categoría' },
           { url: '/es/balcony-solar/balcony-solar-payback-worth-it', title: '¿Merece la pena la energía solar de balcón? Amortización explicada', description: 'Estimaciones de amortización país por país' },
         ],
       },
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EUA: a [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página de 9 de novembro de 2026) situa um kit de 400–800 W entre 500 e 1.500 dólares e a economia, em geral, em cerca de 13–21 dólares por mês e até 50 dólares em estados com tarifas altas. Preços em dólares americanos. Os preços no Brasil podem variar conforme o fornecedor e os impostos aplicáveis; consulte lojas locais.',
         ],
         links: [
-          { url: '/pt/balcony-solar/best-balcony-solar-kits-2026', title: 'Melhores Kits de Energia Solar de Varanda', description: 'Guia de compra atualizado com preços por categoria' },
+          { url: '/pt/balcony-solar/best-balcony-solar-kits', title: 'Melhores Kits de Energia Solar de Varanda', description: 'Guia de compra atualizado com preços por categoria' },
           { url: '/pt/balcony-solar/balcony-solar-payback-worth-it', title: 'Vale a Pena a Energia Solar de Varanda? Retorno Explicado', description: 'Estimativas de retorno país por país' },
         ],
       },
@@ -774,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الولايات المتحدة: تضع [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (صفحة 9 نوفمبر 2026) مجموعة 400–800 واط بين 500 و1500 دولار والتوفير عادةً بنحو 13–21 دولارًا شهريًا وحتى 50 دولارًا في الولايات ذات التعرفة المرتفعة.',
         ],
         links: [
-          { url: '/ar/balcony-solar/best-balcony-solar-kits-2026', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء محدث مع الأسعار حسب الفئة' },
+          { url: '/ar/balcony-solar/best-balcony-solar-kits', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء محدث مع الأسعار حسب الفئة' },
           { url: '/ar/balcony-solar/balcony-solar-payback-worth-it', title: 'هل تستحق الطاقة الشمسية للشرفة الاستثمار؟ شرح فترة الاسترداد', description: 'تقديرات فترة الاسترداد حسب كل دولة' },
         ],
       },
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '日本の例:[Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日)によると、東京都の試算では南向きに230Wクラスのパネル1枚(蓄電池なし)を設置した場合、設置費用は約21.7万円と伝えています。PromptQuorumが2026年12月23日に東京都の[調査報告書](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)を読んだところ、同じ条件(230Wパネル1枚・蓄電池なし、設置費用217,340円)の試算は、南・東・西向き、傾斜60〜90度の12パターンで年間メリット額が4,202〜7,458円、回収年数が29.2〜51.8年でした。年約7,500円・約29年は、そのうち最も有利な南向き60度のパターンです(詳しくは[日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status)を参照)。',
         ],
         links: [
-          { url: '/ja/balcony-solar/best-balcony-solar-kits-2026', title: 'おすすめのバルコニーソーラーキット', description: 'カテゴリー別価格を含む最新の購入ガイド' },
+          { url: '/ja/balcony-solar/best-balcony-solar-kits', title: 'おすすめのバルコニーソーラーキット', description: 'カテゴリー別価格を含む最新の購入ガイド' },
           { url: '/ja/balcony-solar/balcony-solar-payback-worth-it', title: 'バルコニーソーラーは元が取れるか?回収期間を解説', description: '国別の回収期間の見積もり' },
         ],
       },
@@ -1175,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '美国:[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026年11月9日页面)给出400–800 W 套件的价格为500–1500美元,每月节省通常约13–21美元,电价高的州最高约50美元。价格以美元计;中国大陆的价格可能因渠道和税费不同而有差异。',
         ],
         links: [
-          { url: '/zh/balcony-solar/best-balcony-solar-kits-2026', title: '最佳阳台光伏套件推荐', description: '最新购买指南,按类别列出价格' },
+          { url: '/zh/balcony-solar/best-balcony-solar-kits', title: '最佳阳台光伏套件推荐', description: '最新购买指南,按类别列出价格' },
           { url: '/zh/balcony-solar/balcony-solar-payback-worth-it', title: '阳台光伏值得投资吗?回本周期解析', description: '各国回本周期估算' },
         ],
       },
@@ -1378,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'États-Unis : [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page du 9 novembre 2026) situe un kit de 400–800 W entre 500 et 1 500 dollars et l\'économie, en général, à environ 13–21 dollars par mois, jusqu\'à 50 dollars dans les États à tarifs élevés. Prix en dollars US ; les prix en France peuvent varier.',
         ],
         links: [
-          { url: '/fr/balcony-solar/best-balcony-solar-kits-2026', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat actualisé avec les prix par catégorie' },
+          { url: '/fr/balcony-solar/best-balcony-solar-kits', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat actualisé avec les prix par catégorie' },
           { url: '/fr/balcony-solar/balcony-solar-payback-worth-it', title: 'Le solaire de balcon en vaut-il la peine ? Retour sur investissement expliqué', description: 'Estimations de retour sur investissement pays par pays' },
         ],
       },
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '한국의 사례: 서울시 2018년 3월 보도자료([서울시 미디어허브](https://mediahub.seoul.go.kr/archives/1146358))에 따르면 2018년 서울시 베란다형(260W) 미니 태양광 사업의 보조금은 36만 4,000원, 260W 1장 설치비는 53만 4,000~67만 원이었고, 참여 업체는 전기공사업 등록 업체로 한정되었습니다. 이는 2018년 자료이며 현재 조건이 아닙니다. 2026년 국가 지원은 [에너지데일리 2026년 9월 23일자 보도](https://www.energydaily.co.kr/news/articleView.html?idxno=203607)에 따르면 서울 와트당 600원, 그 외 지역 와트당 800원이며 가구당 최대 500W입니다. 자세한 내용은 [대한민국 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea)을 참고하세요.',
         ],
         links: [
-          { url: '/ko/balcony-solar/best-balcony-solar-kits-2026', title: '베란다 태양광 키트 추천', description: '카테고리별 가격을 포함한 최신 구매 가이드' },
+          { url: '/ko/balcony-solar/best-balcony-solar-kits', title: '베란다 태양광 키트 추천', description: '카테고리별 가격을 포함한 최신 구매 가이드' },
           { url: '/ko/balcony-solar/balcony-solar-payback-worth-it', title: '베란다 태양광, 투자할 가치가 있을까? 회수 기간 분석', description: '국가별 회수 기간 추정치' },
         ],
       },
@@ -1773,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'USA: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (Seite vom 9. November 2026) nennt für ein Set mit 400–800 W 500–1.500 US-Dollar und eine Ersparnis von typischerweise rund 13–21 US-Dollar pro Monat, in Bundesstaaten mit hohen Strompreisen bis zu 50 US-Dollar. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         ],
         links: [
-          { url: '/de/balcony-solar/best-balcony-solar-kits-2026', title: 'Die besten Balkonkraftwerk-Sets', description: 'Aktueller Kaufratgeber mit Preisen nach Kategorie' },
+          { url: '/de/balcony-solar/best-balcony-solar-kits', title: 'Die besten Balkonkraftwerk-Sets', description: 'Aktueller Kaufratgeber mit Preisen nach Kategorie' },
           { url: '/de/balcony-solar/balcony-solar-payback-worth-it', title: 'Lohnt sich ein Balkonkraftwerk? Amortisation erklärt', description: 'Amortisationsschätzungen nach Land' },
         ],
       },

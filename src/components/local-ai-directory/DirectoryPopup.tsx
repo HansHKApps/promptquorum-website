@@ -12,6 +12,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { claimPromptSlot, releasePromptSlot } from '@/lib/promptSlot'
+import { readerPromptWasShown } from '@/lib/reader-prompt/hold'
 import type { DirectoryFunnelData } from '@/lib/power-local-llm/directory-funnel'
 import {
   POPUP_DELAY_MS,
@@ -116,7 +117,7 @@ export default function DirectoryPopup({ popup, dir }: Props) {
     }
 
     const timer = window.setInterval(() => {
-      if (suppressed.current) return window.clearInterval(timer)
+      if (suppressed.current || readerPromptWasShown()) return window.clearInterval(timer)
       // Active = tab visible, window focused, and the visitor has done something.
       if (document.visibilityState !== 'visible' || !document.hasFocus() || !interacted) return
       activeMs += POPUP_TICK_MS

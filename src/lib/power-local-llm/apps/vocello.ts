@@ -2,7 +2,7 @@
 // Added 2026-12-25. Not hands-on tested; no maker outreach; no founder badge. Review: vocello-review.
 // Sources read 2026-12-25: github.com/PowerBeef/Vocello (README, release notes 3.2.1, releases, commits), vocello.vercel.app
 // (home, /privacy, /terms, /support), Apple iTunes lookup id6794692745 (version 3.2.1, free).
-// HQ: unset (privacy policy and terms name no country; no imprint). Last upstream update 2026-12-24 (commit on main) -> NOT stale.
+// HQ: unset (privacy policy and terms name no country; no imprint). Last upstream update 2027-01-01 (commit on main) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -47,6 +47,6 @@ export const app: ToolRecord = {
   compare: { languages: 10, voiceCloning: true, streaming: true },
   verdict: 'Best for owners of a current Apple Silicon Mac or iPhone 15 Pro who want free local narration or their own cloned voice; limited by Apple-only hardware, macOS 26, watermarked exports and known problems with long Korean scripts.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/PowerBeef/Vocello/commits/main',
 }

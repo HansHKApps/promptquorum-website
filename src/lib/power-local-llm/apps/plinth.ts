@@ -47,12 +47,12 @@ export const app: ToolRecord = {
   // Comparison attributes (runtimes-managers segment), each from the README or site on 2026-12-25. Left unset on purpose (qualified claims): modelLibrary (Hugging Face search and import, no own catalog), headless (CLI shares settings with the desktop app, no separate server mode stated).
   compare: { openaiApi: true, desktopApp: true },
   pqReview: {
-    date: '2026-12-25',
-    version: '0.2.3',
-    versionSourceUrl: 'https://github.com/Scorp1o117/plinth/releases/tag/v0.2.3',
+    date: '2027-01-01',
+    version: '0.2.9',
+    versionSourceUrl: 'https://github.com/Scorp1o117/plinth/releases/tag/v0.2.9',
   },
   verdict: 'Best for Windows or Linux users with an NVIDIA card who want to check a model before a large download and connect several apps to one local address; limited by an unsigned Windows installer, no Mac version, Linux tested only in WSL2 and engines run on one graphics card.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // v0.2.3 release published 2026-12-25 (GitHub API)
-  lastUpstreamUpdateSource: 'https://github.com/Scorp1o117/plinth/releases/tag/v0.2.3',
+  lastUpstreamUpdate: '2027-01-01', // v0.2.9 release published 2027-01-01 (GitHub API, checked 2027-01-01)
+  lastUpstreamUpdateSource: 'https://github.com/Scorp1o117/plinth/releases/tag/v0.2.9',
 }

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 이미지 생성 앱 추천 8선: Windows, Mac, Linux용',
-  seoTitle: '로컬 AI 이미지 생성 앱 추천 8선: PC와 Mac용',
-  metaDescription: '내 컴퓨터에서 이미지를 만드는 로컬 AI 이미지 생성 앱 8종: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear 등. 플랫폼, 라이선스를 비교합니다.',
-  twitterDescription: '내 컴퓨터에서 이미지를 만들려면 어떤 앱을 고를까요? Windows, Mac, Linux용 8종을 앱 기록에서 가져온 플랫폼, 라이선스, 마지막 업데이트와 함께 정리했습니다.',
-  intro: '앱 8종이 내 컴퓨터에서 AI로 이미지를 만드는 주요 방식을 다룹니다. {app:amuse}, {app:easy-diffusion}, {app:stability-matrix}, {app:comfyui}, {app:invoke-ai}, {app:krita-ai-diffusion}, {app:diffusionbear}, {app:radiant-canvas}입니다. 이 목록은 운영체제, 그래픽 카드나 칩, 감수할 수 있는 설정의 양에 따라 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 이미지 생성 태그가 붙은 앱 {N}개가 모두 나옵니다.',
+  title: '로컬 AI 이미지 생성 앱 추천 11선: Windows, Mac, Linux용',
+  seoTitle: '로컬 AI 이미지 생성 앱 추천 11선: PC와 Mac용',
+  metaDescription: '내 컴퓨터에서 이미지를 만드는 로컬 AI 이미지 생성 앱 11종: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear 등. 플랫폼·라이선스를 비교합니다.',
+  twitterDescription: '내 컴퓨터에서 이미지를 만들려면 어떤 앱을 고를까요? Windows, Mac, Linux용 11종을 앱 기록에서 가져온 플랫폼, 라이선스, 마지막 업데이트와 함께 정리했습니다.',
+  intro: '앱 11종이 내 컴퓨터에서 AI로 이미지를 만드는 주요 방식을 다룹니다. {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:easy-diffusion}, {app:stability-matrix}, {app:comfyui}, {app:invoke-ai}, {app:krita-ai-diffusion}, {app:diffusionbear}, {app:radiant-canvas}입니다. 이 목록은 운영체제, 그래픽 카드나 칩, 감수할 수 있는 설정의 양에 따라 어떤 앱을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 이미지 생성 태그가 붙은 앱 {N}개가 모두 나옵니다.',
   audience: '내 Windows PC, Mac, Linux 컴퓨터에서 AI로 이미지를 만들고 싶고, 내 하드웨어와 감수할 수 있는 설정의 양에 맞는 앱이 필요한 분',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI 이미지 생성 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '이미지 생성 앱 8종을 운영체제와 설정의 양으로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.',
+    one: '이미지 생성 앱 11종을 운영체제와 설정의 양으로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 읽어 옵니다.',
     plain: '로컬 이미지 생성은 내 컴퓨터의 앱이 한 번 내려받은 이미지 모델로 텍스트 프롬프트를 이미지로 바꾸는 것입니다. 앱과 모델은 서로 다른 것이며, 모델마다 고유한 라이선스가 있어 상업적 사용이 제한될 수 있습니다. “로컬”은 작업이 내 그래픽 카드나 칩에서 이루어진다는 뜻이고, 일부 앱은 선택적인 온라인 기능도 제공하므로 실행 방식 열을 확인하십시오.',
     items: [
       'Windows: NVIDIA, AMD, Intel 카드에는 {app:amuse}. 어떤 시스템에서든 클릭 한 번으로 시작: {app:easy-diffusion}.',
@@ -31,6 +31,9 @@ export const copy: ListCopy = {
       '더 세밀한 제어: 노드 그래프는 {app:comfyui}, 캔버스는 {app:invoke-ai}, Krita 안에서는 {app:krita-ai-diffusion}. {app:stability-matrix}는 여러 인터페이스를 설치하고 바꿔 쓰게 해 줍니다.',
       '앱과 모델은 별개입니다. 이미지 모델마다 고유한 라이선스가 있으므로 이미지를 공유하거나 판매하기 전에 읽으십시오.',
       'PromptQuorum은 이 앱들을 실행하거나 비교하지 않았으므로 이 목록은 이미지 품질이나 속도에 대해 아무 말도 하지 않습니다.',
+      'Windows에서 노드 연결 없이: {app:ia-locale-facile-studio}.',
+      '여러 그래픽 카드에서 이미지와 영상을 다루는 하나의 브라우저 화면: {app:sdnext}.',
+      'Intel Core Ultra 또는 Arc PC: {app:ai-playground}.',
     ],
   },
   which: {
@@ -44,7 +47,10 @@ export const copy: ListCopy = {
       '**iPhone, iPad, Android:** 표에 {app:conjure}, {app:genva}, {app:localpix}, {app:sdai}가 나옵니다.',
       '**AUTOMATIC1111, Fooocus, DiffusionBee:** {app:automatic1111-webui}, {app:fooocus}, {app:diffusionbee}는 여전히 널리 알려진 이름이지만 디렉터리 기록에서 3개월이 넘도록 업데이트가 없어 표에 경고가 붙어 있습니다. {app:stability-matrix}는 설치할 수 있는 인터페이스로 AUTOMATIC1111과 Fooocus를 꼽습니다.',
       '**앱이 아니라 모델을 찾는다면(FLUX, Stable Diffusion 3.5, Qwen-Image):** 모델 계열을 라이선스와 비디오 메모리로 비교한 [로컬 AI 이미지 생성과 클라우드 비교](/power-local-llm/local-ai-image-generation-vs-cloud)를 보십시오.',
+      '**NVIDIA나 Intel Arc 카드가 있고 노드를 연결하고 싶지 않은 Windows PC:** {app:ia-locale-facile-studio}.',
       '**한 가지 기기만 쓸 때:** [Mac](/power-local-llm/best-local-image-generation-apps-for-mac)에는 자체 추천을 담은 별도 목록이 있습니다.',
+      '**NVIDIA, AMD, Intel, Apple 그래픽에서 하나의 브라우저 화면으로 이미지와 영상을 만들려면:** {app:sdnext}.',
+      '**Intel Core Ultra 또는 Arc PC에서 이미지, 영상, 채팅을 한 앱으로:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -104,20 +110,41 @@ export const copy: ListCopy = {
       why: '**Radiant Canvas는 Apple silicon Mac에서 이미지를 만들고 편집하는 Mac App Store 앱으로, 무료 등급과 선택형 PRO 등급이 있습니다.** 페이지에는 FLUX.2 Klein, Qwen Image Edit, Z-Image 같은 이미지 모델, 모델 비교, 업스케일, 노드 기반 Studio가 나와 있으며, 모델을 내려받은 뒤에는 생성과 편집이 Mac에서 이루어진다고 합니다. PRO는 월간, 연간 또는 일회성 구매로 판매됩니다.',
       skip: 'Windows, Linux, Intel Mac, macOS 26.2 이전의 Mac을 쓰거나 오픈소스 코드를 원한다면 맞지 않습니다. 비공개 소스입니다. 페이지에 따르면 수동 조절, 네거티브 프롬프트, LoRA 또는 LoKr 어댑터는 PRO 등급에 있고, 모델 라이선스는 모델마다 다르며 내려받기 전에 표시됩니다.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: '노드 없이 이미지와 영상을 만드는 Windows 스튜디오',
+      bestFor: '노드 연결 없음, Windows',
+      why: '**IA Locale Facile Studio는 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)에 따르면 ComfyUI 엔진과 모델을 자체 폴더에 설치하며 노드를 연결할 필요가 없는 Windows 앱입니다.** 이미지, Wan 2.2 짧은 영상, 오디오, 채팅을 지원하고 무료판과 일회성 Premium 라이선스가 있습니다.',
+      skip: 'AMD 그래픽카드, Mac, Linux를 쓰거나 오픈소스가 필수라면 적합하지 않습니다. 개발사는 최소 VRAM 6 GB, RAM 16 GB, 디스크 40 GB를 제시합니다. 매우 새로운 앱으로 한 사람이 만들며, 무료판은 라이선스 서버에 접속합니다.',
+    },
+    {
+      slug: 'sdnext',
+      role: '다양한 GPU에서 쓰는 이미지·영상 브라우저 인터페이스',
+      bestFor: 'NVIDIA·AMD·Intel·Apple에서 하나의 웹 화면',
+      why: '**SD.Next는 확산 모델로 내 하드웨어에서 이미지와 영상을 만들고 편집하는 무료 오픈 소스 웹 인터페이스입니다.** [저장소](https://github.com/vladmandic/sdnext)에 따르면 NVIDIA, AMD, Intel, Apple 하드웨어를 지원하고, 2026년 12월에 Vulkan 백엔드를 추가했으며, 인페인팅, ControlNet, LoRA를 제공합니다. Windows에서는 런처가 설치를 맡고, 라이선스 파일은 Apache-2.0입니다.',
+      skip: '아주 단순한 앱을 원한다면 건너뛰십시오. 기능이 많은 웹 인터페이스이며 Linux와 macOS에서는 저장소를 복제해 스크립트를 실행해야 합니다. 문서에는 최소 VRAM이 명시되어 있지 않고, Windows 런처는 모델을 제외하고 6 GB 이상의 디스크 여유 공간이 필요하며, 모델마다 라이선스가 따로 있습니다.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel의 로컬 이미지·영상·채팅 설치 프로그램',
+      bestFor: 'Intel Core Ultra 또는 Arc PC',
+      why: '**AI Playground는 내 PC에서 이미지와 영상을 만들고 채팅을 실행하는 Intel의 MIT 라이선스 무료 데스크톱 앱입니다.** [README](https://github.com/intel/AI-Playground)에 따르면 Windows 설치 프로그램으로 설치하며 Linux 패키지는 실험 단계이고, SDXL, Flux.1, Z-Image 같은 이미지 모델과 LTX, Wan 같은 영상 모델을 제공합니다.',
+      skip: '지원되는 Intel 하드웨어가 없다면 건너뛰십시오. README는 Essentials 모드에 12 GB 메모리의 Core Series 3 칩을, Studio 모드에 Core Ultra 프로세서 또는 VRAM 8 GB 이상의 Arc 카드를 적고 있습니다. 베타 소프트웨어이며 82 GB 이상의 디스크 공간을 권장하고, 자신의 키로 추가하는 선택형 클라우드 모델이 있으며, 모델마다 라이선스가 따로 있습니다.',
+    },
   ],
   table: {
-    title: '추천 8선 비교',
+    title: '추천 11선 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {
     title: '고르는 방법',
     items: [
-      '**먼저 내 컴퓨터로 고르십시오.** Amuse는 Windows 전용, DiffusionBear와 Radiant Canvas는 Apple silicon Mac 전용이며, 나머지는 Windows, Mac, Linux를 지원한다고 밝힙니다. 플랫폼 열을 확인하십시오.',
+      '**먼저 내 컴퓨터로 고르십시오.** Amuse와 IA Locale Facile Studio는 Windows 전용, DiffusionBear와 Radiant Canvas는 Apple silicon Mac 전용이며, AI Playground는 Windows와 Linux를, 나머지는 Windows, Mac, Linux를 지원한다고 밝힙니다. 플랫폼 열을 확인하십시오.',
       '**모델을 그래픽 메모리에 맞추십시오.** 필요한 비디오 메모리나 통합 메모리를 정하는 것은 앱이 아니라 모델입니다. Invoke의 README는 모델 계열별 최소치를 적고, Amuse의 웹사이트는 작은 이미지 모델과 동영상에 서로 다른 수치를 제시합니다.',
       '**감수할 설정의 양을 정하십시오.** Amuse, Easy Diffusion, Mac 앱 둘은 설치 프로그램이나 App Store로 시작하고, Stability Matrix는 다른 인터페이스를 대신 설치하며, ComfyUI와 Invoke는 노드 워크플로와 레이어 캔버스를 더합니다.',
       '**앱 라이선스와 모델 라이선스를 구분하십시오.** 앱은 MIT, Apache-2.0, GPL이어도 불러오는 모델은 비상업용이거나 매출 상한이 있을 수 있습니다. 이미지를 공유하거나 판매하기 전에 모델의 라이선스를 읽으십시오.',
       '**작업이 어디서 이루어지는지 확인하십시오.** 실행 방식 열에는 로컬 또는 하이브리드가 표시됩니다. Krita AI Diffusion은 유료 서비스 Interstice.cloud를 쓸 수 있고, Invoke의 README는 호스팅 제공업체를 추가할 수 있다고 하며, ComfyUI의 README에는 선택적 유료 API 노드가 나옵니다.',
-      '**업데이트 날짜를 확인하십시오.** 3개월이 넘도록 업데이트가 없는 앱에는 디렉터리 타일에, 추천 앱이라면 이 페이지에도 경고가 붙습니다. 기록에 따르면 여기 8종은 모두 작성 시점에 3개월 이내 업데이트가 있습니다.',
+      '**업데이트 날짜를 확인하십시오.** 3개월이 넘도록 업데이트가 없는 앱에는 디렉터리 타일에, 추천 앱이라면 이 페이지에도 경고가 붙습니다. 기록에 따르면 여기 11종은 모두 작성 시점에 3개월 이내 업데이트가 있습니다.',
     ],
   },
   all: {
@@ -169,6 +196,8 @@ export const copy: ListCopy = {
       '[DiffusionBear 웹사이트](https://www.diffusionbear.com): Apple silicon 요구 사항, 라이선스, 모델 가중치.',
       '[Radiant Canvas 페이지](https://radiantbeargames.com/radiant-canvas): 요구 사항, 등급, 모델 라이선스.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README와 프로젝트 사이트: 플랫폼, 하드웨어, 설치 방법, 라이선스.',
     ],
   },
   related: {

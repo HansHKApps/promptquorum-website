@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux'],
-  installEvidence: 'GitHub Releases v5.5.1 (2026-12-16, latest) attaches Row-Bot-5.5.1-Windows-x64.exe, Row-Bot-5.5.1-macOS-arm64.dmg and Row-Bot-5.5.1-Linux-x86_64.tar.gz; the README also gives a one-line Linux installer, a Docker image and a hosted Railway option. Checked 2026-12-22.',
+  installEvidence: 'GitHub Releases v5.5.2 (2026-12-22, latest) attaches Row-Bot-5.5.2-Windows-x64.exe, Row-Bot-5.5.2-macOS-arm64.dmg and Row-Bot-5.5.2-Linux-x86_64.tar.gz; the README also gives a one-line Linux installer, a Docker image and a hosted Railway option. Checked 2027-01-01.',
   // Comparison attributes: each value verified against the project's README (raw, 2026-12-22); a missing key = not stated there, never false.
   // localLlm: "models on your own computer (Ollama, LM Studio, vLLM or llama.cpp, or one Row-Bot downloads for you)"; voice: "Talk like a person ... Whisper ... Kokoro";
   // memory: "remembers what matters in a local knowledge graph"; toolUse: "Tools - web search, files, shell, Row-Bot's own browser".
@@ -54,7 +54,7 @@ export const app: ToolRecord = {
     ko: '기억, 워크플로, 승인 기능을 갖춘 오픈소스 로컬 우선 데스크톱 AI 어시스턴트(구 Thoth). Ollama 등 로컬 서버나 호스팅 모델을 쓸 수 있습니다',
   },
   reviewSlug: 'row-bot-review',
-  pqReview: { date: '2026-12-22', version: '5.5.1', versionSourceUrl: 'https://github.com/siddsachar/row-bot/releases/tag/v5.5.1' },
+  pqReview: { date: '2026-12-22', version: '5.5.2', versionSourceUrl: 'https://github.com/siddsachar/row-bot/releases/tag/v5.5.2' },
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-22',
   lastUpstreamUpdateSource: 'https://github.com/siddsachar/row-bot/commits/main',

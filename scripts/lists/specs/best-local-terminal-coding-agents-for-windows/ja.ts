@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルターミナル型コーディングエージェントのおすすめ：PowerShellとWSLで使える8選',
-  seoTitle: 'Windows向けターミナル型コーディングエージェント8選',
-  metaDescription: 'Windowsで使えるターミナル型コーディングエージェント8つを紹介します。PowerShellでの動作かWSLか、メーカーの記載どおりに示し、インストール方法とライセンスも整理しました。',
-  twitterDescription: 'ネイティブかWSLか。Windows向けターミナル型コーディングエージェント8つを、PowerShell・WSL・サンドボックスに関するメーカーの記載と、価格・プラットフォーム・ライセンスで整理しました。',
-  intro: '自分のPCで動くモデルを使い、Windowsのコマンドラインからコーディングエージェントを動かす主な方法は、次の8つでカバーできます。{app:codex-cli}、{app:mercury-cli}、{app:oh-my-pi}、{app:crush}、{app:github-copilot-cli-local}、{app:devo}、{app:gptme}、{app:codewhale}です。このリストはWindows向けなので、各候補についてメーカーがネイティブでのインストール、WSL、またはその両方のどれを説明しているかを明記します。全デバイス向けは[ターミナル型コーディングエージェントのリスト](/power-local-llm/best-local-terminal-coding-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、最後の表にはこの分類のWindowsアプリ{N}本をすべて載せています。',
+  title: 'Windows向けローカルターミナル型コーディングエージェントのおすすめ：PowerShellとWSLで使える9選',
+  seoTitle: 'Windows向けターミナル型コーディングエージェント9選',
+  metaDescription: 'Windowsで使えるターミナル型コーディングエージェント9つを紹介します。PowerShellでの動作かWSLか、メーカーの記載どおりに示し、インストール方法とライセンスも整理しました。',
+  twitterDescription: 'ネイティブかWSLか。Windows向けターミナル型コーディングエージェント9つを、PowerShell・WSL・サンドボックスに関するメーカーの記載と、価格・プラットフォーム・ライセンスで整理しました。',
+  intro: '自分のPCで動くモデルを使い、Windowsのコマンドラインからコーディングエージェントを動かす主な方法は、次の9つでカバーできます。{app:codex-cli}、{app:mercury-cli}、{app:oh-my-pi}、{app:crush}、{app:github-copilot-cli-local}、{app:devo}、{app:gptme}、{app:codewhale}です。このリストはWindows向けなので、各候補についてメーカーがネイティブでのインストール、WSL、またはその両方のどれを説明しているかを明記します。全デバイス向けは[ターミナル型コーディングエージェントのリスト](/power-local-llm/best-local-terminal-coding-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、最後の表にはこの分類のWindowsアプリ{N}本をすべて載せています。MCPツールとllama.cppへの手軽な接続を求めるなら、{app:fast-agent}も候補です。',
   audience: '自分のPCで動くモデルと組み合わせられるコマンドライン用コーディングエージェントを探しているWindowsユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Windows向けターミナル型コーディングエージェント',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けターミナル型コーディングエージェント8つを、ネイティブかWSLかの対応、インストール方法、サンドボックスで選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: 'Windows向けターミナル型コーディングエージェント9つを、ネイティブかWSLかの対応、インストール方法、サンドボックスで選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'ターミナル型コーディングエージェントは、PowerShellやWindowsターミナルなどのコマンドラインアプリで動かすプログラムで、AIモデルの助けを借りてプロジェクトを読み、ファイルを編集し、コマンドを実行します。「ローカル」とは、モデルが自分のPC上で、たとえばOllama経由で動くことです。これらのエージェントの多くはホスト型モデルも使えるため、「動作環境」の列を確認してください。',
     items: [
       'ネイティブのWindowsサンドボックスが既定でWSLは代替：{app:codex-cli}。x64とArm64のネイティブビルド：{app:mercury-cli}。WSLを介さない1つのネイティブバイナリ：{app:oh-my-pi}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'PowerShellインストーラーとGit for Windows：{app:devo}。WindowsではデスクトップアプリがあるがコマンドラインはWSLまたはDocker：{app:gptme}。',
       'wingetで入るターミナルアプリで、WindowsにはまだOSサンドボックスがない：{app:codewhale}。',
       'エージェントはファイルを編集しコマンドを実行します。バージョン管理下のプロジェクトフォルダーで始め、各ツールの承認モードを読んでください。',
+      'MCPツールと、コマンド一つでのllama.cpp接続：{app:fast-agent}。',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**メーカーがPowerShellとWSLの両方に言及：**{app:crush}。**wingetでインストールし、Ollama経由でローカルモデルを使う：**{app:github-copilot-cli-local}。',
       '**PowerShellインストーラーとGit for Windows：**{app:devo}。**Windowsではデスクトップアプリ、コマンドラインはWSLまたはDocker：**{app:gptme}。',
       '**wingetで入るターミナルアプリ：**{app:codewhale}。READMEによればWindowsにはまだOSサンドボックスがありません。',
+      '**MCPツールと起動中のllama.cppサーバー：** {app:fast-agent}。',
       '**別のパソコン、またはオープンソースのライセンスだけ：**[Mac向けリスト](/power-local-llm/best-local-terminal-coding-agents-for-mac)と[オープンソースのリスト](/power-local-llm/best-local-terminal-coding-agents-open-source)。',
       '**Windowsのエディタープラグインや汎用エージェント：**[Windows向けコードアシスタントのリスト](/power-local-llm/best-local-ai-code-assistants-for-windows)と[Windows向けエージェントのリスト](/power-local-llm/best-local-ai-agents-for-windows)。',
     ],
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**CodewhaleはRustで書かれたMITライセンスのエージェントで、[README](https://github.com/codewhale-hq/Codewhale#readme)はWindowsではターミナルアプリをwingetでインストールするよう案内し、Windows x64とarm64向けのビルド済みバイナリがあります。** READMEによれば、デスクトップアプリにはWindows版のダウンロードがなく、ローカルランタイムはOllama、vLLM、SGLangで使えます。',
       skip: 'Windowsでコマンドをサンドボックス内で実行したい人には向きません。READMEはWindowsにはまだOSサンドボックスがないと述べ、Full Accessモードは確認を省略すると説明しています。集計された利用データの送信が既定で有効で、設定で無効にできるとも書かれています。',
     },
+      {
+      slug: 'fast-agent',
+      role: 'MCPとllama.cpp接続を備えたApache-2.0エージェント',
+      bestFor: 'MCPツール、llama.cpp利用者',
+      why: '**fast-agentはPython製の無料でApache-2.0のターミナルエージェントで、[コマンドリファレンス](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/go_command.md)にはbashまたはPowerShell（`pwsh`）によるローカルシェルが記載されています。** [llama.cppガイド](https://fast-agent.ai/models/providers/llamacpp/)によると、`fast-agent local`は設定ファイルなしで起動中のllama.cppサーバーに接続します。',
+      skip: 'ネイティブWindowsでCode Modeを使いたい場合は見送ってください。[設定リファレンス](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)によると、このモードはローカルのPOSIX環境のみに対応し、ネイティブWindowsでは直接ツールに切り替わります。Python 3.12以上とuvも必要です。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '1つのアプリを比べるときは行を横に、1つの項目を比べるときは列を縦に読んでください。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。',
   },
   how: {
@@ -115,7 +124,7 @@ export const copy: ListCopy = {
       '**前提条件を確認します。** GitHub Copilot CLIはPowerShell v6以上、Mercury CLIは別途インストールしたGit、DevoはGit for Windowsと一度きりのサンドボックス設定の承認を求めています。',
       '**元に戻せるインストール方法を選びます。** メーカーはwinget、npm、PowerShellスクリプト、セットアップファイルを挙げています。wingetでインストールすれば、更新と削除もwinget自体で行えます。',
       '**エージェントとモデルを分けて考えます。** エージェントはコマンドラインで動くプログラムで、モデルがOllama、llama.cpp、LM Studio、ホスト型サービスなどで考える役目を担います。エージェントをWSLで動かしモデルサーバーをWindowsで動かす場合は、両者がどうつながるかを確認してください。PromptQuorumはモデル同士を比較していません。',
-      '**サンドボックスと承認モードを読みます。** Codex CLIはネイティブのWindowsサンドボックスを文書化し、Devoはサンドボックス設定の承認を求め、CodewhaleのREADMEはWindowsにまだOSサンドボックスがないと述べています。それ以外は承認または権限のモードを説明しているので、各モードが何を制御するかを読んでください。',
+      '**サンドボックスと承認モードを読みます。** Codex CLIはネイティブのWindowsサンドボックスを文書化し、Devoはサンドボックス設定の承認を求め、CodewhaleのREADMEはWindowsにまだOSサンドボックスがないと述べています。それ以外は承認または権限のモードを説明しているので、各モードが何を制御するかを読んでください。一方、fast-agentの設定リファレンスは、ローカルシェルを有効にするとCode Modeのサンドボックスのファイル操作が権限確認なしで実行されると記しています。',
       '**ライセンスと更新日を見ます。** ライセンスはMITやApache-2.0からFSL-1.1-MITまであり、GitHub Copilot CLIはプロプライエタリと記録されています。3か月以上更新のないアプリには、ディレクトリのカードに警告が表示されます。',
     ],
   },
@@ -128,7 +137,7 @@ export const copy: ListCopy = {
     content: [
       '価格、ライセンス、プラットフォーム、動作場所、最終更新日は各アプリのディレクトリ記録に一度だけ保存され、表はそこから読み込みます。ここで挙げるライセンスはエージェント自体のもので、組み合わせて動かすモデルには別のライセンスがあります。',
       '候補は各メーカーのREADME、サイト、ドキュメントに基づき、各候補にリンクを付けています。ネイティブかWSLかの記載、インストール方法、サンドボックスの動作もメーカーが述べた内容どおりです。PromptQuorumはこのリストのためにこれらのエージェントを実行も計測もしていないため、回答品質、速度、特定のモデルとの相性については何も主張しません。',
-      'アプリはPromptQuorumに独自のレビューがある場合だけ掲載します。8つの候補は、このリストの作成前の3か月以内に日付のある更新があり、アーカイブされていないレビュー済みのアプリから選びました。日付のある更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
+      'アプリはPromptQuorumに独自のレビューがある場合だけ掲載します。9つの候補は、このリストの作成前の3か月以内に日付のある更新があり、アーカイブされていないレビュー済みのアプリから選びました。日付のある更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },
   mistakes: {
@@ -147,11 +156,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windowsで一番よいターミナル型コーディングエージェントはどれですか。', a: 'PowerShellでネイティブに使うか、WSLの中で使うかで変わります。Codex CLIはネイティブのWindowsサンドボックスを既定としWSLを代替に挙げ、Mercury CLIとOh My Piはネイティブのビルドを挙げ、gptmeのコマンドラインはWSLまたはDockerで動きます。PromptQuorumは性能を計測していないため、唯一の勝者はありません。' },
       { q: 'ターミナル型コーディングエージェントはネイティブとWSLのどちらで動かすべきですか。', a: 'メーカーの記載に従ってください。OpenAIのCodexのドキュメントは、既定ではネイティブのWindowsサンドボックスを使い、Linuxネイティブのツールや既存のWSL2のワークフローにはWSLを選ぶよう説明しています。Oh My PiはREADMEでWSLの橋渡しが不要と述べ、CrushはPowerShellとWSLに言及し、gptmeのはじめにのページはWindowsでのコマンドライン利用はWSLまたはDockerで行うと説明しています。' },
-      { q: 'Windowsにターミナル型コーディングエージェントをインストールするにはどうすればよいですか。', a: 'メーカーはCrush、GitHub Copilot CLI、Codewhaleにwinget、Codex CLI、Mercury CLI、Oh My Pi、DevoにPowerShellのインストールスクリプト、そのうち複数にnpm、gptmeのデスクトップアプリにセットアップファイルを挙げています。正確なコマンドは各候補にリンクしたREADMEで確認してください。' },
+      { q: 'Windowsにターミナル型コーディングエージェントをインストールするにはどうすればよいですか。', a: 'メーカーはCrush、GitHub Copilot CLI、Codewhaleにwinget、Codex CLI、Mercury CLI、Oh My Pi、DevoにPowerShellのインストールスクリプト、そのうち複数にnpm、gptmeのデスクトップアプリにセットアップファイルを挙げています。正確なコマンドは各候補にリンクしたREADMEで確認してください。fast-agentはuvで導入します。' },
       { q: 'WSL内のエージェントは、Windowsで動くOllamaを使えますか。', a: 'Microsoftの[WSLのネットワークのページ](https://learn.microsoft.com/en-us/windows/wsl/networking)は、既定のNATモードではLinuxからWindowsのアプリへホストのIPアドレスで接続し、Windows 11 22H2以降ではミラーモード（mirrored）を有効にでき、その後は双方がlocalhostを使えると説明しています。エージェントをサーバーに向ける前に、そのページの手順を読んでください。' },
-      { q: 'Windowsにエージェントのコマンド用のサンドボックスはありますか。', a: 'エージェントによります。OpenAIはCodex向けにネイティブのWindowsサンドボックスを文書化し、Devoは一度きりのサンドボックス設定の承認を求め、CodewhaleのREADMEはWindowsにまだOSサンドボックスがないと述べています。そのほかの候補では、メーカーが承認または権限のモードを説明しているので、使う前に読んでください。' },
-      { q: 'Windowsでローカルモデルを使ってターミナル型コーディングエージェントを動かせますか。', a: 'はい。メーカーのページとOllamaのCodexのページによれば、8つすべてをローカルモデルに向けられます。Codex CLIは`--oss`フラグ、Mercury CLIは`/localsetup`、GitHub Copilot CLIはOllamaが提供するモデル、gptmeは`-m local/<model>`を使います。PCに載せられるモデルの大きさはメモリとグラフィックスカードによります。PromptQuorumは速度を計測していません。' },
-      { q: 'OpenCodeとAiderはどこにありますか。', a: '両方にPromptQuorum独自のレビューがあります。OpenCodeと[Aider](/power-local-llm/aider-review)で、表には最終更新日とともに行があり、OpenCodeのレビューはその行から開けます。8つの候補は選択であり、この分類のすべてのエージェントのランキングではありません。' },
+      { q: 'Windowsにエージェントのコマンド用のサンドボックスはありますか。', a: 'エージェントによります。OpenAIはCodex向けにネイティブのWindowsサンドボックスを文書化し、Devoは一度きりのサンドボックス設定の承認を求め、CodewhaleのREADMEはWindowsにまだOSサンドボックスがないと述べています。そのほかの候補では、メーカーが承認または権限のモードを説明しているので、使う前に読んでください。一方、fast-agentの設定リファレンスは、ローカルシェルを有効にするとCode Modeのサンドボックスのファイル操作が権限確認なしで実行されると記しています。' },
+      { q: 'Windowsでローカルモデルを使ってターミナル型コーディングエージェントを動かせますか。', a: 'はい。メーカーのページとOllamaのCodexのページによれば、9つすべてをローカルモデルに向けられます。Codex CLIは`--oss`フラグ、Mercury CLIは`/localsetup`、GitHub Copilot CLIはOllamaが提供するモデル、gptmeは`-m local/<model>`を使います。PCに載せられるモデルの大きさはメモリとグラフィックスカードによります。PromptQuorumは速度を計測していません。' },
+      { q: 'OpenCodeとAiderはどこにありますか。', a: '両方にPromptQuorum独自のレビューがあります。OpenCodeと[Aider](/power-local-llm/aider-review)で、表には最終更新日とともに行があり、OpenCodeのレビューはその行から開けます。9つの候補は選択であり、この分類のすべてのエージェントのランキングではありません。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: 'PromptQuorumは執筆時点でこのページのアプリとアフィリエイト関係がなく、ここにあるどのリンクも報酬を生みません。' },
     ],
   },
@@ -161,6 +170,7 @@ export const copy: ListCopy = {
       '各アプリの公式サイト、README、ドキュメント。各候補とPromptQuorumのレビューからリンクしています。',
       '候補で引用した一次情報のページ：[Codex CLIのREADME](https://github.com/openai/codex#readme)、[OpenAI：Windowsサンドボックス](https://learn.chatgpt.com/docs/windows/windows-sandbox)、[Ollama：Codex](https://docs.ollama.com/integrations/codex)、[Mercury CLIのREADME](https://github.com/Whq02/MercuryCLI#readme)、[Oh My PiのREADME](https://github.com/can1357/oh-my-pi#readme)、[CrushのREADME](https://github.com/charmbracelet/crush#readme)、[Crushの利用指標](https://next-docs.charm.land/crush/advanced/metrics.html)、[GitHub Copilot CLIのREADME](https://github.com/github/copilot-cli#readme)、[GitHub：Copilot CLIへのモデル追加](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models)、[DevoのREADME](https://github.com/7df-lab/devo#readme)、[gptmeのはじめに](https://gptme.org/docs/getting-started.html)、[gptmeのREADME](https://github.com/gptme/gptme#readme)、[CodewhaleのREADME](https://github.com/codewhale-hq/Codewhale#readme)、[Microsoft：WSLのネットワーク](https://learn.microsoft.com/en-us/windows/wsl/networking)。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み込む記録です。',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
     ],
   },
   related: {

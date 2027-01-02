@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-image-generation-apps-for-mac/ko'
 // Picks chosen for the Mac: chip (Apple silicon vs Intel), macOS version, install route (Mac App Store, DMG, Homebrew, ZIP and script), memory notes only as each maker states them.
 // Each pick was checked on the maker's own page or README on 2026-12-26. Frozen title-test apps (Draw Things, Stable Diffusion WebUI Forge, StableSwarmUI) are not picks and are not named in the text; they can only appear in the auto table.
 export const en: ListCopy = {
-  title: 'Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version',
-  seoTitle: 'Best Local AI Image Generator Apps for Mac: 8 Picks',
-  metaDescription: 'Eight image generator apps for Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI and more, with macOS version, install route and licence per app.',
-  twitterDescription: 'Which image generator app should you pick on a Mac? Eight apps sorted by chip, macOS version and install route, with facts from the makers and the app records.',
-  intro: 'Eight apps cover the main ways to generate images with local AI on a Mac: {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion} and {app:mold}. This list sorts them by what a Mac decides: the chip, the macOS version and how each app installs. For Windows and Linux readers, the [image generator list for every system](/power-local-llm/best-local-image-generation-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged image generation.',
+  title: 'Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version',
+  seoTitle: 'Best Local AI Image Generator Apps for Mac: 9 Picks',
+  metaDescription: 'Nine image generator apps for Mac: Radiant Canvas, DiffusionBear, Nativ, Invoke, ComfyUI and more, with macOS version, install route and licence per app.',
+  twitterDescription: 'Which image generator app should you pick on a Mac? Nine apps sorted by chip, macOS version and install route, with facts from the makers and the app records.',
+  intro: 'Nine apps cover the main ways to generate images with local AI on a Mac: {app:sdnext}, {app:radiant-canvas}, {app:diffusionbear}, {app:nativ}, {app:invoke-ai}, {app:comfyui}, {app:krita-ai-diffusion}, {app:easy-diffusion} and {app:mold}. This list sorts them by what a Mac decides: the chip, the macOS version and how each app installs. For Windows and Linux readers, the [image generator list for every system](/power-local-llm/best-local-image-generation-apps) has the wider spread. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged image generation.',
   audience: 'Mac owners who want to generate images from text prompts on their own Mac and need an app that fits their chip, their macOS version and the setup they accept',
   readTime: '8 min read',
   primaryTerm: 'local ai image generator for mac',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight Mac image generator apps are picked by chip, macOS version and install route, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine Mac image generator apps are picked by chip, macOS version and install route, with price, platforms and licence read from each app’s directory record.',
     plain: 'Local image generation means an app on your Mac turns a text prompt into a picture with an image model that you download once. The app and the model are two different things, and each model carries its own licence. “Local” means the work runs on your own Mac; a few apps also offer optional online features, so check the Runs column.',
     items: [
       'Free, open source, Apple silicon: {app:diffusionbear}. The Mac App Store with a free tier: {app:radiant-canvas}. Chat and images in one app: {app:nativ}.',
@@ -43,6 +43,7 @@ export const en: ListCopy = {
       'More control: {app:comfyui} for node graphs, {app:invoke-ai} for a layered canvas and {app:krita-ai-diffusion} inside Krita.',
       'A script or terminal start: {app:easy-diffusion} from a ZIP, {app:mold} as a command-line tool with Mac desktop apps.',
       'PromptQuorum did not run or benchmark these apps, so the list says nothing about image quality or speed.',
+      'A browser interface for images and video, started from a script: {app:sdnext}.',
     ],
   },
   which: {
@@ -56,6 +57,7 @@ export const en: ListCopy = {
       '**A script or terminal start:** {app:easy-diffusion} from a ZIP and a start script, or {app:mold} as a command-line tool. **Several interfaces from one launcher:** {app:stability-matrix}, whose README lists an Apple silicon download.',
       '**Other Mac image apps in the table, such as DiffusionBee (a different project from DiffusionBear), AUTOMATIC1111 and Fooocus:** {app:diffusionbee}, {app:automatic1111-webui} and {app:fooocus} still list a Mac version, and the table shows each one’s last update date with a warning when it is more than three months old.',
       '**Another system or another job:** the [image generator list for every system](/power-local-llm/best-local-image-generation-apps), [photo editing and upscaling on a Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) for changing a photo you already have, and [video generation](/power-local-llm/best-local-video-generation-apps) for moving pictures.',
+      '**A browser interface for images and video from a cloned repository:** {app:sdnext}.',
     ],
   },
   picks: [
@@ -115,9 +117,16 @@ export const en: ListCopy = {
       why: '**Mold is a free, MIT-licensed image and video generator written in Rust that uses Metal on Apple silicon.** According to [the maker’s page](https://utensils.io/mold) it offers two Mac apps as DMG downloads, Mold Studio for macOS 26 or later and Mold Desktop for macOS 12 or later, and [its README](https://github.com/utensils/mold) adds a command-line tool and lists FLUX, Stable Diffusion, Z-Image and Qwen-Image among its supported models.',
       skip: 'Skip it if you want a step-by-step tutorial or have an Intel Mac: the Mac downloads are Apple silicon builds, the README says models download automatically on first use and points to its model catalog for hardware needs. It also describes remote hosts (LAN, Tailscale, RunPod), so leave those unset if images must stay on your Mac.',
     },
+    {
+      slug: 'sdnext',
+      role: 'Web Interface for Images and Video Started From a Script',
+      bestFor: 'A browser interface on a Mac',
+      why: '**SD.Next is a free, open-source web interface for creating and editing images and video with local diffusion models, and its [repository](https://github.com/vladmandic/sdnext) lists Apple MPS among its backends.** On a Mac you clone the repository and run `./webui.sh`, then use it in your browser. The licence file is Apache-2.0.',
+      skip: 'Skip it if you want a Mac app from a disk image or the App Store: the setup is developer-style. The documentation names no minimum memory, and each model carries its own licence.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -180,6 +189,7 @@ export const en: ListCopy = {
       '[Easy Diffusion README](https://github.com/easydiffusion/easydiffusion): Mac download, hardware list and use restrictions.',
       '[Mold website](https://utensils.io/mold) and [Mold README](https://github.com/utensils/mold): Mac apps, Metal, models and remote hosts.',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README and project site: platforms, hardware, install method and licence.',
     ],
   },
   related: {

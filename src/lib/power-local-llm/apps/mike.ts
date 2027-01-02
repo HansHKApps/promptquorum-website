@@ -4,7 +4,7 @@
 // and github.com/open-legal-products/mike (README, LICENSE, docs/local-development.md, docs/deployment.md, release v2.3.0). No hands-on test.
 // License: LICENSE file + README say MIT; mikeoss.com/product says AGPL-3.0 (noted in the review).
 // HQ: terms of service are governed by New York State law (Open Legal Products, Inc.).
-// Last upstream update: 2026-12-23 (release v2.3.0) -> NOT stale.
+// 2027-01-01: release v2.4.0 (2026-12-29) read; last commit 2026-12-30 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -42,10 +42,10 @@ export const app: ToolRecord = {
   reviewSlug: 'mike-review',
   hqCountry: 'US',
   hqCountrySource: 'https://mikeoss.com/terms',
-  pqReview: { date: '2026-12-25', version: '2.3.0', versionSourceUrl: 'https://github.com/open-legal-products/mike/releases/tag/v2.3.0' },
+  pqReview: { date: '2027-01-01', version: '2.4.0', versionSourceUrl: 'https://github.com/open-legal-products/mike/releases/tag/v2.4.0' },
   compare: { localLlm: true, multiFormat: true, citations: true, dockerDeploy: true }, // README/product page: Ollama, Office + PDF, page-level citations, Docker Compose
-  verdict: 'For legal teams that can run a Docker stack and want local models as a choice; update to 2.3.0 first, and keep confidential material out of the hosted demo.',
+  verdict: 'For legal teams that can run a Docker stack and want local models as a choice; use release 2.4.0, and keep confidential material out of the hosted demo.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/open-legal-products/mike/releases/tag/v2.3.0',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/open-legal-products/mike/commits/main',
 }

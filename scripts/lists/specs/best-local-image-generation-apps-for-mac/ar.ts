@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 8 خيارات حسب الشريحة وإصدار macOS',
-  seoTitle: 'أفضل تطبيقات توليد الصور محليًا لجهاز Mac: 8 خيارات',
-  metaDescription: 'ثمانية تطبيقات لتوليد الصور على Mac: Radiant Canvas وDiffusionBear وNativ وInvoke وComfyUI وغيرها، مع إصدار macOS وطريقة التثبيت والترخيص.',
-  twitterDescription: 'أي تطبيق لتوليد الصور تختار على جهاز Mac؟ ثمانية تطبيقات مرتبة حسب الشريحة وإصدار macOS وطريقة التثبيت، مع معلومات من الجهات المطورة ومن سجلات التطبيقات.',
-  intro: 'ثمانية تطبيقات تغطي الطرق الرئيسية لتوليد الصور بالذكاء الاصطناعي المحلي على جهاز Mac: {app:radiant-canvas} و{app:diffusionbear} و{app:nativ} و{app:invoke-ai} و{app:comfyui} و{app:krita-ai-diffusion} و{app:easy-diffusion} و{app:mold}. ترتّبها هذه القائمة حسب ما يحدده جهاز Mac: الشريحة وإصدار macOS وطريقة تثبيت كل تطبيق. أما مستخدمو Windows وLinux فتجد لهم [قائمة توليد الصور لجميع الأنظمة](/power-local-llm/best-local-image-generation-apps) بنطاق أوسع. السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول في النهاية جميع تطبيقات Mac الـ {N} الموسومة بتوليد الصور.',
+  title: 'أفضل تطبيقات توليد الصور بالذكاء الاصطناعي المحلي لجهاز Mac: 9 خيارات حسب الشريحة وإصدار macOS',
+  seoTitle: 'أفضل تطبيقات توليد الصور محليًا لجهاز Mac: 9 خيارات',
+  metaDescription: 'تسعة تطبيقات لتوليد الصور على Mac: Radiant Canvas وDiffusionBear وNativ وInvoke وComfyUI وغيرها، مع إصدار macOS وطريقة التثبيت والترخيص.',
+  twitterDescription: 'أي تطبيق لتوليد الصور تختار على جهاز Mac؟ تسعة تطبيقات مرتبة حسب الشريحة وإصدار macOS وطريقة التثبيت، مع معلومات من الجهات المطورة ومن سجلات التطبيقات.',
+  intro: 'تسعة تطبيقات تغطي الطرق الرئيسية لتوليد الصور بالذكاء الاصطناعي المحلي على جهاز Mac: {app:sdnext}، {app:radiant-canvas} و{app:diffusionbear} و{app:nativ} و{app:invoke-ai} و{app:comfyui} و{app:krita-ai-diffusion} و{app:easy-diffusion} و{app:mold}. ترتّبها هذه القائمة حسب ما يحدده جهاز Mac: الشريحة وإصدار macOS وطريقة تثبيت كل تطبيق. أما مستخدمو Windows وLinux فتجد لهم [قائمة توليد الصور لجميع الأنظمة](/power-local-llm/best-local-image-generation-apps) بنطاق أوسع. السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويعرض الجدول في النهاية جميع تطبيقات Mac الـ {N} الموسومة بتوليد الصور.',
   audience: 'مستخدمو Mac الذين يريدون توليد صور من وصف نصي على جهازهم الخاص ويحتاجون إلى تطبيق يناسب شريحتهم وإصدار macOS وقدر الإعداد الذي يقبلونه',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيق توليد صور محلي لجهاز Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية تطبيقات لتوليد الصور على Mac اختيرت حسب الشريحة وإصدار macOS وطريقة التثبيت، والسعر والمنصات والترخيص مأخوذة من سجل كل تطبيق في الدليل.',
+    one: 'تسعة تطبيقات لتوليد الصور على Mac اختيرت حسب الشريحة وإصدار macOS وطريقة التثبيت، والسعر والمنصات والترخيص مأخوذة من سجل كل تطبيق في الدليل.',
     plain: 'توليد الصور محليًا يعني أن تطبيقًا على جهاز Mac يحوّل وصفًا نصيًا إلى صورة بنموذج صور تنزّله مرة واحدة. التطبيق والنموذج شيئان مختلفان، ولكل نموذج ترخيصه. «محلي» يعني أن العمل يجري على جهاز Mac الخاص بك؛ وبعض التطبيقات تقدّم أيضًا ميزات اختيارية عبر الإنترنت، لذلك راجع عمود «التشغيل».',
     items: [
       'مجاني ومفتوح المصدر على Apple silicon: {app:diffusionbear}. متجر Mac App Store مع مستوى مجاني: {app:radiant-canvas}. المحادثة والصور في تطبيق واحد: {app:nativ}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'تحكم أكبر: {app:comfyui} لمخططات العقد، و{app:invoke-ai} للوحة رسم بطبقات، و{app:krita-ai-diffusion} داخل Krita.',
       'بدء عبر سكربت أو الطرفية: {app:easy-diffusion} من ملف ZIP، و{app:mold} كأداة سطر أوامر مع تطبيقات سطح مكتب لـ Mac.',
       'لم تشغّل PromptQuorum هذه التطبيقات ولم تقِسها، لذلك لا تقول القائمة شيئًا عن جودة الصور أو السرعة.',
+      'واجهة متصفح للصور والفيديو تُشغَّل بسكربت: {app:sdnext}.',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**بدء عبر سكربت أو الطرفية:** {app:easy-diffusion} من ملف ZIP مع سكربت تشغيل، أو {app:mold} كأداة سطر أوامر. **عدة واجهات من مشغّل واحد:** {app:stability-matrix}، ويذكر README الخاص به تنزيلًا لمعالج Apple silicon.',
       '**تطبيقات صور أخرى لـ Mac في الجدول، مثل DiffusionBee (وهو مشروع مختلف عن DiffusionBear) وAUTOMATIC1111 وFooocus:** ما زال {app:diffusionbee} و{app:automatic1111-webui} و{app:fooocus} تذكر نسخة لـ Mac؛ ويعرض الجدول آخر تحديث لكل منها وتحذيرًا إذا مرّ عليه أكثر من ثلاثة أشهر.',
       '**نظام آخر أو مهمة أخرى:** [قائمة توليد الصور لجميع الأنظمة](/power-local-llm/best-local-image-generation-apps)، و[تحرير الصور وتكبيرها على Mac](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac) لتعديل صورة موجودة لديك، و[توليد الفيديو](/power-local-llm/best-local-video-generation-apps) للصور المتحركة.',
+      '**واجهة متصفح للصور والفيديو من مستودع مستنسخ:** {app:sdnext}.',
     ],
   },
   picks: [
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Mold مولّد صور وفيديو مجاني بترخيص MIT مكتوب بلغة Rust، يستخدم Metal على Apple silicon.** وفق [صفحة الجهة المطورة](https://utensils.io/mold) يقدّم تطبيقي Mac بصيغة DMG، هما Mold Studio لنظام macOS 26 أو أحدث وMold Desktop لنظام macOS 12 أو أحدث، ويضيف [ملف README](https://github.com/utensils/mold) أداة سطر أوامر ويذكر FLUX وStable Diffusion وZ-Image وQwen-Image بين النماذج المدعومة.',
       skip: 'تجاوزه إذا أردت شرحًا خطوة بخطوة أو كان جهازك Mac بمعالج Intel: فتنزيلات Mac هي إصدارات لمعالج Apple silicon، ويقول README إن النماذج تُنزَّل تلقائيًا عند أول استخدام ويحيل إلى كتالوج النماذج لمعرفة متطلبات العتاد. ويصف أيضًا مضيفين بعيدين (الشبكة المحلية وTailscale وRunPod)؛ فاتركها دون إعداد إذا كان يجب أن تبقى الصور على جهاز Mac.',
     },
+    {
+      slug: 'sdnext',
+      role: 'واجهة ويب للصور والفيديو تُشغَّل بسكربت',
+      bestFor: 'واجهة في المتصفح على Mac',
+      why: '**SD.Next واجهة ويب مجانية ومفتوحة المصدر تنشئ الصور والفيديو وتعدّلها بنماذج انتشار محلية، ويذكر [المستودع](https://github.com/vladmandic/sdnext) تقنية Apple MPS ضمن خلفياتها.** على Mac تستنسخ المستودع وتشغّل `./webui.sh` ثم تستخدمها في المتصفح. ملف الترخيص يذكر Apache-2.0.',
+      skip: 'تجاوزها إذا أردت تطبيق Mac من صورة قرص أو من App Store: فالإعداد موجّه للمطورين. لا تذكر الوثائق حدًا أدنى للذاكرة، ولكل نموذج ترخيصه.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.',
   },
   how: {
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       '[README الخاص بـ Easy Diffusion](https://github.com/easydiffusion/easydiffusion): تنزيل Mac وقائمة العتاد وقيود الاستخدام.',
       '[موقع Mold](https://utensils.io/mold) و[README الخاص بـ Mold](https://github.com/utensils/mold): تطبيقات Mac وMetal والنماذج والمضيفون البعيدون.',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرأها هذه الصفحة.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): ملف README وموقع المشروع: المنصات والعتاد وطريقة التثبيت والترخيص.',
     ],
   },
   related: {

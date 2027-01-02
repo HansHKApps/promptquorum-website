@@ -7,7 +7,9 @@
 //   (Apple Silicon, macOS 14+, 16 GB+; $199 once on the pricing page, regular price listed $249; changelog v0.2.9 on 2026-11-02). Linux/Windows desktop = pre-order $149, ships 2026-12-29.
 // - AI: Mac app says models run on the device (download once, ~20 GB, then offline). Docker edition: installer offers local Ollama, Gemini API (cloud) or no AI -> locality 'hybrid'.
 // - HQ: the privacy policy names no country; the terms (orcah.app/terms-and-conditions, section 11) say "governed by the laws of Morocco ... courts of Rabat - Morocco" -> hqCountry MA.
-// Last upstream update: 2026-11-18 (last push to main; release 0.40.1 on 2026-10-25) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-30 (Mac app 0.5.2, orcah.app/changelog; Docker release 0.40.1 on 2026-10-25) -> NOT stale (3-month rule).
+// Re-read 2027-01-01: Mac app free for 8 hours of footage, then $199 once until 2027-01-11 (regular $249), 3 devices, future updates included; Linux/Windows pre-order no longer listed.
+// Free plan (orcah.app/free, 2027-01-01): one Mac, email required, no editor transfer and no MCP.
 
 import type { ToolRecord } from './types'
 
@@ -21,7 +23,7 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'Gemini API', 'Final Cut Pro', 'DaVinci Resolve', 'Adobe Premiere Pro', 'MCP'],
   engine: 'builtin', // README: Whisper, PyTorch ML service in the stack; LLM via Ollama or Gemini is configured by the user
   license: 'AGPL-3.0', // Docker edition (LICENSE.md); the Mac app is sold as a paid licence
-  price: 'freemium', // pricing page labels $199 a Black Friday/Cyber Monday price "ends Dec 5th" but still shown 2026-12-22; Docker edition free; Mac app $199 once (regular $249) incl. 1 year of updates, then optional $49/yr (orcah.app/pricing, 2026-12-22)
+  price: 'freemium', // Docker edition free; Mac app free for 8 hours of footage, then $199 once until 2027-01-11 (regular $249), future updates included (orcah.app/pricing, 2027-01-01)
   hardware: { ramGb: 16, vramGb: null, cpuOnly: null, variesByModel: false }, // Mac app: 16 GB+ memory, Apple Silicon M1 or later (orcah.app FAQ)
   stars: 1889, // GitHub API, 2026-12-22
   addedDate: '2026-12-22',
@@ -37,8 +39,8 @@ export const app: ToolRecord = {
   hqCountry: 'MA',
   hqCountrySource: 'https://orcah.app/terms-and-conditions',
   compare: { localLlm: true, privateDocs: true }, // README: Ollama option (qwen2.5:7b-instruct example); searches the user's own video folders
-  lastUpstreamUpdate: '2026-11-18',
-  lastUpstreamUpdateSource: 'https://github.com/IliasHad/orcah-studio/commits/main',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://orcah.app/changelog',
   pqReview: { date: '2026-12-22', version: '0.40.1', versionSourceUrl: 'https://github.com/IliasHad/orcah-studio/releases/tag/0.40.1' },
   tagline: {
     en: 'Video knowledge base formerly called Edit Mind: indexes your footage and searches scenes by speech, faces and objects, as a paid Mac app or a free self-hosted Docker edition with local Ollama or Gemini',

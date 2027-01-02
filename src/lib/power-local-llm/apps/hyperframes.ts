@@ -45,11 +45,11 @@ export const app: ToolRecord = {
     ko: 'HTML을 내 컴퓨터에서 영상으로 렌더링하는 프레임워크와 Studio 앱. HeyGen 약관상 무료 결과물은 비상업용',
   },
   reviewSlug: 'hyperframes-review',
-  pqReview: { date: '2026-12-25', version: '0.10.71', versionSourceUrl: 'https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71' },
+  pqReview: { date: '2027-01-01', version: '0.10.85', versionSourceUrl: 'https://github.com/heygen-com/hyperframes/releases/tag/v0.10.85' },
   // Topic comparison attributes from the project pages on 2026-12-25; a missing key = not stated, never false.
   compare: { timeline: true, captions: true, voiceover: true, mcp: true },
   verdict: 'Best for developers who want scripted video rendering on their own computer; per HeyGen’s Terms, output from the free Studio plan is for non-commercial use, and the Studio app needs an account and online models.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // release v0.10.71
-  lastUpstreamUpdateSource: 'https://github.com/heygen-com/hyperframes/releases/tag/v0.10.71',
+  lastUpstreamUpdate: '2027-01-01', // last push, GitHub API 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/heygen-com/hyperframes/commits/main',
 }

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux 适用的 MCP 服务器推荐：8 款适合终端、Docker 和无桌面机器的选择',
-  seoTitle: 'Linux 适用 MCP 服务器推荐：8 款本地 AI 工具',
-  metaDescription: '精选 8 款适用于 Linux 的 MCP 服务器：Codanna、ToolHive、XERJ、Engram、AgentMemory 等。每款工具都列出安装方式、运行环境要求、许可证和最近更新。',
-  twitterDescription: '在 Linux 上该选哪款 MCP 服务器？8 款工具分别用于代码、文档、记忆、容器和技能，附安装方式、运行环境限制、许可证，以及来自应用记录的信息。',
-  intro: '要让本地 AI 工具在 Linux 机器上访问代码、文档、记忆和技能，主要有 8 款工具可选：{app:codanna}、{app:toolhive}、{app:xerj}、{app:code-graph-rag}、{app:engram}、{app:agentmemory}、{app:repomix} 和 {app:skillspector}。本列表面向 Linux，因此每款推荐都对照开发者的 README 或文档，查看它在 Linux 上如何安装、需要什么环境；按需求做通用选择，请看[适用于所有系统的列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了带有 MCP 服务器和技能标签、支持 Linux 的全部 {N} 款应用。',
+  title: 'Linux 适用的 MCP 服务器推荐：9 款适合终端、Docker 和无桌面机器的选择',
+  seoTitle: 'Linux 适用 MCP 服务器推荐：9 款本地 AI 工具',
+  metaDescription: '精选 9 款适用于 Linux 的 MCP 服务器：Codanna、ToolHive、XERJ、Engram、AgentMemory 等。每款工具都列出安装方式、运行环境要求、许可证和最近更新。',
+  twitterDescription: '在 Linux 上该选哪款 MCP 服务器？9 款工具分别用于代码、文档、记忆、容器和技能，附安装方式、运行环境限制、许可证，以及来自应用记录的信息。',
+  intro: '要让本地 AI 工具在 Linux 机器上访问代码、文档、记忆和技能，主要有 9 款工具可选：{app:wigolo}、{app:codanna}、{app:toolhive}、{app:xerj}、{app:code-graph-rag}、{app:engram}、{app:agentmemory}、{app:repomix} 和 {app:skillspector}。本列表面向 Linux，因此每款推荐都对照开发者的 README 或文档，查看它在 Linux 上如何安装、需要什么环境；按需求做通用选择，请看[适用于所有系统的列表](/power-local-llm/best-local-mcp-servers)。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了带有 MCP 服务器和技能标签、支持 Linux 的全部 {N} 款应用。',
   audience: '在 Linux 上运行本地 AI 应用或编程智能体，并希望把它连接到代码、文档、记忆或技能的用户，无论是桌面、笔记本还是无桌面的机器',
   readTime: '阅读约8分钟',
   primaryTerm: 'Linux MCP 服务器推荐',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款 MCP 服务器和技能工具按 Linux 上的安装方式、运行环境限制和访问范围挑选，价格、平台和许可证取自每款应用的目录记录。',
+    one: '这 9 款 MCP 服务器和技能工具按 Linux 上的安装方式、运行环境限制和访问范围挑选，价格、平台和许可证取自每款应用的目录记录。',
     plain: 'MCP（Model Context Protocol）是一项开放标准，让 AI 应用使用外部工具和数据，MCP 服务器就是提供这些能力的程序。在 Linux 上，服务器以你的用户账户运行，所以它能读取什么，取决于该账户以及外面有没有容器。技能是编程智能体加载的一组指令，有时还附带代码。',
     items: [
       '代码：{app:codanna} 用于搜索和调用图，{app:code-graph-rag} 是带编辑工具的代码图。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '记忆：{app:engram} 只需一个二进制文件，{app:agentmemory} 是带 Docker 和 Flatpak 说明的守护进程。',
       '容器和技能：{app:toolhive} 在容器中运行服务器，{app:skillspector} 在安装技能之前先扫描。',
       '每个服务器都以你授予的权限运行，所以连接之前要先看清它能访问什么。',
+      '无需 API 密钥的网页搜索：{app:wigolo}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Flatpak 或 Snap 客户端：**{app:agentmemory} 为无法访问主机 localhost 的沙箱客户端写明了代理设置。',
       '**X11 或 Wayland 上的屏幕历史：**[ScreenMind 评测](/power-local-llm/screenmind-review)介绍了一款 README 同时列出这两者的应用，并说明 Linux 上的快捷键需要 root 权限或 input 用户组。',
       '**其他系统或条件：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows) 和[离线](/power-local-llm/best-local-mcp-servers-offline)列表；Linux 应用的总体情况请看[Linux 适用的本地 AI 应用推荐](/power-local-llm/best-local-ai-apps-for-linux)。',
+      '**为智能体提供实时网页搜索与页面抓取：**{app:wigolo}。',
     ],
   },
   picks: [
@@ -103,15 +105,22 @@ export const copy: ListCopy = {
       why: '**SkillSpector 是 NVIDIA 推出的免费、Apache-2.0 命令行扫描器，在你安装智能体技能之前检查其中有无风险的指令和代码。** 根据其 [README](https://github.com/NVIDIA/SkillSpector#readme)，可用 `uv tool install` 安装，或在 Docker 中运行并以只读方式挂载技能文件夹，用 `skillspector mcp` 作为 MCP 服务器运行，并为可选的 npm 依赖隔离检查写明支持 Linux x86-64 和 AArch64。',
       skip: '如果你期待有保障，就不要选它：README 称它是纵深防御，而不是沙箱。README 称，其 HTTP 传输默认不带认证，只绑定到回环地址，默认扫描会把符合条件的文件内容交给模型端点；`--no-llm` 可限制为只做静态检查，使用 Ollama 提供方则可以让模型这一步在你自己的机器上运行。',
     },
+    {
+      slug: 'wigolo',
+      role: '无需 API 密钥的智能体网页搜索与抓取',
+      bestFor: '为 AI 智能体提供实时网页搜索',
+      why: '**Wigolo 是一款免费的 AGPL-3.0 MCP 服务器，无需 API 密钥，即可让 AI 智能体从你自己的电脑进行网页搜索、抓取和爬取。**据其 [README](https://github.com/KnockOutEZ/wigolo#readme) 介绍，结果排序、嵌入和缓存保留在你的电脑上，经 Ollama 使用本地模型是可选项，在 Node.js 22 或更高版本上用 `npx wigolo init` 安装。',
+      skip: '如果需要离线工作，可以跳过：你的查询会发送给公共搜索引擎和目标网站。项目自称为由一名开发者维护的公开测试版，并请企业和商业用户购买商业许可证或赞助项目。',
+    },
   ],
   table: {
-    title: '8 款推荐工具对比',
+    title: '9 款推荐工具对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较同一项信息。点击名称可打开其 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
     title: '在 Linux 上如何选择',
     items: [
-      '**选择系统已经支持的安装方式。**这些推荐使用脚本或二进制文件（Codanna、XERJ、Engram）、容器运行时（ToolHive）、Python 工具（Code-Graph-RAG、SkillSpector）或 Node.js（AgentMemory、Repomix），所以请让安装方式与已装的环境相匹配。',
+      '**选择系统已经支持的安装方式。**这些推荐使用脚本或二进制文件（Codanna、XERJ、Engram）、容器运行时（ToolHive）、Python 工具（Code-Graph-RAG、SkillSpector）或 Node.js（AgentMemory、Repomix、Wigolo），所以请让安装方式与已装的环境相匹配。',
       '**安装前先确认 CPU 架构和运行环境版本。**开发者写明了限制：Codanna 用 Cargo 安装需要 glibc 2.38 或更高版本，Code-Graph-RAG 需要 Python 3.12 或更高版本，ToolHive 桌面版列出 x86_64，而其命令行版本另有 arm64 的 tarball。',
       '**决定服务器在哪里监听。**MCP 安全指南建议本地服务器使用 stdio 传输，因为它把访问限制在启动它的客户端，对 HTTP 模式则建议使用授权令牌；XERJ、AgentMemory 和 SkillSpector 都写明绑定到回环地址，请保持不变。',
       '**给每个服务器尽可能最小的访问权限。**同一份指南说明本地服务器以客户端的权限运行，并建议限制文件、网络和系统访问，例如借助容器；先从一个仓库或一个文件夹开始，凡是会更改数据的操作都保留确认提示。',

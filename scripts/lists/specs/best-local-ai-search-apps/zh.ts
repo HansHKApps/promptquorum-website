@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地 AI 搜索应用：8款适合搜索文件、笔记和网页的推荐',
-  seoTitle: '最佳本地 AI 搜索应用：文件、笔记、网页8款推荐',
-  metaDescription: '8款本地 AI 搜索应用，可搜索文件、笔记和网页：GNO、Omni、PixaFind、QMD、Smart Connections、Vane 等。对比平台、价格和许可证。',
-  twitterDescription: '该选哪款本地 AI 搜索应用？8款可搜索文件、笔记、手机或网页的应用，附应用记录中的价格、平台和许可证。',
-  intro: '想用本地 AI 搜索自己的文件、笔记和文档，或从网页获得带出处的回答，下面8款应用基本涵盖了常见做法：{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx} 和 {app:media-search}。这份清单帮你判断，哪一款适合你的电脑、笔记或手机。价格、平台、许可证和最近更新都取自各应用的目录记录，文末的表格列出了带有“本地搜索”标签的全部 {N} 款应用。',
+  title: '最佳本地 AI 搜索应用：9款适合搜索文件、笔记和网页的推荐',
+  seoTitle: '最佳本地 AI 搜索应用：文件、笔记、网页9款推荐',
+  metaDescription: '9款本地 AI 搜索应用，可搜索文件、笔记和网页：GNO、Omni、PixaFind、QMD、Smart Connections、Vane 等。对比平台、价格和许可证。',
+  twitterDescription: '该选哪款本地 AI 搜索应用？9款可搜索文件、笔记、手机或网页的应用，附应用记录中的价格、平台和许可证。',
+  intro: '想用本地 AI 搜索自己的文件、笔记和文档，或从网页获得带出处的回答，下面9款应用基本涵盖了常见做法：{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:refto} 和 {app:media-search}。这份清单帮你判断，哪一款适合你的电脑、笔记或手机。价格、平台、许可证和最近更新都取自各应用的目录记录，文末的表格列出了带有“本地搜索”标签的全部 {N} 款应用。',
   audience: '想用运行在自己电脑、手机或服务器上的应用，查找自己的文件、笔记和文档，或从网页获得带出处回答的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 搜索',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款本地 AI 搜索应用按搜索对象和运行位置挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '9款本地 AI 搜索应用按搜索对象和运行位置挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: '本地 AI 搜索应用会为你的文件、笔记或资料来源建立索引，既能按确切词语查找，也能按含义查找，有的还会给出带出处的回答。“本地”指应用及其索引运行在你自己的电脑、手机或服务器上，并可使用你自己托管的模型。有些应用还会用到托管模型或网页搜索，请留意“运行方式”一列。',
     items: [
       '按含义找文件：Mac 用 {app:omni}，Windows、Mac 或 Linux 用 {app:pixafind}，Android 用 {app:media-search}。',
       '在终端里：{app:gno} 搜索笔记、代码和文档并给出带出处的回答，{app:qmd} 面向 Markdown 笔记和编程智能体。',
       '在 Obsidian 里：{app:smart-connections}。从自己的服务器获得带出处的网页回答：{app:vane}。',
       '要搜索 Slack、Drive 等工作应用的团队：{app:onyx}。',
+      '把保存的图片、PDF和网页放进一个资料库，支持Mac和测试版Windows：{app:refto}。',
       '与少量文档聊天是另一类任务，“与数据聊天”那一页专门介绍。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**由你自己托管的带出处网页回答：**{app:vane}；{app:morphic} 是另一款带出处回答、可自托管的 AI 搜索引擎，{app:searxng} 是可自托管的元搜索引擎，Vane 和 Morphic 可用它做网页搜索。',
       '**用一个搜索智能体查文件、邮件和聊天：**{app:autorag}；据其[官网](https://dazziapp.com/)，你的查询和检索到的片段会发送给你选择的模型提供方，也可以是本地的 Ollama 端点。',
       '**团队的工作应用，如 Slack 和 Drive：**{app:onyx}。**Android 手机：**{app:media-search}。',
+      '**把保存的图片、PDF和网页放进一个资料库：**{app:refto}，支持 Mac 和测试版 Windows 的付费应用。',
       '**与少量文档聊天，而不是搜索整个资料库：**见 [本地 AI 与数据聊天：应用对比](/power-local-llm/local-ai-chat-with-data-compared)。**搜索屏幕历史：**{app:screenpipe} 和 {app:screenmind} 会保存可搜索的屏幕历史，属于另一类任务。',
       '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-search-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-search-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Media Search 是一款免费的 Android 应用，采用 Apache-2.0 许可证，按含义查找照片、视频、音频和文档，模型在手机上运行。** 其 [README](https://github.com/sohamw03/media-search) 在文档类型中列出 PDF、Word、Excel、文本和 Markdown 文件，并称应用在一次性下载模型后不使用网络。',
       skip: '如果你用 iPhone，请跳过，因为 README 只列出 Android。它提供 GitHub Releases 和 Obtainium 作为安装途径，没有提到应用商店，应用还会请求访问所有文件的权限。',
     },
+    {
+      slug: 'refto',
+      role: '用一个资料库保存媒体、PDF和网页',
+      bestFor: '在Mac或Windows上查找保存的资料',
+      why: '**Refto 是一款付费、闭源的应用，把图片、视频、音频、PDF、文档和网页集中放进一个资料库，并按内容所呈现和所讲述的内容来查找。**[下载页面](https://refto.one/app/download)列出Apple芯片上的macOS 15及以上版本，以及64位Windows 10（2004或更新）或11的测试版。据[开发者官网](https://refto.one)介绍，AI默认在你的电脑上运行，资料库也留在本机。其[文档](https://refto.one/app/docs/for-agents)介绍了内置的本地MCP服务器，默认关闭。[价格页面](https://refto.one/app/pricing)写明每台电脑可免费试用15天，之后一次性购买并包含更新。',
+      skip: '想要免费或开源应用，或需要Linux、Intel Mac的人请跳过：Windows版为测试版，暂无语音转文字，也缺少部分Mac功能。开发者称Windows安装程序尚未进行代码签名，因此Windows可能会发出警告；下载需要注册免费账号。其[隐私政策](https://refto.one/privacy)说明了可选的Cloud AI（测试版）：开启前一直关闭，开启后会把你所选项目的缩小副本发送到云服务。索引敏感文件前，请先阅读隐私政策。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向读一行可以了解一款应用，纵向读一列可以比较同一项信息。点击名称可打开它的 PromptQuorum 评测。所有信息均取自目录记录。',
   },
   how: {
@@ -147,10 +156,10 @@ export const copy: ListCopy = {
     faqs: [
       { q: '最好的本地 AI 搜索应用是哪款？', a: '取决于你搜什么、用什么系统。Mac 上是 Omni，Windows 上是 PixaFind，终端里是 GNO 或 QMD，Obsidian 里是 Smart Connections，要带出处的网页回答是 Vane，Android 上是 Media Search。' },
       { q: '本地 AI 搜索和与文档聊天有什么区别？', a: '搜索应用为大量文件建立索引，找到正确的文件或段落，有时还给出带出处的回答。文档聊天则围绕你加载的一份或少数几份文档提问而设计。聊天见[“与数据聊天”那一页](/power-local-llm/local-ai-chat-with-data-compared)，两者都涵盖的是[知识检索指南](/power-local-llm/local-llm-knowledge-retrieval-compared)。' },
-      { q: '哪些应用能按含义而不只是按确切词语搜索？', a: 'Omni、PixaFind、GNO、QMD、Smart Connections 和 Media Search 都称提供对你文件的语义搜索，{app:digup} 则能根据描述找到文件。GNO 和 QMD 还提供单纯的关键词搜索以及两者的混合。PixaFind 列出了 PDF、Word、PowerPoint、Excel、EPUB、源代码、电子邮件和图片；请在各应用评测中查看它读取哪些文件类型。' },
+      { q: '哪些应用能按含义而不只是按确切词语搜索？', a: 'Omni、PixaFind、GNO、QMD、Smart Connections 和 Media Search 都称提供对你文件的语义搜索，{app:digup} 则能根据描述找到文件。GNO 和 QMD 还提供单纯的关键词搜索以及两者的混合。PixaFind 列出了 PDF、Word、PowerPoint、Excel、EPUB、源代码、电子邮件和图片；请在各应用评测中查看它读取哪些文件类型。据开发者介绍，Refto 按呈现和讲述的内容查找保存的文件和网页。' },
       { q: '我能从自己的文件中得到带出处的回答吗？', a: 'GNO 的 [README](https://github.com/gmickel/gno) 列出了引用你自己文档的带引用回答。{app:autorag}、{app:vow-ask-your-files} 和 {app:compunity} 在各自网站上称其回答会显示出处（[Dazzi](https://dazziapp.com/)、[Vow](https://vowapps.com/ask-your-files)、[Compunity](https://compunity.ai/)），Vane 的 [README](https://github.com/ItzCrazyKns/Vane) 描述了网页回答的引用出处。在依赖某个回答之前，请先在各评测中查看出处是如何显示的。' },
       { q: '哪些应用可以用本地模型搜索网页？', a: 'Vane 的 [README](https://github.com/ItzCrazyKns/Vane) 称其网页搜索由 SearXNG 提供，并列出通过 Ollama 使用的本地模型和云端服务商。{app:morphic} 的 [README](https://github.com/miurla/morphic) 把 SearXNG 列为搜索提供方之一，把 Ollama 列为模型提供方之一，{app:searxng} 是可自行托管的元搜索引擎。“运行方式”一列把这三款都列为混合，所以问题可能离开你的电脑。' },
-      { q: '哪些应用能配合编程智能体或 MCP 使用？', a: 'GNO 和 QMD 提供 MCP 服务器，Omni 提供命令行、MCP 和本地 API，{app:xerj} 和 {app:autorag} 也提到了 MCP。这样助手就能搜索你的索引，而不用逐个打开文件。如果助手是托管的，它通过索引读到的内容会传到它自己的服务。' },
+      { q: '哪些应用能配合编程智能体或 MCP 使用？', a: 'GNO 和 QMD 提供 MCP 服务器，Omni 提供命令行、MCP 和本地 API，{app:xerj} 和 {app:autorag} 也提到了 MCP。这样助手就能搜索你的索引，而不用逐个打开文件。如果助手是托管的，它通过索引读到的内容会传到它自己的服务。Refto 的文档介绍了内置的本地 MCP 服务器，默认关闭。' },
       { q: '本地 AI 搜索应用需要什么硬件？', a: '要求因应用而异：Omni 需要 Apple 芯片的 Mac，Media Search 在 Android 手机上运行，PixaFind 的[页面](https://pixafind.com/)列出了内存和磁盘要求，并称不需要 GPU。下载的模型和索引的大小也有影响，所以在为大型资料库建立索引之前，请先查看开发方的页面。使用托管模型或网页搜索会把一部分工作移出你的电脑。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。' },
     ],
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
     items: [
       '各应用的官方网站、README 或应用商店页面，已在对应的 PromptQuorum 评测中给出链接。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
-      '用于各推荐项的开发方页面：[GNO](https://github.com/gmickel/gno)、[Omni](https://hanxiao.io/omni)、[PixaFind](https://pixafind.com/)、[QMD](https://github.com/tobi/qmd)、[Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)、[Vane](https://github.com/ItzCrazyKns/Vane)、[Onyx](https://github.com/onyx-dot-app/onyx)、[Media Search](https://github.com/sohamw03/media-search)。',
+      '用于各推荐项的开发方页面：[GNO](https://github.com/gmickel/gno)、[Omni](https://hanxiao.io/omni)、[PixaFind](https://pixafind.com/)、[QMD](https://github.com/tobi/qmd)、[Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)、[Vane](https://github.com/ItzCrazyKns/Vane)、[Onyx](https://github.com/onyx-dot-app/onyx)、[Media Search](https://github.com/sohamw03/media-search)。另参考了[Refto](https://refto.one)及其[下载页面](https://refto.one/app/download)。',
     ],
   },
   related: {

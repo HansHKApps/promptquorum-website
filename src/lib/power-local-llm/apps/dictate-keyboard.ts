@@ -9,7 +9,7 @@
 // Optional Dictate Cloud (prepaid credit through Google Play): audio and text pass through the maker's Cloudflare Worker (source in cloud/), not stored per the README and privacy policy.
 // Price: Google Play paid app (README: "for a small fee that supports continued development", free lifetime updates); the site says "no subscription"; source is Apache-2.0; GitHub releases ship no APK assets.
 // HQ: privacy policy names "Jannis Zahn, trading as DevEmperor ... Talstrasse 84, 35625 Huettenberg, Germany" -> DE.
-// Last upstream update: 2026-12-22 (last push on main; latest release v6.5.1 on 2026-12-02) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-30 (releases feed read 2027-01-01; phone app 6.6.0 on 2026-12-29) -> NOT stale (3-month rule).
 // Note: README badge says Android 6+, the website and build files (minSdk 26) say Android 8.0+; the review uses 8.0+.
 
 import type { ToolRecord } from './types'
@@ -56,12 +56,12 @@ export const app: ToolRecord = {
   compare: { languages: 100, realtime: true }, // README 2026-12-24
   reviewSlug: 'dictate-keyboard-review',
   pqReview: {
-    date: '2026-12-24',
-    version: '6.5.1',
+    date: '2027-01-01',
+    version: '6.6.0',
     versionSourceUrl: 'https://github.com/DevEmperor/DictateKeyboard/releases',
   },
   verdict: 'Best for Android users who want an open-source voice keyboard with the choice between on-device speech models and their own cloud provider or server, as the maker describes; limited by a one-time Google Play price, cloud modes that send audio to the provider you pick, an optional accessibility-service floating button, a single maintainer, and speed and accuracy that PromptQuorum could not check.',
-  lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-22', // last push on main (GitHub API 2026-12-24); latest release v6.5.1 on 2026-12-02
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-30', // GitHub releases feed 2027-01-01 (phone release 6.6.0 on 2026-12-29)
   lastUpstreamUpdateSource: 'https://github.com/DevEmperor/DictateKeyboard/commits/main',
 }

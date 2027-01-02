@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores servidores MCP e skills para IA local: 8 opções para arquivos, e-mail, código e navegador',
-  seoTitle: 'Melhores servidores MCP e skills para IA local: 8 opções',
-  metaDescription: 'Oito servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.',
-  twitterDescription: 'Quais servidores MCP e skills escolher para IA local? Oito ferramentas para notas, e-mail do Mac, código, memória, navegador e checagem de skills, com preço, plataformas e licença.',
-  intro: 'Oito ferramentas cobrem as principais formas de dar a um app de IA local acesso às suas notas, aos dados do seu Mac, ao seu código, ao seu navegador e a uma memória, e de checar os skills que ele carrega: {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} e {app:skillspector}. Esta lista diz qual escolher conforme o que sua ferramenta de IA precisa alcançar. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps marcados como servidores MCP e skills.',
+  title: 'Melhores servidores MCP e skills para IA local: 11 opções para arquivos, e-mail, código e navegador',
+  seoTitle: 'Melhores servidores MCP e skills para IA local: 11 opções',
+  metaDescription: 'Onze servidores MCP e skills para IA local: ToolHive, QMD, LocalMCP, Basic Memory, Codanna e mais. O que cada um alcança, plataformas e licença.',
+  twitterDescription: 'Quais servidores MCP e skills escolher para IA local? Onze ferramentas para notas, e-mail do Mac, código, memória, navegador e checagem de skills, com preço, plataformas e licença.',
+  intro: 'Onze ferramentas cobrem as principais formas de dar a um app de IA local acesso às suas notas, aos dados do seu Mac, ao seu código, ao seu navegador e a uma memória, e de checar os skills que ele carrega: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} e {app:skillspector}. Esta lista diz qual escolher conforme o que sua ferramenta de IA precisa alcançar. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps marcados como servidores MCP e skills.',
   audience: 'Pessoas que usam um app de IA local ou um agente de código e querem dar a ele acesso a arquivos, notas, dados do Mac, código, navegador ou memória, e checar os skills que ele carrega',
-  readTime: '9 min de leitura',
+  readTime: '10 min de leitura',
   primaryTerm: 'melhores servidores MCP para IA local',
   targetKeywords: ['melhores servidores mcp', 'servidores mcp para ia local', 'servidor mcp local', 'servidor mcp ollama', 'servidor mcp claude code', 'segurança de skills de agentes', 'lista de servidores mcp'],
   leadAnswerBlock: '**Escolha pelo acesso de que precisa: QMD para notas e documentos, LocalMCP para e-mail e agenda do Mac, Codanna para código, Basic Memory para memória, Browser MCP para o navegador com login feito. O ToolHive roda servidores em contêineres. Analisar skills com o SkillSpector não é uma sandbox.**',
@@ -15,6 +15,8 @@ export const copy: ListCopy = {
     question: 'Quais servidores MCP escolher para IA local?',
     answer: 'Não existe um único melhor servidor, porque cada um alcança algo diferente. Comece por aquele que corresponde ao que sua ferramenta de IA precisa ler ou fazer, dê a ele o acesso mais estreito que bastar e acrescente um segundo só quando precisar. ToolHive e SkillSpector não são fontes de dados: ajudam a rodar servidores e skills com mais cuidado.',
     bullets: [
+      'Espaço em disco e saúde do sistema: Caretaky (app Mac grátis, Pro para IA; beta do Windows grátis).',
+      'RAM do navegador antes de carregar um modelo: Tabroost (descarregamento grátis, assistente para Windows).',
       'Notas e documentos: QMD (grátis, MIT). E-mail, agenda e notas do Mac: LocalMCP (pago, compra única).',
       'Código: Codanna (grátis, Apache-2.0). Memória entre sessões: Basic Memory (freemium, AGPL-3.0).',
       'Seu navegador com login feito: Browser MCP (grátis, Apache-2.0).',
@@ -23,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito servidores MCP e ferramentas de skills, escolhidos pelo que deixam um app de IA local alcançar; preço, plataformas e licença vêm do registro de cada app.',
+    one: 'Onze servidores MCP e ferramentas de skills, escolhidos pelo que deixam um app de IA local alcançar; preço, plataformas e licença vêm do registro de cada app.',
     plain: 'MCP (Model Context Protocol) é um padrão aberto que permite a um app de IA usar ferramentas e dados externos, e um servidor MCP é o programa que os oferece. Um skill é um pacote de instruções, às vezes com código, que um agente de código carrega. Ambos rodam com o acesso que você dá a eles, então importa mais o que conseguem alcançar do que o nome.',
     items: [
       'Dados: {app:qmd} para notas e documentos, {app:localmcp} para e-mail e agenda do Mac, {app:basic-memory} para memória entre sessões.',
@@ -31,12 +33,15 @@ export const copy: ListCopy = {
       'Skills: {app:ecc} instala um kit de ferramentas em um agente de código, e {app:skillspector} analisa um skill antes da instalação.',
       'Rodar servidores: {app:toolhive} inicia cada servidor em seu próprio contêiner.',
       'Cada servidor roda com o acesso que você der a ele; leia o que ele pode alcançar antes de conectá-lo.',
+      'Busca na web sem chave de API: {app:wigolo}.',
     ],
   },
   which: {
     title: 'Qual servidor para cada necessidade',
     text: '**Escolha primeiro pelo que sua ferramenta de IA precisa alcançar e depois pelo lugar onde o servidor deve rodar.** Cada linha indica a ferramenta que vale testar primeiro.',
     items: [
+      '**Disco cheio ou computador lento:** {app:caretaky}.',
+      '**Um modelo precisa da RAM que o navegador ocupa (Windows):** {app:tabroost}.',
       '**Suas notas e documentos:** {app:qmd}. **E-mail, agenda, contatos e notas do Mac:** {app:localmcp}.',
       '**Uma base de código:** {app:codanna}. **Uma memória que dure entre sessões:** {app:basic-memory}.',
       '**Seu navegador com login feito:** {app:browser-mcp}; {app:tabpilot} é a alternativa com aprovações por site e registro de auditoria.',
@@ -44,6 +49,7 @@ export const copy: ListCopy = {
       '**Servidores em contêineres separados:** {app:toolhive}. **Muitos servidores atrás de um único endereço:** {app:mcphub} ou {app:agentgateway}.',
       '**Busca na web para um modelo local:** veja a [análise do web-search-mcp](/power-local-llm/web-search-mcp-review); o [repositório no GitHub](https://github.com/mrkrsl/web-search-mcp) mostra o último commit em agosto de 2025, então confira o projeto antes de depender dele.',
       '**Uma lista mais específica:** existe uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), o [uso offline](/power-local-llm/best-local-mcp-servers-offline) e [Linux](/power-local-llm/best-local-mcp-servers-for-linux).',
+      '**Busca atual na web e leitura de páginas para o seu agente:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -103,9 +109,30 @@ export const copy: ListCopy = {
       why: '**O SkillSpector é um scanner gratuito de linha de comando da NVIDIA, com licença Apache-2.0, que procura instruções e códigos arriscados em um skill de agente antes de você instalá-lo.** Ele aceita repositórios Git, arquivos ZIP, pastas e arquivos avulsos e informa uma pontuação de risco. Roda por Python ou Docker em Mac, Windows e Linux e também pode funcionar como servidor MCP, para que um agente analise antes de instalar.',
       skip: 'Dispense-o se você espera uma garantia: ele não é uma sandbox, não executa o skill, e um resultado SAFE não é prova. Segundo o [README](https://github.com/NVIDIA/SkillSpector#readme), a análise padrão envia o conteúdo dos arquivos elegíveis a um endpoint de modelo; use a opção `--no-llm` para só verificações estáticas, ou defina o provedor como Ollama para manter a análise na sua máquina.',
     },
+    {
+      slug: 'caretaky',
+      role: 'Checar disco e sistema com um modelo local',
+      bestFor: 'Descobrir o que enche o disco',
+      why: '**O Caretaky é um limpador para Mac e Windows com servidor MCP próprio: um cliente de IA pode perguntar o que enche o disco.** Segundo o [guia de LM Studio do desenvolvedor](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio), nenhum dado de arquivos vai para a internet quando o modelo roda no seu computador; ele precisa suportar chamadas de ferramentas e contexto de 16.384 ou mais.',
+      skip: 'Não é para você se usa Linux ou quer código aberto. No Mac a conexão com IA exige o Pro, a versão para Windows é um beta grátis sem assinatura e com “Let AI apps clean” a IA pode apagar.',
+    },
+    {
+      slug: 'tabroost',
+      role: 'RAM de volta antes de o modelo carregar',
+      bestFor: 'Liberar RAM no Windows',
+      why: '**O Tabroost suspende abas e seu assistente para Windows também é um servidor MCP: um cliente de IA pode pedir RAM livre antes de iniciar um modelo ou uma renderização.** A [página de ferramentas de IA do desenvolvedor](https://ohteq.com/tabroost/ai-tools/) descreve cinco ferramentas e uma configuração de uma linha para o Claude Code; abas descarregadas voltam ao clique.',
+      skip: 'Não é para você se falta memória de vídeo ou se não usa Windows: o Tabroost não libera memória da GPU, o assistente é só para Windows, reduzir abas carregadas é pago e o código-fonte não é publicado.',
+    },
+    {
+      slug: 'wigolo',
+      role: 'Busca e leitura na web para agentes, sem chave de API',
+      bestFor: 'Busca atual na web para o seu agente de IA',
+      why: '**O Wigolo é um servidor MCP gratuito sob AGPL-3.0 que dá a um agente de IA busca na web, leitura de páginas e rastreamento a partir do seu computador, sem chave de API.** Segundo o [README](https://github.com/KnockOutEZ/wigolo#readme), a ordenação dos resultados, os embeddings e o cache ficam na sua máquina, um modelo local via Ollama é opcional e a instalação é feita com `npx wigolo init` no Node.js 22 ou superior.',
+      skip: 'Pule se você precisa trabalhar sem internet: suas consultas chegam aos buscadores públicos e aos sites acessados. O projeto se descreve como um beta público mantido por um único desenvolvedor e pede que empresas e usuários comerciais adquiram uma licença comercial ou o patrocinem.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 11 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -150,7 +177,7 @@ export const copy: ListCopy = {
       { q: 'Qual é a diferença entre um skill e um servidor MCP?', a: 'Um skill é um pacote de instruções, às vezes com código, que um agente de código como Claude Code ou Codex carrega para seguir um procedimento. Um servidor MCP, ao contrário, oferece ferramentas e dados que o agente chama. Ambos rodam com o acesso que você dá a eles, por isso o SkillSpector analisa skills e o ToolHive isola servidores.' },
       { q: 'É seguro instalar servidores MCP?', a: 'Não automaticamente. Um servidor MCP local roda com os privilégios da sua conta, então um servidor defeituoso ou malicioso poderia ler arquivos ou executar comandos. As recomendações oficiais de segurança do MCP aconselham acesso restrito e um consentimento antes de comandos rodarem; instale pela página do fabricante, leia o que o servidor pode alcançar e dê a ele o acesso mais estreito que bastar.' },
       { q: 'Os servidores MCP enviam meus dados para algum lugar?', a: 'Um servidor local roda no seu computador, mas o cliente de IA conectado recebe o que o servidor devolve e pode repassar a um modelo hospedado. A coluna “Execução” mostra Local ou Híbrido, e um app híbrido pode usar serviços na nuvem em alguns recursos.' },
-      { q: 'Qual servidor MCP dá busca na web a um modelo local?', a: 'O diretório lista o web-search-mcp para isso: o [README](https://github.com/mrkrsl/web-search-mcp#readme) o descreve como um servidor MCP hospedado localmente que oferece a modelos locais busca na web e extração do conteúdo das páginas, e diz que ele foi desenvolvido e testado com LM Studio e LibreChat. O repositório mostra o último commit em agosto de 2025; leia a [análise](/power-local-llm/web-search-mcp-review) e confira o projeto antes de depender dele. O Browser MCP também pode trabalhar no seu navegador com login feito.' },
+      { q: 'Qual servidor MCP dá busca na web a um modelo local?', a: 'O diretório lista o web-search-mcp para isso: o [README](https://github.com/mrkrsl/web-search-mcp#readme) o descreve como um servidor MCP hospedado localmente que oferece a modelos locais busca na web e extração do conteúdo das páginas, e diz que ele foi desenvolvido e testado com LM Studio e LibreChat. O repositório mostra o último commit em agosto de 2025; leia a [análise](/power-local-llm/web-search-mcp-review) e confira o projeto antes de depender dele. O Browser MCP também pode trabalhar no seu navegador com login feito. O Wigolo, uma das opções, também oferece busca na web sem chave de API, segundo o README.' },
       { q: 'Quais servidores funcionam com um modelo local como Ollama ou LM Studio?', a: 'O modelo roda no cliente conectado, não no servidor; por isso escolha um cliente que aceite MCP e o seu modelo local. O ToolHive cita o LM Studio entre os clientes que consegue configurar, e o [guia de Ollama e MCP](/power-local-llm/local-ai-agents-with-mcp) trata de um cliente para Ollama. Alguns servidores, como o SkillSpector, também podem chamar um modelo local para a própria análise.' },
       { q: 'O PromptQuorum ganha dinheiro com esses links?', a: 'No momento em que este texto foi escrito, o PromptQuorum não tem relação de afiliado com os apps desta página, e nenhum link aqui gera comissão.' },
     ],

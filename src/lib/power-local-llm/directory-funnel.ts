@@ -170,6 +170,8 @@ export interface FunnelCard {
 
 export interface DirectoryFunnelData {
   dir: 'ltr' | 'rtl'
+  /** Tile slug of the reviewed app (reader prompt). */
+  appSlug?: string
   heading: string
   /** Reviews whose own comparison table names this tool (links to those reviews). Empty on held-out pages. */
   alsoComparedLabel: string
@@ -265,6 +267,7 @@ export function buildDirectoryFunnel(
 
   return {
     dir: getLangDir(lang),
+    appSlug: app?.slug,
     heading: funnelT('heading', lang),
     alsoComparedLabel: funnelT('alsoComparedLabel', lang),
     alsoCompared,

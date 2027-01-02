@@ -33,7 +33,7 @@ export const app: ToolRecord = {
   installEvidence: 'github.com/generalaction/emdash/releases/tag/v1.2.22, checked 2026-12-23: assets include emdash-arm64.dmg and emdash-x64.dmg (macOS), emdash-x64.exe (Windows) and emdash-x86_64.AppImage plus .deb/.rpm (Linux); the README also lists "brew install --cask emdash". The coding-agent CLIs you want to run are installed separately.',
   hqCountry: 'US',
   hqCountrySource: 'https://emdash.com/privacy',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/generalaction/emdash',
   mcpSupport: true, // README feature list names MCP; not tested
   pqReview: { date: '2026-12-23', version: '1.2.22', versionSourceUrl: 'https://github.com/generalaction/emdash/releases/tag/v1.2.22' },

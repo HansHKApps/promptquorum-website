@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de música y audio con IA local para Mac: 9 opciones para canciones, stems y plug-ins',
+  title: 'Mejores apps de música y audio con IA local para Mac: 10 opciones para canciones, stems y plug-ins',
   seoTitle: 'Mejores apps de música y audio con IA local para Mac',
-  metaDescription: 'Nueve apps de música y audio con IA local para tu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover y más. Chip, macOS, plug-in, precio y licencia.',
-  twitterDescription: '¿Qué app de IA local elegir en un Mac para música, stems o reparar audio? Nueve apps según el chip, la versión de macOS y el formato de plug-in, con precio y licencia de los registros.',
-  intro: 'Nueve apps cubren las formas principales de crear música, separar stems o reparar audio con IA local en un Mac: {app:remiqora}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} y {app:openutau}. Esta lista es para el Mac, así que ordena según el chip, la versión de macOS y si la app tiene su propia ventana o funciona como plug-in en tu software de música; la [lista para todos los dispositivos](/power-local-llm/best-local-ai-music-audio-apps) muestra el panorama completo. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las {N} apps para Mac con la etiqueta music-audio o stem-separation-cleanup.',
+  metaDescription: 'Diez apps de música y audio con IA local para tu Mac: Remiqora, AudioSmith, Ultimate Vocal Remover y más. Chip, macOS, plug-in, precio y licencia.',
+  twitterDescription: '¿Qué app de IA local elegir en un Mac para música, stems o reparar audio? Diez apps según el chip, la versión de macOS y el formato de plug-in, con precio y licencia de los registros.',
+  intro: 'Diez apps cubren las formas principales de crear música, separar stems o reparar audio con IA local en un Mac: {app:remiqora}, {app:vocal2midi}, {app:audiosmith}, {app:ultimate-vocal-remover}, {app:mirli}, {app:waveprompt}, {app:neuralnote}, {app:neural-amp-modeler}, {app:izotope-rx} y {app:openutau}. Esta lista es para el Mac, así que ordena según el chip, la versión de macOS y si la app tiene su propia ventana o funciona como plug-in en tu software de música; la [lista para todos los dispositivos](/power-local-llm/best-local-ai-music-audio-apps) muestra el panorama completo. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final recoge las {N} apps para Mac con la etiqueta music-audio o stem-separation-cleanup.',
   audience: 'Usuarios de Mac que quieren crear música, separar stems o reparar grabaciones con modelos que se ejecutan en su propio Mac',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de música con IA local para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve apps de música y audio con IA local elegidas para el Mac según el chip, la versión de macOS y la tarea, con precio, plataformas y licencia tomados del registro de cada app.',
+    one: 'Diez apps de música y audio con IA local elegidas para el Mac según el chip, la versión de macOS y la tarea, con precio, plataformas y licencia tomados del registro de cada app.',
     plain: 'Estas apps hacen su trabajo en tu propio Mac en lugar de en un servicio web. La separación de stems divide una canción terminada en partes como la voz y la batería, y un plug-in funciona dentro de tu software de música. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».',
     items: [
       'Crear canciones en Apple silicon: {app:remiqora}, o {app:audiosmith} como estudio solo para Mac. En un Mac Intel: {app:mirli}. {app:waveprompt} añade bucles y frases cantadas en Apple silicon.',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau es un editor gratuito con licencia MIT que crea voces cantadas a partir de las notas que escribes.** [El sitio del desarrollador](https://www.openutau.com) ofrece un DMG para macOS arm64 e indica compatibilidad con DiffSinger, y el [README](https://github.com/stakira/OpenUtau) describe un sucesor abierto de UTAU para Windows, macOS y Linux que admite cantantes de IA ENUNU.',
       skip: 'Descártalo si tienes un Mac Intel, porque el sitio solo indica una versión arm64 para macOS, o si quieres música a partir de un texto: los voicebanks los añades tú, así que lee las condiciones de cada voicebank antes de publicar una canción.',
     },
+    {
+      slug: 'vocal2midi',
+      role: 'De voz cantada a MIDI con letra',
+      bestFor: 'Convertir una toma cantada en notas con letra',
+      why: '**Vocal2Midi es una herramienta de escritorio gratuita que convierte una grabación de voz en MIDI o en un proyecto de síntesis de canto, con la letra alineada a las notas.** Su [README](https://github.com/Xiantaidu/Vocal2Midi) indica letras en chino, japonés, inglés y cantonés, modelos locales y exportaciones como USTX, VSQX y SVP.',
+      skip: 'No es para ti si buscas un instalador de doble clic: tienes que preparar Python y colocar los modelos, y espera una grabación de voz, no una mezcla completa.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.',
   },
   how: {

@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       'Apple 실리콘과 Intel 모두 쓸 수 있는 무료 데스크톱 라이브러리: digiKam. Apple 실리콘용 무료 앱: 얼굴 그룹화는 PictoPy, 설명 검색은 Rollfilm.',
       'Apple 사진 라이브러리 연결 또는 이전: Mylio Photos는 링크로 연동하고, Ente Photos는 사진 앱에서 내보낸 뒤 업로드하는 방법을 안내합니다.',
-      '한 번 결제하고 설명으로 검색: Excire Foto. 사진, PDF, 웹 페이지를 한곳에 모으는 Mac 전용 라이브러리: Refto.',
+      '한 번 결제하고 설명으로 검색: Excire Foto. 사진, PDF, 웹 페이지를 한곳에 모으는 Mac 라이브러리: Refto.',
       'Mac에서 제공하는 브라우저형 라이브러리: PhotoPrism(Docker에서 실행).',
       '보정과 RAW 현상은 다른 용도입니다. [사진 편집·업스케일링 목록](/power-local-llm/best-local-photo-editing-upscaling-apps)을 참고하십시오.',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       'Apple 실리콘과 Intel용 Mac 설치 파일이 있는 무료 데스크톱 라이브러리: {app:digikam}. Apple 사진 라이브러리 연동: {app:mylio-photos}.',
       '한 번 결제하고 설명으로 검색: {app:excire-foto}. Mac 앱이 있는 백업 서비스: {app:ente-photos}.',
       'Apple 실리콘용 빌드가 있는 무료 앱: 얼굴 그룹화는 {app:pictopy}, 설명 검색은 {app:rollfilm}.',
-      '사진과 문서를 모으는 Mac 전용 라이브러리: {app:refto}. Mac에서 제공하는 브라우저형 라이브러리: {app:photoprism}.',
+      '사진과 문서를 모으는 Mac 라이브러리: {app:refto}. Mac에서 제공하는 브라우저형 라이브러리: {app:photoprism}.',
       '얼굴 그룹화는 식별 가능한 사람에 관한 데이터를 처리합니다. 켜기 전에 "흔한 실수"를 읽어 보십시오.',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: '사진, PDF, 웹 페이지를 모으는 Mac 전용 라이브러리',
+      role: '사진, PDF, 웹 페이지를 모으는 Mac 라이브러리',
       bestFor: '사진과 문서를 한곳에 모으는 Mac 라이브러리',
-      why: '**Refto는 이미지, 동영상, 오디오, PDF, 웹 페이지를 한곳에 모으고 그 안에 보이는 것과 적힌 내용으로 찾아 주는 Mac 전용 라이브러리입니다.** [제작사 페이지](https://refto.one)에는 Apple 실리콘의 macOS 15 이상이 필요하고 AI는 기본적으로 Mac에서 실행되며 라이브러리도 Mac에 남는다고 나와 있습니다. [개인정보 처리방침](https://refto.one/privacy)에는 켜기 전까지 꺼져 있는 선택 기능 Cloud AI(베타)가 있으며, 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송된다고 나와 있습니다. [가격 페이지](https://refto.one/pricing)에는 Mac마다 무료 체험이 있고, 이후 업데이트가 포함된 한 번 결제 방식이라고 나와 있습니다.',
-      skip: '얼굴이나 사람 검색이 필요하거나 Intel Mac을 쓴다면 권하지 않습니다. 제작사 페이지에는 얼굴 인식 언급이 없고 Apple 실리콘만 나옵니다. 체험판을 내려받으려면 무료 Refto 계정이 필요합니다.',
+      why: '**Refto는 이미지, 동영상, 오디오, PDF, 웹 페이지를 한곳에 모으고 그 안에 보이는 것과 적힌 내용으로 찾아 주는 라이브러리로, Mac용과 Windows용(베타)이 있습니다.** [제작사 페이지](https://refto.one)에는 Apple 실리콘의 macOS 15 이상이 필요하고 AI는 기본적으로 Mac에서 실행되며 라이브러리도 Mac에 남는다고 나와 있습니다. [개인정보 처리방침](https://refto.one/privacy)에는 켜기 전까지 꺼져 있는 선택 기능 Cloud AI(베타)가 있으며, 켜면 선택한 항목의 축소 사본이 클라우드 서비스로 전송된다고 나와 있습니다. [가격 페이지](https://refto.one/pricing)에는 Mac마다 무료 체험이 있고, 이후 업데이트가 포함된 한 번 결제 방식이라고 나와 있습니다.',
+      skip: '얼굴이나 사람 검색이 필요하거나 Intel Mac을 쓴다면 권하지 않습니다. 제작사 페이지에는 얼굴 인식 언급이 없고 Mac은 Apple 실리콘만 나옵니다. 체험판을 내려받으려면 무료 Refto 계정이 필요합니다.',
     },
     {
       slug: 'photoprism',

@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Singing voice synthesis"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Turning a sung take into notes with lyrics"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Gesangssynthese"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Eine gesungene Aufnahme als Noten mit Text"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Synthèse de voix chantée"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformer une prise chantée en notes avec paroles"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "歌ったテイクを歌詞付きのノートにする"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "歌声合成"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "把演唱录音变成带词音符"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntesis de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Convertir una toma cantada en notas con letra"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "Síntese de voz cantada"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "Transformar um take cantado em notas com letra"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "تركيب صوت الغناء"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "تحويل أداء غنائي إلى نغمات مع الكلمات"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "openutau",
       "bestFor": "노래 목소리 합성"
+    },
+    {
+      "slug": "vocal2midi",
+      "bestFor": "부른 테이크를 가사가 있는 음표로 바꾸기"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers`,
-    seoTitle: `Best Open-Source Local AI Music and Audio Apps: 8 Picks`,
-    intro: `Eight apps cover open-source local AI music and audio: ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('audiosmith', 'en')}, ${reviewLink('yovoice', 'en')}, ${reviewLink('neuralnote', 'en')}, ${reviewLink('neural-amp-modeler', 'en')} and ${reviewLink('openutau', 'en')}. This list sorts by licence and by what the licence covers, because an open-source app licence usually covers the app code and not the models the app downloads. The [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms and last update come from each app’s directory record, and the table at the end lists all ${N} free apps tagged music-audio or stem-separation-cleanup that carry an open-source licence.`,
-    metaDescription: `Eight open-source local AI music and audio apps, from Ultimate Vocal Remover to Remiqora and Mirli. Licence, what it covers, platforms and price.`,
-    twitterDescription: `Which open-source local AI app should you pick for music, stems or audio repair? Eight apps by licence and what the licence covers, with platforms and price from the app records.`,
+    title: `Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers`,
+    seoTitle: `Best Open-Source Local AI Music and Audio Apps: 9 Picks`,
+    intro: `Nine apps cover open-source local AI music and audio: ${reviewLink('ultimate-vocal-remover', 'en')}, ${reviewLink('vocal2midi', 'en')}, ${reviewLink('remiqora', 'en')}, ${reviewLink('mirli', 'en')}, ${reviewLink('audiosmith', 'en')}, ${reviewLink('yovoice', 'en')}, ${reviewLink('neuralnote', 'en')}, ${reviewLink('neural-amp-modeler', 'en')} and ${reviewLink('openutau', 'en')}. This list sorts by licence and by what the licence covers, because an open-source app licence usually covers the app code and not the models the app downloads. The [list for every device](/power-local-llm/best-local-ai-music-audio-apps) has the wider spread. Price, platforms and last update come from each app’s directory record, and the table at the end lists all ${N} free apps tagged music-audio or stem-separation-cleanup that carry an open-source licence.`,
+    metaDescription: `Nine open-source local AI music and audio apps, from Ultimate Vocal Remover to Remiqora and Mirli. Licence, what it covers, platforms and price.`,
+    twitterDescription: `Which open-source local AI app should you pick for music, stems or audio repair? Nine apps by licence and what the licence covers, with platforms and price from the app records.`,
     audience: `Users who want music, stem and audio apps with published source code and want to know which licence covers what`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -508,7 +544,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: Free Audio-to-MIDI Plug-In With Apache-2.0 Code`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: Free Guitar Amp Plug-In Under an MIT Licence`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: Free Singing Voice Editor Under an MIT Licence`, anchor: 'pick-openutau' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`, anchor: 'pick-vocal2midi' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `Choose by What the Licence Covers, the Model Terms and the Platform`, anchor: 'how-to-choose' },
       { label: `All ${N} Open-Source Music and Audio Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -523,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight open-source local AI music and audio apps are picked by licence, with what the licence covers, platforms and price read from the makers’ repositories and the app records.` },
+          { type: 'one-sentence', text: `Nine open-source local AI music and audio apps are picked by licence, with what the licence covers, platforms and price read from the makers’ repositories and the app records.` },
           { type: 'plain-terms', text: `Open source here means the app’s code is published under a licence such as MIT, Apache-2.0 or AGPL-3.0. That licence covers the code; the AI models an app downloads, and the music it makes, can have different terms. Some apps also offer online options, so check the Runs column.` },
         ],
         items: [
@@ -620,9 +657,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want music from a text prompt: you add voicebanks yourself, and each voicebank has its own terms, so read them before you publish a song.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Sung Vocals to MIDI With Lyrics`,
+        content: [
+          `**Vocal2Midi is a free desktop tool that turns a vocal recording into MIDI or a singing synthesis project with the lyrics aligned to the notes.** Its [README](https://github.com/Xiantaidu/Vocal2Midi) lists Chinese, Japanese, English and Cantonese lyrics, local models and exports including USTX, VSQX and SVP.`,
+          `${factsLine('vocal2midi', 'en', LABELS.en)}`,
+          `Skip it if you want a double-click installer: you set up Python and place the models yourself, and it expects a vocal recording, not a full mix.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -703,8 +749,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers`,
-      description: `Eight open-source local AI music and audio apps, from Ultimate Vocal Remover to Remiqora and Mirli. Licence, what it covers, platforms and price.`,
+      headline: `Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers`,
+      description: `Nine open-source local AI music and audio apps, from Ultimate Vocal Remover to Remiqora and Mirli. Licence, what it covers, platforms and price.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -724,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Open-Source Local AI Music and Audio Apps: 8 Picks by Licence and What It Covers`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `Best Open-Source Local AI Music and Audio Apps: 9 Picks by Licence and What It Covers`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -736,11 +782,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste Open-Source-Apps für lokale KI-Musik und Audio: 8 Empfehlungen nach Lizenz und Geltungsbereich`,
+    title: `Beste Open-Source-Apps für lokale KI-Musik und Audio: 9 Empfehlungen nach Lizenz und Geltungsbereich`,
     seoTitle: `Beste Open-Source-Apps für lokale KI-Musik und Audio`,
-    intro: `Acht Apps decken Open-Source-Musik und -Audio mit lokaler KI ab: ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('audiosmith', 'de')}, ${reviewLink('yovoice', 'de')}, ${reviewLink('neuralnote', 'de')}, ${reviewLink('neural-amp-modeler', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste sortiert nach Lizenz und danach, was die Lizenz abdeckt, denn die Lizenz einer Open-Source-App gilt meist für den App-Code und nicht für die Modelle, die die App herunterlädt. Die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} kostenlosen Apps mit dem Tag music-audio oder stem-separation-cleanup auf, die eine Open-Source-Lizenz tragen.`,
-    metaDescription: `Acht Open-Source-Apps für lokale KI-Musik und Audio, von Ultimate Vocal Remover bis Remiqora und Mirli. Lizenz, Geltungsbereich, Plattformen und Preis.`,
-    twitterDescription: `Welche Open-Source-App für lokale KI passt zu Musik, Stems oder Audio-Reparatur? Acht Apps nach Lizenz und Geltungsbereich, mit Plattformen und Preis aus den App-Einträgen.`,
+    intro: `Neun Apps decken Open-Source-Musik und -Audio mit lokaler KI ab: ${reviewLink('ultimate-vocal-remover', 'de')}, ${reviewLink('vocal2midi', 'de')}, ${reviewLink('remiqora', 'de')}, ${reviewLink('mirli', 'de')}, ${reviewLink('audiosmith', 'de')}, ${reviewLink('yovoice', 'de')}, ${reviewLink('neuralnote', 'de')}, ${reviewLink('neural-amp-modeler', 'de')} und ${reviewLink('openutau', 'de')}. Diese Liste sortiert nach Lizenz und danach, was die Lizenz abdeckt, denn die Lizenz einer Open-Source-App gilt meist für den App-Code und nicht für die Modelle, die die App herunterlädt. Die [Liste für alle Geräte](/de/power-local-llm/best-local-ai-music-audio-apps) zeigt das ganze Spektrum. Preis, Plattformen und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} kostenlosen Apps mit dem Tag music-audio oder stem-separation-cleanup auf, die eine Open-Source-Lizenz tragen.`,
+    metaDescription: `Neun Open-Source-Apps für lokale KI-Musik und Audio, von Ultimate Vocal Remover bis Remiqora und Mirli. Lizenz, Geltungsbereich, Plattformen und Preis.`,
+    twitterDescription: `Welche Open-Source-App für lokale KI passt zu Musik, Stems oder Audio-Reparatur? Neun Apps nach Lizenz und Geltungsbereich, mit Plattformen und Preis aus den App-Einträgen.`,
     audience: `Nutzer, die Musik-, Stem- und Audio-Apps mit veröffentlichtem Quellcode suchen und wissen möchten, welche Lizenz was abdeckt`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -782,7 +828,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: Kostenloses Audio-zu-MIDI-Plug-in mit Code unter Apache-2.0`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: Kostenloses Gitarrenverstärker-Plug-in unter MIT-Lizenz`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: Kostenloser Editor für Gesangsstimmen unter MIT-Lizenz`, anchor: 'pick-openutau' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`, anchor: 'pick-vocal2midi' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Geltungsbereich der Lizenz, Modellbedingungen und Plattform wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Open-Source-Musik- und Audio-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -797,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Open-Source-Apps für lokale KI-Musik und Audio, nach Lizenz ausgewählt; was die Lizenz abdeckt, Plattformen und Preis stammen aus den Repositories der Hersteller und den App-Einträgen.` },
+          { type: 'one-sentence', text: `Neun Open-Source-Apps für lokale KI-Musik und Audio, nach Lizenz ausgewählt; was die Lizenz abdeckt, Plattformen und Preis stammen aus den Repositories der Hersteller und den App-Einträgen.` },
           { type: 'plain-terms', text: `Open Source heißt hier, dass der Code der App unter einer Lizenz wie MIT, Apache-2.0 oder AGPL-3.0 veröffentlicht ist. Diese Lizenz gilt für den Code; die KI-Modelle, die eine App herunterlädt, und die Musik, die sie erzeugt, können andere Bedingungen haben. Manche Apps bieten zusätzlich Online-Optionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -894,9 +941,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Musik aus einem Textprompt wollen: Sie fügen Voicebanks selbst hinzu, und jede Voicebank hat eigene Bedingungen; lesen Sie diese, bevor Sie einen Song veröffentlichen.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Gesang zu MIDI mit Liedtext`,
+        content: [
+          `**Vocal2Midi ist ein kostenloses Desktop-Werkzeug, das eine Gesangsaufnahme in MIDI oder ein Gesangssynthese-Projekt mit zugeordnetem Text umwandelt.** Die [README](https://github.com/Xiantaidu/Vocal2Midi) nennt Liedtexte auf Chinesisch, Japanisch, Englisch und Kantonesisch, lokale Modelle und Exporte wie USTX, VSQX und SVP.`,
+          `${factsLine('vocal2midi', 'de', LABELS.de)}`,
+          `Weniger passend, wenn Sie einen Installer per Doppelklick wollen: Python und Modelle richten Sie selbst ein, und erwartet wird eine Gesangsaufnahme, keine ganze Mischung.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -977,8 +1033,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste Open-Source-Apps für lokale KI-Musik und Audio: 8 Empfehlungen nach Lizenz und Geltungsbereich`,
-      description: `Acht Open-Source-Apps für lokale KI-Musik und Audio, von Ultimate Vocal Remover bis Remiqora und Mirli. Lizenz, Geltungsbereich, Plattformen und Preis.`,
+      headline: `Beste Open-Source-Apps für lokale KI-Musik und Audio: 9 Empfehlungen nach Lizenz und Geltungsbereich`,
+      description: `Neun Open-Source-Apps für lokale KI-Musik und Audio, von Ultimate Vocal Remover bis Remiqora und Mirli. Lizenz, Geltungsbereich, Plattformen und Preis.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -998,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste Open-Source-Apps für lokale KI-Musik und Audio: 8 Empfehlungen nach Lizenz und Geltungsbereich`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `Beste Open-Source-Apps für lokale KI-Musik und Audio: 9 Empfehlungen nach Lizenz und Geltungsbereich`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -1010,11 +1066,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications open source de musique et d’audio en IA locale : 8 choix selon la licence et ce qu’elle couvre`,
+    title: `Meilleures applications open source de musique et d’audio en IA locale : 9 choix selon la licence et ce qu’elle couvre`,
     seoTitle: `Meilleures applis open source musique et audio IA locale`,
-    intro: `Huit applications couvrent la musique et l’audio open source en IA locale : ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('audiosmith', 'fr')}, ${reviewLink('yovoice', 'fr')}, ${reviewLink('neuralnote', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste classe selon la licence et selon ce qu’elle couvre, car la licence d’une appli open source couvre en général le code de l’appli et non les modèles qu’elle télécharge. La [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes et la dernière mise à jour viennent de la fiche de chaque appli dans l’annuaire, et le tableau final répertorie les ${N} applis gratuites étiquetées music-audio ou stem-separation-cleanup qui portent une licence open source.`,
-    metaDescription: `Huit applis open source de musique et d’audio en IA locale, d’Ultimate Vocal Remover à Remiqora et Mirli. Licence, périmètre, plateformes et prix.`,
-    twitterDescription: `Quelle appli open source d’IA locale choisir pour la musique, les stems ou la réparation audio ? Huit applis selon la licence et ce qu’elle couvre, avec plateformes et prix des fiches.`,
+    intro: `Neuf applications couvrent la musique et l’audio open source en IA locale : ${reviewLink('ultimate-vocal-remover', 'fr')}, ${reviewLink('vocal2midi', 'fr')}, ${reviewLink('remiqora', 'fr')}, ${reviewLink('mirli', 'fr')}, ${reviewLink('audiosmith', 'fr')}, ${reviewLink('yovoice', 'fr')}, ${reviewLink('neuralnote', 'fr')}, ${reviewLink('neural-amp-modeler', 'fr')} et ${reviewLink('openutau', 'fr')}. Cette liste classe selon la licence et selon ce qu’elle couvre, car la licence d’une appli open source couvre en général le code de l’appli et non les modèles qu’elle télécharge. La [liste pour tous les appareils](/fr/power-local-llm/best-local-ai-music-audio-apps) offre un panorama plus large. Le prix, les plateformes et la dernière mise à jour viennent de la fiche de chaque appli dans l’annuaire, et le tableau final répertorie les ${N} applis gratuites étiquetées music-audio ou stem-separation-cleanup qui portent une licence open source.`,
+    metaDescription: `Neuf applis open source de musique et d’audio en IA locale, d’Ultimate Vocal Remover à Remiqora et Mirli. Licence, périmètre, plateformes et prix.`,
+    twitterDescription: `Quelle appli open source d’IA locale choisir pour la musique, les stems ou la réparation audio ? Neuf applis selon la licence et ce qu’elle couvre, avec plateformes et prix des fiches.`,
     audience: `Utilisateurs qui veulent des applis de musique, de stems et d’audio au code source publié et savoir quelle licence couvre quoi`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1056,7 +1112,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: Plug-in audio vers MIDI gratuit, code sous Apache-2.0`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in d’ampli de guitare gratuit sous licence MIT`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: Éditeur de voix chantées gratuit sous licence MIT`, anchor: 'pick-openutau' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`, anchor: 'pick-vocal2midi' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Choisir selon ce que couvre la licence, les conditions des modèles et la plateforme`, anchor: 'how-to-choose' },
       { label: `Les ${N} applis open source de musique et d’audio de l’annuaire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1071,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applis open source de musique et d’audio en IA locale, choisies selon la licence, avec ce qu’elle couvre, les plateformes et le prix tirés des dépôts des auteurs et des fiches.` },
+          { type: 'one-sentence', text: `Neuf applis open source de musique et d’audio en IA locale, choisies selon la licence, avec ce qu’elle couvre, les plateformes et le prix tirés des dépôts des auteurs et des fiches.` },
           { type: 'plain-terms', text: `Open source signifie ici que le code de l’appli est publié sous une licence comme MIT, Apache-2.0 ou AGPL-3.0. Cette licence couvre le code ; les modèles d’IA que l’appli télécharge et la musique qu’elle produit peuvent avoir d’autres conditions. Certaines applis proposent aussi des options en ligne ; consultez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1168,9 +1225,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez de la musique à partir d’un texte : vous ajoutez vous-même des banques de voix, et chacune a ses propres conditions ; lisez-les avant de publier un morceau.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Du chant au MIDI avec les paroles`,
+        content: [
+          `**Vocal2Midi est un outil de bureau gratuit qui convertit un enregistrement vocal en MIDI ou en projet de synthèse vocale, paroles calées sur les notes.** Son [README](https://github.com/Xiantaidu/Vocal2Midi) annonce des paroles en chinois, japonais, anglais et cantonais, des modèles locaux et des exports comme USTX, VSQX et SVP.`,
+          `${factsLine('vocal2midi', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez un installateur en double-clic : vous configurez Python et placez les modèles vous-même, et l’outil attend une voix, pas un mixage complet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1251,8 +1317,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications open source de musique et d’audio en IA locale : 8 choix selon la licence et ce qu’elle couvre`,
-      description: `Huit applis open source de musique et d’audio en IA locale, d’Ultimate Vocal Remover à Remiqora et Mirli. Licence, périmètre, plateformes et prix.`,
+      headline: `Meilleures applications open source de musique et d’audio en IA locale : 9 choix selon la licence et ce qu’elle couvre`,
+      description: `Neuf applis open source de musique et d’audio en IA locale, d’Ultimate Vocal Remover à Remiqora et Mirli. Licence, périmètre, plateformes et prix.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1272,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications open source de musique et d’audio en IA locale : 8 choix selon la licence et ce qu’elle couvre`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications open source de musique et d’audio en IA locale : 9 choix selon la licence et ce qu’elle couvre`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -1284,11 +1350,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `オープンソースのローカルAI音楽・オーディオアプリおすすめ8選｜ライセンスと適用範囲で選ぶ`,
-    seoTitle: `オープンソースのローカルAI音楽アプリ8選｜ライセンスで選ぶ`,
-    intro: `ローカルAIで使えるオープンソースの音楽・オーディオアプリは、次の8つでほぼカバーできます。${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('audiosmith', 'ja')}、${reviewLink('yovoice', 'ja')}、${reviewLink('neuralnote', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('openutau', 'ja')}です。オープンソースアプリのライセンスは、通常アプリのコードに適用され、アプリがダウンロードするモデルには適用されないため、このリストはライセンスと、そのライセンスが何をカバーするかで整理しています。より広い範囲は[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupタグが付いた無料でオープンソースライセンスのアプリ${N}件をすべて掲載しています。`,
-    metaDescription: `オープンソースのローカルAI音楽・オーディオアプリ8つを紹介します。Ultimate Vocal Remover、RemiqoraやMirliなどをライセンスと適用範囲、対応OS、価格で比較します。`,
-    twitterDescription: `音楽、ステム分離、音声補修にはどのオープンソースのローカルAIアプリを選ぶか。ライセンスとその適用範囲で8つを紹介します。対応OSと価格はアプリ記録に基づきます。`,
+    title: `オープンソースのローカルAI音楽・オーディオアプリおすすめ9選｜ライセンスと適用範囲で選ぶ`,
+    seoTitle: `オープンソースのローカルAI音楽アプリ9選｜ライセンスで選ぶ`,
+    intro: `ローカルAIで使えるオープンソースの音楽・オーディオアプリは、次の9つでほぼカバーできます。${reviewLink('ultimate-vocal-remover', 'ja')}、${reviewLink('vocal2midi', 'ja')}、${reviewLink('remiqora', 'ja')}、${reviewLink('mirli', 'ja')}、${reviewLink('audiosmith', 'ja')}、${reviewLink('yovoice', 'ja')}、${reviewLink('neuralnote', 'ja')}、${reviewLink('neural-amp-modeler', 'ja')}、${reviewLink('openutau', 'ja')}です。オープンソースアプリのライセンスは、通常アプリのコードに適用され、アプリがダウンロードするモデルには適用されないため、このリストはライセンスと、そのライセンスが何をカバーするかで整理しています。より広い範囲は[全デバイス向けのリスト](/ja/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupタグが付いた無料でオープンソースライセンスのアプリ${N}件をすべて掲載しています。`,
+    metaDescription: `オープンソースのローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、RemiqoraやMirliなどをライセンスと適用範囲、対応OS、価格で比較します。`,
+    twitterDescription: `音楽、ステム分離、音声補修にはどのオープンソースのローカルAIアプリを選ぶか。ライセンスとその適用範囲で9つを紹介します。対応OSと価格はアプリ記録に基づきます。`,
     audience: `ソースコードが公開された音楽・ステム・オーディオアプリを探し、どのライセンスが何をカバーするのか知りたい方`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1330,7 +1396,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: コードがApache-2.0の無料オーディオ-MIDIプラグイン`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: MITライセンスの無料ギターアンプ・プラグイン`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: MITライセンスの無料歌声エディター`, anchor: 'pick-openutau' },
-      { label: `8つの推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`, anchor: 'pick-vocal2midi' },
+      { label: `9の推奨アプリの比較`, anchor: 'picks-table' },
       { label: `ライセンスの適用範囲、モデルの条件、対応OSで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるオープンソースの音楽・オーディオアプリ全${N}件`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1345,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `オープンソースのローカルAI音楽・オーディオアプリ8つをライセンスで選び、ライセンスの適用範囲、対応OS、価格を開発者のリポジトリとアプリ記録から読み取りました。` },
+          { type: 'one-sentence', text: `オープンソースのローカルAI音楽・オーディオアプリ9つをライセンスで選び、ライセンスの適用範囲、対応OS、価格を開発者のリポジトリとアプリ記録から読み取りました。` },
           { type: 'plain-terms', text: `ここでのオープンソースとは、アプリのコードがMIT、Apache-2.0、AGPL-3.0などのライセンスで公開されていることです。そのライセンスはコードに適用され、アプリがダウンロードするAIモデルや生成される音楽には別の条件がある場合があります。オンラインのオプションを備えたアプリもあるため、「動作環境」列を確認してください。` },
         ],
         items: [
@@ -1442,9 +1509,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `テキストのプロンプトから音楽を作りたい場合は見送ってください。ボイスバンクは自分で追加し、ボイスバンクごとに条件があるため、曲を公開する前にお読みください。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 歌声を歌詞付きMIDIに`,
+        content: [
+          `**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。`,
+          `${factsLine('vocal2midi', 'ja', LABELS.ja)}`,
+          `ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの推奨アプリの比較`,
+        title: `9の推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1525,8 +1601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `オープンソースのローカルAI音楽・オーディオアプリおすすめ8選｜ライセンスと適用範囲で選ぶ`,
-      description: `オープンソースのローカルAI音楽・オーディオアプリ8つを紹介します。Ultimate Vocal Remover、RemiqoraやMirliなどをライセンスと適用範囲、対応OS、価格で比較します。`,
+      headline: `オープンソースのローカルAI音楽・オーディオアプリおすすめ9選｜ライセンスと適用範囲で選ぶ`,
+      description: `オープンソースのローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、RemiqoraやMirliなどをライセンスと適用範囲、対応OS、価格で比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1546,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `オープンソースのローカルAI音楽・オーディオアプリおすすめ8選｜ライセンスと適用範囲で選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `オープンソースのローカルAI音楽・オーディオアプリおすすめ9選｜ライセンスと適用範囲で選ぶ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -1558,11 +1634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的8款`,
-    seoTitle: `开源本地AI音乐与音频应用8款｜按许可证和适用范围选择`,
-    intro: `下面8款应用基本覆盖了开源的本地AI音乐与音频：${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('audiosmith', 'zh')}、${reviewLink('yovoice', 'zh')}、${reviewLink('neuralnote', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')} 和 ${reviewLink('openutau', 'zh')}。开源应用的许可证通常只适用于应用代码，而不适用于应用下载的模型，所以这份清单按许可证及其适用范围来整理。更广的范围见[适用于所有设备的清单](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台和最近更新来自每款应用在目录中的记录，末尾的表格列出了带 music-audio 或 stem-separation-cleanup 标签、免费且带开源许可证的全部 ${N} 款应用。`,
-    metaDescription: `8款开源本地AI音乐与音频应用，从 Ultimate Vocal Remover 到 Remiqora、Mirli，按许可证、适用范围、平台和价格比较。`,
-    twitterDescription: `音乐、分轨或音频修复，该选哪款开源的本地AI应用？按许可证及其适用范围挑选8款，平台和价格来自应用记录。`,
+    title: `开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的9款`,
+    seoTitle: `开源本地AI音乐与音频应用9款｜按许可证和适用范围选择`,
+    intro: `下面9款应用基本覆盖了开源的本地AI音乐与音频：${reviewLink('ultimate-vocal-remover', 'zh')}、${reviewLink('vocal2midi', 'zh')}、${reviewLink('remiqora', 'zh')}、${reviewLink('mirli', 'zh')}、${reviewLink('audiosmith', 'zh')}、${reviewLink('yovoice', 'zh')}、${reviewLink('neuralnote', 'zh')}、${reviewLink('neural-amp-modeler', 'zh')} 和 ${reviewLink('openutau', 'zh')}。开源应用的许可证通常只适用于应用代码，而不适用于应用下载的模型，所以这份清单按许可证及其适用范围来整理。更广的范围见[适用于所有设备的清单](/zh/power-local-llm/best-local-ai-music-audio-apps)。价格、平台和最近更新来自每款应用在目录中的记录，末尾的表格列出了带 music-audio 或 stem-separation-cleanup 标签、免费且带开源许可证的全部 ${N} 款应用。`,
+    metaDescription: `9款开源本地AI音乐与音频应用，从 Ultimate Vocal Remover 到 Remiqora、Mirli，按许可证、适用范围、平台和价格比较。`,
+    twitterDescription: `音乐、分轨或音频修复，该选哪款开源的本地AI应用？按许可证及其适用范围挑选9款，平台和价格来自应用记录。`,
     audience: `想找源代码公开的音乐、分轨和音频应用，并想知道哪种许可证覆盖什么的用户`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1604,7 +1680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: 代码采用 Apache-2.0 的免费音频转 MIDI 插件`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: 采用 MIT 许可证的免费吉他音箱插件`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: 采用 MIT 许可证的免费歌声编辑器`, anchor: 'pick-openutau' },
-      { label: `8 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`, anchor: 'pick-vocal2midi' },
+      { label: `9 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按许可证的适用范围、模型条款和平台来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款开源音乐与音频应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1619,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按许可证挑选的8款开源本地AI音乐与音频应用，许可证的适用范围、平台和价格来自开发者的代码仓库与应用记录。` },
+          { type: 'one-sentence', text: `按许可证挑选的9款开源本地AI音乐与音频应用，许可证的适用范围、平台和价格来自开发者的代码仓库与应用记录。` },
           { type: 'plain-terms', text: `这里的开源指应用代码以 MIT、Apache-2.0 或 AGPL-3.0 等许可证公开。该许可证适用于代码；应用下载的AI模型以及它生成的音乐可能有不同的条款。有些应用还提供在线选项，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1716,9 +1793,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想用文字提示生成音乐，请跳过：声库需要你自己添加，每个声库各有自己的条款，发布歌曲前请先阅读。`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 演唱转带歌词的 MIDI`,
+        content: [
+          `**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。`,
+          `${factsLine('vocal2midi', 'zh', LABELS.zh)}`,
+          `如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8 款推荐应用对比`,
+        title: `9 款推荐应用对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1799,8 +1885,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的8款`,
-      description: `8款开源本地AI音乐与音频应用，从 Ultimate Vocal Remover 到 Remiqora、Mirli，按许可证、适用范围、平台和价格比较。`,
+      headline: `开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的9款`,
+      description: `9款开源本地AI音乐与音频应用，从 Ultimate Vocal Remover 到 Remiqora、Mirli，按许可证、适用范围、平台和价格比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1820,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的8款`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `开源本地AI音乐与音频应用推荐：按许可证和适用范围选择的9款`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -1832,11 +1918,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de código abierto de música y audio con IA local: 8 opciones según la licencia y lo que cubre`,
+    title: `Mejores apps de código abierto de música y audio con IA local: 9 opciones según la licencia y lo que cubre`,
     seoTitle: `Mejores apps open source de música y audio con IA local`,
-    intro: `Ocho apps cubren la música y el audio de código abierto con IA local: ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('audiosmith', 'es')}, ${reviewLink('yovoice', 'es')}, ${reviewLink('neuralnote', 'es')}, ${reviewLink('neural-amp-modeler', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista ordena por licencia y por lo que la licencia cubre, porque la licencia de una app de código abierto suele cubrir el código de la app y no los modelos que descarga. La [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) ofrece un panorama más amplio. El precio, las plataformas y la última actualización salen de la ficha de cada app en el directorio, y la tabla final enumera las ${N} apps gratuitas etiquetadas music-audio o stem-separation-cleanup que llevan una licencia de código abierto.`,
-    metaDescription: `Ocho apps de código abierto de música y audio con IA local, de Ultimate Vocal Remover a Remiqora y Mirli. Licencia, alcance, plataformas y precio.`,
-    twitterDescription: `¿Qué app de código abierto con IA local eliges para música, stems o reparación de audio? Ocho apps según la licencia y lo que cubre, con plataformas y precio de las fichas.`,
+    intro: `Nueve apps cubren la música y el audio de código abierto con IA local: ${reviewLink('ultimate-vocal-remover', 'es')}, ${reviewLink('vocal2midi', 'es')}, ${reviewLink('remiqora', 'es')}, ${reviewLink('mirli', 'es')}, ${reviewLink('audiosmith', 'es')}, ${reviewLink('yovoice', 'es')}, ${reviewLink('neuralnote', 'es')}, ${reviewLink('neural-amp-modeler', 'es')} y ${reviewLink('openutau', 'es')}. Esta lista ordena por licencia y por lo que la licencia cubre, porque la licencia de una app de código abierto suele cubrir el código de la app y no los modelos que descarga. La [lista para todos los dispositivos](/es/power-local-llm/best-local-ai-music-audio-apps) ofrece un panorama más amplio. El precio, las plataformas y la última actualización salen de la ficha de cada app en el directorio, y la tabla final enumera las ${N} apps gratuitas etiquetadas music-audio o stem-separation-cleanup que llevan una licencia de código abierto.`,
+    metaDescription: `Nueve apps de código abierto de música y audio con IA local, de Ultimate Vocal Remover a Remiqora y Mirli. Licencia, alcance, plataformas y precio.`,
+    twitterDescription: `¿Qué app de código abierto con IA local eliges para música, stems o reparación de audio? Nueve apps según la licencia y lo que cubre, con plataformas y precio de las fichas.`,
     audience: `Usuarios que quieren apps de música, stems y audio con el código fuente publicado y saber qué licencia cubre qué`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1878,7 +1964,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: Plug-in gratis de audio a MIDI con código Apache-2.0`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in gratis de ampli de guitarra con licencia MIT`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: Editor gratis de voces cantadas con licencia MIT`, anchor: 'pick-openutau' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Elige según lo que cubre la licencia, las condiciones de los modelos y la plataforma`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de código abierto de música y audio del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1893,7 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de código abierto de música y audio con IA local, elegidas por licencia, con lo que cubre, las plataformas y el precio tomados de los repositorios de los autores y de las fichas.` },
+          { type: 'one-sentence', text: `Nueve apps de código abierto de música y audio con IA local, elegidas por licencia, con lo que cubre, las plataformas y el precio tomados de los repositorios de los autores y de las fichas.` },
           { type: 'plain-terms', text: `Código abierto significa aquí que el código de la app está publicado con una licencia como MIT, Apache-2.0 o AGPL-3.0. Esa licencia cubre el código; los modelos de IA que la app descarga y la música que produce pueden tener otras condiciones. Algunas apps también ofrecen opciones en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -1990,9 +2077,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres música a partir de un texto: los bancos de voces los añades tú, y cada uno tiene sus propias condiciones; léelas antes de publicar una canción.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: De voz cantada a MIDI con letra`,
+        content: [
+          `**Vocal2Midi es una herramienta de escritorio gratuita que convierte una grabación de voz en MIDI o en un proyecto de síntesis de canto, con la letra alineada a las notas.** Su [README](https://github.com/Xiantaidu/Vocal2Midi) indica letras en chino, japonés, inglés y cantonés, modelos locales y exportaciones como USTX, VSQX y SVP.`,
+          `${factsLine('vocal2midi', 'es', LABELS.es)}`,
+          `No es para ti si buscas un instalador de doble clic: tienes que preparar Python y colocar los modelos, y espera una grabación de voz, no una mezcla completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2073,8 +2169,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de código abierto de música y audio con IA local: 8 opciones según la licencia y lo que cubre`,
-      description: `Ocho apps de código abierto de música y audio con IA local, de Ultimate Vocal Remover a Remiqora y Mirli. Licencia, alcance, plataformas y precio.`,
+      headline: `Mejores apps de código abierto de música y audio con IA local: 9 opciones según la licencia y lo que cubre`,
+      description: `Nueve apps de código abierto de música y audio con IA local, de Ultimate Vocal Remover a Remiqora y Mirli. Licencia, alcance, plataformas y precio.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2094,7 +2190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de código abierto de música y audio con IA local: 8 opciones según la licencia y lo que cubre`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de código abierto de música y audio con IA local: 9 opciones según la licencia y lo que cubre`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -2106,11 +2202,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de código aberto de música e áudio com IA local: 8 opções por licença e o que ela cobre`,
+    title: `Melhores apps de código aberto de música e áudio com IA local: 9 opções por licença e o que ela cobre`,
     seoTitle: `Melhores apps open source de música e áudio com IA local`,
-    intro: `Oito apps cobrem música e áudio de código aberto com IA local: ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('audiosmith', 'pt')}, ${reviewLink('yovoice', 'pt')}, ${reviewLink('neuralnote', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista ordena por licença e pelo que a licença cobre, porque a licença de um app de código aberto costuma cobrir o código do app e não os modelos que ele baixa. A [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas e última atualização vêm da ficha de cada app no diretório, e a tabela no fim lista os ${N} apps gratuitos marcados com music-audio ou stem-separation-cleanup que têm uma licença de código aberto.`,
-    metaDescription: `Oito apps de código aberto de música e áudio com IA local, do Ultimate Vocal Remover ao Remiqora e ao Mirli. Licença, alcance, plataformas e preço.`,
-    twitterDescription: `Qual app de código aberto com IA local você escolhe para música, stems ou reparo de áudio? Oito apps por licença e pelo que ela cobre, com plataformas e preço das fichas.`,
+    intro: `Nove apps cobrem música e áudio de código aberto com IA local: ${reviewLink('ultimate-vocal-remover', 'pt')}, ${reviewLink('vocal2midi', 'pt')}, ${reviewLink('remiqora', 'pt')}, ${reviewLink('mirli', 'pt')}, ${reviewLink('audiosmith', 'pt')}, ${reviewLink('yovoice', 'pt')}, ${reviewLink('neuralnote', 'pt')}, ${reviewLink('neural-amp-modeler', 'pt')} e ${reviewLink('openutau', 'pt')}. Esta lista ordena por licença e pelo que a licença cobre, porque a licença de um app de código aberto costuma cobrir o código do app e não os modelos que ele baixa. A [lista para todos os dispositivos](/pt/power-local-llm/best-local-ai-music-audio-apps) mostra um panorama mais amplo. Preço, plataformas e última atualização vêm da ficha de cada app no diretório, e a tabela no fim lista os ${N} apps gratuitos marcados com music-audio ou stem-separation-cleanup que têm uma licença de código aberto.`,
+    metaDescription: `Nove apps de código aberto de música e áudio com IA local, do Ultimate Vocal Remover ao Remiqora e ao Mirli. Licença, alcance, plataformas e preço.`,
+    twitterDescription: `Qual app de código aberto com IA local você escolhe para música, stems ou reparo de áudio? Nove apps por licença e pelo que ela cobre, com plataformas e preço das fichas.`,
     audience: `Usuários que querem apps de música, stems e áudio com o código-fonte publicado e querem saber qual licença cobre o quê`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2152,7 +2248,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: Plug-in grátis de áudio para MIDI com código Apache-2.0`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: Plug-in grátis de amplificador de guitarra sob licença MIT`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: Editor grátis de vozes cantadas sob licença MIT`, anchor: 'pick-openutau' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`, anchor: 'pick-vocal2midi' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo que a licença cobre, pelas condições dos modelos e pela plataforma`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de código aberto de música e áudio do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2167,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de código aberto de música e áudio com IA local, escolhidos por licença, com o que ela cobre, as plataformas e o preço lidos nos repositórios dos autores e nas fichas.` },
+          { type: 'one-sentence', text: `Nove apps de código aberto de música e áudio com IA local, escolhidos por licença, com o que ela cobre, as plataformas e o preço lidos nos repositórios dos autores e nas fichas.` },
           { type: 'plain-terms', text: `Código aberto significa aqui que o código do app é publicado sob uma licença como MIT, Apache-2.0 ou AGPL-3.0. Essa licença cobre o código; os modelos de IA que o app baixa e a música que ele produz podem ter outras condições. Alguns apps também oferecem opções online, então confira a coluna «Execução».` },
         ],
         items: [
@@ -2264,9 +2361,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você quer música a partir de um texto: você adiciona os bancos de vozes por conta própria, e cada um tem condições próprias; leia-as antes de publicar uma música.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: Do canto ao MIDI com letra`,
+        content: [
+          `**O Vocal2Midi é uma ferramenta gratuita para computador que converte uma gravação de voz em MIDI ou em um projeto de síntese de canto, com a letra alinhada às notas.** O [README](https://github.com/Xiantaidu/Vocal2Midi) informa letras em chinês, japonês, inglês e cantonês, modelos locais e exportações como USTX, VSQX e SVP.`,
+          `${factsLine('vocal2midi', 'pt', LABELS.pt)}`,
+          `Evite se você quer um instalador de duplo clique: é preciso preparar o Python e colocar os modelos, e a ferramenta espera uma voz, não uma mixagem completa.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2347,8 +2453,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de código aberto de música e áudio com IA local: 8 opções por licença e o que ela cobre`,
-      description: `Oito apps de código aberto de música e áudio com IA local, do Ultimate Vocal Remover ao Remiqora e ao Mirli. Licença, alcance, plataformas e preço.`,
+      headline: `Melhores apps de código aberto de música e áudio com IA local: 9 opções por licença e o que ela cobre`,
+      description: `Nove apps de código aberto de música e áudio com IA local, do Ultimate Vocal Remover ao Remiqora e ao Mirli. Licença, alcance, plataformas e preço.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2368,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de código aberto de música e áudio com IA local: 8 opções por licença e o que ela cobre`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de código aberto de música e áudio com IA local: 9 opções por licença e o que ela cobre`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -2380,11 +2486,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر: 8 خيارات حسب الترخيص وما يغطيه`,
-    seoTitle: `أفضل 8 تطبيقات موسيقى وصوت محلية مفتوحة المصدر`,
-    intro: `ثمانية تطبيقات تغطي الموسيقى والصوت مفتوحَي المصدر بالذكاء الاصطناعي المحلي: ${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('audiosmith', 'ar')} و${reviewLink('yovoice', 'ar')} و${reviewLink('neuralnote', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('openutau', 'ar')}. ترتّب هذه القائمة التطبيقات حسب الترخيص وما يغطيه، لأن ترخيص التطبيق مفتوح المصدر يغطي عادةً شيفرة التطبيق لا النماذج التي ينزّلها. وتعرض [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) صورة أوسع. يأتي السعر والمنصات وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع التطبيقات المجانية الـ ${N} الموسومة music-audio أو stem-separation-cleanup التي تحمل ترخيصًا مفتوح المصدر.`,
-    metaDescription: `ثمانية تطبيقات موسيقى وصوت محلية مفتوحة المصدر، من Ultimate Vocal Remover إلى Remiqora وMirli. قارن الترخيص ونطاقه والمنصات والسعر.`,
-    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي مفتوح المصدر تختار للموسيقى أو فصل المسارات أو إصلاح الصوت؟ ثمانية تطبيقات حسب الترخيص وما يغطيه، مع المنصات والسعر من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر: 9 خيارات حسب الترخيص وما يغطيه`,
+    seoTitle: `أفضل 9 تطبيقات موسيقى وصوت محلية مفتوحة المصدر`,
+    intro: `تسعة تطبيقات تغطي الموسيقى والصوت مفتوحَي المصدر بالذكاء الاصطناعي المحلي: ${reviewLink('ultimate-vocal-remover', 'ar')} و${reviewLink('vocal2midi', 'ar')} و${reviewLink('remiqora', 'ar')} و${reviewLink('mirli', 'ar')} و${reviewLink('audiosmith', 'ar')} و${reviewLink('yovoice', 'ar')} و${reviewLink('neuralnote', 'ar')} و${reviewLink('neural-amp-modeler', 'ar')} و${reviewLink('openutau', 'ar')}. ترتّب هذه القائمة التطبيقات حسب الترخيص وما يغطيه، لأن ترخيص التطبيق مفتوح المصدر يغطي عادةً شيفرة التطبيق لا النماذج التي ينزّلها. وتعرض [القائمة لكل الأجهزة](/ar/power-local-llm/best-local-ai-music-audio-apps) صورة أوسع. يأتي السعر والمنصات وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع التطبيقات المجانية الـ ${N} الموسومة music-audio أو stem-separation-cleanup التي تحمل ترخيصًا مفتوح المصدر.`,
+    metaDescription: `تسعة تطبيقات موسيقى وصوت محلية مفتوحة المصدر، من Ultimate Vocal Remover إلى Remiqora وMirli. قارن الترخيص ونطاقه والمنصات والسعر.`,
+    twitterDescription: `أي تطبيق ذكاء اصطناعي محلي مفتوح المصدر تختار للموسيقى أو فصل المسارات أو إصلاح الصوت؟ تسعة تطبيقات حسب الترخيص وما يغطيه، مع المنصات والسعر من سجلات التطبيقات.`,
     audience: `مستخدمون يريدون تطبيقات موسيقى ومسارات وصوت بشيفرة منشورة ويريدون معرفة أي ترخيص يغطي ماذا`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2426,6 +2532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: إضافة مجانية من صوت إلى MIDI وشيفرتها بترخيص Apache-2.0`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: إضافة مجانية لمضخم الغيتار بترخيص MIT`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: محرر مجاني للأصوات المغنّاة بترخيص MIT`, anchor: 'pick-openutau' },
+      { label: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`, anchor: 'pick-vocal2midi' },
       { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
       { label: `اختر حسب ما يغطيه الترخيص وشروط النماذج والمنصة`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الموسيقى والصوت مفتوحة المصدر في الدليل (${N})`, anchor: 'all-apps' },
@@ -2441,7 +2548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر، اختيرت حسب الترخيص، مع ما يغطيه والمنصات والسعر من مستودعات المطوّرين وسجلات التطبيقات.` },
+          { type: 'one-sentence', text: `تسعة تطبيقات موسيقى وصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر، اختيرت حسب الترخيص، مع ما يغطيه والمنصات والسعر من مستودعات المطوّرين وسجلات التطبيقات.` },
           { type: 'plain-terms', text: `يعني «مفتوح المصدر» هنا أن شيفرة التطبيق منشورة بترخيص مثل MIT أو Apache-2.0 أو AGPL-3.0. يغطي هذا الترخيص الشيفرة؛ أما نماذج الذكاء الاصطناعي التي ينزّلها التطبيق والموسيقى التي يصنعها فقد تكون لها شروط مختلفة. وتقدّم بعض التطبيقات خيارات عبر الإنترنت أيضًا، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2538,6 +2645,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت موسيقى من وصف نصي: أنت تضيف حزم الأصوات (voicebanks) بنفسك، ولكل حزمة شروطها الخاصة، فاقرأها قبل أن تنشر أغنية.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: من الغناء إلى MIDI مع الكلمات`,
+        content: [
+          `**‏Vocal2Midi أداة مكتبية مجانية تحوّل تسجيلًا صوتيًا إلى MIDI أو مشروع غناء اصطناعي مع مطابقة الكلمات للنغمات.** يذكر ملف [README](https://github.com/Xiantaidu/Vocal2Midi) كلمات بالصينية واليابانية والإنجليزية والكانتونية ونماذج محلية وتصديرًا إلى USTX وVSQX وSVP.`,
+          `${factsLine('vocal2midi', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن أردت مثبّتًا بنقرة مزدوجة: عليك إعداد Python ووضع النماذج بنفسك، وهي تتوقع صوتًا غنائيًا لا مزيجًا كاملًا.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
         title: `مقارنة الخيارات الثمانية`,
@@ -2621,8 +2737,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر: 8 خيارات حسب الترخيص وما يغطيه`,
-      description: `ثمانية تطبيقات موسيقى وصوت محلية مفتوحة المصدر، من Ultimate Vocal Remover إلى Remiqora وMirli. قارن الترخيص ونطاقه والمنصات والسعر.`,
+      headline: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر: 9 خيارات حسب الترخيص وما يغطيه`,
+      description: `تسعة تطبيقات موسيقى وصوت محلية مفتوحة المصدر، من Ultimate Vocal Remover إلى Remiqora وMirli. قارن الترخيص ونطاقه والمنصات والسعر.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2642,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر: 8 خيارات حسب الترخيص وما يغطيه`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي مفتوحة المصدر: 9 خيارات حسب الترخيص وما يغطيه`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },
@@ -2654,11 +2770,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 8선`,
-    seoTitle: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스별 8선`,
-    intro: `오픈소스 로컬 AI 음악·오디오는 다음 8개 앱으로 대부분 해결됩니다. ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('audiosmith', 'ko')}, ${reviewLink('yovoice', 'ko')}, ${reviewLink('neuralnote', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 오픈소스 앱의 라이선스는 보통 앱 코드에 적용될 뿐 앱이 내려받는 모델에는 적용되지 않으므로, 이 목록은 라이선스와 그 라이선스가 무엇을 다루는지에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 무료 앱 중 오픈소스 라이선스를 가진 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `오픈소스 로컬 AI 음악·오디오 앱 8개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 라이선스와 적용 범위, 플랫폼, 가격으로 비교합니다.`,
-    twitterDescription: `음악, 스템, 오디오 복원에 어떤 오픈소스 로컬 AI 앱을 고를까요? 라이선스와 적용 범위별 8개 앱을 소개하며, 플랫폼과 가격은 앱 기록 기준입니다.`,
+    title: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 9선`,
+    seoTitle: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스별 9선`,
+    intro: `오픈소스 로컬 AI 음악·오디오는 다음 9개 앱으로 대부분 해결됩니다. ${reviewLink('ultimate-vocal-remover', 'ko')}, ${reviewLink('vocal2midi', 'ko')}, ${reviewLink('remiqora', 'ko')}, ${reviewLink('mirli', 'ko')}, ${reviewLink('audiosmith', 'ko')}, ${reviewLink('yovoice', 'ko')}, ${reviewLink('neuralnote', 'ko')}, ${reviewLink('neural-amp-modeler', 'ko')}, ${reviewLink('openutau', 'ko')}입니다. 오픈소스 앱의 라이선스는 보통 앱 코드에 적용될 뿐 앱이 내려받는 모델에는 적용되지 않으므로, 이 목록은 라이선스와 그 라이선스가 무엇을 다루는지에 따라 정리했습니다. 더 넓은 범위는 [전체 기기용 목록](/ko/power-local-llm/best-local-ai-music-audio-apps)을 참고하십시오. 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 표에는 music-audio 또는 stem-separation-cleanup 태그가 붙은 무료 앱 중 오픈소스 라이선스를 가진 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `오픈소스 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 라이선스와 적용 범위, 플랫폼, 가격으로 비교합니다.`,
+    twitterDescription: `음악, 스템, 오디오 복원에 어떤 오픈소스 로컬 AI 앱을 고를까요? 라이선스와 적용 범위별 9개 앱을 소개하며, 플랫폼과 가격은 앱 기록 기준입니다.`,
     audience: `소스 코드가 공개된 음악, 스템, 오디오 앱을 찾고 어떤 라이선스가 무엇을 다루는지 알고 싶은 사용자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -2700,7 +2816,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('neuralnote').name}: 코드가 Apache-2.0인 무료 오디오-MIDI 플러그인`, anchor: 'pick-neuralnote' },
       { label: `${toolOf('neural-amp-modeler').name}: MIT 라이선스의 무료 기타 앰프 플러그인`, anchor: 'pick-neural-amp-modeler' },
       { label: `${toolOf('openutau').name}: MIT 라이선스의 무료 노래 목소리 편집기`, anchor: 'pick-openutau' },
-      { label: `추천 앱 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`, anchor: 'pick-vocal2midi' },
+      { label: `추천 앱 9개 비교`, anchor: 'picks-table' },
       { label: `라이선스의 적용 범위, 모델 조건, 플랫폼으로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 오픈소스 음악·오디오 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2715,7 +2832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `오픈소스 로컬 AI 음악·오디오 앱 8개를 라이선스에 따라 골랐으며, 라이선스가 다루는 범위, 플랫폼, 가격은 개발자의 저장소와 앱 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `오픈소스 로컬 AI 음악·오디오 앱 9개를 라이선스에 따라 골랐으며, 라이선스가 다루는 범위, 플랫폼, 가격은 개발자의 저장소와 앱 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `여기서 오픈소스는 앱 코드가 MIT, Apache-2.0, AGPL-3.0 같은 라이선스로 공개되어 있다는 뜻입니다. 이 라이선스는 코드에 적용되며, 앱이 내려받는 AI 모델과 앱이 만드는 음악에는 다른 조건이 있을 수 있습니다. 온라인 옵션을 함께 제공하는 앱도 있으므로 「실행 방식」 열을 확인하십시오.` },
         ],
         items: [
@@ -2812,9 +2929,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `텍스트 프롬프트로 음악을 만들고 싶다면 건너뛰십시오. 보이스뱅크는 직접 추가해야 하고 보이스뱅크마다 자체 조건이 있으므로, 곡을 공개하기 전에 읽으십시오.`,
         ],
       },
+      pick_vocal2midi: {
+        id: 'pick-vocal2midi',
+        title: `${toolOf('vocal2midi').name}: 노래를 가사 포함 MIDI로`,
+        content: [
+          `**Vocal2Midi는 보컬 녹음을 가사가 음표에 정렬된 MIDI나 가창 합성 프로젝트로 바꾸는 무료 데스크톱 도구입니다.** [README](https://github.com/Xiantaidu/Vocal2Midi)에는 중국어, 일본어, 영어, 광둥어 가사, 로컬 모델, USTX·VSQX·SVP 내보내기가 안내되어 있습니다.`,
+          `${factsLine('vocal2midi', 'ko', LABELS.ko)}`,
+          `더블클릭 설치 파일을 원한다면 맞지 않습니다. Python 설정과 모델 배치를 직접 해야 하며, 완성된 믹스가 아닌 보컬 녹음을 입력으로 씁니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 8개 비교`,
+        title: `추천 앱 9개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 정보를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2895,8 +3021,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 8선`,
-      description: `오픈소스 로컬 AI 음악·오디오 앱 8개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 라이선스와 적용 범위, 플랫폼, 가격으로 비교합니다.`,
+      headline: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 9선`,
+      description: `오픈소스 로컬 AI 음악·오디오 앱 9개를 소개합니다. Ultimate Vocal Remover, Remiqora 등을 라이선스와 적용 범위, 플랫폼, 가격으로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-open-source',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -2916,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-open-source' },
+        { '@type': 'ListItem', position: 3, name: `오픈소스 로컬 AI 음악·오디오 앱 추천: 라이선스와 적용 범위로 고르는 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-music-audio-apps-open-source' },
       ],
     },
   },

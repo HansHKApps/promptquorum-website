@@ -8,10 +8,9 @@
 // - AI: the current Assistant is cloud-based (question, schema and data go to OpenAI; docs name gpt-5.6-luna) and needs the hosted service or the full edition.
 //   The legacy AI Formula Assistant (Community) uses ASSISTANT_* env variables; README: works with OpenAI, Llama and other models via OpenRouter or any
 //   OpenAI-compatible endpoint; docs mention "self-hostable" models but name no local engine -> locality 'hybrid', no `compare` fields (no category segment).
-// - Version: grist-core v1.7.23 (2026-11-28); grist-desktop v0.3.18 (2026-11-29).
+// - Version: grist-core v1.7.24 (2026-12-29); grist-desktop v0.3.19 (2026-12-30), read 2027-01-01.
 // - HQ: privacy policy ("We are based in the United States", mailing address New York) and terms (New York law, address 93 4th Ave, New York).
-// Last upstream update: 2026-12-17 (last substantive grist-core commit "Fix quick cut and paste of form elements (#2875)"; later commits on 2026-12-20 are
-// Weblate translations only) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-29 (release v1.7.24) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -40,10 +39,10 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux'],
-  installEvidence: 'grist-desktop v0.3.18 (2026-11-29) Releases: grist-desktop-0.3.18-mac-arm64.dmg, -mac-x64.dmg, -win-x64.exe, -linux-x86_64.AppImage and .flatpak; the hosted app at docs.getgrist.com needs no install and the README gives docker run -p 8484:8484 -it gristlabs/grist for self-hosting. Checked 2026-12-22.',
-  lastUpstreamUpdate: '2026-12-17',
+  installEvidence: 'grist-desktop v0.3.19 (2026-12-30) Releases: grist-desktop-0.3.19-mac-arm64.dmg, -mac-x64.dmg, -win-x64.exe, -linux-x86_64.AppImage and .flatpak; the hosted app at docs.getgrist.com needs no install and the README gives docker run -p 8484:8484 -it gristlabs/grist for self-hosting. Checked 2027-01-01.',
+  lastUpstreamUpdate: '2026-12-29',
   lastUpstreamUpdateSource: 'https://github.com/gristlabs/grist-core/commits/main',
-  pqReview: { date: '2026-12-22', version: '1.7.23', versionSourceUrl: 'https://github.com/gristlabs/grist-core/releases/tag/v1.7.23' },
+  pqReview: { date: '2027-01-01', version: '1.7.24', versionSourceUrl: 'https://github.com/gristlabs/grist-core/releases/tag/v1.7.24' },
   tagline: {
     en: 'Open-source relational spreadsheet with Python formulas that you can host yourself; its AI Assistant sends data to OpenAI unless you set another endpoint',
     de: 'Quelloffene relationale Tabellenkalkulation mit Python-Formeln zum Selbsthosten; der KI-Assistent sendet Daten an OpenAI, sofern Sie keinen anderen Endpunkt setzen',
@@ -58,5 +57,5 @@ export const app: ToolRecord = {
   reviewSlug: 'grist-review',
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { naturalQuery: true, localLlm: true, dataFiles: true, charts: true, mcp: true },
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

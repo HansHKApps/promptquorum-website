@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       'Biblioteca de desktop gratuita em Apple silicon ou Intel: digiKam. Apps gratuitos para Apple silicon: PictoPy para agrupar rostos e Rollfilm para buscar por descrição.',
       'Vincular ou mover uma biblioteca do Fotos da Apple: o Mylio Photos se vincula a ela, o Ente Photos descreve uma exportação do Fotos e um envio.',
-      'Busca por descrição com pagamento único: Excire Foto. Uma biblioteca só para Mac com imagens, PDFs e páginas web: Refto.',
+      'Busca por descrição com pagamento único: Excire Foto. Uma biblioteca para Mac com imagens, PDFs e páginas web: Refto.',
       'Uma biblioteca no navegador servida a partir do seu Mac: PhotoPrism, que roda no Docker.',
       'Retoque e revelação RAW são outra tarefa: veja a [lista de edição e ampliação de fotos](/power-local-llm/best-local-photo-editing-upscaling-apps).',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       'Biblioteca de desktop gratuita com instaladores de Mac para Apple silicon e Intel: {app:digikam}. Um vínculo com sua biblioteca do Fotos da Apple: {app:mylio-photos}.',
       'Busca por descrição com pagamento único: {app:excire-foto}. Serviço de backup com um app para Mac: {app:ente-photos}.',
       'Apps gratuitos com versão para Apple silicon: {app:pictopy} para agrupar rostos e {app:rollfilm} para buscar por descrição.',
-      'Uma biblioteca só para Mac com imagens e documentos: {app:refto}. Uma biblioteca no navegador servida a partir do seu Mac: {app:photoprism}.',
+      'Uma biblioteca para Mac com imagens e documentos: {app:refto}. Uma biblioteca no navegador servida a partir do seu Mac: {app:photoprism}.',
       'Agrupar rostos trata dados de pessoas identificáveis; leia Erros comuns antes de ativar.',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: 'Biblioteca só para Mac com imagens, PDFs e páginas web',
+      role: 'Biblioteca para Mac com imagens, PDFs e páginas web',
       bestFor: 'Uma biblioteca de Mac para imagens e documentos',
-      why: '**O Refto é uma biblioteca só para Mac que reúne imagens, vídeos, áudio, PDFs e páginas web e os encontra pelo que mostram e dizem.** [A página do desenvolvedor](https://refto.one) exige macOS 15 ou posterior em Apple silicon e diz que a IA roda no Mac por padrão e que a biblioteca fica no seu Mac. A [política de privacidade](https://refto.one/privacy) descreve o recurso opcional Cloud AI (beta), desativado até você ativá-lo, que então envia cópias reduzidas dos itens escolhidos a um serviço em nuvem. A [página de preços](https://refto.one/pricing) cita um teste gratuito em cada Mac e, depois, uma compra única com atualizações incluídas.',
-      skip: 'Pule se precisar de busca por rosto ou pessoa, ou se tiver um Mac Intel: as páginas do desenvolvedor não mencionam reconhecimento facial e citam só Apple silicon. É preciso uma conta gratuita do Refto para baixar o teste.',
+      why: '**O Refto é uma biblioteca para Mac (e, em beta, Windows) que reúne imagens, vídeos, áudio, PDFs e páginas web e os encontra pelo que mostram e dizem.** [A página do desenvolvedor](https://refto.one) exige macOS 15 ou posterior em Apple silicon e diz que a IA roda no Mac por padrão e que a biblioteca fica no seu Mac. A [política de privacidade](https://refto.one/privacy) descreve o recurso opcional Cloud AI (beta), desativado até você ativá-lo, que então envia cópias reduzidas dos itens escolhidos a um serviço em nuvem. A [página de preços](https://refto.one/pricing) cita um teste gratuito em cada Mac e, depois, uma compra única com atualizações incluídas.',
+      skip: 'Pule se precisar de busca por rosto ou pessoa, ou se tiver um Mac Intel: as páginas do desenvolvedor não mencionam reconhecimento facial e, para Mac, citam só Apple silicon. É preciso uma conta gratuita do Refto para baixar o teste.',
     },
     {
       slug: 'photoprism',

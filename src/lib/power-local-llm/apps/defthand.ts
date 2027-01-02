@@ -3,7 +3,7 @@
 // Facts read 2026-12-25 from github.com/Joker-x-dev/DeftHand (README, release v1.0.0-beta.3, source) and hand.jokerxdev.com.
 // Source initialises the Umeng analytics SDK at app start (PlatformBootstrapper.kt); README and website privacy section do not mention it.
 // HQ: no flag (no privacy policy or impressum names a country).
-// Last upstream update: 2026-12-24 (release v1.0.0-beta.3 and commits on main) -> NOT stale.
+// Last upstream update: 2026-12-29 (release v1.0.0-beta.4, checked 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -27,8 +27,8 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://hand.jokerxdev.com', github: 'https://github.com/Joker-x-dev/DeftHand' },
   installEffort: 'installer',
   installEvidence: 'Checked 2026-12-25: GitHub release v1.0.0-beta.3 ships DeftHand-1.0.0-beta.3-...-arm64-v8a-release.apk; README points to the website, GitHub and Gitee releases.',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/Joker-x-dev/DeftHand/releases/tag/v1.0.0-beta.3',
+  lastUpstreamUpdate: '2026-12-29',
+  lastUpstreamUpdateSource: 'https://github.com/Joker-x-dev/DeftHand/releases/tag/v1.0.0-beta.4',
   pqReview: { date: '2026-12-25', version: '1.0.0-beta.3', versionSourceUrl: 'https://github.com/Joker-x-dev/DeftHand/releases/tag/v1.0.0-beta.3' },
   mcpSupport: true,
   compare: { localLlm: true },

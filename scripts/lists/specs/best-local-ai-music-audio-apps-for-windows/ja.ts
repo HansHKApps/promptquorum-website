@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAI音楽・オーディオアプリおすすめ9選｜グラフィックスカードとプラグイン形式で選ぶ',
-  seoTitle: 'Windows向けローカルAI音楽アプリ9選｜作曲・ステム分離',
-  metaDescription: 'Windows向けローカルAI音楽・オーディオアプリ9つを紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。',
-  twitterDescription: 'Windows PCで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。グラフィックスカードとプラグイン形式別に9つを紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: 'WindowsパソコンでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の9つのアプリでほぼカバーできます。{app:ultimate-vocal-remover}、{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:yovoice}、{app:audioghost-ai}、{app:neural-amp-modeler}、{app:izotope-rx}、{app:openutau}です。このリストはWindows向けなので、グラフィックスカード、インストーラー、プラグイン形式で整理しています。ほかの端末は[全デバイス向けのリスト](/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたWindowsアプリ{N}件をすべて載せています。',
+  title: 'Windows向けローカルAI音楽・オーディオアプリおすすめ10選｜グラフィックスカードとプラグイン形式で選ぶ',
+  seoTitle: 'Windows向けローカルAI音楽アプリ10選｜作曲・ステム分離',
+  metaDescription: 'Windows向けローカルAI音楽・オーディオアプリ10個を紹介します。Ultimate Vocal Remover、Remiqoraなどをグラフィックスカード、プラグイン形式、価格、ライセンスで比較します。',
+  twitterDescription: 'Windows PCで音楽の生成、ステム分離、音声補修をするならどのローカルAIアプリか。グラフィックスカードとプラグイン形式別に10個を紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: 'WindowsパソコンでローカルAIを使って音楽を作る、ステムを分ける、音声を補修する方法は、次の10のアプリでほぼカバーできます。{app:ultimate-vocal-remover}、{app:vocal2midi}、{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:yovoice}、{app:audioghost-ai}、{app:neural-amp-modeler}、{app:izotope-rx}、{app:openutau}です。このリストはWindows向けなので、グラフィックスカード、インストーラー、プラグイン形式で整理しています。ほかの端末は[全デバイス向けのリスト](/power-local-llm/best-local-ai-music-audio-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表にはmusic-audioまたはstem-separation-cleanupのタグが付いたWindowsアプリ{N}件をすべて載せています。',
   audience: '自分のパソコン上で動くモデルで、音楽の生成、ステム分離、録音の補修をしたいWindowsユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Windows ローカルAI音楽アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAIの音楽・オーディオアプリ9つを、グラフィックスカード、インストーラー、プラグイン形式でWindows向けに選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'ローカルAIの音楽・オーディオアプリ10個を、グラフィックスカード、インストーラー、プラグイン形式でWindows向けに選びました。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'これらのアプリはWebサービスではなく、お使いのパソコン上で処理します。グラフィックスカード（GPU）があると実用的になるものがあり、プラグインは音楽ソフトの中で動き、ステム分離は完成した曲をボーカルやドラムなどのパートに分けます。オンラインの選択肢を持つアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ステムを分ける：{app:ultimate-vocal-remover}。グラフィックスカードの種類ごとにWindows用インストーラーがあります。',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtauは、自分で書いた音符から歌声を作る、MITライセンスの無料エディターです。**[開発元のサイト](https://www.openutau.com)はWindows（x64とarm64）用インストーラーとポータブル版を提供し、DiffSingerへの対応を掲載しています。[README](https://github.com/stakira/OpenUtau)は、WindowsとmacOSとLinuxに対応し、ENUNUのAI歌手をサポートする、UTAUのオープンな後継を説明しています。',
       skip: 'テキストから音楽を作りたい場合は見送ってください。ボイスバンクは自分で追加するため、曲を公開する前に各ボイスバンクの利用条件を読んでください。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '歌声を歌詞付きMIDIに',
+      bestFor: '歌ったテイクを歌詞付きのノートにする',
+      why: '**Vocal2Midiは、歌声の録音を歌詞がノートに割り当てられたMIDIや歌声合成プロジェクトに変換する無料のデスクトップツールです。** [README](https://github.com/Xiantaidu/Vocal2Midi)には、中国語・日本語・英語・広東語の歌詞、ローカルモデル、USTX、VSQX、SVPなどの書き出しが記載されています。',
+      skip: 'ダブルクリックで入るインストーラーを求める人には向きません。Pythonの準備とモデルの配置は自分で行い、入力は完成ミックスではなく歌声を想定しています。',
+    },
   ],
   table: {
-    title: '9つの推奨アプリの比較',
+    title: '10の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づきます。',
   },
   how: {

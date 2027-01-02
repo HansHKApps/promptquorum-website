@@ -2,7 +2,7 @@
 // Added 2026-12-25 at the operator's request. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against docs.nvidia.com/megatron (quickstart, install), NVIDIA/Megatron-LM (README, LICENSE, release core_v0.21.0, commits)
 // and the NVIDIA privacy policy.
-// Last upstream update: commit 2026-12-25 on main -> NOT stale.
+// Last upstream update: commit 2027-01-01 on main -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -34,8 +34,8 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.21.0', versionSourceUrl: 'https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0' },
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { cliTool: true, multiGpu: true, modelParallel: true, pythonLibrary: true },
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/NVIDIA/Megatron-LM/commits/main',
   tagline: {
     en: "NVIDIA's open-source code for training large transformer models across many GPUs",

@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's README on 2026-12-22; a missing key = not stated there, never false.
   compare: { openaiApi: true, appleSilicon: true },
   lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-13', // GitHub API: latest release v1.20.0 of 2026-11-24, last push 2026-12-13 (docs-only), newer of the two, read 2026-12-22
-  lastUpstreamUpdateSource: 'https://github.com/Arthur-Ficial/apfel',
+  lastUpstreamUpdate: '2026-12-28', // last push, GitHub API 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/Arthur-Ficial/apfel/commits/main',
 }

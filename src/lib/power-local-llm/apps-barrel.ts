@@ -682,8 +682,15 @@ import { app as app_compunity } from './apps/compunity'
 import { app as app_dictaflow } from './apps/dictaflow'
 import { app as app_heynixi } from './apps/heynixi'
 import { app as app_ghosty_notes } from './apps/ghosty-notes'
+import { app as app_voik } from './apps/voik'
 import { app as app_prokoll } from './apps/prokoll'
 import { app as app_respectaso } from './apps/respectaso'
+<<<<<<< HEAD
+import { app as app_respectaso } from './apps/respectaso'
+=======
+import { app as app_akatheon } from './apps/akatheon'
+import { app as app_transcribeit } from './apps/transcribeit'
+>>>>>>> origin/main
 import { app as app_martinloop } from './apps/martinloop'
 import { app as app_vigil_soc } from './apps/vigil-soc'
 import { app as app_ilastik } from './apps/ilastik'
@@ -1025,6 +1032,7 @@ import { app as app_autosubs } from './apps/autosubs'
 import { app as app_neuralnote } from './apps/neuralnote'
 import { app as app_waveprompt } from './apps/waveprompt'
 import { app as app_separatevocals } from './apps/separatevocals'
+import { app as app_vocal2midi } from './apps/vocal2midi'
 import { app as app_crisp_video } from './apps/crisp-video'
 import { app as app_vieneu_tts } from './apps/vieneu-tts'
 import { app as app_nodetool } from './apps/nodetool'
@@ -1245,7 +1253,57 @@ import { app as app_viska } from './apps/viska'
 import { app as app_vocatim } from './apps/vocatim'
 import { app as app_ygor } from './apps/ygor'
 import { app as app_timesheetme } from './apps/timesheetme'
+import { app as app_caretaky } from './apps/caretaky'
+import { app as app_tabroost } from './apps/tabroost'
+import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
+import { app as app_huiyi } from './apps/huiyi'
+import { app as app_resume_matcher } from './apps/resume-matcher'
+import { app as app_ostt } from './apps/ostt'
+import { app as app_local_studio } from './apps/local-studio'
+import { app as app_ai_go } from './apps/ai-go'
+import { app as app_fully_local_transcribe } from './apps/fully-local-transcribe'
+import { app as app_kea_voice } from './apps/kea-voice'
+import { app as app_local_transcriber } from './apps/local-transcriber'
+import { app as app_voiceflow } from './apps/voiceflow'
+import { app as app_vocaldi } from './apps/vocaldi'
+import { app as app_ia_locale_facile_studio } from './apps/ia-locale-facile-studio'
+import { app as app_oats } from './apps/oats'
+import { app as app_braina } from './apps/braina'
+import { app as app_penguinharness } from './apps/penguinharness'
+import { app as app_agent_safehouse } from './apps/agent-safehouse'
+import { app as app_siliconscope } from './apps/siliconscope'
+import { app as app_x_anylabeling } from './apps/x-anylabeling'
+import { app as app_sdnext } from './apps/sdnext'
+import { app as app_paritok } from './apps/paritok'
+import { app as app_wigolo } from './apps/wigolo'
+import { app as app_agentfield } from './apps/agentfield'
+import { app as app_laminar } from './apps/laminar'
+import { app as app_areno } from './apps/areno'
+import { app as app_fast_agent } from './apps/fast-agent'
+import { app as app_okf_agent_memory } from './apps/okf-agent-memory'
+import { app as app_opensre } from './apps/opensre'
+import { app as app_synapseorch } from './apps/synapseorch'
+import { app as app_ai_playground } from './apps/ai-playground'
+import { app as app_fastsurfer } from './apps/fastsurfer'
+import { app as app_fx } from './apps/fx'
+import { app as app_mcpjam } from './apps/mcpjam'
+import { app as app_reef } from './apps/reef'
+import { app as app_agent_qa } from './apps/agent-qa'
+import { app as app_archestra } from './apps/archestra'
+import { app as app_elephas } from './apps/elephas'
+import { app as app_sandboxd } from './apps/sandboxd'
+import { app as app_zinc } from './apps/zinc'
+import { app as app_darkmoon } from './apps/darkmoon'
+import { app as app_dstack } from './apps/dstack'
+import { app as app_geti } from './apps/geti'
+import { app as app_kagent } from './apps/kagent'
+import { app as app_versus_incident } from './apps/versus-incident'
+import { app as app_agency_orchestrator } from './apps/agency-orchestrator'
+import { app as app_baml } from './apps/baml'
+import { app as app_escriptorium } from './apps/escriptorium'
+import { app as app_google_ai_edge_eloquent } from './apps/google-ai-edge-eloquent'
+import { app as app_swanlab } from './apps/swanlab'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1916,8 +1974,15 @@ export const localAiApps: ToolRecord[] = [
   app_dictaflow,
   app_heynixi,
   app_ghosty_notes,
+  app_voik,
   app_prokoll,
   app_respectaso,
+<<<<<<< HEAD
+  app_respectaso,
+=======
+  app_akatheon,
+  app_transcribeit,
+>>>>>>> origin/main
   app_martinloop,
   app_vigil_soc,
   app_ilastik,
@@ -2259,6 +2324,7 @@ export const localAiApps: ToolRecord[] = [
   app_neuralnote,
   app_waveprompt,
   app_separatevocals,
+  app_vocal2midi,
   app_crisp_video,
   app_vieneu_tts,
   app_nodetool,
@@ -2479,7 +2545,57 @@ export const localAiApps: ToolRecord[] = [
   app_vocatim,
   app_ygor,
   app_timesheetme,
+  app_caretaky,
+  app_tabroost,
+  app_dognugget,
   app_cedesk,
+  app_huiyi,
+  app_resume_matcher,
+  app_ostt,
+  app_local_studio,
+  app_ai_go,
+  app_fully_local_transcribe,
+  app_kea_voice,
+  app_local_transcriber,
+  app_voiceflow,
+  app_vocaldi,
+  app_ia_locale_facile_studio,
+  app_oats,
+  app_braina,
+  app_penguinharness,
+  app_agent_safehouse,
+  app_siliconscope,
+  app_x_anylabeling,
+  app_sdnext,
+  app_paritok,
+  app_wigolo,
+  app_agentfield,
+  app_laminar,
+  app_areno,
+  app_fast_agent,
+  app_okf_agent_memory,
+  app_opensre,
+  app_synapseorch,
+  app_ai_playground,
+  app_fastsurfer,
+  app_fx,
+  app_mcpjam,
+  app_reef,
+  app_agent_qa,
+  app_archestra,
+  app_elephas,
+  app_sandboxd,
+  app_zinc,
+  app_darkmoon,
+  app_dstack,
+  app_geti,
+  app_kagent,
+  app_versus_incident,
+  app_agency_orchestrator,
+  app_baml,
+  app_escriptorium,
+  app_google_ai_edge_eloquent,
+  app_swanlab,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

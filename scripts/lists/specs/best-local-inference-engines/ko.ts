@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 LLM 추론 엔진 추천 8선: 하드웨어와 용도에 맞는 선택',
-  seoTitle: '로컬 LLM 추론 엔진 추천 8선: 하드웨어별 선택',
-  metaDescription: '하드웨어와 용도별로 고른 로컬 추론 엔진 8개: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM 등. 플랫폼과 라이선스를 앱 기록에서 정리했습니다.',
-  twitterDescription: '어떤 로컬 추론 엔진을 고를까요? CPU, GPU, Apple Silicon, Ryzen AI, Intel, 스마트폰별로 내 하드웨어에서 모델을 실행하고 제공하는 엔진 8개를 앱 기록의 플랫폼과 라이선스와 함께 소개합니다.',
-  intro: '내 하드웨어에서 모델을 실행하고 제공하는 주요 방법은 {app:llama-cpp}, {app:ollama}, {app:vllm}, {app:mlx-lm}, {app:fastflowlm}, {app:openvino-model-server}, {app:litert-lm}, {app:exo}, 이렇게 8개 엔진으로 정리됩니다. 이 목록은 모델을 불러와 요청에 응답하는 프로그램인 추론 엔진을 고르기 위한 것이며, 엔진, 런타임, 게이트웨이를 종류별로 비교하려면 [실행 및 제공 가이드](/power-local-llm/local-llm-run-serve-compared)를 이용하십시오. 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 추론 엔진으로 분류된 앱 {N}개가 모두 나옵니다.',
+  title: '로컬 LLM 추론 엔진 추천 9선: 하드웨어와 용도에 맞는 선택',
+  seoTitle: '로컬 LLM 추론 엔진 추천 9선: 하드웨어별 선택',
+  metaDescription: '하드웨어와 용도별로 고른 로컬 추론 엔진 9개: llama.cpp, Ollama, vLLM, MLX-LM, FastFlowLM 등. 플랫폼과 라이선스를 앱 기록에서 정리했습니다.',
+  twitterDescription: '어떤 로컬 추론 엔진을 고를까요? CPU, GPU, Apple Silicon, Ryzen AI, Intel, 스마트폰별로 내 하드웨어에서 모델을 실행하고 제공하는 엔진 9개를 앱 기록의 플랫폼과 라이선스와 함께 소개합니다.',
+  intro: '내 하드웨어에서 모델을 실행하고 제공하는 주요 방법은 {app:llama-cpp}, {app:ollama}, {app:vllm}, {app:mlx-lm}, {app:fastflowlm}, {app:openvino-model-server}, {app:litert-lm}, {app:exo}, 이렇게 9개 엔진으로 정리됩니다. 이 목록은 모델을 불러와 요청에 응답하는 프로그램인 추론 엔진을 고르기 위한 것이며, 엔진, 런타임, 게이트웨이를 종류별로 비교하려면 [실행 및 제공 가이드](/power-local-llm/local-llm-run-serve-compared)를 이용하십시오. 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 추론 엔진으로 분류된 앱 {N}개가 모두 나옵니다. Linux의 AMD Radeon 카드에는 {app:zinc}도 추천합니다.',
   audience: '자신의 컴퓨터, 서버, 스마트폰에서 모델 서버를 운영하며 하드웨어에 맞는 엔진을 알고 싶은 개발자와 고급 사용자',
   readTime: '8분 읽기',
   primaryTerm: '로컬 LLM 추론 엔진',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '추론 엔진 8개를 하드웨어와 용도별로 골랐으며, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '추론 엔진 9개를 하드웨어와 용도별로 골랐으며, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '추론 엔진은 모델을 불러와 답변을 계산하는 프로그램이며, 앱과 에이전트는 주로 OpenAI 호환 API를 통해 여기에 연결합니다. "로컬"은 엔진이 그 작업을 내 컴퓨터, 서버, 스마트폰에서 처리한다는 뜻입니다. 디렉터리에는 온라인 서비스도 쓸 수 있는 앱이 일부 있으므로 표의 "실행 방식" 열을 확인하십시오.',
     items: [
       '두루 쓰는 엔진과 명령 하나로 시작: {app:llama-cpp}(Windows, macOS, Linux)와 {app:ollama}(모델 라이브러리, OpenAI 호환 API).',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Apple Silicon: {app:mlx-lm}. AMD Ryzen AI NPU: {app:fastflowlm}. Intel CPU, GPU, NPU: {app:openvino-model-server}.',
       '스마트폰과 엣지 기기: {app:litert-lm}. 여러 컴퓨터를 하나처럼 사용: {app:exo}.',
       '엔진, 런타임, 게이트웨이를 종류별로 비교하는 것은 다른 용도입니다. [실행 및 제공 가이드](/power-local-llm/local-llm-run-serve-compared)를 참고하십시오.',
+      'Linux의 AMD Radeon, API와 브라우저 채팅을 담은 프로그램 하나: {app:zinc}.',
     ],
   },
   which: {
@@ -47,6 +48,7 @@ export const copy: ListCopy = {
       '**스마트폰, Raspberry Pi, 기타 엣지 기기:** {app:litert-lm} 또는 {app:mlc-llm}.',
       '**여러 컴퓨터를 하나처럼 사용:** {app:exo}.',
       '**여러 백엔드 앞에 놓는 OpenAI 형식 API:** {app:localai}.',
+      '**Linux의 AMD Radeon(RDNA4) 카드:** {app:zinc}.',
       '**한 가지 운영체제만 쓸 때:** [Mac](/power-local-llm/best-local-inference-engines-for-mac)과 [Windows](/power-local-llm/best-local-inference-engines-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -107,9 +109,16 @@ export const copy: ListCopy = {
       why: '**exo는 같은 네트워크의 여러 기기를 연결해 모델 하나를 전체에서 실행할 수 있게 하는, exo labs의 Apache-2.0 라이선스 무료 프레임워크입니다.** [README](https://github.com/exo-explore/exo)에는 기기 자동 검색, Apple Silicon Mac용 macOS 앱, 현재 Linux에서 CPU로 실행됨, OpenAI Chat Completions API와의 호환이 설명되어 있습니다.',
       skip: '컴퓨터가 한 대뿐이거나 Windows를 쓴다면 맞지 않습니다. README에는 macOS 앱과 macOS 또는 Linux에서 소스로 실행하는 방법이 설명되어 있고, Linux 플랫폼의 GPU 지원은 개발 중이라고 되어 있습니다.',
     },
+      {
+      slug: 'zinc',
+      role: 'Linux의 AMD Radeon용 단일 프로그램',
+      bestFor: 'Linux의 AMD Radeon',
+      why: '**ZINC는 명령줄, OpenAI 호환 API, 브라우저 채팅을 Zig 프로그램 하나에 담은 무료 MIT 라이선스 엔진으로, 주로 Linux의 AMD Radeon 카드를 대상으로 합니다.** [README](https://github.com/zolotukhin/zinc#readme)는 AMD RDNA4용 HIP/ROCm, Intel Arc용 Vulkan, Apple silicon용 Metal 프리뷰를 안내하고, [하드웨어 가이드](https://zolotukhin.ai/zinc/docs/hardware-requirements/)에 검증된 카드가 있습니다.',
+      skip: '신뢰할 수 없는 네트워크에서는 포트를 차단하지 않는 한 건너뛰십시오. 0.7.0 소스에서 서버는 모든 네트워크 인터페이스에서 수신하며, 호스트 설정이나 API 키 옵션은 찾지 못했습니다. 문서에는 16 GB 미만 카드용으로 테스트한 카탈로그 모델이 없습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 따라 읽으면 엔진 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -117,8 +126,8 @@ export const copy: ListCopy = {
     items: [
       '**하드웨어부터 확인하십시오.** NVIDIA나 AMD GPU, Apple Silicon Mac, Ryzen AI나 Intel 칩, 스마트폰, 여러 컴퓨터에는 각각 그에 맞는 엔진이 있으며, Windows, macOS, Linux에서 모두 실행되는 추천은 llama.cpp와 Ollama입니다.',
       '**엔진을 호출하는 사람이나 프로그램의 수를 정하십시오.** 컴퓨터 한 대에서 한 명이 쓴다면 llama.cpp나 Ollama의 몫이고, GPU로 많은 요청을 동시에 처리하는 것은 vLLM이 목표로 하는 용도입니다.',
-      '**API를 확인하십시오.** 추천 8개 중 7개가 OpenAI 호환 API를 문서화하고 있어서 OpenAI API용으로 작성된 많은 클라이언트를 주소만 바꿔 연결할 수 있습니다. MLX-LM의 서버 문서는 API를 OpenAI 채팅 API와 비슷하다고 설명하므로, 먼저 세부 사항을 확인하십시오.',
-      '**서버가 어디서 연결을 받는지 확인하십시오.** 문서에 따르면 OpenVINO Model Server는 기본값으로 모든 네트워크 인터페이스에서 연결을 받고, FastFlowLM은 기본값이 로컬 주소이며, LiteRT-LM은 문서와 소스 코드의 기본 호스트가 서로 다릅니다. 공유 네트워크에서 쓰기 전에 주소와 키 필요 여부를 확인하십시오.',
+      '**API를 확인하십시오.** 추천 9개 중 8개가 OpenAI 호환 API를 문서화하고 있어서 OpenAI API용으로 작성된 많은 클라이언트를 주소만 바꿔 연결할 수 있습니다. MLX-LM의 서버 문서는 API를 OpenAI 채팅 API와 비슷하다고 설명하므로, 먼저 세부 사항을 확인하십시오.',
+      '**서버가 어디서 연결을 받는지 확인하십시오.** 문서에 따르면 OpenVINO Model Server는 기본값으로 모든 네트워크 인터페이스에서 연결을 받고, FastFlowLM은 기본값이 로컬 주소이며, LiteRT-LM은 문서와 소스 코드의 기본 호스트가 서로 다릅니다. 공유 네트워크에서 쓰기 전에 주소와 키 필요 여부를 확인하십시오. ZINC 0.7.0 소스에서 서버는 모든 네트워크 인터페이스에서 수신하며, 호스트 설정이나 API 키 옵션은 찾지 못했습니다.',
       '**"실행 방식" 열과 업데이트 날짜를 신중히 읽으십시오.** "실행 방식"에는 로컬 또는 하이브리드가 표시되며, 3개월 넘게 업데이트가 없는 엔진은 카드와 추천일 경우 이 페이지에도 경고가 붙고, 내려받는 모델의 라이선스는 엔진의 라이선스와 별개입니다.',
     ],
   },
@@ -138,7 +147,7 @@ export const copy: ListCopy = {
     title: '흔한 실수',
     items: [
       '**속도 홍보 문구만 보고 엔진을 고르는 것.** PromptQuorum은 이 엔진들을 측정하지 않았으며 결과는 모델, quantization 방식, 하드웨어에 따라 달라지므로, 정하기 전에 내 모델로 직접 써 보십시오.',
-      '**모델 서버가 네트워크에 노출된 줄 모르는 것.** 문서에 따르면 OpenVINO Model Server는 기본값으로 모든 네트워크 인터페이스에서 연결을 받고 키를 설정하지 않으면 키를 요구하지 않습니다. 공유 네트워크에서 쓰기 전에 어떤 서버든 수신 주소를 확인하십시오.',
+      '**모델 서버가 네트워크에 노출된 줄 모르는 것.** 문서에 따르면 OpenVINO Model Server는 기본값으로 모든 네트워크 인터페이스에서 연결을 받고 키를 설정하지 않으면 키를 요구하지 않습니다. 공유 네트워크에서 쓰기 전에 어떤 서버든 수신 주소를 확인하십시오. ZINC 0.7.0 소스에서 서버는 모든 네트워크 인터페이스에서 수신하며, 호스트 설정이나 API 키 옵션은 찾지 못했습니다.',
       '**사용자 한 명에게 GPU 서버용 엔진을 쓰는 것.** vLLM의 README는 들어오는 요청의 연속 배치 처리를 이용한 서빙을 설명하고, GPU 설치 가이드는 Linux를 명시합니다. Mac이나 Windows PC 한 대에서는 llama.cpp, Ollama, MLX-LM이 더 알맞습니다.',
       '**모델 파일 하나가 모든 엔진에서 실행된다고 생각하는 것.** LiteRT-LM의 README는 .litertlm 파일 하나를 실행하는 방법을 설명하며 GGUF는 언급하지 않습니다. 모델을 내려받기 전에 엔진이 받는 형식을 확인하십시오.',
       '**모델 라이선스를 건너뛰는 것.** 이 목록의 엔진은 MIT나 Apache-2.0 같은 자유 소프트웨어 라이선스를 쓰지만, 내려받는 모델마다 고유한 라이선스가 있으며 엔진의 것과 다를 수 있습니다.',
@@ -152,7 +161,7 @@ export const copy: ListCopy = {
       { q: 'Apple Silicon Mac에 가장 알맞은 추론 엔진은 무엇입니까?', a: 'MLX-LM은 Apple의 MLX 프레임워크를 기반으로 한 Apple Silicon용 Python 패키지이며, Ollama와 llama.cpp도 Mac에서 실행됩니다. 여러 대의 Mac을 하나의 클러스터로 묶으려면 exo에 macOS 앱이 있습니다. 표에는 {app:mlx-serve}, {app:swiftlm} 같은 Apple Silicon용 엔진이 더 나와 있습니다.' },
       { q: 'NVIDIA나 AMD GPU에 가장 알맞은 추론 엔진은 무엇입니까?', a: '많은 사용자에게 동시에 제공한다면 vLLM이며, [README](https://github.com/vllm-project/vllm)에는 NVIDIA와 AMD GPU가, [GPU 설치 가이드](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/)에는 Linux가 나와 있습니다. TensorRT-LLM의 [README](https://github.com/NVIDIA/TensorRT-LLM)는 NVIDIA GPU에서의 추론을 설명하고, llama.cpp의 빌드 가이드는 NVIDIA용 CUDA와 AMD용 HIP을 다룹니다. PromptQuorum은 이 중 어느 것도 측정하지 않았습니다.' },
       { q: 'CPU만으로 실행되는 추론 엔진은 무엇입니까?', a: '여러 추천이 각자의 페이지에 CPU 사용을 명시합니다. llama.cpp의 [빌드 가이드](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md)에는 CPU 빌드가 있고, OpenVINO Model Server의 [README](https://github.com/openvinotoolkit/model_server)에는 Intel CPU가 나와 있으며, LiteRT-LM의 [개요 페이지](https://developers.google.com/edge/litert-lm/overview)에는 CPU 백엔드가 나와 있고, exo의 [README](https://github.com/exo-explore/exo)는 현재 Linux에서 CPU로 실행된다고 합니다. PromptQuorum은 이 중 어느 것도 측정하지 않았으므로 이 페이지는 CPU에서의 속도에 관해 아무 주장도 하지 않습니다.' },
-      { q: 'OpenAI 호환 API란 무엇이며, 어떤 추천이 지원합니까?', a: 'OpenAI API와 같은 형식의 요청을 받는 로컬 웹 주소로, 많은 앱과 에이전트가 주소만 바꿔 로컬 모델을 쓸 수 있습니다. llama.cpp, Ollama, vLLM, FastFlowLM, OpenVINO Model Server, LiteRT-LM, exo가 문서화하고 있으며, MLX-LM의 서버 문서는 API를 OpenAI 채팅 API와 비슷하다고 설명합니다.' },
+      { q: 'OpenAI 호환 API란 무엇이며, 어떤 추천이 지원합니까?', a: 'OpenAI API와 같은 형식의 요청을 받는 로컬 웹 주소로, 많은 앱과 에이전트가 주소만 바꿔 로컬 모델을 쓸 수 있습니다. llama.cpp, Ollama, vLLM, FastFlowLM, OpenVINO Model Server, LiteRT-LM, exo가 문서화하고 있으며, MLX-LM의 서버 문서는 API를 OpenAI 채팅 API와 비슷하다고 설명합니다. ZINC 문서에도 이런 API가 있습니다.' },
       { q: '스마트폰이나 Raspberry Pi에서 실행되는 추론 엔진은 무엇입니까?', a: 'LiteRT-LM의 [개요 페이지](https://developers.google.com/edge/litert-lm/overview)에는 Android, iOS, 웹, 데스크톱, Raspberry Pi가 나와 있습니다. MLC LLM의 [README](https://github.com/mlc-ai/mlc-llm)에는 iOS, iPadOS, Android가 나와 있으며, 마지막 표에는 "플랫폼"에 iOS나 Android가 표시된 모든 태그 앱이 나옵니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -162,7 +171,8 @@ export const copy: ListCopy = {
     items: [
       '각 엔진의 공식 웹사이트, README, 문서(해당 PromptQuorum 리뷰에서 링크됩니다).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
-      '추천 8개의 개발사 페이지: [llama.cpp](https://github.com/ggml-org/llama.cpp), [Ollama](https://docs.ollama.com/api/openai-compatibility), [vLLM](https://github.com/vllm-project/vllm), [MLX-LM](https://github.com/ml-explore/mlx-lm), [FastFlowLM](https://fastflowlm.com/docs/), [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server), [LiteRT-LM](https://developers.google.com/edge/litert-lm/overview), [exo](https://github.com/exo-explore/exo).',
+      '추천 9개의 개발사 페이지: [llama.cpp](https://github.com/ggml-org/llama.cpp), [Ollama](https://docs.ollama.com/api/openai-compatibility), [vLLM](https://github.com/vllm-project/vllm), [MLX-LM](https://github.com/ml-explore/mlx-lm), [FastFlowLM](https://fastflowlm.com/docs/), [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server), [LiteRT-LM](https://developers.google.com/edge/litert-lm/overview), [exo](https://github.com/exo-explore/exo).',
+      'ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).',
     ],
   },
   related: {
@@ -170,7 +180,7 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 카테고리별로 살펴볼 수 있습니다.',
       '[로컬 추론 엔진, 런타임, 게이트웨이 비교](/power-local-llm/local-llm-run-serve-compared): 엔진, 런타임, 게이트웨이를 종류별로 비교하는 가이드로, 같은 기록에서 만든 표가 있습니다.',
-      '[로컬 AI 엔진 비교](/local-llms/local-ai-engines-compared): 엔진 8개를 하드웨어, 모델 크기, 작업 부하별로 더 자세히 비교한 글입니다.',
+      '[로컬 AI 엔진 비교](/local-llms/local-ai-engines-compared): 엔진 9개를 하드웨어, 모델 크기, 작업 부하별로 더 자세히 비교한 글입니다.',
       '[llama.cpp, Ollama, vLLM 비교](/local-llms/llamacpp-vs-ollama-vs-vllm): 널리 쓰이는 엔진 3개를 직접 비교한 글입니다.',
       '[Mac에서의 MLX, Ollama, llama.cpp 비교](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): Apple Silicon에서 어떤 엔진을 쓸지 다룹니다.',
       '[Mac용 로컬 LLM 추론 엔진 추천](/power-local-llm/best-local-inference-engines-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',

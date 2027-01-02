@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores ferramentas de workflow com IA local para Windows: 8 opções para automatizar tarefas no seu PC',
-  seoTitle: 'Ferramentas de workflow com IA local para Windows: 8 apps',
-  metaDescription: 'Oito ferramentas de workflow para Windows com um modelo local: NodeTool, Dagu, Langflow, Kestra, n8n e mais. Instalador, WSL 2 ou Docker, preço e licença.',
-  twitterDescription: 'Qual ferramenta de workflow escolher no Windows? Oito apps pelo jeito de instalar (instalador, Scoop, JAR de Java ou Docker Desktop com WSL 2), com preço e licença dos registros dos apps.',
-  intro: 'Oito apps cobrem as principais formas de criar workflows com um modelo local em um PC com Windows: {app:nodetool}, {app:dagu}, {app:langflow}, {app:loors}, {app:kestra}, {app:n8n}, {app:dify} e {app:activepieces}. Esta lista trata de como cada um é instalado e funciona no Windows; para todos os dispositivos, veja a [lista de ferramentas de workflow](/power-local-llm/best-local-ai-workflow-builders). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps para Windows marcados como construtores de workflow e de nós.',
+  title: 'Melhores ferramentas de workflow com IA local para Windows: 10 opções para automatizar tarefas no seu PC',
+  seoTitle: 'Ferramentas de workflow com IA local para Windows: 10 apps',
+  metaDescription: 'Dez ferramentas de workflow para Windows com um modelo local: NodeTool, Dagu, Langflow, Kestra, n8n e mais. Instalador, WSL 2 ou Docker, preço e licença.',
+  twitterDescription: 'Qual ferramenta de workflow escolher no Windows? Dez apps pelo jeito de instalar (instalador, Scoop, JAR de Java ou Docker Desktop com WSL 2), com preço e licença dos registros dos apps.',
+  intro: 'Dez apps cobrem as principais formas de criar workflows com um modelo local em um PC com Windows: {app:synapseorch}, {app:agency-orchestrator}, {app:nodetool}, {app:dagu}, {app:langflow}, {app:loors}, {app:kestra}, {app:n8n}, {app:dify} e {app:activepieces}. Esta lista trata de como cada um é instalado e funciona no Windows; para todos os dispositivos, veja a [lista de ferramentas de workflow](/power-local-llm/best-local-ai-workflow-builders). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps para Windows marcados como construtores de workflow e de nós.',
   audience: 'Usuários de Windows que querem automatizar tarefas com workflows visuais ou baseados em código e um modelo que roda no próprio PC, e querem conhecer a instalação e os limites de cada ferramenta',
   readTime: '8 min de leitura',
   primaryTerm: 'ferramentas de workflow com IA local para Windows',
@@ -23,13 +23,15 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito ferramentas de workflow escolhidas pelo jeito de instalar no Windows, pela necessidade de Docker, WSL 2 ou Java e pela forma de chegar a um modelo, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Dez ferramentas de workflow escolhidas pelo jeito de instalar no Windows, pela necessidade de Docker, WSL 2 ou Java e pela forma de chegar a um modelo, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Uma ferramenta de workflow encadeia etapas, como um gatilho, uma chamada ao modelo e uma ação, em um editor em vez de em código. “Local” significa que você roda a ferramenta no seu próprio PC e pode apontar a etapa do modelo para um modelo que também roda lá. A maioria é híbrida e também pode chamar serviços online, então confira a coluna “Execução”.',
     items: [
       'Apps de Windows sem Docker: {app:nodetool}, Langflow Desktop ({app:langflow}) e o {app:loors}, ainda em alfa.',
       'Um programa instalado a partir de um pacote: {app:dagu} por instalador, PowerShell ou Scoop e {app:kestra} como JAR de Java.',
       'Plataformas para Docker Desktop ou WSL 2: {app:n8n} para automações entre apps, {app:dify} para apps de IA com documentos e {app:activepieces} para automações de código aberto.',
       'Uma ferramenta de workflow executa as etapas que você define; um agente decide as próprias etapas e tem uma lista própria.',
+      'Workflows criados a partir de uma descrição, com etapas de aprovação: {app:synapseorch}.',
+      'Uma equipe de papéis de IA a partir de uma frase: {app:agency-orchestrator}.',
     ],
   },
   which: {
@@ -41,6 +43,8 @@ export const copy: ListCopy = {
       '**O Docker Desktop com WSL 2 serve para você e você quer automações entre aplicativos de negócios:** {app:n8n}. **Apps de IA com documentos e agentes:** {app:dify}. **Automações de código aberto:** {app:activepieces}.',
       '**Você tem uma placa de vídeo NVIDIA e quer gerar imagens ou vídeos no app:** o {app:nodetool}, cujo guia diz que esse trabalho exige uma placa de vídeo; as outras opções rodam o modelo em um servidor separado, como o Ollama.',
       '**Um agente que decide as próprias etapas:** a [lista de agentes de IA locais para Windows](/power-local-llm/best-local-ai-agents-for-windows). **Servidores que dão ferramentas a um modelo:** a [lista de servidores MCP para Windows](/power-local-llm/best-local-mcp-servers-for-windows).',
+      '**Um workflow que espera a sua aprovação e tem limite de gasto por execução:** {app:synapseorch}.',
+      '**Vários papéis de IA resolvendo uma tarefa numa tela visual:** {app:agency-orchestrator}.',
     ],
   },
   picks: [
@@ -100,15 +104,29 @@ export const copy: ListCopy = {
       why: '**O Activepieces é uma ferramenta de automação de workflows cuja edição da comunidade é de código aberto sob a licença MIT.** O [guia do Docker Compose](https://www.activepieces.com/docs/install/options/docker-compose) diz que no Windows se usa o WSL 2 e o comando de instalação é executado dentro dele, com Docker Compose v2 e pelo menos 2 vCPUs e 4 GB de RAM, e o [guia de provedores de IA](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers) diz que o provedor “OpenAI Compatible” funciona com modelos auto-hospedados como Ollama e LM Studio.',
       skip: 'Pule se você quer um instalador nativo do Windows, pois o caminho documentado é o Docker dentro do WSL 2. O [README](https://github.com/activepieces/activepieces) também diz que os recursos corporativos ficam sob uma licença comercial separada.',
     },
+    {
+      slug: 'synapseorch',
+      role: 'Workflows auto-hospedados com etapas de aprovação',
+      bestFor: 'Workflows de agentes aprovados com limite de gasto',
+      why: '**O SynapseOrch é um construtor auto-hospedado de workflows e agentes que, segundo o [README](https://github.com/synapseorch-ai/synapse-ai), transforma uma descrição em etapas, marca onde você aprova e segue o caminho aprovado.** Também dá para desenhar um workflow numa tela, definir um limite de gasto por execução e usar o Ollama ou suas próprias chaves de modelo. O motor é AGPL-3.0 e gratuito para auto-hospedar, e o criador também vende uma nuvem hospedada com planos gratuito e pagos.',
+      skip: 'Deixe de lado se você quer criar a partir de uma descrição só com um modelo local pequeno: o README diz que isso ainda não funciona bem. O comando Docker publica a porta web em todas as interfaces de rede e monta o socket do Docker, então revise as duas linhas antes de copiar.',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: 'Equipes de papéis de IA a partir de uma frase',
+      bestFor: 'Equipes de papéis prontas numa tela',
+      why: '**O Agency Orchestrator é uma ferramenta gratuita com licença Apache-2.0 que, segundo o [README](https://github.com/jnMetaCode/agency-orchestrator), transforma uma tarefa de uma frase em um workflow de papéis de IA que você acompanha e edita numa tela visual.** Oferece instaladores de desktop para macOS, Windows e Linux, um comando npm e uma imagem Docker, e funciona com o Ollama ou provedores hospedados. Etapas importantes podem aguardar a sua aprovação.',
+      skip: 'Deixe de lado se você só tem um modelo local pequeno ou precisa de versões assinadas para Windows: o criador relata que modelos em torno de 8B podem render menos que uma única chamada, e as versões para Windows não são assinadas. A imagem Docker não tem login, então mantenha-a numa rede confiável.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha da esquerda para a direita para comparar um app, ou uma coluna de cima para baixo para comparar um dado. Clique em um nome para abrir a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Escolha pela instalação, pelo WSL 2, pela memória e pelo lugar onde o modelo roda',
     items: [
-      '**Comece pelo jeito de instalar.** NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu por instalador, PowerShell ou Scoop, o Kestra roda como JAR ou no Docker, e n8n, Dify e Activepieces rodam no Docker, que no Windows costuma ser o Docker Desktop ou o WSL 2.',
+      '**Comece pelo jeito de instalar.** NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu por instalador, PowerShell ou Scoop, o Kestra roda como JAR ou no Docker, e n8n, Dify e Activepieces rodam no Docker, que no Windows costuma ser o Docker Desktop ou o WSL 2. Segundo os criadores, o Agency Orchestrator tem um instalador EXE para Windows, sem assinatura, e o SynapseOrch é instalado com um comando do PowerShell.',
       '**Confira o que a instalação exige do seu PC.** Os desenvolvedores indicam os próprios limites: o Loors cita Windows 10 e 11 em x64, o Langflow Desktop pode precisar das Microsoft C++ Build Tools, o JAR do Kestra precisa de um ambiente Java e o Activepieces pede Docker Compose v2 dentro do WSL 2.',
       '**Planeje a memória para o Docker.** O guia do Dify indica pelo menos 4 GiB de RAM, o Activepieces pelo menos 4 GB de RAM e as páginas do Kestra pelo menos 2 vCPUs e 4 GiB, antes de o modelo que roda ao lado tomar a sua parte.',
       '**Decida onde o modelo roda.** As páginas do Ollama no n8n e no Langflow dão endereços localhost, e dentro de um contêiner Docker o localhost é o próprio contêiner; um modelo que roda no Windows fora do Docker precisa, portanto, de um endereço que o contêiner alcance. A coluna “Execução” mostra Local ou Híbrido, e uma ferramenta híbrida também pode chamar modelos hospedados e serviços online.',
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
     content: [
       'Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma única vez, no registro de cada app no diretório. Esta página lê esses dados de lá e, por isso, não pode contradizer a análise do app. A licença citada aqui vale para o app em si; os modelos aos quais ele se conecta têm licenças próprias.',
       'As opções seguem o site, o README ou a documentação de cada desenvolvedor, com links nas opções, incluindo o jeito de instalar no Windows e os requisitos que eles indicam. O PromptQuorum não executou nem mediu esses apps para esta lista e, por isso, não afirma nada sobre quão bem, quão rápido ou quão confiável um workflow roda.',
-      'Um app só entra na lista com análise própria do PromptQuorum, e projetos arquivados ficam de fora. Uma opção precisava citar, em uma página do desenvolvedor, um jeito de instalar no Windows e uma forma de usar um modelo que você hospeda; apps sem um dos dois estão na tabela, mas não entre os oito. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.',
+      'Um app só entra na lista com análise própria do PromptQuorum, e projetos arquivados ficam de fora. Uma opção precisava citar, em uma página do desenvolvedor, um jeito de instalar no Windows e uma forma de usar um modelo que você hospeda; apps sem um dos dois estão na tabela, mas não entre os dez. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.',
     ],
   },
   mistakes: {
@@ -143,10 +161,10 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é a melhor ferramenta de workflow com IA local para Windows?', a: 'Depende do jeito de instalar que você quer. NodeTool e Langflow Desktop são apps que você instala no Windows, o Dagu é instalado por instalador, PowerShell ou Scoop, o Kestra roda como JAR de Java ou no Docker, e n8n, Dify e Activepieces rodam no Docker Desktop ou no WSL 2. As opções acima dão o motivo de cada uma.' },
-      { q: 'Preciso de Docker ou WSL 2 para rodar uma ferramenta de workflow no Windows?', a: 'Não para todas. Segundo os desenvolvedores, NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu tem instalador, PowerShell e Scoop e o Kestra oferece um JAR independente, enquanto o Dify cita o Docker Desktop com WSL 2, o Activepieces cita o WSL 2 e o n8n roda no Docker.' },
+      { q: 'Preciso de Docker ou WSL 2 para rodar uma ferramenta de workflow no Windows?', a: 'Não para todas. Segundo os desenvolvedores, NodeTool, Langflow Desktop e Loors são instalados como apps de Windows, o Dagu tem instalador, PowerShell e Scoop e o Kestra oferece um JAR independente, enquanto o Dify cita o Docker Desktop com WSL 2, o Activepieces cita o WSL 2 e o n8n roda no Docker. Segundo os criadores, o Agency Orchestrator tem um instalador EXE para Windows, sem assinatura, e o SynapseOrch é instalado com um comando do PowerShell.' },
       { q: 'Um workflow no Docker pode usar o Ollama que roda no meu PC?', a: 'Só se o contêiner conseguir alcançar o PC. Dentro de um contêiner, localhost é o próprio contêiner, então um endereço como o padrão do n8n, http://localhost:11434, não aponta para o Ollama do Windows; use um endereço que o contêiner alcance e procure a configuração na documentação da sua ferramenta. O PromptQuorum não testou essas conexões.' },
       { q: 'Quais dessas ferramentas rodam sem uma GPU NVIDIA?', a: 'As páginas lidas para esta lista não citam exigência de GPU para as ferramentas de workflow em si, exceto que o guia do NodeTool diz que gerar imagens e vídeos no seu próprio computador exige uma placa de vídeo, e que sua tabela de GPUs lista versões CUDA para placas NVIDIA e CPU para placas AMD no Windows. A velocidade de um modelo depende do servidor de modelos que você conecta, como o Ollama, e o PromptQuorum não a mediu.' },
-      { q: 'Quais dessas ferramentas são gratuitas e de código aberto?', a: 'Como os desenvolvedores as indicam, as licenças são AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 ou posterior (Dagu), Apache 2.0 (Kestra), MIT para a edição da comunidade (Activepieces), fair-code sob a Sustainable Use License (n8n), Apache 2.0 com condições adicionais (Dify) e FSL-1.1-MIT de código disponível (Loors). NodeTool, Langflow e Loors constam como gratuitos, os outros cinco como freemium; a [lista de código aberto](/power-local-llm/best-local-ai-workflow-builders-open-source) trata das licenças em detalhe.' },
+      { q: 'Quais dessas ferramentas são gratuitas e de código aberto?', a: 'Como os desenvolvedores as indicam, as licenças são AGPL-3.0 (NodeTool), MIT (Langflow), GPL-3.0 ou posterior (Dagu), Apache 2.0 (Kestra), MIT para a edição da comunidade (Activepieces), fair-code sob a Sustainable Use License (n8n), Apache 2.0 com condições adicionais (Dify) e FSL-1.1-MIT de código disponível (Loors). NodeTool, Langflow e Loors constam como gratuitos, outros cinco como freemium; a [lista de código aberto](/power-local-llm/best-local-ai-workflow-builders-open-source) trata das licenças em detalhe. Das outras duas opções, o SynapseOrch (AGPL-3.0) consta como freemium e o Agency Orchestrator (Apache-2.0) como gratuito.' },
       { q: 'Quanta memória devo dar ao Docker no Windows?', a: 'Siga o desenvolvedor: o guia do Dify indica pelo menos 2 núcleos de CPU e 4 GiB de RAM, e o Activepieces pelo menos 2 vCPUs e 4 GB de RAM. Um modelo servido pelo Ollama no mesmo PC precisa de memória própria, e quanto depende do modelo.' },
       { q: 'Existe um instalador do Windows para o n8n?', a: 'As páginas lidas para esta lista descrevem o n8n no Windows por meio do Docker Desktop, e o guia do npm diz que as versões a partir da 3.0 não são publicadas no npm. Consulte as páginas de instalação do desenvolvedor para o caminho atual, porque ele pode mudar.' },
       { q: 'O PromptQuorum ganha dinheiro com esses links?', a: 'No momento em que esta página foi escrita, o PromptQuorum não tem relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.' },

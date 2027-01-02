@@ -3,7 +3,7 @@
 // Verified 2026-12-25 against github.com/EpicenterHQ/epicenter (root README, apps/whispering/README.md on main and at tag v7.11.0, release v7.11.0,
 // LICENSE, commits, issue #2439). Official page epicenter.so/whispering/ is linked from the root README; that site's robots.txt bars Anthropic agents,
 // so no fact here is taken from it. No privacy policy or impressum read: no HQ flag.
-// Last upstream update: 2026-12-24 (commits to apps/whispering on main). The newest desktop installer is older: v7.11.0, 2025-12-27.
+// Last upstream update: 2026-12-31 (commits to apps/whispering on main). The newest desktop installer is older: v7.11.0, 2025-12-27.
 
 import type { ToolRecord } from './types'
 
@@ -51,6 +51,6 @@ export const app: ToolRecord = {
   compare: {  },
   verdict: 'Best for people who want free dictation with a choice between local and cloud transcription; limited by a desktop installer from December 2025 that lags the documentation and by an open Linux crash report.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // newest commit to apps/whispering on main (GitHub API)
+  lastUpstreamUpdate: '2026-12-31', // newest commit to apps/whispering on main (GitHub API)
   lastUpstreamUpdateSource: 'https://github.com/EpicenterHQ/epicenter/commits/main/apps/whispering',
 }

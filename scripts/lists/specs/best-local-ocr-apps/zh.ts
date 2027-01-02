@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 OCR 应用推荐：8 款适合扫描件、截图和 PDF 的选择',
+  title: '本地 OCR 应用推荐：9 款适合扫描件、截图和 PDF 的选择',
   seoTitle: '本地 OCR 应用推荐：扫描件、截图、PDF 适用',
-  metaDescription: '8 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。',
-  twitterDescription: '想在自己的电脑上把扫描件、截图和 PDF 转成文字，该选哪款 OCR 应用？8 款推荐，附带来自应用记录的平台、许可证和最近更新。',
-  intro: '8 款应用覆盖了在自己的电脑或手机上把扫描件、截图和 PDF 转成文字的主要方式：{app:trex}、{app:text-grab}、{app:ocrmypdf}、{app:stirling-pdf}、{app:paperless-ngx}、{app:docling}、{app:paddleocr} 和 {app:scanly}。本列表会根据你的设备、手头的文档以及想要的文字形式，告诉你该选哪一款。价格、平台、许可证和最近更新来自每款应用的目录记录，文末的表格列出了全部 {N} 款能从图片和文档中读取文字、并已有评测的应用。',
+  metaDescription: '9 款本地 OCR 应用，把扫描件、截图和 PDF 转成文字：TRex、Text Grab、OCRmyPDF、Stirling PDF、Paperless-ngx、Docling 等，按平台和许可证对比。',
+  twitterDescription: '想在自己的电脑上把扫描件、截图和 PDF 转成文字，该选哪款 OCR 应用？9 款推荐，附带来自应用记录的平台、许可证和最近更新。',
+  intro: '9 款应用覆盖了在自己的电脑或手机上把扫描件、截图和 PDF 转成文字的主要方式：{app:trex}、{app:text-grab}、{app:ocrmypdf}、{app:stirling-pdf}、{app:paperless-ngx}、{app:docling}、{app:paddleocr} 和 {app:scanly}。本列表会根据你的设备、手头的文档以及想要的文字形式，告诉你该选哪一款。价格、平台、许可证和最近更新来自每款应用的目录记录，文末的表格列出了全部 {N} 款能从图片和文档中读取文字、并已有评测的应用。{app:escriptorium} 也在推荐之列，用于转写历史手稿。',
   audience: '想用在自己电脑或手机上运行的软件，把扫描页、文档照片、截图和 PDF 转成可搜索、可编辑文字的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 OCR 应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 OCR 应用按你手上有什么（屏幕、扫描的 PDF、档案、代码、手机）来选，价格、平台和许可证来自每款应用的目录记录。',
+    one: '9 款 OCR 应用按你手上有什么（屏幕、扫描的 PDF、档案、代码、手机）来选，价格、平台和许可证来自每款应用的目录记录。',
     plain: 'OCR（光学字符识别）把扫描件、照片或截图里文字的图像转成计算机可以搜索和复制的文字。“本地”是指应用在你自己的电脑或手机上完成这件事，而不是把页面发送给网络服务。部分应用还提供可选的在线功能，请查看“运行方式”一列。',
     items: [
       '屏幕上的文字：Mac 用 {app:trex}，Windows 用 {app:text-grab}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '可搜索的纸质文档档案：在自己的服务器上运行 {app:paperless-ngx}。',
       '用在自己的代码里：{app:docling}（PDF 转 Markdown 或 JSON）或 {app:paddleocr}。Android 手机用 {app:scanly}。',
       'PromptQuorum 没有运行或测评过这些应用，所以本列表不对准确率或速度作任何说明。',
+      '在浏览器中转写历史手稿并训练模型：{app:escriptorium}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**面向图片和 PDF 的 OCR 工具包或库：**{app:paddleocr}。{app:rapidocr} 是面向图片的离线库，带命令行工具；{app:kraken} 是面向历史文字和非拉丁文字的 OCR 引擎，可在 Linux 和 macOS 上使用。',
       '**用 Android 手机扫描：**{app:scanly}。',
       '**用视觉模型代替 OCR 应用：**{app:ollama-vision-models} 涵盖通过 Ollama 运行的视觉模型。PromptQuorum 没有比较它们读取文字的效果。',
+      '**转写历史手稿并训练自己的模型：**{app:escriptorium}。',
       '**只看某一种设备：**[Mac](/power-local-llm/best-local-ocr-apps-for-mac) 和 [Windows](/power-local-llm/best-local-ocr-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -105,9 +107,16 @@ export const copy: ListCopy = {
       why: '**Scanly 是一款 Android 扫描和 PDF 编辑应用，文字识别在手机上运行。** README 列出了文档扫描、使用文字包的离线 OCR、PDF 工具和条码扫描，这些功能无需账号即可使用。源代码为 Apache-2.0；名称和标志不在该许可证范围内。',
       skip: '使用 iPhone 或电脑，或者一切都必须留在手机上的话就别选它：根据 README，它的 AI 扫描和音频转文字功能需要登录并使用托管服务。',
     },
+      {
+      slug: 'escriptorium',
+      role: '面向历史手稿的网页平台',
+      bestFor: '手稿项目',
+      why: '**据[项目页面](https://escriptorium.eu/about/)介绍，eScriptorium 是免费、采用 MIT 许可的网页平台，用于转写历史手稿，并用你的校对结果训练 Kraken 模型。** 你在浏览器中分割版面、校对文字，并从自己的部署中导出 ALTO 或 PAGE XML。',
+      skip: '如果只是处理几张零散扫描件，请跳过：它是包含多个服务的 Docker 部署，[Docker 指南](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)默认使用占位密钥和 admin/admin 账户，应当修改。',
+    },
   ],
   table: {
-    title: '8 款推荐对比',
+    title: '9 款推荐对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开它的 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
@@ -147,7 +156,7 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: '最好的本地 OCR 应用是哪一款？', a: '没有唯一的最佳选择，这取决于你手上有什么。TRex（Mac）和 Text Grab（Windows）复制屏幕上的文字，OCRmyPDF 通过命令行让扫描的 PDF 可搜索，Paperless-ngx 把扫描件归档到服务器，Scanly 在 Android 上扫描。开发者可以用 Docling 或 PaddleOCR。' },
-      { q: '这些 OCR 应用里哪些是免费的？', a: 'OCRmyPDF、Paperless-ngx、Docling 和 PaddleOCR 记录为免费。Text Grab、Stirling PDF 和 Scanly 是免费增值模式。根据开发者说明，TRex 在 GitHub 上有免费的开源版本，在 Mac App Store 有付费版本。请在各自的评测里查看限制和可选的付费部分。' },
+      { q: '这些 OCR 应用里哪些是免费的？', a: 'OCRmyPDF、Paperless-ngx、Docling 和 PaddleOCR 记录为免费。Text Grab、Stirling PDF 和 Scanly 是免费增值模式。根据开发者说明，TRex 在 GitHub 上有免费的开源版本，在 Mac App Store 有付费版本。请在各自的评测里查看限制和可选的付费部分。eScriptorium 同样免费。' },
       { q: '怎样让扫描的 PDF 可以搜索？', a: 'OCRmyPDF 通过命令行给扫描的 PDF 添加文字层，默认输出 PDF/A。Stirling PDF 在其 PDF 工具中列出了 OCR，可作为桌面应用、浏览器页面或服务器使用。Paperless-ngx 会对你添加到档案库的扫描件执行 OCR。' },
       { q: '怎样复制截图或图片里的文字？', a: 'Mac 上用 TRex，Windows 上用 Text Grab，两者都能复制屏幕上的文字。eSearch（Windows、macOS、Linux）和 Snow Shot（Windows、macOS）是带 OCR 的截图工具，在表格中都标为混合。' },
       { q: '哪些 OCR 应用能在手机上用？', a: 'Scanly 是本页的 Android 推荐；它的离线文字识别在手机上运行，而 AI 功能需要登录并使用托管服务。表格列出了所有在“平台”中显示 Android 或 iOS 的相关应用。' },
@@ -168,6 +177,7 @@ export const copy: ListCopy = {
       'PaddleOCR：[GitHub README](https://github.com/PaddlePaddle/PaddleOCR)。',
       'Scanly：[GitHub README](https://github.com/Azyrn/Scanly)。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

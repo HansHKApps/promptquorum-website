@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل محركات الاستدلال المحلية للنماذج اللغوية: 8 اختيارات حسب العتاد والحاجة',
-  seoTitle: 'أفضل محركات الاستدلال المحلية لـ LLM: 8 اختيارات',
-  metaDescription: 'ثمانية محركات استدلال محلية حسب العتاد: llama.cpp وOllama وvLLM وMLX-LM وFastFlowLM وغيرها. المنصات والرخصة من سجلات التطبيقات.',
-  twitterDescription: 'أي محرك استدلال محلي تختار؟ ثمانية محركات تشغّل النماذج وتقدّمها على عتادك الخاص، حسب CPU وGPU وApple Silicon وRyzen AI وIntel والهاتف، مع المنصات والرخصة من سجلات التطبيقات.',
-  intro: 'تغطي ثمانية محركات الطرق الرئيسية لتشغيل نموذج وتقديمه على عتادك الخاص: {app:llama-cpp} و{app:ollama} و{app:vllm} و{app:mlx-lm} و{app:fastflowlm} و{app:openvino-model-server} و{app:litert-lm} و{app:exo}. هذه القائمة لاختيار محرك الاستدلال، أي البرنامج الذي يحمّل النموذج ويردّ على الطلبات؛ ولمقارنة المحركات وبيئات التشغيل والبوابات حسب النوع، استخدم [دليل التشغيل والتقديم](/power-local-llm/local-llm-run-serve-compared). تأتي المنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ {N} الموسومة بمحركات الاستدلال.',
+  title: 'أفضل محركات الاستدلال المحلية للنماذج اللغوية: 9 اختيارات حسب العتاد والحاجة',
+  seoTitle: 'أفضل محركات الاستدلال المحلية لـ LLM: 9 اختيارات',
+  metaDescription: 'تسعة محركات استدلال محلية حسب العتاد: llama.cpp وOllama وvLLM وMLX-LM وFastFlowLM وغيرها. المنصات والرخصة من سجلات التطبيقات.',
+  twitterDescription: 'أي محرك استدلال محلي تختار؟ تسعة محركات تشغّل النماذج وتقدّمها على عتادك الخاص، حسب CPU وGPU وApple Silicon وRyzen AI وIntel والهاتف، مع المنصات والرخصة من سجلات التطبيقات.',
+  intro: 'تغطي تسعة محركات الطرق الرئيسية لتشغيل نموذج وتقديمه على عتادك الخاص: {app:llama-cpp} و{app:ollama} و{app:vllm} و{app:mlx-lm} و{app:fastflowlm} و{app:openvino-model-server} و{app:litert-lm} و{app:exo}. هذه القائمة لاختيار محرك الاستدلال، أي البرنامج الذي يحمّل النموذج ويردّ على الطلبات؛ ولمقارنة المحركات وبيئات التشغيل والبوابات حسب النوع، استخدم [دليل التشغيل والتقديم](/power-local-llm/local-llm-run-serve-compared). تأتي المنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ {N} الموسومة بمحركات الاستدلال. ويأتي {app:zinc} أيضًا ضمن الخيارات لبطاقات AMD Radeon على Linux.',
   audience: 'المطورون والمستخدمون المتقدمون الذين يشغّلون خادم نماذج على حاسوبهم أو خادمهم أو هاتفهم ويريدون معرفة المحرك المناسب لعتادهم',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'محركات استدلال LLM المحلية',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية محركات استدلال اخترناها حسب العتاد والحاجة، مع المنصات والرخصة وآخر تحديث المقروءة من سجل كل تطبيق في الدليل.',
+    one: 'تسعة محركات استدلال اخترناها حسب العتاد والحاجة، مع المنصات والرخصة وآخر تحديث المقروءة من سجل كل تطبيق في الدليل.',
     plain: 'محرك الاستدلال هو البرنامج الذي يحمّل النموذج ويحسب الإجابات؛ ثم تتصل به التطبيقات والوكلاء، غالبًا عبر API متوافقة مع OpenAI. و«محلي» يعني أن المحرك ينجز هذا العمل على حاسوبك أو خادمك أو هاتفك. راجع عمود «التشغيل» في الجدول، لأن بعض التطبيقات في الدليل يمكنها أيضًا استخدام خدمات عبر الإنترنت.',
     items: [
       'شامل وبداية بأمر واحد: {app:llama-cpp} (Windows وmacOS وLinux) و{app:ollama} (مكتبة نماذج، API متوافقة مع OpenAI).',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Apple Silicon: {app:mlx-lm}. وحدة NPU من AMD Ryzen AI: {app:fastflowlm}. معالج Intel أو GPU أو NPU: {app:openvino-model-server}.',
       'الهواتف والأجهزة الطرفية: {app:litert-lm}. عدة حواسيب تعمل كحاسوب واحد: {app:exo}.',
       'مقارنة المحركات وبيئات التشغيل والبوابات حسب النوع مهمة مختلفة: راجع [دليل التشغيل والتقديم](/power-local-llm/local-llm-run-serve-compared).',
+      'بطاقة AMD Radeon على Linux، برنامج واحد مع واجهة API ومحادثة في المتصفح: {app:zinc}.',
     ],
   },
   which: {
@@ -47,6 +48,7 @@ export const copy: ListCopy = {
       '**الهاتف أو Raspberry Pi أو جهاز طرفي آخر:** {app:litert-lm} أو {app:mlc-llm}.',
       '**عدة حواسيب تعمل كحاسوب واحد:** {app:exo}.',
       '**API بصيغة OpenAI أمام عدة واجهات خلفية:** {app:localai}.',
+      '**بطاقة AMD Radeon (RDNA4) على Linux:** {app:zinc}.',
       '**نظام تشغيل واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-inference-engines-for-mac) و[Windows](/power-local-llm/best-local-inference-engines-for-windows).',
     ],
   },
@@ -107,9 +109,16 @@ export const copy: ListCopy = {
       why: '**exo إطار عمل مجاني برخصة Apache-2.0 من exo labs يربط عدة أجهزة على الشبكة نفسها ليعمل نموذج واحد عبر جميعها.** يصف [README](https://github.com/exo-explore/exo) الاكتشاف التلقائي للأجهزة، وتطبيق macOS لأجهزة Mac بمعالج Apple Silicon، والعمل على CPU في Linux في الوقت الحالي، والتوافق مع OpenAI Chat Completions API.',
       skip: 'تجاوزه إذا كان لديك حاسوب واحد أو تستخدم Windows: يصف README تطبيق macOS والتشغيل من الشيفرة المصدرية على macOS أو Linux، ويقول إن دعم GPU لمنصات Linux قيد التطوير.',
     },
+      {
+      slug: 'zinc',
+      role: 'برنامج واحد لبطاقات AMD Radeon على Linux',
+      bestFor: 'AMD Radeon على Linux',
+      why: '**ZINC محرك مجاني بترخيص MIT يجمع سطر الأوامر وواجهة API المتوافقة مع OpenAI ومحادثة المتصفح في برنامج Zig واحد، وهو موجه أولًا إلى بطاقات AMD Radeon على Linux.** يذكر [ملف README](https://github.com/zolotukhin/zinc#readme) مسار HIP/ROCm لبطاقات AMD RDNA4 و Vulkan لبطاقات Intel Arc ونسخة معاينة Metal لشرائح Apple silicon، ويسمي [دليل العتاد](https://zolotukhin.ai/zinc/docs/hardware-requirements/) البطاقات المتحقق منها.',
+      skip: 'تجاوزه على شبكة لا تثق بها ما لم تحجب منفذه: في الشفرة المصدرية للإصدار 0.7.0 يستمع الخادم على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API. ولا تذكر الوثائق نماذج مختبرة في الفهرس لبطاقات أقل من 16 GB.',
+    },
   ],
   table: {
-    title: 'مقارنة الاختيارات الثمانية',
+    title: 'مقارنة الاختيارات التسعة',
     text: 'اقرأ صفًا لتقييم محرك واحد، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.',
   },
   how: {
@@ -117,8 +126,8 @@ export const copy: ListCopy = {
     items: [
       '**ابدأ بعتادك.** لكل من وحدة GPU من NVIDIA أو AMD، وجهاز Mac بمعالج Apple Silicon، وشريحة Ryzen AI أو Intel، والهاتف، ومجموعة الحواسيب محرك مصمم لها؛ وllama.cpp وOllama هما الاختياران اللذان يعملان على Windows وmacOS وLinux.',
       '**حدّد عدد الأشخاص أو البرامج التي ستستدعي المحرك.** مستخدم واحد على جهاز واحد مهمة llama.cpp أو Ollama، أما خدمة طلبات كثيرة في وقت واحد من وحدات GPU فهي ما صُمّم له vLLM.',
-      '**تحقق من API.** سبعة من الاختيارات الثمانية توثّق API متوافقة مع OpenAI، لذا يمكن توجيه عملاء كثيرين كُتبوا لـ API الخاصة بـ OpenAI إليها بتغيير العنوان؛ أما وثائق خادم MLX-LM فتصف الـ API بأنها مشابهة لـ API المحادثة الخاصة بـ OpenAI، فتحقق من التفاصيل أولًا.',
-      '**تحقق من عنوان استماع الخادم.** بحسب الوثائق، يستمع OpenVINO Model Server افتراضيًا على جميع واجهات الشبكة ويستمع FastFlowLM على العنوان المحلي، بينما تذكر وثائق LiteRT-LM وشيفرته المصدرية مضيفين افتراضيين مختلفين؛ فتحقق من العنوان ومن الحاجة إلى مفتاح قبل استخدام أي منها على شبكة مشتركة.',
+      '**تحقق من API.** ثمانية من الاختيارات التسعة توثّق API متوافقة مع OpenAI، لذا يمكن توجيه عملاء كثيرين كُتبوا لـ API الخاصة بـ OpenAI إليها بتغيير العنوان؛ أما وثائق خادم MLX-LM فتصف الـ API بأنها مشابهة لـ API المحادثة الخاصة بـ OpenAI، فتحقق من التفاصيل أولًا.',
+      '**تحقق من عنوان استماع الخادم.** بحسب الوثائق، يستمع OpenVINO Model Server افتراضيًا على جميع واجهات الشبكة ويستمع FastFlowLM على العنوان المحلي، بينما تذكر وثائق LiteRT-LM وشيفرته المصدرية مضيفين افتراضيين مختلفين؛ فتحقق من العنوان ومن الحاجة إلى مفتاح قبل استخدام أي منها على شبكة مشتركة. وفي شفرة ZINC 0.7.0 يستمع الخادم على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API.',
       '**اقرأ عمود «التشغيل» وتاريخ التحديث بعناية.** يعرض «التشغيل» محليًا أو هجينًا، ويحمل المحرك الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته، وعلى هذه الصفحة إن كان من الاختيارات، ورخصة كل نموذج تنزّله منفصلة عن رخصة المحرك.',
     ],
   },
@@ -138,7 +147,7 @@ export const copy: ListCopy = {
     title: 'أخطاء شائعة',
     items: [
       '**اختيار محرك بسبب ادعاء سرعة.** لم تقِس PromptQuorum أداء أي من هذه المحركات، وتعتمد النتائج على النموذج وطريقة تكميمه وعتادك، لذا جرّب نموذجك أنت قبل أن تلتزم.',
-      '**تعريض خادم نماذج للشبكة دون أن تنتبه.** بحسب وثائقه، يستمع OpenVINO Model Server افتراضيًا على جميع واجهات الشبكة ولا يطلب مفتاحًا ما لم تضبط واحدًا؛ تحقق من عنوان الاستماع في أي خادم قبل استخدامه على شبكة مشتركة.',
+      '**تعريض خادم نماذج للشبكة دون أن تنتبه.** بحسب وثائقه، يستمع OpenVINO Model Server افتراضيًا على جميع واجهات الشبكة ولا يطلب مفتاحًا ما لم تضبط واحدًا؛ تحقق من عنوان الاستماع في أي خادم قبل استخدامه على شبكة مشتركة. وفي شفرة ZINC 0.7.0 يستمع الخادم على جميع واجهات الشبكة، ولم نجد إعدادًا للمضيف ولا خيار مفتاح API.',
       '**استخدام محرك خوادم GPU لمستخدم واحد.** يصف README الخاص بـ vLLM الخدمة بمعالجة دفعية مستمرة للطلبات الواردة، ويذكر دليل التثبيت لوحدات GPU نظام Linux؛ وعلى جهاز Mac أو حاسوب Windows واحد يناسب llama.cpp أو Ollama أو MLX-LM أكثر.',
       '**افتراض أن ملف نموذج واحدًا يعمل في كل محرك.** يصف README الخاص بـ LiteRT-LM تشغيل ملف .litertlm واحد ولا يذكر GGUF؛ فتحقق من الصيغة التي يقبلها المحرك قبل تنزيل نموذج.',
       '**تجاهل رخصة النموذج.** تستخدم المحركات في هذه القائمة رخص برمجيات حرة مثل MIT أو Apache-2.0، لكن لكل نموذج تنزّله رخصته الخاصة التي قد تختلف عن رخصة المحرك.',
@@ -152,7 +161,7 @@ export const copy: ListCopy = {
       { q: 'ما أفضل محرك استدلال لجهاز Mac بمعالج Apple Silicon؟', a: 'MLX-LM حزمة Python لمعالجات Apple Silicon مبنية على إطار MLX من Apple، ويعمل Ollama وllama.cpp أيضًا على جهاز Mac. ولدمج عدة أجهزة Mac في عنقود واحد، لدى exo تطبيق macOS. ويسرد الجدول محركات أخرى لـ Apple Silicon مثل {app:mlx-serve} و{app:swiftlm}.' },
       { q: 'ما أفضل محرك استدلال لوحدات GPU من NVIDIA أو AMD؟', a: 'لعدد كبير من المستخدمين في وقت واحد، vLLM، الذي يذكر [README](https://github.com/vllm-project/vllm) الخاص به وحدات GPU من NVIDIA وAMD ويذكر [دليل التثبيت لوحدات GPU](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/) نظام Linux. ويصف [README](https://github.com/NVIDIA/TensorRT-LLM) الخاص بـ TensorRT-LLM الاستدلال على وحدات GPU من NVIDIA، ويغطي دليل بناء llama.cpp كلًا من CUDA لـ NVIDIA وHIP لـ AMD. لم تقِس PromptQuorum أداء أي منها.' },
       { q: 'ما محركات الاستدلال التي تعمل على CPU فقط؟', a: 'تذكر عدة اختيارات استخدام CPU في صفحاتها الخاصة: لدى llama.cpp [دليل بناء](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md) فيه بناء لـ CPU، ويذكر [README](https://github.com/openvinotoolkit/model_server) الخاص بـ OpenVINO Model Server معالجات Intel، وتذكر [النظرة العامة](https://developers.google.com/edge/litert-lm/overview) لـ LiteRT-LM واجهة CPU خلفية، ويقول [README](https://github.com/exo-explore/exo) الخاص بـ exo إنه يعمل على CPU في Linux في الوقت الحالي. لم تقِس PromptQuorum أداء أي منها، لذا لا تدّعي هذه الصفحة شيئًا عن السرعة على CPU.' },
-      { q: 'ما API المتوافقة مع OpenAI، وأي الاختيارات تملك واحدة؟', a: 'هي عنوان ويب محلي يقبل الطلبات بالصيغة نفسها التي تستخدمها API الخاصة بـ OpenAI، فتستطيع تطبيقات ووكلاء كثيرون استخدام نموذج محلي بتغيير العنوان. توثّق واحدة llama.cpp وOllama وvLLM وFastFlowLM وOpenVINO Model Server وLiteRT-LM وexo، بينما تصف وثائق خادم MLX-LM الـ API بأنها مشابهة لـ API المحادثة الخاصة بـ OpenAI.' },
+      { q: 'ما API المتوافقة مع OpenAI، وأي الاختيارات تملك واحدة؟', a: 'هي عنوان ويب محلي يقبل الطلبات بالصيغة نفسها التي تستخدمها API الخاصة بـ OpenAI، فتستطيع تطبيقات ووكلاء كثيرون استخدام نموذج محلي بتغيير العنوان. توثّق واحدة llama.cpp وOllama وvLLM وFastFlowLM وOpenVINO Model Server وLiteRT-LM وexo، بينما تصف وثائق خادم MLX-LM الـ API بأنها مشابهة لـ API المحادثة الخاصة بـ OpenAI. ويوثق ZINC واجهة كهذه أيضًا.' },
       { q: 'أي محرك استدلال يعمل على الهاتف أو Raspberry Pi؟', a: 'تذكر [النظرة العامة](https://developers.google.com/edge/litert-lm/overview) لـ LiteRT-LM أنظمة Android وiOS والويب وأجهزة سطح المكتب وRaspberry Pi. ويذكر [README](https://github.com/mlc-ai/mlc-llm) الخاص بـ MLC LLM أنظمة iOS وiPadOS وAndroid، ويعرض الجدول الأخير كل تطبيق موسوم يذكر iOS أو Android تحت «المنصات».' },
       { q: 'هل تكسب PromptQuorum مالًا من هذه الروابط؟', a: 'ليس لدى PromptQuorum أي علاقة تسويق بالعمولة مع التطبيقات في هذه الصفحة وقت الكتابة، ولا يحقق أي رابط هنا عمولة.' },
     ],
@@ -162,7 +171,8 @@ export const copy: ListCopy = {
     items: [
       'الموقع الرسمي لكل محرك أو README أو وثائقه، وروابطها في مراجعة PromptQuorum الخاصة به.',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرأها هذه الصفحة.',
-      'صفحات المطورين للاختيارات الثمانية: [llama.cpp](https://github.com/ggml-org/llama.cpp)، [Ollama](https://docs.ollama.com/api/openai-compatibility)، [vLLM](https://github.com/vllm-project/vllm)، [MLX-LM](https://github.com/ml-explore/mlx-lm)، [FastFlowLM](https://fastflowlm.com/docs/)، [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server)، [LiteRT-LM](https://developers.google.com/edge/litert-lm/overview) و[exo](https://github.com/exo-explore/exo).',
+      'صفحات المطورين للاختيارات التسعة: [llama.cpp](https://github.com/ggml-org/llama.cpp)، [Ollama](https://docs.ollama.com/api/openai-compatibility)، [vLLM](https://github.com/vllm-project/vllm)، [MLX-LM](https://github.com/ml-explore/mlx-lm)، [FastFlowLM](https://fastflowlm.com/docs/)، [OpenVINO Model Server](https://github.com/openvinotoolkit/model_server)، [LiteRT-LM](https://developers.google.com/edge/litert-lm/overview) و[exo](https://github.com/exo-explore/exo).',
+      'ZINC: [README](https://github.com/zolotukhin/zinc#readme), [Hardware](https://zolotukhin.ai/zinc/docs/hardware-requirements/), [Getting started](https://zolotukhin.ai/zinc/docs/getting-started/).',
     ],
   },
   related: {
@@ -170,7 +180,7 @@ export const copy: ListCopy = {
     items: [
       '[دليل تطبيقات الذكاء الاصطناعي المحلي](/directory): تصفّح جميع تطبيقات الذكاء الاصطناعي المحلي وصفّها حسب الفئة.',
       '[مقارنة محركات الاستدلال المحلية وبيئات التشغيل والبوابات](/power-local-llm/local-llm-run-serve-compared): الدليل الذي يقارن المحركات وبيئات التشغيل والبوابات حسب النوع، بجدول مولَّد من السجلات نفسها.',
-      '[مقارنة محركات الذكاء الاصطناعي المحلي](/local-llms/local-ai-engines-compared): مقارنة أطول لثمانية محركات حسب العتاد وحجم النموذج وحمل العمل.',
+      '[مقارنة محركات الذكاء الاصطناعي المحلي](/local-llms/local-ai-engines-compared): مقارنة أطول لتسعة محركات حسب العتاد وحجم النموذج وحمل العمل.',
       '[مقارنة llama.cpp وOllama وvLLM](/local-llms/llamacpp-vs-ollama-vs-vllm): مقارنة مباشرة بين ثلاثة محركات واسعة الاستخدام.',
       '[مقارنة MLX وOllama وllama.cpp على جهاز Mac](/local-llms/mlx-vs-ollama-vs-llama-cpp-mac): أي محرك تستخدم على Apple Silicon.',
       '[أفضل محركات الاستدلال المحلية للنماذج اللغوية على ماك](/power-local-llm/best-local-inference-engines-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',

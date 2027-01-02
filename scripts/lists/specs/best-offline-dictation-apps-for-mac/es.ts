@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de dictado sin conexión para Mac: 9 opciones para escribir con la voz en cualquier app del Mac',
-  seoTitle: 'Mejores apps de dictado sin conexión para Mac: 9 opciones',
-  metaDescription: 'Nueve apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.',
-  twitterDescription: '¿Qué app de dictado elegir en un Mac? Nueve apps que escriben tu voz en cualquier app de tu propio Mac, según el chip, la versión de macOS y el precio, con datos tomados de los registros de las apps.',
-  intro: 'Nueve apps cubren las principales formas de escribir con la voz en un Mac: {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app de tu Mac; para convertir grabaciones en texto, usa la [lista de voz a texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), y para otros dispositivos la [lista de dictado para todos los dispositivos](/power-local-llm/best-offline-dictation-apps). El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio; la tabla final reúne las {N} apps para Mac etiquetadas como dictado.',
+  title: 'Mejores apps de dictado sin conexión para Mac: 11 opciones para escribir con la voz en cualquier app del Mac',
+  seoTitle: 'Mejores apps de dictado sin conexión para Mac: 11 opciones',
+  metaDescription: 'Once apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.',
+  twitterDescription: '¿Qué app de dictado elegir en un Mac? Once apps que escriben tu voz en cualquier app de tu propio Mac, según el chip, la versión de macOS y el precio, con datos tomados de los registros de las apps.',
+  intro: 'Once apps cubren las principales formas de escribir con la voz en un Mac: {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app de tu Mac; para convertir grabaciones en texto, usa la [lista de voz a texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), y para otros dispositivos la [lista de dictado para todos los dispositivos](/power-local-llm/best-offline-dictation-apps). El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio; la tabla final reúne las {N} apps para Mac etiquetadas como dictado.',
   audience: 'Usuarios de Mac que quieren dictar en cualquier app y prefieren un modelo de voz que se ejecute en su propio Mac',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de dictado sin conexión para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve apps de dictado para Mac elegidas por chip, versión de macOS, precio y extras, con plataformas, precio y licencia leídos del registro de cada app en el directorio.',
+    one: 'Once apps de dictado para Mac elegidas por chip, versión de macOS, precio y extras, con plataformas, precio y licencia leídos del registro de cada app en el directorio.',
     plain: 'Dictar significa hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio Mac en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna Ejecución.',
     items: [
       'App gratuita de la barra de menús para Mac con Apple silicon: {app:vocamac}. App gratuita que también funciona en Windows y Linux: {app:handy}.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Dictado más notas de reuniones: {app:muesli}. Plan gratuito con modos y apps para el móvil: {app:superwhisper}.',
       'Dictado gratis con comandos de voz en Mac: {app:heynixi}.',
       'Las grabaciones y los archivos de vídeo son otra tarea y tienen su propia lista: consulta la [lista de voz a texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
+      'Dictado programable con atajo desde el terminal: {app:ostt} (Linux, macOS).',
+      'Dictado de pago en Mac con reproducción: {app:vocaldi}.',
     ],
   },
   which: {
@@ -45,7 +47,9 @@ export const copy: ListCopy = {
       '**macOS 26 y el motor de voz de Apple:** {app:talkify}. **Una instalación con Homebrew y un archivo de configuración:** {app:open-wispr}.',
       '**Dictado y notas de reuniones en una sola app:** {app:muesli}. **Un plan gratuito con modos y apps para el móvil:** {app:superwhisper}.',
       '**Dictado gratis y comandos de voz en Mac, en beta:** {app:heynixi}.',
+      '**Dictar desde el terminal y pasar el texto a tus comandos:** {app:ostt}.',
       '**Dictado en alemán con un modo local en Mac:** {app:sprich}. **Otro dispositivo:** las listas de dictado para [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) y [Android](/power-local-llm/best-offline-dictation-apps-for-android).',
+      '**Mac, volver a escuchar un dictado que salió mal:** {app:vocaldi}.',
     ],
   },
   picks: [
@@ -112,9 +116,23 @@ export const copy: ListCopy = {
       why: '**HeyNixi es un asistente de voz gratuito en beta para Windows y Mac, y su versión para Mac es una beta para Apple silicon (M1 o posterior).** Según [el sitio del desarrollador](https://heynixi.app), el reconocimiento de voz y la IA integrada se ejecutan en tu ordenador, el dictado es gratis y sin límite de palabras, y las funciones principales funcionan sin conexión tras la configuración. Las [notas de la versión](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) incluyen una descarga .dmg para Mac con Apple silicon (M1 o posterior).',
       skip: 'Descártala si tienes un Mac con Intel o quieres código abierto o una app firmada: la beta para Mac requiere Apple silicon, es de código cerrado con un [acuerdo de licencia](https://heynixi.app/eula), y las notas de la versión dicen que no está firmada, así que se abre desde Ajustes del Sistema, Privacidad y seguridad, «Abrir de todos modos». La [página de privacidad](https://heynixi.app/privacy) dice que siempre se ejecuta una comprobación diaria que envía la versión y el sistema, sin identificador.',
     },
+    {
+      slug: 'ostt',
+      role: 'Dictado programable con atajo para usuarios de terminal',
+      bestFor: 'Programable, terminal',
+      why: '**OSTT es una herramienta gratuita con licencia MIT que, según su [README](https://github.com/kristoferlund/ostt), graba al pulsar un atajo, transcribe con un modelo en tu equipo y pega el texto en la app que usabas.** También puedes enviar el texto a un archivo, un comando del shell o un agente de IA antes de entregarlo. La versión 0.0.40 tiene archivos para Apple silicon e Intel, y en [ostt.ai/macos](https://ostt.ai/macos) se ofrece una app de barra de menús aparte, en beta, para macOS 15 o posterior.',
+      skip: 'Descártala si no quieres usar el terminal ni configurar tú el atajo global, o si necesitas Windows o un móvil. Con un modelo o agente en la nube, tu audio o texto se envía allí.',
+    },
+    {
+      slug: 'vocaldi',
+      role: 'Dictado en Mac que puedes volver a escuchar y transcribir',
+      bestFor: 'Reescuchar un dictado, pago único',
+      why: '**Vocaldi es una app de la barra de menús para Mac que, según [su web](https://vocaldi.com), escribe tu voz donde está el cursor con un modelo Parakeet en el propio Mac.** Su historial puede reproducir la grabación original y transcribirla de nuevo, y se vende con licencia de pago único tras una prueba gratuita.',
+      skip: 'Descártala si quieres código abierto o una versión 1.0 terminada: es de código cerrado y se vende como beta de pago. Exige Apple silicon y macOS 14 o posterior. La política de privacidad dice que conservar las grabaciones originales viene activado, así que revisa ese ajuste.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 11 opciones',
     text: 'Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.',
   },
   how: {
@@ -157,7 +175,7 @@ export const copy: ListCopy = {
       { q: '¿Cuál es la mejor app de dictado sin conexión para Mac?', a: 'Depende de tu Mac y de cómo quieras pagar. VocaMac es la opción gratuita de la barra de menús para Mac con Apple silicon, VoiceInk la de pago único, en Blitztext el fabricante dice que un modelo funciona en cualquier Mac, y Talkify usa el motor de voz de Apple en macOS 26. Las opciones de arriba dan el motivo de cada una.' },
       { q: '¿El Mac no tiene ya un dictado integrado?', a: 'Sí: según la [guía del Mac](https://support.apple.com/es-es/guide/mac-help/mh40584/mac) de Apple, se activa en Ajustes del Sistema > Teclado > Dictado, y allí puedes comprobar si el dictado general de texto se procesa en tu dispositivo. Esta lista trata de apps independientes, cuyos fabricantes describen extras como la elección de modelos de voz, modos por app y diccionarios propios; PromptQuorum no las comparó con la función integrada.' },
       { q: '¿Cuáles de estas apps de dictado funcionan en un Mac con Intel?', a: 'Depende de la app. Según los fabricantes, VocaMac no tiene versión compatible con Intel, Talkify y Muesli citan Apple silicon, VoiceInk dice que los modelos locales no son fiables en los Mac con Intel y Superwhisper dice que los modelos sin conexión solo funcionan bien en Apple silicon. Según [el sitio de Blitztext](https://blitztext.de), su modelo Parakeet Ultra funciona en cualquier Mac, así que es la primera que conviene probar en un Mac con Intel.' },
-      { q: '¿Cuáles de estas apps de dictado para Mac son gratuitas?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr y Muesli figuran como gratuitas. Superwhisper tiene un plan gratuito y planes de pago, y VoiceInk es de pago con precio único según su sitio. Consulta cada reseña para ver los límites y las partes de pago opcionales. HeyNixi también figura como gratuita; es una beta.' },
+      { q: '¿Cuáles de estas apps de dictado para Mac son gratuitas?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr y Muesli figuran como gratuitas. Superwhisper tiene un plan gratuito y planes de pago, y VoiceInk es de pago con precio único según su sitio. Consulta cada reseña para ver los límites y las partes de pago opcionales. HeyNixi también figura como gratuita; es una beta. OSTT también figura como gratuito.' },
       { q: '¿El dictado sin conexión en un Mac necesita internet?', a: 'Normalmente una vez: las apps locales descargan un modelo de voz la primera vez que se usan y, después, el dictado puede funcionar sin conexión. La columna Ejecución muestra Local o Híbrido, y una app híbrida también puede usar servicios en línea. Para comprobar tu propia configuración, apaga el wifi tras la descarga y dicta una vez.' },
       { q: '¿Están estas apps de dictado en la Mac App Store?', a: 'Las páginas de fabricante leídas para esta lista describen una descarga directa, un DMG desde GitHub o una instalación con Homebrew y no mencionan la Mac App Store. Las fichas de las tiendas cambian, así que abre la página del fabricante enlazada en cada opción para ver cómo se instala ahora.' },
       { q: '¿Qué permisos de macOS piden las apps de dictado para Mac?', a: 'Los fabricantes citan el acceso al micrófono y a la accesibilidad, y los sitios de [VocaMac](https://vocamac.com) y [Talkify](https://usetalkify.app) citan además la monitorización de entrada; Talkify añade el reconocimiento de voz. Lee cada solicitud antes de aceptarla y concede acceso solo a una app instalada desde la página del fabricante.' },

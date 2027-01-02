@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선',
-  seoTitle: '로컬 TTS 앱 추천: 텍스트를 읽어 주는 앱 8선',
-  metaDescription: '내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 8개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.',
-  twitterDescription: '어떤 로컬 TTS 앱을 골라야 할까요? 내 컴퓨터나 스마트폰에서 텍스트를 읽어 주는 앱 8개를 기기와 용도별로, 가격과 라이선스와 함께 소개합니다.',
-  intro: '내 기기에서 텍스트를 소리 내어 읽게 하는 주요 방법은 다음 8개 앱으로 거의 다룰 수 있습니다. {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts}, {app:mlx-audio}입니다. 이 목록은 읽기 단축키, 책 리더, 오디오 파일, 직접 작성한 코드용 음성 엔진 중 무엇이 필요한지에 따라 컴퓨터나 스마트폰에 맞는 앱을 알려 줍니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 텍스트 음성 변환 태그가 붙은 앱 {N}개를 모두 실었습니다.',
+  title: '로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 9선',
+  seoTitle: '로컬 TTS 앱 추천: 텍스트를 읽어 주는 앱 9선',
+  metaDescription: '내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 9개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.',
+  twitterDescription: '어떤 로컬 TTS 앱을 골라야 할까요? 내 컴퓨터나 스마트폰에서 텍스트를 읽어 주는 앱 9개를 기기와 용도별로, 가격과 라이선스와 함께 소개합니다.',
+  intro: '내 기기에서 텍스트를 소리 내어 읽게 하는 주요 방법은 다음 9개 앱으로 거의 다룰 수 있습니다. {app:vocaldi}, {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts}, {app:mlx-audio}입니다. 이 목록은 읽기 단축키, 책 리더, 오디오 파일, 직접 작성한 코드용 음성 엔진 중 무엇이 필요한지에 따라 컴퓨터나 스마트폰에 맞는 앱을 알려 줍니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 텍스트 음성 변환 태그가 붙은 앱 {N}개를 모두 실었습니다.',
   audience: '온라인 음성 서비스에 텍스트를 보내지 않고 자신의 컴퓨터나 스마트폰에서 텍스트를 읽어 듣거나, 문서와 전자책을 오디오로 바꾸려는 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 TTS 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 텍스트 음성 변환 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 텍스트 음성 변환 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '텍스트 음성 변환(TTS)은 글로 쓴 텍스트를 말소리 오디오로 바꿉니다. “로컬”은 텍스트를 웹 서비스로 보내지 않고 앱이 내 컴퓨터나 스마트폰에서 음성을 만든다는 뜻입니다. 다만 음성 모델을 처음에 한 번 내려받거나 선택적 온라인 엔진을 제공하는 앱도 있으므로 “실행 방식” 열을 확인하십시오. 앱과 음성 모델은 서로 다른 것이며, 모델마다 라이선스가 따로 있습니다.',
     items: [
       '데스크톱에서 선택한 텍스트 읽기: {app:parrot}(무료). Mac에서 받아쓰기까지: {app:univocal}(유료, 일회성 가격).',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '긴 글을 오디오 파일로: Windows에서는 {app:localtext2voice}, Windows, Mac, Linux의 전자책은 {app:ebook2audiobook}.',
       '직접 작성한 코드용이거나 여러 모델을 한 화면에서 쓰려면: {app:piper-tts}, {app:mlx-audio}, {app:tts-webui}.',
       'PromptQuorum은 이 앱들을 실행하거나 측정하지 않았으므로, 이 목록은 음성 품질이나 속도에 대해 아무것도 말하지 않습니다.',
+      'Mac 읽어 주기 단축키, 한 번 결제: {app:vocaldi}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**직접 만든 스크립트나 서버용 음성 엔진:** {app:piper-tts}(명령줄, Python, HTTP) 또는 {app:mlx-audio}(Apple silicon Mac, OpenAI 호환 서버). 표에는 {app:coqui-tts}도 실려 있습니다.',
       '**특정 기기나 환경에 맞춘 엔진:** 범위를 좁힌 안내 글 [Mac용 최고의 로컬 TTS 엔진](/power-local-llm/best-local-tts-mac), [NVIDIA 그래픽카드용](/power-local-llm/best-local-tts-nvidia-gpu), [Raspberry Pi용](/power-local-llm/best-local-tts-raspberry-pi), [Ollama용](/power-local-llm/best-tts-for-ollama)이 해당 하드웨어에 맞는 엔진을 비교합니다.',
       '**반대 방향, 음성에서 텍스트로:** [오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**Mac에서 선택한 텍스트 읽어 주기와 받아쓰기:** {app:vocaldi}.',
       '**범위를 좁힌 목록:** [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows)와 [오픈소스 앱](/power-local-llm/best-local-text-to-speech-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**MLX-Audio는 Apple silicon Mac에서 음성 모델을 실행하는 MIT 라이선스의 무료 Python 라이브러리입니다.** README에 따르면 텍스트 음성 변환, 음성 텍스트 변환, 음성 대 음성 변환을 다루고, pip로 설치하며, Kokoro와 Qwen3-TTS 같은 모델을 포함하고, 로컬 서버를 통해 OpenAI 호환 REST API를 제공합니다.',
       skip: 'Windows, Linux, Intel Mac을 쓰거나 바로 쓸 수 있는 앱을 원한다면 건너뛰십시오. Apple silicon Mac과 Python이 필요하고, 일부 오디오 형식에는 ffmpeg도 필요합니다.',
     },
+    {
+      slug: 'vocaldi',
+      role: '선택한 텍스트를 읽어 주는 Mac 단축키',
+      bestFor: 'Mac 읽어 주기와 받아쓰기',
+      why: '**Vocaldi는 [공식 사이트](https://vocaldi.com)에 따르면 선택한 텍스트나 클립보드를 Mac의 Kokoro 모델로 읽어 주는 메뉴 막대 앱입니다.** 두 번째 단축키로 받아쓰기를 하며, 무료 체험 후 라이선스를 한 번 구입합니다.',
+      skip: '무료 또는 오픈소스 앱이나 오디오 파일 출력을 원한다면 적합하지 않습니다. 이 목록을 위해 읽은 페이지에는 파일 출력 설명이 없습니다. macOS 14 이상의 Apple silicon Mac용 유료 베타이며, 라이선스는 1.x 업데이트만 포함합니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '한 줄을 읽으면 앱 하나를 파악할 수 있고, 한 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

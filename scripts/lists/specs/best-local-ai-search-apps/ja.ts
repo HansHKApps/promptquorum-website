@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI検索アプリおすすめ8選：ファイル・ノート・Webを検索',
-  seoTitle: 'ローカルAI検索アプリおすすめ8選｜ファイル・ノート・Web',
-  metaDescription: 'ファイル、ノート、Webを検索できるローカルAI検索アプリ8選。GNO、Omni、PixaFind、QMD、Smart Connections、Vaneなど。対応OS、価格、ライセンスを比較。',
-  twitterDescription: 'どのローカルAI検索アプリを選ぶべきか。ファイル、ノート、スマートフォン、Webを検索できる8つのアプリを、アプリ記録の価格・対応OS・ライセンスとあわせて紹介します。',
-  intro: '自分のファイル、ノート、文書をローカルAIで検索する方法や、出典付きの回答をWebから得る方法は、次の8つのアプリでほぼカバーできます。{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:media-search}です。このリストは、お使いのパソコン、ノート、スマートフォンに合うものを選ぶためのものです。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「ローカル検索」タグの付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI検索アプリおすすめ9選：ファイル・ノート・Webを検索',
+  seoTitle: 'ローカルAI検索アプリおすすめ9選｜ファイル・ノート・Web',
+  metaDescription: 'ファイル、ノート、Webを検索できるローカルAI検索アプリ9選。GNO、Omni、PixaFind、QMD、Smart Connections、Vaneなど。対応OS、価格、ライセンスを比較。',
+  twitterDescription: 'どのローカルAI検索アプリを選ぶべきか。ファイル、ノート、スマートフォン、Webを検索できる9つのアプリを、アプリ記録の価格・対応OS・ライセンスとあわせて紹介します。',
+  intro: '自分のファイル、ノート、文書をローカルAIで検索する方法や、出典付きの回答をWebから得る方法は、次の9つのアプリでほぼカバーできます。{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:refto}、{app:media-search}です。このリストは、お使いのパソコン、ノート、スマートフォンに合うものを選ぶためのものです。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「ローカル検索」タグの付いた{N}個のアプリをすべて載せています。',
   audience: '自分のパソコン、スマートフォン、サーバーで動くアプリを使って、自分のファイル・ノート・文書を検索したい人、またはWebから出典付きの回答を得たい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI検索',
@@ -23,13 +23,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAI検索アプリ8本を、何を検索するかと動作場所で選び、価格・対応OS・ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'ローカルAI検索アプリ9本を、何を検索するかと動作場所で選び、価格・対応OS・ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: 'ローカルAI検索アプリは、ファイル、ノート、情報源の索引を作り、正確な単語だけでなく意味でも探し、出典を示した回答を返すものもあります。「ローカル」とは、アプリと索引が自分のパソコン、スマートフォン、サーバーで動き、自分でホストするモデルを使えるという意味です。ホスト型モデルやWeb検索を併用するアプリもあるので、「動作環境」の列を確認してください。',
     items: [
       '意味でファイルを探す：Macは{app:omni}、Windows・Mac・Linuxは{app:pixafind}、Androidは{app:media-search}。',
       'ターミナルから：ノート、コード、文書を出典付きの回答で探す{app:gno}、Markdownノートとコーディングエージェント向けの{app:qmd}。',
       'Obsidianの中では{app:smart-connections}。自分のサーバーから出典付きのWeb回答を得るなら{app:vane}。',
       'SlackやDriveなどの業務アプリを横断検索するチームには{app:onyx}。',
+      '保存した画像、PDF、Webページを1つのライブラリに（Mac、Windowsはベータ）：{app:refto}。',
       '少数の文書とチャットする用途は別の仕事で、「データとチャット」のページが扱っています。',
     ],
   },
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**自分でホストする出典付きのWeb回答：**{app:vane}。{app:morphic}は出典付きの回答を返す、自分でホストできる別のAI検索エンジンで、{app:searxng}は自分でホストできるメタ検索エンジンとして、VaneやMorphicがWeb検索に使えます。',
       '**ファイル、メール、チャットを1つの検索エージェントで：**{app:autorag}。[公式サイト](https://dazziapp.com/)によると、クエリと取得した抜粋は選んだモデル提供元に送られ、ローカルのOllamaエンドポイントも選べます。',
       '**SlackやDriveなどチームの業務アプリ：**{app:onyx}。**Androidスマートフォン：**{app:media-search}。',
+      '**保存した画像、PDF、Webページを1つのライブラリに：**{app:refto}。Macと、ベータ版のWindowsに対応する有料アプリです。',
       '**ライブラリ全体の検索ではなく、少数の文書とのチャット：**[ローカルAIでデータとチャット：アプリ比較](/power-local-llm/local-ai-chat-with-data-compared)を参照してください。**画面の履歴を検索する：**{app:screenpipe}と{app:screenmind}は画面の検索可能な履歴を残すもので、別の仕事です。',
       '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-search-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-search-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Media Searchは、写真、動画、音声、文書を意味で見つける無料のApache-2.0のAndroidアプリで、モデルはスマートフォン上で動きます。** [README](https://github.com/sohamw03/media-search)には、文書としてPDF、Word、Excel、テキスト、Markdownファイルが挙げられ、モデルの初回ダウンロード後はアプリがネットワークを使わないと書かれています。',
       skip: 'iPhoneを使う場合は、READMEがAndroidのみを挙げているため見送ってください。インストール方法としてGitHub ReleasesとObtainiumが挙げられ、アプリストアへの言及はなく、アプリはすべてのファイルへのアクセスを求めます。',
     },
+    {
+      slug: 'refto',
+      role: '保存したメディア、PDF、Webページを1つのライブラリに',
+      bestFor: 'MacかWindowsで保存した資料を探す',
+      why: '**Reftoは、画像、動画、音声、PDF、書類、Webページを1つのライブラリにまとめ、写っているものや語られている内容から探せる、有料・クローズドソースのアプリです。**[ダウンロードページ](https://refto.one/app/download)には、Appleシリコン搭載のmacOS 15以降と、ベータ版として64ビットのWindows 10（2004以降）または11が記載されています。[提供元のサイト](https://refto.one)によると、AIは標準でお使いのコンピュータ上で動き、ライブラリもそこに残ります。[ドキュメント](https://refto.one/app/docs/for-agents)には、標準ではオフになっている内蔵のローカルMCPサーバーが説明されています。[料金ページ](https://refto.one/app/pricing)には、コンピュータごとの15日間の無料体験のあと、アップデート込みの買い切りになると書かれています。',
+      skip: '無料またはオープンソースのアプリ、Linux、Intel搭載Macが必要な場合は避けてください。Windows版はベータで、音声の文字起こしがまだなく、Mac版の一部の機能もありません。提供元によるとWindows版インストーラーはまだコード署名されていないため、Windowsが警告を出すことがあります。ダウンロードには無料アカウントが必要です。[プライバシーポリシー](https://refto.one/privacy)には、オンにするまで無効な任意のCloud AI（ベータ）があり、オンにすると選んだアイテムの縮小コピーがクラウドサービスに送られると書かれています。機密性のあるファイルを索引に入れる前に、プライバシーポリシーをお読みください。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読むと1つのアプリがわかり、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取っています。',
   },
   how: {
@@ -147,10 +156,10 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ローカルAI検索アプリのおすすめはどれですか？', a: '何を検索するか、どのシステムを使うかで変わります。MacならOmni、WindowsならPixaFind、ターミナルならGNOかQMD、ObsidianならSmart Connections、出典付きのWeb回答ならVane、AndroidならMedia Searchです。' },
       { q: 'ローカルAI検索と、文書とのチャットはどう違いますか？', a: '検索アプリは多数のファイルの索引を作り、適切なファイルや箇所を見つけ、出典を示した回答を返すこともあります。文書チャットは、読み込んだ1つか少数の文書に質問する作りです。チャットは[「データとチャット」のページ](/power-local-llm/local-ai-chat-with-data-compared)、両方は[ナレッジ検索のガイド](/power-local-llm/local-llm-knowledge-retrieval-compared)で扱っています。' },
-      { q: '正確な単語だけでなく意味で検索できるアプリはどれですか？', a: 'Omni、PixaFind、GNO、QMD、Smart Connections、Media Searchは、ファイルの意味検索を備えると説明されており、{app:digup}は説明文からファイルを探します。GNOとQMDは単純なキーワード検索と、その併用にも対応します。PixaFindはPDF、Word、PowerPoint、Excel、EPUB、ソースコード、メール、画像を挙げています。日本語の文書やファイル名で試す前に、各レビューで読めるファイル形式を確認してください。DigUpのモデルは多くの言語に対応しますが、品質は言語ごとに同じではないとプロジェクトは述べています。' },
+      { q: '正確な単語だけでなく意味で検索できるアプリはどれですか？', a: 'Omni、PixaFind、GNO、QMD、Smart Connections、Media Searchは、ファイルの意味検索を備えると説明されており、{app:digup}は説明文からファイルを探します。GNOとQMDは単純なキーワード検索と、その併用にも対応します。PixaFindはPDF、Word、PowerPoint、Excel、EPUB、ソースコード、メール、画像を挙げています。日本語の文書やファイル名で試す前に、各レビューで読めるファイル形式を確認してください。DigUpのモデルは多くの言語に対応しますが、品質は言語ごとに同じではないとプロジェクトは述べています。提供元によると、Reftoは保存したファイルやWebページを、写っているものや語られている内容から探します。' },
       { q: '自分のファイルから出典付きの回答を得られますか？', a: 'GNOの[README](https://github.com/gmickel/gno)には、自分の文書からの引用付きの回答が挙げられています。{app:autorag}、{app:vow-ask-your-files}、{app:compunity}は、回答に出典を示すと各社のサイトで説明しており（[Dazzi](https://dazziapp.com/)、[Vow](https://vowapps.com/ask-your-files)、[Compunity](https://compunity.ai/)）、Vaneの[README](https://github.com/ItzCrazyKns/Vane)にはWeb回答の出典の引用が記載されています。回答を頼りにする前に、各レビューで出典がどう表示されるかを確認してください。' },
       { q: 'ローカルモデルでWebを検索できるアプリはどれですか？', a: 'Vaneの[README](https://github.com/ItzCrazyKns/Vane)は、Web検索がSearXNGで動くと書き、Ollama経由のローカルモデルとクラウドの提供元を挙げています。{app:morphic}の[README](https://github.com/miurla/morphic)は、検索の提供元にSearXNG、モデルの提供元にOllamaを挙げており、{app:searxng}は自分でホストできるメタ検索エンジンです。「動作環境」の列ではこの3つはいずれもハイブリッドなので、質問がパソコンの外に出ることがあります。' },
-      { q: 'コーディングエージェントやMCPと使えるアプリはどれですか？', a: 'GNOとQMDはMCPサーバーを備え、Omniはコマンドライン、MCP、ローカルAPIを備え、{app:xerj}と{app:autorag}もMCPに言及しています。アシスタントはファイルを1つずつ開く代わりに、索引を検索できます。アシスタントがホスト型の場合、索引を通じて読んだ内容はそのサービスに渡ります。' },
+      { q: 'コーディングエージェントやMCPと使えるアプリはどれですか？', a: 'GNOとQMDはMCPサーバーを備え、Omniはコマンドライン、MCP、ローカルAPIを備え、{app:xerj}と{app:autorag}もMCPに言及しています。アシスタントはファイルを1つずつ開く代わりに、索引を検索できます。アシスタントがホスト型の場合、索引を通じて読んだ内容はそのサービスに渡ります。Reftoのドキュメントには、標準ではオフの内蔵ローカルMCPサーバーが説明されています。' },
       { q: 'ローカルAI検索アプリにはどんなハードウェアが必要ですか？', a: '要件はアプリごとに異なります。OmniにはApple siliconのMacが必要で、Media SearchはAndroidスマートフォンで動き、PixaFindの[ページ](https://pixafind.com/)にはメモリとディスクの必要量が記載され、GPUは不要とされています。ダウンロードするモデルや索引の大きさも影響するため、大きなライブラリを索引化する前に開発元のページを確認してください。ホスト型モデルやWeb検索を使うと、作業の一部がパソコンの外に移ります。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ますか？', a: 'PromptQuorumは、執筆時点でこのページのアプリとアフィリエイト関係はなく、ここにあるリンクで手数料を得ることはありません。' },
     ],
@@ -160,7 +169,7 @@ export const copy: ListCopy = {
     items: [
       '各アプリの公式サイト、README、ストアの掲載内容（PromptQuorumの各レビューからリンクしています）。',
       '[PromptQuorumのローカルAIアプリ ディレクトリ](/directory)：このページが読み込んでいる記録です。',
-      '選定に使った開発元のページ：[GNO](https://github.com/gmickel/gno)、[Omni](https://hanxiao.io/omni)、[PixaFind](https://pixafind.com/)、[QMD](https://github.com/tobi/qmd)、[Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)、[Vane](https://github.com/ItzCrazyKns/Vane)、[Onyx](https://github.com/onyx-dot-app/onyx)、[Media Search](https://github.com/sohamw03/media-search)。',
+      '選定に使った開発元のページ：[GNO](https://github.com/gmickel/gno)、[Omni](https://hanxiao.io/omni)、[PixaFind](https://pixafind.com/)、[QMD](https://github.com/tobi/qmd)、[Smart Connections](https://github.com/brianpetro/obsidian-smart-connections)、[Vane](https://github.com/ItzCrazyKns/Vane)、[Onyx](https://github.com/onyx-dot-app/onyx)、[Media Search](https://github.com/sohamw03/media-search)。あわせて[Refto](https://refto.one)と[ダウンロードページ](https://refto.one/app/download)を参照しました。',
     ],
   },
   related: {

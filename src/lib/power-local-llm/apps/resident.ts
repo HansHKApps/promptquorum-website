@@ -58,6 +58,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for iPhone owners who want a free, open-source app that gives small local models tools such as web search, file editing and connectors; limited by Shortcuts automation needing iOS 27, the largest model needing a 12 GB phone, a store build older than the repository and speed, quality and privacy claims PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-26',
-  lastUpstreamUpdate: '2026-12-18', // PR #6 (feat: render svg and html visuals in chat, 21 files of app code) merged 2026-12-18; App Store v1.0 dated 2026-12-02, release v1.0 2026-12-04; read 2026-12-26
-  lastUpstreamUpdateSource: 'https://github.com/jflick58/resident/pull/6',
+  lastUpstreamUpdate: '2026-12-20', // latest commit on main 2026-12-20, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/jflick58/resident/commits/main',
 }

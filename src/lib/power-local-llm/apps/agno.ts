@@ -3,7 +3,7 @@
 // Facts read 2026-12-25 from docs.agno.com (SDK setup, Ollama, control plane), agno.com/pricing, the GitHub repository agno-agi/agno
 // (README, release v3.3.6 of 2026-12-23, security advisories), and os.agno.com/legal (privacy policy + terms). No hands-on test.
 // HQ: privacy policy and terms give Agno Inc., 169 Madison Ave, New York, NY 10016, United States. No impressum page found.
-// Last upstream update: 2026-12-23 (release v3.3.6) -> NOT stale.
+// Last upstream update: 2026-12-31 (release v3.3.7) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -45,11 +45,11 @@ export const app: ToolRecord = {
   reviewSlug: 'agno-review',
   hqCountry: 'US',
   hqCountrySource: 'https://os.agno.com/legal/privacy',
-  pqReview: { date: '2026-12-25', version: '3.3.6', versionSourceUrl: 'https://github.com/agno-agi/agno/releases/tag/v3.3.6' },
+  pqReview: { date: '2027-01-01', version: '3.3.7', versionSourceUrl: 'https://github.com/agno-agi/agno/releases/tag/v3.3.7' },
   // Comparison attributes from the official README, docs and pricing page, 2026-12-25.
   compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, mcp: true, toolCalling: true },
   verdict: 'For Python developers who want agents and a self-hosted runtime in one toolkit; a live control-plane connection is paid, telemetry is on by default and older versions had published security flaws.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/agno-agi/agno/releases/tag/v3.3.6',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/agno-agi/agno/releases/tag/v3.3.7',
 }

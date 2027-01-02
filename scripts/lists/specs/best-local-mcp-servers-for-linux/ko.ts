@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux용 MCP 서버 추천 8선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택',
-  seoTitle: 'Linux용 MCP 서버 추천 8선: 로컬 AI 도구',
-  metaDescription: '8개의 Linux용 MCP 서버를 소개합니다. Codanna, ToolHive, XERJ 등의 설치 방법, 실행 요건, 라이선스, 마지막 업데이트를 정리했습니다.',
-  twitterDescription: 'Linux에서는 어떤 MCP 서버를 골라야 할까요? 코드, 문서, 메모리, 컨테이너, 스킬용 도구 8개를 설치 방법, 실행 제약, 라이선스와 앱 기록의 정보와 함께 소개합니다.',
-  intro: '로컬 AI 도구가 Linux 장비에서 코드, 문서, 메모리, 스킬에 접근하게 하는 주된 방법은 {app:codanna}, {app:toolhive}, {app:xerj}, {app:code-graph-rag}, {app:engram}, {app:agentmemory}, {app:repomix}, {app:skillspector} 이렇게 8개 도구로 다룰 수 있습니다. 이 목록은 Linux용이므로 각 추천 항목을 개발자의 README나 문서와 대조해 Linux에서 어떻게 설치되고 무엇이 필요한지 확인했으며, 필요에 따른 일반적인 선택은 [모든 시스템용 목록](/power-local-llm/best-local-mcp-servers)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오고, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Linux 앱 전체 {N}개를 담았습니다.',
+  title: 'Linux용 MCP 서버 추천 9선: 터미널, Docker, 화면 없는 장비에서 쓰기 좋은 선택',
+  seoTitle: 'Linux용 MCP 서버 추천 9선: 로컬 AI 도구',
+  metaDescription: '9개의 Linux용 MCP 서버를 소개합니다. Codanna, ToolHive, XERJ 등의 설치 방법, 실행 요건, 라이선스, 마지막 업데이트를 정리했습니다.',
+  twitterDescription: 'Linux에서는 어떤 MCP 서버를 골라야 할까요? 코드, 문서, 메모리, 컨테이너, 스킬용 도구 9개를 설치 방법, 실행 제약, 라이선스와 앱 기록의 정보와 함께 소개합니다.',
+  intro: '로컬 AI 도구가 Linux 장비에서 코드, 문서, 메모리, 스킬에 접근하게 하는 주된 방법은 {app:wigolo}, {app:codanna}, {app:toolhive}, {app:xerj}, {app:code-graph-rag}, {app:engram}, {app:agentmemory}, {app:repomix}, {app:skillspector} 이렇게 9개 도구로 다룰 수 있습니다. 이 목록은 Linux용이므로 각 추천 항목을 개발자의 README나 문서와 대조해 Linux에서 어떻게 설치되고 무엇이 필요한지 확인했으며, 필요에 따른 일반적인 선택은 [모든 시스템용 목록](/power-local-llm/best-local-mcp-servers)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오고, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Linux 앱 전체 {N}개를 담았습니다.',
   audience: 'Linux에서 로컬 AI 앱이나 코딩 에이전트를 실행하며 코드, 문서, 메모리, 스킬에 연결하려는 사용자(데스크톱, 노트북, 화면 없는 장비 모두 포함)',
   readTime: '8분 읽기',
   primaryTerm: 'linux mcp 서버 추천',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'MCP 서버와 스킬 도구 8개를 Linux에서의 설치 방법, 실행 제약, 접근 범위로 골랐으며 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'MCP 서버와 스킬 도구 9개를 Linux에서의 설치 방법, 실행 제약, 접근 범위로 골랐으며 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓰게 하는 개방형 표준이며, MCP 서버는 이를 제공하는 프로그램입니다. Linux에서는 서버가 사용자 계정으로 실행되므로 읽을 수 있는 범위는 그 계정과 주변 컨테이너 여부에 달려 있습니다. 스킬은 코딩 에이전트가 불러오는 지침(때로는 코드 포함) 묶음입니다.',
     items: [
       '코드: 검색과 호출 그래프는 {app:codanna}, 편집 도구가 있는 코드 그래프는 {app:code-graph-rag}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '메모리: 바이너리 하나인 {app:engram}, Docker와 Flatpak 안내가 있는 데몬 {app:agentmemory}.',
       '컨테이너와 스킬: {app:toolhive}는 서버를 컨테이너에서 실행하고, {app:skillspector}는 스킬을 설치하기 전에 검사합니다.',
       '모든 서버는 부여한 권한으로 실행되므로 연결하기 전에 무엇에 접근할 수 있는지 읽으십시오.',
+      'API 키 없는 웹 검색: {app:wigolo}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Flatpak이나 Snap 클라이언트:** {app:agentmemory}는 호스트의 localhost에 닿지 못하는 샌드박스 클라이언트를 위한 프록시 설정을 문서화합니다.',
       '**X11이나 Wayland의 화면 기록:** [ScreenMind 리뷰](/power-local-llm/screenmind-review)는 README가 둘 다 언급하는 앱을 다루며, Linux 단축키에는 root 권한이나 input 그룹이 필요하다고 밝힙니다.',
       '**다른 시스템이나 조건:** [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [오프라인](/power-local-llm/best-local-mcp-servers-offline) 목록. Linux 앱 전반은 [Linux용 로컬 AI 앱 추천](/power-local-llm/best-local-ai-apps-for-linux)을 참고하십시오.',
+      '**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -103,15 +105,22 @@ export const copy: ListCopy = {
       why: '**SkillSpector는 에이전트 스킬을 설치하기 전에 위험한 지침과 코드를 검사하는 NVIDIA의 무료 Apache-2.0 명령줄 스캐너입니다.** [README](https://github.com/NVIDIA/SkillSpector#readme)에 따르면 `uv tool install`로 설치하거나 스킬 폴더를 읽기 전용으로 마운트해 Docker에서 실행하고, `skillspector mcp`로 MCP 서버로 동작하며, npm 의존성의 선택적 격리 검사를 위해 Linux x86-64와 AArch64를 명시합니다.',
       skip: '보장을 기대한다면 피하십시오. README는 이를 샌드박스가 아니라 심층 방어라고 부릅니다. README에 따르면 HTTP 전송은 인증 없이 제공되고 루프백에만 바인딩되며, 기본 검사는 대상 파일의 내용을 모델 엔드포인트에 전달합니다. `--no-llm`은 정적 검사로 제한하고, Ollama 제공자를 쓰면 모델 단계를 내 장비에서 실행할 수 있습니다.',
     },
+    {
+      slug: 'wigolo',
+      role: 'API 키 없이 쓰는 에이전트용 웹 검색·가져오기',
+      bestFor: 'AI 에이전트를 위한 실시간 웹 검색',
+      why: '**Wigolo는 API 키 없이 AI 에이전트에 내 컴퓨터에서의 웹 검색, 페이지 가져오기, 크롤링을 제공하는 AGPL-3.0 무료 MCP 서버입니다.** [README](https://github.com/KnockOutEZ/wigolo#readme)에 따르면 검색 순위 지정, 임베딩, 캐시는 내 컴퓨터에 남고, Ollama를 통한 로컬 모델은 선택 사항이며, Node.js 22 이상에서 `npx wigolo init`으로 설치합니다.',
+      skip: '오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.',
+    },
   ],
   table: {
-    title: '추천 도구 8개 비교',
+    title: '추천 도구 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: 'Linux에서 고르는 방법',
     items: [
-      '**시스템이 이미 지원하는 설치 방법을 고르십시오.** 추천 도구는 스크립트나 바이너리(Codanna, XERJ, Engram), 컨테이너 런타임(ToolHive), Python 도구(Code-Graph-RAG, SkillSpector), Node.js(AgentMemory, Repomix)를 쓰므로 이미 설치된 것에 맞추십시오.',
+      '**시스템이 이미 지원하는 설치 방법을 고르십시오.** 추천 도구는 스크립트나 바이너리(Codanna, XERJ, Engram), 컨테이너 런타임(ToolHive), Python 도구(Code-Graph-RAG, SkillSpector), Node.js(AgentMemory, Repomix, Wigolo)를 쓰므로 이미 설치된 것에 맞추십시오.',
       '**설치 전에 CPU 아키텍처와 런타임 버전을 확인하십시오.** 개발자가 제약을 밝혀 두었습니다. Codanna의 Cargo 방식은 glibc 2.38 이상, Code-Graph-RAG는 Python 3.12 이상이 필요하고, ToolHive 데스크톱 앱은 x86_64를 명시하며 명령줄에는 arm64 tarball도 있습니다.',
       '**서버가 어디서 수신 대기하는지 정하십시오.** MCP 보안 가이드는 로컬 서버에 시작한 클라이언트로 접근을 제한하는 stdio 전송을, HTTP 모드에는 인증 토큰을 권장합니다. XERJ, AgentMemory, SkillSpector는 루프백 바인딩을 설명하므로 그대로 두십시오.',
       '**각 서버에 작동하는 가장 좁은 권한만 주십시오.** 같은 가이드는 로컬 서버가 클라이언트의 권한으로 실행된다고 설명하며, 예를 들어 컨테이너로 파일, 네트워크, 시스템 접근을 제한하라고 권합니다. 저장소 하나나 폴더 하나로 시작하고, 데이터를 바꾸는 작업에는 승인 확인을 켜 두십시오.',

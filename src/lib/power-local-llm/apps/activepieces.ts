@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://www.activepieces.com/terms',
   mcpSupport: true,
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, mcp: true },
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/activepieces/activepieces/commits/main',
   pqReview: { date: '2026-12-23', version: '0.95.0', versionSourceUrl: 'https://github.com/activepieces/activepieces/releases/tag/0.95.0' },
   tagline: {

@@ -4,11 +4,14 @@ import fs from 'node:fs'
 import path from 'node:path'
 const data = JSON.parse(fs.readFileSync('src/data/page-videos.json', 'utf8'))
 const CLUSTERS = ['local-llms', 'power-local-llm', 'smart-home', 'prompt-bites']
+// Article files keep their old year name after a URL rename; entries here are keyed by URL slug.
+const articleFile = (slug) =>
+  CLUSTERS.flatMap((c) => [slug, `${slug}-2026`, `${slug}-2027`].map((n) => `src/lib/${c}/articles/${n}.ts`)).find((f) => fs.existsSync(f))
 const errors = []
 const seen = new Map()
 for (const [slug, v] of Object.entries(data)) {
   if (slug.startsWith('_')) continue
-  const file = CLUSTERS.map((c) => `src/lib/${c}/articles/${slug}.ts`).find((f) => fs.existsSync(f))
+  const file = articleFile(slug)
   if (!file) { errors.push(`${slug}: no article file in ${CLUSTERS.join('/')}`); continue }
   for (const slot of ['twoMin', 'full']) {
     const e = v[slot]
@@ -50,7 +53,7 @@ for (const [slug, v] of Object.entries(data)) {
 const localeData = JSON.parse(fs.readFileSync('src/data/locale-videos.json', 'utf8'))
 for (const [key, langs] of Object.entries(localeData)) {
   if (key.startsWith('_')) continue
-  if (!['academy', 'directory'].includes(key) && !CLUSTERS.some((c) => fs.existsSync(`src/lib/${c}/articles/${key}.ts`))) errors.push(`locale-videos ${key}: no article file`)
+  if (!['academy', 'directory'].includes(key) && !articleFile(key)) errors.push(`locale-videos ${key}: no article file`)
   for (const [lang, list] of Object.entries(langs)) for (const e of list) {
     const tag = `locale-videos ${key}.${lang}.${e.id}`
     if (!/^[A-Za-z0-9_-]{11}$/.test(e.id || '')) errors.push(`${tag}: malformed id`)

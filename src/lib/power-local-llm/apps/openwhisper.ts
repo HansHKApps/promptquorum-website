@@ -47,9 +47,9 @@ export const app: ToolRecord = {
   mcpSupport: true, // README and docs: local Agent API and MCP connector (off by default)
   compare: { realtime: true, speakerLabels: true, cpuUsable: true },
   reviewSlug: 'openwhisper-review',
-  pqReview: { date: '2026-12-25', version: '2.9.24', versionSourceUrl: 'https://github.com/Knuckles92/OpenWhisper/releases' },
+  pqReview: { date: '2027-01-01', version: '2.9.27', versionSourceUrl: 'https://github.com/Knuckles92/OpenWhisper/releases' },
   verdict: 'Best for people who want free open-source dictation and meeting capture on Windows, macOS or Linux and will check which features send text or audio out; limited by an unsigned Windows installer, a macOS build the site labels Preview, and speed and accuracy PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/Knuckles92/OpenWhisper/releases',
 }

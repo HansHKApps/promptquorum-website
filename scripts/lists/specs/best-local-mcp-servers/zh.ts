@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 的最佳 MCP 服务器与技能：8款适合文件、邮件、代码和浏览器的推荐',
-  seoTitle: '本地 AI 最佳 MCP 服务器与技能：8款推荐',
-  metaDescription: '为本地 AI 精选8款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。',
-  twitterDescription: '本地 AI 该选哪些 MCP 服务器和技能？8款工具覆盖笔记、Mac 邮件、代码、记忆、浏览器和技能检查，并列出价格、平台和许可证。',
-  intro: '要让本地 AI 应用访问你的笔记、Mac 数据、代码、浏览器和记忆，并检查它加载的技能，下面8款工具基本涵盖了主要方式：{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc} 和 {app:skillspector}。这份清单会根据你的 AI 工具需要访问什么，告诉你该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了所有带“MCP 服务器与技能”标签的 {N} 款应用。',
+  title: '本地 AI 的最佳 MCP 服务器与技能：11款适合文件、邮件、代码和浏览器的推荐',
+  seoTitle: '本地 AI 最佳 MCP 服务器与技能：11款推荐',
+  metaDescription: '为本地 AI 精选11款 MCP 服务器与技能工具：ToolHive、QMD、LocalMCP、Basic Memory、Codanna 等。对比可访问的内容、平台和许可证。',
+  twitterDescription: '本地 AI 该选哪些 MCP 服务器和技能？11款工具覆盖笔记、Mac 邮件、代码、记忆、浏览器和技能检查，并列出价格、平台和许可证。',
+  intro: '要让本地 AI 应用访问你的笔记、Mac 数据、代码、浏览器和记忆，并检查它加载的技能，下面11款工具基本涵盖了主要方式：{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc} 和 {app:skillspector}。这份清单会根据你的 AI 工具需要访问什么，告诉你该选哪一款。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了所有带“MCP 服务器与技能”标签的 {N} 款应用。',
   audience: '使用本地 AI 应用或编程智能体，想让它访问文件、笔记、Mac 数据、代码、浏览器或记忆，并想检查其所加载技能的人',
-  readTime: '阅读约9分钟',
+  readTime: '阅读约10分钟',
   primaryTerm: '本地 AI MCP 服务器推荐',
   targetKeywords: ['mcp 服务器推荐', '本地 mcp 服务器', '本地 ai mcp', 'ollama mcp 配置', 'claude code mcp 服务器', 'agent skills 安全', 'mcp 服务器列表'],
   leadAnswerBlock: '**按本地 AI 工具需要访问的内容来选：笔记和文档选 QMD，Mac 邮件和日历选 LocalMCP，代码选 Codanna，跨会话记忆选 Basic Memory，已登录的浏览器选 Browser MCP。第三方服务器用 ToolHive 放进容器运行，技能则先用 SkillSpector 扫描再安装，但扫描并不等于沙盒。**',
@@ -15,6 +15,8 @@ export const copy: ListCopy = {
     question: '本地 AI 该选哪些 MCP 服务器？',
     answer: '不存在唯一最好的服务器，因为每一款能访问的内容不同。先选与你的 AI 工具要读取或操作的内容相符的那一款，只给它够用的最小权限，需要时再加第二款。ToolHive 和 SkillSpector 不是数据源，它们帮你更谨慎地运行服务器和技能。',
     bullets: [
+      '磁盘空间与系统状况：Caretaky（Mac 应用免费，连接 AI 需 Pro；Windows 测试版免费）。',
+      '模型加载前释放浏览器内存：Tabroost（卸载免费，Windows 辅助程序）。',
       '笔记和文档：QMD（免费，MIT）。Mac 邮件、日历和备忘录：LocalMCP（付费，一次性购买）。',
       '代码：Codanna（免费，Apache-2.0）。跨会话记忆：Basic Memory（免费增值，AGPL-3.0）。',
       '已登录的浏览器：Browser MCP（免费，Apache-2.0）。',
@@ -23,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8款 MCP 服务器与技能工具按“能让本地 AI 应用访问什么”来挑选，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '11款 MCP 服务器与技能工具按“能让本地 AI 应用访问什么”来挑选，价格、平台和许可证均读取自各应用的目录记录。',
     plain: 'MCP（Model Context Protocol）是让 AI 应用使用外部工具和数据的开放标准，MCP 服务器就是提供这些工具和数据的程序。技能是编程智能体加载的一组指令（有时还带代码）。两者都以你授予的权限运行，所以比名称更重要的是它们能访问什么。',
     items: [
       '数据：笔记和文档用 {app:qmd}，Mac 邮件和日历用 {app:localmcp}，跨会话记忆用 {app:basic-memory}。',
@@ -31,12 +33,15 @@ export const copy: ListCopy = {
       '技能：{app:ecc} 为编程智能体安装一套工具，{app:skillspector} 在安装前扫描技能。',
       '运行服务器：{app:toolhive} 把每个服务器放进各自的容器。',
       '每个服务器都以你授予的权限运行，连接前请先看清它能访问什么。',
+      '无需 API 密钥的网页搜索：{app:wigolo}。',
     ],
   },
   which: {
     title: '按需求选择服务器',
     text: '**先按 AI 工具需要访问的内容选，再按服务器的运行位置选。** 每一行给出建议最先试用的工具。',
     items: [
+      '**磁盘已满或电脑变慢：**{app:caretaky}。',
+      '**模型需要被浏览器占用的内存（Windows）：** {app:tabroost}。',
       '**你的笔记和文档：**{app:qmd}。**Mac 的邮件、日历、通讯录和备忘录：**{app:localmcp}。',
       '**一个代码库：**{app:codanna}。**跨会话保留的记忆：**{app:basic-memory}。',
       '**已登录的浏览器：**{app:browser-mcp}；需要按网站授权并留审计日志，可改用 {app:tabpilot}。',
@@ -44,6 +49,7 @@ export const copy: ListCopy = {
       '**服务器放进独立容器：**{app:toolhive}。**多个服务器共用一个入口：**{app:mcphub} 或 {app:agentgateway}。',
       '**给本地模型联网搜索：**见 [web-search-mcp 的评测](/power-local-llm/web-search-mcp-review)；其 [GitHub 仓库](https://github.com/mrkrsl/web-search-mcp)显示最近一次提交在2025年8月，依赖前请先确认项目现状。',
       '**更细分的清单：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[离线使用](/power-local-llm/best-local-mcp-servers-offline)和 [Linux](/power-local-llm/best-local-mcp-servers-for-linux) 各有一份单独的清单，附有各自的推荐。',
+      '**为智能体提供实时网页搜索与页面抓取：**{app:wigolo}。',
     ],
   },
   picks: [
@@ -103,9 +109,30 @@ export const copy: ListCopy = {
       why: '**SkillSpector 是 NVIDIA 提供的免费 Apache-2.0 命令行扫描器，在你安装前检查智能体技能中是否有危险的指令和代码。** 它接受 Git 仓库、ZIP 文件、文件夹和单个文件，并给出风险评分。可通过 Python 或 Docker 在 Mac、Windows 和 Linux 上运行，也可作为 MCP 服务器运行，让智能体在安装前先扫描。',
       skip: '期待获得保证的人不要选它：它不是沙盒，不会运行该技能，SAFE 的结果也不代表安全。据 [README](https://github.com/NVIDIA/SkillSpector#readme)，默认扫描会把符合条件的文件内容发送到模型端点，因此只做静态检查请用 `--no-llm` 选项，或把提供方设为 Ollama，让分析留在你的机器上。',
     },
+    {
+      slug: 'caretaky',
+      role: '用本地模型检查磁盘和系统状况',
+      bestFor: '找出什么占满磁盘',
+      why: '**Caretaky 是内置 MCP 服务器的 Mac 与 Windows 清理工具，AI 客户端可以询问磁盘被什么占满。** 据[开发者的 LM Studio 指南](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)，模型在本机运行时不会上传文件信息；模型需支持工具调用，上下文长度不低于 16,384。',
+      skip: '使用 Linux 或需要开源代码的话可以跳过。Mac 上的 AI 连接需要 Pro，Windows 版是未签名的免费测试版，开启“Let AI apps clean”后 AI 能删除文件。',
+    },
+    {
+      slug: 'tabroost',
+      role: '模型加载前收回浏览器内存',
+      bestFor: '在 Windows 上释放内存',
+      why: '**Tabroost 是标签页休眠工具，其 Windows 辅助程序同时是 MCP 服务器，AI 客户端可在启动模型或渲染前申请可用内存。** [开发者的 AI 工具页面](https://ohteq.com/tabroost/ai-tools/)列出五个工具和一行 Claude Code 配置；卸载的标签页点击即恢复。',
+      skip: '如果缺的是显存或你不用 Windows，可以跳过：Tabroost 不释放显存，辅助程序仅限 Windows，压缩已加载标签页需付费，源代码未公开。',
+    },
+    {
+      slug: 'wigolo',
+      role: '无需 API 密钥的智能体网页搜索与抓取',
+      bestFor: '为 AI 智能体提供实时网页搜索',
+      why: '**Wigolo 是一款免费的 AGPL-3.0 MCP 服务器，无需 API 密钥，即可让 AI 智能体从你自己的电脑进行网页搜索、抓取和爬取。**据其 [README](https://github.com/KnockOutEZ/wigolo#readme) 介绍，结果排序、嵌入和缓存保留在你的电脑上，经 Ollama 使用本地模型是可选项，在 Node.js 22 或更高版本上用 `npx wigolo init` 安装。',
+      skip: '如果需要离线工作，可以跳过：你的查询会发送给公共搜索引擎和目标网站。项目自称为由一名开发者维护的公开测试版，并请企业和商业用户购买商业许可证或赞助项目。',
+    },
   ],
   table: {
-    title: '8款推荐对比',
+    title: '11款推荐对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -150,7 +177,7 @@ export const copy: ListCopy = {
       { q: '技能和 MCP 服务器有什么区别？', a: '技能是 Claude Code 或 Codex 等编程智能体为遵循某个流程而加载的一组指令（有时还带代码）。MCP 服务器则提供智能体去调用的工具和数据。两者都以你授予的权限运行，所以 SkillSpector 负责扫描技能，ToolHive 负责隔离服务器。' },
       { q: '安装 MCP 服务器安全吗？', a: '并非自动安全。本地 MCP 服务器以你账户的权限运行，有缺陷或恶意的服务器可能读取文件或执行命令。MCP 官方安全指南建议限制访问，并在执行命令前取得同意；请从开发者自己的页面安装，先看清服务器能访问什么，并只给它够用的最小权限。' },
       { q: 'MCP 服务器会把我的数据发到别处吗？', a: '本地服务器在你的电脑上运行，但你连接的 AI 客户端会收到服务器返回的内容，并可能转交给托管模型。“运行方式”一列显示本地或混合，混合应用的部分功能可能使用云服务。' },
-      { q: '哪个 MCP 服务器能给本地模型提供联网搜索？', a: '目录中为此收录了 web-search-mcp：其 [README](https://github.com/mrkrsl/web-search-mcp#readme) 将它描述为本地托管的 MCP 服务器，为本地模型提供网页搜索和页面内容提取，并称它是用 LM Studio 和 LibreChat 开发和测试的。其仓库显示最近一次提交在2025年8月，请阅读它的[评测](/power-local-llm/web-search-mcp-review)，并在依赖前确认项目现状。Browser MCP 也可以在你已登录的浏览器里工作。' },
+      { q: '哪个 MCP 服务器能给本地模型提供联网搜索？', a: '目录中为此收录了 web-search-mcp：其 [README](https://github.com/mrkrsl/web-search-mcp#readme) 将它描述为本地托管的 MCP 服务器，为本地模型提供网页搜索和页面内容提取，并称它是用 LM Studio 和 LibreChat 开发和测试的。其仓库显示最近一次提交在2025年8月，请阅读它的[评测](/power-local-llm/web-search-mcp-review)，并在依赖前确认项目现状。Browser MCP 也可以在你已登录的浏览器里工作。推荐之一 Wigolo 据其 README 也可在无需 API 密钥的情况下提供网页搜索。' },
       { q: '哪些服务器能配合 Ollama 或 LM Studio 这样的本地模型？', a: '模型运行在你连接的客户端中，而不是服务器里，所以请选择同时支持 MCP 和你的本地模型的客户端。ToolHive 把 LM Studio 列在它可配置的客户端中，[Ollama 与 MCP 配置指南](/power-local-llm/local-ai-agents-with-mcp)介绍了适用于 Ollama 的客户端。SkillSpector 等部分服务器还能为自身的分析调用本地模型。' },
       { q: 'PromptQuorum 会从这些链接获利吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。' },
     ],

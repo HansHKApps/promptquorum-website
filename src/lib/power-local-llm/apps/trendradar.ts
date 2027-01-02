@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   // Comparison attributes: only values stated by the project; a missing key = not stated, never false.
   compare: { localLlm: true, webSearch: true, ollama: true, webUi: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-18', // commits "update TrendRadar to v6.13.0, MCP to v5.0.0"
+  lastUpstreamUpdate: '2026-12-26', // latest commits on master
   lastUpstreamUpdateSource: 'https://github.com/sansan0/TrendRadar/commits/master',
 }

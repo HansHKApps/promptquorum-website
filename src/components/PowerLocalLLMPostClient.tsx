@@ -66,8 +66,11 @@ import { getCalloutLabel } from '@/lib/calloutLabels'
 import { StarIcon } from '@/components/local-ai-directory/icons'
 import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
+import { AppLanguageFactsBox } from '@/components/local-ai-directory/AppLanguageFactsBox'
+import type { AppLanguageFacts } from '@/lib/power-local-llm/app-language-facts'
 import { DirectoryHero } from '@/components/local-ai-directory/DirectoryHero'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
+import { ReaderPromptLoader } from '@/components/reader-prompt/ReaderPromptLoader'
 import type { DirectoryFunnelData } from '@/lib/power-local-llm/directory-funnel'
 import { t as directoryT, type DirUi } from '@/components/local-ai-directory/directory-ui-client'
 
@@ -86,6 +89,8 @@ type ToolArticleEntry = { cluster: string; slug: string; title: string; url: str
 type ToolArticleIndex = Record<string, { articles: ToolArticleEntry[]; totalCount: number; capped: boolean }>
 
 interface Props {
+  /** Links to newer reviews in the same category (server-resolved, see lib/power-local-llm/inbound-links.ts). */
+  inboundLinks?: { heading: string; items: { href: string; label: string }[] }
   slug: string
   lang: Language
   articleData: Partial<Record<Language, LLMArticle>>
@@ -111,6 +116,8 @@ interface Props {
   founderReviewed?: { appName: string; date: string; dates?: string[] }
   /** Maintenance warning for stale apps this article covers (owner rule 2026-10-16); built server-side by getStaleBanner(). */
   staleBanner?: { label: string; body: string }
+  /** Languages and smallest LLM of the reviewed app; undefined when the tile has no data. */
+  appLanguageFacts?: AppLanguageFacts
   /**
    * Resolved server-side via directory-i18n.ts's `resolveAll(lang)` (see
    * page-helpers.tsx) — only used for the `founderReviewed` banner's two
@@ -125,6 +132,8 @@ interface Props {
    * section whose `component` is 'CategoryCompareTable'.
    */
   compareData?: CategoryCompareData
+  /** App pages: published user feedback and the feedback box (server-rendered, see app-feedback/FeedbackSection). */
+  feedbackSlot?: React.ReactNode
   /**
    * Set only on a tool's dedicated review: the category guide it belongs to plus a few
    * same-segment sibling reviews (page-helpers.tsx, via getCategoryLinksForReview).
@@ -1454,7 +1463,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
   )
 }
 
-function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, directoryFunnel, directoryLink }: Props) {
+function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, appLanguageFacts, compareData, categoryLinks, inboundLinks, directoryFunnel, directoryLink, feedbackSlot }: Props) {
   const devicePathname = usePathname() ?? ''
   const devicePlan = useMemo(() => {
     const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
@@ -1628,6 +1637,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           </div>
         )}
 
+        {appLanguageFacts && <AppLanguageFactsBox facts={appLanguageFacts} />}
+
         {/* Two-way link to this tool's category comparison guide + sibling reviews (English pages only:
             the block's copy is not translated yet). */}
         {categoryLinks && (
@@ -1755,6 +1766,7 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           </p>
         )}
         {directoryFunnel && <DirectoryPopupLoader popup={directoryFunnel.popup} dir={directoryFunnel.dir} />}
+        {directoryFunnel?.appSlug && <ReaderPromptLoader app={directoryFunnel.appSlug} lang={lang} dir={directoryFunnel.dir} />}
 
         {/* Quick Answer Block — AI-crawler-optimized featured snippet */}
         {article.quickAnswer && (
@@ -1956,8 +1968,22 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
               </>
             )
           })()}
+          {inboundLinks && (
+            <section className="mt-10" aria-labelledby="inbound-links-heading">
+              <h2 id="inbound-links-heading" className="text-xl font-bold text-text-primary mb-3">{inboundLinks.heading}</h2>
+              <ul className="grid gap-x-6 gap-y-1 sm:grid-cols-2">
+                {inboundLinks.items.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} prefetch={false} className="underline hover:text-primary">{item.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <MoreLinks lang={lang} />
         </article>
+
+        {feedbackSlot}
 
         {/* Internal next-step cards: keeps readers on-site after the last
             section. Data is per-locale in the article's `nextSteps` field

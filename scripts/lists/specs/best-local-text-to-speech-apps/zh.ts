@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地文字转语音应用：8款可朗读文本的应用推荐',
-  seoTitle: '最佳本地文字转语音应用推荐：8款电脑与手机朗读工具',
-  metaDescription: '8款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。',
-  twitterDescription: '该选哪款本地文字转语音应用？8款在你自己的电脑或手机上朗读文本的应用，按设备和用途挑选，附价格与许可证。',
-  intro: '8款应用覆盖了在自己设备上朗读文本的主要方式：{app:parrot}、{app:univocal}、{app:sandbook}、{app:localtext2voice}、{app:ebook2audiobook}、{app:tts-webui}、{app:piper-tts} 和 {app:mlx-audio}。这份清单告诉你，该为你的电脑或手机选哪一款，也看你需要的是朗读快捷键、书籍阅读器、音频文件，还是用于自己代码的语音引擎。价格、支持平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有标注为文字转语音的 {N} 款应用。',
+  title: '最佳本地文字转语音应用：9款可朗读文本的应用推荐',
+  seoTitle: '最佳本地文字转语音应用推荐：9款电脑与手机朗读工具',
+  metaDescription: '9款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。',
+  twitterDescription: '该选哪款本地文字转语音应用？9款在你自己的电脑或手机上朗读文本的应用，按设备和用途挑选，附价格与许可证。',
+  intro: '9款应用覆盖了在自己设备上朗读文本的主要方式：{app:vocaldi}、{app:parrot}、{app:univocal}、{app:sandbook}、{app:localtext2voice}、{app:ebook2audiobook}、{app:tts-webui}、{app:piper-tts} 和 {app:mlx-audio}。这份清单告诉你，该为你的电脑或手机选哪一款，也看你需要的是朗读快捷键、书籍阅读器、音频文件，还是用于自己代码的语音引擎。价格、支持平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有标注为文字转语音的 {N} 款应用。',
   audience: '想在自己的电脑或手机上听文本朗读，或把文档和电子书转成音频，又不想把文本发送给在线语音服务的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地文字转语音应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和用途挑选的8款文字转语音应用，价格、支持平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和用途挑选的9款文字转语音应用，价格、支持平台和许可证均读取自各应用的目录记录。',
     plain: '文字转语音（TTS）把书面文字变成语音音频。“本地”是指应用在你自己的电脑或手机上生成声音，而不是把文本发送给网络服务；不过有些应用会先下载一次语音模型，或提供可选的在线引擎，所以请查看“运行方式”一列。应用和语音模型是两回事，每个模型都有自己的许可证。',
     items: [
       '在桌面上朗读选中文本：{app:parrot}（免费）。在 Mac 上并带语音输入：{app:univocal}（付费，一次性付费）。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '把长文本转成音频文件：Windows 上用 {app:localtext2voice}，Windows、Mac 和 Linux 上的电子书用 {app:ebook2audiobook}。',
       '用于自己的代码，或在一个界面里用多个模型：{app:piper-tts}、{app:mlx-audio} 和 {app:tts-webui}。',
       'PromptQuorum 没有运行或测试这些应用，所以这份清单不涉及声音质量或速度。',
+      'Mac 朗读快捷键，一次付费：{app:vocaldi}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**用于自己脚本或服务器的语音引擎：**{app:piper-tts}（命令行、Python、HTTP）或 {app:mlx-audio}（Apple silicon 的 Mac，兼容 OpenAI 的服务器）；表格还列出了 {app:coqui-tts}。',
       '**针对某台机器或某种配置的引擎：**更具体的指南 [适用于 Mac 的最佳本地 TTS 引擎](/power-local-llm/best-local-tts-mac)、[适用于 NVIDIA 显卡](/power-local-llm/best-local-tts-nvidia-gpu)、[适用于树莓派](/power-local-llm/best-local-tts-raspberry-pi) 和 [适用于 Ollama](/power-local-llm/best-tts-for-ollama) 比较了针对该硬件的引擎。',
       '**相反的方向，语音转文字：**[最佳离线语音转文字应用](/power-local-llm/best-offline-speech-to-text-apps)。',
+      '**在 Mac 上朗读所选文本，并附带听写：** {app:vocaldi}。',
       '**更细分的列表：**[Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) 和[开源应用](/power-local-llm/best-local-text-to-speech-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**MLX-Audio 是一款免费的 MIT 许可证 Python 库，可在 Apple silicon 的 Mac 上运行语音模型。** 根据其 README，它涵盖文字转语音、语音转文字和语音到语音，可用 pip 安装，包含 Kokoro 和 Qwen3-TTS 等模型，并通过本地服务器提供兼容 OpenAI 的 REST API。',
       skip: '如果你使用 Windows、Linux 或 Intel Mac，或想要现成的应用，可以跳过：它需要 Apple silicon 的 Mac 和 Python，部分音频格式还需要 ffmpeg。',
     },
+    {
+      slug: 'vocaldi',
+      role: '朗读所选文本的 Mac 快捷键',
+      bestFor: 'Mac 朗读与听写',
+      why: '**据[官网](https://vocaldi.com)介绍，Vocaldi 是一款 Mac 菜单栏应用，用本机的 Kokoro 模型朗读所选文本或剪贴板内容。** 另一个快捷键用于听写；免费试用后一次性购买许可。',
+      skip: '如果你想要免费或开源应用，或需要导出音频文件，请跳过：为本清单阅读的页面未介绍文件导出。它是面向 Apple silicon、macOS 14 或更高版本 Mac 的付费测试版，许可仅涵盖 1.x 更新。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '横向读一行可了解一款应用，纵向读一列可比较某项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

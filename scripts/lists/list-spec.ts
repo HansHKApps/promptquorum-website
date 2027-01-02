@@ -37,6 +37,7 @@ export interface ListSpec {
   theme: string           // existing theme enum value (never translated)
   publishDate: string
   nextRefreshDue: string
+  hero?: boolean          // localized title pictures /images/<slug>-hero-<lang>.webp (render them before the build)
   parentSlug?: string     // URL slug of the parent list (sub-lists only)
   roundup: ListRoundupFilter // which reviewed apps fill the all-apps table: category tags, optional platform, include/exclude overrides
   guideSlug: string       // existing "...-compared" guide this list links to; the page is registered in the same hub list, right after it

@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows용 로컬 MCP 서버 추천 8선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기',
-  seoTitle: 'Windows용 MCP 서버 추천 8선: 로컬 AI 도구 정리',
-  metaDescription: 'Windows에서 쓸 MCP 서버 8가지를 소개합니다. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.',
-  twitterDescription: 'Windows에서는 어떤 MCP 서버를 고를까요? 데스크톱 제어, 메모리, 메모, 코드, 회의, 컨테이너를 위한 8가지 도구를 설치 방법, 서명 안내, 각 개발사가 밝힌 클라이언트별로 정리했습니다.',
-  intro: 'Windows의 AI 클라이언트를 Windows 앱, 메모리, 메모, 코드, 회의, 컨테이너에 연결하는 주요 방법을 다음 8가지 도구가 다룹니다. {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes}, {app:toolhive}입니다. 이 목록은 Windows 설치를 기준으로 하므로 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Windows 앱 {N}개를 모두 실었습니다.',
+  title: 'Windows용 로컬 MCP 서버 추천 11선: 데스크톱 제어·메모리·코드·컨테이너에 연결하기',
+  seoTitle: 'Windows용 MCP 서버 추천 11선: 로컬 AI 도구 정리',
+  metaDescription: 'Windows에서 쓸 MCP 서버 11가지. DeskDive, Cua, Engram, Basic Memory, Codanna 등을 설치 방법, 서명, 클라이언트, 라이선스별로 비교합니다.',
+  twitterDescription: 'Windows에서는 어떤 MCP 서버를 고를까요? 데스크톱 제어, 메모리, 메모, 코드, 회의, 컨테이너를 위한 11가지 도구를 설치 방법, 서명 안내, 각 개발사가 밝힌 클라이언트별로 정리했습니다.',
+  intro: 'Windows의 AI 클라이언트를 Windows 앱, 메모리, 메모, 코드, 회의, 컨테이너에 연결하는 주요 방법을 다음 11가지 도구가 다룹니다. {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:deskdive}, {app:cua}, {app:engram}, {app:basic-memory}, {app:codanna}, {app:repomix}, {app:minutes}, {app:toolhive}입니다. 이 목록은 Windows 설치를 기준으로 하므로 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 Windows 앱 {N}개를 모두 실었습니다.',
   audience: 'Windows에서 로컬 AI 앱이나 코딩 에이전트를 실행하며 데스크톱 앱, 메모리, 메모, 코드, 회의에 대한 접근 권한을 주고 싶은 사용자',
-  readTime: '9분 읽기',
+  readTime: '10분 읽기',
   primaryTerm: 'Windows MCP 서버 추천',
   targetKeywords: [
     'windows mcp 서버',
@@ -24,6 +24,8 @@ export const copy: ListCopy = {
     question: 'Windows에서는 어떤 MCP 서버를 골라야 합니까?',
     answer: 'AI 클라이언트가 무엇에 접근해야 하는지, 그리고 어떻게 설치하고 싶은지에 따라 달라집니다. DeskDive와 Cua는 에이전트가 Windows 앱을 조작하게 하고, Engram, Basic Memory, Codanna, Repomix는 메모리, 메모, 코드를 맡으며, Minutes는 회의를, ToolHive는 서버를 컨테이너에서 실행합니다.',
     bullets: [
+      '디스크 공간과 시스템 상태: Caretaky(Mac 앱 무료, AI 연결은 Pro. Windows 베타 무료).',
+      '모델 로드 전 브라우저 RAM 확보: Tabroost(탭 내리기 무료, Windows 도우미).',
       'Windows 앱 조작: DeskDive(무료, MIT 또는 Apache-2.0, PowerShell 스크립트 또는 zip), 또는 Cua Driver(프리미엄, MIT).',
       '코딩 에이전트의 메모리: Engram(무료, MIT, zip 또는 go install). Markdown 파일 메모: Basic Memory(프리미엄, AGPL-3.0, uv).',
       '코드: 검색과 호출 그래프는 Codanna(무료, Apache-2.0), 저장소를 파일 하나로 묶기는 Repomix(무료, MIT).',
@@ -33,7 +35,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Windows에 맞춰 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 8개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Windows에 맞춰 설치 방법, 각 개발사가 밝힌 서명과 보안 안내, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 11개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓸 수 있게 하는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. Windows에서는 이런 서버를 PowerShell 스크립트, 설치 프로그램, exe가 든 zip, uv, npm으로 설치할 수 있으며, Windows가 방화벽 규칙을 요청하거나 서명되지 않은 실행기를 차단할 수 있습니다. 서버는 사용자가 준 권한으로 실행되므로 이름보다 무엇에 접근할 수 있는지가 더 중요합니다.',
     items: [
       'Windows 앱: {app:deskdive}와 {app:cua}는 에이전트가 앱을 보고 조작하게 하고, {app:minutes}는 회의와 음성 메모를 기록합니다.',
@@ -41,18 +43,22 @@ export const copy: ListCopy = {
       '컨테이너: {app:toolhive}는 각 서버를 별도의 컨테이너에서 시작하며 컨테이너 환경이 필요합니다.',
       '먼저 설치 방법과 서명 안내를 확인하십시오. DeskDive와 Engram의 개발사는 Windows 빌드의 정식 서명이 아직 준비 중이라고 밝히고, Basic Memory는 Smart App Control과 관련된 사례를 설명합니다.',
       '모든 서버는 사용자가 준 권한으로 실행되므로, 연결하기 전에 무엇에 접근할 수 있는지 확인하십시오.',
+      'API 키 없는 웹 검색: {app:wigolo}.',
     ],
   },
   which: {
     title: 'Windows 상황별로 고르는 서버',
     text: '**설치 방법과 사용하는 AI 클라이언트를 확인한 뒤, 클라이언트가 무엇에 접근해야 하는지에 따라 고르십시오.** 이 페이지는 Windows만 다룹니다. 더 넓은 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에 있으며, 아래 각 줄은 가장 먼저 써 볼 도구를 알려 줍니다.',
     items: [
+      '**디스크가 가득 찼거나 컴퓨터가 느릴 때:** {app:caretaky}.',
+      '**브라우저가 차지한 RAM이 모델에 필요할 때(Windows):** {app:tabroost}.',
       '**에이전트가 Windows 앱을 보고 조작하게 하기:** {app:deskdive}(위험한 단계에서 확인을 요청합니다) 또는 {app:cua}(Win32와 UI Automation을 듭니다). 더 넓은 선택은 [컴퓨터 사용 에이전트 목록](/power-local-llm/best-local-computer-use-agents)을 보십시오.',
       '**내 브라우저 연결하기:** {app:browser-mcp}는 [사이트](https://browsermcp.io)에서 Chrome이나 Edge, Brave 같은 Chromium 기반 브라우저와 Node.js 20 이상을 들지만 운영체제는 밝히지 않습니다. {app:tabpilot}은 [페이지](https://buildverse.fun/tabpilot)에서 자동 설정이 Windows에서는 아직 준비되지 않았다고 밝힙니다. 의존하기 전에 둘 다 확인하십시오.',
       '**에이전트 세션을 넘어 이어지는 메모리:** {app:engram}(zip 또는 go install로 설치). **에이전트가 Markdown 파일로 읽고 쓰는 메모:** {app:basic-memory}(uv로 설치).',
       '**코드 검색과 호출 그래프:** {app:codanna}(README는 Windows 지원을 실험적이라고 합니다). **모델에 넘기려고 저장소를 파일 하나로 묶기:** {app:repomix}(npx 또는 npm으로 설치).',
       '**회의와 음성 메모를 Markdown 파일로:** {app:minutes}. **서버를 별도의 컨테이너에 두기:** {app:toolhive}(Docker Desktop, Podman Desktop 또는 Rancher Desktop이 필요합니다).',
       '**다른 시스템이나 조건:** [맥](/power-local-llm/best-local-mcp-servers-for-mac), [Linux](/power-local-llm/best-local-mcp-servers-for-linux), [인터넷 없이 쓰는 서버](/power-local-llm/best-local-mcp-servers-offline) 목록을 보십시오.',
+      '**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -112,15 +118,36 @@ export const copy: ListCopy = {
       why: '**ToolHive는 Stacklok이 만든 Apache-2.0 라이선스의 플랫폼으로, MCP 서버를 격리된 컨테이너에서 실행하고 데스크톱 앱이나 명령줄로 AI 클라이언트에 연결합니다.** [설치 안내](https://docs.stacklok.com/toolhive/guides-ui/install)는 Windows 10 또는 11(x64), 설치용 실행 파일, Docker Desktop, Podman Desktop, Rancher Desktop 같은 컨테이너 환경을 들고, 파일을 `%LOCALAPPDATA%\\ToolHive`와 `%APPDATA%\\ToolHive`에 둡니다. [클라이언트 호환 표](https://docs.stacklok.com/toolhive/reference/client-compatibility)는 대신 설정해 줄 수 있는 클라이언트로 Claude Code, Cursor, LM Studio를 듭니다.',
       skip: '컨테이너 환경을 설치하고 싶지 않거나 Claude Desktop을 쓴다면 맞지 않습니다. 클라이언트 호환 표에는 Claude Desktop이 자동 설정되지 않는다고 나와 있습니다. 설치 안내에 따르면 Windows가 방화벽 접근 허용을 요청할 수 있으며 허용하지 않으면 ToolHive가 MCP 서버를 실행할 수 없고, 오류와 성능 데이터는 기본값으로 Sentry에 전송됩니다.',
     },
+    {
+      slug: 'caretaky',
+      role: '로컬 모델로 디스크와 시스템 상태 점검',
+      bestFor: '디스크를 채우는 항목 찾기',
+      why: '**Caretaky는 자체 MCP 서버를 갖춘 Mac·Windows 클리너로, AI 클라이언트가 무엇이 디스크를 채우는지 물을 수 있습니다.** [개발사의 LM Studio 안내서](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)에 따르면 모델이 내 컴퓨터에서 실행되면 파일 정보는 전송되지 않습니다. 도구 호출 지원과 16,384 이상의 컨텍스트 길이가 필요합니다.',
+      skip: '서명된 소프트웨어만 설치한다면 맞지 않습니다. [Windows 버전](https://www.caretaky.com/windows)은 서명 인증서가 없는 무료 베타이며 소스 코드는 공개되지 않았습니다. “Let AI apps clean”을 켜면 AI가 삭제도 할 수 있으므로 처음에는 꺼 두십시오.',
+    },
+    {
+      slug: 'tabroost',
+      role: '모델 로드 전에 RAM 되찾기',
+      bestFor: 'Windows에서 RAM 확보',
+      why: '**Tabroost는 탭 절전 도구이며 Windows 도우미는 MCP 서버이기도 해서, AI 클라이언트가 모델이나 렌더링을 시작하기 전에 여유 RAM을 요청할 수 있습니다.** [개발사의 AI 도구 안내](https://ohteq.com/tabroost/ai-tools/)에 도구 다섯 가지와 Claude Code용 한 줄 설정이 있으며, 내린 탭은 클릭하면 돌아옵니다.',
+      skip: 'GPU 메모리가 부족하거나 Windows를 쓰지 않는다면 건너뛰세요. Tabroost는 GPU 메모리를 비우지 않고, 도우미는 Windows 전용이며, 로드된 탭 압축은 유료이고 소스 코드는 공개되지 않았습니다.',
+    },
+    {
+      slug: 'wigolo',
+      role: 'API 키 없이 쓰는 에이전트용 웹 검색·가져오기',
+      bestFor: 'AI 에이전트를 위한 실시간 웹 검색',
+      why: '**Wigolo는 API 키 없이 AI 에이전트에 내 컴퓨터에서의 웹 검색, 페이지 가져오기, 크롤링을 제공하는 AGPL-3.0 무료 MCP 서버입니다.** [README](https://github.com/KnockOutEZ/wigolo#readme)에 따르면 검색 순위 지정, 임베딩, 캐시는 내 컴퓨터에 남고, Ollama를 통한 로컬 모델은 선택 사항이며, Node.js 22 이상에서 `npx wigolo init`으로 설치합니다.',
+      skip: '오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.',
+    },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 11개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '설치 방법, 서명 안내, 클라이언트, 접근 범위로 고르기',
     items: [
-      '**먼저 설치 방법을 확인하십시오.** 이 페이지의 설치 경로는 PowerShell 스크립트(DeskDive, Cua, Codanna), 설치 프로그램(ToolHive, Minutes), exe가 든 zip(Engram, DeskDive), `uv tool install`(Basic Memory), npx 또는 npm(Repomix)입니다. npm과 npx 경로는 Node.js를 씁니다.',
+      '**먼저 설치 방법을 확인하십시오.** 이 페이지의 설치 경로는 PowerShell 스크립트(DeskDive, Cua, Codanna), 설치 프로그램(ToolHive, Minutes), exe가 든 zip(Engram, DeskDive), `uv tool install`(Basic Memory), npx 또는 npm(Repomix, Wigolo)입니다. npm과 npx 경로는 Node.js를 씁니다.',
       '**한 줄짜리 PowerShell 명령은 실행하기 전에 읽으십시오.** `irm https://… | iex` 같은 명령은 스크립트를 내려받아 곧바로 실행합니다. 먼저 스크립트를 열어 보거나, DeskDive와 Engram처럼 개발사가 제공하는 경우 릴리스 압축 파일과 체크섬을 쓰십시오.',
       '**서명과 보안 안내를 확인하십시오.** DeskDive는 Windows 빌드의 정식 서명이 준비 중이라고 밝히고, Engram은 바이너리가 서명되어 있지 않고 일부 백신 도구가 경고를 냈다고 밝히며, Basic Memory는 Smart App Control과 관련된 사례를 설명합니다. 보호 기능은 켠 채로 두고 관리자에게 문의하십시오.',
       '**서버보다 클라이언트를 먼저 고르십시오.** 개발사는 도구가 동작하는 클라이언트로 Claude Desktop, Claude Code, Cursor, Codex, VS Code, LM Studio 등을 밝힙니다. ToolHive의 표는 Claude Desktop을 자동 설정되지 않는다고 하고 Cua의 클라이언트 안내는 이를 언급하지 않으므로, 내 클라이언트가 개발사의 목록에 있는지 확인하십시오.',
@@ -166,7 +193,7 @@ export const copy: ListCopy = {
       },
       {
         q: '설치하려면 Node.js, Python, Go가 필요합니까?',
-        a: '전부 필요한 것은 아닙니다. DeskDive, Cua, Codanna는 PowerShell 스크립트를, Engram은 미리 빌드된 zip을, ToolHive와 Minutes는 Windows 다운로드를 제공합니다. Basic Memory는 uv를 통한 Python이 필요하고, Repomix는 npx 또는 npm을 쓰며, Engram에서 Go가 필요한 것은 `go install`일 때뿐입니다.',
+        a: '전부 필요한 것은 아닙니다. DeskDive, Cua, Codanna는 PowerShell 스크립트를, Engram은 미리 빌드된 zip을, ToolHive와 Minutes는 Windows 다운로드를 제공합니다. Basic Memory는 uv를 통한 Python이 필요하고, Repomix는 npx 또는 npm을 쓰며, Engram에서 Go가 필요한 것은 `go install`일 때뿐입니다. Wigolo의 `npx` 방식에는 Node.js 22 이상이 필요합니다.',
       },
       {
         q: '실행하려면 WSL이 필요합니까?',
@@ -178,7 +205,7 @@ export const copy: ListCopy = {
       },
       {
         q: '이 서버들은 ARM용 Windows에서 동작합니까?',
-        a: '경우에 따라 다릅니다. Engram은 arm64 zip을 제공하고, ToolHive, DeskDive, Minutes는 x64 빌드를 밝히며, 나머지 추천 항목에 대해 읽은 페이지는 칩을 언급하지 않습니다. 설치하기 전에 시스템 정보에서 프로세서를 확인하고 개발사 페이지를 보십시오.',
+        a: '경우에 따라 다릅니다. Engram은 arm64 zip을 제공하고, ToolHive, DeskDive, Minutes는 x64 빌드를 밝히며, 나머지 추천 항목에 대해 읽은 페이지는 칩을 언급하지 않습니다. 설치하기 전에 시스템 정보에서 프로세서를 확인하고 개발사 페이지를 보십시오. 예외는 Wigolo로, 이 앱의 [릴리스 페이지](https://github.com/KnockOutEZ/wigolo/releases)에는 Windows x64 파일이 있습니다.',
       },
       {
         q: 'MCP 서버가 내 데이터를 인터넷으로 보냅니까?',
@@ -204,7 +231,7 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.',
       '[로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 비교하는 가이드로, MCP 서버가 연결되는 대상을 다룹니다.',
-      '[로컬 AI용 MCP 서버·스킬 추천 8선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
+      '[로컬 AI용 MCP 서버·스킬 추천 11선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
       '[맥용 로컬 MCP 서버](/power-local-llm/best-local-mcp-servers-for-mac), [Linux용](/power-local-llm/best-local-mcp-servers-for-linux), [오프라인용](/power-local-llm/best-local-mcp-servers-offline): 다른 시스템과 인터넷 없이 쓰는 경우를 위한 자매 목록.',
       '[로컬 AI 에이전트](/power-local-llm/best-local-ai-agents), [로컬 컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [로컬 터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [로컬 AI 코드 어시스턴트](/power-local-llm/best-local-ai-code-assistants): 이 서버를 쓰는 도구의 인접 목록.',
       '[Ollama와 MCP 설정: 로컬 모델을 파일·데이터베이스·API에 연결하기](/power-local-llm/local-ai-agents-with-mcp): MCP로 로컬 모델을 연결하는 설정 가이드.',

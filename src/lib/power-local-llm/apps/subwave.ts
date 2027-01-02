@@ -9,6 +9,7 @@
 // HQ: NO flag. The privacy policy (updated 2026-10-30) and terms (updated 2026-06-19) name no operating company, address or governing country ("us at getsubwave.com"); the README and App Store show an individual maker
 //   (Perminder Singh Klair) without a country. Not clear -> hqCountry left unset, listed in the report.
 // Last upstream update: 2026-12-22 (server release v1.39.0 and last commit; desktop v0.17.1 and iOS/Android app releases the same week) -> NOT stale (3-month rule, 1 day).
+// Re-read 2027-01-01: server v1.41.0 and desktop app v0.20.0, both 2026-12-29 (GitHub releases, getsubwave.com/download) -> not stale; older dates above are history.
 // mcpSupport true: README "MCP server. External agents (Claude Desktop, Cursor, etc.) can request songs and drive the DJ" (mcp-subwave).
 // No compare block: category music-audio has no comparison segment.
 // Review states the maker's music-licensing disclaimer (README, terms): the software grants no rights to the music broadcast.
@@ -44,9 +45,9 @@ export const app: ToolRecord = {
   installEvidence: 'getsubwave.com/download checked 2026-12-23: desktop app v0.17.1 (macOS .dmg, Windows .exe/.zip, Linux .deb/.rpm/.AppImage/.tar.gz); "The app can install a whole station on this computer. On a Mac it brings everything it needs; on Linux it uses the computer\'s Docker". README: `curl -fsSL https://cli.getsubwave.com | sh` plus `subwave setup`, or docker compose, for a single Linux host; iOS and Android listener apps in the stores.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { desktopApp: true, mobileApp: true },
-  lastUpstreamUpdate: '2026-12-22',
-  lastUpstreamUpdateSource: 'https://github.com/perminder-klair/subwave/releases/tag/v1.39.0',
-  pqReview: { date: '2026-12-23', version: '1.39.0', versionSourceUrl: 'https://github.com/perminder-klair/subwave/releases/tag/v1.39.0' },
+  lastUpstreamUpdate: '2026-12-29',
+  lastUpstreamUpdateSource: 'https://github.com/perminder-klair/subwave/releases/tag/v1.41.0',
+  pqReview: { date: '2027-01-01', version: '1.41.0', versionSourceUrl: 'https://github.com/perminder-klair/subwave/releases/tag/v1.41.0' },
   tagline: {
     en: 'MIT-licensed personal internet radio: one shared stream from your own music library, with an AI DJ that picks tracks and talks between them, using the language model and voice you choose',
     de: 'Persönliches Internetradio unter MIT-Lizenz: ein gemeinsamer Stream aus der eigenen Musikbibliothek, mit einem KI-DJ, der Titel auswählt und dazwischen spricht, mit frei wählbarem Sprachmodell und Stimme',
@@ -59,5 +60,5 @@ export const app: ToolRecord = {
     ko: '내 음악 라이브러리에서 하나의 공유 스트림을 내보내는 MIT 라이선스 개인 인터넷 라디오. 곡을 고르고 곡 사이에 말하는 AI DJ는 언어 모델과 음성을 직접 고를 수 있음',
   },
   reviewSlug: 'subwave-review',
-  lastVerifiedDate: '2026-12-23',
+  lastVerifiedDate: '2027-01-01',
 }

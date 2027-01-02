@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-terminal-coding-agents-for-windows/ko'
 // Terminal agent = a program you run in a command line that reads a project, edits files and runs commands with a model. Editor plugins are a different list.
 // Picks chosen for Windows: native PowerShell vs WSL exactly as each maker states it, install route (winget, PowerShell script, npm) and the sandbox each maker describes; each verified on the maker's own page on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL',
-  seoTitle: 'Best Terminal Coding Agents for Windows: 8 Picks to Try',
-  metaDescription: 'Eight terminal coding agents for Windows with local models: native PowerShell or WSL as each maker states it, plus install route and licence.',
-  twitterDescription: 'Native Windows or WSL? Eight terminal coding agents for Windows, with each maker’s own statement on PowerShell, WSL and sandbox, plus price, platforms and licence.',
-  intro: 'Eight agents cover the main ways to run a coding agent from a command line on Windows with a model on your own machine: {app:codex-cli}, {app:mercury-cli}, {app:oh-my-pi}, {app:crush}, {app:github-copilot-cli-local}, {app:devo}, {app:gptme} and {app:codewhale}. This list is for Windows, so each pick states whether the maker describes a native install, WSL or both; for every device see the [terminal coding agents list](/power-local-llm/best-local-terminal-coding-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps in the category.',
+  title: 'Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL',
+  seoTitle: 'Best Terminal Coding Agents for Windows: 9 Picks to Try',
+  metaDescription: 'Nine terminal coding agents for Windows with local models: native PowerShell or WSL as each maker states it, plus install route and licence.',
+  twitterDescription: 'Native Windows or WSL? Nine terminal coding agents for Windows, with each maker’s own statement on PowerShell, WSL and sandbox, plus price, platforms and licence.',
+  intro: 'Nine agents cover the main ways to run a coding agent from a command line on Windows with a model on your own machine: {app:codex-cli}, {app:mercury-cli}, {app:oh-my-pi}, {app:crush}, {app:github-copilot-cli-local}, {app:devo}, {app:gptme} and {app:codewhale}. This list is for Windows, so each pick states whether the maker describes a native install, WSL or both; for every device see the [terminal coding agents list](/power-local-llm/best-local-terminal-coding-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps in the category. {app:fast-agent} is another pick, for MCP tools and a short route to llama.cpp.',
   audience: 'Windows users who want a command-line coding agent that can work with a model running on their own PC',
   readTime: '8 min read',
   primaryTerm: 'terminal coding agents for Windows',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight terminal coding agents for Windows are picked by native-or-WSL support, install route and sandbox, with platforms, price and licence read from each app’s directory record.',
+    one: 'Nine terminal coding agents for Windows are picked by native-or-WSL support, install route and sandbox, with platforms, price and licence read from each app’s directory record.',
     plain: 'A terminal coding agent is a program you run in PowerShell, Windows Terminal or another command-line app: it reads your project, edits files and runs commands for you, using an AI model. “Local” means the model runs on your own PC, for example through Ollama; most of these agents can also use hosted models, so check the Runs column.',
     items: [
       'Native Windows sandbox by default and WSL as the fallback: {app:codex-cli}. Native x64 and Arm64 builds: {app:mercury-cli}. One native binary with no WSL bridge: {app:oh-my-pi}.',
@@ -43,6 +43,7 @@ export const en: ListCopy = {
       'PowerShell installer plus Git for Windows: {app:devo}. Desktop app on Windows, command line in WSL or Docker: {app:gptme}.',
       'A terminal app from winget, with no OS sandbox on Windows yet: {app:codewhale}.',
       'Agents edit files and run commands: start in a project folder under version control and read each tool’s approval modes.',
+      'MCP tools and a one-command connection to llama.cpp: {app:fast-agent}.',
     ],
   },
   which: {
@@ -53,6 +54,7 @@ export const en: ListCopy = {
       '**PowerShell and WSL both listed by the maker:** {app:crush}. **A winget install with local models through Ollama:** {app:github-copilot-cli-local}.',
       '**A PowerShell installer plus Git for Windows:** {app:devo}. **A desktop app on Windows, the command line in WSL or Docker:** {app:gptme}.',
       '**A terminal app from winget:** {app:codewhale}, with no OS sandbox on Windows yet according to its README.',
+      '**MCP tools and a running llama.cpp server:** {app:fast-agent}.',
       '**Another computer, or open-source licences only:** the [Mac list](/power-local-llm/best-local-terminal-coding-agents-for-mac) and the [open-source list](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**Editor plugins or general-purpose agents on Windows:** the [code assistants list for Windows](/power-local-llm/best-local-ai-code-assistants-for-windows) and the [agents list for Windows](/power-local-llm/best-local-ai-agents-for-windows).',
     ],
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**Codewhale is an MIT-licensed Rust agent whose [README](https://github.com/codewhale-hq/Codewhale#readme) says to install its terminal app on Windows with winget, with prebuilt binaries for Windows x64 and arm64.** The README says the desktop app has no Windows download and that local runtimes work through Ollama, vLLM or SGLang.',
       skip: 'Skip it if you want commands to run inside an OS sandbox on Windows: the README says Windows has no OS sandbox yet, and that its Full Access mode skips prompts. It also says aggregate telemetry is on by default and can be switched off with a config setting.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'Apache-2.0 Agent With MCP and a llama.cpp Route',
+      bestFor: 'MCP tools, llama.cpp users',
+      why: '**fast-agent is a free, Apache-2.0 terminal agent written in Python, and its [command reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/go_command.md) describes a local shell through bash or PowerShell (`pwsh`).** According to its [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), `fast-agent local` connects to a running llama.cpp server without a config file.',
+      skip: 'Skip it on native Windows if you want its Code Mode: the [configuration reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) says that mode supports local POSIX systems only, not native Windows, where model defaults fall back to direct tools. You also need Python 3.12 or newer and uv.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -126,7 +135,7 @@ export const en: ListCopy = {
       '**Check prerequisites.** GitHub Copilot CLI lists PowerShell v6 or higher, Mercury CLI needs Git installed separately, and Devo asks for Git for Windows and a one-time sandbox setup prompt.',
       '**Choose an install route you can reverse.** The makers list winget, npm, PowerShell scripts and setup files; a winget install lets you update and remove the tool with winget itself.',
       '**Separate the agent from the model.** The agent is the program in your command line; the model does the thinking and runs through Ollama, llama.cpp, LM Studio or a hosted service, and if the agent runs in WSL while the model server runs in Windows, check how the two reach each other. PromptQuorum has not compared the models.',
-      '**Read the sandbox and approval modes.** Codex CLI documents a native Windows sandbox, Devo asks you to approve a sandbox setup, and Codewhale’s README says Windows has no OS sandbox yet; the others describe approval or permission modes, so read what each one controls.',
+      '**Read the sandbox and approval modes.** Codex CLI documents a native Windows sandbox, Devo asks you to approve a sandbox setup, and Codewhale’s README says Windows has no OS sandbox yet; the others describe approval or permission modes, so read what each one controls. fast-agent’s configuration reference instead says Code Mode sandbox file operations with local shell access run without tool permission prompts.',
       '**Look at the licence and the update date.** Licences range from MIT and Apache-2.0 to FSL-1.1-MIT, GitHub Copilot CLI is listed as proprietary, and an app with no update for more than three months carries a warning on its directory tile.',
     ],
   },
@@ -139,7 +148,7 @@ export const en: ListCopy = {
     content: [
       'Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record, and the table reads them from there. A licence named here covers the agent itself; the models you run with it carry their own licences.',
       'The picks follow each maker’s README, site or documentation, linked in the picks, including the native or WSL statements, install routes and sandbox behaviour they make. PromptQuorum did not run or benchmark these agents for this list, so it makes no claim about answer quality, speed or how well an agent works with a given model.',
-      'An app is only listed with its own PromptQuorum review. The eight picks were chosen from reviewed, non-archived apps with a dated update in the three months before this list was written; apps with no dated update are shown without a date, never as “no update”.',
+      'An app is only listed with its own PromptQuorum review. The nine picks were chosen from reviewed, non-archived apps with a dated update in the three months before this list was written; apps with no dated update are shown without a date, never as “no update”.',
     ],
   },
   mistakes: {
@@ -158,11 +167,11 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best terminal coding agent for Windows?', a: 'It depends on whether you want to work natively in PowerShell or inside WSL. Codex CLI documents a native Windows sandbox with WSL as a fallback, Mercury CLI and Oh My Pi list native builds, and gptme runs its command line in WSL or Docker. PromptQuorum has not benchmarked them, so there is no single winner.' },
       { q: 'Should I run a terminal coding agent natively or in WSL?', a: 'Follow the maker. OpenAI’s Codex documentation says to use the native Windows sandbox by default and to choose WSL for Linux-native tooling or an existing WSL2 workflow, Oh My Pi says it needs no WSL bridge, Crush lists PowerShell and WSL, and gptme’s getting-started page says command-line use on Windows runs in WSL or Docker.' },
-      { q: 'How do I install a terminal coding agent on Windows?', a: 'The makers list winget for Crush, GitHub Copilot CLI and Codewhale, PowerShell installer scripts for Codex CLI, Mercury CLI, Oh My Pi and Devo, npm for several of them, and a setup file for the gptme desktop app. Open the README linked in each pick for the exact command.' },
+      { q: 'How do I install a terminal coding agent on Windows?', a: 'The makers list winget for Crush, GitHub Copilot CLI and Codewhale, PowerShell installer scripts for Codex CLI, Mercury CLI, Oh My Pi and Devo, npm for several of them, and a setup file for the gptme desktop app. Open the README linked in each pick for the exact command. fast-agent installs with uv.' },
       { q: 'Can an agent in WSL use Ollama running on Windows?', a: 'Microsoft’s [WSL networking page](https://learn.microsoft.com/en-us/windows/wsl/networking) says that in the default NAT mode you reach a Windows app from Linux through the host’s IP address, and that on Windows 11 22H2 and higher you can turn on mirrored mode, after which both sides can use localhost. Check that page for the setup steps before you point an agent at the server.' },
-      { q: 'Is there a sandbox for agent commands on Windows?', a: 'It depends on the agent. OpenAI documents a native Windows sandbox for Codex, Devo asks you to approve a one-time sandbox setup, and Codewhale’s README says Windows has no OS sandbox yet. For the other picks the makers describe approval or permission modes, so read each one before you use it.' },
-      { q: 'Can I run a terminal coding agent with a local model on Windows?', a: 'Yes, according to the makers’ pages and Ollama’s Codex page each of the eight can be pointed at a local model: Codex CLI with its `--oss` flag, Mercury CLI with `/localsetup`, GitHub Copilot CLI with models served by Ollama, gptme with `-m local/<model>`. How large a model your PC can hold depends on its memory and graphics card, and PromptQuorum has not measured speed.' },
-      { q: 'Where are OpenCode and Aider?', a: 'Both have their own PromptQuorum reviews, OpenCode and [Aider](/power-local-llm/aider-review), and a row in the table with its last update date; the OpenCode review opens from its row. The eight picks are a selection, not a ranking of every agent in the category.' },
+      { q: 'Is there a sandbox for agent commands on Windows?', a: 'It depends on the agent. OpenAI documents a native Windows sandbox for Codex, Devo asks you to approve a one-time sandbox setup, and Codewhale’s README says Windows has no OS sandbox yet. For the other picks the makers describe approval or permission modes, so read each one before you use it. fast-agent’s configuration reference instead says Code Mode sandbox file operations with local shell access run without tool permission prompts.' },
+      { q: 'Can I run a terminal coding agent with a local model on Windows?', a: 'Yes, according to the makers’ pages and Ollama’s Codex page each of the nine can be pointed at a local model: Codex CLI with its `--oss` flag, Mercury CLI with `/localsetup`, GitHub Copilot CLI with models served by Ollama, gptme with `-m local/<model>`. How large a model your PC can hold depends on its memory and graphics card, and PromptQuorum has not measured speed.' },
+      { q: 'Where are OpenCode and Aider?', a: 'Both have their own PromptQuorum reviews, OpenCode and [Aider](/power-local-llm/aider-review), and a row in the table with its last update date; the OpenCode review opens from its row. The nine picks are a selection, not a ranking of every agent in the category.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],
   },
@@ -172,6 +181,7 @@ export const en: ListCopy = {
       'Each app’s official website, README or documentation, linked from its pick and from its PromptQuorum review.',
       'Primary pages cited in the picks: [Codex CLI README](https://github.com/openai/codex#readme), [OpenAI: Windows sandbox](https://learn.chatgpt.com/docs/windows/windows-sandbox), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [Oh My Pi README](https://github.com/can1357/oh-my-pi#readme), [Crush README](https://github.com/charmbracelet/crush#readme), [Crush usage metrics](https://next-docs.charm.land/crush/advanced/metrics.html), [GitHub Copilot CLI README](https://github.com/github/copilot-cli#readme), [GitHub: adding models to Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models), [Devo README](https://github.com/7df-lab/devo#readme), [gptme getting started](https://gptme.org/docs/getting-started.html), [gptme README](https://github.com/gptme/gptme#readme), [Codewhale README](https://github.com/codewhale-hq/Codewhale#readme), [Microsoft: WSL networking](https://learn.microsoft.com/en-us/windows/wsl/networking).',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
     ],
   },
   related: {

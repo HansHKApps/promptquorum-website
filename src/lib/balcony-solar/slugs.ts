@@ -9,7 +9,7 @@
 export const BALCONY_SOLAR_SLUG_TO_KEY: Record<string, string> = {
   // TIER 1 — Hub + core money pages (author + spot-check first)
   'what-is-balcony-solar':                       'what-is-balcony-solar',                       // BSOL-01
-  'best-balcony-solar-kits-2026':                 'best-balcony-solar-kits-2026',                 // BSOL-02
+  'best-balcony-solar-kits':                 'best-balcony-solar-kits-2026',                 // BSOL-02
   'best-balcony-solar-batteries':            'best-balcony-solar-batteries-2026',            // BSOL-03
   'best-balcony-solar-microinverters':            'best-balcony-solar-microinverters',            // BSOL-04
   'home-assistant-balcony-solar-no-cloud':        'home-assistant-balcony-solar-no-cloud',        // BSOL-05

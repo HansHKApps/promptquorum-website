@@ -1,10 +1,10 @@
 // Local AI App Directory — Aiursoft Ollama Gateway (layer: self-hosted gateway in front of Ollama)
 // Added 2026-12-25. No maker outreach — independent PromptQuorum entry; no founder badge.
-// Facts verified 2026-12-25 against: github.com/AiursoftWeb/OllamaGateway (README, LICENSE (MIT text + appended Aiursoft principles),
+// Facts verified 2026-12-25 against: github.com/AiursoftWeb/OllamaGateway (README, LICENSE (MIT; plain MIT text since 2026-12-29, re-read 2027-01-01),
 // install.sh, Dockerfile, ProgramExtends.cs, RequestLoggingMiddleware.cs, SettingsMap.cs, appsettings.json), ollama.aiursoft.com, aiursoft.com/privacy and /terms.
 // HQ: Aiursoft privacy policy and terms name AIURSOFT LIMITED (Hong Kong), Hong Kong law -> HK. No impressum page.
 // No GitHub releases or tags -> no pqReview.version.
-// Last upstream update: commit 2026-12-23 -> NOT stale.
+// Last upstream update: commit 2026-12-31 -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   platforms: ['linux', 'selfhosted'],
   worksWith: ['Ollama'],
   engine: 'external',
-  license: 'MIT', // LICENSE: MIT text followed by appended project principles; GitHub API reports NOASSERTION
+  license: 'MIT', // LICENSE: MIT (re-read 2027-01-01)
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
   stars: 11,
@@ -50,6 +50,6 @@ export const app: ToolRecord = {
   compare: { openaiApi: true, localModels: true, fallback: true }, // README: OpenAI dialects, Ollama backends, load balancing + tiered fallback
   verdict: 'Best for people who run one Ollama setup for several users and can manage a Linux container; change the seeded admin password, close self-registration and check the logs before exposing it; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // newest commit on master (no releases)
+  lastUpstreamUpdate: '2026-12-31', // newest commit on master (no releases)
   lastUpstreamUpdateSource: 'https://github.com/AiursoftWeb/OllamaGateway/commits/master',
 }

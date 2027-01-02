@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最适合本地 AI 的工作流构建器：8 款自动化推荐',
-  seoTitle: '本地 AI 工作流构建器推荐：8 款自动化工具对比',
-  metaDescription: '8 款适合本地 AI 模型的工作流构建器：n8n、Dify、Langflow、Activepieces、Sim、Kestra 等。对比价格、平台、许可证以及本地模型的接入方式。',
-  twitterDescription: '本地 AI 该选哪款工作流构建器？按用途和部署方式挑选的 8 款应用，附价格、平台、许可证以及各自连接本地模型的方式。',
-  intro: '用工作流构建器加上自己托管的模型来自动化任务，大致有 8 款应用可选：{app:n8n}、{app:dify}、{app:langflow}、{app:activepieces}、{app:sim}、{app:kestra}、{app:nodetool} 和 {app:self-hosted-ai-starter-kit}。本榜单告诉你按用途该选哪一款、它在哪里运行、如何连接模型。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带“工作流与节点构建器”标签的 {N} 款应用。',
+  title: '最适合本地 AI 的工作流构建器：10 款自动化推荐',
+  seoTitle: '本地 AI 工作流构建器推荐：10 款自动化工具对比',
+  metaDescription: '10 款适合本地 AI 模型的工作流构建器：n8n、Dify、Langflow、Activepieces、Sim、Kestra 等。对比价格、平台、许可证以及本地模型的接入方式。',
+  twitterDescription: '本地 AI 该选哪款工作流构建器？按用途和部署方式挑选的 10 款应用，附价格、平台、许可证以及各自连接本地模型的方式。',
+  intro: '用工作流构建器加上自己托管的模型来自动化任务，大致有 10 款应用可选：{app:synapseorch}、{app:agency-orchestrator}、{app:n8n}、{app:dify}、{app:langflow}、{app:activepieces}、{app:sim}、{app:kestra}、{app:nodetool} 和 {app:self-hosted-ai-starter-kit}。本榜单告诉你按用途该选哪一款、它在哪里运行、如何连接模型。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带“工作流与节点构建器”标签的 {N} 款应用。',
   audience: '想用可视化或基于节点的工作流加上自己托管的模型来自动化任务，并想了解各构建器如何运行、连接什么的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地 AI 工作流构建器',
@@ -18,12 +18,12 @@ export const copy: ListCopy = {
       '应用之间的自动化：n8n（免费增值，fair-code 许可证）或 Activepieces（免费增值，核心为 MIT）。',
       '可以向文档提问的 AI 应用：Dify（免费增值，带附加条件的 Apache 2.0）。用 Python 扩展的可视化流程：Langflow（免费，MIT）。',
       '在聊天中描述的智能体工作流：Sim（免费增值，Apache-2.0）。YAML 流水线：Kestra（免费增值，Apache-2.0）。',
-      '桌面应用：NodeTool（免费，AGPL-3.0）。现成的本地环境：AI Starter Kit（免费，Apache-2.0）。',
+      '桌面应用：NodeTool（免费，AGPL-3.0）。现成的本地环境：AI Starter Kit（免费，Apache-2.0）。由描述生成并带确认步骤：SynapseOrch（免费增值，AGPL-3.0）。AI 角色团队：Agency Orchestrator（免费，Apache-2.0）。',
     ],
   },
   tldr: {
     title: '核心要点',
-    one: '8 款工作流构建器按所自动化的任务和运行方式挑选，价格、平台和许可证来自每款应用的目录记录。',
+    one: '10 款工作流构建器按所自动化的任务和运行方式挑选，价格、平台和许可证来自每款应用的目录记录。',
     plain: '工作流构建器在编辑器里把触发器、模型调用和动作等步骤串起来，而不是写代码。“本地”指你在自己的电脑或服务器上运行构建器，并可以让它的模型步骤指向你自己托管的模型。多数是混合型，也可以调用在线服务，所以请查看“运行方式”一列。',
     items: [
       '业务应用之间的自动化：{app:n8n} 或 {app:activepieces}。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       'YAML 流水线和定时任务：{app:kestra}。适用于 Mac、Windows 和 Linux 的桌面应用：{app:nodetool}。',
       '现成的本地环境：{app:self-hosted-ai-starter-kit}，用 Docker 打包了 n8n、Ollama、Qdrant 和 PostgreSQL。',
       '工作流构建器执行你定义的步骤；自己决定步骤的是智能体，它有单独的榜单。',
+      '由描述生成、带确认步骤的工作流：{app:synapseorch}。',
+      '一句话任务生成 AI 角色团队：{app:agency-orchestrator}。',
     ],
   },
   which: {
@@ -45,6 +47,8 @@ export const copy: ListCopy = {
       '**用 Docker 一次搭起 n8n、Ollama 和向量数据库的现成本地环境：**{app:self-hosted-ai-starter-kit}。',
       '**自己决定步骤的智能体：**见[本地 AI 智能体榜单](/power-local-llm/best-local-ai-agents)。**为模型提供工具的服务器：**见 [MCP 服务器榜单](/power-local-llm/best-local-mcp-servers)。',
       '**更细分的清单：**[Mac](/power-local-llm/best-local-ai-workflow-builders-for-mac)、[Windows](/power-local-llm/best-local-ai-workflow-builders-for-windows)和[开源工具](/power-local-llm/best-local-ai-workflow-builders-open-source)各有一份单独的清单，附有各自的推荐。',
+      '**会等你确认、每次运行可设花费上限的工作流：**{app:synapseorch}。',
+      '**多个 AI 角色在可视化画布上完成同一任务：**{app:agency-orchestrator}。',
     ],
   },
   picks: [
@@ -104,16 +108,30 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kit 是 n8n 提供的免费 Docker Compose 模板，打包了 n8n、Ollama、Qdrant 和 PostgreSQL。** 其 [README](https://github.com/n8n-io/self-hosted-ai-starter-kit) 采用 Apache-2.0 许可证，提供适用于 Nvidia GPU、Linux 上的 AMD GPU 和 CPU 的 Compose 配置，并称在 Mac 上这套组件无法使用 GPU，因此可以改为原生运行 Ollama；其中包含的 n8n 沿用上文所述的许可证。',
       skip: '如果你需要生产环境，就别选它：据 README，该套件并未针对生产环境完全优化，适用于概念验证项目，启动前还必须修改 .env 文件中默认的密钥和密码。',
     },
+    {
+      slug: 'synapseorch',
+      role: '带人工确认步骤的自托管工作流',
+      bestFor: '需确认且可限制花费的智能体工作流',
+      why: '**SynapseOrch 是一款自托管的工作流与智能体构建工具，其 [README](https://github.com/synapseorch-ai/synapse-ai) 称它把日常语言描述变成步骤，标出需要你确认的位置，并按你批准的路径运行。** 你也可以在画布上绘制工作流、为每次运行设定花费上限，并使用 Ollama 或自己的模型密钥。引擎采用 AGPL-3.0，可免费自托管；开发方还销售含免费与付费套餐的托管云服务。',
+      skip: '如果你只想用小型本地模型根据描述来构建，就不适合：README 称这一点目前效果还不好。它的 Docker 命令会在所有网络接口上发布 Web 端口并挂载 Docker 套接字，复制前请检查这两行。',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '一句话任务生成 AI 角色团队',
+      bestFor: '画布上的现成角色团队',
+      why: '**Agency Orchestrator 是一款采用 Apache-2.0 许可证的免费工具，其 [README](https://github.com/jnMetaCode/agency-orchestrator) 称它把一句话任务变成由 AI 角色组成的工作流，可在可视化画布上查看和编辑。** 它提供 macOS、Windows 和 Linux 的桌面安装包、npm 命令和 Docker 镜像，可配合 Ollama 或托管服务商使用。关键步骤可以等待你确认。',
+      skip: '如果你只有小型本地模型，或需要已签名的 Windows 版本，就不适合：开发方称 8B 左右的模型效果可能不如单次调用，且 Windows 版本未签名。Docker 镜像没有登录功能，请只在可信网络中使用。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可以比较一款应用，纵向阅读一列可以比较一项信息。点击名称可打开它的 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
     title: '如何选择',
     items: [
       '**先看任务。** 业务应用之间的自动化（{app:n8n}、{app:activepieces}、{app:kestra}）、带文档和智能体的 AI 应用（{app:dify}、{app:langflow}、{app:sim}）与桌面工作室（{app:nodetool}）是不同的任务，每款推荐的说明都写明了它针对哪一种。',
-      '**决定怎么运行。** 多数推荐运行在服务器上或 Docker 中，更新和安全要自己负责；NodeTool 作为桌面应用安装，AI Starter Kit 则给你一个现成的 Compose 文件作为起点。',
+      '**决定怎么运行。** 多数推荐运行在服务器上或 Docker 中，更新和安全要自己负责；NodeTool 作为桌面应用安装，AI Starter Kit 则给你一个现成的 Compose 文件作为起点。Agency Orchestrator 也提供桌面安装包。',
       '**确认模型如何连接。** 在开发方文档中查找 Ollama 或 OpenAI 兼容选项，再看“运行方式”一列：混合型构建器也可以调用托管模型和在线服务。',
       '**读许可证。** 推荐的许可证从 MIT、Apache-2.0 到 fair-code、带附加条件的 Apache 2.0 和 AGPL-3.0 不等，条款可能限制商业使用或为他人托管；基于它们构建产品前请先读清楚。',
       '**看更新日期和成熟度。** 超过三个月没有更新的应用会在目录卡片上带警告，推荐项在本页也会带；AI Starter Kit 的 README 称它并非为生产环境设计。',
@@ -147,8 +165,8 @@ export const copy: ListCopy = {
     faqs: [
       { q: '本地 AI 最好的工作流构建器是哪一款？', a: '对多数人来说，任务是在应用之间自动化时选 n8n，要用自己托管的模型做聊天或文档应用时选 Dify。Langflow 适合用 Python 的人，Activepieces 和 Kestra 适合开源和基于 YAML 的自动化，Sim 适合在聊天中描述的智能体工作流，NodeTool 适合桌面应用，AI Starter Kit 是现成的本地环境。合适的选择取决于任务、运行方式和你能接受的许可证。' },
       { q: '工作流自动化工具和 AI 应用构建器有什么区别？', a: 'n8n、Activepieces、Kestra 这类工作流自动化工具在服务之间串联触发器和动作，模型调用只是其中一步。Dify、Langflow 这类 AI 应用构建器以模型为中心：提示词、文档问答（RAG）和智能体。两者界限模糊，因为其中好几款两者兼备。' },
-      { q: '这些工作流构建器哪些是免费且开源的？', a: 'Langflow、NodeTool 和 AI Starter Kit 标为免费，其余五款标为免费增值，所以请在各自的评测中查看哪些部分收费。按开发方 README 的说法，许可证分别是：MIT（Langflow）、带商业企业功能的 MIT（Activepieces）、Apache-2.0（Kestra 和 AI Starter Kit）、企业功能适用单独许可证的 Apache-2.0（Sim）、AGPL-3.0（NodeTool）、带附加条件的 Apache 2.0（Dify），以及 Sustainable Use License 下的 fair-code（n8n）。' },
-      { q: '这些构建器能使用 Ollama 之类的本地模型吗？', a: '据开发方文档，八款都可以：n8n 有 Ollama Chat Model 节点，Dify 有 Ollama 插件，Langflow 有 Ollama 组件，Sim 的智能体模块可以使用你自己运行的模型服务器，Kestra 的 README 把 Ollama 列为提供商，NodeTool 的 README 提到 Ollama 和 MLX，AI Starter Kit 自带 Ollama。Activepieces 提供可填写自己 base URL 的 OpenAI 兼容提供商。PromptQuorum 没有测试过这些连接。' },
+      { q: '这些工作流构建器哪些是免费且开源的？', a: 'Langflow、NodeTool 和 AI Starter Kit 标为免费，另有五款标为免费增值，所以请在各自的评测中查看哪些部分收费。按开发方 README 的说法，许可证分别是：MIT（Langflow）、带商业企业功能的 MIT（Activepieces）、Apache-2.0（Kestra 和 AI Starter Kit）、企业功能适用单独许可证的 Apache-2.0（Sim）、AGPL-3.0（NodeTool）、带附加条件的 Apache 2.0（Dify），以及 Sustainable Use License 下的 fair-code（n8n）。另外两款中，SynapseOrch（AGPL-3.0）标为免费增值，Agency Orchestrator（Apache-2.0）标为免费。' },
+      { q: '这些构建器能使用 Ollama 之类的本地模型吗？', a: '据开发方文档，十款都可以：n8n 有 Ollama Chat Model 节点，Dify 有 Ollama 插件，Langflow 有 Ollama 组件，Sim 的智能体模块可以使用你自己运行的模型服务器，Kestra 的 README 把 Ollama 列为提供商，NodeTool 的 README 提到 Ollama 和 MLX，AI Starter Kit 自带 Ollama。Activepieces 提供可填写自己 base URL 的 OpenAI 兼容提供商。PromptQuorum 没有测试过这些连接。SynapseOrch 和 Agency Orchestrator 同样列出了 Ollama。' },
       { q: '用本地模型搭建的工作流会把我的数据发到别处吗？', a: '有可能。“运行方式”一列显示本地或混合，混合型构建器也可以使用托管模型和在线服务。每个调用外部应用或 API 的步骤都会把数据发到那里，所以在连接真实账号之前，请先读评测中的数据部分。' },
       { q: 'Flowise 呢？', a: 'Flowise 的 [GitHub 页面](https://github.com/FlowiseAI/Flowise)称该仓库已被所有者归档并为只读，所以它既不是推荐项，也不在表格中。它的 [PromptQuorum 评测](/power-local-llm/flowise-ai-visual-workflow-builder-review)解释了这意味着什么；Dify、Langflow 和 n8n 在表格中。' },
       { q: '工作流构建器就是 AI 智能体吗？我需要 MCP 服务器吗？', a: '不是。工作流执行你定义的步骤，智能体自己决定步骤，不过现在好几款构建器也提供智能体步骤。Activepieces、Kestra 和 Langflow 的 README 都介绍了 MCP 支持（pieces 可作为 MCP 服务器、内置 MCP 服务器、流程部署为 MCP 服务器），这样 MCP 客户端就能把流程当作工具调用。智能体请见[本地 AI 智能体榜单](/power-local-llm/best-local-ai-agents)，MCP 服务器请见 [MCP 服务器榜单](/power-local-llm/best-local-mcp-servers)。' },

@@ -13,11 +13,11 @@ import { copy as ko } from './best-local-video-generation-apps-for-windows/ko'
 // Left off the picks after the device check: Mold (its README: the published Windows build is CPU and remote-hosts only), Open Generative AI (README: calls Muapi.ai's API by default, local video only through a Wan2GP engine you install yourself),
 // NodeTool (video through provider keys), AnimateDiff (latest commit on GitHub 2024-07-17), Phasyn Studio (no Windows build on its page), ArcReel and CozyClay (online providers / 3D reference shots), Loci AI (no video feature on its page).
 export const en: ListCopy = {
-  title: 'Best Local AI Video Generator Apps for Windows: 8 Picks by GPU and VRAM',
-  seoTitle: 'Best Local AI Video Generator Apps for Windows: 8 Picks',
-  metaDescription: 'Eight local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.',
-  twitterDescription: 'Which app should you pick to generate video on a Windows PC? Eight picks by graphics card, VRAM and install route, with the makers’ own limits and facts from the app records.',
-  intro: 'Eight apps cover the main ways to generate video clips on a Windows PC: {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} and {app:friedrichai}. This list tells you which one to pick for your graphics card, its VRAM and your install route, and it quotes each maker’s own limits instead of a minimum of its own; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} reviewed Windows apps for video generation, including ones that call online models.',
+  title: 'Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM',
+  seoTitle: 'Best Local AI Video Generator Apps for Windows: 11 Picks',
+  metaDescription: 'Eleven local AI video generator apps for Windows PCs: Amuse, ComfyUI, LTX Desktop, Mix Studio and more, with the makers’ own GPU and VRAM figures.',
+  twitterDescription: 'Which app should you pick to generate video on a Windows PC? Eleven picks by graphics card, VRAM and install route, with the makers’ own limits and facts from the app records.',
+  intro: 'Eleven apps cover the main ways to generate video clips on a Windows PC: {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:comfyui}, {app:ltx-desktop}, {app:mix-studio}, {app:locally-uncensored}, {app:iv-studio}, {app:guaardvark} and {app:friedrichai}. This list tells you which one to pick for your graphics card, its VRAM and your install route, and it quotes each maker’s own limits instead of a minimum of its own; for other systems see the [list for every system](/power-local-llm/best-local-video-generation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} reviewed Windows apps for video generation, including ones that call online models.',
   audience: 'Windows PC owners who want to generate short video clips from text or still images and need an app that fits their graphics card, its VRAM and their install route',
   readTime: '9 min read',
   primaryTerm: 'best local ai video generator for windows',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight video generation apps are picked by graphics card, VRAM and install route, with price, platforms and licence read from each app’s directory record and the limits taken from the makers’ own pages.',
+    one: 'Eleven video generation apps are picked by graphics card, VRAM and install route, with price, platforms and licence read from each app’s directory record and the limits taken from the makers’ own pages.',
     plain: 'Local video generation means an app on your PC turns a text prompt or a still image into a short clip with a video model that you download once. Video models load into the graphics card’s own memory (VRAM) where they can, so VRAM largely decides which models an app offers, and the makers state their own figures. “Local” means the work runs on your own hardware; some apps also offer online options, so check the Runs column.',
     items: [
       'Windows-native with several GPU brands: {app:amuse}. Node graphs: {app:comfyui}. A simpler interface on ComfyUI: {app:mix-studio}.',
@@ -44,6 +44,9 @@ export const en: ListCopy = {
       'An installer that sets up ComfyUI: {app:locally-uncensored}. A film studio: {app:iv-studio}.',
       'A studio that runs on Windows 11 through WSL2 or Docker Desktop: {app:guaardvark}. A Steam app with a video add-on: {app:friedrichai}.',
       'PromptQuorum did not run or benchmark these apps, so the list says nothing about video quality or speed.',
+      'Windows with no node wiring: {app:ia-locale-facile-studio}.',
+      'One browser interface for images and video across many graphics cards: {app:sdnext}.',
+      'Intel Core Ultra or Arc PC: {app:ai-playground}.',
     ],
   },
   which: {
@@ -56,6 +59,9 @@ export const en: ListCopy = {
       '**A film studio driven through your own ComfyUI or a cloud GPU:** {app:iv-studio}, whose README says MiniMax H3 and LTX 2.5 run free on your PC and the other video models run online. Check MiniMax’s H3 licence for your country before you use H3.',
       '**A full studio through WSL2:** {app:guaardvark}, which its install guide says runs on Windows 11 inside WSL2 or through Docker Desktop. **A Steam app with a video add-on:** {app:friedrichai}, whose store page calls video generation experimental and hardware-heavy.',
       '**Online video models directed from a PC:** {app:arcreel} manages online model providers and {app:cozyclay} stages shots in 3D as a reference for a video model, according to their READMEs; neither is a local generator and neither is a pick. **Still images, cutting clips or music instead:** the [image list](/power-local-llm/best-local-image-generation-apps), the [Windows video editing list](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and the [Windows music and audio list](/power-local-llm/best-local-ai-music-audio-apps-for-windows).',
+      '**Windows PC with an NVIDIA or Intel Arc card and no wish to wire nodes:** {app:ia-locale-facile-studio}.',
+      '**NVIDIA, AMD, Intel or Apple graphics and one browser interface for images and video:** {app:sdnext}.',
+      '**Intel Core Ultra or Arc PC with images, video and chat in one app:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -115,9 +121,30 @@ export const en: ListCopy = {
       why: '**FriedrichAI is a Windows assistant app sold on Steam, with a free add-on named FriedrichAI Video Generation.** According to its [Steam page](https://store.steampowered.com/app/4111530) it runs on Windows 10 and 11, lists an NVIDIA RTX 3080 with 10 GB or more of VRAM as the recommended minimum for the app, and calls video generation, image-to-video and morph workflows experimental and hardware-heavy. For video the page recommends 12 GB or more of VRAM, and 16 GB or more for longer or heavier clips.',
       skip: 'Skip it if you want open-source software or a free base app: it is a paid Steam app with a proprietary licence. The Steam page says the app itself works with Wi-Fi turned off but does not say whether the video add-on does, and it labels AMD GPU support beta.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Windows Studio for Images and Video Without Nodes',
+      bestFor: 'No node wiring, Windows',
+      why: '**IA Locale Facile Studio is a Windows app that, according to [its README](https://github.com/gm59110-blip/ia-locale-facile-studio), installs the ComfyUI engine and models into its own folder and needs no node wiring.** It covers images, short Wan 2.2 video clips, audio and chat, with a free edition and a one-time Premium licence.',
+      skip: 'Skip it if you have an AMD graphics card, a Mac or Linux, or if you require open source. The maker names 6 GB of video memory, 16 GB of RAM and 40 GB of disk as the minimum. The app is very new, made by one person, and the free edition contacts a licence server.',
+    },
+    {
+      slug: 'sdnext',
+      role: 'Browser Interface for Images and Video Across Many GPU Types',
+      bestFor: 'One web interface on NVIDIA, AMD, Intel or Apple',
+      why: '**SD.Next is a free, open-source web interface that creates and edits images and video with diffusion models on your own hardware.** According to its [repository](https://github.com/vladmandic/sdnext) it covers NVIDIA, AMD, Intel and Apple hardware, added a Vulkan backend in December 2026 and includes inpainting, ControlNet and LoRA. A launcher installs it on Windows; the licence file is Apache-2.0.',
+      skip: 'Skip it if you want a very simple app: it is a full web interface, and on Linux and macOS you clone the repository and run a script. The documentation names no minimum video memory, the Windows launcher needs 6 GB or more of free disk space before any models, and each model carries its own licence.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel’s Installer for Local Images, Video and Chat',
+      bestFor: 'Intel Core Ultra or Arc PCs',
+      why: '**AI Playground is Intel’s free, MIT-licensed desktop app that creates images and video and runs chat on your own PC.** According to its [README](https://github.com/intel/AI-Playground) it installs from a Windows installer, with an experimental Linux package, and offers image models such as SDXL, Flux.1 and Z-Image and video models such as LTX and Wan.',
+      skip: 'Skip it if you do not have supported Intel hardware: the README names a Core Series 3 chip with 12 GB of memory for Essentials mode, and a Core Ultra processor or an Arc card with at least 8 GB of video memory for Studio mode. It is beta software, recommends 82 GB or more of disk space, has optional cloud models you add with your own keys, and each model carries its own licence.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -183,6 +210,8 @@ export const en: ListCopy = {
       '[FriedrichAI Steam page](https://store.steampowered.com/app/4111530): system requirements, the video add-on and its limits.',
       'The READMEs of [Mold](https://github.com/utensils/mold), [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI), [NodeTool](https://github.com/nodetool-ai/nodetool), [ArcReel](https://github.com/ArcReel/ArcReel), [CozyClay](https://github.com/HaD0Yun/CozyClay), [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) and [OpenMontage](https://github.com/OpenMontageInc/OpenMontage), and the AnimateDiff [README](https://github.com/guoyww/AnimateDiff) and [commit history](https://github.com/guoyww/AnimateDiff/commits/main): why these apps are not Windows picks.',
       '[PromptQuorum local AI app directory](/directory): the records this page reads.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README and project site: platforms, hardware, install method and licence.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README and project site: platforms, hardware, install method and licence.',
     ],
   },
   related: {
@@ -222,7 +251,7 @@ export const spec: ListSpec = {
   publishDate: '2026-12-26',
   nextRefreshDue: '2027-06-26',
   parentSlug: 'best-local-video-generation-apps',
-  roundup: { cats: ['video-generation'], plat: 'win', include: ['comfyui', 'friedrichai'], exclude: ['loci-ai', 'cozyclay', 'animatediff', 'arcreel', 'mold', 'localminidrama', 'openmontage'] },
+  roundup: { cats: ['video-generation'], plat: 'win', include: ['ai-playground', 'comfyui', 'friedrichai'], exclude: ['loci-ai', 'cozyclay', 'animatediff', 'arcreel', 'mold', 'localminidrama', 'openmontage'] },
   guideSlug: 'local-llm-images-video-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }

@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 import { useLang } from '@/hooks/useLang'
 import { getLangDir } from '@/lib/i18n/constants'
 import { claimPromptSlot, releasePromptSlot } from '@/lib/promptSlot'
+import { otherPromptsHoldMs } from '@/lib/reader-prompt/hold'
 import { useConsent } from '@/hooks/useConsent'
 
 const STORAGE_KEY = 'push_prompt_dismissed_until'
@@ -221,7 +222,7 @@ function PushPromptBannerInner() {
         /* ignore */
       }
 
-      if (elapsed < REQUIRED_TIME_ON_SITE_MS) return
+      if (elapsed < REQUIRED_TIME_ON_SITE_MS || otherPromptsHoldMs() > 0) return
 
       // Re-check: they may have subscribed during these 5 minutes.
       if (isAlreadySubscribed()) {

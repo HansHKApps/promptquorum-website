@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地终端编程智能体推荐：适用于 PowerShell 和 WSL 的 8 款选择',
-  seoTitle: 'Windows 终端编程智能体推荐：8 款可连接本地模型的选择',
-  metaDescription: 'Windows 上可用的 8 款终端编程智能体：按各家官方说法区分 PowerShell 原生与 WSL，并对比安装方式、沙箱和许可证，均可连接本地模型。',
-  twitterDescription: '原生还是 WSL？8 款 Windows 终端编程智能体，列出各家对 PowerShell、WSL 和沙箱的官方说法，以及价格、平台和许可证。',
-  intro: '在 Windows 上，用自己电脑里的模型从命令行运行编程智能体，主要有八种做法：{app:codex-cli}、{app:mercury-cli}、{app:oh-my-pi}、{app:crush}、{app:github-copilot-cli-local}、{app:devo}、{app:gptme} 和 {app:codewhale}。本榜单只针对 Windows，因此每个推荐都会写明开发方说明的是原生安装、WSL，还是两者都有；所有设备请看[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)。价格、平台、许可证和最近更新来自每个应用在目录中的记录，末尾的表格列出了该类别下全部 {N} 款 Windows 应用。',
+  title: 'Windows 本地终端编程智能体推荐：适用于 PowerShell 和 WSL 的 9 款选择',
+  seoTitle: 'Windows 终端编程智能体推荐：9 款可连接本地模型的选择',
+  metaDescription: 'Windows 上可用的 9 款终端编程智能体：按各家官方说法区分 PowerShell 原生与 WSL，并对比安装方式、沙箱和许可证，均可连接本地模型。',
+  twitterDescription: '原生还是 WSL？9 款 Windows 终端编程智能体，列出各家对 PowerShell、WSL 和沙箱的官方说法，以及价格、平台和许可证。',
+  intro: '在 Windows 上，用自己电脑里的模型从命令行运行编程智能体，主要有九种做法：{app:codex-cli}、{app:mercury-cli}、{app:oh-my-pi}、{app:crush}、{app:github-copilot-cli-local}、{app:devo}、{app:gptme} 和 {app:codewhale}。本榜单只针对 Windows，因此每个推荐都会写明开发方说明的是原生安装、WSL，还是两者都有；所有设备请看[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)。价格、平台、许可证和最近更新来自每个应用在目录中的记录，末尾的表格列出了该类别下全部 {N} 款 Windows 应用。如果需要 MCP 工具和连接 llama.cpp 的捷径，{app:fast-agent} 也是推荐之一。',
   audience: '想找一款能配合自己电脑上运行的模型的命令行编程智能体的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 终端编程智能体',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 Windows 终端编程智能体按原生或 WSL 支持、安装方式和沙箱挑选，平台、价格和许可证取自每个应用的目录记录。',
+    one: '9 款 Windows 终端编程智能体按原生或 WSL 支持、安装方式和沙箱挑选，平台、价格和许可证取自每个应用的目录记录。',
     plain: '终端编程智能体是在 PowerShell、Windows 终端或其他命令行应用中运行的程序：它借助 AI 模型读取项目、修改文件并执行命令。“本地”指模型运行在你自己的电脑上，例如通过 Ollama；这些智能体大多也能使用托管模型，请查看“运行方式”一列。',
     items: [
       '默认使用原生 Windows 沙箱、WSL 作为备选：{app:codex-cli}。x64 和 Arm64 原生构建：{app:mercury-cli}。无需 WSL 桥接的原生二进制文件：{app:oh-my-pi}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'PowerShell 安装器加 Git for Windows：{app:devo}。Windows 上有桌面应用，命令行在 WSL 或 Docker 中运行：{app:gptme}。',
       '通过 winget 安装的终端应用，Windows 上暂无系统级沙箱：{app:codewhale}。',
       '智能体会修改文件并执行命令：请在受版本控制的项目文件夹中开始，并阅读各工具的审批模式。',
+      'MCP 工具，以及一条命令连接 llama.cpp：{app:fast-agent}。',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**开发方同时提到 PowerShell 和 WSL：**{app:crush}。**用 winget 安装并通过 Ollama 使用本地模型：**{app:github-copilot-cli-local}。',
       '**PowerShell 安装器加 Git for Windows：**{app:devo}。**Windows 上有桌面应用、命令行在 WSL 或 Docker 中运行：**{app:gptme}。',
       '**通过 winget 安装的终端应用：**{app:codewhale}，其 README 称 Windows 上暂无系统级沙箱。',
+      '**MCP 工具加正在运行的 llama.cpp 服务器：**{app:fast-agent}。',
       '**换一台电脑，或只看开源许可证：**[Mac 榜单](/power-local-llm/best-local-terminal-coding-agents-for-mac)和[开源榜单](/power-local-llm/best-local-terminal-coding-agents-open-source)。',
       '**Windows 上的编辑器插件或通用智能体：**[Windows 代码助手榜单](/power-local-llm/best-local-ai-code-assistants-for-windows)和 [Windows 智能体榜单](/power-local-llm/best-local-ai-agents-for-windows)。',
     ],
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Codewhale 是用 Rust 编写的 MIT 许可智能体，其 [README](https://github.com/codewhale-hq/Codewhale#readme) 说明在 Windows 上用 winget 安装终端应用，并提供适用于 Windows x64 和 arm64 的预编译二进制文件。** README 称桌面应用没有 Windows 下载，本地运行环境可通过 Ollama、vLLM 或 SGLang 使用。',
       skip: '如果希望命令在 Windows 上运行于系统级沙箱中，就不太适合：README 称 Windows 暂时还没有系统级沙箱，并称其 Full Access 模式会跳过确认提示。它还说汇总式遥测默认开启，可通过配置项关闭。',
     },
+      {
+      slug: 'fast-agent',
+      role: '支持 MCP、可连接 llama.cpp 的 Apache-2.0 智能体',
+      bestFor: 'MCP 工具、llama.cpp 用户',
+      why: '**fast-agent 是用 Python 编写、免费且采用 Apache-2.0 许可的终端智能体，其[命令参考](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/go_command.md)说明本地 shell 可用 bash 或 PowerShell（`pwsh`）。** 据 [llama.cpp 指南](https://fast-agent.ai/models/providers/llamacpp/)，`fast-agent local` 无需配置文件即可连接正在运行的 llama.cpp 服务器。',
+      skip: '如果想在原生 Windows 上使用其 Code Mode，请跳过：[配置参考](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)说明该模式只支持本地 POSIX 系统，不支持原生 Windows，在此会改用直接工具。另外还需要 Python 3.12 或更高版本和 uv。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '9款推荐应用对比',
     text: '想比较某个应用，请横向阅读一行；想比较某项信息，请纵向阅读一列。点击名称可打开 PromptQuorum 的点评。所有信息均来自目录记录。',
   },
   how: {
@@ -115,7 +124,7 @@ export const copy: ListCopy = {
       '**检查前置条件。** GitHub Copilot CLI 要求 PowerShell v6 或更高版本，Mercury CLI 需要另外安装 Git，Devo 需要 Git for Windows 并要确认一次性的沙箱设置。',
       '**选一种可以撤销的安装方式。** 开发方提到 winget、npm、PowerShell 脚本和安装文件；用 winget 安装后，可以用 winget 本身更新和移除工具。',
       '**把智能体和模型分开看。** 智能体是命令行里的程序，模型负责思考，并通过 Ollama、llama.cpp、LM Studio 或托管服务运行；如果智能体在 WSL 中而模型服务器在 Windows 上，请确认两者如何互相访问。PromptQuorum 没有比较这些模型。',
-      '**阅读沙箱和审批模式。** Codex CLI 记载了原生 Windows 沙箱，Devo 要求确认沙箱设置，Codewhale 的 README 称 Windows 暂时还没有系统级沙箱；其他应用介绍的是审批或权限模式，请阅读每种模式控制什么。',
+      '**阅读沙箱和审批模式。** Codex CLI 记载了原生 Windows 沙箱，Devo 要求确认沙箱设置，Codewhale 的 README 称 Windows 暂时还没有系统级沙箱；其他应用介绍的是审批或权限模式，请阅读每种模式控制什么。而 fast-agent 的配置参考说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。',
       '**看许可证和更新日期。** 许可证从 MIT 和 Apache-2.0 到 FSL-1.1-MIT 不等，GitHub Copilot CLI 在记录中为专有软件，超过三个月没有更新的应用会在目录卡片上带有警告。',
     ],
   },
@@ -128,7 +137,7 @@ export const copy: ListCopy = {
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只在每个应用的目录记录中保存一次，表格从那里读取。这里提到的许可证只适用于智能体本身；与它一起运行的模型有各自的许可证。',
       '推荐内容依据每个开发方的 README、网站或文档，并在推荐中附有链接，包括它们对原生或 WSL、安装方式和沙箱行为的说明。PromptQuorum 没有为本榜单运行或测量这些智能体，因此不对回答质量、速度或某个智能体配合特定模型的效果作任何判断。',
-      '应用只有在 PromptQuorum 有独立点评时才会被列出。八个推荐选自已有点评、未归档，且在撰写本榜单前三个月内有带日期更新的应用；没有带日期更新的应用不显示日期，也不会标为“没有更新”。',
+      '应用只有在 PromptQuorum 有独立点评时才会被列出。九个推荐选自已有点评、未归档，且在撰写本榜单前三个月内有带日期更新的应用；没有带日期更新的应用不显示日期，也不会标为“没有更新”。',
     ],
   },
   mistakes: {
@@ -147,11 +156,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Windows 上最好的终端编程智能体是哪一款？', a: '这取决于你想在 PowerShell 中原生使用，还是在 WSL 中使用。Codex CLI 文档把原生 Windows 沙箱作为默认并把 WSL 作为备选，Mercury CLI 和 Oh My Pi 列出了原生构建，gptme 的命令行在 WSL 或 Docker 中运行。PromptQuorum 没有对它们做测量，因此没有唯一的赢家。' },
       { q: '终端编程智能体应该原生运行还是在 WSL 中运行？', a: '以开发方的说明为准。OpenAI 的 Codex 文档说明默认使用原生 Windows 沙箱，需要 Linux 原生工具或已有 WSL2 工作流时再选 WSL；Oh My Pi 的 README 称无需 WSL 桥接；Crush 提到 PowerShell 和 WSL；gptme 的入门页面称 Windows 上的命令行在 WSL 或 Docker 中运行。' },
-      { q: '如何在 Windows 上安装终端编程智能体？', a: '开发方对 Crush、GitHub Copilot CLI 和 Codewhale 提到 winget，对 Codex CLI、Mercury CLI、Oh My Pi 和 Devo 提到 PowerShell 安装脚本，其中多款还提到 npm，gptme 桌面应用则是安装文件。具体命令请看每个推荐所链接的 README。' },
+      { q: '如何在 Windows 上安装终端编程智能体？', a: '开发方对 Crush、GitHub Copilot CLI 和 Codewhale 提到 winget，对 Codex CLI、Mercury CLI、Oh My Pi 和 Devo 提到 PowerShell 安装脚本，其中多款还提到 npm，gptme 桌面应用则是安装文件。具体命令请看每个推荐所链接的 README。fast-agent 用 uv 安装。' },
       { q: 'WSL 中的智能体能使用在 Windows 上运行的 Ollama 吗？', a: 'Microsoft 的 [WSL 网络页面](https://learn.microsoft.com/en-us/windows/wsl/networking)说明，在默认的 NAT 模式下，从 Linux 访问 Windows 应用要通过主机的 IP 地址；在 Windows 11 22H2 及更高版本上可以启用镜像模式（mirrored），之后双方都可以使用 localhost。把智能体指向服务器之前，请先阅读该页面中的步骤。' },
-      { q: 'Windows 上有用于智能体命令的沙箱吗？', a: '因智能体而异。OpenAI 为 Codex 记载了原生 Windows 沙箱，Devo 要求确认一次性的沙箱设置，Codewhale 的 README 称 Windows 暂时还没有系统级沙箱。其他推荐则由开发方介绍审批或权限模式，使用前请先阅读。' },
-      { q: '能在 Windows 上用本地模型运行终端编程智能体吗？', a: '可以。据开发方的页面和 Ollama 的 Codex 页面，这八款都可以指向本地模型：Codex CLI 用 `--oss` 参数，Mercury CLI 用 `/localsetup`，GitHub Copilot CLI 用 Ollama 提供的模型，gptme 用 `-m local/<model>`。你的电脑能容纳多大的模型取决于内存和显卡，PromptQuorum 没有测量速度。' },
-      { q: 'OpenCode 和 Aider 在哪里？', a: '两者在 PromptQuorum 都有独立点评，即 OpenCode 和 [Aider](/power-local-llm/aider-review)，并在表格中各占一行，附有最近更新日期；OpenCode 的点评可从其所在行打开。八个推荐是一份精选，而不是该类别所有智能体的排名。' },
+      { q: 'Windows 上有用于智能体命令的沙箱吗？', a: '因智能体而异。OpenAI 为 Codex 记载了原生 Windows 沙箱，Devo 要求确认一次性的沙箱设置，Codewhale 的 README 称 Windows 暂时还没有系统级沙箱。其他推荐则由开发方介绍审批或权限模式，使用前请先阅读。而 fast-agent 的配置参考说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。' },
+      { q: '能在 Windows 上用本地模型运行终端编程智能体吗？', a: '可以。据开发方的页面和 Ollama 的 Codex 页面，这九款都可以指向本地模型：Codex CLI 用 `--oss` 参数，Mercury CLI 用 `/localsetup`，GitHub Copilot CLI 用 Ollama 提供的模型，gptme 用 `-m local/<model>`。你的电脑能容纳多大的模型取决于内存和显卡，PromptQuorum 没有测量速度。' },
+      { q: 'OpenCode 和 Aider 在哪里？', a: '两者在 PromptQuorum 都有独立点评，即 OpenCode 和 [Aider](/power-local-llm/aider-review)，并在表格中各占一行，附有最近更新日期；OpenCode 的点评可从其所在行打开。九个推荐是一份精选，而不是该类别所有智能体的排名。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有联盟营销关系，这里的任何链接都不会带来佣金。' },
     ],
   },
@@ -161,6 +170,7 @@ export const copy: ListCopy = {
       '各应用的官方网站、README 或文档，在对应推荐和 PromptQuorum 点评中均附有链接。',
       '推荐中引用的一手页面：[Codex CLI README](https://github.com/openai/codex#readme)、[OpenAI：Windows 沙箱](https://learn.chatgpt.com/docs/windows/windows-sandbox)、[Ollama：Codex](https://docs.ollama.com/integrations/codex)、[Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme)、[Oh My Pi README](https://github.com/can1357/oh-my-pi#readme)、[Crush README](https://github.com/charmbracelet/crush#readme)、[Crush 使用指标](https://next-docs.charm.land/crush/advanced/metrics.html)、[GitHub Copilot CLI README](https://github.com/github/copilot-cli#readme)、[GitHub：为 Copilot CLI 添加模型](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models)、[Devo README](https://github.com/7df-lab/devo#readme)、[gptme 入门](https://gptme.org/docs/getting-started.html)、[gptme README](https://github.com/gptme/gptme#readme)、[Codewhale README](https://github.com/codewhale-hq/Codewhale#readme)、[Microsoft：WSL 网络](https://learn.microsoft.com/en-us/windows/wsl/networking)。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
     ],
   },
   related: {

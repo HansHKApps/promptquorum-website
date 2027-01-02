@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカル画像生成AIアプリおすすめ8選：チップとmacOSのバージョンで選ぶ',
-  seoTitle: 'Mac向けローカル画像生成AIアプリおすすめ8選と選び方',
-  metaDescription: 'Macで使える画像生成AIアプリ8本を紹介。Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUIなど。macOSのバージョン、入手方法、ライセンスを掲載。',
-  twitterDescription: 'Macで使う画像生成アプリはどれを選ぶ？ チップ、macOSのバージョン、入手方法で分けた8本を、提供元の情報とアプリ記録をもとに紹介します。',
-  intro: 'Macでローカルの画像生成AIを使う主な方法は、{app:radiant-canvas}、{app:diffusionbear}、{app:nativ}、{app:invoke-ai}、{app:comfyui}、{app:krita-ai-diffusion}、{app:easy-diffusion}、{app:mold}の8本でほぼ網羅できます。このリストでは、Macで条件になる3点、つまりチップ、macOSのバージョン、アプリの入手方法で分けて紹介します。WindowsやLinuxについては、[全システム向けの画像生成アプリリスト](/power-local-llm/best-local-image-generation-apps)で幅広く扱っています。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表には「画像生成」タグが付いたMac向けアプリ全{N}本を載せています。',
+  title: 'Mac向けローカル画像生成AIアプリおすすめ9選：チップとmacOSのバージョンで選ぶ',
+  seoTitle: 'Mac向けローカル画像生成AIアプリおすすめ9選と選び方',
+  metaDescription: 'Macで使える画像生成AIアプリ9本を紹介。Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUIなど。macOSのバージョン、入手方法、ライセンスを掲載。',
+  twitterDescription: 'Macで使う画像生成アプリはどれを選ぶ？ チップ、macOSのバージョン、入手方法で分けた9本を、提供元の情報とアプリ記録をもとに紹介します。',
+  intro: 'Macでローカルの画像生成AIを使う主な方法は、{app:sdnext}、{app:radiant-canvas}、{app:diffusionbear}、{app:nativ}、{app:invoke-ai}、{app:comfyui}、{app:krita-ai-diffusion}、{app:easy-diffusion}、{app:mold}の9本でほぼ網羅できます。このリストでは、Macで条件になる3点、つまりチップ、macOSのバージョン、アプリの入手方法で分けて紹介します。WindowsやLinuxについては、[全システム向けの画像生成アプリリスト](/power-local-llm/best-local-image-generation-apps)で幅広く扱っています。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表には「画像生成」タグが付いたMac向けアプリ全{N}本を載せています。',
   audience: '自分のMacでテキストから画像を生成したく、チップとmacOSのバージョン、許容できるセットアップの手間に合うアプリを探しているMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac ローカル画像生成AI',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けの画像生成アプリ8本を、チップ、macOSのバージョン、入手方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'Mac向けの画像生成アプリ9本を、チップ、macOSのバージョン、入手方法で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'ローカルの画像生成とは、Mac上のアプリが、一度ダウンロードした画像モデルを使い、文章から画像を作ることです。アプリとモデルは別のもので、モデルごとにライセンスがあります。「ローカル」は処理が自分のMac上で動くという意味で、オンライン機能を任意で備えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '無料のオープンソースでAppleシリコン向け：{app:diffusionbear}。無料枠のあるMac App Store：{app:radiant-canvas}。チャットと画像生成を1本で：{app:nativ}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'より細かく制御：ノードグラフなら{app:comfyui}、レイヤー付きキャンバスなら{app:invoke-ai}、Kritaの中で使うなら{app:krita-ai-diffusion}。',
       'スクリプトやターミナルで起動：ZIPから使う{app:easy-diffusion}、コマンドラインとMac用デスクトップアプリがある{app:mold}。',
       'PromptQuorumはこれらのアプリを実行も計測もしていないため、このリストは画像の品質や速度については何も述べていません。',
+      'スクリプトで起動し、画像と動画を扱うブラウザ画面：{app:sdnext}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**スクリプトやターミナルで起動：**スクリプト付きZIPの{app:easy-diffusion}、またはコマンドラインの{app:mold}。**複数の画面を1つのランチャーから：**{app:stability-matrix}。READMEにAppleシリコン向けのダウンロードがあります。',
       '**表にあるそのほかのMac用画像アプリ（DiffusionBee、AUTOMATIC1111、Fooocusなど。DiffusionBeeはDiffusionBearとは別のプロジェクトです）：**{app:diffusionbee}、{app:automatic1111-webui}、{app:fooocus}は今もMac版が記載されています。表には各アプリの最終更新日が載り、3か月以上更新がなければ警告が出ます。',
       '**別のシステムや別の用途：**[全システム向けの画像生成アプリリスト](/power-local-llm/best-local-image-generation-apps)、手元の写真を加工するなら[Mac向けの写真編集・高画質化アプリ](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)、動画を作るなら[動画生成アプリ](/power-local-llm/best-local-video-generation-apps)があります。',
+      '**複製したリポジトリから画像と動画のブラウザ画面を使いたい：**{app:sdnext}。',
     ],
   },
   picks: [
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Moldは、Rustで書かれた無料のMITライセンスの画像・動画生成ツールで、AppleシリコンではMetalを使います。** [提供元のページ](https://utensils.io/mold)によると、MacアプリはDMGで2つあり、macOS 26以降向けのMold Studioと、macOS 12以降向けのMold Desktopです。[README](https://github.com/utensils/mold)にはコマンドラインツールもあり、対応モデルとしてFLUX、Stable Diffusion、Z-Image、Qwen-Imageが挙げられています。',
       skip: '手順の丁寧な解説が欲しい場合や、Intel Macでは向きません。Mac向けのダウンロードはAppleシリコン用ビルドで、READMEはモデルが初回利用時に自動でダウンロードされるとし、必要なハードウェアはモデルカタログを参照するよう案内しています。LAN、Tailscale、RunPodなどのリモートホストも説明されているため、画像をMacの外に出したくない場合は設定しないでください。',
     },
+    {
+      slug: 'sdnext',
+      role: 'スクリプトで起動する画像・動画のWeb画面',
+      bestFor: 'Macでブラウザ画面を使う',
+      why: '**SD.Nextは、ローカルの拡散モデルで画像と動画を生成・編集する無料のオープンソースWebインターフェースで、[リポジトリ](https://github.com/vladmandic/sdnext)はバックエンドの一つにApple MPSを挙げています。**Macではリポジトリを複製して `./webui.sh` を実行し、ブラウザで操作します。ライセンスファイルはApache-2.0です。',
+      skip: 'ディスクイメージやApp Storeから入れるMacアプリを求める場合は向きません。導入は開発者向けの手順です。ドキュメントに最低限のメモリの記載はなく、モデルごとにライセンスが異なります。',
+    },
   ],
   table: {
-    title: '8つの推奨アプリの比較',
+    title: '9つの推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。',
   },
   how: {
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       '[Easy DiffusionのREADME](https://github.com/easydiffusion/easydiffusion)：Mac版のダウンロード、ハードウェア一覧、使用制限。',
       '[Moldのサイト](https://utensils.io/mold)と[MoldのREADME](https://github.com/utensils/mold)：Macアプリ、Metal、モデル、リモートホスト。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読み取る記録。',
+      '[SD.Next README](https://github.com/vladmandic/sdnext)：READMEとプロジェクトサイト：対応OS、ハードウェア、導入方法、ライセンス。',
     ],
   },
   related: {

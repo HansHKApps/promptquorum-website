@@ -690,6 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Related Reading`,
         items: [
+          `[Best Local RAG Frameworks](/power-local-llm/best-local-rag-frameworks): the main list of libraries and servers for all computers.`,
           `[Local AI app directory](/directory): browse all local AI apps and filter by category.`,
           `[Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares RAG tools, document chat, vector databases, notes and search side by side.`,
           `[Best Local RAG Tools](/local-llms/best-local-rag-tools): the parent guide to chat apps, frameworks and vector databases on any computer.`,
@@ -964,6 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Weiterführende Artikel`,
         items: [
+          `[Beste lokale RAG-Frameworks](/de/power-local-llm/best-local-rag-frameworks): die Hauptliste der Bibliotheken und Server für alle Computer.`,
           `[Verzeichnis lokaler KI-Apps](/de/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           `[Lokale Wissens- und Retrieval-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der RAG-Werkzeuge, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche nebeneinanderstellt.`,
           `[Beste lokale RAG-Werkzeuge](/de/local-llms/best-local-rag-tools): der übergeordnete Leitfaden zu Chat-Apps, Frameworks und Vektordatenbanken auf jedem Rechner.`,
@@ -1238,6 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `À lire aussi`,
         items: [
+          `[Meilleurs frameworks RAG locaux](/fr/power-local-llm/best-local-rag-frameworks) : la liste principale des bibliothèques et serveurs pour tous les ordinateurs.`,
           `[Répertoire des applications d’IA locale](/fr/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.`,
           `[Outils locaux de connaissances et de récupération comparés](/fr/power-local-llm/local-llm-knowledge-retrieval-compared) : le guide qui compare côte à côte outils RAG, discussion avec documents, bases vectorielles, notes et recherche.`,
           `[Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) : le guide principal des applications de discussion, frameworks et bases vectorielles sur n’importe quel ordinateur.`,
@@ -1512,6 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `関連記事`,
         items: [
+          `[ローカルRAGフレームワークのおすすめ](/ja/power-local-llm/best-local-rag-frameworks)：全OS向けのライブラリとサーバーの総合リスト。`,
           `[ローカルAIアプリ一覧](/ja/directory)：すべてのローカルAIアプリをカテゴリー別に探せます。`,
           `[ローカルの知識・検索ツール比較](/ja/power-local-llm/local-llm-knowledge-retrieval-compared)：RAGツール、ドキュメントチャット、ベクトルデータベース、メモ、検索を並べて比較するガイドです。`,
           `[ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools)：あらゆるパソコン向けにチャットアプリ、フレームワーク、ベクトルデータベースを扱う親ガイドです。`,
@@ -1786,6 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `相关阅读`,
         items: [
+          `[本地 RAG 框架推荐](/zh/power-local-llm/best-local-rag-frameworks)：适用于各类电脑的库与服务器总清单。`,
           `[本地 AI 应用目录](/zh/directory)：浏览所有本地 AI 应用并按类别筛选。`,
           `[本地知识与检索工具对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared)：把 RAG 工具、文档对话、向量数据库、笔记和搜索放在一起比较的指南。`,
           `[本地 RAG 工具推荐](/zh/local-llms/best-local-rag-tools)：面向所有电脑，涵盖对话应用、框架和向量数据库的总指南。`,
@@ -2060,6 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Lecturas relacionadas`,
         items: [
+          `[Mejores frameworks RAG locales](/es/power-local-llm/best-local-rag-frameworks): la lista principal de bibliotecas y servidores para todos los equipos.`,
           `[Directorio de apps de IA local](/es/directory): explora todas las apps de IA local y filtra por categoría.`,
           `[Herramientas locales de conocimiento y recuperación comparadas](/es/power-local-llm/local-llm-knowledge-retrieval-compared): la guía que compara herramientas RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda.`,
           `[Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools): la guía principal de apps de chat, frameworks y bases de datos vectoriales en cualquier ordenador.`,
@@ -2334,6 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Leitura relacionada`,
         items: [
+          `[Melhores frameworks RAG locais](/pt/power-local-llm/best-local-rag-frameworks): a lista principal de bibliotecas e servidores para todos os computadores.`,
           `[Diretório de apps de IA local](/pt/directory): explore todos os apps de IA local e filtre por categoria.`,
           `[Ferramentas locais de conhecimento e recuperação comparadas](/pt/power-local-llm/local-llm-knowledge-retrieval-compared): o guia que compara ferramentas RAG, chat com documentos, bancos de dados vetoriais, anotações e busca.`,
           `[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools): o guia principal de apps de chat, frameworks e bancos de dados vetoriais em qualquer computador.`,
@@ -2608,6 +2615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `قراءات ذات صلة`,
         items: [
+          `[أفضل أطر RAG المحلية](/ar/power-local-llm/best-local-rag-frameworks): القائمة الرئيسية للمكتبات والخوادم لكل أنظمة الحاسوب.`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory): تصفّح جميع التطبيقات وصنّفها حسب الفئة.`,
           `[أدوات المعرفة والاسترجاع المحلية: مقارنة](/ar/power-local-llm/local-llm-knowledge-retrieval-compared): الدليل الذي يقارن أدوات RAG والدردشة مع المستندات وقواعد البيانات المتجهية والملاحظات والبحث جنبًا إلى جنب.`,
           `[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools): الدليل الأم لتطبيقات الدردشة والأطر وقواعد البيانات المتجهية على أي جهاز.`,
@@ -2882,6 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `관련 글`,
         items: [
+          `[로컬 RAG 프레임워크 추천](/ko/power-local-llm/best-local-rag-frameworks): 모든 컴퓨터용 라이브러리와 서버 전체 목록.`,
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 둘러보고 카테고리로 거를 수 있습니다.`,
           `[로컬 지식·검색 도구 비교](/ko/power-local-llm/local-llm-knowledge-retrieval-compared): RAG 도구, 문서 채팅, 벡터 데이터베이스, 메모, 검색을 나란히 비교하는 가이드입니다.`,
           `[로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools): 모든 컴퓨터를 대상으로 채팅 앱, 프레임워크, 벡터 데이터베이스를 다루는 상위 가이드입니다.`,

@@ -30,7 +30,7 @@ export const app: ToolRecord = {
   compare: { multiImage: true },
   hqCountry: 'US',
   hqCountrySource: 'https://pictaria.ai/terms',
-  lastUpstreamUpdate: '2026-12-19', // GitHub release v1.2.6 (2026-12-19T05:49Z) and last push to main (2026-12-19T05:59Z), read 2026-12-24
+  lastUpstreamUpdate: '2027-01-01', // last push to main 2027-01-01T07:53Z (latest release v1.4.0, 2026-12-31), GitHub API read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/pictaria-ai/pictaria-server',
   pqReview: { date: '2026-12-24', version: '1.2.6', versionSourceUrl: 'https://github.com/pictaria-ai/pictaria-server/releases' },
   tagline: {

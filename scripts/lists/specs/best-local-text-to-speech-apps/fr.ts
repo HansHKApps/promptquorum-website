@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de synthèse vocale locale : 8 choix pour lire du texte à voix haute',
-  seoTitle: 'Meilleures applis de synthèse vocale locale : 8 choix',
-  metaDescription: 'Huit applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.',
-  twitterDescription: 'Quelle application de synthèse vocale locale choisir ? Huit applications qui lisent du texte à voix haute sur votre ordinateur ou votre téléphone, par appareil et par usage, avec prix et licence.',
-  intro: 'Huit applications couvrent les principales façons de faire lire du texte à voix haute sur votre propre appareil : {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} et {app:mlx-audio}. Cette liste vous dit laquelle choisir pour votre ordinateur ou votre téléphone, selon que vous voulez un raccourci de lecture, un lecteur de livres, des fichiers audio ou un moteur vocal pour votre propre code. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final reprend les {N} applications étiquetées synthèse vocale.',
+  title: 'Meilleures applications de synthèse vocale locale : 9 choix pour lire du texte à voix haute',
+  seoTitle: 'Meilleures applis de synthèse vocale locale : 9 choix',
+  metaDescription: 'Neuf applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.',
+  twitterDescription: 'Quelle application de synthèse vocale locale choisir ? Neuf applications qui lisent du texte à voix haute sur votre ordinateur ou votre téléphone, par appareil et par usage, avec prix et licence.',
+  intro: 'Neuf applications couvrent les principales façons de faire lire du texte à voix haute sur votre propre appareil : {app:vocaldi}, {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} et {app:mlx-audio}. Cette liste vous dit laquelle choisir pour votre ordinateur ou votre téléphone, selon que vous voulez un raccourci de lecture, un lecteur de livres, des fichiers audio ou un moteur vocal pour votre propre code. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final reprend les {N} applications étiquetées synthèse vocale.',
   audience: 'Les personnes qui veulent entendre un texte lu à voix haute sur leur propre ordinateur ou téléphone, ou transformer des documents et des livres numériques en audio, sans envoyer le texte à un service vocal en ligne',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de synthèse vocale locale',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications de synthèse vocale choisies selon l’appareil et l’usage ; le prix, les plateformes et la licence proviennent de la fiche de chaque application.',
+    one: 'Neuf applications de synthèse vocale choisies selon l’appareil et l’usage ; le prix, les plateformes et la licence proviennent de la fiche de chaque application.',
     plain: 'La synthèse vocale (text-to-speech) transforme un texte écrit en audio parlé. « Local » signifie que l’application génère la voix sur votre propre ordinateur ou téléphone au lieu d’envoyer le texte à un service web ; certaines téléchargent toutefois un modèle de voix une fois ou proposent des moteurs en ligne facultatifs, d’où l’intérêt de la colonne Exécution. L’application et le modèle de voix sont deux choses différentes, et chaque modèle a sa propre licence.',
     items: [
       'Lire le texte sélectionné sur un ordinateur : {app:parrot} (gratuit). Sur Mac, dictée comprise : {app:univocal} (payant, prix unique).',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Fichiers audio à partir de longs textes : {app:localtext2voice} sous Windows, {app:ebook2audiobook} pour les livres numériques sous Windows, Mac et Linux.',
       'Pour votre propre code ou de nombreux modèles dans une seule interface : {app:piper-tts}, {app:mlx-audio} et {app:tts-webui}.',
       'PromptQuorum n’a ni exécuté ni mesuré ces applications ; la liste ne dit donc rien de la qualité des voix ni de la vitesse.',
+      'Raccourci de lecture à voix haute sur Mac, payé une fois : {app:vocaldi}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Un moteur vocal pour vos propres scripts ou un serveur :** {app:piper-tts} (ligne de commande, Python, HTTP) ou {app:mlx-audio} (Mac Apple silicon, serveur compatible OpenAI) ; le tableau liste aussi {app:coqui-tts}.',
       '**Un moteur pour une machine ou une configuration précise :** les guides plus ciblés [Meilleur moteur TTS local pour Mac](/power-local-llm/best-local-tts-mac), [pour une carte NVIDIA](/power-local-llm/best-local-tts-nvidia-gpu), [pour Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) et [pour Ollama](/power-local-llm/best-tts-for-ollama) comparent des moteurs pour ce matériel.',
       '**Le sens inverse, de la parole au texte :** [Meilleures applications de transcription hors ligne](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**Texte sélectionné lu à voix haute sur Mac, dictée comprise :** {app:vocaldi}.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) et pour [les applis open source](/power-local-llm/best-local-text-to-speech-apps-open-source).',
     ],
   },
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**MLX-Audio est une bibliothèque Python gratuite sous licence MIT qui exécute des modèles vocaux sur les Mac Apple silicon.** D’après son README, elle couvre la synthèse vocale, la reconnaissance vocale et la conversion parole-parole, s’installe avec pip, inclut des modèles comme Kokoro et Qwen3-TTS et offre une API REST compatible OpenAI via un serveur local.',
       skip: 'Passez votre chemin si vous utilisez Windows, Linux ou un Mac Intel, ou si vous voulez une application prête à l’emploi : il faut un Mac Apple silicon et Python, et ffmpeg pour certains formats audio.',
     },
+    {
+      slug: 'vocaldi',
+      role: 'Raccourci Mac qui lit à voix haute le texte sélectionné',
+      bestFor: 'Lecture vocale et dictée sur Mac',
+      why: '**Vocaldi est une application de la barre des menus du Mac qui, selon [le site de l’éditeur](https://vocaldi.com), lit le texte sélectionné ou le presse-papiers avec le modèle Kokoro sur le Mac.** Un second raccourci sert à dicter, et la licence s’achète une fois après un essai gratuit.',
+      skip: 'Passez votre chemin si vous voulez une application gratuite ou libre, ou des fichiers audio en sortie, que les pages lues pour cette liste ne décrivent pas. C’est une bêta payante pour les Mac Apple Silicon sous macOS 14 ou plus récent, et la licence ne couvre que les mises à jour 1.x.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

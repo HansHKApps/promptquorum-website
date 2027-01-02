@@ -60,6 +60,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who already use an MCP-capable AI app and want it to act on sites they are signed in to; limited by broad file access (per the maker’s docs), no bundled model, and Chromium browsers only.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // last substantive commit; extension 2.2.3 and server 2.5.0 released 2026-11-12
+  lastUpstreamUpdate: '2026-12-29', // last commit on main; extension 2.2.3 and server 2.5.0 released 2026-11-12
   lastUpstreamUpdateSource: 'https://github.com/BrowserMCP/mcp/commits/main',
 }

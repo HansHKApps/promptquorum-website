@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けオフライン音声入力アプリおすすめ9選：どのMacアプリにも声で入力できる',
-  seoTitle: 'Mac向けオフライン音声入力アプリおすすめ9選と選び方',
-  metaDescription: 'Macでどのアプリにも声で文字入力できるオフライン対応アプリ9本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。',
-  twitterDescription: 'Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる9本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Macで声を使って文字入力する主な方法は、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper}、{app:heynixi}の9つのアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた{N}本をすべて掲載しています。',
+  title: 'Mac向けオフライン音声入力アプリおすすめ11選：どのMacアプリにも声で入力できる',
+  seoTitle: 'Mac向けオフライン音声入力アプリおすすめ11選と選び方',
+  metaDescription: 'Macでどのアプリにも声で文字入力できるオフライン対応アプリ11本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。',
+  twitterDescription: 'Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる11本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Macで声を使って文字入力する主な方法は、{app:vocaldi}、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper}、{app:heynixi}の11個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた{N}本をすべて掲載しています。',
   audience: 'どのアプリにも音声で入力したく、自分のMac上で動く音声モデルを使いたいMacユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Mac向けオフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'チップ、macOSのバージョン、価格、付加機能別に選んだ9つのMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'チップ、macOSのバージョン、価格、付加機能別に選んだ11個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のMacの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'Appleシリコン搭載Mac向けの無料メニューバーアプリ：{app:vocamac}。WindowsとLinuxでも使える無料アプリ：{app:handy}。',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       '音声入力と会議メモを1本で：{app:muesli}。モードとスマートフォンアプリ付きの無料プラン：{app:superwhisper}。',
       'Macで使える、音声コマンド付きの無料の音声入力：{app:heynixi}。',
       '録音や動画ファイルは別の用途で、専用のリストがあります。[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。',
+      '端末から使うスクリプト可能な音声入力：{app:ostt}（Linux、macOS）。',
+      '聞き直せる有料のMac音声入力：{app:vocaldi}。',
     ],
   },
   which: {
@@ -45,7 +47,9 @@ export const copy: ListCopy = {
       '**macOS 26でAppleの音声エンジン：**{app:talkify}。**Homebrewでのインストールと設定ファイル：**{app:open-wispr}。',
       '**音声入力と会議メモを1つのアプリで：**{app:muesli}。**モードとスマートフォンアプリ付きの無料プラン：**{app:superwhisper}。',
       '**Macで、音声コマンド付きの無料の音声入力（ベータ版）：** {app:heynixi}。',
+      '**端末で音声入力し、自分のコマンドに渡す：**{app:ostt}。',
       '**ドイツ語の音声入力とMacのローカルモード：**{app:sprich}。**ほかの端末：**[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)、[Android](/power-local-llm/best-offline-dictation-apps-for-android)向けの音声入力リスト。',
+      '**Macで、うまく入力できなかった発話を聞き直す：** {app:vocaldi}。',
     ],
   },
   picks: [
@@ -112,9 +116,23 @@ export const copy: ListCopy = {
       why: '**HeyNixiは、WindowsとMacに対応した無料のベータ版音声アシスタントで、Mac版はApple silicon（M1以降）向けのベータ版です。**[提供元のサイト](https://heynixi.app)によると、音声認識と内蔵AIはお使いのコンピューター上で動作し、音声入力は無料で語数の上限がなく、主な機能はセットアップ後にオフラインで使えます。[リリースノート](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4)には、Apple silicon搭載Mac（M1以降）向けの.dmgダウンロードが記載されています。',
       skip: 'Intel搭載Macを使っている人、オープンソースや署名付きアプリを求める人には向きません。Mac版ベータはApple siliconが必要で、クローズドソースで[使用許諾契約](https://heynixi.app/eula)があり、リリースノートでは署名なしとされているため、システム設定の「プライバシーとセキュリティ」から「このまま開く」で開きます。[プライバシーページ](https://heynixi.app/privacy)によると、1日1回のチェックインが常に行われ、バージョンとシステムが送信されます（IDは含まれません）。',
     },
+    {
+      slug: 'ostt',
+      role: '端末ユーザー向けのスクリプト可能な音声入力',
+      bestFor: '端末でスクリプト連携',
+      why: '**OSTTはMITライセンスの無料ツールです。[README](https://github.com/kristoferlund/ostt)によれば、ショートカットで録音し、手元のモデルで文字起こしして、使用中のアプリに貼り付けます。** 出力の前に、ファイル、シェルコマンド、AIエージェントに文章を渡すこともできます。0.0.40にはApple SiliconとIntel向けのファイルがあり、[ostt.ai/macos](https://ostt.ai/macos)ではmacOS 15以降向けのメニューバーアプリ（ベータ版）も公開されています。',
+      skip: '端末を使いたくない、グローバルショートカットを自分で設定したくない、またはWindowsやスマホが必要な場合は向きません。クラウドのモデルやエージェントを加えると、音声や文章はそこに送られます。',
+    },
+    {
+      slug: 'vocaldi',
+      role: '聞き直して再文字起こしできるMacの音声入力',
+      bestFor: '聞き直し対応、買い切り',
+      why: '**Vocaldiは、[公式サイト](https://vocaldi.com)によると、Mac上のParakeetモデルで話した内容をカーソル位置に入力するMacのメニューバーアプリです。** 履歴から元の録音を再生して文字起こしし直せます。無料試用後は買い切りライセンスです。',
+      skip: 'オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。',
+    },
   ],
   table: {
-    title: '9つの推奨アプリの比較',
+    title: '11個の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。',
   },
   how: {
@@ -157,7 +175,7 @@ export const copy: ListCopy = {
       { q: 'Macで使えるおすすめのオフライン音声入力アプリは？', a: 'Macのチップと支払い方法によります。VocaMacはAppleシリコン搭載Mac向けの無料メニューバー型、VoiceInkは買い切り型、Blitztextは提供元によると1つのモデルがどのMacでも動き、TalkifyはmacOS 26でAppleの音声エンジンを使います。各推奨アプリの理由は上の本文に書いています。' },
       { q: 'Macにはもともと音声入力の機能がありませんか？', a: 'あります。Appleの[Macユーザガイド](https://support.apple.com/ja-jp/guide/mac-help/mh40584/mac)によると、「システム設定」の「キーボード」で「音声入力」をオンにでき、話した内容や文字起こしがSiriサーバに送信されずデバイス上で処理されるのかも、「キーボード」設定で確認できます。このリストは別のアプリを扱っており、提供元は音声モデルの選択、アプリ別のモード、ユーザー辞書などを挙げていますが、PromptQuorumは標準機能と比較していません。' },
       { q: 'これらの音声入力アプリのうち、Intel搭載Macで動くのはどれですか？', a: 'アプリによります。提供元によると、VocaMacはIntel向けの対応版がなく、TalkifyとMuesliはAppleシリコンを挙げ、VoiceInkはローカルモデルがIntel搭載Macでは信頼できないとし、SuperwhisperはオフラインモデルがAppleシリコンでしか快適に動かないとしています。[Blitztextのサイト](https://blitztext.de)によるとモデル「Parakeet Ultra」はどのMacでも動くため、Intel搭載Macではまずこれを試すとよいでしょう。' },
-      { q: 'これらのMac向け音声入力アプリのうち、無料なのはどれですか？', a: 'VocaMac、Handy、Blitztext、Talkify、open-wispr、Muesliは無料として登録されています。Superwhisperには無料プランと有料プランがあり、VoiceInkはサイトによると買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。HeyNixiも無料として記録されていますが、ベータ版です。' },
+      { q: 'これらのMac向け音声入力アプリのうち、無料なのはどれですか？', a: 'VocaMac、Handy、Blitztext、Talkify、open-wispr、Muesliは無料として登録されています。Superwhisperには無料プランと有料プランがあり、VoiceInkはサイトによると買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。HeyNixiも無料として記録されていますが、ベータ版です。OSTTも無料と記載されています。' },
       { q: 'Macのオフライン音声入力に、インターネットは必要ですか？', a: '通常は1回だけ必要です。ローカルのアプリは初回に音声モデルをダウンロードし、その後は接続なしで音声入力が動作することがあります。「動作環境」の列にはローカルまたはハイブリッドが表示され、ハイブリッドのアプリはオンラインサービスも使えます。自分の環境で確かめるには、ダウンロード後にWi-Fiを切って一度音声入力してみてください。' },
       { q: 'これらの音声入力アプリはMac App Storeにありますか？', a: 'このリストのために読んだ提供元のページには、直接ダウンロード、GitHubのDMG、Homebrewでのインストールが書かれており、Mac App Storeへの言及はありません。ストアの掲載は変わるため、各推奨アプリのリンク先にある提供元のページで現在のインストール方法を確認してください。' },
       { q: 'Macの音声入力アプリは、macOSのどの権限を求めますか？', a: '提供元はマイクとアクセシビリティへのアクセスを挙げており、[VocaMac](https://vocamac.com)と[Talkify](https://usetalkify.app)のサイトは入力監視も挙げています。Talkifyは音声認識も加えています。許可する前に各確認画面を読み、提供元のページからインストールしたアプリにだけアクセスを許可してください。' },

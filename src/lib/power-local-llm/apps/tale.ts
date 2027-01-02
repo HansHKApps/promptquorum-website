@@ -54,6 +54,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for teams that already run Docker and can operate their own model server and want one MIT-licensed workspace for tasks, chat and agents; limited by a local path that covers chat only, unpublished hardware needs and agent results and a fully private setup that PromptQuorum could not verify.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // v0.5.115 release, GitHub API published_at 2026-12-24T23:36:01Z, read 2026-12-25
+  lastUpstreamUpdate: '2027-01-01', // v0.5.119 release, GitHub API published_at 2027-01-01T10:08:02Z, read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/tale-project/tale/releases',
 }

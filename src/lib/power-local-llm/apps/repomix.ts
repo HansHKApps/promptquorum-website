@@ -3,7 +3,7 @@
 // Facts read 2026-12-25 from the yamadashy/repomix README, package.json, releases, security advisories and issues,
 // repomix.com/guide (privacy, security, MCP server, code compression, installation) and the npm registry.
 // HQ flag: JP — the maintainer's own GitHub profile states "Tokyo/Japan"; the privacy page names no country and no impressum exists.
-// Last upstream update: commit 2026-12-24 (release v1.19.0 2026-11-08) -> NOT stale.
+// Last upstream update: commit 2026-12-31 (release v1.20.0 2026-12-29), read 2027-01-01 -> NOT stale.
 // Category compare: dev-tools-testing-docs and mcp-servers-skills have no compare segment, so no `compare` block.
 
 import type { ToolRecord } from './types'
@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 30124,
+  stars: 30262,
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['code', 'build'],
@@ -43,11 +43,11 @@ export const app: ToolRecord = {
     ko: '코드 저장소를 토큰 수가 포함된 AI용 파일 하나로 묶는 명령줄 도구. MCP 서버로도 사용 가능',
   },
   reviewSlug: 'repomix-review',
-  pqReview: { date: '2026-12-25', version: '1.19.0', versionSourceUrl: 'https://github.com/yamadashy/repomix/releases/tag/v1.19.0' },
+  pqReview: { date: '2026-12-25', version: '1.20.0', versionSourceUrl: 'https://github.com/yamadashy/repomix/releases/tag/v1.20.0' },
   verdict: 'Best for developers who want a whole codebase in one file for a chat or local model; limited by no built-in model, an MCP server that reads any user-readable path without --sandbox, a website that processes uploads on the maker\'s servers and token savings PromptQuorum did not measure.',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { webUi: true, cliTool: true, codeContext: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24', // last commit to main
+  lastUpstreamUpdate: '2026-12-31', // last commit to main
   lastUpstreamUpdateSource: 'https://github.com/yamadashy/repomix/commits/main',
 }

@@ -3,6 +3,7 @@
 // Sources read 2026-12-25: henjicc.com/t/sayit/ (robots.txt allows all), github.com/henjicc/say-it (README, CHANGELOG, LICENSE, UI strings, release v2.2.12, issue 72).
 // HQ unset: no privacy policy or impressum found on the product page or repository.
 // Last upstream update: 2026-12-21 (release v2.2.12) -> stale warning OFF.
+// Re-read 2027-01-01: README.en (requirements, install notes), release 2.2.12 unchanged, main branch commit 2026-12-29, product page privacy FAQ.
 
 import type { ToolRecord } from './types'
 
@@ -31,14 +32,14 @@ export const app: ToolRecord = {
   installEvidence: 'Checked 2026-12-25: GitHub release v2.2.12 (2026-12-21) lists a Windows x64 setup .exe, a macOS arm64 .dmg and SHA256SUMS; local models are downloaded inside the app',
   reviewSlug: 'sayit-review',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '2.2.12',
     versionSourceUrl: 'https://github.com/henjicc/say-it/releases/tag/v2.2.12',
   },
   compare: { realtime: true, cpuUsable: true },
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-21',
-  lastUpstreamUpdateSource: 'https://github.com/henjicc/say-it/releases/tag/v2.2.12',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-29',
+  lastUpstreamUpdateSource: 'https://github.com/henjicc/say-it/commits/main',
   tagline: {
     en: 'Free open-source voice input, subtitles and meeting transcription with local speech models on Windows and Mac',
     de: 'Kostenlose quelloffene Spracheingabe, Untertitel und Protokolle mit lokalen Sprachmodellen für Windows und Mac',

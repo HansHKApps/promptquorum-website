@@ -2,6 +2,7 @@
 
 import { useLang } from '@/hooks/useLang'
 import { translations } from '@/translations'
+import { pilotLangsFor } from '@/lib/pilot/config'
 import type { Language } from '@/translations'
 
 interface LangLinksBarProps {
@@ -62,6 +63,11 @@ export function LangLinksBar({ cluster, slug, availableLangs, initialLang }: Lan
             </a>
           )
         })}
+        {pilotLangsFor(`/${cluster}/${slug}`).map(code => (
+          <a key={code} href={`/${code}/${cluster}/${slug}`} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-medium bg-gray-100 text-text-primary hover:bg-gray-200">
+            <span className="uppercase">{code}</span>
+          </a>
+        ))}
       </div>
     </div>
   )

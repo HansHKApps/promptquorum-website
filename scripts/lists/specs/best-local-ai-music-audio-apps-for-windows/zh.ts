@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地AI音乐与音频应用推荐：9款按显卡和插件格式挑选的选择',
-  seoTitle: 'Windows 本地AI音乐与音频应用：作曲分轨9款',
-  metaDescription: '本文介绍9款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。',
-  twitterDescription: '在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？9款应用按显卡和插件格式介绍，价格与许可证来自应用记录。',
-  intro: '下面9款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:ultimate-vocal-remover}、{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:yovoice}、{app:audioghost-ai}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 {N} 款 Windows 应用。',
+  title: 'Windows 本地AI音乐与音频应用推荐：10款按显卡和插件格式挑选的选择',
+  seoTitle: 'Windows 本地AI音乐与音频应用：作曲分轨10款',
+  metaDescription: '本文介绍10款可在 Windows 上生成音乐、分离分轨或修复音频的本地AI应用：Ultimate Vocal Remover、Remiqora 等，按显卡、插件格式、价格和许可证比较。',
+  twitterDescription: '在 Windows 电脑上生成音乐、分轨或修复音频，该选哪款本地AI应用？10款应用按显卡和插件格式介绍，价格与许可证来自应用记录。',
+  intro: '下面10款应用涵盖了在 Windows 电脑上用本地AI生成音乐、分离分轨或修复音频的大多数方式：{app:ultimate-vocal-remover}、{app:vocal2midi}、{app:remiqora}、{app:mirli}、{app:waveprompt}、{app:yovoice}、{app:audioghost-ai}、{app:neural-amp-modeler}、{app:izotope-rx} 和 {app:openutau}。这份列表只针对 Windows，所以按显卡、安装包和插件格式来整理；其他设备请看[全平台列表](/power-local-llm/best-local-ai-music-audio-apps)。价格、平台、许可证和最近更新都来自各应用的目录记录，末尾的表格列出了所有带 music-audio 或 stem-separation-cleanup 标签的 {N} 款 Windows 应用。',
   audience: '想用在自己电脑上运行的模型生成音乐、分离分轨或修复录音的 Windows 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Windows 本地AI音乐应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '10款本地AI音乐与音频应用按显卡、安装包和插件格式为 Windows 挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: '这些应用在你自己的电脑上完成工作，而不是在网络服务上。显卡（GPU）让其中一些应用变得实用，插件在你的音乐软件里运行，分轨则把一首成品歌曲拆成人声和鼓等部分。有些应用还提供在线选项，所以请查看“运行方式”一列。',
     items: [
       '分离分轨：{app:ultimate-vocal-remover}，为每种显卡类型提供 Windows 安装包。',
@@ -111,9 +111,16 @@ export const copy: ListCopy = {
       why: '**OpenUtau 是一款采用 MIT 许可证的免费编辑器，可用你写的音符生成歌声。** [开发者网站](https://www.openutau.com)提供 Windows（x64 和 arm64）安装包和便携版，并列出了对 DiffSinger 的支持；[README](https://github.com/stakira/OpenUtau) 介绍了这款面向 Windows、macOS 和 Linux 的开放式 UTAU 继任者，支持 ENUNU AI 歌手。',
       skip: '如果你想根据文字提示生成音乐，请跳过：音源库需要你自己添加，所以发布歌曲前请先阅读每个音源库自己的条款。',
     },
+    {
+      slug: 'vocal2midi',
+      role: '演唱转带歌词的 MIDI',
+      bestFor: '把演唱录音变成带词音符',
+      why: '**Vocal2Midi 是一款免费的桌面工具，把人声录音转成歌词对齐到音符的 MIDI 或歌声合成工程。** 其 [README](https://github.com/Xiantaidu/Vocal2Midi) 列出中文、日语、英语和粤语歌词、本地模型，以及 USTX、VSQX、SVP 等导出格式。',
+      skip: '如果你想要双击即装的安装包，它并不合适：需要自己配置 Python 并放置模型，而且输入应是人声，而非完整混音。',
+    },
   ],
   table: {
-    title: '9 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

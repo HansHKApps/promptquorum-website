@@ -3,7 +3,7 @@
 // Sources read 2026-12-25: matily.org/nextgenup, Android privacy policy, Google Play listing, github.com/riponcm/nextgenUp
 // (README, release v1.3.0, nextgenup-server.spec, app.py, ai_engine.py). No impressum; no country in the privacy policy -> no HQ flag.
 // The GFPGAN face model is not bundled in the desktop installer (spec file), so faceTools is left unset.
-// Last upstream update: 2026-10-31 (release v1.3.0; later commits are README only) -> NOT stale.
+// Last upstream update: release v1.4.1 (2026-12-26), last commit 2026-12-30 (read 2027-01-01) -> NOT stale.
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -30,10 +30,10 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux', 'android'],
-  installEvidence: 'GitHub release v1.3.0 (2026-10-31) assets: Windows setup exe and msi, Mac AppleSilicon and Intel dmg, Linux AppImage and Fedora rpm; Android on Google Play. Checked 2026-12-25.',
-  lastUpstreamUpdate: '2026-12-26', // GitHub API read 2026-12-26: release v1.4.1 published 2026-12-26T02:55Z; last commit on main 2026-12-26T03:58Z
+  installEvidence: 'GitHub release v1.4.1 (2026-12-26) assets: Windows setup exe and msi, Mac AppleSilicon and Intel dmg, Linux AppImage, deb and Fedora rpm; Android on Google Play. Checked 2027-01-01.',
+  lastUpstreamUpdate: '2026-12-30', // GitHub API read 2027-01-01: release v1.4.1 published 2026-12-26; last commit on main 2026-12-30
   lastUpstreamUpdateSource: 'https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1',
-  pqReview: { date: '2026-12-25', version: '1.3.0', versionSourceUrl: 'https://github.com/riponcm/nextgenUp/releases/tag/v1.3.0' },
+  pqReview: { date: '2027-01-01', version: '1.4.1', versionSourceUrl: 'https://github.com/riponcm/nextgenUp/releases/tag/v1.4.1' },
   tagline: {
     en: 'Free MIT upscaler and media toolbox for Windows, macOS, Linux and Android that the maker says runs on your device',
     de: 'Kostenloser Upscaler und Medienwerkzeugkasten (MIT) für Windows, macOS, Linux und Android, der laut Entwickler auf dem eigenen Gerät läuft',
@@ -49,5 +49,5 @@ export const app: ToolRecord = {
   // Comparison attributes from the README, read 2026-12-25 (a missing key = not stated, never false).
   compare: { upscaling: true, denoise: true, backgroundRemoval: true, objectRemoval: true, batch: true },
   verdict: 'Best for people who want one free offline toolbox for upscaling and cleanup on desktop and Android; limited by a face restoration model that must be added by hand on desktop, no published speed figures and no published hardware minimum.',
-  lastVerifiedDate: '2026-12-25',
+  lastVerifiedDate: '2027-01-01',
 }

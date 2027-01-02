@@ -178,6 +178,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "Free dictation with voice commands"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Dictation plus voice commands"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Free, long dictations"
     }
   ],
   "de": [
@@ -216,6 +224,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "Kostenlos diktieren mit Sprachbefehlen"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Diktat plus Sprachbefehle"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Kostenlos, lange Diktate"
     }
   ],
   "fr": [
@@ -254,6 +270,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "Dictée gratuite avec commandes vocales"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Dictée et commandes vocales"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Gratuit, longues dictées"
     }
   ],
   "ja": [
@@ -292,6 +316,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "音声コマンド付きの無料の音声入力"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "音声入力と音声コマンド"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "無料、長い音声入力"
     }
   ],
   "zh": [
@@ -330,6 +362,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "带语音命令的免费语音输入"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "听写加语音命令"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "免费，适合长段听写"
     }
   ],
   "es": [
@@ -368,6 +408,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "Dictado gratis con comandos de voz"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Dictado y órdenes de voz"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Gratis, dictados largos"
     }
   ],
   "pt": [
@@ -406,6 +454,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "Ditado grátis com comandos de voz"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "Ditado e comandos de voz"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "Grátis, ditados longos"
     }
   ],
   "ar": [
@@ -444,6 +500,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "إملاء مجاني مع أوامر صوتية"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "إملاء وأوامر صوتية"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "مجاني للإملاء الطويل"
     }
   ],
   "ko": [
@@ -482,6 +546,14 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "heynixi",
       "bestFor": "음성 명령이 있는 무료 받아쓰기"
+    },
+    {
+      "slug": "braina",
+      "bestFor": "받아쓰기와 음성 명령"
+    },
+    {
+      "slug": "voiceflow",
+      "bestFor": "무료, 긴 받아쓰기"
     }
   ]
 }
@@ -498,11 +570,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Offline Dictation Apps for Windows: 9 Picks for Typing by Voice on a PC`,
-    seoTitle: `Best Offline Dictation Apps for a Windows PC: 9 Picks`,
-    intro: `Nine apps cover the main ways to type by voice on a Windows PC: ${reviewLink('handy', 'en')}, ${reviewLink('murmure', 'en')}, ${reviewLink('audiobud', 'en')}, ${reviewLink('talk-dat', 'en')}, ${reviewLink('speechpulse', 'en')}, ${reviewLink('weesper-neon-flow', 'en')}, ${reviewLink('amical', 'en')}, ${reviewLink('writher', 'en')} and ${reviewLink('heynixi', 'en')}. This list is only for dictation on Windows, which means speaking into whatever app has the cursor; for recordings and video files use the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), and for other devices the [all-device dictation list](/power-local-llm/best-offline-dictation-apps). The table at the end lists all ${N} reviewed dictation apps whose record names Windows.`,
-    metaDescription: `Nine dictation apps that type your voice into any Windows app: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse and more. Install route, price, licence.`,
-    twitterDescription: `Which dictation app should you install on a Windows PC? Nine picks that type your voice into other apps, by install route, price and licence.`,
+    title: `Best Offline Dictation Apps for Windows: 11 Picks for Typing by Voice on a PC`,
+    seoTitle: `Best Offline Dictation Apps for a Windows PC: 11 Picks`,
+    intro: `Eleven apps cover the main ways to type by voice on a Windows PC: ${reviewLink('braina', 'en')}, ${reviewLink('voiceflow', 'en')}, ${reviewLink('handy', 'en')}, ${reviewLink('murmure', 'en')}, ${reviewLink('audiobud', 'en')}, ${reviewLink('talk-dat', 'en')}, ${reviewLink('speechpulse', 'en')}, ${reviewLink('weesper-neon-flow', 'en')}, ${reviewLink('amical', 'en')}, ${reviewLink('writher', 'en')} and ${reviewLink('heynixi', 'en')}. This list is only for dictation on Windows, which means speaking into whatever app has the cursor; for recordings and video files use the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), and for other devices the [all-device dictation list](/power-local-llm/best-offline-dictation-apps). The table at the end lists all ${N} reviewed dictation apps whose record names Windows.`,
+    metaDescription: `Eleven dictation apps that type your voice into any Windows app: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse and more. Install route, price, licence.`,
+    twitterDescription: `Which dictation app should you install on a Windows PC? Eleven picks that type your voice into other apps, by install route, price and licence.`,
     audience: `People with a Windows PC who want to type by voice into any app and prefer a speech model that runs on their own computer`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -545,7 +617,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: Free Open-Source App With Local Whisper and a Vocabulary List`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: Portable Windows App With a Local Voice Assistant`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Free Dictation Plus Voice Commands on Windows`, anchor: 'pick-heynixi' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Dictation and Voice Commands in One Windows Program`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: Free Dictation That Shows Where Your Text Went`, anchor: 'pick-voiceflow' },
+      { label: `Comparison of the 11 Picks`, anchor: 'picks-table' },
       { label: `Choose by Install Route, Price Model and Windows Version`, anchor: 'how-to-choose' },
       { label: `All ${N} Dictation Apps for Windows in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -560,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine dictation apps for a Windows PC, picked by install route and price model, each checked against the maker’s own Windows page.` },
+          { type: 'one-sentence', text: `Eleven dictation apps for a Windows PC, picked by install route and price model, each checked against the maker’s own Windows page.` },
           { type: 'plain-terms', text: `Dictation means speaking and having the text typed into whatever app has the cursor. “Offline” here means the speech model runs on your own PC after a one-time model download, and some apps can also use online services, so check the Runs column.` },
         ],
         items: [
@@ -570,6 +644,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Free and open source with a vocabulary list: ${reviewLink('amical', 'en')}.`,
           `Free dictation with voice commands on Windows: ${reviewLink('heynixi', 'en')}.`,
           `Recordings and video files have their own list: see the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
+          `Paid dictation with voice commands on Windows: ${reviewLink('braina', 'en')}.`,
+          `Free dictation that records where each text went: ${reviewLink('voiceflow', 'en')} (Windows and Linux).`,
         ],
       },
       whichApp: {
@@ -585,6 +661,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A free app with your own list of names and jargon:** ${reviewLink('amical', 'en')} or ${reviewLink('audiobud', 'en')}.`,
           `**Dictation plus notes and reminders through a local model server:** ${reviewLink('writher', 'en')}.`,
           `**Free dictation plus voice commands on Windows, in beta:** ${reviewLink('heynixi', 'en')}.`,
+          `**Windows, dictation and voice control together, paid:** ${reviewLink('braina', 'en')}.`,
+          `**Long dictations on Windows or Hyprland, free:** ${reviewLink('voiceflow', 'en')}.`,
           `**Another device or job:** dictation has its own lists for [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) and [Android](/power-local-llm/best-offline-dictation-apps-for-android), and recordings are on the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -669,9 +747,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want open source or a signed installer: it is closed source with a [licence agreement](https://heynixi.app/eula), and the maker confirms the beta installer is not code-signed, so Windows may show a SmartScreen warning. The [privacy page](https://heynixi.app/privacy) says a daily check-in always runs and sends the version and system, with no ID.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Dictation and Voice Commands in One Windows Program`,
+        content: [
+          `**Braina is a closed-source program that, according to [its site](https://www.brainasoft.com/braina/), types your speech into other programs in about 90 languages and also runs voice commands and keyboard macros.** The maker advertises dictation both online and offline.`,
+          `${factsLine('braina', 'en', LABELS.en)}`,
+          `Skip it if you want free dictation, because dictation is in the paid, time-limited plans. Check which speech engine is selected before you dictate private text, since the terms name third-party voice recognition systems. PromptQuorum could not confirm which features the Mac version includes.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Free Dictation That Shows Where Your Text Went`,
+        content: [
+          `**VoiceFlow is a free, MIT-licensed dictation app for Windows and Linux that, according to its [README](https://github.com/infiniV/VoiceFlow), runs speech recognition on your computer.** You hold Ctrl and the Windows or Super key, speak and let go; each dictation is saved while you talk and says whether it stayed on the computer.`,
+          `${factsLine('voiceflow', 'en', LABELS.en)}`,
+          `Skip it if you want a finished Mac app, which the maker calls experimental, or a signed installer. Several Linux desktops are covered only by automatic tests. Rewriting is off at first, and a cloud service you connect for it receives your text.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 11 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. The facts line and the table come from the directory records, not from PromptQuorum tests.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -683,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Start with how you want to install it.** The picks use a plain download (${reviewLink('handy', 'en')}, ${reviewLink('amical', 'en')}), a winget command (${reviewLink('murmure', 'en')}), a Microsoft Store listing (${reviewLink('talk-dat', 'en')}), a signed installer or MSI (${reviewLink('audiobud', 'en')}, ${reviewLink('weesper-neon-flow', 'en')}) or a zip (${reviewLink('writher', 'en')}).`,
           `**Check your Windows version on the maker’s page.** [Murmure’s README](https://github.com/Kieirra/murmure) names Windows 10 or later, [SpeechPulse](https://speechpulse.com/download/) lists Windows 10 64-bit version 1809 or later or Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) lists Windows 10 build 19041 or later or Windows 11, and [Talk DAT!](https://www.talkdat.app/download.html) lists Windows 10 and 11.`,
           `**Decide how you want to pay.** The Price column shows free, freemium or paid; SpeechPulse is described as a one-time purchase on its buy page, while Weesper Neon Flow and Talk DAT! also offer monthly or lifetime plans according to their sites.`,
-          `**Check where the work happens.** The Runs column shows Local or Hybrid, and a Hybrid app can also use online services; all nine picks are listed as Local, and some still offer optional online parts.`,
+          `**Check where the work happens.** The Runs column shows Local or Hybrid, and a Hybrid app can also use online services; ten of the eleven picks are listed as Local and Braina as Hybrid, and some still offer optional online parts.`,
           `**Plan for the first model download.** Most local apps fetch a speech model before the first dictation, so do that while you are online and test one dictation with the network off.`,
           `**Try the shortcut in the apps you really use.** Hold-to-talk and toggle shortcuts differ between apps, and apps that run as administrator can block pasted text, so test your own editor, browser and chat app first.`,
         ],
@@ -754,8 +850,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Offline Dictation Apps for Windows: 9 Picks for Typing by Voice on a PC`,
-      description: `Nine dictation apps that type your voice into any Windows app: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse and more. Install route, price, licence.`,
+      headline: `Best Offline Dictation Apps for Windows: 11 Picks for Typing by Voice on a PC`,
+      description: `Eleven dictation apps that type your voice into any Windows app: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse and more. Install route, price, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -775,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps for Windows: 9 Picks for Typing by Voice on a PC`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps for Windows: 11 Picks for Typing by Voice on a PC`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -787,11 +883,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste Offline-Diktier-Apps für Windows: 9 Empfehlungen zum Tippen per Sprache am PC`,
-    seoTitle: `Beste Diktier-Apps offline für Windows-PC: 9 Empfehlungen`,
-    intro: `Neun Apps decken die wichtigsten Wege ab, auf einem Windows-PC per Sprache zu tippen: ${reviewLink('handy', 'de')}, ${reviewLink('murmure', 'de')}, ${reviewLink('audiobud', 'de')}, ${reviewLink('talk-dat', 'de')}, ${reviewLink('speechpulse', 'de')}, ${reviewLink('weesper-neon-flow', 'de')}, ${reviewLink('amical', 'de')}, ${reviewLink('writher', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt nur für das Diktieren unter Windows, also das Sprechen in die App, in der gerade der Cursor steht; Aufnahmen und Videodateien wandeln Sie mit der [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um, und für andere Geräte gibt es die [Diktierliste für alle Geräte](/de/power-local-llm/best-offline-dictation-apps). Die Tabelle am Ende führt alle ${N} rezensierten Diktier-Apps auf, deren Eintrag Windows nennt.`,
-    metaDescription: `Neun Diktier-Apps, die Ihre Sprache in jede Windows-App tippen: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse u. a. Installation, Preis, Lizenz.`,
-    twitterDescription: `Welche Diktier-App installieren Sie auf einem Windows-PC? Neun Apps, die Ihre Stimme in andere Apps tippen, nach Installationsweg, Preis und Lizenz.`,
+    title: `Beste Offline-Diktier-Apps für Windows: 11 Empfehlungen zum Tippen per Sprache am PC`,
+    seoTitle: `Beste Diktier-Apps offline für Windows-PC: 11 Empfehlungen`,
+    intro: `Elf Apps decken die wichtigsten Wege ab, auf einem Windows-PC per Sprache zu tippen: ${reviewLink('braina', 'de')}, ${reviewLink('voiceflow', 'de')}, ${reviewLink('handy', 'de')}, ${reviewLink('murmure', 'de')}, ${reviewLink('audiobud', 'de')}, ${reviewLink('talk-dat', 'de')}, ${reviewLink('speechpulse', 'de')}, ${reviewLink('weesper-neon-flow', 'de')}, ${reviewLink('amical', 'de')}, ${reviewLink('writher', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt nur für das Diktieren unter Windows, also das Sprechen in die App, in der gerade der Cursor steht; Aufnahmen und Videodateien wandeln Sie mit der [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows) in Text um, und für andere Geräte gibt es die [Diktierliste für alle Geräte](/de/power-local-llm/best-offline-dictation-apps). Die Tabelle am Ende führt alle ${N} rezensierten Diktier-Apps auf, deren Eintrag Windows nennt.`,
+    metaDescription: `Elf Diktier-Apps, die Ihre Sprache in jede Windows-App tippen: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse u. a. Installation, Preis, Lizenz.`,
+    twitterDescription: `Welche Diktier-App installieren Sie auf einem Windows-PC? Elf Apps, die Ihre Stimme in andere Apps tippen, nach Installationsweg, Preis und Lizenz.`,
     audience: `Menschen mit einem Windows-PC, die in jede App per Sprache tippen möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Computer läuft`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -834,7 +930,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: Kostenlose Open-Source-App mit lokalem Whisper und Wortliste`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: Portable Windows-App mit lokalem Sprachassistenten`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Kostenloses Diktieren plus Sprachbefehle unter Windows`, anchor: 'pick-heynixi' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Diktat und Sprachbefehle in einem Windows-Programm`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: Kostenloses Diktat, das zeigt, wohin Ihr Text ging`, anchor: 'pick-voiceflow' },
+      { label: `Vergleich der 11 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Installationsweg, Preismodell und Windows-Version wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Diktier-Apps für Windows im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -849,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun Diktier-Apps für einen Windows-PC, nach Installationsweg und Preismodell ausgewählt und jeweils an der Windows-Seite des Herstellers geprüft.` },
+          { type: 'one-sentence', text: `Elf Diktier-Apps für einen Windows-PC, nach Installationsweg und Preismodell ausgewählt und jeweils an der Windows-Seite des Herstellers geprüft.` },
           { type: 'plain-terms', text: `Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, in der der Cursor steht. „Offline“ heißt hier, dass das Sprachmodell nach einem einmaligen Modell-Download auf Ihrem eigenen PC läuft; manche Apps können zusätzlich Online-Dienste nutzen, prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -859,6 +957,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Kostenlos und Open Source mit Wortliste: ${reviewLink('amical', 'de')}.`,
           `Kostenlos diktieren mit Sprachbefehlen unter Windows: ${reviewLink('heynixi', 'de')}.`,
           `Aufnahmen und Videodateien haben eine eigene Liste: siehe die [Speech-to-Text-Liste für Windows](/de/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
+          `Kostenpflichtiges Diktat mit Sprachbefehlen unter Windows: ${reviewLink('braina', 'de')}.`,
+          `Kostenloses Diktat mit Nachweis, wohin jeder Text ging: ${reviewLink('voiceflow', 'de')} (Windows und Linux).`,
         ],
       },
       whichApp: {
@@ -874,6 +974,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Eine kostenlose App mit eigener Liste für Namen und Fachbegriffe:** ${reviewLink('amical', 'de')} oder ${reviewLink('audiobud', 'de')}.`,
           `**Diktieren plus Notizen und Erinnerungen über einen lokalen Modell-Server:** ${reviewLink('writher', 'de')}.`,
           `**Kostenloses Diktieren plus Sprachbefehle unter Windows, in der Beta:** ${reviewLink('heynixi', 'de')}.`,
+          `**Windows, Diktat und Sprachsteuerung zusammen, kostenpflichtig:** ${reviewLink('braina', 'de')}.`,
+          `**Lange Diktate unter Windows oder Hyprland, kostenlos:** ${reviewLink('voiceflow', 'de')}.`,
           `**Anderes Gerät oder andere Aufgabe:** für das Diktieren gibt es eigene Listen für [Mac](/de/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/de/power-local-llm/best-offline-dictation-apps-for-iphone) und [Android](/de/power-local-llm/best-offline-dictation-apps-for-android), Aufnahmen stehen in der [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -958,9 +1060,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Open Source oder ein signiertes Installationsprogramm wollen: Die App ist Closed Source mit einer [Lizenzvereinbarung](https://heynixi.app/eula), und der Hersteller bestätigt, dass das Beta-Installationsprogramm nicht codesigniert ist, sodass Windows eine SmartScreen-Warnung zeigen kann. Laut [Datenschutzseite](https://heynixi.app/privacy) läuft immer eine tägliche Abfrage, die Version und System übermittelt, ohne Kennung.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Diktat und Sprachbefehle in einem Windows-Programm`,
+        content: [
+          `**Braina ist ein Programm mit geschlossenem Quellcode, das laut [Website des Herstellers](https://www.brainasoft.com/braina/) Gesprochenes in etwa 90 Sprachen in andere Programme schreibt und auch Sprachbefehle und Tastaturmakros ausführt.** Der Hersteller bewirbt das Diktat online und offline.`,
+          `${factsLine('braina', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie kostenlos diktieren möchten, denn das Diktat gehört zu den zeitlich befristeten Bezahltarifen. Prüfen Sie vor vertraulichen Diktaten, welche Spracherkennung gewählt ist, denn die Bedingungen nennen Systeme von Drittanbietern. Den Funktionsumfang der Mac-Version konnte PromptQuorum nicht bestätigen.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Kostenloses Diktat, das zeigt, wohin Ihr Text ging`,
+        content: [
+          `**VoiceFlow ist eine kostenlose Diktier-App unter MIT-Lizenz für Windows und Linux, deren Spracherkennung laut [README](https://github.com/infiniV/VoiceFlow) auf Ihrem Computer läuft.** Sie halten Strg und die Windows- oder Super-Taste, sprechen und lassen los; jedes Diktat wird schon beim Sprechen gespeichert und zeigt an, ob es auf dem Computer blieb.`,
+          `${factsLine('voiceflow', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine fertige Mac-App, die der Hersteller experimentell nennt, oder ein signiertes Installationsprogramm wollen. Mehrere Linux-Desktops sind nur durch automatische Tests abgedeckt. Das Umformulieren ist anfangs aus, und ein dafür verbundener Cloud-Dienst erhält Ihren Text.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 11 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Die Angaben und die Tabelle stammen aus den Verzeichniseinträgen, nicht aus PromptQuorum-Tests.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -972,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Beginnen Sie damit, wie Sie die App installieren möchten.** Die Empfehlungen nutzen einen normalen Download (${reviewLink('handy', 'de')}, ${reviewLink('amical', 'de')}), einen winget-Befehl (${reviewLink('murmure', 'de')}), einen Eintrag im Microsoft Store (${reviewLink('talk-dat', 'de')}), ein signiertes Installationsprogramm oder MSI (${reviewLink('audiobud', 'de')}, ${reviewLink('weesper-neon-flow', 'de')}) oder eine ZIP-Datei (${reviewLink('writher', 'de')}).`,
           `**Prüfen Sie Ihre Windows-Version auf der Seite des Herstellers.** Die [README von Murmure](https://github.com/Kieirra/murmure) nennt Windows 10 oder neuer, [SpeechPulse](https://speechpulse.com/download/) nennt Windows 10 64-Bit ab Version 1809 oder Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) nennt Windows 10 ab Build 19041 oder Windows 11, und [Talk DAT!](https://www.talkdat.app/download.html) nennt Windows 10 und 11.`,
           `**Entscheiden Sie, wie Sie zahlen möchten.** Die Spalte „Preis“ zeigt kostenlos, Freemium oder kostenpflichtig; SpeechPulse wird auf der Kaufseite als Einmalkauf beschrieben, während Weesper Neon Flow und Talk DAT! laut ihren Websites auch Monats- oder Lifetime-Tarife anbieten.`,
-          `**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen; alle neun Empfehlungen sind als Lokal eingetragen, und einige bieten dennoch optionale Online-Teile.`,
+          `**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen; zehn der elf Empfehlungen sind als Lokal eingetragen, Braina als Hybrid, und einige bieten dennoch optionale Online-Teile.`,
           `**Planen Sie den ersten Modell-Download ein.** Die meisten lokalen Apps laden vor dem ersten Diktat ein Sprachmodell; tun Sie das online und testen Sie danach ein Diktat ohne Netzwerk.`,
           `**Probieren Sie das Tastenkürzel in den Apps aus, die Sie wirklich nutzen.** Push-to-talk- und Umschalt-Kürzel unterscheiden sich von App zu App, und Apps mit Administratorrechten können eingefügten Text blockieren; testen Sie daher zuerst Ihren eigenen Editor, Browser und Chat.`,
         ],
@@ -1043,8 +1163,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste Offline-Diktier-Apps für Windows: 9 Empfehlungen zum Tippen per Sprache am PC`,
-      description: `Neun Diktier-Apps, die Ihre Sprache in jede Windows-App tippen: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse u. a. Installation, Preis, Lizenz.`,
+      headline: `Beste Offline-Diktier-Apps für Windows: 11 Empfehlungen zum Tippen per Sprache am PC`,
+      description: `Elf Diktier-Apps, die Ihre Sprache in jede Windows-App tippen: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse u. a. Installation, Preis, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1064,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps für Windows: 9 Empfehlungen zum Tippen per Sprache am PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps für Windows: 11 Empfehlungen zum Tippen per Sprache am PC`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -1076,11 +1196,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de dictée vocale hors ligne pour Windows : 9 choix pour écrire à la voix sur PC`,
+    title: `Meilleures applications de dictée vocale hors ligne pour Windows : 11 choix pour écrire à la voix sur PC`,
     seoTitle: `Meilleures applis de dictée vocale hors ligne pour Windows`,
-    intro: `Neuf applications couvrent les principales façons d’écrire à la voix sur un PC Windows : ${reviewLink('handy', 'fr')}, ${reviewLink('murmure', 'fr')}, ${reviewLink('audiobud', 'fr')}, ${reviewLink('talk-dat', 'fr')}, ${reviewLink('speechpulse', 'fr')}, ${reviewLink('weesper-neon-flow', 'fr')}, ${reviewLink('amical', 'fr')}, ${reviewLink('writher', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste ne concerne que la dictée sous Windows, c’est-à-dire parler dans l’appli où se trouve le curseur ; pour les enregistrements et les fichiers vidéo, utilisez la [liste de la transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows), et pour les autres appareils la [liste de dictée tous appareils](/fr/power-local-llm/best-offline-dictation-apps). Le tableau final réunit les ${N} applis de dictée avec avis dont la fiche mentionne Windows.`,
-    metaDescription: `Neuf applis de dictée qui saisissent votre voix dans toute appli Windows : Handy, Murmure, AudioBud, Talk DAT! et d’autres. Installation, prix, licence.`,
-    twitterDescription: `Quelle appli de dictée installer sur un PC Windows ? Neuf choix qui saisissent votre voix dans les autres applis, selon l’installation, le prix et la licence.`,
+    intro: `Onze applications couvrent les principales façons d’écrire à la voix sur un PC Windows : ${reviewLink('braina', 'fr')}, ${reviewLink('voiceflow', 'fr')}, ${reviewLink('handy', 'fr')}, ${reviewLink('murmure', 'fr')}, ${reviewLink('audiobud', 'fr')}, ${reviewLink('talk-dat', 'fr')}, ${reviewLink('speechpulse', 'fr')}, ${reviewLink('weesper-neon-flow', 'fr')}, ${reviewLink('amical', 'fr')}, ${reviewLink('writher', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste ne concerne que la dictée sous Windows, c’est-à-dire parler dans l’appli où se trouve le curseur ; pour les enregistrements et les fichiers vidéo, utilisez la [liste de la transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows), et pour les autres appareils la [liste de dictée tous appareils](/fr/power-local-llm/best-offline-dictation-apps). Le tableau final réunit les ${N} applis de dictée avec avis dont la fiche mentionne Windows.`,
+    metaDescription: `Onze applis de dictée qui saisissent votre voix dans toute appli Windows : Handy, Murmure, AudioBud, Talk DAT! et d’autres. Installation, prix, licence.`,
+    twitterDescription: `Quelle appli de dictée installer sur un PC Windows ? Onze choix qui saisissent votre voix dans les autres applis, selon l’installation, le prix et la licence.`,
     audience: `Les personnes qui ont un PC Windows, veulent écrire à la voix dans n’importe quelle appli et préfèrent un modèle vocal qui tourne sur leur propre ordinateur`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1123,7 +1243,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: Appli open source gratuite avec Whisper local et liste de vocabulaire`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: Appli Windows portable avec assistant vocal local`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Dictée gratuite et commandes vocales sous Windows`, anchor: 'pick-heynixi' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Dictée et commandes vocales dans un seul programme Windows`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: Dictée gratuite qui indique où est allé votre texte`, anchor: 'pick-voiceflow' },
+      { label: `Comparaison des 11 choix`, anchor: 'picks-table' },
       { label: `Choisir selon l’installation, le modèle de prix et la version de Windows`, anchor: 'how-to-choose' },
       { label: `Les ${N} applis de dictée pour Windows du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1138,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applis de dictée pour un PC Windows, choisies selon la façon de les installer et le modèle de prix, chacune vérifiée sur la page Windows de son éditeur.` },
+          { type: 'one-sentence', text: `Onze applis de dictée pour un PC Windows, choisies selon la façon de les installer et le modèle de prix, chacune vérifiée sur la page Windows de son éditeur.` },
           { type: 'plain-terms', text: `Dicter, c’est parler et voir le texte saisi dans l’appli où se trouve le curseur. « Hors ligne » signifie ici que le modèle vocal tourne sur votre propre PC après un téléchargement unique ; certaines applis peuvent aussi utiliser des services en ligne, d’où l’intérêt de la colonne « Exécution ».` },
         ],
         items: [
@@ -1148,6 +1270,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Gratuite et open source avec une liste de vocabulaire : ${reviewLink('amical', 'fr')}.`,
           `Dictée gratuite avec commandes vocales sous Windows : ${reviewLink('heynixi', 'fr')}.`,
           `Les enregistrements et les fichiers vidéo ont leur propre liste : voir la [liste de la transcription pour Windows](/fr/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
+          `Dictée payante avec commandes vocales sous Windows : ${reviewLink('braina', 'fr')}.`,
+          `Dictée gratuite qui consigne où va chaque texte : ${reviewLink('voiceflow', 'fr')} (Windows et Linux).`,
         ],
       },
       whichApp: {
@@ -1163,6 +1287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Une appli gratuite avec votre propre liste de noms et de termes :** ${reviewLink('amical', 'fr')} ou ${reviewLink('audiobud', 'fr')}.`,
           `**La dictée plus des notes et des rappels via un serveur de modèle local :** ${reviewLink('writher', 'fr')}.`,
           `**Dictée gratuite et commandes vocales sous Windows, en bêta :** ${reviewLink('heynixi', 'fr')}.`,
+          `**Windows, dictée et commande vocale ensemble, payant :** ${reviewLink('braina', 'fr')}.`,
+          `**Longues dictées sous Windows ou Hyprland, gratuitement :** ${reviewLink('voiceflow', 'fr')}.`,
           `**Un autre appareil ou une autre tâche :** la dictée a ses propres listes pour [Mac](/fr/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/fr/power-local-llm/best-offline-dictation-apps-for-iphone) et [Android](/fr/power-local-llm/best-offline-dictation-apps-for-android), et les enregistrements sont dans la [liste de la transcription](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -1247,9 +1373,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez du code ouvert ou un installateur signé : l’application est à code fermé avec un [contrat de licence](https://heynixi.app/eula), et le développeur confirme que l’installateur bêta n’est pas signé, si bien que Windows peut afficher un avertissement SmartScreen. La [page de confidentialité](https://heynixi.app/privacy) indique qu’une vérification quotidienne s’exécute toujours et envoie la version et le système, sans identifiant.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Dictée et commandes vocales dans un seul programme Windows`,
+        content: [
+          `**Braina est un programme à code fermé qui, selon [le site de l’éditeur](https://www.brainasoft.com/braina/), saisit votre parole dans d’autres programmes dans environ 90 langues et exécute aussi des commandes vocales et des macros clavier.** L’éditeur présente la dictée en ligne et hors ligne.`,
+          `${factsLine('braina', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez dicter gratuitement, car la dictée fait partie des offres payantes à durée limitée. Avant de dicter un texte privé, vérifiez le moteur vocal sélectionné, les conditions mentionnant des systèmes tiers. PromptQuorum n’a pas pu confirmer les fonctions de la version Mac.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Dictée gratuite qui indique où est allé votre texte`,
+        content: [
+          `**VoiceFlow est une application de dictée gratuite sous licence MIT pour Windows et Linux dont la reconnaissance vocale, selon son [README](https://github.com/infiniV/VoiceFlow), s’exécute sur votre ordinateur.** Vous maintenez Ctrl et la touche Windows ou Super, parlez puis relâchez ; chaque dictée est enregistrée pendant que vous parlez et indique si elle est restée sur l’ordinateur.`,
+          `${factsLine('voiceflow', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application Mac aboutie, que l’éditeur dit expérimentale, ou un installateur signé. Plusieurs bureaux Linux ne sont couverts que par des tests automatiques. La reformulation est désactivée au départ, et un service cloud connecté pour cela reçoit votre texte.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 11 choix`,
         content: `Lisez une ligne pour juger une appli, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Les informations et le tableau proviennent des fiches du répertoire, pas de tests de PromptQuorum.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1261,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Commencez par la façon dont vous voulez installer l’appli.** Les choix passent par un téléchargement simple (${reviewLink('handy', 'fr')}, ${reviewLink('amical', 'fr')}), une commande winget (${reviewLink('murmure', 'fr')}), une fiche Microsoft Store (${reviewLink('talk-dat', 'fr')}), un installateur signé ou un MSI (${reviewLink('audiobud', 'fr')}, ${reviewLink('weesper-neon-flow', 'fr')}) ou un zip (${reviewLink('writher', 'fr')}).`,
           `**Vérifiez votre version de Windows sur la page de l’éditeur.** Le [README de Murmure](https://github.com/Kieirra/murmure) cite Windows 10 ou plus récent, [SpeechPulse](https://speechpulse.com/download/) cite Windows 10 64 bits version 1809 ou ultérieure ou Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) cite Windows 10 build 19041 ou ultérieur ou Windows 11, et [Talk DAT!](https://www.talkdat.app/download.html) cite Windows 10 et 11.`,
           `**Décidez comment vous voulez payer.** La colonne « Prix » indique gratuit, freemium ou payant ; SpeechPulse est décrit comme un achat unique sur sa page d’achat, tandis que Weesper Neon Flow et Talk DAT! proposent aussi des formules mensuelles ou à vie selon leurs sites.`,
-          `**Vérifiez où le travail s’effectue.** La colonne « Exécution » indique Local ou Hybride, et une appli hybride peut aussi utiliser des services en ligne ; les neuf choix sont classés Local, et certains offrent malgré tout des éléments en ligne facultatifs.`,
+          `**Vérifiez où le travail s’effectue.** La colonne « Exécution » indique Local ou Hybride, et une appli hybride peut aussi utiliser des services en ligne ; dix des onze choix sont classés Local et Braina Hybride, et certains offrent malgré tout des éléments en ligne facultatifs.`,
           `**Prévoyez le premier téléchargement du modèle.** La plupart des applis locales récupèrent un modèle vocal avant la première dictée : faites-le en ligne, puis testez une dictée réseau coupé.`,
           `**Essayez le raccourci dans les applis que vous utilisez vraiment.** Les raccourcis à maintenir ou à basculer diffèrent d’une appli à l’autre, et les applis lancées en administrateur peuvent bloquer le texte collé ; testez d’abord votre éditeur, votre navigateur et votre messagerie.`,
         ],
@@ -1332,8 +1476,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de dictée vocale hors ligne pour Windows : 9 choix pour écrire à la voix sur PC`,
-      description: `Neuf applis de dictée qui saisissent votre voix dans toute appli Windows : Handy, Murmure, AudioBud, Talk DAT! et d’autres. Installation, prix, licence.`,
+      headline: `Meilleures applications de dictée vocale hors ligne pour Windows : 11 choix pour écrire à la voix sur PC`,
+      description: `Onze applis de dictée qui saisissent votre voix dans toute appli Windows : Handy, Murmure, AudioBud, Talk DAT! et d’autres. Installation, prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1353,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne pour Windows : 9 choix pour écrire à la voix sur PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne pour Windows : 11 choix pour écrire à la voix sur PC`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -1365,11 +1509,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windowsで使えるオフライン音声入力アプリおすすめ9選｜PCで声から文字を入力`,
-    seoTitle: `Windows向けオフライン音声入力アプリおすすめ9選`,
-    intro: `WindowsのPCで声から文字を入力する方法は、ほとんどが次の9つのアプリでカバーできます。${reviewLink('handy', 'ja')}、${reviewLink('murmure', 'ja')}、${reviewLink('audiobud', 'ja')}、${reviewLink('talk-dat', 'ja')}、${reviewLink('speechpulse', 'ja')}、${reviewLink('weesper-neon-flow', 'ja')}、${reviewLink('amical', 'ja')}、${reviewLink('writher', 'ja')}、${reviewLink('heynixi', 'ja')}です。このリストはWindowsでの「音声入力」、つまりカーソルのあるアプリにそのまま話しかけて入力するためのものです。録音や動画ファイルをテキストにしたい場合は[Windows向け文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)を、ほかの端末については[全端末向け音声入力リスト](/ja/power-local-llm/best-offline-dictation-apps)をご覧ください。末尾の表には、記録にWindowsと書かれたレビュー済みの音声入力アプリ${N}個をすべて載せています。`,
-    metaDescription: `Windowsの任意のアプリに声で入力できる音声入力アプリ9つを紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。`,
-    twitterDescription: `WindowsのPCにはどの音声入力アプリを入れるべきか。声を別のアプリに入力する9つのアプリを、入手方法、価格、ライセンス別に紹介します。`,
+    title: `Windowsで使えるオフライン音声入力アプリおすすめ11選｜PCで声から文字を入力`,
+    seoTitle: `Windows向けオフライン音声入力アプリおすすめ11選`,
+    intro: `WindowsのPCで声から文字を入力する方法は、ほとんどが次の11個のアプリでカバーできます。${reviewLink('braina', 'ja')}、${reviewLink('voiceflow', 'ja')}、${reviewLink('handy', 'ja')}、${reviewLink('murmure', 'ja')}、${reviewLink('audiobud', 'ja')}、${reviewLink('talk-dat', 'ja')}、${reviewLink('speechpulse', 'ja')}、${reviewLink('weesper-neon-flow', 'ja')}、${reviewLink('amical', 'ja')}、${reviewLink('writher', 'ja')}、${reviewLink('heynixi', 'ja')}です。このリストはWindowsでの「音声入力」、つまりカーソルのあるアプリにそのまま話しかけて入力するためのものです。録音や動画ファイルをテキストにしたい場合は[Windows向け文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)を、ほかの端末については[全端末向け音声入力リスト](/ja/power-local-llm/best-offline-dictation-apps)をご覧ください。末尾の表には、記録にWindowsと書かれたレビュー済みの音声入力アプリ${N}個をすべて載せています。`,
+    metaDescription: `Windowsの任意のアプリに声で入力できる音声入力アプリ11個を紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。`,
+    twitterDescription: `WindowsのPCにはどの音声入力アプリを入れるべきか。声を別のアプリに入力する11個のアプリを、入手方法、価格、ライセンス別に紹介します。`,
     audience: `WindowsのPCで任意のアプリに音声で入力したく、音声モデルを自分のパソコンで動かしたい人`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1412,7 +1556,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: ローカルWhisperと単語リストを備えた無料のオープンソースアプリ`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: ローカル音声アシスタント付きのポータブルWindowsアプリ`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: 無料の音声入力と音声コマンド（Windows）`, anchor: 'pick-heynixi' },
-      { label: `9つのおすすめの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: 音声入力と音声コマンドをまとめたWindowsソフト`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: テキストの行き先がわかる無料の音声入力`, anchor: 'pick-voiceflow' },
+      { label: `11個のおすすめの比較`, anchor: 'picks-table' },
       { label: `入手方法、料金体系、Windowsのバージョンで選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるWindows向け音声入力アプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1427,7 +1573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `WindowsのPC向けに、入手方法と料金体系で選んだ9つの音声入力アプリです。いずれも提供元自身のWindows向けページで確認しています。` },
+          { type: 'one-sentence', text: `WindowsのPC向けに、入手方法と料金体系で選んだ11個の音声入力アプリです。いずれも提供元自身のWindows向けページで確認しています。` },
           { type: 'plain-terms', text: `音声入力とは、話した内容がカーソルのあるアプリにそのまま入力される使い方です。ここでの「オフライン」は、モデルを一度ダウンロードしたあと、音声モデルが自分のPC上で動くという意味です。オンラインのサービスも使えるアプリがあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1437,6 +1583,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料のオープンソースで単語リスト付き：${reviewLink('amical', 'ja')}。`,
           `Windowsで使える、音声コマンド付きの無料の音声入力：${reviewLink('heynixi', 'ja')}。`,
           `録音や動画ファイルには専用のリストがあります。[Windows向け文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-windows)を参照してください。`,
+          `Windowsの音声コマンド付き有料音声入力：${reviewLink('braina', 'ja')}。`,
+          `各テキストの行き先を記録する無料の音声入力：${reviewLink('voiceflow', 'ja')}（WindowsとLinux）。`,
         ],
       },
       whichApp: {
@@ -1452,6 +1600,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**名前や専門用語を自分で登録できる無料アプリ：**${reviewLink('amical', 'ja')}または${reviewLink('audiobud', 'ja')}。`,
           `**音声入力に加え、ローカルのモデルサーバーでメモやリマインダーを使う：**${reviewLink('writher', 'ja')}。`,
           `**Windowsで、音声コマンド付きの無料の音声入力（ベータ版）：** ${reviewLink('heynixi', 'ja')}。`,
+          `**Windowsで音声入力と音声操作をまとめて（有料）：** ${reviewLink('braina', 'ja')}。`,
+          `**WindowsやHyprlandで長文を無料で音声入力：** ${reviewLink('voiceflow', 'ja')}。`,
           `**ほかの端末や用途：**音声入力には[Mac](/ja/power-local-llm/best-offline-dictation-apps-for-mac)、[iPhone](/ja/power-local-llm/best-offline-dictation-apps-for-iphone)、[Android](/ja/power-local-llm/best-offline-dictation-apps-for-android)それぞれのリストがあり、録音は[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)にあります。`,
         ],
       },
@@ -1536,9 +1686,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `オープンソースや署名付きインストーラーを求める人には向きません。クローズドソースで[使用許諾契約](https://heynixi.app/eula)があり、提供元はベータ版インストーラーにコード署名がないことを認めているため、WindowsでSmartScreenの警告が表示される場合があります。[プライバシーページ](https://heynixi.app/privacy)によると、1日1回のチェックインが常に行われ、バージョンとシステムが送信されます（IDは含まれません）。`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: 音声入力と音声コマンドをまとめたWindowsソフト`,
+        content: [
+          `**Brainaは、[公式サイト](https://www.brainasoft.com/braina/)によると、約90言語で話した内容を他のプログラムに入力し、音声コマンドやキーボードマクロも実行するソース非公開のソフトです。** 開発元はオンラインとオフラインの両方の音声入力をうたっています。`,
+          `${factsLine('braina', 'ja', LABELS.ja)}`,
+          `無料で音声入力したい場合は見送ってください。音声入力は期間制の有料プランの機能です。利用規約は第三者の音声認識システムに触れているため、機密の内容を話す前に選択中のエンジンを確認してください。Mac版の機能はPromptQuorumでは確認できませんでした。`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: テキストの行き先がわかる無料の音声入力`,
+        content: [
+          `**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、音声認識が手元のコンピューターで動くWindows・Linux向けのMITライセンス無料音声入力アプリです。** CtrlとWindows（Super）キーを押しながら話して離します。話している間も保存され、各入力がコンピューター内にとどまったかが表示されます。`,
+          `${factsLine('voiceflow', 'ja', LABELS.ja)}`,
+          `完成度の高いMacアプリ（開発元は実験的としています）や署名済みインストーラーが必要な場合は見送ってください。一部のLinuxデスクトップは自動テストのみの対応です。書き換え機能は初期状態でオフで、クラウドサービスを接続するとテキストが送られます。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つのおすすめの比較`,
+        title: `11個のおすすめの比較`,
         content: `1行を横に読むとアプリごとの比較、1列を縦に読むと項目ごとの比較ができます。名前をクリックするとPromptQuorumのレビューが開きます。情報と表はディレクトリの記録に基づくもので、PromptQuorumのテスト結果ではありません。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1550,7 +1718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**まず、どう入手したいかを決めます。** 通常のダウンロード（${reviewLink('handy', 'ja')}、${reviewLink('amical', 'ja')}）、wingetのコマンド（${reviewLink('murmure', 'ja')}）、Microsoft Storeの掲載（${reviewLink('talk-dat', 'ja')}）、署名付きインストーラーまたはMSI（${reviewLink('audiobud', 'ja')}、${reviewLink('weesper-neon-flow', 'ja')}）、zip（${reviewLink('writher', 'ja')}）のいずれかです。`,
           `**お使いのWindowsのバージョンを提供元のページで確認します。** [MurmureのREADME](https://github.com/Kieirra/murmure)はWindows 10以降、[SpeechPulse](https://speechpulse.com/download/)はWindows 10 64ビット（バージョン1809以降）またはWindows 11、[Weesper Neon Flow](https://weesperneonflow.ai)はWindows 10 ビルド19041以降またはWindows 11、[Talk DAT!](https://www.talkdat.app/download.html)はWindows 10と11としています。`,
           `**支払い方法を決めます。** 「価格」の列には無料、フリーミアム、有料が表示されます。SpeechPulseは購入ページで1回限りの購入と説明され、Weesper Neon FlowとTalk DAT!は各サイトによると月額や買い切りのプランもあります。`,
-          `**処理がどこで行われるかを確認します。** 「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのアプリはオンラインのサービスも使えます。9つの候補はいずれもローカルと記録されていますが、任意のオンライン機能を持つものもあります。`,
+          `**処理がどこで行われるかを確認します。** 「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのアプリはオンラインのサービスも使えます。11個の候補のうち10個はローカル、Brainaはハイブリッドと記録されています。ローカルでも任意のオンライン機能を持つものがあります。`,
           `**最初のモデルのダウンロードを見込んでおきます。** ローカルのアプリの多くは最初の音声入力の前に音声モデルを取得します。オンラインのうちにダウンロードし、そのあとネットワークを切って一度試してください。`,
           `**普段使うアプリでショートカットを試します。** 押している間だけ話す方式と切り替え方式はアプリごとに違い、管理者として実行しているアプリには貼り付けがブロックされることがあります。まず自分のエディター、ブラウザー、チャットアプリで試してください。`,
         ],
@@ -1621,8 +1789,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windowsで使えるオフライン音声入力アプリおすすめ9選｜PCで声から文字を入力`,
-      description: `Windowsの任意のアプリに声で入力できる音声入力アプリ9つを紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。`,
+      headline: `Windowsで使えるオフライン音声入力アプリおすすめ11選｜PCで声から文字を入力`,
+      description: `Windowsの任意のアプリに声で入力できる音声入力アプリ11個を紹介します。Handy、Murmure、AudioBud、Talk DAT!、SpeechPulseなどを入手方法・価格・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1642,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windowsで使えるオフライン音声入力アプリおすすめ9選｜PCで声から文字を入力`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windowsで使えるオフライン音声入力アプリおすすめ11選｜PCで声から文字を入力`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -1654,11 +1822,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `最佳 Windows 离线语音输入应用：在电脑上用声音打字的9款推荐`,
-    seoTitle: `Windows 离线语音输入应用推荐：9款听写应用`,
-    intro: `在 Windows 电脑上用声音打字，主要有9款应用可选：${reviewLink('handy', 'zh')}、${reviewLink('murmure', 'zh')}、${reviewLink('audiobud', 'zh')}、${reviewLink('talk-dat', 'zh')}、${reviewLink('speechpulse', 'zh')}、${reviewLink('weesper-neon-flow', 'zh')}、${reviewLink('amical', 'zh')}、${reviewLink('writher', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。本列表只讲 Windows 上的语音输入，也就是对着光标所在的应用直接说话；要把录音或视频文件转成文字，请看 [Windows 转写列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)，其他设备请看 [全设备语音输入列表](/zh/power-local-llm/best-offline-dictation-apps)。末尾的表格列出了目录中记录了 Windows 平台、且有评测的全部 ${N} 款语音输入应用。`,
-    metaDescription: `9款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。`,
-    twitterDescription: `Windows 电脑该装哪款语音输入应用？9款能把语音输入其他应用的应用，按安装方式、价格和许可证对比。`,
+    title: `最佳 Windows 离线语音输入应用：在电脑上用声音打字的11款推荐`,
+    seoTitle: `Windows 离线语音输入应用推荐：11款听写应用`,
+    intro: `在 Windows 电脑上用声音打字，主要有11款应用可选：${reviewLink('braina', 'zh')}、${reviewLink('voiceflow', 'zh')}、${reviewLink('handy', 'zh')}、${reviewLink('murmure', 'zh')}、${reviewLink('audiobud', 'zh')}、${reviewLink('talk-dat', 'zh')}、${reviewLink('speechpulse', 'zh')}、${reviewLink('weesper-neon-flow', 'zh')}、${reviewLink('amical', 'zh')}、${reviewLink('writher', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。本列表只讲 Windows 上的语音输入，也就是对着光标所在的应用直接说话；要把录音或视频文件转成文字，请看 [Windows 转写列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)，其他设备请看 [全设备语音输入列表](/zh/power-local-llm/best-offline-dictation-apps)。末尾的表格列出了目录中记录了 Windows 平台、且有评测的全部 ${N} 款语音输入应用。`,
+    metaDescription: `11款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。`,
+    twitterDescription: `Windows 电脑该装哪款语音输入应用？11款能把语音输入其他应用的应用，按安装方式、价格和许可证对比。`,
     audience: `使用 Windows 电脑、想对任意应用语音输入，并且希望语音模型运行在自己电脑上的人`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1701,7 +1869,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: 带本地 Whisper 和词汇表的免费开源应用`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: 带本地语音助手的免安装 Windows 应用`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Windows 上的免费语音输入与语音命令`, anchor: 'pick-heynixi' },
-      { label: `9款推荐对比`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: 听写与语音命令合一的 Windows 软件`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: 会显示文本去向的免费听写`, anchor: 'pick-voiceflow' },
+      { label: `11款推荐对比`, anchor: 'picks-table' },
       { label: `按安装方式、收费模式和 Windows 版本来选`, anchor: 'how-to-choose' },
       { label: `目录中的全部 ${N} 款 Windows 语音输入应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1716,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `为 Windows 电脑按安装方式和收费模式挑选的9款语音输入应用，每款都对照了开发者自己的 Windows 页面。` },
+          { type: 'one-sentence', text: `为 Windows 电脑按安装方式和收费模式挑选的11款语音输入应用，每款都对照了开发者自己的 Windows 页面。` },
           { type: 'plain-terms', text: `语音输入就是你说话，文字直接输入光标所在的应用。这里的“离线”是指语音模型一次性下载后在你自己的电脑上运行；有些应用也能用在线服务，所以请查看“运行方式”一列。` },
         ],
         items: [
@@ -1726,6 +1896,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `免费开源并带词汇表：${reviewLink('amical', 'zh')}。`,
           `在 Windows 上带语音命令的免费语音输入：${reviewLink('heynixi', 'zh')}。`,
           `录音和视频文件有单独的列表，请看 [Windows 转写列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-windows)。`,
+          `Windows 上带语音命令的付费听写：${reviewLink('braina', 'zh')}。`,
+          `记录每段文本去向的免费听写：${reviewLink('voiceflow', 'zh')}（Windows 和 Linux）。`,
         ],
       },
       whichApp: {
@@ -1741,6 +1913,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**免费并可自建人名和术语表：**${reviewLink('amical', 'zh')} 或 ${reviewLink('audiobud', 'zh')}。`,
           `**语音输入加上通过本地模型服务器做笔记和提醒：**${reviewLink('writher', 'zh')}。`,
           `**在 Windows 上带语音命令的免费语音输入（测试版）：**${reviewLink('heynixi', 'zh')}。`,
+          `**Windows 上听写与语音控制合一（付费）：** ${reviewLink('braina', 'zh')}。`,
+          `**在 Windows 或 Hyprland 上免费长段听写：** ${reviewLink('voiceflow', 'zh')}。`,
           `**其他设备或其他任务：**语音输入在 [Mac](/zh/power-local-llm/best-offline-dictation-apps-for-mac)、[iPhone](/zh/power-local-llm/best-offline-dictation-apps-for-iphone) 和 [Android](/zh/power-local-llm/best-offline-dictation-apps-for-android) 上各有列表，录音转写见 [转写列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。`,
         ],
       },
@@ -1825,9 +1999,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要开源软件或已签名的安装程序，就不要选它：它是闭源软件，附有[许可协议](https://heynixi.app/eula)，开发者确认测试版安装程序没有代码签名，因此 Windows 可能弹出 SmartScreen 警告。[隐私页面](https://heynixi.app/privacy)称，应用每天都会进行一次检查，发送版本和系统信息，不含用户 ID。`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: 听写与语音命令合一的 Windows 软件`,
+        content: [
+          `**据[官网](https://www.brainasoft.com/braina/)介绍，Braina 是一款闭源软件，可用约 90 种语言把语音输入到其他程序中，还能执行语音命令和键盘宏。** 开发者宣传其支持在线和离线听写。`,
+          `${factsLine('braina', 'zh', LABELS.zh)}`,
+          `如果你想免费听写，请跳过：听写功能属于限期的付费版本。由于条款提到第三方语音识别系统，口述私密内容前请确认所选引擎。PromptQuorum 无法确认 Mac 版的功能。`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: 会显示文本去向的免费听写`,
+        content: [
+          `**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款面向 Windows 和 Linux 的 MIT 许可免费听写应用，语音识别在你的电脑上运行。** 按住 Ctrl 加 Windows（Super）键说话，松开即可；说话时内容就会保存，每次听写都会显示文本是否留在本机。`,
+          `${factsLine('voiceflow', 'zh', LABELS.zh)}`,
+          `如果你需要成熟的 Mac 应用（开发者称其为实验性）或已签名的安装包，请跳过。部分 Linux 桌面仅经过自动化测试。改写功能默认关闭；若为此连接云服务，你的文本会发送给它。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9款推荐对比`,
+        title: `11款推荐对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。信息和表格来自目录记录，而不是 PromptQuorum 的测试。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1839,7 +2031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**先想好怎么安装。** 推荐的应用分别使用普通下载（${reviewLink('handy', 'zh')}、${reviewLink('amical', 'zh')}）、winget 命令（${reviewLink('murmure', 'zh')}）、Microsoft Store 页面（${reviewLink('talk-dat', 'zh')}）、带签名的安装程序或 MSI（${reviewLink('audiobud', 'zh')}、${reviewLink('weesper-neon-flow', 'zh')}）和 zip（${reviewLink('writher', 'zh')}）。`,
           `**到开发者页面核对你的 Windows 版本。** [Murmure 的 README](https://github.com/Kieirra/murmure) 写的是 Windows 10 或更高版本，[SpeechPulse](https://speechpulse.com/download/) 写的是 Windows 10 64 位（1809 或更高版本）或 Windows 11，[Weesper Neon Flow](https://weesperneonflow.ai) 写的是 Windows 10 build 19041 或更高版本，或 Windows 11，[Talk DAT!](https://www.talkdat.app/download.html) 写的是 Windows 10 和 11。`,
           `**决定怎么付费。** “价格”一列显示免费、免费增值或付费；SpeechPulse 在购买页面被描述为一次性购买，而 Weesper Neon Flow 和 Talk DAT! 据各自网站还提供月付或终身方案。`,
-          `**确认处理发生在哪里。** “运行方式”一列显示本地或混合，混合型应用也可以使用在线服务；这9款推荐都记录为本地，其中一些仍提供可选的在线功能。`,
+          `**确认处理发生在哪里。** “运行方式”一列显示本地或混合，混合型应用也可以使用在线服务；这11款推荐中有10款记录为本地，Braina 记录为混合，其中一些仍提供可选的在线功能。`,
           `**为第一次下载模型留出时间。** 大多数本地应用会在第一次语音输入前获取语音模型，请联网时下载，再断网试一次。`,
           `**在你真正使用的应用里试试快捷键。** 按住说话和点按切换的快捷键因应用而异，以管理员身份运行的应用可能会拦截粘贴的文字，所以请先在自己的编辑器、浏览器和聊天应用里试一试。`,
         ],
@@ -1910,8 +2102,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳 Windows 离线语音输入应用：在电脑上用声音打字的9款推荐`,
-      description: `9款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。`,
+      headline: `最佳 Windows 离线语音输入应用：在电脑上用声音打字的11款推荐`,
+      description: `11款可在 Windows 电脑上把语音输入任意应用的听写应用：Handy、Murmure、AudioBud、Talk DAT!、SpeechPulse 等，按安装方式、价格和许可证对比。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1931,7 +2123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳 Windows 离线语音输入应用：在电脑上用声音打字的9款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `最佳 Windows 离线语音输入应用：在电脑上用声音打字的11款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -1943,11 +2135,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de dictado por voz sin conexión para Windows: 9 opciones para escribir con la voz en el PC`,
+    title: `Mejores apps de dictado por voz sin conexión para Windows: 11 opciones para escribir con la voz en el PC`,
     seoTitle: `Mejores apps de dictado por voz sin conexión en Windows`,
-    intro: `Nueve apps cubren las principales formas de escribir con la voz en un PC con Windows: ${reviewLink('handy', 'es')}, ${reviewLink('murmure', 'es')}, ${reviewLink('audiobud', 'es')}, ${reviewLink('talk-dat', 'es')}, ${reviewLink('speechpulse', 'es')}, ${reviewLink('weesper-neon-flow', 'es')}, ${reviewLink('amical', 'es')}, ${reviewLink('writher', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista trata solo el dictado en Windows, es decir, hablar a la app donde está el cursor; para grabaciones y archivos de vídeo usa la [lista de transcripción para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows), y para otros dispositivos la [lista de dictado para todos los dispositivos](/es/power-local-llm/best-offline-dictation-apps). La tabla final reúne las ${N} apps de dictado con reseña cuyo registro menciona Windows.`,
-    metaDescription: `Nueve apps de dictado que escriben tu voz en cualquier app de Windows: Handy, Murmure, AudioBud, Talk DAT! y más. Instalación, precio y licencia.`,
-    twitterDescription: `¿Qué app de dictado instalar en un PC con Windows? Nueve opciones que escriben tu voz en otras apps, según instalación, precio y licencia.`,
+    intro: `Once apps cubren las principales formas de escribir con la voz en un PC con Windows: ${reviewLink('braina', 'es')}, ${reviewLink('voiceflow', 'es')}, ${reviewLink('handy', 'es')}, ${reviewLink('murmure', 'es')}, ${reviewLink('audiobud', 'es')}, ${reviewLink('talk-dat', 'es')}, ${reviewLink('speechpulse', 'es')}, ${reviewLink('weesper-neon-flow', 'es')}, ${reviewLink('amical', 'es')}, ${reviewLink('writher', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista trata solo el dictado en Windows, es decir, hablar a la app donde está el cursor; para grabaciones y archivos de vídeo usa la [lista de transcripción para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows), y para otros dispositivos la [lista de dictado para todos los dispositivos](/es/power-local-llm/best-offline-dictation-apps). La tabla final reúne las ${N} apps de dictado con reseña cuyo registro menciona Windows.`,
+    metaDescription: `Once apps de dictado que escriben tu voz en cualquier app de Windows: Handy, Murmure, AudioBud, Talk DAT! y más. Instalación, precio y licencia.`,
+    twitterDescription: `¿Qué app de dictado instalar en un PC con Windows? Once opciones que escriben tu voz en otras apps, según instalación, precio y licencia.`,
     audience: `Personas con un PC con Windows que quieren escribir con la voz en cualquier app y prefieren un modelo de voz que se ejecute en su propio ordenador`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1990,7 +2182,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: App gratuita de código abierto con Whisper local y lista de vocabulario`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: App portátil para Windows con asistente de voz local`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Dictado gratis y comandos de voz en Windows`, anchor: 'pick-heynixi' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Dictado y órdenes de voz en un solo programa de Windows`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: Dictado gratuito que muestra adónde fue tu texto`, anchor: 'pick-voiceflow' },
+      { label: `Comparación de las 11 opciones`, anchor: 'picks-table' },
       { label: `Elige según la instalación, el modelo de precio y la versión de Windows`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de dictado para Windows del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2005,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de dictado para un PC con Windows, elegidas por forma de instalación y modelo de precio, cada una comprobada en la página de Windows de su desarrollador.` },
+          { type: 'one-sentence', text: `Once apps de dictado para un PC con Windows, elegidas por forma de instalación y modelo de precio, cada una comprobada en la página de Windows de su desarrollador.` },
           { type: 'plain-terms', text: `Dictar es hablar y que el texto se escriba en la app donde está el cursor. «Sin conexión» significa aquí que el modelo de voz se ejecuta en tu propio PC tras una descarga única; algunas apps también pueden usar servicios en línea, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2015,6 +2209,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Gratis y de código abierto con lista de vocabulario: ${reviewLink('amical', 'es')}.`,
           `Dictado gratis con comandos de voz en Windows: ${reviewLink('heynixi', 'es')}.`,
           `Las grabaciones y los archivos de vídeo tienen su propia lista: consulta la [lista de transcripción para Windows](/es/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
+          `Dictado de pago con órdenes de voz en Windows: ${reviewLink('braina', 'es')}.`,
+          `Dictado gratuito que anota adónde va cada texto: ${reviewLink('voiceflow', 'es')} (Windows y Linux).`,
         ],
       },
       whichApp: {
@@ -2030,6 +2226,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Una app gratuita con tu propia lista de nombres y términos:** ${reviewLink('amical', 'es')} o ${reviewLink('audiobud', 'es')}.`,
           `**Dictado más notas y recordatorios mediante un servidor de modelos local:** ${reviewLink('writher', 'es')}.`,
           `**Dictado gratis y comandos de voz en Windows, en beta:** ${reviewLink('heynixi', 'es')}.`,
+          `**Windows, dictado y control por voz juntos, de pago:** ${reviewLink('braina', 'es')}.`,
+          `**Dictados largos en Windows o Hyprland, gratis:** ${reviewLink('voiceflow', 'es')}.`,
           `**Otro dispositivo u otra tarea:** el dictado tiene listas propias para [Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/es/power-local-llm/best-offline-dictation-apps-for-iphone) y [Android](/es/power-local-llm/best-offline-dictation-apps-for-android), y las grabaciones están en la [lista de transcripción](/es/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -2114,9 +2312,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres código abierto o un instalador firmado: es de código cerrado con un [acuerdo de licencia](https://heynixi.app/eula), y el desarrollador confirma que el instalador beta no está firmado, así que Windows puede mostrar un aviso de SmartScreen. La [página de privacidad](https://heynixi.app/privacy) dice que siempre se ejecuta una comprobación diaria que envía la versión y el sistema, sin identificador.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Dictado y órdenes de voz en un solo programa de Windows`,
+        content: [
+          `**Braina es un programa de código cerrado que, según [su web](https://www.brainasoft.com/braina/), escribe tu voz en otros programas en unos 90 idiomas y además ejecuta órdenes de voz y macros de teclado.** El desarrollador anuncia dictado con y sin conexión.`,
+          `${factsLine('braina', 'es', LABELS.es)}`,
+          `Descártalo si quieres dictar gratis, porque el dictado está en los planes de pago con duración limitada. Antes de dictar texto privado, comprueba qué motor de voz está seleccionado, ya que las condiciones mencionan sistemas de terceros. PromptQuorum no pudo confirmar las funciones de la versión para Mac.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Dictado gratuito que muestra adónde fue tu texto`,
+        content: [
+          `**VoiceFlow es una app de dictado gratuita con licencia MIT para Windows y Linux cuyo reconocimiento de voz, según su [README](https://github.com/infiniV/VoiceFlow), se ejecuta en tu ordenador.** Mantienes Ctrl y la tecla Windows o Super, hablas y sueltas; cada dictado se guarda mientras hablas e indica si se quedó en el ordenador.`,
+          `${factsLine('voiceflow', 'es', LABELS.es)}`,
+          `Descártala si quieres una app de Mac terminada, que el desarrollador califica de experimental, o un instalador firmado. Varios escritorios Linux solo están cubiertos por pruebas automáticas. La reescritura está desactivada al principio, y un servicio en la nube que conectes para ella recibe tu texto.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 11 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Un clic en el nombre abre la reseña de PromptQuorum. Los datos y la tabla proceden de los registros del directorio, no de pruebas de PromptQuorum.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2128,7 +2344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Empieza por cómo quieres instalar la app.** Las opciones usan una descarga normal (${reviewLink('handy', 'es')}, ${reviewLink('amical', 'es')}), un comando winget (${reviewLink('murmure', 'es')}), una ficha de Microsoft Store (${reviewLink('talk-dat', 'es')}), un instalador firmado o MSI (${reviewLink('audiobud', 'es')}, ${reviewLink('weesper-neon-flow', 'es')}) o un zip (${reviewLink('writher', 'es')}).`,
           `**Comprueba tu versión de Windows en la página del desarrollador.** El [README de Murmure](https://github.com/Kieirra/murmure) menciona Windows 10 o posterior, [SpeechPulse](https://speechpulse.com/download/) indica Windows 10 de 64 bits versión 1809 o posterior, o Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) indica Windows 10 build 19041 o posterior, o Windows 11, y [Talk DAT!](https://www.talkdat.app/download.html) indica Windows 10 y 11.`,
           `**Decide cómo quieres pagar.** La columna «Precio» muestra gratis, freemium o de pago; SpeechPulse se describe como compra única en su página de compra, mientras que Weesper Neon Flow y Talk DAT! también ofrecen planes mensuales o de por vida según sus sitios.`,
-          `**Comprueba dónde se hace el trabajo.** La columna «Ejecución» muestra Local o Híbrido, y una app híbrida también puede usar servicios en línea; las nueve opciones figuran como Local y algunas aun así ofrecen partes opcionales en línea.`,
+          `**Comprueba dónde se hace el trabajo.** La columna «Ejecución» muestra Local o Híbrido, y una app híbrida también puede usar servicios en línea; diez de las once opciones figuran como Local y Braina como Híbrido y algunas aun así ofrecen partes opcionales en línea.`,
           `**Cuenta con la primera descarga del modelo.** La mayoría de las apps locales obtienen un modelo de voz antes del primer dictado: hazlo con conexión y prueba después un dictado sin red.`,
           `**Prueba el atajo en las apps que usas de verdad.** Los atajos de mantener o de alternar cambian de una app a otra, y las apps que se ejecutan como administrador pueden bloquear el texto pegado; prueba primero tu editor, tu navegador y tu app de chat.`,
         ],
@@ -2199,8 +2415,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de dictado por voz sin conexión para Windows: 9 opciones para escribir con la voz en el PC`,
-      description: `Nueve apps de dictado que escriben tu voz en cualquier app de Windows: Handy, Murmure, AudioBud, Talk DAT! y más. Instalación, precio y licencia.`,
+      headline: `Mejores apps de dictado por voz sin conexión para Windows: 11 opciones para escribir con la voz en el PC`,
+      description: `Once apps de dictado que escriben tu voz en cualquier app de Windows: Handy, Murmure, AudioBud, Talk DAT! y más. Instalación, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2220,7 +2436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado por voz sin conexión para Windows: 9 opciones para escribir con la voz en el PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado por voz sin conexión para Windows: 11 opciones para escribir con la voz en el PC`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -2232,11 +2448,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de ditado por voz offline para Windows: 9 opções para digitar com a voz no PC`,
+    title: `Melhores apps de ditado por voz offline para Windows: 11 opções para digitar com a voz no PC`,
     seoTitle: `Melhores apps de ditado por voz offline para Windows`,
-    intro: `Nove apps cobrem as principais formas de digitar com a voz em um PC com Windows: ${reviewLink('handy', 'pt')}, ${reviewLink('murmure', 'pt')}, ${reviewLink('audiobud', 'pt')}, ${reviewLink('talk-dat', 'pt')}, ${reviewLink('speechpulse', 'pt')}, ${reviewLink('weesper-neon-flow', 'pt')}, ${reviewLink('amical', 'pt')}, ${reviewLink('writher', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista trata só do ditado no Windows, ou seja, falar no app em que está o cursor; para gravações e arquivos de vídeo, use a [lista de transcrição para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows), e para outros dispositivos a [lista de ditado para todos os dispositivos](/pt/power-local-llm/best-offline-dictation-apps). A tabela no fim reúne os ${N} apps de ditado com análise cujo registro cita o Windows.`,
-    metaDescription: `Nove apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.`,
-    twitterDescription: `Qual app de ditado instalar em um PC com Windows? Nove opções que digitam a sua voz em outros apps, por instalação, preço e licença.`,
+    intro: `Onze apps cobrem as principais formas de digitar com a voz em um PC com Windows: ${reviewLink('braina', 'pt')}, ${reviewLink('voiceflow', 'pt')}, ${reviewLink('handy', 'pt')}, ${reviewLink('murmure', 'pt')}, ${reviewLink('audiobud', 'pt')}, ${reviewLink('talk-dat', 'pt')}, ${reviewLink('speechpulse', 'pt')}, ${reviewLink('weesper-neon-flow', 'pt')}, ${reviewLink('amical', 'pt')}, ${reviewLink('writher', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista trata só do ditado no Windows, ou seja, falar no app em que está o cursor; para gravações e arquivos de vídeo, use a [lista de transcrição para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows), e para outros dispositivos a [lista de ditado para todos os dispositivos](/pt/power-local-llm/best-offline-dictation-apps). A tabela no fim reúne os ${N} apps de ditado com análise cujo registro cita o Windows.`,
+    metaDescription: `Onze apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.`,
+    twitterDescription: `Qual app de ditado instalar em um PC com Windows? Onze opções que digitam a sua voz em outros apps, por instalação, preço e licença.`,
     audience: `Pessoas com um PC com Windows que querem digitar com a voz em qualquer app e preferem um modelo de voz que rode no próprio computador`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2279,7 +2495,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: App gratuito de código aberto com Whisper local e lista de vocabulário`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: App portátil para Windows com assistente de voz local`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Ditado grátis e comandos de voz no Windows`, anchor: 'pick-heynixi' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: Ditado e comandos de voz em um só programa para Windows`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: Ditado gratuito que mostra para onde foi seu texto`, anchor: 'pick-voiceflow' },
+      { label: `Comparação das 11 opções`, anchor: 'picks-table' },
       { label: `Escolha pela instalação, pelo modelo de preço e pela versão do Windows`, anchor: 'how-to-choose' },
       { label: `Todos os ${N} apps de ditado para Windows no diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2294,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de ditado para um PC com Windows, escolhidos por forma de instalação e modelo de preço, cada um conferido na página do Windows do próprio desenvolvedor.` },
+          { type: 'one-sentence', text: `Onze apps de ditado para um PC com Windows, escolhidos por forma de instalação e modelo de preço, cada um conferido na página do Windows do próprio desenvolvedor.` },
           { type: 'plain-terms', text: `Ditar é falar e ver o texto digitado no app em que está o cursor. “Offline” significa aqui que o modelo de voz roda no seu próprio PC depois de um download único; alguns apps também podem usar serviços online, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2304,6 +2522,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Grátis e de código aberto, com lista de vocabulário: ${reviewLink('amical', 'pt')}.`,
           `Ditado grátis com comandos de voz no Windows: ${reviewLink('heynixi', 'pt')}.`,
           `Gravações e arquivos de vídeo têm uma lista própria: veja a [lista de transcrição para Windows](/pt/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
+          `Ditado pago com comandos de voz no Windows: ${reviewLink('braina', 'pt')}.`,
+          `Ditado gratuito que registra para onde vai cada texto: ${reviewLink('voiceflow', 'pt')} (Windows e Linux).`,
         ],
       },
       whichApp: {
@@ -2319,6 +2539,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um app gratuito com a sua própria lista de nomes e termos:** ${reviewLink('amical', 'pt')} ou ${reviewLink('audiobud', 'pt')}.`,
           `**Ditado mais anotações e lembretes por meio de um servidor de modelos local:** ${reviewLink('writher', 'pt')}.`,
           `**Ditado grátis e comandos de voz no Windows, em beta:** ${reviewLink('heynixi', 'pt')}.`,
+          `**Windows, ditado e controle por voz juntos, pago:** ${reviewLink('braina', 'pt')}.`,
+          `**Ditados longos no Windows ou no Hyprland, de graça:** ${reviewLink('voiceflow', 'pt')}.`,
           `**Outro dispositivo ou outra tarefa:** o ditado tem listas próprias para [Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/pt/power-local-llm/best-offline-dictation-apps-for-iphone) e [Android](/pt/power-local-llm/best-offline-dictation-apps-for-android), e as gravações estão na [lista de transcrição](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -2403,9 +2625,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descarte se você quer código aberto ou um instalador assinado: o app é de código fechado, com um [contrato de licença](https://heynixi.app/eula), e o desenvolvedor confirma que o instalador beta não é assinado, então o Windows pode exibir um aviso do SmartScreen. A [página de privacidade](https://heynixi.app/privacy) diz que uma verificação diária sempre roda e envia a versão e o sistema, sem identificador.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: Ditado e comandos de voz em um só programa para Windows`,
+        content: [
+          `**Braina é um programa de código fechado que, segundo [o site dele](https://www.brainasoft.com/braina/), digita sua fala em outros programas em cerca de 90 idiomas e também executa comandos de voz e macros de teclado.** O desenvolvedor anuncia ditado online e offline.`,
+          `${factsLine('braina', 'pt', LABELS.pt)}`,
+          `Dispense se você quer ditar de graça, porque o ditado está nos planos pagos com prazo limitado. Antes de ditar textos privados, confira qual mecanismo de voz está selecionado, pois os termos citam sistemas de terceiros. A PromptQuorum não conseguiu confirmar os recursos da versão para Mac.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: Ditado gratuito que mostra para onde foi seu texto`,
+        content: [
+          `**VoiceFlow é um app de ditado gratuito com licença MIT para Windows e Linux cujo reconhecimento de voz, segundo o [README](https://github.com/infiniV/VoiceFlow), roda no seu computador.** Você segura Ctrl e a tecla Windows ou Super, fala e solta; cada ditado é salvo enquanto você fala e informa se ficou no computador.`,
+          `${factsLine('voiceflow', 'pt', LABELS.pt)}`,
+          `Dispense se você quer um app de Mac finalizado, que o desenvolvedor chama de experimental, ou um instalador assinado. Vários ambientes Linux são cobertos apenas por testes automáticos. A reescrita começa desligada, e um serviço na nuvem conectado para ela recebe seu texto.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 11 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Um clique no nome abre a análise da PromptQuorum. Os dados e a tabela vêm dos registros do diretório, não de testes da PromptQuorum.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2417,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Comece pela forma como você quer instalar o app.** As opções usam um download comum (${reviewLink('handy', 'pt')}, ${reviewLink('amical', 'pt')}), um comando winget (${reviewLink('murmure', 'pt')}), uma página na Microsoft Store (${reviewLink('talk-dat', 'pt')}), um instalador assinado ou MSI (${reviewLink('audiobud', 'pt')}, ${reviewLink('weesper-neon-flow', 'pt')}) ou um zip (${reviewLink('writher', 'pt')}).`,
           `**Confira a sua versão do Windows na página do desenvolvedor.** O [README do Murmure](https://github.com/Kieirra/murmure) cita Windows 10 ou posterior, o [SpeechPulse](https://speechpulse.com/download/) lista Windows 10 de 64 bits versão 1809 ou posterior, ou Windows 11, o [Weesper Neon Flow](https://weesperneonflow.ai) lista Windows 10 build 19041 ou posterior, ou Windows 11, e o [Talk DAT!](https://www.talkdat.app/download.html) lista Windows 10 e 11.`,
           `**Decida como você quer pagar.** A coluna “Preço” mostra grátis, freemium ou pago; o SpeechPulse é descrito como compra única na página de compra, enquanto o Weesper Neon Flow e o Talk DAT! também oferecem planos mensais ou vitalícios, segundo os sites.`,
-          `**Confira onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online; as nove opções constam como Local, e algumas ainda oferecem partes online opcionais.`,
+          `**Confira onde o trabalho acontece.** A coluna “Execução” mostra Local ou Híbrido, e um app híbrido também pode usar serviços online; dez das onze opções constam como Local e o Braina como Híbrido, e algumas ainda oferecem partes online opcionais.`,
           `**Conte com o primeiro download do modelo.** A maioria dos apps locais baixa um modelo de voz antes do primeiro ditado: faça isso com internet e depois teste um ditado sem rede.`,
           `**Teste o atalho nos apps que você realmente usa.** Os atalhos de segurar ou de alternar variam de app para app, e apps executados como administrador podem bloquear o texto colado; teste primeiro o seu editor, o navegador e o app de chat.`,
         ],
@@ -2488,8 +2728,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de ditado por voz offline para Windows: 9 opções para digitar com a voz no PC`,
-      description: `Nove apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.`,
+      headline: `Melhores apps de ditado por voz offline para Windows: 11 opções para digitar com a voz no PC`,
+      description: `Onze apps de ditado que digitam a sua voz em qualquer app do Windows: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse e mais. Instalação, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2509,7 +2749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado por voz offline para Windows: 9 opções para digitar com a voz no PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado por voz offline para Windows: 11 opções para digitar com a voz no PC`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -2521,11 +2761,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 9 خيارات للكتابة بالصوت على الحاسوب`,
-    seoTitle: `أفضل 9 تطبيقات للكتابة بالصوت دون إنترنت على Windows`,
-    intro: `تغطي تسعة تطبيقات أهم طرق الكتابة بالصوت على حاسوب Windows: ${reviewLink('handy', 'ar')} و${reviewLink('murmure', 'ar')} و${reviewLink('audiobud', 'ar')} و${reviewLink('talk-dat', 'ar')} و${reviewLink('speechpulse', 'ar')} و${reviewLink('weesper-neon-flow', 'ar')} و${reviewLink('amical', 'ar')}، ${reviewLink('writher', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة للإملاء على Windows فقط، أي التحدث إلى التطبيق الذي يوجد فيه المؤشر؛ أما لتحويل التسجيلات وملفات الفيديو إلى نص فاستخدم [قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows)، ولبقية الأجهزة [قائمة الإملاء لكل الأجهزة](/ar/power-local-llm/best-offline-dictation-apps). يسرد الجدول الأخير جميع تطبيقات الإملاء الـ ${N} التي لها مراجعة ويذكر سجلها نظام Windows.`,
-    metaDescription: `تسعة تطبيقات تكتب ما تقوله في أي تطبيق على Windows: Handy وMurmure وAudioBud وTalk DAT! وSpeechPulse وغيرها. قارن التثبيت والسعر والترخيص.`,
-    twitterDescription: `أي تطبيق للإملاء تثبّته على حاسوب Windows؟ تسعة خيارات تكتب صوتك داخل التطبيقات الأخرى، مرتبة حسب طريقة التثبيت والسعر والترخيص.`,
+    title: `أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 11 خيارًا للكتابة بالصوت على الحاسوب`,
+    seoTitle: `أفضل 11 تطبيقًا للكتابة بالصوت دون إنترنت على Windows`,
+    intro: `تغطي 11 تطبيقًا أهم طرق الكتابة بالصوت على حاسوب Windows: ${reviewLink('braina', 'ar')} و${reviewLink('voiceflow', 'ar')} و${reviewLink('handy', 'ar')} و${reviewLink('murmure', 'ar')} و${reviewLink('audiobud', 'ar')} و${reviewLink('talk-dat', 'ar')} و${reviewLink('speechpulse', 'ar')} و${reviewLink('weesper-neon-flow', 'ar')} و${reviewLink('amical', 'ar')}، ${reviewLink('writher', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة للإملاء على Windows فقط، أي التحدث إلى التطبيق الذي يوجد فيه المؤشر؛ أما لتحويل التسجيلات وملفات الفيديو إلى نص فاستخدم [قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows)، ولبقية الأجهزة [قائمة الإملاء لكل الأجهزة](/ar/power-local-llm/best-offline-dictation-apps). يسرد الجدول الأخير جميع تطبيقات الإملاء الـ ${N} التي لها مراجعة ويذكر سجلها نظام Windows.`,
+    metaDescription: `11 تطبيقًا تكتب ما تقوله في أي تطبيق على Windows: Handy وMurmure وAudioBud وTalk DAT! وSpeechPulse وغيرها. قارن التثبيت والسعر والترخيص.`,
+    twitterDescription: `أي تطبيق للإملاء تثبّته على حاسوب Windows؟ 11 خيارًا تكتب صوتك داخل التطبيقات الأخرى، مرتبة حسب طريقة التثبيت والسعر والترخيص.`,
     audience: `أصحاب حواسيب Windows الذين يريدون الكتابة بالصوت داخل أي تطبيق ويفضلون نموذج صوت يعمل على حاسوبهم`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2568,7 +2808,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: تطبيق مجاني مفتوح المصدر مع Whisper محلي وقائمة مفردات`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: تطبيق محمول لنظام Windows مع مساعد صوتي محلي`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: إملاء مجاني وأوامر صوتية على Windows`, anchor: 'pick-heynixi' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: إملاء وأوامر صوتية في برنامج واحد لنظام Windows`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: إملاء مجاني يبيّن أين ذهب نصك`, anchor: 'pick-voiceflow' },
+      { label: `مقارنة الخيارات 11`, anchor: 'picks-table' },
       { label: `اختر حسب طريقة التثبيت ونموذج السعر وإصدار Windows`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الإملاء لنظام Windows في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2583,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات للإملاء على حاسوب Windows، اخترناها حسب طريقة التثبيت ونموذج السعر، وراجعنا كلًّا منها على صفحة Windows الخاصة بالجهة المطورة.` },
+          { type: 'one-sentence', text: `11 تطبيقًا للإملاء على حاسوب Windows، اخترناها حسب طريقة التثبيت ونموذج السعر، وراجعنا كلًّا منها على صفحة Windows الخاصة بالجهة المطورة.` },
           { type: 'plain-terms', text: `الإملاء يعني أن تتحدث فيُكتب النص داخل التطبيق الذي يوجد فيه المؤشر. «دون اتصال» تعني هنا أن نموذج الصوت يعمل على حاسوبك بعد تنزيل واحد للنموذج؛ وقد تستخدم بعض التطبيقات خدمات عبر الإنترنت أيضًا، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -2593,6 +2835,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `مجاني ومفتوح المصدر مع قائمة مفردات: ${reviewLink('amical', 'ar')}.`,
           `إملاء مجاني مع أوامر صوتية على Windows: ${reviewLink('heynixi', 'ar')}.`,
           `التسجيلات وملفات الفيديو لها قائمتها الخاصة: راجع [قائمة تحويل الكلام إلى نص لنظام Windows](/ar/power-local-llm/best-offline-speech-to-text-apps-for-windows).`,
+          `إملاء مدفوع مع أوامر صوتية على Windows: ${reviewLink('braina', 'ar')}.`,
+          `إملاء مجاني يسجّل وجهة كل نص: ${reviewLink('voiceflow', 'ar')} (Windows وLinux).`,
         ],
       },
       whichApp: {
@@ -2608,6 +2852,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**تطبيق مجاني مع قائمتك الخاصة بالأسماء والمصطلحات:** ${reviewLink('amical', 'ar')} أو ${reviewLink('audiobud', 'ar')}.`,
           `**الإملاء مع ملاحظات وتذكيرات عبر خادم نماذج محلي:** ${reviewLink('writher', 'ar')}.`,
           `**إملاء مجاني وأوامر صوتية على Windows، في مرحلة تجريبية:** ${reviewLink('heynixi', 'ar')}.`,
+          `**على Windows: إملاء وتحكم صوتي معًا، مدفوع:** ${reviewLink('braina', 'ar')}.`,
+          `**إملاء طويل مجاني على Windows أو Hyprland:** ${reviewLink('voiceflow', 'ar')}.`,
           `**جهاز آخر أو مهمة أخرى:** للإملاء قوائم خاصة لأجهزة [Mac](/ar/power-local-llm/best-offline-dictation-apps-for-mac) و[iPhone](/ar/power-local-llm/best-offline-dictation-apps-for-iphone) و[Android](/ar/power-local-llm/best-offline-dictation-apps-for-android)، وتجد التسجيلات في [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps).`,
         ],
       },
@@ -2692,9 +2938,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت برنامجًا مفتوح المصدر أو مثبّتًا موقّعًا: فهو مغلق المصدر مع [اتفاقية ترخيص](https://heynixi.app/eula)، ويؤكد المطوّر أن المثبّت التجريبي غير موقّع برمجيًا، لذا قد يعرض Windows تحذير SmartScreen. تقول [صفحة الخصوصية](https://heynixi.app/privacy) إن فحصًا يوميًا يعمل دائمًا ويرسل الإصدار والنظام دون معرّف.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: إملاء وأوامر صوتية في برنامج واحد لنظام Windows`,
+        content: [
+          `**Braina برنامج مغلق المصدر يكتب كلامك في البرامج الأخرى بنحو 90 لغة وينفّذ أيضًا أوامر صوتية وماكرو لوحة المفاتيح، بحسب [موقعه](https://www.brainasoft.com/braina/).** ويعلن المطوّر عن إملاء متصل وغير متصل.`,
+          `${factsLine('braina', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت إملاءً مجانيًا، فالإملاء ضمن الخطط المدفوعة محددة المدة. قبل إملاء نص خاص تحقق من محرك الصوت المختار، إذ تذكر الشروط أنظمة تعرّف من أطراف أخرى. لم يتمكن PromptQuorum من تأكيد ميزات نسخة Mac.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: إملاء مجاني يبيّن أين ذهب نصك`,
+        content: [
+          `**VoiceFlow تطبيق إملاء مجاني برخصة MIT لنظامي Windows وLinux يعمل فيه التعرف على الكلام على حاسوبك، بحسب [README](https://github.com/infiniV/VoiceFlow).** تضغط مطولًا على Ctrl ومفتاح Windows أو Super، وتتكلم ثم تترك؛ ويُحفظ كل إملاء أثناء كلامك ويبيّن هل بقي على الحاسوب.`,
+          `${factsLine('voiceflow', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت تطبيق Mac مكتملًا، إذ يصفه المطوّر بالتجريبي، أو ملف تثبيت موقّعًا. بعض بيئات Linux مغطاة باختبارات آلية فقط. إعادة الصياغة معطلة في البداية، وأي خدمة سحابية تربطها لها تستقبل نصك.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات 11`,
         content: `اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. المعلومات والجدول من سجلات الدليل وليست من اختبارات أجراها PromptQuorum.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2706,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ابدأ بطريقة التثبيت التي تفضّلها.** تعتمد الخيارات على تنزيل عادي (${reviewLink('handy', 'ar')} و${reviewLink('amical', 'ar')})، أو أمر winget (${reviewLink('murmure', 'ar')})، أو صفحة في Microsoft Store (${reviewLink('talk-dat', 'ar')})، أو مثبّت موقَّع أو MSI (${reviewLink('audiobud', 'ar')} و${reviewLink('weesper-neon-flow', 'ar')})، أو ملف zip (${reviewLink('writher', 'ar')}).`,
           `**تحقق من إصدار Windows لديك في صفحة الجهة المطورة.** يذكر [README الخاص بـ Murmure](https://github.com/Kieirra/murmure) نظام Windows 10 أو أحدث، ويذكر [SpeechPulse](https://speechpulse.com/download/) نظام Windows 10 بنسخة 64 بت الإصدار 1809 أو أحدث أو Windows 11، ويذكر [Weesper Neon Flow](https://weesperneonflow.ai) نظام Windows 10 الإصدار 19041 أو أحدث أو Windows 11، ويذكر [Talk DAT!](https://www.talkdat.app/download.html) نظامي Windows 10 و11.`,
           `**حدّد طريقة الدفع.** يعرض عمود «السعر» مجاني أو مجاني جزئيًا أو مدفوع؛ ويوصف SpeechPulse في صفحة الشراء بأنه شراء لمرة واحدة، بينما يقدّم Weesper Neon Flow وTalk DAT! أيضًا خططًا شهرية أو مدى الحياة بحسب موقعيهما.`,
-          `**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا، وقد يستخدم التطبيق الهجين خدمات عبر الإنترنت أيضًا؛ والخيارات التسعة كلها مسجَّلة محلية، وبعضها يقدّم مع ذلك أجزاء اختيارية عبر الإنترنت.`,
+          `**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» محليًا أو هجينًا، وقد يستخدم التطبيق الهجين خدمات عبر الإنترنت أيضًا؛ وعشرة من الخيارات الـ11 مسجَّلة محلية وBraina هجينًا، وبعضها يقدّم مع ذلك أجزاء اختيارية عبر الإنترنت.`,
           `**احسب حساب أول تنزيل للنموذج.** تجلب معظم التطبيقات المحلية نموذج صوت قبل أول إملاء، فافعل ذلك وأنت متصل ثم جرّب إملاءً واحدًا دون شبكة.`,
           `**جرّب الاختصار في التطبيقات التي تستخدمها فعلًا.** تختلف اختصارات الضغط المستمر والتبديل من تطبيق إلى آخر، وقد تمنع التطبيقات العاملة بصلاحيات المسؤول النص الملصوق؛ فاختبر أولًا محررك ومتصفحك وتطبيق المحادثة لديك.`,
         ],
@@ -2777,8 +3041,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 9 خيارات للكتابة بالصوت على الحاسوب`,
-      description: `تسعة تطبيقات تكتب ما تقوله في أي تطبيق على Windows: Handy وMurmure وAudioBud وTalk DAT! وSpeechPulse وغيرها. قارن التثبيت والسعر والترخيص.`,
+      headline: `أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 11 خيارًا للكتابة بالصوت على الحاسوب`,
+      description: `11 تطبيقًا تكتب ما تقوله في أي تطبيق على Windows: Handy وMurmure وAudioBud وTalk DAT! وSpeechPulse وغيرها. قارن التثبيت والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2798,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 9 خيارات للكتابة بالصوت على الحاسوب`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الكتابة بالصوت دون اتصال لنظام Windows: 11 خيارًا للكتابة بالصوت على الحاسوب`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },
@@ -2810,11 +3074,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Windows 오프라인 받아쓰기 앱 추천 9선: PC에서 음성으로 입력하기`,
-    seoTitle: `Windows 오프라인 받아쓰기 앱 9선: 음성 입력 비교`,
-    intro: `Windows PC에서 음성으로 입력하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다. ${reviewLink('handy', 'ko')}, ${reviewLink('murmure', 'ko')}, ${reviewLink('audiobud', 'ko')}, ${reviewLink('talk-dat', 'ko')}, ${reviewLink('speechpulse', 'ko')}, ${reviewLink('weesper-neon-flow', 'ko')}, ${reviewLink('amical', 'ko')}, ${reviewLink('writher', 'ko')}, ${reviewLink('heynixi', 'ko')}입니다. 이 목록은 Windows에서 커서가 있는 앱에 바로 말해서 입력하는 받아쓰기만 다루며, 녹음이나 영상 파일을 텍스트로 바꾸려면 [Windows용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/ko/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 마지막 표에는 기록에 Windows가 적혀 있고 리뷰가 있는 받아쓰기 앱 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `Windows PC의 어떤 앱에든 음성으로 입력하는 받아쓰기 앱 9개를 소개합니다. Handy, Murmure 등을 설치 방법, 가격, 라이선스로 비교합니다.`,
-    twitterDescription: `Windows PC에는 어떤 받아쓰기 앱을 설치해야 할까요? 음성을 다른 앱에 입력해 주는 앱 9개를 설치 방법, 가격, 라이선스별로 소개합니다.`,
+    title: `Windows 오프라인 받아쓰기 앱 추천 11선: PC에서 음성으로 입력하기`,
+    seoTitle: `Windows 오프라인 받아쓰기 앱 11선: 음성 입력 비교`,
+    intro: `Windows PC에서 음성으로 입력하는 주요 방법은 다음 11개 앱으로 대부분 해결됩니다. ${reviewLink('braina', 'ko')}, ${reviewLink('voiceflow', 'ko')}, ${reviewLink('handy', 'ko')}, ${reviewLink('murmure', 'ko')}, ${reviewLink('audiobud', 'ko')}, ${reviewLink('talk-dat', 'ko')}, ${reviewLink('speechpulse', 'ko')}, ${reviewLink('weesper-neon-flow', 'ko')}, ${reviewLink('amical', 'ko')}, ${reviewLink('writher', 'ko')}, ${reviewLink('heynixi', 'ko')}입니다. 이 목록은 Windows에서 커서가 있는 앱에 바로 말해서 입력하는 받아쓰기만 다루며, 녹음이나 영상 파일을 텍스트로 바꾸려면 [Windows용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/ko/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 마지막 표에는 기록에 Windows가 적혀 있고 리뷰가 있는 받아쓰기 앱 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `Windows PC의 어떤 앱에든 음성으로 입력하는 받아쓰기 앱 11개를 소개합니다. Handy, Murmure 등을 설치 방법, 가격, 라이선스로 비교합니다.`,
+    twitterDescription: `Windows PC에는 어떤 받아쓰기 앱을 설치해야 할까요? 음성을 다른 앱에 입력해 주는 앱 11개를 설치 방법, 가격, 라이선스별로 소개합니다.`,
     audience: `Windows PC에서 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 컴퓨터에서 실행되기를 원하는 사람`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2857,7 +3121,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('amical').name}: 로컬 Whisper와 단어 목록을 갖춘 무료 오픈소스 앱`, anchor: 'pick-amical' },
       { label: `${toolOf('writher').name}: 로컬 음성 비서가 딸린 휴대용 Windows 앱`, anchor: 'pick-writher' },
       { label: `${toolOf('heynixi').name}: Windows용 무료 받아쓰기와 음성 명령`, anchor: 'pick-heynixi' },
-      { label: `9개 추천 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('braina').name}: 받아쓰기와 음성 명령을 담은 Windows 프로그램`, anchor: 'pick-braina' },
+      { label: `${toolOf('voiceflow').name}: 텍스트가 어디로 갔는지 보여 주는 무료 받아쓰기`, anchor: 'pick-voiceflow' },
+      { label: `11개 추천 비교`, anchor: 'picks-table' },
       { label: `설치 방법, 요금 방식, Windows 버전으로 고르기`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Windows용 받아쓰기 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2872,7 +3138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Windows PC용으로 설치 방법과 요금 방식별로 고른 받아쓰기 앱 9개이며, 모두 개발사 자체의 Windows 안내 페이지로 확인했습니다.` },
+          { type: 'one-sentence', text: `Windows PC용으로 설치 방법과 요금 방식별로 고른 받아쓰기 앱 11개이며, 모두 개발사 자체의 Windows 안내 페이지로 확인했습니다.` },
           { type: 'plain-terms', text: `받아쓰기는 말하면 커서가 있는 앱에 텍스트가 입력되는 방식입니다. 여기서 “오프라인”은 모델을 한 번 내려받은 뒤 음성 모델이 내 PC에서 실행된다는 뜻이며, 온라인 서비스도 쓸 수 있는 앱이 있으므로 “실행 방식” 열을 확인하십시오.` },
         ],
         items: [
@@ -2882,6 +3148,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 오픈소스이며 단어 목록 제공: ${reviewLink('amical', 'ko')}.`,
           `Windows에서 음성 명령이 있는 무료 받아쓰기: ${reviewLink('heynixi', 'ko')}.`,
           `녹음과 영상 파일에는 별도의 목록이 있습니다. [Windows용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-windows)을 참고하십시오.`,
+          `Windows의 음성 명령 포함 유료 받아쓰기: ${reviewLink('braina', 'ko')}.`,
+          `텍스트의 이동 경로를 기록하는 무료 받아쓰기: ${reviewLink('voiceflow', 'ko')}(Windows, Linux).`,
         ],
       },
       whichApp: {
@@ -2897,6 +3165,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**이름과 전문 용어를 직접 등록할 수 있는 무료 앱:** ${reviewLink('amical', 'ko')} 또는 ${reviewLink('audiobud', 'ko')}.`,
           `**받아쓰기에 더해 로컬 모델 서버로 메모와 알림 사용:** ${reviewLink('writher', 'ko')}.`,
           `**Windows에서 음성 명령이 있는 무료 받아쓰기(베타):** ${reviewLink('heynixi', 'ko')}.`,
+          `**Windows에서 받아쓰기와 음성 제어를 함께(유료):** ${reviewLink('braina', 'ko')}.`,
+          `**Windows나 Hyprland에서 긴 받아쓰기를 무료로:** ${reviewLink('voiceflow', 'ko')}.`,
           `**다른 기기나 다른 용도:** 받아쓰기는 [Mac](/ko/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/ko/power-local-llm/best-offline-dictation-apps-for-iphone), [Android](/ko/power-local-llm/best-offline-dictation-apps-for-android)별 목록이 따로 있으며, 녹음은 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)에 있습니다.`,
         ],
       },
@@ -2981,9 +3251,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `오픈소스나 서명된 설치 파일이 필요하면 건너뛰십시오. 비공개 소스이며 [사용권 계약](https://heynixi.app/eula)이 있고, 개발사는 베타 설치 파일에 코드 서명이 없다고 확인하므로 Windows에서 SmartScreen 경고가 표시될 수 있습니다. [개인정보 페이지](https://heynixi.app/privacy)에 따르면 하루 한 번 확인 요청이 항상 실행되어 버전과 시스템을 전송하며 ID는 포함되지 않습니다.`,
         ],
       },
+      pick_braina: {
+        id: 'pick-braina',
+        title: `${toolOf('braina').name}: 받아쓰기와 음성 명령을 담은 Windows 프로그램`,
+        content: [
+          `**Braina는 [공식 사이트](https://www.brainasoft.com/braina/)에 따르면 약 90개 언어의 음성을 다른 프로그램에 입력하고 음성 명령과 키보드 매크로도 실행하는 비공개 소스 프로그램입니다.** 개발사는 온라인과 오프라인 받아쓰기를 모두 내세웁니다.`,
+          `${factsLine('braina', 'ko', LABELS.ko)}`,
+          `무료 받아쓰기를 원한다면 적합하지 않습니다. 받아쓰기는 기간제 유료 요금제 기능입니다. 약관에 타사 음성 인식 시스템이 언급되어 있으므로 민감한 내용을 말하기 전에 선택된 엔진을 확인하십시오. Mac 버전의 기능은 PromptQuorum이 확인하지 못했습니다.`,
+        ],
+      },
+      pick_voiceflow: {
+        id: 'pick-voiceflow',
+        title: `${toolOf('voiceflow').name}: 텍스트가 어디로 갔는지 보여 주는 무료 받아쓰기`,
+        content: [
+          `**VoiceFlow는 [README](https://github.com/infiniV/VoiceFlow)에 따르면 음성 인식이 컴퓨터에서 실행되는 Windows·Linux용 MIT 라이선스 무료 받아쓰기 앱입니다.** Ctrl과 Windows(Super) 키를 누른 채 말하고 놓으면 됩니다. 말하는 동안 저장되며 각 받아쓰기가 컴퓨터에 남았는지 표시합니다.`,
+          `${factsLine('voiceflow', 'ko', LABELS.ko)}`,
+          `개발사가 실험적이라고 하는 Mac 버전의 완성도나 서명된 설치 파일이 필요하다면 적합하지 않습니다. 일부 Linux 데스크톱은 자동 테스트만 거쳤습니다. 다시 쓰기 기능은 처음에 꺼져 있으며, 이를 위해 클라우드 서비스를 연결하면 텍스트가 전송됩니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9개 추천 비교`,
+        title: `11개 추천 비교`,
         content: `한 행을 읽으면 앱 하나를, 한 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 정보와 표는 디렉터리 기록에서 가져왔으며 PromptQuorum의 테스트 결과가 아닙니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2995,7 +3283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**먼저 어떻게 설치할지 정하십시오.** 추천 앱은 일반 다운로드(${reviewLink('handy', 'ko')}, ${reviewLink('amical', 'ko')}), winget 명령(${reviewLink('murmure', 'ko')}), Microsoft Store 등록(${reviewLink('talk-dat', 'ko')}), 서명된 설치 프로그램 또는 MSI(${reviewLink('audiobud', 'ko')}, ${reviewLink('weesper-neon-flow', 'ko')}), zip(${reviewLink('writher', 'ko')}) 중 하나로 설치합니다.`,
           `**개발사 페이지에서 자신의 Windows 버전을 확인하십시오.** [Murmure README](https://github.com/Kieirra/murmure)는 Windows 10 이상, [SpeechPulse](https://speechpulse.com/download/)는 Windows 10 64비트 버전 1809 이상 또는 Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai)는 Windows 10 빌드 19041 이상 또는 Windows 11, [Talk DAT!](https://www.talkdat.app/download.html)는 Windows 10과 11을 적고 있습니다.`,
           `**결제 방식을 정하십시오.** “가격” 열에는 무료, 프리미엄(freemium), 유료가 표시됩니다. SpeechPulse는 구매 페이지에서 1회 구매로 설명되고, Weesper Neon Flow와 Talk DAT!는 각 사이트에 따르면 월간 또는 평생 요금제도 제공합니다.`,
-          `**작업이 어디에서 이루어지는지 확인하십시오.** “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 9개 추천은 모두 로컬로 기록되어 있지만 일부는 선택형 온라인 기능을 제공합니다.`,
+          `**작업이 어디에서 이루어지는지 확인하십시오.** “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 온라인 서비스도 쓸 수 있습니다. 11개 추천 중 10개는 로컬, Braina는 하이브리드로 기록되어 있으며 일부는 선택형 온라인 기능을 제공합니다.`,
           `**첫 모델 다운로드를 계획하십시오.** 대부분의 로컬 앱은 첫 받아쓰기 전에 음성 모델을 받아 오므로, 온라인일 때 내려받고 네트워크를 끈 상태에서 한 번 시험해 보십시오.`,
           `**실제로 쓰는 앱에서 단축키를 시험하십시오.** 누르고 말하는 방식과 켜고 끄는 방식은 앱마다 다르고, 관리자 권한으로 실행 중인 앱에서는 붙여 넣기가 막힐 수 있으므로 먼저 자신의 편집기, 브라우저, 채팅 앱에서 시험하십시오.`,
         ],
@@ -3066,8 +3354,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Windows 오프라인 받아쓰기 앱 추천 9선: PC에서 음성으로 입력하기`,
-      description: `Windows PC의 어떤 앱에든 음성으로 입력하는 받아쓰기 앱 9개를 소개합니다. Handy, Murmure 등을 설치 방법, 가격, 라이선스로 비교합니다.`,
+      headline: `Windows 오프라인 받아쓰기 앱 추천 11선: PC에서 음성으로 입력하기`,
+      description: `Windows PC의 어떤 앱에든 음성으로 입력하는 받아쓰기 앱 11개를 소개합니다. Handy, Murmure 등을 설치 방법, 가격, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps-for-windows',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3087,7 +3375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Windows 오프라인 받아쓰기 앱 추천 9선: PC에서 음성으로 입력하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps-for-windows' },
+        { '@type': 'ListItem', position: 3, name: `Windows 오프라인 받아쓰기 앱 추천 11선: PC에서 음성으로 입력하기`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps-for-windows' },
       ],
     },
   },

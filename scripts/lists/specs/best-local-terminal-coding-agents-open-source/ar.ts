@@ -1,21 +1,21 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية: 8 خيارات للنماذج المحلية',
-  seoTitle: 'أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية: 8 خيارات',
-  metaDescription: 'ثمانية وكلاء برمجة مفتوحة المصدر في الطرفية تعمل مع نماذج محلية، مع ذكر الترخيص من مستودع كل مطوِّر وطريقة التثبيت والسعر.',
-  twitterDescription: 'MIT أم Apache-2.0 أم AGPL-3.0؟ ثمانية وكلاء برمجة مفتوحة المصدر في الطرفية للنماذج المحلية، والترخيص مذكور من ملف LICENSE لدى كل مطوِّر.',
-  intro: 'ثمانية وكلاء تغطي أنواع التراخيص الأكثر شيوعًا بين وكلاء البرمجة مفتوحة المصدر في الطرفية مع النماذج المحلية: {app:codex-cli} و{app:mercury-cli} و{app:nanocoder} و{app:oh-my-pi} و{app:devo} و{app:gptme} و{app:thclaws} و{app:openjet}. يُذكر ترخيص كل خيار من ملف LICENSE في مستودع الجهة المطوِّرة نفسها وليس من سجل الدليل وحده؛ وللاطلاع على قائمة حسب الجهاز راجع [قائمة وكلاء البرمجة في الطرفية](/power-local-llm/best-local-terminal-coding-agents). يأتي السعر والمنصات وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع التطبيقات الـ{N} مفتوحة المصدر في هذه الفئة.',
+  title: 'أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية: 10 خيارات للنماذج المحلية',
+  seoTitle: 'أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية: 10 خيارات',
+  metaDescription: 'عشرة وكلاء برمجة مفتوحة المصدر في الطرفية تعمل مع نماذج محلية، مع ذكر الترخيص من مستودع كل مطوِّر وطريقة التثبيت والسعر.',
+  twitterDescription: 'MIT أم Apache-2.0 أم AGPL-3.0؟ عشرة وكلاء برمجة مفتوحة المصدر في الطرفية للنماذج المحلية، والترخيص مذكور من ملف LICENSE لدى كل مطوِّر.',
+  intro: 'عشرة وكلاء تغطي أنواع التراخيص الأكثر شيوعًا بين وكلاء البرمجة مفتوحة المصدر في الطرفية مع النماذج المحلية: {app:codex-cli} و{app:mercury-cli} و{app:nanocoder} و{app:oh-my-pi} و{app:devo} و{app:gptme} و{app:thclaws} و{app:openjet}. يُذكر ترخيص كل خيار من ملف LICENSE في مستودع الجهة المطوِّرة نفسها وليس من سجل الدليل وحده؛ وللاطلاع على قائمة حسب الجهاز راجع [قائمة وكلاء البرمجة في الطرفية](/power-local-llm/best-local-terminal-coding-agents). يأتي السعر والمنصات وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول الأخير جميع التطبيقات الـ{N} مفتوحة المصدر في هذه الفئة. ويُعد {app:fast-agent} خيارًا إضافيًا لأدوات MCP ولطريق قصير إلى llama.cpp. ويأتي {app:fx} أيضًا ضمن الخيارات، بوصفه ملفًا تنفيذيًا أصليًا صغيرًا يستطيع استخدام Ollama.',
   audience: 'المطوّرون الذين يريدون وكيل برمجة لسطر الأوامر منشور الشيفرة المصدرية ويمكنه العمل مع نموذج يعمل على حاسوبهم نفسه',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'وكلاء البرمجة مفتوحة المصدر في الطرفية',
   targetKeywords: ['وكيل برمجة مفتوح المصدر في الطرفية', 'وكيل برمجة مفتوح المصدر لسطر الأوامر', 'أفضل وكيل برمجة مفتوح المصدر', 'بديل مفتوح المصدر لـClaude Code', 'وكيل برمجة محلي مفتوح المصدر', 'وكيل برمجة بترخيص MIT', 'وكيل برمجة بترخيص Apache 2.0', 'بديل مفتوح المصدر لـCodex'],
-  leadAnswerBlock: '**يستخدم هؤلاء الوكلاء الثمانية مفتوحو المصدر تراخيص مختلفة: يستخدم Codex CLI وMercury CLI ترخيص Apache-2.0، ويستخدم Nanocoder وOh My Pi وDevo وgptme ترخيص MIT، ويُرخَّص thClaws بترخيصين هما MIT وApache-2.0، ويستخدم OpenJet ترخيص AGPL-3.0.**',
+  leadAnswerBlock: '**يستخدم هؤلاء الوكلاء العشرة مفتوحو المصدر تراخيص مختلفة: يستخدم Codex CLI وMercury CLI ترخيص Apache-2.0، ويستخدم Nanocoder وOh My Pi وDevo وgptme ترخيص MIT، ويُرخَّص thClaws بترخيصين هما MIT وApache-2.0، ويستخدم OpenJet ترخيص AGPL-3.0.** كما يستخدم fast-agent و fx ترخيص Apache-2.0.',
   quickAnswer: {
     question: 'ما أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية؟',
-    answer: 'يتوقف ذلك على شروط الترخيص التي يستطيع مشروعك قبولها. يستخدم Codex CLI وMercury CLI ترخيص Apache-2.0، ويستخدم Nanocoder وOh My Pi وDevo وgptme ترخيص MIT، ويُرخَّص thClaws بترخيصين هما MIT وApache-2.0، ويستخدم OpenJet ترخيص AGPL-3.0 وهو ترخيص ذو حقوق نسخ مشتركة (copyleft)؛ ويُذكر كل ترخيص أدناه من ملف LICENSE لدى الجهة المطوِّرة نفسها.',
+    answer: 'يتوقف ذلك على شروط الترخيص التي يستطيع مشروعك قبولها. يستخدم Codex CLI وMercury CLI ترخيص Apache-2.0، ويستخدم Nanocoder وOh My Pi وDevo وgptme ترخيص MIT، ويُرخَّص thClaws بترخيصين هما MIT وApache-2.0، ويستخدم OpenJet ترخيص AGPL-3.0 وهو ترخيص ذو حقوق نسخ مشتركة (copyleft)؛ ويُذكر كل ترخيص أدناه من ملف LICENSE لدى الجهة المطوِّرة نفسها. كما يستخدم fast-agent و fx ترخيص Apache-2.0.',
     bullets: [
-      'Apache-2.0: Codex CLI من OpenAI وMercury CLI.',
+      'Apache-2.0: Codex CLI من OpenAI وMercury CLI. كما يستخدم fast-agent و fx ترخيص Apache-2.0.',
       'MIT: Nanocoder الذي يبنيه تجمّع مجتمعي، وOh My Pi وهو فرع من Pi، وDevo وgptme.',
       'ترخيصان معًا MIT وApache-2.0: thClaws، ملف تنفيذي واحد بتطبيق سطح مكتب ووضع سطر أوامر.',
       'AGPL-3.0 وهو ترخيص copyleft: OpenJet، الذي يجهّز لك أيضًا نموذجًا محليًا.',
@@ -24,23 +24,27 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثمانية وكلاء برمجة مفتوحة المصدر في الطرفية اختيروا حسب الترخيص، وكل ترخيص مذكور من ملف LICENSE لدى الجهة المطوِّرة نفسها، ويُقرأ السعر والمنصات وآخر تحديث من سجل كل تطبيق في الدليل.',
+    one: 'عشرة وكلاء برمجة مفتوحة المصدر في الطرفية اختيروا حسب الترخيص، وكل ترخيص مذكور من ملف LICENSE لدى الجهة المطوِّرة نفسها، ويُقرأ السعر والمنصات وآخر تحديث من سجل كل تطبيق في الدليل.',
     plain: 'وكيل البرمجة مفتوح المصدر في الطرفية برنامج تشغّله في سطر الأوامر: يقرأ مشروعك ويعدّل الملفات وينفّذ الأوامر بمساعدة نموذج ذكاء اصطناعي، وتُنشر شيفرته المصدرية بموجب ترخيص. «محلي» يعني أن النموذج يعمل على حاسوبك نفسه، مثلًا عبر Ollama. والمصدر المفتوح يشمل الوكيل لا النموذج ولا أي خطة مستضافة تربطها به.',
     items: [
-      'Apache-2.0: {app:codex-cli} و{app:mercury-cli}.',
+      'Apache-2.0: {app:codex-cli} و{app:mercury-cli}. كما يستخدم fast-agent و fx ترخيص Apache-2.0.',
       'MIT: {app:nanocoder} و{app:oh-my-pi} و{app:devo} و{app:gptme}.',
       'ترخيصان معًا MIT وApache-2.0: {app:thclaws}. وAGPL-3.0 وهو ترخيص copyleft: {app:openjet}.',
       'المصدر المفتوح يشمل شيفرة الوكيل لا النماذج التي تشغّلها معه ولا خطة مستضافة تسجّل الدخول إليها.',
       'الوكلاء يعدّلون الملفات وينفّذون الأوامر: ابدأ في مجلد مشروع خاضع لإدارة الإصدارات واقرأ أوضاع الموافقة في كل أداة.',
+      'أدوات MCP واتصال بخادم llama.cpp بأمر واحد: {app:fast-agent}.',
+      'ملف تنفيذي أصلي صغير يستطيع استخدام Ollama: {app:fx}.',
     ],
   },
   which: {
     title: 'اختر أولًا حسب الترخيص، ثم حسب طريقة التثبيت وإعداد النموذج',
     text: '**حدّد أولًا شروط الترخيص التي يستطيع مشروعك قبولها، ثم اختر حسب طريقة التثبيت والطريقة التي تفضّلها لتشغيل النموذج.** يشمل الترخيص شيفرة الوكيل وحدها، وتذكره هذه الصفحة من مستودع كل جهة مطوِّرة بوصفه معلومة عامة لا استشارة قانونية. ويذكر كل سطر أدناه الوكيل الذي يستحق التجربة أولًا.',
     items: [
-      '**Apache-2.0:** {app:codex-cli} من OpenAI و{app:mercury-cli}.',
+      '**Apache-2.0:** {app:codex-cli} من OpenAI و{app:mercury-cli}. كما يستخدم fast-agent و fx ترخيص Apache-2.0.',
       '**MIT:** {app:nanocoder} الذي يبنيه تجمّع مجتمعي، و{app:oh-my-pi} وهو فرع من Pi، و{app:devo} و{app:gptme}.',
       '**ترخيصان معًا MIT وApache-2.0:** {app:thclaws}. **وAGPL-3.0 وهو ترخيص copyleft:** {app:openjet}.',
+      '**أدوات MCP وخادم llama.cpp قيد التشغيل:** {app:fast-agent}.',
+      '**وكيل أصلي صغير دون بيئة تشغيل تحتاج إلى تثبيت:** {app:fx}.',
       '**التراخيص المتاحة المصدر وذات الشروط الأخرى ليست في هذه القائمة:** يذكر سجل Crush مثلًا FSL-1.1-MIT، وهو من خيارات [قائمة Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) و[قائمة Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows).',
       '**خطوات التثبيت لجهاز محدد:** [قائمة Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) و[قائمة Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows).',
       '**إضافات المحررات أو الوكلاء العامون:** [قائمة مساعدي الأكواد بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-code-assistants) و[قائمة وكلاء الذكاء الاصطناعي المحليين](/power-local-llm/best-local-ai-agents).',
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**OpenJet وكيل برمجة في الطرفية بترخيص AGPL-3.0، و[ملف LICENSE](https://github.com/L-Forster/open-jet/blob/master/LICENSE) الخاص به هو رخصة GNU Affero العامة التي يصفها نصها بأنها ترخيص copyleft مصمَّم لبرمجيات خوادم الشبكة.** يقول [ملف README](https://github.com/L-Forster/open-jet#readme) إن الأمر `openjet setup` يتعرّف على بطاقتك الرسومية وينزّل نموذجًا بعد `pip install open-jet`، وإن الأجهزة العاملة بنظام Windows أو بمعالجات Apple silicon أو بالمعالج المركزي وحده تستخدم llama.cpp.',
       skip: 'تجنّبه إن كانت شروط AGPL-3.0 لا تناسب مشروعك: اقرأ الترخيص قبل تضمين نسخة معدَّلة أو استضافتها. ويوثّق README محركًا خاصًا ببطاقات NVIDIA RTX على Linux ويستخدم llama.cpp في الإعدادات الأخرى.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'وكيل بترخيص Apache-2.0 يدعم MCP ويتصل بـ llama.cpp',
+      bestFor: 'أدوات MCP ومستخدمو llama.cpp',
+      why: '**fast-agent وكيل طرفية وعميل MCP بترخيص Apache-2.0، ويحتوي [ملف LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE) على نص Apache.** وفق [دليل llama.cpp](https://fast-agent.ai/models/providers/llamacpp/) يتصل `fast-agent local` بخادم llama.cpp بأمر واحد.',
+      skip: 'تجاوزه إذا كنت لا تريد أداة Python أو تريد حاجز أذونات موثقًا: يتطلب [دليل التثبيت](https://fast-agent.ai/getting_started/installation/) Python 3.12 أو أحدث و uv، ويذكر [مرجع الإعدادات](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) أن عمليات الملفات في صندوق Code Mode المعزول تعمل دون طلب إذن عند تفعيل الوصول المحلي إلى الصدفة.',
+    },
+      {
+      slug: 'fx',
+      role: 'وكيل أصلي صغير من Vercel Labs',
+      bestFor: 'ملف صغير ومستخدمو Ollama',
+      why: '**fx وكيل برمجة من Vercel Labs بترخيص Apache-2.0، ويحتوي [ملف LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE) على نص Apache.** يصفه [ملف README](https://github.com/vercel-labs/fx#readme) بأنه ملف أصلي واحد مكتوب بلغة Zig، ويعرض [دليل الاتصال](https://fx.sh/docs/configure-fx/custom-model-connections) إعدادًا لـ Ollama.',
+      skip: 'تجاوزه إذا كنت تحتاج إلى إصدار مستقر أو تريد الموافقة على كل إجراء: يصف المشروع fx بأنه تجريبي، ووضع `auto` الافتراضي ينفذ الأعمال المعتادة دون سؤال ويجعل نموذجًا يفحص الإجراءات الأخرى. وتصف [صفحة الأذونات](https://fx.sh/docs/configure-fx/permissions) وضع `ask`.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات العشرة',
     text: 'اقرأ الصف أفقيًا لمقارنة تطبيق واحد، أو العمود رأسيًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. جميع المعلومات من سجلات الدليل.',
   },
   how: {
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       'يُخزَّن السعر والترخيص والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق، ويقرأها الجدول من هناك. الترخيص المذكور هنا يخص الوكيل نفسه؛ أما النماذج التي تشغّلها معه فلها تراخيصها الخاصة.',
       'قُرئ ترخيص كل خيار في ملف LICENSE في مستودع الجهة المطوِّرة نفسها وهو مرتبط من الخيار، وتتبع المعلومات الأخرى ملف README أو موقع كل جهة أو وثائقها. لم تشغّل PromptQuorum هؤلاء الوكلاء ولم تقِس أداءهم لهذه القائمة، فلا تدّعي شيئًا عن جودة الإجابات أو السرعة أو مدى عمل وكيل ما مع نموذج معيّن.',
-      'لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة في PromptQuorum. اختيرت الخيارات الثمانية من تطبيقات مراجَعة وغير مؤرشفة بترخيص مفتوح المصدر معتاد ولها تحديث مؤرَّخ خلال الأشهر الثلاثة السابقة لكتابة هذه القائمة؛ وتظهر التطبيقات بلا تحديث مؤرَّخ دون تاريخ، ولا توصف أبدًا بأنها «بلا تحديث».',
+      'لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة في PromptQuorum. اختيرت الخيارات العشرة من تطبيقات مراجَعة وغير مؤرشفة بترخيص مفتوح المصدر معتاد ولها تحديث مؤرَّخ خلال الأشهر الثلاثة السابقة لكتابة هذه القائمة؛ وتظهر التطبيقات بلا تحديث مؤرَّخ دون تاريخ، ولا توصف أبدًا بأنها «بلا تحديث».',
     ],
   },
   mistakes: {
@@ -145,12 +163,12 @@ export const copy: ListCopy = {
   faq: {
     title: 'الأسئلة الشائعة',
     faqs: [
-      { q: 'ما أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية؟', a: 'يتوقف ذلك على شروط الترخيص التي تحتاج إليها. يستخدم Codex CLI وMercury CLI ترخيص Apache-2.0، ويستخدم Nanocoder وOh My Pi وDevo وgptme ترخيص MIT، ويُرخَّص thClaws بترخيصين هما MIT وApache-2.0، ويستخدم OpenJet ترخيص AGPL-3.0. لم تقِس PromptQuorum أداءها، فلا يوجد فائز وحيد.' },
+      { q: 'ما أفضل وكلاء البرمجة مفتوحة المصدر في الطرفية؟', a: 'يتوقف ذلك على شروط الترخيص التي تحتاج إليها. يستخدم Codex CLI وMercury CLI ترخيص Apache-2.0، ويستخدم Nanocoder وOh My Pi وDevo وgptme ترخيص MIT، ويُرخَّص thClaws بترخيصين هما MIT وApache-2.0، ويستخدم OpenJet ترخيص AGPL-3.0. لم تقِس PromptQuorum أداءها، فلا يوجد فائز وحيد. كما يستخدم fast-agent و fx ترخيص Apache-2.0.' },
       { q: 'ماذا يعني المصدر المفتوح لوكيل برمجة في الطرفية؟', a: 'يعني أن شيفرة الوكيل منشورة بترخيص يتيح لك قراءتها وتشغيلها وتعديلها ومشاركتها بحسب شروط ذلك الترخيص. وهو لا يشمل النموذج الذي تربطه ولا خطة مستضافة تسجّل الدخول إليها ولا ما إذا كان المشروع مصانًا؛ فاقرأ كل ملف LICENSE واسأل محاميًا في المسائل القانونية.' },
       { q: 'ما الفرق بين MIT وApache-2.0 وAGPL-3.0؟', a: 'MIT وApache-2.0 ترخيصان متساهلان، ويضيف نص Apache-2.0 ترخيصًا صريحًا لبراءات الاختراع وشروطًا أكثر تفصيلًا. أما نص AGPL-3.0 فيصف نفسه بأنه ترخيص copyleft مصمَّم لبرمجيات خوادم الشبكة، ما يضيف التزامات على النسخ المعدَّلة التي تُقدَّم للآخرين عبر الشبكة. اقرأ النصوص كاملة: [MIT](https://opensource.org/license/mit) و[Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) و[ملف LICENSE بترخيص AGPL-3.0](https://github.com/L-Forster/open-jet/blob/master/LICENSE) الخاص بـOpenJet.' },
-      { q: 'هل أستطيع تشغيل وكيل برمجة مفتوح المصدر في الطرفية مع نموذج محلي؟', a: 'نعم، فبحسب صفحات الجهات المطوِّرة ووثائق Ollama يمكن توجيه كل واحد من الثمانية إلى نموذج محلي: Codex CLI بالخيار `--oss`، وMercury CLI بالأمر `/localsetup`، وgptme مع `-m local/<model>`، وOpenJet بأن يجهّز لك واحدًا. وحجم النموذج الذي يتسع له حاسوبك يتوقف على ذاكرته وبطاقته الرسومية، ولم تقِس PromptQuorum السرعة.' },
+      { q: 'هل أستطيع تشغيل وكيل برمجة مفتوح المصدر في الطرفية مع نموذج محلي؟', a: 'نعم، فبحسب صفحات الجهات المطوِّرة ووثائق Ollama يمكن توجيه كل واحد من العشرة إلى نموذج محلي: Codex CLI بالخيار `--oss`، وMercury CLI بالأمر `/localsetup`، وgptme مع `-m local/<model>`، وOpenJet بأن يجهّز لك واحدًا. وحجم النموذج الذي يتسع له حاسوبك يتوقف على ذاكرته وبطاقته الرسومية، ولم تقِس PromptQuorum السرعة.' },
       { q: 'لماذا ليس Crush في هذه القائمة؟', a: 'يذكر سجل Crush الترخيص FSL-1.1-MIT، وهو ليس من أوسمة التراخيص المفتوحة المصدر المعتادة التي يستخدمها هذا الجدول، لذا لا يرد فيه. وهو من خيارات [قائمة Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) و[قائمة Windows](/power-local-llm/best-local-terminal-coding-agents-for-windows).' },
-      { q: 'أين OpenCode وAider؟', a: 'لكل منهما مراجعة خاصة في PromptQuorum، OpenCode و[Aider](/power-local-llm/aider-review)، وصف في الجدول بوسم الترخيص وتاريخ آخر تحديث من الدليل. الخيارات الثمانية انتقاء وليست ترتيبًا لكل وكلاء هذه الفئة.' },
+      { q: 'أين OpenCode وAider؟', a: 'لكل منهما مراجعة خاصة في PromptQuorum، OpenCode و[Aider](/power-local-llm/aider-review)، وصف في الجدول بوسم الترخيص وتاريخ آخر تحديث من الدليل. الخيارات العشرة انتقاء وليست ترتيبًا لكل وكلاء هذه الفئة.' },
       { q: 'هل يعني المصدر المفتوح أن الوكيل لا يكلّف شيئًا؟', a: 'ليس دائمًا. الترخيص يشمل الشيفرة، ويصف README الخاص بـCodex CLI تسجيل الدخول بخطة ChatGPT، وللنماذج وراء المزوّد المستضاف أسعارها الخاصة. أوسمة الأسعار في الجدول من سجلات الدليل وتصف الوكيل لا النماذج أو الخطط المستضافة.' },
       { q: 'هل تربح PromptQuorum من هذه الروابط؟', a: 'لا تربطها بتطبيقات هذه الصفحة أي علاقة تسويق بالعمولة وقت الكتابة، ولا يدرّ أي رابط هنا عمولة.' },
     ],
@@ -163,6 +181,8 @@ export const copy: ListCopy = {
       'صفحات أولية أخرى مستشهد بها في الخيارات: [README لـCodex CLI](https://github.com/openai/codex#readme)، [Ollama: Codex](https://docs.ollama.com/integrations/codex)، [README لـMercury CLI](https://github.com/Whq02/MercuryCLI#readme)، [README لـNanocoder](https://github.com/Nano-Collective/nanocoder#readme)، [README لـOh My Pi](https://github.com/can1357/oh-my-pi#readme)، [README لـDevo](https://github.com/7df-lab/devo#readme)، [README لـgptme](https://github.com/gptme/gptme#readme)، [موقع thClaws](https://thclaws.ai) و[README لـOpenJet](https://github.com/L-Forster/open-jet#readme).',
       'نصوص التراخيص للقراءة العامة: [MIT](https://opensource.org/license/mit) و[Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرؤها هذه الصفحة.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

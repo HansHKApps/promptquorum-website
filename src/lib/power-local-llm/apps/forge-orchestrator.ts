@@ -44,13 +44,13 @@ export const app: ToolRecord = {
     ko: 'Claude Code, Codex, Antigravity에 공유 작업 보드, 파일 잠금 기록, 프로젝트 지식을 제공하는 무료 오픈소스 Rust CLI(알파)',
   },
   reviewSlug: 'forge-orchestrator-review',
-  pqReview: { date: '2026-12-25', version: '1.8.8', versionSourceUrl: 'https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.8.8' },
-  verdict: 'Best for developers already running two or more coding agents on one repository who want a shared task log in the terminal; it is alpha, its file locks do not block writes, versions before 1.8.8 have security advisories, and PromptQuorum has not tested it.',
+  pqReview: { date: '2027-01-01', version: '1.11.0', versionSourceUrl: 'https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.11.0' },
+  verdict: 'Best for developers already running two or more coding agents on one repository who want a shared task log in the terminal; it is alpha, its file locks govern task starts rather than edits, versions before 1.8.9 have security advisories, and PromptQuorum has not tested it.',
   hqCountry: 'US',
   hqCountrySource: 'https://nxtg.ai/legal/privacy-policy',
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { mcp: true, cliTool: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.8.8',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.11.0',
 }

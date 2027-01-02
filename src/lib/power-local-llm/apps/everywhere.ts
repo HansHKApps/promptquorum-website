@@ -6,9 +6,9 @@
 // - Screen reading: the project's data notes say screen content, UI trees, screenshots and selections are accessed only when the user triggers them
 //   (shortcut, selection toolbar, tool approval) and are not passively recorded. It is a user-summoned assistant, not a background capture tool.
 // - Licence: AGPL-3.0 for the host app and first-party mods (dual-licensed, commercial licence available); modding SDK libraries Apache-2.0.
-// - locality 'hybrid': Everywhere Cloud gateway, BYOK cloud providers or local Ollama / OpenAI-compatible endpoints. Everywhere Cloud pricing not read -> price 'free' reflects the app's listed $0 offer.
+// - locality 'hybrid': Everywhere Cloud gateway, BYOK cloud providers or local Ollama / OpenAI-compatible endpoints. price 'freemium': free Community plan, paid Everywhere Cloud plans (pricing page, read 2027-01-01).
 // - HQ: privacy policy and terms name Sylinko Inc. and "the laws of the State of Delaware" -> US (governing law, owner rule 2026-11-15).
-// Last upstream update: 2026-12-21 (last commit on the default branch; release v0.9.0 2026-11-25) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (last commit on the default branch; release v0.9.0 2026-11-25) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -22,7 +22,7 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'OpenAI', 'Claude', 'Gemini', 'DeepSeek', 'OpenRouter'],
   engine: 'external',
   license: 'AGPL-3.0',
-  price: 'free', // app listed at $0 (structured data on everywhere.sylinko.com); Everywhere Cloud pricing not read; providers billed separately with your own key
+  price: 'freemium', // Community plan free with all local features and BYOK; paid Everywhere Cloud plans on everywhere.sylinko.com/pricing (read 2027-01-01)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
   stars: 6413, // GitHub API, 2026-12-22
   addedDate: '2026-12-22',
@@ -39,9 +39,9 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://everywhere.sylinko.com/policies/privacy',
   compare: { localLlm: true, ollama: true, codeExecution: true },
-  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/Sylinko/Everywhere/commits/main',
-  pqReview: { date: '2026-12-22', version: '0.9.0', versionSourceUrl: 'https://github.com/Sylinko/Everywhere/releases/tag/v0.9.0' },
+  pqReview: { date: '2027-01-01', version: '0.9.0', versionSourceUrl: 'https://github.com/Sylinko/Everywhere/releases/tag/v0.9.0' },
   tagline: {
     en: 'Open-source desktop AI agent that reads your active window when you summon it, with cloud providers or local Ollama models, tools, MCP servers and Office file creation',
     de: 'Quelloffener Desktop-KI-Agent, der auf Abruf Ihr aktives Fenster liest, mit Cloud-Anbietern oder lokalen Ollama-Modellen, Werkzeugen, MCP-Servern und Office-Dateierstellung',
@@ -54,5 +54,5 @@ export const app: ToolRecord = {
     ko: '호출하면 활성 창을 읽는 오픈소스 데스크톱 AI 에이전트. 클라우드 제공업체 또는 로컬 Ollama 모델, 도구, MCP 서버, Office 파일 생성 지원',
   },
   reviewSlug: 'everywhere-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

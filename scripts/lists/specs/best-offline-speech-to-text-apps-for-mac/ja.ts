@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けオフライン文字起こしアプリおすすめ8選｜ファイル・字幕・ライブ字幕',
-  seoTitle: 'Mac向けオフライン文字起こしアプリ8選｜字幕・ライブ字幕',
-  metaDescription: 'Macで使えるオフライン文字起こしアプリ8つを紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。',
-  twitterDescription: 'Macではどの文字起こしアプリを選ぶべきか。ファイル、字幕、ライブ字幕に使える8つのアプリを、チップと用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: 'Macで録音をテキストに変える方法は、ほとんどが次の8つのアプリでカバーできます。{app:vibe-transcribe}、{app:aiko}、{app:weesper-transcribe}、{app:whisper-mate}、{app:macparakeet}、{app:audioscript}、{app:mlx-audio}、{app:whisper-cpp}です。これは[オフライン文字起こしアプリ一覧](/power-local-llm/best-offline-speech-to-text-apps)のMac版で、macOSでのインストール方法や動かし方を基準に選びました。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の長い表にはmacOSに対応すると記録されたレビュー済みの{N}個のアプリをすべて載せています。',
+  title: 'Mac向けオフライン文字起こしアプリおすすめ12選｜ファイル・字幕・ライブ字幕',
+  seoTitle: 'Mac向けオフライン文字起こしアプリ12選｜字幕・ライブ字幕',
+  metaDescription: 'Macで使えるオフライン文字起こしアプリ12個を紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。',
+  twitterDescription: 'Macではどの文字起こしアプリを選ぶべきか。ファイル、字幕、ライブ字幕に使える12個のアプリを、チップと用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: 'Macで録音をテキストに変える方法は、ほとんどが次の12個のアプリでカバーできます。{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:aiko}、{app:weesper-transcribe}、{app:whisper-mate}、{app:macparakeet}、{app:audioscript}、{app:mlx-audio}、{app:whisper-cpp}です。これは[オフライン文字起こしアプリ一覧](/power-local-llm/best-offline-speech-to-text-apps)のMac版で、macOSでのインストール方法や動かし方を基準に選びました。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の長い表にはmacOSに対応すると記録されたレビュー済みの{N}個のアプリをすべて載せています。',
   audience: 'インタビュー、講義、通話、動画をテキストにしたい、またはMacで再生される音声に字幕を付けたい人で、音声を文字起こしサービスにアップロードしたくない人',
   readTime: '7分で読める',
   primaryTerm: 'Mac向けオフライン文字起こしアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'チップと用途別にMac向けに選んだ8つの文字起こしアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'チップと用途別にMac向けに選んだ12個の文字起こしアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のMac上でアプリが処理することを指します。オンラインのエンジンや翻訳サービスを任意で使えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '{app:vibe-transcribe}：ファイルとシステム音声向けの無料の直接ダウンロード版。{app:macparakeet}：無料でApple silicon専用、ファイル、リンク、会議向け。',
@@ -31,6 +31,10 @@ export const copy: ListCopy = {
       '{app:audioscript}：システム音声、指定したアプリ、マイクの二か国語ライブ字幕。',
       '{app:mlx-audio}と{app:whisper-cpp}：Apple silicon向けのPythonライブラリとコマンドラインのエンジンで、どちらもローカルサーバーを備えています。',
       '声で他のMacアプリに文字を入力するのは別の用途で、専用の一覧があります：[Mac向けオフライン音声入力アプリ](/power-local-llm/best-offline-dictation-apps-for-mac)。',
+      '話者付きのファイル文字起こしとライブ字幕：{app:huiyi}。',
+      '端末やスクリプトからファイルを処理：{app:ostt}（Linux、macOS）。',
+      '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
+      '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
     ],
   },
   which: {
@@ -43,6 +47,10 @@ export const copy: ListCopy = {
       '**書き出す前に編集する字幕、または通話や動画アプリの音声：**{app:whisper-mate}。',
       '**Apple siliconのMacで、ファイル、動画リンク、会議に使う無料アプリ：**{app:macparakeet}。**Macで再生中の音声のライブ字幕：**{app:audioscript}。',
       '**Apple siliconでのスクリプトとローカルサーバー：**Pythonなら{app:mlx-audio}、コマンドラインとHTTPサーバーなら{app:whisper-cpp}。',
+      '**話者名付きで録音を文字にする画面操作アプリ：**{app:huiyi}。',
+      '**LinuxやMacの端末でファイルを文字起こし：**{app:ostt}。',
+      '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
+      '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
     ],
   },
   picks: [
@@ -102,9 +110,37 @@ export const copy: ListCopy = {
       why: '**Whisper.cppは、READMEがApple siliconを最優先のプラットフォームと位置づけている、MITライセンスの無料ローカル音声認識エンジンです。** [README](https://github.com/ggml-org/whisper.cpp)には、MetalとCore MLへの対応、コマンドラインツール、マイクを使うリアルタイム文字起こしのサンプル、他のツールから呼び出せるHTTP文字起こしサーバーが挙げられています。また、コマンドラインツールが読み込むのは16ビットWAVなので、ほかの音声形式は先にffmpegなどで変換する必要があります。',
       skip: 'ターミナルを使いたくない場合は見送ってください。同じ種類のモデルをウィンドウで使うなら、VibeかAikoが向いています。',
     },
+    {
+      slug: 'huiyi',
+      role: 'ファイル読み込み・話者分離・字幕書き出しを無料で',
+      bestFor: '話者付きのファイル',
+      why: '**HuiYiはApache-2.0の無料アプリです。[README](https://github.com/LingyiChen-AI/huiyi)によれば、音声や動画のファイルを読み込み、SenseVoiceかWhisperを使って端末上で文字起こしし、会議のライブ字幕も表示します。** 話者を区別し、テキスト、Word、Markdown、SRT・VTT字幕で書き出せます。READMEはApple SiliconとIntelのmacOS 14.2以降を記載しています。',
+      skip: '手軽に文字起こしだけしたい場合はVibeのほうが簡単です。開発元によればMac版は公証されておらず、Sonioxやクラウドのエンジンを選ぶと音声はそのサービスに送られます。',
+    },
+    {
+      slug: 'ostt',
+      role: 'ファイル文字起こしとスクリプト向けの端末ツール',
+      bestFor: 'スクリプトで文字起こし',
+      why: '**OSTTはMITライセンスの無料コマンドラインツールです。[README](https://github.com/kristoferlund/ostt)によれば、ローカルのParakeet、Whisper、Moonshine、Voxtralモデルで音声ファイルを文字起こしします。** ffmpegなしでWAV、MP3、M4Aなどを読み込み、別のモデルで再認識でき、スクリプト向けにJSONを出力します。MacではMetalでGPUを使い、0.0.40にはApple SiliconとIntel向けのファイルがあります。',
+      skip: 'ボタンのある画面、スマホアプリ、Windowsが必要な場合は向きません。LinuxとmacOSの端末で使うツールです。クラウドモデルを選ぶと音声はその事業者に送られます。',
+    },
+    {
+      slug: 'kea-voice',
+      role: '音声で確かめられる日本語の議事録',
+      bestFor: '日本語議事録、MacとWindows',
+      why: '**Kea Voiceは、[製品ページ](https://www.elysai.io/keavoice)によると、会議の録音や音声・動画ファイルの読み込みを行い、手元のコンピューターで文字起こしするMacとWindows向けアプリです。** 通話にボットは参加しません。音声と照らし合わせて確認できる日本語の議事録を作成し、TXT・SRT・PDFで書き出せます。',
+      skip: '日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には16 GBのメモリが挙げられています。ソースコードは非公開です。',
+    },
+    {
+      slug: 'local-transcriber',
+      role: '固有名詞の用語集が使える無料のオープンソース文字起こし',
+      bestFor: '無料、用語集に対応',
+      why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
+      skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '12個の候補の比較',
     text: '1行を横に読むと1つのアプリがわかり、1列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。',
   },
   how: {
@@ -125,7 +161,7 @@ export const copy: ListCopy = {
     title: '選定方法',
     content: [
       '価格、ライセンス、対応プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1か所だけ保存されています。このページはそこから読み取るため、アプリのレビューと食い違うことはありません。ここに書いたライセンスはアプリ本体のもので、アプリがダウンロードする音声モデルには別のライセンスがあります。',
-      '8つの候補はMac向けに選び、各開発元のウェブサイト、README、App Storeの掲載ページに基づいています。リンクは各候補に付けています。PromptQuorumはこのリストのためにこれらのアプリをMacで実行も計測もしていないため、精度や速度については何も主張しません。',
+      '12個の候補はMac向けに選び、各開発元のウェブサイト、README、App Storeの掲載ページに基づいています。リンクは各候補に付けています。PromptQuorumはこのリストのためにこれらのアプリをMacで実行も計測もしていないため、精度や速度については何も主張しません。',
       'アプリは、PromptQuorum自身のレビューがあるものだけを掲載し、記録に日付付きの更新がある場合にのみ候補にします。日付付きの更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },
@@ -148,7 +184,7 @@ export const copy: ListCopy = {
       { q: 'これらのアプリのうち、IntelのMacで動くのはどれですか。', a: 'Weesper Transcribeのページには、AVX2に対応したIntel Macでも動くユニバーサルアプリと書かれており、Aikoのページは、IntelのMacでは文字起こしがとても遅いとしています。MacParakeetのサイトはIntel Macは非対応、AudioScriptのページは現時点でIntel版はないとし、mlx-audioのREADMEはApple siliconのみを説明しています。Vibe、Whisper Mate、Whisper.cppは、インストールする前に開発元のページで自分のMacに対応しているか確認してください。' },
       { q: 'Macで再生中の音声に字幕を付けられるアプリはどれですか。', a: 'AudioScriptは、システム音声、指定したアプリ、マイクの二か国語ライブ字幕を表示します。Whisper Mateは通話や動画など別のアプリの音声を取り込み、VibeのREADMEにはシステム音声の入力とリアルタイムのプレビューが挙げられ、MacParakeetのサイトにはシステム音声とマイクの会議録音とライブの文字起こしが説明されています。上で紹介したAppleのライブキャプションも、Apple siliconのMacでコンピュータの音声を文字にします。' },
       { q: 'SRTやVTTの字幕ファイルを書き出せるアプリはどれですか。', a: 'Aiko、Weesper Transcribe、Whisper Mate、MacParakeet、Vibeは、開発元のページ、掲載ページ、READMEでSRTとVTTの書き出しを挙げています。AudioScriptのページにあるのはMarkdownの書き出しだけです。開発者向けのmlx-audioとWhisper.cppは、字幕形式を当てにする前にREADMEを確認してください。' },
-      { q: 'これらのアプリのうち無料のものはどれですか。', a: 'Vibe、MacParakeet、AudioScript、mlx-audio、Whisper.cppは無料と記載されています。Aikoは有料の買い切りです。Weesper TranscribeとWhisper Mateは無料でインストールでき、アプリ内課金があります。制限はそれぞれのApp Storeの掲載ページで確認してください。' },
+      { q: 'これらのアプリのうち無料のものはどれですか。', a: 'Vibe、MacParakeet、AudioScript、mlx-audio、Whisper.cppは無料と記載されています。Aikoは有料の買い切りです。Weesper TranscribeとWhisper Mateは無料でインストールでき、アプリ内課金があります。制限はそれぞれのApp Storeの掲載ページで確認してください。HuiYiとOSTTも無料と記載されています。' },
       { q: '話者を区別して表示できるアプリはどれですか。', a: 'VibeのREADMEとMacParakeetのサイトには、話者の識別（ダイアライゼーション）が書かれています。Whisper Mateの掲載ページには字幕ごとに話者を設定できることが、AudioScriptのページには会議モードでの話者分離が書かれています。Aikoの開発者は話者の特定はまだ対応していないとしており、Weesper Transcribeのページには話者ラベルの記載がありません。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: 'PromptQuorumは、執筆時点でこのページのアプリとアフィリエイトの関係はなく、ここにあるどのリンクからも手数料は発生しません。' },
     ],

@@ -164,6 +164,7 @@ export const copy: ListCopy = {
   related: {
     title: '相关阅读',
     items: [
+      '[本地 RAG 框架推荐](/power-local-llm/best-local-rag-frameworks)：适用于各类电脑的库与服务器总清单。',
       '[本地 AI 应用目录](/directory)：浏览所有本地 AI 应用并按类别筛选。',
       '[本地知识与检索工具对比](/power-local-llm/local-llm-knowledge-retrieval-compared)：把 RAG 工具、文档对话、向量数据库、笔记和搜索放在一起比较的指南。',
       '[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)：面向所有电脑，涵盖对话应用、框架和向量数据库的总指南。',

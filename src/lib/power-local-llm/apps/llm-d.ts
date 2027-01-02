@@ -1,7 +1,7 @@
 // Local AI App Directory — llm-d (layer: distributed LLM inference on Kubernetes)
 // Added 2026-12-25 (owner batch). No maker outreach; no founder badge.
 // Facts read 2026-12-25: llm-d.ai (home, quickstart, architecture), README, accelerators.md, release v1.1.0 (2026-12-07), security advisories,
-// GitHub API. Last substantive commit on main 2026-12-24 -> NOT stale. No HQ flag: multi-company CNCF project.
+// GitHub API. Last commit on main 2026-12-30 (read 2027-01-01) -> NOT stale. No HQ flag: multi-company CNCF project.
 
 import type { ToolRecord } from './types'
 
@@ -54,6 +54,6 @@ export const app: ToolRecord = {
   compare: { openaiApi: true, nvidiaGpu: true, amdGpu: true, cpuInference: true, distributed: true, },
   verdict: 'Best for platform teams serving models on multi-accelerator Kubernetes clusters; limited by a multi-step setup and a default quickstart that expects 4 NVIDIA GPUs.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
-  lastUpstreamUpdateSource: 'https://github.com/llm-d/llm-d/commits/main',
+  lastUpstreamUpdate: '2026-12-30',
+  lastUpstreamUpdateSource: 'https://github.com/llm-d/llm-d/commits',
 }

@@ -8,7 +8,7 @@
 //   Per the project: no telemetry, daily update check to GitHub only. -> locality 'local' (same as the sibling copilot-for-obsidian tile).
 // - Platform roundups (intake 4b): not applicable, it is an Obsidian note plugin, not a standalone iOS/Android chat app.
 // - HQ: authors are two individuals (LICENSE: Leo310, nicobrauchtgit); site and privacy pages name no company, address or country -> hqCountry left UNSET.
-// Last upstream update: 2026-12-16 (latest commit on main; stable release 2.8.0 on 2026-12-08, 2.8.1 betas) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-23 (release 2.8.1 and latest commit, read 2027-01-01) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -36,9 +36,9 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'Listed in the Obsidian community plugins directory (id smart-second-brain) and installed from Settings > Community plugins (smartsecondbrain.dev/start/installation); GitHub Releases 2.8.0 (2026-12-08) ships main.js, manifest.json and styles.css only. Manifest isDesktopOnly: false (desktop and mobile Obsidian). Checked 2026-12-22.',
   compare: { noteApp: 'Obsidian', localLlm: true, semanticSearch: true, chatNotes: true }, // README + manifest + smartsecondbrain.dev/start/providers, 2026-12-22
-  lastUpstreamUpdate: '2026-12-16',
-  lastUpstreamUpdateSource: 'https://github.com/s2b-dev/smart-second-brain/commits/main',
-  pqReview: { date: '2026-12-22', version: '2.8.0', versionSourceUrl: 'https://github.com/s2b-dev/smart-second-brain/releases/tag/2.8.0' },
+  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdateSource: 'https://github.com/s2b-dev/smart-second-brain/releases/tag/2.8.1',
+  pqReview: { date: '2027-01-01', version: '2.8.1', versionSourceUrl: 'https://github.com/s2b-dev/smart-second-brain/releases/tag/2.8.1' },
   tagline: {
     en: 'Obsidian plugin with search, a topic graph and an AI agent for your notes; works with Ollama, LM Studio, oMLX and cloud providers, on desktop and mobile',
     de: 'Obsidian-Plugin mit Suche, Themengraph und KI-Agent für Ihre Notizen; arbeitet mit Ollama, LM Studio, oMLX und Cloud-Anbietern, auf Desktop und Mobilgerät',
@@ -51,5 +51,5 @@ export const app: ToolRecord = {
     ko: '노트를 위한 검색, 주제 그래프, AI 에이전트를 갖춘 Obsidian 플러그인. Ollama, LM Studio, oMLX와 클라우드 제공자를 지원하며 데스크톱과 모바일에서 쓸 수 있습니다',
   },
   reviewSlug: 'smart-second-brain-review',
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

@@ -79,7 +79,7 @@ function block(spec: ListSpec, lang: Lang): string {
     next_refresh_due: '${spec.nextRefreshDue}',
     designSkin: 'hub',
     theme: '${spec.theme}',
-    title: ${tpl(c.title, lang)},
+    title: ${tpl(c.title, lang)},${spec.hero ? `\n    heroImage: '/images/${spec.slug}-hero-${lang}.webp',` : ''}
     seoTitle: ${tpl(c.seoTitle, lang)},
     intro: ${tpl(c.intro, lang)},
     metaDescription: ${tpl(c.metaDescription, lang)},

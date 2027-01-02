@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 绘图应用推荐：8 款按芯片和 macOS 版本挑选的选择',
-  seoTitle: 'Mac 本地 AI 绘图应用推荐：8 款按芯片与系统挑选',
-  metaDescription: '8 款适用于 Mac 的 AI 绘图应用：Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUI 等，列出 macOS 版本、安装方式与许可证。',
-  twitterDescription: '在 Mac 上该选哪款 AI 绘图应用？8 款应用按芯片、macOS 版本和安装方式整理，信息来自开发者页面和应用记录。',
-  intro: '在 Mac 上用本地 AI 生成图片，主要有 8 种做法：{app:radiant-canvas}、{app:diffusionbear}、{app:nativ}、{app:invoke-ai}、{app:comfyui}、{app:krita-ai-diffusion}、{app:easy-diffusion} 和 {app:mold}。本列表按 Mac 决定的几项来分：芯片、macOS 版本，以及每款应用的安装方式。Windows 和 Linux 用户可以看[适用于所有系统的绘图应用列表](/power-local-llm/best-local-image-generation-apps)。价格、平台、许可证和最近更新都来自每款应用的目录记录，文末表格列出了目录中带“图像生成”标签的全部 {N} 款 Mac 应用。',
+  title: 'Mac 本地 AI 绘图应用推荐：9 款按芯片和 macOS 版本挑选的选择',
+  seoTitle: 'Mac 本地 AI 绘图应用推荐：9 款按芯片与系统挑选',
+  metaDescription: '9 款适用于 Mac 的 AI 绘图应用：Radiant Canvas、DiffusionBear、Nativ、Invoke、ComfyUI 等，列出 macOS 版本、安装方式与许可证。',
+  twitterDescription: '在 Mac 上该选哪款 AI 绘图应用？9 款应用按芯片、macOS 版本和安装方式整理，信息来自开发者页面和应用记录。',
+  intro: '在 Mac 上用本地 AI 生成图片，主要有 9 种做法：{app:sdnext}、{app:radiant-canvas}、{app:diffusionbear}、{app:nativ}、{app:invoke-ai}、{app:comfyui}、{app:krita-ai-diffusion}、{app:easy-diffusion} 和 {app:mold}。本列表按 Mac 决定的几项来分：芯片、macOS 版本，以及每款应用的安装方式。Windows 和 Linux 用户可以看[适用于所有系统的绘图应用列表](/power-local-llm/best-local-image-generation-apps)。价格、平台、许可证和最近更新都来自每款应用的目录记录，文末表格列出了目录中带“图像生成”标签的全部 {N} 款 Mac 应用。',
   audience: '想在自己的 Mac 上根据文字提示生成图片，并需要一款与芯片、macOS 版本和可接受的设置难度相匹配的应用的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 AI 绘图应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款 Mac 绘图应用按芯片、macOS 版本和安装方式挑选，价格、平台和许可证来自每款应用的目录记录。',
+    one: '9 款 Mac 绘图应用按芯片、macOS 版本和安装方式挑选，价格、平台和许可证来自每款应用的目录记录。',
     plain: '本地生成图片是指 Mac 上的应用用一次性下载好的图像模型，把文字提示变成图片。应用和模型是两回事，每个模型都有自己的许可证。“本地”指工作在你自己的 Mac 上完成；少数应用还提供可选的在线功能，所以请查看“运行方式”一列。',
     items: [
       '免费开源、Apple 芯片：{app:diffusionbear}。有免费档的 Mac App Store 应用：{app:radiant-canvas}。聊天和绘图合一：{app:nativ}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '更多控制：节点图用 {app:comfyui}，带图层的画布用 {app:invoke-ai}，在 Krita 内使用 {app:krita-ai-diffusion}。',
       '脚本或终端启动：用 ZIP 的 {app:easy-diffusion}，以及有命令行工具和 Mac 桌面应用的 {app:mold}。',
       'PromptQuorum 没有运行或测量这些应用，因此本列表不涉及图像质量或速度。',
+      '用脚本启动、处理图像与视频的浏览器界面：{app:sdnext}。',
     ],
   },
   which: {
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**脚本或终端启动：**带启动脚本的 ZIP 版 {app:easy-diffusion}，或命令行工具 {app:mold}。**一个启动器管理多个界面：**{app:stability-matrix}，其 README 列出 Apple 芯片下载。',
       '**表格中的其他 Mac 图像应用，例如 DiffusionBee（与 DiffusionBear 是不同的项目）、AUTOMATIC1111 和 Fooocus：**{app:diffusionbee}、{app:automatic1111-webui} 和 {app:fooocus} 仍列有 Mac 版本；表格会显示每款应用的最近更新日期，超过三个月没有更新时会有警告。',
       '**其他系统或其他任务：**[适用于所有系统的绘图应用列表](/power-local-llm/best-local-image-generation-apps)；要修改手头的照片，见 [Mac 照片编辑与放大应用](/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac)；要生成视频，见[视频生成应用](/power-local-llm/best-local-video-generation-apps)。',
+      '**想从克隆的仓库运行图像与视频浏览器界面：**{app:sdnext}。',
     ],
   },
   picks: [
@@ -104,9 +106,16 @@ export const copy: ListCopy = {
       why: '**Mold 是用 Rust 编写的免费 MIT 许可图像与视频生成工具，在 Apple 芯片上使用 Metal。** 据[开发者页面](https://utensils.io/mold)，它提供两款 DMG 形式的 Mac 应用：适用于 macOS 26 或更高的 Mold Studio，以及适用于 macOS 12 或更高的 Mold Desktop；[其 README](https://github.com/utensils/mold) 还有命令行工具，并在支持的模型中列出 FLUX、Stable Diffusion、Z-Image 和 Qwen-Image。',
       skip: '如果你想要一步步的教程，或用 Intel Mac，就不适合：Mac 下载是 Apple 芯片版本，README 称模型首次使用时自动下载，并让读者参阅其模型目录了解硬件需求。它还介绍了远程主机（局域网、Tailscale、RunPod）；如果图片不应离开你的 Mac，请不要设置它们。',
     },
+    {
+      slug: 'sdnext',
+      role: '用脚本启动的图像与视频网页界面',
+      bestFor: '在 Mac 上使用浏览器界面',
+      why: '**SD.Next 是一款免费开源的网页界面，用本地扩散模型生成和编辑图像与视频，其[代码仓库](https://github.com/vladmandic/sdnext)将 Apple MPS 列为后端之一。**在 Mac 上克隆仓库并运行 `./webui.sh`，然后在浏览器中使用。许可证文件为 Apache-2.0。',
+      skip: '如果你想要磁盘映像或 App Store 里的 Mac 应用，可以跳过：它的安装方式面向开发者。文档未给出最低内存，每个模型另有自己的许可证。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       '[Easy Diffusion README](https://github.com/easydiffusion/easydiffusion)：Mac 下载、硬件列表和使用限制。',
       '[Mold 网站](https://utensils.io/mold)和 [Mold README](https://github.com/utensils/mold)：Mac 应用、Metal、模型和远程主机。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      '[SD.Next README](https://github.com/vladmandic/sdnext)：README 与项目网站：平台、硬件、安装方式和许可证。',
     ],
   },
   related: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de OCR locais para Mac: 8 opções para capturas de tela, digitalizações e PDF',
-  seoTitle: 'Melhores apps de OCR locais para Mac: 8 opções para texto',
-  metaDescription: 'Oito apps de OCR locais para Mac: TRex, OhMyShot, Snow Shot, OCRmyPDF, Docling e mais, com chip, versão do macOS, instalação e licença de cada um.',
-  twitterDescription: 'Qual app de OCR escolher no Mac? Oito apps que transformam capturas de tela, digitalizações e PDF em texto no seu próprio Mac, por chip, versão do macOS e instalação, com dados dos registros.',
-  intro: 'Oito apps cobrem as principais formas de tirar texto de capturas de tela, digitalizações e PDF no Mac: {app:trex}, {app:ohmyshot}, {app:snow-shot}, {app:click-n-translate}, {app:ocrmypdf}, {app:docling}, {app:kraken} e {app:rapidocr}. Esta lista vale só para o Mac; a [lista de OCR para todos os dispositivos](/power-local-llm/best-local-ocr-apps) mostra um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final reúne os {N} apps com análise que leem texto de imagens e documentos no Mac.',
+  title: 'Melhores apps de OCR locais para Mac: 9 opções para capturas de tela, digitalizações e PDF',
+  seoTitle: 'Melhores apps de OCR locais para Mac: 9 opções para texto',
+  metaDescription: 'Nove apps de OCR locais para Mac: TRex, OhMyShot, Snow Shot, OCRmyPDF, Docling e mais, com chip, versão do macOS, instalação e licença de cada um.',
+  twitterDescription: 'Qual app de OCR escolher no Mac? Nove apps que transformam capturas de tela, digitalizações e PDF em texto no seu próprio Mac, por chip, versão do macOS e instalação, com dados dos registros.',
+  intro: 'Nove apps cobrem as principais formas de tirar texto de capturas de tela, digitalizações e PDF no Mac: {app:trex}, {app:ohmyshot}, {app:snow-shot}, {app:click-n-translate}, {app:ocrmypdf}, {app:docling}, {app:kraken} e {app:rapidocr}. Esta lista vale só para o Mac; a [lista de OCR para todos os dispositivos](/power-local-llm/best-local-ocr-apps) mostra um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final reúne os {N} apps com análise que leem texto de imagens e documentos no Mac. {app:escriptorium} também é uma opção, para transcrever manuscritos históricos.',
   audience: 'Usuários de Mac que querem transformar capturas de tela, páginas digitalizadas e PDF em texto com um software que roda no próprio Mac',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de OCR locais para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de OCR para Mac escolhidos pelo ponto de partida (tela, PDF digitalizado, seu próprio código), pelo chip, pela versão do macOS e pela instalação, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Nove apps de OCR para Mac escolhidos pelo ponto de partida (tela, PDF digitalizado, seu próprio código), pelo chip, pela versão do macOS e pela instalação, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'OCR (reconhecimento óptico de caracteres) transforma a imagem de um texto em uma captura, digitalização ou foto em texto que você pode pesquisar e copiar. “Local” significa que o app faz isso no seu próprio Mac, em vez de enviar a página a um serviço da web. Vários apps também oferecem recursos online opcionais, então confira a coluna Execução.',
     items: [
       'Texto na tela: {app:trex} e {app:ohmyshot}. Uma ferramenta de capturas que também roda no Windows: {app:snow-shot}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Para o seu próprio código: {app:docling} para documentos, {app:kraken} para escritas históricas e não latinas, {app:rapidocr} para imagens.',
       'Confira primeiro o seu chip: o {app:ohmyshot} mira o Apple silicon, enquanto {app:trex}, {app:snow-shot} e {app:click-n-translate} também citam Macs Intel.',
       'A PromptQuorum não executou nem mediu esses apps, então a lista nada diz sobre precisão ou velocidade.',
+      'Manuscritos históricos transcritos e modelos treinados no navegador: {app:escriptorium}.',
     ],
   },
   which: {
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**Texto na tela do Mac com o framework Vision da Apple:** {app:trex}. **Um app de capturas e gravação com um comando Capture Text, para Apple silicon:** {app:ohmyshot}. **Uma ferramenta de capturas que também roda no Windows, em Apple silicon ou Intel:** {app:snow-shot}.',
       '**Texto da tela mais tradução:** {app:click-n-translate}. O {app:esearch} é outra ferramenta de capturas cujo README descreve um mecanismo de OCR offline, mas o README não cita chips de Mac e diz que foi testado no macOS Catalina; confira antes de depender dele.',
       '**PDF digitalizados, pelo Terminal:** {app:ocrmypdf}, instalado com Homebrew. O {app:stirling-pdf} tem um app de desktop para Mac, mas [a documentação dele](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/) lista o OCR entre as ferramentas que costumam precisar do Stirling Cloud ou de um servidor; confira, portanto, a coluna Execução.',
+      '**Transcrever manuscritos históricos e treinar seus próprios modelos:** {app:escriptorium}.',
       '**Arquivos PDF e Office para Markdown ou JSON no seu próprio código:** {app:docling}, com {app:mineru} e {app:marker} como outros dois analisadores. [Analisadores de PDF locais comparados](/power-local-llm/local-pdf-parsers-compared) coloca todos lado a lado.',
       '**Escritas históricas ou não latinas:** {app:kraken}. **Uma biblioteca Python para texto em imagens:** {app:rapidocr}.',
       '**Outro dispositivo ou outra tarefa:** a [lista de OCR para Windows](/power-local-llm/best-local-ocr-apps-for-windows), [Melhores apps de busca com IA local](/power-local-llm/best-local-ai-search-apps) para pesquisar o que você capturou, [Melhores apps locais para conversar com documentos no Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) para fazer perguntas aos seus PDF e [Melhores apps de tradução offline](/power-local-llm/best-offline-translation-apps) para o passo seguinte.',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O RapidOCR é uma biblioteca de OCR para Python, com licença Apache-2.0, que lê texto em imagens.** O [README](https://github.com/RapidAI/RapidOCR) cita o Mac entre as plataformas, instala com pip junto com o ONNX Runtime e descreve a implantação offline, e a [documentação de uso](https://rapidai.github.io/RapidOCRDocs/main/install_usage/rapidocr/usage/) cita um comando que baixa os modelos com antecedência para uso offline.',
       skip: 'Pule se você quer um app com janela ou precisa de PDF inteiros: a documentação de uso mostra imagens como entrada e não menciona PDF, o README não menciona o Apple silicon, e chinês e inglês são os idiomas padrão.',
     },
+      {
+      slug: 'escriptorium',
+      role: 'Plataforma web para manuscritos históricos',
+      bestFor: 'Projetos com manuscritos',
+      why: '**O eScriptorium é uma plataforma web gratuita sob licença MIT para transcrever manuscritos históricos; o [README](https://gitlab.com/scripta/escriptorium) lista macOS, Linux e Windows com WSL.** Ele roda na sua máquina com Docker, é usado no navegador e treina modelos Kraken com suas correções.',
+      skip: 'Deixe de lado para algumas digitalizações avulsas: é uma instalação Docker com vários serviços, e o [guia do Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) parte de uma chave de exemplo e de uma conta admin/admin que você deve trocar.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**Comece pelo que você tem.** Uma tela visível, um PDF digitalizado, uma pasta de imagens e um manuscrito histórico pedem apps diferentes, e as linhas acima partem disso.',
       '**Confira o seu chip e a versão do macOS.** Os desenvolvedores informam seus próprios limites: o OhMyShot mira o Apple silicon, o Click’n’Translate cita macOS 13.4 ou posterior, o Snow Shot macOS 15 ou posterior e o TRex macOS Big Sur ou posterior.',
-      '**Escolha uma forma de instalação com a qual você se sinta à vontade.** O TRex cita a Mac App Store, o GitHub e o Homebrew, o Snow Shot um DMG ou um cask do Homebrew, Click’n’Translate e OhMyShot um DMG, o OCRmyPDF o Homebrew, e Docling, Kraken e RapidOCR o pip.',
+      '**Escolha uma forma de instalação com a qual você se sinta à vontade.** O TRex cita a Mac App Store, o GitHub e o Homebrew, o Snow Shot um DMG ou um cask do Homebrew, Click’n’Translate e OhMyShot um DMG, o OCRmyPDF o Homebrew, e Docling, Kraken e RapidOCR o pip. O eScriptorium é instalado com Docker.',
       '**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido. Apps híbridos também podem usar serviços online, e várias opções têm recursos online opcionais, como tradução ou modelos de linguagem.',
       '**Confira idiomas e modelos.** Os mecanismos leem idiomas diferentes e alguns exigem downloads extras: o OCRmyPDF pega os idiomas de uma opção, o Kraken precisa antes de um modelo baixado e o RapidOCR cita chinês e inglês por padrão. Teste um app em algumas páginas suas antes de depender dele.',
       '**Olhe a data da atualização.** Um app sem atualização há mais de três meses traz um aviso na ficha do diretório e na tabela.',
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: 'Quais destes apps usam o framework Vision da Apple?', a: 'Segundo o desenvolvedor, o TRex o usa para o reconhecimento de texto, e o Click’n’Translate cita o Apple Vision entre os seus mecanismos de OCR. O README do OhMyShot diz que o reconhecimento de tabelas com o Vision exige macOS 26 ou posterior, e o guia de instalação do Docling cita uma opção de mecanismo OcrMac.' },
       { q: 'Quais destes apps de OCR funcionam em um Mac Intel?', a: 'TRex e Click’n’Translate citam Macs Intel, o README do Snow Shot cita Apple silicon ou Intel com macOS 15 ou posterior, e o do Kraken cita macOS com x64 e ARM. O OhMyShot cita apenas uma versão experimental para Intel compilada do código-fonte, e o guia de instalação do Docling avisa sobre wheels do PyTorch em Macs Intel; confira na página de cada desenvolvedor a sua versão do macOS.' },
       { q: 'Como deixo um PDF digitalizado pesquisável no Mac?', a: 'O OCRmyPDF acrescenta uma camada de texto aos PDF digitalizados pelo Terminal, e a página de instalação recomenda instalá-lo com o Homebrew. O Docling devolve Markdown, HTML ou JSON em vez de um PDF pesquisável, e o guia de instalação diz que ele funciona no macOS com x86_64 e arm64.' },
-      { q: 'Onde baixo estes apps de OCR para Mac?', a: 'Depende do app. O desenvolvedor do TRex cita a Mac App Store, as GitHub Releases e um cask do Homebrew, o Snow Shot um DMG ou um cask do Homebrew, Click’n’Translate e OhMyShot um DMG no site do desenvolvedor, o OCRmyPDF o Homebrew, e Docling, Kraken e RapidOCR o pip. As fichas das lojas mudam, então abra a página do desenvolvedor com link em cada opção para ver a forma de instalação atual.' },
+      { q: 'Onde baixo estes apps de OCR para Mac?', a: 'Depende do app. O desenvolvedor do TRex cita a Mac App Store, as GitHub Releases e um cask do Homebrew, o Snow Shot um DMG ou um cask do Homebrew, Click’n’Translate e OhMyShot um DMG no site do desenvolvedor, o OCRmyPDF o Homebrew, e Docling, Kraken e RapidOCR o pip. As fichas das lojas mudam, então abra a página do desenvolvedor com link em cada opção para ver a forma de instalação atual. O eScriptorium é instalado com Docker.' },
       { q: 'Que permissões do macOS os apps de OCR de tela pedem?', a: 'O [site do Click’n’Translate](https://translate.clickn.dev/en/) cita a permissão de Gravação de Tela para o OCR e a de Acessibilidade para ações com o texto selecionado. Outros apps que leem a sua tela podem pedir acesso parecido; leia cada aviso nos Ajustes do Sistema antes de permitir e conceda acesso só a um app que você instalou pela página do desenvolvedor.' },
       { q: 'A PromptQuorum ganha dinheiro com estes links?', a: 'A PromptQuorum não tem, no momento da redação, nenhuma relação de afiliação com os apps desta página, e nenhum link aqui rende comissão.' },
     ],
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       'Stirling PDF: [documentação sobre onde rodam as ferramentas do desktop](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/).',
       '[Guia da Apple sobre o Texto ao Vivo na Pré-Visualização](https://support.apple.com/pt-br/guide/preview/prvw625a5b2c/mac): o recurso incluído citado nas perguntas frequentes.',
       '[Diretório de apps de IA local da PromptQuorum](/directory): os registros que esta página lê.',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

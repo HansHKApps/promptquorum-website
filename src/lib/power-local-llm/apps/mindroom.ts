@@ -45,10 +45,10 @@ export const app: ToolRecord = {
     ko: 'Matrix 채팅에서 쓰는 AI 에이전트. 빠른 시작은 호스팅 서버로 메시지를 중계합니다.',
   },
   reviewSlug: 'mindroom-review',
-  pqReview: { date: '2026-12-25', version: '2026.12.696', versionSourceUrl: 'https://github.com/mindroom-ai/mindroom/releases' },
+  pqReview: { date: '2027-01-01', version: '2027.1.1', versionSourceUrl: 'https://github.com/mindroom-ai/mindroom/releases' },
   compare: { localLlm: true, voice: true, memory: true, toolUse: true, mcp: true, ollama: true, dockerDeploy: true },
   verdict: 'Agents you chat with like contacts. Decide first whether the hosted relay server is acceptable, or self-host the whole stack.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/mindroom-ai/mindroom/releases',
 }

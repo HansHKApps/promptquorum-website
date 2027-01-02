@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-text-to-speech-apps/ko'
 // This is the app overview. The narrower pages (best-local-tts-mac, best-local-tts-nvidia-gpu, best-local-tts-raspberry-pi, best-tts-for-ollama)
 // compare engines for one machine or setup and are linked under Related. Voice cloning gets its own list later and is not linked here.
 export const en: ListCopy = {
-  title: 'Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud',
-  seoTitle: 'Best Local Text-to-Speech Apps: 8 Picks to Read Aloud',
-  metaDescription: 'Eight local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.',
-  twitterDescription: 'Which local text-to-speech app should you pick? Eight apps that read text aloud on your own computer or phone, by device and job, with price and licence.',
-  intro: 'Eight apps cover the main ways to read text aloud on your own device: {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} and {app:mlx-audio}. This list tells you which one to pick for your computer or phone, and whether you need a read-aloud shortcut, a book reader, audio files or a speech engine for your own code. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged text to speech.',
+  title: 'Best Local Text-to-Speech Apps: 9 Picks for Reading Text Aloud',
+  seoTitle: 'Best Local Text-to-Speech Apps: 9 Picks to Read Aloud',
+  metaDescription: 'Nine local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.',
+  twitterDescription: 'Which local text-to-speech app should you pick? Nine apps that read text aloud on your own computer or phone, by device and job, with price and licence.',
+  intro: 'Nine apps cover the main ways to read text aloud on your own device: {app:vocaldi}, {app:parrot}, {app:univocal}, {app:sandbook}, {app:localtext2voice}, {app:ebook2audiobook}, {app:tts-webui}, {app:piper-tts} and {app:mlx-audio}. This list tells you which one to pick for your computer or phone, and whether you need a read-aloud shortcut, a book reader, audio files or a speech engine for your own code. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged text to speech.',
   audience: 'People who want to hear text read aloud on their own computer or phone, or turn documents and e-books into audio, without sending the text to an online speech service',
   readTime: '8 min read',
   primaryTerm: 'local text-to-speech apps',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight text-to-speech apps are picked by device and job, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine text-to-speech apps are picked by device and job, with price, platforms and licence read from each app’s directory record.',
     plain: 'Text to speech turns written text into spoken audio. “Local” means the app generates the voice on your own computer or phone instead of sending the text to a web service, although some apps download a voice model once or offer optional online engines, so check the Runs column. The app and the voice model are two different things, and each model carries its own licence.',
     items: [
       'Read selected text aloud on a desktop: {app:parrot} (free). On a Mac, with dictation too: {app:univocal} (paid, one-time price).',
@@ -42,6 +42,7 @@ export const en: ListCopy = {
       'Audio files from long texts: {app:localtext2voice} on Windows, {app:ebook2audiobook} for e-books on Windows, Mac and Linux.',
       'For your own code or many models in one interface: {app:piper-tts}, {app:mlx-audio} and {app:tts-webui}.',
       'PromptQuorum did not run or benchmark these apps, so the list says nothing about voice quality or speed.',
+      'Read-aloud shortcut on a Mac, paid once: {app:vocaldi}.',
     ],
   },
   which: {
@@ -55,6 +56,7 @@ export const en: ListCopy = {
       '**A speech engine for your own scripts or server:** {app:piper-tts} (command line, Python, HTTP) or {app:mlx-audio} (Apple silicon Mac, OpenAI-compatible server); the table also lists {app:coqui-tts}.',
       '**An engine for one specific machine or setup:** the narrower guides [Best Local TTS Engine for Mac](/power-local-llm/best-local-tts-mac), [for an NVIDIA GPU](/power-local-llm/best-local-tts-nvidia-gpu), [for Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) and [for Ollama](/power-local-llm/best-tts-for-ollama) compare engines for that hardware.',
       '**The opposite direction, speech to text:** [Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps).',
+      '**Selected text read aloud on a Mac, with dictation included:** {app:vocaldi}.',
       '**A narrower list:** a separate list with its own picks exists for [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) and for [open-source apps](/power-local-llm/best-local-text-to-speech-apps-open-source).',
     ],
   },
@@ -115,9 +117,16 @@ export const en: ListCopy = {
       why: '**MLX-Audio is a free, MIT-licensed Python library that runs speech models on Apple silicon Macs.** According to its README it covers text to speech, speech to text and speech-to-speech, installs with pip, includes models such as Kokoro and Qwen3-TTS and offers an OpenAI-compatible REST API through a local server.',
       skip: 'Skip it if you use Windows, Linux or an Intel Mac, or want a ready-made app: it needs an Apple silicon Mac and Python, and ffmpeg for some audio formats.',
     },
+    {
+      slug: 'vocaldi',
+      role: 'Mac Shortcut That Reads Selected Text Aloud',
+      bestFor: 'Mac read-aloud and dictation',
+      why: '**Vocaldi is a Mac menu bar app that, according to [its site](https://vocaldi.com), reads the selected text or the clipboard aloud with the Kokoro model on the Mac.** A second shortcut dictates, and the licence is a one-time purchase after a free trial.',
+      skip: 'Skip it if you want a free or open-source app, or audio files as output, which the pages read for this list do not describe. It is a paid beta for Apple silicon Macs with macOS 14 or newer, and the licence covers 1.x updates only.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Local LLM Setup for Teams](/local-llms/local-llm-setup-for-teams)',
             '[Secure Offline Local LLM Workflow](/local-llms/secure-offline-local-llm-workflow)',
             '[Private Local LLM for Sensitive Data](/local-llms/private-local-llm-sensitive-data)',
-            '[NAS and NVMe storage compared for local AI models](/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[NAS and NVMe storage compared for local AI models](/power-local-llm/best-nas-storage-local-ai-models)',
           ],
         },
         'sources': {
@@ -365,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Configuración de LLM local para equipos](/es/local-llms/local-llm-setup-for-teams)',
             '[Flujo de trabajo offline seguro con LLM local](/es/local-llms/secure-offline-local-llm-workflow)',
             '[LLM local privado para datos sensibles](/es/local-llms/private-local-llm-sensitive-data)',
-            '[Comparativa de almacenamiento NAS y NVMe para modelos de IA local](/es/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[Comparativa de almacenamiento NAS y NVMe para modelos de IA local](/es/power-local-llm/best-nas-storage-local-ai-models)',
           ],
         },
         'sources': {
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[إعداد LLM محلي للفرق](/ar/local-llms/local-llm-setup-for-teams)',
             '[سير عمل آمن دون اتصال مع LLM محلي](/ar/local-llms/secure-offline-local-llm-workflow)',
             '[LLM محلي خاص للبيانات الحساسة](/ar/local-llms/private-local-llm-sensitive-data)',
-            '[مقارنة تخزين NAS وNVMe لنماذج الذكاء الاصطناعي المحلية](/ar/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[مقارنة تخزين NAS وNVMe لنماذج الذكاء الاصطناعي المحلية](/ar/power-local-llm/best-nas-storage-local-ai-models)',
           ],
         },
         'sources': {
@@ -739,7 +739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Lokales LLM-Setup für Teams](/de/local-llms/local-llm-setup-for-teams)',
             '[Sicherer Offline-Workflow für lokale LLMs](/de/local-llms/secure-offline-local-llm-workflow)',
             '[Privates lokales LLM für sensible Daten](/de/local-llms/private-local-llm-sensitive-data)',
-            '[NAS- und NVMe-Speicher für lokale KI-Modelle im Vergleich](/de/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[NAS- und NVMe-Speicher für lokale KI-Modelle im Vergleich](/de/power-local-llm/best-nas-storage-local-ai-models)',
           ],
         },
         'sources': {
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Le RAID 6 est-il une sauvegarde, et combien coûte-t-il ?', a: 'Non. Suppression, rançongiciel, vol ou incendie touchent tous les disques : gardez une copie hors site. Pour 8 To utilisables, un DS425+ avec quatre WD Red Pro 4 To coûte environ 1 630–1 780 $ US, plus par exemple Backblaze B2 à 6,95 $ US par To et par mois.' },
           ] },
         relatedReading: { title: 'Lectures complémentaires', items: ['[Configuration LLM local pour équipes](/fr/local-llms/local-llm-setup-for-teams)', '[Workflow LLM local hors ligne sécurisé](/fr/local-llms/secure-offline-local-llm-workflow)', '[LLM local privé pour données sensibles](/fr/local-llms/private-local-llm-sensitive-data)',
-            '[Comparatif des stockages NAS et NVMe pour modèles d\'IA locaux](/fr/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[Comparatif des stockages NAS et NVMe pour modèles d\'IA locaux](/fr/power-local-llm/best-nas-storage-local-ai-models)',
           ] },
         sources: { title: 'Sources', items: [
             '[Caractéristiques du Synology DS425+](https://www.synology.com/en-us/products/DS425+) et [DS925+](https://www.synology.com/en-us/products/DS925+)',
@@ -979,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'RAID 6はバックアップになりますか？費用は？', a: 'なりません。削除、ランサムウェア、盗難、火災は全ドライブに及ぶため、外部コピーが必要です。使用可能8TBならDS425+と4TBのWD Red Pro 4台で約1,630〜1,780米ドル、加えてBackblaze B2なら1TBあたり月6.95米ドルです。' },
           ] },
         relatedReading: { title: '関連資料', items: ['[チーム向けローカルLLMセットアップ](/ja/local-llms/local-llm-setup-for-teams)', '[セキュアなオフラインローカルLLMワークフロー](/ja/local-llms/secure-offline-local-llm-workflow)', '[機密データのためのプライベートローカルLLM](/ja/local-llms/private-local-llm-sensitive-data)',
-            '[ローカルAIモデル向けNAS・NVMeストレージの比較](/ja/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[ローカルAIモデル向けNAS・NVMeストレージの比較](/ja/power-local-llm/best-nas-storage-local-ai-models)',
           ] },
         sources: { title: '出典', items: [
             '[Synology DS425+の仕様](https://www.synology.com/en-us/products/DS425+) と [DS925+](https://www.synology.com/en-us/products/DS925+)',
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'RAID 6算备份吗？要花多少钱？', a: '不算。误删、勒索软件、盗窃或火灾会同时影响所有硬盘，需要异地副本。8TB可用容量用DS425+加四块4TB WD Red Pro约1,630–1,780美元，另加如Backblaze B2每TB每月6.95美元的备份。' },
           ] },
         relatedReading: { title: '相关阅读', items: ['[团队本地LLM设置](/zh/local-llms/local-llm-setup-for-teams)', '[安全的离线本地LLM工作流](/zh/local-llms/secure-offline-local-llm-workflow)', '[敏感数据的私有本地LLM](/zh/local-llms/private-local-llm-sensitive-data)',
-            '[本地AI模型的NAS与NVMe存储对比](/zh/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[本地AI模型的NAS与NVMe存储对比](/zh/power-local-llm/best-nas-storage-local-ai-models)',
           ] },
         sources: { title: '参考来源', items: [
             '[Synology DS425+规格](https://www.synology.com/en-us/products/DS425+) 和 [DS925+](https://www.synology.com/en-us/products/DS925+)',
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Configuração de LLM local para equipes](/pt/local-llms/local-llm-setup-for-teams)',
             '[Fluxo de trabalho offline seguro com LLM local](/pt/local-llms/secure-offline-local-llm-workflow)',
             '[LLM local privado para dados sensíveis](/pt/local-llms/private-local-llm-sensitive-data)',
-            '[Comparativo de armazenamento NAS e NVMe para modelos de IA local](/pt/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[Comparativo de armazenamento NAS e NVMe para modelos de IA local](/pt/power-local-llm/best-nas-storage-local-ai-models)',
           ],
         },
         'sources': {
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[팀을 위한 로컬 LLM 설정](/ko/local-llms/local-llm-setup-for-teams)',
             '[안전한 오프라인 로컬 LLM 워크플로](/ko/local-llms/secure-offline-local-llm-workflow)',
             '[민감한 데이터를 위한 프라이빗 로컬 LLM](/ko/local-llms/private-local-llm-sensitive-data)',
-            '[로컬 AI 모델용 NAS·NVMe 스토리지 비교](/ko/power-local-llm/best-nas-storage-local-ai-models-2026)',
+            '[로컬 AI 모델용 NAS·NVMe 스토리지 비교](/ko/power-local-llm/best-nas-storage-local-ai-models)',
           ],
         },
         'sources': {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux向けMCPサーバーおすすめ8選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介',
-  seoTitle: 'Linux向けMCPサーバーおすすめ8選と選び方',
-  metaDescription: 'Linuxで使えるMCPサーバー8本を紹介。Codanna、ToolHive、XERJ、Engram、AgentMemoryなど。導入方法、動作要件、ライセンス、最終更新を各ツールごとに掲載。',
-  twitterDescription: 'LinuxではどのMCPサーバーを選ぶべきか。コード、ドキュメント、メモリ、コンテナ、スキル向けの8本を、導入方法、動作要件、ライセンス別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Linux上でローカルAIツールにコード、ドキュメント、メモリ、スキルを使わせる主な方法は、{app:codanna}、{app:toolhive}、{app:xerj}、{app:code-graph-rag}、{app:engram}、{app:agentmemory}、{app:repomix}、{app:skillspector}の8つのツールでカバーできます。このリストはLinux向けなので、各ツールがどう導入され、何を必要とするかを提供元のREADMEやドキュメントで確認しています。用途別の一般的な選び方は[全システム向けリスト](/power-local-llm/best-local-mcp-servers)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリの記録から取っており、末尾の表にはMCPサーバー・スキルのタグが付いたLinux対応アプリ全{N}本を掲載しています。',
+  title: 'Linux向けMCPサーバーおすすめ9選：ターミナル、Docker、ヘッドレス環境で使えるものを紹介',
+  seoTitle: 'Linux向けMCPサーバーおすすめ9選と選び方',
+  metaDescription: 'Linuxで使えるMCPサーバー9本を紹介。Codanna、ToolHive、XERJ、Engram、AgentMemoryなど。導入方法、動作要件、ライセンス、最終更新を各ツールごとに掲載。',
+  twitterDescription: 'LinuxではどのMCPサーバーを選ぶべきか。コード、ドキュメント、メモリ、コンテナ、スキル向けの9本を、導入方法、動作要件、ライセンス別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Linux上でローカルAIツールにコード、ドキュメント、メモリ、スキルを使わせる主な方法は、{app:wigolo}、{app:codanna}、{app:toolhive}、{app:xerj}、{app:code-graph-rag}、{app:engram}、{app:agentmemory}、{app:repomix}、{app:skillspector}の9つのツールでカバーできます。このリストはLinux向けなので、各ツールがどう導入され、何を必要とするかを提供元のREADMEやドキュメントで確認しています。用途別の一般的な選び方は[全システム向けリスト](/power-local-llm/best-local-mcp-servers)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリの記録から取っており、末尾の表にはMCPサーバー・スキルのタグが付いたLinux対応アプリ全{N}本を掲載しています。',
   audience: 'ローカルAIアプリやコーディングエージェントをLinuxで動かし、コード、ドキュメント、メモリ、スキルにつなげたい人（デスクトップ、ノートPC、ヘッドレス環境）',
   readTime: '8分で読める',
   primaryTerm: 'Linux向けMCPサーバー',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Linux向けに導入方法、動作要件、届く範囲で選んだ8本のMCPサーバーとスキル用ツールです。価格、プラットフォーム、ライセンスは各アプリの記録から取っています。',
+    one: 'Linux向けに導入方法、動作要件、届く範囲で選んだ9本のMCPサーバーとスキル用ツールです。価格、プラットフォーム、ライセンスは各アプリの記録から取っています。',
     plain: 'MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。Linuxではサーバーが自分のユーザーアカウントで動くため、読める範囲はそのアカウントと、周囲にコンテナがあるかどうかで決まります。スキルは、コーディングエージェントが読み込む指示（場合によってはコード）のまとまりです。',
     items: [
       'コード：検索と呼び出しグラフは{app:codanna}、編集ツール付きのコードグラフは{app:code-graph-rag}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'メモリ：1つのバイナリなら{app:engram}、DockerとFlatpakの注意があるデーモンなら{app:agentmemory}。',
       'コンテナとスキル：{app:toolhive}はサーバーをコンテナで動かし、{app:skillspector}はスキルを入れる前に検査します。',
       'どのサーバーも与えたアクセス権で動くため、つなぐ前に何に届くかを読んでください。',
+      'APIキー不要のWeb検索：{app:wigolo}。',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**FlatpakまたはSnapのクライアント：**{app:agentmemory}は、サンドボックス内でホストのlocalhostに届かないクライアント向けのプロキシ設定を説明しています。',
       '**X11やWaylandでの画面履歴：**[ScreenMindのレビュー](/power-local-llm/screenmind-review)で、READMEが両方を挙げるアプリを紹介しています。READMEによると、Linuxのホットキーにはrootまたはinputグループが必要です。',
       '**別のシステムや条件：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[オフライン](/power-local-llm/best-local-mcp-servers-offline)のリスト。Linuxアプリ全般は[Linux向けローカルAIアプリおすすめ](/power-local-llm/best-local-ai-apps-for-linux)をご覧ください。',
+      '**エージェントに最新のWeb検索とページ取得を持たせたい：**{app:wigolo}。',
     ],
   },
   picks: [
@@ -103,15 +105,22 @@ export const copy: ListCopy = {
       why: '**SkillSpectorは、エージェントのスキルを入れる前に、危険な指示やコードがないか調べる、NVIDIAのApache-2.0無料コマンドラインスキャナーです。** [README](https://github.com/NVIDIA/SkillSpector#readme)によると、`uv tool install`で導入するか、スキルのフォルダーを読み取り専用でマウントしてDockerから実行でき、`skillspector mcp`でMCPサーバーとして動き、npm依存関係の任意の隔離検査についてLinuxのx86-64とAArch64を挙げています。',
       skip: '保証を期待する場合は避けてください。READMEはこれを多層防御であってサンドボックスではないとしています。READMEによると、HTTPトランスポートは認証なしで提供されループバックにのみバインドされ、既定のスキャンは対象のファイル内容をモデルのエンドポイントに渡します。`--no-llm`で静的チェックだけに限定でき、Ollamaプロバイダーを使えばモデルの処理を自分のマシンで実行できます。',
     },
+    {
+      slug: 'wigolo',
+      role: 'APIキー不要のエージェント向けWeb検索・取得',
+      bestFor: 'AIエージェントに最新のWeb検索を持たせる',
+      why: '**Wigoloは、APIキーなしで、AIエージェントに手元のPCからのWeb検索、ページ取得、クロールを提供する無料のAGPL-3.0のMCPサーバーです。**[README](https://github.com/KnockOutEZ/wigolo#readme)によると、検索結果の順位付け、埋め込み、キャッシュは手元のPCに残り、Ollamaのローカルモデルは任意で、Node.js 22以降で `npx wigolo init` により導入します。',
+      skip: 'オフラインで作業する必要がある場合は向きません。検索内容は公開検索エンジンや対象サイトに届きます。プロジェクトは開発者1人が保守する公開ベータ版だと説明しており、企業や商用利用者には商用ライセンスの取得かスポンサー支援を求めています。',
+    },
   ],
   table: {
-    title: '8つの推奨ツールの比較',
+    title: '9つの推奨ツールの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録から取っています。',
   },
   how: {
     title: 'Linuxでの選び方',
     items: [
-      '**システムがすでに対応している導入方法を選びます。**推奨ツールはスクリプトやバイナリ（Codanna、XERJ、Engram）、コンテナ実行環境（ToolHive）、Pythonツール（Code-Graph-RAG、SkillSpector）、Node.js（AgentMemory、Repomix）を使うので、インストール済みのものに合わせてください。',
+      '**システムがすでに対応している導入方法を選びます。**推奨ツールはスクリプトやバイナリ（Codanna、XERJ、Engram）、コンテナ実行環境（ToolHive）、Pythonツール（Code-Graph-RAG、SkillSpector）、Node.js（AgentMemory、Repomix、Wigolo）を使うので、インストール済みのものに合わせてください。',
       '**導入前にCPUアーキテクチャと実行環境のバージョンを確認します。**提供元が条件を示しています。CodannaのCargo導入にはglibc 2.38以上、Code-Graph-RAGにはPython 3.12以上が必要で、ToolHiveのデスクトップ版はx86_64を挙げ、コマンドライン版にはarm64のtarballもあります。',
       '**サーバーがどこで待ち受けるかを決めます。**MCPのセキュリティガイダンスは、ローカルサーバーには起動したクライアントだけにアクセスを限る標準入出力（stdio）を勧め、HTTPモードには認可トークンを勧めています。XERJ、AgentMemory、SkillSpectorはループバックへのバインドを説明しているので、そのままにしてください。',
       '**各サーバーには、動く範囲で最小のアクセス権を与えます。**同じガイダンスは、ローカルサーバーがクライアントの権限で動くとし、たとえばコンテナなどでファイル、ネットワーク、システムへのアクセスを制限するよう勧めています。まず1つのリポジトリか1つのフォルダーから始め、データを変更する操作には確認を残してください。',

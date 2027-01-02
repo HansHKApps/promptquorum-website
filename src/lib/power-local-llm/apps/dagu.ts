@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against dagu.sh (home, pricing, terms, privacy), docs.dagu.sh (desktop) and github.com/dagucloud/dagu at
 // tag v2.31.1 (README, LICENSING.md GPL-3.0-or-later, internal/llm/providers/local, specs/093-model-connections.md, llms-full.txt,
 // release assets). HQ US: dagu.sh/terms section 11 names the law and courts of Delaware, United States.
-// Last upstream update: 2026-12-25 (commits on main; release v2.31.1 on 2026-12-20) -> NOT stale.
+// Last upstream update: 2027-01-01 (commits on main; release v2.32.2 the same day) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -45,11 +45,11 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://dagu.sh/terms',
   reviewSlug: 'dagu-review',
-  pqReview: { date: '2026-12-25', version: '2.31.1', versionSourceUrl: 'https://github.com/dagucloud/dagu/releases/tag/v2.31.1' },
+  pqReview: { date: '2027-01-01', version: '2.32.2', versionSourceUrl: 'https://github.com/dagucloud/dagu/releases/tag/v2.32.2' },
   // Comparison attributes from dagu.sh, the README and docs at v2.31.1 on 2026-12-25; a missing key = not stated, never false.
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true }, // dagu.sh "Visual workflow editor"; REST API; MCP server
   verdict: 'Best for operators who want scripts and scheduled jobs described in YAML with a web UI and optional local-model steps; SSO, roles and audit logs need a paid license.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/dagucloud/dagu/commits/main',
 }

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 工作流构建工具推荐：8 款在 Mac 上自动化任务的选择',
-  seoTitle: 'Mac 本地 AI 工作流构建工具推荐：8 款值得一试',
-  metaDescription: 'Mac 上可搭配本地模型使用的 8 款工作流构建工具：NodeTool、n8n、Dify、Langflow、Sim 等。逐款列出安装方式、芯片、价格和许可证。',
-  twitterDescription: 'Mac 上该选哪款工作流构建工具？按安装方式（Mac 应用、Homebrew 或 Docker Desktop）、芯片和 macOS 版本整理 8 款应用，价格和许可证来自应用记录。',
-  intro: '在 Mac 上用本地模型搭建工作流，主要有 8 款应用可选：{app:nodetool}、{app:sim}、{app:n8n}、{app:dify}、{app:langflow}、{app:dagu}、{app:loors} 和 {app:self-hosted-ai-starter-kit}。本列表关注每款应用在 Mac 上如何安装和运行；全部设备请看[工作流构建工具总榜](/power-local-llm/best-local-ai-workflow-builders)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有标有工作流和节点构建器标签的 {N} 款 Mac 应用。',
+  title: 'Mac 本地 AI 工作流构建工具推荐：10 款在 Mac 上自动化任务的选择',
+  seoTitle: 'Mac 本地 AI 工作流构建工具推荐：10 款值得一试',
+  metaDescription: 'Mac 上可搭配本地模型使用的 10 款工作流构建工具：NodeTool、n8n、Dify、Langflow、Sim 等。逐款列出安装方式、芯片、价格和许可证。',
+  twitterDescription: 'Mac 上该选哪款工作流构建工具？按安装方式（Mac 应用、Homebrew 或 Docker Desktop）、芯片和 macOS 版本整理 10 款应用，价格和许可证来自应用记录。',
+  intro: '在 Mac 上用本地模型搭建工作流，主要有 10 款应用可选：{app:synapseorch}、{app:agency-orchestrator}、{app:nodetool}、{app:sim}、{app:n8n}、{app:dify}、{app:langflow}、{app:dagu}、{app:loors} 和 {app:self-hosted-ai-starter-kit}。本列表关注每款应用在 Mac 上如何安装和运行；全部设备请看[工作流构建工具总榜](/power-local-llm/best-local-ai-workflow-builders)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有标有工作流和节点构建器标签的 {N} 款 Mac 应用。',
   audience: '想用可视化或代码式工作流、配合运行在自己 Mac 上的模型来自动化任务，并想了解每款工具安装方式和限制的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 AI 工作流构建工具',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按 Mac 上的安装方式、所需芯片和 macOS 版本以及连接模型的方式挑出 8 款工作流构建工具，价格、平台和许可证取自各应用的目录记录。',
+    one: '按 Mac 上的安装方式、所需芯片和 macOS 版本以及连接模型的方式挑出 10 款工作流构建工具，价格、平台和许可证取自各应用的目录记录。',
     plain: '工作流构建工具把触发器、模型调用和动作等步骤放在编辑器里串起来，而不是写在代码里。“本地”指你在自己的 Mac 上运行这个工具，并能把它的模型步骤指向同样在本机运行的模型。大多数是混合型，也能调用在线服务，所以请看“运行方式”一列。',
     items: [
       '不用 Docker 的 Mac 应用：{app:nodetool}、Langflow Desktop（{app:langflow}）和仍处于 Alpha 的 {app:loors}。',
@@ -31,6 +31,8 @@ export const copy: ListCopy = {
       '用 Homebrew 安装的 YAML 工作流：{app:dagu}。',
       '把 Ollama 留在 Mac 上的现成套件：{app:self-hosted-ai-starter-kit}。',
       '工作流构建工具执行你定义的步骤；智能体自己决定步骤，另有专门的榜单。',
+      '由描述生成、带确认步骤的工作流：{app:synapseorch}。',
+      '一句话任务生成 AI 角色团队：{app:agency-orchestrator}。',
     ],
   },
   which: {
@@ -44,6 +46,8 @@ export const copy: ListCopy = {
       '**直接在 Mac 上运行 Ollama 的现成套件：**{app:self-hosted-ai-starter-kit}。',
       '**Intel 的 Mac：**{app:nodetool} 和 {app:sim} 的桌面应用列出了 Intel 版本，{app:loors} 只列出 Apple 芯片。',
       '**自己决定步骤的智能体：**[Mac 本地 AI 智能体榜](/power-local-llm/best-local-ai-agents-for-mac)。**给模型提供工具的服务器：**[Mac MCP 服务器榜](/power-local-llm/best-local-mcp-servers-for-mac)。',
+      '**会等你确认、每次运行可设花费上限的工作流：**{app:synapseorch}。',
+      '**多个 AI 角色在可视化画布上完成同一任务：**{app:agency-orchestrator}。',
     ],
   },
   picks: [
@@ -103,15 +107,29 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kit 是 n8n 提供的免费 Docker Compose 模板，打包了 n8n、Ollama、Qdrant 和 PostgreSQL。**其 [README](https://github.com/n8n-io/self-hosted-ai-starter-kit) 采用 Apache-2.0 许可证，并说在配备 M1 或更新芯片的 Mac 上无法把 GPU 暴露给 Docker，因此应在 Mac 上运行 Ollama，并把 OLLAMA_HOST 设为 host.docker.internal 的 11434 端口。',
       skip: '如果你需要生产环境，就不适合：据 README，该套件未针对生产环境完全优化，其中的 n8n 沿用上文所述的许可证。',
     },
+    {
+      slug: 'synapseorch',
+      role: '带人工确认步骤的自托管工作流',
+      bestFor: '需确认且可限制花费的智能体工作流',
+      why: '**SynapseOrch 是一款自托管的工作流与智能体构建工具，其 [README](https://github.com/synapseorch-ai/synapse-ai) 称它把日常语言描述变成步骤，标出需要你确认的位置，并按你批准的路径运行。** 你也可以在画布上绘制工作流、为每次运行设定花费上限，并使用 Ollama 或自己的模型密钥。引擎采用 AGPL-3.0，可免费自托管；开发方还销售含免费与付费套餐的托管云服务。',
+      skip: '如果你只想用小型本地模型根据描述来构建，就不适合：README 称这一点目前效果还不好。它的 Docker 命令会在所有网络接口上发布 Web 端口并挂载 Docker 套接字，复制前请检查这两行。',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '一句话任务生成 AI 角色团队',
+      bestFor: '画布上的现成角色团队',
+      why: '**Agency Orchestrator 是一款采用 Apache-2.0 许可证的免费工具，其 [README](https://github.com/jnMetaCode/agency-orchestrator) 称它把一句话任务变成由 AI 角色组成的工作流，可在可视化画布上查看和编辑。** 它提供 macOS、Windows 和 Linux 的桌面安装包、npm 命令和 Docker 镜像，可配合 Ollama 或托管服务商使用。关键步骤可以等待你确认。',
+      skip: '如果你只有小型本地模型，或需要已签名的 Windows 版本，就不适合：开发方称 8B 左右的模型效果可能不如单次调用，且 Windows 版本未签名。Docker 镜像没有登录功能，请只在可信网络中使用。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开其 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {
     title: '按安装方式、芯片、内存和模型运行位置选择',
     items: [
-      '**先看安装方式。**NodeTool、Langflow Desktop 和 Loors 以 Mac 应用或终端脚本安装，Dagu 用 Homebrew，n8n、Dify 和 AI Starter Kit 在 Docker 中运行，在 Mac 上通常就是 Docker Desktop。',
+      '**先看安装方式。**NodeTool、Langflow Desktop 和 Loors 以 Mac 应用或终端脚本安装，Dagu 用 Homebrew，n8n、Dify 和 AI Starter Kit 在 Docker 中运行，在 Mac 上通常就是 Docker Desktop。据开发方称，Agency Orchestrator 提供 Mac DMG，SynapseOrch 通过终端脚本安装。',
       '**核对芯片和 macOS 版本。**各厂商自己写明了限制：Loors 只列出 Apple 芯片，NodeTool 和 Sim 的桌面应用列出了 Intel 版本，Langflow Desktop 需要 macOS 13 或更高版本，NodeTool 的 MLX 引擎需要 Apple 芯片上的 macOS 14 或更高版本。',
       '**为 Docker Desktop 预留内存。**Dify 的指南要求 Docker Desktop 虚拟机至少 8 GiB，Sim 的指南同样要求至少 8 GiB，这还没算旁边运行的模型要占用的部分。',
       '**决定模型在哪里运行。**AI Starter Kit 的 README 说 Mac 上的 Docker 无法使用 GPU，建议在 Mac 上运行 Ollama，也就是让容器指向 host.docker.internal 而不是 localhost。“运行方式”一列显示本地或混合，混合型工具也能调用托管模型和在线服务。',
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次。本页从那里读取，因此不会与应用的评测相互矛盾。这里提到的许可证针对应用本身；应用所连接的模型有各自的许可证。',
       '推荐依据各厂商的网站、README 或文档，并在推荐中附上链接，包括它们写明的 Mac 安装方式、芯片和 macOS 限制。PromptQuorum 没有为这份榜单运行或评测这些应用，因此不对工作流运行得多好、多快或多可靠作任何声明。',
-      '只有带 PromptQuorum 自己评测的应用才会入榜，已归档的项目不收录。入选的应用必须在厂商页面上写明 Mac 安装方式，以及使用你自行托管的模型的方法；缺少其中任何一项的应用会出现在表格里，但不在这 8 款中。没有带日期更新的应用显示为无日期，绝不显示为“无更新”。',
+      '只有带 PromptQuorum 自己评测的应用才会入榜，已归档的项目不收录。入选的应用必须在厂商页面上写明 Mac 安装方式，以及使用你自行托管的模型的方法；缺少其中任何一项的应用会出现在表格里，但不在这 10 款中。没有带日期更新的应用显示为无日期，绝不显示为“无更新”。',
     ],
   },
   mistakes: {
@@ -146,10 +164,10 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: 'Mac 上最好的本地 AI 工作流构建工具是什么？', a: '取决于你想怎么安装。NodeTool 是适用于 Apple 芯片和 Intel Mac 的免费桌面应用，n8n 和 Dify 是在 Docker Desktop 中运行的平台，Langflow Desktop 适合 Python 用户，Sim 有面向智能体工作流的 macOS 桌面应用，Dagu 用 Homebrew 安装。上面的推荐给出了各自的理由。' },
-      { q: '在 Mac 上运行工作流构建工具一定要 Docker 吗？', a: '不是都需要。据各厂商所述，NodeTool、Langflow Desktop 和 Loors 以 Mac 应用或终端脚本安装，Dagu 用 Homebrew，而 n8n、Dify 和 AI Starter Kit 在 Docker 中运行，Sim 的自托管需要 Node.js 和 Docker。在 Mac 上运行 Docker 通常用 Docker Desktop。' },
+      { q: '在 Mac 上运行工作流构建工具一定要 Docker 吗？', a: '不是都需要。据各厂商所述，NodeTool、Langflow Desktop 和 Loors 以 Mac 应用或终端脚本安装，Dagu 用 Homebrew，而 n8n、Dify 和 AI Starter Kit 在 Docker 中运行，Sim 的自托管需要 Node.js 和 Docker。在 Mac 上运行 Docker 通常用 Docker Desktop。据开发方称，Agency Orchestrator 提供 Mac DMG，SynapseOrch 通过终端脚本安装。' },
       { q: 'Docker 里的工作流能用我 Mac 上运行的 Ollama 吗？', a: '可以，只要让它指向 Mac 而不是容器。AI Starter Kit 的 README 说，配备 M1 或更新芯片的 Mac 上 Docker 无法使用 GPU，因此应在 Mac 上运行 Ollama，并把 OLLAMA_HOST 设为 host.docker.internal 的 11434 端口；请在你所用工具的文档里找对应的设置。PromptQuorum 没有测试这些连接。' },
-      { q: '这些工作流构建工具哪些能在 Intel Mac 上用？', a: 'NodeTool 的安装指南列出了 Apple 芯片和 Intel 版本，Sim 的 README 列出的 macOS 桌面应用也同时支持两者。Loors 的网站只列出 Apple 芯片。对基于 Docker 的推荐，为本榜单阅读的页面没有写明芯片，请核对 Docker 对你的 Mac 的要求。' },
-      { q: '这些工具哪些是免费且开源的？', a: '按各厂商所述，许可证分别是 AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0 或更高版本（Dagu）、除企业功能外为 Apache-2.0（Sim）、Apache-2.0（AI Starter Kit）、Sustainable Use License 下的 fair-code（n8n）、附加条件的 Apache 2.0（Dify）和源码可用的 FSL-1.1-MIT（Loors）。NodeTool、Langflow、Loors 和 AI Starter Kit 标为免费，其余四款为免费增值；许可证细节见[开源榜](/power-local-llm/best-local-ai-workflow-builders-open-source)。' },
+      { q: '这些工作流构建工具哪些能在 Intel Mac 上用？', a: 'NodeTool 的安装指南列出了 Apple 芯片和 Intel 版本，Sim 的 README 列出的 macOS 桌面应用也同时支持两者。Loors 的网站只列出 Apple 芯片。对基于 Docker 的推荐，为本榜单阅读的页面没有写明芯片，请核对 Docker 对你的 Mac 的要求。Agency Orchestrator 的发布版提供 Apple 芯片和 Intel 两种 DMG。' },
+      { q: '这些工具哪些是免费且开源的？', a: '按各厂商所述，许可证分别是 AGPL-3.0（NodeTool）、MIT（Langflow）、GPL-3.0 或更高版本（Dagu）、除企业功能外为 Apache-2.0（Sim）、Apache-2.0（AI Starter Kit）、Sustainable Use License 下的 fair-code（n8n）、附加条件的 Apache 2.0（Dify）和源码可用的 FSL-1.1-MIT（Loors）。NodeTool、Langflow、Loors 和 AI Starter Kit 标为免费，另有四款为免费增值；许可证细节见[开源榜](/power-local-llm/best-local-ai-workflow-builders-open-source)。另外两款中，SynapseOrch（AGPL-3.0）标为免费增值，Agency Orchestrator（Apache-2.0）标为免费。' },
       { q: '在 Mac 上应该给 Docker Desktop 分配多少内存？', a: '按厂商要求：Dify 的指南要求 Docker Desktop 虚拟机至少 2 个虚拟 CPU 和 8 GiB 内存，Sim 的 Docker 指南要求至少 8 GiB。同一台 Mac 上由 Ollama 提供的模型还需要自己的内存，具体多少取决于模型。' },
       { q: '这些工作流构建工具在 Mac App Store 里吗？', a: '为本榜单阅读的厂商页面描述的是 DMG、终端安装脚本、Homebrew 或 Docker，没有提到 Mac App Store。商店页面会变化，请打开每条推荐中链接的厂商页面查看当前的安装方式。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟营销关系，这里的链接不会产生佣金。' },

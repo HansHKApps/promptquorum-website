@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs agents de codage en terminal locaux pour Windows : 8 choix pour PowerShell et WSL',
-  seoTitle: 'Agents de codage en terminal pour Windows : 8 choix',
-  metaDescription: 'Huit agents de codage en terminal pour Windows avec des modèles locaux : natif dans PowerShell ou WSL selon le fabricant, installation et licence par app.',
-  twitterDescription: 'Natif ou WSL ? Huit agents de codage en terminal pour Windows, avec ce que dit chaque fabricant sur PowerShell, WSL et le bac à sable, plus prix, plateformes et licence.',
-  intro: 'Huit agents couvrent les principales façons de lancer un agent de codage depuis la ligne de commande sous Windows avec un modèle sur votre propre machine : {app:codex-cli}, {app:mercury-cli}, {app:oh-my-pi}, {app:crush}, {app:github-copilot-cli-local}, {app:devo}, {app:gptme} et {app:codewhale}. Cette liste concerne Windows : chaque choix indique si le fabricant décrit une installation native, WSL ou les deux ; pour tous les appareils, voir la [liste des agents de codage en terminal](/power-local-llm/best-local-terminal-coding-agents). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications Windows de la catégorie.',
+  title: 'Meilleurs agents de codage en terminal locaux pour Windows : 9 choix pour PowerShell et WSL',
+  seoTitle: 'Agents de codage en terminal pour Windows : 9 choix',
+  metaDescription: 'Neuf agents de codage en terminal pour Windows avec des modèles locaux : natif dans PowerShell ou WSL selon le fabricant, installation et licence par app.',
+  twitterDescription: 'Natif ou WSL ? Neuf agents de codage en terminal pour Windows, avec ce que dit chaque fabricant sur PowerShell, WSL et le bac à sable, plus prix, plateformes et licence.',
+  intro: 'Neuf agents couvrent les principales façons de lancer un agent de codage depuis la ligne de commande sous Windows avec un modèle sur votre propre machine : {app:codex-cli}, {app:mercury-cli}, {app:oh-my-pi}, {app:crush}, {app:github-copilot-cli-local}, {app:devo}, {app:gptme} et {app:codewhale}. Cette liste concerne Windows : chaque choix indique si le fabricant décrit une installation native, WSL ou les deux ; pour tous les appareils, voir la [liste des agents de codage en terminal](/power-local-llm/best-local-terminal-coding-agents). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications Windows de la catégorie. {app:fast-agent} est un autre choix, pour les outils MCP et un accès direct à llama.cpp.',
   audience: 'Les utilisateurs de Windows qui cherchent un agent de codage en ligne de commande capable de fonctionner avec un modèle exécuté sur leur propre PC',
   readTime: '8 min de lecture',
   primaryTerm: 'agents de codage en terminal pour Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit agents de codage en terminal pour Windows sont choisis selon la prise en charge native ou WSL, l’installation et le bac à sable, avec plateformes, prix et licence lus dans la fiche de chaque application.',
+    one: 'Neuf agents de codage en terminal pour Windows sont choisis selon la prise en charge native ou WSL, l’installation et le bac à sable, avec plateformes, prix et licence lus dans la fiche de chaque application.',
     plain: 'Un agent de codage en terminal est un programme que vous lancez dans PowerShell, Windows Terminal ou une autre application en ligne de commande : il lit votre projet, modifie des fichiers et exécute des commandes à votre place, avec un modèle d’IA. « Local » signifie que le modèle tourne sur votre propre PC, par exemple via Ollama ; la plupart de ces agents peuvent aussi utiliser des modèles hébergés, consultez donc la colonne « Exécution ».',
     items: [
       'Bac à sable Windows natif par défaut et WSL en repli : {app:codex-cli}. Builds natifs x64 et Arm64 : {app:mercury-cli}. Un binaire natif sans passerelle WSL : {app:oh-my-pi}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Installeur PowerShell plus Git for Windows : {app:devo}. Application de bureau sous Windows, ligne de commande dans WSL ou Docker : {app:gptme}.',
       'Une application terminal via winget, sans bac à sable système sous Windows pour l’instant : {app:codewhale}.',
       'Les agents modifient des fichiers et exécutent des commandes : commencez dans un dossier de projet sous gestion de versions et lisez les modes d’approbation de chaque outil.',
+      'Outils MCP et connexion à llama.cpp en une commande : {app:fast-agent}.',
     ],
   },
   which: {
@@ -42,6 +43,7 @@ export const copy: ListCopy = {
       '**PowerShell et WSL, tous deux cités par le fabricant :** {app:crush}. **Une installation winget avec des modèles locaux via Ollama :** {app:github-copilot-cli-local}.',
       '**Un installeur PowerShell plus Git for Windows :** {app:devo}. **Une application de bureau sous Windows, la ligne de commande dans WSL ou Docker :** {app:gptme}.',
       '**Une application terminal via winget :** {app:codewhale}, sans bac à sable système sous Windows d’après son README.',
+      '**Outils MCP et un serveur llama.cpp déjà lancé :** {app:fast-agent}.',
       '**Un autre ordinateur, ou seulement des licences open source :** la [liste Mac](/power-local-llm/best-local-terminal-coding-agents-for-mac) et la [liste open source](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**Plugins d’éditeur ou agents généralistes sous Windows :** la [liste des assistants de code pour Windows](/power-local-llm/best-local-ai-code-assistants-for-windows) et la [liste des agents pour Windows](/power-local-llm/best-local-ai-agents-for-windows).',
     ],
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**Codewhale est un agent écrit en Rust sous licence MIT dont le [README](https://github.com/codewhale-hq/Codewhale#readme) indique d’installer l’application terminal sous Windows avec winget, avec des binaires précompilés pour Windows x64 et arm64.** Le README précise que l’application de bureau n’a pas de téléchargement Windows et que les environnements d’exécution locaux fonctionnent via Ollama, vLLM ou SGLang.',
       skip: 'Passez votre chemin si vous voulez que les commandes s’exécutent dans un bac à sable système sous Windows : le README indique que Windows n’a pas encore de bac à sable système et que son mode Full Access saute les demandes de confirmation. Il indique aussi qu’une télémétrie agrégée est activée par défaut et peut être désactivée par un réglage de configuration.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'Agent Apache-2.0 avec MCP et accès à llama.cpp',
+      bestFor: 'Outils MCP, utilisateurs de llama.cpp',
+      why: '**fast-agent est un agent de terminal gratuit sous Apache-2.0 écrit en Python ; sa [référence des commandes](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/go_command.md) décrit un shell local via bash ou PowerShell (`pwsh`).** Selon son [guide llama.cpp](https://fast-agent.ai/models/providers/llamacpp/), `fast-agent local` se connecte à un serveur llama.cpp sans fichier de configuration.',
+      skip: 'Passez sous Windows natif si vous voulez son Code Mode : la [référence de configuration](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md) indique que ce mode ne prend en charge que les systèmes POSIX locaux, pas Windows natif, où les réglages par défaut reviennent aux outils directs. Il faut aussi Python 3.12 ou plus et uv.',
+    },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne en travers pour comparer une application, ou une colonne de haut en bas pour comparer une information. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {
@@ -115,7 +124,7 @@ export const copy: ListCopy = {
       '**Vérifiez les prérequis.** GitHub Copilot CLI cite PowerShell v6 ou supérieur, Mercury CLI demande un Git installé à part, et Devo demande Git for Windows et la validation d’une configuration unique du bac à sable.',
       '**Choisissez une installation réversible.** Les fabricants citent winget, npm, des scripts PowerShell et des fichiers d’installation ; avec winget, vous mettez à jour et supprimez l’outil avec winget lui-même.',
       '**Séparez l’agent du modèle.** L’agent est le programme dans votre ligne de commande ; le modèle réfléchit et tourne via Ollama, llama.cpp, LM Studio ou un service hébergé, et si l’agent tourne dans WSL alors que le serveur de modèle tourne sous Windows, vérifiez comment les deux se joignent. PromptQuorum n’a pas comparé les modèles.',
-      '**Lisez les modes de bac à sable et d’approbation.** Codex CLI documente un bac à sable Windows natif, Devo demande de valider une configuration de bac à sable, et le README de Codewhale indique que Windows n’a pas encore de bac à sable système ; les autres décrivent des modes d’approbation ou d’autorisation, lisez donc ce que chacun contrôle.',
+      '**Lisez les modes de bac à sable et d’approbation.** Codex CLI documente un bac à sable Windows natif, Devo demande de valider une configuration de bac à sable, et le README de Codewhale indique que Windows n’a pas encore de bac à sable système ; les autres décrivent des modes d’approbation ou d’autorisation, lisez donc ce que chacun contrôle. La référence de configuration de fast-agent indique en revanche qu’avec un accès shell local, les opérations de fichiers du bac à sable de Code Mode s’exécutent sans demande d’autorisation.',
       '**Regardez la licence et la date de mise à jour.** Les licences vont de MIT et Apache-2.0 à FSL-1.1-MIT, GitHub Copilot CLI est indiqué comme propriétaire, et une application sans mise à jour depuis plus de trois mois porte un avertissement sur sa vignette du répertoire.',
     ],
   },
@@ -128,7 +137,7 @@ export const copy: ListCopy = {
     content: [
       'Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application, et le tableau les lit à cet endroit. Une licence citée ici concerne l’agent lui-même ; les modèles que vous exécutez avec lui ont leurs propres licences.',
       'Les choix suivent le README, le site ou la documentation de chaque fabricant, liés dans les choix, y compris ce qu’ils disent sur natif ou WSL, l’installation et le comportement du bac à sable. PromptQuorum n’a ni exécuté ni mesuré ces agents pour cette liste et ne se prononce donc pas sur la qualité des réponses, la vitesse ou la façon dont un agent fonctionne avec un modèle donné.',
-      'Une application n’est listée que si elle a son propre avis PromptQuorum. Les huit choix viennent d’applications avec avis, non archivées, ayant une mise à jour datée dans les trois mois précédant la rédaction de cette liste ; les applications sans mise à jour datée apparaissent sans date, jamais comme « sans mise à jour ».',
+      'Une application n’est listée que si elle a son propre avis PromptQuorum. Les neuf choix viennent d’applications avec avis, non archivées, ayant une mise à jour datée dans les trois mois précédant la rédaction de cette liste ; les applications sans mise à jour datée apparaissent sans date, jamais comme « sans mise à jour ».',
     ],
   },
   mistakes: {
@@ -147,11 +156,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Quel est le meilleur agent de codage en terminal pour Windows ?', a: 'Cela dépend de votre choix entre travail natif dans PowerShell et travail dans WSL. Codex CLI documente un bac à sable Windows natif avec WSL en repli, Mercury CLI et Oh My Pi indiquent des builds natifs, et gptme exécute sa ligne de commande dans WSL ou Docker. PromptQuorum ne les a pas mesurés : il n’y a donc pas de vainqueur unique.' },
       { q: 'Dois-je exécuter un agent de codage en terminal en natif ou dans WSL ?', a: 'Suivez le fabricant. La documentation de Codex d’OpenAI indique d’utiliser par défaut le bac à sable Windows natif et de choisir WSL pour des outils natifs Linux ou un flux de travail WSL2 existant, Oh My Pi n’a pas besoin de passerelle WSL selon son README, Crush cite PowerShell et WSL, et la page de démarrage de gptme indique que la ligne de commande sous Windows s’utilise dans WSL ou Docker.' },
-      { q: 'Comment installer un agent de codage en terminal sous Windows ?', a: 'Les fabricants citent winget pour Crush, GitHub Copilot CLI et Codewhale, des scripts d’installation PowerShell pour Codex CLI, Mercury CLI, Oh My Pi et Devo, npm pour plusieurs d’entre eux, et un fichier d’installation pour l’application de bureau de gptme. La commande exacte figure dans le README lié à chaque choix.' },
+      { q: 'Comment installer un agent de codage en terminal sous Windows ?', a: 'Les fabricants citent winget pour Crush, GitHub Copilot CLI et Codewhale, des scripts d’installation PowerShell pour Codex CLI, Mercury CLI, Oh My Pi et Devo, npm pour plusieurs d’entre eux, et un fichier d’installation pour l’application de bureau de gptme. La commande exacte figure dans le README lié à chaque choix. fast-agent s’installe avec uv.' },
       { q: 'Un agent dans WSL peut-il utiliser Ollama qui tourne sous Windows ?', a: 'La [page sur le réseau WSL](https://learn.microsoft.com/en-us/windows/wsl/networking) de Microsoft indique qu’en mode NAT par défaut, on joint une application Windows depuis Linux via l’adresse IP de l’hôte, et que, à partir de Windows 11 22H2, on peut activer le mode mis en miroir (mirrored), après quoi les deux côtés peuvent utiliser localhost. Lisez les étapes sur cette page avant de pointer un agent vers le serveur.' },
-      { q: 'Existe-t-il un bac à sable pour les commandes d’agent sous Windows ?', a: 'Cela dépend de l’agent. OpenAI documente un bac à sable Windows natif pour Codex, Devo demande de valider une configuration unique du bac à sable, et le README de Codewhale indique que Windows n’a pas encore de bac à sable système. Pour les autres choix, les fabricants décrivent des modes d’approbation ou d’autorisation ; lisez-les avant l’utilisation.' },
-      { q: 'Puis-je exécuter un agent de codage en terminal avec un modèle local sous Windows ?', a: 'Oui, d’après les pages des fabricants et la page d’Ollama sur Codex, chacun des huit peut être dirigé vers un modèle local : Codex CLI avec l’indicateur `--oss`, Mercury CLI avec `/localsetup`, GitHub Copilot CLI avec des modèles servis par Ollama, gptme avec `-m local/<model>`. La taille de modèle que votre PC peut contenir dépend de sa mémoire et de sa carte graphique ; PromptQuorum n’a pas mesuré la vitesse.' },
-      { q: 'Où sont OpenCode et Aider ?', a: 'Les deux ont leur propre avis PromptQuorum, OpenCode et [Aider](/power-local-llm/aider-review), et une ligne dans le tableau avec la date de leur dernière mise à jour ; l’avis sur OpenCode s’ouvre depuis sa ligne. Les huit choix sont une sélection, pas un classement de tous les agents de la catégorie.' },
+      { q: 'Existe-t-il un bac à sable pour les commandes d’agent sous Windows ?', a: 'Cela dépend de l’agent. OpenAI documente un bac à sable Windows natif pour Codex, Devo demande de valider une configuration unique du bac à sable, et le README de Codewhale indique que Windows n’a pas encore de bac à sable système. Pour les autres choix, les fabricants décrivent des modes d’approbation ou d’autorisation ; lisez-les avant l’utilisation. La référence de configuration de fast-agent indique en revanche qu’avec un accès shell local, les opérations de fichiers du bac à sable de Code Mode s’exécutent sans demande d’autorisation.' },
+      { q: 'Puis-je exécuter un agent de codage en terminal avec un modèle local sous Windows ?', a: 'Oui, d’après les pages des fabricants et la page d’Ollama sur Codex, chacun des neuf peut être dirigé vers un modèle local : Codex CLI avec l’indicateur `--oss`, Mercury CLI avec `/localsetup`, GitHub Copilot CLI avec des modèles servis par Ollama, gptme avec `-m local/<model>`. La taille de modèle que votre PC peut contenir dépend de sa mémoire et de sa carte graphique ; PromptQuorum n’a pas mesuré la vitesse.' },
+      { q: 'Où sont OpenCode et Aider ?', a: 'Les deux ont leur propre avis PromptQuorum, OpenCode et [Aider](/power-local-llm/aider-review), et une ligne dans le tableau avec la date de leur dernière mise à jour ; l’avis sur OpenCode s’ouvre depuis sa ligne. Les neuf choix sont une sélection, pas un classement de tous les agents de la catégorie.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission.' },
     ],
   },
@@ -161,6 +170,7 @@ export const copy: ListCopy = {
       'Le site officiel, le README ou la documentation de chaque application, liés depuis son choix et depuis son avis PromptQuorum.',
       'Pages primaires citées dans les choix : [README de Codex CLI](https://github.com/openai/codex#readme), [OpenAI : bac à sable Windows](https://learn.chatgpt.com/docs/windows/windows-sandbox), [Ollama : Codex](https://docs.ollama.com/integrations/codex), [README de Mercury CLI](https://github.com/Whq02/MercuryCLI#readme), [README d’Oh My Pi](https://github.com/can1357/oh-my-pi#readme), [README de Crush](https://github.com/charmbracelet/crush#readme), [métriques d’usage de Crush](https://next-docs.charm.land/crush/advanced/metrics.html), [README de GitHub Copilot CLI](https://github.com/github/copilot-cli#readme), [GitHub : ajouter des modèles à Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models), [README de Devo](https://github.com/7df-lab/devo#readme), [démarrage de gptme](https://gptme.org/docs/getting-started.html), [README de gptme](https://github.com/gptme/gptme#readme), [README de Codewhale](https://github.com/codewhale-hq/Codewhale#readme), [Microsoft : réseau WSL](https://learn.microsoft.com/en-us/windows/wsl/networking).',
       '[Répertoire PromptQuorum des applications d’IA locale](/directory) : les fiches que cette page lit.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
     ],
   },
   related: {

@@ -38,7 +38,7 @@ export const copy: ListCopy = {
     text: '**먼저 용도로 고르고, 그다음 설치 안내를 읽으십시오.** 각 줄에는 가장 먼저 써 볼 앱과 해당 용도의 목록 링크가 있습니다.',
     items: [
       '**데스크톱의 채팅과 음성 어시스턴트:** {app:newelle}. 다른 채팅 앱은 [로컬 AI 채팅 앱 추천 8선](/power-local-llm/best-local-ai-chat-apps)을 참고하십시오.',
-      '**다른 앱과 터미널에 모델을 제공하는 서버:** {app:ollama}. 다른 엔진은 [로컬 LLM 추론 엔진 추천 8선](/power-local-llm/best-local-inference-engines)을 참고하십시오.',
+      '**다른 앱과 터미널에 모델을 제공하는 서버:** {app:ollama}. 다른 엔진은 [로컬 LLM 추론 엔진 추천 9선](/power-local-llm/best-local-inference-engines)을 참고하십시오.',
       '**내 문서에 대한 질문:** {app:anythingllm}. 파일과 노트 검색은 [로컬 AI 검색 앱 추천 8선](/power-local-llm/best-local-ai-search-apps)을 참고하십시오.',
       '**녹음 변환:** {app:transcribe-offline}. 다른 앱은 [오프라인 음성 텍스트 변환 앱 추천](/power-local-llm/best-offline-speech-to-text-apps)을 참고하십시오.',
       '**모든 창에 입력하는 음성 입력:** {app:vocalinux}. 다른 앱은 [오프라인 받아쓰기 앱 추천](/power-local-llm/best-offline-dictation-apps)을 참고하십시오.',

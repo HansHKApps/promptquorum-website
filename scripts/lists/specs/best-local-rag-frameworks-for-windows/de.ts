@@ -164,6 +164,7 @@ export const copy: ListCopy = {
   related: {
     title: 'Weiterführende Artikel',
     items: [
+      '[Beste lokale RAG-Frameworks](/power-local-llm/best-local-rag-frameworks): die Hauptliste der Bibliotheken und Server für alle Computer.',
       '[Verzeichnis lokaler KI-Apps](/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.',
       '[Lokale Wissens- und Retrieval-Werkzeuge im Vergleich](/power-local-llm/local-llm-knowledge-retrieval-compared): der Leitfaden, der RAG-Werkzeuge, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche nebeneinanderstellt.',
       '[Beste lokale RAG-Werkzeuge](/local-llms/best-local-rag-tools): der übergeordnete Leitfaden zu Chat-Apps, Frameworks und Vektordatenbanken auf jedem Rechner.',

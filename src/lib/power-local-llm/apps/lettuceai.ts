@@ -5,7 +5,7 @@
 // Content rules (owner check, reject if minors in sexual contexts): none found in the app's own rules or features; terms require 18+, user is responsible for
 // sexual/explicit content, Pure Mode default Standard blocks NSFW; third-party Discovery cards (Character Tavern) not reviewed -> stated in the review.
 // HQ: privacy policy and terms name no country (Gmail contact) -> no flag (not clear).
-// Last upstream update: pre-release dev-34 and commits on main 2026-12-25; latest stable 2.2.7 on 2026-11-13 -> NOT stale (3-month rule).
+// Re-checked 2027-01-01: release 3.0.2 (2026-12-31), docs (installation, security, host-api, model-browser), privacy, terms. NOT stale (3-month rule).
 // Compare block: none. The roleplay-companions segment in compare-schema.ts does not list LettuceAI by name.
 // Android is an APK only (not on a store), so no store link; the iOS/Android roundup need is reported to the main session.
 
@@ -33,7 +33,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/LettuceAI/app',
   },
   installEffort: 'installer',
-  installEvidence: 'Checked 2026-12-25: GitHub release desktop-release-2.2.7 lists lettuceai-windows-x64-cpu-setup.exe (about 30 MB), macos-arm64-cpu.dmg (about 52 MB) and Linux .deb files; android-release-2.2.7 lists android-universal-release.apk (about 380 MB); the app is not on the Play Store; files not downloaded',
+  installEvidence: 'Checked 2027-01-01: GitHub release v3.0.2 lists windows-x64-setup.exe (about 39 MB), macOS dmg (about 48 to 53 MB), Linux AppImage/deb/tar.gz and an android-arm64 APK (about 142 MB), plus CUDA builds; the app is not on the Play Store; files not downloaded',
   tagline: {
     en: 'Free AGPL-3.0 roleplay and character-chat app for Android, Windows, macOS and Linux with memory, lorebooks and group chats; local models or your own API key',
     de: 'Kostenlose Rollenspiel- und Charakter-Chat-App unter AGPL-3.0 für Android, Windows, macOS und Linux mit Gedächtnis, Lorebooks und Gruppenchats; lokale Modelle oder eigener API-Schlüssel',
@@ -47,9 +47,9 @@ export const app: ToolRecord = {
   },
   compare: { lorebooks: true, groupChats: true, },
   reviewSlug: 'lettuceai-review',
-  pqReview: { date: '2026-12-25', version: '2.2.7', versionSourceUrl: 'https://github.com/LettuceAI/app/releases/tag/desktop-release-2.2.7' },
-  verdict: 'Best for adults who want a free roleplay app with long-term memory and group chats, using their own API key or a local model and checking the Pure Mode setting first; limited by the gap between the site\'s "no filters" wording and the Standard Pure Mode default, optional analytics, an Android build that exists only as an APK and unreviewed third-party Discovery cards.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // pre-release dev-34 published 2026-12-25; commits on main 2026-12-25; latest stable 2.2.7 on 2026-11-13
-  lastUpstreamUpdateSource: 'https://github.com/LettuceAI/app/releases/tag/dev-34-fd13bc0',
+  pqReview: { date: '2027-01-01', version: '3.0.2', versionSourceUrl: 'https://github.com/LettuceAI/app/releases/tag/v3.0.2' },
+  verdict: 'Best for adults who want a free roleplay app with long-term memory and group chats, using their own API key or a local model; set the Pure Mode level and the analytics option first.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31', // release 3.0.2 published 2026-12-31, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/LettuceAI/app/releases/tag/v3.0.2',
 }

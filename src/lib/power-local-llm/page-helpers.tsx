@@ -2,6 +2,9 @@
 // Both the EN and locale-prefixed app routes (/de/, /fr/, /ja/, /zh/) call into here so
 // the metadata + JSON-LD + page JSX logic lives in exactly one place.
 
+import { FeedbackSection } from '@/components/app-feedback/FeedbackSection'
+import { ListReports } from '@/components/app-feedback/ListReports'
+import { getInboundLinks } from './inbound-links'
 import { TopLinksProvider } from '@/components/TopLinks'
 import { getTopLinks } from '@/lib/top-links'
 import { buildVideoObjects } from '@/lib/videos/registry'
@@ -440,7 +443,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   // importing the full 9-language DIR_UI object client-side.
   const ui = resolveAll(lang)
   const directorySlot = isLocalAiDirectory
-    ? { sectionKeys: LOCAL_AI_DIRECTORY_TOOL_SECTION_KEYS, element: <><DirectoryClient apps={localAiApps} lang={lang} ui={ui} /><AllToolsIndex apps={localAiApps} lang={lang} /></>, toolCount: localAiApps.length }
+    ? { sectionKeys: LOCAL_AI_DIRECTORY_TOOL_SECTION_KEYS, element: <><DirectoryClient apps={localAiApps} lang={lang} ui={ui} renderedAt={Date.now()} /><AllToolsIndex apps={localAiApps} lang={lang} /></>, toolCount: localAiApps.length }
     : undefined
 
   // Surface the same "founder-reviewed" fact-check credit shown on the tool's
@@ -455,6 +458,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
 
   // Entity rule (docs/PAGE_UPDATER.md Step 4.8-B): a review's subject is a SoftwareApplication built from its
   // ToolRecord, referenced from the article via about {@id}. No Review/reviewRating here: source-only reviews are untested.
+  const listRows = buildListRoundupData(slug, lang)?.segments[0]?.rows
   const appSchema = reviewedApp ? buildReviewedAppSchema(reviewedApp, canonicalUrl, lang) : null
   if (appSchema) {
     const prevAbout = (articleSchema as any).about
@@ -495,7 +499,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
       {buildVideoObjects(slug).map((v) => (
         <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
-      <TopLinksProvider items={getTopLinks('power-local-llm', slug, lang)}><PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} {...reviewProps} /></TopLinksProvider>
+      <TopLinksProvider items={getTopLinks('power-local-llm', slug, lang)}><PowerLocalLLMPostClient slug={slug} lang={lang} ui={ui} directorySlot={directorySlot} founderReviewed={founderReviewed} compareData={compareData} categoryLinks={categoryLinks} inboundLinks={getInboundLinks(slug, lang)} feedbackSlot={reviewedApp && process.env.APP_FEEDBACK_ENABLED === 'true' ? <FeedbackSection slug={reviewedApp.slug} name={reviewedApp.name} category={reviewedApp.categories[0]} lang={lang} /> : process.env.APP_FEEDBACK_ENABLED === 'true' && listRows ? <ListReports list={slug} apps={listRows.map((r) => r.slug)} lang={lang} /> : undefined} {...reviewProps} /></TopLinksProvider>
     </>
   )
 }
@@ -794,6 +798,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'swanlab-review',
+      'dstack-review',
+      'zinc-review',
+      'siliconscope-review',
       'why-local-llm-refuses-harmless-requests',
       'fregata-review',
       'tonguetype-review',
@@ -873,8 +881,8 @@ const HUB_THEMES: Array<{
       'llmkube-review',
       'olla-review',
       'local-llm-software-directory',
-      'apple-mlx-vs-nvidia-cuda-local-llm-2026',
-      'deepseek-vs-qwen-local-comparison-2026',
+      'apple-mlx-vs-nvidia-cuda-local-llm',
+      'deepseek-vs-qwen-local-comparison',
       'docker-model-runner-review',
       'llmfit-review',
       'llm-radar-review',
@@ -890,20 +898,20 @@ const HUB_THEMES: Array<{
       'tensorrt-llm-explained',
       'vllm-explained',
       'rtx-3090-local-llm-buy-or-rent',
-      'best-gpu-buying-guide-local-llm-2026',
-      'best-mac-for-local-ai-2026',
+      'best-gpu-buying-guide-local-llm',
+      'best-mac-for-local-ai',
       'local-ai-workstation-build-guide',
-      'best-vpn-ai-privacy-local-llm-2026',
-      'best-nas-storage-local-ai-models-2026',
-      'best-ai-coding-tools-comparison-2026',
-      'best-monitors-ai-development-2026',
+      'best-vpn-ai-privacy-local-llm',
+      'best-nas-storage-local-ai-models',
+      'best-ai-coding-tools-comparison',
+      'best-monitors-ai-development',
       'best-laptop-for-local-llm',
-      'best-ai-courses-certifications-2026',
-      'best-affiliate-tools-ai-developers-2026',
+      'best-ai-courses-certifications',
+      'best-affiliate-tools-ai-developers',
       'cursor-vs-windsurf-vs-copilot-cline',
       'pinecone-vs-weaviate-vs-qdrant-vs-chroma',
-      'deepseek-r1-vs-distills-explained-2026',
-      'deepseek-offline-china-self-hosted-2026',
+      'deepseek-r1-vs-distills-explained',
+      'deepseek-offline-china-self-hosted',
       'best-web-hosting',
       'asus-mini-pc-local-ai',
       'olares-one-local-ai-review',
@@ -973,6 +981,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'ai-go-review',
       'radostllm-review',
       'metalmind-review',
       'inferencer-review',
@@ -996,8 +1005,8 @@ const HUB_THEMES: Array<{
       'local-ai-app-non-technical-users',
       'best-local-ai-app-low-end-pc',
       'local-ai-app-with-built-in-rag',
-      'qwen-local-deployment-complete-guide-2026',
-      'best-workstation-build-local-ai-2026',
+      'qwen-local-deployment-complete-guide',
+      'best-workstation-build-local-ai',
       'locally-uncensored-review',
       'arbiter-local-ai-chat-review',
       'aqbot-review',
@@ -1069,6 +1078,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'elephas-review',
       'lilbee-review',
       'gno-review',
       'better-vault-review',
@@ -1102,7 +1112,7 @@ const HUB_THEMES: Array<{
       'xberg-review',
       'anythingllm-vs-privategpt-vs-openwebui-rag',
       'local-rag-on-your-pdfs-step-by-step',
-      'best-embedding-models-local-rag-2026',
+      'best-embedding-models-local-rag',
       'chat-with-1000-pdfs-locally',
       'local-rag-for-private-business-data',
       'best-rag-tools-for-business-documents',
@@ -1123,6 +1133,8 @@ const HUB_THEMES: Array<{
       'best-ai-marketing-software-enterprise',
       'h2ogpt-review',
       'local-llm-knowledge-retrieval-compared',
+      'best-local-rag-frameworks',
+      'best-local-chat-with-documents-apps',
       'best-local-rag-frameworks-for-linux',
       'best-local-rag-frameworks-for-windows',
       'best-local-rag-frameworks-for-mac',
@@ -1178,6 +1190,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'agent-qa-review',
+      'mcpjam-review',
+      'fx-review',
+      'okf-agent-memory-review',
+      'fast-agent-review',
+      'paritok-review',
+      'local-studio-review',
       'inferpal-review',
       'dodaios-review',
       'draggy-review',
@@ -1202,11 +1221,11 @@ const HUB_THEMES: Array<{
       'repomix-review',
       'replace-github-copilot-with-local-llm',
       'continue-dev-vs-cline-vs-aider-local',
-      'best-local-coding-models-2026',
+      'best-local-coding-models',
       'local-coding-llm-without-internet',
       'local-llm-code-review-ci-cd',
-      'best-local-llm-ide-plugins-2026',
-      'deepseek-vs-qwen-coding-local-2026',
+      'best-local-llm-ide-plugins',
+      'deepseek-vs-qwen-coding-local',
       'kilo-code-review',
       'opencode-review',
       'aichat-review',
@@ -1230,7 +1249,6 @@ const HUB_THEMES: Array<{
       'twinny-review',
       'windsurf-review',
       'bodega-one-code-review',
-      'atlarix-review',
       't3-code-review',
       'local-llm-code-development-compared',
       'best-local-ai-workflow-builders-open-source',
@@ -1277,6 +1295,22 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'baml-review',
+      'agency-orchestrator-review',
+      'versus-incident-review',
+      'kagent-review',
+      'darkmoon-review',
+      'sandboxd-review',
+      'archestra-review',
+      'reef-review',
+      'synapseorch-review',
+      'opensre-review',
+      'areno-review',
+      'laminar-review',
+      'agentfield-review',
+      'wigolo-review',
+      'penguinharness-review',
+      'agent-safehouse-review',
       'resident-review',
       'verzeta-studio-review',
       'ownai-review',
@@ -1464,7 +1498,7 @@ const HUB_THEMES: Array<{
       'autonomous-local-agents-actually-work',
       'replace-zapier-with-local-ai-agents',
       'local-ai-agents-business-workflows-eu-compliance',
-      'local-ai-behind-firewall-offline-2026',
+      'local-ai-behind-firewall-offline',
       'n8n-review',
       'typebot-review',
       'opcode-review',
@@ -1543,7 +1577,7 @@ const HUB_THEMES: Array<{
       'nanobrowser-review',
       'tabpilot-review',
       'pagegrok-review',
-      'localmcp-review',
+      'localmcp-review', 'caretaky-review', 'tabroost-review',
       'keeploop-review',
       'raycast-review',
       'enconvo-review',
@@ -1595,6 +1629,7 @@ const HUB_THEMES: Array<{
       'sillytavern-vs-agnai-vs-risuai-roleplay',
       'local-llm-prompts-for-fiction-writers',
       'uncensored-local-llm-creative-writing-ethics',
+      'uncensored-ai-writing-cloud',
       'local-llm-screenwriting-and-novel-drafting',
       'koboldcpp-review',
       'metagpt-agnai-risuai-explained',
@@ -1646,8 +1681,8 @@ const HUB_THEMES: Array<{
       'commonplace-review',
       'private-ai-models-review',
       'nobodywho-chat-review',
-      'best-local-llm-apps-iphone-2026',
-      'best-local-llm-apps-android-2026',
+      'best-local-llm-apps-iphone',
+      'best-local-llm-apps-android',
       'local-ai-on-iphone-guide',
       'local-ai-on-android-guide',
       'loci-ai-review-offline-local-ai',
@@ -1738,6 +1773,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'escriptorium-review',
+      'geti-review',
+      'resume-matcher-review',
+      'x-anylabeling-review',
       'ultrajournal-review',
       'local-ai-notes-review',
       'cogitae-review',
@@ -1820,13 +1859,13 @@ const HUB_THEMES: Array<{
       'fiftyone-review',
       'cvat-review',
       'label-studio-review',
-      'local-llm-with-obsidian-2026',
+      'local-llm-with-obsidian',
       'local-llm-with-logseq-and-joplin',
-      'local-llm-personal-knowledge-base-2026',
+      'local-llm-personal-knowledge-base',
       'local-llm-email-and-calendar-automation',
       'replace-grammarly-notion-ai-with-local',
-      'wechat-bot-local-llm-personal-assistant-2026',
-      'wechat-local-llm-integration-2026',
+      'wechat-bot-local-llm-personal-assistant',
+      'wechat-local-llm-integration',
       'khoj-ai-second-brain-review',
       'dayflow-review',
       'ai-notebook-review', 'vow-ask-your-files-review', 'compunity-review',
@@ -1873,6 +1912,7 @@ const HUB_THEMES: Array<{
       'screenpipe-review',
       'remynd-review',
       'timesheetme-review',
+      'dognugget-review',
       'reactive-resume-review',
       'labelme-review',
       'next-ai-draw-io-review',
@@ -1892,6 +1932,16 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'google-ai-edge-eloquent-review',
+      'ostt-review',
+      'huiyi-review',
+      'local-transcriber-review',
+      'kea-voice-review',
+      'fully-local-transcribe-review',
+      'vocaldi-review',
+      'voiceflow-review',
+      'braina-review',
+      'oats-review',
       'vocatim-review',
       'viska-review',
       'thoth-ai-scribe-review',
@@ -1945,6 +1995,7 @@ const HUB_THEMES: Array<{
       'neuralnote-review',
       'waveprompt-review',
       'separatevocals-review',
+      'vocal2midi-review',
       'autosubs-review',
       'openutau-review',
       'vexa-review',
@@ -2007,9 +2058,9 @@ const HUB_THEMES: Array<{
       'writher-review',
       'audiototext-review',
       'local-whisper-stt-comparison',
-      'local-vision-models-llava-ollama-2026',
+      'local-vision-models-llava-ollama',
       'local-tts-voice-cloning-piper-coqui-xtts',
-      'build-local-voice-assistant-2026',
+      'build-local-voice-assistant',
       'local-multimodal-pipeline-voice-vision-text',
       'dograh-review',
       'bark-tts-review',
@@ -2029,6 +2080,7 @@ const HUB_THEMES: Array<{
       'phorminx-review',
       'bloks-review',
       'vibe-transcribe-review',
+      'transcribeit-review',
       'open-wispr-review',
       'localtext2voice-review',
       'dictate-keyboard-review',
@@ -2067,6 +2119,7 @@ const HUB_THEMES: Array<{
       'mercury-cli-review',
       'localbrief-review',
       'vegaflow-review',
+      'voik-review',
       'localdive-review',
       'media-search-review',
       'arden-review',
@@ -2177,6 +2230,7 @@ const HUB_THEMES: Array<{
       'heynixi-review',
       'ghosty-notes-review',
       'prokoll-review',
+      'akatheon-review',
       'weesper-transcribe-review',
       'whispy-review',
       'sablate-review',
@@ -2199,6 +2253,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'fastsurfer-review',
+      'ai-playground-review',
+      'sdnext-review',
+      'ia-locale-facile-studio-review',
       'localpix-review',
       'conjure-review',
       'kokon-review',

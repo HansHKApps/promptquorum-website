@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, codeExecution: false, memory: true, cliTool: true },
   verdict: 'Best for terminal users who want sourced market research and can accept a data service behind it; a local model covers the model step only, and filings and news need a Tauric API key. Not investment advice; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/TauricResearch/TradingAgents/releases',
+  lastUpstreamUpdate: '2026-12-29', // newer than release v1.0.4 (2026-12-23)
+  lastUpstreamUpdateSource: 'https://github.com/TauricResearch/TradingAgents/commits/main',
 }

@@ -14,11 +14,11 @@ import { copy as ko } from './best-offline-dictation-apps-for-windows/ko'
 // Picks verified 2026-12-26 on each maker's own page (site, README or download page); Windows built-in tools are cited from Microsoft Support in the FAQ only.
 // HeyNixi pick added 2026-12-30 (heynixi.app, release notes v0.6.4, privacy page and EULA read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Dictation Apps for Windows: 9 Picks for Typing by Voice on a PC',
-  seoTitle: 'Best Offline Dictation Apps for a Windows PC: 9 Picks',
-  metaDescription: 'Nine dictation apps that type your voice into any Windows app: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse and more. Install route, price, licence.',
-  twitterDescription: 'Which dictation app should you install on a Windows PC? Nine picks that type your voice into other apps, by install route, price and licence.',
-  intro: 'Nine apps cover the main ways to type by voice on a Windows PC: {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} and {app:heynixi}. This list is only for dictation on Windows, which means speaking into whatever app has the cursor; for recordings and video files use the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), and for other devices the [all-device dictation list](/power-local-llm/best-offline-dictation-apps). The table at the end lists all {N} reviewed dictation apps whose record names Windows.',
+  title: 'Best Offline Dictation Apps for Windows: 11 Picks for Typing by Voice on a PC',
+  seoTitle: 'Best Offline Dictation Apps for a Windows PC: 11 Picks',
+  metaDescription: 'Eleven dictation apps that type your voice into any Windows app: Handy, Murmure, AudioBud, Talk DAT!, SpeechPulse and more. Install route, price, licence.',
+  twitterDescription: 'Which dictation app should you install on a Windows PC? Eleven picks that type your voice into other apps, by install route, price and licence.',
+  intro: 'Eleven apps cover the main ways to type by voice on a Windows PC: {app:braina}, {app:voiceflow}, {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} and {app:heynixi}. This list is only for dictation on Windows, which means speaking into whatever app has the cursor; for recordings and video files use the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), and for other devices the [all-device dictation list](/power-local-llm/best-offline-dictation-apps). The table at the end lists all {N} reviewed dictation apps whose record names Windows.',
   audience: 'People with a Windows PC who want to type by voice into any app and prefer a speech model that runs on their own computer',
   readTime: '8 min read',
   primaryTerm: 'offline dictation apps for Windows',
@@ -37,7 +37,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine dictation apps for a Windows PC, picked by install route and price model, each checked against the maker’s own Windows page.',
+    one: 'Eleven dictation apps for a Windows PC, picked by install route and price model, each checked against the maker’s own Windows page.',
     plain: 'Dictation means speaking and having the text typed into whatever app has the cursor. “Offline” here means the speech model runs on your own PC after a one-time model download, and some apps can also use online services, so check the Runs column.',
     items: [
       'Free for most PCs: {app:handy}. No graphics card: {app:murmure}. Windows only: {app:audiobud} and {app:writher}.',
@@ -46,6 +46,8 @@ export const en: ListCopy = {
       'Free and open source with a vocabulary list: {app:amical}.',
       'Free dictation with voice commands on Windows: {app:heynixi}.',
       'Recordings and video files have their own list: see the [speech-to-text list for Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Paid dictation with voice commands on Windows: {app:braina}.',
+      'Free dictation that records where each text went: {app:voiceflow} (Windows and Linux).',
     ],
   },
   which: {
@@ -60,6 +62,8 @@ export const en: ListCopy = {
       '**A free app with your own list of names and jargon:** {app:amical} or {app:audiobud}.',
       '**Dictation plus notes and reminders through a local model server:** {app:writher}.',
       '**Free dictation plus voice commands on Windows, in beta:** {app:heynixi}.',
+      '**Windows, dictation and voice control together, paid:** {app:braina}.',
+      '**Long dictations on Windows or Hyprland, free:** {app:voiceflow}.',
       '**Another device or job:** dictation has its own lists for [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) and [Android](/power-local-llm/best-offline-dictation-apps-for-android), and recordings are on the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -127,9 +131,23 @@ export const en: ListCopy = {
       why: '**HeyNixi is a free beta voice assistant for Windows and Mac: you press Right Alt and speak to dictate, and it can also open apps, set timers and find files.** According to [the maker’s site](https://heynixi.app), speech recognition and the built-in AI run on your computer, dictation is free with no word limit, and core features work offline after setup. The [release notes](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) say the Windows agent can use a model on the PC, your own AI server, ChatGPT or Claude.',
       skip: 'Skip it if you want open source or a signed installer: it is closed source with a [licence agreement](https://heynixi.app/eula), and the maker confirms the beta installer is not code-signed, so Windows may show a SmartScreen warning. The [privacy page](https://heynixi.app/privacy) says a daily check-in always runs and sends the version and system, with no ID.',
     },
+    {
+      slug: 'braina',
+      role: 'Dictation and Voice Commands in One Windows Program',
+      bestFor: 'Dictation plus voice commands',
+      why: '**Braina is a closed-source program that, according to [its site](https://www.brainasoft.com/braina/), types your speech into other programs in about 90 languages and also runs voice commands and keyboard macros.** The maker advertises dictation both online and offline.',
+      skip: 'Skip it if you want free dictation, because dictation is in the paid, time-limited plans. Check which speech engine is selected before you dictate private text, since the terms name third-party voice recognition systems. PromptQuorum could not confirm which features the Mac version includes.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Free Dictation That Shows Where Your Text Went',
+      bestFor: 'Free, long dictations',
+      why: '**VoiceFlow is a free, MIT-licensed dictation app for Windows and Linux that, according to its [README](https://github.com/infiniV/VoiceFlow), runs speech recognition on your computer.** You hold Ctrl and the Windows or Super key, speak and let go; each dictation is saved while you talk and says whether it stayed on the computer.',
+      skip: 'Skip it if you want a finished Mac app, which the maker calls experimental, or a signed installer. Several Linux desktops are covered only by automatic tests. Rewriting is off at first, and a cloud service you connect for it receives your text.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. The facts line and the table come from the directory records, not from PromptQuorum tests.',
   },
   how: {
@@ -138,7 +156,7 @@ export const en: ListCopy = {
       '**Start with how you want to install it.** The picks use a plain download ({app:handy}, {app:amical}), a winget command ({app:murmure}), a Microsoft Store listing ({app:talk-dat}), a signed installer or MSI ({app:audiobud}, {app:weesper-neon-flow}) or a zip ({app:writher}).',
       '**Check your Windows version on the maker’s page.** [Murmure’s README](https://github.com/Kieirra/murmure) names Windows 10 or later, [SpeechPulse](https://speechpulse.com/download/) lists Windows 10 64-bit version 1809 or later or Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) lists Windows 10 build 19041 or later or Windows 11, and [Talk DAT!](https://www.talkdat.app/download.html) lists Windows 10 and 11.',
       '**Decide how you want to pay.** The Price column shows free, freemium or paid; SpeechPulse is described as a one-time purchase on its buy page, while Weesper Neon Flow and Talk DAT! also offer monthly or lifetime plans according to their sites.',
-      '**Check where the work happens.** The Runs column shows Local or Hybrid, and a Hybrid app can also use online services; all nine picks are listed as Local, and some still offer optional online parts.',
+      '**Check where the work happens.** The Runs column shows Local or Hybrid, and a Hybrid app can also use online services; ten of the eleven picks are listed as Local and Braina as Hybrid, and some still offer optional online parts.',
       '**Plan for the first model download.** Most local apps fetch a speech model before the first dictation, so do that while you are online and test one dictation with the network off.',
       '**Try the shortcut in the apps you really use.** Hold-to-talk and toggle shortcuts differ between apps, and apps that run as administrator can block pasted text, so test your own editor, browser and chat app first.',
     ],

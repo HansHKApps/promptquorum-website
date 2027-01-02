@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 8 个选择',
-  seoTitle: '本地 AI 视频生成应用推荐：8 款 PC 与 Mac 之选',
-  metaDescription: '8 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。',
-  twitterDescription: '想在自己的电脑上生成视频片段，该选哪款应用？8 个适用于 Windows、Mac 和 Linux 的选择，附平台、许可证和各开发者给出的硬件要求。',
-  intro: '8 款应用涵盖了在自己的电脑上用文字或图片生成视频片段的主要方式：{app:amuse}、{app:ltx-desktop}、{app:phosphene}、{app:phasyn-studio}、{app:mold}、{app:guaardvark}、{app:mix-studio} 和 {app:iv-studio}。本列表按操作系统和显卡或芯片告诉你该选哪一款，并引用各开发者自己给出的硬件要求，而不是自行设定最低配置。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带视频生成标签的 {N} 款应用。',
+  title: '本地 AI 视频生成应用推荐：Windows、Mac 和 Linux 的 11 个选择',
+  seoTitle: '本地 AI 视频生成应用推荐：11 款 PC 与 Mac 之选',
+  metaDescription: '11 款可在 Windows、Mac 和 Linux 上本地生成 AI 视频的应用：Amuse、LTX Desktop、Phosphene、Mold、Guaardvark 等，按平台和各开发者给出的硬件要求比较。',
+  twitterDescription: '想在自己的电脑上生成视频片段，该选哪款应用？11 个适用于 Windows、Mac 和 Linux 的选择，附平台、许可证和各开发者给出的硬件要求。',
+  intro: '11 款应用涵盖了在自己的电脑上用文字或图片生成视频片段的主要方式：{app:sdnext}、{app:ai-playground}、{app:ia-locale-facile-studio}、{app:amuse}、{app:ltx-desktop}、{app:phosphene}、{app:phasyn-studio}、{app:mold}、{app:guaardvark}、{app:mix-studio} 和 {app:iv-studio}。本列表按操作系统和显卡或芯片告诉你该选哪一款，并引用各开发者自己给出的硬件要求，而不是自行设定最低配置。价格、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了所有带视频生成标签的 {N} 款应用。',
   audience: '想在自己的 Windows PC、Mac 或 Linux 电脑上，用文字或静态图片生成短视频片段，并需要一款适配自己显卡或芯片、且配置难度可接受的应用的人',
   readTime: '阅读约9分钟',
   primaryTerm: '本地 AI 视频生成应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款视频生成应用按操作系统和显卡硬件挑选；价格、平台和许可证来自每款应用的目录记录，硬件数据来自各开发者自己的页面。',
+    one: '11 款视频生成应用按操作系统和显卡硬件挑选；价格、平台和许可证来自每款应用的目录记录，硬件数据来自各开发者自己的页面。',
     plain: '本地视频生成是指电脑上的应用借助你下载一次的视频模型，把文字提示词或静态图片变成短片段。应用和模型是两回事，每个模型都有自己的许可证，可能限制商业使用，甚至限制片段可使用的地区。“本地”是指运算在你自己的显卡或芯片上进行；表格中有些应用会调用在线视频模型，请查看“运行方式”一列。',
     items: [
       'Windows：{app:amuse}。Apple 芯片 Mac：{app:phosphene}。在 Windows、Linux 或 Mac 上用 LTX 模型：{app:ltx-desktop}。',
@@ -31,6 +31,9 @@ export const copy: ListCopy = {
       '在 ComfyUI 之上使用简单控件：{app:mix-studio}。带有固定角色的电影工作室：{app:iv-studio}。',
       '视频需要大量显存和磁盘空间，所以本列表引用各开发者自己的要求，不另设最低配置。',
       'PromptQuorum 没有运行或测试这些应用，因此本列表不涉及视频质量或速度。',
+      'Windows 上无需连接节点：{app:ia-locale-facile-studio}。',
+      '一个浏览器界面在多种显卡上处理图像与视频：{app:sdnext}。',
+      'Intel Core Ultra 或 Arc 电脑：{app:ai-playground}。',
     ],
   },
   which: {
@@ -45,7 +48,10 @@ export const copy: ListCopy = {
       '**能制作完整视频的 AI 编程助手：**{app:openmontage}；其 README 列出了在线服务商密钥，并为拥有 GPU 的用户提供可选的本地视频设置。**云端模型优先、本地引擎可选：**{app:open-generative-ai}，其 README 描述了可驱动 Wan2GP 安装来生成本地视频的桌面应用。',
       '**AnimateDiff：**{app:animatediff} 仍是旧教程里常见的名字，但其目录记录显示已超过三个月没有更新，因此表格带有警告；[AnimateDiff 指南](/power-local-llm/animatediff-video-generation-guide)介绍了它的作用。',
       '**要找模型而不是应用（Wan、LTX、HunyuanVideo）：**请看[Invideo 与本地 AI 视频对比](/power-local-llm/local-ai-video-generation-vs-cloud)，它把本地视频模型与云服务做了比较。',
+      '**配备 NVIDIA 或 Intel Arc 显卡、不想连节点的 Windows 电脑：** {app:ia-locale-facile-studio}。',
       '**只看某一种设备：**[Windows](/power-local-llm/best-local-video-generation-apps-for-windows) 有一份单独的列表，有各自的推荐。',
+      '**使用 NVIDIA、AMD、Intel 或 Apple 图形硬件，想在一个浏览器界面里做图像和视频：**{app:sdnext}。',
+      '**Intel Core Ultra 或 Arc 电脑，想在一个应用里做图像、视频和聊天：**{app:ai-playground}。',
     ],
   },
   picks: [
@@ -105,15 +111,36 @@ export const copy: ListCopy = {
       why: '**IV Studio 是一款免费的桌面电影工作室，据其 README，它能让角色、面孔和声音在各个镜头之间保持一致，并提供图片、音乐和编辑器。**它通过你自己的 ComfyUI 在 Windows 10/11 和 Linux 上运行，选择器里有七个视频模型，其中一部分在你的电脑上运行，另一部分通过你自己的在线账号；如果没有强劲的显卡，也可在你自己的 RunPod 或 Modal 账号的 GPU 上渲染。',
       skip: '如果你希望一切都在自己的电脑上完成，或使用 Mac，请跳过：README 说明 Mac 在云端渲染。它建议使用 24 GB 显存的 NVIDIA 显卡（16 GB 也可运行）、ComfyUI 0.33 或更高版本以及 64 GB 系统内存，并说明通过 IV Studio 使用 MiniMax H3 意味着同意包含 MiniMax 使用限制的条款。',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: '无需节点的 Windows 图像与视频工作室',
+      bestFor: '无需连接节点，Windows',
+      why: '**据其 [README](https://github.com/gm59110-blip/ia-locale-facile-studio)，IA Locale Facile Studio 是一款 Windows 应用，把 ComfyUI 引擎和模型安装到自己的文件夹中，无需连接节点。** 支持图像、Wan 2.2 短视频、音频和聊天，提供免费版和一次性购买的 Premium 许可。',
+      skip: '如果你使用 AMD 显卡、Mac 或 Linux，或要求开源，请跳过。开发者称最低需要 6 GB 显存、16 GB 内存和 40 GB 磁盘空间。应用非常新，由一人开发，免费版会连接许可服务器。',
+    },
+    {
+      slug: 'sdnext',
+      role: '支持多类 GPU 的图像与视频浏览器界面',
+      bestFor: '在 NVIDIA、AMD、Intel 或 Apple 上使用同一网页界面',
+      why: '**SD.Next 是一款免费开源的网页界面，用扩散模型在你自己的硬件上生成和编辑图像与视频。**据其[代码仓库](https://github.com/vladmandic/sdnext)介绍，它支持 NVIDIA、AMD、Intel 和 Apple 硬件，2026 年 12 月加入了 Vulkan 后端，并提供局部重绘、ControlNet 和 LoRA。Windows 上由启动器完成安装；许可证文件为 Apache-2.0。',
+      skip: '如果你想要非常简单的应用，可以跳过：它是功能完整的网页界面，在 Linux 和 macOS 上需要克隆仓库并运行脚本。文档未给出最低显存，Windows 启动器在下载模型之前需要 6 GB 或以上的可用磁盘空间，每个模型另有自己的许可证。',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intel 推出的本地图像、视频与聊天安装程序',
+      bestFor: '搭载 Intel Core Ultra 或 Arc 的电脑',
+      why: '**AI Playground 是 Intel 推出的 MIT 许可免费桌面应用，可在自己的电脑上生成图像和视频并运行聊天。**据其 [README](https://github.com/intel/AI-Playground) 介绍，它通过 Windows 安装程序安装，另有实验性的 Linux 软件包，提供 SDXL、Flux.1、Z-Image 等图像模型和 LTX、Wan 等视频模型。',
+      skip: '如果没有受支持的 Intel 硬件，可以跳过：README 为 Essentials 模式列出配 12 GB 内存的 Core Series 3 芯片，为 Studio 模式列出 Core Ultra 处理器或至少 8 GB 显存的 Arc 显卡。它是测试版软件，建议预留 82 GB 或以上磁盘空间，可用自己的密钥添加可选的云端模型，每个模型另有自己的许可证。',
+    },
   ],
   table: {
-    title: '8 款推荐对比',
+    title: '11 款推荐对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '如何选择',
     items: [
-      '**先看你的电脑。**Amuse 只支持 Windows，Phosphene 只支持 Apple 芯片 Mac，Phasyn Studio 只支持 Linux；其他推荐列出了多个系统，但某个系统上的版本可能功能更少，例如 Mold 已发布的 Windows 版本（仅 CPU 和远程主机），或 Mac 上的 IV Studio（在云端渲染）。',
+      '**先看你的电脑。**Amuse 和 IA Locale Facile Studio 只支持 Windows，Phosphene 只支持 Apple 芯片 Mac，Phasyn Studio 只支持 Linux；其他推荐列出了多个系统，但某个系统上的版本可能功能更少，例如 Mold 已发布的 Windows 版本（仅 CPU 和远程主机），或 Mac 上的 IV Studio（在云端渲染）。',
       '**把各开发者给出的硬件数据与你的显卡或芯片对照。**这些数据差别很大：Amuse 官网建议视频使用 16 GB 或更多显存，Guaardvark 的 README 把默认的 Wan 2.2 模型列为 6 GB 起，LTX Desktop 的 README 在 Windows 和 Linux 上列出 24 GB 或更多显存。PromptQuorum 没有自己的最低要求。',
       '**预留磁盘空间。**视频模型下载量很大：LTX Desktop 的 README 要求 100 GB 或更多可用磁盘空间，Phasyn Studio 的 README 要求约 200 GB 的视频权重。',
       '**确定你能接受多大的配置工作量。**Amuse、LTX Desktop 和 Phosphene 从安装包开始，Phasyn Studio 和 Guaardvark 从脚本开始，Mix Studio 和 IV Studio 都通过 ComfyUI 工作，Mold 在应用之外还提供命令行。',
@@ -172,6 +199,8 @@ export const copy: ListCopy = {
       '[IV Studio README](https://github.com/hollisorg/iv-studio)：平台、硬件、云端渲染和 MiniMax 条款。',
       '[NodeTool](https://github.com/nodetool-ai/nodetool)、[ArcReel](https://github.com/ArcReel/ArcReel)、[LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama)、[CozyClay](https://github.com/HaD0Yun/CozyClay)、[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) 和 [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) 的 README：在线服务商、服务商密钥和可选的本地引擎。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页所读取的记录。',
+      '[SD.Next README](https://github.com/vladmandic/sdnext)：README 与项目网站：平台、硬件、安装方式和许可证。',
+      '[AI Playground README](https://github.com/intel/AI-Playground)：README 与项目网站：平台、硬件、安装方式和许可证。',
     ],
   },
   related: {

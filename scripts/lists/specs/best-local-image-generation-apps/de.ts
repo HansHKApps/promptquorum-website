@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Bildgenerator-Apps: 8 Empfehlungen für Windows, Mac und Linux',
-  seoTitle: 'Beste lokale KI-Bildgeneratoren: 8 Apps für PC und Mac',
-  metaDescription: 'Acht Apps, mit denen Sie KI-Bilder lokal auf Windows, Mac und Linux erzeugen: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear. Plattform, Lizenz.',
-  twitterDescription: 'Welche App eignet sich, um Bilder auf dem eigenen Computer zu erzeugen? Acht Empfehlungen für Windows, Mac und Linux, mit Plattformen, Lizenz und letztem Update aus den App-Einträgen.',
-  intro: 'Acht Apps decken die wichtigsten Wege ab, auf dem eigenen Computer Bilder mit KI zu erzeugen: {app:amuse}, {app:easy-diffusion}, {app:stability-matrix}, {app:comfyui}, {app:invoke-ai}, {app:krita-ai-diffusion}, {app:diffusionbear} und {app:radiant-canvas}. Diese Liste sagt Ihnen, welche Sie wählen sollten, je nach Betriebssystem, Grafikkarte oder Chip und dem Einrichtungsaufwand, den Sie in Kauf nehmen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Bildgenerierung“ auf.',
+  title: 'Beste lokale KI-Bildgenerator-Apps: 11 Empfehlungen für Windows, Mac und Linux',
+  seoTitle: 'Beste lokale KI-Bildgeneratoren: 11 Apps für PC und Mac',
+  metaDescription: 'Elf Apps, mit denen Sie KI-Bilder lokal auf Windows, Mac und Linux erzeugen: Amuse, Easy Diffusion, ComfyUI, Invoke, DiffusionBear. Plattform, Lizenz.',
+  twitterDescription: 'Welche App eignet sich, um Bilder auf dem eigenen Computer zu erzeugen? Elf Empfehlungen für Windows, Mac und Linux, mit Plattformen, Lizenz und letztem Update aus den App-Einträgen.',
+  intro: 'Elf Apps decken die wichtigsten Wege ab, auf dem eigenen Computer Bilder mit KI zu erzeugen: {app:sdnext}, {app:ai-playground}, {app:ia-locale-facile-studio}, {app:amuse}, {app:easy-diffusion}, {app:stability-matrix}, {app:comfyui}, {app:invoke-ai}, {app:krita-ai-diffusion}, {app:diffusionbear} und {app:radiant-canvas}. Diese Liste sagt Ihnen, welche Sie wählen sollten, je nach Betriebssystem, Grafikkarte oder Chip und dem Einrichtungsaufwand, den Sie in Kauf nehmen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Bildgenerierung“ auf.',
   audience: 'Menschen, die auf ihrem eigenen Windows-PC, Mac oder Linux-Rechner Bilder mit KI erzeugen möchten und eine App suchen, die zu ihrer Hardware und zum gewünschten Einrichtungsaufwand passt',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'beste lokale KI-Bildgenerator-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht Apps zur Bildgenerierung, ausgewählt nach Betriebssystem und Einrichtungsaufwand; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Elf Apps zur Bildgenerierung, ausgewählt nach Betriebssystem und Einrichtungsaufwand; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Lokale Bildgenerierung heißt: Eine App auf Ihrem Computer macht aus einem Text-Prompt ein Bild, mithilfe eines Bildmodells, das Sie einmal herunterladen. App und Modell sind zwei verschiedene Dinge, und jedes Modell hat seine eigene Lizenz, die die kommerzielle Nutzung einschränken kann. „Lokal“ bedeutet, dass die Arbeit auf Ihrer eigenen Grafikkarte oder Ihrem eigenen Chip läuft; einige Apps bieten zusätzlich optionale Online-Funktionen, prüfen Sie also die Spalte „Ausführung“.',
     items: [
       'Windows: {app:amuse} für NVIDIA-, AMD- und Intel-Karten. Jedes System mit Start per Klick: {app:easy-diffusion}.',
@@ -31,6 +31,9 @@ export const copy: ListCopy = {
       'Mehr Kontrolle: {app:comfyui} für Node-Graphen, {app:invoke-ai} für eine Arbeitsfläche und {app:krita-ai-diffusion} in Krita; {app:stability-matrix} installiert mehrere Oberflächen und wechselt zwischen ihnen.',
       'App und Modell sind getrennt: Jedes Bildmodell hat eine eigene Lizenz, lesen Sie sie, bevor Sie Bilder weitergeben oder verkaufen.',
       'PromptQuorum hat diese Apps weder ausgeführt noch verglichen; die Liste sagt daher nichts über Bildqualität oder Geschwindigkeit.',
+      'Windows ohne Knoten verdrahten: {app:ia-locale-facile-studio}.',
+      'Eine Browser-Oberfläche für Bilder und Videos auf vielen Grafikkarten: {app:sdnext}.',
+      'PC mit Intel Core Ultra oder Arc: {app:ai-playground}.',
     ],
   },
   which: {
@@ -44,7 +47,10 @@ export const copy: ListCopy = {
       '**iPhone, iPad oder Android:** Die Tabelle führt {app:conjure}, {app:genva}, {app:localpix} und {app:sdai} auf.',
       '**AUTOMATIC1111, Fooocus oder DiffusionBee:** {app:automatic1111-webui}, {app:fooocus} und {app:diffusionbee} sind weiterhin bekannte Namen, doch laut Verzeichnis gab es seit mehr als drei Monaten kein Update, deshalb trägt die Tabelle eine Warnung. {app:stability-matrix} nennt AUTOMATIC1111 und Fooocus unter den Oberflächen, die es installiert.',
       '**Ein Modell statt einer App (FLUX, Stable Diffusion 3.5, Qwen-Image):** siehe [Lokale KI-Bilder vs. Cloud](/power-local-llm/local-ai-image-generation-vs-cloud), das Modellfamilien nach Lizenz und Grafikspeicher vergleicht.',
+      '**Windows-PC mit NVIDIA- oder Intel-Arc-Karte, ohne Knoten zu verdrahten:** {app:ia-locale-facile-studio}.',
       '**Nur ein bestimmtes Gerät:** Für den [Mac](/power-local-llm/best-local-image-generation-apps-for-mac) gibt es eine eigene Liste mit eigenen Empfehlungen.',
+      '**Grafik von NVIDIA, AMD, Intel oder Apple und eine Browser-Oberfläche für Bilder und Videos:** {app:sdnext}.',
+      '**PC mit Intel Core Ultra oder Arc, Bilder, Videos und Chat in einer App:** {app:ai-playground}.',
     ],
   },
   picks: [
@@ -104,20 +110,41 @@ export const copy: ListCopy = {
       why: '**Radiant Canvas ist eine App aus dem Mac App Store, die auf einem Mac mit Apple Silicon Bilder erzeugt und bearbeitet, mit kostenloser Stufe und optionaler PRO-Stufe.** Die Seite nennt Bildmodelle wie FLUX.2 Klein, Qwen Image Edit und Z-Image, Modellvergleich, Hochskalieren und ein knotenbasiertes Studio und sagt, dass Erzeugen und Bearbeiten auf dem Mac laufen, sobald die Modelle geladen sind. PRO gibt es als Monats-, Jahres- oder Einmalkauf.',
       skip: 'Verzichten Sie darauf unter Windows, Linux, auf einem Intel-Mac oder mit einem macOS vor 26.2 oder wenn Sie offenen Quellcode wollen: Die App ist Closed Source. Laut Seite liegen manuelle Einstellungen, negative Prompts und LoRA- oder LoKr-Adapter in der PRO-Stufe, und die Modelllizenzen unterscheiden sich und werden vor jedem Download angezeigt.',
     },
+    {
+      slug: 'ia-locale-facile-studio',
+      role: 'Windows-Studio für Bilder und Video ohne Knoten',
+      bestFor: 'Ohne Knotengraph, Windows',
+      why: '**IA Locale Facile Studio ist eine Windows-App, die laut [README](https://github.com/gm59110-blip/ia-locale-facile-studio) die ComfyUI-Engine und Modelle in ihren eigenen Ordner installiert und kein Verdrahten von Knoten verlangt.** Sie deckt Bilder, kurze Wan-2.2-Videoclips, Audio und Chat ab, mit kostenloser Ausgabe und einmaliger Premium-Lizenz.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine AMD-Grafikkarte, einen Mac oder Linux haben oder Open Source verlangen. Der Hersteller nennt mindestens 6 GB Grafikspeicher, 16 GB RAM und 40 GB Festplatte. Die App ist sehr neu, stammt von einer einzelnen Person, und die kostenlose Ausgabe kontaktiert einen Lizenzserver.',
+    },
+    {
+      slug: 'sdnext',
+      role: 'Browser-Oberfläche für Bilder und Videos auf vielen GPU-Typen',
+      bestFor: 'Eine Weboberfläche auf NVIDIA, AMD, Intel oder Apple',
+      why: '**SD.Next ist eine kostenlose Open-Source-Weboberfläche, die mit Diffusionsmodellen Bilder und Videos auf Ihrer eigenen Hardware erzeugt und bearbeitet.** Laut [Repository](https://github.com/vladmandic/sdnext) unterstützt sie Hardware von NVIDIA, AMD, Intel und Apple, hat im Dezember 2026 ein Vulkan-Backend ergänzt und bietet Inpainting, ControlNet und LoRA. Unter Windows installiert sie ein Launcher; die Lizenzdatei nennt Apache-2.0.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine sehr einfache App suchen: Es ist eine vollständige Weboberfläche, und unter Linux und macOS klonen Sie das Repository und starten ein Skript. Die Dokumentation nennt keinen Mindestwert für den Grafikspeicher, der Windows-Launcher braucht vor dem ersten Modell 6 GB oder mehr freien Speicherplatz, und jedes Modell hat eine eigene Lizenz.',
+    },
+    {
+      slug: 'ai-playground',
+      role: 'Intels Installer für lokale Bilder, Videos und Chat',
+      bestFor: 'PCs mit Intel Core Ultra oder Arc',
+      why: '**AI Playground ist Intels kostenlose Desktop-App unter MIT-Lizenz, die Bilder und Videos erzeugt und Chat auf Ihrem eigenen PC ausführt.** Laut [README](https://github.com/intel/AI-Playground) wird sie mit einem Windows-Installer eingerichtet, dazu gibt es ein experimentelles Linux-Paket; zur Wahl stehen Bildmodelle wie SDXL, Flux.1 und Z-Image und Videomodelle wie LTX und Wan.',
+      skip: 'Verzichten Sie darauf ohne unterstützte Intel-Hardware: Das README nennt für den Essentials-Modus einen Core-Series-3-Chip mit 12 GB Arbeitsspeicher und für den Studio-Modus einen Core-Ultra-Prozessor oder eine Arc-Karte mit mindestens 8 GB Grafikspeicher. Die Software ist eine Beta, empfiehlt 82 GB oder mehr Speicherplatz, bietet optionale Cloud-Modelle mit eigenen Schlüsseln, und jedes Modell hat eine eigene Lizenz.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'So wählen Sie',
     items: [
-      '**Beginnen Sie mit Ihrem Computer.** Amuse läuft nur unter Windows, DiffusionBear und Radiant Canvas nur auf Macs mit Apple Silicon, und die übrigen Empfehlungen nennen Windows, Mac und Linux; prüfen Sie die Spalte „Plattformen“.',
+      '**Beginnen Sie mit Ihrem Computer.** Amuse und IA Locale Facile Studio laufen nur unter Windows, DiffusionBear und Radiant Canvas nur auf Macs mit Apple Silicon, AI Playground unter Windows und Linux, und die übrigen Empfehlungen nennen Windows, Mac und Linux; prüfen Sie die Spalte „Plattformen“.',
       '**Passen Sie das Modell an Ihren Grafikspeicher an.** Das Modell, nicht die App, bestimmt, wie viel Grafikspeicher oder Unified Memory Sie brauchen: Das README von Invoke nennt ein Minimum je Modellfamilie, und die Website von Amuse gibt unterschiedliche Werte für kleinere Bildmodelle und für Video an.',
       '**Entscheiden Sie, wie viel Einrichtung Sie in Kauf nehmen.** Amuse, Easy Diffusion und die beiden Mac-Apps starten mit einem Installer oder dem App Store, Stability Matrix installiert andere Oberflächen für Sie, und ComfyUI und Invoke bringen Node-Workflows und eine Arbeitsfläche mit Ebenen.',
       '**Trennen Sie App-Lizenz und Modell-Lizenz.** Eine App kann unter MIT, Apache-2.0 oder GPL stehen, während das geladene Modell nicht kommerziell oder umsatzbegrenzt ist; lesen Sie die Lizenz des Modells, bevor Sie Bilder weitergeben oder verkaufen.',
       '**Prüfen Sie, wo die Arbeit stattfindet.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid: Krita AI Diffusion kann den kostenpflichtigen Dienst Interstice.cloud nutzen, laut README von Invoke lassen sich gehostete Anbieter hinzufügen, und das README von ComfyUI erwähnt optionale kostenpflichtige API-Knoten.',
-      '**Prüfen Sie das Update-Datum.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichniskachel und, bei den Empfehlungen, auf dieser Seite; laut ihren Einträgen zeigen alle acht Empfehlungen zum Zeitpunkt der Erstellung ein Update innerhalb von drei Monaten.',
+      '**Prüfen Sie das Update-Datum.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichniskachel und, bei den Empfehlungen, auf dieser Seite; laut ihren Einträgen zeigen alle elf Empfehlungen zum Zeitpunkt der Erstellung ein Update innerhalb von drei Monaten.',
     ],
   },
   all: {
@@ -169,6 +196,8 @@ export const copy: ListCopy = {
       '[Website von DiffusionBear](https://www.diffusionbear.com): Apple-Silicon-Voraussetzung, Lizenz und Modellgewichte.',
       '[Seite von Radiant Canvas](https://radiantbeargames.com/radiant-canvas): Voraussetzungen, Stufen und Modelllizenzen.',
       '[PromptQuorum-Verzeichnis lokaler KI-Apps](/directory): die Einträge, die diese Seite liest.',
+      '[SD.Next README](https://github.com/vladmandic/sdnext): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.',
+      '[AI Playground README](https://github.com/intel/AI-Playground): README und Projektseite: Plattformen, Hardware, Installationsweg und Lizenz.',
     ],
   },
   related: {

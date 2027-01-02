@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       'AppleシリコンでもIntelでも使える無料のデスクトップ型：digiKam。Appleシリコン向けの無料アプリ：顔のグループ化ならPictoPy、説明文検索ならRollfilm。',
       'Appleの写真ライブラリをつなぐ・移す：Mylio Photosはリンクで連携し、Ente Photosは写真アプリからの書き出しとアップロードを案内しています。',
-      '買い切りで説明文検索：Excire Foto。写真、PDF、ウェブページを1つにまとめるMac専用ライブラリ：Refto。',
+      '買い切りで説明文検索：Excire Foto。写真、PDF、ウェブページを1つにまとめるMacライブラリ：Refto。',
       'Macから配信するブラウザ型ライブラリ：PhotoPrism（Dockerで動作）。',
       'レタッチやRAW現像は別の用途です。[写真編集・アップスケーリングのリスト](/power-local-llm/best-local-photo-editing-upscaling-apps)をご覧ください。',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       'AppleシリコンとIntel向けのMacインストーラーがある無料のデスクトップ型：{app:digikam}。Appleの写真ライブラリとの連携：{app:mylio-photos}。',
       '買い切りで説明文検索：{app:excire-foto}。Macアプリ付きのバックアップサービス：{app:ente-photos}。',
       'Appleシリコン向けビルドがある無料アプリ：顔のグループ化なら{app:pictopy}、説明文検索なら{app:rollfilm}。',
-      '写真と文書をまとめるMac専用ライブラリ：{app:refto}。Macから配信するブラウザ型ライブラリ：{app:photoprism}。',
+      '写真と文書をまとめるMacライブラリ：{app:refto}。Macから配信するブラウザ型ライブラリ：{app:photoprism}。',
       '顔のグループ化は、特定できる人物に関するデータを扱います。オンにする前に「よくある間違い」をお読みください。',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: '写真、PDF、ウェブページをまとめるMac専用ライブラリ',
+      role: '写真、PDF、ウェブページをまとめるMacライブラリ',
       bestFor: '写真と文書を1つにまとめるMacのライブラリ',
-      why: '**Reftoは、画像、動画、音声、PDF、ウェブページを1か所にまとめ、そこに写っているものや書かれていることから探せるMac専用ライブラリです。**[提供元のページ](https://refto.one)には、Appleシリコン搭載のmacOS 15以降が必要で、AIは標準でMac上で動き、ライブラリもMacに残るとあります。[プライバシーポリシー](https://refto.one/privacy)には、オンにするまで無効な任意のCloud AI（ベータ）があり、オンにすると選んだアイテムの縮小コピーがクラウドサービスに送られると書かれています。[料金ページ](https://refto.one/pricing)には、Macごとの無料体験のあと、アップデート込みの買い切りになると書かれています。',
-      skip: '顔や人物での検索が必要な方、Intel搭載Macの方には向きません。提供元のページには顔認識への言及がなく、対象もAppleシリコンのみです。体験版のダウンロードには無料のReftoアカウントが必要です。',
+      why: '**Reftoは、画像、動画、音声、PDF、ウェブページを1か所にまとめ、そこに写っているものや書かれていることから探せるライブラリで、Mac版に加えてWindows版（ベータ）があります。**[提供元のページ](https://refto.one)には、Appleシリコン搭載のmacOS 15以降が必要で、AIは標準でMac上で動き、ライブラリもMacに残るとあります。[プライバシーポリシー](https://refto.one/privacy)には、オンにするまで無効な任意のCloud AI（ベータ）があり、オンにすると選んだアイテムの縮小コピーがクラウドサービスに送られると書かれています。[料金ページ](https://refto.one/pricing)には、Macごとの無料体験のあと、アップデート込みの買い切りになると書かれています。',
+      skip: '顔や人物での検索が必要な方、Intel搭載Macの方には向きません。提供元のページには顔認識への言及がなく、MacはAppleシリコンのみが対象です。体験版のダウンロードには無料のReftoアカウントが必要です。',
     },
     {
       slug: 'photoprism',

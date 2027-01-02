@@ -251,6 +251,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Apple Silicon for Local LLMs](/local-llms/apple-silicon-m5-local-llm) — Mac Studio and MacBook options with up to 512 GB of unified memory.',
             '[Strix Halo vs DGX Spark](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — compact 128 GB-class workstations.',
             '[Cloud GPU Rental vs Buying](/local-llms/cloud-gpu-rental-comparison) — when renting is cheaper than owning.',
+            "[All ten local AI workstations compared: AMD Strix Halo, NVIDIA DGX Spark and more](/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Price and specs per machine: [NVIDIA DGX Spark](/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -511,6 +513,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Apple Silicon für lokale LLMs](/de/local-llms/apple-silicon-m5-local-llm) — Mac-Studio- und MacBook-Optionen mit bis zu 512 GB Unified Memory.',
             '[Strix Halo vs. DGX Spark](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — kompakte Workstations der 128-GB-Klasse.',
             '[Cloud-GPU-Miete oder Kauf](/de/local-llms/cloud-gpu-rental-comparison) — wann Mieten günstiger ist als Besitzen.',
+            "[Alle zehn Workstations für lokale KI im Vergleich: AMD Strix Halo, NVIDIA DGX Spark und mehr](/de/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Preis und technische Daten je Rechner: [NVIDIA DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/de/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/de/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/de/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/de/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/de/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/de/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/de/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/de/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -771,6 +775,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "[Apple Silicon pour LLM locaux](/fr/local-llms/apple-silicon-m5-local-llm) — options Mac Studio et MacBook jusqu'à 512 GB de mémoire unifiée.",
             "[Strix Halo contre DGX Spark](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — stations compactes de classe 128 GB.",
             "[Location de GPU cloud ou achat](/fr/local-llms/cloud-gpu-rental-comparison) — quand la location revient moins cher que l'achat.",
+            "[Les dix stations d’IA locale comparées : AMD Strix Halo, NVIDIA DGX Spark et d’autres](/fr/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Prix et caractéristiques par machine : [NVIDIA DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/fr/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/fr/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/fr/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/fr/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/fr/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/fr/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/fr/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/fr/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -1031,6 +1037,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[ローカルLLM向けのApple Silicon](/ja/local-llms/apple-silicon-m5-local-llm) — 最大512 GBのユニファイドメモリを備えたMac StudioとMacBookの選択肢。',
             '[Strix Halo vs DGX Spark](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — 128 GBクラスのコンパクトなワークステーション。',
             '[クラウドGPUのレンタルと購入の比較](/ja/local-llms/cloud-gpu-rental-comparison) — レンタルの方が安くなる条件。',
+            "[ローカルAI向けワークステーション10機種比較：AMD Strix Halo、NVIDIA DGX Sparkほか](/ja/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "機種別の価格と仕様： [NVIDIA DGX Spark](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)、[Apple Mac Studio](/ja/local-llms/apple-mac-studio-local-ai-workstation)、[ASUS Ascent GX10](/ja/local-llms/asus-ascent-gx10-local-ai-workstation)、[AMD Ryzen AI Halo](/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation)、[Framework Desktop](/ja/local-llms/framework-desktop-local-ai-workstation)、[GMKtec EVO-X2](/ja/local-llms/gmktec-evo-x2-local-ai-workstation)、[GMKtec EVO-X5 Pro](/ja/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、[Minisforum MS-S1 MAX](/ja/local-llms/minisforum-ms-s1-max-local-ai-workstation)、[Beelink GTR9 Pro](/ja/local-llms/beelink-gtr9-pro-local-ai-workstation)、[HP Z2 Mini G1a](/ja/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -1291,6 +1299,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[本地LLM用Apple Silicon](/zh/local-llms/apple-silicon-m5-local-llm) — 最高512 GB统一内存的Mac Studio和MacBook选择。',
             '[Strix Halo对比DGX Spark](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — 紧凑型128 GB级工作站。',
             '[云GPU租用与购买对比](/zh/local-llms/cloud-gpu-rental-comparison) — 租用什么时候比自购更便宜。',
+            "[十款本地 AI 工作站对比：AMD Strix Halo、NVIDIA DGX Spark 等](/zh/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "各机型价格与规格： [NVIDIA DGX Spark](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)、[Apple Mac Studio](/zh/local-llms/apple-mac-studio-local-ai-workstation)、[ASUS Ascent GX10](/zh/local-llms/asus-ascent-gx10-local-ai-workstation)、[AMD Ryzen AI Halo](/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation)、[Framework Desktop](/zh/local-llms/framework-desktop-local-ai-workstation)、[GMKtec EVO-X2](/zh/local-llms/gmktec-evo-x2-local-ai-workstation)、[GMKtec EVO-X5 Pro](/zh/local-llms/gmktec-evo-x5-pro-local-ai-workstation)、[Minisforum MS-S1 MAX](/zh/local-llms/minisforum-ms-s1-max-local-ai-workstation)、[Beelink GTR9 Pro](/zh/local-llms/beelink-gtr9-pro-local-ai-workstation)、[HP Z2 Mini G1a](/zh/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -1551,6 +1561,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Apple Silicon para LLM locales](/es/local-llms/apple-silicon-m5-local-llm) — opciones de Mac Studio y MacBook con hasta 512 GB de memoria unificada.',
             '[Strix Halo vs DGX Spark](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — estaciones de trabajo compactas de clase 128 GB.',
             '[Alquiler de GPU en la nube vs comprar](/es/local-llms/cloud-gpu-rental-comparison) — cuándo alquilar sale más barato que comprar.',
+            "[Las diez estaciones de IA local comparadas: AMD Strix Halo, NVIDIA DGX Spark y más](/es/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Precio y especificaciones de cada equipo: [NVIDIA DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/es/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/es/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/es/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/es/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/es/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/es/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/es/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/es/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -1811,6 +1823,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Apple Silicon لنماذج LLM المحلية](/ar/local-llms/apple-silicon-m5-local-llm) — خيارات Mac Studio وMacBook بذاكرة موحّدة تصل إلى 512 GB.',
             '[Strix Halo مقابل DGX Spark](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — محطات عمل مدمجة من فئة 128 GB.',
             '[إيجار GPU السحابي مقابل الشراء](/ar/local-llms/cloud-gpu-rental-comparison) — متى يكون الإيجار أرخص من الامتلاك.',
+            "[مقارنة محطات الذكاء الاصطناعي المحلي العشر: AMD Strix Halo وNVIDIA DGX Spark وغيرها](/ar/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "السعر والمواصفات لكل جهاز: [NVIDIA DGX Spark](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation)، [Apple Mac Studio](/ar/local-llms/apple-mac-studio-local-ai-workstation)، [ASUS Ascent GX10](/ar/local-llms/asus-ascent-gx10-local-ai-workstation)، [AMD Ryzen AI Halo](/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation)، [Framework Desktop](/ar/local-llms/framework-desktop-local-ai-workstation)، [GMKtec EVO-X2](/ar/local-llms/gmktec-evo-x2-local-ai-workstation)، [GMKtec EVO-X5 Pro](/ar/local-llms/gmktec-evo-x5-pro-local-ai-workstation)، [Minisforum MS-S1 MAX](/ar/local-llms/minisforum-ms-s1-max-local-ai-workstation)، [Beelink GTR9 Pro](/ar/local-llms/beelink-gtr9-pro-local-ai-workstation)، [HP Z2 Mini G1a](/ar/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -2071,6 +2085,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Apple Silicon para LLMs locais](/pt/local-llms/apple-silicon-m5-local-llm) — opções de Mac Studio e MacBook com até 512 GB de memória unificada.',
             '[Strix Halo vs DGX Spark](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — workstations compactas da classe 128 GB.',
             '[Aluguel de GPU na nuvem vs compra](/pt/local-llms/cloud-gpu-rental-comparison) — quando alugar sai mais barato do que ter.',
+            "[As dez workstations de IA local comparadas: AMD Strix Halo, NVIDIA DGX Spark e outras](/pt/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "Preço e especificações de cada máquina: [NVIDIA DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/pt/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/pt/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/pt/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/pt/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/pt/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/pt/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/pt/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/pt/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {
@@ -2331,6 +2347,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[로컬 LLM용 Apple Silicon](/ko/local-llms/apple-silicon-m5-local-llm) — 최대 512 GB 통합 메모리의 Mac Studio와 MacBook 선택지.',
             '[Strix Halo vs DGX Spark](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark) — 128 GB급 소형 워크스테이션.',
             '[클라우드 GPU 대여 vs 구매](/ko/local-llms/cloud-gpu-rental-comparison) — 대여가 소유보다 저렴해지는 시점.',
+            "[로컬 AI 워크스테이션 10종 비교: AMD Strix Halo, NVIDIA DGX Spark 등](/ko/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark)",
+            "기기별 가격과 사양: [NVIDIA DGX Spark](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation), [Apple Mac Studio](/ko/local-llms/apple-mac-studio-local-ai-workstation), [ASUS Ascent GX10](/ko/local-llms/asus-ascent-gx10-local-ai-workstation), [AMD Ryzen AI Halo](/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation), [Framework Desktop](/ko/local-llms/framework-desktop-local-ai-workstation), [GMKtec EVO-X2](/ko/local-llms/gmktec-evo-x2-local-ai-workstation), [GMKtec EVO-X5 Pro](/ko/local-llms/gmktec-evo-x5-pro-local-ai-workstation), [Minisforum MS-S1 MAX](/ko/local-llms/minisforum-ms-s1-max-local-ai-workstation), [Beelink GTR9 Pro](/ko/local-llms/beelink-gtr9-pro-local-ai-workstation), [HP Z2 Mini G1a](/ko/local-llms/hp-z2-mini-g1a-local-ai-workstation)",
           ],
         },
         'sources': {

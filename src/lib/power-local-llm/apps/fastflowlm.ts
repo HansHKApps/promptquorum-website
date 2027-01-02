@@ -30,7 +30,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/ROCm/FastFlowLM',
   },
   installEffort: 'installer',
-  installEvidence: 'Release v1.0.17 lists flm-setup.msi (Windows) and .deb packages (Linux); install guides checked 2026-12-25 (not downloaded, installed or run)',
+  installEvidence: 'Release v1.0.18 lists flm-setup.msi (Windows) and .deb packages (Linux); install guides checked 2027-01-01 (not downloaded, installed or run)',
   tagline: {
     en: 'MIT-licensed command-line runtime and local server that runs models on AMD Ryzen AI NPUs; NPU models need an XDNA2 chip',
     de: 'Kommandozeilen-Laufzeit und lokaler Server unter MIT-Lizenz für Modelle auf AMD-Ryzen-AI-NPUs; NPU-Modelle brauchen einen XDNA2-Chip',
@@ -43,11 +43,11 @@ export const app: ToolRecord = {
     ko: 'AMD Ryzen AI NPU에서 모델을 실행하는 MIT 라이선스 CLI 런타임 겸 로컬 서버. NPU 모델에는 XDNA2 칩이 필요',
   },
   reviewSlug: 'fastflowlm-review',
-  pqReview: { date: '2026-12-25', version: '1.0.17', versionSourceUrl: 'https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.17' },
+  pqReview: { date: '2027-01-01', version: '1.0.18', versionSourceUrl: 'https://github.com/ROCm/FastFlowLM/releases/tag/v1.0.18' },
   // openaiApi: server documentation; modelLibrary: flm pull and the model list; headless: flm serve from the command line.
   compare: { openaiApi: true, modelLibrary: true, headless: true },
   verdict: 'Best for owners of an XDNA2 Ryzen AI PC who want a command-line runtime that uses the NPU; XDNA1 chips are not supported for NPU models and the server has no login. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/ROCm/FastFlowLM/commits/main',
 }

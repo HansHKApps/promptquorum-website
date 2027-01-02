@@ -42,9 +42,19 @@ Before writing or editing any user-facing text on this website, read and apply t
 
 **Batch runs:** see `docs/PAGE_UPDATER.md` §Batch and Delegated Refresh Runs and §Lessons Learned Log.
 
+**Answer-first gate (owner rule, 2026-12-30, HARD):** a fact check may remove or correct a false claim, but never the page's answer.
+- The first sentence answers the title's question. Caveats and limits go below it.
+- Unsupported claim: first replace it with a sourced one. Hedge or delete only when no source exists, and list each such case in the report.
+- "Best X" is allowed as an editorial pick when the page states the criteria.
+- Never turn an answering title or heading into a question or a negative.
+- After any check, compare lead, title and headings before and after, and report every one that got weaker.
+- This does not relax legal or reputational checks: `BLOCK` still never ships. Full rule: `docs/PAGE_UPDATER.md` Step 5.7.
+
 **Index gate (owner rule, 2026-10-26, HARD — never again):** never leave a normal content page `noindex`, and never ship one that way — no "publish later", no scaffold stage, no waiting on open items. A new article, app review, comparison or roundup is added to its `published.ts` allowlist **in the same run that finishes it** (all 9 locales + risk gate), so the first deploy serves it indexable and in the sitemap. Open items and risk findings go into the report as notes; they are never a reason to hold indexing back. `noindex` is only for utility pages (`/download`, `/waitlist`, `/unsubscribed`, `/not-found`) and genuine stubs with no content. Deploy stays on demand ([Deployments are on demand] below), but the *indexable* state must already be on main.
 
-**Founder re-review (owner rule, 2026-11-07):** when a founder who already carries a "Founder-reviewed" badge (first review approved) sends a SECOND (or later) round of comments or corrections and the owner integrates them one-to-one, do this in the same run, no extra approval needed: (1) bump `founderReviewedDate` to the date of the new round in the tile's `apps/<slug>.ts`; (2) append that date to `founderReviewDates` (ISO, ascending, the first review date first; create the array as `[firstDate, newDate]` on the second round; the last entry must equal `founderReviewedDate`, enforced by `npm run test:app-activity`); the tile, drawer and review-article banner then show "reviewed N times" with the dates in all 9 locales automatically; (3) note the round in the tile's header comment and in the review's `fromTheMaker` note. This does NOT relax the first-badge rule: a badge is only ever set the first time on explicit maker approval of the finished text, and a round that is only partly integrated or disputed does not bump the date.
+**Founder-reviewed (owner rule 2027-01-01, HARD):** a founder who replies about their entry with comments or corrections, which we include, has reviewed it. Set `founderReviewedDate` in the same run. Never ask for a separate approval or ask the founder a second time.
+
+**Founder re-review (owner rule, 2026-11-07):** when a founder who already carries a "Founder-reviewed" badge (first review approved) sends a SECOND (or later) round of comments or corrections and the owner integrates them one-to-one, do this in the same run, no extra approval needed: (1) bump `founderReviewedDate` to the date of the new round in the tile's `apps/<slug>.ts`; (2) append that date to `founderReviewDates` (ISO, ascending, the first review date first; create the array as `[firstDate, newDate]` on the second round; the last entry must equal `founderReviewedDate`, enforced by `npm run test:app-activity`); the tile, drawer and review-article banner then show "reviewed N times" with the dates in all 9 locales automatically; (3) note the round in the tile's header comment and in the review's `fromTheMaker` note. The first badge follows the Founder-reviewed rule above.
 
 **Design gate (owner rule, 2026-11-01, HARD):** every new or updated article in `local-llms` / `power-local-llm` / `prompt-engineering` carries `designSkin: 'hub',` on all 9 locale objects, set in the same run (first commit for new pages). Never ship a page on the old design. Verify with `npm run check:page-updater` and `npm run test:article-skin`. See `docs/GEO_WRITING_GUIDELINES.md` Rule 35c and `docs/PAGE_UPDATER.md` Step 4.9.
 
@@ -55,7 +65,7 @@ Before writing or editing any user-facing text on this website, read and apply t
 Summary of non-negotiable rules:
 - **Answer-first:** Lead every section with the direct answer or key fact. Explanation follows.
 - **Structure:** Use H2/H3 headings, bullet lists, short paragraphs (≤3 sentences each).
-- **Facts only:** Every claim must be verifiable. No vague superlatives ("leading", "best", "powerful", "revolutionary").
+- **Facts only:** Every claim must be verifiable. No empty superlatives ("leading", "powerful", "revolutionary"). "Best X" is allowed as an editorial pick with stated criteria (answer-first gate above).
 - **Entity names:** Use full product/company names on first mention (e.g., "PromptQuorum", "OpenAI GPT-4o", "Ollama"). Be consistent throughout.
 - **Schema markup:** Every page needs relevant JSON-LD (Article, FAQPage, HowTo, BreadcrumbList, etc.).
 - **No marketing fluff:** Every sentence must add information. Delete anything decorative.
@@ -142,29 +152,16 @@ All Prompt Engineering articles automatically generate language-specific Open Gr
 
 Writers do not need to create or manage og:images; they are handled automatically by the system.
 
-## No New Pictures (owner rule 2026-12-25, HARD)
+## Pictures: keep them, make them small (owner rule 2027-01-01, HARD)
 
-**Never create a new picture.** No hero images, posters, diagrams, screenshots-as-art or any other new image file for new or updated pages, apps, comparisons or roundups, in any cluster or language. This covers `/api/hero-image`, the `scripts/gen-*heroes*` scripts and paid image tools. Only an explicit order from the owner, naming the pictures, lifts it for that order.
+Replaces "No New Pictures" (2026-12-25), its key-page exception (2026-12-26) and the top-200 remove/shrink rule.
 
-- **New page:** leave `heroImage` out of every language block. The share preview (`og:image`) then comes from `/api/og/<slug>` automatically; nothing to make or commit.
-- **Existing page:** never regenerate its pictures; they are only removed or shrunk during a refresh (below). If a picture shows something false, remove the `heroImage` field (all affected languages).
-- Never point one language block at another language's picture.
-
-This rule replaces every older instruction to generate or localize images.
-
-**Exception for key pages (owner 2026-12-26):** pictures, diagrams and decision flowcharts ARE allowed on key pages: guides, overview and summary pages and hubs (the best-of and category guides, the platform roundups). Before making any, follow the picture-style check (look at existing images first, 1-2 tests before a batch). The ban above stays in force for app tiles, app reviews, comparison pages and all other standard pages, where the number of pictures is reduced slowly (only as a step of a refresh the owner started, see below).
-
-## Pictures on refresh (owner rule 2026-12-25)
-
-Cuts the site size bit by bit. **Only as a step of a refresh the owner started. Never as its own run, never for other pages.**
-
-1. **Rank the page:** clicks of the last 90 days (gsc tool, `dimensions: ["page"]`), **all 9 language URLs of a page added together**, compared with all other article pages. Never judge by English alone.
-2. **In the top 200:** keep the title pictures and shrink them: `node scripts/shrink-page-pictures.mjs <slug>`.
-3. **Not in the top 200:** remove the title pictures in all 9 languages: delete the `heroImage` fields (and any `schema.image`/`ogImage` naming the same file) and the files. Before deleting a file, grep `src/` for its name; a file still used elsewhere stays.
-4. **Leave alone:** protected or held-out pages (SEO holdout, title test). If GSC gives no data, shrink only, remove nothing.
-5. Report per page: rank, kept+shrunk or removed, size before and after.
-
-Discover traffic does not count in this decision (under 0.2% of clicks, owner 2026-12-25).
+- **Never remove a picture** because of traffic or rank. A picture that shows something false is replaced by a corrected small one; remove it only if it cannot be redrawn.
+- **Shrink only during an update.** Whenever a page is updated or refreshed, shrink its title pictures in all 9 languages: `node scripts/shrink-page-pictures.mjs <slug>`. Never as its own run, never for other pages.
+- **New pages get hero images again, small:** 1200x675 WebP saved with `{ quality: 80, effort: 5 }`, **never `lossless: true`**, about 60 KB at most (typical 35-40 KB). Older `scripts/gen-*heroes*` scripts save lossless: change that line before running one.
+- **No backfill:** do not add or restore pictures on existing pages that have none.
+- Never point one language block at another language's picture. Before a batch of a new picture style, make 1-2 tests first.
+- Report per page: size before and after.
 
 ## Image Attribution (SVG Branding)
 
@@ -312,6 +309,21 @@ Whenever you work on the App Directory — a tile, a FeatureAppPost review, a ca
 
 **Implementation (2026-10-16):** `ToolRecord.lastUpstreamUpdate` (ISO date) + `lastUpstreamUpdateSource` (URL) in `src/lib/power-local-llm/apps/types.ts`; thresholds in `src/components/local-ai-directory/staleness.ts` (`getAppActivity`: >90 days = `quiet` → red warning banner on tile/drawer/table row; >180 days = `dead` → grey tile + dark "likely a dead project" banner). Unset = no warning (unknown, never "no updates"). Set the field on every tile you touch, from a primary source (GitHub: newer of latest release and last push; otherwise official release page/store listing), and run `npm run test:app-activity` (also validates the field). Backfilled 2026-10-16 for 229 of 245 tiles (GitHub API, App Store version history, Google Play, official changelogs). Still unset on purpose: no dated primary-source release found (`backyard-ai`, `blackbox-ai`, `codegpt`, `cognira`, `hyperlink-nexa`, `macwhisper`, `nvidia-g-assist`, `open-felix`, `rapr-ai`, `spiritbox-ultimate`), repo unconfirmed (`hermes-agent`), Cody discontinued 2025-07-23 with no product release date (`sourcegraph-cody`), and model-weight repos where "dead" is misleading (`idefics`, `stable-diffusion`, `xtts-v2`). Left unset on purpose (repo mapping unreliable): `mlx-lm` (lives at ml-explore/mlx-lm, not mlx-examples), `piper-tts` (original archived, development moved to a successor repo).
 
+## App languages and smallest LLM (owner decision 2027-01-01)
+
+Collected only when an app is next updated. **No backfill run, no batch job.**
+
+**Languages.** Whenever you update an app, record its menu languages and, where relevant, its processing languages, from the official site, README, documentation or locale files in the repository. Give the source and date. If no official source states them, leave the field empty. Never guess, and never write that a language is unsupported only because it is not listed. If the source lists only some languages or says 'and more', keep that wording. Report the fields as DONE or NOT STATED.
+
+**Smallest LLM.** Whenever you update an app, record the smallest LLM it works with. Every app review that involves an LLM must say this. Use the maker's stated minimum. If none is stated, record the smallest model the maker names as working and label it that way, never as the minimum. If neither exists, show 'No minimum stated by the maker'. If the app connects to any external model server (such as Ollama), say so, and do not infer that every small model works well. If the app uses no LLM (for example only a speech or image model), mark it 'Not applicable' and, where stated, name the smallest model it does use. Never estimate. Give source and date. Report DONE, NOT STATED or NOT APPLICABLE.
+
+**Fields** (`src/lib/power-local-llm/apps/types.ts`), each block with `sourceUrl` + `readDate`:
+- `menuLanguages`: `codes` (BCP 47) and/or `count` (as the source words it, e.g. `'50+'`); `andMore: true` for a partial list.
+- `processingLanguages[]`: the same, plus `kind: 'speech' | 'translation' | 'voices'`.
+- `smallestLlm`: `basis: 'stated-minimum' | 'smallest-named' | 'not-stated' | 'not-applicable'`, `model`, `paramSize`, `downloadSize` / `memoryNeed` only if stated, `externalServers` (names).
+
+The review page shows the block by itself, with labels in all 9 languages (`app-language-facts.ts`), only for filled fields; do not type these facts into the article text by hand. No language list pages yet.
+
 ## Company HQ flag on directory tiles (owner rule 2026-11-14)
 
 Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySource` (URL) on its `ToolRecord` **only when the HQ country is clear from a primary source** — it renders as a small flag with the tooltip "Company HQ: <country>" (`HqFlag.tsx`). **Always read the app's privacy policy AND its impressum/imprint (also terms, about and contact pages) for a country (owner rule 2026-11-15): if any country is mentioned there — a company address or registered office, the governing law, or the national authorities/dispute bodies the policy refers users to — use that country, and put that page's URL in `hqCountrySource`.** Only when none of these pages names a country (or they name conflicting countries), **ask the owner which country to use** (or "no flag"); never guess from the TLD, a name or an aggregator, and in an unattended run leave it unset and say so in the report. Existing tiles are backfilled later, not now. Flag files live in `public/flags` (`npm run add-flag -- <code>`); `npm run validate-local-ai-apps` enforces it. Full step: `docs/NEW_APP_INTAKE.md` step 1.
@@ -320,7 +332,7 @@ Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySou
 
 **Freshness gate first (owner rule 2026-12-24, HARD):** never add an app with no dated update in the last 3 months. Check before any other work; if it fails, stop and report the date and source. Details: `docs/NEW_APP_INTAKE.md` step 0.
 
-When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review (no new pictures), category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, **every existing "best ... apps" list that fits (step 4c, owner rule 2026-12-29: hand-written pick in all 9 locales, counts moved N to N+1, list pages regenerated)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
+When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review (small hero images, see "Pictures"), category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, **every existing "best ... apps" list that fits (step 4c, owner rule 2026-12-29: hand-written pick in all 9 locales, counts moved N to N+1, list pages regenerated)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
 
 ## Task control protocol (owner rule 2026-12-05, HARD)
 

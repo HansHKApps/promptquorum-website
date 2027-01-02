@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps locais para conversar com documentos no Windows: 8 opções para consultar seus arquivos no PC',
-  seoTitle: 'Conversar com PDF no Windows: 8 apps locais para testar',
-  metaDescription: 'Oito apps de Windows que respondem a perguntas sobre seus PDFs e arquivos no PC: Vow Ask Your Files, AnythingLLM, Erudi e mais. Formatos e memória exigida.',
-  twitterDescription: 'Qual app de Windows escolher para conversar com seus PDFs e arquivos? Oito apps comparados por formatos, memória exigida e preço, com dados das páginas dos desenvolvedores e dos registros dos apps.',
-  intro: 'Oito apps cobrem as principais formas de fazer perguntas sobre seus próprios arquivos em um PC com Windows: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} e {app:hilbertraum}. Esta lista trata de PCs com Windows; para a mesma ideia em outros dispositivos, veja os [apps de IA local com RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag) e as listas de [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) e [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os {N} apps de Windows com a etiqueta de chat com documentos.',
+  title: 'Melhores apps locais para conversar com documentos no Windows: 10 opções para consultar seus arquivos no PC',
+  seoTitle: 'Conversar com PDF no Windows: 10 apps locais para testar',
+  metaDescription: 'Dez apps de Windows que respondem a perguntas sobre seus PDFs e arquivos no PC: Vow Ask Your Files, AnythingLLM, Erudi e mais. Formatos e memória exigida.',
+  twitterDescription: 'Qual app de Windows escolher para conversar com seus PDFs e arquivos? Dez apps comparados por formatos, memória exigida e preço, com dados das páginas dos desenvolvedores e dos registros dos apps.',
+  intro: 'Dez apps cobrem as principais formas de fazer perguntas sobre seus próprios arquivos em um PC com Windows: {app:vow-ask-your-files}, {app:anythingllm}, {app:erudi}, {app:compunity}, {app:surfsense}, {app:better-vault}, {app:qube} e {app:hilbertraum}. Esta lista trata de PCs com Windows; para a mesma ideia em outros dispositivos, veja os [apps de IA local com RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag) e as listas de [Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) e [Android](/power-local-llm/best-local-chat-with-documents-apps-for-android). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela final lista os {N} apps de Windows com a etiqueta de chat com documentos. O nono é o {app:dognugget}, para pequenos escritórios que querem ver a página da resposta. {app:elephas} é mais uma opção: um app pago com citações de página cujo modo padrão usa a nuvem do fabricante.',
   audience: 'Usuários de Windows que querem fazer perguntas sobre seus próprios PDFs e arquivos e preferem um modelo que rode no PC',
   readTime: '8 min de leitura',
   primaryTerm: 'apps para conversar com documentos no Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de Windows escolhidos por tipos de arquivo, memória exigida, preço e onde o trabalho roda, com plataformas, preço e licença lidos do registro de cada app.',
+    one: 'Dez apps de Windows escolhidos por tipos de arquivo, memória exigida, preço e onde o trabalho roda, com plataformas, preço e licença lidos do registro de cada app.',
     plain: 'Conversar com documentos significa adicionar um PDF ou outro arquivo e fazer perguntas que o app responde a partir do texto. “Local” significa que o app faz esse trabalho no seu próprio PC com um modelo baixado, em vez de enviar seus arquivos a um serviço web. Alguns apps também se conectam a provedores de modelos remotos, então confira a coluna Execução.',
     items: [
       'Buscar em uma pasta e ver a frase compatível com arquivo e página, sem baixar um modelo extra: {app:vow-ask-your-files}. Um app gratuito completo com espaços de trabalho: {app:anythingllm}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Escolher o próprio modelo, local ou remoto: {app:surfsense} e {app:better-vault}. Respostas numeradas que você pode conferir: {app:qube}.',
       'PDFs escaneados e fotos com OCR, em um PC com 8 GB de memória: {app:hilbertraum}.',
       'Outro dispositivo: veja a [lista de Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) e a [lista de Android](/power-local-llm/best-local-chat-with-documents-apps-for-android).',
+      'App pago com citações de página; IA na nuvem por padrão, IA local à escolha: {app:elephas}.',
     ],
   },
   which: {
@@ -43,6 +44,7 @@ export const copy: ListCopy = {
       '**Seu próprio modelo, local ou remoto:** {app:surfsense} e {app:better-vault} deixam você escolher; um modelo remoto recebe o texto que você envia.',
       '**PDFs escaneados e fotos:** {app:hilbertraum} e {app:surfsense} indicam OCR, e {app:vow-ask-your-files} o indica na versão paga; teste qualquer outro app com um arquivo escaneado.',
       '**Um PC com pouca memória:** {app:hilbertraum} indica 8 GB como mínimo, enquanto {app:erudi}, {app:compunity} e {app:qube} indicam 16 GB.',
+      '**Um app pago com citações de página, no Mac ou no Windows:** {app:elephas}; mude para Local AI, porque a nuvem do fabricante é o padrão.',
       '**Chat geral no Windows, em que documentos são um recurso entre muitos:** a [lista de apps para Windows](/power-local-llm/best-local-ai-apps-for-windows).',
     ],
   },
@@ -103,18 +105,32 @@ export const copy: ListCopy = {
       why: '**O HilbertRaum é um app portátil gratuito com licença GPL em que você importa PDFs, arquivos do Word e texto e faz perguntas com respostas citadas.** O [README](https://github.com/HilbertraumAI/HilbertRaum) indica um .exe portátil de Windows, OCR para PDFs escaneados e fotos, no mínimo 8 GB de RAM, e diz que o app pode funcionar offline após a configuração e não tem telemetria.',
       skip: 'Pule se você não quer software sem assinatura: o README diz que as versões não são assinadas, então o Windows SmartScreen pode avisar na primeira abertura, e cita o runtime do Microsoft Visual C++ 2015–2022 x64 como requisito. Cada modelo baixado também tem sua própria licença.',
     },
+    {
+      slug: 'dognugget',
+      role: 'App de escritório que abre a página da resposta',
+      bestFor: 'Arquivos de pequenos escritórios',
+      why: '**O DogNugget é um app de código fechado para imóveis, obras e contabilidade que responde a partir dos seus arquivos e abre a página da resposta.** [O site do desenvolvedor](https://dognugget.app/) indica Windows 10 ou 11 e 8 GB de memória, diz que a IA roda no seu computador e cobra US$ 199 uma vez por pacote de escritório, para até 10 computadores.',
+      skip: 'Pule se quiser um app gratuito, de código aberto ou uma versão de teste. A [documentação](https://dognugget.app/docs) diz que o app verifica o código de licença online na primeira abertura e de vez em quando.',
+    },
+      {
+      slug: 'elephas',
+      role: 'App pago com citações de página, nuvem por padrão',
+      bestFor: 'Respostas com citações, pago',
+      why: '**O Elephas é um app pago e de código fechado para Windows 10 22H2 ou 11 de 64 bits (x64), instalado pela Microsoft Store, que segundo [o fabricante](https://elephas.app) cita em cada resposta o trecho com a página, o slide ou a planilha.** A [documentação](https://elephas.app/docs/ai-options/choose-a-local-model) descreve um modo de IA local com modelos Qwen, selecionado nas configurações.',
+      skip: 'A IA na nuvem do fabricante é o padrão: nesse modo, sua pergunta e os trechos relevantes são enviados para lá. Selecione Local AI em Settings > AI antes de adicionar arquivos privados se eles precisam ficar no seu computador. Deixe de lado se você quer um app gratuito ou de código aberto, ou que nunca precise de internet: o login e a verificação do plano exigem conexão.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Escolha pelo tipo de arquivo, pela memória, pelo preço e pelo lugar onde o app roda',
     items: [
-      '**Confira primeiro a sua versão do Windows e o seu processador.** O Vow Ask Your Files indica Windows 10 (1809 ou posterior) e 11 de 64 bits, o Erudi indica Windows 10 ou 11 de 64 bits, e o AnythingLLM indica instaladores para x64 e Arm.',
+      '**Confira primeiro a sua versão do Windows e o seu processador.** O Vow Ask Your Files indica Windows 10 (1809 ou posterior) e 11 de 64 bits, o Erudi indica Windows 10 ou 11 de 64 bits, e o AnythingLLM indica instaladores para x64 e Arm. O Elephas lista Windows 10 22H2 ou 11 de 64 bits (x64).',
       '**Combine o app com os seus tipos de arquivo.** Vow Ask Your Files, SurfSense e better-vault indicam arquivos de Word, Excel e PowerPoint, o Erudi indica arquivos .pdf, .docx, .xlsx, .csv, .txt e .md, e o Qube indica PDFs, EPUBs e texto.',
-      '**Decida como você quer pagar.** A coluna Preço mostra grátis ou freemium; o Vow Ask Your Files apresenta a versão paga como pagamento único, segundo a sua página.',
-      '**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido; AnythingLLM, SurfSense e better-vault também podem usar modelos remotos, então olhe o modelo que você escolhe antes de depender dele.',
+      '**Decida como você quer pagar.** A coluna Preço mostra grátis, freemium ou pago; o Vow Ask Your Files apresenta a versão paga como pagamento único, segundo a sua página.',
+      '**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido; AnythingLLM, SurfSense e better-vault também podem usar modelos remotos, então olhe o modelo que você escolhe antes de depender dele. O Elephas usa por padrão a nuvem do fabricante, então selecione Local AI.',
       '**Planeje o primeiro download de modelo e a sua memória.** O HilbertRaum indica 8 GB como mínimo, o Qube indica 16 GB, e Erudi e Compunity recomendam 16 GB; consulte a página do seu app.',
       '**Leia a data de atualização com cuidado.** Um app sem atualização há mais de três meses leva um aviso no seu cartão e, nas opções recomendadas, nesta página.',
     ],
@@ -137,7 +153,7 @@ export const copy: ListCopy = {
       '**Supor que todo app de Windows roda em Windows em Arm.** O AnythingLLM indica instaladores para Arm, enquanto Vow Ask Your Files, Erudi e Qube indicam 64 bits ou x64; confira o seu processador antes de baixar.',
       '**Esperar que um modelo grande rode com pouca memória.** O HilbertRaum indica 8 GB como mínimo e o Qube 16 GB, e o Erudi indica uma placa de vídeo com 8 GB de VRAM ou 16 GB de RAM; compare o seu PC com a página do app.',
       '**Tratar PDFs escaneados como PDFs de texto.** Uma página escaneada é uma imagem, e só alguns desenvolvedores indicam OCR: HilbertRaum e SurfSense indicam, e o Vow Ask Your Files o indica na versão paga; teste um arquivo escaneado antes de depender de um app para escaneamentos.',
-      '**Supor que “local” vale para todas as configurações.** Confira a coluna Execução e a configuração do modelo: AnythingLLM, SurfSense e better-vault também podem usar modelos remotos, e um modelo remoto recebe o texto que você envia.',
+      '**Supor que “local” vale para todas as configurações.** Confira a coluna Execução e a configuração do modelo: AnythingLLM, SurfSense e better-vault também podem usar modelos remotos, e um modelo remoto recebe o texto que você envia. O Elephas usa por padrão a nuvem do fabricante, então selecione Local AI.',
       '**Confiar em uma resposta sem abrir o arquivo de origem.** Mesmo apps que mostram uma página podem ler mal uma tabela ou uma passagem, então confira números e citações importantes no original e tenha cuidado com documentos que contêm dados pessoais de outras pessoas. Esta página é informação geral, não aconselhamento jurídico.',
       '**Pular os passos do desenvolvedor para apps sem assinatura.** O HilbertRaum diz que suas versões não são assinadas, então o Windows pode avisar na primeira abertura; baixe só da página ou do repositório do desenvolvedor e siga as instruções dele.',
     ],
@@ -146,10 +162,10 @@ export const copy: ListCopy = {
     title: 'Perguntas frequentes',
     faqs: [
       { q: 'Qual é o melhor app de Windows para conversar localmente com seus documentos?', a: 'Depende dos seus tipos de arquivo, da sua memória e de como você quer pagar. O Vow Ask Your Files é a opção só para Windows que busca em uma pasta sem baixar um modelo, o AnythingLLM é o app gratuito completo com espaços de trabalho, o Erudi lê pastas inteiras, e o SurfSense e o better-vault deixam você escolher o seu modelo. As opções acima dão o motivo de cada uma.' },
-      { q: 'Esses apps funcionam sem internet?', a: 'O desenvolvedor do Vow Ask Your Files diz que a leitura dos arquivos, o índice de busca e os dois modelos rodam localmente e que o app funciona offline. Os desenvolvedores de Erudi, Compunity e HilbertRaum dizem que o app funciona offline depois que os modelos são baixados. Um download de modelo, uma verificação de atualização ou um modelo remoto opcional exigem conexão, e a coluna Execução mostra Local ou Híbrido.' },
-      { q: 'Quais destes apps de Windows são gratuitos?', a: 'AnythingLLM, Erudi, SurfSense e HilbertRaum constam como gratuitos. Vow Ask Your Files, Compunity, Qube e better-vault constam como freemium, com opções pagas ao lado de uma versão gratuita segundo seus desenvolvedores. Consulte cada análise para ver os limites e as partes pagas opcionais.' },
-      { q: 'Sobre quais tipos de arquivo posso fazer perguntas?', a: 'Depende do app. O Vow Ask Your Files indica PDF, Word, Excel, PowerPoint, OpenDocument, texto, Markdown, CSV e EPUB, o Erudi indica .pdf, .docx, .xlsx, .csv, .txt e .md, o Qube indica PDFs, EPUBs e texto, e o better-vault indica PDF, Word, Excel, PowerPoint, EPUB, Markdown e CSV. Consulte a página do desenvolvedor com link em cada opção para os seus próprios arquivos.' },
-      { q: 'Esses apps rodam em Windows em Arm?', a: 'O AnythingLLM indica instaladores de Windows para x64 e Arm. Vow Ask Your Files, Erudi e Qube indicam Windows de 64 bits ou x64, e os demais apps não citam nenhuma versão para Arm nas páginas lidas para esta lista. Confira de novo a página do desenvolvedor antes de baixar, porque o suporte pode mudar.' },
+      { q: 'Esses apps funcionam sem internet?', a: 'O desenvolvedor do Vow Ask Your Files diz que a leitura dos arquivos, o índice de busca e os dois modelos rodam localmente e que o app funciona offline. Os desenvolvedores de Erudi, Compunity e HilbertRaum dizem que o app funciona offline depois que os modelos são baixados. Um download de modelo, uma verificação de atualização ou um modelo remoto opcional exigem conexão, e a coluna Execução mostra Local ou Híbrido. O Elephas precisa de conexão para login e verificação do plano, e o modo padrão usa a nuvem do fabricante.' },
+      { q: 'Quais destes apps de Windows são gratuitos?', a: 'AnythingLLM, Erudi, SurfSense e HilbertRaum constam como gratuitos. Vow Ask Your Files, Compunity, Qube e better-vault constam como freemium, com opções pagas ao lado de uma versão gratuita segundo seus desenvolvedores. Consulte cada análise para ver os limites e as partes pagas opcionais. O Elephas é um app pago.' },
+      { q: 'Sobre quais tipos de arquivo posso fazer perguntas?', a: 'Depende do app. O Vow Ask Your Files indica PDF, Word, Excel, PowerPoint, OpenDocument, texto, Markdown, CSV e EPUB, o Erudi indica .pdf, .docx, .xlsx, .csv, .txt e .md, o Qube indica PDFs, EPUBs e texto, e o better-vault indica PDF, Word, Excel, PowerPoint, EPUB, Markdown e CSV. Consulte a página do desenvolvedor com link em cada opção para os seus próprios arquivos. O Elephas lista PDF, arquivos do Office, Markdown, texto, CSV, HTML, EPUB e imagens com texto.' },
+      { q: 'Esses apps rodam em Windows em Arm?', a: 'O AnythingLLM indica instaladores de Windows para x64 e Arm. Vow Ask Your Files, Erudi e Qube indicam Windows de 64 bits ou x64, e os demais apps não citam nenhuma versão para Arm nas páginas lidas para esta lista. Confira de novo a página do desenvolvedor antes de baixar, porque o suporte pode mudar. O Elephas lista Windows 10 22H2 ou 11 de 64 bits (x64).' },
       { q: 'De quanta memória eu preciso?', a: 'Depende do app e do modelo. O HilbertRaum indica 8 GB como mínimo, o Qube indica 16 GB, e Erudi e Compunity recomendam 16 GB, e o Erudi também indica uma placa de vídeo com 8 GB de VRAM. Os números estão nas páginas dos desenvolvedores com link em cada opção.' },
       { q: 'Como isto difere dos apps de desktop da página principal?', a: 'A página principal, [apps de IA local com RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag), compara AnythingLLM, LM Studio e Jan em desktops em geral. Esta página lista apps que indicam uma versão para Windows, e o AnythingLLM é o único app presente nas duas.' },
       { q: 'A PromptQuorum ganha dinheiro com estes links?', a: 'No momento da redação, a PromptQuorum não tem nenhuma relação de afiliação com os apps desta página, e nenhum link aqui gera comissão.' },
@@ -160,11 +176,13 @@ export const copy: ListCopy = {
     items: [
       'Site oficial, README ou documentação de cada app, com link na sua opção e na sua análise da PromptQuorum.',
       '[Diretório de apps de IA local da PromptQuorum](/directory): os registros que esta página lê.',
+      'Elephas: [elephas.app](https://elephas.app), [Local models](https://elephas.app/docs/ai-options/choose-a-local-model), [Release notes](https://elephas.app/docs/resources/release-notes).',
     ],
   },
   related: {
     title: 'Leitura relacionada',
     items: [
+      '[Melhores apps locais para conversar com documentos](/power-local-llm/best-local-chat-with-documents-apps): a lista principal para computador e celular.',
       '[Diretório de apps de IA local](/directory): explore todos os apps de IA local e filtre por categoria.',
       '[Ferramentas locais de conhecimento e recuperação comparadas](/power-local-llm/local-llm-knowledge-retrieval-compared): o guia que compara ferramentas de RAG, apps de chat com documentos e bancos de dados vetoriais.',
       '[Apps de IA local com RAG integrado](/power-local-llm/local-ai-app-with-built-in-rag): a página principal, uma comparação de três apps de desktop para conversar com seus arquivos.',

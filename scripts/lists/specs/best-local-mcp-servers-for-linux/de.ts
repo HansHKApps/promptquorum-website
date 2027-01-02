@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste MCP-Server für Linux: 8 Empfehlungen für Terminal, Docker und Headless-Rechner',
-  seoTitle: 'Beste MCP-Server für Linux: 8 Empfehlungen für lokale KI',
-  metaDescription: 'Acht MCP-Server für Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory u. a. Installationsweg, Laufzeit-Voraussetzungen, Lizenz und Update je Tool.',
-  twitterDescription: 'Welcher MCP-Server passt zu Linux? Acht Tools für Code, Dokumente, Gedächtnis, Container und Skills, mit Installationsweg, Laufzeitgrenzen, Lizenz und Angaben aus den App-Einträgen.',
-  intro: 'Acht Tools decken die wichtigsten Wege ab, einem lokalen KI-Tool unter Linux Zugriff auf Code, Dokumente, Gedächtnis und Skills zu geben: {app:codanna}, {app:toolhive}, {app:xerj}, {app:code-graph-rag}, {app:engram}, {app:agentmemory}, {app:repomix} und {app:skillspector}. Diese Liste gilt für Linux, daher wurde jede Empfehlung anhand von README oder Dokumentation des Herstellers daraufhin gelesen, wie sie dort installiert wird und was sie braucht; die allgemeine Auswahl nach Bedarf zeigt die [Liste für alle Systeme](/power-local-llm/best-local-mcp-servers). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die Tabelle am Ende führt alle {N} Linux-Apps mit dem Tag MCP-Server und Skills auf.',
+  title: 'Beste MCP-Server für Linux: 9 Empfehlungen für Terminal, Docker und Headless-Rechner',
+  seoTitle: 'Beste MCP-Server für Linux: 9 Empfehlungen für lokale KI',
+  metaDescription: 'Neun MCP-Server für Linux: Codanna, ToolHive, XERJ, Engram, AgentMemory u. a. Installationsweg, Laufzeit-Voraussetzungen, Lizenz und Update je Tool.',
+  twitterDescription: 'Welcher MCP-Server passt zu Linux? Neun Tools für Code, Dokumente, Gedächtnis, Container und Skills, mit Installationsweg, Laufzeitgrenzen, Lizenz und Angaben aus den App-Einträgen.',
+  intro: 'Neun Tools decken die wichtigsten Wege ab, einem lokalen KI-Tool unter Linux Zugriff auf Code, Dokumente, Gedächtnis und Skills zu geben: {app:wigolo}, {app:codanna}, {app:toolhive}, {app:xerj}, {app:code-graph-rag}, {app:engram}, {app:agentmemory}, {app:repomix} und {app:skillspector}. Diese Liste gilt für Linux, daher wurde jede Empfehlung anhand von README oder Dokumentation des Herstellers daraufhin gelesen, wie sie dort installiert wird und was sie braucht; die allgemeine Auswahl nach Bedarf zeigt die [Liste für alle Systeme](/power-local-llm/best-local-mcp-servers). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die Tabelle am Ende führt alle {N} Linux-Apps mit dem Tag MCP-Server und Skills auf.',
   audience: 'Linux-Nutzer, die eine lokale KI-App oder einen Coding-Agenten betreiben und ihn mit Code, Dokumenten, Gedächtnis oder Skills verbinden möchten, auf Desktop, Laptop oder Headless-Rechner',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'beste MCP-Server für Linux',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht MCP-Server und Skill-Tools, für Linux nach Installationsweg, Laufzeitgrenzen und Reichweite ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Neun MCP-Server und Skill-Tools, für Linux nach Installationsweg, Laufzeitgrenzen und Reichweite ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzen kann; ein MCP-Server ist das Programm, das sie bereitstellt. Unter Linux läuft ein Server unter Ihrem Benutzerkonto, was er lesen kann, hängt also von diesem Konto und von einem etwaigen Container darum ab. Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent lädt.',
     items: [
       'Code: {app:codanna} für Suche und Aufrufgraphen, {app:code-graph-rag} für einen Code-Graphen mit Bearbeitungswerkzeugen.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Gedächtnis: {app:engram} in einer Programmdatei, {app:agentmemory} als Daemon mit Hinweisen zu Docker und Flatpak.',
       'Container und Skills: {app:toolhive} führt Server in Containern aus, {app:skillspector} prüft Skills vor der Installation.',
       'Jeder Server läuft mit dem Zugriff, den Sie ihm geben; lesen Sie, was er erreichen kann, bevor Sie ihn verbinden.',
+      'Websuche ohne API-Schlüssel: {app:wigolo}.',
     ],
   },
   which: {
@@ -44,6 +45,7 @@ export const copy: ListCopy = {
       '**Ein Flatpak- oder Snap-Client:** {app:agentmemory} dokumentiert eine Proxy-Einstellung für Clients in einer Sandbox, die das localhost des Hosts nicht erreichen.',
       '**Bildschirmverlauf unter X11 oder Wayland:** Die [Rezension zu ScreenMind](/power-local-llm/screenmind-review) behandelt eine App, deren README beides nennt; laut README brauchen Tastenkürzel unter Linux Root-Rechte oder die Gruppe „input“.',
       '**Ein anderes System oder eine andere Bedingung:** die Listen für [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows) und [Offline-Betrieb](/power-local-llm/best-local-mcp-servers-offline); für Linux-Apps allgemein siehe [Beste lokale KI-Apps für Linux](/power-local-llm/best-local-ai-apps-for-linux).',
+      '**Aktuelle Websuche und Seitenabruf für Ihren Agenten:** {app:wigolo}.',
     ],
   },
   picks: [
@@ -103,15 +105,22 @@ export const copy: ListCopy = {
       why: '**SkillSpector ist der kostenlose Kommandozeilen-Scanner von NVIDIA unter Apache-2.0, der einen Agenten-Skill vor der Installation auf riskante Anweisungen und riskanten Code prüft.** Laut [README](https://github.com/NVIDIA/SkillSpector#readme) wird er mit `uv tool install` installiert oder läuft aus Docker mit schreibgeschützt eingebundenem Skill-Ordner, läuft mit `skillspector mcp` als MCP-Server und nennt Linux x86-64 und AArch64 für die optionale isolierte Prüfung von npm-Abhängigkeiten.',
       skip: 'Verzichten Sie darauf, wenn Sie eine Garantie erwarten: Die README nennt ihn Defense in Depth, keine Sandbox. Laut README wird sein HTTP-Transport ohne Authentifizierung ausgeliefert und bindet nur an Loopback, und der Standard-Scan gibt geeignete Dateiinhalte an einen Modell-Endpunkt weiter; `--no-llm` beschränkt ihn auf statische Prüfungen, und mit einem Ollama-Anbieter kann der Modellschritt auf Ihrem eigenen Rechner laufen.',
     },
+    {
+      slug: 'wigolo',
+      role: 'Websuche und Seitenabruf für Agenten ohne API-Schlüssel',
+      bestFor: 'Aktuelle Websuche für Ihren KI-Agenten',
+      why: '**Wigolo ist ein kostenloser MCP-Server unter AGPL-3.0, der einem KI-Agenten Websuche, Seitenabruf und Crawling vom eigenen Rechner aus ermöglicht, ohne API-Schlüssel.** Laut [README](https://github.com/KnockOutEZ/wigolo#readme) bleiben Ranking, Embeddings und Cache auf Ihrem Gerät, ein lokales Modell über Ollama ist optional, und die Installation läuft mit `npx wigolo init` ab Node.js 22.',
+      skip: 'Verzichten Sie darauf, wenn Sie offline arbeiten müssen: Ihre Anfragen erreichen die öffentlichen Suchmaschinen und Websites, die Sie ansprechen. Das Projekt bezeichnet sich als öffentliche Beta eines einzelnen Entwicklers und bittet Unternehmen und kommerzielle Nutzer, eine kommerzielle Lizenz zu nehmen oder es zu sponsern.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 9 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'So wählen Sie unter Linux',
     items: [
-      '**Wählen Sie einen Installationsweg, den Ihr System schon unterstützt.** Die Empfehlungen nutzen ein Skript oder eine Programmdatei (Codanna, XERJ, Engram), eine Container-Laufzeit (ToolHive), Python-Werkzeuge (Code-Graph-RAG, SkillSpector) oder Node.js (AgentMemory, Repomix); passen Sie den Weg an das an, was installiert ist.',
+      '**Wählen Sie einen Installationsweg, den Ihr System schon unterstützt.** Die Empfehlungen nutzen ein Skript oder eine Programmdatei (Codanna, XERJ, Engram), eine Container-Laufzeit (ToolHive), Python-Werkzeuge (Code-Graph-RAG, SkillSpector) oder Node.js (AgentMemory, Repomix, Wigolo); passen Sie den Weg an das an, was installiert ist.',
       '**Prüfen Sie CPU-Architektur und Laufzeit-Versionen vor der Installation.** Die Hersteller nennen Grenzen: Der Cargo-Weg von Codanna braucht glibc 2.38 oder neuer, Code-Graph-RAG braucht Python 3.12 oder neuer, und die Desktop-App von ToolHive nennt x86_64, während die Kommandozeile auch ein arm64-Tarball hat.',
       '**Legen Sie fest, wo der Server lauscht.** Die MCP-Sicherheitshinweise empfehlen für lokale Server den stdio-Transport, weil er den Zugriff auf den Client beschränkt, der sie gestartet hat, und für HTTP-Modi ein Autorisierungs-Token; XERJ, AgentMemory und SkillSpector beschreiben Bindungen an Loopback, lassen Sie sie dort.',
       '**Geben Sie jedem Server den engsten Zugriff, der funktioniert.** Dieselben Hinweise sagen, dass lokale Server mit den Rechten des Clients laufen, und empfehlen eingeschränkten Zugriff auf Dateien, Netzwerk und System, zum Beispiel mit Containern; beginnen Sie mit einem Repository oder einem Ordner und lassen Sie Rückfragen an, wenn etwas Daten ändert.',

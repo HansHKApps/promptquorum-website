@@ -36,8 +36,8 @@ export const app: ToolRecord = {
   storeLinks: { web: 'https://docspell.org', github: 'https://github.com/eikek/docspell' },
   installEffort: 'terminal-setup',
   installEvidence: 'docspell.org/docs/install/docker and quickstart (read 2026-12-23): git clone github.com/docspell/docker, cd docker-compose, change the secrets in the compose file, docker-compose up -d, open http://localhost:7880 and sign up; the compose stack starts PostgreSQL, Solr, the REST server, joex and a folder-import container. GitHub Releases v0.44.0 assets: docspell-restserver and docspell-joex as .zip and .deb only (Java 17 and external tools required); no desktop installer.',
-  lastUpstreamUpdate: '2026-12-12',
-  lastUpstreamUpdateSource: 'https://github.com/eikek/docspell/releases/tag/v0.44.0',
+  lastUpstreamUpdate: '2026-12-30', // last push, GitHub API 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/eikek/docspell/commits/master',
   pqReview: { date: '2026-12-23', version: '0.44.0', versionSourceUrl: 'https://github.com/eikek/docspell/releases/tag/v0.44.0' },
   // Comparison attributes verified 2026-12-23 against docspell.org/docs/features (OCR with Tesseract; file types; conversion to PDF and searchable PDF/A; full-text search); a missing key = not stated, never false.
   compare: { inputFormats: 'PDF, Office, OpenDocument, RTF, images, HTML, text, zip, eml', outputFormats: ['PDF', 'PDF/A'], ocr: true, privateDocs: true },

@@ -2,6 +2,7 @@
 // Added 2026-12-25 (batch intake). No maker outreach, no founder badge. Not tested hands-on.
 // Facts read 2026-12-25 from hanxiao.io/omni (page, /help/, /llms.txt), the github.com/hanxiao/omni-macos README and the GitHub releases API.
 // Latest release v0.24.3 published 2026-12-25 -> not stale. License Apache-2.0 (code); model weights CC BY-NC 4.0 (stated in README, help and site).
+// Re-read 2027-01-01: latest release v0.26.1 (2026-12-31), model download 0.4 GB or 1.3 GB.
 // HQ: no privacy policy or impressum found, so no flag.
 
 import type { ToolRecord } from './types'
@@ -48,13 +49,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'omni-review',
   pqReview: {
-    date: '2026-12-25',
-    version: 'v0.24.3',
-    versionSourceUrl: 'https://github.com/hanxiao/omni-macos/releases/tag/v0.24.3',
+    date: '2027-01-01',
+    version: 'v0.26.1',
+    versionSourceUrl: 'https://github.com/hanxiao/omni-macos/releases/tag/v0.26.1',
   },
   compare: { privateDocs: true, },
-  verdict: 'Best for Apple silicon Mac owners who want to find their own files by meaning on the device; limited to macOS 14 or later, needs a multi-gigabyte model download, and the model weights are licensed for non-commercial use only.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/hanxiao/omni-macos/releases/tag/v0.24.3',
+  verdict: 'Best for Apple silicon Mac owners who want to find their own files by meaning on the device; limited to macOS 14 or later, needs a model download of 0.4 GB or more, and the model weights are licensed for non-commercial use only.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/hanxiao/omni-macos/releases/tag/v0.26.1',
 }

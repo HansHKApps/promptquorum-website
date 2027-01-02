@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Diktier-Apps für den Mac: 9 Empfehlungen zum Tippen per Sprache in jeder Mac-App',
-  seoTitle: 'Beste Diktier-Apps für den Mac offline: 9 Empfehlungen',
-  metaDescription: 'Neun Diktier-Apps für den Mac, die Ihre Stimme in jede App tippen: VocaMac, VoiceInk, Handy, Blitztext u. a. Chip, macOS, Preis und Lizenz je App.',
-  twitterDescription: 'Welche Diktier-App passt auf Ihren Mac? Neun Apps, die Ihre Stimme auf dem eigenen Mac in jede App tippen, nach Chip, macOS-Version und Preis, mit Angaben aus den App-Einträgen.',
-  intro: 'Neun Apps decken die wichtigsten Wege ab, auf dem Mac per Sprache zu tippen: {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Ihrem Mac; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) in Text um, und für andere Geräte gibt es die [Diktier-Liste für alle Geräte](/power-local-llm/best-offline-dictation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag Diktat auf.',
+  title: 'Beste Offline-Diktier-Apps für den Mac: 11 Empfehlungen zum Tippen per Sprache in jeder Mac-App',
+  seoTitle: 'Beste Diktier-Apps für den Mac offline: 11 Empfehlungen',
+  metaDescription: 'Elf Diktier-Apps für den Mac, die Ihre Stimme in jede App tippen: VocaMac, VoiceInk, Handy, Blitztext u. a. Chip, macOS, Preis und Lizenz je App.',
+  twitterDescription: 'Welche Diktier-App passt auf Ihren Mac? Elf Apps, die Ihre Stimme auf dem eigenen Mac in jede App tippen, nach Chip, macOS-Version und Preis, mit Angaben aus den App-Einträgen.',
+  intro: 'Elf Apps decken die wichtigsten Wege ab, auf dem Mac per Sprache zu tippen: {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Ihrem Mac; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) in Text um, und für andere Geräte gibt es die [Diktier-Liste für alle Geräte](/power-local-llm/best-offline-dictation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Mac-Apps mit dem Tag Diktat auf.',
   audience: 'Mac-Nutzer, die in jede App diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Mac läuft',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Diktier-Apps für den Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun Mac-Diktier-Apps, nach Chip, macOS-Version, Preis und Zusatzfunktionen ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Elf Mac-Diktier-Apps, nach Chip, macOS-Version, Preis und Zusatzfunktionen ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Mac erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Menüleisten-App für Macs mit Apple Silicon: {app:vocamac}. Kostenlose App, die auch unter Windows und Linux läuft: {app:handy}.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Diktat plus Meeting-Notizen: {app:muesli}. Kostenloser Tarif mit Modi und Smartphone-Apps: {app:superwhisper}.',
       'Kostenlos diktieren mit Sprachbefehlen unter Mac: {app:heynixi}.',
       'Aufnahmen und Videodateien sind eine andere Aufgabe und haben eine eigene Liste: siehe die [Speech-to-Text-Liste für den Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
+      'Skriptfähiges Diktat per Taste aus dem Terminal: {app:ostt} (Linux, macOS).',
+      'Kostenpflichtiges Mac-Diktat mit Wiedergabe: {app:vocaldi}.',
     ],
   },
   which: {
@@ -45,7 +47,9 @@ export const copy: ListCopy = {
       '**macOS 26 und Apples eigene Spracherkennung:** {app:talkify}. **Installation mit Homebrew und eine Konfigurationsdatei:** {app:open-wispr}.',
       '**Diktat und Meeting-Notizen in einer App:** {app:muesli}. **Kostenloser Tarif mit Modi und Smartphone-Apps:** {app:superwhisper}.',
       '**Kostenloses Diktieren plus Sprachbefehle unter Mac, in der Beta:** {app:heynixi}.',
+      '**Im Terminal diktieren und den Text an eigene Befehle weitergeben:** {app:ostt}.',
       '**Deutsches Diktat mit lokalem Mac-Modus:** {app:sprich}. **Ein anderes Gerät:** die Diktier-Listen für [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) und [Android](/power-local-llm/best-offline-dictation-apps-for-android).',
+      '**Mac, ein misslungenes Diktat noch einmal abspielen:** {app:vocaldi}.',
     ],
   },
   picks: [
@@ -112,9 +116,23 @@ export const copy: ListCopy = {
       why: '**HeyNixi ist ein kostenloser Sprachassistent in der Betaphase für Windows und Mac; die Mac-Version ist eine Beta für Apple Silicon (M1 oder neuer).** Laut [Website des Herstellers](https://heynixi.app) laufen Spracherkennung und die integrierte KI auf Ihrem Computer, das Diktieren ist kostenlos und ohne Wortlimit, und die Kernfunktionen arbeiten nach der Einrichtung offline. Die [Versionshinweise](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) nennen einen .dmg-Download für Macs mit Apple Silicon (M1 oder neuer).',
       skip: 'Verzichten Sie darauf, wenn Sie einen Intel-Mac haben oder Open Source oder eine signierte App wollen: Die Mac-Beta braucht Apple Silicon, ist Closed Source mit einer [Lizenzvereinbarung](https://heynixi.app/eula) und laut Versionshinweisen unsigniert; Sie öffnen sie über Systemeinstellungen, Datenschutz & Sicherheit, „Trotzdem öffnen“. Laut [Datenschutzseite](https://heynixi.app/privacy) läuft immer eine tägliche Abfrage, die Version und System übermittelt, ohne Kennung.',
     },
+    {
+      slug: 'ostt',
+      role: 'Skriptfähiges Diktat per Taste für Terminal-Nutzer',
+      bestFor: 'Skriptfähig, Terminal',
+      why: '**OSTT ist ein kostenloses Werkzeug unter MIT-Lizenz, das laut [README](https://github.com/kristoferlund/ostt) nach einem Tastenkürzel aufnimmt, mit einem Modell auf Ihrem Rechner transkribiert und den Text in die genutzte App einfügt.** Auf Wunsch geht der Text vorher in eine Datei, einen Shell-Befehl oder an einen KI-Agenten. Version 0.0.40 bietet Dateien für Apple Silicon und Intel; unter [ostt.ai/macos](https://ostt.ai/macos) gibt es zudem eine eigene Menüleisten-App als Beta ab macOS 15.',
+      skip: 'Verzichten Sie darauf, wenn Sie weder das Terminal nutzen noch selbst ein globales Tastenkürzel einrichten wollen oder Windows oder ein Handy brauchen. Mit Cloud-Modell oder Cloud-Agent gehen Audio oder Text dorthin.',
+    },
+    {
+      slug: 'vocaldi',
+      role: 'Mac-Diktat zum Nachhören und erneuten Transkribieren',
+      bestFor: 'Diktat nachhören, Einmalkauf',
+      why: '**Vocaldi ist eine Menüleisten-App für den Mac, die laut [Website des Herstellers](https://vocaldi.com) Gesprochenes mit einem Parakeet-Modell auf dem Mac an der Cursorposition einfügt.** Der Verlauf kann die Originalaufnahme abspielen und erneut transkribieren; nach einer Testphase gibt es eine Einmal-Lizenz.',
+      skip: 'Verzichten Sie darauf, wenn Sie Open Source oder eine fertige Version 1.0 wollen: Die App hat geschlossenen Quellcode und wird als kostenpflichtige Beta verkauft. Sie braucht Apple Silicon und macOS 14 oder neuer. Laut Datenschutzerklärung ist das Aufbewahren der Originalaufnahmen voreingestellt; prüfen Sie diese Einstellung.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 11 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -157,7 +175,7 @@ export const copy: ListCopy = {
       { q: 'Welche ist die beste Offline-Diktier-App für den Mac?', a: 'Das hängt von Ihrem Mac und Ihrer Zahlungsweise ab. VocaMac ist die kostenlose Menüleisten-Wahl für Macs mit Apple Silicon, VoiceInk die mit Einmalpreis, bei Blitztext sagt der Hersteller, dass ein Modell auf jedem Mac läuft, und Talkify nutzt unter macOS 26 Apples eigene Spracherkennung. Die Empfehlungen oben nennen jeweils den Grund.' },
       { q: 'Hat der Mac nicht schon eine eingebaute Diktierfunktion?', a: 'Doch: Laut Apples [Mac-Handbuch](https://support.apple.com/de-de/guide/mac-help/mh40584/mac) schalten Sie sie in den Systemeinstellungen unter „Tastatur“ ein und können dort prüfen, ob das allgemeine Diktat auf Ihrem Gerät verarbeitet wird. Diese Liste behandelt eigenständige Apps, deren Hersteller Extras wie die Wahl von Sprachmodellen, Modi pro App und eigene Wörterbücher beschreiben; PromptQuorum hat sie nicht mit der eingebauten Funktion verglichen.' },
       { q: 'Welche dieser Diktier-Apps laufen auf einem Intel-Mac?', a: 'Das hängt von der App ab. Laut den Herstellern hat VocaMac keine unterstützte Intel-Version, Talkify und Muesli nennen Apple Silicon, VoiceInk sagt, lokale Modelle seien auf Intel-Macs nicht zuverlässig, und Superwhisper sagt, Offline-Modelle liefen nur auf Apple Silicon gut. Laut [Website von Blitztext](https://blitztext.de) läuft das Modell Parakeet Ultra auf jedem Mac; sie ist daher die erste App, die Sie auf einem Intel-Mac ausprobieren sollten.' },
-      { q: 'Welche dieser Mac-Diktier-Apps sind kostenlos?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr und Muesli sind als kostenlos eingetragen. Superwhisper hat einen kostenlosen und kostenpflichtige Tarife, und VoiceInk ist laut Website kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. HeyNixi ist ebenfalls als kostenlos eingetragen; es ist eine Beta.' },
+      { q: 'Welche dieser Mac-Diktier-Apps sind kostenlos?', a: 'VocaMac, Handy, Blitztext, Talkify, open-wispr und Muesli sind als kostenlos eingetragen. Superwhisper hat einen kostenlosen und kostenpflichtige Tarife, und VoiceInk ist laut Website kostenpflichtig mit Einmalpreis. Lesen Sie in der jeweiligen Rezension nach, welche Grenzen und optionalen Bezahlteile es gibt. HeyNixi ist ebenfalls als kostenlos eingetragen; es ist eine Beta. OSTT ist ebenfalls als kostenlos geführt.' },
       { q: 'Braucht Offline-Diktieren am Mac überhaupt Internet?', a: 'Meist einmal: Lokale Apps laden beim ersten Start ein Sprachmodell herunter, danach kann das Diktieren ohne Verbindung laufen. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und eine hybride App kann zusätzlich Online-Dienste nutzen. Um Ihre eigene Einrichtung zu prüfen, schalten Sie nach dem Download das WLAN aus und diktieren Sie einmal.' },
       { q: 'Gibt es diese Diktier-Apps im Mac App Store?', a: 'Die für diese Liste gelesenen Herstellerseiten beschreiben einen direkten Download, ein DMG von GitHub oder eine Installation mit Homebrew und erwähnen den Mac App Store nicht. Store-Einträge ändern sich; öffnen Sie daher die bei jeder Empfehlung verlinkte Herstellerseite, um den aktuellen Installationsweg zu sehen.' },
       { q: 'Welche macOS-Rechte verlangen Mac-Diktier-Apps?', a: 'Die Hersteller nennen Zugriff auf Mikrofon und Bedienungshilfen, und die Websites von [VocaMac](https://vocamac.com) und [Talkify](https://usetalkify.app) nennen zusätzlich die Eingabeüberwachung; Talkify fügt die Spracherkennung hinzu. Lesen Sie jede Abfrage, bevor Sie zustimmen, und erteilen Sie Zugriff nur einer App, die Sie von der Seite des Herstellers installiert haben.' },

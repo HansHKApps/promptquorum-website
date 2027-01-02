@@ -1,0 +1,502 @@
+
+## 2027-01-01 (vs HEAD)
+- The best GPU for LLM inference under $500 is a used RTX 3060 12GB at about $357: 12 GB VRAM, CUDA and 31–35 tok/s on Qwen3 14B. New from about $390.
+- $357 used median (US, Dec 2026); new from $390
+- $380 new (US store price, 1 Jan 2027)
+- $645 used median (US, Dec 2026)
+- **The best GPU for LLM inference under $500 is a used RTX 3060 12GB at about $357: it runs Qwen3 14B at 31–35 tok/s and Qwen3 8B at 55–61 tok/s. Buying new, pick the same card, from about $390.** We rank on VRAM, software support and price evidence. Speeds are other publishers’ measurements at Q4 wi
+- **The best pick is a used RTX 3060 12GB at about $357.** It gives you 12 GB of VRAM and CUDA, and runs Qwen3 14B at 31–35 tok/s at Q4 with a 4K context ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-un
+- **Our pick:** used RTX 3060 12GB — about $357, 31–35 tok/s on Qwen3 14B
+- **Buying new:** RTX 3060 12GB from about $390; Arc B580 12GB $379.99
+- **16 GB step-up:** used RX 7800 XT — median $645
+- **24 GB step-up:** used RTX 3090 — median $1,700
+- **Best GPU under $500: a used RTX 3060 12GB at about $357, with 12 GB of VRAM, CUDA and 31–35 tok/s on Qwen3 14B (Q4, 4K context)**
+- Buying new: RTX 3060 12GB from about $390, or Intel Arc B580 12GB at $379.99 (Micro Center, 1 January 2027)
+- 16 GB: a used RX 7800 XT has a $645 median; the older RX 6800 16GB is about $490
+- Used RTX 4060 Ti 16GB: about $680, above this budget
+- Used RTX 3090 (24 GB): about $1,700
+- All prices are US and the basis of each is named. Speeds are other publishers’ measurements; PromptQuorum has not benchmarked these cards.
+- The best GPU for local LLM inference under $500 is a used RTX 3060 12GB at about $357, with 12 GB of VRAM, CUDA support and 31–35 tok/s on Qwen3 14B.
+- A used NVIDIA GeForce RTX 3060 12GB is our editorial pick at about $357, the median of 232 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). It runs Qwen3 14B 
+- Intel Arc B580 12GB — Alternative New Card
+- The Intel Arc B580 12GB is a second new-card route: $379.99 at Micro Center on 1 January 2027, a store price ([vga.live](https://vga.live/gpus/arc-b580)). Used, the eBay US median was $402 across 32 sales, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-decemb
+- RX 7800 XT 16GB Used — 16 GB Step-Up
+- A used AMD Radeon RX 7800 XT gives you 16 GB of VRAM for longer context. The median was $645 across 34 eBay US sales in the 30 days to 31 December 2026, before postage (pcprice.watch figures in the [InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)), so
+- The table shows VRAM, price and model capacity; PromptQuorum has not benchmarked these cards. Used RTX 3060 and Arc B580 prices are sold medians from [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); the RX 7800 XT figur
+- Selection: at least 12 GB of VRAM, a documented or reported way to run local models, and a price at or near $500. The order is an editorial pick based on VRAM, software support and price evidence; PromptQuorum did not benchmark the cards. All prices are US. Used sold medians: [Can I Run Local](https
+- **CUDA within budget** → used RTX 3060 12GB at about $357, or new from about $390.
+- **A second new-card option** → Intel Arc B580 12GB at $379.99, if your tool supports it.
+- **Need 16 GB** → used RX 7800 XT (median $645), or the older RX 6800 16GB at about $490 before postage.
+- **Need 30B model capability?** → A 24 GB card such as a used RTX 3090, median $1,700.
+- No. Used RTX 3090 cards are well above that budget: the median was $1,700 across 199 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Under $500, our pick is 
+- Yes, with caveats. The [Ollama GPU docs](https://docs.ollama.com/gpu) list the RX 7800 XT for Linux and Windows with a ROCm driver. AMD uses ROCm rather than NVIDIA\'s CUDA, so check that each tool you plan to use, including for fine-tuning, supports your card. A used RX 7800 XT had a $645 median (3
+- The Arc B580 is a 12 GB option at $379.99 new at Micro Center (1 January 2027, [vga.live](https://vga.live/gpus/arc-b580)), with a $402 used median ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Software is the limi
+- Not at this budget: the new RTX 5060 Ti 16GB was $769.99 at Micro Center on 1 January 2027, a store price ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). It has 16 GB of VRAM and a $429 list price. If a reputable seller offers one under $500, it is worth considering.
+- About $680: the median of 27 eBay US sales including shipping, checked 23 December 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). That is above this $500 budget. The sample is small, so check sold (not active) 
+- No. Used RTX 3090 cards are well above that budget: the median was $1,700 across 199 eBay US sales including shipping, checked 23 December 2026 (Can I Run Local). Under $500, our pick is a used RTX 3060 12GB. The 24 GB of VRAM is what keeps the 3090 attractive: it is a CUDA route to 30B-class models
+- Yes, with caveats. The Ollama GPU docs list the RX 7800 XT for Linux and Windows with a ROCm driver. AMD uses ROCm rather than NVIDIA\'s CUDA, so check that each tool you plan to use, including for fine-tuning, supports your card. A used RX 7800 XT had a $645 median (34 sales to 31 December 2026, pc
+- The Arc B580 is a 12 GB option at $379.99 new at Micro Center (1 January 2027, vga.live), with a $402 used median (Can I Run Local). Software is the limit: the Ollama GPU docs do not list Arc by name, and the vLLM docs describe Intel GPU support as initial. For LoRA fine-tuning, we would pick a used
+- Not at this budget: the new RTX 5060 Ti 16GB was $769.99 at Micro Center on 1 January 2027, a store price (rtx.live). It has 16 GB of VRAM and a $429 list price. If a reputable seller offers one under $500, it is worth considering.
+- About $680: the median of 27 eBay US sales including shipping, checked 23 December 2026 (Can I Run Local). That is above this $500 budget. The sample is small, so check sold (not active) eBay listings and confirm it is the 16 GB variant.
+- Editorial pick — 12 GB VRAM, CUDA, used median about $357
+- Alternative new card with 12 GB at $379.99
+- 16 GB step-up — used median $645
+- The best GPU for LLM inference under $500: a used RTX 3060 12GB at about $357, plus the Intel Arc B580 12GB and a used RX 7800 XT 16GB, with the basis of every price.
+- La mejor GPU para inferencia LLM por menos de $500 es una RTX 3060 12GB usada por unos $357: 12 GB de VRAM, CUDA y 31–35 tok/s en Qwen3 14B.
+- mediana $357 usada (EE. UU., dic. 2026); nueva desde $390
+- $380 nueva (precio en tienda EE. UU., 1 ene. 2027)
+- mediana $645 usada (EE. UU., dic. 2026)
+- **La mejor GPU para inferencia LLM por menos de $500 es una RTX 3060 12GB usada por unos $357: ejecuta Qwen3 14B a 31–35 tok/s y Qwen3 8B a 55–61 tok/s. Si compras nueva, elige la misma tarjeta, desde unos $390.** Ordenamos por VRAM, compatibilidad de software y evidencia de precios. Las velocidades
+- **La mejor opción es una RTX 3060 12GB usada por unos $357.** Aporta 12 GB de VRAM con CUDA y ejecuta Qwen3 14B a 31–35 tok/s en Q4 con contexto de 4K ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-und
+- **Nuestra elección:** RTX 3060 12GB usada — unos $357, 31–35 tok/s en Qwen3 14B
+- **Si compras nueva:** RTX 3060 12GB desde unos $390; Arc B580 12GB $379.99
+- **Subir a 16 GB:** RX 7800 XT usada — mediana $645
+- **Subir a 24 GB:** RTX 3090 usada — mediana $1,700
+- **Mejor GPU por menos de $500: una RTX 3060 12GB usada por unos $357, con 12 GB de VRAM, CUDA y 31–35 tok/s en Qwen3 14B (Q4, contexto 4K)**
+- Nueva: RTX 3060 12GB desde unos $390, o Intel Arc B580 12GB por $379.99 (Micro Center, 1 de enero de 2027)
+- 16 GB: la RX 7800 XT usada tiene una mediana de $645; la anterior RX 6800 16GB ronda los $490
+- RTX 4060 Ti 16GB usada: unos $680, por encima de este presupuesto
+- RTX 3090 usada (24 GB): unos $1,700
+- Todos los precios son de EE. UU. y se indica la base de cada uno. Las velocidades son de otros medios; PromptQuorum no ha medido estas tarjetas.
+- La mejor GPU para inferencia LLM local por menos de $500 es una RTX 3060 12GB usada por unos $357, con 12 GB de VRAM, CUDA y 31–35 tok/s en Qwen3 14B.
+- La NVIDIA GeForce RTX 3060 12GB usada es nuestra elección editorial por unos $357, la mediana de 232 ventas en eBay EE. UU. con envío, consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14
+- Intel Arc B580 12GB — Tarjeta nueva alternativa
+- La Intel Arc B580 12GB es una segunda vía con tarjeta nueva: $379.99 en Micro Center el 1 de enero de 2027, precio en tienda ([vga.live](https://vga.live/gpus/arc-b580)). Usada, la mediana en eBay EE. UU. fue de $402 en 32 ventas, consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.
+- RX 7800 XT 16GB usada — Subir a 16 GB
+- Una AMD Radeon RX 7800 XT usada ofrece 16 GB de VRAM para contextos más largos. La mediana fue de $645 en 34 ventas en eBay EE. UU. en los 30 días hasta el 31 de diciembre de 2026, sin envío (cifras de pcprice.watch en la [guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buyi
+- La tabla muestra VRAM, precio y capacidad de modelo; PromptQuorum no ha medido estas tarjetas. Los precios usados de la RTX 3060 y la Arc B580 son medianas de venta de [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); el
+- Selección: al menos 12 GB de VRAM, una forma documentada o reportada de ejecutar modelos locales y un precio de $500 o cercano. El orden es una elección editorial según VRAM, soporte de software y evidencia de precios; PromptQuorum no midió las tarjetas. Todos los precios son de EE. UU. Medianas de 
+- **CUDA dentro del presupuesto** → RTX 3060 12GB usada por unos $357, o nueva desde unos $390.
+- **Segunda opción nueva** → Intel Arc B580 12GB por $379.99, si tu herramienta la admite.
+- **Necesitas 16 GB** → RX 7800 XT usada (mediana $645), o la anterior RX 6800 16GB por unos $490 sin envío.
+- **¿Necesitas modelos 30B?** → Una tarjeta de 24 GB como la RTX 3090 usada, mediana $1,700.
+- No. La RTX 3090 usada queda muy por encima: la mediana fue de $1,700 en 199 ventas en eBay EE. UU. con envío, consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Por menos de $500 nu
+- Sí, con matices. La [documentación de GPU de Ollama](https://docs.ollama.com/gpu) incluye la RX 7800 XT para Linux y Windows con controlador ROCm. AMD usa ROCm en lugar de CUDA de NVIDIA, así que comprueba que cada herramienta, también para fine-tuning, admita tu tarjeta. La RX 7800 XT usada tuvo un
+- La Arc B580 es una opción de 12 GB a $379.99 nueva en Micro Center (1 de enero de 2027, [vga.live](https://vga.live/gpus/arc-b580)), con una mediana usada de $402 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). El lí
+- No en este presupuesto: la RTX 5060 Ti 16GB nueva costaba $769.99 en Micro Center el 1 de enero de 2027, precio en tienda ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). Tiene 16 GB de VRAM y un precio de lista de $429. Si un vendedor fiable la ofrece por menos de $500, merece la pena 
+- Unos $680: la mediana de 27 ventas en eBay EE. UU. con envío, consultada el 23 de diciembre de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Supera el presupuesto de $500. La muestra es pequeña, así que revisa
+- No. La RTX 3090 usada queda muy por encima: la mediana fue de $1,700 en 199 ventas en eBay EE. UU. con envío, consultada el 23 de diciembre de 2026 (Can I Run Local). Por menos de $500 nuestra elección es una RTX 3060 12GB usada. Los 24 GB de VRAM mantienen atractiva la 3090: es una vía CUDA a model
+- Sí, con matices. La documentación de GPU de Ollama incluye la RX 7800 XT para Linux y Windows con controlador ROCm. AMD usa ROCm en lugar de CUDA de NVIDIA, así que comprueba que cada herramienta, también para fine-tuning, admita tu tarjeta. La RX 7800 XT usada tuvo una mediana de $645 (34 ventas ha
+- La Arc B580 es una opción de 12 GB a $379.99 nueva en Micro Center (1 de enero de 2027, vga.live), con una mediana usada de $402 (Can I Run Local). El límite es el software: la documentación de GPU de Ollama no menciona Arc por su nombre y la documentación de vLLM describe el soporte de GPU Intel co
+- No en este presupuesto: la RTX 5060 Ti 16GB nueva costaba $769.99 en Micro Center el 1 de enero de 2027, precio en tienda (rtx.live). Tiene 16 GB de VRAM y un precio de lista de $429. Si un vendedor fiable la ofrece por menos de $500, merece la pena considerarla.
+- Unos $680: la mediana de 27 ventas en eBay EE. UU. con envío, consultada el 23 de diciembre de 2026 (Can I Run Local). Supera el presupuesto de $500. La muestra es pequeña, así que revisa ventas cerradas (no anuncios activos) y confirma que sea la versión de 16 GB.
+- Elección editorial — 12 GB VRAM, CUDA, mediana usada de unos $357
+- Tarjeta nueva alternativa de 12 GB por $379.99
+- Subida a 16 GB — mediana usada $645
+- La mejor GPU para inferencia LLM por menos de $500: una RTX 3060 12GB usada por unos $357, más Arc B580 12GB y RX 7800 XT 16GB, con la base de cada precio.
+- أفضل GPU للاستدلال على نماذج LLM بأقل من $500 هي RTX 3060 12GB مستعملة بنحو $357: ‏12 GB من VRAM وCUDA و31–35 tok/s مع Qwen3 14B. الجديدة من $390.
+- وسيط $357 مستعملة (أمريكا، ديسمبر 2026)؛ الجديدة من $390
+- $380 جديدة (سعر المتجر الأمريكي، 1 يناير 2027)
+- وسيط $645 مستعملة (أمريكا، ديسمبر 2026)
+- **أفضل GPU للاستدلال على نماذج LLM بأقل من $500 هي RTX 3060 12GB مستعملة بنحو $357: تشغّل Qwen3 14B بسرعة 31–35 tok/s وQwen3 8B بسرعة 55–61 tok/s. ولمن يشتري جديدة: البطاقة نفسها بدءاً من نحو $390.** نرتّب حسب VRAM ودعم البرمجيات وأدلة الأسعار. السرعات قياسات ناشرين آخرين بتكميم Q4 وسياق 4K ([Hardwa
+- **أفضل اختيار هو RTX 3060 12GB مستعملة بنحو $357.** توفر 12 GB من VRAM مع CUDA، وتشغّل Qwen3 14B بسرعة 31–35 tok/s بتكميم Q4 وسياق 4K ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)). الس
+- **اختيارنا:** RTX 3060 12GB مستعملة — نحو $357، و31–35 tok/s مع Qwen3 14B
+- **للشراء جديدة:** RTX 3060 12GB من نحو $390؛ Arc B580 12GB بسعر $379.99
+- **للترقية إلى 16 GB:** ‏RX 7800 XT مستعملة — الوسيط $645
+- **للترقية إلى 24 GB:** ‏RTX 3090 مستعملة — الوسيط $1,700
+- **أفضل GPU بأقل من $500: ‏RTX 3060 12GB مستعملة بنحو $357، مع 12 GB من VRAM وCUDA و31–35 tok/s مع Qwen3 14B (Q4، سياق 4K)**
+- جديدة: RTX 3060 12GB من نحو $390، أو Intel Arc B580 12GB بسعر $379.99 (Micro Center، ‏1 يناير 2027)
+- 16 GB: وسيط RX 7800 XT المستعملة $645، وRX 6800 16GB الأقدم نحو $490
+- RTX 4060 Ti 16GB مستعملة: نحو $680، فوق هذه الميزانية
+- RTX 3090 مستعملة (24 GB): نحو $1,700
+- جميع الأسعار أمريكية وأساس كل منها مذكور. السرعات من ناشرين آخرين، ولم تختبر PromptQuorum أداء هذه البطاقات.
+- أفضل GPU للاستدلال المحلي على نماذج LLM بأقل من $500 هي RTX 3060 12GB مستعملة بنحو $357، مع 12 GB من VRAM ودعم CUDA و31–35 tok/s مع Qwen3 14B.
+- RTX 3060 12GB المستعملة من NVIDIA GeForce هي اختيارنا التحريري بنحو $357، وهو وسيط 232 عملية بيع على eBay الأمريكي شاملاً الشحن، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). تشغّل Qwen3 14B ب
+- Intel Arc B580 12GB — بطاقة جديدة بديلة
+- Intel Arc B580 12GB طريق ثانٍ لبطاقة جديدة: ‏$379.99 لدى Micro Center في 1 يناير 2027، وهو سعر داخل المتجر ([vga.live](https://vga.live/gpus/arc-b580)). ومستعملةً بلغ الوسيط على eBay الأمريكي $402 في 32 عملية بيع، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-d
+- RX 7800 XT 16GB مستعملة — ترقية إلى 16 GB
+- توفر AMD Radeon RX 7800 XT المستعملة 16 GB من VRAM لسياق أطول. بلغ الوسيط $645 في 34 عملية بيع على eBay الأمريكي خلال 30 يوماً حتى 31 ديسمبر 2026، دون الشحن (أرقام pcprice.watch في [دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/))، فتوقّع تجاوز $
+- يعرض الجدول VRAM والسعر وسعة النموذج؛ ولم تختبر PromptQuorum أداء هذه البطاقات. أسعار RTX 3060 وArc B580 المستعملة هي وسيط المبيعات من [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)، أما رقم RX 7800 XT فوسيط من pcprice
+- $357 مستعملة / $390 جديدة
+- $380 جديدة / $402 مستعملة
+- معايير الاختيار: 12 GB من VRAM على الأقل، وطريقة موثقة أو مُبلّغ عنها لتشغيل النماذج المحلية، وسعر عند $500 أو قريب منه. الترتيب اختيار تحريري يستند إلى VRAM ودعم البرمجيات وأدلة الأسعار؛ ولم تختبر PromptQuorum أداء البطاقات. جميع الأسعار أمريكية. وسيط مبيعات المستعملة: [Can I Run Local](https://dev
+- **CUDA ضمن الميزانية** ← RTX 3060 12GB مستعملة بنحو $357، أو جديدة من نحو $390.
+- **خيار ثانٍ لبطاقة جديدة** ← Intel Arc B580 12GB بسعر $379.99 إن كانت أداتك تدعمها.
+- **تحتاج 16 GB** ← RX 7800 XT مستعملة (الوسيط $645)، أو RX 6800 16GB الأقدم بنحو $490 دون الشحن.
+- **تحتاج نماذج 30B؟** ← بطاقة بسعة 24 GB مثل RTX 3090 المستعملة، الوسيط $1,700.
+- لا. RTX 3090 المستعملة أعلى بكثير من هذه الميزانية: بلغ الوسيط $1,700 في 199 عملية بيع على eBay الأمريكي شاملاً الشحن، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). بأقل من $500 اختيارنا RTX 3
+- نعم، مع تحفظات. يدرج [توثيق GPU لدى Ollama](https://docs.ollama.com/gpu) ‏RX 7800 XT على Linux وWindows مع برنامج تشغيل ROCm. تستخدم AMD ‏ROCm بدلاً من CUDA من NVIDIA، فتحقق من دعم كل أداة لبطاقتك، بما في ذلك الضبط الدقيق. بلغ وسيط RX 7800 XT المستعملة $645 (34 عملية بيع حتى 31 ديسمبر 2026، pcprice.
+- Arc B580 خيار بسعة 12 GB بسعر $379.99 جديدة لدى Micro Center (‏1 يناير 2027، [vga.live](https://vga.live/gpus/arc-b580))، بوسيط $402 للمستعملة ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). القيد هو البرمجيات: [توثي
+- ليس ضمن هذه الميزانية: بلغ سعر RTX 5060 Ti 16GB الجديدة $769.99 لدى Micro Center في 1 يناير 2027، وهو سعر داخل المتجر ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). فيها 16 GB من VRAM وسعرها الرسمي $429. وإذا عرضها بائع موثوق بأقل من $500 فهي جديرة بالنظر.
+- نحو $680: وسيط 27 عملية بيع على eBay الأمريكي شاملاً الشحن، بتاريخ 23 ديسمبر 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). وهو فوق ميزانية $500. العينة صغيرة، فراجع المبيعات المكتملة (لا العروض النشطة) وتأكد أ
+- لا. RTX 3090 المستعملة أعلى بكثير من هذه الميزانية: بلغ الوسيط $1,700 في 199 عملية بيع على eBay الأمريكي شاملاً الشحن، بتاريخ 23 ديسمبر 2026 (Can I Run Local). بأقل من $500 اختيارنا RTX 3060 12GB مستعملة. ما يبقي 3090 جذابة هو 24 GB من VRAM: فهي طريق CUDA إلى نماذج فئة 30B التي تحتاج نحو 18–20 GB بت
+- نعم، مع تحفظات. يدرج توثيق GPU لدى Ollama ‏RX 7800 XT على Linux وWindows مع برنامج تشغيل ROCm. تستخدم AMD ‏ROCm بدلاً من CUDA من NVIDIA، فتحقق من دعم كل أداة لبطاقتك، بما في ذلك الضبط الدقيق. بلغ وسيط RX 7800 XT المستعملة $645 (34 عملية بيع حتى 31 ديسمبر 2026، pcprice.watch عبر InsiderLLM)، وهو فوق 
+- Arc B580 خيار بسعة 12 GB بسعر $379.99 جديدة لدى Micro Center (‏1 يناير 2027، vga.live)، بوسيط $402 للمستعملة (Can I Run Local). القيد هو البرمجيات: توثيق GPU لدى Ollama لا يذكر Arc بالاسم، ويصف توثيق vLLM دعم بطاقات Intel بأنه أولي. لضبط LoRA نختار RTX 3060 12GB مستعملة.
+- ليس ضمن هذه الميزانية: بلغ سعر RTX 5060 Ti 16GB الجديدة $769.99 لدى Micro Center في 1 يناير 2027، وهو سعر داخل المتجر (rtx.live). فيها 16 GB من VRAM وسعرها الرسمي $429. وإذا عرضها بائع موثوق بأقل من $500 فهي جديرة بالنظر.
+- نحو $680: وسيط 27 عملية بيع على eBay الأمريكي شاملاً الشحن، بتاريخ 23 ديسمبر 2026 (Can I Run Local). وهو فوق ميزانية $500. العينة صغيرة، فراجع المبيعات المكتملة (لا العروض النشطة) وتأكد أنها نسخة 16 GB.
+- اختيار تحريري — 12 GB من VRAM وCUDA، وسيط المستعملة نحو $357
+- بطاقة جديدة بديلة بسعة 12 GB بسعر $379.99
+- ترقية إلى 16 GB — وسيط المستعملة $645
+- أفضل GPU للاستدلال على نماذج LLM بأقل من $500: ‏RTX 3060 12GB مستعملة بنحو $357، مع Arc B580 وRX 7800 XT وأساس كل سعر.
+- A melhor GPU para inferência de LLM até US$ 500 é uma RTX 3060 12GB usada por cerca de US$ 357: 12 GB de VRAM, CUDA e 31–35 tok/s no Qwen3 14B.
+- mediana US$ 357 usada (EUA, dez. 2026); nova a partir de US$ 390
+- US$ 380 nova (preço de loja nos EUA, 1 jan. 2027)
+- mediana US$ 645 usada (EUA, dez. 2026)
+- **A melhor GPU para inferência de LLM até US$ 500 é uma RTX 3060 12GB usada por cerca de US$ 357: ela roda o Qwen3 14B a 31–35 tok/s e o Qwen3 8B a 55–61 tok/s. Para comprar nova, escolha a mesma placa, a partir de cerca de US$ 390.** Classificamos por VRAM, suporte de software e evidência de preço.
+- **A melhor escolha é uma RTX 3060 12GB usada por cerca de US$ 357.** Ela traz 12 GB de VRAM com CUDA e roda o Qwen3 14B a 31–35 tok/s em Q4 com contexto de 4K ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best
+- **Nossa escolha:** RTX 3060 12GB usada — cerca de US$ 357, 31–35 tok/s no Qwen3 14B
+- **Comprando nova:** RTX 3060 12GB a partir de cerca de US$ 390; Arc B580 12GB US$ 379,99
+- **Subir para 16 GB:** RX 7800 XT usada — mediana US$ 645
+- **Subir para 24 GB:** RTX 3090 usada — mediana US$ 1.700
+- **Melhor GPU até US$ 500: uma RTX 3060 12GB usada por cerca de US$ 357, com 12 GB de VRAM, CUDA e 31–35 tok/s no Qwen3 14B (Q4, contexto 4K)**
+- Nova: RTX 3060 12GB a partir de cerca de US$ 390, ou Intel Arc B580 12GB por US$ 379,99 (Micro Center, 1º de janeiro de 2027)
+- 16 GB: a RX 7800 XT usada tem mediana de US$ 645; a antiga RX 6800 16GB fica em cerca de US$ 490
+- RTX 4060 Ti 16GB usada: cerca de US$ 680, acima deste orçamento
+- RTX 3090 usada (24 GB): cerca de US$ 1.700
+- Todos os preços são dos EUA e a base de cada um é informada. As velocidades são de outros veículos; a PromptQuorum não fez benchmark destas placas.
+- A melhor GPU para inferência de LLM local até US$ 500 é uma RTX 3060 12GB usada por cerca de US$ 357, com 12 GB de VRAM, CUDA e 31–35 tok/s no Qwen3 14B.
+- A NVIDIA GeForce RTX 3060 12GB usada é a nossa escolha editorial por cerca de US$ 357, a mediana de 232 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-
+- Intel Arc B580 12GB — Placa nova alternativa
+- A Intel Arc B580 12GB é um segundo caminho com placa nova: US$ 379,99 na Micro Center em 1º de janeiro de 2027, preço de loja ([vga.live](https://vga.live/gpus/arc-b580)). Usada, a mediana no eBay dos EUA foi de US$ 402 em 32 vendas, consultada em 23 de dezembro de 2026 ([Can I Run Local](https://de
+- RX 7800 XT 16GB usada — Subir para 16 GB
+- Uma AMD Radeon RX 7800 XT usada oferece 16 GB de VRAM para contextos mais longos. A mediana foi de US$ 645 em 34 vendas no eBay dos EUA nos 30 dias até 31 de dezembro de 2026, sem frete (números do pcprice.watch no [guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-gui
+- A tabela mostra VRAM, preço e capacidade de modelo; a PromptQuorum não fez benchmark destas placas. Os preços usados da RTX 3060 e da Arc B580 são medianas de venda do [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); o 
+- US$ 357 usada / US$ 390 nova
+- US$ 380 nova / US$ 402 usada
+- Seleção: pelo menos 12 GB de VRAM, uma forma documentada ou relatada de rodar modelos locais e preço de US$ 500 ou próximo. A ordem é uma escolha editorial baseada em VRAM, suporte de software e evidência de preço; a PromptQuorum não fez benchmark das placas. Todos os preços são dos EUA. Medianas de
+- **CUDA dentro do orçamento** → RTX 3060 12GB usada por cerca de US$ 357, ou nova a partir de cerca de US$ 390.
+- **Segunda opção nova** → Intel Arc B580 12GB por US$ 379,99, se a sua ferramenta aceitar.
+- **Precisa de 16 GB** → RX 7800 XT usada (mediana US$ 645), ou a antiga RX 6800 16GB por cerca de US$ 490 sem frete.
+- **Precisa de modelos 30B?** → Uma placa de 24 GB como a RTX 3090 usada, mediana US$ 1.700.
+- Não. A RTX 3090 usada fica bem acima desse valor: a mediana foi de US$ 1.700 em 199 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Até US$ 500, 
+- Sim, com ressalvas. A [documentação de GPU do Ollama](https://docs.ollama.com/gpu) lista a RX 7800 XT para Linux e Windows com driver ROCm. A AMD usa ROCm em vez do CUDA da NVIDIA, então confirme que cada ferramenta, inclusive para fine-tuning, aceita a sua placa. A RX 7800 XT usada teve mediana de 
+- A Arc B580 é uma opção de 12 GB por US$ 379,99 nova na Micro Center (1º de janeiro de 2027, [vga.live](https://vga.live/gpus/arc-b580)), com mediana usada de US$ 402 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). O 
+- Não neste orçamento: a RTX 5060 Ti 16GB nova custava US$ 769,99 na Micro Center em 1º de janeiro de 2027, preço de loja ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). Ela tem 16 GB de VRAM e preço de lista de US$ 429. Se um vendedor confiável oferecer uma abaixo de US$ 500, vale consi
+- Cerca de US$ 680: a mediana de 27 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Está acima do orçamento de US$ 500. A amostra é pequena, então 
+- Não. A RTX 3090 usada fica bem acima desse valor: a mediana foi de US$ 1.700 em 199 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 (Can I Run Local). Até US$ 500, nossa escolha é uma RTX 3060 12GB usada. Os 24 GB de VRAM mantêm a 3090 atraente: é um caminho CUDA para modelos 
+- Sim, com ressalvas. A documentação de GPU do Ollama lista a RX 7800 XT para Linux e Windows com driver ROCm. A AMD usa ROCm em vez do CUDA da NVIDIA, então confirme que cada ferramenta, inclusive para fine-tuning, aceita a sua placa. A RX 7800 XT usada teve mediana de US$ 645 (34 vendas até 31 de de
+- A Arc B580 é uma opção de 12 GB por US$ 379,99 nova na Micro Center (1º de janeiro de 2027, vga.live), com mediana usada de US$ 402 (Can I Run Local). O limite é o software: a documentação de GPU do Ollama não cita a Arc pelo nome e a documentação do vLLM descreve o suporte a GPUs Intel como inicial
+- Não neste orçamento: a RTX 5060 Ti 16GB nova custava US$ 769,99 na Micro Center em 1º de janeiro de 2027, preço de loja (rtx.live). Ela tem 16 GB de VRAM e preço de lista de US$ 429. Se um vendedor confiável oferecer uma abaixo de US$ 500, vale considerar.
+- Cerca de US$ 680: a mediana de 27 vendas no eBay dos EUA com frete, consultada em 23 de dezembro de 2026 (Can I Run Local). Está acima do orçamento de US$ 500. A amostra é pequena, então confira vendas concluídas (não anúncios ativos) e se é a versão de 16 GB.
+- Escolha editorial — 12 GB de VRAM, CUDA, mediana usada de cerca de US$ 357
+- Placa nova alternativa de 12 GB por US$ 379,99
+- Subida para 16 GB — mediana usada de US$ 645
+- A melhor GPU para inferência de LLM até US$ 500: uma RTX 3060 12GB usada por cerca de US$ 357, além da Arc B580 e da RX 7800 XT, com a base de cada preço.
+- Die beste GPU unter 500 $ für LLM-Inferenz ist eine gebrauchte RTX 3060 12GB für rund 357 $: 12 GB VRAM, CUDA, Qwen3 14B mit 31–35 Tok/s. Neu ab 390 $.
+- Median 357 $ gebraucht (USA, Dez. 2026); neu ab 390 $
+- 380 $ neu (US-Filialpreis, 1. Jan. 2027)
+- Median 645 $ gebraucht (USA, Dez. 2026)
+- **Die beste GPU für LLM-Inferenz unter 500 $ ist eine gebrauchte RTX 3060 12GB für rund 357 $: Sie schafft Qwen3 14B mit 31–35 Tok/s und Qwen3 8B mit 55–61 Tok/s. Wer neu kauft, nimmt dieselbe Karte ab etwa 390 $.** Wir bewerten nach VRAM, Softwareunterstützung und Preisbelegen. Die Tempowerte sind 
+- **Die beste Wahl ist eine gebrauchte RTX 3060 12GB für rund 357 $.** Sie bietet 12 GB VRAM mit CUDA und schafft Qwen3 14B mit 31–35 Tok/s in Q4 bei 4K Kontext ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best
+- **Unsere Wahl:** RTX 3060 12GB gebraucht — rund 357 $, 31–35 Tok/s mit Qwen3 14B
+- **Neukauf:** RTX 3060 12GB ab etwa 390 $; Arc B580 12GB 379,99 $
+- **Mehr VRAM (16 GB):** RX 7800 XT gebraucht — Median 645 $
+- **Mehr VRAM (24 GB):** RTX 3090 gebraucht — Median 1.700 $
+- **Beste GPU unter 500 $: eine gebrauchte RTX 3060 12GB für rund 357 $, mit 12 GB VRAM, CUDA und 31–35 Tok/s mit Qwen3 14B (Q4, 4K Kontext)**
+- Neukauf: RTX 3060 12GB ab etwa 390 $ oder Intel Arc B580 12GB für 379,99 $ (Micro Center, 1. Januar 2027)
+- 16 GB: RX 7800 XT gebraucht im Median 645 $; die ältere RX 6800 16GB rund 490 $
+- RTX 4060 Ti 16GB gebraucht: rund 680 $, über diesem Budget
+- RTX 3090 gebraucht (24 GB): rund 1.700 $
+- Alle Preise sind US-Preise, die Basis ist jeweils genannt. Die Tempowerte stammen von anderen Anbietern; PromptQuorum hat diese Karten nicht gebenchmarkt.
+- Die beste GPU für lokale LLM-Inferenz unter 500 $ ist eine gebrauchte RTX 3060 12GB für rund 357 $, mit 12 GB VRAM, CUDA und 31–35 Tok/s mit Qwen3 14B.
+- Die gebrauchte NVIDIA GeForce RTX 3060 12GB ist unsere redaktionelle Wahl für rund 357 $, der Median aus 232 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-1
+- Intel Arc B580 12GB — Alternative Neukarte
+- Der Intel Arc B580 12GB ist ein zweiter Weg zur Neukarte: 379,99 $ bei Micro Center am 1. Januar 2027, ein Filialpreis ([vga.live](https://vga.live/gpus/arc-b580)). Gebraucht lag der Median auf eBay US bei 402 $ aus 32 Verkäufen, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal
+- RX 7800 XT 16GB gebraucht — Aufstieg auf 16 GB
+- Eine gebrauchte AMD Radeon RX 7800 XT bietet 16 GB VRAM für längeren Kontext. Der Median lag bei 645 $ aus 34 Verkäufen auf eBay US in den 30 Tagen bis 31. Dezember 2026, ohne Porto (Zahlen von pcprice.watch im [InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-gui
+- Die Tabelle zeigt VRAM, Preis und Modellkapazität; PromptQuorum hat diese Karten nicht gebenchmarkt. Die Gebrauchtpreise zu RTX 3060 und Arc B580 sind Verkaufsmediane von [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a);
+- 357 $ gebraucht / 390 $ neu
+- 380 $ neu / 402 $ gebraucht
+- Auswahl: mindestens 12 GB VRAM, ein dokumentierter oder berichteter Weg für lokale Modelle und ein Preis bei oder nahe 500 $. Die Reihenfolge ist eine redaktionelle Wahl nach VRAM, Softwareunterstützung und Preisbelegen; PromptQuorum hat die Karten nicht gebenchmarkt. Alle Preise sind US-Preise. Ver
+- **CUDA im Budget** → RTX 3060 12GB gebraucht für rund 357 $ oder neu ab etwa 390 $.
+- **Zweite Neukarten-Option** → Intel Arc B580 12GB für 379,99 $, wenn Ihr Tool ihn unterstützt.
+- **16 GB nötig** → gebrauchte RX 7800 XT (Median 645 $) oder die ältere RX 6800 16GB für rund 490 $ ohne Porto.
+- **30B-Modell-Fähigkeit gewünscht?** → Eine 24-GB-Karte wie die gebrauchte RTX 3090, Median 1.700 $.
+- Ja, mit Einschränkungen. Die [Ollama-GPU-Dokumentation](https://docs.ollama.com/gpu) führt die RX 7800 XT für Linux und Windows mit ROCm-Treiber. AMD nutzt ROCm statt CUDA von NVIDIA; prüfen Sie daher, ob jedes geplante Tool, auch fürs Fine-Tuning, Ihre Karte unterstützt. Gebrauchte RX 7800 XT lagen
+- Nein. Gebrauchte RTX 3090 liegen deutlich über diesem Budget: Der Median betrug 1.700 $ aus 199 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Unter 5
+- Der Arc B580 ist eine 12-GB-Option für 379,99 $ neu bei Micro Center (1. Januar 2027, [vga.live](https://vga.live/gpus/arc-b580)), gebraucht im Median 402 $ ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Die Grenze 
+- Nicht in diesem Budget: Die neue RTX 5060 Ti 16GB kostete am 1. Januar 2027 bei Micro Center 769,99 $, ein Filialpreis ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). Sie hat 16 GB VRAM und eine UVP von 429 $. Bietet ein seriöser Händler eine unter 500 $ an, ist sie eine Überlegung wer
+- Rund 680 $: der Median aus 27 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Das liegt über dem 500-$-Budget. Die Stichprobe ist klein; prüfen Sie ver
+- Ja, mit Einschränkungen. Die Ollama-GPU-Dokumentation führt die RX 7800 XT für Linux und Windows mit ROCm-Treiber. AMD nutzt ROCm statt CUDA von NVIDIA; prüfen Sie daher, ob jedes geplante Tool, auch fürs Fine-Tuning, Ihre Karte unterstützt. Gebrauchte RX 7800 XT lagen im Median bei 645 $ (34 Verkäu
+- Nein. Gebrauchte RTX 3090 liegen deutlich über diesem Budget: Der Median betrug 1.700 $ aus 199 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 (Can I Run Local). Unter 500 $ ist unsere Wahl eine gebrauchte RTX 3060 12GB. Die 24 GB VRAM machen die 3090 weiterhin interessant: Sie ist
+- Der Arc B580 ist eine 12-GB-Option für 379,99 $ neu bei Micro Center (1. Januar 2027, vga.live), gebraucht im Median 402 $ (Can I Run Local). Die Grenze ist die Software: Die Ollama-GPU-Dokumentation nennt Arc nicht namentlich, und die vLLM-Dokumentation beschreibt die Unterstützung für Intel-GPUs a
+- Nicht in diesem Budget: Die neue RTX 5060 Ti 16GB kostete am 1. Januar 2027 bei Micro Center 769,99 $, ein Filialpreis (rtx.live). Sie hat 16 GB VRAM und eine UVP von 429 $. Bietet ein seriöser Händler eine unter 500 $ an, ist sie eine Überlegung wert.
+- Rund 680 $: der Median aus 27 Verkäufen auf eBay US inklusive Versand, Stand 23. Dezember 2026 (Can I Run Local). Das liegt über dem 500-$-Budget. Die Stichprobe ist klein; prüfen Sie verkaufte (nicht aktive) eBay-Angebote und ob es die 16-GB-Variante ist.
+- Redaktionelle Wahl — 12 GB VRAM, CUDA, gebraucht im Median rund 357 $
+- Alternative Neukarte mit 12 GB für 379,99 $
+- Aufstieg auf 16 GB — gebraucht im Median 645 $
+- Meilleure GPU sous 500 $ pour les LLM locaux (2026)
+- La meilleure GPU pour l’inférence LLM sous 500 $ est une RTX 3060 12 Go d’occasion à environ 357 $ : 12 Go de VRAM, CUDA et 31–35 tok/s avec Qwen3 14B.
+- médiane 357 $ d’occasion (US, déc. 2026) ; neuve dès 390 $
+- 380 $ neuve (prix en magasin US, 1er janv. 2027)
+- médiane 645 $ d’occasion (US, déc. 2026)
+- **La meilleure GPU pour l’inférence LLM sous 500 $ est une RTX 3060 12 Go d’occasion à environ 357 $ : elle fait tourner Qwen3 14B à 31–35 tok/s et Qwen3 8B à 55–61 tok/s. En neuf, choisissez la même carte, à partir d’environ 390 $.** Nous classons selon la VRAM, la prise en charge logicielle et les
+- **Le meilleur choix est une RTX 3060 12 Go d’occasion à environ 357 $.** Elle offre 12 Go de VRAM avec CUDA et fait tourner Qwen3 14B à 31–35 tok/s en Q4 avec un contexte de 4K ([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computin
+- **Notre choix :** RTX 3060 12 Go d’occasion — environ 357 $, 31–35 tok/s avec Qwen3 14B
+- **En neuf :** RTX 3060 12 Go dès environ 390 $ ; Arc B580 12 Go 379,99 $
+- **Passer à 16 Go :** RX 7800 XT d’occasion — médiane 645 $
+- **Passer à 24 Go :** RTX 3090 d’occasion — médiane 1 700 $
+- **Meilleure GPU sous 500 $ : une RTX 3060 12 Go d’occasion à environ 357 $, avec 12 Go de VRAM, CUDA et 31–35 tok/s avec Qwen3 14B (Q4, contexte 4K)**
+- En neuf : RTX 3060 12 Go dès environ 390 $, ou Intel Arc B580 12 Go à 379,99 $ (Micro Center, 1er janvier 2027)
+- 16 Go : la RX 7800 XT d’occasion a une médiane de 645 $ ; l’ancienne RX 6800 16 Go vaut environ 490 $
+- RTX 4060 Ti 16 Go d’occasion : environ 680 $, au-dessus de ce budget
+- RTX 3090 d’occasion (24 Go) : environ 1 700 $
+- Tous les prix sont américains et leur base est indiquée. Les vitesses viennent d’autres éditeurs ; PromptQuorum n’a pas testé ces cartes.
+- La meilleure GPU pour l’inférence LLM locale sous 500 $ est une RTX 3060 12 Go d’occasion à environ 357 $, avec 12 Go de VRAM, CUDA et 31–35 tok/s avec Qwen3 14B.
+- La NVIDIA GeForce RTX 3060 12 Go d’occasion est notre choix éditorial à environ 357 $, la médiane de 232 ventes sur eBay US, livraison comprise, relevée le 23 décembre 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14
+- Intel Arc B580 12 Go — Carte neuve alternative
+- L’Intel Arc B580 12 Go est une seconde voie en neuf : 379,99 $ chez Micro Center au 1er janvier 2027, un prix en magasin ([vga.live](https://vga.live/gpus/arc-b580)). D’occasion, la médiane sur eBay US était de 402 $ sur 32 ventes, relevée le 23 décembre 2026 ([Can I Run Local](https://dev.to/caniru
+- RX 7800 XT 16 Go d’occasion — Passer à 16 Go
+- Une AMD Radeon RX 7800 XT d’occasion offre 16 Go de VRAM pour des contextes plus longs. La médiane était de 645 $ sur 34 ventes eBay US dans les 30 jours jusqu’au 31 décembre 2026, hors port (chiffres pcprice.watch dans le [guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-
+- Le tableau indique la VRAM, le prix et la capacité de modèle ; PromptQuorum n’a pas testé ces cartes. Les prix d’occasion de la RTX 3060 et de l’Arc B580 sont des médianes de vente de [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-s
+- 357 $ occasion / 390 $ neuve
+- 380 $ neuve / 402 $ occasion
+- Sélection : au moins 12 Go de VRAM, un moyen documenté ou rapporté d’exécuter des modèles locaux et un prix de 500 $ ou proche. L’ordre est un choix éditorial fondé sur la VRAM, la prise en charge logicielle et les preuves de prix ; PromptQuorum n’a pas testé les cartes. Tous les prix sont américain
+- **CUDA dans le budget** → RTX 3060 12 Go d’occasion à environ 357 $, ou neuve dès environ 390 $.
+- **Seconde option neuve** → Intel Arc B580 12 Go à 379,99 $, si votre outil la prend en charge.
+- **Besoin de 16 Go** → RX 7800 XT d’occasion (médiane 645 $), ou l’ancienne RX 6800 16 Go à environ 490 $ hors port.
+- **Besoin de modèles 30B ?** → Une carte de 24 Go comme la RTX 3090 d’occasion, médiane 1 700 $.
+- Non. La RTX 3090 d’occasion dépasse largement ce budget : la médiane était de 1 700 $ sur 199 ventes eBay US, livraison comprise, relevée le 23 décembre 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). Sous 500 $
+- Oui, avec des réserves. La [documentation GPU d’Ollama](https://docs.ollama.com/gpu) liste la RX 7800 XT sous Linux et Windows avec un pilote ROCm. AMD utilise ROCm plutôt que CUDA de NVIDIA : vérifiez que chaque outil prévu, y compris pour le fine-tuning, prend votre carte en charge. La RX 7800 XT 
+- L’Arc B580 est une option de 12 Go à 379,99 $ neuve chez Micro Center (1er janvier 2027, [vga.live](https://vga.live/gpus/arc-b580)), avec une médiane d’occasion de 402 $ ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)
+- Pas dans ce budget : la RTX 5060 Ti 16 Go neuve coûtait 769,99 $ chez Micro Center au 1er janvier 2027, un prix en magasin ([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). Elle a 16 Go de VRAM et un prix de lancement de 429 $. Si un vendeur fiable en propose une sous 500 $, elle mérite 
+- Environ 680 $ : la médiane de 27 ventes eBay US, livraison comprise, relevée le 23 décembre 2026 ([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). C’est au-dessus du budget de 500 $. L’échantillon est petit : consultez
+- Non. La RTX 3090 d’occasion dépasse largement ce budget : la médiane était de 1 700 $ sur 199 ventes eBay US, livraison comprise, relevée le 23 décembre 2026 (Can I Run Local). Sous 500 $, notre choix est une RTX 3060 12 Go d’occasion. Les 24 Go de VRAM gardent la 3090 attrayante : c’est une voie CU
+- Oui, avec des réserves. La documentation GPU d’Ollama liste la RX 7800 XT sous Linux et Windows avec un pilote ROCm. AMD utilise ROCm plutôt que CUDA de NVIDIA : vérifiez que chaque outil prévu, y compris pour le fine-tuning, prend votre carte en charge. La RX 7800 XT d’occasion avait une médiane de
+- L’Arc B580 est une option de 12 Go à 379,99 $ neuve chez Micro Center (1er janvier 2027, vga.live), avec une médiane d’occasion de 402 $ (Can I Run Local). La limite est logicielle : la documentation GPU d’Ollama ne cite pas Arc par son nom et la documentation vLLM décrit la prise en charge des GPU 
+- Pas dans ce budget : la RTX 5060 Ti 16 Go neuve coûtait 769,99 $ chez Micro Center au 1er janvier 2027, un prix en magasin (rtx.live). Elle a 16 Go de VRAM et un prix de lancement de 429 $. Si un vendeur fiable en propose une sous 500 $, elle mérite d’être envisagée.
+- Environ 680 $ : la médiane de 27 ventes eBay US, livraison comprise, relevée le 23 décembre 2026 (Can I Run Local). C’est au-dessus du budget de 500 $. L’échantillon est petit : consultez les ventes conclues (pas les annonces actives) et vérifiez qu’il s’agit de la version 16 Go.
+- Choix éditorial — 12 Go de VRAM, CUDA, médiane d’occasion d’environ 357 $
+- Carte neuve alternative de 12 Go à 379,99 $
+- Passage à 16 Go — médiane d’occasion 645 $
+- $500以下のローカルLLM向けGPU：中古RTX 3060
+- $500以下のLLM推論向けで最もおすすめのGPUは約$357の中古RTX 3060 12GB。VRAM 12GBとCUDAを備え、Qwen3 14Bは31〜35 tok/s。新品は約$390から。
+- 中古中央値$357（米国、2026年12月）、新品$390から
+- **$500以下のLLM推論向けで最もおすすめのGPUは、約$357の中古RTX 3060 12GBです。Qwen3 14Bを31〜35 tok/s、Qwen3 8Bを55〜61 tok/sで動かせます。新品なら同じカードが約$390からです。**順位はVRAM、ソフト対応、価格の根拠で決めています。速度は他媒体がQ4・コンテキスト4Kで実測した値です（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computin
+- **おすすめは約$357の中古RTX 3060 12GBです。**12GBのVRAMとCUDAを備え、Qwen3 14BをQ4・コンテキスト4Kで31〜35 tok/sで動かせます（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。価格はeBay米国の成約232件の中央値です（2026年12月23日確認、[Can I Run 
+- **おすすめ：** 中古RTX 3060 12GB。約$357、Qwen3 14Bで31〜35 tok/s
+- **新品なら：** RTX 3060 12GBが約$390から。Arc B580 12GBは$379.99
+- **16GBへ：** 中古RX 7800 XT。中央値$645
+- **24GBへ：** 中古RTX 3090。中央値$1,700
+- **$500以下の最適GPUは約$357の中古RTX 3060 12GB。VRAM 12GBとCUDAを備え、Qwen3 14Bは31〜35 tok/s（Q4、コンテキスト4K）**
+- 新品：RTX 3060 12GBが約$390から、またはIntel Arc B580 12GBが$379.99（Micro Center、2027年1月1日）
+- 16GB：中古RX 7800 XTは中央値$645、旧型のRX 6800 16GBは約$490
+- 中古RTX 4060 Ti 16GB：約$680で予算超え
+- 価格はすべて米国のもので、根拠を明記しています。速度は他媒体の実測で、PromptQuorumはこれらのカードをベンチマークしていません。
+- $500以下のローカルLLM推論向けで最もおすすめのGPUは、約$357の中古RTX 3060 12GBです。VRAM 12GB、CUDA対応で、Qwen3 14Bを31〜35 tok/sで動かせます。
+- 中古のNVIDIA GeForce RTX 3060 12GBは、約$357の当サイトの編集部推奨です。eBay米国の成約232件の中央値（送料込み、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）です。Q4・コンテキスト4Kで、Qwen3 14Bを31〜35 tok/s、Qwen3 8Bを55〜61 tok/sで動かせます（[Hardware Corner]
+- Intel Arc B580 12GB — 新品の代替候補
+- Intel Arc B580 12GBは新品を選ぶもう一つの道です。2027年1月1日時点でMicro Centerの店頭価格は$379.99でした（[vga.live](https://vga.live/gpus/arc-b580)）。中古はeBay米国の成約32件の中央値が$402です（2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。2位とした理由はソフ
+- 中古RX 7800 XT 16GB — 16GBへのステップアップ
+- 中古のAMD Radeon RX 7800 XTは16GBのVRAMで長いコンテキストを扱えます。2026年12月31日までの30日間、eBay米国の成約34件の中央値は$645（送料別、[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)掲載のpcprice.watch集計）なので、$500超を見込んでください。16GBで$500付近に抑えるなら、同じ情報源では旧型のRX 6800 16GBが約$490です（32件、送料別）。[OllamaのGPUドキュメント](https
+- 表はVRAM、価格、モデル容量を示します。PromptQuorumはこれらのカードをベンチマークしていません。RTX 3060とArc B580の中古価格は[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)の成約中央値、RX 7800 XTは[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)が
+- 選定基準：VRAM 12GB以上、ローカルモデルを動かす方法が文書化または報告されていること、価格が$500以下かその近くであること。順位はVRAM、ソフト対応、価格の根拠に基づく編集判断で、PromptQuorumはベンチマークしていません。価格はすべて米国のものです。中古の成約中央値は[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)（eBay米国、送料込み、2026年12月23日）と、
+- **予算内でCUDA** → 中古RTX 3060 12GBが約$357、新品は約$390から。
+- **新品の第2候補** → 使うツールが対応していれば、Intel Arc B580 12GBが$379.99。
+- **16GBが必要** → 中古RX 7800 XT（中央値$645）、または旧型RX 6800 16GBが送料別で約$490。
+- **30Bモデルを使いたい** → 中古RTX 3090などの24GBカード、中央値$1,700。
+- いいえ。中古RTX 3090はこの予算を大きく超えます。eBay米国の成約199件の中央値は$1,700でした（送料込み、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。$500以下でのおすすめは中古RTX 3060 12GBです。3090の魅力は24GBのVRAMで、Q4で約18〜20GBを要する30BクラスへのCUDAルートです。中古RX 7900 XT
+- はい、ただし注意点があります。[OllamaのGPUドキュメント](https://docs.ollama.com/gpu)はRX 7800 XTをLinuxとWindowsのROCmドライバー対応として掲載しています。AMDはNVIDIAのCUDAではなくROCmを使うため、ファインチューニングを含め使うツールの対応を確認してください。中古RX 7800 XTの中央値は$645（2026年12月31日まで34件、pcprice.watch、[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)経由
+- Arc B580は12GBの選択肢で、新品はMicro Centerで$379.99（2027年1月1日、[vga.live](https://vga.live/gpus/arc-b580)）、中古の中央値は$402です（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。制約はソフトです。[OllamaのGPUドキュメント](https://docs.ollama.com/gpu)はAr
+- この予算ではそうなりません。新品のRTX 5060 Ti 16GBは2027年1月1日時点でMicro Centerの店頭価格が$769.99でした（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。VRAMは16GB、定価は$429です。信頼できる販売店が$500未満で出すなら検討する価値があります。
+- 約$680です。eBay米国の成約27件の中央値（送料込み、2026年12月23日確認、[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）で、$500の予算を超えます。件数が少ないため、出品中ではなく成約済みを確認し、16GB版かどうかも確かめてください。
+- いいえ。中古RTX 3090はこの予算を大きく超えます。eBay米国の成約199件の中央値は$1,700でした（送料込み、2026年12月23日確認、Can I Run Local）。$500以下でのおすすめは中古RTX 3060 12GBです。3090の魅力は24GBのVRAMで、Q4で約18〜20GBを要する30BクラスへのCUDAルートです。中古RX 7900 XTXも24GBで、同じ調査の成約49件の中央値は$1,275ですが、CUDAはありません。日本での価格は異なる場合があります。
+- はい、ただし注意点があります。OllamaのGPUドキュメントはRX 7800 XTをLinuxとWindowsのROCmドライバー対応として掲載しています。AMDはNVIDIAのCUDAではなくROCmを使うため、ファインチューニングを含め使うツールの対応を確認してください。中古RX 7800 XTの中央値は$645（2026年12月31日まで34件、pcprice.watch、InsiderLLM経由）で$500超です。ファインチューニングや設定の手軽さを重視するなら、中古RTX 3060 12GBを選びます。
+- Arc B580は12GBの選択肢で、新品はMicro Centerで$379.99（2027年1月1日、vga.live）、中古の中央値は$402です（Can I Run Local）。制約はソフトです。OllamaのGPUドキュメントはArcを製品名で挙げず、vLLMのドキュメントはIntel GPU対応を初期段階としています。LoRAのファインチューニングには中古RTX 3060 12GBを選びます。
+- この予算ではそうなりません。新品のRTX 5060 Ti 16GBは2027年1月1日時点でMicro Centerの店頭価格が$769.99でした（rtx.live）。VRAMは16GB、定価は$429です。信頼できる販売店が$500未満で出すなら検討する価値があります。
+- 約$680です。eBay米国の成約27件の中央値（送料込み、2026年12月23日確認、Can I Run Local）で、$500の予算を超えます。件数が少ないため、出品中ではなく成約済みを確認し、16GB版かどうかも確かめてください。
+- 編集部推奨 — VRAM 12GB、CUDA、中古中央値約$357
+- VRAM 12GBの新品代替カード、$379.99
+- 16GBへのステップアップ — 中古中央値$645
+- $500以下本地LLM显卡推荐：二手RTX 3060
+- $500以下LLM推理最值得买的显卡是约$357的二手RTX 3060 12GB：12GB显存、CUDA，Qwen3 14B可达31–35 tok/s。新卡约$390起。
+- 二手中位数$357（美国，2026年12月）；新卡$390起
+- **$500以下LLM推理最佳显卡是约$357的二手RTX 3060 12GB：Qwen3 14B可达31–35 tok/s，Qwen3 8B可达55–61 tok/s。买新卡就选同一张卡，约$390起。**我们按显存、软件支持和价格依据排序。速度为其他媒体在Q4、4K上下文下的实测（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai
+- **首选是约$357的二手RTX 3060 12GB。**它有12GB显存和CUDA，Q4、4K上下文下运行Qwen3 14B可达31–35 tok/s（[Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)）。价格为eBay美国站232笔成交中位数，2026年12月23日核对（[Can I Run Local](https://de
+- **本站首选：** 二手RTX 3060 12GB，约$357，Qwen3 14B达31–35 tok/s
+- **买新卡：** RTX 3060 12GB约$390起；Arc B580 12GB $379.99
+- **升到16GB：** 二手RX 7800 XT，中位数$645
+- **升到24GB：** 二手RTX 3090，中位数$1,700
+- **$500以下最佳显卡：约$357的二手RTX 3060 12GB，12GB显存、CUDA，Qwen3 14B达31–35 tok/s（Q4，4K上下文）**
+- 新卡：RTX 3060 12GB约$390起，或Intel Arc B580 12GB $379.99（Micro Center，2027年1月1日）
+- 16GB：二手RX 7800 XT中位数$645；较早的RX 6800 16GB约$490
+- 二手RTX 4060 Ti 16GB：约$680，超出本预算
+- 所有价格均为美国价格并注明依据。速度来自其他媒体实测，PromptQuorum未对这些显卡做基准测试。
+- $500以下本地LLM推理最佳显卡是约$357的二手RTX 3060 12GB：12GB显存、支持CUDA，Qwen3 14B可达31–35 tok/s。
+- 二手NVIDIA GeForce RTX 3060 12GB是本站的编辑首选，约$357，为eBay美国站232笔成交中位数（含运费），2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。Q4、4K上下文下，Qwen3 14B达31–35 tok/s，Qwen3 8B达55–61 tok/s（[Hardware Corner](https://www.hardw
+- Intel Arc B580 12GB — 新卡备选
+- Intel Arc B580 12GB是买新卡的另一条路：2027年1月1日Micro Center门店价$379.99（[vga.live](https://vga.live/gpus/arc-b580)）。二手方面，eBay美国站32笔成交中位数为$402，2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。排第二是因为软件支持：[Ollama GPU文档]
+- 二手RX 7800 XT 16GB — 升级到16GB
+- 二手AMD Radeon RX 7800 XT提供16GB显存，可用更长的上下文。截至2026年12月31日的30天内，eBay美国站34笔成交中位数为$645（不含邮费，[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)中的pcprice.watch数据），因此要准备超过$500。若想用$500左右买到16GB，同一来源显示较早的RX 6800 16GB约$490（32笔，不含邮费）。[Ollama GPU文档](https://docs.ollama.com/gpu)
+- 下表列出显存、价格和模型容量；PromptQuorum未对这些显卡做基准测试。RTX 3060和Arc B580的二手价为[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)的成交中位数；RX 7800 XT为[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)引用的pcprice.watch不含
+- 筛选条件：至少12GB显存、有文档或公开报告的本地模型运行方式、价格在$500左右或以下。排序是基于显存、软件支持和价格依据的编辑选择，PromptQuorum未做基准测试。所有价格均为美国价格。二手成交中位数：[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)（eBay美国站，含运费，2026年12月23日）以及[InsiderLLM 二手 GPU 选购指南](https://inside
+- **预算内要CUDA** → 二手RTX 3060 12GB约$357，或新卡约$390起。
+- **第二个新卡选项** → Intel Arc B580 12GB $379.99，前提是你的工具支持。
+- **需要16GB** → 二手RX 7800 XT（中位数$645），或较早的RX 6800 16GB约$490（不含邮费）。
+- **需要跑30B模型？** → 选24GB显卡，如二手RTX 3090，中位数$1,700。
+- 不能。二手RTX 3090远超该预算：eBay美国站199笔成交中位数为$1,700（含运费），2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。$500以下本站首选二手RTX 3060 12GB。3090的吸引力在于24GB显存：它是通往30B级模型的CUDA路线，这类模型Q4下约需18–20GB。二手RX 7900 XTX同样有24GB，同一批数据中49笔
+- 可以，但有注意事项。[Ollama GPU文档](https://docs.ollama.com/gpu)列出RX 7800 XT支持Linux和Windows的ROCm驱动。AMD使用ROCm而非NVIDIA的CUDA，请确认你要用的每个工具（包括微调）都支持该卡。二手RX 7800 XT中位数为$645（截至2026年12月31日34笔，pcprice.watch，经[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)引用），高于$500。若要微调或少折腾，本站选二手RTX 3060 12GB
+- Arc B580是12GB选项，Micro Center全新$379.99（2027年1月1日，[vga.live](https://vga.live/gpus/arc-b580)），二手中位数$402（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)）。限制在软件：[Ollama GPU文档](https://docs.ollama.com/gpu)未按型号列出Arc，[vLLM文档](
+- 在这个预算内不会：全新RTX 5060 Ti 16GB在2027年1月1日的Micro Center门店价为$769.99（[rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)）。它有16GB显存，首发价$429。如果可靠卖家以低于$500出售，值得考虑。
+- 约$680：eBay美国站27笔成交中位数（含运费），2026年12月23日核对（[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)），超出$500预算。样本较小，请查看已成交记录（而非在售挂牌），并确认是16GB版本。
+- 不能。二手RTX 3090远超该预算：eBay美国站199笔成交中位数为$1,700（含运费），2026年12月23日核对（Can I Run Local）。$500以下本站首选二手RTX 3060 12GB。3090的吸引力在于24GB显存：它是通往30B级模型的CUDA路线，这类模型Q4下约需18–20GB。二手RX 7900 XTX同样有24GB，同一批数据中49笔成交中位数为$1,275，但没有CUDA。各地区价格可能不同。
+- 可以，但有注意事项。Ollama GPU文档列出RX 7800 XT支持Linux和Windows的ROCm驱动。AMD使用ROCm而非NVIDIA的CUDA，请确认你要用的每个工具（包括微调）都支持该卡。二手RX 7800 XT中位数为$645（截至2026年12月31日34笔，pcprice.watch，经InsiderLLM引用），高于$500。若要微调或少折腾，本站选二手RTX 3060 12GB。
+- Arc B580是12GB选项，Micro Center全新$379.99（2027年1月1日，vga.live），二手中位数$402（Can I Run Local）。限制在软件：Ollama GPU文档未按型号列出Arc，vLLM文档称Intel GPU支持尚处于初期。做LoRA微调，本站选二手RTX 3060 12GB。
+- 在这个预算内不会：全新RTX 5060 Ti 16GB在2027年1月1日的Micro Center门店价为$769.99（rtx.live）。它有16GB显存，首发价$429。如果可靠卖家以低于$500出售，值得考虑。
+- 约$680：eBay美国站27笔成交中位数（含运费），2026年12月23日核对（Can I Run Local），超出$500预算。样本较小，请查看已成交记录（而非在售挂牌），并确认是16GB版本。
+- 编辑首选 — 12GB显存、CUDA，二手中位数约$357
+- $500 이하 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. 12GB VRAM, CUDA, Qwen3 14B 31–35 tok/s. 새 제품은 약 $390부터.
+- 중고 중앙값 $357 (미국, 2026년 12월), 새 제품 $390부터
+- 새 제품 $380 (미국 매장가, 2027년 1월 1일)
+- 중고 중앙값 $645 (미국, 2026년 12월)
+- **$500 이하 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. Qwen3 14B를 31–35 tok/s, Qwen3 8B를 55–61 tok/s로 실행합니다. 새 제품을 산다면 같은 카드를 약 $390부터 고르세요.** VRAM, 소프트웨어 지원, 가격 근거로 순위를 정했습니다. 속도는 다른 매체가 Q4, 컨텍스트 4K에서 실측한 값이며([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [Co
+- **가장 좋은 선택은 약 $357의 중고 RTX 3060 12GB입니다.** 12GB VRAM과 CUDA를 제공하고, Q4와 컨텍스트 4K에서 Qwen3 14B를 31–35 tok/s로 실행합니다([Hardware Corner](https://www.hardware-corner.net/gpu-llm-benchmarks/rtx-3060-12gb/), [ComputingForGeeks](https://computingforgeeks.com/best-gpu-under-500-ai/)). 가격은 eBay 미국 체결 232건의 중앙값입니다(
+- **저희의 선택:** 중고 RTX 3060 12GB — 약 $357, Qwen3 14B 31–35 tok/s
+- **새 제품:** RTX 3060 12GB 약 $390부터, Arc B580 12GB $379.99
+- **16GB로 올리기:** 중고 RX 7800 XT — 중앙값 $645
+- **24GB로 올리기:** 중고 RTX 3090 — 중앙값 $1,700
+- **$500 이하 최고의 GPU: 약 $357의 중고 RTX 3060 12GB. 12GB VRAM, CUDA, Qwen3 14B 31–35 tok/s (Q4, 컨텍스트 4K)**
+- 새 제품: RTX 3060 12GB 약 $390부터, 또는 Intel Arc B580 12GB $379.99 (Micro Center, 2027년 1월 1일)
+- 16GB: 중고 RX 7800 XT 중앙값 $645, 이전 세대 RX 6800 16GB 약 $490
+- 중고 RTX 4060 Ti 16GB: 약 $680으로 예산 초과
+- 중고 RTX 3090 (24GB): 약 $1,700
+- 모든 가격은 미국 기준이며 근거를 밝혔습니다. 속도는 다른 매체의 실측값이며 PromptQuorum은 이 카드들을 벤치마크하지 않았습니다.
+- $500 이하 로컬 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. 12GB VRAM과 CUDA를 지원하며 Qwen3 14B를 31–35 tok/s로 실행합니다.
+- 중고 NVIDIA GeForce RTX 3060 12GB는 약 $357의 편집부 추천 카드입니다. eBay 미국 체결 232건의 중앙값(배송비 포함, 2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a))입니다. Q4와 컨텍스트 4K에서 Qwen3 14B를 31–35 tok/s, Qwen3 8B를 55–61 tok/s로 실행합
+- Intel Arc B580 12GB — 새 제품 대안
+- Intel Arc B580 12GB는 새 제품을 고르는 또 다른 길입니다. 2027년 1월 1일 Micro Center 매장가는 $379.99였습니다([vga.live](https://vga.live/gpus/arc-b580)). 중고는 eBay 미국 체결 32건의 중앙값이 $402입니다(2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-
+- 중고 RX 7800 XT 16GB — 16GB로 올리기
+- 중고 AMD Radeon RX 7800 XT는 16GB VRAM으로 더 긴 컨텍스트를 다룰 수 있습니다. 2026년 12월 31일까지 30일간 eBay 미국 체결 34건의 중앙값은 $645(배송비 제외, [InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)의 pcprice.watch 집계)이므로 $500 이상을 예상하세요. 16GB를 $500 근처에서 원한다면 같은 출처에서 이전 세대 RX 6800 16GB가 약 $490입니다
+- 표는 VRAM, 가격, 모델 용량을 보여 줍니다. PromptQuorum은 이 카드들을 벤치마크하지 않았습니다. RTX 3060과 Arc B580의 중고 가격은 [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)의 체결 중앙값이고, RX 7800 XT는 [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying
+- 선정 기준: VRAM 12GB 이상, 로컬 모델 실행 방법이 문서화되었거나 보고된 카드, $500 이하 또는 그 근처의 가격. 순위는 VRAM, 소프트웨어 지원, 가격 근거에 따른 편집상의 선택이며 PromptQuorum은 벤치마크하지 않았습니다. 가격은 모두 미국 기준입니다. 중고 체결 중앙값: [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a) (eBa
+- **예산 안에서 CUDA** → 중고 RTX 3060 12GB 약 $357, 또는 새 제품 약 $390부터.
+- **두 번째 새 제품 선택지** → 도구가 지원한다면 Intel Arc B580 12GB $379.99.
+- **16GB가 필요** → 중고 RX 7800 XT(중앙값 $645), 또는 이전 세대 RX 6800 16GB 약 $490(배송비 제외).
+- **30B 모델이 필요?** → 중고 RTX 3090 같은 24GB 카드, 중앙값 $1,700.
+- 아니요. 중고 RTX 3090은 이 예산을 크게 넘습니다. eBay 미국 체결 199건의 중앙값은 $1,700이었습니다(배송비 포함, 2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). $500 이하에서 저희의 선택은 중고 RTX 3060 12GB입니다. 3090의 매력은 24GB VRAM으로, Q4에서 약 18–20GB
+- 네, 다만 주의점이 있습니다. [Ollama GPU 문서](https://docs.ollama.com/gpu)는 RX 7800 XT를 Linux와 Windows의 ROCm 드라이버 지원 카드로 안내합니다. AMD는 NVIDIA의 CUDA 대신 ROCm을 쓰므로 파인튜닝을 포함해 사용할 도구가 지원하는지 확인하세요. 중고 RX 7800 XT의 중앙값은 $645(2026년 12월 31일까지 34건, pcprice.watch, [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-gui
+- Arc B580은 12GB 선택지로, Micro Center 새 제품이 $379.99(2027년 1월 1일, [vga.live](https://vga.live/gpus/arc-b580)), 중고 중앙값이 $402입니다([Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)). 제약은 소프트웨어입니다. [Ollama GPU 문서](https://docs.olla
+- 이 예산에서는 아닙니다. 새 RTX 5060 Ti 16GB는 2027년 1월 1일 Micro Center 매장가가 $769.99였습니다([rtx.live](https://rtx.live/gpus/geforce-rtx-5060-ti-16gb)). 16GB VRAM에 출시가는 $429입니다. 믿을 만한 판매처가 $500 아래로 내놓으면 고려할 만합니다.
+- 약 $680입니다. eBay 미국 체결 27건의 중앙값(배송비 포함, 2026년 12월 23일 확인, [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a))으로 $500 예산을 넘습니다. 표본이 작으니 판매 중 매물이 아닌 체결 내역을 확인하고 16GB 모델인지 살펴보세요.
+- 아니요. 중고 RTX 3090은 이 예산을 크게 넘습니다. eBay 미국 체결 199건의 중앙값은 $1,700이었습니다(배송비 포함, 2026년 12월 23일 확인, Can I Run Local). $500 이하에서 저희의 선택은 중고 RTX 3060 12GB입니다. 3090의 매력은 24GB VRAM으로, Q4에서 약 18–20GB가 필요한 30B급 모델로 가는 CUDA 경로입니다. 중고 RX 7900 XTX도 24GB이며 같은 조사에서 체결 49건의 중앙값이 $1,275이지만 CUDA가 없습니다. 한국 내 가격은 다를 수 있습니
+- 네, 다만 주의점이 있습니다. Ollama GPU 문서는 RX 7800 XT를 Linux와 Windows의 ROCm 드라이버 지원 카드로 안내합니다. AMD는 NVIDIA의 CUDA 대신 ROCm을 쓰므로 파인튜닝을 포함해 사용할 도구가 지원하는지 확인하세요. 중고 RX 7800 XT의 중앙값은 $645(2026년 12월 31일까지 34건, pcprice.watch, InsiderLLM 인용)로 $500을 넘습니다. 파인튜닝이나 간단한 설정이 중요하면 중고 RTX 3060 12GB를 고르겠습니다.
+- Arc B580은 12GB 선택지로, Micro Center 새 제품이 $379.99(2027년 1월 1일, vga.live), 중고 중앙값이 $402입니다(Can I Run Local). 제약은 소프트웨어입니다. Ollama GPU 문서는 Arc를 모델명으로 나열하지 않고, vLLM 문서는 Intel GPU 지원을 초기 단계로 설명합니다. LoRA 파인튜닝에는 중고 RTX 3060 12GB를 고르겠습니다.
+- 이 예산에서는 아닙니다. 새 RTX 5060 Ti 16GB는 2027년 1월 1일 Micro Center 매장가가 $769.99였습니다(rtx.live). 16GB VRAM에 출시가는 $429입니다. 믿을 만한 판매처가 $500 아래로 내놓으면 고려할 만합니다.
+- 약 $680입니다. eBay 미국 체결 27건의 중앙값(배송비 포함, 2026년 12월 23일 확인, Can I Run Local)으로 $500 예산을 넘습니다. 표본이 작으니 판매 중 매물이 아닌 체결 내역을 확인하고 16GB 모델인지 살펴보세요.
+- 편집부 추천 — 12GB VRAM, CUDA, 중고 중앙값 약 $357
+- $500 이하 LLM 추론용 최고의 GPU는 약 $357의 중고 RTX 3060 12GB입니다. Arc B580과 RX 7800 XT도 각 가격의 근거와 함께 정리했습니다.
+
+## 2027-01-01 (vs HEAD)
+- GPU VRAM determines which AI models you can run. A 16 GB GPU runs 14B models at Q4 with more room for longer context. A 24 GB GPU (like a used RTX 3090) runs 30B-class models at Q4. With 8 GB, plan on 7B–8B models at Q4.
+- The table shows VRAM, price and model capacity; PromptQuorum has not benchmarked these cards. Used RTX 3060 and Arc B580 prices are sold medians from [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); the RX 7800 XT figur
+- VRAM requirements: 7B model needs ~4–5 GB (Q4) or ~7–8 GB (Q8); 14B model needs ~9–10 GB (Q4) or ~16 GB (Q8); 30B model needs ~18–20 GB (Q4); 70B model needs ~43 GB (Q4).
+- Think of VRAM like RAM for AI models. The model must fit entirely in VRAM for fast inference. If it spills to CPU RAM (called "offloading"), speed typically drops sharply, often by a large factor, depending on how much spills over. Q4 quantization cuts the size by roughly 40–50% vs Q8 at a small qua
+- 13B model at Q4: [about 7.4 GB in Ollama](https://ollama.com/library/llama2:13b) — fits all GPUs on this list
+- 30B model at Q4: ~19 GB VRAM — needs a 24 GB card, such as a used RTX 3090, for comfortable use
+- 70B model at Q4: [about 43 GB in Ollama](https://ollama.com/library/llama3.3:70b) — requires two GPUs or CPU offloading
+- GPU power draw determines what PSU and case you need. Check the card maker\'s recommended PSU wattage and connectors for your exact model.
+- RTX 3060 12GB: 170 W; [NVIDIA lists](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) a 550 W system power requirement and one 8-pin connector; partner cards can differ
+- RX 7800 XT 16GB: 263 W; [AMD lists](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) a 700 W minimum PSU and two 8-pin connectors; partner cards can differ
+- 8 GB is enough for 7B and 8B models at Q4, but not for a 14B model held fully in VRAM. A 14B model at Q4 is about 9.3 GB in Ollama, so part of it runs on the CPU, and speed typically drops sharply, depending on how much spills over. For local LLM use, we suggest 12 GB as the practical minimum and 16
+- Not at full speed. Even the RTX 3090 (24 GB) cannot hold 70B Q4 (about 43 GB) entirely in VRAM. You can use CPU offloading with llama.cpp to split the model between GPU VRAM and system RAM, but generation then runs far below the speed of a model that fits in VRAM, which makes interactive use impract
+- 8 GB is enough for 7B and 8B models at Q4, but not for a 14B model held fully in VRAM. A 14B model at Q4 is about 9.3 GB in Ollama, so part of it runs on the CPU, and speed typically drops sharply, depending on how much spills over. For local LLM use, we suggest 12 GB as the practical minimum and 16
+- Not at full speed. Even the RTX 3090 (24 GB) cannot hold 70B Q4 (about 43 GB) entirely in VRAM. You can use CPU offloading with llama.cpp to split the model between GPU VRAM and system RAM, but generation then runs far below the speed of a model that fits in VRAM, which makes interactive use impract
+- El VRAM de la GPU determina qué modelos de IA puedes ejecutar. Una GPU de 16 GB ejecuta modelos 14B en Q4 con más margen para contextos largos. Una GPU de 24 GB (como una RTX 3090 de segunda mano) ejecuta modelos de clase 30B en Q4. Con 8 GB, cuenta con modelos 7B–8B en Q4.
+- La tabla muestra VRAM, precio y capacidad de modelo; PromptQuorum no ha medido estas tarjetas. Los precios usados de la RTX 3060 y la Arc B580 son medianas de venta de [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); el
+- Requisitos de VRAM: el modelo 7B necesita ~4–5 GB (Q4) o ~7–8 GB (Q8); el modelo 14B necesita ~9–10 GB (Q4) o ~16 GB (Q8); el modelo 30B necesita ~18–20 GB (Q4); el modelo 70B necesita ~43 GB (Q4).
+- Piensa en el VRAM como la RAM para los modelos de IA. El modelo debe caber completamente en VRAM para una inferencia rápida. Si se desborda a la RAM del sistema (llamado "offloading"), la velocidad suele caer de forma brusca, a menudo por un factor grande, según cuánto se desborde. La cuantización Q
+- Modelo 13B en Q4: [unos 7.4 GB en Ollama](https://ollama.com/library/llama2:13b) — cabe en todas las GPU de esta lista
+- Modelo 30B en Q4: ~19 GB VRAM — requiere 24 GB (RTX 3090 usada)
+- Modelo 70B en Q4: [unos 43 GB en Ollama](https://ollama.com/library/llama3.3:70b) — requiere dos GPU o descarga a CPU
+- El consumo de la GPU determina qué fuente de alimentación y chasis necesitas. Comprueba la potencia de fuente y los conectores que recomienda el fabricante para tu modelo exacto.
+- RTX 3060 12GB: 170 W; [NVIDIA indica](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) una fuente de sistema de 550 W y un conector de 8 pines; las tarjetas de otros ensambladores pueden variar
+- RX 7800 XT 16GB: 263 W; [AMD indica](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) una fuente de al menos 700 W y dos conectores de 8 pines; las tarjetas de otros ensambladores pueden variar
+- 8 GB bastan para modelos 7B y 8B en Q4, pero no para alojar un modelo 14B entero en la VRAM. Un 14B en Q4 ocupa unos 9.3 GB en Ollama, así que una parte se ejecuta en la CPU y la velocidad suele caer de forma brusca, según cuánto se desborde. Para usar LLM en local, proponemos 12 GB como mínimo prác
+- No a plena velocidad. Incluso la RTX 3090 (24 GB) no puede almacenar 70B Q4 (unos 43 GB) completamente en VRAM. Puedes usar descarga a CPU con llama.cpp para dividir el modelo entre VRAM y RAM del sistema, pero entonces la generación va muy por debajo de la velocidad de un modelo que cabe en la VRAM
+- 8 GB bastan para modelos 7B y 8B en Q4, pero no para alojar un modelo 14B entero en la VRAM. Un 14B en Q4 ocupa unos 9.3 GB en Ollama, así que una parte se ejecuta en la CPU y la velocidad suele caer de forma brusca, según cuánto se desborde. Para usar LLM en local, proponemos 12 GB como mínimo prác
+- No a plena velocidad. Incluso la RTX 3090 (24 GB) no puede almacenar 70B Q4 (unos 43 GB) completamente en VRAM. Puedes usar descarga a CPU con llama.cpp para dividir el modelo entre VRAM y RAM del sistema, pero entonces la generación va muy por debajo de la velocidad de un modelo que cabe en la VRAM
+- تحدد VRAM في GPU أي نماذج ذكاء اصطناعي يمكنك تشغيلها. بطاقة بسعة 16 GB تشغّل نماذج 14B بتكميم Q4 مع متسع أكبر لسياق أطول. بطاقة بسعة 24 GB (مثل RTX 3090 مستعملة) تشغّل نماذج فئة 30B بتكميم Q4. مع 8 GB خطط لنماذج 7B–8B بتكميم Q4.
+- يعرض الجدول VRAM والسعر وسعة النموذج؛ ولم تختبر PromptQuorum أداء هذه البطاقات. أسعار RTX 3060 وArc B580 المستعملة هي وسيط المبيعات من [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)، أما رقم RX 7800 XT فوسيط من pcprice
+- متطلبات VRAM: نموذج 7B يحتاج ~4–5 GB (Q4) أو ~7–8 GB (Q8)؛ نموذج 14B يحتاج ~9–10 GB (Q4) أو ~16 GB (Q8)؛ نموذج 30B يحتاج ~18–20 GB (Q4)؛ نموذج 70B يحتاج ~43 GB (Q4).
+- فكّر في VRAM كذاكرة RAM لنماذج الذكاء الاصطناعي. يجب أن يناسب النموذج بالكامل في VRAM لاستدلال سريع. إذا فاض إلى RAM النظام (يُسمى "offloading")، تنخفض السرعة عادةً بشكل حاد، وغالباً بعامل كبير، بحسب مقدار ما يفيض. تكميم Q4 يقلّص الحجم بنحو 40–50% مقارنة بـ Q8 بتكلفة صغيرة في الجودة.
+- نموذج 13B بتكميم Q4: [نحو 7.4 GB في Ollama](https://ollama.com/library/llama2:13b) — يناسب كل بطاقات GPU في هذه القائمة
+- نموذج 30B بتكميم Q4: ~19 GB VRAM — يتطلب 24 GB (RTX 3090 مستعملة)
+- نموذج 70B بتكميم Q4: [نحو 43 GB في Ollama](https://ollama.com/library/llama3.3:70b) — يتطلب بطاقتي GPU أو تفريغاً إلى CPU
+- يحدد استهلاك GPU أي مزود طاقة وصندوق تحتاج. تحقق من قدرة مزود الطاقة والموصلات التي توصي بها الشركة المصنّعة لطرازك بالتحديد.
+- RTX 3060 12GB: 170 W؛ [تذكر NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) قدرة نظام 550 W وموصلاً واحداً بثمانية سنون، وقد تختلف بطاقات الشركات الشريكة
+- RX 7800 XT 16GB: 263 W؛ [تذكر AMD](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) مزود طاقة بحد أدنى 700 W وموصلين بثمانية سنون، وقد تختلف بطاقات الشركات الشريكة
+- تكفي 8 GB لنماذج 7B و8B بتكميم Q4، لكنها لا تكفي لاستيعاب نموذج 14B بالكامل في VRAM. يبلغ حجم نموذج 14B بتكميم Q4 نحو 9.3 GB في Ollama، لذا يعمل جزء منه على CPU وتنخفض السرعة عادةً بشكل حاد، بحسب مقدار ما يفيض. للاستخدام المحلي لنماذج LLM نقترح 12 GB حداً أدنى عملياً و16 GB لمتسع أكبر.
+- ليس بكامل السرعة. حتى RTX 3090 (24 GB) لا تستطيع تخزين 70B Q4 (نحو 43 GB) بالكامل في VRAM. يمكنك استخدام التفريغ إلى CPU مع llama.cpp لتقسيم النموذج بين VRAM وRAM النظام، لكن التوليد حينها يجري بسرعة أقل بكثير من نموذج يتسع في VRAM، ما يجعل الاستخدام التفاعلي غير عملي. لتشغيل نماذج 70B على GPU، تحتا
+- تكفي 8 GB لنماذج 7B و8B بتكميم Q4، لكنها لا تكفي لاستيعاب نموذج 14B بالكامل في VRAM. يبلغ حجم نموذج 14B بتكميم Q4 نحو 9.3 GB في Ollama، لذا يعمل جزء منه على CPU وتنخفض السرعة عادةً بشكل حاد، بحسب مقدار ما يفيض. للاستخدام المحلي لنماذج LLM نقترح 12 GB حداً أدنى عملياً و16 GB لمتسع أكبر.
+- ليس بكامل السرعة. حتى RTX 3090 (24 GB) لا تستطيع تخزين 70B Q4 (نحو 43 GB) بالكامل في VRAM. يمكنك استخدام التفريغ إلى CPU مع llama.cpp لتقسيم النموذج بين VRAM وRAM النظام، لكن التوليد حينها يجري بسرعة أقل بكثير من نموذج يتسع في VRAM، ما يجعل الاستخدام التفاعلي غير عملي. لتشغيل نماذج 70B على GPU، تحتا
+- A VRAM da GPU determina quais modelos de IA você consegue rodar. Uma GPU de 16 GB roda modelos 14B em Q4 com mais folga para contextos longos. Uma GPU de 24 GB (como uma RTX 3090 de segunda mão) roda modelos da classe 30B em Q4. Com 8 GB, conte com modelos 7B–8B em Q4.
+- A tabela mostra VRAM, preço e capacidade de modelo; a PromptQuorum não fez benchmark destas placas. Os preços usados da RTX 3060 e da Arc B580 são medianas de venda do [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a); o 
+- Requisitos de VRAM: o modelo 7B precisa de ~4–5 GB (Q4) ou ~7–8 GB (Q8); o modelo 14B precisa de ~9–10 GB (Q4) ou ~16 GB (Q8); o modelo 30B precisa de ~18–20 GB (Q4); o modelo 70B precisa de ~43 GB (Q4).
+- Modelo 13B em Q4: [cerca de 7,4 GB no Ollama](https://ollama.com/library/llama2:13b) — cabe em todas as GPUs desta lista
+- Modelo 30B em Q4: ~19 GB de VRAM — requer 24 GB (RTX 3090 de segunda mão)
+- Modelo 70B em Q4: [cerca de 43 GB no Ollama](https://ollama.com/library/llama3.3:70b) — exige duas GPUs ou offload para CPU
+- O consumo da GPU determina qual fonte de alimentação e gabinete você precisa. Confira a potência de fonte e os conectores recomendados pelo fabricante para o seu modelo exato.
+- RTX 3060 12GB: 170 W; a [NVIDIA indica](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) fonte de sistema de 550 W e um conector de 8 pinos; placas de parceiras podem variar
+- RX 7800 XT 16GB: 263 W; a [AMD indica](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) fonte de pelo menos 700 W e dois conectores de 8 pinos; placas de parceiras podem variar
+- 8 GB bastam para modelos 7B e 8B em Q4, mas não para manter um modelo 14B inteiro na VRAM. Um 14B em Q4 ocupa cerca de 9,3 GB no Ollama, então parte dele roda na CPU e a velocidade normalmente cai de forma acentuada, dependendo de quanto transborda. Para usar LLMs localmente, sugerimos 12 GB como mí
+- Não em velocidade plena. Mesmo a RTX 3090 (24 GB) não consegue armazenar 70B Q4 (cerca de 43 GB) inteiramente na VRAM. Você pode usar offload para CPU com o llama.cpp para dividir o modelo entre VRAM e RAM do sistema, mas a geração fica muito abaixo da velocidade de um modelo que cabe na VRAM, o que
+- 8 GB bastam para modelos 7B e 8B em Q4, mas não para manter um modelo 14B inteiro na VRAM. Um 14B em Q4 ocupa cerca de 9,3 GB no Ollama, então parte dele roda na CPU e a velocidade normalmente cai de forma acentuada, dependendo de quanto transborda. Para usar LLMs localmente, sugerimos 12 GB como mí
+- Não em velocidade plena. Mesmo a RTX 3090 (24 GB) não consegue armazenar 70B Q4 (cerca de 43 GB) inteiramente na VRAM. Você pode usar offload para CPU com o llama.cpp para dividir o modelo entre VRAM e RAM do sistema, mas a geração fica muito abaixo da velocidade de um modelo que cabe na VRAM, o que
+- VRAM bestimmt, welche KI-Modelle du lokal ausführen kannst. 16 GB reichen für 14B-Modelle in Q4 mit mehr Platz für längeren Kontext. 24 GB (gebrauchte RTX 3090) ermöglichen 30B-Modelle. Mit 8 GB solltest du mit 7B- bis 8B-Modellen in Q4 planen.
+- Die Tabelle zeigt VRAM, Preis und Modellkapazität; PromptQuorum hat diese Karten nicht gebenchmarkt. Die Gebrauchtpreise zu RTX 3060 und Arc B580 sind Verkaufsmediane von [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a);
+- VRAM-Anforderungen: 7B-Modell benötigt ~4–5 GB (Q4) oder ~7–8 GB (Q8); 14B-Modell benötigt ~9–10 GB (Q4) oder ~16 GB (Q8); 30B-Modell benötigt ~18–20 GB (Q4); 70B-Modell benötigt ~43 GB (Q4).
+- 13B-Modell mit Q4: [rund 7,4 GB bei Ollama](https://ollama.com/library/llama2:13b) — passt auf alle GPUs dieser Liste
+- 30B-Modell mit Q4: ~19 GB VRAM — braucht für komfortables Arbeiten eine 24-GB-Karte, etwa eine gebrauchte RTX 3090
+- 70B-Modell mit Q4: [rund 43 GB bei Ollama](https://ollama.com/library/llama3.3:70b) — erfordert zwei GPUs oder CPU-Offloading
+- Der Stromverbrauch der GPU bestimmt, welches Netzteil und Gehäuse nötig sind. Empfohlene Netzteilleistung und Anschlüsse laut Hersteller für das genaue Modell prüfen.
+- RTX 3060 12GB: 170 W; [NVIDIA nennt](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) 550 W Systemleistung und einen 8-Pin-Anschluss; Partnerkarten können abweichen
+- RX 7800 XT 16GB: 263 W; [AMD nennt](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) mindestens ein 700-W-Netzteil und zwei 8-Pin-Anschlüsse; Partnerkarten können abweichen
+- 8 GB reichen für 7B- und 8B-Modelle in Q4, aber nicht, um ein 14B-Modell vollständig im VRAM zu halten. Ein 14B-Modell in Q4 belegt bei Ollama rund 9,3 GB, ein Teil läuft also auf der CPU, und die Geschwindigkeit sinkt typischerweise stark, je nachdem, wie viel überläuft. Für lokale LLMs empfehlen w
+- Nicht mit voller Geschwindigkeit. Selbst die RTX 3090 (24 GB) kann 70B Q4 (rund 43 GB) nicht vollständig im VRAM unterbringen. Mit CPU-Offloading über llama.cpp lässt sich das Modell zwischen GPU-VRAM und System-RAM aufteilen, aber die Erzeugung läuft dann weit unter der Geschwindigkeit eines Modell
+- 8 GB reichen für 7B- und 8B-Modelle in Q4, aber nicht, um ein 14B-Modell vollständig im VRAM zu halten. Ein 14B-Modell in Q4 belegt bei Ollama rund 9,3 GB, ein Teil läuft also auf der CPU, und die Geschwindigkeit sinkt typischerweise stark, je nachdem, wie viel überläuft. Für lokale LLMs empfehlen w
+- Nicht mit voller Geschwindigkeit. Selbst die RTX 3090 (24 GB) kann 70B Q4 (rund 43 GB) nicht vollständig im VRAM unterbringen. Mit CPU-Offloading über llama.cpp lässt sich das Modell zwischen GPU-VRAM und System-RAM aufteilen, aber die Erzeugung läuft dann weit unter der Geschwindigkeit eines Modell
+- Le VRAM de la GPU détermine quels modèles d\'IA vous pouvez faire tourner. 16 Go suffisent pour les modèles 14B en Q4 avec plus de marge pour un long contexte. 24 Go (RTX 3090 occasion) permettent les modèles 30B. Avec 8 Go, prévoyez des modèles 7B à 8B en Q4.
+- Le tableau indique la VRAM, le prix et la capacité de modèle ; PromptQuorum n’a pas testé ces cartes. Les prix d’occasion de la RTX 3060 et de l’Arc B580 sont des médianes de vente de [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-s
+- Besoins en VRAM : un modèle 7B nécessite ~4–5 Go (Q4) ou ~7–8 Go (Q8) ; un modèle 14B nécessite ~9–10 Go (Q4) ou ~16 Go (Q8) ; un modèle 30B nécessite ~18–20 Go (Q4) ; un modèle 70B nécessite ~43 Go (Q4).
+- Modèle 13B en Q4 : [environ 7,4 Go dans Ollama](https://ollama.com/library/llama2:13b) — convient à toutes les GPU de cette liste
+- Modèle 30B en Q4 : ~19 Go de VRAM — une carte de 24 Go, comme une RTX 3090 d\'occasion, est nécessaire pour être à l\'aise
+- Modèle 70B en Q4 : [environ 43 Go dans Ollama](https://ollama.com/library/llama3.3:70b) — nécessite deux GPU ou un offloading CPU
+- La consommation de la GPU détermine l\'alimentation et le boîtier nécessaires. Vérifiez la puissance d\'alimentation et les connecteurs recommandés par le fabricant pour votre modèle exact.
+- RTX 3060 12 Go : 170 W ; [NVIDIA indique](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/) une puissance système de 550 W et un connecteur 8 broches ; les cartes partenaires peuvent différer
+- RX 7800 XT 16 Go : 263 W ; [AMD indique](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html) une alimentation d’au moins 700 W et deux connecteurs 8 broches ; les cartes partenaires peuvent différer
+- 8 Go suffisent pour les modèles 7B et 8B en Q4, mais pas pour garder un modèle 14B entièrement en VRAM. Un 14B en Q4 occupe environ 9,3 Go dans Ollama : une partie tourne donc sur le CPU et la vitesse chute généralement fortement, selon la part qui déborde. Pour utiliser des LLM en local, nous conse
+- Pas à pleine vitesse. Même la RTX 3090 (24 Go) ne peut pas contenir 70B Q4 (environ 43 Go) entièrement en VRAM. Vous pouvez utiliser l\'offloading CPU avec llama.cpp pour répartir le modèle entre la VRAM et la RAM système, mais la génération tourne alors bien en dessous de la vitesse d\'un modèle qu
+- 8 Go suffisent pour les modèles 7B et 8B en Q4, mais pas pour garder un modèle 14B entièrement en VRAM. Un 14B en Q4 occupe environ 9,3 Go dans Ollama : une partie tourne donc sur le CPU et la vitesse chute généralement fortement, selon la part qui déborde. Pour utiliser des LLM en local, nous conse
+- Pas à pleine vitesse. Même la RTX 3090 (24 Go) ne peut pas contenir 70B Q4 (environ 43 Go) entièrement en VRAM. Vous pouvez utiliser l\'offloading CPU avec llama.cpp pour répartir le modèle entre la VRAM et la RAM système, mais la génération tourne alors bien en dessous de la vitesse d\'un modèle qu
+- GPU VRAMはどのAIモデルをローカルで実行できるかを決定します。16GBならQ4の14Bモデルを長めのコンテキストにも余裕を持って使えます。24GB（中古RTX 3090）で30Bモデル対応。8GBなら、Q4の7B〜8Bモデルが目安です。
+- 表はVRAM、価格、モデル容量を示します。PromptQuorumはこれらのカードをベンチマークしていません。RTX 3060とArc B580の中古価格は[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)の成約中央値、RX 7800 XTは[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)が
+- VRAM要件：7Bモデルは約4〜5GB（Q4）または約7〜8GB（Q8）；14Bモデルは約9〜10GB（Q4）または約16GB（Q8）；30Bモデルは約18〜20GB（Q4）；70Bモデルは約43GB（Q4）が必要です。
+- VRAMはAIモデル用のRAMのようなものと考えてください。高速な推論には、モデル全体がVRAMに収まる必要があります。CPU RAMに溢れる場合（「オフロード」と呼ばれます）、速度は大幅に低下します（溢れる量によって異なります）。Q4量子化はQ8と比べてサイズを約40〜50%削減し、品質への影響はわずかです。
+- 13BモデルのQ4：[Ollamaで約7.4GB](https://ollama.com/library/llama2:13b)——このリストのすべてのGPUに収まります
+- 30BモデルのQ4：約19GB VRAM——余裕を持って使うには中古RTX 3090などの24GBカードが必要
+- 70BモデルのQ4：[Ollamaで約43GB](https://ollama.com/library/llama3.3:70b)——GPU2枚またはCPUオフロードが必要
+- GPUの消費電力によって必要な電源とケースが決まります。必要な電源容量とコネクタは、お使いのモデルについてメーカーの推奨を確認してください。
+- RTX 3060 12GB：170W；[NVIDIAの仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)ではシステム電源550W、8ピンコネクタ1本；他社製カードは異なる場合があります
+- RX 7800 XT 16GB：263W；[AMDの仕様](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)では700W以上の電源と8ピンコネクタ2本；他社製カードは異なる場合があります
+- 8GBあればQ4の7B・8Bモデルには十分ですが、14BモデルをすべてVRAMに収めることはできません。Q4の14BはOllamaで約9.3GBあるため、一部がCPUで処理され、溢れる量に応じて速度は大幅に低下するのが一般的です。ローカルLLM利用では、実用上の最低ラインとして12GB、余裕を持つなら16GBをおすすめします。
+- フル速度では不可能です。RTX 3090（24GB）でさえ、70B Q4（約43GB）を完全にVRAMに収めることはできません。llama.cppのCPUオフロードを使えばGPU VRAMとシステムRAMにモデルを分割できますが、その場合の生成速度はVRAMに収まるモデルを大きく下回り、対話的な用途には実用的ではありません。70Bモデルは、24GBカード2枚（RTX 3090×2枚で計48GB）またはクラウド推論で動かすのが現実的です。
+- 8GBあればQ4の7B・8Bモデルには十分ですが、14BモデルをすべてVRAMに収めることはできません。Q4の14BはOllamaで約9.3GBあるため、一部がCPUで処理され、溢れる量に応じて速度は大幅に低下するのが一般的です。ローカルLLM利用では、実用上の最低ラインとして12GB、余裕を持つなら16GBをおすすめします。
+- フル速度では不可能です。RTX 3090（24GB）でさえ、70B Q4（約43GB）を完全にVRAMに収めることはできません。llama.cppのCPUオフロードを使えばGPU VRAMとシステムRAMにモデルを分割できますが、その場合の生成速度はVRAMに収まるモデルを大きく下回り、対話的な用途には実用的ではありません。70Bモデルは、24GBカード2枚（RTX 3090×2枚で計48GB）またはクラウド推論で動かすのが現実的です。
+- GPU显存决定了你能在本地运行哪些AI模型。16GB显存可运行Q4的14B模型，并为更长上下文留出余量。24GB（二手RTX 3090）支持30B模型。8GB显存建议以Q4的7B–8B模型为主。
+- 下表列出显存、价格和模型容量；PromptQuorum未对这些显卡做基准测试。RTX 3060和Arc B580的二手价为[Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)的成交中位数；RX 7800 XT为[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)引用的pcprice.watch不含
+- 显存需求：7B模型需要约4–5GB（Q4）或约7–8GB（Q8）；14B模型需要约9–10GB（Q4）或约16GB（Q8）；30B模型需要约18–20GB（Q4）；70B模型需要约43GB（Q4）。
+- 可以把显存理解为AI模型专用的内存。模型必须完全放入显存才能快速推理。如果溢出到CPU内存（称为"卸载"），速度通常会大幅下降，降幅往往很大，具体取决于溢出多少。Q4量化相比Q8体积约缩小40–50%，质量损失很小。
+- 13B模型Q4：[Ollama中约7.4GB](https://ollama.com/library/llama2:13b)——本榜单所有GPU均可运行
+- 30B模型Q4：约19GB显存——要轻松运行需要24GB显卡，如二手RTX 3090
+- 70B模型Q4：[Ollama中约43GB](https://ollama.com/library/llama3.3:70b)——需要双GPU或CPU卸载
+- GPU功耗决定了你需要的电源和机箱。具体电源功率和接口请以厂商对你所购型号的推荐为准。
+- RTX 3060 12GB：170W；[NVIDIA规格](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)要求系统电源550W、一个8针接口；第三方显卡可能不同
+- RX 7800 XT 16GB：263W；[AMD规格](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)建议至少700W电源、两个8针接口；第三方显卡可能不同
+- 8GB显存足够运行Q4的7B和8B模型，但无法把14B模型完全装入显存。Q4的14B模型在Ollama中约9.3GB，因此会有一部分在CPU上运行，速度通常大幅下降，具体取决于溢出多少。本地运行大模型，本站建议以12GB为实用最低配置，16GB则更从容。
+- 无法流畅运行。即使是RTX 3090（24GB）也无法将70B Q4（约43GB）完全装入显存。用llama.cpp进行CPU卸载可以分割模型，但此时生成速度远低于完全放进显存的模型，交互使用并不实用。在GPU上运行70B模型需要两张24GB显卡（如2×RTX 3090共48GB）或云推理服务。
+- 8GB显存足够运行Q4的7B和8B模型，但无法把14B模型完全装入显存。Q4的14B模型在Ollama中约9.3GB，因此会有一部分在CPU上运行，速度通常大幅下降，具体取决于溢出多少。本地运行大模型，本站建议以12GB为实用最低配置，16GB则更从容。
+- 无法流畅运行。即使是RTX 3090（24GB）也无法将70B Q4（约43GB）完全装入显存。用llama.cpp进行CPU卸载可以分割模型，但此时生成速度远低于完全放进显存的模型，交互使用并不实用。在GPU上运行70B模型需要两张24GB显卡（如2×RTX 3090共48GB）或云推理服务。
+- GPU VRAM은 어떤 AI 모델을 실행할 수 있는지 결정합니다. 16GB GPU는 14B 모델을 Q4로 실행하면서 긴 컨텍스트에 쓸 여유가 더 있습니다. 24GB GPU(중고 RTX 3090 등)는 30B급 모델을 Q4로 실행합니다. 8GB라면 Q4 기준 7B–8B 모델을 염두에 두세요.
+- 표는 VRAM, 가격, 모델 용량을 보여 줍니다. PromptQuorum은 이 카드들을 벤치마크하지 않았습니다. RTX 3060과 Arc B580의 중고 가격은 [Can I Run Local](https://dev.to/canirunlocal/used-gpu-prices-december-2026-what-12gb-16gb-and-24gb-cards-actually-sell-for-14a)의 체결 중앙값이고, RX 7800 XT는 [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying
+- VRAM 요구량: 7B 모델은 약 4~5GB(Q4) 또는 약 7~8GB(Q8); 14B 모델은 약 9~10GB(Q4) 또는 약 16GB(Q8); 30B 모델은 약 18~20GB(Q4); 70B 모델은 약 43GB(Q4)가 필요합니다.
+- VRAM을 AI 모델용 RAM으로 생각하십시오. 빠른 추론을 위해 모델 전체가 VRAM에 들어가야 합니다. 시스템 RAM으로 넘치면(이를 "오프로딩"이라 함) 속도가 보통 크게 떨어지며, 그 폭은 넘치는 양에 따라 달라집니다. Q4 양자화는 약간의 품질 손실로 Q8 대비 크기를 약 40~50% 줄입니다.
+- 13B 모델 Q4: [Ollama 기준 약 7.4GB](https://ollama.com/library/llama2:13b) — 이 목록의 모든 GPU에 맞음
+- 30B 모델 Q4: 약 19GB VRAM — 24GB 필요 (중고 RTX 3090)
+- 70B 모델 Q4: [Ollama 기준 약 43GB](https://ollama.com/library/llama3.3:70b) — GPU 2개 또는 CPU 오프로딩 필요
+- GPU 소비 전력은 필요한 파워서플라이와 케이스를 결정합니다. 필요한 파워서플라이 용량과 커넥터는 사용하시는 모델에 대한 제조사 권장 사항을 확인하십시오.
+- RTX 3060 12GB: 170W; [NVIDIA 사양](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3060-3060ti/)은 시스템 전원 550W와 8핀 커넥터 1개; 파트너사 카드는 다를 수 있음
+- RX 7800 XT 16GB: 263W; [AMD 사양](https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7800-xt.html)은 최소 700W 파워서플라이와 8핀 커넥터 2개; 파트너사 카드는 다를 수 있음
+- 8GB는 Q4 기준 7B·8B 모델에는 충분하지만, 14B 모델을 VRAM에 전부 올리기에는 부족합니다. Q4 14B 모델은 Ollama에서 약 9.3GB이므로 일부가 CPU에서 처리되며, 넘치는 양에 따라 속도가 보통 크게 떨어집니다. 로컬 LLM 용도로는 실용적인 최소 사양으로 12GB, 여유를 원하면 16GB를 권합니다.
+- 전체 속도로는 불가능합니다. RTX 3090(24GB)조차 70B Q4(약 43GB)를 VRAM에 완전히 담을 수 없습니다. llama.cpp의 CPU 오프로드로 모델을 GPU VRAM과 시스템 RAM에 나눌 수 있지만, 이 경우 생성 속도가 VRAM에 완전히 올린 모델보다 크게 낮아 대화형 사용에는 실용적이지 않습니다. GPU에서 70B 모델을 실행하려면 24GB 카드 2장(RTX 3090 ×2, 48GB 합산) 또는 클라우드 추론이 필요합니다.
+- 8GB는 Q4 기준 7B·8B 모델에는 충분하지만, 14B 모델을 VRAM에 전부 올리기에는 부족합니다. Q4 14B 모델은 Ollama에서 약 9.3GB이므로 일부가 CPU에서 처리되며, 넘치는 양에 따라 속도가 보통 크게 떨어집니다. 로컬 LLM 용도로는 실용적인 최소 사양으로 12GB, 여유를 원하면 16GB를 권합니다.
+- 전체 속도로는 불가능합니다. RTX 3090(24GB)조차 70B Q4(약 43GB)를 VRAM에 완전히 담을 수 없습니다. llama.cpp의 CPU 오프로드로 모델을 GPU VRAM과 시스템 RAM에 나눌 수 있지만, 이 경우 생성 속도가 VRAM에 완전히 올린 모델보다 크게 낮아 대화형 사용에는 실용적이지 않습니다. GPU에서 70B 모델을 실행하려면 24GB 카드 2장(RTX 3090 ×2, 48GB 합산) 또는 클라우드 추론이 필요합니다.

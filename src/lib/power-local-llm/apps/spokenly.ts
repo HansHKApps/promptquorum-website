@@ -3,7 +3,7 @@
 // Sources read 2026-12-25: spokenly.app home, /pricing, /about, /privacy, /terms, /download, /windows, /android, /open-source, llms.txt, llms-full.txt, release pages, App Store lookup (id 6740315592).
 // Cloud models are the default (llms.txt); free on-device Whisper/Parakeet/Cohere models are optional; Local Only Mode blocks internet connections.
 // HQ: Terms say "operated by LLP Inviral Tech, a company registered in Kazakhstan"; the privacy policy names no country -> KZ.
-// Last upstream update: 2026-12-25 (macOS 2.36.17 and iOS 1.16.20 release pages) -> NOT stale.
+// Last upstream update: 2026-12-31 (macOS 2.36.21 and iOS 1.16.22 release pages, checked 2027-01-01) -> NOT stale.
 // Prices are USD as billed by the vendor: Free $0, Local+ $39 one time, Pro $12/month billed yearly ($144/year); 50% student discount.
 
 import type { ToolRecord } from './types'
@@ -46,6 +46,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.36.17', versionSourceUrl: 'https://spokenly.app/releases/macos' },
   verdict: 'Best for people who want one dictation app on Mac, Windows, Linux, iPhone and Android and will download an on-device model and switch on Local Only Mode; limited by cloud models as the default, closed source, an operator named only in the Terms and accuracy that PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://spokenly.app/releases/macos',
 }

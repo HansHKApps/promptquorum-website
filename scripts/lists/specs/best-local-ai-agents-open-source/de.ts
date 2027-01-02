@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale Open-Source-KI-Agenten: 8 Empfehlungen und was jede Lizenz bedeutet',
-  seoTitle: 'Beste lokale Open-Source-KI-Agenten: 8 nach Lizenz',
-  metaDescription: 'Acht lokale Open-Source-KI-Agenten nach Lizenz verglichen: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent u. a. Lizenz, Preis, Installation je App.',
-  twitterDescription: 'Welcher lokale Open-Source-KI-Agent passt zu Ihnen? Acht Agenten im Vergleich nach Lizenz, Preis, Installationsweg und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.',
-  intro: 'Acht Apps zeigen, was Open Source für einen lokalen KI-Agenten bedeutet, der eine Aufgabe auf Ihrem Computer erledigt: {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} und {app:agenvoy}. Jede Empfehlung nennt die aus dem Repository gelesene Lizenz und was sie erlaubt und was nicht; für alle Geräte und Lizenzen gibt es die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle {N} Open-Source-Agenten-Apps mit dem Tag autonome Agenten.',
+  title: 'Beste lokale Open-Source-KI-Agenten: 10 Empfehlungen und was jede Lizenz bedeutet',
+  seoTitle: 'Beste lokale Open-Source-KI-Agenten: 10 nach Lizenz',
+  metaDescription: 'Zehn lokale Open-Source-KI-Agenten nach Lizenz verglichen: Apache Maka, Mercury Agent, Agent Zero, Atomic Agent u. a. Lizenz, Preis, Installation je App.',
+  twitterDescription: 'Welcher lokale Open-Source-KI-Agent passt zu Ihnen? Zehn Agenten im Vergleich nach Lizenz, Preis, Installationsweg und den vom Hersteller dokumentierten Freigabe- und Sandbox-Funktionen.',
+  intro: 'Zehn Apps zeigen, was Open Source für einen lokalen KI-Agenten bedeutet, der eine Aufgabe auf Ihrem Computer erledigt: {app:sandboxd}, {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} und {app:agenvoy}. Jede Empfehlung nennt die aus dem Repository gelesene Lizenz und was sie erlaubt und was nicht; für alle Geräte und Lizenzen gibt es die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App, und die Tabelle am Ende listet alle {N} Open-Source-Agenten-Apps mit dem Tag autonome Agenten.',
   audience: 'Menschen, die einen lokalen KI-Agenten mit lesbarem Quellcode suchen und wissen möchten, was jede Lizenz erlaubt und welche Teile unter anderen Bedingungen stehen',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'lokale Open-Source-KI-Agenten',
@@ -13,10 +13,10 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Beginnen Sie mit Apache Maka, einem Apache-2.0-Arbeitsbereich in der Inkubation bei der Apache Software Foundation, oder mit Mercury Agent, einem MIT-Desktop-Agenten. Lexora und Agenvoy stehen unter AGPL-3.0 und beschreiben einen Weg zu anderen Bedingungen. Laut READMEs und LICENSE-Dateien der Hersteller; PromptQuorum hat diese Agenten nicht ausgeführt.**',
   quickAnswer: {
     question: 'Welcher ist der beste lokale Open-Source-KI-Agent?',
-    answer: 'Das hängt davon ab, was Sie mit dem Code vorhaben. Apache Maka ist das Apache-2.0-Projekt in der Inkubation einer Stiftung, Mercury Agent, Agent Zero und Atomic Agent stehen unter MIT, OpenHuman unter GPL-3.0, und Lexora und Agenvoy unter AGPL-3.0 mit dokumentiertem Weg zu anderen Bedingungen.',
+    answer: 'Das hängt davon ab, was Sie mit dem Code vorhaben. Apache Maka ist das Apache-2.0-Projekt in der Inkubation einer Stiftung, Mercury Agent, Agent Zero und Atomic Agent stehen unter MIT, OpenHuman unter GPL-3.0, und Lexora und Agenvoy unter AGPL-3.0 mit dokumentiertem Weg zu anderen Bedingungen. Auch sandboxd steht laut seiner LICENSE-Datei unter MIT.',
     bullets: [
       'Apache-2.0 in der Inkubation bei der Apache Software Foundation: Apache Maka. MIT-Desktop-Agent mit drei Berechtigungsmodi: Mercury Agent.',
-      'MIT-Agent in einer Docker-Sandbox: Agent Zero. MIT-Agent mit signierten Prüfsummen und Build-Nachweisen: Atomic Agent.',
+      'MIT-Agent in einer Docker-Sandbox: Agent Zero. MIT-Agent mit signierten Prüfsummen und Build-Nachweisen: Atomic Agent. MIT-Agenten und Apps in getrennten Containern: sandboxd.',
       'Apache-2.0-Kern mit lizenzpflichtiger Enterprise-Edition: Abu. GPL-3.0-Desktop-Agent in früher Beta: OpenHuman.',
       'AGPL-3.0-Agenten mit einem Weg zu anderen Bedingungen: Lexora (schriftliche Erlaubnis für Closed-Source-Nutzung) und Agenvoy (eine kommerzielle Lizenz).',
       'Eine Lizenz sagt, was Sie mit dem Code tun dürfen, nicht ob der Agent sicher ist; beginnen Sie daher in einem Testordner und lesen Sie zuerst die Freigabe-Einstellungen jeder App.',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht lokale Open-Source-KI-Agenten, nach Lizenzfamilie, Trägerschaft und Überprüfbarkeit der Releases ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale Open-Source-KI-Agenten, nach Lizenzfamilie, Trägerschaft und Überprüfbarkeit der Releases ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein lokaler KI-Agent nimmt ein Ziel entgegen, plant die Schritte, nutzt Werkzeuge wie Dateien, eine Shell oder einen Browser und macht weiter, bis die Aufgabe erledigt ist; ein Chatfenster tut das nicht. Open Source heißt, dass der Code unter einer Lizenz veröffentlicht ist, die Sie lesen können, und die Lizenz bestimmt, was Sie damit tun dürfen. Sie sagt nicht, ob der Agent sicher ist oder Daten irgendwohin sendet; prüfen Sie daher die Spalte „Ausführung“ und die Hinweise jeder App.',
     items: [
       'Apache-2.0 in der Inkubation einer Stiftung: {app:apache-maka}. MIT mit drei Berechtigungsmodi: {app:mercury-agent}.',
@@ -32,18 +32,22 @@ export const copy: ListCopy = {
       'Apache-2.0 mit kostenpflichtiger Enterprise-Edition: {app:abu}. GPL-3.0-Desktop-Agent in früher Beta: {app:openhuman}.',
       'AGPL-3.0 mit Weg über schriftliche Erlaubnis: {app:lexora}. AGPL-3.0 oder kommerzielle Lizenz in einer Go-Binärdatei: {app:agenvoy}.',
       'Open Source heißt weder geprüft noch privat: Lesen Sie Lizenz, Berechtigungseinstellungen und Datenhinweise, bevor Sie echte Dateien oder Konten anbinden.',
+      'Eigene Agenten mit einem Modell Ihrer Wahl bauen: {app:penguinharness}.',
+      'Agenten nach Zeitplan und kleine Apps, jeweils im eigenen Container: {app:sandboxd}.',
     ],
   },
   which: {
     title: 'Erst nach Lizenzfamilie wählen, dann danach, was Sie mit dem Code vorhaben',
     text: '**Entscheiden Sie zuerst, ob Sie den Agenten nur ausführen oder auch den Code weiterverwenden, ändern oder weitergeben möchten, und wählen Sie dann die passende Lizenzfamilie.** Diese Seite behandelt nur Open-Source-Lizenzen; die [Liste lokaler KI-Agenten](/power-local-llm/best-local-ai-agents) deckt jede Art ab, und jede Zeile unten nennt die App, die Sie zuerst ausprobieren sollten.',
     items: [
-      '**Den Code unter einer permissiven Lizenz weiterverwenden:** {app:mercury-agent}, {app:agent-zero} und {app:atomic-agent} stehen unter MIT, {app:apache-maka} und {app:abu} unter Apache-2.0. Lesen Sie die LICENSE-Datei im Repository, bevor Sie etwas weiterverwenden.',
+      '**Den Code unter einer permissiven Lizenz weiterverwenden:** {app:mercury-agent}, {app:agent-zero} und {app:atomic-agent} stehen unter MIT, {app:apache-maka} und {app:abu} unter Apache-2.0. Lesen Sie die LICENSE-Datei im Repository, bevor Sie etwas weiterverwenden. Auch {app:sandboxd} steht unter MIT.',
       '**Ein Projekt mit einer Stiftung im Rücken:** {app:apache-maka}, das laut README ein Vorhaben in der Inkubation bei der Apache Software Foundation ist.',
       '**Copyleft-Bedingungen:** {app:openhuman} steht unter GPL-3.0, {app:lexora} und {app:agenvoy} unter AGPL-3.0; deren READMEs sagen, dass eine geänderte Version, die Nutzer über ein Netzwerk erreichen, ihnen den Quellcode anbieten muss.',
       '**Ein Weg zu anderen Bedingungen:** {app:lexora} sagt, dass eine Closed-Source-Ableitung vorher eine schriftliche Erlaubnis braucht, und {app:agenvoy} sagt, dass für Nutzung, die die AGPL nicht erfüllen kann, eine kommerzielle Lizenz zur Verfügung steht.',
       '**Überprüfbare Releases:** {app:atomic-agent} dokumentiert signierte Prüfsummen und Build-Nachweise, und {app:apache-maka} sagt, dass seine offiziellen Releases signierte Quellarchive sind. **Eine kostenpflichtige Edition neben dem offenen Code:** {app:abu}.',
+      '**Eigene Agenten mit Browser- und Desktop-Steuerung:** {app:penguinharness}.',
       '**Eine andere Aufgabe oder ein anderes Gerät:** die Listen für [Mac](/power-local-llm/best-local-ai-agents-for-mac) und [Windows](/power-local-llm/best-local-ai-agents-for-windows), [Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents), [Terminal-Coding-Agenten](/power-local-llm/best-local-terminal-coding-agents) und [persönliche Assistenten](/power-local-llm/best-local-ai-personal-assistants).',
+      '**Agenten und kleine Apps, die jeweils im eigenen Docker-Container laufen:** {app:sandboxd}.',
     ],
   },
   picks: [
@@ -103,15 +107,29 @@ export const copy: ListCopy = {
       why: '**Agenvoy ist ein Agent in einer einzigen Go-Binärdatei mit Terminal-Oberfläche, Web-Dashboard, Zeitplänen, Gedächtnis sowie MCP-Server und -Client.** Das [README](https://github.com/pardnchiu/Agenvoy) sagt, dass er doppelt unter AGPL-3.0 oder einer kommerziellen Lizenz steht, Befehle in einer Sandbox des Betriebssystems ausführt, wobei das Netzwerk aus ist, bis Sie es für den Aufruf freigeben, und mit Ollama oder LM Studio arbeitet.',
       skip: 'Verzichten Sie darauf, wenn Sie eine native Windows-App wollen: Das README nennt macOS und Linux und sagt, unter Windows solle man es in WSL ausführen. Es steht unter AGPL-3.0, sodass eine Ableitung oder ein darauf aufgebauter Netzwerkdienst unter derselben Lizenz veröffentlicht werden muss, wenn Sie nicht die kommerzielle Lizenz nehmen, wie das README beschreibt.',
     },
+    {
+      slug: 'penguinharness',
+      role: 'Offene Agenten-Werkbank für eigene oder Cloud-Modelle',
+      bestFor: 'Eigene Agenten bauen und ausführen',
+      why: '**PenguinHarness ist eine kostenlose Werkbank unter Apache-2.0, die laut [Hersteller](https://github.com/Prism-Shadow/penguin-harness) KI-Agenten mit Plugins, MCP-Servern, bearbeitbarem Gedächtnis und geplanten Aufgaben ausführt.** Die Agenten können Browser und Desktop-Programme bedienen. Es gibt sie als Desktop-App für Mac, Windows und Linux, als Web-App und Kommandozeile, mit Cloud-Modellen oder einem eigenen Server.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine veröffentlichte Datenschutzerklärung oder eine stabile Version brauchen: PromptQuorum fand auf der Website und im Repository des Herstellers keine Datenschutzerklärung (gelesen am 2. Januar 2027), und laut Sicherheitsrichtlinie liegt das Projekt vor Version 1.0. Agenten können Befehle ausführen, prüfen Sie also zuerst Sandbox und Berechtigungsmodus. Ein Cloud-Modell erhält Ihre Eingaben und die Dateien, die ein Agent liest.',
+    },
+    {
+      slug: 'sandboxd',
+      role: 'Selbst gehostete Agenten und Apps in getrennten Containern',
+      bestFor: 'Agenten und kleine Apps in Containern',
+      why: '**sandboxd ist ein kostenloses Werkzeug unter MIT-Lizenz, das laut [README](https://github.com/tastyeffectco/sandboxd) KI-Agenten ausführt und Apps baut, jeweils in getrennten Containern auf Ihrem eigenen Computer oder Server.** Agenten können Aufgaben nach Zeitplan erledigen, und Sie können Ollama, LM Studio oder andere kompatible Endpunkte anbinden. Die Installation mit einem Befehl braucht Docker mit Compose und git; für macOS und Windows gibt es Desktop-Vorabversionen.',
+      skip: 'Nichts für Sie, wenn Sie kein Docker möchten oder von Beginn an ein abgesichertes Setup brauchen: Laut README ist die API-Anmeldung standardmäßig ausgeschaltet, und die Trennung erfolgt über Container, nicht über virtuelle Maschinen. Die Engine bindet den Docker-Socket ein, selbst gehostete Installationen senden anonyme Telemetrie, solange Sie sie nicht abschalten, und das Projekt bezeichnet seine Desktop-Versionen als unsignierte Vorabversionen.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu vergleichen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
     title: 'Nach Lizenzfamilie, Trägerschaft, überprüfbaren Releases und Ihrem Vorhaben mit dem Code wählen',
     items: [
-      '**Lesen Sie die Lizenzdatei, nicht das Badge.** Jede Lizenz auf dieser Seite wurde aus der LICENSE-Datei im Repository des Herstellers gelesen: MIT für Mercury Agent, Agent Zero und Atomic Agent, Apache-2.0 für Apache Maka und Abu, GPL-3.0 für OpenHuman und AGPL-3.0 für Lexora und Agenvoy.',
+      '**Lesen Sie die Lizenzdatei, nicht das Badge.** Jede Lizenz auf dieser Seite wurde aus der LICENSE-Datei im Repository des Herstellers gelesen: MIT für Mercury Agent, Agent Zero und Atomic Agent, Apache-2.0 für Apache Maka und Abu, GPL-3.0 für OpenHuman und AGPL-3.0 für Lexora und Agenvoy. Auch sandboxd steht laut seiner LICENSE-Datei unter MIT.',
       '**Entscheiden Sie, was Sie mit dem Code vorhaben.** MIT und Apache-2.0 sind permissive Lizenzen, die eine Weiterverwendung unter Bedingungen wie dem Erhalt des Urheberrechtshinweises erlauben, während GPL-3.0 und AGPL-3.0 dem, was Sie weitergeben oder als Dienst betreiben, Quellcode-Bedingungen auferlegen; der Lizenztext entscheidet, und das ist keine Rechtsberatung.',
       '**Prüfen Sie, was nicht unter der offenen Lizenz steht.** Das README von Abu sagt, dass die Enterprise-Edition eine Lizenz erfordert, das von Lexora, dass eine Closed-Source-Ableitung eine schriftliche Erlaubnis braucht, und das von Agenvoy nennt eine kommerzielle Lizenz; der offene Code ist also nicht unbedingt das ganze Produkt.',
       '**Sehen Sie nach, wie sich ein Release überprüfen lässt.** Das README von Atomic Agent dokumentiert signierte Prüfsummen und Build-Nachweise, und das README von Apache Maka sagt, dass die offiziellen Apache-Releases signierte Quellarchive sind, während die Installer Komfort-Builds sind.',
@@ -121,7 +139,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'Alle {N} Open-Source-Agenten-Apps im Verzeichnis',
-    text: 'Diese Tabelle listet jede App mit PromptQuorum-Rezension, die mit „autonome Agenten“ getaggt ist und deren Eintrag einen kostenlosen Preis und ein übliches Open-Source-Lizenzlabel wie MIT, Apache-2.0, GPL oder AGPL zeigt, ohne Sicherheitsscanner, reine Browser-Agenten und ähnliche Werkzeuge mit einer anderen Aufgabe. Abu ist von Hand ergänzt, weil es Open Source ist, aber als Freemium geführt wird; Apps mit quelloffen einsehbaren, eigenen oder nichtkommerziellen Lizenzen fehlen. Sie enthält weiterhin Coding-Agenten, persönliche Assistenten und Agenten-Frameworks, deren Hauptaufgabe eine andere ist; grenzen Sie daher über die Spalten „Ausführung“ und „Geeignet für“ ein. Lizenz und Plattform stammen aus den Einträgen und nicht aus PromptQuorum-Tests, und die Tabelle füllt sich aus dem Verzeichnis selbst, sodass neue Apps ohne manuelle Änderung erscheinen.',
+    text: 'Diese Tabelle listet jede App mit PromptQuorum-Rezension, die mit „autonome Agenten“ getaggt ist und deren Eintrag einen kostenlosen Preis und ein übliches Open-Source-Lizenzlabel wie MIT, Apache-2.0, GPL oder AGPL zeigt, ohne Sicherheitsscanner, reine Browser-Agenten und ähnliche Werkzeuge mit einer anderen Aufgabe. Abu ist von Hand ergänzt, weil es Open Source ist, aber als Freemium geführt wird; Apps mit quelloffen einsehbaren, eigenen oder nichtkommerziellen Lizenzen fehlen. Sie enthält weiterhin Coding-Agenten, persönliche Assistenten und Agenten-Frameworks, deren Hauptaufgabe eine andere ist; grenzen Sie daher über die Spalten „Ausführung“ und „Geeignet für“ ein. Lizenz und Plattform stammen aus den Einträgen und nicht aus PromptQuorum-Tests, und die Tabelle füllt sich aus dem Verzeichnis selbst, sodass neue Apps ohne manuelle Änderung erscheinen. Aus demselben Grund ist sandboxd von Hand ergänzt.',
   },
   method: {
     title: 'So haben wir ausgewählt',
@@ -146,11 +164,11 @@ export const copy: ListCopy = {
     title: 'Häufig gestellte Fragen',
     faqs: [
       { q: 'Welcher ist der beste lokale Open-Source-KI-Agent?', a: 'Das hängt davon ab, was Sie mit dem Code vorhaben. Apache Maka ist das Apache-2.0-Projekt in der Inkubation einer Stiftung, Mercury Agent, Agent Zero und Atomic Agent stehen unter MIT, OpenHuman unter GPL-3.0, und Lexora und Agenvoy unter AGPL-3.0 mit dokumentiertem Weg zu anderen Bedingungen. Die Empfehlungen oben nennen jeweils den Grund.' },
-      { q: 'Welche dieser Agenten haben permissive Lizenzen und welche Copyleft?', a: 'Die LICENSE-Dateien in den Repositories nennen MIT für Mercury Agent, Agent Zero und Atomic Agent, Apache-2.0 für Apache Maka und Abu, GPL-3.0 für OpenHuman und AGPL-3.0 für Lexora und Agenvoy. MIT und Apache-2.0 sind permissiv, GPL-3.0 und AGPL-3.0 sind Copyleft-Lizenzen, und der Lizenztext entscheidet, was Sie dürfen.' },
+      { q: 'Welche dieser Agenten haben permissive Lizenzen und welche Copyleft?', a: 'Die LICENSE-Dateien in den Repositories nennen MIT für Mercury Agent, Agent Zero und Atomic Agent, Apache-2.0 für Apache Maka und Abu, GPL-3.0 für OpenHuman und AGPL-3.0 für Lexora und Agenvoy. MIT und Apache-2.0 sind permissiv, GPL-3.0 und AGPL-3.0 sind Copyleft-Lizenzen, und der Lizenztext entscheidet, was Sie dürfen. Auch sandboxd steht laut seiner LICENSE-Datei unter MIT.' },
       { q: 'Darf ich diese Open-Source-Agenten kommerziell nutzen?', a: 'Die READMEs unterscheiden sich. Das von Abu sagt, dass Apache 2.0 die kommerzielle Nutzung mit erhaltenen Urheberrechtshinweisen abdeckt und die Enterprise-Edition eine Lizenz erfordert, das von Lexora, dass kommerzielle Nutzung bei Einhaltung der AGPL keine gesonderte Lizenz braucht, und das von Agenvoy, dass für Nutzung, die die AGPL nicht erfüllen kann, eine kommerzielle Lizenz zur Verfügung steht. Lesen Sie bei den übrigen die LICENSE-Datei; PromptQuorum ist keine Kanzlei, und dies ist keine Rechtsberatung.' },
-      { q: 'Welche dieser Open-Source-Agenten führen das Modell auf meinem Computer aus?', a: 'Mehrere können das. Laut Herstellern führt Atomic Agent Modelle über llama.cpp aus, Apache Maka, Mercury Agent und Agenvoy nennen Ollama und LM Studio, OpenHuman nennt Ollama, LM Studio und MLX, Agent Zero bietet eine Option für lokale Modelle, und Lexora bietet ein Plugin für lokale Modelle. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Agent kann auch gehostete Modelle nutzen.' },
-      { q: 'Ist Open Source dasselbe wie kostenlos?', a: 'Nein, eine Lizenz sagt, was Sie mit dem Code tun dürfen, und der Preis ist davon getrennt. Die Einträge führen sieben dieser Empfehlungen als kostenlos und Abu als Freemium, dessen README sagt, dass eine Enterprise-Edition eine Lizenz erfordert, und das README von Lexora sagt, dass Modell-Guthaben nicht enthalten sind und Anbieter getrennt abrechnen.' },
-      { q: 'Welche dieser Agenten haben überprüfbare Downloads?', a: 'Das README von Atomic Agent dokumentiert eine signierte Prüfsummendatei, einen GitHub-Build-Nachweis für jede Datei, eine notarisierte macOS-Datei und Authenticode-signierte Windows-Dateien. Das README von Apache Maka sagt, dass seine offiziellen Releases signierte Quellarchive und seine Installer Komfort-Builds sind, und die übrigen für diese Liste gelesenen READMEs beschreiben keinen Überprüfungsschritt.' },
+      { q: 'Welche dieser Open-Source-Agenten führen das Modell auf meinem Computer aus?', a: 'Mehrere können das. Laut Herstellern führt Atomic Agent Modelle über llama.cpp aus, Apache Maka, Mercury Agent und Agenvoy nennen Ollama und LM Studio, OpenHuman nennt Ollama, LM Studio und MLX, Agent Zero bietet eine Option für lokale Modelle, und Lexora bietet ein Plugin für lokale Modelle. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid, und ein hybrider Agent kann auch gehostete Modelle nutzen. Auch sandboxd nennt Ollama und LM Studio.' },
+      { q: 'Ist Open Source dasselbe wie kostenlos?', a: 'Nein, eine Lizenz sagt, was Sie mit dem Code tun dürfen, und der Preis ist davon getrennt. Die Einträge führen acht dieser Empfehlungen als kostenlos und Abu als Freemium, dessen README sagt, dass eine Enterprise-Edition eine Lizenz erfordert, und das README von Lexora sagt, dass Modell-Guthaben nicht enthalten sind und Anbieter getrennt abrechnen. sandboxd wird wegen optionalem kostenpflichtigem Hosting ebenfalls als Freemium geführt.' },
+      { q: 'Welche dieser Agenten haben überprüfbare Downloads?', a: 'Das README von Atomic Agent dokumentiert eine signierte Prüfsummendatei, einen GitHub-Build-Nachweis für jede Datei, eine notarisierte macOS-Datei und Authenticode-signierte Windows-Dateien. Das README von Apache Maka sagt, dass seine offiziellen Releases signierte Quellarchive und seine Installer Komfort-Builds sind, und die übrigen für diese Liste gelesenen READMEs beschreiben keinen Überprüfungsschritt. Die Ausnahme ist sandboxd: Laut README prüft der Installer bei installiertem cosign, dass die vorgefertigten Images mit cosign signiert sind und einen Build-Nachweis haben.' },
       { q: 'Wo finde ich Agenten für Mac oder Windows oder solche, die Code schreiben oder im Web surfen?', a: 'Dafür gibt es eigene Listen: [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [Terminal-Coding-Agenten](/power-local-llm/best-local-terminal-coding-agents), [Computer-Use-Agenten](/power-local-llm/best-local-computer-use-agents) und [persönliche Assistenten](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'Verdient PromptQuorum an diesen Links?', a: 'PromptQuorum hat zum Zeitpunkt der Veröffentlichung keine Affiliate-Beziehung zu den Apps auf dieser Seite, und kein Link hier bringt eine Provision.' },
     ],

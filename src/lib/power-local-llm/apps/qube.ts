@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, multiFormat: true, citations: true, desktopApp: true, builtInEngine: true, ollama: true, customEndpoint: true, mcp: true, fileChat: true, voice: true },
   verdict: 'Best for people who want a desktop app that answers from their own documents with citations; limited by a 16 GB RAM minimum and desktop-only use; not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // GitHub release v1.5.0
-  lastUpstreamUpdateSource: 'https://github.com/dagaza/Qube/releases/tag/v1.5.0',
+  lastUpstreamUpdate: '2026-12-30', // GitHub release v1.6.1, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/dagaza/Qube/releases/tag/v1.6.1',
 }

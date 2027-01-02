@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Assistenten: 8 Empfehlungen für Mail, Notizen und Alltagsaufgaben',
-  seoTitle: 'Lokale KI-Assistenten: 8 Empfehlungen für Mail und Notizen',
-  metaDescription: 'Acht lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.',
-  twitterDescription: 'Welcher lokale KI-Assistent passt zu Ihnen? Acht Apps für Mail, Notizen, Aufgaben, Smartphone und Zuhause, mit Preis, Plattformen und Lizenz aus den App-Einträgen.',
-  intro: 'Acht Apps decken die meisten Wege ab, einen persönlichen Assistenten auf dem eigenen Computer, Smartphone oder Server zu betreiben: {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny} und {app:tater}. Diese Liste sagt Ihnen, welchen Assistenten Sie für Ihre Mails, Notizen, Dateien oder Ihr Zuhause wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Persönliche Assistenten“ auf.',
+  title: 'Beste lokale KI-Assistenten: 10 Empfehlungen für Mail, Notizen und Alltagsaufgaben',
+  seoTitle: 'Lokale KI-Assistenten: 10 Tipps für Mail und Notizen',
+  metaDescription: 'Zehn lokale KI-Assistenten für Mail, Kalender, Notizen und Alltagsaufgaben: Rowboat, Khoj, Sentient OS, QwenPaw u. a. Plattformen, Preis und Lizenz.',
+  twitterDescription: 'Welcher lokale KI-Assistent passt zu Ihnen? Zehn Apps für Mail, Notizen, Aufgaben, Smartphone und Zuhause, mit Preis, Plattformen und Lizenz aus den App-Einträgen.',
+  intro: 'Zehn Apps decken die meisten Wege ab, einen persönlichen Assistenten auf dem eigenen Computer, Smartphone oder Server zu betreiben: {app:braina}, {app:rowboat}, {app:khoj}, {app:sentient-os}, {app:taskuary}, {app:qwenpaw}, {app:nekoni}, {app:jenny}, {app:tater} und {app:akatheon}. Diese Liste sagt Ihnen, welchen Assistenten Sie für Ihre Mails, Notizen, Dateien oder Ihr Zuhause wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Persönliche Assistenten“ auf.',
   audience: 'Menschen, die einen Assistenten für Mails, Kalender, Notizen, Dateien oder Alltagsaufgaben suchen, der auf dem eigenen Computer, Smartphone oder Server läuft',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Assistenten',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Acht lokale KI-Assistenten, ausgewählt nach Aufgabe und Betriebsort; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale KI-Assistenten, ausgewählt nach Aufgabe und Betriebsort; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Ein persönlicher Assistent liest Ihre Mails, Notizen, Dateien oder Ihren Kalender und erledigt Aufgaben für Sie, was ein reines Chatfenster nicht tut. „Lokal“ heißt, dass die App auf Ihrem eigenen Computer, Smartphone oder Server läuft und ein Modell nutzen kann, das Sie selbst betreiben. Viele bieten zusätzlich gehostete Modelle an; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Mail und Meetings am Computer: {app:rowboat} (Mac, Windows, Linux). Notizen und Dokumente: {app:khoj}.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Auf Ihrem eigenen Computer oder Server: {app:qwenpaw} für Chat-Apps, {app:nekoni} für eine iPhone-App, {app:tater} fürs Zuhause.',
       'Android-Smartphone: {app:jenny}.',
       'Reine Chatfenster und autonome Agenten sind andere Aufgaben; der Chat-Leitfaden deckt das Erste ab.',
+      'Sprachbefehle und Makros unter Windows: {app:braina}.',
     ],
   },
   which: {
@@ -42,7 +43,9 @@ export const copy: ListCopy = {
       '**Eine Aufgabenliste aus Mail, Chat und Tickets:** {app:taskuary}.',
       '**Ein Assistent, den Sie über Ihre Chat-Apps erreichen:** {app:qwenpaw}. **Vom iPhone aus auf einen Computer zu Hause:** {app:nekoni}.',
       '**Ein Android-Smartphone:** {app:jenny}. **Sprach- und Smart-Home-Hilfe vom eigenen Server:** {app:tater}.',
+      '**Ein Gedächtnis für mehrere Coding-Agenten, dazu Aufgaben und geplante Prüfungen:** {app:akatheon}.',
       '**Nur mit einem Modell chatten, ohne Aufgaben:** nehmen Sie eine Chat-App, siehe [Lokale Chat-Apps und Assistenten im Vergleich](/power-local-llm/local-llm-chat-assistants-compared). Agenten, die stundenlang allein arbeiten oder Code schreiben, sind eine andere Aufgabe.',
+      '**Einen Windows-PC per Sprache steuern:** {app:braina}.',
       '**Nur ein bestimmtes Gerät:** Für [Android](/power-local-llm/best-local-ai-personal-assistants-for-android), [iPhone](/power-local-llm/best-local-ai-personal-assistants-for-iphone), [Mac](/power-local-llm/best-local-ai-personal-assistants-for-mac) und [Windows](/power-local-llm/best-local-ai-personal-assistants-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
@@ -103,9 +106,23 @@ export const copy: ListCopy = {
       why: '**Tater ist ein kostenloser Assistent für Ihr Zuhause unter AGPL-3.0, der auf Ihrem eigenen Computer oder Server mit einem Sprachmodell läuft, das Sie selbst betreiben.** Sie chatten mit ihm im Browser, in einer Mac-App oder in einer Begleit-App fürs Smartphone, und über Sprach-Satelliten sprechen Sie ihn aus anderen Räumen an. Er verbindet sich außerdem mit Home Assistant, HomeKit, Discord und Telegram.',
       skip: 'Verzichten Sie darauf, wenn Sie einen Windows-Installer wollen, denn die [README](https://github.com/TaterTotterson/tater) nennt keinen. Laut [Konten-Anleitung](https://github.com/TaterTotterson/Tater/blob/main/docs/accounts.md) des Herstellers läuft der Login im eigenen Netz über unverschlüsseltes HTTP; sie rät außerhalb des Hauses zu HTTPS oder einem sicheren VPN. Die Mac-App braucht einen Mac mit Apple Silicon, und Modelldateien haben eigene Lizenzen.',
     },
+    {
+      slug: 'akatheon',
+      role: 'Gemeinsames Gedächtnis für Ihre KI-Agenten',
+      bestFor: 'Ein Gedächtnis für KI-Agenten',
+      why: '**Akatheon gibt Claude Code, Codex, Cursor und anderen Agenten ein gemeinsames Gedächtnis in Dateien auf Ihrem Rechner, und die Mac-App ergänzt Notizen, Aufgaben und Agenten nach Zeitplan.** Der Chat der App kann ein lokales Modell über Ollama oder LM Studio oder Ihren eigenen OpenRouter-Schlüssel nutzen. Es kostet Geld: 1 $ in der ersten Woche, danach ein Pro-Tarif.',
+      skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose oder quelloffene App wollen. Das Programm ist geschlossen und braucht ein Konto, die verbundenen Agenten senden Fragen weiterhin an ihre KI-Anbieter, und laut den [Kundenbedingungen](https://www.akatheon.com/legal/customer-terms) gehen auf Einzelplatzrechnern standardmäßig Nutzungszahlen an den Hersteller; das lässt sich abschalten.',
+    },
+    {
+      slug: 'braina',
+      role: 'Sprachbefehle und Dokumentenchat auf dem Windows-PC',
+      bestFor: 'PC per Sprache steuern',
+      why: '**Braina ist ein Assistent mit geschlossenem Quellcode, der laut [Website des Herstellers](https://www.brainasoft.com/braina/) per Sprache Dateien öffnet, Erinnerungen setzt, Tastenfolgen automatisiert und Fragen zu Ihren Dokumenten beantwortet.** Er kann lokale Modelle im GGUF- oder Ollama-Format oder Cloud-Modelle nutzen.',
+      skip: 'Verzichten Sie darauf, wenn Sie Open Source oder eine berufliche Nutzung ohne Lizenz wollen: Die Bedingungen erlauben ohne gewerbliche Lizenz nur nicht-kommerzielle Nutzung. Cloud-Modelle erhalten Ihre Eingaben, und das dauerhafte Gedächtnis braucht laut Hersteller eine Internetverbindung.',
+    },
   ],
   table: {
-    title: 'Vergleich der 8 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -115,7 +132,7 @@ export const copy: ListCopy = {
       '**Entscheiden Sie, wo der Assistent laufen soll.** Eine Desktop-App braucht nur eine Installation, ein Server oder ein Heim-Assistent muss von Ihnen abgesichert und aktualisiert werden.',
       '**Prüfen Sie, wo das Modell läuft.** Die Spalte „Ausführung“ zeigt Lokal oder Hybrid; eine hybride App kann Ihren Text an ein gehostetes Modell senden.',
       '**Achten Sie darauf, worauf der Assistent zugreifen kann.** Ein Assistent, der auf Mails, Kalender oder Dateien wirkt, hat Zugang zu Ihren Konten; lesen Sie seine Berechtigungs- und Freigabe-Einstellungen, bevor Sie echte Konten anbinden.',
-      '**Prüfen Sie Update-Datum und Lizenz.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite; die Lizenzen reichen von MIT bis AGPL-3.0, und Modelle haben eigene.',
+      '**Prüfen Sie Update-Datum und Lizenz.** Eine App ohne Update seit mehr als drei Monaten trägt eine Warnung auf ihrer Verzeichnis-Kachel und, bei den Empfehlungen, auch auf dieser Seite; die meisten Empfehlungen sind quelloffen, von MIT bis AGPL-3.0, Akatheon ist es nicht; Modelle haben eigene Lizenzen.',
     ],
   },
   all: {

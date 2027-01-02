@@ -20,7 +20,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0',
   price: 'free', // free download on shotcut.org; an optional paid Microsoft Store copy exists
   hardware: { ramGb: 4, vramGb: null, cpuOnly: true }, // shotcut.org FAQ: 4 GB for SD/HD work, more for 4K
-  stars: 16051,
+  stars: 16130,
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['audio', 'image'],
@@ -46,10 +46,10 @@ export const app: ToolRecord = {
   hqCountry: 'US',
   hqCountrySource: 'https://forum.shotcut.org/tos', // MeltyTech, LLC runs the forum; California law and San Francisco courts
   reviewSlug: 'shotcut-review',
-  pqReview: { date: '2026-12-25', version: '26.11.15', versionSourceUrl: 'https://www.shotcut.org/download/' },
+  pqReview: { date: '2027-01-01', version: '26.11.15', versionSourceUrl: 'https://www.shotcut.org/download/' },
   compare: { timeline: true, captions: true, voiceover: true, batch: true },
   verdict: 'Best for people who want a free, open-source desktop editor with automatic subtitles generated on their own computer; limited by a text-to-speech feature that needs Docker and a large separate image, and by speed and quality PromptQuorum has not tested.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-26', // GitHub API read 2026-12-26: last commit on master 2026-12-26T18:35Z; latest release v26.11.15 published 2026-11-16
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31', // GitHub API read 2027-01-01: last commit on master 2026-12-31T18:34Z; latest release v26.11.15 published 2026-11-16
   lastUpstreamUpdateSource: 'https://github.com/mltframework/shotcut/commits/master',
 }

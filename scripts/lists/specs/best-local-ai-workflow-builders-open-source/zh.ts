@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '开源本地 AI 工作流构建工具推荐：8 款应用及各自许可证的含义',
-  seoTitle: '开源本地 AI 工作流构建工具推荐：8 款应用及其许可证',
-  metaDescription: '8 款可配合本地模型使用的开源工作流构建工具：Langflow、Kestra、Activepieces、NodeTool、Sim 等。列出许可证、适用其他条款的企业版部分和安装方式。',
-  twitterDescription: '哪些工作流构建工具是开源的？按开发方给出的许可证（MIT、Apache 2.0、AGPL、GPL）整理 8 款，并说明哪些部分适用其他条款，以及 n8n 为什么不在清单中。',
-  intro: '把开源许可证和使用自己运行的模型的方式结合起来的应用有 8 款：{app:langflow}、{app:kestra}、{app:activepieces}、{app:nodetool}、{app:sim}、{app:dagu}、{app:windmill} 和 {app:self-hosted-ai-starter-kit}。这份清单聚焦许可证：每款推荐都写明开发方给出的许可证，以及适用其他条款的部分；如需适用于所有设备的版本，请看[工作流构建工具清单](/power-local-llm/best-local-ai-workflow-builders)。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了目录中采用开源许可证的全部 {N} 款工作流构建应用。',
+  title: '开源本地 AI 工作流构建工具推荐：10 款应用及各自许可证的含义',
+  seoTitle: '开源本地 AI 工作流构建工具推荐：10 款应用及其许可证',
+  metaDescription: '10 款可配合本地模型使用的开源工作流构建工具：Langflow、Kestra、Activepieces、NodeTool、Sim 等。列出许可证、适用其他条款的企业版部分和安装方式。',
+  twitterDescription: '哪些工作流构建工具是开源的？按开发方给出的许可证（MIT、Apache 2.0、AGPL、GPL）整理 10 款，并说明哪些部分适用其他条款，以及 n8n 为什么不在清单中。',
+  intro: '把开源许可证和使用自己运行的模型的方式结合起来的应用有 10 款：{app:synapseorch}、{app:agency-orchestrator}、{app:langflow}、{app:kestra}、{app:activepieces}、{app:nodetool}、{app:sim}、{app:dagu}、{app:windmill} 和 {app:self-hosted-ai-starter-kit}。这份清单聚焦许可证：每款推荐都写明开发方给出的许可证，以及适用其他条款的部分；如需适用于所有设备的版本，请看[工作流构建工具清单](/power-local-llm/best-local-ai-workflow-builders)。价格、平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了目录中采用开源许可证的全部 {N} 款工作流构建应用。',
   audience: '想找许可证可以查阅、代码大体上可以复用或修改的工作流构建工具，并想知道哪些知名工具不符合条件的用户',
   readTime: '阅读约8分钟',
   primaryTerm: '开源本地 AI 工作流构建工具',
@@ -13,23 +13,25 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**想要宽松许可证，可先看 Langflow（MIT）、Kestra（Apache 2.0）或 Activepieces（社区版为 MIT）；接受著佐权许可证，则看 NodeTool（AGPL-3.0）、Dagu（GPL-3.0 或更高版本）或 Windmill（AGPLv3，但转售需要商业许可）。n8n 和 Dify 不在清单中，因为其开发方描述的是其他条款。**',
   quickAnswer: {
     question: '最适合的开源本地 AI 工作流构建工具是哪一款？',
-    answer: '取决于你需要的许可证。Langflow、Kestra、Activepieces（社区版）、Sim 和 Self-hosted AI Starter Kit 采用 MIT 或 Apache 2.0，NodeTool、Dagu 和 Windmill 则是 AGPL 或 GPL 的著佐权许可证。',
+    answer: '取决于你需要的许可证。Langflow、Kestra、Activepieces（社区版）、Sim 和 Self-hosted AI Starter Kit 采用 MIT 或 Apache 2.0，NodeTool、Dagu 和 Windmill 则是 AGPL 或 GPL 的著佐权许可证。SynapseOrch 采用 AGPL-3.0，Agency Orchestrator 采用 Apache-2.0。',
     bullets: [
       'MIT：Langflow（免费）和 Activepieces 社区版（免费增值，企业功能适用单独许可证）。',
-      'Apache 2.0：Kestra（免费增值，另有 Enterprise Edition）、Sim（免费增值，企业目录适用自己的许可证）和 Self-hosted AI Starter Kit（免费，但会启动 n8n）。',
-      '著佐权：NodeTool（免费，AGPL-3.0）、Dagu（免费增值，GPL-3.0 或更高版本）和 Windmill（免费增值，不含企业功能的构建为 AGPLv3）。',
+      'Apache 2.0：Kestra（免费增值，另有 Enterprise Edition）、Sim（免费增值，企业目录适用自己的许可证）和 Self-hosted AI Starter Kit（免费，但会启动 n8n）。Agency Orchestrator（免费）采用 Apache-2.0。',
+      '著佐权：NodeTool（免费，AGPL-3.0）、Dagu（免费增值，GPL-3.0 或更高版本）和 Windmill（免费增值，不含企业功能的构建为 AGPLv3）。SynapseOrch（免费增值）采用 AGPL-3.0。',
       '不算作开源：n8n（fair-code）、Dify（附加条件的 Apache 2.0）和 Loors（源码可用）。',
     ],
   },
   tldr: {
     title: '核心要点',
-    one: '8 款工作流构建工具的开发方都给出了开源许可证和使用自己运行的模型的方式，许可证类别、企业部分和价格取自开发方页面和应用记录。',
+    one: '10 款工作流构建工具的开发方都给出了开源许可证和使用自己运行的模型的方式，许可证类别、企业部分和价格取自开发方页面和应用记录。',
     plain: '这里的开源遵循[开源定义（Open Source Definition）](https://opensource.org/osd)，其中要求自由再分发、提供源代码等标准。限制商业使用或托管的许可证，例如 fair-code 或源码可用条款，不计入；Windmill 仍列入清单，因为其 README 为开源构建写明 AGPLv3，但限制转售或把 Community Edition 作为托管服务提供。“本地”指你在自己的电脑上运行这个工具，并能把它的模型步骤指向同样在这台电脑上运行的模型；多数是混合式，也可以调用在线服务。',
     items: [
       '宽松许可证（MIT、Apache 2.0）：{app:langflow}、{app:kestra}、{app:activepieces}、{app:sim} 和 {app:self-hosted-ai-starter-kit}。',
       '著佐权许可证（AGPL、GPL）：{app:nodetool}、{app:dagu} 和 {app:windmill}。',
       '开放核心：{app:kestra}、{app:activepieces}、{app:sim}、{app:dagu} 和 {app:windmill} 还提到适用单独条款的企业版、企业功能或自托管许可证。',
       '不在清单中：{app:n8n}（fair-code）、{app:dify}（附加条件的 Apache 2.0）和 {app:loors}（源码可用）；它们出现在 Mac 和 Windows 清单中。',
+      '由描述生成、带确认步骤的工作流：{app:synapseorch}。',
+      '一句话任务生成 AI 角色团队：{app:agency-orchestrator}。',
     ],
   },
   which: {
@@ -41,6 +43,8 @@ export const copy: ListCopy = {
       '**想要应用之间的自动化，又不想受 n8n 的 fair-code 条款约束：**{app:activepieces}、{app:windmill} 和 {app:kestra}；n8n 自身的条款见 [n8n 评测](/power-local-llm/n8n-review)。',
       '**想要一个现成的本地技术栈来试用：**{app:self-hosted-ai-starter-kit}，它是 Apache 2.0 的 Docker Compose 模板，会启动 n8n、Ollama、Qdrant 和 PostgreSQL；其中的 n8n 保持自己的许可证。',
       '**需要智能体或整套应用而不是工作流：**[开源本地 AI 智能体清单](/power-local-llm/best-local-ai-agents-open-source)和[免费开源本地 AI 应用清单](/power-local-llm/best-free-open-source-local-ai-apps)。',
+      '**会等你确认、每次运行可设花费上限的工作流：**{app:synapseorch}。',
+      '**多个 AI 角色在可视化画布上完成同一任务：**{app:agency-orchestrator}。',
     ],
   },
   picks: [
@@ -100,9 +104,23 @@ export const copy: ListCopy = {
       why: '**Self-hosted AI Starter Kit 是 n8n 提供的免费开源 Docker Compose 模板，打包了 n8n、Ollama、Qdrant 和 PostgreSQL。**其 [README](https://github.com/n8n-io/self-hosted-ai-starter-kit) 称项目采用 Apache License 2.0，并分别给出 NVIDIA GPU、仅 CPU 以及 Linux 上 AMD GPU 的 Docker Compose 配置。',
       skip: '如果技术栈的每个部分都必须是开源的，就不适合：这个套件会启动 n8n，而 n8n 自己的 [README](https://github.com/n8n-io/n8n) 把许可证称为 fair-code。套件的 README 还称它没有针对生产环境做完整优化。',
     },
+    {
+      slug: 'synapseorch',
+      role: '带人工确认步骤的自托管工作流',
+      bestFor: '需确认且可限制花费的智能体工作流',
+      why: '**SynapseOrch 是一款自托管的工作流与智能体构建工具，其 [README](https://github.com/synapseorch-ai/synapse-ai) 称它把日常语言描述变成步骤，标出需要你确认的位置，并按你批准的路径运行。** 你也可以在画布上绘制工作流、为每次运行设定花费上限，并使用 Ollama 或自己的模型密钥。引擎采用 AGPL-3.0，可免费自托管；开发方还销售含免费与付费套餐的托管云服务。',
+      skip: '如果你只想用小型本地模型根据描述来构建，就不适合：README 称这一点目前效果还不好。它的 Docker 命令会在所有网络接口上发布 Web 端口并挂载 Docker 套接字，复制前请检查这两行。',
+    },
+    {
+      slug: 'agency-orchestrator',
+      role: '一句话任务生成 AI 角色团队',
+      bestFor: '画布上的现成角色团队',
+      why: '**Agency Orchestrator 是一款采用 Apache-2.0 许可证的免费工具，其 [README](https://github.com/jnMetaCode/agency-orchestrator) 称它把一句话任务变成由 AI 角色组成的工作流，可在可视化画布上查看和编辑。** 它提供 macOS、Windows 和 Linux 的桌面安装包、npm 命令和 Docker 镜像，可配合 Ollama 或托管服务商使用。关键步骤可以等待你确认。',
+      skip: '如果你只有小型本地模型，或需要已签名的 Windows 版本，就不适合：开发方称 8B 左右的模型效果可能不如单次调用，且 Windows 版本未签名。Docker 镜像没有登录功能，请只在可信网络中使用。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '10 款推荐应用对比',
     text: '横向读一行可以比较一款应用，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {
@@ -118,14 +136,14 @@ export const copy: ListCopy = {
   },
   all: {
     title: '目录中全部 {N} 款开源工作流构建应用',
-    text: '这个表格列出了在工作流与节点构建工具类别中有 PromptQuorum 评测、记录显示价格为免费且许可证为普通开源许可证的应用，另加记录显示为免费增值价格或带企业附加部分的 {app:sim}、{app:dagu}、{app:kestra}、{app:activepieces} 和 {app:windmill}。其中还有通过 YAML 工作流运行编程智能体的 {app:archon}，请用“平台”“运行方式”和“适合”几列缩小范围。表中不含用于图像生成的节点编辑器 {app:comfyui}、会启动 n8n 的 {app:lonelynathan}，也不含记录显示附加条件、fair-code 或源码可用条款的应用，例如 {app:n8n}、{app:dify} 和 {app:loors}。表格收录记录显示免费价格且许可证标签为标准开源名称的应用，以及上文列出的补充项。平台和许可证来自记录，而不是 PromptQuorum 的测试；表格由目录自动填充，新应用无需手动修改就会出现。',
+    text: '这个表格列出了在工作流与节点构建工具类别中有 PromptQuorum 评测、记录显示价格为免费且许可证为普通开源许可证的应用，另加记录显示为免费增值价格或带企业附加部分的 {app:sim}、{app:dagu}、{app:kestra}、{app:activepieces} 和 {app:windmill}。其中还有通过 YAML 工作流运行编程智能体的 {app:archon}，请用“平台”“运行方式”和“适合”几列缩小范围。表中不含用于图像生成的节点编辑器 {app:comfyui}、会启动 n8n 的 {app:lonelynathan}，也不含记录显示附加条件、fair-code 或源码可用条款的应用，例如 {app:n8n}、{app:dify} 和 {app:loors}。表格收录记录显示免费价格且许可证标签为标准开源名称的应用，以及上文列出的补充项。平台和许可证来自记录，而不是 PromptQuorum 的测试；表格由目录自动填充，新应用无需手动修改就会出现。SynapseOrch 也是手工加入的：因为有托管云服务，其记录中的价格为免费增值。',
   },
   method: {
     title: '我们如何选择',
     content: [
       '价格、许可证、平台、工作在哪里运行以及最近更新日期，都只在各应用的目录记录中保存一次。本页从那里读取，因此不会与应用的评测相矛盾。这里写明的许可证针对应用本身；应用所连接的模型有各自的许可证。',
       '每款推荐的许可证和企业部分依据开发方自己的 README 或文档，已在推荐中附上链接，并为这份清单读过。PromptQuorum 没有为这份清单运行或测量这些应用，因此不对工作流运行得多好、速度多快或多可靠作任何声明，也不就任何许可证提供法律建议。',
-      '应用只有在有自己的 PromptQuorum 评测时才会列出，已归档的项目不收录。推荐项必须在开发方页面上写明其社区版的开源许可证，以及使用自己托管的模型的方式，所以采用 fair-code、源码可用或附加条款的应用在目录中，却不在这 8 款之列。没有注明日期的更新会显示为无日期，而不是“没有更新”。',
+      '应用只有在有自己的 PromptQuorum 评测时才会列出，已归档的项目不收录。推荐项必须在开发方页面上写明其社区版的开源许可证，以及使用自己托管的模型的方式，所以采用 fair-code、源码可用或附加条款的应用在目录中，却不在这 10 款之列。没有注明日期的更新会显示为无日期，而不是“没有更新”。',
     ],
   },
   mistakes: {
@@ -142,13 +160,13 @@ export const copy: ListCopy = {
   faq: {
     title: '常见问题',
     faqs: [
-      { q: '最适合的开源本地 AI 工作流构建工具是哪一款？', a: '取决于你需要的许可证。Langflow（MIT）、Kestra（Apache 2.0）、Activepieces 社区版（MIT）和 Sim（企业目录之外为 Apache 2.0）是宽松许可证，NodeTool（AGPL-3.0）、Dagu（GPL-3.0 或更高版本）和 Windmill（AGPLv3）是著佐权许可证。上面的推荐给出了各自的理由。' },
+      { q: '最适合的开源本地 AI 工作流构建工具是哪一款？', a: '取决于你需要的许可证。Langflow（MIT）、Kestra（Apache 2.0）、Activepieces 社区版（MIT）和 Sim（企业目录之外为 Apache 2.0）是宽松许可证，NodeTool（AGPL-3.0）、Dagu（GPL-3.0 或更高版本）和 Windmill（AGPLv3）是著佐权许可证。上面的推荐给出了各自的理由。SynapseOrch 采用 AGPL-3.0，Agency Orchestrator 采用 Apache-2.0。' },
       { q: 'n8n 是开源的吗？', a: 'n8n 的 README 把许可证称为 fair-code，在 Sustainable Use License 和 n8n Enterprise License 下分发，并把“Source Available”列入特点。本清单不把 n8n 算作符合[开源定义](https://opensource.org/osd)的开源；其条款见 [n8n 评测](/power-local-llm/n8n-review)，做决定前请阅读许可证文本，因为这不是法律建议。' },
       { q: '在本地模型下，n8n 有哪些开源替代？', a: 'Activepieces（社区版为 MIT）、Kestra（Apache 2.0）和 Windmill（AGPLv3）是自动化平台，开发方介绍了使用自己托管的模型的方式：Activepieces 通过兼容 OpenAI 的提供方，Kestra 通过可以调用 Ollama 的 AI 任务，Windmill 通过 Custom AI 的基础 URL。哪一个合适取决于你想要可视化编辑器、YAML 还是脚本，PromptQuorum 没有把它们的功能与 n8n 做比较。' },
       { q: 'Self-hosted AI Starter Kit 是开源的吗？', a: '套件的 README 称项目采用 Apache License 2.0，但它启动的 n8n 有自己的 fair-code 许可证，所以整个技术栈并非全部开源。Ollama、Qdrant 和 PostgreSQL 有各自的许可证，本页没有核实。' },
       { q: '对工作流构建工具来说，MIT、Apache 2.0 和 AGPL 有什么区别？', a: 'MIT 和 Apache 2.0 是只需很少条件就能复用和修改代码的宽松许可证，而 GPL 和 AGPL 是对分发修改版设定条件的著佐权许可证，AGPL 还把这些条件扩展到通过网络提供修改版的情形。这是一般性信息，不是法律建议；在基于某个许可证开发产品之前，请阅读许可证文本或咨询律师。' },
       { q: '开源工作流构建工具会把我的数据留在我的电脑上吗？', a: '它们本身不会。许可证规定你能用代码做什么，而不是数据去哪里：Sim 的 Chat 助手需要 Sim Cloud 的密钥，任何调用在线服务的步骤都会把数据发送到那里。在指望流程留在本机之前，请检查每个步骤和“运行方式”一列。' },
-      { q: '这些开源工具中，哪些能在 Mac 或 Windows 电脑上运行？', a: '按目录记录，NodeTool、Dagu、Kestra 和 Windmill 列出 Mac、Windows 和 Linux，Sim 列出 Mac 和 Linux，Langflow、Activepieces 和 Starter Kit 列出网页或自托管平台。[Mac 清单](/power-local-llm/best-local-ai-workflow-builders-for-mac)和 [Windows 清单](/power-local-llm/best-local-ai-workflow-builders-for-windows)给出了开发方介绍的安装方式，其中包括 Langflow Desktop。' },
+      { q: '这些开源工具中，哪些能在 Mac 或 Windows 电脑上运行？', a: '按目录记录，NodeTool、Dagu、Kestra 和 Windmill 列出 Mac、Windows 和 Linux，Sim 列出 Mac 和 Linux，Langflow、Activepieces 和 Starter Kit 列出网页或自托管平台。[Mac 清单](/power-local-llm/best-local-ai-workflow-builders-for-mac)和 [Windows 清单](/power-local-llm/best-local-ai-workflow-builders-for-windows)给出了开发方介绍的安装方式，其中包括 Langflow Desktop。SynapseOrch 和 Agency Orchestrator 列出了 Mac、Windows 和 Linux。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会带来佣金。' },
     ],
   },
@@ -168,7 +186,7 @@ export const copy: ListCopy = {
       '[本地编程助手、智能体与工作流工具对比](/power-local-llm/local-llm-code-development-compared)：并排比较编程助手、智能体框架、自主智能体和工作流构建工具的指南。',
       '[本地 AI 工作流构建工具推荐](/power-local-llm/best-local-ai-workflow-builders)：包含适用于所有设备的推荐的上级清单。',
       '[Mac 本地 AI 工作流构建工具推荐](/power-local-llm/best-local-ai-workflow-builders-for-mac)和 [Windows 本地 AI 工作流构建工具推荐](/power-local-llm/best-local-ai-workflow-builders-for-windows)：按设备划分的姊妹清单，n8n、Dify 和 Loors 出现在其中。',
-      '[开源本地 AI 智能体推荐：8 款应用与各许可证的含义](/power-local-llm/best-local-ai-agents-open-source)和[本地 AI 智能体对比](/power-local-llm/local-ai-agents-compared)：面向自己决定步骤的智能体的相邻清单和指南。',
+      '[开源本地 AI 智能体推荐：10 款应用与各许可证的含义](/power-local-llm/best-local-ai-agents-open-source)和[本地 AI 智能体对比](/power-local-llm/local-ai-agents-compared)：面向自己决定步骤的智能体的相邻清单和指南。',
       '[免费开源的本地 AI 应用](/power-local-llm/best-free-open-source-local-ai-apps)：适用于聊天、语音、图像和代码的免费应用。',
       '[n8n 评测](/power-local-llm/n8n-review)：介绍 n8n 的许可证及其 Ollama 设置的评测。',
       '[用本地 AI 智能体替代 Zapier](/power-local-llm/replace-zapier-with-local-ai-agents)：用 n8n 和本地模型重建五个常见 Zapier 工作流的教程。',

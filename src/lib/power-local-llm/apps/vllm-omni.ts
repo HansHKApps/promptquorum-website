@@ -1,6 +1,6 @@
 // Local AI App Directory — vLLM-Omni (layer: multimodal model serving on top of vLLM)
 // Added 2026-12-25 (owner batch). No maker outreach; no founder badge.
-// Facts read 2026-12-25: docs.vllm.ai/projects/vllm-omni (quickstart, GPU installation, serving), README, release v0.34.0 (2026-11-22),
+// Facts read 2026-12-25: docs.vllm.ai/projects/vllm-omni (quickstart, GPU installation, serving), README, release v0.34.0 (2026-11-22); version re-checked 2027-01-01 against release v0.36.0 (2026-12-31),
 // vLLM usage-stats docs, GitHub API. Last substantive commit on main 2026-12-25 -> NOT stale. No HQ flag: no privacy policy or impressum found.
 
 import type { ToolRecord } from './types'
@@ -42,13 +42,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'vllm-omni-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '0.34.0',
-    versionSourceUrl: 'https://github.com/vllm-project/vllm-omni/releases/tag/v0.34.0',
+    date: '2027-01-01',
+    version: '0.36.0',
+    versionSourceUrl: 'https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0',
   },
   compare: { openaiApi: true, nvidiaGpu: true, amdGpu: true, distributed: true, },
   verdict: 'Best for teams already running vLLM who now need speech, image or video models; limited to Linux, to matching vLLM versions and to large GPU memory for bigger models.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/vllm-project/vllm-omni/commits/main',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/vllm-project/vllm-omni/releases/tag/v0.36.0',
 }

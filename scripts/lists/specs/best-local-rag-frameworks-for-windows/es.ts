@@ -164,6 +164,7 @@ export const copy: ListCopy = {
   related: {
     title: 'Lecturas relacionadas',
     items: [
+      '[Mejores frameworks RAG locales](/power-local-llm/best-local-rag-frameworks): la lista principal de bibliotecas y servidores para todos los equipos.',
       '[Directorio de apps de IA local](/directory): explora todas las apps de IA local y filtra por categoría.',
       '[Herramientas locales de conocimiento y recuperación comparadas](/power-local-llm/local-llm-knowledge-retrieval-compared): la guía que compara herramientas RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda.',
       '[Mejores herramientas RAG locales](/local-llms/best-local-rag-tools): la guía principal de apps de chat, frameworks y bases de datos vectoriales en cualquier ordenador.',

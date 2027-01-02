@@ -32,10 +32,10 @@ def git(*a):
     return subprocess.run(['git', *a], capture_output=True, text=True).stdout
 
 def words(src):
-    m = re.search(r'^\s{0,4}en:\s*\{', src, re.M)
+    m = re.search(r'^\s{0,4}["\']?en["\']?:\s*\{', src, re.M)
     if not m:
         return None
-    n = re.search(r'^\s{0,4}(de|fr|es|pt|ar|ja|zh|ko):\s*\{', src[m.end():], re.M)
+    n = re.search(r'^\s{0,4}["\']?(de|fr|es|pt|ar|ja|zh|ko)["\']?:\s*\{', src[m.end():], re.M)
     block = src[m.start():m.end() + n.start() if n else len(src)]
     out = []
     for x in re.finditer(r"'((?:\\.|[^'\\\n])*)'|\"((?:\\.|[^\"\\\n])*)\"|`((?:\\.|[^`\\])*)`", block):

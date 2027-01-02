@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '0.1.15', versionSourceUrl: 'https://github.com/seeARMS/keystone/releases/tag/v0.1.15' },
   compare: { objectDetection: true, aiSummaries: true, localLlm: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/seeARMS/keystone/commits/main',
   tagline: {
     en: 'Free virtual AI Key and AI Port for UniFi Protect: plain-English event search and local detections on your own network; descriptions need a vision model',

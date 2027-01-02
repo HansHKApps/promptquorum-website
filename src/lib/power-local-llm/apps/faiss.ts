@@ -1,7 +1,7 @@
 // Local AI App Directory — FAISS (layer: vector similarity search library)
 // Added 2026-12-25 at the operator's request. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against faiss.ai and facebookresearch/faiss (README, INSTALL.md, LICENSE, release v1.16.1, commits).
-// Last upstream update: commit 2026-12-24 -> NOT stale.
+// Last upstream update: commit 2026-12-30 (read 2027-01-01) -> NOT stale.
 // No HQ flag: no privacy policy or imprint found on faiss.ai. No compare keys: a library has none of the server attributes.
 
 import type { ToolRecord } from './types'
@@ -32,7 +32,7 @@ export const app: ToolRecord = {
   installEvidence: 'INSTALL.md: pip install faiss-cpu (Linux, macOS, Windows); checked 2026-12-25',
   pqReview: { date: '2026-12-25', version: '1.16.1', versionSourceUrl: 'https://github.com/facebookresearch/faiss/releases/tag/v1.16.1' },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/facebookresearch/faiss/commits/main',
   tagline: {
     en: 'Open-source library for similarity search and clustering of dense vectors',

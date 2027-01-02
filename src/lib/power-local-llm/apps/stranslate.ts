@@ -1,6 +1,6 @@
 // STranslate — Windows translation and OCR tool with service plugins.
 // Sources read 2026-12-25: stranslate.zggsong.com (home, docs), github.com/STranslate/STranslate (LICENSE MIT, PRIVACY.md dated 2025-09-22,
-// source, release v2.0.12 2026-11-21, last main commit 2026-12-09), STranslate.Plugin.Translate.Ollama / Ocr.Ollama repos.
+// source, release v2.0.12 2026-11-21, last main commit 2027-01-01), STranslate.Plugin.Translate.Ollama / Ocr.Ollama repos.
 // HQ: no country on any primary page -> no flag. No hands-on testing.
 import type { ToolRecord } from './types'
 
@@ -41,6 +41,6 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-25', version: '2.0.12', versionSourceUrl: 'https://github.com/STranslate/STranslate/releases/tag/v2.0.12' },
   verdict: 'Best for Windows users who want a hotkey tool for text and screenshot translation and will set up services themselves; local use needs MTranServer or an Ollama model without the :cloud suffix, online services are also included, and PromptQuorum did not test quality or network traffic.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-09', // newer of release v2.0.12 (2026-11-21) and last main commit (2026-12-09)
+  lastUpstreamUpdate: '2027-01-01', // newer of release v2.0.12 (2026-11-21) and last main commit (2027-01-01)
   lastUpstreamUpdateSource: 'https://github.com/STranslate/STranslate/commits/main',
 }

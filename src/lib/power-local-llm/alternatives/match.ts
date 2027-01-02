@@ -1,3 +1,4 @@
+import { MORE_CLOUD_APPS } from './cloud-apps.more'
 import { IMAGE_CLOUD_APPS } from './cloud-apps.image'
 import { VOICE_CLOUD_APPS } from './cloud-apps.voice'
 import type { CloudApp } from './types'
@@ -39,7 +40,7 @@ interface AliasEntry {
   tokens: string[]
 }
 
-export const ALL_CLOUD_APPS: readonly CloudApp[] = [...IMAGE_CLOUD_APPS, ...VOICE_CLOUD_APPS]
+export const ALL_CLOUD_APPS: readonly CloudApp[] = [...IMAGE_CLOUD_APPS, ...VOICE_CLOUD_APPS, ...MORE_CLOUD_APPS]
 
 const INDEX: AliasEntry[] = ALL_CLOUD_APPS.flatMap((app) =>
   [app.name, ...app.aliases]

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات OCR المحلية لنظام Mac: 8 خيارات للقطات الشاشة والمسح الضوئي وملفات PDF',
-  seoTitle: 'أفضل تطبيقات OCR المحلية لـ Mac: 8 خيارات موصى بها',
-  metaDescription: 'ثمانية تطبيقات OCR محلية لنظام Mac: TRex وOhMyShot وSnow Shot وOCRmyPDF وDocling وغيرها، مع الشريحة وإصدار macOS وطريقة التثبيت والرخصة.',
-  twitterDescription: 'أي تطبيق OCR تختار على Mac؟ ثمانية تطبيقات تحوّل لقطات الشاشة والمسح الضوئي وملفات PDF إلى نص على جهاز Mac الخاص بك، حسب الشريحة وإصدار macOS وطريقة التثبيت، والمعلومات من سجلات التطبيقات.',
-  intro: 'تغطي ثمانية تطبيقات الطرق الرئيسية لاستخراج النص من لقطات الشاشة والمسح الضوئي وملفات PDF على Mac: {app:trex} و{app:ohmyshot} و{app:snow-shot} و{app:click-n-translate} و{app:ocrmypdf} و{app:docling} و{app:kraken} و{app:rapidocr}. هذه القائمة لنظام Mac فقط؛ أما الخيارات الأوسع لكل الأجهزة فتجدها في [قائمة OCR لكل الأجهزة](/power-local-llm/best-local-ocr-apps). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول في النهاية جميع تطبيقات Mac الـ {N} التي لها مراجعة وتقرأ النص من الصور والمستندات.',
+  title: 'أفضل تطبيقات OCR المحلية لنظام Mac: 9 خيارات للقطات الشاشة والمسح الضوئي وملفات PDF',
+  seoTitle: 'أفضل تطبيقات OCR المحلية لـ Mac: 9 خيارات موصى بها',
+  metaDescription: 'تسعة تطبيقات OCR محلية لنظام Mac: TRex وOhMyShot وSnow Shot وOCRmyPDF وDocling وغيرها، مع الشريحة وإصدار macOS وطريقة التثبيت والرخصة.',
+  twitterDescription: 'أي تطبيق OCR تختار على Mac؟ تسعة تطبيقات تحوّل لقطات الشاشة والمسح الضوئي وملفات PDF إلى نص على جهاز Mac الخاص بك، حسب الشريحة وإصدار macOS وطريقة التثبيت، والمعلومات من سجلات التطبيقات.',
+  intro: 'تغطي تسعة تطبيقات الطرق الرئيسية لاستخراج النص من لقطات الشاشة والمسح الضوئي وملفات PDF على Mac: {app:trex} و{app:ohmyshot} و{app:snow-shot} و{app:click-n-translate} و{app:ocrmypdf} و{app:docling} و{app:kraken} و{app:rapidocr}. هذه القائمة لنظام Mac فقط؛ أما الخيارات الأوسع لكل الأجهزة فتجدها في [قائمة OCR لكل الأجهزة](/power-local-llm/best-local-ocr-apps). السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويضم الجدول في النهاية جميع تطبيقات Mac الـ {N} التي لها مراجعة وتقرأ النص من الصور والمستندات. ويأتي {app:escriptorium} أيضًا ضمن الخيارات لنسخ المخطوطات التاريخية.',
   audience: 'مستخدمو Mac الذين يريدون تحويل لقطات الشاشة والصفحات الممسوحة ضوئيًا وملفات PDF إلى نص باستخدام برنامج يعمل على جهازهم',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيقات OCR المحلية لنظام Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'اختيرت ثمانية تطبيقات OCR لنظام Mac حسب نقطة انطلاقك (الشاشة أو ملف PDF ممسوح أو شيفرتك البرمجية) والشريحة وإصدار macOS وطريقة التثبيت، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق في الدليل.',
+    one: 'اختيرت تسعة تطبيقات OCR لنظام Mac حسب نقطة انطلاقك (الشاشة أو ملف PDF ممسوح أو شيفرتك البرمجية) والشريحة وإصدار macOS وطريقة التثبيت، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق في الدليل.',
     plain: 'يحوّل OCR (التعرّف الضوئي على الحروف) صورة النص في لقطة شاشة أو مسح ضوئي أو صورة إلى نص يمكنك البحث فيه ونسخه. تعني كلمة «محلي» أن التطبيق ينفّذ ذلك على جهاز Mac الخاص بك بدلًا من إرسال الصفحة إلى خدمة على الويب. تقدّم عدة تطبيقات أيضًا ميزات اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل».',
     items: [
       'النص على شاشتك: {app:trex} و{app:ohmyshot}. أداة لقطات شاشة تعمل أيضًا على Windows: {app:snow-shot}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'لشيفرتك البرمجية: {app:docling} للمستندات، و{app:kraken} للخطوط التاريخية وغير اللاتينية، و{app:rapidocr} للصور.',
       'تحقق من شريحتك أولًا: يستهدف {app:ohmyshot} شرائح Apple، بينما يذكر {app:trex} و{app:snow-shot} و{app:click-n-translate} أجهزة Mac بمعالج Intel أيضًا.',
       'لم تشغّل PromptQuorum هذه التطبيقات ولم تقِس أداءها، لذا لا تقول القائمة شيئًا عن الدقة أو السرعة.',
+      'نسخ المخطوطات التاريخية وتدريب النماذج في المتصفح: {app:escriptorium}.',
     ],
   },
   which: {
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**النص على شاشة Mac عبر إطار Vision من Apple:** {app:trex}. **تطبيق لقطات شاشة وتسجيل مع أمر Capture Text، لشرائح Apple:** {app:ohmyshot}. **أداة لقطات شاشة تعمل أيضًا على Windows، على شرائح Apple أو Intel:** {app:snow-shot}.',
       '**نص الشاشة مع الترجمة:** {app:click-n-translate}. أما {app:esearch} فهو أداة لقطات شاشة أخرى يصف ملف README الخاص بها محرك OCR يعمل دون اتصال، لكن الملف لا يذكر شرائح Mac ويقول إنه اختُبر على macOS Catalina، فتحقق منه قبل الاعتماد عليه.',
       '**ملفات PDF الممسوحة ضوئيًا، من الطرفية:** {app:ocrmypdf}، ويُثبَّت عبر Homebrew. لدى {app:stirling-pdf} تطبيق لسطح مكتب Mac، لكن [وثائقه](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/) تدرج OCR ضمن الأدوات التي تحتاج عادةً إلى Stirling Cloud أو إلى خادم، فتحقق من عمود «التشغيل».',
+      '**نسخ المخطوطات التاريخية وتدريب نماذجك الخاصة:** {app:escriptorium}.',
       '**من ملفات PDF وOffice إلى Markdown أو JSON لشيفرتك البرمجية:** {app:docling}، مع {app:mineru} و{app:marker} كمحلّلين آخرين. وتضعها [مقارنة محلّلات PDF المحلية](/power-local-llm/local-pdf-parsers-compared) جنبًا إلى جنب.',
       '**الخطوط التاريخية أو غير اللاتينية:** {app:kraken}. **مكتبة Python للنص في الصور:** {app:rapidocr}.',
       '**جهاز آخر أو مهمة أخرى:** [قائمة OCR لنظام Windows](/power-local-llm/best-local-ocr-apps-for-windows)، و[أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-search-apps) للبحث فيما التقطته، و[أفضل تطبيقات الدردشة المحلية مع المستندات على Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) لطرح الأسئلة على ملفات PDF، و[أفضل تطبيقات الترجمة دون اتصال](/power-local-llm/best-offline-translation-apps) للخطوة التالية.',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**RapidOCR مكتبة OCR لـ Python برخصة Apache-2.0 تقرأ النص في الصور.** يذكر [ملف README](https://github.com/RapidAI/RapidOCR) نظام Mac ضمن المنصات، ويُثبَّت عبر pip مع ONNX Runtime، ويصف النشر دون اتصال، وتذكر [وثائق الاستخدام](https://rapidai.github.io/RapidOCRDocs/main/install_usage/rapidocr/usage/) أمرًا ينزّل النماذج مسبقًا للاستخدام دون اتصال.',
       skip: 'تجاوزه إذا كنت تريد تطبيقًا بنافذة أو تحتاج إلى ملفات PDF كاملة: تعرض وثائق الاستخدام الصور مُدخلًا ولا تذكر ملفات PDF، ولا يذكر README شرائح Apple، واللغتان الافتراضيتان هما الصينية والإنجليزية.',
     },
+      {
+      slug: 'escriptorium',
+      role: 'منصة ويب للمخطوطات التاريخية',
+      bestFor: 'مشاريع المخطوطات',
+      why: '**eScriptorium منصة ويب مجانية بترخيص MIT لنسخ المخطوطات التاريخية، ويذكر [ملف README](https://gitlab.com/scripta/escriptorium) أنظمة macOS و Linux و Windows مع WSL.** تعمل على جهازك عبر Docker وتُستخدم من المتصفح وتدرّب نماذج Kraken على تصحيحاتك.',
+      skip: 'تجاوزه إذا كانت لديك بضع صور ممسوحة لمرة واحدة: فهو إعداد Docker بعدة خدمات، ويبدأ [دليل Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) بمفتاح تجريبي وحساب admin/admin ينبغي تغييرهما.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ على امتداد الصف لمقارنة تطبيق واحد، أو أسفل العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع المعلومات من سجلات الدليل.',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**ابدأ مما بين يديك.** الشاشة الظاهرة وملف PDF الممسوح ضوئيًا ومجلد الصور والمخطوطة التاريخية تحتاج إلى تطبيقات مختلفة، والأسطر أعلاه تنطلق من ذلك.',
       '**تحقق من شريحتك وإصدار macOS.** يذكر المطوّرون حدودهم بأنفسهم: يستهدف OhMyShot شرائح Apple، ويذكر Click’n’Translate نظام macOS 13.4 أو أحدث، ويذكر Snow Shot نظام macOS 15 أو أحدث، ويذكر TRex نظام macOS Big Sur أو أحدث.',
-      '**اختر طريقة تثبيت تناسبك.** يذكر TRex كلًا من Mac App Store وGitHub وHomebrew، ويوفّر Snow Shot ملف DMG أو حزمة cask لـ Homebrew، ويوفّر Click’n’Translate وOhMyShot ملف DMG، ويعتمد OCRmyPDF على Homebrew، ويعتمد Docling وKraken وRapidOCR على pip.',
+      '**اختر طريقة تثبيت تناسبك.** يذكر TRex كلًا من Mac App Store وGitHub وHomebrew، ويوفّر Snow Shot ملف DMG أو حزمة cask لـ Homebrew، ويوفّر Click’n’Translate وOhMyShot ملف DMG، ويعتمد OCRmyPDF على Homebrew، ويعتمد Docling وKraken وRapidOCR على pip. ويُثبَّت eScriptorium عبر Docker.',
       '**تحقق من مكان تنفيذ العمل.** يعرض عمود «التشغيل» «محليًا» أو «هجينًا». يمكن للتطبيقات الهجينة استخدام خدمات عبر الإنترنت أيضًا، ولدى عدة خيارات ميزات اختيارية عبر الإنترنت مثل الترجمة أو النماذج اللغوية.',
       '**تحقق من اللغات والنماذج.** تختلف المحركات في اللغات التي تقرؤها، وبعضها يحتاج إلى تنزيلات إضافية: يأخذ OCRmyPDF لغاته من خيار، ويحتاج Kraken إلى جلب نموذج أولًا، ويذكر RapidOCR الصينية والإنجليزية افتراضيًا. جرّب التطبيق على بضع صفحات من عندك قبل الاعتماد عليه.',
       '**انظر إلى تاريخ التحديث.** يحمل التطبيق الذي لم يُحدَّث منذ أكثر من ثلاثة أشهر تحذيرًا على بطاقته في الدليل وفي الجدول.',
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: 'أي هذه التطبيقات تستخدم إطار Vision من Apple؟', a: 'بحسب مطوّره، يستخدمه TRex للتعرّف على النص، ويذكر Click’n’Translate إطار Apple Vision ضمن محركات OCR لديه. ويقول ملف README الخاص بـ OhMyShot إن التعرّف على الجداول في مستندات Vision يحتاج إلى macOS 26 أو أحدث، ويذكر دليل تثبيت Docling خيار محرك OcrMac.' },
       { q: 'أي تطبيقات OCR هذه تعمل على Mac بمعالج Intel؟', a: 'يذكر TRex وClick’n’Translate أجهزة Mac بمعالج Intel، ويذكر ملف README الخاص بـ Snow Shot شرائح Apple أو Intel مع macOS 15 أو أحدث، ويذكر ملف README الخاص بـ Kraken نظام macOS بمعماريتي x64 وARM. ولا يذكر OhMyShot سوى بناء تجريبي من المصدر لـ Intel، ويحذّر دليل تثبيت Docling من حزم PyTorch على أجهزة Mac بمعالج Intel، فتحقق من صفحة كل مطوّر لمعرفة إصدار macOS لديك.' },
       { q: 'كيف أجعل ملف PDF ممسوحًا ضوئيًا قابلًا للبحث على Mac؟', a: 'يضيف OCRmyPDF طبقة نص إلى ملفات PDF الممسوحة من الطرفية، وتوصي صفحة التثبيت لديه بتثبيته عبر Homebrew. أما Docling فيُرجع Markdown أو HTML أو JSON بدلًا من ملف PDF قابل للبحث، ويقول دليل تثبيته إنه يعمل على macOS بمعماريتي x86_64 وarm64.' },
-      { q: 'من أين أنزّل تطبيقات OCR هذه لنظام Mac؟', a: 'يختلف ذلك من تطبيق إلى آخر. يذكر مطوّر TRex كلًا من Mac App Store وإصدارات GitHub وحزمة cask لـ Homebrew، ويوفّر Snow Shot ملف DMG أو حزمة cask لـ Homebrew، ويوفّر Click’n’Translate وOhMyShot ملف DMG من موقع المطوّر، ويعتمد OCRmyPDF على Homebrew، ويعتمد Docling وKraken وRapidOCR على pip. وتتغير قوائم المتاجر، لذا افتح صفحة المطوّر المرتبطة في كل خيار لمعرفة طريقة التثبيت الحالية.' },
+      { q: 'من أين أنزّل تطبيقات OCR هذه لنظام Mac؟', a: 'يختلف ذلك من تطبيق إلى آخر. يذكر مطوّر TRex كلًا من Mac App Store وإصدارات GitHub وحزمة cask لـ Homebrew، ويوفّر Snow Shot ملف DMG أو حزمة cask لـ Homebrew، ويوفّر Click’n’Translate وOhMyShot ملف DMG من موقع المطوّر، ويعتمد OCRmyPDF على Homebrew، ويعتمد Docling وKraken وRapidOCR على pip. وتتغير قوائم المتاجر، لذا افتح صفحة المطوّر المرتبطة في كل خيار لمعرفة طريقة التثبيت الحالية. ويُثبَّت eScriptorium عبر Docker.' },
       { q: 'ما أذونات macOS التي تطلبها تطبيقات OCR للشاشة؟', a: 'يذكر [موقع Click’n’Translate](https://translate.clickn.dev/en/) إذن تسجيل الشاشة لـ OCR وإذن إمكانية الوصول لإجراءات النص المحدد. وقد تطلب تطبيقات أخرى تقرأ شاشتك وصولًا مشابهًا، فاقرأ كل رسالة في إعدادات النظام قبل أن تسمح، ولا تمنح الوصول إلا لتطبيق ثبّتَّه من صفحة المطوّر نفسه.' },
       { q: 'هل تربح PromptQuorum من هذه الروابط؟', a: 'وقت الكتابة لا تربط PromptQuorum علاقة تسويق بالعمولة بالتطبيقات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.' },
     ],
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       'Stirling PDF: [الوثائق حول مكان تشغيل أدوات سطح المكتب](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/).',
       '[دليل Apple للنص الحي في المعاينة](https://support.apple.com/ar-sa/guide/preview/prvw625a5b2c/mac): الميزة المدمجة المذكورة في الأسئلة الشائعة.',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرأ منها هذه الصفحة.',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

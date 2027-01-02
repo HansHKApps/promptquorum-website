@@ -48,6 +48,6 @@ export const app: ToolRecord = {
   compare: { timeline: true, captions: true },
   verdict: 'Best for people who want a free, open-source desktop editor whose AI subtitles and masks run on their own computer; limited by a manual Python and model setup with downloads of several gigabytes, and by speed and quality PromptQuorum has not tested.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/KDE/kdenlive/commits/master',
 }

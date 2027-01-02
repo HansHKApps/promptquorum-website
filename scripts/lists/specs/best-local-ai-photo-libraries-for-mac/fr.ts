@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       'Photothèque de bureau gratuite, puce Apple ou Intel : digiKam. Applications gratuites pour puce Apple : PictoPy pour le regroupement des visages et Rollfilm pour la recherche par description.',
       'Lier ou déplacer une bibliothèque Photos d’Apple : Mylio Photos s’y lie, Ente Photos décrit un export depuis Photos puis un envoi.',
-      'Recherche par description à prix unique : Excire Foto. Une photothèque réservée au Mac pour images, PDF et pages web : Refto.',
+      'Recherche par description à prix unique : Excire Foto. Une photothèque Mac pour images, PDF et pages web : Refto.',
       'Une photothèque dans le navigateur, servie depuis votre Mac : PhotoPrism, qui s’exécute dans Docker.',
       'La retouche et le développement RAW sont une autre tâche : voir la [liste d’édition et d’upscaling de photos](/power-local-llm/best-local-photo-editing-upscaling-apps).',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       'Photothèque de bureau gratuite avec des installateurs Mac pour puce Apple et Intel : {app:digikam}. Un lien vers votre bibliothèque Photos d’Apple : {app:mylio-photos}.',
       'Recherche par description à prix unique : {app:excire-foto}. Service de sauvegarde avec une application Mac : {app:ente-photos}.',
       'Applications gratuites avec une version pour puce Apple : {app:pictopy} pour le regroupement des visages et {app:rollfilm} pour la recherche par description.',
-      'Une photothèque réservée au Mac pour images et documents : {app:refto}. Une photothèque dans le navigateur, servie depuis votre Mac : {app:photoprism}.',
+      'Une photothèque Mac pour images et documents : {app:refto}. Une photothèque dans le navigateur, servie depuis votre Mac : {app:photoprism}.',
       'Le regroupement des visages traite des données sur des personnes identifiables ; lisez les erreurs courantes avant de l’activer.',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: 'Photothèque réservée au Mac pour images, PDF et pages web',
+      role: 'Photothèque Mac pour images, PDF et pages web',
       bestFor: 'Une photothèque Mac pour images et documents',
-      why: '**Refto est une photothèque réservée au Mac qui réunit images, vidéos, audio, PDF et pages web et les retrouve d’après ce qu’ils montrent et disent.** [La page de l’éditeur](https://refto.one) exige macOS 15 ou ultérieur sur puce Apple et indique que l’IA s’exécute par défaut sur le Mac et que la photothèque reste sur votre Mac. Sa [politique de confidentialité](https://refto.one/privacy) décrit une Cloud AI facultative (bêta), désactivée tant que vous ne l’activez pas, qui envoie alors des copies réduites des éléments choisis à un service cloud. La [page des tarifs](https://refto.one/pricing) mentionne un essai gratuit par Mac, puis un achat unique avec mises à jour incluses.',
-      skip: 'Passez votre chemin si vous avez besoin d’une recherche par visage ou par personne, ou si vous avez un Mac Intel : les pages de l’éditeur ne mentionnent pas la reconnaissance des visages et ne citent que la puce Apple. Un compte Refto gratuit est nécessaire pour télécharger l’essai.',
+      why: '**Refto est une photothèque pour Mac (et, en bêta, Windows) qui réunit images, vidéos, audio, PDF et pages web et les retrouve d’après ce qu’ils montrent et disent.** [La page de l’éditeur](https://refto.one) exige macOS 15 ou ultérieur sur puce Apple et indique que l’IA s’exécute par défaut sur le Mac et que la photothèque reste sur votre Mac. Sa [politique de confidentialité](https://refto.one/privacy) décrit une Cloud AI facultative (bêta), désactivée tant que vous ne l’activez pas, qui envoie alors des copies réduites des éléments choisis à un service cloud. La [page des tarifs](https://refto.one/pricing) mentionne un essai gratuit par Mac, puis un achat unique avec mises à jour incluses.',
+      skip: 'Passez votre chemin si vous avez besoin d’une recherche par visage ou par personne, ou si vous avez un Mac Intel : les pages de l’éditeur ne mentionnent pas la reconnaissance des visages et ne citent, pour le Mac, que la puce Apple. Un compte Refto gratuit est nécessaire pour télécharger l’essai.',
     },
     {
       slug: 'photoprism',

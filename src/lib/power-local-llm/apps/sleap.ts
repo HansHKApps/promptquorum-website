@@ -47,7 +47,7 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { desktopApp: true, labelVideo: true, pythonLibrary: true, gpuAccel: true, trainOwn: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-11-10', // latest commit on develop (52ad6a1); latest release v1.6.6 on 2026-10-20
+  lastUpstreamUpdate: '2026-12-29', // latest commit on develop (read 2027-01-01); latest release v1.6.6 on 2026-10-20
   lastUpstreamUpdateSource: 'https://github.com/talmolab/sleap',
   hqCountry: 'US',
   hqCountrySource: 'https://talmolab.org/team/', // Talmo Lab, Salk Institute, La Jolla, California (no privacy policy or imprint on sleap.ai)

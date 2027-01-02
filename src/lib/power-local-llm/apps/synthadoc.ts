@@ -1,7 +1,7 @@
 // Local AI App Directory — Synthadoc by Axoviq (layer: LLM wiki compiler / notes and document knowledge base)
 // Added 2026-12-25. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against axoviq.com/resources/synthadoc (product page, pip or Docker), github.com/axoviq-ai/synthadoc
-// (README, LICENSE AGPL-3.0, release v1.6.0 of 2026-12-22, open issues 679-681), PyPI synthadoc 1.6.0 (2026-12-22) and axoviq.com/privacy
+// (README, LICENSE AGPL-3.0, release v1.6.0 of 2026-12-22; re-read 2027-01-01: v1.6.1, issues 679-681 closed), PyPI synthadoc 1.6.0 (2026-12-22) and axoviq.com/privacy
 // (states the company "is based in Toronto, Canada"). No imprint or terms page exists (404). README defaults to Gemini Flash (cloud);
 // Ollama documented, needs a GPU per the README. No category-compare block: no compare segment lists the app by name.
 
@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0', // GitHub LICENSE; README labels v1.6.0 "Community Edition", no paid edition described
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // README: local Ollama model needs a GPU; cloud providers need none
-  stars: 2099, // GitHub API read 2026-12-25
+  stars: 2366, // GitHub API read 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['docs', 'chat'],
@@ -47,12 +47,12 @@ export const app: ToolRecord = {
   compare: { localLlm: true, multiFormat: true, citations: true, dockerDeploy: true, apiServer: true, noteApp: 'Obsidian', semanticSearch: true, chatNotes: true, },
   reviewSlug: 'synthadoc-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '1.6.0',
-    versionSourceUrl: 'https://github.com/axoviq-ai/synthadoc/releases/tag/v1.6.0',
+    date: '2027-01-01',
+    version: '1.6.1',
+    versionSourceUrl: 'https://github.com/axoviq-ai/synthadoc/releases/tag/v1.6.1',
   },
-  verdict: 'Best for people comfortable with a terminal who want a cited Markdown wiki that maintains itself from their documents; limited by a cloud model as the README default, a GPU requirement for local Ollama models, bug reports opened in the last days and no statement on telemetry in the software.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22', // GitHub release v1.6.0 and PyPI 1.6.0, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/axoviq-ai/synthadoc/releases/tag/v1.6.0',
+  verdict: 'Best for people comfortable with a terminal who want a cited Markdown wiki that maintains itself from their documents; limited by a cloud model as the README default, a GPU requirement for local Ollama models, no statement on telemetry in the software.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31', // last commit 2026-12-31; GitHub release v1.6.1 published 2026-12-30, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/axoviq-ai/synthadoc/commits/main',
 }

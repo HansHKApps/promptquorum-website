@@ -1,21 +1,21 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오픈소스 터미널 코딩 에이전트 추천: 로컬 모델에 쓸 8가지',
-  seoTitle: '오픈소스 터미널 코딩 에이전트 추천: 써볼 만한 8가지',
-  metaDescription: '로컬 모델과 함께 쓸 수 있는 오픈소스 터미널 코딩 에이전트 8가지입니다. 라이선스는 각 개발사 저장소에서 확인했고, 설치 방법과 가격도 정리했습니다.',
-  twitterDescription: 'MIT, Apache-2.0, AGPL-3.0 중 무엇일까요? 로컬 모델용 오픈소스 터미널 코딩 에이전트 8가지, 라이선스는 각 개발사의 LICENSE 파일에서 확인했습니다.',
-  intro: '로컬 모델과 쓰는 오픈소스 터미널 코딩 에이전트에서 가장 흔한 라이선스 유형은 여덟 가지 에이전트가 다룹니다: {app:codex-cli}, {app:mercury-cli}, {app:nanocoder}, {app:oh-my-pi}, {app:devo}, {app:gptme}, {app:thclaws}, {app:openjet}. 추천마다 라이선스는 디렉터리 기록만이 아니라 개발사 자체 저장소의 LICENSE 파일에서 확인했으며, 컴퓨터별 목록은 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents)을 참고하십시오. 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 이 분류의 오픈소스 앱 {N}개가 모두 나옵니다.',
+  title: '오픈소스 터미널 코딩 에이전트 추천: 로컬 모델에 쓸 10가지',
+  seoTitle: '오픈소스 터미널 코딩 에이전트 추천: 써볼 만한 10가지',
+  metaDescription: '로컬 모델과 함께 쓸 수 있는 오픈소스 터미널 코딩 에이전트 10가지입니다. 라이선스는 각 개발사 저장소에서 확인했고, 설치 방법과 가격도 정리했습니다.',
+  twitterDescription: 'MIT, Apache-2.0, AGPL-3.0 중 무엇일까요? 로컬 모델용 오픈소스 터미널 코딩 에이전트 10가지, 라이선스는 각 개발사의 LICENSE 파일에서 확인했습니다.',
+  intro: '로컬 모델과 쓰는 오픈소스 터미널 코딩 에이전트에서 가장 흔한 라이선스 유형은 열 가지 에이전트가 다룹니다: {app:codex-cli}, {app:mercury-cli}, {app:nanocoder}, {app:oh-my-pi}, {app:devo}, {app:gptme}, {app:thclaws}, {app:openjet}. 추천마다 라이선스는 디렉터리 기록만이 아니라 개발사 자체 저장소의 LICENSE 파일에서 확인했으며, 컴퓨터별 목록은 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents)을 참고하십시오. 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔고, 마지막 표에는 이 분류의 오픈소스 앱 {N}개가 모두 나옵니다. MCP 도구와 llama.cpp로 바로 연결되는 방법이 필요하다면 {app:fast-agent}도 추천합니다. Ollama도 쓸 수 있는 작은 네이티브 바이너리인 {app:fx}도 추천합니다.',
   audience: '소스 코드가 공개되어 있고 자기 컴퓨터에서 실행되는 모델과 함께 쓸 수 있는 명령줄 코딩 에이전트를 찾는 개발자',
   readTime: '8분 읽기',
   primaryTerm: '오픈소스 터미널 코딩 에이전트',
   targetKeywords: ['오픈소스 터미널 코딩 에이전트', '오픈소스 코딩 에이전트 CLI', '최고의 오픈소스 코딩 에이전트', 'Claude Code 오픈소스 대안', '로컬 오픈소스 코딩 에이전트', 'MIT 라이선스 코딩 에이전트', 'Apache 2.0 코딩 에이전트', 'Codex 오픈소스 대안'],
-  leadAnswerBlock: '**이 여덟 가지 오픈소스 터미널 코딩 에이전트는 라이선스가 서로 다릅니다. Codex CLI와 Mercury CLI는 Apache-2.0, Nanocoder, Oh My Pi, Devo, gptme는 MIT를 쓰고, thClaws는 MIT와 Apache-2.0 이중 라이선스이며, OpenJet은 AGPL-3.0입니다.**',
+  leadAnswerBlock: '**이 열 가지 오픈소스 터미널 코딩 에이전트는 라이선스가 서로 다릅니다. Codex CLI와 Mercury CLI는 Apache-2.0, Nanocoder, Oh My Pi, Devo, gptme는 MIT를 쓰고, thClaws는 MIT와 Apache-2.0 이중 라이선스이며, OpenJet은 AGPL-3.0입니다.** fast-agent와 fx도 Apache-2.0을 사용합니다.',
   quickAnswer: {
     question: '가장 좋은 오픈소스 터미널 코딩 에이전트는 무엇입니까?',
-    answer: '프로젝트가 받아들일 수 있는 라이선스 조건에 따라 다릅니다. Codex CLI와 Mercury CLI는 Apache-2.0, Nanocoder, Oh My Pi, Devo, gptme는 MIT를 쓰고, thClaws는 MIT와 Apache-2.0 이중 라이선스이며, OpenJet은 카피레프트 라이선스인 AGPL-3.0입니다. 아래의 라이선스는 모두 개발사 자체 LICENSE 파일에서 확인했습니다.',
+    answer: '프로젝트가 받아들일 수 있는 라이선스 조건에 따라 다릅니다. Codex CLI와 Mercury CLI는 Apache-2.0, Nanocoder, Oh My Pi, Devo, gptme는 MIT를 쓰고, thClaws는 MIT와 Apache-2.0 이중 라이선스이며, OpenJet은 카피레프트 라이선스인 AGPL-3.0입니다. 아래의 라이선스는 모두 개발사 자체 LICENSE 파일에서 확인했습니다. fast-agent와 fx도 Apache-2.0을 사용합니다.',
     bullets: [
-      'Apache-2.0: OpenAI의 Codex CLI와 Mercury CLI.',
+      'Apache-2.0: OpenAI의 Codex CLI와 Mercury CLI. fast-agent와 fx도 Apache-2.0을 사용합니다.',
       'MIT: 커뮤니티 협업체가 만든 Nanocoder, Pi의 포크인 Oh My Pi, Devo, gptme.',
       'MIT와 Apache-2.0 이중 라이선스: 데스크톱 앱과 명령줄 모드를 하나의 바이너리로 제공하는 thClaws.',
       '카피레프트 라이선스인 AGPL-3.0: 로컬 모델 설정까지 도와주는 OpenJet.',
@@ -24,23 +24,27 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '오픈소스 터미널 코딩 에이전트 8가지를 라이선스별로 골랐으며, 라이선스는 개발사 자체 LICENSE 파일에서, 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '오픈소스 터미널 코딩 에이전트 10가지를 라이선스별로 골랐으며, 라이선스는 개발사 자체 LICENSE 파일에서, 가격, 플랫폼, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '오픈소스 터미널 코딩 에이전트는 명령줄에서 실행하는 프로그램으로, AI 모델을 이용해 프로젝트를 읽고 파일을 수정하고 명령을 실행하며, 소스 코드가 라이선스에 따라 공개되어 있습니다. “로컬”은 모델이 자기 컴퓨터에서 실행된다는 뜻이며, 예를 들어 Ollama를 통해 실행합니다. 오픈소스는 에이전트에 해당하며 모델이나 연결하는 호스팅 요금제에는 해당하지 않습니다.',
     items: [
-      'Apache-2.0: {app:codex-cli}와 {app:mercury-cli}.',
+      'Apache-2.0: {app:codex-cli}와 {app:mercury-cli}. fast-agent와 fx도 Apache-2.0을 사용합니다.',
       'MIT: {app:nanocoder}, {app:oh-my-pi}, {app:devo}, {app:gptme}.',
       'MIT와 Apache-2.0 이중 라이선스: {app:thclaws}. 카피레프트 라이선스인 AGPL-3.0: {app:openjet}.',
       '오픈소스는 에이전트의 코드에 해당하며 함께 실행하는 모델이나 로그인해서 쓰는 호스팅 요금제에는 해당하지 않습니다.',
       '에이전트는 파일을 수정하고 명령을 실행합니다. 버전 관리 중인 프로젝트 폴더에서 시작하고 각 도구의 승인 모드를 읽어 보십시오.',
+      'MCP 도구와 명령 하나로 llama.cpp 연결: {app:fast-agent}.',
+      'Ollama를 쓸 수 있는 작은 네이티브 바이너리: {app:fx}.',
     ],
   },
   which: {
     title: '라이선스를 먼저 고르고, 그다음 설치 방법과 모델 설정을 고르십시오',
     text: '**먼저 프로젝트가 받아들일 수 있는 라이선스 조건을 정한 뒤, 설치 방법과 모델을 실행하고 싶은 방식에 따라 고르십시오.** 라이선스는 에이전트의 코드에만 해당하며, 이 페이지는 각 개발사 저장소에서 확인한 라이선스를 법률 자문이 아닌 일반 정보로 알려 드립니다. 아래 각 줄은 먼저 써 볼 에이전트를 알려 줍니다.',
     items: [
-      '**Apache-2.0:** OpenAI의 {app:codex-cli}와 {app:mercury-cli}.',
+      '**Apache-2.0:** OpenAI의 {app:codex-cli}와 {app:mercury-cli}. fast-agent와 fx도 Apache-2.0을 사용합니다.',
       '**MIT:** 커뮤니티 협업체가 만든 {app:nanocoder}, Pi의 포크인 {app:oh-my-pi}, {app:devo}, {app:gptme}.',
       '**MIT와 Apache-2.0 이중 라이선스:** {app:thclaws}. **카피레프트 라이선스인 AGPL-3.0:** {app:openjet}.',
+      '**MCP 도구와 실행 중인 llama.cpp 서버:** {app:fast-agent}.',
+      '**런타임 설치가 필요 없는 작은 네이티브 에이전트:** {app:fx}.',
       '**소스 공개형 및 기타 조건부 라이선스는 이 목록에 없습니다.** 예를 들어 Crush의 기록에는 FSL-1.1-MIT가 적혀 있으며, [Mac 목록](/power-local-llm/best-local-terminal-coding-agents-for-mac)과 [Windows 목록](/power-local-llm/best-local-terminal-coding-agents-for-windows)의 추천입니다.',
       '**특정 컴퓨터용 설치 단계:** [Mac 목록](/power-local-llm/best-local-terminal-coding-agents-for-mac)과 [Windows 목록](/power-local-llm/best-local-terminal-coding-agents-for-windows).',
       '**에디터 플러그인이나 범용 에이전트:** [로컬 AI 코드 어시스턴트 목록](/power-local-llm/best-local-ai-code-assistants)과 [로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents).',
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**OpenJet은 AGPL-3.0의 터미널 코딩 에이전트이며, [LICENSE 파일](https://github.com/L-Forster/open-jet/blob/master/LICENSE)은 GNU Affero 일반 공중 사용 허가서로, 그 본문은 네트워크 서버 소프트웨어를 위해 설계된 카피레프트 라이선스라고 스스로 밝힙니다.** [README](https://github.com/L-Forster/open-jet#readme)에는 `pip install open-jet` 후 `openjet setup`이 GPU를 찾아 모델을 내려받고, Windows, Apple 실리콘, CPU 전용 컴퓨터는 llama.cpp를 쓴다고 나와 있습니다.',
       skip: 'AGPL-3.0 조건이 프로젝트에 맞지 않는다면 맞지 않습니다. 수정본을 내장하거나 호스팅하기 전에 라이선스를 읽으십시오. README에는 Linux의 NVIDIA RTX 카드용 자체 엔진이 문서화되어 있고 다른 환경에서는 llama.cpp를 씁니다.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'MCP와 llama.cpp 연결을 갖춘 Apache-2.0 에이전트',
+      bestFor: 'MCP 도구, llama.cpp 사용자',
+      why: '**fast-agent는 Apache-2.0 터미널 에이전트 겸 MCP 클라이언트이며 [LICENSE 파일](https://github.com/evalstate/fast-agent/blob/main/LICENSE)에 Apache 본문이 있습니다.** [llama.cpp 가이드](https://fast-agent.ai/models/providers/llamacpp/)에 따르면 `fast-agent local` 명령 하나로 실행 중인 llama.cpp 서버에 연결됩니다.',
+      skip: 'Python 도구를 원하지 않거나 문서화된 권한 차단이 필요하다면 건너뛰십시오. [설치 가이드](https://fast-agent.ai/getting_started/installation/)는 Python 3.12 이상과 uv를 요구하며, [설정 참조 문서](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)에 따르면 로컬 셸 접근이 켜진 상태에서는 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행됩니다.',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs의 작은 네이티브 에이전트',
+      bestFor: '작은 바이너리, Ollama 사용자',
+      why: '**fx는 Vercel Labs의 Apache-2.0 코딩 에이전트이며 [LICENSE 파일](https://github.com/vercel-labs/fx/blob/main/LICENSE)에 Apache 본문이 있습니다.** [README](https://github.com/vercel-labs/fx#readme)는 Zig로 작성한 네이티브 바이너리 하나라고 설명하고, [연결 가이드](https://fx.sh/docs/configure-fx/custom-model-connections)에 Ollama 설정 예시가 있습니다.',
+      skip: '안정 버전이 필요하거나 모든 작업을 직접 승인하려면 건너뛰십시오. 프로젝트는 fx를 실험 단계로 표시하며, 기본 `auto` 모드는 일상 작업을 묻지 않고 실행하고 그 밖의 작업은 모델이 검사합니다. `ask` 모드는 [권한 페이지](https://fx.sh/docs/configure-fx/permissions)에 설명되어 있습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 10개 비교',
     text: '한 앱을 비교하려면 행을 가로로, 한 항목을 비교하려면 열을 세로로 읽으십시오. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장되며, 표는 그곳에서 읽어 옵니다. 여기에 적힌 라이선스는 에이전트 자체에 해당하며, 함께 실행하는 모델에는 각자의 라이선스가 있습니다.',
       '추천마다 라이선스는 개발사 자체 저장소의 LICENSE 파일에서 확인했고 추천 항목에 링크했으며, 나머지 정보는 개발사의 README, 사이트, 문서를 따랐습니다. PromptQuorum은 이 목록을 위해 이 에이전트들을 실행하거나 벤치마크하지 않았으므로 답변 품질, 속도, 특정 모델과의 궁합에 대해서는 아무 주장도 하지 않습니다.',
-      '앱은 PromptQuorum에 자체 리뷰가 있을 때만 나열됩니다. 여덟 가지 추천은 리뷰가 있고 보관 처리되지 않았으며 일반적인 오픈소스 라이선스를 쓰고 이 목록을 쓰기 전 3개월 안에 날짜가 확인되는 업데이트가 있는 앱에서 골랐습니다. 날짜가 확인되는 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
+      '앱은 PromptQuorum에 자체 리뷰가 있을 때만 나열됩니다. 열 가지 추천은 리뷰가 있고 보관 처리되지 않았으며 일반적인 오픈소스 라이선스를 쓰고 이 목록을 쓰기 전 3개월 안에 날짜가 확인되는 업데이트가 있는 앱에서 골랐습니다. 날짜가 확인되는 업데이트가 없는 앱은 날짜 없이 표시하며 “업데이트 없음”으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -145,12 +163,12 @@ export const copy: ListCopy = {
   faq: {
     title: '자주 묻는 질문',
     faqs: [
-      { q: '가장 좋은 오픈소스 터미널 코딩 에이전트는 무엇입니까?', a: '필요한 라이선스 조건에 따라 다릅니다. Codex CLI와 Mercury CLI는 Apache-2.0, Nanocoder, Oh My Pi, Devo, gptme는 MIT를 쓰고, thClaws는 MIT와 Apache-2.0 이중 라이선스이며, OpenJet은 AGPL-3.0입니다. PromptQuorum은 벤치마크를 하지 않았으므로 단 하나의 우승자는 없습니다.' },
+      { q: '가장 좋은 오픈소스 터미널 코딩 에이전트는 무엇입니까?', a: '필요한 라이선스 조건에 따라 다릅니다. Codex CLI와 Mercury CLI는 Apache-2.0, Nanocoder, Oh My Pi, Devo, gptme는 MIT를 쓰고, thClaws는 MIT와 Apache-2.0 이중 라이선스이며, OpenJet은 AGPL-3.0입니다. PromptQuorum은 벤치마크를 하지 않았으므로 단 하나의 우승자는 없습니다. fast-agent와 fx도 Apache-2.0을 사용합니다.' },
       { q: '터미널 코딩 에이전트에서 오픈소스는 무슨 뜻입니까?', a: '에이전트의 코드가 라이선스에 따라 공개되어, 그 라이선스 조건 아래에서 읽고, 실행하고, 수정하고, 공유할 수 있다는 뜻입니다. 연결하는 모델, 로그인해서 쓰는 호스팅 요금제, 프로젝트가 유지되고 있는지는 포함하지 않습니다. 각 LICENSE 파일을 읽고 법률 문제는 변호사에게 문의하십시오.' },
       { q: 'MIT, Apache-2.0, AGPL-3.0은 무엇이 다릅니까?', a: 'MIT와 Apache-2.0은 관대한 라이선스이며, Apache-2.0 본문에는 명시적인 특허 라이선스와 더 자세한 조건이 더해집니다. AGPL-3.0 본문은 스스로를 네트워크 서버 소프트웨어를 위해 설계된 카피레프트 라이선스라고 부르며, 수정본을 네트워크로 다른 사람에게 제공할 때 의무를 더합니다. 전문은 여기에서 읽으십시오. [MIT](https://opensource.org/license/mit), [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0), OpenJet의 [AGPL-3.0 LICENSE 파일](https://github.com/L-Forster/open-jet/blob/master/LICENSE).' },
-      { q: '오픈소스 터미널 코딩 에이전트를 로컬 모델과 함께 쓸 수 있습니까?', a: '예, 개발사 페이지와 Ollama 문서에 따르면 여덟 가지 모두 로컬 모델을 가리키도록 설정할 수 있습니다. Codex CLI는 `--oss` 플래그, Mercury CLI는 `/localsetup`, gptme는 `-m local/<model>`을 쓰고, OpenJet은 모델 설정까지 해 줍니다. 컴퓨터가 담을 수 있는 모델 크기는 메모리와 그래픽 카드에 따라 다르며, PromptQuorum은 속도를 측정하지 않았습니다.' },
+      { q: '오픈소스 터미널 코딩 에이전트를 로컬 모델과 함께 쓸 수 있습니까?', a: '예, 개발사 페이지와 Ollama 문서에 따르면 열 가지 모두 로컬 모델을 가리키도록 설정할 수 있습니다. Codex CLI는 `--oss` 플래그, Mercury CLI는 `/localsetup`, gptme는 `-m local/<model>`을 쓰고, OpenJet은 모델 설정까지 해 줍니다. 컴퓨터가 담을 수 있는 모델 크기는 메모리와 그래픽 카드에 따라 다르며, PromptQuorum은 속도를 측정하지 않았습니다.' },
       { q: '이 목록에 Crush가 없는 이유는 무엇입니까?', a: 'Crush의 기록에는 FSL-1.1-MIT가 적혀 있으며, 이는 이 표가 쓰는 일반적인 오픈소스 라이선스 라벨이 아니므로 표에 들어가지 않습니다. [Mac 목록](/power-local-llm/best-local-terminal-coding-agents-for-mac)과 [Windows 목록](/power-local-llm/best-local-terminal-coding-agents-for-windows)의 추천입니다.' },
-      { q: 'OpenCode와 Aider는 어디에 있습니까?', a: '둘 다 PromptQuorum에 OpenCode와 [Aider](/power-local-llm/aider-review) 리뷰가 있으며, 표에도 디렉터리의 라이선스 라벨과 마지막 업데이트 날짜가 담긴 행이 있습니다. 여덟 가지 추천은 선별한 것이며 이 분류의 모든 에이전트에 대한 순위가 아닙니다.' },
+      { q: 'OpenCode와 Aider는 어디에 있습니까?', a: '둘 다 PromptQuorum에 OpenCode와 [Aider](/power-local-llm/aider-review) 리뷰가 있으며, 표에도 디렉터리의 라이선스 라벨과 마지막 업데이트 날짜가 담긴 행이 있습니다. 열 가지 추천은 선별한 것이며 이 분류의 모든 에이전트에 대한 순위가 아닙니다.' },
       { q: '오픈소스이면 에이전트는 비용이 들지 않습니까?', a: '항상 그렇지는 않습니다. 라이선스는 코드에 해당하고, Codex CLI의 README는 ChatGPT 요금제로 로그인하는 방법을 설명하며, 호스팅 제공자 뒤의 모델에는 자체 가격이 있습니다. 표의 가격 라벨은 디렉터리 기록에서 가져온 것으로 에이전트를 설명하며 호스팅 모델이나 요금제는 포함하지 않습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -163,6 +181,8 @@ export const copy: ListCopy = {
       '추천에서 인용한 그 밖의 1차 자료: [Codex CLI README](https://github.com/openai/codex#readme), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme), [Oh My Pi README](https://github.com/can1357/oh-my-pi#readme), [Devo README](https://github.com/7df-lab/devo#readme), [gptme README](https://github.com/gptme/gptme#readme), [thClaws 사이트](https://thclaws.ai), [OpenJet README](https://github.com/L-Forster/open-jet#readme).',
       '일반 열람용 라이선스 전문: [MIT](https://opensource.org/license/mit), [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

@@ -369,6 +369,8 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_rag_frameworks } from './articles/best-local-rag-frameworks'
+import { article as a_best_local_chat_with_documents_apps } from './articles/best-local-chat-with-documents-apps'
 import { article as a_local_ai_subtitles_dubbing_compared } from './articles/local-ai-subtitles-dubbing-compared'
 import { article as a_best_local_voice_cloning_apps_open_source } from './articles/best-local-voice-cloning-apps-open-source'
 import { article as a_best_local_voice_cloning_apps_for_windows } from './articles/best-local-voice-cloning-apps-for-windows'
@@ -620,6 +622,7 @@ import { article as a_animatediff_video_generation_guide_2026 } from './articles
 import { article as a_loci_ai_review_offline_local_ai } from './articles/loci-ai-review-offline-local-ai'
 import { article as a_backyard_ai_review_local_roleplay_2026 } from './articles/backyard-ai-review-local-roleplay-2026'
 import { article as a_voice_ai_writers_cloud_vs_local } from './articles/voice-ai-writers-cloud-vs-local'
+import { article as a_uncensored_ai_writing_cloud } from './articles/uncensored-ai-writing-cloud'
 import { article as a_deepseek_vs_qwen_coding_local_2026 } from './articles/deepseek-vs-qwen-coding-local-2026'
 import { article as a_best_workstation_build_local_ai_2026 } from './articles/best-workstation-build-local-ai-2026'
 import { article as a_best_local_llm_ide_plugins_2026 } from './articles/best-local-llm-ide-plugins-2026'
@@ -920,9 +923,18 @@ import { article as a_compunity_review } from './articles/compunity-review'
 import { article as a_dictaflow_review } from './articles/dictaflow-review'
 import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review'
+import { article as a_voik_review } from './articles/voik-review'
 import { article as a_prokoll_review } from './articles/prokoll-review'
 import { article as a_respectaso_review } from './articles/respectaso-review'
+<<<<<<< HEAD
+import { article as a_respectaso_review } from './articles/respectaso-review'
+=======
+import { article as a_akatheon_review } from './articles/akatheon-review'
+>>>>>>> origin/main
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
+import { article as a_caretaky_review } from './articles/caretaky-review'
+import { article as a_tabroost_review } from './articles/tabroost-review'
+import { article as a_dognugget_review } from './articles/dognugget-review'
 import { article as a_cedesk_review } from './articles/cedesk-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
 import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
@@ -1265,6 +1277,8 @@ import { article as a_autosubs_review } from './articles/autosubs-review'
 import { article as a_neuralnote_review } from './articles/neuralnote-review'
 import { article as a_waveprompt_review } from './articles/waveprompt-review'
 import { article as a_separatevocals_review } from './articles/separatevocals-review'
+import { article as a_vocal2midi_review } from './articles/vocal2midi-review'
+import { article as a_transcribeit_review } from './articles/transcribeit-review'
 import { article as a_crisp_video_review } from './articles/crisp-video-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 import { article as a_nodetool_review } from './articles/nodetool-review'
@@ -1485,6 +1499,53 @@ import { article as a_viska_review } from './articles/viska-review'
 import { article as a_vocatim_review } from './articles/vocatim-review'
 import { article as a_ygor_review } from './articles/ygor-review'
 import { article as a_why_local_llm_refuses_harmless_requests } from './articles/why-local-llm-refuses-harmless-requests'
+import { article as a_huiyi_review } from './articles/huiyi-review'
+import { article as a_resume_matcher_review } from './articles/resume-matcher-review'
+import { article as a_ostt_review } from './articles/ostt-review'
+import { article as a_local_studio_review } from './articles/local-studio-review'
+import { article as a_ai_go_review } from './articles/ai-go-review'
+import { article as a_fully_local_transcribe_review } from './articles/fully-local-transcribe-review'
+import { article as a_kea_voice_review } from './articles/kea-voice-review'
+import { article as a_local_transcriber_review } from './articles/local-transcriber-review'
+import { article as a_voiceflow_review } from './articles/voiceflow-review'
+import { article as a_vocaldi_review } from './articles/vocaldi-review'
+import { article as a_ia_locale_facile_studio_review } from './articles/ia-locale-facile-studio-review'
+import { article as a_oats_review } from './articles/oats-review'
+import { article as a_braina_review } from './articles/braina-review'
+import { article as a_penguinharness_review } from './articles/penguinharness-review'
+import { article as a_agent_safehouse_review } from './articles/agent-safehouse-review'
+import { article as a_siliconscope_review } from './articles/siliconscope-review'
+import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
+import { article as a_sdnext_review } from './articles/sdnext-review'
+import { article as a_paritok_review } from './articles/paritok-review'
+import { article as a_wigolo_review } from './articles/wigolo-review'
+import { article as a_agentfield_review } from './articles/agentfield-review'
+import { article as a_laminar_review } from './articles/laminar-review'
+import { article as a_areno_review } from './articles/areno-review'
+import { article as a_fast_agent_review } from './articles/fast-agent-review'
+import { article as a_okf_agent_memory_review } from './articles/okf-agent-memory-review'
+import { article as a_opensre_review } from './articles/opensre-review'
+import { article as a_synapseorch_review } from './articles/synapseorch-review'
+import { article as a_ai_playground_review } from './articles/ai-playground-review'
+import { article as a_fastsurfer_review } from './articles/fastsurfer-review'
+import { article as a_fx_review } from './articles/fx-review'
+import { article as a_mcpjam_review } from './articles/mcpjam-review'
+import { article as a_reef_review } from './articles/reef-review'
+import { article as a_agent_qa_review } from './articles/agent-qa-review'
+import { article as a_archestra_review } from './articles/archestra-review'
+import { article as a_elephas_review } from './articles/elephas-review'
+import { article as a_sandboxd_review } from './articles/sandboxd-review'
+import { article as a_zinc_review } from './articles/zinc-review'
+import { article as a_darkmoon_review } from './articles/darkmoon-review'
+import { article as a_dstack_review } from './articles/dstack-review'
+import { article as a_geti_review } from './articles/geti-review'
+import { article as a_kagent_review } from './articles/kagent-review'
+import { article as a_versus_incident_review } from './articles/versus-incident-review'
+import { article as a_agency_orchestrator_review } from './articles/agency-orchestrator-review'
+import { article as a_baml_review } from './articles/baml-review'
+import { article as a_escriptorium_review } from './articles/escriptorium-review'
+import { article as a_google_ai_edge_eloquent_review } from './articles/google-ai-edge-eloquent-review'
+import { article as a_swanlab_review } from './articles/swanlab-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1555,6 +1616,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'build-local-voice-assistant-2026':                  a_build_local_voice_assistant_2026,
   'local-multimodal-pipeline-voice-vision-text':       a_local_multimodal_pipeline_voice_vision_text,
   'voice-ai-writers-cloud-vs-local':                   a_voice_ai_writers_cloud_vs_local,
+  'uncensored-ai-writing-cloud': a_uncensored_ai_writing_cloud,
   'best-affiliate-tools-ai-developers-2026':           a_best_affiliate_tools_ai_developers_2026,
   'apple-mlx-vs-nvidia-cuda-local-llm-2026':           a_apple_mlx_vs_nvidia_cuda_local_llm_2026,
   'cursor-vs-windsurf-vs-copilot-cline-2026':          a_cursor_vs_windsurf_vs_copilot_cline_2026,
@@ -1706,6 +1768,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-rag-frameworks': a_best_local_rag_frameworks,
+  'best-local-chat-with-documents-apps': a_best_local_chat_with_documents_apps,
   'local-ai-subtitles-dubbing-compared': a_local_ai_subtitles_dubbing_compared,
   'best-local-voice-cloning-apps-open-source': a_best_local_voice_cloning_apps_open_source,
   'best-local-voice-cloning-apps-for-windows': a_best_local_voice_cloning_apps_for_windows,
@@ -2442,9 +2506,18 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'dictaflow-review': a_dictaflow_review,
   'heynixi-review': a_heynixi_review,
   'ghosty-notes-review': a_ghosty_notes_review,
+  'voik-review': a_voik_review,
   'prokoll-review': a_prokoll_review,
   'respectaso-review': a_respectaso_review,
+<<<<<<< HEAD
+  'respectaso-review': a_respectaso_review,
+=======
+  'akatheon-review': a_akatheon_review,
+>>>>>>> origin/main
   'timesheetme-review': a_timesheetme_review,
+  'caretaky-review': a_caretaky_review,
+  'tabroost-review': a_tabroost_review,
+  'dognugget-review': a_dognugget_review,
   'cedesk-review': a_cedesk_review,
   'martinloop-review': a_martinloop_review,
   'vigil-soc-review': a_vigil_soc_review,
@@ -2787,6 +2860,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'neuralnote-review': a_neuralnote_review,
   'waveprompt-review': a_waveprompt_review,
   'separatevocals-review': a_separatevocals_review,
+  'vocal2midi-review': a_vocal2midi_review,
+  'transcribeit-review': a_transcribeit_review,
   'crisp-video-review': a_crisp_video_review,
   'vieneu-tts-review': a_vieneu_tts_review,
   'nodetool-review': a_nodetool_review,
@@ -3007,6 +3082,53 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'vocatim-review': a_vocatim_review,
   'ygor-review': a_ygor_review,
   'why-local-llm-refuses-harmless-requests': a_why_local_llm_refuses_harmless_requests,
+  'huiyi-review': a_huiyi_review,
+  'resume-matcher-review': a_resume_matcher_review,
+  'ostt-review': a_ostt_review,
+  'local-studio-review': a_local_studio_review,
+  'ai-go-review': a_ai_go_review,
+  'fully-local-transcribe-review': a_fully_local_transcribe_review,
+  'kea-voice-review': a_kea_voice_review,
+  'local-transcriber-review': a_local_transcriber_review,
+  'voiceflow-review': a_voiceflow_review,
+  'vocaldi-review': a_vocaldi_review,
+  'ia-locale-facile-studio-review': a_ia_locale_facile_studio_review,
+  'oats-review': a_oats_review,
+  'braina-review': a_braina_review,
+  'penguinharness-review': a_penguinharness_review,
+  'agent-safehouse-review': a_agent_safehouse_review,
+  'siliconscope-review': a_siliconscope_review,
+  'x-anylabeling-review': a_x_anylabeling_review,
+  'sdnext-review': a_sdnext_review,
+  'paritok-review': a_paritok_review,
+  'wigolo-review': a_wigolo_review,
+  'agentfield-review': a_agentfield_review,
+  'laminar-review': a_laminar_review,
+  'areno-review': a_areno_review,
+  'fast-agent-review': a_fast_agent_review,
+  'okf-agent-memory-review': a_okf_agent_memory_review,
+  'opensre-review': a_opensre_review,
+  'synapseorch-review': a_synapseorch_review,
+  'ai-playground-review': a_ai_playground_review,
+  'fastsurfer-review': a_fastsurfer_review,
+  'fx-review': a_fx_review,
+  'mcpjam-review': a_mcpjam_review,
+  'reef-review': a_reef_review,
+  'agent-qa-review': a_agent_qa_review,
+  'archestra-review': a_archestra_review,
+  'elephas-review': a_elephas_review,
+  'sandboxd-review': a_sandboxd_review,
+  'zinc-review': a_zinc_review,
+  'darkmoon-review': a_darkmoon_review,
+  'dstack-review': a_dstack_review,
+  'geti-review': a_geti_review,
+  'kagent-review': a_kagent_review,
+  'versus-incident-review': a_versus_incident_review,
+  'agency-orchestrator-review': a_agency_orchestrator_review,
+  'baml-review': a_baml_review,
+  'escriptorium-review': a_escriptorium_review,
+  'google-ai-edge-eloquent-review': a_google_ai_edge_eloquent_review,
+  'swanlab-review': a_swanlab_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

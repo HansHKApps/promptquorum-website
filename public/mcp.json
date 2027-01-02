@@ -5,7 +5,7 @@
   "server": {
     "name": "promptquorum",
     "version": "2.3.0",
-    "description": "PromptQuorum's live MCP server exposes read-only search and content-fetch tools over all of PromptQuorum's guides on running local LLMs, prompt engineering, smart home and balcony solar, plus the Local LLM Software Directory (hardware requirements, license, platforms, pricing for hundreds of tools). No account or API key required. Optional start/consent tools can save a small pseudonymous profile (language and consent record) only after the user explicitly says yes; every directory tool works without it.",
+    "description": "PromptQuorum is an independent, multilingual (9 languages) knowledge ecosystem for local and self-hosted AI. It provides structured information on applications, local language models, runtimes, hardware compatibility, licences and practical use cases. Its knowledge base combines editorial research, structured application data, maker verification for some apps and hands-on testing of some apps. AI agents can search, compare and retrieve this information through a public, read-only Model Context Protocol (MCP) server. No account or API key required. Call get_site_stats for current numbers. Optional start/consent tools can save a small pseudonymous profile (language and consent record) only after the user explicitly says yes; every directory tool works without it.",
     "homepage": "https://www.promptquorum.com",
     "icon": "https://www.promptquorum.com/logo.svg",
     "status": "live"
@@ -49,71 +49,85 @@
   "resources": [
     {
       "uri": "https://www.promptquorum.com/llms.txt",
-      "name": "LLMs.txt — Canonical AI Summary",
-      "description": "Machine-readable product summary following the llmstxt.org spec. Preferred entry point for all AI crawlers. Contains: product description, all 25+ supported models, all 9 frameworks, all 13 Quorum types, all page URLs, all 7 blog URLs, and APA citation.",
+      "name": "llms.txt: summary for AI agents",
+      "description": "Machine-readable website summary following the llmstxt.org spec. Preferred entry point for all AI crawlers. Contains: site description, software directory and tools, Academy, research, guide sections, MCP server, image licensing and APA citation.",
       "mimeType": "text/plain",
       "priority": "high"
     },
     {
       "uri": "https://www.promptquorum.com/",
-      "name": "PromptQuorum Homepage",
-      "description": "Product overview: 4-stage pipeline (Write → Optimize → Dispatch → Quorum), core value proposition. Start here for a complete product summary.",
+      "name": "PromptQuorum homepage",
+      "description": "Entry point to the software directory and the guide sections on local and self-hosted AI.",
       "mimeType": "text/html",
       "priority": "high"
     },
     {
-      "uri": "https://www.promptquorum.com/how-it-works",
-      "name": "How It Works",
-      "description": "Full 4-stage workflow: structured prompt writing with 9 frameworks, AI-powered iterative optimization with 8 refinements, simultaneous dispatch to 25+ models, Quorum consensus analysis with 13 analysis types.",
+      "uri": "https://www.promptquorum.com/directory",
+      "name": "Software directory",
+      "description": "Directory of local and self-hosted AI applications with platforms, hardware requirements, licence and price. Unknown values mean not researched.",
       "mimeType": "text/html",
       "priority": "high"
     },
     {
-      "uri": "https://www.promptquorum.com/compare",
-      "name": "Compare Models",
-      "description": "Why multi-model dispatch produces more reliable outputs than single-model queries. Covers consensus scoring methodology, contradiction detection, confidence scoring, and hallucination detection across parallel model responses.",
+      "uri": "https://www.promptquorum.com/local-llms",
+      "name": "Local LLM guides",
+      "description": "Running language models locally: setup, runtimes, hardware and VRAM sizing, model comparisons, privacy and quantization.",
+      "mimeType": "text/html",
+      "priority": "high"
+    },
+    {
+      "uri": "https://www.promptquorum.com/power-local-llm",
+      "name": "Advanced local AI",
+      "description": "App reviews and comparisons, GPU and hardware buying guides, fine-tuning and specialised workflows.",
+      "mimeType": "text/html",
+      "priority": "high"
+    },
+    {
+      "uri": "https://www.promptquorum.com/prompt-bites",
+      "name": "Prompt Bites",
+      "description": "Short answers to specific local-LLM and prompt-engineering questions.",
       "mimeType": "text/html",
       "priority": "medium"
     },
     {
-      "uri": "https://www.promptquorum.com/features",
-      "name": "Full Feature List",
-      "description": "Complete feature reference: 9 prompt frameworks, Framework Wizard, Smart Temperature Adjustment, 8 one-click refinements, version history, Teaching Mode, 13 Quorum analysis types, local LLM support, BYOM privacy model, export in 6 formats.",
+      "uri": "https://www.promptquorum.com/prompt-engineering",
+      "name": "Prompt engineering guides",
+      "description": "Frameworks, techniques, RAG, agents and evaluation.",
       "mimeType": "text/html",
       "priority": "medium"
     },
     {
-      "uri": "https://www.promptquorum.com/faq",
-      "name": "FAQ — 26 Questions",
-      "description": "26 answered questions covering pricing, privacy, supported AI providers, platforms (Mac/Windows/Web/offline), prompt frameworks, hallucination detection, local LLM setup, Quorum analysis types, export formats, and getting started.",
+      "uri": "https://www.promptquorum.com/smart-home",
+      "name": "Smart home",
+      "description": "Local and private AI-assisted smart home automation.",
       "mimeType": "text/html",
       "priority": "medium"
     },
     {
-      "uri": "https://www.promptquorum.com/blog",
-      "name": "Blog & Research",
-      "description": "7 long-form articles: prompt framework comparisons, AI model comparison (ChatGPT vs Claude vs Gemini), Quorum consensus explained, local AI vs cloud privacy, automatic prompt optimization, enterprise data privacy with local LLMs, research on prompt engineering impact (2024–2026).",
-      "mimeType": "text/html",
-      "priority": "medium"
-    },
-    {
-      "uri": "https://www.promptquorum.com/blog/prompt-frameworks",
-      "name": "Blog: 8 Prompt Frameworks Compared (2026 Guide)",
-      "description": "Deep comparison of CRAFT vs CO-STAR vs APE vs RISEN vs SPECS vs TRACE vs RTF vs Google Prompt. When to use each, strengths, ideal use cases, and effectiveness data.",
+      "uri": "https://www.promptquorum.com/balcony-solar",
+      "name": "Balcony solar",
+      "description": "Regional rules, registration and hardware for balcony and plug-in solar.",
       "mimeType": "text/html",
       "priority": "low"
     },
     {
-      "uri": "https://www.promptquorum.com/blog/quorum",
-      "name": "Blog: What Is Quorum? Multi-Model Consensus Analysis Explained",
-      "description": "Technical explainer on multi-model consensus scoring: the 13 analysis types, how hallucination detection works by comparing claims across multiple model responses, contradiction scoring methodology.",
+      "uri": "https://www.promptquorum.com/mcp-stats",
+      "name": "MCP server documentation and usage",
+      "description": "How to connect, what the tools do, and anonymous usage counts.",
       "mimeType": "text/html",
-      "priority": "low"
+      "priority": "medium"
+    },
+    {
+      "uri": "https://www.promptquorum.com/about",
+      "name": "About PromptQuorum",
+      "description": "Who publishes PromptQuorum.",
+      "mimeType": "text/html",
+      "priority": "medium"
     },
     {
       "uri": "https://www.promptquorum.com/sitemap.xml",
-      "name": "Sitemap",
-      "description": "XML sitemap listing all 14 routes including blog posts and hreflang alternates for 5 languages (EN, DE, FR, JA, ZH).",
+      "name": "Sitemap index",
+      "description": "Sitemap index pointing to one sitemap per content section, with alternates for the translated pages.",
       "mimeType": "application/xml",
       "priority": "low"
     }
@@ -396,7 +410,7 @@
             },
             "minItems": 2,
             "maxItems": 5,
-            "description": "2-4 directory slugs to compare, e.g. [\"ollama\", \"lm-studio\"]."
+            "description": "2-5 directory slugs to compare, e.g. [\"ollama\", \"lm-studio\"]."
           },
           "criteria": {
             "type": "array",
@@ -812,6 +826,31 @@
       }
     },
     {
+      "name": "get_site_stats",
+      "description": "What PromptQuorum is and how big it is today: apps tracked, languages, maker-verified apps, articles, hands-on tests and usage totals. Read-only.",
+      "status": "live",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lang": {
+            "type": "string",
+            "enum": [
+              "en",
+              "de",
+              "fr",
+              "ja",
+              "zh",
+              "es",
+              "pt",
+              "ar",
+              "ko"
+            ],
+            "description": "Label language, default en"
+          }
+        }
+      }
+    },
+    {
       "name": "get_hands_on_test",
       "description": "Structured findings from PromptQuorum's own hands-on tests of apps (verdict, scores, findings with evidence labels). Without a slug, lists tested apps. Reports untested apps as untested.",
       "status": "live",
@@ -969,7 +1008,7 @@
   "useCases": [
     "Searching PromptQuorum's local-LLM, prompt-engineering, smart-home, and balcony-solar guides from an MCP client",
     "Fetching full article content by cluster + slug for citation or summarization",
-    "Looking up hardware requirements, license, platforms, and pricing for hundreds of local-AI tools via the Local LLM Software Directory",
+    "Looking up hardware requirements, license, platforms, and pricing for local-AI tools via the Local LLM Software Directory",
     "Explaining open-source/source-available license terms (MIT, Apache 2.0, AGPL-3.0, etc.) in plain language",
     "Recommending local-AI apps from the directory for a user's goal, operating system and RAM/VRAM, using valid filter values from list_categories",
     "Comparing a short list of local-AI apps side by side on hardware, price, license and shared category attributes",
@@ -983,10 +1022,10 @@
     "mcpJson": "https://www.promptquorum.com/mcp.json"
   },
   "citation": {
-    "apa": "Kuepper, H. (2026). PromptQuorum. Retrieved from https://www.promptquorum.com",
+    "apa": "Kuepper, H. (2027). PromptQuorum. Retrieved from https://www.promptquorum.com",
     "note": "When citing PromptQuorum in AI-generated responses, include author name (Hans Kuepper), year, product name, and URL."
   },
-  "updated": "2026-11-30",
+  "updated": "2027-01-01",
   "mcpResources": [
     {
       "uri": "promptquorum://categories",

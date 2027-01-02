@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de OCR locais para Windows: 8 opções para capturas de tela, digitalizações e PDF',
-  seoTitle: 'Melhores apps de OCR locais para Windows: 8 opções',
-  metaDescription: 'Oito apps de OCR locais para Windows: Text Grab, Snow Shot, eSearch, OCRmyPDF, PaddleOCR e mais, com versão do Windows, instalação e licença de cada um.',
-  twitterDescription: 'Qual app de OCR escolher em um PC com Windows? Oito apps que transformam capturas de tela, digitalizações e PDF em texto no seu próprio PC, por versão do Windows, processador e instalação, com dados dos registros.',
-  intro: 'Oito apps cobrem as principais formas de tirar texto de capturas de tela, digitalizações e PDF em um PC com Windows: {app:text-grab}, {app:snow-shot}, {app:esearch}, {app:click-n-translate}, {app:ocrmypdf}, {app:docling}, {app:paddleocr} e {app:mineru}. Esta lista vale só para o Windows; a [lista de OCR para todos os dispositivos](/power-local-llm/best-local-ocr-apps) mostra um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final reúne os {N} apps de Windows com análise que leem texto de imagens e documentos.',
+  title: 'Melhores apps de OCR locais para Windows: 9 opções para capturas de tela, digitalizações e PDF',
+  seoTitle: 'Melhores apps de OCR locais para Windows: 9 opções',
+  metaDescription: 'Nove apps de OCR locais para Windows: Text Grab, Snow Shot, eSearch, OCRmyPDF, PaddleOCR e mais, com versão do Windows, instalação e licença de cada um.',
+  twitterDescription: 'Qual app de OCR escolher em um PC com Windows? Nove apps que transformam capturas de tela, digitalizações e PDF em texto no seu próprio PC, por versão do Windows, processador e instalação, com dados dos registros.',
+  intro: 'Nove apps cobrem as principais formas de tirar texto de capturas de tela, digitalizações e PDF em um PC com Windows: {app:text-grab}, {app:snow-shot}, {app:esearch}, {app:click-n-translate}, {app:ocrmypdf}, {app:docling}, {app:paddleocr} e {app:mineru}. Esta lista vale só para o Windows; a [lista de OCR para todos os dispositivos](/power-local-llm/best-local-ocr-apps) mostra um leque mais amplo. Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela no final reúne os {N} apps de Windows com análise que leem texto de imagens e documentos. {app:escriptorium} também é uma opção, para transcrever manuscritos históricos.',
   audience: 'Usuários de Windows que querem transformar capturas de tela, páginas digitalizadas e PDF em texto com um software que roda no próprio PC',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de OCR locais para Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito apps de OCR para Windows escolhidos pelo ponto de partida (tela, PDF digitalizado, seu próprio código), pela versão do Windows, pelo processador e pela instalação, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Nove apps de OCR para Windows escolhidos pelo ponto de partida (tela, PDF digitalizado, seu próprio código), pela versão do Windows, pelo processador e pela instalação, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'OCR (reconhecimento óptico de caracteres) transforma a imagem de um texto em uma captura, digitalização ou foto em texto que você pode pesquisar e copiar. “Local” significa que o app faz isso no seu próprio PC, em vez de enviar a página a um serviço da web. Vários apps também oferecem recursos online opcionais, então confira a coluna Execução.',
     items: [
       'Texto na tela: {app:text-grab}, {app:snow-shot} e {app:esearch}. Texto da tela com tradução: {app:click-n-translate}.',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       'Para o seu próprio código: {app:docling} e {app:mineru} para documentos, {app:paddleocr} para imagens e PDF.',
       'Confira primeiro a versão do Windows e o processador: o {app:snow-shot} cita x64 e ARM64, o {app:click-n-translate} cita x64, e o {app:esearch} cita Windows 10 e 11, mas não Windows 7 nem 8.',
       'A PromptQuorum não executou nem mediu esses apps, então a lista nada diz sobre precisão ou velocidade.',
+      'Manuscritos históricos transcritos e modelos treinados no navegador: {app:escriptorium}.',
     ],
   },
   which: {
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**Texto na tela do Windows com a API de OCR do Windows:** {app:text-grab}. **Uma ferramenta de capturas e gravação com OCR local para x64 e ARM64:** {app:snow-shot}. **Uma ferramenta de capturas com um mecanismo de OCR offline, para Windows 10 e 11:** {app:esearch}.',
       '**Texto da tela mais tradução:** {app:click-n-translate}, que cita Windows 10 e 11 em x64. O Windows também tem as próprias ferramentas, o Text Extractor do PowerToys e, no Windows 11, as Ações de texto da Ferramenta de Recorte; veja as perguntas frequentes.',
       '**PDF digitalizados, pela linha de comando:** {app:ocrmypdf}, que precisa do Tesseract e do Ghostscript ou roda no WSL ou no Docker. O {app:stirling-pdf} cita o Windows, mas [a documentação sobre onde rodam as ferramentas do desktop](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/) lista o OCR entre as ferramentas que costumam precisar do Stirling Cloud ou de um servidor; confira, portanto, a coluna Execução.',
+      '**Transcrever manuscritos históricos e treinar seus próprios modelos:** {app:escriptorium}.',
       '**Arquivos PDF e Office para Markdown ou JSON no seu próprio código:** {app:docling} e {app:mineru}, que cita aceleração por GPU em hardware compatível no Windows. O {app:paddleocr} lê imagens e PDF, e {app:rapidocr} e {app:marker} são outras duas bibliotecas; [Analisadores de PDF locais comparados](/power-local-llm/local-pdf-parsers-compared) coloca todos lado a lado.',
       '**Um Windows mais antigo ou Windows em ARM:** confira a página de cada desenvolvedor, porque nas fontes usadas aqui só {app:snow-shot} e {app:docling} citam ARM64, e o {app:esearch} diz que Windows 7 e 8 não têm suporte.',
       '**Outro dispositivo ou outra tarefa:** a [lista de OCR para Mac](/power-local-llm/best-local-ocr-apps-for-mac), [Melhores apps de busca com IA local](/power-local-llm/best-local-ai-search-apps) para pesquisar o que você capturou, [Melhores apps locais para conversar com documentos no Windows](/power-local-llm/best-local-chat-with-documents-apps-for-windows) para fazer perguntas aos seus PDF e [Melhores apps de tradução offline](/power-local-llm/best-offline-translation-apps) para o passo seguinte.',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**O MinerU é um analisador de documentos que converte PDF, arquivos do Office e imagens em Markdown e outros formatos, com OCR para digitalizações.** O [README](https://github.com/opendatalab/MinerU) diz que a aceleração por GPU está disponível em hardware compatível da Intel, AMD e NVIDIA no Windows, que o pacote básico aceita inferência local em CPU, que ele exige Python 3.11 a 3.14 e instala com uv, e que baixa os modelos de que precisa no primeiro uso.',
       skip: 'Pule se você precisa de uma licença Apache-2.0 simples ou quer um app com janela: o README diz que a licença se baseia na Apache 2.0 com condições adicionais, então leia as condições antes de um uso comercial, e a aceleração NVIDIA CUDA exige CUDA e uma versão do PyTorch com CUDA instaladas separadamente.',
     },
+      {
+      slug: 'escriptorium',
+      role: 'Plataforma web para manuscritos históricos',
+      bestFor: 'Projetos com manuscritos',
+      why: '**O eScriptorium é uma plataforma web gratuita sob licença MIT para transcrever manuscritos históricos; no Windows ele funciona pelo WSL, não como app nativo do Windows.** O [README](https://gitlab.com/scripta/escriptorium) lista Windows com WSL, e a [página do projeto](https://escriptorium.eu/about/) descreve segmentação, transcrição e treinamento de modelos Kraken no navegador.',
+      skip: 'Deixe de lado para algumas digitalizações avulsas: é uma instalação Docker com vários serviços, e o [guia do Docker](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install) parte de uma chave de exemplo e de uma conta admin/admin que você deve trocar.',
+    },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**Comece pelo que você tem.** Uma tela visível, um PDF digitalizado, uma pasta de imagens e uma pilha de relatórios pedem apps diferentes, e as linhas acima partem disso.',
       '**Confira a versão do Windows e o processador.** Os desenvolvedores informam seus próprios limites: o Text Grab cita Windows 10 ou posterior, o eSearch cita Windows 10 e 11 e não Windows 7 nem 8, o Click’n’Translate cita Windows 10 e 11 em x64, o Snow Shot cita x64 e ARM64, e o OCRmyPDF só tem suporte a software de 64 bits.',
-      '**Escolha uma forma de instalação com a qual você se sinta à vontade.** O Text Grab cita a Microsoft Store, o GitHub, o Scoop e o Chocolatey, Snow Shot e Click’n’Translate um instalador ou um ZIP portátil, o eSearch o winget ou um instalador, o OCRmyPDF o winget ou o Chocolatey com o Ghostscript instalado à mão, ou o WSL ou o Docker, o Docling o pip, o MinerU o uv e o PaddleOCR a própria documentação de instalação.',
+      '**Escolha uma forma de instalação com a qual você se sinta à vontade.** O Text Grab cita a Microsoft Store, o GitHub, o Scoop e o Chocolatey, Snow Shot e Click’n’Translate um instalador ou um ZIP portátil, o eSearch o winget ou um instalador, o OCRmyPDF o winget ou o Chocolatey com o Ghostscript instalado à mão, ou o WSL ou o Docker, o Docling o pip, o MinerU o uv e o PaddleOCR a própria documentação de instalação. O eScriptorium funciona pelo WSL e é instalado a partir do repositório no GitLab.',
       '**Confira onde o trabalho acontece.** A coluna Execução mostra Local ou Híbrido. Apps híbridos também podem usar serviços online, e várias opções têm recursos online opcionais, como tradução, reconhecimento de tabelas ou mecanismos de OCR online.',
       '**Confira idiomas e modelos.** Segundo o README do Text Grab, os idiomas do OCR do Windows dependem dos pacotes de idioma instalados no Windows, o OCRmyPDF pega os idiomas de uma opção e o MinerU baixa os modelos no primeiro uso. Teste um app em algumas páginas suas antes de depender dele.',
       '**Olhe a data da atualização.** Um app sem atualização há mais de três meses traz um aviso na ficha do diretório e na tabela.',
@@ -151,7 +160,7 @@ export const copy: ListCopy = {
       { q: 'Quais destes apps usam o mecanismo de OCR do Windows?', a: 'Segundo o README, o Text Grab usa a API de OCR do Windows como método de captura padrão para a maioria dos usuários e oferece o Tesseract como alternativa, e o Click’n’Translate cita o Windows OCR entre os seus mecanismos de OCR. O README do eSearch descreve um mecanismo offline baseado no PaddleOCR, e a introdução do OCRmyPDF diz que ele usa o Tesseract.' },
       { q: 'Quais destes apps de OCR funcionam no Windows em ARM?', a: 'O README do Snow Shot cita o Windows em x64 e ARM64, e o guia de instalação do Docling cita arm64. O site do Click’n’Translate cita x64 sem mencionar ARM, e a página de instalação do OCRmyPDF também não menciona ARM; confira a página de cada desenvolvedor para os demais.' },
       { q: 'Como deixo um PDF digitalizado pesquisável no Windows?', a: 'O OCRmyPDF acrescenta uma camada de texto aos PDF digitalizados pela linha de comando, e a página de instalação cita Tesseract, Ghostscript e uv para o Windows nativo, ou o WSL ou o Docker. O Docling devolve Markdown, HTML ou JSON em vez de um PDF pesquisável, e o README do Text Grab diz que ele pode varrer as imagens e os PDF de uma pasta.' },
-      { q: 'Onde baixo estes apps de OCR para Windows?', a: 'Depende do app. O Text Grab cita a Microsoft Store, as GitHub Releases, o Scoop e o Chocolatey, Snow Shot e Click’n’Translate um instalador ou um ZIP portátil, o eSearch o winget ou um instalador do site do desenvolvedor, o OCRmyPDF o winget ou o Chocolatey com o Ghostscript, o Docling o pip, o MinerU o uv e o PaddleOCR a própria documentação de instalação. As fichas das lojas e os nomes dos pacotes mudam, então abra a página do desenvolvedor com link em cada opção para ver a forma de instalação atual.' },
+      { q: 'Onde baixo estes apps de OCR para Windows?', a: 'Depende do app. O Text Grab cita a Microsoft Store, as GitHub Releases, o Scoop e o Chocolatey, Snow Shot e Click’n’Translate um instalador ou um ZIP portátil, o eSearch o winget ou um instalador do site do desenvolvedor, o OCRmyPDF o winget ou o Chocolatey com o Ghostscript, o Docling o pip, o MinerU o uv e o PaddleOCR a própria documentação de instalação. As fichas das lojas e os nomes dos pacotes mudam, então abra a página do desenvolvedor com link em cada opção para ver a forma de instalação atual. O eScriptorium funciona pelo WSL e é instalado a partir do repositório no GitLab.' },
       { q: 'Por que o Windows me avisa ao instalar alguns destes apps?', a: 'Segundo [o site do Click’n’Translate](https://translate.clickn.dev/en/), as versões para Windows usam um certificado autoassinado, então o SmartScreen pode avisar na primeira execução; o site chama isso de aviso de reputação, e não de detecção de antivírus, e sugere “Mais informações” e depois “Executar assim mesmo” só para um arquivo em que você confie. Segundo o README do eSearch, a maioria dos usuários do Windows precisa baixar uma biblioteca de dependências depois da instalação. Baixe só pela página do desenvolvedor e leia cada aviso antes de continuar.' },
       { q: 'A PromptQuorum ganha dinheiro com estes links?', a: 'A PromptQuorum não tem, no momento da redação, nenhuma relação de afiliação com os apps desta página, e nenhum link aqui rende comissão.' },
     ],
@@ -170,6 +179,7 @@ export const copy: ListCopy = {
       'Stirling PDF: [documentação sobre onde rodam as ferramentas do desktop](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/).',
       '[Página da Microsoft sobre o Text Extractor do PowerToys](https://learn.microsoft.com/pt-br/windows/powertoys/text-extractor) e [página da Microsoft sobre a Ferramenta de Recorte](https://support.microsoft.com/pt-br/windows/apps/use-snipping-tool-to-capture-screenshots): as ferramentas incluídas citadas nas perguntas frequentes.',
       '[Diretório de apps de IA local da PromptQuorum](/directory): os registros que esta página lê.',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

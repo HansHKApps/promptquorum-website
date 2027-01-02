@@ -8,7 +8,7 @@
 // Telemetry: the Data Collection Policy says telemetry is enabled by default, can be disabled with space.disable_telemetry, and does not intentionally collect message bodies, prompts or model replies. Stated as the developer's.
 // HQ: CN. The privacy policy (langbot.app/privacy) names Beijing Langbo Intelligent Technology Co., Ltd. as provider and data controller of LangBot Space and Cloud and says it is formulated under the
 //   Personal Information Protection Law of the People's Republic of China.
-// Last upstream update: 2026-12-23 (release v4.12.4 and last push) -> NOT stale.
+// Last upstream update: 2027-01-01 (last push; latest release v4.12.4, 2026-12-23), read 2027-01-01 -> NOT stale.
 // Install: one-line installer (macOS/Linux curl script, Windows PowerShell) installs the lbctl CLI and starts LangBot natively or with Docker; a Desktop app for macOS/Windows exists but is marked beta and unsigned, so it is not counted for the tier.
 // compare (workflow-builders segment): visualBuilder (visual workflow canvas, labelled Beta), localLlm and ollama (README), dockerDeploy (README), apiServer (Service API + OpenAPI, README/llms.txt), mcp (MCP client + built-in /mcp server, README).
 
@@ -36,11 +36,11 @@ export const app: ToolRecord = {
   installEvidence: 'README: `curl -fsSL https://langbot.app/install.sh | bash` (macOS/Linux) or `irm https://langbot.app/install.ps1 | iex` (Windows) installs the lbctl CLI and starts LangBot natively or with Docker, then open http://localhost:5300; Docker Compose and a Desktop beta (unsigned, macOS/Windows) also exist; checked 2026-12-23',
   hqCountry: 'CN',
   hqCountrySource: 'https://langbot.app/privacy',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/langbot-app/LangBot',
   pqReview: { date: '2026-12-23', version: '4.12.4', versionSourceUrl: 'https://github.com/langbot-app/LangBot/releases/tag/v4.12.4' },
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true },
   tagline: {"en":"Open-source platform that connects AI models and agents to Discord, Slack, Telegram, WeChat, Lark and more; the README lists Ollama and LM Studio for local models","de":"Open-Source-Plattform, die KI-Modelle und Agenten mit Discord, Slack, Telegram, WeChat, Lark und mehr verbindet; die README nennt Ollama und LM Studio für lokale Modelle","fr":"Plateforme open source qui relie modèles et agents d’IA à Discord, Slack, Telegram, WeChat, Lark et d’autres ; le README cite Ollama et LM Studio pour les modèles locaux","ja":"AIモデルやエージェントをDiscord、Slack、Telegram、WeChat、Larkなどにつなぐオープンソース基盤。READMEはローカルモデル用にOllamaとLM Studioを挙げています","zh":"开源平台，把 AI 模型和智能体接入 Discord、Slack、Telegram、微信、飞书等聊天应用；README 列出可用 Ollama 和 LM Studio 运行本地模型","es":"Plataforma de código abierto que conecta modelos y agentes de IA con Discord, Slack, Telegram, WeChat, Lark y más; el README cita Ollama y LM Studio para modelos locales","pt":"Plataforma de código aberto que conecta modelos e agentes de IA ao Discord, Slack, Telegram, WeChat, Lark e outros; o README cita Ollama e LM Studio para modelos locais","ar":"منصة مفتوحة المصدر تربط نماذج الذكاء الاصطناعي ووكلاءه بـ Discord وSlack وTelegram وWeChat وLark وغيرها؛ يذكر README أداتي Ollama وLM Studio للنماذج المحلية","ko":"AI 모델과 에이전트를 Discord, Slack, Telegram, WeChat, Lark 등에 연결하는 오픈소스 플랫폼. README는 로컬 모델용으로 Ollama와 LM Studio를 안내합니다"},
   reviewSlug: 'langbot-review',
-  lastVerifiedDate: '2026-12-23',
+  lastVerifiedDate: '2027-01-01',
 }

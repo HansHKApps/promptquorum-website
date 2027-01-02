@@ -50,6 +50,6 @@ export const app: ToolRecord = {
   compare: { localLlm: true, webSearch: true, ollama: true, desktopApp: true }, // README: local models via OpenCode; literature search over alphaXiv, bioRxiv, PubMed; read 2026-12-25
   verdict: 'Best for researchers who want experiment tracking around a coding agent; local inference is documented through OpenCode, analytics are opt-out, Windows is beta and research quality was not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // newest default-branch commit; release v0.3.0 2026-12-22
+  lastUpstreamUpdate: '2027-01-01', // newest default-branch commit; release v0.3.0 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/alphaXiv/OpenResearch/commits/main',
 }

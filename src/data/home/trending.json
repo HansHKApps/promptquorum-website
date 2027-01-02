@@ -2,6 +2,32 @@
   "_comment": "Dated batches from Hans's manual GSC 'Performance on Search' exports. Each batch is one export snapshot (GSC's own trailing-28-day window, not a calendar week). Top 20 by clicks (batches before 2026-10-04 hold the top 10, English URLs only). A page may carry an optional `lang`; its `url` is then already locale-prefixed and its title is written in that language. Append a new batch object to the front of `batches` for each new export — do not overwrite prior batches, per the site's dated-stacked-history rule.",
   "batches": [
     {
+      "batchDate": "2026-12-31",
+      "label": "Snapshot as of December 31, 2026 (last 28 days)",
+      "pages": [
+        { "url": "/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "Uncensored Local LLMs for Creative Writing", "clicks": 13259, "impressions": 171500 },
+        { "url": "/ja/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "無検閲ローカルLLMと創作活動", "lang": "ja", "clicks": 2029, "impressions": 29120 },
+        { "url": "/zh/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "无审查本地LLM与创意写作", "lang": "zh", "clicks": 1851, "impressions": 10319 },
+        { "url": "/ko/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "창의적 글쓰기를 위한 무검열 로컬 LLM", "lang": "ko", "clicks": 1330, "impressions": 14340 },
+        { "url": "/ko/local-llms", "title": "로컬 LLM 순위·추천: VRAM 등급별 비교", "lang": "ko", "clicks": 1126, "impressions": 12146 },
+        { "url": "/de/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "Uncensored Local LLMs für kreatives Schreiben", "lang": "de", "clicks": 763, "impressions": 8508 },
+        { "url": "/power-local-llm/locally-uncensored-review", "title": "Locally Uncensored Review", "clicks": 729, "impressions": 64162 },
+        { "url": "/local-llms/best-cpu-only-llm", "title": "Best CPU-Only LLM", "clicks": 577, "impressions": 22524 },
+        { "url": "/ko/local-llms/what-are-local-llms", "title": "로컬 AI와 로컬 LLM이란?", "lang": "ko", "clicks": 469, "impressions": 22508 },
+        { "url": "/de/local-llms", "title": "Beste lokale LLMs im Vergleich", "lang": "de", "clicks": 445, "impressions": 13545 },
+        { "url": "/local-llms/small-local-llm-models", "title": "Small Local LLM Models", "clicks": 438, "impressions": 29261 },
+        { "url": "/fr/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "LLM locaux non censurés pour l'écriture créative", "lang": "fr", "clicks": 412, "impressions": 4965 },
+        { "url": "/es/power-local-llm/uncensored-local-llm-creative-writing-ethics", "title": "LLMs locales sin censura para escritura creativa", "lang": "es", "clicks": 408, "impressions": 6127 },
+        { "url": "/power-local-llm/best-local-llm-apps-android", "title": "Best Local LLM Apps for Android", "clicks": 346, "impressions": 22712 },
+        { "url": "/local-llms/fastest-local-llms-low-end-pcs", "title": "Fastest Local LLMs for Low-End PCs", "clicks": 331, "impressions": 29481 },
+        { "url": "/ja/local-llms", "title": "VRAM別ベストローカルLLM", "lang": "ja", "clicks": 322, "impressions": 6082 },
+        { "url": "/de/power-local-llm/best-mac-for-local-ai", "title": "Bester Mac für lokale KI", "lang": "de", "clicks": 309, "impressions": 11584 },
+        { "url": "/power-local-llm/best-local-llm-creative-writing", "title": "Best Local LLMs for Creative Writing", "clicks": 309, "impressions": 16588 },
+        { "url": "/ko/local-llms/best-local-llms", "title": "2026년 최고의 로컬 LLM", "lang": "ko", "clicks": 298, "impressions": 4979 },
+        { "url": "/local-llms/best-amd-gpus-local-llm", "title": "Best AMD GPU for Local LLMs", "clicks": 297, "impressions": 25297 }
+      ]
+    },
+    {
       "batchDate": "2026-11-18",
       "label": "Snapshot as of November 18, 2026 (last 28 days)",
       "pages": [

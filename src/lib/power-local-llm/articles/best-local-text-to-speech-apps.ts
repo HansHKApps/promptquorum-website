@@ -174,6 +174,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Developers on an Apple silicon Mac"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Mac read-aloud and dictation"
     }
   ],
   "de": [
@@ -208,6 +212,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Entwickler auf einem Mac mit Apple Silicon"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Vorlesen und Diktieren am Mac"
     }
   ],
   "fr": [
@@ -242,6 +250,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Développeurs sur un Mac Apple silicon"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Lecture vocale et dictée sur Mac"
     }
   ],
   "ja": [
@@ -276,6 +288,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Apple siliconのMacを使う開発者"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Macの読み上げと音声入力"
     }
   ],
   "zh": [
@@ -310,6 +326,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "使用 Apple silicon Mac 的开发者"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Mac 朗读与听写"
     }
   ],
   "es": [
@@ -344,6 +364,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Desarrolladores en un Mac con Apple silicon"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Lectura en voz alta y dictado en Mac"
     }
   ],
   "pt": [
@@ -378,6 +402,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Desenvolvedores em um Mac com Apple silicon"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Leitura em voz alta e ditado no Mac"
     }
   ],
   "ar": [
@@ -412,6 +440,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "المطورون على Mac بمعالج Apple silicon"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "القراءة الصوتية والإملاء على Mac"
     }
   ],
   "ko": [
@@ -446,6 +478,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "mlx-audio",
       "bestFor": "Apple silicon Mac을 쓰는 개발자"
+    },
+    {
+      "slug": "vocaldi",
+      "bestFor": "Mac 읽어 주기와 받아쓰기"
     }
   ]
 }
@@ -462,11 +498,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud`,
-    seoTitle: `Best Local Text-to-Speech Apps: 8 Picks to Read Aloud`,
-    intro: `Eight apps cover the main ways to read text aloud on your own device: ${reviewLink('parrot', 'en')}, ${reviewLink('univocal', 'en')}, ${reviewLink('sandbook', 'en')}, ${reviewLink('localtext2voice', 'en')}, ${reviewLink('ebook2audiobook', 'en')}, ${reviewLink('tts-webui', 'en')}, ${reviewLink('piper-tts', 'en')} and ${reviewLink('mlx-audio', 'en')}. This list tells you which one to pick for your computer or phone, and whether you need a read-aloud shortcut, a book reader, audio files or a speech engine for your own code. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged text to speech.`,
-    metaDescription: `Eight local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.`,
-    twitterDescription: `Which local text-to-speech app should you pick? Eight apps that read text aloud on your own computer or phone, by device and job, with price and licence.`,
+    title: `Best Local Text-to-Speech Apps: 9 Picks for Reading Text Aloud`,
+    seoTitle: `Best Local Text-to-Speech Apps: 9 Picks to Read Aloud`,
+    intro: `Nine apps cover the main ways to read text aloud on your own device: ${reviewLink('vocaldi', 'en')}, ${reviewLink('parrot', 'en')}, ${reviewLink('univocal', 'en')}, ${reviewLink('sandbook', 'en')}, ${reviewLink('localtext2voice', 'en')}, ${reviewLink('ebook2audiobook', 'en')}, ${reviewLink('tts-webui', 'en')}, ${reviewLink('piper-tts', 'en')} and ${reviewLink('mlx-audio', 'en')}. This list tells you which one to pick for your computer or phone, and whether you need a read-aloud shortcut, a book reader, audio files or a speech engine for your own code. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged text to speech.`,
+    metaDescription: `Nine local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.`,
+    twitterDescription: `Which local text-to-speech app should you pick? Nine apps that read text aloud on your own computer or phone, by device and job, with price and licence.`,
     audience: `People who want to hear text read aloud on their own computer or phone, or turn documents and e-books into audio, without sending the text to an online speech service`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -507,7 +543,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: One Web Interface for Many Speech Models`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: Local Speech Engine for Scripts and Servers`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Python Library and Local Server for Apple Silicon`, anchor: 'pick-mlx-audio' },
-      { label: `Comparison of the 8 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: Mac Shortcut That Reads Selected Text Aloud`, anchor: 'pick-vocaldi' },
+      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Text-to-Speech Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -522,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eight text-to-speech apps are picked by device and job, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Nine text-to-speech apps are picked by device and job, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Text to speech turns written text into spoken audio. “Local” means the app generates the voice on your own computer or phone instead of sending the text to a web service, although some apps download a voice model once or offer optional online engines, so check the Runs column. The app and the voice model are two different things, and each model carries its own licence.` },
         ],
         items: [
@@ -531,6 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Audio files from long texts: ${reviewLink('localtext2voice', 'en')} on Windows, ${reviewLink('ebook2audiobook', 'en')} for e-books on Windows, Mac and Linux.`,
           `For your own code or many models in one interface: ${reviewLink('piper-tts', 'en')}, ${reviewLink('mlx-audio', 'en')} and ${reviewLink('tts-webui', 'en')}.`,
           `PromptQuorum did not run or benchmark these apps, so the list says nothing about voice quality or speed.`,
+          `Read-aloud shortcut on a Mac, paid once: ${reviewLink('vocaldi', 'en')}.`,
         ],
       },
       whichApp: {
@@ -545,6 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**A speech engine for your own scripts or server:** ${reviewLink('piper-tts', 'en')} (command line, Python, HTTP) or ${reviewLink('mlx-audio', 'en')} (Apple silicon Mac, OpenAI-compatible server); the table also lists ${reviewLink('coqui-tts', 'en')}.`,
           `**An engine for one specific machine or setup:** the narrower guides [Best Local TTS Engine for Mac](/power-local-llm/best-local-tts-mac), [for an NVIDIA GPU](/power-local-llm/best-local-tts-nvidia-gpu), [for Raspberry Pi](/power-local-llm/best-local-tts-raspberry-pi) and [for Ollama](/power-local-llm/best-tts-for-ollama) compare engines for that hardware.`,
           `**The opposite direction, speech to text:** [Best Offline Speech-to-Text Apps](/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**Selected text read aloud on a Mac, with dictation included:** ${reviewLink('vocaldi', 'en')}.`,
           `**A narrower list:** a separate list with its own picks exists for [Windows](/power-local-llm/best-local-text-to-speech-apps-for-windows) and for [open-source apps](/power-local-llm/best-local-text-to-speech-apps-open-source).`,
         ],
       },
@@ -620,9 +659,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you use Windows, Linux or an Intel Mac, or want a ready-made app: it needs an Apple silicon Mac and Python, and ffmpeg for some audio formats.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: Mac Shortcut That Reads Selected Text Aloud`,
+        content: [
+          `**Vocaldi is a Mac menu bar app that, according to [its site](https://vocaldi.com), reads the selected text or the clipboard aloud with the Kokoro model on the Mac.** A second shortcut dictates, and the licence is a one-time purchase after a free trial.`,
+          `${factsLine('vocaldi', 'en', LABELS.en)}`,
+          `Skip it if you want a free or open-source app, or audio files as output, which the pages read for this list do not describe. It is a paid beta for Apple silicon Macs with macOS 14 or newer, and the licence covers 1.x updates only.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 8 Picks`,
+        title: `Comparison of the 9 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -716,8 +764,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud`,
-      description: `Eight local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.`,
+      headline: `Best Local Text-to-Speech Apps: 9 Picks for Reading Text Aloud`,
+      description: `Nine local text-to-speech apps that read text aloud on your device: Parrot, Univocal, Sandbook, Piper and more. Platforms, price and licence compared.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -737,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud`, item: 'https://www.promptquorum.com/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local Text-to-Speech Apps: 9 Picks for Reading Text Aloud`, item: 'https://www.promptquorum.com/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -749,11 +797,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale Text-to-Speech-Apps: 8 Empfehlungen zum Vorlesen`,
-    seoTitle: `Beste lokale Text-to-Speech-Apps zum Vorlesen: 8 Tipps`,
-    intro: `Acht Apps decken die wichtigsten Wege ab, sich Text auf dem eigenen Gerät vorlesen zu lassen: ${reviewLink('parrot', 'de')}, ${reviewLink('univocal', 'de')}, ${reviewLink('sandbook', 'de')}, ${reviewLink('localtext2voice', 'de')}, ${reviewLink('ebook2audiobook', 'de')}, ${reviewLink('tts-webui', 'de')}, ${reviewLink('piper-tts', 'de')} und ${reviewLink('mlx-audio', 'de')}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer oder Ihr Smartphone wählen sollten und ob Sie ein Vorlese-Tastenkürzel, einen Buchleser, Audiodateien oder eine Sprach-Engine für eigenen Code brauchen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Text-to-Speech auf.`,
-    metaDescription: `Acht lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.`,
-    twitterDescription: `Welche lokale Text-to-Speech-App passt zu Ihnen? Acht Apps, die Text auf Ihrem Computer oder Smartphone vorlesen, nach Gerät und Aufgabe, mit Preis und Lizenz.`,
+    title: `Beste lokale Text-to-Speech-Apps: 9 Empfehlungen zum Vorlesen`,
+    seoTitle: `Beste lokale Text-to-Speech-Apps zum Vorlesen: 9 Tipps`,
+    intro: `Neun Apps decken die wichtigsten Wege ab, sich Text auf dem eigenen Gerät vorlesen zu lassen: ${reviewLink('vocaldi', 'de')}, ${reviewLink('parrot', 'de')}, ${reviewLink('univocal', 'de')}, ${reviewLink('sandbook', 'de')}, ${reviewLink('localtext2voice', 'de')}, ${reviewLink('ebook2audiobook', 'de')}, ${reviewLink('tts-webui', 'de')}, ${reviewLink('piper-tts', 'de')} und ${reviewLink('mlx-audio', 'de')}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer oder Ihr Smartphone wählen sollten und ob Sie ein Vorlese-Tastenkürzel, einen Buchleser, Audiodateien oder eine Sprach-Engine für eigenen Code brauchen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Text-to-Speech auf.`,
+    metaDescription: `Neun lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.`,
+    twitterDescription: `Welche lokale Text-to-Speech-App passt zu Ihnen? Neun Apps, die Text auf Ihrem Computer oder Smartphone vorlesen, nach Gerät und Aufgabe, mit Preis und Lizenz.`,
     audience: `Menschen, die sich Text auf dem eigenen Computer oder Smartphone vorlesen lassen oder Dokumente und E-Books in Audio umwandeln möchten, ohne den Text an einen Online-Sprachdienst zu schicken`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -794,7 +842,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: Eine Weboberfläche für viele Sprachmodelle`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: Lokale Sprach-Engine für Skripte und Server`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Python-Bibliothek und lokaler Server für Apple Silicon`, anchor: 'pick-mlx-audio' },
-      { label: `Vergleich der 8 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: Mac-Kurzbefehl, der markierten Text vorliest`, anchor: 'pick-vocaldi' },
+      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Text-to-Speech-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -809,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Acht Text-to-Speech-Apps, nach Gerät und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Neun Text-to-Speech-Apps, nach Gerät und Aufgabe ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Text-to-Speech (Sprachausgabe) wandelt geschriebenen Text in gesprochenes Audio um. „Lokal“ heißt, dass die App die Stimme auf Ihrem eigenen Computer oder Smartphone erzeugt, statt den Text an einen Webdienst zu schicken; manche Apps laden aber einmalig ein Stimmmodell herunter oder bieten optionale Online-Engines, prüfen Sie daher die Spalte „Ausführung“. App und Stimmmodell sind zwei verschiedene Dinge, und jedes Modell hat eine eigene Lizenz.` },
         ],
         items: [
@@ -818,6 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Audiodateien aus langen Texten: ${reviewLink('localtext2voice', 'de')} unter Windows, ${reviewLink('ebook2audiobook', 'de')} für E-Books unter Windows, Mac und Linux.`,
           `Für eigenen Code oder viele Modelle in einer Oberfläche: ${reviewLink('piper-tts', 'de')}, ${reviewLink('mlx-audio', 'de')} und ${reviewLink('tts-webui', 'de')}.`,
           `PromptQuorum hat diese Apps weder ausgeführt noch gemessen; die Liste sagt daher nichts über Stimmqualität oder Geschwindigkeit.`,
+          `Vorlese-Kurzbefehl am Mac, einmal bezahlt: ${reviewLink('vocaldi', 'de')}.`,
         ],
       },
       whichApp: {
@@ -832,6 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Eine Sprach-Engine für eigene Skripte oder einen Server:** ${reviewLink('piper-tts', 'de')} (Kommandozeile, Python, HTTP) oder ${reviewLink('mlx-audio', 'de')} (Mac mit Apple Silicon, OpenAI-kompatibler Server); die Tabelle führt außerdem ${reviewLink('coqui-tts', 'de')} auf.`,
           `**Eine Engine für einen bestimmten Rechner oder Aufbau:** Die engeren Ratgeber [Beste lokale TTS-Engine für den Mac](/de/power-local-llm/best-local-tts-mac), [für eine NVIDIA-Grafikkarte](/de/power-local-llm/best-local-tts-nvidia-gpu), [für den Raspberry Pi](/de/power-local-llm/best-local-tts-raspberry-pi) und [für Ollama](/de/power-local-llm/best-tts-for-ollama) vergleichen Engines für diese Hardware.`,
           `**Die Gegenrichtung, Sprache zu Text:** [Beste Offline-Speech-to-Text-Apps](/de/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**Markierten Text am Mac vorlesen lassen, mit Diktat:** ${reviewLink('vocaldi', 'de')}.`,
           `**Eine engere Liste:** Für [Windows](/de/power-local-llm/best-local-text-to-speech-apps-for-windows) und für [Open-Source-Apps](/de/power-local-llm/best-local-text-to-speech-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
@@ -907,9 +958,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Windows, Linux oder einen Intel-Mac nutzen oder eine fertige App wollen: Sie braucht einen Mac mit Apple Silicon und Python, für manche Audioformate zusätzlich ffmpeg.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: Mac-Kurzbefehl, der markierten Text vorliest`,
+        content: [
+          `**Vocaldi ist eine Menüleisten-App für den Mac, die laut [Website des Herstellers](https://vocaldi.com) markierten Text oder die Zwischenablage mit dem Kokoro-Modell auf dem Mac vorliest.** Ein zweiter Kurzbefehl diktiert, und nach einer Testphase wird die Lizenz einmalig gekauft.`,
+          `${factsLine('vocaldi', 'de', LABELS.de)}`,
+          `Verzichten Sie darauf, wenn Sie eine kostenlose oder quelloffene App oder Audiodateien als Ausgabe wollen; Letzteres beschreiben die für diese Liste gelesenen Seiten nicht. Es ist eine kostenpflichtige Beta für Macs mit Apple Silicon und macOS 14 oder neuer, und die Lizenz deckt nur 1.x-Updates ab.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 8 Empfehlungen`,
+        title: `Vergleich der 9 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1003,8 +1063,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale Text-to-Speech-Apps: 8 Empfehlungen zum Vorlesen`,
-      description: `Acht lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.`,
+      headline: `Beste lokale Text-to-Speech-Apps: 9 Empfehlungen zum Vorlesen`,
+      description: `Neun lokale Text-to-Speech-Apps, die Text auf Ihrem Gerät vorlesen: Parrot, Univocal, Sandbook, Piper u. a. Plattformen, Preis und Lizenz im Vergleich.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1024,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale Text-to-Speech-Apps: 8 Empfehlungen zum Vorlesen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale Text-to-Speech-Apps: 9 Empfehlungen zum Vorlesen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -1036,11 +1096,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de synthèse vocale locale : 8 choix pour lire du texte à voix haute`,
-    seoTitle: `Meilleures applis de synthèse vocale locale : 8 choix`,
-    intro: `Huit applications couvrent les principales façons de faire lire du texte à voix haute sur votre propre appareil : ${reviewLink('parrot', 'fr')}, ${reviewLink('univocal', 'fr')}, ${reviewLink('sandbook', 'fr')}, ${reviewLink('localtext2voice', 'fr')}, ${reviewLink('ebook2audiobook', 'fr')}, ${reviewLink('tts-webui', 'fr')}, ${reviewLink('piper-tts', 'fr')} et ${reviewLink('mlx-audio', 'fr')}. Cette liste vous dit laquelle choisir pour votre ordinateur ou votre téléphone, selon que vous voulez un raccourci de lecture, un lecteur de livres, des fichiers audio ou un moteur vocal pour votre propre code. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final reprend les ${N} applications étiquetées synthèse vocale.`,
-    metaDescription: `Huit applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.`,
-    twitterDescription: `Quelle application de synthèse vocale locale choisir ? Huit applications qui lisent du texte à voix haute sur votre ordinateur ou votre téléphone, par appareil et par usage, avec prix et licence.`,
+    title: `Meilleures applications de synthèse vocale locale : 9 choix pour lire du texte à voix haute`,
+    seoTitle: `Meilleures applis de synthèse vocale locale : 9 choix`,
+    intro: `Neuf applications couvrent les principales façons de faire lire du texte à voix haute sur votre propre appareil : ${reviewLink('vocaldi', 'fr')}, ${reviewLink('parrot', 'fr')}, ${reviewLink('univocal', 'fr')}, ${reviewLink('sandbook', 'fr')}, ${reviewLink('localtext2voice', 'fr')}, ${reviewLink('ebook2audiobook', 'fr')}, ${reviewLink('tts-webui', 'fr')}, ${reviewLink('piper-tts', 'fr')} et ${reviewLink('mlx-audio', 'fr')}. Cette liste vous dit laquelle choisir pour votre ordinateur ou votre téléphone, selon que vous voulez un raccourci de lecture, un lecteur de livres, des fichiers audio ou un moteur vocal pour votre propre code. Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application, et le tableau final reprend les ${N} applications étiquetées synthèse vocale.`,
+    metaDescription: `Neuf applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.`,
+    twitterDescription: `Quelle application de synthèse vocale locale choisir ? Neuf applications qui lisent du texte à voix haute sur votre ordinateur ou votre téléphone, par appareil et par usage, avec prix et licence.`,
     audience: `Les personnes qui veulent entendre un texte lu à voix haute sur leur propre ordinateur ou téléphone, ou transformer des documents et des livres numériques en audio, sans envoyer le texte à un service vocal en ligne`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1081,7 +1141,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: Une interface web pour de nombreux modèles vocaux`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: Moteur vocal local pour scripts et serveurs`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Bibliothèque Python et serveur local pour Apple silicon`, anchor: 'pick-mlx-audio' },
-      { label: `Comparaison des 8 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: Raccourci Mac qui lit à voix haute le texte sélectionné`, anchor: 'pick-vocaldi' },
+      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de synthèse vocale du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1096,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Huit applications de synthèse vocale choisies selon l’appareil et l’usage ; le prix, les plateformes et la licence proviennent de la fiche de chaque application.` },
+          { type: 'one-sentence', text: `Neuf applications de synthèse vocale choisies selon l’appareil et l’usage ; le prix, les plateformes et la licence proviennent de la fiche de chaque application.` },
           { type: 'plain-terms', text: `La synthèse vocale (text-to-speech) transforme un texte écrit en audio parlé. « Local » signifie que l’application génère la voix sur votre propre ordinateur ou téléphone au lieu d’envoyer le texte à un service web ; certaines téléchargent toutefois un modèle de voix une fois ou proposent des moteurs en ligne facultatifs, d’où l’intérêt de la colonne Exécution. L’application et le modèle de voix sont deux choses différentes, et chaque modèle a sa propre licence.` },
         ],
         items: [
@@ -1105,6 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Fichiers audio à partir de longs textes : ${reviewLink('localtext2voice', 'fr')} sous Windows, ${reviewLink('ebook2audiobook', 'fr')} pour les livres numériques sous Windows, Mac et Linux.`,
           `Pour votre propre code ou de nombreux modèles dans une seule interface : ${reviewLink('piper-tts', 'fr')}, ${reviewLink('mlx-audio', 'fr')} et ${reviewLink('tts-webui', 'fr')}.`,
           `PromptQuorum n’a ni exécuté ni mesuré ces applications ; la liste ne dit donc rien de la qualité des voix ni de la vitesse.`,
+          `Raccourci de lecture à voix haute sur Mac, payé une fois : ${reviewLink('vocaldi', 'fr')}.`,
         ],
       },
       whichApp: {
@@ -1119,6 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un moteur vocal pour vos propres scripts ou un serveur :** ${reviewLink('piper-tts', 'fr')} (ligne de commande, Python, HTTP) ou ${reviewLink('mlx-audio', 'fr')} (Mac Apple silicon, serveur compatible OpenAI) ; le tableau liste aussi ${reviewLink('coqui-tts', 'fr')}.`,
           `**Un moteur pour une machine ou une configuration précise :** les guides plus ciblés [Meilleur moteur TTS local pour Mac](/fr/power-local-llm/best-local-tts-mac), [pour une carte NVIDIA](/fr/power-local-llm/best-local-tts-nvidia-gpu), [pour Raspberry Pi](/fr/power-local-llm/best-local-tts-raspberry-pi) et [pour Ollama](/fr/power-local-llm/best-tts-for-ollama) comparent des moteurs pour ce matériel.`,
           `**Le sens inverse, de la parole au texte :** [Meilleures applications de transcription hors ligne](/fr/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**Texte sélectionné lu à voix haute sur Mac, dictée comprise :** ${reviewLink('vocaldi', 'fr')}.`,
           `**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Windows](/fr/power-local-llm/best-local-text-to-speech-apps-for-windows) et pour [les applis open source](/fr/power-local-llm/best-local-text-to-speech-apps-open-source).`,
         ],
       },
@@ -1194,9 +1257,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous utilisez Windows, Linux ou un Mac Intel, ou si vous voulez une application prête à l’emploi : il faut un Mac Apple silicon et Python, et ffmpeg pour certains formats audio.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: Raccourci Mac qui lit à voix haute le texte sélectionné`,
+        content: [
+          `**Vocaldi est une application de la barre des menus du Mac qui, selon [le site de l’éditeur](https://vocaldi.com), lit le texte sélectionné ou le presse-papiers avec le modèle Kokoro sur le Mac.** Un second raccourci sert à dicter, et la licence s’achète une fois après un essai gratuit.`,
+          `${factsLine('vocaldi', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez une application gratuite ou libre, ou des fichiers audio en sortie, que les pages lues pour cette liste ne décrivent pas. C’est une bêta payante pour les Mac Apple Silicon sous macOS 14 ou plus récent, et la licence ne couvre que les mises à jour 1.x.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 8 choix`,
+        title: `Comparaison des 9 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1290,8 +1362,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de synthèse vocale locale : 8 choix pour lire du texte à voix haute`,
-      description: `Huit applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.`,
+      headline: `Meilleures applications de synthèse vocale locale : 9 choix pour lire du texte à voix haute`,
+      description: `Neuf applications de synthèse vocale locale qui lisent du texte sur votre appareil : Parrot, Univocal, Sandbook, Piper, etc. Plateformes, prix et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1311,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de synthèse vocale locale : 8 choix pour lire du texte à voix haute`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de synthèse vocale locale : 9 choix pour lire du texte à voix haute`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -1323,11 +1395,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選`,
-    seoTitle: `ローカル音声合成アプリおすすめ8選｜テキスト読み上げ`,
-    intro: `自分の端末でテキストを読み上げさせる主な方法は、次の8つのアプリでほぼカバーできます。${reviewLink('parrot', 'ja')}、${reviewLink('univocal', 'ja')}、${reviewLink('sandbook', 'ja')}、${reviewLink('localtext2voice', 'ja')}、${reviewLink('ebook2audiobook', 'ja')}、${reviewLink('tts-webui', 'ja')}、${reviewLink('piper-tts', 'ja')}、${reviewLink('mlx-audio', 'ja')}です。このリストでは、パソコンやスマートフォン、そして読み上げショートカット、書籍リーダー、音声ファイル、自作コード向けの音声エンジンのどれが必要かに応じて、どれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表には音声合成タグの付いた${N}個のアプリすべてを載せています。`,
-    metaDescription: `パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ8つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。`,
-    twitterDescription: `どのローカル音声合成アプリを選ぶべきか。自分のパソコンやスマートフォンでテキストを読み上げる8つのアプリを、端末と用途別に、価格とライセンス付きで紹介します。`,
+    title: `ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ9選`,
+    seoTitle: `ローカル音声合成アプリおすすめ9選｜テキスト読み上げ`,
+    intro: `自分の端末でテキストを読み上げさせる主な方法は、次の9つのアプリでほぼカバーできます。${reviewLink('vocaldi', 'ja')}、${reviewLink('parrot', 'ja')}、${reviewLink('univocal', 'ja')}、${reviewLink('sandbook', 'ja')}、${reviewLink('localtext2voice', 'ja')}、${reviewLink('ebook2audiobook', 'ja')}、${reviewLink('tts-webui', 'ja')}、${reviewLink('piper-tts', 'ja')}、${reviewLink('mlx-audio', 'ja')}です。このリストでは、パソコンやスマートフォン、そして読み上げショートカット、書籍リーダー、音声ファイル、自作コード向けの音声エンジンのどれが必要かに応じて、どれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表には音声合成タグの付いた${N}個のアプリすべてを載せています。`,
+    metaDescription: `パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ9つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。`,
+    twitterDescription: `どのローカル音声合成アプリを選ぶべきか。自分のパソコンやスマートフォンでテキストを読み上げる9つのアプリを、端末と用途別に、価格とライセンス付きで紹介します。`,
     audience: `オンラインの音声サービスにテキストを送らずに、自分のパソコンやスマートフォンでテキストを読み上げさせたい人、文書や電子書籍を音声にしたい人`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1367,7 +1439,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: 多数の音声モデルを一つのウェブ画面で`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: スクリプトとサーバー向けのローカル音声エンジン`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Apple silicon向けのPythonライブラリとローカルサーバー`, anchor: 'pick-mlx-audio' },
-      { label: `8つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: 選択した文章を読み上げるMacのショートカット`, anchor: 'pick-vocaldi' },
+      { label: `9つの候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の音声合成アプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1382,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `端末と用途別に選んだ8つの音声合成アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `端末と用途別に選んだ9つの音声合成アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `音声合成（テキスト読み上げ、TTS）は、書かれたテキストを話し声の音声にします。「ローカル」とは、テキストをウェブサービスへ送らず、アプリが自分のパソコンやスマートフォンで音声を作ることです。ただし、音声モデルを最初に一度ダウンロードするアプリや、任意のオンラインエンジンを使えるアプリもあるため、「動作環境」の列を確認してください。アプリと音声モデルは別物で、モデルごとにライセンスがあります。` },
         ],
         items: [
@@ -1391,6 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `長い文章から音声ファイル：Windowsなら${reviewLink('localtext2voice', 'ja')}、Windows、Mac、Linuxの電子書籍なら${reviewLink('ebook2audiobook', 'ja')}。`,
           `自作コードや、多数のモデルを一つの画面で：${reviewLink('piper-tts', 'ja')}、${reviewLink('mlx-audio', 'ja')}、${reviewLink('tts-webui', 'ja')}。`,
           `PromptQuorumはこれらのアプリを実行も計測もしていないため、このリストは音声の品質や速度については何も述べていません。`,
+          `Macの読み上げショートカット（買い切り）：${reviewLink('vocaldi', 'ja')}。`,
         ],
       },
       whichApp: {
@@ -1405,6 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**自作スクリプトやサーバー向けの音声エンジン：**${reviewLink('piper-tts', 'ja')}（コマンドライン、Python、HTTP）または${reviewLink('mlx-audio', 'ja')}（Apple siliconのMac、OpenAI互換サーバー）。表には${reviewLink('coqui-tts', 'ja')}も載っています。`,
           `**特定のマシンや環境向けのエンジン：**より絞り込んだガイド、[Mac向けのおすすめローカルTTSエンジン](/ja/power-local-llm/best-local-tts-mac)、[NVIDIAグラフィックスカード向け](/ja/power-local-llm/best-local-tts-nvidia-gpu)、[Raspberry Pi向け](/ja/power-local-llm/best-local-tts-raspberry-pi)、[Ollama向け](/ja/power-local-llm/best-tts-for-ollama)が、そのハードウェア向けのエンジンを比較しています。`,
           `**逆方向、音声からテキストへ：**[オフライン文字起こしアプリおすすめ](/ja/power-local-llm/best-offline-speech-to-text-apps)。`,
+          `**Macで選択した文章を読み上げ、音声入力も使う：** ${reviewLink('vocaldi', 'ja')}。`,
           `**さらに絞り込んだリスト：**[Windows](/ja/power-local-llm/best-local-text-to-speech-apps-for-windows)向けと[オープンソース](/ja/power-local-llm/best-local-text-to-speech-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
@@ -1480,9 +1555,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows、Linux、Intel Macを使う場合や、すぐ使えるアプリが欲しい場合は見送ってください。Apple siliconのMacとPythonが必要で、一部の音声形式にはffmpegも必要です。`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: 選択した文章を読み上げるMacのショートカット`,
+        content: [
+          `**Vocaldiは、[公式サイト](https://vocaldi.com)によると、選択した文章やクリップボードをMac上のKokoroモデルで読み上げるメニューバーアプリです。** 別のショートカットで音声入力もできます。無料試用後、ライセンスは買い切りです。`,
+          `${factsLine('vocaldi', 'ja', LABELS.ja)}`,
+          `無料やオープンソースのアプリ、または音声ファイルの出力を求める場合は見送ってください（このリストのために読んだページにファイル出力の説明はありません）。Apple silicon搭載でmacOS 14以降のMac向け有料ベータで、ライセンスが対象とするのは1.xの更新のみです。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8つの候補の比較`,
+        title: `9つの候補の比較`,
         content: `行を読めば1つのアプリが分かり、列を読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録から取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1576,8 +1660,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選`,
-      description: `パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ8つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。`,
+      headline: `ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ9選`,
+      description: `パソコンやスマートフォンの中でテキストを読み上げるローカル音声合成アプリ9つを比較。Parrot、Univocal、Sandbook、Piperなど。対応プラットフォーム、価格、ライセンスを掲載。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1597,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ9選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -1609,11 +1693,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `最佳本地文字转语音应用：8款可朗读文本的应用推荐`,
-    seoTitle: `最佳本地文字转语音应用推荐：8款电脑与手机朗读工具`,
-    intro: `8款应用覆盖了在自己设备上朗读文本的主要方式：${reviewLink('parrot', 'zh')}、${reviewLink('univocal', 'zh')}、${reviewLink('sandbook', 'zh')}、${reviewLink('localtext2voice', 'zh')}、${reviewLink('ebook2audiobook', 'zh')}、${reviewLink('tts-webui', 'zh')}、${reviewLink('piper-tts', 'zh')} 和 ${reviewLink('mlx-audio', 'zh')}。这份清单告诉你，该为你的电脑或手机选哪一款，也看你需要的是朗读快捷键、书籍阅读器、音频文件，还是用于自己代码的语音引擎。价格、支持平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有标注为文字转语音的 ${N} 款应用。`,
-    metaDescription: `8款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。`,
-    twitterDescription: `该选哪款本地文字转语音应用？8款在你自己的电脑或手机上朗读文本的应用，按设备和用途挑选，附价格与许可证。`,
+    title: `最佳本地文字转语音应用：9款可朗读文本的应用推荐`,
+    seoTitle: `最佳本地文字转语音应用推荐：9款电脑与手机朗读工具`,
+    intro: `9款应用覆盖了在自己设备上朗读文本的主要方式：${reviewLink('vocaldi', 'zh')}、${reviewLink('parrot', 'zh')}、${reviewLink('univocal', 'zh')}、${reviewLink('sandbook', 'zh')}、${reviewLink('localtext2voice', 'zh')}、${reviewLink('ebook2audiobook', 'zh')}、${reviewLink('tts-webui', 'zh')}、${reviewLink('piper-tts', 'zh')} 和 ${reviewLink('mlx-audio', 'zh')}。这份清单告诉你，该为你的电脑或手机选哪一款，也看你需要的是朗读快捷键、书籍阅读器、音频文件，还是用于自己代码的语音引擎。价格、支持平台、许可证和最近更新都来自各应用的目录记录，文末的表格列出了所有标注为文字转语音的 ${N} 款应用。`,
+    metaDescription: `9款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。`,
+    twitterDescription: `该选哪款本地文字转语音应用？9款在你自己的电脑或手机上朗读文本的应用，按设备和用途挑选，附价格与许可证。`,
     audience: `想在自己的电脑或手机上听文本朗读，或把文档和电子书转成音频，又不想把文本发送给在线语音服务的人`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1653,7 +1737,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: 一个网页界面，使用多种语音模型`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: 适用于脚本和服务器的本地语音引擎`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: 适用于 Apple silicon 的 Python 库和本地服务器`, anchor: 'pick-mlx-audio' },
-      { label: `8款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: 朗读所选文本的 Mac 快捷键`, anchor: 'pick-vocaldi' },
+      { label: `9款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款文字转语音应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1668,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按设备和用途挑选的8款文字转语音应用，价格、支持平台和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按设备和用途挑选的9款文字转语音应用，价格、支持平台和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `文字转语音（TTS）把书面文字变成语音音频。“本地”是指应用在你自己的电脑或手机上生成声音，而不是把文本发送给网络服务；不过有些应用会先下载一次语音模型，或提供可选的在线引擎，所以请查看“运行方式”一列。应用和语音模型是两回事，每个模型都有自己的许可证。` },
         ],
         items: [
@@ -1677,6 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `把长文本转成音频文件：Windows 上用 ${reviewLink('localtext2voice', 'zh')}，Windows、Mac 和 Linux 上的电子书用 ${reviewLink('ebook2audiobook', 'zh')}。`,
           `用于自己的代码，或在一个界面里用多个模型：${reviewLink('piper-tts', 'zh')}、${reviewLink('mlx-audio', 'zh')} 和 ${reviewLink('tts-webui', 'zh')}。`,
           `PromptQuorum 没有运行或测试这些应用，所以这份清单不涉及声音质量或速度。`,
+          `Mac 朗读快捷键，一次付费：${reviewLink('vocaldi', 'zh')}。`,
         ],
       },
       whichApp: {
@@ -1691,6 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**用于自己脚本或服务器的语音引擎：**${reviewLink('piper-tts', 'zh')}（命令行、Python、HTTP）或 ${reviewLink('mlx-audio', 'zh')}（Apple silicon 的 Mac，兼容 OpenAI 的服务器）；表格还列出了 ${reviewLink('coqui-tts', 'zh')}。`,
           `**针对某台机器或某种配置的引擎：**更具体的指南 [适用于 Mac 的最佳本地 TTS 引擎](/zh/power-local-llm/best-local-tts-mac)、[适用于 NVIDIA 显卡](/zh/power-local-llm/best-local-tts-nvidia-gpu)、[适用于树莓派](/zh/power-local-llm/best-local-tts-raspberry-pi) 和 [适用于 Ollama](/zh/power-local-llm/best-tts-for-ollama) 比较了针对该硬件的引擎。`,
           `**相反的方向，语音转文字：**[最佳离线语音转文字应用](/zh/power-local-llm/best-offline-speech-to-text-apps)。`,
+          `**在 Mac 上朗读所选文本，并附带听写：** ${reviewLink('vocaldi', 'zh')}。`,
           `**更细分的列表：**[Windows](/zh/power-local-llm/best-local-text-to-speech-apps-for-windows) 和[开源应用](/zh/power-local-llm/best-local-text-to-speech-apps-open-source)各有一份单独的列表，有各自的推荐。`,
         ],
       },
@@ -1766,9 +1853,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你使用 Windows、Linux 或 Intel Mac，或想要现成的应用，可以跳过：它需要 Apple silicon 的 Mac 和 Python，部分音频格式还需要 ffmpeg。`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: 朗读所选文本的 Mac 快捷键`,
+        content: [
+          `**据[官网](https://vocaldi.com)介绍，Vocaldi 是一款 Mac 菜单栏应用，用本机的 Kokoro 模型朗读所选文本或剪贴板内容。** 另一个快捷键用于听写；免费试用后一次性购买许可。`,
+          `${factsLine('vocaldi', 'zh', LABELS.zh)}`,
+          `如果你想要免费或开源应用，或需要导出音频文件，请跳过：为本清单阅读的页面未介绍文件导出。它是面向 Apple silicon、macOS 14 或更高版本 Mac 的付费测试版，许可仅涵盖 1.x 更新。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `8款推荐应用对比`,
+        title: `9款推荐应用对比`,
         content: `横向读一行可了解一款应用，纵向读一列可比较某项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1862,8 +1958,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地文字转语音应用：8款可朗读文本的应用推荐`,
-      description: `8款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。`,
+      headline: `最佳本地文字转语音应用：9款可朗读文本的应用推荐`,
+      description: `9款在你自己的设备上朗读文本的本地文字转语音应用：Parrot、Univocal、Sandbook、Piper 等，比较支持平台、价格和许可证，按设备和用途挑选。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1883,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地文字转语音应用：8款可朗读文本的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地文字转语音应用：9款可朗读文本的应用推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -1895,11 +1991,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de texto a voz locales: 8 opciones para leer en voz alta`,
-    seoTitle: `Mejores apps de texto a voz locales: 8 opciones para leer`,
-    intro: `Ocho apps cubren las formas principales de que un texto se lea en voz alta en tu propio dispositivo: ${reviewLink('parrot', 'es')}, ${reviewLink('univocal', 'es')}, ${reviewLink('sandbook', 'es')}, ${reviewLink('localtext2voice', 'es')}, ${reviewLink('ebook2audiobook', 'es')}, ${reviewLink('tts-webui', 'es')}, ${reviewLink('piper-tts', 'es')} y ${reviewLink('mlx-audio', 'es')}. Esta lista te dice cuál elegir para tu PC o tu teléfono, según necesites un atajo de lectura, un lector de libros, archivos de audio o un motor de voz para tu propio código. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps etiquetadas como texto a voz.`,
-    metaDescription: `Ocho apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.`,
-    twitterDescription: `¿Qué app de texto a voz local elegir? Ocho apps que leen texto en voz alta en tu ordenador o teléfono, por dispositivo y uso, con precio y licencia.`,
+    title: `Mejores apps de texto a voz locales: 9 opciones para leer en voz alta`,
+    seoTitle: `Mejores apps de texto a voz locales: 9 opciones para leer`,
+    intro: `Nueve apps cubren las formas principales de que un texto se lea en voz alta en tu propio dispositivo: ${reviewLink('vocaldi', 'es')}, ${reviewLink('parrot', 'es')}, ${reviewLink('univocal', 'es')}, ${reviewLink('sandbook', 'es')}, ${reviewLink('localtext2voice', 'es')}, ${reviewLink('ebook2audiobook', 'es')}, ${reviewLink('tts-webui', 'es')}, ${reviewLink('piper-tts', 'es')} y ${reviewLink('mlx-audio', 'es')}. Esta lista te dice cuál elegir para tu PC o tu teléfono, según necesites un atajo de lectura, un lector de libros, archivos de audio o un motor de voz para tu propio código. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final lista las ${N} apps etiquetadas como texto a voz.`,
+    metaDescription: `Nueve apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.`,
+    twitterDescription: `¿Qué app de texto a voz local elegir? Nueve apps que leen texto en voz alta en tu ordenador o teléfono, por dispositivo y uso, con precio y licencia.`,
     audience: `Personas que quieren escuchar un texto en voz alta en su propio ordenador o teléfono, o convertir documentos y libros electrónicos en audio, sin enviar el texto a un servicio de voz en línea`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1940,7 +2036,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: Una interfaz web para muchos modelos de voz`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: Motor de voz local para scripts y servidores`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Biblioteca de Python y servidor local para Apple silicon`, anchor: 'pick-mlx-audio' },
-      { label: `Comparación de las 8 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: Atajo de Mac que lee en voz alta el texto seleccionado`, anchor: 'pick-vocaldi' },
+      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de texto a voz del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1955,7 +2052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Ocho apps de texto a voz elegidas por dispositivo y uso, con precio, plataformas y licencia leídos del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Nueve apps de texto a voz elegidas por dispositivo y uso, con precio, plataformas y licencia leídos del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `El texto a voz (text to speech) convierte un texto escrito en audio hablado. «Local» significa que la app genera la voz en tu propio ordenador o teléfono en lugar de enviar el texto a un servicio web, aunque algunas descargan un modelo de voz una vez u ofrecen motores en línea opcionales, así que revisa la columna Ejecución. La app y el modelo de voz son cosas distintas, y cada modelo tiene su propia licencia.` },
         ],
         items: [
@@ -1964,6 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Archivos de audio a partir de textos largos: ${reviewLink('localtext2voice', 'es')} en Windows, ${reviewLink('ebook2audiobook', 'es')} para libros electrónicos en Windows, Mac y Linux.`,
           `Para tu propio código o muchos modelos en una sola interfaz: ${reviewLink('piper-tts', 'es')}, ${reviewLink('mlx-audio', 'es')} y ${reviewLink('tts-webui', 'es')}.`,
           `PromptQuorum no ejecutó ni midió estas apps, así que la lista no dice nada sobre la calidad de las voces ni la velocidad.`,
+          `Atajo de lectura en voz alta en Mac, de pago único: ${reviewLink('vocaldi', 'es')}.`,
         ],
       },
       whichApp: {
@@ -1978,6 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un motor de voz para tus propios scripts o un servidor:** ${reviewLink('piper-tts', 'es')} (línea de comandos, Python, HTTP) o ${reviewLink('mlx-audio', 'es')} (Mac con Apple silicon, servidor compatible con OpenAI); la tabla también lista ${reviewLink('coqui-tts', 'es')}.`,
           `**Un motor para una máquina o configuración concreta:** las guías más específicas [Mejor motor TTS local para Mac](/es/power-local-llm/best-local-tts-mac), [para una GPU NVIDIA](/es/power-local-llm/best-local-tts-nvidia-gpu), [para Raspberry Pi](/es/power-local-llm/best-local-tts-raspberry-pi) y [para Ollama](/es/power-local-llm/best-tts-for-ollama) comparan motores para ese hardware.`,
           `**La dirección contraria, de voz a texto:** [Mejores apps de voz a texto sin conexión](/es/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**Texto seleccionado leído en voz alta en Mac, con dictado incluido:** ${reviewLink('vocaldi', 'es')}.`,
           `**Una lista más específica:** hay una lista aparte, con sus propias opciones, para [Windows](/es/power-local-llm/best-local-text-to-speech-apps-for-windows) y para [apps de código abierto](/es/power-local-llm/best-local-text-to-speech-apps-open-source).`,
         ],
       },
@@ -2053,9 +2152,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si usas Windows, Linux o un Mac con Intel, o si quieres una app lista para usar: necesita un Mac con Apple silicon y Python, y ffmpeg para algunos formatos de audio.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: Atajo de Mac que lee en voz alta el texto seleccionado`,
+        content: [
+          `**Vocaldi es una app de la barra de menús para Mac que, según [su web](https://vocaldi.com), lee en voz alta el texto seleccionado o el portapapeles con el modelo Kokoro en el Mac.** Un segundo atajo sirve para dictar, y la licencia se compra una vez tras una prueba gratuita.`,
+          `${factsLine('vocaldi', 'es', LABELS.es)}`,
+          `Descártala si quieres una app gratuita o de código abierto, o archivos de audio como salida, que las páginas leídas para esta lista no describen. Es una beta de pago para Mac con Apple silicon y macOS 14 o posterior, y la licencia solo cubre las actualizaciones 1.x.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 8 opciones`,
+        title: `Comparación de las 9 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2149,8 +2257,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de texto a voz locales: 8 opciones para leer en voz alta`,
-      description: `Ocho apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.`,
+      headline: `Mejores apps de texto a voz locales: 9 opciones para leer en voz alta`,
+      description: `Nueve apps de texto a voz locales que leen en voz alta en tu propio dispositivo: Parrot, Univocal, Sandbook, Piper y más. Plataformas, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2170,7 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de texto a voz locales: 8 opciones para leer en voz alta`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de texto a voz locales: 9 opciones para leer en voz alta`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -2182,11 +2290,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps locais de texto para fala: 8 opções para ler em voz alta`,
-    seoTitle: `Melhores apps de texto para fala locais: 8 opções`,
-    intro: `Oito apps cobrem as principais formas de ouvir um texto em voz alta no seu próprio dispositivo: ${reviewLink('parrot', 'pt')}, ${reviewLink('univocal', 'pt')}, ${reviewLink('sandbook', 'pt')}, ${reviewLink('localtext2voice', 'pt')}, ${reviewLink('ebook2audiobook', 'pt')}, ${reviewLink('tts-webui', 'pt')}, ${reviewLink('piper-tts', 'pt')} e ${reviewLink('mlx-audio', 'pt')}. Esta lista diz qual escolher para o seu computador ou celular, conforme você precise de um atalho de leitura, de um leitor de livros, de arquivos de áudio ou de um motor de voz para o seu próprio código. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os ${N} apps marcados como texto para fala.`,
-    metaDescription: `Oito apps locais de texto para fala que leem em voz alta no seu dispositivo: Parrot, Univocal, Sandbook, Piper e mais. Plataformas, preço e licença.`,
-    twitterDescription: `Qual app local de texto para fala escolher? Oito apps que leem texto em voz alta no seu computador ou celular, por dispositivo e uso, com preço e licença.`,
+    title: `Melhores apps locais de texto para fala: 9 opções para ler em voz alta`,
+    seoTitle: `Melhores apps de texto para fala locais: 9 opções`,
+    intro: `Nove apps cobrem as principais formas de ouvir um texto em voz alta no seu próprio dispositivo: ${reviewLink('vocaldi', 'pt')}, ${reviewLink('parrot', 'pt')}, ${reviewLink('univocal', 'pt')}, ${reviewLink('sandbook', 'pt')}, ${reviewLink('localtext2voice', 'pt')}, ${reviewLink('ebook2audiobook', 'pt')}, ${reviewLink('tts-webui', 'pt')}, ${reviewLink('piper-tts', 'pt')} e ${reviewLink('mlx-audio', 'pt')}. Esta lista diz qual escolher para o seu computador ou celular, conforme você precise de um atalho de leitura, de um leitor de livros, de arquivos de áudio ou de um motor de voz para o seu próprio código. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no final lista os ${N} apps marcados como texto para fala.`,
+    metaDescription: `Nove apps locais de texto para fala que leem em voz alta no seu dispositivo: Parrot, Univocal, Sandbook, Piper e mais. Plataformas, preço e licença.`,
+    twitterDescription: `Qual app local de texto para fala escolher? Nove apps que leem texto em voz alta no seu computador ou celular, por dispositivo e uso, com preço e licença.`,
     audience: `Pessoas que querem ouvir um texto em voz alta no próprio computador ou celular, ou transformar documentos e e-books em áudio, sem enviar o texto a um serviço de voz online`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2227,7 +2335,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: Uma interface web para muitos modelos de voz`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: Motor de voz local para scripts e servidores`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Biblioteca Python e servidor local para Apple silicon`, anchor: 'pick-mlx-audio' },
-      { label: `Comparação das 8 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: Atalho do Mac que lê em voz alta o texto selecionado`, anchor: 'pick-vocaldi' },
+      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de texto para fala do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2242,7 +2351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Oito apps de texto para fala escolhidos por dispositivo e uso, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Nove apps de texto para fala escolhidos por dispositivo e uso, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Texto para fala (text to speech) transforma um texto escrito em áudio falado. “Local” significa que o app gera a voz no seu próprio computador ou celular em vez de enviar o texto a um serviço na web, embora alguns baixem um modelo de voz uma vez ou ofereçam mecanismos online opcionais, então confira a coluna Execução. O app e o modelo de voz são coisas diferentes, e cada modelo tem a sua própria licença.` },
         ],
         items: [
@@ -2251,6 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Arquivos de áudio a partir de textos longos: ${reviewLink('localtext2voice', 'pt')} no Windows, ${reviewLink('ebook2audiobook', 'pt')} para e-books no Windows, Mac e Linux.`,
           `Para o seu próprio código ou muitos modelos em uma só interface: ${reviewLink('piper-tts', 'pt')}, ${reviewLink('mlx-audio', 'pt')} e ${reviewLink('tts-webui', 'pt')}.`,
           `A PromptQuorum não executou nem mediu esses apps, então a lista não diz nada sobre a qualidade das vozes nem sobre a velocidade.`,
+          `Atalho de leitura em voz alta no Mac, pago uma vez: ${reviewLink('vocaldi', 'pt')}.`,
         ],
       },
       whichApp: {
@@ -2265,6 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Um motor de voz para os seus próprios scripts ou um servidor:** ${reviewLink('piper-tts', 'pt')} (linha de comando, Python, HTTP) ou ${reviewLink('mlx-audio', 'pt')} (Mac com Apple silicon, servidor compatível com a OpenAI); a tabela também lista o ${reviewLink('coqui-tts', 'pt')}.`,
           `**Um motor para uma máquina ou configuração específica:** os guias mais específicos [Melhor motor TTS local para Mac](/pt/power-local-llm/best-local-tts-mac), [para uma GPU NVIDIA](/pt/power-local-llm/best-local-tts-nvidia-gpu), [para Raspberry Pi](/pt/power-local-llm/best-local-tts-raspberry-pi) e [para Ollama](/pt/power-local-llm/best-tts-for-ollama) comparam motores para esse hardware.`,
           `**O caminho oposto, de voz para texto:** [Melhores apps de transcrição offline](/pt/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**Texto selecionado lido em voz alta no Mac, com ditado incluído:** ${reviewLink('vocaldi', 'pt')}.`,
           `**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Windows](/pt/power-local-llm/best-local-text-to-speech-apps-for-windows) e para [apps de código aberto](/pt/power-local-llm/best-local-text-to-speech-apps-open-source).`,
         ],
       },
@@ -2340,9 +2451,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se você usa Windows, Linux ou um Mac com Intel, ou quer um app pronto: ele exige um Mac com Apple silicon e Python, e o ffmpeg para alguns formatos de áudio.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: Atalho do Mac que lê em voz alta o texto selecionado`,
+        content: [
+          `**Vocaldi é um app da barra de menus do Mac que, segundo [o site dele](https://vocaldi.com), lê em voz alta o texto selecionado ou a área de transferência com o modelo Kokoro no Mac.** Um segundo atalho serve para ditar, e a licença é comprada uma vez após um teste gratuito.`,
+          `${factsLine('vocaldi', 'pt', LABELS.pt)}`,
+          `Dispense se você quer um app gratuito ou de código aberto, ou arquivos de áudio como saída, que as páginas lidas para esta lista não descrevem. É um beta pago para Macs com Apple silicon e macOS 14 ou mais recente, e a licença cobre apenas atualizações 1.x.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 8 opções`,
+        title: `Comparação das 9 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Ao clicar no nome, abre-se a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2436,8 +2556,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps locais de texto para fala: 8 opções para ler em voz alta`,
-      description: `Oito apps locais de texto para fala que leem em voz alta no seu dispositivo: Parrot, Univocal, Sandbook, Piper e mais. Plataformas, preço e licença.`,
+      headline: `Melhores apps locais de texto para fala: 9 opções para ler em voz alta`,
+      description: `Nove apps locais de texto para fala que leem em voz alta no seu dispositivo: Parrot, Univocal, Sandbook, Piper e mais. Plataformas, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2457,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de texto para fala: 8 opções para ler em voz alta`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps locais de texto para fala: 9 opções para ler em voz alta`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -2469,11 +2589,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات تحويل النص إلى كلام محليًا: 8 خيارات لقراءة النص بصوت مسموع`,
-    seoTitle: `أفضل 8 تطبيقات لتحويل النص إلى كلام محليًا`,
-    intro: `تغطي ثمانية تطبيقات الطرق الرئيسية لقراءة النص بصوت مسموع على جهازك: ${reviewLink('parrot', 'ar')} و${reviewLink('univocal', 'ar')} و${reviewLink('sandbook', 'ar')} و${reviewLink('localtext2voice', 'ar')} و${reviewLink('ebook2audiobook', 'ar')} و${reviewLink('tts-webui', 'ar')} و${reviewLink('piper-tts', 'ar')} و${reviewLink('mlx-audio', 'ar')}. تخبرك هذه القائمة أيها تختار لحاسوبك أو هاتفك، بحسب حاجتك إلى اختصار للقراءة أو قارئ كتب أو ملفات صوتية أو محرك صوت لشيفرتك الخاصة. تأتي معلومات السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الموسومة بتحويل النص إلى كلام وعددها ${N}.`,
-    metaDescription: `ثمانية تطبيقات محلية لتحويل النص إلى كلام تقرأ النص بصوت مسموع على جهازك: Parrot وUnivocal وSandbook وPiper وغيرها. مقارنة المنصات والسعر والترخيص.`,
-    twitterDescription: `أي تطبيق محلي لتحويل النص إلى كلام تختار؟ ثمانية تطبيقات تقرأ النص بصوت مسموع على حاسوبك أو هاتفك، حسب الجهاز والمهمة، مع السعر والترخيص.`,
+    title: `أفضل تطبيقات تحويل النص إلى كلام محليًا: 9 خيارات لقراءة النص بصوت مسموع`,
+    seoTitle: `أفضل 9 تطبيقات لتحويل النص إلى كلام محليًا`,
+    intro: `تغطي 9 تطبيقات الطرق الرئيسية لقراءة النص بصوت مسموع على جهازك: ${reviewLink('vocaldi', 'ar')} و${reviewLink('parrot', 'ar')} و${reviewLink('univocal', 'ar')} و${reviewLink('sandbook', 'ar')} و${reviewLink('localtext2voice', 'ar')} و${reviewLink('ebook2audiobook', 'ar')} و${reviewLink('tts-webui', 'ar')} و${reviewLink('piper-tts', 'ar')} و${reviewLink('mlx-audio', 'ar')}. تخبرك هذه القائمة أيها تختار لحاسوبك أو هاتفك، بحسب حاجتك إلى اختصار للقراءة أو قارئ كتب أو ملفات صوتية أو محرك صوت لشيفرتك الخاصة. تأتي معلومات السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الموسومة بتحويل النص إلى كلام وعددها ${N}.`,
+    metaDescription: `9 تطبيقات محلية لتحويل النص إلى كلام تقرأ النص بصوت مسموع على جهازك: Parrot وUnivocal وSandbook وPiper وغيرها. مقارنة المنصات والسعر والترخيص.`,
+    twitterDescription: `أي تطبيق محلي لتحويل النص إلى كلام تختار؟ 9 تطبيقات تقرأ النص بصوت مسموع على حاسوبك أو هاتفك، حسب الجهاز والمهمة، مع السعر والترخيص.`,
     audience: `من يريدون سماع النص مقروءًا بصوت مسموع على حاسوبهم أو هاتفهم، أو تحويل المستندات والكتب الإلكترونية إلى صوت، دون إرسال النص إلى خدمة صوتية عبر الإنترنت`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2513,7 +2633,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: واجهة ويب واحدة لنماذج صوت كثيرة`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: محرك صوت محلي للسكربتات والخوادم`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: مكتبة Python وخادم محلي لمعالجات Apple silicon`, anchor: 'pick-mlx-audio' },
-      { label: `مقارنة الخيارات الثمانية`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: اختصار على Mac يقرأ النص المحدد بصوت عالٍ`, anchor: 'pick-vocaldi' },
+      { label: `مقارنة الخيارات 9`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات تحويل النص إلى كلام في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2528,7 +2649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `ثمانية تطبيقات لتحويل النص إلى كلام، اخترناها حسب الجهاز والمهمة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `9 تطبيقات لتحويل النص إلى كلام، اخترناها حسب الجهاز والمهمة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `يحوّل تحويل النص إلى كلام (TTS) النص المكتوب إلى صوت منطوق. تعني كلمة «محلي» أن التطبيق يولّد الصوت على حاسوبك أو هاتفك بدل إرسال النص إلى خدمة ويب، مع أن بعض التطبيقات تنزّل نموذج صوت مرة واحدة أو تتيح محركات اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل». التطبيق ونموذج الصوت شيئان مختلفان، ولكل نموذج ترخيصه الخاص.` },
         ],
         items: [
@@ -2537,6 +2658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ملفات صوتية من نصوص طويلة: ${reviewLink('localtext2voice', 'ar')} على Windows، و${reviewLink('ebook2audiobook', 'ar')} للكتب الإلكترونية على Windows وMac وLinux.`,
           `لشيفرتك الخاصة أو لنماذج كثيرة في واجهة واحدة: ${reviewLink('piper-tts', 'ar')} و${reviewLink('mlx-audio', 'ar')} و${reviewLink('tts-webui', 'ar')}.`,
           `لم تشغّل PromptQuorum هذه التطبيقات ولم تقِس أداءها، لذا لا تقول القائمة شيئًا عن جودة الصوت أو السرعة.`,
+          `اختصار قراءة صوتية على Mac بدفعة واحدة: ${reviewLink('vocaldi', 'ar')}.`,
         ],
       },
       whichApp: {
@@ -2551,6 +2673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**محرك صوت لسكربتاتك أو خادمك:** ${reviewLink('piper-tts', 'ar')} (سطر الأوامر وPython وHTTP) أو ${reviewLink('mlx-audio', 'ar')} (Mac بمعالج Apple silicon، خادم متوافق مع OpenAI)؛ ويسرد الجدول أيضًا ${reviewLink('coqui-tts', 'ar')}.`,
           `**محرك لجهاز أو إعداد محدد:** تقارن الأدلة الأضيق [أفضل محرك TTS محلي لجهاز Mac](/ar/power-local-llm/best-local-tts-mac) و[لبطاقة NVIDIA](/ar/power-local-llm/best-local-tts-nvidia-gpu) و[لـ Raspberry Pi](/ar/power-local-llm/best-local-tts-raspberry-pi) و[لـ Ollama](/ar/power-local-llm/best-tts-for-ollama) محركات مناسبة لتلك العتاديات.`,
           `**الاتجاه المعاكس، من الكلام إلى نص:** [أفضل تطبيقات تحويل الكلام إلى نص دون اتصال](/ar/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**قراءة النص المحدد بصوت عالٍ على Mac مع الإملاء:** ${reviewLink('vocaldi', 'ar')}.`,
           `**قائمة أضيق:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Windows](/ar/power-local-llm/best-local-text-to-speech-apps-for-windows) و[التطبيقات مفتوحة المصدر](/ar/power-local-llm/best-local-text-to-speech-apps-open-source).`,
         ],
       },
@@ -2626,9 +2749,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزها إذا كنت تستخدم Windows أو Linux أو جهاز Mac بمعالج Intel، أو أردت تطبيقًا جاهزًا: تحتاج إلى Mac بمعالج Apple silicon وPython، وإلى ffmpeg لبعض صيغ الصوت.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: اختصار على Mac يقرأ النص المحدد بصوت عالٍ`,
+        content: [
+          `**Vocaldi تطبيق في شريط قوائم Mac يقرأ النص المحدد أو محتوى الحافظة بنموذج Kokoro على الجهاز، بحسب [موقعه](https://vocaldi.com).** وهناك اختصار ثانٍ للإملاء، ويُشترى الترخيص مرة واحدة بعد تجربة مجانية.`,
+          `${factsLine('vocaldi', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت تطبيقًا مجانيًا أو مفتوح المصدر، أو ملفات صوتية ناتجة، فالصفحات المقروءة لهذه القائمة لا تذكر ذلك. وهو نسخة تجريبية مدفوعة لأجهزة Mac بمعالج Apple silicon ونظام macOS 14 أو أحدث، ويشمل الترخيص تحديثات 1.x فقط.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثمانية`,
+        title: `مقارنة الخيارات 9`,
         content: `اقرأ صفًّا لتقييم تطبيق واحد، أو عمودًا لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. تأتي كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2722,8 +2854,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات تحويل النص إلى كلام محليًا: 8 خيارات لقراءة النص بصوت مسموع`,
-      description: `ثمانية تطبيقات محلية لتحويل النص إلى كلام تقرأ النص بصوت مسموع على جهازك: Parrot وUnivocal وSandbook وPiper وغيرها. مقارنة المنصات والسعر والترخيص.`,
+      headline: `أفضل تطبيقات تحويل النص إلى كلام محليًا: 9 خيارات لقراءة النص بصوت مسموع`,
+      description: `9 تطبيقات محلية لتحويل النص إلى كلام تقرأ النص بصوت مسموع على جهازك: Parrot وUnivocal وSandbook وPiper وغيرها. مقارنة المنصات والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2743,7 +2875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات تحويل النص إلى كلام محليًا: 8 خيارات لقراءة النص بصوت مسموع`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات تحويل النص إلى كلام محليًا: 9 خيارات لقراءة النص بصوت مسموع`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },
@@ -2755,11 +2887,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선`,
-    seoTitle: `로컬 TTS 앱 추천: 텍스트를 읽어 주는 앱 8선`,
-    intro: `내 기기에서 텍스트를 소리 내어 읽게 하는 주요 방법은 다음 8개 앱으로 거의 다룰 수 있습니다. ${reviewLink('parrot', 'ko')}, ${reviewLink('univocal', 'ko')}, ${reviewLink('sandbook', 'ko')}, ${reviewLink('localtext2voice', 'ko')}, ${reviewLink('ebook2audiobook', 'ko')}, ${reviewLink('tts-webui', 'ko')}, ${reviewLink('piper-tts', 'ko')}, ${reviewLink('mlx-audio', 'ko')}입니다. 이 목록은 읽기 단축키, 책 리더, 오디오 파일, 직접 작성한 코드용 음성 엔진 중 무엇이 필요한지에 따라 컴퓨터나 스마트폰에 맞는 앱을 알려 줍니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 텍스트 음성 변환 태그가 붙은 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 8개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.`,
-    twitterDescription: `어떤 로컬 TTS 앱을 골라야 할까요? 내 컴퓨터나 스마트폰에서 텍스트를 읽어 주는 앱 8개를 기기와 용도별로, 가격과 라이선스와 함께 소개합니다.`,
+    title: `로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 9선`,
+    seoTitle: `로컬 TTS 앱 추천: 텍스트를 읽어 주는 앱 9선`,
+    intro: `내 기기에서 텍스트를 소리 내어 읽게 하는 주요 방법은 다음 9개 앱으로 거의 다룰 수 있습니다. ${reviewLink('vocaldi', 'ko')}, ${reviewLink('parrot', 'ko')}, ${reviewLink('univocal', 'ko')}, ${reviewLink('sandbook', 'ko')}, ${reviewLink('localtext2voice', 'ko')}, ${reviewLink('ebook2audiobook', 'ko')}, ${reviewLink('tts-webui', 'ko')}, ${reviewLink('piper-tts', 'ko')}, ${reviewLink('mlx-audio', 'ko')}입니다. 이 목록은 읽기 단축키, 책 리더, 오디오 파일, 직접 작성한 코드용 음성 엔진 중 무엇이 필요한지에 따라 컴퓨터나 스마트폰에 맞는 앱을 알려 줍니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 텍스트 음성 변환 태그가 붙은 앱 ${N}개를 모두 실었습니다.`,
+    metaDescription: `내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 9개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.`,
+    twitterDescription: `어떤 로컬 TTS 앱을 골라야 할까요? 내 컴퓨터나 스마트폰에서 텍스트를 읽어 주는 앱 9개를 기기와 용도별로, 가격과 라이선스와 함께 소개합니다.`,
     audience: `온라인 음성 서비스에 텍스트를 보내지 않고 자신의 컴퓨터나 스마트폰에서 텍스트를 읽어 듣거나, 문서와 전자책을 오디오로 바꾸려는 사람`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2799,7 +2931,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('tts-webui').name}: 여러 음성 모델을 한 웹 화면에서`, anchor: 'pick-tts-webui' },
       { label: `${toolOf('piper-tts').name}: 스크립트와 서버용 로컬 음성 엔진`, anchor: 'pick-piper-tts' },
       { label: `${toolOf('mlx-audio').name}: Apple silicon용 Python 라이브러리와 로컬 서버`, anchor: 'pick-mlx-audio' },
-      { label: `추천 8개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('vocaldi').name}: 선택한 텍스트를 읽어 주는 Mac 단축키`, anchor: 'pick-vocaldi' },
+      { label: `추천 9개 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 텍스트 음성 변환 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2814,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `기기와 용도별로 고른 텍스트 음성 변환 앱 8개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `기기와 용도별로 고른 텍스트 음성 변환 앱 9개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `텍스트 음성 변환(TTS)은 글로 쓴 텍스트를 말소리 오디오로 바꿉니다. “로컬”은 텍스트를 웹 서비스로 보내지 않고 앱이 내 컴퓨터나 스마트폰에서 음성을 만든다는 뜻입니다. 다만 음성 모델을 처음에 한 번 내려받거나 선택적 온라인 엔진을 제공하는 앱도 있으므로 “실행 방식” 열을 확인하십시오. 앱과 음성 모델은 서로 다른 것이며, 모델마다 라이선스가 따로 있습니다.` },
         ],
         items: [
@@ -2823,6 +2956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `긴 글을 오디오 파일로: Windows에서는 ${reviewLink('localtext2voice', 'ko')}, Windows, Mac, Linux의 전자책은 ${reviewLink('ebook2audiobook', 'ko')}.`,
           `직접 작성한 코드용이거나 여러 모델을 한 화면에서 쓰려면: ${reviewLink('piper-tts', 'ko')}, ${reviewLink('mlx-audio', 'ko')}, ${reviewLink('tts-webui', 'ko')}.`,
           `PromptQuorum은 이 앱들을 실행하거나 측정하지 않았으므로, 이 목록은 음성 품질이나 속도에 대해 아무것도 말하지 않습니다.`,
+          `Mac 읽어 주기 단축키, 한 번 결제: ${reviewLink('vocaldi', 'ko')}.`,
         ],
       },
       whichApp: {
@@ -2837,6 +2971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**직접 만든 스크립트나 서버용 음성 엔진:** ${reviewLink('piper-tts', 'ko')}(명령줄, Python, HTTP) 또는 ${reviewLink('mlx-audio', 'ko')}(Apple silicon Mac, OpenAI 호환 서버). 표에는 ${reviewLink('coqui-tts', 'ko')}도 실려 있습니다.`,
           `**특정 기기나 환경에 맞춘 엔진:** 범위를 좁힌 안내 글 [Mac용 최고의 로컬 TTS 엔진](/ko/power-local-llm/best-local-tts-mac), [NVIDIA 그래픽카드용](/ko/power-local-llm/best-local-tts-nvidia-gpu), [Raspberry Pi용](/ko/power-local-llm/best-local-tts-raspberry-pi), [Ollama용](/ko/power-local-llm/best-tts-for-ollama)이 해당 하드웨어에 맞는 엔진을 비교합니다.`,
           `**반대 방향, 음성에서 텍스트로:** [오프라인 음성 텍스트 변환 앱 추천](/ko/power-local-llm/best-offline-speech-to-text-apps).`,
+          `**Mac에서 선택한 텍스트 읽어 주기와 받아쓰기:** ${reviewLink('vocaldi', 'ko')}.`,
           `**범위를 좁힌 목록:** [Windows](/ko/power-local-llm/best-local-text-to-speech-apps-for-windows)와 [오픈소스 앱](/ko/power-local-llm/best-local-text-to-speech-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
@@ -2912,9 +3047,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows, Linux, Intel Mac을 쓰거나 바로 쓸 수 있는 앱을 원한다면 건너뛰십시오. Apple silicon Mac과 Python이 필요하고, 일부 오디오 형식에는 ffmpeg도 필요합니다.`,
         ],
       },
+      pick_vocaldi: {
+        id: 'pick-vocaldi',
+        title: `${toolOf('vocaldi').name}: 선택한 텍스트를 읽어 주는 Mac 단축키`,
+        content: [
+          `**Vocaldi는 [공식 사이트](https://vocaldi.com)에 따르면 선택한 텍스트나 클립보드를 Mac의 Kokoro 모델로 읽어 주는 메뉴 막대 앱입니다.** 두 번째 단축키로 받아쓰기를 하며, 무료 체험 후 라이선스를 한 번 구입합니다.`,
+          `${factsLine('vocaldi', 'ko', LABELS.ko)}`,
+          `무료 또는 오픈소스 앱이나 오디오 파일 출력을 원한다면 적합하지 않습니다. 이 목록을 위해 읽은 페이지에는 파일 출력 설명이 없습니다. macOS 14 이상의 Apple silicon Mac용 유료 베타이며, 라이선스는 1.x 업데이트만 포함합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 8개 비교`,
+        title: `추천 9개 비교`,
         content: `한 줄을 읽으면 앱 하나를 파악할 수 있고, 한 열을 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3008,8 +3152,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선`,
-      description: `내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 8개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.`,
+      headline: `로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 9선`,
+      description: `내 컴퓨터와 스마트폰에서 텍스트를 읽어 주는 로컬 TTS 앱 9개를 비교합니다. Parrot, Univocal, Sandbook, Piper 등의 플랫폼, 가격, 라이선스를 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-text-to-speech-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3029,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-text-to-speech-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 9선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-text-to-speech-apps' },
       ],
     },
   },

@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-chat-apps/ko'
 // Overlap (checked 2026-12-26): best-local-llm-frontends (frontends for Ollama), local-ai-app-non-technical-users (beginner list), the Mac/iPhone/Android lists (one platform each)
 // and the chat-assistants guide. This list picks one app per need across desktop, phone, browser and server, so it links those pages instead of repeating them.
 export const en: ListCopy = {
-  title: 'Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser',
-  seoTitle: 'Best Local AI Chat Apps: 8 Picks for Desktop and Phone',
-  metaDescription: 'Eight local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.',
-  twitterDescription: 'Which app should you pick to chat with a local AI model? Eight chat apps for desktop, phone, browser and your own server, with price, platforms and licence from the app records.',
-  intro: 'Eight apps cover most ways to chat with a local AI model on your own computer, phone or server: {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} and {app:librechat}. This list tells you which one to pick by what you need first: a free desktop start, more features, a phone app, a browser sidebar or a web interface for your own server. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged as general chat apps.',
+  title: 'Best Local AI Chat Apps: 9 Picks for Desktop, Phone and Browser',
+  seoTitle: 'Best Local AI Chat Apps: 9 Picks for Desktop and Phone',
+  metaDescription: 'Nine local AI chat apps to pick from: Jan, Msty, Cherry Studio, Ensu, Chatbox, Page Assist, Open WebUI and LibreChat. Platforms, licence and price.',
+  twitterDescription: 'Which app should you pick to chat with a local AI model? Nine chat apps for desktop, phone, browser and your own server, with price, platforms and licence from the app records.',
+  intro: 'Nine apps cover most ways to chat with a local AI model on your own computer, phone or server: {app:ai-go}, {app:jan}, {app:msty}, {app:cherry-studio}, {app:ensu}, {app:chatbox}, {app:page-assist}, {app:open-webui} and {app:librechat}. This list tells you which one to pick by what you need first: a free desktop start, more features, a phone app, a browser sidebar or a web interface for your own server. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged as general chat apps.',
   audience: 'People who want an app for chatting with a local AI model on their own computer, phone or server',
   readTime: '8 min read',
   primaryTerm: 'local ai chat apps',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI chat apps are picked by where you chat and how much setup you accept, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine local AI chat apps are picked by where you chat and how much setup you accept, with price, platforms and licence read from each app’s directory record.',
     plain: 'A chat app is the window where you talk to a model. “Local” means the model runs on your own computer, phone or server, or the app connects to one you host. Many also offer hosted models, so check the Runs column.',
     items: [
       'Desktop on Mac, Windows or Linux: {app:jan} to start, {app:msty} for local and cloud models side by side, {app:cherry-studio} for agents and tools.',
@@ -42,6 +42,7 @@ export const en: ListCopy = {
       'Browser: {app:page-assist}, a chat sidebar for Chrome, Firefox and Edge.',
       'Your own server: {app:open-webui} or {app:librechat} in a browser, for one person or a team.',
       'Lists for one device (Mac, iPhone, Android) go deeper; this list picks by need.',
+      'Several computers sharing the work: {app:ai-go} (Mac, Windows, Linux).',
     ],
   },
   which: {
@@ -54,6 +55,7 @@ export const en: ListCopy = {
       '**Chatting in your browser while you read a page:** {app:page-assist}.',
       '**A web interface for your home server or your team:** {app:open-webui}, or {app:librechat} if you want an MIT licence.',
       '**Only one device:** see the lists for [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android). The table below also lists phone apps such as {app:private-mind} and {app:pocketpal-ai}.',
+      '**More than one computer at home or in a small team:** {app:ai-go}.',
       '**A narrower list:** a separate list with its own picks exists for [open-source apps](/power-local-llm/best-local-ai-chat-apps-open-source), [offline apps](/power-local-llm/best-local-ai-chat-apps-offline) and [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
@@ -114,9 +116,16 @@ export const en: ListCopy = {
       why: '**LibreChat is a free, MIT-licensed chat platform that you host yourself with Docker and open in a browser.** It connects to local servers such as Ollama and to hosted providers, and it adds agents, MCP tools, file chat and sign-in options for several users. You can run it for yourself or give a team accounts.',
       skip: 'Skip it if you do not want to run a server: you host it yourself, and the [README](https://github.com/danny-avila/LibreChat) bundles Docker Compose stacks for setup. Plan for a Docker setup and regular updates.',
     },
+    {
+      slug: 'ai-go',
+      role: 'One App That Pools the Computers on Your Network',
+      bestFor: 'Several computers, one model',
+      why: '**AI:GO is a free app from Lablup that, according to [its site](https://go.backend.ai), runs local models and can pool the computers on your network.** It combines model downloads, chat, documents and agents, needs no account and offers a Mac installer, a Windows installer and Linux AppImage, deb and rpm files.',
+      skip: 'Skip it if you require published source code, because the builds are Apache-2.0 but the source is not published, or if you have an Intel Mac. The maker names 8 GB of memory as the minimum. A cloud model you add receives your prompt and attached text.',
+    },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

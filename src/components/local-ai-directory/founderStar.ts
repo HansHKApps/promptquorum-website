@@ -7,11 +7,11 @@
 
 const FOUNDER_STAR_VALID_DAYS = 365
 
-export function isFounderStarActive(founderReviewedDate: string | undefined): boolean {
+export function isFounderStarActive(founderReviewedDate: string | undefined, now: number = Date.now()): boolean {
   if (!founderReviewedDate) return false
   const reviewed = new Date(founderReviewedDate).getTime()
   if (Number.isNaN(reviewed)) return false
-  const ageDays = (Date.now() - reviewed) / (1000 * 60 * 60 * 24)
+  const ageDays = (now - reviewed) / (1000 * 60 * 60 * 24)
   return ageDays >= 0 && ageDays <= FOUNDER_STAR_VALID_DAYS
 }
 

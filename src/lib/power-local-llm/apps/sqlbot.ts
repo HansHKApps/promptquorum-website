@@ -2,7 +2,7 @@
 // Added 2026-12-25 (app intake). No maker outreach — independent PromptQuorum entry; no founder badge. No hands-on test.
 // Sources (read 2026-12-25): GitHub README, LICENSE, docker-compose.yaml, installer files, db type list and model supplier list,
 // release v1.10.4 (2026-11-26), commits up to 2026-12-25. sqlbot.org answered 403 to the automated request and was not read.
-// Last upstream update: 2026-12-25 (commit on main) -> NOT stale (3-month rule).
+// Last upstream update: 2026-12-31 (release v1.10.5) -> NOT stale (3-month rule).
 // HQ: unset — no privacy policy or impressum could be read.
 
 import type { ToolRecord } from './types'
@@ -43,11 +43,11 @@ export const app: ToolRecord = {
     ko: '선택한 모델로 데이터베이스 질문을 SQL과 차트로 바꾸는 자체 호스팅 채팅',
   },
   reviewSlug: 'sqlbot-review',
-  pqReview: { date: '2026-12-25', version: 'v1.10.4', versionSourceUrl: 'https://github.com/dataease/SQLBot/releases/tag/v1.10.4' },
+  pqReview: { date: '2027-01-01', version: 'v1.10.5', versionSourceUrl: 'https://github.com/dataease/SQLBot/releases/tag/v1.10.5' },
   // Comparison attributes from the repository on 2026-12-25; a missing key = not stated there, never false.
   compare: { naturalQuery: true, localLlm: true, databases: true, dataFiles: true, charts: true, mcp: true },
   verdict: 'Best for teams that want a shared, self-hosted web screen for asking databases questions; limited by a quick install that runs privileged with a default password, and by generated SQL that needs checking. Not tested by PromptQuorum.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
-  lastUpstreamUpdateSource: 'https://github.com/dataease/SQLBot/commits/main',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31',
+  lastUpstreamUpdateSource: 'https://github.com/dataease/SQLBot/releases/tag/v1.10.5',
 }

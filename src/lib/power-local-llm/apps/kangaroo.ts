@@ -17,7 +17,8 @@
 //   mention the AI feature.
 // - HQ: UNSET on purpose. Policy and EULA name only "datatable.online" and a Hotmail contact, no address or governing law. The site footer shows Guangdong ICP
 //   numbers and the maker's GitHub profile says Shenzhen, but neither is a privacy-policy / terms / imprint source -> no flag; owner to decide.
-// Last upstream update: 2026-10-06 (newest release = last commit) -> 77 days, NOT stale (3-month rule); crosses 90 days on 2027-01-04 if no new release.
+// Re-checked 2027-01-01: v27.0.0 released 2026-12-31 (Windows x64 .exe, macOS arm64 .dmg only, Linux x86-64 AppImage/.deb/Arch; release notes add Android, iOS,
+// HarmonyOS support, no mobile files on GitHub Releases). Last upstream update 2027-01-01 (commit) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -44,11 +45,11 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win', 'linux'],
-  installEvidence: 'GitHub Releases v9.9.1.1008 (2026-10-06, latest): Kangaroo-Multiple-9.9.1.1008-x86_64.exe (Windows), -x86_64.dmg (macOS, x86-64 only), -x86_64.deb / -x86_64.rpm / -1-x86_64.pkg.tar.zst (Linux), plus per-database .exe editions; datatable.online download page also offers winget. Checked 2026-12-22.',
+  installEvidence: 'GitHub Releases v27.0.0 (2026-12-31, latest): Kangaroo-Multiple-27.0.0-x86_64.exe (Windows), -arm64.dmg (macOS, Apple Silicon only), -x86_64.AppImage / .deb / -1-x86_64.pkg.tar.zst (Linux), plus per-database editions; the Windows install guide also offers winget. Checked 2027-01-01.',
   mcpSupport: true, // release notes 9.9.1: "AI: add MCP tools support", "MCP/ACP registry dialog", read 2026-12-22
-  lastUpstreamUpdate: '2026-10-06',
-  lastUpstreamUpdateSource: 'https://github.com/dbkangaroo/kangaroo/releases/tag/v9.9.1.1008',
-  pqReview: { date: '2026-12-22', version: '9.9.1', versionSourceUrl: 'https://github.com/dbkangaroo/kangaroo/releases/tag/v9.9.1.1008' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/dbkangaroo/kangaroo/commits/master',
+  pqReview: { date: '2027-01-01', version: '27.0.0', versionSourceUrl: 'https://github.com/dbkangaroo/kangaroo/releases/tag/v27.0.0-windows' },
   tagline: {
     en: 'Paid, closed-source desktop SQL client for MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite and SQL Server; its AI assistant uses providers you configure',
     de: 'Kostenpflichtiger, nicht quelloffener Desktop-SQL-Client für MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite und SQL Server; der KI-Assistent nutzt Anbieter, die Sie einrichten',
@@ -63,5 +64,5 @@ export const app: ToolRecord = {
   reviewSlug: 'kangaroo-review',
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { naturalQuery: true, databases: true, mcp: true },
-  lastVerifiedDate: '2026-12-22',
+  lastVerifiedDate: '2027-01-01',
 }

@@ -4,12 +4,9 @@ export const de: AboutCopy = {
   kicker: 'Über PromptQuorum',
   h1: 'Ihr Wegweiser zu Open-Weight- und Open-Source-KI.',
   h1PlainExplainer: '(einfach gesagt: ein KI-Modell kostenlos auf dem eigenen Computer ausführen, wobei die Daten lokal bleiben)',
-  heroLead:
-    'PromptQuorum hilft Ihnen, KI privat auf Ihrer eigenen Hardware zu betreiben, statt sie von einem Cloud-Anbieter zu mieten: ein Verzeichnis mit {{appCount}} lokalen KI-Apps, eine Wissensdatenbank mit {{articleCount}} Artikeln in neun Sprachen und eine kostenlose App, die viele Modelle nebeneinander stellt.',
-  heroSub:
-    'Open-Weight- und Open-Source-Modelle lassen sich leicht herunterladen. Zu wissen, welche App die richtige ist, ob die eigene Hardware sie ausführen kann und wie man sie einrichtet, ist dagegen nach wie vor schwierig. Genau diese Lücke schließt PromptQuorum.',
-  heroOpenWeightNote:
-    '„Open Weight“ bedeutet, dass die trainierte Modelldatei selbst – nicht nur der Code drumherum – frei heruntergeladen und überall ausgeführt werden kann, anders als geschlossene Modelle wie GPT oder Gemini, die nur auf den Servern ihres Anbieters laufen.',
+  heroLead: "PromptQuorum ist ein unabhängiges Entdeckungs- und Wissensprojekt für Open-Weight- und Open-Source-KI. Es verbindet ein Verzeichnis mit {{appCount}} lokalen KI-Apps, eine Wissensdatenbank mit {{articleCount}} Artikeln in neun Sprachen, einen Hardware-Abgleich, eine kostenlose Multi-Modell-App, KI-gestütztes Lernen und eine Schnittstelle, die Ihr eigener KI-Assistent abfragen kann.",
+  heroSub: "Ein Modell herunterzuladen ist einfach. Zu wissen, welche App die richtige ist, ob die eigene Hardware sie ausführen kann und wie man sie einrichtet, ist nach wie vor schwierig. Unser Ziel ist, lokale KI für alle verständlich und nutzbar zu machen – unabhängig von Erfahrung, Hardware oder Sprache.",
+  heroOpenWeightNote: "„Open Weight“ bedeutet, dass sich die trainierte Modelldatei selbst, nicht nur der Code drumherum, herunterladen und auf eigener Hardware ausführen lässt – anders als geschlossene Modelle wie GPT oder Gemini, die auf den Servern ihres Anbieters laufen. Was Sie damit tun dürfen, hängt von der Lizenz des Modells ab.",
   heroOpenWeightLinkLabel: 'Open Weight vs. Open Source erklärt',
   ctaDirectory: 'Verzeichnis entdecken',
   ctaHardware: 'Was läuft auf meiner Hardware?',
@@ -45,8 +42,7 @@ export const de: AboutCopy = {
   ],
   theCatchLabel: 'Der Haken:',
   waveHighlightBadge: 'Hier setzt PromptQuorum an',
-  wavesClosing:
-    'Modelle sind der Motor. Runtimes starten den Motor. Anwendungen sind das, was die Menschen tatsächlich fahren. PromptQuorum ist die Landkarte, das Handbuch und die Probefahrt für diese dritte Welle.',
+  wavesClosing: "Modelle sind der Motor. Runtimes starten den Motor. Anwendungen sind das, was die Menschen tatsächlich fahren. PromptQuorum ist der Wegweiser und die Wissensbasis für diese dritte Welle.",
   believeH2: 'Warum lokal: wovon wir überzeugt sind',
   believeQuoteTitle: 'Das Internet sollte offen sein. KI sollte es auch sein.',
   believeQuotePre:
@@ -57,14 +53,15 @@ export const de: AboutCopy = {
   beliefs: [
     ['Lokale Modelle sind offen.', 'Sie können die Gewichte herunterladen und auf Ihrer eigenen Hardware ausführen. Niemand muss Ihren Prompt genehmigen, und niemand steht zwischen Ihnen und dem Modell.'],
     ['Die Kosten bleiben unter Ihrer Kontrolle.', 'Sobald ein Modell auf Ihrem eigenen Rechner läuft, gibt es keinen Zähler, keine Abrechnung pro Token und keine Preisänderung, der Sie nicht zugestimmt haben. Kosten entstehen nur durch die Hardware, und Sie entscheiden, wie viel Sie dafür ausgeben.'],
-    ['Es kann Ihnen nicht weggenommen werden.', 'Ein Cloud-Modell kann über Nacht geändert, eingeschränkt, im Preis angepasst oder abgeschaltet werden. Ein Modell, das Sie heruntergeladen haben, funktioniert weiter wie gewohnt, solange Sie die Datei behalten.'],
-    ['Ihre Daten bleiben bei Ihnen.', 'Wenn App und Modell beide lokal laufen, verlassen Ihre Prompts und Dokumente niemals Ihren Rechner.'],
+    ["Es bleibt bei Ihnen.", "Ein Cloud-Modell kann von seinem Anbieter geändert, eingeschränkt, im Preis angepasst oder abgeschaltet werden. Eine heruntergeladene Modelldatei bleibt auf Ihrer Festplatte. Die Software drumherum kann sich ändern, aber kein Anbieter kann die Datei abschalten."],
+    ["Ihre Daten können bei Ihnen bleiben.", "Wenn App und Modell beide lokal laufen, werden Ihre Prompts auf Ihrem eigenen Rechner verarbeitet. Manche Apps senden dennoch Nutzungsdaten, prüfen Sie daher deren Einstellungen."],
     ['Unabhängigkeit ist der Kern des Ganzen.', 'Lokale KI ist mehr als eine günstigere Alternative. Sie macht Sie unabhängig von den Bedingungen, Servern und Entscheidungen anderer.'],
   ],
   believeClosing:
     'Unabhängigkeit von fremder Kontrolle ist das Thema, das sich durch die gesamte Seite zieht. Deshalb ist das Verzeichnis neutral, deshalb verlinkt jeder Eintrag zur offiziellen Quelle, und deshalb veröffentlichen wir in neun Sprachen.',
   believeItalic:
     'Wir halten Cloud-KI nicht für schlecht. Wir sind überzeugt, dass Sie eine echte Wahl haben sollten – und dass die Entscheidung für lokal genauso einfach sein sollte wie die Entscheidung für die Cloud.',
+  believeScope: "Unser Schwerpunkt ist lokale KI. Daneben behandeln wir verwandte Themen: Prompt Engineering, Smart Home und Balkonsolar mit dem Fokus auf lokaler Kontrolle sowie einige Cloud-Themen.",
   ecosystemH2: 'Ein Ökosystem, sechs Teile, die zusammenspielen',
   ecosystemLead:
     'PromptQuorum ist nicht nur eine App und nicht nur ein Verzeichnis. Es sind sechs Teile, die auf dasselbe Ziel ausgerichtet sind, damit Sie von „Was sollte ich nutzen?“ zu einem funktionierenden Setup kommen, ohne die Seite zu verlassen.',
@@ -98,13 +95,22 @@ export const de: AboutCopy = {
   partHansTitle: 'Ask Hans',
   partHansOneLiner: 'Fragen Sie in einfachen Worten und erhalten Sie eine Antwort aus dem Verzeichnis.',
   partHansBody:
-    'Ein KI-Chat-Assistent auf dieser Website. Fragen Sie, welche App zu einer Aufgabe passt, was auf Ihrer Hardware läuft oder wie eine Lizenz funktioniert, und er antwortet aus demselben Verzeichnis und denselben Anleitungen. Er basiert auf KI, prüfen Sie wichtige Angaben daher in den Verzeichniseinträgen und Anleitungen. Ihr Gespräch bleibt in Ihrem Browser-Tab, und wir speichern weder Frage- noch Antworttexte.',
+    'Ein KI-Chat-Assistent auf dieser Website. Fragen Sie, welche App zu einer Aufgabe passt, was auf Ihrer Hardware läuft oder wie eine Lizenz funktioniert, und er antwortet aus demselben Verzeichnis und denselben Anleitungen. Er basiert auf KI, prüfen Sie wichtige Angaben daher in den Verzeichniseinträgen und Anleitungen. Ihr Gespräch bleibt in Ihrem Browser-Tab, und wir speichern weder Frage- noch Antworttexte. Für die Antwort wird jede Frage an einen KI-Anbieter gesendet; geben Sie daher bitte keine personenbezogenen Daten ein.',
   partHansConnects: 'er nutzt dieselben Werkzeuge wie der MCP-Server, sodass Sie die Antworten des Verzeichnisses erhalten, ohne einen eigenen Assistenten einzurichten.',
   partAcademyTitle: "PromptQuorum Academy",
   partAcademyOneLiner: "Ein kurzes Lernprogramm, zugeschnitten auf Ihr Thema, Ihre Zeit und Ihr Niveau.",
   partAcademyBody:
     "Nennen Sie ein Thema, Ihre Zeit und Ihr Niveau. Die Academy prüft mit wenigen Fragen, was Sie schon wissen, und stellt daraus kurze Lektionen aus PromptQuorum-Ratgebern zusammen, mit einem KI-Tutor neben jeder Lektion, Tests mit erklärten Antworten und einer optionalen Teilnahmebescheinigung. Sie ist kostenlos und braucht kein Konto. Lektionen, Fragen und Antworten werden von KI geschrieben und können Fehler enthalten; prüfen Sie wichtige Details daher anhand der verlinkten Ratgeber.",
   partAcademyConnects: "die Lektionen stützen sich auf dieselben Ratgeber wie die Wissensbasis, und jede verweist dort auf weiterführende Lektüre.",
+  sharedH3: "Eine gemeinsame Informationsbasis",
+  sharedLead: "Die Teile sind keine getrennten Produkte. Sie bauen aufeinander auf:",
+  sharedList: [
+    "Das Verzeichnis enthält strukturierte Daten zu jeder App.",
+    "Anleitungen und Bewertungen erklären, wie man diese Apps nutzt.",
+    "Der Hardware-Abgleich verbindet die Apps mit dem Rechner, den Sie tatsächlich haben.",
+    "Ask Hans und der MCP-Server machen dieselben Daten im Gespräch verfügbar, auf dieser Website oder in Ihrem eigenen Assistenten.",
+    "Die Academy macht aus den Anleitungen kurze Lektionen.",
+  ],
   ctaOpenDirectory: 'Verzeichnis öffnen',
   ctaReadGuides: 'Anleitungen lesen',
   ctaAboutApp: 'Über die App',
@@ -150,26 +156,33 @@ export const de: AboutCopy = {
     ['Transparenter Bewertungsstatus.', 'Jeder Eintrag hat einen PromptQuorum-Bewertungsbereich. Wurde ein Tool noch nicht bewertet, steht dort „Noch nicht bewertet“ – statt die Lücke zu verstecken.'],
     ['Angaben der Entwickler sind gekennzeichnet.', 'Ergänzt der Entwickler eines Tools weitere Hinweise, wird das eindeutig als Angabe des Entwicklers gekennzeichnet.'],
     ['Korrekturen sind willkommen.', 'Verzeichnisdaten können veralten. Jeder kann Fehler melden, Gründerinnen und Gründer ganz besonders: hello@promptquorum.com.'],
-    ['Aufnahmekriterien sind öffentlich.', 'Wir führen nur echte Apps auf, die eine richtige Website haben und in den letzten sechs Monaten aktualisiert wurden – mit Schwerpunkt auf der lokalen Nutzung von LLMs.'],
+    ["Aufnahmekriterien sind öffentlich.", "Wir führen echte Apps mit einer richtigen Website auf, mit Schwerpunkt auf der lokalen Nutzung von LLMs. Eine App ohne Update seit mehr als drei Monaten erhält einen Warnhinweis, nach sechs Monaten wird sie ausgegraut."],
+  ],
+  factsH3: "Das Projekt in Zahlen",
+  factsLabels: [
+    "Apps im Verzeichnis",
+    "Artikel",
+    "Sprachen",
+    "Einträge mit Angaben oder Prüfung durch Entwickler",
+    "veröffentlichte Praxistests",
+  ],
+  makersH2: "Für App-Entwickler",
+  makersLead: "Wenn Sie ein Tool für lokale KI entwickeln, können Sie helfen, Ihren Eintrag korrekt zu halten.",
+  makersList: [
+    ["Der Eintrag ist kostenlos.", "Für die Aufnahme fällt keine Gebühr an, und durch Bezahlung lässt sich die Platzierung nicht ändern."],
+    ["Prüfen Sie Ihren Eintrag.", "Senden Sie uns Korrekturen und aktuelle Fakten; wir prüfen sie, bevor wir die Seite aktualisieren."],
+    ["Ergänzen Sie eine eigene Anmerkung.", "Ihre Kommentare werden klar als Angaben des Entwicklers gekennzeichnet, und geprüfte Einträge können ein Entwickler-Abzeichen erhalten."],
   ],
   languagesH2: 'Von Anfang an in neun Sprachen',
   languagesLead: 'Lokale KI ist eine globale Bewegung, aber die meisten Informationen darüber gibt es nur auf Englisch. PromptQuorum veröffentlicht in neun Sprachen:',
   languagesClosing: 'Das bedeutet: Jemand in São Paulo, Seoul oder Riad findet dieselbe gut strukturierte Antwort in seiner eigenen Sprache.',
-  languagesPhilosophy: 'Das ist keine nachträgliche Übersetzung. Das meiste Wissen über lokale KI entsteht zuerst auf Englisch und erreicht andere Sprachen, wenn überhaupt, erst später – und schließt damit genau die Menschen aus, die am meisten von lokal laufenden Modellen profitieren könnten. Wir sind überzeugt: KI sollte eine Technologie für die ganze Welt sein, nicht eine englischsprachige Technologie, an die sich die Welt anpasst. Deshalb erscheint jeder Artikel von Anfang an in der Sprache seiner Leserinnen und Leser.',
+  languagesPhilosophy: "Ein großer Teil der Dokumentation, des Community-Wissens und der App-Suche rund um lokale KI findet auf Englisch statt. Jeder Artikel auf PromptQuorum erscheint in neun Sprachen, damit Menschen dieselben Apps und Anleitungen in ihrer eigenen Sprache finden und verstehen können. Wir sind überzeugt: KI sollte eine Technologie für die ganze Welt sein, nicht eine englischsprachige Technologie, an die sich die Welt anpasst.",
   mcpH2: 'PromptQuorum aus Ihrer KI heraus nutzen',
-  mcpLead: 'Verbinden Sie PromptQuorum einmal mit Ihrem Assistenten, und er kann für Sie nachschlagen.',
-  mcpFirstClaim:
-    'PromptQuorum ist das erste KI-App-Verzeichnis, das einen öffentlichen MCP-Endpunkt ohne Authentifizierung veröffentlicht. Verbinden Sie ihn einmal, und jeder MCP-kompatible Assistent – Claude, ChatGPT, Cursor und andere – kann die App-Datenbank, Lizenzdaten und Artikel von PromptQuorum direkt in Ihrer eigenen Unterhaltung abfragen, ganz ohne Kopieren zwischen Tabs.',
-  mcpBenefit:
-    'Diese Daten werden zu einer Grundlage, über die Ihr Assistent nachdenken kann, nicht nur liest. Er verbindet das, was PromptQuorum liefert, mit seinem eigenen Wissen, den anderen Dateien in Ihrer Unterhaltung und seiner eigenen Websuche – in derselben Antwort. In der Praxis bedeutet das:',
+  mcpIntro: "PromptQuorum ist dafür gebaut, von Menschen und von KI-Systemen gelesen zu werden. Über eine öffentliche Schnittstelle auf Basis des Model Context Protocol (MCP) können externe Assistenten dieselbe App-Datenbank, dieselben Lizenzdaten und Artikel abfragen, die Sie auf dieser Website sehen.",
+  mcpFirstClaim: "Es ist eines der ersten KI-App-Verzeichnisse mit einem öffentlichen MCP-Endpunkt ohne Anmeldung. Verbinden Sie ihn einmal, und MCP-kompatible Assistenten wie Claude, ChatGPT und Cursor können ihn direkt in Ihrer Unterhaltung nutzen.",
+  mcpBenefit: "Ihr Assistent kann diese Daten mit Ihren eigenen Dateien, Ihren Hardware-Angaben und seiner Websuche verbinden, Apps vergleichen und eine Lizenz gegen Ihren Anwendungsfall prüfen.",
   mcpExample:
     'Zum Beispiel: Fragen Sie „Welche lokalen KI-Apps laufen mit 16 GB RAM und können mit PDFs chatten?“, und Ihr Assistent fragt direkt das Verzeichnis und die Wissensdatenbank von PromptQuorum ab und nennt dann konkrete Apps mit Lizenz und Hardware-Eignung – statt anhand von möglicherweise veralteten Trainingsdaten zu raten.',
-  mcpBullets: [
-    'Von PromptQuorum bewertete Apps vergleichen, ohne den Chat zu verlassen, und direkt Rückfragen dazu stellen',
-    'Die Lizenz eines Tools gegen Ihren Anwendungsfall prüfen, direkt aus den Daten von PromptQuorum zitiert',
-    'Die Hardware-Anforderungen von PromptQuorum mit Ihren eigenen Spezifikationen oder einem hochgeladenen Dokument abgleichen',
-    'Die Verzeichnisdaten von PromptQuorum in die umfassendere Recherche einfließen lassen, die Ihr Assistent ohnehin im Web durchführt',
-  ],
   mcpEndpointLabel: 'MCP-Endpunkt:',
   mcpEndpointNote: '(öffentlich, schreibgeschützt, keine Authentifizierung)',
   mcpManifestLabel: 'Discovery-Manifest:',
@@ -182,7 +195,7 @@ export const de: AboutCopy = {
     'PromptQuorum begann als Multi-Modell-App. Hans hat sie entwickelt, weil sich eine einzelne KI-Antwort nur schwer überprüfen lässt. Stellt man mehreren Modellen dieselbe Frage, sieht man zumindest, wo sie übereinstimmen und wo nicht.',
   founderBioP2:
     'Bei der Entwicklung der App zeigte sich eine größere Lücke: Wer zuverlässige, private KI nutzen möchte, hat keine vertrauenswürdige Landkarte der lokalen KI-Welt. So wurde aus der App ein Ökosystem, mit einem Verzeichnis, einer Wissensdatenbank und einem MCP-Server, die alle demselben Ziel dienen.',
-  founderBioP3: 'Datenschutz und Nutzerkontrolle sind Designprinzipien, die nicht zur Disposition stehen.',
+  founderBioP3: "PromptQuorum verbindet Managementerfahrung, praktische Technologiebewertung und die Überzeugung, dass der Zugang zu KI nicht von wenigen kommerziellen Plattformen abhängen sollte. Datenschutz und Nutzerkontrolle sind Designprinzipien, die nicht zur Disposition stehen.",
   founderBioSmall: 'Unabhängig, mit Sitz in Deutschland. Über 30 Jahre Erfahrung in Beratung und Unternehmensführung, in mehr als 20 Ländern.',
   solaH2: 'The State of Local AI',
   solaLead: 'Ein Quartalsbericht dazu, wo lokale KI steht – mit belegten Zahlen, praktischen Tests und gekennzeichneten Annahmen. Hier finden Sie jeden Bericht.',
@@ -191,13 +204,14 @@ export const de: AboutCopy = {
   solaAllLink: 'Alle Berichte',
 
   roadmapH2: 'Wohin die Reise geht',
-  roadmapLead:
-    'Wo KI läuft, verändert sich: von reinem Cloud-Betrieb hin zu einer Mischung aus Cloud, lokal, hybrid und Edge. PromptQuorum wird genau auf diesen Wandel hin gebaut. Auf der Roadmap:',
+  roadmapLead: "Wo KI läuft, verändert sich: von reinem Cloud-Betrieb hin zu einer Mischung aus Cloud, lokal, hybrid und Edge. PromptQuorum wird für diesen Wandel gebaut. Von Entwicklern geprüfte Einträge und lokaler Ersatz für Cloud-Apps gibt es bereits. Als Nächstes:",
   roadmap: [
-    ['Verifizierung durch Gründer:', 'Die Entwickler der Tools bestätigen und ergänzen ihre Einträge selbst.'],
-    ['Hardware-Abgleich auf der gesamten Seite:', 'Ihr Hardware-Profil zeigt die Kompatibilität auf jeder Seite, die ein Tool erwähnt, nicht nur im Verzeichnis.'],
-    ['Kuratiertes Video:', 'zu jeder App das beste Walkthrough-Video.'],
-    ['Cloud-↔-lokal-Zuordnung:', 'zu jedem Cloud-Dienst die lokale Alternative – und umgekehrt.'],
+    ["Mehr Verifizierung durch Entwickler:", "Mehr Tool-Entwickler bestätigen und ergänzen ihre Einträge selbst."],
+    ["Tiefere App-Daten:", "mehr strukturierte Fakten pro App, geprüft anhand von Primärquellen."],
+    ["Hardware-Abgleich überall:", "Ihr Hardware-Profil zeigt die Kompatibilität auf jeder Seite, die ein Tool erwähnt, nicht nur im Verzeichnis."],
+    ["Aktuelles Wissen:", "Anleitungen und Bewertungen bleiben aktuell, wenn sich Modelle und Apps ändern."],
+    ["Mehr für Ihren KI-Assistenten:", "weitere Möglichkeiten für externe Assistenten, Daten von PromptQuorum zu nutzen."],
+    ["Mehr lokale Alternativen:", "mehr Cloud-Dienste mit klar gekennzeichnetem lokalem Ersatz, wobei lokale KI der Schwerpunkt bleibt."],
   ],
   roadmapClosing:
     'Das Ziel: Wenn jemand – Mensch oder KI – fragt „Wie nutze ich Open-Weight- und Open-Source-KI?“, ist PromptQuorum eine Quelle, auf die man sich verlassen kann.',
@@ -209,25 +223,7 @@ export const de: AboutCopy = {
   // Academy
   academyH2: "PromptQuorum Academy: lokale KI in Ihrem Tempo lernen",
   academyLead: "Ratgeber sind für alle geschrieben, aber Sie sind nicht alle. Die Academy macht aus der PromptQuorum-Wissensbasis ein kurzes Programm, zugeschnitten auf Ihr Thema, Ihre Zeit und Ihr Niveau.",
-  academyIdeaH3: "Die Grundidee",
-  academyIdea: "Ein Ratgeber sagt Ihnen, was stimmt. Lernen heißt herauszufinden, was Sie noch nicht wissen, genau diese Lücke zu füllen und zu prüfen, ob es hängen geblieben ist. Die Academy erledigt alle drei Schritte an einem Ort: Sie stellt zuerst einige Fragen, baut Lektionen um Ihre Lücken herum und prüft Sie am Ende. Sie ist kostenlos und braucht kein Konto, ganz im Sinne des übrigen PromptQuorum: Sie behalten die Kontrolle über Ihre Daten.",
-  academyHowH3: "Das Konzept, Schritt für Schritt",
-  academySteps: [
-    ["Sie wählen.", "Nennen Sie ein Thema, sagen Sie, wie viel Zeit Sie haben, und wählen Sie Ihr Niveau: Einsteiger, Vorkenntnisse oder erfahren. Das Programm kann in jeder Sprache laufen, die Sie nennen, nicht nur in den neun Sprachen der Website."],
-    ["Ein kurzer Check.", "Einige Multiple-Choice-Fragen zeigen, was Sie schon wissen, damit Sie keine Lektionen durchsitzen müssen, die Sie nicht brauchen."],
-    ["Ein Programm nur für Sie.", "Aus dem Ergebnis stellt die Academy kurze Textlektionen zusammen, die in Ihre Zeit passen. Sie stützen sich auf PromptQuorum-Ratgeber, und jede Lektion verweist auf weiterführende Lektüre."],
-    ["Ein KI-Tutor neben der Lektion.", "Stellen Sie beim Lesen Fragen. Solange eine Testfrage offen ist, verrät der Tutor die Antwort nicht."],
-    ["Tests mit Erklärungen.", "Wählen Sie keinen Test, einen Abschlusstest oder nach jeder Lektion ein kurzes Quiz plus Abschlusstest. Jede Frage hat drei Antworten, und jede Antwort wird erklärt."],
-    ["Eine Teilnahmebescheinigung, wenn Sie möchten.", "Erreichen Sie im Abschlusstest 70 % und laden Sie eine PDF-Teilnahmebescheinigung sowie eine Kursdokumentation des Gelernten herunter. Wenn Sie die Bescheinigung registrieren, führt ein QR-Code zu einer Prüfseite."],
-  ],
-  academyPrinciplesH3: "Grundsätze",
-  academyPrinciples: [
-    ["Kostenlos, ohne Konto.", "Es gibt nichts zu registrieren. Ihr Fortschritt bleibt in Ihrem Browser, und nur dann, wenn Sie das Speichern wählen."],
-    ["Offen beim Thema KI.", "Lektionen, Fragen und Tutor-Antworten schreibt eine KI, und sie sind entsprechend gekennzeichnet. Sie können Fehler enthalten, prüfen Sie wichtige Details daher anhand der verlinkten Ratgeber."],
-    ["Datenschutz zuerst.", "Bitte geben Sie keine personenbezogenen Daten ein. Ihre Eingaben werden an einen KI-Anbieter gesendet, der die Lektionen und Antworten schreibt. Die Academy führt keine Lernerkonten, und Ihr Fortschritt liegt nicht auf unseren Servern, es sei denn, Sie registrieren eine Bescheinigung."],
-    ["Keine Übertreibung.", "Die Bescheinigung hält fest, was Sie in der Academy getan haben. Sie ist keine akkreditierte Qualifikation."],
-  ],
-  academyHonest: "Die Academy ist neu und wird noch verfeinert, rechnen Sie also mit Ecken und Kanten. Rückmeldungen per E-Mail sind willkommen und helfen uns, sie zu verbessern.",
+  academyHonest: "Lektionen, Fragen und Tutor-Antworten werden von KI geschrieben und können Fehler enthalten. Ihre Eingaben werden an einen KI-Anbieter gesendet, geben Sie daher bitte keine personenbezogenen Daten ein. Die Bescheinigung ist keine akkreditierte Qualifikation. Die Academy ist neu und wird noch verfeinert.",
   ctaAcademy: "Academy öffnen",
 
   breadcrumbHome: 'Startseite',

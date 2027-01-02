@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 个人助手推荐：适配 Apple 芯片和苹果应用的 8 款精选',
-  seoTitle: 'Mac 本地 AI 个人助手推荐：8 款精选与选择方法',
-  metaDescription: '精选 8 款适用于 Mac 的本地 AI 个人助手：Arden、Sentient OS、LocalMCP、Kerlig 等。逐款列出芯片、macOS 版本、安装方式、价格与许可证。',
-  twitterDescription: '在 Mac 上用哪款本地 AI 个人助手？8 款应用按芯片、macOS 版本、快捷键和安装方式整理，涵盖 Apple 芯片和 Intel 芯片的 Mac，信息均来自应用记录。',
-  intro: '在 Mac 上获得个人助手的主要方式，可以用 8 款应用概括：{app:arden}、{app:sentient-os}、{app:localmcp}、{app:kerlig}、{app:enconvo}、{app:local-by-base-compute}、{app:zeno} 和 {app:grux-ai}。本榜单针对能处理你自己的邮件、笔记、文件或应用的助手，并按 Mac 的特点（芯片、macOS 版本、启动和安装方式）挑选；只想要聊天窗口请看 [Mac 聊天应用榜单](/power-local-llm/best-local-llm-apps-mac)，覆盖所有设备的总榜见[上级榜单](/power-local-llm/best-local-ai-personal-assistants)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了 {N} 款已有评测、归类为个人助手的 Mac 应用。',
+  title: 'Mac 本地 AI 个人助手推荐：适配 Apple 芯片和苹果应用的 9 款精选',
+  seoTitle: 'Mac 本地 AI 个人助手推荐：9 款精选与选择方法',
+  metaDescription: '精选 9 款适用于 Mac 的本地 AI 个人助手：Arden、Sentient OS、LocalMCP、Kerlig 等。逐款列出芯片、macOS 版本、安装方式、价格与许可证。',
+  twitterDescription: '在 Mac 上用哪款本地 AI 个人助手？9 款应用按芯片、macOS 版本、快捷键和安装方式整理，涵盖 Apple 芯片和 Intel 芯片的 Mac，信息均来自应用记录。',
+  intro: '在 Mac 上获得个人助手的主要方式，可以用 9 款应用概括：{app:arden}、{app:sentient-os}、{app:localmcp}、{app:kerlig}、{app:enconvo}、{app:local-by-base-compute}、{app:zeno}、{app:grux-ai} 和 {app:akatheon}。本榜单针对能处理你自己的邮件、笔记、文件或应用的助手，并按 Mac 的特点（芯片、macOS 版本、启动和安装方式）挑选；只想要聊天窗口请看 [Mac 聊天应用榜单](/power-local-llm/best-local-llm-apps-mac)，覆盖所有设备的总榜见[上级榜单](/power-local-llm/best-local-ai-personal-assistants)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了 {N} 款已有评测、归类为个人助手的 Mac 应用。',
   audience: '希望助手能处理自己的邮件、笔记、文件或应用，并且更倾向于使用能在自己 Mac 上运行的模型的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 AI 个人助手',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款 Mac 助手按芯片、macOS 版本、启动方式和安装方式挑选，平台、价格与许可证来自各应用的目录记录。',
+    one: '这 9 款 Mac 助手按芯片、macOS 版本、启动方式和安装方式挑选，平台、价格与许可证来自各应用的目录记录。',
     plain: '个人助手会读取你的邮件、笔记、文件或应用并替你完成任务，这是单纯的聊天窗口做不到的。“本地”指应用可以使用运行在你自己 Mac 上的模型；很多应用同时也提供云端托管模型，所以请查看“运行方式”一列。芯片和 macOS 的限制来自开发者自己的页面，而不是 PromptQuorum 的测试。',
     items: [
       'Apple 芯片上免费开源：{app:arden}。macOS 15.4 及以上读取苹果邮件、日历和备忘录：{app:sentient-os}。',
@@ -41,6 +41,7 @@ export const copy: ListCopy = {
       '**Apple 芯片 Mac 上，在任意应用上方唤出的免费开源助手：**{app:arden}。**Intel 芯片的 Mac：**{app:kerlig} 或 {app:enconvo}。',
       '**读取苹果邮件、日历和备忘录的助手：**macOS 15.4 及以上的 {app:sentient-os}。**让自己的 AI 客户端访问这些应用：**{app:localmcp}。',
       '**从 Mac App Store 安装：**{app:localmcp}。**用 Homebrew 安装：**{app:sentient-os} 或 {app:grux-ai}。',
+      '**在 Apple 芯片 Mac 上让多个编程智能体共用记忆：**{app:akatheon}。',
       '**在任意应用中选中文字再按快捷键：**{app:kerlig}。**由快捷键或计划任务触发的技能：**{app:enconvo}。',
       '**一次下载全部搞定，模型已包含：**{app:zeno}。**基于开源模型的管理者加智能体团队：**{app:local-by-base-compute}。',
       '**开发者所述的 shell 撤销功能加纯文本日志：**{app:grux-ai}。**独立工作数小时或操作屏幕的智能体：**请看[智能体榜单](/power-local-llm/best-local-ai-agents)和[电脑操作智能体榜单](/power-local-llm/best-local-computer-use-agents)。',
@@ -103,15 +104,22 @@ export const copy: ListCopy = {
       why: '**Grux AI 是面向 Apple 芯片 Mac 的免费 MIT 许可证智能体，其 shell 命令可以撤销：开发者称命令运行前会先建立快照，每条命令都会写入纯文本日志。** [开发者网站](https://gruxai.com)和 [README](https://github.com/dotcomjack/grux) 列出：macOS 14 及以上，已签名并公证的 DMG 或 Homebrew cask，可通过无需密钥的 Ollama 聊天，也可用你自己的 Anthropic 或兼容 OpenAI 的密钥。',
       skip: '如果你完全不想用云端密钥，请跳过：[README](https://github.com/dotcomjack/grux) 写明其 Focus 日志每隔几秒就把屏幕截图发送给 Anthropic，并需要 Anthropic API 密钥，智能体需要登录 Claude，研究功能需要网络搜索密钥。不支持 Intel 芯片的 Mac。',
     },
+    {
+      slug: 'akatheon',
+      role: 'Apple 芯片上的编程智能体共享记忆',
+      bestFor: '编程智能体共用记忆',
+      why: '**Akatheon 让 Claude Code、Codex、Cursor 等智能体共用一份以文件形式存在您电脑上的记忆，其 Mac 应用还提供笔记、待办和定时运行的智能体。** 应用内聊天可通过 Ollama 或 LM Studio 使用本地模型，也可用您自己的 OpenRouter 密钥。它需付费：首周 1 美元，之后为 Pro 方案。',
+      skip: '如果您使用 Intel Mac（[下载页面](https://www.akatheon.com/download)称无法运行），或想要免费或开源应用，请略过它。Mac 应用需要 macOS 15 或更高版本。',
+    },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '沿着一行横向阅读可以比较一款应用，沿着一列纵向阅读可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '按芯片、macOS 版本、启动方式和应用能读取的内容来选',
     items: [
-      '**先确认芯片和 macOS 版本。** 开发者自己说明了限制：Arden、Sentient OS、Local by Base Compute、Zeno 和 Grux AI 列出 Apple 芯片，Sentient OS 需要 macOS 15.4 及以上，LocalMCP 需要 macOS 15，只有 Kerlig 和 Enconvo 提到 Intel。',
+      '**先确认芯片和 macOS 版本。** 开发者自己说明了限制：Arden、Sentient OS、Local by Base Compute、Zeno 和 Grux AI、Akatheon 列出 Apple 芯片，Sentient OS 需要 macOS 15.4 及以上，LocalMCP 需要 macOS 15，只有 Kerlig 和 Enconvo 提到 Intel。',
       '**决定怎样启动它。** Arden 用快捷键唤出，Kerlig 在任意应用中用全局快捷键，Sentient OS 在菜单栏运行并可从刘海区域或右侧 Command 键唤出，Enconvo 的技能由快捷键或计划任务触发；请确认所用按键不会与已有快捷键冲突。',
       '**确认安装方式。** LocalMCP 来自 Mac App Store，其他应用写明的是直接下载、DMG、GitHub 发布页或 Homebrew cask，因此请打开各款推荐中链接的开发者页面，只从那里安装。',
       '**看它能读取什么，以及它要求哪些 macOS 权限。** Sentient OS 写明读取信息、邮件和备忘录数据需要“完全磁盘访问权限”，Kerlig 写明读取窗口内容需要辅助功能权限；只授予任务所需的权限，并先从一个邮箱或一个文件夹开始。',
@@ -146,10 +154,10 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: 'Mac 上最好的本地 AI 个人助手是哪款？', a: '这取决于你的 Mac 和助手要读取什么。Arden 是适用于 Apple 芯片 Mac 的免费开源之选，Sentient OS 读取苹果邮件、日历和备忘录，LocalMCP 是连接你自己 AI 客户端的 Mac App Store 桥梁，Kerlig 则在任意应用里用快捷键调用。上面的各款推荐给出了各自的理由。' },
-      { q: '这些助手中哪些能在 Intel 芯片的 Mac 上使用？', a: '8 款推荐中只有两款提到 Intel。[Kerlig 的网站](https://kerlig.com)列出 macOS 12 及以上，支持 Apple 芯片和 Intel；[Enconvo 的网站](https://enconvo.com)在 Apple 芯片版本之外还提供 Intel 版本。Arden、Sentient OS、Local by Base Compute、Zeno 和 Grux AI 写的是 Apple 芯片，请到各开发者的页面核对你的 Mac。' },
+      { q: '这些助手中哪些能在 Intel 芯片的 Mac 上使用？', a: '9 款推荐中只有两款提到 Intel。[Kerlig 的网站](https://kerlig.com)列出 macOS 12 及以上，支持 Apple 芯片和 Intel；[Enconvo 的网站](https://enconvo.com)在 Apple 芯片版本之外还提供 Intel 版本。Arden、Sentient OS、Local by Base Compute、Zeno 和 Grux AI、Akatheon 写的是 Apple 芯片，请到各开发者的页面核对你的 Mac。' },
       { q: '哪些助手能读取苹果邮件、日历和备忘录？', a: 'Sentient OS 读取苹果邮件、日历和备忘录，LocalMCP 让兼容的 AI 客户端可以搜索邮件、日历、通讯录、提醒事项和备忘录，Local by Base Compute 列出了邮件连接器。表中还有 {app:keeploop}，这是一款菜单栏应用，让你连接的 AI 应用访问邮件、日历、信息和备忘录，但其[网站](https://keeploop.app)列出的是云端 AI 应用，没有说明能否使用本地模型。' },
       { q: 'Mac 不是已经内置助手了吗？', a: '是的：苹果的 [Mac 使用手册](https://support.apple.com/zh-cn/guide/mac-help/mchl6b029310/mac)把 Siri 描述为在 Mac 上查找信息和完成事情的方式。本榜单涵盖的是独立应用，开发者描述了它们的附加能力，例如可选择模型、在任意应用中使用快捷键或访问你自己的文件；PromptQuorum 没有把它们与内置功能做比较。' },
-      { q: '这些 Mac 助手中哪些是免费的？', a: 'Arden、Grux AI 和 Zeno 在记录中是免费的，Enconvo 在付费许可之外有免费方案，Kerlig 和 LocalMCP 按开发者的说法是一次性买断。Sentient OS 和 Local by Base Compute 的开发者描述的是面向早期用户的免费优惠，或没有标明价格，所以在依赖价格之前请查看“价格”列和各自的评测。' },
+      { q: '这些 Mac 助手中哪些是免费的？', a: 'Arden、Grux AI 和 Zeno 在记录中是免费的，Enconvo 在付费许可之外有免费方案，Kerlig 和 LocalMCP 按开发者的说法是一次性买断。Sentient OS 和 Local by Base Compute 的开发者描述的是面向早期用户的免费优惠，或没有标明价格，所以在依赖价格之前请查看“价格”列和各自的评测。Akatheon 为付费软件，首周 1 美元。' },
       { q: '这些助手能在 Mac 本机运行模型吗？需要联网吗？', a: '多款应用列出了本地途径：Kerlig 有 Apple Foundation Models、Ollama 和 LM Studio，Enconvo 有 Ollama、LM Studio 和 MLX，Arden 有本地 llama.cpp，Grux AI 有 Ollama，Zeno 则内置模型。本地模型通常只需下载一次，所以第一次需要联网；Local by Base Compute 和 Zeno 的开发者说之后应用可以离线继续运行，而网络搜索、云端模型和远程 MCP 服务器则需要联网。' },
       { q: '这些 Mac 助手怎么安装，要求哪些权限？', a: 'LocalMCP 是唯一由开发者列出 Mac App Store 的应用，其他应用写明的是直接下载、DMG、GitHub 发布页或 Homebrew cask。开发者提到的权限有完全磁盘访问（Sentient OS）、辅助功能（Kerlig）以及备忘录和信息所需的自动化权限（LocalMCP），请阅读每个提示，并且只从开发者自己的页面安装。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有联盟关系，这里的任何链接都不会产生佣金。' },

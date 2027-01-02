@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de dictée vocale hors ligne pour Windows : 9 choix pour écrire à la voix sur PC',
+  title: 'Meilleures applications de dictée vocale hors ligne pour Windows : 11 choix pour écrire à la voix sur PC',
   seoTitle: 'Meilleures applis de dictée vocale hors ligne pour Windows',
-  metaDescription: 'Neuf applis de dictée qui saisissent votre voix dans toute appli Windows : Handy, Murmure, AudioBud, Talk DAT! et d’autres. Installation, prix, licence.',
-  twitterDescription: 'Quelle appli de dictée installer sur un PC Windows ? Neuf choix qui saisissent votre voix dans les autres applis, selon l’installation, le prix et la licence.',
-  intro: 'Neuf applications couvrent les principales façons d’écrire à la voix sur un PC Windows : {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} et {app:heynixi}. Cette liste ne concerne que la dictée sous Windows, c’est-à-dire parler dans l’appli où se trouve le curseur ; pour les enregistrements et les fichiers vidéo, utilisez la [liste de la transcription pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), et pour les autres appareils la [liste de dictée tous appareils](/power-local-llm/best-offline-dictation-apps). Le tableau final réunit les {N} applis de dictée avec avis dont la fiche mentionne Windows.',
+  metaDescription: 'Onze applis de dictée qui saisissent votre voix dans toute appli Windows : Handy, Murmure, AudioBud, Talk DAT! et d’autres. Installation, prix, licence.',
+  twitterDescription: 'Quelle appli de dictée installer sur un PC Windows ? Onze choix qui saisissent votre voix dans les autres applis, selon l’installation, le prix et la licence.',
+  intro: 'Onze applications couvrent les principales façons d’écrire à la voix sur un PC Windows : {app:braina}, {app:voiceflow}, {app:handy}, {app:murmure}, {app:audiobud}, {app:talk-dat}, {app:speechpulse}, {app:weesper-neon-flow}, {app:amical}, {app:writher} et {app:heynixi}. Cette liste ne concerne que la dictée sous Windows, c’est-à-dire parler dans l’appli où se trouve le curseur ; pour les enregistrements et les fichiers vidéo, utilisez la [liste de la transcription pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows), et pour les autres appareils la [liste de dictée tous appareils](/power-local-llm/best-offline-dictation-apps). Le tableau final réunit les {N} applis de dictée avec avis dont la fiche mentionne Windows.',
   audience: 'Les personnes qui ont un PC Windows, veulent écrire à la voix dans n’importe quelle appli et préfèrent un modèle vocal qui tourne sur leur propre ordinateur',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de dictée vocale hors ligne pour Windows',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applis de dictée pour un PC Windows, choisies selon la façon de les installer et le modèle de prix, chacune vérifiée sur la page Windows de son éditeur.',
+    one: 'Onze applis de dictée pour un PC Windows, choisies selon la façon de les installer et le modèle de prix, chacune vérifiée sur la page Windows de son éditeur.',
     plain: 'Dicter, c’est parler et voir le texte saisi dans l’appli où se trouve le curseur. « Hors ligne » signifie ici que le modèle vocal tourne sur votre propre PC après un téléchargement unique ; certaines applis peuvent aussi utiliser des services en ligne, d’où l’intérêt de la colonne « Exécution ».',
     items: [
       'Gratuite pour la plupart des PC : {app:handy}. Sans carte graphique : {app:murmure}. Windows uniquement : {app:audiobud} et {app:writher}.',
@@ -33,6 +33,8 @@ export const copy: ListCopy = {
       'Gratuite et open source avec une liste de vocabulaire : {app:amical}.',
       'Dictée gratuite avec commandes vocales sous Windows : {app:heynixi}.',
       'Les enregistrements et les fichiers vidéo ont leur propre liste : voir la [liste de la transcription pour Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
+      'Dictée payante avec commandes vocales sous Windows : {app:braina}.',
+      'Dictée gratuite qui consigne où va chaque texte : {app:voiceflow} (Windows et Linux).',
     ],
   },
   which: {
@@ -47,6 +49,8 @@ export const copy: ListCopy = {
       '**Une appli gratuite avec votre propre liste de noms et de termes :** {app:amical} ou {app:audiobud}.',
       '**La dictée plus des notes et des rappels via un serveur de modèle local :** {app:writher}.',
       '**Dictée gratuite et commandes vocales sous Windows, en bêta :** {app:heynixi}.',
+      '**Windows, dictée et commande vocale ensemble, payant :** {app:braina}.',
+      '**Longues dictées sous Windows ou Hyprland, gratuitement :** {app:voiceflow}.',
       '**Un autre appareil ou une autre tâche :** la dictée a ses propres listes pour [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone) et [Android](/power-local-llm/best-offline-dictation-apps-for-android), et les enregistrements sont dans la [liste de la transcription](/power-local-llm/best-offline-speech-to-text-apps).',
     ],
   },
@@ -114,9 +118,23 @@ export const copy: ListCopy = {
       why: '**HeyNixi est un assistant vocal gratuit en version bêta pour Windows et Mac : vous appuyez sur Alt droit et vous parlez pour dicter, et il peut aussi ouvrir des applications, régler des minuteurs et chercher des fichiers.** Selon [le site du développeur](https://heynixi.app), la reconnaissance vocale et l’IA intégrée fonctionnent sur votre ordinateur, la dictée est gratuite et sans limite de mots, et les fonctions principales marchent hors ligne après la configuration. Les [notes de version](https://github.com/xbrxr03/heynixi-releases/releases/tag/v0.6.4) indiquent que l’agent Windows peut utiliser un modèle sur le PC, votre propre serveur d’IA, ChatGPT ou Claude.',
       skip: 'Passez votre chemin si vous voulez du code ouvert ou un installateur signé : l’application est à code fermé avec un [contrat de licence](https://heynixi.app/eula), et le développeur confirme que l’installateur bêta n’est pas signé, si bien que Windows peut afficher un avertissement SmartScreen. La [page de confidentialité](https://heynixi.app/privacy) indique qu’une vérification quotidienne s’exécute toujours et envoie la version et le système, sans identifiant.',
     },
+    {
+      slug: 'braina',
+      role: 'Dictée et commandes vocales dans un seul programme Windows',
+      bestFor: 'Dictée et commandes vocales',
+      why: '**Braina est un programme à code fermé qui, selon [le site de l’éditeur](https://www.brainasoft.com/braina/), saisit votre parole dans d’autres programmes dans environ 90 langues et exécute aussi des commandes vocales et des macros clavier.** L’éditeur présente la dictée en ligne et hors ligne.',
+      skip: 'Passez votre chemin si vous voulez dicter gratuitement, car la dictée fait partie des offres payantes à durée limitée. Avant de dicter un texte privé, vérifiez le moteur vocal sélectionné, les conditions mentionnant des systèmes tiers. PromptQuorum n’a pas pu confirmer les fonctions de la version Mac.',
+    },
+    {
+      slug: 'voiceflow',
+      role: 'Dictée gratuite qui indique où est allé votre texte',
+      bestFor: 'Gratuit, longues dictées',
+      why: '**VoiceFlow est une application de dictée gratuite sous licence MIT pour Windows et Linux dont la reconnaissance vocale, selon son [README](https://github.com/infiniV/VoiceFlow), s’exécute sur votre ordinateur.** Vous maintenez Ctrl et la touche Windows ou Super, parlez puis relâchez ; chaque dictée est enregistrée pendant que vous parlez et indique si elle est restée sur l’ordinateur.',
+      skip: 'Passez votre chemin si vous voulez une application Mac aboutie, que l’éditeur dit expérimentale, ou un installateur signé. Plusieurs bureaux Linux ne sont couverts que par des tests automatiques. La reformulation est désactivée au départ, et un service cloud connecté pour cela reçoit votre texte.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 11 choix',
     text: 'Lisez une ligne pour juger une appli, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Les informations et le tableau proviennent des fiches du répertoire, pas de tests de PromptQuorum.',
   },
   how: {
@@ -125,7 +143,7 @@ export const copy: ListCopy = {
       '**Commencez par la façon dont vous voulez installer l’appli.** Les choix passent par un téléchargement simple ({app:handy}, {app:amical}), une commande winget ({app:murmure}), une fiche Microsoft Store ({app:talk-dat}), un installateur signé ou un MSI ({app:audiobud}, {app:weesper-neon-flow}) ou un zip ({app:writher}).',
       '**Vérifiez votre version de Windows sur la page de l’éditeur.** Le [README de Murmure](https://github.com/Kieirra/murmure) cite Windows 10 ou plus récent, [SpeechPulse](https://speechpulse.com/download/) cite Windows 10 64 bits version 1809 ou ultérieure ou Windows 11, [Weesper Neon Flow](https://weesperneonflow.ai) cite Windows 10 build 19041 ou ultérieur ou Windows 11, et [Talk DAT!](https://www.talkdat.app/download.html) cite Windows 10 et 11.',
       '**Décidez comment vous voulez payer.** La colonne « Prix » indique gratuit, freemium ou payant ; SpeechPulse est décrit comme un achat unique sur sa page d’achat, tandis que Weesper Neon Flow et Talk DAT! proposent aussi des formules mensuelles ou à vie selon leurs sites.',
-      '**Vérifiez où le travail s’effectue.** La colonne « Exécution » indique Local ou Hybride, et une appli hybride peut aussi utiliser des services en ligne ; les neuf choix sont classés Local, et certains offrent malgré tout des éléments en ligne facultatifs.',
+      '**Vérifiez où le travail s’effectue.** La colonne « Exécution » indique Local ou Hybride, et une appli hybride peut aussi utiliser des services en ligne ; dix des onze choix sont classés Local et Braina Hybride, et certains offrent malgré tout des éléments en ligne facultatifs.',
       '**Prévoyez le premier téléchargement du modèle.** La plupart des applis locales récupèrent un modèle vocal avant la première dictée : faites-le en ligne, puis testez une dictée réseau coupé.',
       '**Essayez le raccourci dans les applis que vous utilisez vraiment.** Les raccourcis à maintenir ou à basculer diffèrent d’une appli à l’autre, et les applis lancées en administrateur peuvent bloquer le texte collé ; testez d’abord votre éditeur, votre navigateur et votre messagerie.',
     ],

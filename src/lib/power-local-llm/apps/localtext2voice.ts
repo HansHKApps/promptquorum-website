@@ -10,7 +10,7 @@
 // - Licence: MIT for the app (LICENSE, GitHub API); engines carry their own licences (README: OmniVoice model CC-BY-NC, F5-TTS Russian CC BY-NC 4.0 non-commercial only, IndexTTS-2.5 own licence).
 // - Windows: installer LocalText2Voice-Setup.exe on each release (v3.0.2 asset about 680 MB, with .sha256 file). Linux: runs from source (README: tested on Arch/CachyOS). macOS: "not currently tested or officially supported".
 // - HQ: privacy policy names the maintainer (Esteban Garcia Perez) but no country, address or governing law; the product page and site have no imprint, privacy or terms page and no address -> flag left unset (not clear). Report it.
-// Last upstream update: 2026-11-28 (release v3.0.2 at 13:24 UTC and last push to main at 13:23 UTC the same day) -> 26 days before 2026-12-24, NOT stale (3-month rule).
+// Last upstream update: 2026-12-25 (release v3.0.3 and last commit, read 2027-01-01) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -36,12 +36,12 @@ export const app: ToolRecord = {
     github: 'https://github.com/estebanstifli/LocalText2Voice',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub release v3.0.2 (2026-11-28) ships LocalText2Voice-Setup.exe (about 680 MB) plus a .sha256 file; README Quick Start on Windows: download the installer, run it, choose a setup profile. Linux runs from source (run_dev.sh). Checked 2026-12-24.',
+  installEvidence: 'GitHub release v3.0.3 (2026-12-25) ships LocalText2Voice-Setup.exe (about 680 MB) plus a .sha256 file; README Quick Start on Windows: download the installer, run it, choose a setup profile. Linux runs from source (run_dev.sh). Checked 2027-01-01.',
   installOn: ['win'],
   compare: { voiceCloning: true, cpuUsable: true, apiServer: true }, // README 2026-12-24: cloning with Chatterbox, Qwen3 Base, OmniVoice, IndexTTS-2.5; Piper/Kokoro run on CPU ("no dedicated GPU required" in the Basic profile); EngineHost HTTP API on 127.0.0.1 plus MCP stdio bridge. Language count and streaming output not stated as one figure.
-  lastUpstreamUpdate: '2026-11-28',
+  lastUpstreamUpdate: '2026-12-25',
   lastUpstreamUpdateSource: 'https://github.com/estebanstifli/LocalText2Voice/releases',
-  pqReview: { date: '2026-12-24', version: '3.0.2', versionSourceUrl: 'https://github.com/estebanstifli/LocalText2Voice/releases' },
+  pqReview: { date: '2027-01-01', version: '3.0.3', versionSourceUrl: 'https://github.com/estebanstifli/LocalText2Voice/releases' },
   tagline: {
     en: 'Free MIT-licensed Windows app that turns long texts into audiobooks and podcasts with local text-to-speech engines such as Piper, Kokoro and Chatterbox, plus optional cloud APIs',
     de: 'Kostenlose Windows-App unter MIT-Lizenz, die lange Texte mit lokalen Text-to-Speech-Engines wie Piper, Kokoro und Chatterbox in Hörbücher und Podcasts verwandelt, optional mit Cloud-APIs',

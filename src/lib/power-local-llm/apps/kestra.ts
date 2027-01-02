@@ -45,11 +45,11 @@ export const app: ToolRecord = {
   hqCountry: 'FR',
   hqCountrySource: 'https://kestra.io/privacy-policy',
   reviewSlug: 'kestra-review',
-  pqReview: { date: '2026-12-25', version: '2.1.2', versionSourceUrl: 'https://github.com/kestra-io/kestra/releases/tag/v2.1.2' },
+  pqReview: { date: '2027-01-01', version: '2.1.3', versionSourceUrl: 'https://github.com/kestra-io/kestra/releases/tag/v2.1.3' },
   // Comparison attributes from the README and docs on 2026-12-25; a missing key = not stated, never false.
   compare: { visualBuilder: true, localLlm: true, ollama: true, dockerDeploy: true, apiServer: true, mcp: true }, // no-code editor; Ollama provider; REST API; MCP server
   verdict: 'Best for people who want recurring jobs as versioned YAML with optional AI steps and can run a server; SSO, roles and audit logs are paid, and Copilot uses a hosted free tier until a model provider is configured.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-24',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/kestra-io/kestra/commits/develop',
 }

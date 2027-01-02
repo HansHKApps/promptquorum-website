@@ -2,7 +2,7 @@
 // Added 2026-12-25 from the owner's app list. No maker outreach — independent PromptQuorum entry; no founder badge.
 // Facts verified 2026-12-25 against coworkosapp.com (home, privacy-policy, terms; robots.txt allows ClaudeBot) and
 // github.com/CoWork-OS/CoWork-OS (README, docs, releases, commits). No imprint; privacy policy and terms name no country -> hqCountry left unset.
-// Last upstream update: 2026-12-25 (commits on main); latest release v0.5.66 (2026-12-23) -> NOT stale.
+// Last upstream update: 2027-01-01 (commits on main); latest release v0.5.70 (2026-12-31, adds Linux .deb/.rpm) -> NOT stale.
 // Builds are not Apple-notarized and not Windows code-signed (docs/macos-installation.md, docs/windows-installation.md).
 
 import type { ToolRecord } from './types'
@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 587,
+  stars: 596,
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['agent', 'docs', 'code'],
@@ -29,8 +29,8 @@ export const app: ToolRecord = {
     github: 'https://github.com/CoWork-OS/CoWork-OS',
   },
   installEffort: 'installer',
-  installOn: ['mac', 'win'],
-  installEvidence: 'Release v0.5.66 assets: CoWork-OS-0.5.66-arm64.dmg, CoWork-OS-Setup-0.5.66.exe; Linux via npm or server tarball; checked 2026-12-25',
+  installOn: ['mac', 'win', 'linux'],
+  installEvidence: 'Release v0.5.70 assets: CoWork-OS-0.5.70-arm64.dmg, CoWork-OS-Setup-0.5.70.exe, cowork-os_0.5.70_amd64.deb, cowork-os-0.5.70.x86_64.rpm; checked 2027-01-01',
   tagline: {
     en: 'Free MIT desktop AI agent with approval profiles that can run on Ollama; installers are not notarized or code signed',
     de: 'Kostenloser MIT-Desktop-Agent mit Freigabeprofilen, läuft auch mit Ollama; Installer weder notarisiert noch signiert',
@@ -44,13 +44,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'cowork-os-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '0.5.66',
-    versionSourceUrl: 'https://github.com/CoWork-OS/CoWork-OS/releases/tag/v0.5.66',
+    date: '2027-01-01',
+    version: '0.5.70',
+    versionSourceUrl: 'https://github.com/CoWork-OS/CoWork-OS/releases/tag/v0.5.70',
   },
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, memory: true, sandbox: true, toolUse: true },
-  verdict: 'Best for users who want a free desktop agent with visible steps, approval profiles and local-model support; limited by installers that are not Apple-notarized or Windows code-signed and by no published Intel Mac or Linux desktop build.',
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  verdict: 'Best for users who want a free desktop agent with visible steps, approval profiles and local-model support; limited by installers that are not Apple-notarized or Windows code-signed, by no published Intel Mac desktop build, and by no built-in command sandbox on Windows and Linux.',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/CoWork-OS/CoWork-OS/commits/main',
 }

@@ -18,6 +18,7 @@ import { t } from './directory-i18n'
 import { HqFlag } from './HqFlag'
 import { getListingFreshness, getToolActivity } from './staleness'
 import { platformLabel } from './platformLabels'
+import { useRenderNow } from './renderNow'
 
 export function ToolTable({
   apps,
@@ -40,6 +41,7 @@ export function ToolTable({
   onOpen: (slug: string) => void
   onRequestHardware?: () => void
 }) {
+  const now = useRenderNow()
   const STATUS_LABEL: Record<ToolRecord['status'], string> = {
     planned: t('statusPlanned', lang),
     listed: t('statusListed', lang),
@@ -111,8 +113,8 @@ export function ToolTable({
           {apps.map((app) => {
             const price = app.price !== 'TODO' ? app.price : null
             const lastUpdatedDate = app.lastVerifiedDate ?? app.addedDate
-            const listingFreshness = app.upstreamStatus ? 'fresh' : getListingFreshness(lastUpdatedDate)
-            const appActivity = getToolActivity(app)
+            const listingFreshness = app.upstreamStatus ? 'fresh' : getListingFreshness(lastUpdatedDate, now)
+            const appActivity = getToolActivity(app, now)
             return (
               <tr
                 key={app.slug}

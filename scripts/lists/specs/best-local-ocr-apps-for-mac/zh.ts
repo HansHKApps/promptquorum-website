@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 OCR 应用推荐：截图、扫描件和 PDF 的 8 款选择',
-  seoTitle: 'Mac 本地 OCR 应用推荐：8 款屏幕文字识别工具',
-  metaDescription: 'Mac 上的 8 款本地 OCR 应用：TRex、OhMyShot、Snow Shot、OCRmyPDF、Docling 等，逐一列出芯片、macOS 版本、安装方式和许可证。',
-  twitterDescription: 'Mac 上该选哪款 OCR 应用？8 款可在你自己的 Mac 上把截图、扫描件和 PDF 转成文字的应用，按芯片、macOS 版本和安装方式整理，信息来自应用记录。',
-  intro: '在 Mac 上从截图、扫描件和 PDF 中提取文字，主要有 8 款应用可选：{app:trex}、{app:ohmyshot}、{app:snow-shot}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:kraken} 和 {app:rapidocr}。本榜单只针对 Mac；覆盖所有设备的选择见[全平台 OCR 榜单](/power-local-llm/best-local-ocr-apps)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了全部 {N} 款可从图片和文档中读取文字、已有评测的 Mac 应用。',
+  title: 'Mac 本地 OCR 应用推荐：截图、扫描件和 PDF 的 9 款选择',
+  seoTitle: 'Mac 本地 OCR 应用推荐：9 款屏幕文字识别工具',
+  metaDescription: 'Mac 上的 9 款本地 OCR 应用：TRex、OhMyShot、Snow Shot、OCRmyPDF、Docling 等，逐一列出芯片、macOS 版本、安装方式和许可证。',
+  twitterDescription: 'Mac 上该选哪款 OCR 应用？9 款可在你自己的 Mac 上把截图、扫描件和 PDF 转成文字的应用，按芯片、macOS 版本和安装方式整理，信息来自应用记录。',
+  intro: '在 Mac 上从截图、扫描件和 PDF 中提取文字，主要有 9 款应用可选：{app:trex}、{app:ohmyshot}、{app:snow-shot}、{app:click-n-translate}、{app:ocrmypdf}、{app:docling}、{app:kraken} 和 {app:rapidocr}。本榜单只针对 Mac；覆盖所有设备的选择见[全平台 OCR 榜单](/power-local-llm/best-local-ocr-apps)。价格、平台、许可证和最近更新均来自各应用的目录记录，文末的表格列出了全部 {N} 款可从图片和文档中读取文字、已有评测的 Mac 应用。{app:escriptorium} 也在推荐之列，用于转写历史手稿。',
   audience: '想用运行在自己 Mac 上的软件，把截图、扫描页和 PDF 转成文字的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 OCR 应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '这 8 款 Mac OCR 应用按起点（屏幕、扫描 PDF、自己的代码）、芯片、macOS 版本和安装方式挑选，价格、平台和许可证读取自各应用的目录记录。',
+    one: '这 9 款 Mac OCR 应用按起点（屏幕、扫描 PDF、自己的代码）、芯片、macOS 版本和安装方式挑选，价格、平台和许可证读取自各应用的目录记录。',
     plain: 'OCR（光学字符识别）把截图、扫描件或照片中文字的图像转成可搜索、可复制的文字。“本地”指应用在你自己的 Mac 上完成这件事，而不是把页面发送给网络服务。有几款应用还提供可选的在线功能，所以请查看“运行方式”一列。',
     items: [
       '屏幕上的文字：{app:trex} 和 {app:ohmyshot}。同样可在 Windows 上运行的截图工具：{app:snow-shot}。',
@@ -32,6 +32,7 @@ export const copy: ListCopy = {
       '自己写代码：处理文档用 {app:docling}，历史文字和非拉丁文字用 {app:kraken}，处理图片用 {app:rapidocr}。',
       '先确认你的芯片：{app:ohmyshot} 面向 Apple 芯片，而 {app:trex}、{app:snow-shot} 和 {app:click-n-translate} 也列出了 Intel Mac。',
       'PromptQuorum 没有运行或测评这些应用，因此本榜单不涉及识别准确率或速度。',
+      '在浏览器中转写历史手稿并训练模型：{app:escriptorium}。',
     ],
   },
   which: {
@@ -41,6 +42,7 @@ export const copy: ListCopy = {
       '**用 Apple 的 Vision 框架读取 Mac 屏幕上的文字：**{app:trex}。**带 Capture Text 命令的截图和录屏应用（面向 Apple 芯片）：**{app:ohmyshot}。**同样可在 Windows 上运行、支持 Apple 芯片或 Intel 的截图工具：**{app:snow-shot}。',
       '**屏幕文字加翻译：**{app:click-n-translate}。{app:esearch} 是另一款截图工具，其 README 描述了离线 OCR 引擎，但 README 没有写明 Mac 芯片，并称在 macOS Catalina 上测试过，所以请先核实再依赖它。',
       '**在终端处理扫描 PDF：**{app:ocrmypdf}，用 Homebrew 安装。{app:stirling-pdf} 有 Mac 桌面应用，但[其文档](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)把 OCR 列入通常需要 Stirling Cloud 或服务器的工具，请查看“运行方式”一列。',
+      '**转写历史手稿并训练自己的模型：**{app:escriptorium}。',
       '**把 PDF 和 Office 文件转成 Markdown 或 JSON，供自己的代码使用：**{app:docling}；{app:mineru} 和 {app:marker} 是另外两款解析器。[本地 PDF 解析器对比](/power-local-llm/local-pdf-parsers-compared)把它们并排比较。',
       '**历史文字或非拉丁文字：**{app:kraken}。**读取图片中文字的 Python 库：**{app:rapidocr}。',
       '**其他设备或用途：**[Windows OCR 榜单](/power-local-llm/best-local-ocr-apps-for-windows)；用[最佳本地 AI 搜索应用](/power-local-llm/best-local-ai-search-apps)搜索你抓取的内容；用 [Mac 本地 AI 文档对话应用推荐](/power-local-llm/best-local-chat-with-documents-apps-for-mac)向 PDF 提问；下一步可看[最佳离线翻译应用](/power-local-llm/best-offline-translation-apps)。',
@@ -103,9 +105,16 @@ export const copy: ListCopy = {
       why: '**RapidOCR 是一个采用 Apache-2.0 许可证、读取图片中文字的 Python OCR 库。**其 [README](https://github.com/RapidAI/RapidOCR) 把 Mac 列入支持的平台，用 pip 与 ONNX Runtime 一起安装，并介绍了离线部署；其[使用文档](https://rapidai.github.io/RapidOCRDocs/main/install_usage/rapidocr/usage/)列出了一条为离线使用预先下载模型的命令。',
       skip: '如果你想要带窗口的应用，或需要处理整份 PDF，请跳过它：使用文档里的输入是图片，没有提到 PDF，README 没有提到 Apple 芯片，默认语言是中文和英文。',
     },
+      {
+      slug: 'escriptorium',
+      role: '面向历史手稿的网页平台',
+      bestFor: '手稿项目',
+      why: '**eScriptorium 是免费、采用 MIT 许可的历史手稿转写网页平台，其 [README](https://gitlab.com/scripta/escriptorium) 列出 macOS、Linux 和带 WSL 的 Windows。** 它用 Docker 运行在你自己的电脑上，在浏览器中使用，并可用你的校对结果训练 Kraken 模型。',
+      skip: '如果只是处理几张零散扫描件，请跳过：它是包含多个服务的 Docker 部署，[Docker 指南](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install)默认使用占位密钥和 admin/admin 账户，应当修改。',
+    },
   ],
   table: {
-    title: '8 款推荐对比',
+    title: '9 款推荐对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
@@ -113,7 +122,7 @@ export const copy: ListCopy = {
     items: [
       '**从你手头有的东西入手。**屏幕上可见的内容、扫描 PDF、一个图片文件夹和一份历史手稿需要不同的应用，上面的每一行都由此出发。',
       '**核对你的芯片和 macOS 版本。**开发者各自写明了限制：OhMyShot 面向 Apple 芯片，Click’n’Translate 列出 macOS 13.4 及更高版本，Snow Shot 列出 macOS 15 及更高版本，TRex 列出 macOS Big Sur 及更高版本。',
-      '**选一种你习惯的安装方式。**TRex 列出 Mac App Store、GitHub 和 Homebrew，Snow Shot 是 DMG 或 Homebrew cask，Click’n’Translate 和 OhMyShot 是 DMG，OCRmyPDF 是 Homebrew，Docling、Kraken 和 RapidOCR 是 pip。',
+      '**选一种你习惯的安装方式。**TRex 列出 Mac App Store、GitHub 和 Homebrew，Snow Shot 是 DMG 或 Homebrew cask，Click’n’Translate 和 OhMyShot 是 DMG，OCRmyPDF 是 Homebrew，Docling、Kraken 和 RapidOCR 是 pip。eScriptorium 用 Docker 安装。',
       '**确认处理在哪里进行。**“运行方式”一列显示“本地”或“混合”。混合应用也可以使用在线服务，另有几款推荐提供翻译或语言模型等可选的在线功能。',
       '**确认语言和模型。**不同引擎能读取的语言不同，有些还需要额外下载：OCRmyPDF 通过选项指定语言，Kraken 需要先获取模型，RapidOCR 默认列出中文和英文。在依赖某款应用之前，先用你自己的几页文档试一试。',
       '**查看更新日期。**超过三个月没有更新的应用，会在目录卡片和表格中带有警告。',
@@ -150,7 +159,7 @@ export const copy: ListCopy = {
       { q: '这些应用中哪些使用 Apple 的 Vision 框架？', a: '据开发者称，TRex 用它进行文字识别，Click’n’Translate 把 Apple Vision 列为其 OCR 引擎之一。OhMyShot 的 README 称其 Vision 文档表格识别需要 macOS 26 或更高版本，Docling 的安装指南则列出了 OcrMac 引擎选项。' },
       { q: '这些 OCR 应用中哪些可以在 Intel Mac 上使用？', a: 'TRex 和 Click’n’Translate 列出了 Intel Mac，Snow Shot 的 README 列出了 macOS 15 及更高版本的 Apple 芯片或 Intel，Kraken 的 README 列出了 x64 和 ARM 上的 macOS。OhMyShot 只列出了实验性的 Intel 源码构建，Docling 的安装指南则提醒了 Intel Mac 上的 PyTorch wheel 问题，所以请到各开发者页面核对你的 macOS 版本。' },
       { q: '如何在 Mac 上让扫描的 PDF 可搜索？', a: 'OCRmyPDF 在终端中为扫描 PDF 添加文字层，其安装页面推荐用 Homebrew 安装。Docling 返回的是 Markdown、HTML 或 JSON，而不是可搜索的 PDF，其安装指南称它可在 x86_64 和 arm64 的 macOS 上运行。' },
-      { q: '这些 Mac OCR 应用从哪里下载？', a: '视应用而定。TRex 的开发者列出了 Mac App Store、GitHub Releases 和 Homebrew cask，Snow Shot 是 DMG 或 Homebrew cask，Click’n’Translate 和 OhMyShot 是开发者网站上的 DMG，OCRmyPDF 是 Homebrew，Docling、Kraken 和 RapidOCR 是 pip。商店页面会变化，请打开每个推荐中链接的开发者页面，查看当前的安装方式。' },
+      { q: '这些 Mac OCR 应用从哪里下载？', a: '视应用而定。TRex 的开发者列出了 Mac App Store、GitHub Releases 和 Homebrew cask，Snow Shot 是 DMG 或 Homebrew cask，Click’n’Translate 和 OhMyShot 是开发者网站上的 DMG，OCRmyPDF 是 Homebrew，Docling、Kraken 和 RapidOCR 是 pip。商店页面会变化，请打开每个推荐中链接的开发者页面，查看当前的安装方式。eScriptorium 用 Docker 安装。' },
       { q: '屏幕 OCR 应用会请求哪些 macOS 权限？', a: '[Click’n’Translate 的网站](https://translate.clickn.dev/zh-CN/)列出了 OCR 所需的屏幕录制权限，以及对所选文字操作所需的辅助功能权限。其他读取屏幕的应用也可能请求类似的访问，因此请在“系统设置”中读完每一条提示再允许，并且只授权给你从开发者自己的页面安装的应用。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '撰写本文时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会带来佣金。' },
     ],
@@ -169,6 +178,7 @@ export const copy: ListCopy = {
       'Stirling PDF：[关于桌面工具在哪里运行的文档](https://docs.stirlingpdf.com/Desktop/Where-Tools-Run/)。',
       '[Apple 的预览实况文本指南](https://support.apple.com/zh-cn/guide/preview/prvw625a5b2c/mac)：常见问题中提到的内置功能。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'eScriptorium: [README](https://gitlab.com/scripta/escriptorium), [Docker guide](https://gitlab.com/scripta/escriptorium/-/wikis/docker-install), [About](https://escriptorium.eu/about/).',
     ],
   },
   related: {

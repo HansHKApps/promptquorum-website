@@ -9,7 +9,7 @@
 // - License: repository LICENSE = AGPL-3.0 (Community Edition); README lists ToolJet AI and other features as Enterprise.
 // - Install: README "Try using Docker" = one docker run command (tooljet/try:ee-lts-latest, a quick local try); production deployment docs use Docker Compose with env helper scripts. Tier set from the easiest path.
 // - HQ: US, from the Terms of Use (ToolJet Solutions, Inc, registered office San Francisco, CA; California governing law; the terms also name arbitration at Bangalore for disputes).
-// Last upstream update: 2026-12-23 (newest commit on the default branch; latest releases v4.0.17-lts and v3.21.106-lts on 2026-12-23) -> NOT stale.
+// Last upstream update: 2027-01-01 (last push; latest release v4.0.20-lts 2026-12-30) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -24,8 +24,8 @@ export const app: ToolRecord = {
   engine: 'external', // ToolJet bundles no model; AI features use ToolJet's managed AI server or a provider key on Enterprise
   license: 'AGPL-3.0 (Community Edition)', // repository LICENSE; AI features and several others are Enterprise
   price: 'freemium', // Community Edition free; Cloud plans from a free tier; self-hosted Enterprise by quote (pricing page, read 2026-12-23)
-  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // docs/docker give no RAM or CPU figure
-  stars: 41405, // GitHub API, 2026-12-23
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // docs/setup/system-requirements: server 1 vCPU / 4 GB, PostgreSQL 16 2 vCPU / 8 GB
+  stars: 41448, // GitHub API, 2027-01-01
   addedDate: '2026-12-23',
   status: 'listed',
   uses: ['build', 'agent'],
@@ -37,9 +37,9 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://tooljet.com/terms',
   mcpSupport: true,
   compare: { visualBuilder: true, dockerDeploy: true, mcp: true },
-  lastUpstreamUpdate: '2026-12-23',
-  lastUpstreamUpdateSource: 'https://github.com/ToolJet/ToolJet/releases/tag/v4.0.17-lts',
-  pqReview: { date: '2026-12-23', version: '4.0.17-lts', versionSourceUrl: 'https://github.com/ToolJet/ToolJet/releases/tag/v4.0.17-lts' },
+  lastUpstreamUpdate: '2027-01-01',
+  lastUpstreamUpdateSource: 'https://github.com/ToolJet/ToolJet',
+  pqReview: { date: '2027-01-01', version: '4.0.20-lts', versionSourceUrl: 'https://github.com/ToolJet/ToolJet/releases/tag/v4.0.20-lts' },
   tagline: {
     en: 'Open-source builder for internal tools with AI app generation and an MCP server; self-hosted, but AI features use cloud model providers',
     de: 'Open-Source-Baukasten für interne Werkzeuge mit KI-App-Erzeugung und MCP-Server; selbst gehostet, KI-Funktionen nutzen aber Cloud-Modellanbieter',

@@ -175,6 +175,7 @@ export const en: ListCopy = {
   related: {
     title: 'Related Reading',
     items: [
+      '[Best Local RAG Frameworks](/power-local-llm/best-local-rag-frameworks): the main list of libraries and servers for all computers.',
       '[Local AI app directory](/directory): browse all local AI apps and filter by category.',
       '[Local Knowledge & Retrieval Tools Compared](/power-local-llm/local-llm-knowledge-retrieval-compared): the guide that compares RAG tools, document chat, vector databases, notes and search side by side.',
       '[Best Local RAG Tools](/local-llms/best-local-rag-tools): the parent guide to chat apps, frameworks and vector databases on any computer.',

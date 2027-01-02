@@ -1,13 +1,13 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI向けMCPサーバーとスキルおすすめ8選：ファイル・メール・コード・ブラウザをつなぐ',
-  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ8選',
-  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール8つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
-  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの8つを、価格・対応OS・ライセンス付きで紹介します。',
-  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の8つでおおむねカバーできます：{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI向けMCPサーバーとスキルおすすめ11選：ファイル・メール・コード・ブラウザをつなぐ',
+  seoTitle: 'ローカルAI向けMCPサーバーとスキルおすすめ11選',
+  metaDescription: 'ローカルAI向けのMCPサーバーとスキル関連ツール11つを紹介します。ToolHive、QMD、LocalMCP、Basic Memory、Codannaなど。つながる範囲、対応OS、ライセンスを比較します。',
+  twitterDescription: 'ローカルAIにはどのMCPサーバーとスキルを選ぶべきか。メモ、Macのメール、コード、記憶、ブラウザ、スキルの検査向けの11つを、価格・対応OS・ライセンス付きで紹介します。',
+  intro: 'ローカルAIアプリに、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与え、読み込むスキルを確かめる方法は、次の11つでおおむねカバーできます：{app:wigolo}、{app:caretaky}、{app:tabroost}、{app:qmd}、{app:localmcp}、{app:basic-memory}、{app:codanna}、{app:browser-mcp}、{app:toolhive}、{app:ecc}、{app:skillspector}。このリストは、AIツールに何へアクセスさせたいかに応じて、どれを選ぶべきかを示します。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「MCPサーバーとスキル」のタグが付いた{N}個のアプリをすべて載せています。',
   audience: 'ローカルAIアプリやコーディングエージェントを使い、ファイル、メモ、Macのデータ、コード、ブラウザ、記憶へのアクセスを与えたい人、読み込むスキルを確かめたい人',
-  readTime: '9分で読める',
+  readTime: '10分で読める',
   primaryTerm: 'ローカルAI向けMCPサーバー',
   targetKeywords: ['mcp サーバー おすすめ', 'mcp サーバー ローカル', 'ローカルAI mcp', 'ollama mcp 設定', 'claude code mcp サーバー', 'エージェント スキル 安全性', 'mcp サーバー 一覧'],
   leadAnswerBlock: '**ローカルAIツールに何へアクセスさせたいかで選びます。メモと文書ならQMD、Macのメールと予定ならLocalMCP、コードならCodanna、セッションをまたぐ記憶ならBasic Memory、ログイン済みのブラウザならBrowser MCPです。外部のサーバーはToolHiveでコンテナに分けて動かし、スキルはSkillSpectorで検査してからインストールします。ただし、スキャンはサンドボックスではありません。**',
@@ -15,6 +15,8 @@ export const copy: ListCopy = {
     question: 'ローカルAIにはどのMCPサーバーを選べばよいですか。',
     answer: '1つだけの最良サーバーはありません。サーバーごとにつながる先が違うためです。AIツールに読ませたい、または操作させたいものに合うサーバーから始め、足りる範囲で最小のアクセスだけを与え、2つ目は必要になってから追加します。ToolHiveとSkillSpectorはデータ源ではなく、サーバーとスキルをより慎重に動かすためのツールです。',
     bullets: [
+      'ディスク容量と状態確認：Caretaky（Macアプリは無料、AI接続はPro。Windowsベータは無料）。',
+      'モデル読み込み前のブラウザRAM確保：Tabroost（タブ解放は無料、Windows用ヘルパー）。',
       'メモと文書：QMD（無料、MIT）。Macのメール・予定・メモ：LocalMCP（有料、買い切り）。',
       'コード：Codanna（無料、Apache-2.0）。セッションをまたぐ記憶：Basic Memory（フリーミアム、AGPL-3.0）。',
       'ログイン済みのブラウザ：Browser MCP（無料、Apache-2.0）。',
@@ -23,7 +25,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール8つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'ローカルAIアプリがどこまでアクセスできるかで選んだMCPサーバーとスキル関連ツール11つです。価格・対応OS・ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'MCP（Model Context Protocol）は、AIアプリが外部のツールやデータを使うためのオープンな標準で、MCPサーバーはそれを提供するプログラムです。スキルは、コーディングエージェントが読み込む指示（場合によってはコードも）をまとめたパッケージです。どちらも与えたアクセス権で動くため、名前よりも何に届くかが重要です。',
     items: [
       'データ：メモと文書は{app:qmd}、Macのメールと予定は{app:localmcp}、セッションをまたぐ記憶は{app:basic-memory}。',
@@ -31,12 +33,15 @@ export const copy: ListCopy = {
       'スキル：{app:ecc}はコーディングエージェントにツール一式を入れ、{app:skillspector}はインストール前にスキルを検査します。',
       'サーバーの実行：{app:toolhive}は各サーバーを専用のコンテナで起動します。',
       'どのサーバーも与えたアクセス権で動くため、接続する前に何に届くかを確認してください。',
+      'APIキー不要のWeb検索：{app:wigolo}。',
     ],
   },
   which: {
     title: '用途別に選ぶサーバー',
     text: '**まずAIツールに何へアクセスさせたいかで選び、次にサーバーを動かす場所で選びます。** 各行は、最初に試すべきツールを示しています。',
     items: [
+      '**ディスクがいっぱい、動作が重い：**{app:caretaky}。',
+      '**ブラウザが使うRAMをモデルに回したい（Windows）：** {app:tabroost}。',
       '**メモと文書：**{app:qmd}。**Macのメール、予定、連絡先、メモ：**{app:localmcp}。',
       '**コードベース：**{app:codanna}。**セッションをまたぐ記憶：**{app:basic-memory}。',
       '**ログイン済みのブラウザ：**{app:browser-mcp}。サイトごとの承認と監査ログが必要なら{app:tabpilot}が代わりになります。',
@@ -44,6 +49,7 @@ export const copy: ListCopy = {
       '**サーバーを別々のコンテナで動かす：**{app:toolhive}。**多数のサーバーを1つの窓口にまとめる：**{app:mcphub}または{app:agentgateway}。',
       '**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/power-local-llm/web-search-mcp-review)を参照してください。[GitHubリポジトリ](https://github.com/mrkrsl/web-search-mcp)では最後のコミットが2025年8月のため、頼る前にプロジェクトの状況を確認してください。',
       '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[オフラインでの利用](/power-local-llm/best-local-mcp-servers-offline)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。',
+      '**エージェントに最新のWeb検索とページ取得を持たせたい：**{app:wigolo}。',
     ],
   },
   picks: [
@@ -103,9 +109,30 @@ export const copy: ListCopy = {
       why: '**SkillSpectorは、エージェント用スキルに危険な指示やコードがないかをインストール前に調べる、NVIDIA提供の無料のApache-2.0ライセンスのコマンドラインスキャナーです。** Gitリポジトリ、ZIP、フォルダ、単体ファイルを受け付け、リスクスコアを出します。PythonまたはDockerでMac、Windows、Linuxで動き、MCPサーバーとしても動かせるため、エージェントがインストール前に検査できます。',
       skip: '安全の保証を期待する人には向きません。サンドボックスではなく、スキルを実行せず、SAFEという結果も安全の証明ではありません。[README](https://github.com/NVIDIA/SkillSpector#readme)によると、既定のスキャンは対象ファイルの内容をモデルのエンドポイントへ送るため、静的チェックだけなら`--no-llm`を使い、分析を手元に残したい場合はプロバイダーをOllamaに設定してください。',
     },
+    {
+      slug: 'caretaky',
+      role: 'ローカルモデルでディスクと状態を確認',
+      bestFor: 'ディスクを圧迫するものの特定',
+      why: '**CaretakyはMCPサーバーを内蔵したMac・Windows向けクリーナーで、AIクライアントがディスクを何が圧迫しているかを尋ねられます。**[開発元のLM Studioガイド](https://www.caretaky.com/guides/clean-up-with-local-ai-lm-studio)によると、モデルが手元で動けばファイル情報はネットに送られません。ツール呼び出しへの対応と16,384以上のコンテキスト長が必要です。',
+      skip: 'Linuxを使う方やオープンソースを求める方には向きません。MacのAI接続はProが必要で、Windows版は未署名の無料ベータです。「Let AI apps clean」をオンにするとAIは削除できます。',
+    },
+    {
+      slug: 'tabroost',
+      role: 'モデル読み込み前にRAMを取り戻す',
+      bestFor: 'WindowsでのRAM確保',
+      why: '**Tabroostはタブを解放するツールで、Windows用ヘルパーはMCPサーバーでもあります。AIクライアントはモデルやレンダリングの開始前に空きRAMを要求できます。** [開発元のAIツール向けページ](https://ohteq.com/tabroost/ai-tools/)には5つのツールとClaude Code向けの1行設定が載っています。解放したタブはクリックで戻ります。',
+      skip: 'GPUメモリが足りない人やWindows以外の人には向きません。TabroostはGPUメモリを解放せず、ヘルパーはWindows専用で、読み込み済みタブの圧縮は有料、ソースコードは非公開です。',
+    },
+    {
+      slug: 'wigolo',
+      role: 'APIキー不要のエージェント向けWeb検索・取得',
+      bestFor: 'AIエージェントに最新のWeb検索を持たせる',
+      why: '**Wigoloは、APIキーなしで、AIエージェントに手元のPCからのWeb検索、ページ取得、クロールを提供する無料のAGPL-3.0のMCPサーバーです。**[README](https://github.com/KnockOutEZ/wigolo#readme)によると、検索結果の順位付け、埋め込み、キャッシュは手元のPCに残り、Ollamaのローカルモデルは任意で、Node.js 22以降で `npx wigolo init` により導入します。',
+      skip: 'オフラインで作業する必要がある場合は向きません。検索内容は公開検索エンジンや対象サイトに届きます。プロジェクトは開発者1人が保守する公開ベータ版だと説明しており、企業や商用利用者には商用ライセンスの取得かスポンサー支援を求めています。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '11つの候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {
@@ -150,7 +177,7 @@ export const copy: ListCopy = {
       { q: 'スキルとMCPサーバーは何が違いますか。', a: 'スキルは、Claude CodeやCodexなどのコーディングエージェントが手順に従うために読み込む、指示（場合によってはコードも）をまとめたパッケージです。一方MCPサーバーは、エージェントが呼び出すツールとデータを提供します。どちらも与えたアクセス権で動くため、SkillSpectorがスキルを検査し、ToolHiveがサーバーを隔離します。' },
       { q: 'MCPサーバーのインストールは安全ですか。', a: '自動的に安全とは言えません。ローカルのMCPサーバーはあなたのアカウントの権限で動くため、不具合のあるものや悪意のあるものは、ファイルを読んだりコマンドを実行したりできる可能性があります。公式のMCPセキュリティ指針は、アクセスの制限と、コマンド実行前の同意を勧めています。提供元のページからインストールし、サーバーが何に届くかを読み、足りる範囲で最小のアクセスを与えてください。' },
       { q: 'MCPサーバーは私のデータをどこかに送りますか。', a: 'ローカルサーバーは自分のパソコンで動きますが、接続したAIクライアントはサーバーが返した内容を受け取り、ホスト型モデルへ渡すことがあります。「動作環境」列にはローカルまたはハイブリッドが表示され、ハイブリッドのアプリは一部の機能でクラウドサービスを使うことがあります。' },
-      { q: 'ローカルモデルにWeb検索を与えるMCPサーバーはどれですか。', a: 'ディレクトリには、この用途のweb-search-mcpが載っています。[README](https://github.com/mrkrsl/web-search-mcp#readme)は、ローカルモデル向けにWeb検索とページ内容の取得を提供する、ローカルでホストするMCPサーバーと説明し、LM StudioとLibreChatで開発・テストされたとしています。リポジトリでは最後のコミットが2025年8月のため、[レビュー](/power-local-llm/web-search-mcp-review)を読み、頼る前にプロジェクトの状況を確認してください。Browser MCPでも、ログイン済みのブラウザで作業できます。' },
+      { q: 'ローカルモデルにWeb検索を与えるMCPサーバーはどれですか。', a: 'ディレクトリには、この用途のweb-search-mcpが載っています。[README](https://github.com/mrkrsl/web-search-mcp#readme)は、ローカルモデル向けにWeb検索とページ内容の取得を提供する、ローカルでホストするMCPサーバーと説明し、LM StudioとLibreChatで開発・テストされたとしています。リポジトリでは最後のコミットが2025年8月のため、[レビュー](/power-local-llm/web-search-mcp-review)を読み、頼る前にプロジェクトの状況を確認してください。Browser MCPでも、ログイン済みのブラウザで作業できます。推奨の一つであるWigoloも、READMEによればAPIキーなしでWeb検索を提供します。' },
       { q: 'OllamaやLM Studioなどのローカルモデルで使えるサーバーはどれですか。', a: 'モデルが動くのはサーバーではなく接続したクライアントなので、MCPと自分のローカルモデルに対応したクライアントを選んでください。ToolHiveは設定できるクライアントとしてLM Studioを挙げており、[OllamaとMCPのセットアップガイド](/power-local-llm/local-ai-agents-with-mcp)ではOllama用のクライアントを扱っています。SkillSpectorのように、自身の分析にローカルモデルを呼び出せるサーバーもあります。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクは手数料を生みません。' },
     ],

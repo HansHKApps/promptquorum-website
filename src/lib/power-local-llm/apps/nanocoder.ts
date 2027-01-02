@@ -2,7 +2,7 @@
 // Added 2026-12-25. Not hands-on tested; no founder badge.
 // Sources read 2026-12-25: nanocollective.org (nanocoder page, privacy), github.com/Nano-Collective/nanocoder (README, LICENSE MIT, docs, releases), npm.
 // HQ: unset (privacy policy names no country; /imprint, /terms, /legal are 404).
-// Last upstream update: 2026-12-23 (commit on main; latest release v1.32.0 of 2026-11-04) -> NOT stale.
+// Last upstream update: 2027-01-01 (commit on main; latest release v1.33.0 of 2026-12-29) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'MIT', // LICENSE file is MIT text with a heading; GitHub API shows NOASSERTION
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 2620, // GitHub API, 2026-12-25
+  stars: 2633, // GitHub API, 2027-01-01
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['code', 'agent'],
@@ -28,7 +28,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/Nano-Collective/nanocoder',
   },
   installEffort: 'one-command',
-  installEvidence: 'README and installation docs (read 2026-12-25): npm install -g @nanocollective/nanocoder (Node.js 22+), also Homebrew tap and Nix flakes',
+  installEvidence: 'README and installation docs (read 2026-12-25): npm install -g @nanocollective/nanocoder (Node.js 22.19+), also Homebrew tap and Nix flakes',
   tagline: {
     en: 'Free MIT terminal coding agent for local models via Ollama, llama.cpp or LM Studio, or cloud providers, with approval modes and a VS Code extension',
     de: 'Kostenloser MIT-Coding-Agent fürs Terminal mit lokalen Modellen über Ollama, llama.cpp oder LM Studio oder Cloud-Anbietern, Freigabemodi und VS-Code-Erweiterung',
@@ -43,9 +43,9 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, vscode: true, agentMode: true, mcp: true }, // README and docs; missing key = not stated
   mcpSupport: true,
   reviewSlug: 'nanocoder-review',
-  pqReview: { date: '2026-12-25', version: '1.32.0', versionSourceUrl: 'https://github.com/Nano-Collective/nanocoder/releases/tag/v1.32.0' },
+  pqReview: { date: '2027-01-01', version: '1.33.0', versionSourceUrl: 'https://github.com/Nano-Collective/nanocoder/releases/tag/v1.33.0' },
   verdict: 'Best for developers who want an open-source terminal agent with local models; the shell sandbox is off by default and unsupported on Windows.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/Nano-Collective/nanocoder/commits/main',
 }

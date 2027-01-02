@@ -3,7 +3,7 @@
 // Facts verified 2026-12-25 against openutau.com (download, Install, FAQ, DiffSinger, ENUNU, VOICEVOX, Known Bugs pages),
 // github.com/openutau/OpenUtau (README, LICENSE.txt MIT, releases, commits, build workflow).
 // No privacy policy or imprint found -> hqCountry left unset.
-// Last upstream update: 2026-12-22 (commit on master and pre-release 0.1.577.25-alpha) -> NOT stale. Latest stable: 0.1.576 (2026-10-20).
+// Last upstream update: 2026-12-30 (commit on master and pre-release 0.1.577.28-alpha, read 2027-01-01) -> NOT stale. Latest stable: 0.1.576 (2026-10-20).
 
 import type { ToolRecord } from './types'
 
@@ -52,6 +52,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the tile and the review, read 2026-12-26 (a missing key = not stated, never false).
   compare: { desktopApp: true, midi: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-30',
   lastUpstreamUpdateSource: 'https://github.com/openutau/OpenUtau/releases',
 }

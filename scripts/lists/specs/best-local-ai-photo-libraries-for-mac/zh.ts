@@ -17,7 +17,7 @@ export const copy: ListCopy = {
     bullets: [
       '免费桌面照片库，Apple芯片或Intel均可：digiKam。适用于Apple芯片的免费应用：人脸分组选PictoPy，按描述搜索选Rollfilm。',
       '衔接或迁出Apple“照片”图库：Mylio Photos通过链接衔接，Ente Photos说明了从“照片”导出再上传的做法。',
-      '买断制、按描述搜索：Excire Foto。把图片、PDF和网页放进一个库的Mac专用应用：Refto。',
+      '买断制、按描述搜索：Excire Foto。把图片、PDF和网页放进一个库的Mac应用：Refto。',
       '由Mac提供服务的浏览器版照片库：PhotoPrism（在Docker中运行）。',
       '修图和RAW处理是另一类用途，请看[照片编辑与放大榜单](/power-local-llm/best-local-photo-editing-upscaling-apps)。',
     ],
@@ -30,7 +30,7 @@ export const copy: ListCopy = {
       '免费桌面照片库，提供Apple芯片和Intel的Mac安装包：{app:digikam}。衔接Apple“照片”图库：{app:mylio-photos}。',
       '买断制、按描述搜索：{app:excire-foto}。带Mac应用的备份服务：{app:ente-photos}。',
       '提供Apple芯片版本的免费应用：人脸分组用{app:pictopy}，按描述搜索用{app:rollfilm}。',
-      '管理图片和文档的Mac专用库：{app:refto}。由Mac提供服务的浏览器版照片库：{app:photoprism}。',
+      '管理图片和文档的Mac库：{app:refto}。由Mac提供服务的浏览器版照片库：{app:photoprism}。',
       '人脸分组会处理与可识别人物有关的数据，开启前请先读“常见错误”。',
     ],
   },
@@ -92,10 +92,10 @@ export const copy: ListCopy = {
     },
     {
       slug: 'refto',
-      role: '管理图片、PDF和网页的Mac专用库',
+      role: '管理图片、PDF和网页的Mac库',
       bestFor: '把图片和文档放进一个Mac库',
-      why: '**Refto是Mac专用的资料库，把图片、视频、音频、PDF和网页放在一起，并按它们呈现和说出的内容查找。**[开发者页面](https://refto.one)要求Apple芯片上的macOS 15或更高版本，并称AI默认在Mac上运行、资料库留在你的Mac上。[隐私政策](https://refto.one/privacy)说明了可选的Cloud AI（测试版）：开启前一直关闭，开启后会把你所选项目的缩小副本发送到云服务。[价格页面](https://refto.one/pricing)写明每台Mac可免费试用，之后买断并包含更新。',
-      skip: '如果需要按人脸或人物搜索，或用的是Intel Mac，就不要选它：开发者页面没有提到人脸识别，也只写了Apple芯片。下载试用版需要注册免费的Refto账号。',
+      why: '**Refto是支持Mac（Windows版为测试版）的资料库，把图片、视频、音频、PDF和网页放在一起，并按它们呈现和说出的内容查找。**[开发者页面](https://refto.one)要求Apple芯片上的macOS 15或更高版本，并称AI默认在Mac上运行、资料库留在你的Mac上。[隐私政策](https://refto.one/privacy)说明了可选的Cloud AI（测试版）：开启前一直关闭，开启后会把你所选项目的缩小副本发送到云服务。[价格页面](https://refto.one/pricing)写明每台Mac可免费试用，之后买断并包含更新。',
+      skip: '如果需要按人脸或人物搜索，或用的是Intel Mac，就不要选它：开发者页面没有提到人脸识别，Mac版也只写了Apple芯片。下载试用版需要注册免费的Refto账号。',
     },
     {
       slug: 'photoprism',

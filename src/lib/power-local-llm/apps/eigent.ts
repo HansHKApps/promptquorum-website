@@ -1,7 +1,7 @@
 // Local AI App Directory — Eigent (open-source agent workspace, Eigent UK Ltd, built on CAMEL-AI)
 // Added 2026-12-25 from the owner's list. No maker outreach; no founder badge.
 // Verified 2026-12-25: GitHub repo eigent-ai/eigent (homepage eigent.ai; site links back), README, server/README_EN.md, eigent.ai docs/pricing/privacy/terms, release v1.0.12 (2026-12-22).
-// HQ GB: terms name Eigent UK Ltd, laws of England and Wales. Last upstream update 2026-12-22 -> NOT stale.
+// HQ GB: terms name Eigent UK Ltd, laws of England and Wales. Last upstream update 2026-12-31 (release v1.0.15, read 2027-01-01) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -17,14 +17,14 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
-  stars: 16067,
+  stars: 16098,
   addedDate: '2026-12-25',
   status: 'listed',
   uses: ['agent', 'docs', 'code'],
   url: 'eigent.ai',
   storeLinks: { web: 'https://www.eigent.ai', github: 'https://github.com/eigent-ai/eigent' },
   installEffort: 'installer',
-  installEvidence: 'GitHub release v1.0.12 ships .dmg (arm64/x64), .exe and .AppImage installers; checked 2026-12-25',
+  installEvidence: 'GitHub release v1.0.15 ships .dmg (arm64/x64), .exe and .AppImage installers; checked 2027-01-01',
   hqCountry: 'GB',
   hqCountrySource: 'https://www.eigent.ai/terms-of-use',
   tagline: {
@@ -39,10 +39,10 @@ export const app: ToolRecord = {
     ko: '에이전트 하나 또는 팀이 파일, 브라우저, 터미널에서 일하는 오픈소스 작업 공간. 데스크톱 앱은 로그인 필요',
   },
   reviewSlug: 'eigent-review',
-  pqReview: { date: '2026-12-25', version: '1.0.12', versionSourceUrl: 'https://github.com/eigent-ai/eigent/releases' },
+  pqReview: { date: '2027-01-01', version: '1.0.15', versionSourceUrl: 'https://github.com/eigent-ai/eigent/releases' },
   compare: { localLlm: true, ollama: true, codeExecution: true, webBrowsing: true, desktopApp: true, cliTool: true },
   verdict: 'Best for people who want agents with a browser and terminal and a choice of local or own-key models; the downloaded desktop app asks for an account, and the setup without a cloud account is a source build with Docker. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-31',
   lastUpstreamUpdateSource: 'https://github.com/eigent-ai/eigent/releases',
 }

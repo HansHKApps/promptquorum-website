@@ -67,7 +67,7 @@ export const app: ToolRecord = {
   license: 'FSL-1.1-MIT', // LICENSE file + README badge; converts to MIT two years after each release (LICENSING.md), checked 2026-12-24
   price: 'freemium', // bloks.dev/pricing: app free with no account; optional paid plans (Cloud, Team, AI, hosting), checked 2026-12-24
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no floor stated by the maker; depends on the chosen engine/model
-  stars: 364, // github.com/hamedgitty/bloks, GitHub API 2026-12-24
+  stars: 366, // github.com/hamedgitty/bloks, GitHub API 2026-12-24
   addedDate: '2026-12-24',
   status: 'listed',
   uses: ['agent', 'code'],
@@ -98,12 +98,12 @@ export const app: ToolRecord = {
   compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, mcp: true, toolCalling: true, desktopApp: true, approvals: true },
   mcpSupport: true, // README: Bloks is an MCP server for other AI apps, and MCP servers can be attached to an agent
   pqReview: {
-    date: '2026-12-24',
-    version: '3.3.0',
+    date: '2027-01-01',
+    version: '3.4.1',
     versionSourceUrl: 'https://github.com/hamedgitty/bloks/releases',
   },
   verdict: 'Best for someone who already pays for Claude Code, Codex or Gemini (or runs Ollama) and wants one free desktop app to organise several agents as contacts and group-chat rooms, with schedules, watchers and phone approvals, while the maker says conversations and files stay on their own computer — weaker fit for anyone who wants a single self-contained local model, who needs a named company and jurisdiction behind the product, or who wants plain MIT or Apache terms from day one (FSL-1.1-MIT restricts selling Bloks or something substantially like it and turns into MIT two years after each release).',
-  lastVerifiedDate: '2026-12-24',
-  lastUpstreamUpdate: '2026-12-17', // last push on the default branch (newest release v3.3.0 is 2026-12-16), GitHub API 2026-12-24
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-31', // newest release v3.4.1 published 2026-12-31, GitHub API 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/hamedgitty/bloks',
 }

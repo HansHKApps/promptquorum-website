@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RAM Tiers: Which Model Size Your Phone Can Hold',
         content: [
           '**RAM is the first filter: the model has to fit in free memory next to Android and your other apps.** A 4-bit quantized model needs roughly 0.5 to 0.6 GB per billion parameters for the weights, plus working memory that grows with the context length. Android, the launcher and background services typically hold several gigabytes of a phone\'s RAM, so a 12 GB phone does not give an app 12 GB.',
-          'Speed follows memory bandwidth. Generating one token means reading most of the model from memory, so the ceiling is about bandwidth divided by model size. Our [Galaxy S26 on-device AI guide](/local-llms/galaxy-s26-local-ai-on-device-2026) applies this: 85.6 GB/s over a 3.5 GB 4-bit model gives a theoretical ceiling near 24 tokens per second. Real apps land below the ceiling, and a hot phone lands lower still.',
+          'Speed follows memory bandwidth. Generating one token means reading most of the model from memory, so the ceiling is about bandwidth divided by model size. Our [Galaxy S26 on-device AI guide](/local-llms/galaxy-s26-local-ai-on-device) applies this: 85.6 GB/s over a 3.5 GB 4-bit model gives a theoretical ceiling near 24 tokens per second. Real apps land below the ceiling, and a hot phone lands lower still.',
           'Treat the table as a starting point. Several reviewed apps publish no fixed RAM floor and say the need depends on the model you load; others set their own limits. [Ensu](/power-local-llm/ensu-review) disables chat on phones with less than 4 GB of RAM, and [Private Mind](/power-local-llm/private-mind-review)\'s Google Play listing recommends a phone with 4 GB or more for larger models.',
         ],
         snippetBlocks: [
@@ -517,7 +517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: 'Image Generation and Editing',
         content: [
-          `**Image generation on a phone is possible but slow compared with a desktop GPU, and it is the job where chip-specific tuning matters most.** Samsung and Nota AI describe EdgeFusion, a Stable Diffusion variant that generates 512 by 512 images in under a second on the Exynos 2600 NPU (Samsung and partner claim, quoted in our [Galaxy S26 guide](/local-llms/galaxy-s26-local-ai-on-device-2026)). That is a vendor-tuned pipeline; we found no verified speed for the sideloaded apps below, so we give none.`,
+          `**Image generation on a phone is possible but slow compared with a desktop GPU, and it is the job where chip-specific tuning matters most.** Samsung and Nota AI describe EdgeFusion, a Stable Diffusion variant that generates 512 by 512 images in under a second on the Exynos 2600 NPU (Samsung and partner claim, quoted in our [Galaxy S26 guide](/local-llms/galaxy-s26-local-ai-on-device)). That is a vendor-tuned pipeline; we found no verified speed for the sideloaded apps below, so we give none.`,
           `For the cloud-versus-local trade-off in general, see [Local AI Image Generation vs Cloud](/power-local-llm/local-ai-image-generation-vs-cloud). Editing tools such as inpainting are rarer on phones than text-to-image.`,
         ],
         snippetBlocks: [
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 GB, want the best everyday balance:** [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review) with a 3 to 4 billion parameter model.`,
           `**12 to 16 GB, want the biggest model that fits:** a 7 to 8 billion parameter model at low-bit quantization in a GGUF runner such as [Maid](/power-local-llm/maid-review), with a short context.`,
           `**Pixel 9 or Pixel 10:** try Google's system model through [PAIOS](/power-local-llm/paios-review), and use Google AI Edge Gallery for Gemma models.`,
-          `**Galaxy S25 or S26:** read [Galaxy S26 On-Device AI](/local-llms/galaxy-s26-local-ai-on-device-2026) first, because Galaxy AI is hybrid and the chip depends on model and region.`,
+          `**Galaxy S25 or S26:** read [Galaxy S26 On-Device AI](/local-llms/galaxy-s26-local-ai-on-device) first, because Galaxy AI is hybrid and the chip depends on model and region.`,
           `**Snapdragon 8 Elite flagship, want maximum speed:** developers can use LiteRT and GenieX; as a user, start with [Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review) and compare it with a llama.cpp app.`,
           `**Want to ask questions about my files:** [AnythingLLM Mobile](/power-local-llm/anythingllm-mobile-review) or [Private Mind](/power-local-llm/private-mind-review) on the phone; a home server for big archives.`,
           `**Want translation or dictation offline:** [LLM Hub](/power-local-llm/llm-hub-review), [Private Mind](/power-local-llm/private-mind-review) or [Ensu](/power-local-llm/ensu-review), after testing your language.`,
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Mobile LLM Models: Phi-4, Gemma and SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — which small models to run.`,
           `[Run AI on a Tablet](/power-local-llm/run-ai-on-tablet-ipad-android) — iPad and Android tablet options.`,
           `[Voice Assistants on Mobile, Offline](/power-local-llm/voice-assistant-local-mobile-offline) — offline voice stacks.`,
-          `[Galaxy S26 On-Device AI](/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsung's chips and Galaxy AI in detail.`,
+          `[Galaxy S26 On-Device AI](/local-llms/galaxy-s26-local-ai-on-device) — Samsung's chips and Galaxy AI in detail.`,
           `[Galaxy vs iPhone On-Device AI](/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung and Apple compared.`,
           `[Local AI App Directory](/directory) — every app we cover, filterable by platform and category.`,
         ],
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RAM-Stufen: Welche Modellgröße Ihr Telefon aufnehmen kann',
         content: [
           '**Der RAM ist der erste Filter: Das Modell muss neben Android und Ihren anderen Apps in den freien Speicher passen.** Ein 4-Bit-quantisiertes Modell braucht für die Gewichte grob 0,5 bis 0,6 GB pro Milliarde Parameter, plus Arbeitsspeicher, der mit der Kontextlänge wächst. Android, der Launcher und Hintergrunddienste belegen typischerweise mehrere Gigabyte des Telefon-RAMs, ein Telefon mit 12 GB gibt einer App also keine 12 GB.',
-          'Die Geschwindigkeit folgt der Speicherbandbreite. Für ein Token muss der größte Teil des Modells aus dem Speicher gelesen werden, die Obergrenze liegt also bei etwa Bandbreite geteilt durch Modellgröße. Unser [Leitfaden zur On-Device-KI des Galaxy S26](/de/local-llms/galaxy-s26-local-ai-on-device-2026) wendet das an: 85,6 GB/s über einem 3,5 GB großen 4-Bit-Modell ergeben eine theoretische Obergrenze von nahe 24 Token pro Sekunde. Reale Apps liegen unter der Obergrenze, und ein heißes Telefon liegt noch tiefer.',
+          'Die Geschwindigkeit folgt der Speicherbandbreite. Für ein Token muss der größte Teil des Modells aus dem Speicher gelesen werden, die Obergrenze liegt also bei etwa Bandbreite geteilt durch Modellgröße. Unser [Leitfaden zur On-Device-KI des Galaxy S26](/de/local-llms/galaxy-s26-local-ai-on-device) wendet das an: 85,6 GB/s über einem 3,5 GB großen 4-Bit-Modell ergeben eine theoretische Obergrenze von nahe 24 Token pro Sekunde. Reale Apps liegen unter der Obergrenze, und ein heißes Telefon liegt noch tiefer.',
           'Betrachten Sie die Tabelle als Ausgangspunkt. Mehrere geprüfte Apps veröffentlichen keine feste RAM-Untergrenze und sagen, der Bedarf hänge vom geladenen Modell ab; andere setzen eigene Grenzen. [Ensu](/de/power-local-llm/ensu-review) deaktiviert den Chat auf Telefonen mit weniger als 4 GB RAM, und der Google-Play-Eintrag von [Private Mind](/de/power-local-llm/private-mind-review) empfiehlt für größere Modelle ein Telefon mit 4 GB oder mehr.',
         ],
         snippetBlocks: [
@@ -1463,7 +1463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: 'Bilderzeugung und Bildbearbeitung',
         content: [
-          `**Bilderzeugung auf einem Telefon ist möglich, aber im Vergleich zu einer Desktop-GPU langsam, und sie ist die Aufgabe, bei der die chipspezifische Abstimmung am meisten zählt.** Samsung und Nota AI beschreiben EdgeFusion, eine Stable-Diffusion-Variante, die auf der Exynos-2600-NPU Bilder mit 512 mal 512 Pixeln in unter einer Sekunde erzeugt (Angabe von Samsung und Partner, zitiert in unserem [Galaxy-S26-Leitfaden](/de/local-llms/galaxy-s26-local-ai-on-device-2026)). Das ist eine vom Hersteller abgestimmte Pipeline; für die per Sideloading installierten Apps unten haben wir keine verifizierte Geschwindigkeit gefunden, also nennen wir keine.`,
+          `**Bilderzeugung auf einem Telefon ist möglich, aber im Vergleich zu einer Desktop-GPU langsam, und sie ist die Aufgabe, bei der die chipspezifische Abstimmung am meisten zählt.** Samsung und Nota AI beschreiben EdgeFusion, eine Stable-Diffusion-Variante, die auf der Exynos-2600-NPU Bilder mit 512 mal 512 Pixeln in unter einer Sekunde erzeugt (Angabe von Samsung und Partner, zitiert in unserem [Galaxy-S26-Leitfaden](/de/local-llms/galaxy-s26-local-ai-on-device)). Das ist eine vom Hersteller abgestimmte Pipeline; für die per Sideloading installierten Apps unten haben wir keine verifizierte Geschwindigkeit gefunden, also nennen wir keine.`,
           `Zum Abwägen zwischen Cloud und lokal im Allgemeinen siehe [Lokale KI-Bilderzeugung vs. Cloud](/de/power-local-llm/local-ai-image-generation-vs-cloud). Bearbeitungswerkzeuge wie Inpainting sind auf Telefonen seltener als Text-zu-Bild.`,
         ],
         snippetBlocks: [
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 GB, beste Alltagsbalance gewünscht:** [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) mit einem Modell von 3 bis 4 Milliarden Parametern.`,
           `**12 bis 16 GB, größtmögliches passendes Modell gewünscht:** ein Modell mit 7 bis 8 Milliarden Parametern bei niedriger Bit-Quantisierung in einem GGUF-Runner wie [Maid](/de/power-local-llm/maid-review), mit kurzem Kontext.`,
           `**Pixel 9 oder Pixel 10:** Probieren Sie Googles Systemmodell über [PAIOS](/de/power-local-llm/paios-review) aus und nutzen Sie Google AI Edge Gallery für Gemma-Modelle.`,
-          `**Galaxy S25 oder S26:** Lesen Sie zuerst [Galaxy S26: KI auf dem Gerät](/de/local-llms/galaxy-s26-local-ai-on-device-2026), weil Galaxy AI hybrid ist und der Chip von Modell und Region abhängt.`,
+          `**Galaxy S25 oder S26:** Lesen Sie zuerst [Galaxy S26: KI auf dem Gerät](/de/local-llms/galaxy-s26-local-ai-on-device), weil Galaxy AI hybrid ist und der Chip von Modell und Region abhängt.`,
           `**Snapdragon-8-Elite-Flaggschiff, maximale Geschwindigkeit gewünscht:** Entwickler können LiteRT und GenieX nutzen; als Anwender beginnen Sie mit [Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) und vergleichen sie mit einer llama.cpp-App.`,
           `**Fragen zu meinen Dateien stellen:** [AnythingLLM Mobile](/de/power-local-llm/anythingllm-mobile-review) oder [Private Mind](/de/power-local-llm/private-mind-review) auf dem Telefon; ein Heimserver für große Archive.`,
           `**Übersetzung oder Diktat offline gewünscht:** [LLM Hub](/de/power-local-llm/llm-hub-review), [Private Mind](/de/power-local-llm/private-mind-review) oder [Ensu](/de/power-local-llm/ensu-review), nachdem Sie Ihre Sprache getestet haben.`,
@@ -1873,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Mobile LLM-Modelle: Phi-4, Gemma und SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — welche kleinen Modelle Sie ausführen sollten.`,
           `[KI auf einem Tablet ausführen](/de/power-local-llm/run-ai-on-tablet-ipad-android) — Optionen für iPad und Android-Tablets.`,
           `[Sprachassistenten auf dem Handy, offline](/de/power-local-llm/voice-assistant-local-mobile-offline) — Offline-Sprach-Stacks.`,
-          `[Galaxy S26: KI auf dem Gerät](/de/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsungs Chips und Galaxy AI im Detail.`,
+          `[Galaxy S26: KI auf dem Gerät](/de/local-llms/galaxy-s26-local-ai-on-device) — Samsungs Chips und Galaxy AI im Detail.`,
           `[Galaxy vs. iPhone: KI auf dem Gerät](/de/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung und Apple im Vergleich.`,
           `[Verzeichnis lokaler KI-Apps](/de/directory) — die von uns behandelten Apps, filterbar nach Plattform und Kategorie.`,
         ],
@@ -2131,7 +2131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Paliers de RAM : quelle taille de modèle votre téléphone peut contenir',
         content: [
           '**La RAM est le premier filtre : le modèle doit tenir dans la mémoire libre à côté d\'Android et de vos autres applications.** Un modèle quantifié sur 4 bits demande environ 0.5 à 0.6 GB par milliard de paramètres pour les poids, plus une mémoire de travail qui croît avec la longueur du contexte. Android, le lanceur et les services d\'arrière-plan occupent généralement plusieurs gigaoctets de la RAM d\'un téléphone ; un téléphone de 12 GB ne donne donc pas 12 GB à une application.',
-          'La vitesse suit la bande passante mémoire. Générer un token revient à relire l\'essentiel du modèle depuis la mémoire, donc le plafond est d\'environ la bande passante divisée par la taille du modèle. Notre [guide de l\'IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026) applique ce calcul : 85.6 GB/s sur un modèle 4 bits de 3.5 GB donnent un plafond théorique proche de 24 tokens par seconde. Les applications réelles restent sous ce plafond, et un téléphone chaud encore davantage.',
+          'La vitesse suit la bande passante mémoire. Générer un token revient à relire l\'essentiel du modèle depuis la mémoire, donc le plafond est d\'environ la bande passante divisée par la taille du modèle. Notre [guide de l\'IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device) applique ce calcul : 85.6 GB/s sur un modèle 4 bits de 3.5 GB donnent un plafond théorique proche de 24 tokens par seconde. Les applications réelles restent sous ce plafond, et un téléphone chaud encore davantage.',
           'Considérez le tableau comme un point de départ. Plusieurs applications examinées ne publient aucun seuil de RAM fixe et indiquent que le besoin dépend du modèle chargé ; d\'autres fixent leurs propres limites. [Ensu](/fr/power-local-llm/ensu-review) désactive le chat sur les téléphones de moins de 4 GB de RAM, et la fiche Google Play de [Private Mind](/fr/power-local-llm/private-mind-review) recommande un téléphone de 4 GB ou plus pour les modèles plus gros.',
         ],
         snippetBlocks: [
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: 'Génération et retouche d\'images',
         content: [
-          `**La génération d'images sur un téléphone est possible mais lente comparée à un GPU de bureau, et c'est la tâche où l'optimisation propre à la puce compte le plus.** Samsung et Nota AI décrivent EdgeFusion, une variante de Stable Diffusion qui génère des images de 512 par 512 en moins d'une seconde sur le NPU de l'Exynos 2600 (affirmation de Samsung et de son partenaire, citée dans notre [guide du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026)). C'est un pipeline optimisé par le fabricant ; nous n'avons trouvé aucune vitesse vérifiée pour les applications installées hors store ci-dessous, nous n'en donnons donc aucune.`,
+          `**La génération d'images sur un téléphone est possible mais lente comparée à un GPU de bureau, et c'est la tâche où l'optimisation propre à la puce compte le plus.** Samsung et Nota AI décrivent EdgeFusion, une variante de Stable Diffusion qui génère des images de 512 par 512 en moins d'une seconde sur le NPU de l'Exynos 2600 (affirmation de Samsung et de son partenaire, citée dans notre [guide du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device)). C'est un pipeline optimisé par le fabricant ; nous n'avons trouvé aucune vitesse vérifiée pour les applications installées hors store ci-dessous, nous n'en donnons donc aucune.`,
           `Pour l'arbitrage cloud contre local en général, voir [Génération d'images par IA locale contre cloud](/fr/power-local-llm/local-ai-image-generation-vs-cloud). Les outils de retouche comme l'inpainting sont plus rares sur téléphone que le texte vers image.`,
         ],
         snippetBlocks: [
@@ -2687,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 GB, je veux le meilleur équilibre au quotidien :** [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) avec un modèle de 3 à 4 milliards de paramètres.`,
           `**12 à 16 GB, je veux le plus gros modèle qui tienne :** un modèle de 7 à 8 milliards de paramètres en quantification à faible nombre de bits dans un lanceur GGUF comme [Maid](/fr/power-local-llm/maid-review), avec un contexte court.`,
           `**Pixel 9 ou Pixel 10 :** essayez le modèle système de Google via [PAIOS](/fr/power-local-llm/paios-review), et utilisez Google AI Edge Gallery pour les modèles Gemma.`,
-          `**Galaxy S25 ou S26 :** lisez d'abord [IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026), car Galaxy AI est hybride et la puce dépend du modèle et de la région.`,
+          `**Galaxy S25 ou S26 :** lisez d'abord [IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device), car Galaxy AI est hybride et la puce dépend du modèle et de la région.`,
           `**Haut de gamme Snapdragon 8 Elite, je veux la vitesse maximale :** les développeurs peuvent utiliser LiteRT et GenieX ; comme utilisateur, commencez par [Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) et comparez-la à une application llama.cpp.`,
           `**Je veux poser des questions sur mes fichiers :** [AnythingLLM Mobile](/fr/power-local-llm/anythingllm-mobile-review) ou [Private Mind](/fr/power-local-llm/private-mind-review) sur le téléphone ; un serveur domestique pour les grosses archives.`,
           `**Je veux de la traduction ou de la dictée hors ligne :** [LLM Hub](/fr/power-local-llm/llm-hub-review), [Private Mind](/fr/power-local-llm/private-mind-review) ou [Ensu](/fr/power-local-llm/ensu-review), après avoir testé votre langue.`,
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Modèles LLM mobiles : Phi-4, Gemma et SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — quels petits modèles exécuter.`,
           `[Exécuter l'IA sur une tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android) — options pour iPad et tablettes Android.`,
           `[Assistants vocaux mobiles, hors ligne](/fr/power-local-llm/voice-assistant-local-mobile-offline) — piles vocales hors ligne.`,
-          `[IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device-2026) — les puces de Samsung et Galaxy AI en détail.`,
+          `[IA embarquée du Galaxy S26](/fr/local-llms/galaxy-s26-local-ai-on-device) — les puces de Samsung et Galaxy AI en détail.`,
           `[IA embarquée Galaxy vs iPhone](/fr/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung et Apple comparés.`,
           `[Répertoire des applications d'IA locale](/fr/directory) — toutes les applications que nous couvrons, filtrables par plateforme et par catégorie.`,
         ],
@@ -3077,7 +3077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RAMの区分：スマホが保持できるモデルサイズ',
         content: [
           '**RAMは最初のふるいです。モデルは、Androidや他のアプリと並んで空きメモリに収まる必要があります。** 4ビット量子化のモデルは、重みだけで10億パラメータあたりおよそ0.5〜0.6 GBが必要で、コンテキスト長に応じて増える作業用メモリも加わります。Android、ランチャー、バックグラウンドサービスは通常スマホのRAMの数GBを占めるため、RAM 12 GBのスマホでもアプリに12 GBが割り当てられるわけではありません。',
-          '速度はメモリ帯域に従います。1トークンを生成するには、モデルの大半をメモリから読み出す必要があるため、上限はおおよそ帯域をモデルサイズで割った値です。当方の[Galaxy S26オンデバイスAIガイド](/ja/local-llms/galaxy-s26-local-ai-on-device-2026)がこれを応用しています。85.6 GB/sを3.5 GBの4ビットモデルで割ると、理論上の上限は毎秒約24トークンです。実際のアプリはこの上限を下回り、熱を持ったスマホはさらに下がります。',
+          '速度はメモリ帯域に従います。1トークンを生成するには、モデルの大半をメモリから読み出す必要があるため、上限はおおよそ帯域をモデルサイズで割った値です。当方の[Galaxy S26オンデバイスAIガイド](/ja/local-llms/galaxy-s26-local-ai-on-device)がこれを応用しています。85.6 GB/sを3.5 GBの4ビットモデルで割ると、理論上の上限は毎秒約24トークンです。実際のアプリはこの上限を下回り、熱を持ったスマホはさらに下がります。',
           '表は出発点として扱ってください。レビューしたアプリのいくつかは固定のRAM下限を公表せず、必要量は読み込むモデルによるとしており、独自の制限を設けているものもあります。[Ensu](/ja/power-local-llm/ensu-review)はRAMが4 GB未満のスマホではチャットを無効にし、[Private Mind](/ja/power-local-llm/private-mind-review)のGoogle Play掲載では、大きなモデルには4 GB以上のスマホを推奨しています。',
         ],
         snippetBlocks: [
@@ -3355,7 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: '画像生成と編集',
         content: [
-          `**スマホでの画像生成は可能ですが、デスクトップGPUに比べると遅く、チップ固有のチューニングが最も効く用途です。** SamsungとNota AIは、Exynos 2600のNPU上で512×512の画像を1秒未満で生成するStable Diffusionの派生版EdgeFusionを説明しています（Samsungとパートナーによる主張、当方の[Galaxy S26ガイド](/ja/local-llms/galaxy-s26-local-ai-on-device-2026)に引用）。これはベンダーがチューニングしたパイプラインです。以下のサイドロードしたアプリについては、検証済みの速度が見つからなかったため、数値は挙げません。`,
+          `**スマホでの画像生成は可能ですが、デスクトップGPUに比べると遅く、チップ固有のチューニングが最も効く用途です。** SamsungとNota AIは、Exynos 2600のNPU上で512×512の画像を1秒未満で生成するStable Diffusionの派生版EdgeFusionを説明しています（Samsungとパートナーによる主張、当方の[Galaxy S26ガイド](/ja/local-llms/galaxy-s26-local-ai-on-device)に引用）。これはベンダーがチューニングしたパイプラインです。以下のサイドロードしたアプリについては、検証済みの速度が見つからなかったため、数値は挙げません。`,
           `クラウドとローカルのトレードオフ全般については、[ローカルAI画像生成とクラウドの比較](/ja/power-local-llm/local-ai-image-generation-vs-cloud)をご覧ください。インペインティングなどの編集ツールは、スマホではテキストから画像への生成よりもまれです。`,
         ],
         snippetBlocks: [
@@ -3633,7 +3633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**RAM 8 GBで、日常使いに最もバランスのよいものがしたい：** 3〜4Bパラメータのモデルを使う[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)または[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)。`,
           `**RAM 12〜16 GBで、収まる最大のモデルを使いたい：** [Maid](/ja/power-local-llm/maid-review)などのGGUFランナーで、短いコンテキストの低ビット量子化の7〜8Bパラメータのモデル。`,
           `**Pixel 9またはPixel 10：** [PAIOS](/ja/power-local-llm/paios-review)でGoogleのシステムモデルを試し、Gemmaモデルには Google AI Edge Galleryを使います。`,
-          `**Galaxy S25またはS26：** Galaxy AIはハイブリッドで、チップはモデルと地域によって異なるため、まず[Galaxy S26オンデバイスAI](/ja/local-llms/galaxy-s26-local-ai-on-device-2026)をお読みください。`,
+          `**Galaxy S25またはS26：** Galaxy AIはハイブリッドで、チップはモデルと地域によって異なるため、まず[Galaxy S26オンデバイスAI](/ja/local-llms/galaxy-s26-local-ai-on-device)をお読みください。`,
           `**Snapdragon 8 Eliteのフラッグシップで、最大の速度がほしい：** 開発者はLiteRTとGenieXを使えます。ユーザーなら、[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)から始め、llama.cppのアプリと比べてください。`,
           `**自分のファイルについて質問したい：** スマホ上では[AnythingLLM Mobile](/ja/power-local-llm/anythingllm-mobile-review)または[Private Mind](/ja/power-local-llm/private-mind-review)、大きなアーカイブには自宅サーバー。`,
           `**オフラインで翻訳や音声入力がしたい：** ご自身の言語で試したうえで、[LLM Hub](/ja/power-local-llm/llm-hub-review)、[Private Mind](/ja/power-local-llm/private-mind-review)、[Ensu](/ja/power-local-llm/ensu-review)。`,
@@ -3765,7 +3765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[モバイルLLMモデル：Phi-4、Gemma、SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — どの小型モデルを動かすか。`,
           `[タブレットでAIを動かす](/ja/power-local-llm/run-ai-on-tablet-ipad-android) — iPadとAndroidタブレットの選択肢。`,
           `[モバイルのオフライン音声アシスタント](/ja/power-local-llm/voice-assistant-local-mobile-offline) — オフラインの音声スタック。`,
-          `[Galaxy S26オンデバイスAI](/ja/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsungのチップと Galaxy AIの詳細。`,
+          `[Galaxy S26オンデバイスAI](/ja/local-llms/galaxy-s26-local-ai-on-device) — Samsungのチップと Galaxy AIの詳細。`,
           `[GalaxyとiPhoneのオンデバイスAI比較](/ja/local-llms/galaxy-vs-iphone-on-device-ai) — SamsungとAppleの比較。`,
           `[ローカルAIアプリディレクトリ](/ja/directory) — 当ディレクトリで扱うアプリを、プラットフォームとカテゴリで絞り込めます。`,
         ],
@@ -4023,7 +4023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '内存档位：您的手机能装下多大的模型',
         content: [
           '**内存是第一道筛选：模型必须装进安卓系统和其他应用之外的可用内存。** 4-bit 量化的模型，每10亿参数的权重大约需要 0.5 到 0.6 GB，另外还有随上下文长度增长的工作内存。安卓系统、启动器和后台服务通常会占用手机内存的好几个 GB，所以12 GB 的手机并不会给一款应用12 GB。',
-          '速度取决于内存带宽。生成一个 token 意味着要从内存中读取模型的大部分内容，因此上限大约是带宽除以模型大小。我们的[Galaxy S26 设备端AI指南](/zh/local-llms/galaxy-s26-local-ai-on-device-2026)就是这样推算的：85.6 GB/s 的带宽配合3.5 GB 的 4-bit 模型，理论上限接近每秒24个 token。真实应用会低于这个上限，手机发热时还会更低。',
+          '速度取决于内存带宽。生成一个 token 意味着要从内存中读取模型的大部分内容，因此上限大约是带宽除以模型大小。我们的[Galaxy S26 设备端AI指南](/zh/local-llms/galaxy-s26-local-ai-on-device)就是这样推算的：85.6 GB/s 的带宽配合3.5 GB 的 4-bit 模型，理论上限接近每秒24个 token。真实应用会低于这个上限，手机发热时还会更低。',
           '请把下表当作起点。我们审阅的若干应用没有公布固定的内存下限，并表示所需内存取决于您加载的模型；也有应用自行设定了限制。[Ensu](/zh/power-local-llm/ensu-review) 会在内存低于 4 GB 的手机上禁用聊天，而 [Private Mind](/zh/power-local-llm/private-mind-review) 的 Google Play 页面建议，运行较大的模型时手机应有 4 GB 或更多内存。',
         ],
         snippetBlocks: [
@@ -4301,7 +4301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: '图像生成与编辑',
         content: [
-          `**在手机上生成图像是可行的，但与桌面 GPU 相比很慢，也是最需要针对芯片调优的任务。** Samsung 和 Nota AI 介绍了 EdgeFusion，这是一个 Stable Diffusion 变体，在 Exynos 2600 的 NPU 上生成 512 x 512 图像用时不到一秒（Samsung 及合作方的说法，引自我们的[Galaxy S26 指南](/zh/local-llms/galaxy-s26-local-ai-on-device-2026)）。那是厂商调优过的流水线；对于下面这些侧载应用，我们没有找到经过验证的速度，所以不给出任何数字。`,
+          `**在手机上生成图像是可行的，但与桌面 GPU 相比很慢，也是最需要针对芯片调优的任务。** Samsung 和 Nota AI 介绍了 EdgeFusion，这是一个 Stable Diffusion 变体，在 Exynos 2600 的 NPU 上生成 512 x 512 图像用时不到一秒（Samsung 及合作方的说法，引自我们的[Galaxy S26 指南](/zh/local-llms/galaxy-s26-local-ai-on-device)）。那是厂商调优过的流水线；对于下面这些侧载应用，我们没有找到经过验证的速度，所以不给出任何数字。`,
           `关于云端与本地的总体取舍，请参阅[本地AI图像生成与云端对比](/zh/power-local-llm/local-ai-image-generation-vs-cloud)。局部重绘之类的编辑工具在手机上比文生图更少见。`,
         ],
         snippetBlocks: [
@@ -4579,7 +4579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 GB，想要最佳的日常平衡：** 用 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review) 搭配30亿到40亿参数的模型。`,
           `**12至16 GB，想要装得下的最大模型：** 在 [Maid](/zh/power-local-llm/maid-review) 这类 GGUF 运行器中使用低比特量化的70亿到80亿参数模型，并配短上下文。`,
           `**Pixel 9 或 Pixel 10：** 通过 [PAIOS](/zh/power-local-llm/paios-review) 试用 Google 的系统模型，并用 Google AI Edge Gallery 运行 Gemma 模型。`,
-          `**Galaxy S25 或 S26：** 请先阅读[Galaxy S26 设备端AI](/zh/local-llms/galaxy-s26-local-ai-on-device-2026)，因为 Galaxy AI 是混合式的，芯片则取决于型号和地区。`,
+          `**Galaxy S25 或 S26：** 请先阅读[Galaxy S26 设备端AI](/zh/local-llms/galaxy-s26-local-ai-on-device)，因为 Galaxy AI 是混合式的，芯片则取决于型号和地区。`,
           `**Snapdragon 8 Elite 旗舰，想要最高速度：** 开发者可以使用 LiteRT 和 GenieX；作为用户，请从 [Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review) 开始，并与一款 llama.cpp 应用对比。`,
           `**想就我的文件提问：** 在手机上用 [AnythingLLM Mobile](/zh/power-local-llm/anythingllm-mobile-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)；大型档案则用家用服务器。`,
           `**想离线翻译或听写：** [LLM Hub](/zh/power-local-llm/llm-hub-review)、[Private Mind](/zh/power-local-llm/private-mind-review) 或 [Ensu](/zh/power-local-llm/ensu-review)，请先测试您的语言。`,
@@ -4711,7 +4711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[移动端LLM模型：Phi-4、Gemma 和 SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm)——该运行哪些小模型。`,
           `[在平板上运行AI](/zh/power-local-llm/run-ai-on-tablet-ipad-android)——iPad 和安卓平板的选择。`,
           `[移动端离线语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)——离线语音方案。`,
-          `[Galaxy S26 设备端AI](/zh/local-llms/galaxy-s26-local-ai-on-device-2026)——Samsung 的芯片和 Galaxy AI 详解。`,
+          `[Galaxy S26 设备端AI](/zh/local-llms/galaxy-s26-local-ai-on-device)——Samsung 的芯片和 Galaxy AI 详解。`,
           `[Galaxy 与 iPhone 设备端AI对比](/zh/local-llms/galaxy-vs-iphone-on-device-ai)——Samsung 与苹果的对比。`,
           `[本地AI应用目录](/zh/directory)——我们收录的应用，可按平台和类别筛选。`,
         ],
@@ -4969,7 +4969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Niveles de RAM: qué tamaño de modelo cabe en tu teléfono',
         content: [
           '**La RAM es el primer filtro: el modelo tiene que caber en la memoria libre junto con Android y tus demás apps.** Un modelo cuantizado a 4 bits necesita aproximadamente entre 0.5 y 0.6 GB por cada mil millones de parámetros para los pesos, más una memoria de trabajo que crece con la longitud del contexto. Android, el launcher y los servicios en segundo plano suelen ocupar varios gigabytes de la RAM de un teléfono, así que un teléfono de 12 GB no le da 12 GB a una app.',
-          'La velocidad sigue al ancho de banda de memoria. Generar un token implica leer la mayor parte del modelo de la memoria, así que el techo es aproximadamente el ancho de banda dividido por el tamaño del modelo. Nuestra [guía de IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026) lo aplica: 85.6 GB/s sobre un modelo de 4 bits de 3.5 GB da un techo teórico cercano a 24 tokens por segundo. Las apps reales quedan por debajo del techo, y un teléfono caliente, aún más abajo.',
+          'La velocidad sigue al ancho de banda de memoria. Generar un token implica leer la mayor parte del modelo de la memoria, así que el techo es aproximadamente el ancho de banda dividido por el tamaño del modelo. Nuestra [guía de IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device) lo aplica: 85.6 GB/s sobre un modelo de 4 bits de 3.5 GB da un techo teórico cercano a 24 tokens por segundo. Las apps reales quedan por debajo del techo, y un teléfono caliente, aún más abajo.',
           'Trata la tabla como un punto de partida. Varias apps reseñadas no publican un mínimo fijo de RAM y dicen que la necesidad depende del modelo que cargues; otras fijan sus propios límites. [Ensu](/es/power-local-llm/ensu-review) desactiva el chat en teléfonos con menos de 4 GB de RAM, y la ficha de Google Play de [Private Mind](/es/power-local-llm/private-mind-review) recomienda un teléfono con 4 GB o más para modelos más grandes.',
         ],
         snippetBlocks: [
@@ -5247,7 +5247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: 'Generación y edición de imágenes',
         content: [
-          `**Generar imágenes en un teléfono es posible pero lento en comparación con una GPU de escritorio, y es la tarea donde más importa el ajuste específico para cada chip.** Samsung y Nota AI describen EdgeFusion, una variante de Stable Diffusion que genera imágenes de 512 por 512 en menos de un segundo en la NPU del Exynos 2600 (afirmación de Samsung y su socio, citada en nuestra [guía del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026)). Es un pipeline ajustado por el fabricante; no encontramos una velocidad verificada para las apps instaladas fuera de la tienda que siguen, así que no damos ninguna.`,
+          `**Generar imágenes en un teléfono es posible pero lento en comparación con una GPU de escritorio, y es la tarea donde más importa el ajuste específico para cada chip.** Samsung y Nota AI describen EdgeFusion, una variante de Stable Diffusion que genera imágenes de 512 por 512 en menos de un segundo en la NPU del Exynos 2600 (afirmación de Samsung y su socio, citada en nuestra [guía del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device)). Es un pipeline ajustado por el fabricante; no encontramos una velocidad verificada para las apps instaladas fuera de la tienda que siguen, así que no damos ninguna.`,
           `Para el equilibrio general entre nube y local, consulta [Generación de imágenes con IA local frente a la nube](/es/power-local-llm/local-ai-image-generation-vs-cloud). Las herramientas de edición, como el inpainting, son menos comunes en los teléfonos que el texto a imagen.`,
         ],
         snippetBlocks: [
@@ -5525,7 +5525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 GB, quiero el mejor equilibrio cotidiano:** [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) con un modelo de 3 a 4 mil millones de parámetros.`,
           `**12 a 16 GB, quiero el modelo más grande que quepa:** un modelo de 7 a 8 mil millones de parámetros con cuantización de pocos bits en un ejecutor de GGUF como [Maid](/es/power-local-llm/maid-review), con un contexto corto.`,
           `**Pixel 9 o Pixel 10:** prueba el modelo del sistema de Google mediante [PAIOS](/es/power-local-llm/paios-review), y usa Google AI Edge Gallery para los modelos Gemma.`,
-          `**Galaxy S25 o S26:** lee primero [IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026), porque Galaxy AI es híbrida y el chip depende del modelo y de la región.`,
+          `**Galaxy S25 o S26:** lee primero [IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device), porque Galaxy AI es híbrida y el chip depende del modelo y de la región.`,
           `**Insignia con Snapdragon 8 Elite, quiero la máxima velocidad:** los desarrolladores pueden usar LiteRT y GenieX; como usuario, empieza con [Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) y compárala con una app de llama.cpp.`,
           `**Quiero hacer preguntas sobre mis archivos:** [AnythingLLM Mobile](/es/power-local-llm/anythingllm-mobile-review) o [Private Mind](/es/power-local-llm/private-mind-review) en el teléfono; un servidor doméstico para archivos grandes.`,
           `**Quiero traducción o dictado sin conexión:** [LLM Hub](/es/power-local-llm/llm-hub-review), [Private Mind](/es/power-local-llm/private-mind-review) o [Ensu](/es/power-local-llm/ensu-review), tras probar tu idioma.`,
@@ -5657,7 +5657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Modelos LLM móviles: Phi-4, Gemma y SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — qué modelos pequeños ejecutar.`,
           `[Cómo ejecutar IA en una tableta](/es/power-local-llm/run-ai-on-tablet-ipad-android) — opciones para iPad y tabletas Android.`,
           `[Asistentes de voz en móviles, sin conexión](/es/power-local-llm/voice-assistant-local-mobile-offline) — pilas de voz sin conexión.`,
-          `[IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device-2026) — los chips de Samsung y Galaxy AI en detalle.`,
+          `[IA en el dispositivo del Galaxy S26](/es/local-llms/galaxy-s26-local-ai-on-device) — los chips de Samsung y Galaxy AI en detalle.`,
           `[IA en el dispositivo: Galaxy vs iPhone](/es/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung y Apple comparados.`,
           `[Directorio de apps de IA local](/es/directory) — todas las apps que cubrimos, filtrables por plataforma y categoría.`,
         ],
@@ -5915,7 +5915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Faixas de RAM: que tamanho de modelo o seu celular comporta',
         content: [
           '**A RAM é o primeiro filtro: o modelo precisa caber na memória livre ao lado do Android e dos seus outros apps.** Um modelo quantizado em 4 bits precisa de aproximadamente 0.5 a 0.6 GB por bilhão de parâmetros só para os pesos, mais uma memória de trabalho que cresce com o tamanho do contexto. O Android, o launcher e os serviços em segundo plano costumam ocupar vários gigabytes da RAM do celular, então um celular de 12 GB não entrega 12 GB a um app.',
-          'A velocidade acompanha a largura de banda da memória. Gerar um token significa ler a maior parte do modelo da memória, então o teto é aproximadamente a largura de banda dividida pelo tamanho do modelo. Nosso [guia de IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026) aplica essa conta: 85.6 GB/s sobre um modelo de 4 bits de 3.5 GB dá um teto teórico próximo de 24 tokens por segundo. Apps reais ficam abaixo do teto, e um celular quente fica ainda mais abaixo.',
+          'A velocidade acompanha a largura de banda da memória. Gerar um token significa ler a maior parte do modelo da memória, então o teto é aproximadamente a largura de banda dividida pelo tamanho do modelo. Nosso [guia de IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device) aplica essa conta: 85.6 GB/s sobre um modelo de 4 bits de 3.5 GB dá um teto teórico próximo de 24 tokens por segundo. Apps reais ficam abaixo do teto, e um celular quente fica ainda mais abaixo.',
           'Trate a tabela como ponto de partida. Vários apps analisados não publicam um mínimo fixo de RAM e dizem que a necessidade depende do modelo carregado; outros definem seus próprios limites. O [Ensu](/pt/power-local-llm/ensu-review) desativa o chat em celulares com menos de 4 GB de RAM, e a página do [Private Mind](/pt/power-local-llm/private-mind-review) no Google Play recomenda um celular com 4 GB ou mais para modelos maiores.',
         ],
         snippetBlocks: [
@@ -6193,7 +6193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: 'Geração e edição de imagens',
         content: [
-          `**Gerar imagens em um celular é possível, mas lento em comparação com uma GPU de desktop, e é a tarefa em que o ajuste específico para o chip mais importa.** A Samsung e a Nota AI descrevem o EdgeFusion, uma variante do Stable Diffusion que gera imagens de 512 por 512 em menos de um segundo na NPU do Exynos 2600 (alegação da Samsung e do parceiro, citada em nosso [guia do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026)). Esse é um pipeline ajustado pelo fabricante; não encontramos velocidade verificada para os apps instalados por sideload abaixo, então não informamos nenhuma.`,
+          `**Gerar imagens em um celular é possível, mas lento em comparação com uma GPU de desktop, e é a tarefa em que o ajuste específico para o chip mais importa.** A Samsung e a Nota AI descrevem o EdgeFusion, uma variante do Stable Diffusion que gera imagens de 512 por 512 em menos de um segundo na NPU do Exynos 2600 (alegação da Samsung e do parceiro, citada em nosso [guia do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device)). Esse é um pipeline ajustado pelo fabricante; não encontramos velocidade verificada para os apps instalados por sideload abaixo, então não informamos nenhuma.`,
           `Para o equilíbrio geral entre nuvem e local, veja [Geração de imagens com IA local vs nuvem](/pt/power-local-llm/local-ai-image-generation-vs-cloud). Ferramentas de edição, como inpainting, são mais raras em celulares do que texto para imagem.`,
         ],
         snippetBlocks: [
@@ -6471,7 +6471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 GB, quero o melhor equilíbrio no dia a dia:** [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou [Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) com um modelo de 3 a 4 bilhões de parâmetros.`,
           `**12 a 16 GB, quero o maior modelo que couber:** um modelo de 7 a 8 bilhões de parâmetros com quantização de poucos bits em um executor GGUF como o [Maid](/pt/power-local-llm/maid-review), com um contexto curto.`,
           `**Pixel 9 ou Pixel 10:** experimente o modelo do sistema do Google pelo [PAIOS](/pt/power-local-llm/paios-review) e use o Google AI Edge Gallery para modelos Gemma.`,
-          `**Galaxy S25 ou S26:** leia primeiro [IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026), porque o Galaxy AI é híbrido e o chip depende do modelo e da região.`,
+          `**Galaxy S25 ou S26:** leia primeiro [IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device), porque o Galaxy AI é híbrido e o chip depende do modelo e da região.`,
           `**Topo de linha com Snapdragon 8 Elite, quero a máxima velocidade:** desenvolvedores podem usar LiteRT e GenieX; como usuário, comece pelo [Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) e compare com um app llama.cpp.`,
           `**Quero fazer perguntas sobre os meus arquivos:** [AnythingLLM Mobile](/pt/power-local-llm/anythingllm-mobile-review) ou [Private Mind](/pt/power-local-llm/private-mind-review) no celular; um servidor doméstico para arquivos grandes.`,
           `**Quero tradução ou ditado offline:** [LLM Hub](/pt/power-local-llm/llm-hub-review), [Private Mind](/pt/power-local-llm/private-mind-review) ou [Ensu](/pt/power-local-llm/ensu-review), depois de testar o seu idioma.`,
@@ -6603,7 +6603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Modelos de LLM móveis: Phi-4, Gemma e SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — quais modelos pequenos executar.`,
           `[Como executar IA em um tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android) — opções para iPad e tablets Android.`,
           `[Assistentes de voz no celular, offline](/pt/power-local-llm/voice-assistant-local-mobile-offline) — pilhas de voz offline.`,
-          `[IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device-2026) — os chips da Samsung e o Galaxy AI em detalhes.`,
+          `[IA no dispositivo do Galaxy S26](/pt/local-llms/galaxy-s26-local-ai-on-device) — os chips da Samsung e o Galaxy AI em detalhes.`,
           `[IA no dispositivo: Galaxy vs iPhone](/pt/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung e Apple comparadas.`,
           `[Diretório de apps de IA local](/pt/directory) — todos os apps que cobrimos, filtráveis por plataforma e categoria.`,
         ],
@@ -6861,7 +6861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'فئات الذاكرة: حجم النموذج الذي يتسع له هاتفك',
         content: [
           '**الذاكرة هي المرشّح الأول: يجب أن يتسع النموذج في الذاكرة الحرة بجانب Android وتطبيقاتك الأخرى.** يحتاج النموذج المكمَّم إلى 4 بتات نحو 0.5 إلى 0.6 غيغابايت لكل مليار معامل للأوزان، إضافة إلى ذاكرة عمل تنمو مع طول السياق. وعادةً ما يستحوذ Android والمشغّل وخدمات الخلفية على عدة غيغابايت من ذاكرة الهاتف، فلا يمنح هاتف 12 غيغابايت التطبيق 12 غيغابايت.',
-          'تتبع السرعة عرض نطاق الذاكرة. توليد رمز واحد يعني قراءة معظم النموذج من الذاكرة، فالسقف نحو عرض النطاق مقسوماً على حجم النموذج. يطبّق [دليل الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) لدينا هذا: 85.6 GB/s على نموذج 3.5 غيغابايت بتكميم 4 بتات يعطي سقفاً نظرياً قرب 24 رمزاً في الثانية. وتقع التطبيقات الحقيقية دون السقف، ويقع الهاتف الساخن أدنى منه.',
+          'تتبع السرعة عرض نطاق الذاكرة. توليد رمز واحد يعني قراءة معظم النموذج من الذاكرة، فالسقف نحو عرض النطاق مقسوماً على حجم النموذج. يطبّق [دليل الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device) لدينا هذا: 85.6 GB/s على نموذج 3.5 غيغابايت بتكميم 4 بتات يعطي سقفاً نظرياً قرب 24 رمزاً في الثانية. وتقع التطبيقات الحقيقية دون السقف، ويقع الهاتف الساخن أدنى منه.',
           'تعامل مع الجدول كنقطة بداية. تنشر عدة تطبيقات راجعناها حداً أدنى ثابتاً للذاكرة وتقول إن الحاجة تعتمد على النموذج الذي تحمّله؛ وتضع أخرى حدودها الخاصة. يعطّل [Ensu](/ar/power-local-llm/ensu-review) الدردشة على الهواتف بذاكرة أقل من 4 غيغابايت، وتوصي صفحة [Private Mind](/ar/power-local-llm/private-mind-review) على Google Play بهاتف بذاكرة 4 غيغابايت أو أكثر للنماذج الأكبر.',
         ],
         snippetBlocks: [
@@ -7139,7 +7139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: 'توليد الصور وتحريرها',
         content: [
-          `**توليد الصور على الهاتف ممكن لكنه بطيء مقارنة بوحدة رسوميات سطح المكتب، وهو المهمة التي يهم فيها الضبط الخاص بالشريحة أكثر من غيرها.** تصف Samsung وNota AI تقنية EdgeFusion، وهي نسخة من Stable Diffusion تولّد صوراً بحجم 512 × 512 في أقل من ثانية على NPU في Exynos 2600 (ادعاء من Samsung وشريكها، مقتبس في [دليل Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) لدينا). وهذا مسار مضبوط من الشركة المصنّعة؛ ولم نجد سرعة موثّقة للتطبيقات المحمَّلة جانبياً أدناه، فلا نذكر أي رقم.`,
+          `**توليد الصور على الهاتف ممكن لكنه بطيء مقارنة بوحدة رسوميات سطح المكتب، وهو المهمة التي يهم فيها الضبط الخاص بالشريحة أكثر من غيرها.** تصف Samsung وNota AI تقنية EdgeFusion، وهي نسخة من Stable Diffusion تولّد صوراً بحجم 512 × 512 في أقل من ثانية على NPU في Exynos 2600 (ادعاء من Samsung وشريكها، مقتبس في [دليل Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device) لدينا). وهذا مسار مضبوط من الشركة المصنّعة؛ ولم نجد سرعة موثّقة للتطبيقات المحمَّلة جانبياً أدناه، فلا نذكر أي رقم.`,
           `لمفاضلة السحابة مقابل المحلي عموماً، راجع [توليد الصور بالذكاء الاصطناعي محلياً مقابل السحابة](/ar/power-local-llm/local-ai-image-generation-vs-cloud). وأدوات التحرير مثل الرسم الداخلي أندر على الهواتف من تحويل النص إلى صورة.`,
         ],
         snippetBlocks: [
@@ -7417,7 +7417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**8 غيغابايت، وتريد أفضل توازن يومي:** [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) بنموذج من 3 إلى 4 مليارات معامل.`,
           `**من 12 إلى 16 غيغابايت، وتريد أكبر نموذج يتسع:** نموذج من 7 إلى 8 مليارات معامل بتكميم منخفض البتات في مشغّل GGUF مثل [Maid](/ar/power-local-llm/maid-review)، بسياق قصير.`,
           `**Pixel 9 أو Pixel 10:** جرّب نموذج Google للنظام عبر [PAIOS](/ar/power-local-llm/paios-review)، واستخدم Google AI Edge Gallery لنماذج Gemma.`,
-          `**Galaxy S25 أو S26:** اقرأ [الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) أولاً، لأن Galaxy AI هجين والشريحة تعتمد على الطراز والمنطقة.`,
+          `**Galaxy S25 أو S26:** اقرأ [الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device) أولاً، لأن Galaxy AI هجين والشريحة تعتمد على الطراز والمنطقة.`,
           `**هاتف رائد بـ Snapdragon 8 Elite، وتريد أقصى سرعة:** يستطيع المطورون استخدام LiteRT وGenieX؛ وكمستخدم، ابدأ بـ [Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) وقارنه بتطبيق llama.cpp.`,
           `**أريد طرح أسئلة عن ملفاتي:** [AnythingLLM Mobile](/ar/power-local-llm/anythingllm-mobile-review) أو [Private Mind](/ar/power-local-llm/private-mind-review) على الهاتف؛ وخادم منزلي للأرشيفات الكبيرة.`,
           `**أريد الترجمة أو الإملاء دون اتصال:** [LLM Hub](/ar/power-local-llm/llm-hub-review) أو [Private Mind](/ar/power-local-llm/private-mind-review) أو [Ensu](/ar/power-local-llm/ensu-review)، بعد اختبار لغتك.`,
@@ -7549,7 +7549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[نماذج LLM المحمولة: Phi-4 وGemma وSmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — أي النماذج الصغيرة تشغّل.`,
           `[تشغيل الذكاء الاصطناعي على جهاز لوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android) — خيارات iPad والأجهزة اللوحية بنظام Android.`,
           `[المساعدات الصوتية على الأجهزة المحمولة دون اتصال](/ar/power-local-llm/voice-assistant-local-mobile-offline) — مجموعات الصوت دون اتصال.`,
-          `[الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device-2026) — شرائح Samsung وGalaxy AI بالتفصيل.`,
+          `[الذكاء الاصطناعي على الجهاز في Galaxy S26](/ar/local-llms/galaxy-s26-local-ai-on-device) — شرائح Samsung وGalaxy AI بالتفصيل.`,
           `[الذكاء الاصطناعي على الجهاز: Galaxy مقابل iPhone](/ar/local-llms/galaxy-vs-iphone-on-device-ai) — مقارنة Samsung وApple.`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory) — كل تطبيق نغطيه، قابل للتصفية حسب المنصة والفئة.`,
         ],
@@ -7807,7 +7807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'RAM 구간: 스마트폰이 담을 수 있는 모델 크기',
         content: [
           '**RAM은 첫 번째 필터입니다. 모델은 Android와 다른 앱 옆의 여유 메모리에 들어가야 합니다.** 4비트 양자화 모델은 가중치만 10억 개 파라미터당 대략 0.5~0.6 GB가 필요하고, 컨텍스트 길이에 따라 늘어나는 작업 메모리가 추가됩니다. Android, 런처, 백그라운드 서비스는 보통 스마트폰 RAM의 수 GB를 차지하므로, 12 GB 스마트폰이 앱에 12 GB를 주지는 않습니다.',
-          '속도는 메모리 대역폭을 따릅니다. 토큰 하나를 생성하려면 모델 대부분을 메모리에서 읽어야 하므로 상한은 대략 대역폭을 모델 크기로 나눈 값입니다. 우리의 [Galaxy S26 온디바이스 AI 가이드](/ko/local-llms/galaxy-s26-local-ai-on-device-2026)가 이를 적용합니다. 85.6 GB/s를 3.5 GB의 4비트 모델로 나누면 이론상 상한이 초당 24 토큰 근처입니다. 실제 앱은 상한보다 낮게 나오고, 뜨거워진 스마트폰은 더 낮게 나옵니다.',
+          '속도는 메모리 대역폭을 따릅니다. 토큰 하나를 생성하려면 모델 대부분을 메모리에서 읽어야 하므로 상한은 대략 대역폭을 모델 크기로 나눈 값입니다. 우리의 [Galaxy S26 온디바이스 AI 가이드](/ko/local-llms/galaxy-s26-local-ai-on-device)가 이를 적용합니다. 85.6 GB/s를 3.5 GB의 4비트 모델로 나누면 이론상 상한이 초당 24 토큰 근처입니다. 실제 앱은 상한보다 낮게 나오고, 뜨거워진 스마트폰은 더 낮게 나옵니다.',
           '표는 출발점으로 보십시오. 검토한 앱 중 여러 곳은 고정 RAM 하한을 게시하지 않고 필요량이 불러오는 모델에 따라 달라진다고 하며, 다른 앱은 자체 제한을 둡니다. [Ensu](/ko/power-local-llm/ensu-review)는 RAM이 4 GB 미만인 스마트폰에서 채팅을 비활성화하고, [Private Mind](/ko/power-local-llm/private-mind-review)의 Google Play 설명은 더 큰 모델에 4 GB 이상 스마트폰을 권장합니다.',
         ],
         snippetBlocks: [
@@ -8085,7 +8085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'image-generation',
         title: '이미지 생성과 편집',
         content: [
-          `**스마트폰에서의 이미지 생성은 가능하지만 데스크톱 GPU에 비하면 느리며, 칩별 튜닝이 가장 중요한 작업입니다.** Samsung과 Nota AI는 Exynos 2600 NPU에서 512×512 이미지를 1초 미만에 생성하는 Stable Diffusion 변형 EdgeFusion을 설명합니다(Samsung과 협력사의 주장이며 우리 [Galaxy S26 가이드](/ko/local-llms/galaxy-s26-local-ai-on-device-2026)에 인용됨). 이는 벤더가 튜닝한 파이프라인이며, 아래의 사이드로드 앱에 대한 검증된 속도는 찾지 못했으므로 제시하지 않습니다.`,
+          `**스마트폰에서의 이미지 생성은 가능하지만 데스크톱 GPU에 비하면 느리며, 칩별 튜닝이 가장 중요한 작업입니다.** Samsung과 Nota AI는 Exynos 2600 NPU에서 512×512 이미지를 1초 미만에 생성하는 Stable Diffusion 변형 EdgeFusion을 설명합니다(Samsung과 협력사의 주장이며 우리 [Galaxy S26 가이드](/ko/local-llms/galaxy-s26-local-ai-on-device)에 인용됨). 이는 벤더가 튜닝한 파이프라인이며, 아래의 사이드로드 앱에 대한 검증된 속도는 찾지 못했으므로 제시하지 않습니다.`,
           `클라우드와 로컬의 절충 일반에 대해서는 [로컬 AI 이미지 생성 vs 클라우드](/ko/power-local-llm/local-ai-image-generation-vs-cloud)를 참고하십시오. 인페인팅 같은 편집 도구는 스마트폰에서 텍스트-이미지 변환보다 드뭅니다.`,
         ],
         snippetBlocks: [
@@ -8363,7 +8363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**RAM 8 GB, 최고의 일상 균형을 원함:** 30억~40억 개 파라미터 모델의 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review) 또는 [Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review).`,
           `**RAM 12~16 GB, 들어가는 가장 큰 모델을 원함:** [Maid](/ko/power-local-llm/maid-review) 같은 GGUF 러너에서 짧은 컨텍스트로 저비트 양자화한 70억~80억 개 파라미터 모델.`,
           `**Pixel 9 또는 Pixel 10:** [PAIOS](/ko/power-local-llm/paios-review)로 Google의 시스템 모델을 시도하고, Gemma 모델에는 Google AI Edge Gallery를 사용하십시오.`,
-          `**Galaxy S25 또는 S26:** Galaxy AI는 하이브리드이고 칩이 모델과 지역에 따라 달라지므로 먼저 [Galaxy S26 온디바이스 AI](/ko/local-llms/galaxy-s26-local-ai-on-device-2026)를 읽으십시오.`,
+          `**Galaxy S25 또는 S26:** Galaxy AI는 하이브리드이고 칩이 모델과 지역에 따라 달라지므로 먼저 [Galaxy S26 온디바이스 AI](/ko/local-llms/galaxy-s26-local-ai-on-device)를 읽으십시오.`,
           `**Snapdragon 8 Elite 플래그십, 최대 속도를 원함:** 개발자는 LiteRT와 GenieX를 쓸 수 있습니다. 사용자라면 [Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)로 시작해 llama.cpp 앱과 비교하십시오.`,
           `**내 파일에 대해 질문하고 싶음:** 스마트폰에서는 [AnythingLLM Mobile](/ko/power-local-llm/anythingllm-mobile-review) 또는 [Private Mind](/ko/power-local-llm/private-mind-review), 큰 아카이브에는 홈 서버.`,
           `**오프라인 번역이나 받아쓰기를 원함:** 자신의 언어를 테스트한 뒤 [LLM Hub](/ko/power-local-llm/llm-hub-review), [Private Mind](/ko/power-local-llm/private-mind-review) 또는 [Ensu](/ko/power-local-llm/ensu-review).`,
@@ -8495,7 +8495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[모바일 LLM 모델: Phi-4, Gemma, SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 어떤 작은 모델을 실행할지.`,
           `[태블릿에서 AI 실행](/ko/power-local-llm/run-ai-on-tablet-ipad-android) — iPad와 Android 태블릿 선택지.`,
           `[모바일 오프라인 음성 어시스턴트](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 오프라인 음성 스택.`,
-          `[Galaxy S26 온디바이스 AI](/ko/local-llms/galaxy-s26-local-ai-on-device-2026) — Samsung의 칩과 Galaxy AI 상세.`,
+          `[Galaxy S26 온디바이스 AI](/ko/local-llms/galaxy-s26-local-ai-on-device) — Samsung의 칩과 Galaxy AI 상세.`,
           `[Galaxy vs iPhone 온디바이스 AI](/ko/local-llms/galaxy-vs-iphone-on-device-ai) — Samsung과 Apple 비교.`,
           `[로컬 AI 앱 디렉토리](/ko/directory) — 우리가 다루는 모든 앱을 플랫폼과 카테고리별로 필터링할 수 있습니다.`,
         ],

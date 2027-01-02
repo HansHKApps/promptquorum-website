@@ -14,13 +14,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-en.webp",
     "title": "Inboxly Review: Mac Mail App With Local AI Sorting, Search and Drafts",
     "seoTitle": "Inboxly Review: Mac Email App With Local AI Search",
-    "intro": "Inboxly is a Mac mail app from the maker ActNow that brings Gmail, iCloud, QQ Mail, 163 and any IMAP account into one inbox and sorts, searches, summarises, translates and drafts mail with AI. According to the maker, the models run on the Mac by default and Inboxly never uploads your mail; the changelog also documents an optional remote model. It is a beta for Apple silicon with a 15-day free trial and a one-time paid licence. This review covers AI, privacy, accounts, price and limits.",
+    "intro": "Inboxly is a Mac mail app from the maker ActNow that brings Gmail, iCloud, QQ Mail, 163 and any IMAP account into one inbox and sorts, searches, summarises, translates and drafts mail with AI. According to the maker, the models run on the Mac by default and your mail never passes through the maker’s servers; a remote AI model is optional. It is a beta for Apple silicon with a 15-day free trial and a one-time paid licence. This review covers AI, privacy, accounts, price and limits.",
     "metaDescription": "Inboxly is a Mac mail beta whose AI, per the maker, runs on the Mac by default. Accounts, price, privacy and the optional remote model checked.",
     "twitterDescription": "Inboxly review: Mac mail beta that sorts, searches and drafts with AI models that, per the maker, run on the Mac; optional remote model in the changelog. Not hands-on tested.",
     "audience": "Mac users on Apple silicon with several mail accounts who want AI sorting, search and drafts without a cloud mail service, and need the account, model, privacy, price and beta facts.",
@@ -28,6 +28,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
     "primaryTerm": "Inboxly review",
+    "originalSource": "https://actnow.dev/inboxly",
+    "nugget": {
+      "angle": "all your mail accounts in one inbox, sorted by AI on your Mac",
+      "fact": "Inboxly brings Gmail, iCloud, QQ Mail, 163 and any IMAP account into one inbox, and the maker says its models run on the Mac by default and mail never passes through their servers.",
+      "sourceUrl": "https://actnow.dev/inboxly",
+      "readDate": "2027-01-01"
+    },
     "targetKeywords": [
       "inboxly review",
       "mac email app with local ai",
@@ -37,17 +44,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly is a Mac mail app (beta, Apple silicon, macOS 15 or later) that combines Gmail, iCloud, QQ Mail, 163 and any IMAP account in one inbox and sorts, searches, summarises, translates and drafts mail with AI; according to the maker, the models run on the Mac and Inboxly never uploads your mail, while the changelog documents an optional remote model such as DeepSeek.** It is closed source, signs in with app passwords and offers a 15-day free trial, then a one-time licence. This review rests on the maker's pages and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**Inboxly is a Mac mail app (beta, Apple silicon, macOS 15 or later) that combines Gmail, iCloud, QQ Mail, 163 and any IMAP account in one inbox and sorts, searches, summarises, translates and drafts mail with AI; according to the maker, the models run on the Mac by default and your mail never passes through the maker’s servers; a remote model such as DeepSeek is optional.** It is closed source, signs in with app passwords and offers a 15-day free trial, then a one-time licence. This review rests on the maker's pages and documentation, not on hands-on testing.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Inboxly run its AI on the Mac?",
-        "answer": "Yes by default, according to the maker. The home page, documentation and privacy policy say sorting, search by meaning, summaries, translation and drafts come from models on the Mac (Apple Intelligence, Apple's translation or the shared ActNow models) and that mail goes only between your Mac and your mail servers. The changelog for version 0.1.0-beta.14 adds an option to use a remote model such as DeepSeek instead, with explicit consent; the home page, documentation and privacy policy do not mention it.",
+        "answer": "Yes by default, according to the maker. The home page, documentation and privacy policy say sorting, search by meaning, summaries, translation and drafts come from models on the Mac (Apple Intelligence, Apple's translation or the shared ActNow models) and that your mail never passes through ActNow’s servers. They also describe an option, off by default, to use a remote model such as DeepSeek; if you turn it on, excerpts of mail, drafts and questions go to the provider you chose.",
         "bullets": [
           "Closed source; 15-day free trial on each Mac, then a one-time licence. Local models are the default; a remote model is optional.",
           "macOS 15 or later on Apple silicon; interface in English and Simplified Chinese; no Outlook or Exchange sign-in yet.",
           "Latest release read: 0.1.0-beta.15, published on 20 December 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -112,12 +119,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "You add each account with an app password, Inboxly downloads its models once, and then it ranks mail that needs a reply, finds mail by meaning and writes summaries and drafts. According to the maker, mail goes only between your Mac and your mail servers; the changelog documents an optional remote model, and PromptQuorum did not verify any of these statements."
+            "text": "You add each account with an app password, Inboxly downloads its models once, and then it ranks mail that needs a reply, finds mail by meaning and writes summaries and drafts. According to the maker, by default mail goes only between your Mac and your mail servers; a remote model is optional, and PromptQuorum did not verify any of these statements."
           }
         ],
         "items": [
           "Beta 0.1.0-beta.15 (20 December 2026) for Apple silicon Macs on macOS 15 or later; English and Simplified Chinese interface.",
-          "Closed source; 15-day free trial on each Mac, then a one-time licence listed at $5.99 for 2 Macs or $7.99 for 3 Macs, updates included.",
+          "Closed source; 15-day free trial on each Mac, then a one-time licence listed at $8.99 for 2 Macs or $11.99 for 3 Macs, updates included.",
           "Search by meaning needs about 1.3 GB and the writing model about 2.3 GB more; the maker recommends 16 GB of memory and says 8 GB works with a lighter model.",
           "Sign-in uses app passwords or authorization codes, with no Outlook or Exchange sign-in yet. A remote model (changelog) and Developer mode for AI agents are optional; the maker says agent content goes to the agent's AI provider."
         ]
@@ -162,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Changelog](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "The maker lists a 15-day free trial on each Mac, then a one-time licence, and labels version 0.1.0-beta.15 a beta. The download page says downloads need a free ActNow account, while the installation documentation says no account is required."
+        "note": "The maker lists a 15-day free trial on each Mac, then a one-time licence, and labels version 0.1.0-beta.15 a beta. The download page and the installation documentation say downloads need a free ActNow account; the app itself has no sign-in."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -198,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Price",
-            "Inboxly": "$5.99 (2 Macs) / $7.99 (3 Macs)"
+            "Inboxly": "$8.99 (2 Macs) / $11.99 (3 Macs)"
           },
           {
             "Attribute": "Maker",
@@ -219,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Models and AI Features",
         "content": [
           "**Inboxly uses Apple Intelligence or Apple's translation where you choose them and otherwise the shared ActNow models: EmbeddingGemma 2 for search by meaning and Qwen3 4B for writing, or the lighter Qwen3.5 2B on 8 GB Macs.** According to the documentation, the models download once into a shared ActNow folder that the maker's other apps reuse, and once cached, triage, Today's brief and search run offline.",
-          "PromptQuorum did not install the app or run the models. The terms say the models the apps download keep their own licences. The changelog for 0.1.0-beta.14 lists a remote model option in Settings; the home page and documentation describe local models only."
+          "PromptQuorum did not install the app or run the models. The terms say the models the apps download keep their own licences. The home page, documentation, privacy policy and changelog for 0.1.0-beta.14 also describe an optional remote model in Settings, off by default."
         ],
         "columns": [
           "Part",
@@ -260,10 +267,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Mail and sign-in: the app connects over IMAP and SMTP with an app password or authorization code per provider, and the documentation says there is no OAuth sign-in for Outlook or Exchange yet. The pages read do not say where the app passwords are stored.",
-          "Other connections: besides your mail servers, the maker says Inboxly connects only to download models, check for updates and check the trial or licence code on actnow.dev; sender logos are fetched from the sender's own site for authenticated mail and can be switched off.",
-          "Trial and licence: the privacy policy says the app sends the code, app version, the Mac's name and model identifier, the macOS version and a one-way hashed hardware identifier about once a week, and nothing about your files.",
-          "Analytics and diagnostics: the policy says the apps collect no usage data, crash reports or identifiers; diagnostics and feedback leave only when you send them, with addresses and other personal details removed first.",
-          "Optional remote model: the changelog for 0.1.0-beta.14 says Settings can use a remote model such as DeepSeek instead of on-device AI, only with explicit consent, with API keys kept in the macOS Keychain and sign-in codes and links not sent. Text processed remotely leaves the Mac; the home page, documentation and privacy policy do not mention this option.",
+          "Other connections: besides your mail servers, the maker lists model downloads, update checks, trial or licence checks on actnow.dev, finding the mail servers of an unfamiliar provider, company logos from the companies’ own sites, remote images in trusted mail and, when you ask, one-click unsubscribe; logos and images can be switched off.",
+          "Trial and licence: according to the privacy policy, a trial sends actnow.dev the app, its version, the start time and a one-way hashed computer identifier; a licence code is checked about weekly with the code, app version, Mac name and model identifier, macOS version and hashed identifier, and nothing about your files.",
+          "Analytics and diagnostics: the policy says the apps collect no usage statistics and send no crash reports by themselves; diagnostics and feedback leave only when you send them, with addresses and other personal details removed first.",
+          "Optional remote model: off by default. The documentation and privacy policy say that once you turn it on, excerpts of mail, drafts and questions its AI features need go to the provider you chose, also for background work such as summaries. The changelog says it needs explicit consent, keeps API keys in the macOS Keychain and does not send sign-in codes or links.",
           "Developer mode for AI agents is off by default; according to the maker, what an agent reads goes to that agent's AI provider under its terms, and the changelog says agents cannot send mail without your click in Inboxly.",
           "Reading mail: the maker says HTML mail loads without scripts, remote images load only from trusted senders, trackers are removed, phishing-like mail is never summarised and disguised programs are blocked. PromptQuorum did not test these protections."
         ]
@@ -307,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "From the Maker",
         "content": [
-          "York of ActNow sent this note on 29 December 2026. It is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "York of ActNow sent this note on 29 December 2026. It is the maker’s own words, not PromptQuorum’s independent assessment. On 1 January 2027 York sent the current prices.",
           "“Inboxly brings Gmail, iCloud and any IMAP account into one inbox and puts the mail that needs a reply first. Its AI runs on your Mac by default. It is still in beta.”"
         ],
         "note": "— York (ActNow), maker of Inboxly"
@@ -318,11 +325,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Is Inboxly free?",
-            "a": "Only for the trial, according to the maker. Inboxly is free for 15 days on each Mac with nothing to enter, then needs a one-time licence that the pricing page lists at $5.99 for 2 Macs or $7.99 for 3 Macs, with updates included and no subscription. A refund within 14 days is offered. The pricing page calls this an early-bird price through 31 December 2027 and lists a regular 2-Mac price of $8.99; check there for the current amount. Prices are in US dollars, and sales tax or VAT is shown at checkout."
+            "a": "Only for the trial, according to the maker. Inboxly is free for 15 days on each Mac with nothing to enter, then needs a one-time licence that the pricing page lists at $8.99 for 2 Macs or $11.99 for 3 Macs, with updates included and no subscription. A refund within 14 days is offered. Prices are in US dollars, and sales tax or VAT is shown at checkout."
           },
           {
             "q": "Is my mail uploaded anywhere?",
-            "a": "According to the maker, no: Inboxly never uploads mail, mail goes only between your Mac and your mail servers, and the models run on the Mac. Two documented exceptions: the changelog lists an optional remote model such as DeepSeek that needs explicit consent, and Developer mode, off by default, lets an AI agent you connect read mail, which then goes to that agent's AI provider. PromptQuorum did not inspect network traffic."
+            "a": "According to the maker, not by default: mail goes between your Mac and your mail servers, never through ActNow’s, and the models run on the Mac. Two features, both off until you turn them on, send mail elsewhere: a remote AI model such as DeepSeek, which receives the excerpts its AI needs, and Developer mode, which lets an AI agent you connect read mail that then goes to that agent’s AI provider. PromptQuorum did not inspect network traffic."
           },
           {
             "q": "Which accounts and languages does it support?",
@@ -347,7 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Inboxly suits Apple-silicon Mac users on macOS 15 or later who handle several mail accounts, including QQ Mail, 163 or plain IMAP, and want AI sorting, search by meaning, summaries and drafts from models that, according to the maker, run on the Mac, and who accept a closed-source beta with a one-time licence after a 15-day trial.",
-          "The reservations: it is beta software the maker provides as is, sign-in relies on app passwords with no Outlook or Exchange yet, the first model download is about 1.3 GB and the writing model about 2.3 GB more, the changelog documents an optional remote model that the home page, documentation and privacy policy do not mention, the privacy and local-processing statements are the maker's own, and PromptQuorum did not test the app hands-on."
+          "The reservations: it is beta software the maker provides as is, sign-in relies on app passwords with no Outlook or Exchange yet, the first model download is about 1.3 GB and the writing model about 2.3 GB more, the optional remote model, off by default, sends mail excerpts to the provider you choose, the privacy and local-processing statements are the maker's own, and PromptQuorum did not test the app hands-on."
         ]
       },
       "sources": {
@@ -371,7 +378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Related Reading",
         "items": [
-          "[Refto review](/power-local-llm/refto-review) — the same maker's Mac app for finding images, videos and PDFs by content.",
+          "[Refto review](/power-local-llm/refto-review) — the same maker's Mac and Windows app for finding images, videos and PDFs by content.",
           "[Local AI Mail review](/power-local-llm/local-ai-mail-review) — an Android mail client with on-device AI.",
           "[Inbox Zero review](/power-local-llm/inbox-zero-review) — an open-source email assistant, hosted or self-hosted.",
           "[Local AI App Directory](/directory) — more local AI tools."
@@ -383,13 +390,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-de.webp",
     "title": "Inboxly im Test: Mac-Mail-App mit lokaler KI für Sortierung, Suche und Entwürfe",
     "seoTitle": "Inboxly im Test: Mac-Mail-App mit lokaler KI-Suche",
-    "intro": "Inboxly ist eine Mac-Mail-App des Entwicklers ActNow, die Gmail, iCloud, QQ Mail, 163 und jedes IMAP-Konto in einem Posteingang bündelt und Mails mit KI sortiert, durchsucht, zusammenfasst, übersetzt und entwirft. Laut Hersteller laufen die Modelle standardmäßig auf dem Mac, und Inboxly lädt keine Mails hoch; das Änderungsprotokoll nennt außerdem ein optionales Remote-Modell. Es ist eine Beta für Apple Silicon mit 15 Tagen kostenloser Testphase und einer einmaligen, kostenpflichtigen Lizenz. Dieser Test behandelt KI, Datenschutz, Konten, Preis und Grenzen.",
+    "intro": "Inboxly ist eine Mac-Mail-App des Entwicklers ActNow, die Gmail, iCloud, QQ Mail, 163 und jedes IMAP-Konto in einem Posteingang bündelt und Mails mit KI sortiert, durchsucht, zusammenfasst, übersetzt und entwirft. Laut Hersteller laufen die Modelle standardmäßig auf dem Mac, und Ihre Mails laufen nie über die Server des Herstellers; ein Remote-KI-Modell ist optional. Es ist eine Beta für Apple Silicon mit 15 Tagen kostenloser Testphase und einer einmaligen, kostenpflichtigen Lizenz. Dieser Test behandelt KI, Datenschutz, Konten, Preis und Grenzen.",
     "metaDescription": "Inboxly ist eine Mac-Mail-Beta, deren KI laut Hersteller standardmäßig auf dem Mac läuft. Konten, Preis, Datenschutz und optionales Remote-Modell geprüft.",
     "twitterDescription": "Inboxly im Test: Mac-Mail-Beta, die mit KI-Modellen sortiert, sucht und Entwürfe schreibt, die laut Hersteller auf dem Mac laufen; optionales Remote-Modell im Änderungsprotokoll. Nicht praktisch getestet.",
     "audience": "Mac-Nutzer mit Apple Silicon und mehreren Mail-Konten, die KI-Sortierung, Suche und Entwürfe ohne Cloud-Maildienst wollen und Fakten zu Konten, Modellen, Datenschutz, Preis und Beta-Status brauchen.",
@@ -406,17 +413,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly ist eine Mac-Mail-App (Beta, Apple Silicon, macOS 15 oder neuer), die Gmail, iCloud, QQ Mail, 163 und jedes IMAP-Konto in einem Posteingang bündelt und Mails mit KI sortiert, durchsucht, zusammenfasst, übersetzt und entwirft; laut Hersteller laufen die Modelle auf dem Mac und Inboxly lädt keine Mails hoch, während das Änderungsprotokoll ein optionales Remote-Modell wie DeepSeek nennt.** Die App ist Closed Source, meldet sich mit App-Passwörtern an und bietet 15 Tage kostenlose Testphase, danach eine einmalige Lizenz. Dieser Test stützt sich auf die Seiten und die Dokumentation des Herstellers, nicht auf praktisches Testen.",
+    "leadAnswerBlock": "**Inboxly ist eine Mac-Mail-App (Beta, Apple Silicon, macOS 15 oder neuer), die Gmail, iCloud, QQ Mail, 163 und jedes IMAP-Konto in einem Posteingang bündelt und Mails mit KI sortiert, durchsucht, zusammenfasst, übersetzt und entwirft; laut Hersteller laufen die Modelle standardmäßig auf dem Mac, und Ihre Mails laufen nie über die Server des Herstellers; ein Remote-Modell wie DeepSeek ist optional.** Die App ist Closed Source, meldet sich mit App-Passwörtern an und bietet 15 Tage kostenlose Testphase, danach eine einmalige Lizenz. Dieser Test stützt sich auf die Seiten und die Dokumentation des Herstellers, nicht auf praktisches Testen.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft die KI von Inboxly auf dem Mac?",
-        "answer": "Standardmäßig ja, laut Hersteller. Startseite, Dokumentation und Datenschutzerklärung sagen, Sortierung, Bedeutungssuche, Zusammenfassungen, Übersetzung und Entwürfe kämen von Modellen auf dem Mac (Apple Intelligence, Apples Übersetzung oder die gemeinsamen ActNow-Modelle), und Mails gingen nur zwischen Ihrem Mac und Ihren Mail-Servern. Das Änderungsprotokoll zu Version 0.1.0-beta.14 ergänzt die Möglichkeit, stattdessen ein Remote-Modell wie DeepSeek zu nutzen, mit ausdrücklicher Zustimmung; Startseite, Dokumentation und Datenschutzerklärung erwähnen das nicht.",
+        "answer": "Standardmäßig ja, laut Hersteller. Startseite, Dokumentation und Datenschutzerklärung sagen, Sortierung, Bedeutungssuche, Zusammenfassungen, Übersetzung und Entwürfe kämen von Modellen auf dem Mac (Apple Intelligence, Apples Übersetzung oder die gemeinsamen ActNow-Modelle), und Ihre Mails liefen nie über die Server von ActNow. Sie beschreiben außerdem eine standardmäßig ausgeschaltete Option für ein Remote-Modell wie DeepSeek; wenn Sie sie einschalten, gehen Auszüge aus Mails, Entwürfe und Fragen an den von Ihnen gewählten Anbieter.",
         "bullets": [
           "Closed Source; 15 Tage kostenlos testen pro Mac, danach eine einmalige Lizenz. Lokale Modelle sind der Standard; ein Remote-Modell ist optional.",
           "macOS 15 oder neuer auf Apple Silicon; Oberfläche auf Englisch und in vereinfachtem Chinesisch; noch keine Anmeldung für Outlook oder Exchange.",
           "Zuletzt gelesenes Release: 0.1.0-beta.15 vom 20. Dezember 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -481,12 +488,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Sie richten jedes Konto mit einem App-Passwort ein, Inboxly lädt seine Modelle einmalig herunter und stuft dann Mails, die eine Antwort brauchen, nach oben, findet Mails nach Bedeutung und schreibt Zusammenfassungen und Entwürfe. Laut Hersteller gehen Mails nur zwischen Ihrem Mac und Ihren Mail-Servern; das Änderungsprotokoll nennt ein optionales Remote-Modell, und PromptQuorum hat keine dieser Aussagen überprüft."
+            "text": "Sie richten jedes Konto mit einem App-Passwort ein, Inboxly lädt seine Modelle einmalig herunter und stuft dann Mails, die eine Antwort brauchen, nach oben, findet Mails nach Bedeutung und schreibt Zusammenfassungen und Entwürfe. Laut Hersteller gehen Mails standardmäßig nur zwischen Ihrem Mac und Ihren Mail-Servern; ein Remote-Modell ist optional, und PromptQuorum hat keine dieser Aussagen überprüft."
           }
         ],
         "items": [
           "Beta 0.1.0-beta.15 (20. Dezember 2026) für Apple-Silicon-Macs mit macOS 15 oder neuer; Oberfläche auf Englisch und in vereinfachtem Chinesisch.",
-          "Closed Source; 15 Tage kostenlos testen pro Mac, danach eine einmalige Lizenz für 5,99 $ (2 Macs) oder 7,99 $ (3 Macs), Updates inklusive.",
+          "Closed Source; 15 Tage kostenlos testen pro Mac, danach eine einmalige Lizenz für 8,99 $ (2 Macs) oder 11,99 $ (3 Macs), Updates inklusive.",
           "Die Bedeutungssuche braucht etwa 1,3 GB, das Schreibmodell etwa 2,3 GB zusätzlich; der Hersteller empfiehlt 16 GB Arbeitsspeicher und sagt, 8 GB reichten mit einem kleineren Modell.",
           "Die Anmeldung erfolgt mit App-Passwörtern oder Autorisierungscodes, noch ohne Outlook oder Exchange. Ein Remote-Modell (Änderungsprotokoll) und der Entwicklermodus für KI-Agenten sind optional; laut Hersteller gehen Agenten-Inhalte an den KI-Anbieter des Agenten."
         ]
@@ -531,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Änderungsprotokoll](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "Der Hersteller nennt 15 Tage kostenlose Testphase pro Mac, danach eine einmalige Lizenz, und bezeichnet Version 0.1.0-beta.15 als Beta. Die Download-Seite sagt, Downloads bräuchten ein kostenloses ActNow-Konto, die Installationsdokumentation dagegen, ein Konto sei nicht nötig."
+        "note": "Der Hersteller nennt 15 Tage kostenlose Testphase pro Mac, danach eine einmalige Lizenz, und bezeichnet Version 0.1.0-beta.15 als Beta. Laut Download-Seite und Installationsdokumentation brauchen Downloads ein kostenloses ActNow-Konto; die App selbst hat keine Anmeldung."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -567,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Preis",
-            "Inboxly": "5,99 $ (2 Macs) / 7,99 $ (3 Macs)"
+            "Inboxly": "8,99 $ (2 Macs) / 11,99 $ (3 Macs)"
           },
           {
             "Merkmal": "Hersteller",
@@ -588,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelle und KI-Funktionen",
         "content": [
           "**Inboxly nutzt Apple Intelligence oder Apples Übersetzung, wo Sie diese wählen, und sonst die gemeinsamen ActNow-Modelle: EmbeddingGemma 2 für die Bedeutungssuche und Qwen3 4B zum Schreiben, auf Macs mit 8 GB das kleinere Qwen3.5 2B.** Laut Dokumentation werden die Modelle einmal in einen gemeinsamen ActNow-Ordner geladen, den die anderen Apps des Herstellers mitnutzen, und nach dem Zwischenspeichern laufen Sortierung, Tagesüberblick und Suche offline.",
-          "PromptQuorum hat die App nicht installiert und die Modelle nicht ausgeführt. Laut Nutzungsbedingungen behalten die von den Apps geladenen Modelle ihre eigenen Lizenzen. Das Änderungsprotokoll zu 0.1.0-beta.14 nennt eine Remote-Modell-Option in den Einstellungen; Startseite und Dokumentation beschreiben nur lokale Modelle."
+          "PromptQuorum hat die App nicht installiert und die Modelle nicht ausgeführt. Laut Nutzungsbedingungen behalten die von den Apps geladenen Modelle ihre eigenen Lizenzen. Startseite, Dokumentation, Datenschutzerklärung und das Änderungsprotokoll zu 0.1.0-beta.14 beschreiben außerdem ein optionales, standardmäßig ausgeschaltetes Remote-Modell in den Einstellungen."
         ],
         "columns": [
           "Teil",
@@ -629,10 +636,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Mail und Anmeldung: Die App verbindet sich per IMAP und SMTP mit einem App-Passwort oder Autorisierungscode je Anbieter, und laut Dokumentation gibt es noch keine OAuth-Anmeldung für Outlook oder Exchange. Wo die App-Passwörter gespeichert werden, sagen die gelesenen Seiten nicht.",
-          "Weitere Verbindungen: Außer zu Ihren Mail-Servern verbindet sich Inboxly laut Hersteller nur, um Modelle zu laden, Updates zu prüfen und den Test- oder Lizenzcode auf actnow.dev zu prüfen; Absender-Logos werden bei authentifizierter Mail von der Website des Absenders geladen und lassen sich abschalten.",
-          "Test und Lizenz: Laut Datenschutzerklärung sendet die App etwa einmal pro Woche den Code, die App-Version, Namen und Modellkennung des Macs, die macOS-Version und eine per Einwegfunktion gebildete Hardware-Kennung, aber nichts über Ihre Dateien.",
-          "Analyse und Diagnose: Laut Erklärung erfassen die Apps keine Nutzungsdaten, Absturzberichte oder Kennungen; Diagnosen und Feedback verlassen den Mac nur, wenn Sie sie senden, nachdem Adressen und andere persönliche Angaben entfernt wurden.",
-          "Optionales Remote-Modell: Laut Änderungsprotokoll zu 0.1.0-beta.14 kann Inboxly in den Einstellungen statt der KI auf dem Gerät ein Remote-Modell wie DeepSeek nutzen, nur mit ausdrücklicher Zustimmung, mit API-Schlüsseln nur im macOS-Schlüsselbund und ohne Übermittlung von Anmeldecodes und -links. Remote verarbeiteter Text verlässt den Mac; Startseite, Dokumentation und Datenschutzerklärung erwähnen diese Option nicht.",
+          "Weitere Verbindungen: Außer zu Ihren Mail-Servern nennt der Hersteller Modell-Downloads, Update-Prüfungen, Test- oder Lizenzprüfungen auf actnow.dev, das Finden der Mail-Server eines unbekannten Anbieters, Firmenlogos von den Websites der Firmen, Remote-Bilder in vertrauenswürdigen Mails und, auf Ihren Wunsch, die Abmeldung mit einem Klick; Logos und Bilder lassen sich abschalten.",
+          "Test und Lizenz: Laut Datenschutzerklärung sendet ein Test an actnow.dev die App, ihre Version, den Startzeitpunkt und eine per Einwegfunktion gebildete Computer-Kennung; ein Lizenzcode wird etwa wöchentlich geprüft, mit Code, App-Version, Namen und Modellkennung des Macs, macOS-Version und der gehashten Kennung, aber nichts über Ihre Dateien.",
+          "Analyse und Diagnose: Laut Erklärung erfassen die Apps keine Nutzungsstatistiken und senden von sich aus keine Absturzberichte; Diagnosen und Feedback verlassen den Mac nur, wenn Sie sie senden, nachdem Adressen und andere persönliche Angaben entfernt wurden.",
+          "Optionales Remote-Modell: standardmäßig ausgeschaltet. Laut Dokumentation und Datenschutzerklärung gehen nach dem Einschalten die Auszüge aus Mails, Entwürfe und Fragen, die die KI-Funktionen brauchen, an den gewählten Anbieter, auch bei Hintergrundaufgaben wie Zusammenfassungen. Laut Änderungsprotokoll braucht es ausdrückliche Zustimmung, API-Schlüssel bleiben im macOS-Schlüsselbund, und Anmeldecodes und -links werden nicht gesendet.",
           "Der Entwicklermodus für KI-Agenten ist standardmäßig aus; laut Hersteller geht, was ein Agent liest, an den KI-Anbieter des Agenten unter dessen Bedingungen, und laut Änderungsprotokoll können Agenten ohne Ihren Klick in Inboxly keine Mails senden.",
           "Mails lesen: Laut Hersteller lädt HTML-Mail ohne Skripte, Remote-Bilder laden nur von vertrauenswürdigen Absendern, Tracker werden entfernt, phishingverdächtige Mails werden nie zusammengefasst und getarnte Programme werden blockiert. PromptQuorum hat diese Schutzfunktionen nicht getestet."
         ]
@@ -676,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Vom Entwickler",
         "content": [
-          "York von ActNow hat diese Notiz am 29. Dezember 2026 geschickt. Sie gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "York von ActNow hat diese Notiz am 29. Dezember 2026 geschickt. Sie gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum. Am 1. Januar 2027 hat York die aktuellen Preise geschickt.",
           "„Inboxly führt Gmail, iCloud und jedes IMAP-Konto in einem Posteingang zusammen und stellt die Mails, die eine Antwort brauchen, nach oben. Die KI läuft standardmäßig auf Ihrem Mac. Die App befindet sich noch in der Beta.“"
         ],
         "note": "— York (ActNow), Entwickler von Inboxly"
@@ -687,11 +694,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Ist Inboxly kostenlos?",
-            "a": "Laut Hersteller nur für die Testphase. Inboxly ist 15 Tage pro Mac ohne Eingabe kostenlos, danach ist eine einmalige Lizenz nötig, die die Preisseite mit 5,99 $ für 2 Macs oder 7,99 $ für 3 Macs nennt, Updates inklusive und ohne Abo. Eine Erstattung innerhalb von 14 Tagen wird angeboten. Die Preisseite nennt das einen Early-Bird-Preis bis zum 31. Dezember 2027 und führt einen regulären 2-Mac-Preis von 8,99 $ auf; prüfen Sie dort den aktuellen Betrag. Preise in US-Dollar; die Preise in Deutschland können abweichen. Umsatzsteuer wird laut Hersteller an der Kasse angezeigt."
+            "a": "Laut Hersteller nur für die Testphase. Inboxly ist 15 Tage pro Mac ohne Eingabe kostenlos, danach ist eine einmalige Lizenz nötig, die die Preisseite mit 8,99 $ für 2 Macs oder 11,99 $ für 3 Macs nennt, Updates inklusive und ohne Abo. Eine Erstattung innerhalb von 14 Tagen wird angeboten. Preise in US-Dollar; die Preise in Deutschland können abweichen. Umsatzsteuer wird laut Hersteller an der Kasse angezeigt."
           },
           {
             "q": "Wird meine Mail irgendwohin hochgeladen?",
-            "a": "Laut Hersteller nein: Inboxly lädt keine Mails hoch, Mails gehen nur zwischen Ihrem Mac und Ihren Mail-Servern, und die Modelle laufen auf dem Mac. Zwei dokumentierte Ausnahmen: Das Änderungsprotokoll nennt ein optionales Remote-Modell wie DeepSeek, das ausdrückliche Zustimmung braucht, und der standardmäßig ausgeschaltete Entwicklermodus lässt einen verbundenen KI-Agenten Mails lesen, die dann an dessen KI-Anbieter gehen. PromptQuorum hat den Netzwerkverkehr nicht untersucht."
+            "a": "Laut Hersteller standardmäßig nicht: Mails gehen zwischen Ihrem Mac und Ihren Mail-Servern, nie über die von ActNow, und die Modelle laufen auf dem Mac. Zwei Funktionen, beide aus, bis Sie sie einschalten, senden Mails anderswohin: ein Remote-KI-Modell wie DeepSeek, das die Auszüge erhält, die seine KI braucht, und der Entwicklermodus, der einen verbundenen KI-Agenten Mails lesen lässt, die dann an dessen KI-Anbieter gehen. PromptQuorum hat den Netzwerkverkehr nicht untersucht."
           },
           {
             "q": "Welche Konten und Sprachen unterstützt es?",
@@ -716,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Inboxly passt zu Mac-Nutzern mit Apple Silicon und macOS 15 oder neuer, die mehrere Mail-Konten verwalten, auch QQ Mail, 163 oder reines IMAP, KI-Sortierung, Bedeutungssuche, Zusammenfassungen und Entwürfe von Modellen wollen, die laut Hersteller auf dem Mac laufen, und eine Closed-Source-Beta mit einmaliger Lizenz nach 15 Tagen Testphase akzeptieren.",
-          "Die Vorbehalte: Es ist Beta-Software, die der Hersteller ohne Gewähr bereitstellt, die Anmeldung beruht auf App-Passwörtern ohne Outlook oder Exchange, der erste Modell-Download ist etwa 1,3 GB groß und das Schreibmodell etwa 2,3 GB zusätzlich, das Änderungsprotokoll nennt ein optionales Remote-Modell, das Startseite, Dokumentation und Datenschutzerklärung nicht erwähnen, die Aussagen zu Datenschutz und lokaler Verarbeitung stammen vom Hersteller selbst, und PromptQuorum hat die App nicht praktisch getestet."
+          "Die Vorbehalte: Es ist Beta-Software, die der Hersteller ohne Gewähr bereitstellt, die Anmeldung beruht auf App-Passwörtern ohne Outlook oder Exchange, der erste Modell-Download ist etwa 1,3 GB groß und das Schreibmodell etwa 2,3 GB zusätzlich, das optionale, standardmäßig ausgeschaltete Remote-Modell sendet Mail-Auszüge an den gewählten Anbieter, die Aussagen zu Datenschutz und lokaler Verarbeitung stammen vom Hersteller selbst, und PromptQuorum hat die App nicht praktisch getestet."
         ]
       },
       "sources": {
@@ -740,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Refto im Test](/de/power-local-llm/refto-review) — die Mac-App desselben Herstellers, die Bilder, Videos und PDFs nach Inhalt findet.",
+          "[Refto im Test](/de/power-local-llm/refto-review) — die App desselben Herstellers für Mac und Windows, die Bilder, Videos und PDFs nach Inhalt findet.",
           "[Local AI Mail im Test](/de/power-local-llm/local-ai-mail-review) — ein Android-Mail-Client mit KI auf dem Gerät.",
           "[Inbox Zero im Test](/de/power-local-llm/inbox-zero-review) — ein Open-Source-E-Mail-Assistent, gehostet oder selbst betrieben.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
@@ -752,13 +759,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-es.webp",
     "title": "Reseña de Inboxly: app de correo para Mac con IA local para ordenar, buscar y redactar",
     "seoTitle": "Reseña de Inboxly: correo para Mac con búsqueda IA local",
-    "intro": "Inboxly es una app de correo para Mac del desarrollador ActNow que reúne Gmail, iCloud, QQ Mail, 163 y cualquier cuenta IMAP en una sola bandeja y ordena, busca, resume, traduce y redacta correos con IA. Según el desarrollador, los modelos se ejecutan en el Mac por defecto e Inboxly nunca sube tu correo; el registro de cambios documenta además un modelo remoto opcional. Es una beta para Apple silicon con 15 días de prueba gratuita y una licencia de pago único. Esta reseña cubre la IA, la privacidad, las cuentas, el precio y los límites.",
+    "intro": "Inboxly es una app de correo para Mac del desarrollador ActNow que reúne Gmail, iCloud, QQ Mail, 163 y cualquier cuenta IMAP en una sola bandeja y ordena, busca, resume, traduce y redacta correos con IA. Según el desarrollador, los modelos se ejecutan en el Mac por defecto y tu correo nunca pasa por los servidores del desarrollador; un modelo de IA remoto es opcional. Es una beta para Apple silicon con 15 días de prueba gratuita y una licencia de pago único. Esta reseña cubre la IA, la privacidad, las cuentas, el precio y los límites.",
     "metaDescription": "Inboxly es una beta de correo para Mac cuya IA, según el desarrollador, se ejecuta por defecto en el Mac. Cuentas, precio y privacidad revisados.",
     "twitterDescription": "Reseña de Inboxly: beta de correo para Mac que ordena, busca y redacta con modelos de IA que, según el desarrollador, se ejecutan en el Mac; modelo remoto opcional en el registro de cambios. Sin pruebas prácticas.",
     "audience": "Usuarios de Mac con Apple silicon y varias cuentas de correo que quieren ordenar, buscar y redactar con IA sin un servicio de correo en la nube y necesitan los datos de cuentas, modelos, privacidad, precio y estado beta.",
@@ -775,17 +782,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly es una app de correo para Mac (beta, Apple silicon, macOS 15 o posterior) que reúne Gmail, iCloud, QQ Mail, 163 y cualquier cuenta IMAP en una bandeja y ordena, busca, resume, traduce y redacta correos con IA; según el desarrollador, los modelos se ejecutan en el Mac e Inboxly nunca sube tu correo, mientras que el registro de cambios documenta un modelo remoto opcional como DeepSeek.** Es de código cerrado, inicia sesión con contraseñas de aplicación y ofrece 15 días de prueba gratuita y después una licencia de pago único. Esta reseña se basa en las páginas y la documentación del desarrollador, no en pruebas prácticas.",
+    "leadAnswerBlock": "**Inboxly es una app de correo para Mac (beta, Apple silicon, macOS 15 o posterior) que reúne Gmail, iCloud, QQ Mail, 163 y cualquier cuenta IMAP en una bandeja y ordena, busca, resume, traduce y redacta correos con IA; según el desarrollador, los modelos se ejecutan en el Mac por defecto y tu correo nunca pasa por los servidores del desarrollador; un modelo remoto como DeepSeek es opcional.** Es de código cerrado, inicia sesión con contraseñas de aplicación y ofrece 15 días de prueba gratuita y después una licencia de pago único. Esta reseña se basa en las páginas y la documentación del desarrollador, no en pruebas prácticas.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Inboxly ejecuta su IA en el Mac?",
-        "answer": "Sí por defecto, según el desarrollador. La página de inicio, la documentación y la política de privacidad dicen que la clasificación, la búsqueda por significado, los resúmenes, la traducción y los borradores provienen de modelos en el Mac (Apple Intelligence, la traducción de Apple o los modelos compartidos de ActNow) y que el correo solo va entre tu Mac y tus servidores de correo. El registro de cambios de la versión 0.1.0-beta.14 añade la opción de usar en su lugar un modelo remoto como DeepSeek, con consentimiento explícito; la página de inicio, la documentación y la política de privacidad no lo mencionan.",
+        "answer": "Sí por defecto, según el desarrollador. La página de inicio, la documentación y la política de privacidad dicen que la clasificación, la búsqueda por significado, los resúmenes, la traducción y los borradores provienen de modelos en el Mac (Apple Intelligence, la traducción de Apple o los modelos compartidos de ActNow) y que tu correo nunca pasa por los servidores de ActNow. También describen una opción, desactivada por defecto, para usar un modelo remoto como DeepSeek; si la activas, fragmentos de correos, borradores y preguntas van al proveedor que hayas elegido.",
         "bullets": [
           "Código cerrado; 15 días de prueba gratuita en cada Mac y después una licencia de pago único. Los modelos locales son lo predeterminado; el modelo remoto es opcional.",
           "macOS 15 o posterior en Apple silicon; interfaz en inglés y chino simplificado; aún sin inicio de sesión para Outlook ni Exchange.",
           "Última versión consultada: 0.1.0-beta.15, publicada el 20 de diciembre de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -850,12 +857,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Añades cada cuenta con una contraseña de aplicación, Inboxly descarga sus modelos una sola vez y después prioriza los correos que necesitan respuesta, encuentra correos por significado y escribe resúmenes y borradores. Según el desarrollador, el correo solo va entre tu Mac y tus servidores de correo; el registro de cambios documenta un modelo remoto opcional y PromptQuorum no verificó ninguna de estas afirmaciones."
+            "text": "Añades cada cuenta con una contraseña de aplicación, Inboxly descarga sus modelos una sola vez y después prioriza los correos que necesitan respuesta, encuentra correos por significado y escribe resúmenes y borradores. Según el desarrollador, por defecto el correo solo va entre tu Mac y tus servidores de correo; un modelo remoto es opcional y PromptQuorum no verificó ninguna de estas afirmaciones."
           }
         ],
         "items": [
           "Beta 0.1.0-beta.15 (20 de diciembre de 2026) para Mac con Apple silicon y macOS 15 o posterior; interfaz en inglés y chino simplificado.",
-          "Código cerrado; 15 días de prueba gratuita en cada Mac y después una licencia de pago único de 5,99 $ (2 Mac) o 7,99 $ (3 Mac), con actualizaciones incluidas.",
+          "Código cerrado; 15 días de prueba gratuita en cada Mac y después una licencia de pago único de 8,99 $ (2 Mac) o 11,99 $ (3 Mac), con actualizaciones incluidas.",
           "La búsqueda por significado necesita unos 1,3 GB y el modelo de escritura unos 2,3 GB más; el desarrollador recomienda 16 GB de memoria y dice que 8 GB bastan con un modelo más ligero.",
           "El inicio de sesión usa contraseñas de aplicación o códigos de autorización, aún sin Outlook ni Exchange. Un modelo remoto (registro de cambios) y el modo desarrollador para agentes de IA son opcionales; el desarrollador dice que el contenido del agente va al proveedor de IA del agente."
         ]
@@ -900,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Registro de cambios](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "El desarrollador indica 15 días de prueba gratuita en cada Mac y después una licencia de pago único, y califica la versión 0.1.0-beta.15 de beta. La página de descarga dice que las descargas requieren una cuenta gratuita de ActNow, mientras que la documentación de instalación dice que no hace falta cuenta."
+        "note": "El desarrollador indica 15 días de prueba gratuita en cada Mac y después una licencia de pago único, y califica la versión 0.1.0-beta.15 de beta. La página de descarga y la documentación de instalación dicen que las descargas requieren una cuenta gratuita de ActNow; la app en sí no tiene inicio de sesión."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -936,7 +943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Precio",
-            "Inboxly": "5,99 $ (2 Mac) / 7,99 $ (3 Mac)"
+            "Inboxly": "8,99 $ (2 Mac) / 11,99 $ (3 Mac)"
           },
           {
             "Atributo": "Desarrollador",
@@ -957,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos y funciones de IA",
         "content": [
           "**Inboxly usa Apple Intelligence o la traducción de Apple cuando las eliges y, si no, los modelos compartidos de ActNow: EmbeddingGemma 2 para la búsqueda por significado y Qwen3 4B para escribir, o el más ligero Qwen3.5 2B en Mac de 8 GB.** Según la documentación, los modelos se descargan una vez en una carpeta compartida de ActNow que reutilizan las demás apps del desarrollador y, ya en caché, la clasificación, el resumen del día y la búsqueda funcionan sin conexión.",
-          "PromptQuorum no instaló la app ni ejecutó los modelos. Los términos indican que los modelos que descargan las apps conservan sus propias licencias. El registro de cambios de 0.1.0-beta.14 menciona una opción de modelo remoto en los ajustes; la página de inicio y la documentación describen solo modelos locales."
+          "PromptQuorum no instaló la app ni ejecutó los modelos. Los términos indican que los modelos que descargan las apps conservan sus propias licencias. La página de inicio, la documentación, la política de privacidad y el registro de cambios de 0.1.0-beta.14 describen además un modelo remoto opcional en los ajustes, desactivado por defecto."
         ],
         "columns": [
           "Parte",
@@ -998,10 +1005,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Correo e inicio de sesión: la app se conecta por IMAP y SMTP con una contraseña de aplicación o un código de autorización por proveedor, y la documentación indica que aún no hay inicio de sesión OAuth para Outlook o Exchange. Las páginas consultadas no dicen dónde se guardan las contraseñas de aplicación.",
-          "Otras conexiones: además de tus servidores de correo, el desarrollador dice que Inboxly solo se conecta para descargar modelos, buscar actualizaciones y comprobar el código de prueba o licencia en actnow.dev; los logotipos de remitentes se obtienen del sitio del propio remitente para el correo autenticado y se pueden desactivar.",
-          "Prueba y licencia: la política de privacidad dice que la app envía cada semana más o menos el código, la versión de la app, el nombre y el identificador de modelo del Mac, la versión de macOS y un identificador de hardware con hash unidireccional, y nada sobre tus archivos.",
-          "Analítica y diagnósticos: la política dice que las apps no recopilan datos de uso, informes de fallos ni identificadores; los diagnósticos y los comentarios solo salen cuando los envías, tras quitar direcciones y otros datos personales.",
-          "Modelo remoto opcional: el registro de cambios de 0.1.0-beta.14 dice que los ajustes pueden usar un modelo remoto como DeepSeek en lugar de la IA del dispositivo, solo con consentimiento explícito, con las claves de API solo en el llavero de macOS y sin enviar códigos ni enlaces de acceso. El texto procesado de forma remota sale del Mac; la página de inicio, la documentación y la política de privacidad no mencionan esta opción.",
+          "Otras conexiones: además de tus servidores de correo, el desarrollador indica la descarga de modelos, la búsqueda de actualizaciones, las comprobaciones de prueba o licencia en actnow.dev, la localización de los servidores de correo de un proveedor desconocido, los logotipos de empresas desde sus propios sitios, las imágenes remotas en correos de confianza y, cuando lo pides, la baja con un clic; los logotipos y las imágenes se pueden desactivar.",
+          "Prueba y licencia: según la política de privacidad, una prueba envía a actnow.dev la app, su versión, la hora de inicio y un identificador del ordenador con hash unidireccional; un código de licencia se comprueba cada semana más o menos con el código, la versión de la app, el nombre y el identificador de modelo del Mac, la versión de macOS y el identificador con hash, y nada sobre tus archivos.",
+          "Analítica y diagnósticos: la política dice que las apps no recopilan estadísticas de uso ni envían informes de fallos por sí solas; los diagnósticos y los comentarios solo salen cuando los envías, tras quitar direcciones y otros datos personales.",
+          "Modelo remoto opcional: desactivado por defecto. La documentación y la política de privacidad dicen que, al activarlo, los fragmentos de correos, borradores y preguntas que necesitan las funciones de IA van al proveedor elegido, también en tareas en segundo plano como los resúmenes. El registro de cambios dice que requiere consentimiento explícito, guarda las claves de API en el llavero de macOS y no envía códigos ni enlaces de acceso.",
           "El modo desarrollador para agentes de IA está desactivado por defecto; según el desarrollador, lo que lee un agente va al proveedor de IA del agente según sus términos, y el registro de cambios dice que los agentes no pueden enviar correo sin tu clic en Inboxly.",
           "Lectura del correo: el desarrollador dice que el correo HTML se carga sin scripts, las imágenes remotas solo se cargan de remitentes de confianza, se eliminan los rastreadores, el correo con aspecto de phishing nunca se resume y se bloquean los programas disfrazados. PromptQuorum no probó estas protecciones."
         ]
@@ -1045,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Del desarrollador",
         "content": [
-          "York, de ActNow, envió esta nota el 29 de diciembre de 2026. Son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
+          "York, de ActNow, envió esta nota el 29 de diciembre de 2026. Son las palabras del desarrollador, no una valoración independiente de PromptQuorum. El 1 de enero de 2027, York envió los precios actuales.",
           "“Inboxly reúne Gmail, iCloud y cualquier cuenta IMAP en una sola bandeja y pone primero el correo que necesita respuesta. Su IA se ejecuta por defecto en tu Mac. Todavía está en beta.”"
         ],
         "note": "— York (ActNow), desarrollador de Inboxly"
@@ -1056,11 +1063,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Inboxly es gratis?",
-            "a": "Solo durante la prueba, según el desarrollador. Inboxly es gratis 15 días en cada Mac sin introducir nada y después necesita una licencia de pago único que la página de precios indica en 5,99 $ para 2 Mac o 7,99 $ para 3 Mac, con actualizaciones incluidas y sin suscripción. Se ofrece un reembolso en los 14 días siguientes. La página de precios presenta esto como precio de lanzamiento hasta el 31 de diciembre de 2027 y muestra un precio regular de 8,99 $ para 2 Mac; consúltala para ver el importe actual. Según el desarrollador, los impuestos se muestran al pagar. Los precios en tu país pueden variar según impuestos locales."
+            "a": "Solo durante la prueba, según el desarrollador. Inboxly es gratis 15 días en cada Mac sin introducir nada y después necesita una licencia de pago único que la página de precios indica en 8,99 $ para 2 Mac o 11,99 $ para 3 Mac, con actualizaciones incluidas y sin suscripción. Se ofrece un reembolso en los 14 días siguientes. Según el desarrollador, los impuestos se muestran al pagar. Los precios en tu país pueden variar según impuestos locales."
           },
           {
             "q": "¿Mi correo se sube a algún sitio?",
-            "a": "Según el desarrollador, no: Inboxly nunca sube el correo, el correo solo va entre tu Mac y tus servidores de correo y los modelos se ejecutan en el Mac. Hay dos excepciones documentadas: el registro de cambios menciona un modelo remoto opcional como DeepSeek que requiere consentimiento explícito, y el modo desarrollador, desactivado por defecto, deja que un agente de IA que conectes lea el correo, que entonces va al proveedor de IA de ese agente. PromptQuorum no inspeccionó el tráfico de red."
+            "a": "Según el desarrollador, no por defecto: el correo va entre tu Mac y tus servidores de correo, nunca por los de ActNow, y los modelos se ejecutan en el Mac. Dos funciones, ambas desactivadas hasta que las actives, envían correo a otro sitio: un modelo de IA remoto como DeepSeek, que recibe los fragmentos que necesita su IA, y el modo desarrollador, que permite que un agente de IA que conectes lea el correo, que entonces va al proveedor de IA de ese agente. PromptQuorum no inspeccionó el tráfico de red."
           },
           {
             "q": "¿Qué cuentas e idiomas admite?",
@@ -1085,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Inboxly encaja con usuarios de Mac con Apple silicon y macOS 15 o posterior que gestionan varias cuentas de correo, incluidas QQ Mail, 163 o IMAP simple, y quieren clasificación con IA, búsqueda por significado, resúmenes y borradores de modelos que, según el desarrollador, se ejecutan en el Mac, y que aceptan una beta de código cerrado con licencia única tras 15 días de prueba.",
-          "Las reservas: es software beta que el desarrollador ofrece tal cual, el inicio de sesión depende de contraseñas de aplicación sin Outlook ni Exchange, la primera descarga de modelos es de unos 1,3 GB y el modelo de escritura añade unos 2,3 GB, el registro de cambios documenta un modelo remoto opcional que la página de inicio, la documentación y la política de privacidad no mencionan, las afirmaciones de privacidad y de procesamiento local son del propio desarrollador y PromptQuorum no probó la app en la práctica."
+          "Las reservas: es software beta que el desarrollador ofrece tal cual, el inicio de sesión depende de contraseñas de aplicación sin Outlook ni Exchange, la primera descarga de modelos es de unos 1,3 GB y el modelo de escritura añade unos 2,3 GB, el modelo remoto opcional, desactivado por defecto, envía fragmentos de correo al proveedor que elijas, las afirmaciones de privacidad y de procesamiento local son del propio desarrollador y PromptQuorum no probó la app en la práctica."
         ]
       },
       "sources": {
@@ -1109,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lecturas relacionadas",
         "items": [
-          "[Reseña de Refto](/es/power-local-llm/refto-review) — la app para Mac del mismo desarrollador que encuentra imágenes, vídeos y PDF por su contenido.",
+          "[Reseña de Refto](/es/power-local-llm/refto-review) — la app para Mac y Windows del mismo desarrollador que encuentra imágenes, vídeos y PDF por su contenido.",
           "[Reseña de Local AI Mail](/es/power-local-llm/local-ai-mail-review) — un cliente de correo para Android con IA en el dispositivo.",
           "[Reseña de Inbox Zero](/es/power-local-llm/inbox-zero-review) — un asistente de correo de código abierto, alojado o autoalojado.",
           "[Directorio de apps de IA local](/es/directory) — más herramientas de IA local."
@@ -1121,13 +1128,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-fr.webp",
     "title": "Test d’Inboxly : appli de messagerie Mac avec IA locale pour trier, chercher et rédiger",
     "seoTitle": "Test d’Inboxly : messagerie Mac avec recherche IA locale",
-    "intro": "Inboxly est une appli de messagerie Mac de l’éditeur ActNow qui réunit Gmail, iCloud, QQ Mail, 163 et tout compte IMAP dans une seule boîte et trie, recherche, résume, traduit et rédige les e-mails avec de l’IA. Selon l’éditeur, les modèles s’exécutent par défaut sur le Mac et Inboxly n’envoie jamais vos e-mails en ligne ; le journal des modifications documente aussi un modèle distant facultatif. C’est une bêta pour Apple silicon avec 15 jours d’essai gratuit et une licence payante à achat unique. Ce test couvre l’IA, la confidentialité, les comptes, le prix et les limites.",
+    "intro": "Inboxly est une appli de messagerie Mac de l’éditeur ActNow qui réunit Gmail, iCloud, QQ Mail, 163 et tout compte IMAP dans une seule boîte et trie, recherche, résume, traduit et rédige les e-mails avec de l’IA. Selon l’éditeur, les modèles s’exécutent par défaut sur le Mac et vos e-mails ne passent jamais par les serveurs de l’éditeur ; un modèle d’IA distant est facultatif. C’est une bêta pour Apple silicon avec 15 jours d’essai gratuit et une licence payante à achat unique. Ce test couvre l’IA, la confidentialité, les comptes, le prix et les limites.",
     "metaDescription": "Inboxly est une bêta de messagerie Mac dont l’IA, selon l’éditeur, s’exécute par défaut sur le Mac. Comptes, prix et confidentialité vérifiés.",
     "twitterDescription": "Test d’Inboxly : bêta de messagerie Mac qui trie, cherche et rédige avec des modèles d’IA qui, selon l’éditeur, s’exécutent sur le Mac ; modèle distant facultatif dans le journal des modifications. Non testée en pratique.",
     "audience": "Utilisateurs de Mac avec Apple silicon et plusieurs comptes e-mail qui veulent trier, chercher et rédiger avec de l’IA sans service de messagerie dans le cloud, et qui ont besoin des faits sur les comptes, les modèles, la confidentialité, le prix et la bêta.",
@@ -1144,17 +1151,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly est une appli de messagerie Mac (bêta, Apple silicon, macOS 15 ou ultérieur) qui réunit Gmail, iCloud, QQ Mail, 163 et tout compte IMAP dans une boîte et trie, recherche, résume, traduit et rédige les e-mails avec de l’IA ; selon l’éditeur, les modèles s’exécutent sur le Mac et Inboxly n’envoie jamais vos e-mails en ligne, tandis que le journal des modifications documente un modèle distant facultatif comme DeepSeek.** Elle est à code fermé, se connecte avec des mots de passe d’application et offre 15 jours d’essai gratuit, puis une licence à achat unique. Ce test repose sur les pages et la documentation de l’éditeur, pas sur un test pratique.",
+    "leadAnswerBlock": "**Inboxly est une appli de messagerie Mac (bêta, Apple silicon, macOS 15 ou ultérieur) qui réunit Gmail, iCloud, QQ Mail, 163 et tout compte IMAP dans une boîte et trie, recherche, résume, traduit et rédige les e-mails avec de l’IA ; selon l’éditeur, les modèles s’exécutent par défaut sur le Mac et vos e-mails ne passent jamais par les serveurs de l’éditeur ; un modèle distant comme DeepSeek est facultatif.** Elle est à code fermé, se connecte avec des mots de passe d’application et offre 15 jours d’essai gratuit, puis une licence à achat unique. Ce test repose sur les pages et la documentation de l’éditeur, pas sur un test pratique.",
     "quickAnswerTop": {
       "fr": {
         "question": "Inboxly exécute-t-elle son IA sur le Mac ?",
-        "answer": "Oui par défaut, selon l’éditeur. La page d’accueil, la documentation et la politique de confidentialité disent que le tri, la recherche par le sens, les résumés, la traduction et les brouillons viennent de modèles sur le Mac (Apple Intelligence, la traduction d’Apple ou les modèles partagés d’ActNow) et que le courrier circule uniquement entre votre Mac et vos serveurs de messagerie. Le journal des modifications de la version 0.1.0-beta.14 ajoute la possibilité d’utiliser à la place un modèle distant comme DeepSeek, avec consentement explicite ; la page d’accueil, la documentation et la politique de confidentialité ne le mentionnent pas.",
+        "answer": "Oui par défaut, selon l’éditeur. La page d’accueil, la documentation et la politique de confidentialité disent que le tri, la recherche par le sens, les résumés, la traduction et les brouillons viennent de modèles sur le Mac (Apple Intelligence, la traduction d’Apple ou les modèles partagés d’ActNow) et que vos e-mails ne passent jamais par les serveurs d’ActNow. Elles décrivent aussi une option, désactivée par défaut, pour utiliser un modèle distant comme DeepSeek ; si vous l’activez, des extraits d’e-mails, des brouillons et des questions partent chez le fournisseur choisi.",
         "bullets": [
           "Code fermé ; 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique. Les modèles locaux sont la valeur par défaut ; un modèle distant est facultatif.",
           "macOS 15 ou ultérieur sur Apple silicon ; interface en anglais et en chinois simplifié ; pas encore de connexion pour Outlook ni Exchange.",
           "Dernière version consultée : 0.1.0-beta.15, publiée le 20 décembre 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -1219,12 +1226,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Vous ajoutez chaque compte avec un mot de passe d’application, Inboxly télécharge ses modèles une seule fois, puis fait remonter les e-mails qui attendent une réponse, retrouve les messages par leur sens et écrit résumés et brouillons. Selon l’éditeur, le courrier circule uniquement entre votre Mac et vos serveurs de messagerie ; le journal des modifications documente un modèle distant facultatif, et PromptQuorum n’a vérifié aucune de ces affirmations."
+            "text": "Vous ajoutez chaque compte avec un mot de passe d’application, Inboxly télécharge ses modèles une seule fois, puis fait remonter les e-mails qui attendent une réponse, retrouve les messages par leur sens et écrit résumés et brouillons. Selon l’éditeur, le courrier circule par défaut uniquement entre votre Mac et vos serveurs de messagerie ; un modèle distant est facultatif, et PromptQuorum n’a vérifié aucune de ces affirmations."
           }
         ],
         "items": [
           "Bêta 0.1.0-beta.15 (20 décembre 2026) pour les Mac Apple silicon sous macOS 15 ou ultérieur ; interface en anglais et en chinois simplifié.",
-          "Code fermé ; 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique à 5,99 $ (2 Mac) ou 7,99 $ (3 Mac), mises à jour incluses.",
+          "Code fermé ; 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique à 8,99 $ (2 Mac) ou 11,99 $ (3 Mac), mises à jour incluses.",
           "La recherche par le sens demande environ 1,3 Go et le modèle d’écriture environ 2,3 Go de plus ; l’éditeur recommande 16 Go de mémoire et dit que 8 Go suffisent avec un modèle plus léger.",
           "La connexion se fait avec des mots de passe d’application ou des codes d’autorisation, sans Outlook ni Exchange pour l’instant. Un modèle distant (journal des modifications) et le mode développeur pour les agents d’IA sont facultatifs ; l’éditeur dit que le contenu lu par l’agent va au fournisseur d’IA de l’agent."
         ]
@@ -1269,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Journal des modifications](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "L’éditeur indique 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique, et qualifie la version 0.1.0-beta.15 de bêta. La page de téléchargement dit que les téléchargements exigent un compte ActNow gratuit, alors que la documentation d’installation dit qu’aucun compte n’est nécessaire."
+        "note": "L’éditeur indique 15 jours d’essai gratuit sur chaque Mac, puis une licence à achat unique, et qualifie la version 0.1.0-beta.15 de bêta. La page de téléchargement et la documentation d’installation indiquent que les téléchargements exigent un compte ActNow gratuit ; l’appli elle-même n’a pas de connexion à un compte."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1305,7 +1312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Prix",
-            "Inboxly": "5,99 $ (2 Mac) / 7,99 $ (3 Mac)"
+            "Inboxly": "8,99 $ (2 Mac) / 11,99 $ (3 Mac)"
           },
           {
             "Attribut": "Éditeur",
@@ -1326,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modèles et fonctions d’IA",
         "content": [
           "**Inboxly utilise Apple Intelligence ou la traduction d’Apple si vous les choisissez et sinon les modèles partagés d’ActNow : EmbeddingGemma 2 pour la recherche par le sens et Qwen3 4B pour l’écriture, ou le plus léger Qwen3.5 2B sur les Mac de 8 Go.** Selon la documentation, les modèles se téléchargent une fois dans un dossier ActNow partagé que réutilisent les autres applis de l’éditeur, et une fois en cache, le tri, le point du jour et la recherche fonctionnent hors ligne.",
-          "PromptQuorum n’a pas installé l’appli ni exécuté les modèles. Les conditions précisent que les modèles téléchargés par les applis gardent leurs propres licences. Le journal des modifications de 0.1.0-beta.14 mentionne une option de modèle distant dans les réglages ; la page d’accueil et la documentation ne décrivent que des modèles locaux."
+          "PromptQuorum n’a pas installé l’appli ni exécuté les modèles. Les conditions précisent que les modèles téléchargés par les applis gardent leurs propres licences. La page d’accueil, la documentation, la politique de confidentialité et le journal des modifications de 0.1.0-beta.14 décrivent aussi un modèle distant facultatif dans les réglages, désactivé par défaut."
         ],
         "columns": [
           "Élément",
@@ -1367,10 +1374,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Courrier et connexion : l’appli se connecte en IMAP et SMTP avec un mot de passe d’application ou un code d’autorisation par fournisseur, et la documentation indique qu’il n’y a pas encore de connexion OAuth pour Outlook ou Exchange. Les pages consultées ne disent pas où sont stockés les mots de passe d’application.",
-          "Autres connexions : en dehors de vos serveurs de messagerie, l’éditeur dit qu’Inboxly se connecte uniquement pour télécharger des modèles, chercher des mises à jour et vérifier le code d’essai ou de licence sur actnow.dev ; les logos des expéditeurs sont récupérés sur le site de l’expéditeur pour le courrier authentifié et peuvent être désactivés.",
-          "Essai et licence : la politique de confidentialité dit que l’appli envoie environ chaque semaine le code, la version de l’appli, le nom et l’identifiant de modèle du Mac, la version de macOS et un identifiant matériel haché à sens unique, et rien sur vos fichiers.",
-          "Statistiques et diagnostics : la politique dit que les applis ne collectent ni données d’usage, ni rapports de plantage, ni identifiants ; les diagnostics et les commentaires ne partent que lorsque vous les envoyez, après suppression des adresses et d’autres données personnelles.",
-          "Modèle distant facultatif : le journal des modifications de 0.1.0-beta.14 dit que les réglages peuvent utiliser un modèle distant comme DeepSeek à la place de l’IA sur l’appareil, uniquement avec consentement explicite, avec des clés d’API conservées seulement dans le trousseau macOS et sans envoi des codes ni liens de connexion. Le texte traité à distance quitte le Mac ; la page d’accueil, la documentation et la politique de confidentialité ne mentionnent pas cette option.",
+          "Autres connexions : en dehors de vos serveurs de messagerie, l’éditeur cite le téléchargement des modèles, la recherche de mises à jour, les vérifications d’essai ou de licence sur actnow.dev, la recherche des serveurs d’un fournisseur inconnu, les logos d’entreprises pris sur leurs propres sites, les images distantes dans les e-mails de confiance et, à votre demande, le désabonnement en un clic ; les logos et les images peuvent être désactivés.",
+          "Essai et licence : selon la politique de confidentialité, un essai envoie à actnow.dev l’appli, sa version, l’heure de début et un identifiant de l’ordinateur haché à sens unique ; un code de licence est vérifié environ chaque semaine avec le code, la version de l’appli, le nom et l’identifiant de modèle du Mac, la version de macOS et l’identifiant haché, et rien sur vos fichiers.",
+          "Statistiques et diagnostics : la politique dit que les applis ne collectent pas de statistiques d’usage et n’envoient pas d’elles-mêmes de rapports de plantage ; les diagnostics et les commentaires ne partent que lorsque vous les envoyez, après suppression des adresses et d’autres données personnelles.",
+          "Modèle distant facultatif : désactivé par défaut. La documentation et la politique de confidentialité disent qu’une fois activé, les extraits d’e-mails, brouillons et questions nécessaires aux fonctions d’IA partent chez le fournisseur choisi, y compris pour les tâches en arrière-plan comme les résumés. Le journal des modifications dit qu’il exige un consentement explicite, garde les clés d’API dans le trousseau macOS et n’envoie ni codes ni liens de connexion.",
           "Le mode développeur pour les agents d’IA est désactivé par défaut ; selon l’éditeur, ce qu’un agent lit va au fournisseur d’IA de l’agent selon ses conditions, et le journal des modifications dit que les agents ne peuvent pas envoyer de courrier sans votre clic dans Inboxly.",
           "Lecture du courrier : l’éditeur dit que le courrier HTML s’affiche sans scripts, que les images distantes ne se chargent que depuis des expéditeurs de confiance, que les traqueurs sont retirés, que le courrier ressemblant à du phishing n’est jamais résumé et que les programmes déguisés sont bloqués. PromptQuorum n’a pas testé ces protections."
         ]
@@ -1414,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Le mot du développeur",
         "content": [
-          "York, d’ActNow, a envoyé cette note le 29 décembre 2026. Ce sont les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
+          "York, d’ActNow, a envoyé cette note le 29 décembre 2026. Ce sont les mots du développeur, et non une évaluation indépendante de PromptQuorum. Le 1er janvier 2027, York a envoyé les prix actuels.",
           "“Inboxly réunit Gmail, iCloud et tout compte IMAP dans une seule boîte de réception et place en tête les e-mails qui attendent une réponse. Son IA s’exécute par défaut sur votre Mac. Elle est encore en bêta.”"
         ],
         "note": "— York (ActNow), développeur d’Inboxly"
@@ -1425,11 +1432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Inboxly est-elle gratuite ?",
-            "a": "Seulement pendant l’essai, selon l’éditeur. Inboxly est gratuite 15 jours sur chaque Mac sans rien saisir, puis nécessite une licence à achat unique que la page des tarifs indique à 5,99 $ pour 2 Mac ou 7,99 $ pour 3 Mac, mises à jour incluses et sans abonnement. Un remboursement est proposé dans les 14 jours. La page des tarifs présente cela comme un tarif de lancement jusqu’au 31 décembre 2027 et indique un prix habituel de 8,99 $ pour 2 Mac ; consultez-la pour le montant actuel. Selon l’éditeur, les taxes s’affichent au paiement. Prix en dollars US ; les prix en France peuvent varier."
+            "a": "Seulement pendant l’essai, selon l’éditeur. Inboxly est gratuite 15 jours sur chaque Mac sans rien saisir, puis nécessite une licence à achat unique que la page des tarifs indique à 8,99 $ pour 2 Mac ou 11,99 $ pour 3 Mac, mises à jour incluses et sans abonnement. Un remboursement est proposé dans les 14 jours. Selon l’éditeur, les taxes s’affichent au paiement. Prix en dollars US ; les prix en France peuvent varier."
           },
           {
             "q": "Mon courrier est-il envoyé quelque part ?",
-            "a": "Selon l’éditeur, non : Inboxly n’envoie jamais le courrier en ligne, il circule uniquement entre votre Mac et vos serveurs de messagerie, et les modèles s’exécutent sur le Mac. Deux exceptions documentées : le journal des modifications mentionne un modèle distant facultatif comme DeepSeek qui exige un consentement explicite, et le mode développeur, désactivé par défaut, laisse un agent d’IA que vous connectez lire le courrier, qui part alors chez le fournisseur d’IA de cet agent. PromptQuorum n’a pas inspecté le trafic réseau."
+            "a": "Selon l’éditeur, pas par défaut : le courrier circule entre votre Mac et vos serveurs de messagerie, jamais par ceux d’ActNow, et les modèles s’exécutent sur le Mac. Deux fonctions, désactivées tant que vous ne les activez pas, envoient du courrier ailleurs : un modèle d’IA distant comme DeepSeek, qui reçoit les extraits nécessaires à son IA, et le mode développeur, qui laisse un agent d’IA que vous connectez lire le courrier, qui part alors chez le fournisseur d’IA de cet agent. PromptQuorum n’a pas inspecté le trafic réseau."
           },
           {
             "q": "Quels comptes et quelles langues sont pris en charge ?",
@@ -1454,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Inboxly convient aux utilisateurs de Mac Apple silicon sous macOS 15 ou ultérieur qui gèrent plusieurs comptes e-mail, dont QQ Mail, 163 ou un simple IMAP, et veulent un tri par IA, une recherche par le sens, des résumés et des brouillons issus de modèles qui, selon l’éditeur, s’exécutent sur le Mac, et qui acceptent une bêta à code fermé avec licence unique après 15 jours d’essai.",
-          "Les réserves : c’est un logiciel bêta que l’éditeur fournit tel quel, la connexion repose sur des mots de passe d’application sans Outlook ni Exchange, le premier téléchargement de modèles représente environ 1,3 Go et le modèle d’écriture environ 2,3 Go de plus, le journal des modifications documente un modèle distant facultatif que la page d’accueil, la documentation et la politique de confidentialité ne mentionnent pas, les affirmations sur la confidentialité et le traitement local sont celles de l’éditeur, et PromptQuorum n’a pas testé l’appli en pratique."
+          "Les réserves : c’est un logiciel bêta que l’éditeur fournit tel quel, la connexion repose sur des mots de passe d’application sans Outlook ni Exchange, le premier téléchargement de modèles représente environ 1,3 Go et le modèle d’écriture environ 2,3 Go de plus, le modèle distant facultatif, désactivé par défaut, envoie des extraits d’e-mails au fournisseur de votre choix, les affirmations sur la confidentialité et le traitement local sont celles de l’éditeur, et PromptQuorum n’a pas testé l’appli en pratique."
         ]
       },
       "sources": {
@@ -1478,7 +1485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Refto](/fr/power-local-llm/refto-review) — l’appli Mac du même éditeur qui retrouve images, vidéos et PDF par leur contenu.",
+          "[Test de Refto](/fr/power-local-llm/refto-review) — l’appli Mac et Windows du même éditeur qui retrouve images, vidéos et PDF par leur contenu.",
           "[Test de Local AI Mail](/fr/power-local-llm/local-ai-mail-review) — un client de messagerie Android avec IA sur l’appareil.",
           "[Test d’Inbox Zero](/fr/power-local-llm/inbox-zero-review) — un assistant e-mail open source, hébergé ou auto-hébergé.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
@@ -1490,13 +1497,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-ja.webp",
     "title": "Inboxlyレビュー：ローカルAIで仕分け・検索・下書きができるMacメールアプリ",
     "seoTitle": "Inboxlyレビュー：ローカルAI搭載のMacメールアプリ",
-    "intro": "Inboxlyは、メーカーActNowが公開するMac向けメールアプリです。Gmail、iCloud、QQ Mail、163、任意のIMAPアカウントを1つの受信箱にまとめ、AIでメールの仕分け、検索、要約、翻訳、下書きを行います。メーカーによると、モデルは標準でMac上で動作し、Inboxlyがメールをアップロードすることはありません。変更履歴には任意のリモートモデルも記載されています。Apple silicon向けのベータ版で、15日間の無料試用と買い切りの有料ライセンスがあります。このレビューではAI、プライバシー、アカウント、料金、制約を扱います。",
+    "intro": "Inboxlyは、メーカーActNowが公開するMac向けメールアプリです。Gmail、iCloud、QQ Mail、163、任意のIMAPアカウントを1つの受信箱にまとめ、AIでメールの仕分け、検索、要約、翻訳、下書きを行います。メーカーによると、モデルは標準でMac上で動作し、メールがメーカーのサーバーを経由することはありません。リモートAIモデルは任意です。Apple silicon向けのベータ版で、15日間の無料試用と買い切りの有料ライセンスがあります。このレビューではAI、プライバシー、アカウント、料金、制約を扱います。",
     "metaDescription": "InboxlyはMac向けメールのベータ版で、メーカーによるとAIは標準でMac上で動作。アカウント、料金、プライバシー、任意のリモートモデルを確認しました。",
     "twitterDescription": "Inboxlyレビュー：メーカーによるとMac上で動くAIモデルで仕分け・検索・下書きを行うMacメールのベータ版。変更履歴に任意のリモートモデルあり。実機検証なし。",
     "audience": "複数のメールアカウントを使うApple silicon搭載Macのユーザーで、クラウドのメールサービスを使わずにAIによる仕分け、検索、下書きを求め、アカウント、モデル、プライバシー、料金、ベータ版に関する事実を知りたい方。",
@@ -1513,17 +1520,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxlyは、Gmail、iCloud、QQ Mail、163、任意のIMAPアカウントを1つの受信箱にまとめ、AIでメールを仕分け・検索・要約・翻訳・下書きするMacメールアプリ（ベータ版、Apple silicon、macOS 15以降）です。メーカーによると、モデルはMac上で動作しInboxlyはメールをアップロードしませんが、変更履歴にはDeepSeekなどの任意のリモートモデルが記載されています。** クローズドソースで、アプリパスワードでサインインし、15日間の無料試用の後は買い切りライセンスです。このレビューはメーカーのページとドキュメントに基づくもので、実機検証ではありません。",
+    "leadAnswerBlock": "**Inboxlyは、Gmail、iCloud、QQ Mail、163、任意のIMAPアカウントを1つの受信箱にまとめ、AIでメールを仕分け・検索・要約・翻訳・下書きするMacメールアプリ（ベータ版、Apple silicon、macOS 15以降）です。メーカーによると、モデルは標準でMac上で動作し、メールがメーカーのサーバーを経由することはありません。DeepSeekなどのリモートモデルは任意です。** クローズドソースで、アプリパスワードでサインインし、15日間の無料試用の後は買い切りライセンスです。このレビューはメーカーのページとドキュメントに基づくもので、実機検証ではありません。",
     "quickAnswerTop": {
       "ja": {
         "question": "InboxlyのAIはMac上で動作しますか？",
-        "answer": "メーカーによると、標準ではMac上で動作します。ホームページ、ドキュメント、プライバシーポリシーは、仕分け、意味検索、要約、翻訳、下書きがMac上のモデル（Apple Intelligence、Appleの翻訳、またはActNow共有モデル）によるもので、メールはMacとメールサーバーの間だけを通ると説明しています。バージョン0.1.0-beta.14の変更履歴には、代わりにDeepSeekなどのリモートモデルを明示的な同意のうえで使える機能が追加されたとありますが、ホームページ、ドキュメント、プライバシーポリシーには記載がありません。",
+        "answer": "メーカーによると、標準ではMac上で動作します。ホームページ、ドキュメント、プライバシーポリシーは、仕分け、意味検索、要約、翻訳、下書きがMac上のモデル（Apple Intelligence、Appleの翻訳、またはActNow共有モデル）によるもので、メールがActNowのサーバーを経由することはないと説明しています。標準でオフのオプションとして、DeepSeekなどのリモートモデルも説明されています。オンにすると、メールの抜粋、下書き、質問は選んだプロバイダーに送られます。",
         "bullets": [
           "クローズドソース。各Macで15日間無料試用、その後は買い切りライセンス。標準はローカルモデルで、リモートモデルは任意。",
           "Apple silicon搭載のmacOS 15以降。画面は英語と簡体字中国語で、OutlookとExchangeのサインインは未対応。",
           "確認した最新リリース：0.1.0-beta.15（2026年12月20日公開）。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -1588,12 +1595,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "各アカウントをアプリパスワードで追加すると、Inboxlyはモデルを一度だけダウンロードし、返信が必要なメールを上位に表示し、意味でメールを探し、要約や下書きを作成します。メーカーによると、メールはMacとメールサーバーの間だけを通ります。変更履歴には任意のリモートモデルが記載されており、PromptQuorumはこれらの説明を検証していません。"
+            "text": "各アカウントをアプリパスワードで追加すると、Inboxlyはモデルを一度だけダウンロードし、返信が必要なメールを上位に表示し、意味でメールを探し、要約や下書きを作成します。メーカーによると、標準ではメールはMacとメールサーバーの間だけを通ります。リモートモデルは任意で、PromptQuorumはこれらの説明を検証していません。"
           }
         ],
         "items": [
           "ベータ版0.1.0-beta.15（2026年12月20日）。Apple silicon搭載でmacOS 15以降のMac向け。画面は英語と簡体字中国語。",
-          "クローズドソース。各Macで15日間無料試用、その後は2台用$5.99または3台用$7.99の買い切りライセンスで、アップデート込み。",
+          "クローズドソース。各Macで15日間無料試用、その後は2台用$8.99または3台用$11.99の買い切りライセンスで、アップデート込み。",
           "意味検索に約1.3 GB、文章作成モデルにさらに約2.3 GBが必要。メーカーはメモリ16 GBを推奨し、8 GBでも軽量モデルで動作するとしています。",
           "サインインはアプリパスワードまたは認証コードで、OutlookとExchangeは未対応。リモートモデル（変更履歴）とAIエージェント向けの開発者モードは任意で、メーカーによるとエージェントが読んだ内容はそのエージェントのAIプロバイダーに送られます。"
         ]
@@ -1638,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[更新履歴](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "メーカーは各Macで15日間の無料試用とその後の買い切りライセンスを案内し、バージョン0.1.0-beta.15をベータ版としています。ダウンロードページは無料のActNowアカウントが必要としていますが、インストールのドキュメントはアカウント不要としています。"
+        "note": "メーカーは各Macで15日間の無料試用とその後の買い切りライセンスを案内し、バージョン0.1.0-beta.15をベータ版としています。ダウンロードページとインストールのドキュメントは、ダウンロードには無料のActNowアカウントが必要としています。アプリ自体にサインインはありません。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1674,7 +1681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "料金",
-            "Inboxly": "$5.99（2台）／$7.99（3台）"
+            "Inboxly": "$8.99（2台）／$11.99（3台）"
           },
           {
             "項目": "メーカー",
@@ -1695,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "モデルとAI機能",
         "content": [
           "**Inboxlyは、選択した場合はApple IntelligenceやAppleの翻訳を使い、それ以外はActNow共有モデルを使います。意味検索にはEmbeddingGemma 2、文章作成にはQwen3 4B（メモリ8 GBのMacではより軽いQwen3.5 2B）です。** ドキュメントによると、モデルはメーカーの他のアプリと共有されるActNowのフォルダに一度だけダウンロードされ、キャッシュ後は仕分け、今日のまとめ、検索がオフラインで動作します。",
-          "PromptQuorumはアプリをインストールしておらず、モデルも実行していません。利用規約は、アプリがダウンロードするモデルにはそれぞれ独自のライセンスがあるとしています。0.1.0-beta.14の変更履歴には設定内のリモートモデルの選択肢が記載されていますが、ホームページとドキュメントはローカルモデルのみを説明しています。"
+          "PromptQuorumはアプリをインストールしておらず、モデルも実行していません。利用規約は、アプリがダウンロードするモデルにはそれぞれ独自のライセンスがあるとしています。ホームページ、ドキュメント、プライバシーポリシー、0.1.0-beta.14の変更履歴には、設定内の任意のリモートモデル（標準ではオフ）も記載されています。"
         ],
         "columns": [
           "項目",
@@ -1736,10 +1743,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "メールとサインイン：アプリはIMAPとSMTPで、プロバイダーごとのアプリパスワードまたは認証コードを使って接続します。ドキュメントによると、OutlookとExchangeのOAuthサインインは未対応です。アプリパスワードの保存場所は、確認したページには書かれていません。",
-          "その他の接続：メーカーによると、メールサーバー以外では、モデルのダウンロード、アップデート確認、actnow.devでの試用・ライセンスコード確認のときだけ接続します。認証済みメールの送信元ロゴは送信元のサイトから取得され、無効にできます。",
-          "試用とライセンス：プライバシーポリシーによると、アプリは約週1回、コード、アプリのバージョン、Macの名前とモデル識別子、macOSのバージョン、一方向ハッシュ化したハードウェア識別子を送り、ファイルに関する情報は送りません。",
-          "分析と診断：ポリシーによると、アプリは利用データ、クラッシュレポート、識別子を収集しません。診断とフィードバックは、アドレスなどの個人情報を除去したうえで、利用者が送信したときだけ外部に送られます。",
-          "任意のリモートモデル：0.1.0-beta.14の変更履歴によると、設定で端末内AIの代わりにDeepSeekなどのリモートモデルを使えます。明示的な同意が必要で、APIキーはmacOSキーチェーンにのみ保存され、認証コードとリンクは送られません。リモートで処理されるテキストはMacの外に出ます。ホームページ、ドキュメント、プライバシーポリシーにはこの選択肢の記載がありません。",
+          "その他の接続：メールサーバー以外にメーカーが挙げているのは、モデルのダウンロード、アップデート確認、actnow.devでの試用・ライセンス確認、未知のプロバイダーのメールサーバー検索、各社のサイトから取得する企業ロゴ、信頼できるメール内のリモート画像、そして利用者が指示した場合のワンクリック配信停止です。ロゴと画像は無効にできます。",
+          "試用とライセンス：プライバシーポリシーによると、試用ではアプリ名、バージョン、開始時刻、一方向ハッシュ化したコンピューター識別子がactnow.devに送られます。ライセンスコードは約週1回、コード、アプリのバージョン、Macの名前とモデル識別子、macOSのバージョン、ハッシュ化した識別子とともに確認され、ファイルに関する情報は送られません。",
+          "分析と診断：ポリシーによると、アプリは利用統計を収集せず、クラッシュレポートを自動で送信しません。診断とフィードバックは、アドレスなどの個人情報を除去したうえで、利用者が送信したときだけ外部に送られます。",
+          "任意のリモートモデル：標準ではオフです。ドキュメントとプライバシーポリシーによると、オンにすると、AI機能に必要なメールの抜粋、下書き、質問が選んだプロバイダーに送られ、要約などのバックグラウンド処理も同様です。変更履歴によると、明示的な同意が必要で、APIキーはmacOSキーチェーンに保存され、認証コードとリンクは送られません。",
           "AIエージェント向けの開発者モードは標準でオフです。メーカーによると、エージェントが読んだ内容は、そのエージェントのAIプロバイダーに規約に従って送られます。変更履歴によると、エージェントはInboxly上の利用者のクリックなしにメールを送れません。",
           "メールの閲覧：メーカーによると、HTMLメールはスクリプトなしで表示され、リモート画像は信頼できる送信者からのみ読み込まれ、トラッカーは除去され、フィッシングが疑われるメールは要約されず、偽装されたプログラムはブロックされます。PromptQuorumはこれらの保護機能をテストしていません。"
         ]
@@ -1783,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "開発者から",
         "content": [
-          "ActNowのYork氏が2026年12月29日にこのメモを送ってくれました。開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
+          "ActNowのYork氏が2026年12月29日にこのメモを送ってくれました。開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。2027年1月1日には、York氏から現在の価格が届きました。",
           "“Inboxlyは、Gmail、iCloud、そして任意のIMAPアカウントを1つの受信箱にまとめ、返信が必要なメールを先頭に表示します。AIは初期設定でMac上で動作します。現在はまだベータ版です。”"
         ],
         "note": "— York氏（ActNow）、Inboxly開発者"
@@ -1794,11 +1801,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Inboxlyは無料ですか？",
-            "a": "メーカーによると、無料なのは試用期間のみです。各Macで入力なしに15日間無料で使え、その後は料金ページに2台用$5.99または3台用$7.99と記載された買い切りライセンスが必要で、アップデートは含まれ、サブスクリプションはありません。14日以内なら返金が受けられます。料金ページはこの価格を2027年12月31日までのアーリーバード価格とし、通常の2台用価格は$8.99としているため、最新の金額は料金ページで確認してください。メーカーによると、税金は決済時に表示されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
+            "a": "メーカーによると、無料なのは試用期間のみです。各Macで入力なしに15日間無料で使え、その後は料金ページに2台用$8.99または3台用$11.99と記載された買い切りライセンスが必要で、アップデートは含まれ、サブスクリプションはありません。14日以内なら返金が受けられます。メーカーによると、税金は決済時に表示されます。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。"
           },
           {
             "q": "メールはどこかにアップロードされますか？",
-            "a": "メーカーによると、アップロードされません。Inboxlyはメールをアップロードせず、メールはMacとメールサーバーの間だけを通り、モデルはMac上で動作します。文書化された例外が2つあります。変更履歴には明示的な同意が必要なDeepSeekなどの任意のリモートモデルが記載されています。また、標準でオフの開発者モードでは、接続したAIエージェントがメールを読め、その内容はそのエージェントのAIプロバイダーに送られます。PromptQuorumは通信を検査していません。"
+            "a": "メーカーによると、標準では送られません。メールはMacとメールサーバーの間を通り、ActNowのサーバーは経由せず、モデルはMac上で動作します。オンにするまでは無効の2つの機能は、メールを外部に送ります。DeepSeekなどのリモートAIモデルはAIに必要な抜粋を受け取り、開発者モードでは接続したAIエージェントがメールを読め、その内容はそのエージェントのAIプロバイダーに送られます。PromptQuorumは通信を検査していません。"
           },
           {
             "q": "対応しているアカウントと言語は？",
@@ -1823,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Inboxlyは、macOS 15以降のApple silicon搭載Macで、QQ Mailや163、一般のIMAPを含む複数のメールアカウントを使い、メーカーによるとMac上で動くモデルによるAIの仕分け、意味検索、要約、下書きを求め、クローズドソースのベータ版と15日間の試用後の買い切りライセンスを受け入れられる人に向いています。",
-          "留意点：メーカーが現状有姿で提供するベータ版ソフトウェアであること、サインインがアプリパスワードに依存しOutlookとExchangeに未対応であること、最初のモデルのダウンロードが約1.3 GBで文章作成モデルにさらに約2.3 GBかかること、ホームページ、ドキュメント、プライバシーポリシーに記載のない任意のリモートモデルが変更履歴にあること、プライバシーとローカル処理に関する説明はメーカー自身のものであること、そしてPromptQuorumが実機で検証していないことです。"
+          "留意点：メーカーが現状有姿で提供するベータ版ソフトウェアであること、サインインがアプリパスワードに依存しOutlookとExchangeに未対応であること、最初のモデルのダウンロードが約1.3 GBで文章作成モデルにさらに約2.3 GBかかること、任意のリモートモデル（標準ではオフ）はメールの抜粋を選んだプロバイダーに送ること、プライバシーとローカル処理に関する説明はメーカー自身のものであること、そしてPromptQuorumが実機で検証していないことです。"
         ]
       },
       "sources": {
@@ -1847,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "関連記事",
         "items": [
-          "[Reftoレビュー](/ja/power-local-llm/refto-review) — 同じメーカーの、画像・動画・PDFを内容で探すMacアプリ。",
+          "[Reftoレビュー](/ja/power-local-llm/refto-review) — 同じメーカーの、画像・動画・PDFを内容で探すMac・Windows向けアプリ。",
           "[Local AI Mailレビュー](/ja/power-local-llm/local-ai-mail-review) — 端末内AIを使うAndroidメールクライアント。",
           "[Inbox Zeroレビュー](/ja/power-local-llm/inbox-zero-review) — ホスト型またはセルフホストのオープンソースのメールアシスタント。",
           "[ローカルAIアプリディレクトリ](/ja/directory) — ほかのローカルAIツール。"
@@ -1859,13 +1866,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-zh.webp",
     "title": "Inboxly 评测：用本地 AI 分类、搜索和起草的 Mac 邮件应用",
     "seoTitle": "Inboxly 评测：搭载本地 AI 的 Mac 邮件应用",
-    "intro": "Inboxly 是开发方 ActNow 推出的 Mac 邮件应用，把 Gmail、iCloud、QQ 邮箱、163 和任意 IMAP 账户集中到一个收件箱，并用 AI 对邮件分类、搜索、总结、翻译和起草回复。据开发方介绍，模型默认在 Mac 上运行，Inboxly 不会上传你的邮件；更新日志中还记载了一个可选的远程模型。它是面向 Apple 芯片的测试版，提供 15 天免费试用和一次性付费授权。本评测涵盖 AI、隐私、账户、价格和限制。",
+    "intro": "Inboxly 是开发方 ActNow 推出的 Mac 邮件应用，把 Gmail、iCloud、QQ 邮箱、163 和任意 IMAP 账户集中到一个收件箱，并用 AI 对邮件分类、搜索、总结、翻译和起草回复。据开发方介绍，模型默认在 Mac 上运行，你的邮件从不经过开发方的服务器；远程 AI 模型是可选的。它是面向 Apple 芯片的测试版，提供 15 天免费试用和一次性付费授权。本评测涵盖 AI、隐私、账户、价格和限制。",
     "metaDescription": "Inboxly 是 Mac 邮件测试版，据开发方称其 AI 默认在 Mac 上运行。已核查多账户支持、价格、隐私政策以及更新日志中可选的远程模型，并列出测试版的限制。",
     "twitterDescription": "Inboxly 评测：Mac 邮件测试版，用据开发方称在 Mac 上运行的 AI 模型分类、搜索和起草；更新日志中有可选的远程模型。未实际测试。",
     "audience": "使用 Apple 芯片 Mac、拥有多个邮箱账户、希望不依赖云邮件服务就获得 AI 分类、搜索和起草，并需要了解账户、模型、隐私、价格和测试版状态的用户。",
@@ -1882,17 +1889,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly 是一款 Mac 邮件应用（测试版，Apple 芯片，macOS 15 或更高版本），把 Gmail、iCloud、QQ 邮箱、163 和任意 IMAP 账户集中到一个收件箱，并用 AI 对邮件分类、搜索、总结、翻译和起草；据开发方介绍，模型在 Mac 上运行，Inboxly 不会上传邮件，而更新日志记载了 DeepSeek 等可选的远程模型。** 它是闭源软件，用应用专用密码或授权码登录，提供 15 天免费试用，之后是一次性授权。本评测基于开发方的网页和文档，不是实际测试的结果。",
+    "leadAnswerBlock": "**Inboxly 是一款 Mac 邮件应用（测试版，Apple 芯片，macOS 15 或更高版本），把 Gmail、iCloud、QQ 邮箱、163 和任意 IMAP 账户集中到一个收件箱，并用 AI 对邮件分类、搜索、总结、翻译和起草；据开发方介绍，模型默认在 Mac 上运行，邮件从不经过开发方的服务器；DeepSeek 等远程模型是可选的。** 它是闭源软件，用应用专用密码或授权码登录，提供 15 天免费试用，之后是一次性授权。本评测基于开发方的网页和文档，不是实际测试的结果。",
     "quickAnswerTop": {
       "zh": {
         "question": "Inboxly 的 AI 在 Mac 上运行吗？",
-        "answer": "默认是的，据开发方介绍。首页、文档和隐私政策称，分类、语义搜索、总结、翻译和起草均由 Mac 上的模型（Apple Intelligence、Apple 翻译或 ActNow 共享模型）完成，邮件只在你的 Mac 与邮件服务器之间传输。0.1.0-beta.14 版本的更新日志新增了改用 DeepSeek 等远程模型的选项，需要明确同意；首页、文档和隐私政策均未提及。",
+        "answer": "默认是的，据开发方介绍。首页、文档和隐私政策称，分类、语义搜索、总结、翻译和起草均由 Mac 上的模型（Apple Intelligence、Apple 翻译或 ActNow 共享模型）完成，你的邮件从不经过 ActNow 的服务器。这些页面还介绍了一个默认关闭的选项：使用 DeepSeek 等远程模型；开启后，邮件片段、草稿和问题会发送给你选择的提供方。",
         "bullets": [
           "闭源；每台 Mac 免费试用 15 天，之后一次性授权。默认使用本地模型，远程模型为可选。",
           "需要 Apple 芯片和 macOS 15 或更高版本；界面为英文和简体中文；暂不支持 Outlook 和 Exchange 登录。",
           "已查阅的最新版本：0.1.0-beta.15，发布于 2026年12月20日。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -1957,12 +1964,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "你用应用专用密码添加每个账户，Inboxly 只需下载一次模型，然后把需要回复的邮件排在前面，按含义查找邮件，并写出总结和草稿。据开发方介绍，邮件只在你的 Mac 与邮件服务器之间传输；更新日志记载了一个可选的远程模型，PromptQuorum 没有核实其中任何一项说法。"
+            "text": "你用应用专用密码添加每个账户，Inboxly 只需下载一次模型，然后把需要回复的邮件排在前面，按含义查找邮件，并写出总结和草稿。据开发方介绍，默认情况下邮件只在你的 Mac 与邮件服务器之间传输；远程模型是可选的，PromptQuorum 没有核实其中任何一项说法。"
           }
         ],
         "items": [
           "测试版 0.1.0-beta.15（2026年12月20日），适用于 Apple 芯片、macOS 15 或更高版本的 Mac；界面为英文和简体中文。",
-          "闭源；每台 Mac 免费试用 15 天，之后一次性授权，标价为 2 台 $5.99 或 3 台 $7.99，含更新。",
+          "闭源；每台 Mac 免费试用 15 天，之后一次性授权，标价为 2 台 $8.99 或 3 台 $11.99，含更新。",
           "语义搜索约需 1.3 GB，写作模型还需约 2.3 GB；开发方建议 16 GB 内存，并称 8 GB 可配合较轻的模型使用。",
           "登录使用应用专用密码或授权码，暂不支持 Outlook 和 Exchange。远程模型（更新日志）和面向 AI 智能体的开发者模式均为可选；开发方称智能体读取的内容会发送给该智能体的 AI 提供方。"
         ]
@@ -2007,7 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[更新日志](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "开发方标明每台 Mac 免费试用 15 天，之后为一次性授权，并把 0.1.0-beta.15 标为测试版。下载页称下载需要免费的 ActNow 账户，而安装文档称无需账户。"
+        "note": "开发方标明每台 Mac 免费试用 15 天，之后为一次性授权，并把 0.1.0-beta.15 标为测试版。下载页和安装文档均称下载需要免费的 ActNow 账户；应用本身无需登录。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2043,7 +2050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "价格",
-            "Inboxly": "$5.99（2 台）/ $7.99（3 台）"
+            "Inboxly": "$8.99（2 台）/ $11.99（3 台）"
           },
           {
             "属性": "开发方",
@@ -2064,7 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "模型与 AI 功能",
         "content": [
           "**Inboxly 在你选择时使用 Apple Intelligence 或 Apple 翻译，否则使用 ActNow 共享模型：语义搜索用 EmbeddingGemma 2，写作用 Qwen3 4B，8 GB 内存的 Mac 则用更轻的 Qwen3.5 2B。** 据文档介绍，模型只下载一次，存放在开发方其他应用也共用的 ActNow 文件夹中，缓存后分类、今日简报和搜索可离线运行。",
-          "PromptQuorum 没有安装该应用，也没有运行这些模型。条款称，应用下载的模型各自适用自己的许可证。0.1.0-beta.14 的更新日志列出了设置中的远程模型选项；首页和文档只描述本地模型。"
+          "PromptQuorum 没有安装该应用，也没有运行这些模型。条款称，应用下载的模型各自适用自己的许可证。首页、文档、隐私政策和 0.1.0-beta.14 的更新日志还介绍了设置中默认关闭的可选远程模型。"
         ],
         "columns": [
           "部分",
@@ -2105,10 +2112,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "邮件与登录：应用通过 IMAP 和 SMTP 连接，每个提供方使用应用专用密码或授权码；文档称暂不支持 Outlook 或 Exchange 的 OAuth 登录。已查阅的页面没有说明应用密码存放在哪里。",
-          "其他连接：开发方称，除邮件服务器外，Inboxly 只会为下载模型、检查更新以及在 actnow.dev 校验试用或授权码而联网；已认证邮件的发件方徽标会从发件方自己的网站获取，可以关闭。",
-          "试用与授权：隐私政策称，应用约每周发送一次授权码、应用版本、Mac 的名称和型号标识、macOS 版本以及单向哈希的硬件标识，不涉及你的文件。",
-          "统计与诊断：政策称这些应用不收集使用数据、崩溃报告或标识符；诊断信息和反馈只有在你发送时才会离开 Mac，且会先去除地址等个人信息。",
-          "可选的远程模型：0.1.0-beta.14 的更新日志称，设置中可以改用 DeepSeek 等远程模型代替设备端 AI，需要明确同意，API 密钥只保存在 macOS 钥匙串中，验证码和登录链接不会发送。远程处理的文本会离开 Mac；首页、文档和隐私政策均未提及这一选项。",
+          "其他连接：除邮件服务器外，开发方列出的还有下载模型、检查更新、在 actnow.dev 校验试用或授权、查找陌生服务商的邮件服务器、从企业自己的网站获取徽标、可信邮件中的远程图片，以及在你要求时执行一键退订；徽标和图片可以关闭。",
+          "试用与授权：据隐私政策，试用时会向 actnow.dev 发送应用名称、版本、开始时间和单向哈希的电脑标识；授权码约每周校验一次，附带授权码、应用版本、Mac 的名称和型号标识、macOS 版本和哈希标识，不涉及你的文件。",
+          "统计与诊断：政策称这些应用不收集使用统计，也不会自行发送崩溃报告；诊断信息和反馈只有在你发送时才会离开 Mac，且会先去除地址等个人信息。",
+          "可选的远程模型：默认关闭。文档和隐私政策称，开启后，AI 功能所需的邮件片段、草稿和问题会发送给你选择的提供方，总结等后台任务也是如此。更新日志称该功能需要明确同意，API 密钥保存在 macOS 钥匙串中，验证码和登录链接不会发送。",
           "面向 AI 智能体的开发者模式默认关闭；据开发方介绍，智能体读取的内容会按其条款发送给该智能体的 AI 提供方，更新日志称智能体未经你在 Inboxly 中点击不能发送邮件。",
           "阅读邮件：开发方称，HTML 邮件不运行脚本，远程图片只从可信发件人加载，追踪器会被移除，疑似钓鱼的邮件不会被总结，伪装的程序会被拦截。PromptQuorum 没有测试这些防护。"
         ]
@@ -2152,7 +2159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "开发者的话",
         "content": [
-          "ActNow 的 York 于 2026 年 12 月 29 日发来这段说明。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
+          "ActNow 的 York 于 2026 年 12 月 29 日发来这段说明。以下是开发者本人的话，并非 PromptQuorum 的独立评价。2027 年 1 月 1 日，York 又发来了当前价格。",
           "“Inboxly 把 Gmail、iCloud 和任意 IMAP 账户汇集到一个收件箱，并把需要回复的邮件排在最前面。它的 AI 默认在你的 Mac 上运行。目前仍处于测试阶段。”"
         ],
         "note": "— York（ActNow），Inboxly 开发者"
@@ -2163,11 +2170,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Inboxly 免费吗？",
-            "a": "据开发方介绍，仅试用期免费。每台 Mac 无需输入任何信息即可免费使用 15 天，之后需要一次性授权，定价页标为 2 台 $5.99 或 3 台 $7.99，含更新，无订阅。购买后 14 天内可退款。定价页称这是截至 2027年12月31日的早鸟价，并列出常规 2 台价格 $8.99；当前金额请以定价页为准。据开发方介绍，税费在结账时显示。"
+            "a": "据开发方介绍，仅试用期免费。每台 Mac 无需输入任何信息即可免费使用 15 天，之后需要一次性授权，定价页标为 2 台 $8.99 或 3 台 $11.99，含更新，无订阅。购买后 14 天内可退款。据开发方介绍，税费在结账时显示。"
           },
           {
             "q": "我的邮件会被上传到某处吗？",
-            "a": "据开发方介绍不会：Inboxly 从不上传邮件，邮件只在你的 Mac 与邮件服务器之间传输，模型在 Mac 上运行。有两个已记载的例外：更新日志列出了需要明确同意的 DeepSeek 等可选远程模型；默认关闭的开发者模式允许你连接的 AI 智能体读取邮件，这些内容随后会发送给该智能体的 AI 提供方。PromptQuorum 没有检查网络流量。"
+            "a": "据开发方介绍，默认不会：邮件在你的 Mac 与邮件服务器之间传输，从不经过 ActNow 的服务器，模型在 Mac 上运行。有两项功能在你开启之前处于关闭状态，开启后会把邮件发往别处：DeepSeek 等远程 AI 模型会收到其 AI 所需的片段；开发者模式允许你连接的 AI 智能体读取邮件，这些内容随后会发送给该智能体的 AI 提供方。PromptQuorum 没有检查网络流量。"
           },
           {
             "q": "支持哪些账户和语言？",
@@ -2192,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Inboxly 适合使用 Apple 芯片和 macOS 15 或更高版本的 Mac 用户：需要管理多个邮箱账户（包括 QQ 邮箱、163 或普通 IMAP），想要由据开发方称在 Mac 上运行的模型提供 AI 分类、语义搜索、总结和起草，并能接受闭源测试版和 15 天试用后的一次性授权。",
-          "需要注意：这是开发方按现状提供的测试版软件；登录依赖应用专用密码，暂不支持 Outlook 和 Exchange；首次下载模型约 1.3 GB，写作模型还需约 2.3 GB；更新日志记载了首页、文档和隐私政策都没有提到的可选远程模型；隐私和本地处理的说法出自开发方自己；PromptQuorum 没有实际测试该应用。"
+          "需要注意：这是开发方按现状提供的测试版软件；登录依赖应用专用密码，暂不支持 Outlook 和 Exchange；首次下载模型约 1.3 GB，写作模型还需约 2.3 GB；可选的远程模型默认关闭，开启后会把邮件片段发送给你选择的提供方；隐私和本地处理的说法出自开发方自己；PromptQuorum 没有实际测试该应用。"
         ]
       },
       "sources": {
@@ -2216,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[Refto 评测](/zh/power-local-llm/refto-review) — 同一开发方的 Mac 应用，按内容查找图片、视频和 PDF。",
+          "[Refto 评测](/zh/power-local-llm/refto-review) — 同一开发方的 Mac 和 Windows 应用，按内容查找图片、视频和 PDF。",
           "[Local AI Mail 评测](/zh/power-local-llm/local-ai-mail-review) — 带设备端 AI 的 Android 邮件客户端。",
           "[Inbox Zero 评测](/zh/power-local-llm/inbox-zero-review) — 托管或自建的开源邮件助手。",
           "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
@@ -2228,13 +2235,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-pt.webp",
     "title": "Análise do Inboxly: app de e-mail para Mac com IA local para organizar, buscar e redigir",
     "seoTitle": "Análise do Inboxly: e-mail para Mac com busca de IA local",
-    "intro": "O Inboxly é um app de e-mail para Mac do desenvolvedor ActNow que reúne Gmail, iCloud, QQ Mail, 163 e qualquer conta IMAP em uma única caixa de entrada e organiza, busca, resume, traduz e redige e-mails com IA. Segundo o desenvolvedor, os modelos rodam no Mac por padrão e o Inboxly nunca envia seus e-mails; o registro de alterações também documenta um modelo remoto opcional. É um beta para Apple silicon com 15 dias de teste gratuito e uma licença paga única. Esta análise cobre IA, privacidade, contas, preço e limites.",
+    "intro": "O Inboxly é um app de e-mail para Mac do desenvolvedor ActNow que reúne Gmail, iCloud, QQ Mail, 163 e qualquer conta IMAP em uma única caixa de entrada e organiza, busca, resume, traduz e redige e-mails com IA. Segundo o desenvolvedor, os modelos rodam no Mac por padrão e seus e-mails nunca passam pelos servidores do desenvolvedor; um modelo de IA remoto é opcional. É um beta para Apple silicon com 15 dias de teste gratuito e uma licença paga única. Esta análise cobre IA, privacidade, contas, preço e limites.",
     "metaDescription": "O Inboxly é um app de e-mail beta para Mac cuja IA, segundo o desenvolvedor, roda por padrão no Mac. Contas, preço e política de privacidade verificados.",
     "twitterDescription": "Análise do Inboxly: beta de e-mail para Mac que organiza, busca e redige com modelos de IA que, segundo o desenvolvedor, rodam no Mac; modelo remoto opcional no registro de alterações. Sem teste prático.",
     "audience": "Usuários de Mac com Apple silicon e várias contas de e-mail que querem organizar, buscar e redigir com IA sem um serviço de e-mail na nuvem e precisam dos fatos sobre contas, modelos, privacidade, preço e status beta.",
@@ -2251,17 +2258,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O Inboxly é um app de e-mail para Mac (beta, Apple silicon, macOS 15 ou posterior) que reúne Gmail, iCloud, QQ Mail, 163 e qualquer conta IMAP em uma caixa de entrada e organiza, busca, resume, traduz e redige e-mails com IA; segundo o desenvolvedor, os modelos rodam no Mac e o Inboxly nunca envia seus e-mails, enquanto o registro de alterações documenta um modelo remoto opcional como o DeepSeek.** É de código fechado, entra com senhas de app e oferece 15 dias de teste gratuito e depois uma licença única. Esta análise se baseia nas páginas e na documentação do desenvolvedor, não em testes práticos.",
+    "leadAnswerBlock": "**O Inboxly é um app de e-mail para Mac (beta, Apple silicon, macOS 15 ou posterior) que reúne Gmail, iCloud, QQ Mail, 163 e qualquer conta IMAP em uma caixa de entrada e organiza, busca, resume, traduz e redige e-mails com IA; segundo o desenvolvedor, os modelos rodam no Mac por padrão e seus e-mails nunca passam pelos servidores do desenvolvedor; um modelo remoto como o DeepSeek é opcional.** É de código fechado, entra com senhas de app e oferece 15 dias de teste gratuito e depois uma licença única. Esta análise se baseia nas páginas e na documentação do desenvolvedor, não em testes práticos.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Inboxly roda a IA no Mac?",
-        "answer": "Sim, por padrão, segundo o desenvolvedor. A página inicial, a documentação e a política de privacidade dizem que a classificação, a busca por significado, os resumos, a tradução e os rascunhos vêm de modelos no Mac (Apple Intelligence, a tradução da Apple ou os modelos compartilhados da ActNow) e que o e-mail trafega apenas entre o seu Mac e os seus servidores de e-mail. O registro de alterações da versão 0.1.0-beta.14 acrescenta a opção de usar um modelo remoto como o DeepSeek no lugar, com consentimento explícito; a página inicial, a documentação e a política de privacidade não a mencionam.",
+        "answer": "Sim, por padrão, segundo o desenvolvedor. A página inicial, a documentação e a política de privacidade dizem que a classificação, a busca por significado, os resumos, a tradução e os rascunhos vêm de modelos no Mac (Apple Intelligence, a tradução da Apple ou os modelos compartilhados da ActNow) e que seus e-mails nunca passam pelos servidores da ActNow. Também descrevem uma opção, desativada por padrão, para usar um modelo remoto como o DeepSeek; se você a ativar, trechos de e-mails, rascunhos e perguntas vão para o provedor escolhido.",
         "bullets": [
           "Código fechado; 15 dias de teste gratuito em cada Mac e depois uma licença única. Modelos locais são o padrão; o modelo remoto é opcional.",
           "macOS 15 ou posterior em Apple silicon; interface em inglês e chinês simplificado; ainda sem login para Outlook ou Exchange.",
           "Última versão consultada: 0.1.0-beta.15, publicada em 20 de dezembro de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -2326,12 +2333,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Você adiciona cada conta com uma senha de app, o Inboxly baixa seus modelos uma única vez e depois destaca os e-mails que precisam de resposta, encontra mensagens pelo significado e escreve resumos e rascunhos. Segundo o desenvolvedor, o e-mail trafega apenas entre o seu Mac e os seus servidores de e-mail; o registro de alterações documenta um modelo remoto opcional, e a PromptQuorum não verificou nenhuma dessas afirmações."
+            "text": "Você adiciona cada conta com uma senha de app, o Inboxly baixa seus modelos uma única vez e depois destaca os e-mails que precisam de resposta, encontra mensagens pelo significado e escreve resumos e rascunhos. Segundo o desenvolvedor, por padrão o e-mail trafega apenas entre o seu Mac e os seus servidores de e-mail; um modelo remoto é opcional, e a PromptQuorum não verificou nenhuma dessas afirmações."
           }
         ],
         "items": [
           "Beta 0.1.0-beta.15 (20 de dezembro de 2026) para Macs com Apple silicon e macOS 15 ou posterior; interface em inglês e chinês simplificado.",
-          "Código fechado; 15 dias de teste gratuito em cada Mac e depois uma licença única de US$ 5,99 (2 Macs) ou US$ 7,99 (3 Macs), com atualizações incluídas.",
+          "Código fechado; 15 dias de teste gratuito em cada Mac e depois uma licença única de US$ 8,99 (2 Macs) ou US$ 11,99 (3 Macs), com atualizações incluídas.",
           "A busca por significado precisa de cerca de 1.3 GB e o modelo de escrita de cerca de 2.3 GB a mais; o desenvolvedor recomenda 16 GB de memória e diz que 8 GB funcionam com um modelo mais leve.",
           "O login usa senhas de app ou códigos de autorização, ainda sem Outlook ou Exchange. Um modelo remoto (registro de alterações) e o modo desenvolvedor para agentes de IA são opcionais; o desenvolvedor diz que o conteúdo lido pelo agente vai para o provedor de IA do agente."
         ]
@@ -2376,7 +2383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Registro de alterações](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "O desenvolvedor indica 15 dias de teste gratuito em cada Mac e depois uma licença única, e classifica a versão 0.1.0-beta.15 como beta. A página de download diz que os downloads exigem uma conta gratuita da ActNow, enquanto a documentação de instalação diz que não é preciso conta."
+        "note": "O desenvolvedor indica 15 dias de teste gratuito em cada Mac e depois uma licença única, e classifica a versão 0.1.0-beta.15 como beta. A página de download e a documentação de instalação dizem que os downloads exigem uma conta gratuita da ActNow; o app em si não tem login."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2412,7 +2419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Preço",
-            "Inboxly": "US$ 5,99 (2 Macs) / US$ 7,99 (3 Macs)"
+            "Inboxly": "US$ 8,99 (2 Macs) / US$ 11,99 (3 Macs)"
           },
           {
             "Atributo": "Desenvolvedor",
@@ -2433,7 +2440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Modelos e recursos de IA",
         "content": [
           "**O Inboxly usa Apple Intelligence ou a tradução da Apple quando você as escolhe e, no mais, os modelos compartilhados da ActNow: EmbeddingGemma 2 para a busca por significado e Qwen3 4B para escrever, ou o mais leve Qwen3.5 2B em Macs de 8 GB.** Segundo a documentação, os modelos são baixados uma vez em uma pasta compartilhada da ActNow que os outros apps do desenvolvedor reutilizam e, depois de em cache, a classificação, o resumo do dia e a busca funcionam offline.",
-          "A PromptQuorum não instalou o app nem executou os modelos. Os termos dizem que os modelos baixados pelos apps mantêm suas próprias licenças. O registro de alterações da 0.1.0-beta.14 cita uma opção de modelo remoto nos ajustes; a página inicial e a documentação descrevem apenas modelos locais."
+          "A PromptQuorum não instalou o app nem executou os modelos. Os termos dizem que os modelos baixados pelos apps mantêm suas próprias licenças. A página inicial, a documentação, a política de privacidade e o registro de alterações da 0.1.0-beta.14 descrevem também um modelo remoto opcional nos ajustes, desativado por padrão."
         ],
         "columns": [
           "Parte",
@@ -2474,10 +2481,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "E-mail e login: o app se conecta por IMAP e SMTP com uma senha de app ou código de autorização por provedor, e a documentação diz que ainda não há login OAuth para Outlook ou Exchange. As páginas consultadas não dizem onde as senhas de app ficam guardadas.",
-          "Outras conexões: além dos seus servidores de e-mail, o desenvolvedor diz que o Inboxly só se conecta para baixar modelos, verificar atualizações e checar o código de teste ou de licença em actnow.dev; os logotipos de remetentes vêm do site do próprio remetente para e-mails autenticados e podem ser desativados.",
-          "Teste e licença: a política de privacidade diz que o app envia, cerca de uma vez por semana, o código, a versão do app, o nome e o identificador de modelo do Mac, a versão do macOS e um identificador de hardware com hash unidirecional, e nada sobre os seus arquivos.",
-          "Análises e diagnósticos: a política diz que os apps não coletam dados de uso, relatórios de falhas nem identificadores; diagnósticos e feedback só saem quando você os envia, depois de removidos endereços e outros dados pessoais.",
-          "Modelo remoto opcional: o registro de alterações da 0.1.0-beta.14 diz que os ajustes podem usar um modelo remoto como o DeepSeek no lugar da IA do dispositivo, só com consentimento explícito, com as chaves de API guardadas apenas no Chaveiro do macOS e sem envio de códigos e links de acesso. O texto processado remotamente sai do Mac; a página inicial, a documentação e a política de privacidade não mencionam essa opção.",
+          "Outras conexões: além dos seus servidores de e-mail, o desenvolvedor cita o download de modelos, a verificação de atualizações, as checagens de teste ou licença em actnow.dev, a localização dos servidores de um provedor desconhecido, logotipos de empresas obtidos nos sites delas, imagens remotas em e-mails confiáveis e, quando você pede, o cancelamento de inscrição com um clique; logotipos e imagens podem ser desativados.",
+          "Teste e licença: segundo a política de privacidade, um teste envia à actnow.dev o app, sua versão, a hora de início e um identificador do computador com hash unidirecional; um código de licença é verificado cerca de uma vez por semana com o código, a versão do app, o nome e o identificador de modelo do Mac, a versão do macOS e o identificador com hash, e nada sobre os seus arquivos.",
+          "Análises e diagnósticos: a política diz que os apps não coletam estatísticas de uso nem enviam relatórios de falhas por conta própria; diagnósticos e feedback só saem quando você os envia, depois de removidos endereços e outros dados pessoais.",
+          "Modelo remoto opcional: desativado por padrão. A documentação e a política de privacidade dizem que, ao ativá-lo, os trechos de e-mails, rascunhos e perguntas de que os recursos de IA precisam vão para o provedor escolhido, inclusive em tarefas em segundo plano como resumos. O registro de alterações diz que ele exige consentimento explícito, guarda as chaves de API no Chaveiro do macOS e não envia códigos nem links de acesso.",
           "O modo desenvolvedor para agentes de IA vem desativado; segundo o desenvolvedor, o que um agente lê vai para o provedor de IA do agente conforme os termos dele, e o registro de alterações diz que os agentes não podem enviar e-mails sem o seu clique no Inboxly.",
           "Leitura de e-mails: o desenvolvedor diz que o e-mail HTML carrega sem scripts, imagens remotas só carregam de remetentes confiáveis, rastreadores são removidos, e-mails com cara de phishing nunca são resumidos e programas disfarçados são bloqueados. A PromptQuorum não testou essas proteções."
         ]
@@ -2521,7 +2528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Do desenvolvedor",
         "content": [
-          "York, da ActNow, enviou esta nota em 29 de dezembro de 2026. São as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
+          "York, da ActNow, enviou esta nota em 29 de dezembro de 2026. São as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum. Em 1º de janeiro de 2027, York enviou os preços atuais.",
           "“O Inboxly reúne Gmail, iCloud e qualquer conta IMAP em uma única caixa de entrada e coloca em primeiro lugar os e-mails que precisam de resposta. A IA roda por padrão no seu Mac. Ainda está em beta.”"
         ],
         "note": "— York (ActNow), desenvolvedor do Inboxly"
@@ -2532,11 +2539,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Inboxly é gratuito?",
-            "a": "Só durante o teste, segundo o desenvolvedor. O Inboxly é gratuito por 15 dias em cada Mac sem precisar digitar nada e depois exige uma licença única que a página de preços indica em US$ 5,99 para 2 Macs ou US$ 7,99 para 3 Macs, com atualizações incluídas e sem assinatura. Há reembolso em até 14 dias. A página de preços apresenta isso como preço de lançamento até 31 de dezembro de 2027 e lista um preço regular de US$ 8,99 para 2 Macs; consulte-a para ver o valor atual. Segundo o desenvolvedor, os impostos aparecem na finalização da compra. Os preços no Brasil podem variar bastante devido a impostos de importação."
+            "a": "Só durante o teste, segundo o desenvolvedor. O Inboxly é gratuito por 15 dias em cada Mac sem precisar digitar nada e depois exige uma licença única que a página de preços indica em US$ 8,99 para 2 Macs ou US$ 11,99 para 3 Macs, com atualizações incluídas e sem assinatura. Há reembolso em até 14 dias. Segundo o desenvolvedor, os impostos aparecem na finalização da compra. Os preços no Brasil podem variar bastante devido a impostos de importação."
           },
           {
             "q": "Meu e-mail é enviado para algum lugar?",
-            "a": "Segundo o desenvolvedor, não: o Inboxly nunca envia e-mails, o e-mail trafega apenas entre o seu Mac e os seus servidores de e-mail e os modelos rodam no Mac. Há duas exceções documentadas: o registro de alterações cita um modelo remoto opcional como o DeepSeek, que exige consentimento explícito, e o modo desenvolvedor, desativado por padrão, permite que um agente de IA que você conectar leia o e-mail, que então vai para o provedor de IA desse agente. A PromptQuorum não inspecionou o tráfego de rede."
+            "a": "Segundo o desenvolvedor, não por padrão: o e-mail trafega entre o seu Mac e os seus servidores de e-mail, nunca pelos da ActNow, e os modelos rodam no Mac. Dois recursos, ambos desligados até você ativar, enviam e-mail para outro lugar: um modelo de IA remoto como o DeepSeek, que recebe os trechos de que sua IA precisa, e o modo desenvolvedor, que permite a um agente de IA conectado por você ler o e-mail, que então vai para o provedor de IA desse agente. A PromptQuorum não inspecionou o tráfego de rede."
           },
           {
             "q": "Quais contas e idiomas ele aceita?",
@@ -2561,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Inboxly serve para usuários de Mac com Apple silicon e macOS 15 ou posterior que lidam com várias contas de e-mail, inclusive QQ Mail, 163 ou IMAP simples, e querem classificação por IA, busca por significado, resumos e rascunhos de modelos que, segundo o desenvolvedor, rodam no Mac, e que aceitam um beta de código fechado com licença única após 15 dias de teste.",
-          "As ressalvas: é software beta que o desenvolvedor fornece no estado em que se encontra, o login depende de senhas de app sem Outlook nem Exchange, o primeiro download de modelos é de cerca de 1.3 GB e o modelo de escrita acrescenta cerca de 2.3 GB, o registro de alterações documenta um modelo remoto opcional que a página inicial, a documentação e a política de privacidade não mencionam, as afirmações sobre privacidade e processamento local são do próprio desenvolvedor e a PromptQuorum não testou o app na prática."
+          "As ressalvas: é software beta que o desenvolvedor fornece no estado em que se encontra, o login depende de senhas de app sem Outlook nem Exchange, o primeiro download de modelos é de cerca de 1.3 GB e o modelo de escrita acrescenta cerca de 2.3 GB, o modelo remoto opcional, desativado por padrão, envia trechos de e-mail ao provedor que você escolher, as afirmações sobre privacidade e processamento local são do próprio desenvolvedor e a PromptQuorum não testou o app na prática."
         ]
       },
       "sources": {
@@ -2585,7 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Leituras relacionadas",
         "items": [
-          "[Análise do Refto](/pt/power-local-llm/refto-review) — o app para Mac do mesmo desenvolvedor que encontra imagens, vídeos e PDFs pelo conteúdo.",
+          "[Análise do Refto](/pt/power-local-llm/refto-review) — o app para Mac e Windows do mesmo desenvolvedor que encontra imagens, vídeos e PDFs pelo conteúdo.",
           "[Análise do Local AI Mail](/pt/power-local-llm/local-ai-mail-review) — um cliente de e-mail para Android com IA no dispositivo.",
           "[Análise do Inbox Zero](/pt/power-local-llm/inbox-zero-review) — um assistente de e-mail de código aberto, hospedado ou próprio.",
           "[Diretório de apps de IA local](/pt/directory) — mais ferramentas de IA local."
@@ -2597,13 +2604,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-ar.webp",
     "title": "مراجعة Inboxly: تطبيق بريد لنظام Mac بذكاء اصطناعي محلي للفرز والبحث والصياغة",
     "seoTitle": "مراجعة Inboxly: بريد Mac بذكاء اصطناعي محلي",
-    "intro": "Inboxly تطبيق بريد لنظام Mac من المطوّر ActNow يجمع Gmail وiCloud وQQ Mail و163 وأي حساب IMAP في صندوق وارد واحد، ويفرز الرسائل ويبحث فيها ويلخّصها ويترجمها ويصيغ ردودها بالذكاء الاصطناعي. بحسب المطوّر، تعمل النماذج على الـ Mac افتراضيًا ولا يرفع Inboxly بريدك أبدًا؛ كما يوثّق سجل التغييرات نموذجًا بعيدًا اختياريًا. هو نسخة تجريبية لمعالجات Apple silicon مع تجربة مجانية لمدة 15 يومًا ورخصة مدفوعة لمرة واحدة. تتناول هذه المراجعة الذكاء الاصطناعي والخصوصية والحسابات والسعر والقيود.",
+    "intro": "Inboxly تطبيق بريد لنظام Mac من المطوّر ActNow يجمع Gmail وiCloud وQQ Mail و163 وأي حساب IMAP في صندوق وارد واحد، ويفرز الرسائل ويبحث فيها ويلخّصها ويترجمها ويصيغ ردودها بالذكاء الاصطناعي. بحسب المطوّر، تعمل النماذج على الـ Mac افتراضيًا ولا يمر بريدك أبدًا عبر خوادم المطوّر؛ ونموذج الذكاء الاصطناعي البعيد اختياري. هو نسخة تجريبية لمعالجات Apple silicon مع تجربة مجانية لمدة 15 يومًا ورخصة مدفوعة لمرة واحدة. تتناول هذه المراجعة الذكاء الاصطناعي والخصوصية والحسابات والسعر والقيود.",
     "metaDescription": "Inboxly نسخة تجريبية لبريد Mac يعمل ذكاؤه الاصطناعي افتراضيًا على الـ Mac بحسب المطوّر. راجعنا الحسابات والسعر والخصوصية والنموذج البعيد الاختياري.",
     "twitterDescription": "مراجعة Inboxly: نسخة تجريبية لبريد Mac تفرز وتبحث وتصيغ بنماذج ذكاء اصطناعي تعمل على الـ Mac بحسب المطوّر؛ نموذج بعيد اختياري في سجل التغييرات. لم يُختبر عمليًا.",
     "audience": "مستخدمو Mac بمعالجات Apple silicon ولديهم عدة حسابات بريد ويريدون فرزًا وبحثًا وصياغة بالذكاء الاصطناعي دون خدمة بريد سحابية، ويحتاجون إلى حقائق عن الحسابات والنماذج والخصوصية والسعر والحالة التجريبية.",
@@ -2620,17 +2627,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly تطبيق بريد لنظام Mac (نسخة تجريبية، Apple silicon، macOS 15 أو أحدث) يجمع Gmail وiCloud وQQ Mail و163 وأي حساب IMAP في صندوق واحد ويفرز الرسائل ويبحث فيها ويلخّصها ويترجمها ويصيغها بالذكاء الاصطناعي؛ بحسب المطوّر تعمل النماذج على الـ Mac ولا يرفع Inboxly بريدك، بينما يوثّق سجل التغييرات نموذجًا بعيدًا اختياريًا مثل DeepSeek.** التطبيق مغلق المصدر ويسجّل الدخول بكلمات مرور التطبيقات ويقدّم تجربة مجانية لمدة 15 يومًا ثم رخصة لمرة واحدة. تستند هذه المراجعة إلى صفحات المطوّر ووثائقه لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**Inboxly تطبيق بريد لنظام Mac (نسخة تجريبية، Apple silicon، macOS 15 أو أحدث) يجمع Gmail وiCloud وQQ Mail و163 وأي حساب IMAP في صندوق واحد ويفرز الرسائل ويبحث فيها ويلخّصها ويترجمها ويصيغها بالذكاء الاصطناعي؛ بحسب المطوّر تعمل النماذج على الـ Mac افتراضيًا ولا يمر بريدك أبدًا عبر خوادم المطوّر؛ والنموذج البعيد مثل DeepSeek اختياري.** التطبيق مغلق المصدر ويسجّل الدخول بكلمات مرور التطبيقات ويقدّم تجربة مجانية لمدة 15 يومًا ثم رخصة لمرة واحدة. تستند هذه المراجعة إلى صفحات المطوّر ووثائقه لا إلى اختبار عملي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يشغّل Inboxly الذكاء الاصطناعي على الـ Mac؟",
-        "answer": "نعم افتراضيًا، بحسب المطوّر. تقول الصفحة الرئيسية والوثائق وسياسة الخصوصية إن الفرز والبحث بالمعنى والتلخيص والترجمة والمسودات تأتي من نماذج على الـ Mac (Apple Intelligence أو ترجمة Apple أو نماذج ActNow المشتركة) وإن البريد يمر فقط بين جهاز Mac وخوادم بريدك. ويضيف سجل التغييرات للإصدار 0.1.0-beta.14 خيار استخدام نموذج بعيد مثل DeepSeek بدلًا منها بموافقة صريحة؛ ولا تذكره الصفحة الرئيسية ولا الوثائق ولا سياسة الخصوصية.",
+        "answer": "نعم افتراضيًا، بحسب المطوّر. تقول الصفحة الرئيسية والوثائق وسياسة الخصوصية إن الفرز والبحث بالمعنى والتلخيص والترجمة والمسودات تأتي من نماذج على الـ Mac (Apple Intelligence أو ترجمة Apple أو نماذج ActNow المشتركة) وإن بريدك لا يمر أبدًا عبر خوادم ActNow. وتصف أيضًا خيارًا معطّلًا افتراضيًا لاستخدام نموذج بعيد مثل DeepSeek؛ فإذا فعّلته، تذهب مقتطفات من البريد والمسودات والأسئلة إلى المزوّد الذي اخترته.",
         "bullets": [
           "مغلق المصدر؛ تجربة مجانية 15 يومًا على كل جهاز Mac ثم رخصة لمرة واحدة. النماذج المحلية هي الافتراضي والنموذج البعيد اختياري.",
           "macOS 15 أو أحدث على Apple silicon؛ الواجهة بالإنجليزية والصينية المبسّطة؛ لا يوجد بعد تسجيل دخول لـ Outlook أو Exchange.",
           "آخر إصدار اطّلعنا عليه: 0.1.0-beta.15 ونُشر في 20 ديسمبر 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -2695,12 +2702,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "تضيف كل حساب بكلمة مرور تطبيق، فينزّل Inboxly نماذجه مرة واحدة، ثم يقدّم الرسائل التي تحتاج ردًا ويجد الرسائل بمعناها ويكتب الملخصات والمسودات. بحسب المطوّر، يمر البريد فقط بين جهاز Mac وخوادم بريدك؛ ويوثّق سجل التغييرات نموذجًا بعيدًا اختياريًا، ولم تتحقق PromptQuorum من أي من هذه التصريحات."
+            "text": "تضيف كل حساب بكلمة مرور تطبيق، فينزّل Inboxly نماذجه مرة واحدة، ثم يقدّم الرسائل التي تحتاج ردًا ويجد الرسائل بمعناها ويكتب الملخصات والمسودات. بحسب المطوّر، يمر البريد افتراضيًا فقط بين جهاز Mac وخوادم بريدك؛ والنموذج البعيد اختياري، ولم تتحقق PromptQuorum من أي من هذه التصريحات."
           }
         ],
         "items": [
           "إصدار تجريبي 0.1.0-beta.15 (20 ديسمبر 2026) لأجهزة Mac بمعالج Apple silicon وmacOS 15 أو أحدث؛ الواجهة بالإنجليزية والصينية المبسّطة.",
-          "مغلق المصدر؛ تجربة مجانية 15 يومًا على كل جهاز Mac ثم رخصة لمرة واحدة بسعر $5.99 لجهازين أو $7.99 لثلاثة أجهزة، والتحديثات مشمولة.",
+          "مغلق المصدر؛ تجربة مجانية 15 يومًا على كل جهاز Mac ثم رخصة لمرة واحدة بسعر $8.99 لجهازين أو $11.99 لثلاثة أجهزة، والتحديثات مشمولة.",
           "يحتاج البحث بالمعنى إلى نحو 1.3 GB ونموذج الكتابة إلى نحو 2.3 GB إضافية؛ يوصي المطوّر بذاكرة 16 GB ويقول إن 8 GB تكفي مع نموذج أخف.",
           "يتم تسجيل الدخول بكلمات مرور التطبيقات أو رموز التفويض، دون Outlook أو Exchange بعد. النموذج البعيد (سجل التغييرات) ووضع المطوّر لوكلاء الذكاء الاصطناعي اختياريان؛ ويقول المطوّر إن ما يقرؤه الوكيل يذهب إلى مزوّد الذكاء الاصطناعي الخاص بالوكيل."
         ]
@@ -2745,7 +2752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[سجل التغييرات](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "يذكر المطوّر تجربة مجانية 15 يومًا على كل جهاز Mac ثم رخصة لمرة واحدة، ويصف الإصدار 0.1.0-beta.15 بأنه تجريبي. تقول صفحة التنزيل إن التنزيل يتطلب حساب ActNow مجانيًا، بينما تقول وثائق التثبيت إنه لا حاجة إلى حساب."
+        "note": "يذكر المطوّر تجربة مجانية 15 يومًا على كل جهاز Mac ثم رخصة لمرة واحدة، ويصف الإصدار 0.1.0-beta.15 بأنه تجريبي. تقول صفحة التنزيل ووثائق التثبيت إن التنزيل يتطلب حساب ActNow مجانيًا؛ أما التطبيق نفسه فلا يتطلب تسجيل دخول."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2781,7 +2788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخاصية": "السعر",
-            "Inboxly": "$5.99 (جهازان) / $7.99 (3 أجهزة)"
+            "Inboxly": "$8.99 (جهازان) / $11.99 (3 أجهزة)"
           },
           {
             "الخاصية": "المطوّر",
@@ -2802,7 +2809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "النماذج وميزات الذكاء الاصطناعي",
         "content": [
           "**يستخدم Inboxly ‏Apple Intelligence أو ترجمة Apple عندما تختارهما، وإلا فنماذج ActNow المشتركة: EmbeddingGemma 2 للبحث بالمعنى وQwen3 4B للكتابة، أو Qwen3.5 2B الأخف على أجهزة Mac ذات 8 GB.** بحسب الوثائق، تُنزَّل النماذج مرة واحدة في مجلد ActNow مشترك تعيد تطبيقات المطوّر الأخرى استخدامه، وبعد التخزين المؤقت يعمل الفرز وموجز اليوم والبحث دون اتصال.",
-          "لم تثبّت PromptQuorum التطبيق ولم تشغّل النماذج. تقول الشروط إن النماذج التي تنزّلها التطبيقات تحتفظ برخصها الخاصة. يذكر سجل التغييرات للإصدار 0.1.0-beta.14 خيار نموذج بعيد في الإعدادات؛ أما الصفحة الرئيسية والوثائق فتصفان نماذج محلية فقط."
+          "لم تثبّت PromptQuorum التطبيق ولم تشغّل النماذج. تقول الشروط إن النماذج التي تنزّلها التطبيقات تحتفظ برخصها الخاصة. وتصف الصفحة الرئيسية والوثائق وسياسة الخصوصية وسجل التغييرات للإصدار 0.1.0-beta.14 أيضًا نموذجًا بعيدًا اختياريًا في الإعدادات، معطّلًا افتراضيًا."
         ],
         "columns": [
           "الجزء",
@@ -2843,10 +2850,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "البريد وتسجيل الدخول: يتصل التطبيق عبر IMAP وSMTP بكلمة مرور تطبيق أو رمز تفويض لكل مزوّد، وتقول الوثائق إنه لا يوجد بعد تسجيل دخول OAuth لـ Outlook أو Exchange. لا تذكر الصفحات التي اطّلعنا عليها مكان حفظ كلمات مرور التطبيقات.",
-          "اتصالات أخرى: بحسب المطوّر، لا يتصل Inboxly إلا بخوادم بريدك لتنزيل النماذج وفحص التحديثات والتحقق من رمز التجربة أو الرخصة على actnow.dev؛ وتُجلب شعارات المرسلين من موقع المرسل نفسه للبريد الموثّق ويمكن إيقافها.",
-          "التجربة والرخصة: تقول سياسة الخصوصية إن التطبيق يرسل نحو مرة أسبوعيًا الرمز وإصدار التطبيق واسم جهاز Mac ومعرّف طرازه وإصدار macOS ومعرّف عتاد مجزّأ في اتجاه واحد، ولا يرسل شيئًا عن ملفاتك.",
-          "التحليلات والتشخيص: تقول السياسة إن التطبيقات لا تجمع بيانات استخدام أو تقارير أعطال أو معرّفات؛ ولا تغادر التشخيصات والملاحظات الجهاز إلا عندما ترسلها بعد إزالة العناوين وغيرها من البيانات الشخصية.",
-          "النموذج البعيد الاختياري: يقول سجل التغييرات للإصدار 0.1.0-beta.14 إن الإعدادات تتيح استخدام نموذج بعيد مثل DeepSeek بدلًا من الذكاء الاصطناعي على الجهاز، بموافقة صريحة فقط، مع حفظ مفاتيح API في سلسلة مفاتيح macOS وعدم إرسال رموز الدخول وروابطه. النص المعالَج عن بُعد يغادر الـ Mac؛ ولا تذكر الصفحة الرئيسية ولا الوثائق ولا سياسة الخصوصية هذا الخيار.",
+          "اتصالات أخرى: إلى جانب خوادم بريدك، يذكر المطوّر تنزيل النماذج وفحص التحديثات والتحقق من التجربة أو الرخصة على actnow.dev والعثور على خوادم البريد لمزوّد غير معروف وشعارات الشركات من مواقعها الخاصة والصور البعيدة في الرسائل الموثوقة، وكذلك إلغاء الاشتراك بنقرة واحدة عندما تطلب ذلك؛ ويمكن إيقاف الشعارات والصور.",
+          "التجربة والرخصة: بحسب سياسة الخصوصية، ترسل التجربة إلى actnow.dev اسم التطبيق وإصداره ووقت البدء ومعرّف حاسوب مجزّأً في اتجاه واحد؛ ويُتحقق من رمز الرخصة نحو مرة أسبوعيًا مع الرمز وإصدار التطبيق واسم جهاز Mac ومعرّف طرازه وإصدار macOS والمعرّف المجزّأ، دون أي شيء عن ملفاتك.",
+          "التحليلات والتشخيص: تقول السياسة إن التطبيقات لا تجمع إحصاءات استخدام ولا ترسل تقارير أعطال من تلقاء نفسها؛ ولا تغادر التشخيصات والملاحظات الجهاز إلا عندما ترسلها بعد إزالة العناوين وغيرها من البيانات الشخصية.",
+          "النموذج البعيد الاختياري: معطّل افتراضيًا. تقول الوثائق وسياسة الخصوصية إنه عند تفعيله تذهب مقتطفات البريد والمسودات والأسئلة التي تحتاجها ميزات الذكاء الاصطناعي إلى المزوّد الذي اخترته، بما في ذلك المهام في الخلفية مثل الملخصات. ويقول سجل التغييرات إنه يتطلب موافقة صريحة، ويحفظ مفاتيح API في سلسلة مفاتيح macOS، ولا يرسل رموز الدخول وروابطه.",
           "وضع المطوّر لوكلاء الذكاء الاصطناعي معطّل افتراضيًا؛ بحسب المطوّر، ما يقرؤه الوكيل يذهب إلى مزوّد الذكاء الاصطناعي الخاص به وفق شروطه، ويقول سجل التغييرات إن الوكلاء لا يستطيعون إرسال بريد دون نقرتك في Inboxly.",
           "قراءة البريد: يقول المطوّر إن بريد HTML يُعرض دون سكربتات، وإن الصور البعيدة لا تُحمَّل إلا من مرسلين موثوقين، وتُزال أدوات التتبع، ولا تُلخَّص الرسائل التي تبدو تصيّدًا أبدًا، وتُحظر البرامج المموَّهة. لم تختبر PromptQuorum هذه الحمايات."
         ]
@@ -2890,7 +2897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "من المطوّر",
         "content": [
-          "أرسل York من ActNow هذه الملاحظة في 29 ديسمبر 2026. وهي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
+          "أرسل York من ActNow هذه الملاحظة في 29 ديسمبر 2026. وهي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum. وفي 1 يناير 2027 أرسل York الأسعار الحالية.",
           "“يجمع Inboxly حسابات Gmail وiCloud وأي حساب IMAP في صندوق وارد واحد، ويضع في المقدمة الرسائل التي تحتاج إلى ردّ. ويعمل الذكاء الاصطناعي فيه على جهاز Mac لديك افتراضيًا. وما زال في مرحلة تجريبية.”"
         ],
         "note": "— York (ActNow)، مطوّر Inboxly"
@@ -2901,11 +2908,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل Inboxly مجاني؟",
-            "a": "للتجربة فقط، بحسب المطوّر. Inboxly مجاني لمدة 15 يومًا على كل جهاز Mac دون إدخال شيء، ثم يحتاج إلى رخصة لمرة واحدة تذكر صفحة الأسعار أنها $5.99 لجهازين أو $7.99 لثلاثة أجهزة، مع التحديثات ودون اشتراك. يُعرض استرداد المبلغ خلال 14 يومًا. تصف صفحة الأسعار هذا بأنه سعر الطرح المبكر حتى 31 ديسمبر 2027 وتذكر سعرًا عاديًا قدره $8.99 لجهازين؛ راجعها لمعرفة المبلغ الحالي. بحسب المطوّر، تظهر الضرائب عند إتمام الدفع. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية بحسب السوق والرسوم."
+            "a": "للتجربة فقط، بحسب المطوّر. Inboxly مجاني لمدة 15 يومًا على كل جهاز Mac دون إدخال شيء، ثم يحتاج إلى رخصة لمرة واحدة تذكر صفحة الأسعار أنها $8.99 لجهازين أو $11.99 لثلاثة أجهزة، مع التحديثات ودون اشتراك. يُعرض استرداد المبلغ خلال 14 يومًا. بحسب المطوّر، تظهر الضرائب عند إتمام الدفع. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية بحسب السوق والرسوم."
           },
           {
             "q": "هل يُرفع بريدي إلى أي مكان؟",
-            "a": "بحسب المطوّر، لا: لا يرفع Inboxly البريد أبدًا، ويمر البريد فقط بين جهاز Mac وخوادم بريدك، وتعمل النماذج على الـ Mac. هناك استثناءان موثّقان: يذكر سجل التغييرات نموذجًا بعيدًا اختياريًا مثل DeepSeek يتطلب موافقة صريحة، ووضع المطوّر المعطّل افتراضيًا يتيح لوكيل ذكاء اصطناعي تربطه قراءة البريد، فيذهب ما قرأه إلى مزوّد الذكاء الاصطناعي الخاص بذلك الوكيل. لم تفحص PromptQuorum حركة الشبكة."
+            "a": "بحسب المطوّر، ليس افتراضيًا: يمر البريد بين جهاز Mac وخوادم بريدك، ولا يمر أبدًا عبر خوادم ActNow، وتعمل النماذج على الـ Mac. وهناك ميزتان معطّلتان إلى أن تفعّلهما ترسلان البريد إلى مكان آخر: نموذج ذكاء اصطناعي بعيد مثل DeepSeek يتلقى المقتطفات التي يحتاجها، ووضع المطوّر الذي يتيح لوكيل ذكاء اصطناعي تربطه قراءة البريد، فيذهب ما قرأه إلى مزوّد الذكاء الاصطناعي الخاص بذلك الوكيل. لم تفحص PromptQuorum حركة الشبكة."
           },
           {
             "q": "ما الحسابات واللغات المدعومة؟",
@@ -2930,7 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Inboxly مستخدمي Mac بمعالج Apple silicon وmacOS 15 أو أحدث ممن يديرون عدة حسابات بريد، ومنها QQ Mail أو 163 أو IMAP العادي، ويريدون فرزًا وبحثًا بالمعنى وملخصات ومسودات بالذكاء الاصطناعي من نماذج تعمل على الـ Mac بحسب المطوّر، ويقبلون نسخة تجريبية مغلقة المصدر برخصة لمرة واحدة بعد تجربة 15 يومًا.",
-          "التحفظات: هو برنامج تجريبي يقدّمه المطوّر كما هو، ويعتمد تسجيل الدخول على كلمات مرور التطبيقات دون Outlook أو Exchange، وأول تنزيل للنماذج نحو 1.3 GB ويضيف نموذج الكتابة نحو 2.3 GB، ويوثّق سجل التغييرات نموذجًا بعيدًا اختياريًا لا تذكره الصفحة الرئيسية ولا الوثائق ولا سياسة الخصوصية، وتصريحات الخصوصية والمعالجة المحلية من المطوّر نفسه، ولم تختبر PromptQuorum التطبيق عمليًا."
+          "التحفظات: هو برنامج تجريبي يقدّمه المطوّر كما هو، ويعتمد تسجيل الدخول على كلمات مرور التطبيقات دون Outlook أو Exchange، وأول تنزيل للنماذج نحو 1.3 GB ويضيف نموذج الكتابة نحو 2.3 GB، والنموذج البعيد الاختياري، المعطّل افتراضيًا، يرسل مقتطفات من البريد إلى المزوّد الذي تختاره، وتصريحات الخصوصية والمعالجة المحلية من المطوّر نفسه، ولم تختبر PromptQuorum التطبيق عمليًا."
         ]
       },
       "sources": {
@@ -2954,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "قراءات ذات صلة",
         "items": [
-          "[مراجعة Refto](/ar/power-local-llm/refto-review) — تطبيق Mac من المطوّر نفسه يجد الصور والفيديو وملفات PDF بحسب محتواها.",
+          "[مراجعة Refto](/ar/power-local-llm/refto-review) — تطبيق لنظامي Mac وWindows من المطوّر نفسه يجد الصور والفيديو وملفات PDF بحسب محتواها.",
           "[مراجعة Local AI Mail](/ar/power-local-llm/local-ai-mail-review) — عميل بريد لـ Android بذكاء اصطناعي على الجهاز.",
           "[مراجعة Inbox Zero](/ar/power-local-llm/inbox-zero-review) — مساعد بريد مفتوح المصدر، مستضاف أو ذاتي الاستضافة.",
           "[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory) — مزيد من أدوات الذكاء الاصطناعي المحلي."
@@ -2966,13 +2973,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2027-01-01",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/inboxly-review-hero-ko.webp",
     "title": "Inboxly 리뷰: 로컬 AI로 분류·검색·초안 작성을 하는 Mac 메일 앱",
     "seoTitle": "Inboxly 리뷰: 로컬 AI를 쓰는 Mac 메일 앱",
-    "intro": "Inboxly는 개발사 ActNow가 만든 Mac용 메일 앱으로, Gmail, iCloud, QQ Mail, 163, 모든 IMAP 계정을 하나의 받은편지함에 모아 AI로 메일을 분류, 검색, 요약, 번역하고 답장 초안을 작성합니다. 개발사에 따르면 모델은 기본적으로 Mac에서 실행되며 Inboxly는 메일을 업로드하지 않습니다. 변경 내역에는 선택형 원격 모델도 기재되어 있습니다. Apple silicon용 베타 버전이며 15일 무료 체험과 1회 결제 유료 라이선스가 있습니다. 이 리뷰는 AI, 개인정보, 계정, 가격, 제약을 다룹니다.",
+    "intro": "Inboxly는 개발사 ActNow가 만든 Mac용 메일 앱으로, Gmail, iCloud, QQ Mail, 163, 모든 IMAP 계정을 하나의 받은편지함에 모아 AI로 메일을 분류, 검색, 요약, 번역하고 답장 초안을 작성합니다. 개발사에 따르면 모델은 기본적으로 Mac에서 실행되며 메일은 개발사의 서버를 거치지 않습니다. 원격 AI 모델은 선택 사항입니다. Apple silicon용 베타 버전이며 15일 무료 체험과 1회 결제 유료 라이선스가 있습니다. 이 리뷰는 AI, 개인정보, 계정, 가격, 제약을 다룹니다.",
     "metaDescription": "Inboxly는 개발사에 따르면 AI가 기본적으로 Mac에서 실행되는 Mac 메일 베타 앱입니다. 계정, 가격, 개인정보, 선택형 원격 모델을 확인했습니다.",
     "twitterDescription": "Inboxly 리뷰: 개발사에 따르면 Mac에서 실행되는 AI 모델로 분류·검색·초안을 작성하는 Mac 메일 베타 앱. 변경 내역에 선택형 원격 모델 기재. 직접 테스트하지 않음.",
     "audience": "메일 계정이 여러 개인 Apple silicon Mac 사용자 중 클라우드 메일 서비스 없이 AI 분류, 검색, 초안 작성을 원하고 계정, 모델, 개인정보, 가격, 베타 상태에 관한 사실이 필요한 분.",
@@ -2989,17 +2996,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**Inboxly는 Gmail, iCloud, QQ Mail, 163, 모든 IMAP 계정을 하나의 받은편지함에 모아 AI로 메일을 분류·검색·요약·번역·작성하는 Mac 메일 앱(베타, Apple silicon, macOS 15 이상)입니다. 개발사에 따르면 모델은 Mac에서 실행되고 Inboxly는 메일을 업로드하지 않으며, 변경 내역에는 DeepSeek 같은 선택형 원격 모델이 기재되어 있습니다.** 클로즈드 소스이고 앱 비밀번호로 로그인하며, 15일 무료 체험 후 1회 결제 라이선스를 구매합니다. 이 리뷰는 개발사의 페이지와 문서에 근거하며 직접 테스트한 결과가 아닙니다.",
+    "leadAnswerBlock": "**Inboxly는 Gmail, iCloud, QQ Mail, 163, 모든 IMAP 계정을 하나의 받은편지함에 모아 AI로 메일을 분류·검색·요약·번역·작성하는 Mac 메일 앱(베타, Apple silicon, macOS 15 이상)입니다. 개발사에 따르면 모델은 기본적으로 Mac에서 실행되고 메일은 개발사의 서버를 거치지 않으며, DeepSeek 같은 원격 모델은 선택 사항입니다.** 클로즈드 소스이고 앱 비밀번호로 로그인하며, 15일 무료 체험 후 1회 결제 라이선스를 구매합니다. 이 리뷰는 개발사의 페이지와 문서에 근거하며 직접 테스트한 결과가 아닙니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Inboxly는 AI를 Mac에서 실행합니까?",
-        "answer": "개발사에 따르면 기본적으로 그렇습니다. 홈페이지, 문서, 개인정보 처리방침은 분류, 의미 검색, 요약, 번역, 초안이 Mac의 모델(Apple Intelligence, Apple 번역 또는 ActNow 공유 모델)에서 나오며 메일은 Mac과 메일 서버 사이로만 오간다고 설명합니다. 버전 0.1.0-beta.14 변경 내역에는 대신 DeepSeek 같은 원격 모델을 명시적 동의 후 쓸 수 있는 옵션이 추가되었는데, 홈페이지, 문서, 개인정보 처리방침에는 언급이 없습니다.",
+        "answer": "개발사에 따르면 기본적으로 그렇습니다. 홈페이지, 문서, 개인정보 처리방침은 분류, 의미 검색, 요약, 번역, 초안이 Mac의 모델(Apple Intelligence, Apple 번역 또는 ActNow 공유 모델)에서 나오며 메일은 ActNow의 서버를 거치지 않는다고 설명합니다. 또한 DeepSeek 같은 원격 모델을 쓰는 옵션(기본적으로 꺼짐)도 설명합니다. 켜면 메일 발췌, 초안, 질문이 선택한 제공업체로 전송됩니다.",
         "bullets": [
           "클로즈드 소스, Mac마다 15일 무료 체험 후 1회 결제 라이선스. 기본은 로컬 모델이며 원격 모델은 선택 사항입니다.",
           "Apple silicon의 macOS 15 이상, 화면은 영어와 중국어 간체, Outlook과 Exchange 로그인은 아직 없음.",
           "확인한 최신 릴리스: 0.1.0-beta.15, 2026년 12월 20일 공개."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2027-01-01"
       }
     },
     "toc": [
@@ -3064,12 +3071,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "계정마다 앱 비밀번호로 추가하면 Inboxly가 모델을 한 번 내려받은 뒤 답장이 필요한 메일을 위로 올리고, 의미로 메일을 찾고, 요약과 초안을 작성합니다. 개발사에 따르면 메일은 Mac과 메일 서버 사이로만 오갑니다. 변경 내역에는 선택형 원격 모델이 기재되어 있으며, PromptQuorum은 이 설명들을 검증하지 않았습니다."
+            "text": "계정마다 앱 비밀번호로 추가하면 Inboxly가 모델을 한 번 내려받은 뒤 답장이 필요한 메일을 위로 올리고, 의미로 메일을 찾고, 요약과 초안을 작성합니다. 개발사에 따르면 기본적으로 메일은 Mac과 메일 서버 사이로만 오갑니다. 원격 모델은 선택 사항이며, PromptQuorum은 이 설명들을 검증하지 않았습니다."
           }
         ],
         "items": [
           "베타 0.1.0-beta.15(2026년 12월 20일), Apple silicon Mac의 macOS 15 이상용. 화면은 영어와 중국어 간체.",
-          "클로즈드 소스, Mac마다 15일 무료 체험 후 2대용 $5.99 또는 3대용 $7.99의 1회 결제 라이선스, 업데이트 포함.",
+          "클로즈드 소스, Mac마다 15일 무료 체험 후 2대용 $8.99 또는 3대용 $11.99의 1회 결제 라이선스, 업데이트 포함.",
           "의미 검색에 약 1.3 GB, 글쓰기 모델에 약 2.3 GB가 더 필요하며, 개발사는 메모리 16 GB를 권장하고 8 GB에서는 더 가벼운 모델로 동작한다고 밝힙니다.",
           "로그인은 앱 비밀번호 또는 인증 코드를 쓰며 Outlook과 Exchange는 아직 없습니다. 원격 모델(변경 내역)과 AI 에이전트용 개발자 모드는 선택 사항이며, 개발사에 따르면 에이전트가 읽은 내용은 해당 에이전트의 AI 제공업체로 전송됩니다."
         ]
@@ -3114,7 +3121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[변경 내역](https://actnow.dev/inboxly/changelog)"
           }
         ],
-        "note": "개발사는 Mac마다 15일 무료 체험과 이후 1회 결제 라이선스를 안내하며 버전 0.1.0-beta.15를 베타로 표시합니다. 다운로드 페이지는 다운로드에 무료 ActNow 계정이 필요하다고 하지만 설치 문서는 계정이 필요 없다고 합니다."
+        "note": "개발사는 Mac마다 15일 무료 체험과 이후 1회 결제 라이선스를 안내하며 버전 0.1.0-beta.15를 베타로 표시합니다. 다운로드 페이지와 설치 문서는 다운로드에 무료 ActNow 계정이 필요하다고 안내합니다. 앱 자체에는 로그인이 없습니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3150,7 +3157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "가격",
-            "Inboxly": "$5.99(2대) / $7.99(3대)"
+            "Inboxly": "$8.99(2대) / $11.99(3대)"
           },
           {
             "항목": "개발사",
@@ -3171,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "모델과 AI 기능",
         "content": [
           "**Inboxly는 사용자가 선택하면 Apple Intelligence나 Apple 번역을, 그렇지 않으면 ActNow 공유 모델을 씁니다. 의미 검색에는 EmbeddingGemma 2, 글쓰기에는 Qwen3 4B(메모리 8 GB Mac에서는 더 가벼운 Qwen3.5 2B)입니다.** 문서에 따르면 모델은 개발사의 다른 앱이 함께 쓰는 공유 ActNow 폴더에 한 번만 내려받고, 캐시된 뒤에는 분류, 오늘의 브리프, 검색이 오프라인으로 동작합니다.",
-          "PromptQuorum은 앱을 설치하거나 모델을 실행하지 않았습니다. 이용약관은 앱이 내려받는 모델에 각자의 라이선스가 적용된다고 밝힙니다. 0.1.0-beta.14 변경 내역에는 설정의 원격 모델 옵션이 기재되어 있지만, 홈페이지와 문서는 로컬 모델만 설명합니다."
+          "PromptQuorum은 앱을 설치하거나 모델을 실행하지 않았습니다. 이용약관은 앱이 내려받는 모델에 각자의 라이선스가 적용된다고 밝힙니다. 홈페이지, 문서, 개인정보 처리방침, 0.1.0-beta.14 변경 내역은 설정의 선택형 원격 모델(기본적으로 꺼짐)도 설명합니다."
         ],
         "columns": [
           "항목",
@@ -3212,10 +3219,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "메일과 로그인: 앱은 제공업체별 앱 비밀번호 또는 인증 코드로 IMAP과 SMTP에 연결하며, 문서에 따르면 Outlook과 Exchange의 OAuth 로그인은 아직 없습니다. 확인한 페이지에는 앱 비밀번호가 어디에 저장되는지 나와 있지 않습니다.",
-          "기타 연결: 개발사에 따르면 메일 서버 외에 Inboxly는 모델 다운로드, 업데이트 확인, actnow.dev에서의 체험·라이선스 코드 확인을 위해서만 연결합니다. 인증된 메일의 발신자 로고는 발신자 자신의 사이트에서 가져오며 끌 수 있습니다.",
-          "체험과 라이선스: 개인정보 처리방침에 따르면 앱은 약 일주일에 한 번 코드, 앱 버전, Mac의 이름과 모델 식별자, macOS 버전, 단방향 해시된 하드웨어 식별자를 보내며 파일에 관한 정보는 보내지 않습니다.",
-          "분석과 진단: 방침에 따르면 앱은 사용 데이터, 충돌 보고서, 식별자를 수집하지 않습니다. 진단과 피드백은 주소 등 개인 정보를 제거한 뒤 사용자가 보낼 때만 외부로 나갑니다.",
-          "선택형 원격 모델: 0.1.0-beta.14 변경 내역에 따르면 설정에서 기기 내 AI 대신 DeepSeek 같은 원격 모델을 쓸 수 있으며, 명시적 동의가 필요하고 API 키는 macOS 키체인에만 저장되며 로그인 코드와 링크는 전송되지 않습니다. 원격으로 처리되는 텍스트는 Mac 밖으로 나가며, 홈페이지, 문서, 개인정보 처리방침에는 이 옵션이 언급되지 않습니다.",
+          "기타 연결: 메일 서버 외에 개발사가 밝힌 연결은 모델 다운로드, 업데이트 확인, actnow.dev에서의 체험·라이선스 확인, 낯선 제공업체의 메일 서버 찾기, 각 회사 사이트에서 가져오는 회사 로고, 신뢰하는 메일의 원격 이미지, 그리고 요청할 때의 원클릭 수신 거부입니다. 로고와 이미지는 끌 수 있습니다.",
+          "체험과 라이선스: 개인정보 처리방침에 따르면 체험 시 actnow.dev에 앱 이름, 버전, 시작 시각, 단방향 해시된 컴퓨터 식별자를 보냅니다. 라이선스 코드는 약 일주일에 한 번 코드, 앱 버전, Mac의 이름과 모델 식별자, macOS 버전, 해시된 식별자와 함께 확인되며 파일에 관한 정보는 보내지 않습니다.",
+          "분석과 진단: 방침에 따르면 앱은 사용 통계를 수집하지 않고 충돌 보고서를 자동으로 보내지 않습니다. 진단과 피드백은 주소 등 개인 정보를 제거한 뒤 사용자가 보낼 때만 외부로 나갑니다.",
+          "선택형 원격 모델: 기본적으로 꺼져 있습니다. 문서와 개인정보 처리방침에 따르면 켜면 AI 기능에 필요한 메일 발췌, 초안, 질문이 선택한 제공업체로 전송되며, 요약 같은 백그라운드 작업도 마찬가지입니다. 변경 내역에 따르면 명시적 동의가 필요하고 API 키는 macOS 키체인에 저장되며 로그인 코드와 링크는 전송되지 않습니다.",
           "AI 에이전트용 개발자 모드는 기본적으로 꺼져 있습니다. 개발사에 따르면 에이전트가 읽은 내용은 해당 에이전트의 AI 제공업체로 그 약관에 따라 전송되며, 변경 내역에 따르면 에이전트는 Inboxly에서 사용자가 클릭하지 않으면 메일을 보낼 수 없습니다.",
           "메일 읽기: 개발사에 따르면 HTML 메일은 스크립트 없이 표시되고, 원격 이미지는 신뢰할 수 있는 발신자에게서만 불러오며, 추적기는 제거되고, 피싱으로 의심되는 메일은 요약되지 않으며, 위장된 프로그램은 차단됩니다. PromptQuorum은 이 보호 기능을 테스트하지 않았습니다."
         ]
@@ -3259,7 +3266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "개발자의 말",
         "content": [
-          "ActNow의 York 님이 2026년 12월 29일에 이 메모를 보내 주셨습니다. 개발자 본인의 말씀이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "ActNow의 York 님이 2026년 12월 29일에 이 메모를 보내 주셨습니다. 개발자 본인의 말씀이며 PromptQuorum의 독립적인 평가가 아닙니다. 2027년 1월 1일에는 York 님이 현재 가격을 알려 주셨습니다.",
           "“Inboxly는 Gmail, iCloud 및 모든 IMAP 계정을 하나의 받은편지함에 모으고 답장이 필요한 메일을 맨 앞에 보여 줍니다. AI는 기본적으로 사용자의 Mac에서 실행됩니다. 아직 베타 단계입니다.”"
         ],
         "note": "— York(ActNow), Inboxly 개발자"
@@ -3270,11 +3277,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Inboxly는 무료입니까?",
-            "a": "개발사에 따르면 체험 기간에만 무료입니다. Mac마다 아무것도 입력하지 않고 15일 동안 무료로 쓸 수 있고, 그 뒤에는 가격 페이지에 2대용 $5.99 또는 3대용 $7.99로 표시된 1회 결제 라이선스가 필요하며 업데이트가 포함되고 구독은 없습니다. 14일 이내 환불이 제공됩니다. 가격 페이지는 이 가격을 2027년 12월 31일까지의 얼리버드 가격으로 표시하고 정상 2대용 가격을 $8.99로 안내하므로 현재 금액은 해당 페이지에서 확인하십시오. 개발사에 따르면 세금은 결제 시 표시됩니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
+            "a": "개발사에 따르면 체험 기간에만 무료입니다. Mac마다 아무것도 입력하지 않고 15일 동안 무료로 쓸 수 있고, 그 뒤에는 가격 페이지에 2대용 $8.99 또는 3대용 $11.99로 표시된 1회 결제 라이선스가 필요하며 업데이트가 포함되고 구독은 없습니다. 14일 이내 환불이 제공됩니다. 개발사에 따르면 세금은 결제 시 표시됩니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다."
           },
           {
             "q": "메일이 어딘가에 업로드됩니까?",
-            "a": "개발사에 따르면 업로드되지 않습니다. Inboxly는 메일을 업로드하지 않으며 메일은 Mac과 메일 서버 사이로만 오가고 모델은 Mac에서 실행됩니다. 문서화된 예외가 두 가지 있습니다. 변경 내역에는 명시적 동의가 필요한 DeepSeek 같은 선택형 원격 모델이 기재되어 있고, 기본적으로 꺼진 개발자 모드에서는 연결한 AI 에이전트가 메일을 읽을 수 있으며 그 내용은 해당 에이전트의 AI 제공업체로 전송됩니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
+            "a": "개발사에 따르면 기본적으로는 아닙니다. 메일은 Mac과 메일 서버 사이로 오가며 ActNow의 서버를 거치지 않고, 모델은 Mac에서 실행됩니다. 켜기 전까지 꺼져 있는 두 기능은 메일을 다른 곳으로 보냅니다. DeepSeek 같은 원격 AI 모델은 AI에 필요한 발췌를 받고, 개발자 모드에서는 연결한 AI 에이전트가 메일을 읽을 수 있으며 그 내용은 해당 에이전트의 AI 제공업체로 전송됩니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다."
           },
           {
             "q": "어떤 계정과 언어를 지원합니까?",
@@ -3299,7 +3306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Inboxly는 macOS 15 이상의 Apple silicon Mac에서 QQ Mail, 163, 일반 IMAP을 포함한 여러 메일 계정을 쓰면서, 개발사에 따르면 Mac에서 실행되는 모델로 AI 분류, 의미 검색, 요약, 초안 작성을 원하고, 클로즈드 소스 베타와 15일 체험 후 1회 결제 라이선스를 받아들일 수 있는 사용자에게 맞습니다.",
-          "유의할 점: 개발사가 있는 그대로 제공하는 베타 소프트웨어이고, 로그인이 앱 비밀번호에 의존하며 Outlook과 Exchange가 없고, 처음 모델 다운로드가 약 1.3 GB이며 글쓰기 모델이 약 2.3 GB 더 필요하고, 홈페이지, 문서, 개인정보 처리방침에 없는 선택형 원격 모델이 변경 내역에 기재되어 있으며, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다."
+          "유의할 점: 개발사가 있는 그대로 제공하는 베타 소프트웨어이고, 로그인이 앱 비밀번호에 의존하며 Outlook과 Exchange가 없고, 처음 모델 다운로드가 약 1.3 GB이며 글쓰기 모델이 약 2.3 GB 더 필요하고, 선택형 원격 모델(기본적으로 꺼짐)은 메일 발췌를 선택한 제공업체로 보내며, 개인정보와 로컬 처리에 관한 설명은 개발사 자체의 것이고, PromptQuorum이 앱을 직접 테스트하지 않았다는 점입니다."
         ]
       },
       "sources": {
@@ -3323,7 +3330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "관련 글",
         "items": [
-          "[Refto 리뷰](/ko/power-local-llm/refto-review) — 같은 개발사의, 이미지·영상·PDF를 내용으로 찾는 Mac 앱.",
+          "[Refto 리뷰](/ko/power-local-llm/refto-review) — 같은 개발사의, 이미지·영상·PDF를 내용으로 찾는 Mac·Windows 앱.",
           "[Local AI Mail 리뷰](/ko/power-local-llm/local-ai-mail-review) — 기기 내 AI를 쓰는 Android 메일 클라이언트.",
           "[Inbox Zero 리뷰](/ko/power-local-llm/inbox-zero-review) — 호스팅형 또는 자체 호스팅 오픈소스 이메일 어시스턴트.",
           "[로컬 AI 앱 디렉터리](/ko/directory) — 더 많은 로컬 AI 도구."

@@ -44,12 +44,12 @@ export const app: ToolRecord = {
     ko: '여러 음성 합성, 음악 생성, 음성 변환 모델을 내 컴퓨터에 설치해 실행하는 MIT 라이선스 웹 인터페이스',
   },
   reviewSlug: 'tts-webui-review',
-  pqReview: { date: '2026-12-25', version: '3.0.0', versionSourceUrl: 'https://github.com/rsxdalv/TTS-WebUI/releases/tag/core-v3.0.0' },
+  pqReview: { date: '2027-01-01', version: '3.1.0', versionSourceUrl: 'https://github.com/rsxdalv/TTS-WebUI/releases/tag/core-v3.1.0' },
   // Comparison attributes: website models page names voice cloning (Tortoise); README Integrations names the local API.
   // A missing key = not stated, never false. languages, streaming and cpuUsable vary by engine and are left unset.
   compare: { voiceCloning: true, apiServer: true },
   verdict: 'Best for people who want to try many local speech and music models from one interface and are willing to check each model licence and manage large downloads; limited by engine-by-engine installs, 2-8 GB per model and a 3.0 launcher the website still labels beta.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-23', // latest commit on main (GitHub API, read 2026-12-25); release core-v3.0.0 2026-12-09
-  lastUpstreamUpdateSource: 'https://github.com/rsxdalv/TTS-WebUI/commits/main',
+  lastUpstreamUpdate: '2026-12-31', // release core-v3.1.0 (GitHub API, read 2027-01-01)
+  lastUpstreamUpdateSource: 'https://github.com/rsxdalv/TTS-WebUI/releases/tag/core-v3.1.0',
 }

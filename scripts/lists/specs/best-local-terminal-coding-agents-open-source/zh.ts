@@ -1,21 +1,21 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳开源终端编程智能体：8款适合本地模型的推荐',
-  seoTitle: '开源终端编程智能体推荐：8款可连接本地模型的选择',
-  metaDescription: '介绍8款可连接本地模型的开源终端编程智能体，每款的许可证都取自开发方自己代码仓库中的 LICENSE 文件，并列出安装方式、价格与最近更新情况。',
-  twitterDescription: 'MIT、Apache-2.0 还是 AGPL-3.0？8款可连接本地模型的开源终端编程智能体，许可证均取自开发方自己的 LICENSE 文件。',
-  intro: '在可连接本地模型的开源终端编程智能体中，最常见的许可证类型由这八款覆盖：{app:codex-cli}、{app:mercury-cli}、{app:nanocoder}、{app:oh-my-pi}、{app:devo}、{app:gptme}、{app:thclaws} 和 {app:openjet}。每款推荐的许可证都取自开发方自己代码仓库里的 LICENSE 文件，而不只是目录记录；如果想按电脑类型查看，请见[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)。价格、平台和最近更新来自各应用的目录记录，文末的表格列出了该分类下全部 {N} 个开源应用。',
+  title: '最佳开源终端编程智能体：10款适合本地模型的推荐',
+  seoTitle: '开源终端编程智能体推荐：10款可连接本地模型的选择',
+  metaDescription: '介绍10款可连接本地模型的开源终端编程智能体，每款的许可证都取自开发方自己代码仓库中的 LICENSE 文件，并列出安装方式、价格与最近更新情况。',
+  twitterDescription: 'MIT、Apache-2.0 还是 AGPL-3.0？10款可连接本地模型的开源终端编程智能体，许可证均取自开发方自己的 LICENSE 文件。',
+  intro: '在可连接本地模型的开源终端编程智能体中，最常见的许可证类型由这十款覆盖：{app:codex-cli}、{app:mercury-cli}、{app:nanocoder}、{app:oh-my-pi}、{app:devo}、{app:gptme}、{app:thclaws} 和 {app:openjet}。每款推荐的许可证都取自开发方自己代码仓库里的 LICENSE 文件，而不只是目录记录；如果想按电脑类型查看，请见[终端编程智能体榜单](/power-local-llm/best-local-terminal-coding-agents)。价格、平台和最近更新来自各应用的目录记录，文末的表格列出了该分类下全部 {N} 个开源应用。如果需要 MCP 工具和连接 llama.cpp 的捷径，{app:fast-agent} 也是推荐之一。{app:fx} 也在推荐之列，它是一个可以使用 Ollama 的小型原生二进制程序。',
   audience: '想找源代码公开、可与自己电脑上运行的模型配合使用的命令行编程智能体的开发者',
   readTime: '阅读约8分钟',
   primaryTerm: '开源终端编程智能体',
   targetKeywords: ['开源终端编程智能体', '开源编程智能体 命令行', '最好的开源编程智能体', 'Claude Code 开源替代', '本地开源编程智能体', 'MIT 许可证 编程智能体', 'Apache 2.0 编程智能体', 'Codex 开源替代'],
-  leadAnswerBlock: '**这八款开源终端编程智能体使用的许可证各不相同：Codex CLI 和 Mercury CLI 使用 Apache-2.0，Nanocoder、Oh My Pi、Devo 和 gptme 使用 MIT，thClaws 采用 MIT 与 Apache-2.0 双重许可，OpenJet 使用 AGPL-3.0。**',
+  leadAnswerBlock: '**这十款开源终端编程智能体使用的许可证各不相同：Codex CLI 和 Mercury CLI 使用 Apache-2.0，Nanocoder、Oh My Pi、Devo 和 gptme 使用 MIT，thClaws 采用 MIT 与 Apache-2.0 双重许可，OpenJet 使用 AGPL-3.0。**fast-agent 和 fx 同样采用 Apache-2.0。',
   quickAnswer: {
     question: '最好的开源终端编程智能体有哪些？',
-    answer: '这取决于你的项目能接受哪种许可证条款。Codex CLI 和 Mercury CLI 使用 Apache-2.0，Nanocoder、Oh My Pi、Devo 和 gptme 使用 MIT，thClaws 采用 MIT 与 Apache-2.0 双重许可，OpenJet 使用 AGPL-3.0（一种 copyleft 许可证）；下文每款的许可证都取自开发方自己的 LICENSE 文件。',
+    answer: '这取决于你的项目能接受哪种许可证条款。Codex CLI 和 Mercury CLI 使用 Apache-2.0，Nanocoder、Oh My Pi、Devo 和 gptme 使用 MIT，thClaws 采用 MIT 与 Apache-2.0 双重许可，OpenJet 使用 AGPL-3.0（一种 copyleft 许可证）；下文每款的许可证都取自开发方自己的 LICENSE 文件。fast-agent 和 fx 同样采用 Apache-2.0。',
     bullets: [
-      'Apache-2.0：OpenAI 的 Codex CLI 和 Mercury CLI。',
+      'Apache-2.0：OpenAI 的 Codex CLI 和 Mercury CLI。fast-agent 和 fx 同样采用 Apache-2.0。',
       'MIT：由社区协作组织开发的 Nanocoder、Pi 的分支 Oh My Pi、Devo 和 gptme。',
       'MIT 与 Apache-2.0 双重许可：thClaws，一个二进制文件同时提供桌面应用和命令行模式。',
       'AGPL-3.0（copyleft 许可证）：OpenJet，它还会替你配置本地模型。',
@@ -24,23 +24,27 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按许可证挑选的八款开源终端编程智能体：许可证取自开发方自己的 LICENSE 文件，价格、平台和最近更新来自各应用的目录记录。',
+    one: '按许可证挑选的十款开源终端编程智能体：许可证取自开发方自己的 LICENSE 文件，价格、平台和最近更新来自各应用的目录记录。',
     plain: '开源终端编程智能体是在命令行中运行的程序，借助 AI 模型读取你的项目、修改文件并执行命令，其源代码在某种许可证下公开。“本地”是指模型运行在你自己的电脑上，例如通过 Ollama。开源涵盖的是智能体本身，不包括模型，也不包括你连接的托管套餐。',
     items: [
-      'Apache-2.0：{app:codex-cli} 和 {app:mercury-cli}。',
+      'Apache-2.0：{app:codex-cli} 和 {app:mercury-cli}。fast-agent 和 fx 同样采用 Apache-2.0。',
       'MIT：{app:nanocoder}、{app:oh-my-pi}、{app:devo} 和 {app:gptme}。',
       'MIT 与 Apache-2.0 双重许可：{app:thclaws}。AGPL-3.0（copyleft 许可证）：{app:openjet}。',
       '开源涵盖的是智能体的代码，不包括你搭配运行的模型，也不包括你登录使用的托管套餐。',
       '智能体会修改文件并执行命令：请在受版本控制的项目文件夹中开始，并阅读各工具的审批模式。',
+      'MCP 工具，以及一条命令连接 llama.cpp：{app:fast-agent}。',
+      '可以使用 Ollama 的小型原生二进制：{app:fx}。',
     ],
   },
   which: {
     title: '先选许可证，再看安装方式和模型配置',
     text: '**先确定你的项目能接受哪种许可证条款，再按安装方式和你想运行模型的方式来选。** 许可证只涵盖智能体的代码；本页的许可证取自开发方的代码仓库，仅为一般信息，不构成法律意见。下面每一行都会给出建议先试用的智能体。',
     items: [
-      '**Apache-2.0：**OpenAI 的 {app:codex-cli} 和 {app:mercury-cli}。',
+      '**Apache-2.0：**OpenAI 的 {app:codex-cli} 和 {app:mercury-cli}。fast-agent 和 fx 同样采用 Apache-2.0。',
       '**MIT：**由社区协作组织开发的 {app:nanocoder}、Pi 的分支 {app:oh-my-pi}、{app:devo} 和 {app:gptme}。',
       '**MIT 与 Apache-2.0 双重许可：**{app:thclaws}。**AGPL-3.0（copyleft 许可证）：**{app:openjet}。',
+      '**MCP 工具加正在运行的 llama.cpp 服务器：**{app:fast-agent}。',
+      '**无需安装运行时的小型原生智能体：**{app:fx}。',
       '**源码可见及其他附带条件的许可证不在本榜单中：**例如 Crush 的记录是 FSL-1.1-MIT，它是 [Mac 榜单](/power-local-llm/best-local-terminal-coding-agents-for-mac)和 [Windows 榜单](/power-local-llm/best-local-terminal-coding-agents-for-windows)的推荐之一。',
       '**针对某一种电脑的安装步骤：**[Mac 榜单](/power-local-llm/best-local-terminal-coding-agents-for-mac)和 [Windows 榜单](/power-local-llm/best-local-terminal-coding-agents-for-windows)。',
       '**编辑器插件或通用智能体：**[本地 AI 代码助手榜单](/power-local-llm/best-local-ai-code-assistants)和[本地 AI 智能体榜单](/power-local-llm/best-local-ai-agents)。',
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**OpenJet 是 AGPL-3.0 许可证的终端编程智能体，其 [LICENSE 文件](https://github.com/L-Forster/open-jet/blob/master/LICENSE)是 GNU Affero 通用公共许可证，其文本自称是为网络服务器软件设计的 copyleft 许可证。**[README](https://github.com/L-Forster/open-jet#readme) 说明执行 `pip install open-jet` 后，`openjet setup` 会识别你的 GPU 并下载模型，Windows、Apple 芯片和纯 CPU 的电脑则使用 llama.cpp。',
       skip: '如果 AGPL-3.0 的条款不适合你的项目，就不太适合：嵌入或托管修改版之前请先阅读许可证。README 说明它在 Linux 的 NVIDIA RTX 显卡上有自己的引擎，其他环境使用 llama.cpp。',
     },
+      {
+      slug: 'fast-agent',
+      role: '支持 MCP、可连接 llama.cpp 的 Apache-2.0 智能体',
+      bestFor: 'MCP 工具、llama.cpp 用户',
+      why: '**fast-agent 是采用 Apache-2.0 许可的终端智能体兼 MCP 客户端，其 [LICENSE 文件](https://github.com/evalstate/fast-agent/blob/main/LICENSE)为 Apache 文本。** 据 [llama.cpp 指南](https://fast-agent.ai/models/providers/llamacpp/)，`fast-agent local` 一条命令即可连接正在运行的 llama.cpp 服务器。',
+      skip: '如果不想用 Python 工具，或需要有文档说明的权限拦截，请跳过：[安装指南](https://fast-agent.ai/getting_started/installation/)要求 Python 3.12 或更高版本和 uv；[配置参考](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)说明，启用本地 shell 访问时，Code Mode 沙箱的文件操作不会弹出权限确认。',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs 的小型原生智能体',
+      bestFor: '小体积二进制、Ollama 用户',
+      why: '**fx 是 Vercel Labs 采用 Apache-2.0 许可的编程智能体，其 [LICENSE 文件](https://github.com/vercel-labs/fx/blob/main/LICENSE)为 Apache 文本。** [README](https://github.com/vercel-labs/fx#readme) 称它是用 Zig 编写的单一原生二进制，[连接指南](https://fx.sh/docs/configure-fx/custom-model-connections)给出了 Ollama 配置示例。',
+      skip: '如果需要稳定版本，或想亲自批准每一步操作，请跳过：项目将 fx 标注为实验性质，默认的 `auto` 模式对常规操作不询问直接执行，其他操作交由模型检查。[权限页面](https://fx.sh/docs/configure-fx/permissions)介绍了 `ask` 模式。',
+    },
   ],
   table: {
-    title: '8款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '想比较某个应用，请横向阅读一行；想比较某项信息，请纵向阅读一列。点击名称可打开 PromptQuorum 的点评。所有信息均来自目录记录。',
   },
   how: {
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次，表格从那里读取。这里提到的许可证涵盖智能体本身；你搭配运行的模型有各自的许可证。',
       '每款推荐的许可证都读自开发方自己代码仓库中的 LICENSE 文件，并在该推荐中附有链接，其余信息依据开发方的 README、官网或文档。PromptQuorum 没有为本榜单运行或测评这些智能体，因此对回答质量、速度或某个智能体与特定模型的配合效果不做任何断言。',
-      '应用只有在 PromptQuorum 有自己的点评时才会列出。八款推荐从有点评、未归档、带常见开源许可证、且在撰写本榜单前三个月内有带日期更新的应用中选出；没有带日期更新的应用会不带日期显示，不会标成“没有更新”。',
+      '应用只有在 PromptQuorum 有自己的点评时才会列出。十款推荐从有点评、未归档、带常见开源许可证、且在撰写本榜单前三个月内有带日期更新的应用中选出；没有带日期更新的应用会不带日期显示，不会标成“没有更新”。',
     ],
   },
   mistakes: {
@@ -145,12 +163,12 @@ export const copy: ListCopy = {
   faq: {
     title: '常见问题',
     faqs: [
-      { q: '最好的开源终端编程智能体有哪些？', a: '这取决于你需要哪种许可证条款。Codex CLI 和 Mercury CLI 使用 Apache-2.0，Nanocoder、Oh My Pi、Devo 和 gptme 使用 MIT，thClaws 采用 MIT 与 Apache-2.0 双重许可，OpenJet 使用 AGPL-3.0。PromptQuorum 没有做测评，所以没有唯一的赢家。' },
+      { q: '最好的开源终端编程智能体有哪些？', a: '这取决于你需要哪种许可证条款。Codex CLI 和 Mercury CLI 使用 Apache-2.0，Nanocoder、Oh My Pi、Devo 和 gptme 使用 MIT，thClaws 采用 MIT 与 Apache-2.0 双重许可，OpenJet 使用 AGPL-3.0。PromptQuorum 没有做测评，所以没有唯一的赢家。fast-agent 和 fx 同样采用 Apache-2.0。' },
       { q: '终端编程智能体说的“开源”是什么意思？', a: '意思是智能体的代码在某种许可证下公开，你可以阅读它，并在该许可证的条件下运行、修改和分享。它不涵盖你连接的模型、你登录使用的托管套餐，也不说明项目是否仍在维护；请阅读各自的 LICENSE 文件，法律问题请咨询律师。' },
       { q: 'MIT、Apache-2.0 和 AGPL-3.0 有什么区别？', a: 'MIT 和 Apache-2.0 是宽松许可证，Apache-2.0 的文本额外包含明确的专利许可和更详细的条件。AGPL-3.0 的文本自称是为网络服务器软件设计的 copyleft 许可证，对通过网络向他人提供的修改版增加了义务。完整文本见：[MIT](https://opensource.org/license/mit)、[Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)，以及 OpenJet 的 [AGPL-3.0 LICENSE 文件](https://github.com/L-Forster/open-jet/blob/master/LICENSE)。' },
-      { q: '开源终端编程智能体能搭配本地模型运行吗？', a: '可以。根据开发方的页面和 Ollama 的文档，这八款都可以指向本地模型：Codex CLI 用 `--oss` 参数，Mercury CLI 用 `/localsetup`，gptme 用 `-m local/<model>`，OpenJet 则替你配置一个。你的电脑能装下多大的模型取决于内存和显卡，PromptQuorum 没有测过速度。' },
+      { q: '开源终端编程智能体能搭配本地模型运行吗？', a: '可以。根据开发方的页面和 Ollama 的文档，这十款都可以指向本地模型：Codex CLI 用 `--oss` 参数，Mercury CLI 用 `/localsetup`，gptme 用 `-m local/<model>`，OpenJet 则替你配置一个。你的电脑能装下多大的模型取决于内存和显卡，PromptQuorum 没有测过速度。' },
       { q: '为什么 Crush 不在这个榜单里？', a: 'Crush 的记录是 FSL-1.1-MIT，它不属于本表使用的常见开源许可证标签，所以不在表中。它是 [Mac 榜单](/power-local-llm/best-local-terminal-coding-agents-for-mac)和 [Windows 榜单](/power-local-llm/best-local-terminal-coding-agents-for-windows)的推荐之一。' },
-      { q: 'OpenCode 和 Aider 在哪里？', a: '两者在 PromptQuorum 都有自己的点评，即 OpenCode 和 [Aider](/power-local-llm/aider-review)，表格中也有一行，显示来自目录的许可证标签和最近更新日期。八款推荐是一份精选，不是该分类所有智能体的排名。' },
+      { q: 'OpenCode 和 Aider 在哪里？', a: '两者在 PromptQuorum 都有自己的点评，即 OpenCode 和 [Aider](/power-local-llm/aider-review)，表格中也有一行，显示来自目录的许可证标签和最近更新日期。十款推荐是一份精选，不是该分类所有智能体的排名。' },
       { q: '开源就意味着智能体不花钱吗？', a: '不一定。许可证涵盖的是代码，Codex CLI 的 README 介绍的是用 ChatGPT 套餐登录，托管提供方背后的模型有各自的价格。表格中的价格标签来自目录记录，描述的是智能体，不包括托管模型或套餐。' },
       { q: 'PromptQuorum 会从这些链接获得收入吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接都不会带来佣金。' },
     ],
@@ -163,6 +181,8 @@ export const copy: ListCopy = {
       '推荐中引用的其他一手页面：[Codex CLI README](https://github.com/openai/codex#readme)、[Ollama：Codex](https://docs.ollama.com/integrations/codex)、[Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme)、[Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme)、[Oh My Pi README](https://github.com/can1357/oh-my-pi#readme)、[Devo README](https://github.com/7df-lab/devo#readme)、[gptme README](https://github.com/gptme/gptme#readme)、[thClaws 官网](https://thclaws.ai)和 [OpenJet README](https://github.com/L-Forster/open-jet#readme)。',
       '供阅读的许可证文本：[MIT](https://opensource.org/license/mit) 和 [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)。',
       '[PromptQuorum 本地 AI 应用目录](/directory)：本页读取的记录。',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

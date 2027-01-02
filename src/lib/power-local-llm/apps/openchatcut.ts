@@ -4,15 +4,15 @@
 // /pro, /about, /features/local-ai-video-editing, /changelog, /docs/editions, /docs/open-source, /docs/pro-local-models, privacy policy, terms of service, refund policy).
 // Notes:
 // - Newness check: no tile for OpenChatCut / 0xsline existed. The project is "not affiliated with ChatCut, Inc." (README and site footer).
-// - Two editions: open source (AGPL-3.0-or-later, Electron, win/mac/linux, v0.2.18 published 2026-12-13, built-in agent with cloud models via the user's keys, cloud transcription, no local AI models
-//   per /docs/editions) and OpenChatCut Pro (proprietary, Tauri, macOS + Windows only, v6.2.0 published 2026-12-21 per /download, 22 offline local models, 7-day trial then $199 lifetime / $99 per year / $9.9 per month).
+// - Two editions: open source (AGPL-3.0-or-later, Electron, win/mac/linux, v0.2.18 published 2026-12-13, built-in agent with cloud models via the user's keys, local Whisper transcription by default on new installs per the 0.2.18 release notes; /docs/editions
+//   still lists cloud transcription) and OpenChatCut Pro (proprietary, Tauri, macOS + Windows only, v6.5.1 published 2026-12-30 per /download, 22 offline local models, 7-day trial then $199 lifetime / $99 per year / $9.9 per month).
 //   The tile covers both; the license field says so. Prices in USD from /pricing, read 2026-12-22.
 // - Locality 'hybrid': projects and media are stored locally by default; the agent and generation use the user's cloud model keys (or a signed-in Claude Code/Codex); Pro adds offline local models.
 // - Privacy: the privacy policy covers the website, accounts and community submissions and says AI requests made from the desktop editor are handled by the provider the user selects and may include
 //   prompts, project context or media; it also says the Pro product page is not a promise of identical data flows. Pro needs an online first launch and an OpenChatCut account.
 // - HQ: privacy policy, terms, refund policy, acceptable use policy and about page name no company, address, governing law or country; the GitHub account 0xsline lists no location -> hqCountry UNSET, ask the owner.
 // - Compare: none (video-editing has no comparison segment; verified in category-compare validation).
-// Last upstream update: 2026-12-21 (latest commits on main; Pro 6.2.0 published the same day per /download) -> NOT stale.
+// Last upstream update: 2026-12-30 (latest commits on main; Pro 6.5.1 published the same day per /download) -> NOT stale.
 
 import type { ToolRecord } from './types'
 
@@ -60,6 +60,6 @@ export const app: ToolRecord = {
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { timeline: true, captions: true, voiceover: true, autoClips: true, upscaling: true, mcp: true, ollama: true, webUi: true },
   lastVerifiedDate: '2026-12-22',
-  lastUpstreamUpdate: '2026-12-21', // GitHub: latest commits on main 2026-12-21; Pro 6.2.0 published 2026-12-21 (openchatcut.com/download)
+  lastUpstreamUpdate: '2026-12-30', // GitHub: latest commits on main 2026-12-30; Pro 6.5.1 published 2026-12-30 (openchatcut.com/download), read 2027-01-01
   lastUpstreamUpdateSource: 'https://github.com/0xsline/OpenChatCut/commits/main',
 }

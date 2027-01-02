@@ -2,7 +2,7 @@
 // Added 2026-12-25 from the owner's intake list. Not hands-on tested by PromptQuorum. No maker outreach; no founder-review badge.
 // Sources read 2026-12-25: nodetool.ai (robots.txt allows all; home, pricing, imprint, privacy of 2026-12-20, FAQ pages),
 // github.com/nodetool-ai/nodetool (AGPL-3.0; README, docs/installation.md, docs/models-and-providers.md, releases, commits).
-// Latest non-prerelease v0.8.32 (2026-12-18); substantive commits on main 2026-12-25 -> not stale.
+// Latest non-prerelease v0.8.32 (2026-12-18); commits on main 2027-01-01 -> not stale.
 // HQ: imprint names David Bührer, Berlin -> DE.
 // Note: the maker offers sign-in with consumer subscriptions (Google via a Chrome extension); the review states provider terms were not checked.
 
@@ -49,13 +49,13 @@ export const app: ToolRecord = {
   reviewSlug: 'nodetool-review',
   verdict: 'An actively developed AGPL-3.0 desktop studio for node workflows and media editing; local use needs extra engines, downloads and suitable hardware, and many featured results rely on hosted providers.',
   pqReview: {
-    date: '2026-12-25',
+    date: '2027-01-01',
     version: '0.8.32',
     versionSourceUrl: 'https://github.com/nodetool-ai/nodetool/releases',
   },
   // Image/video comparison attributes from the README, read 2026-12-25 (a missing key = not stated, never false).
   compare: { inpainting: true, videoGeneration: true, nodeWorkflow: true, extensions: true, apiServer: true },
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25',
+  lastUpstreamUpdate: '2027-01-01',
   lastUpstreamUpdateSource: 'https://github.com/nodetool-ai/nodetool/commits/main',
 }

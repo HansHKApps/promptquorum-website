@@ -45,13 +45,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'kun-review',
   pqReview: {
-    date: '2026-12-25',
-    version: '0.4.11',
-    versionSourceUrl: 'https://github.com/KunAgent/Kun/releases/tag/v0.4.11',
+    date: '2027-01-01',
+    version: '0.4.12',
+    versionSourceUrl: 'https://github.com/KunAgent/Kun/releases/tag/v0.4.12',
   },
   verdict: 'Best for individuals who want one desktop workbench for code, documents and agent chats that can use Ollama or LM Studio and who accept a noncommercial license; limited by written-permission rules for commercial use, a Chinese-first website, no published hardware requirements and privacy and speed claims PromptQuorum could not check.',
   compare: { localLlm: true, ollama: true, agentMode: true, memory: true },
-  lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-19', // v0.4.11 release published 2026-12-19, read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/KunAgent/Kun/releases/tag/v0.4.11',
+  lastVerifiedDate: '2027-01-01',
+  lastUpstreamUpdate: '2026-12-28', // v0.4.12 release published 2026-12-28, read 2027-01-01
+  lastUpstreamUpdateSource: 'https://github.com/KunAgent/Kun/releases/tag/v0.4.12',
 }

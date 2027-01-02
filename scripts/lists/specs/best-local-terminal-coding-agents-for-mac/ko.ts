@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '맥용 로컬 터미널 코딩 에이전트 추천: macOS 명령줄에서 쓸 8가지',
-  seoTitle: 'Mac용 터미널 코딩 에이전트 추천: 써볼 만한 8가지',
-  metaDescription: 'Mac에서 로컬 모델과 쓸 수 있는 터미널 코딩 에이전트 8가지를 소개합니다. Mercury CLI, Nanocoder, Codex CLI, Codewhale의 설치 방법과 라이선스를 정리했습니다.',
-  twitterDescription: 'Mac에서 어떤 터미널 코딩 에이전트를 고를까요? 설치 방법, 칩, 샌드박스 기준의 8가지와 앱 기록의 가격, 플랫폼, 라이선스를 정리했습니다.',
-  intro: '로컬 모델을 쓰는 Mac에서 터미널 코딩 에이전트를 실행하는 주요 방법은 여덟 가지로 나뉩니다. {app:mercury-cli}, {app:nanocoder}, {app:codex-cli}, {app:oh-my-pi}, {app:codewhale}, {app:autohand-code}, {app:devo}, {app:crush}입니다. 이 목록은 Mac 전용이므로 설치 방법, 칩 제한, 각 개발사가 설명하는 샌드박스를 기준으로 봅니다. 모든 기기를 다룬 내용은 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이 분류의 Mac 앱 {N}개가 모두 들어 있습니다.',
+  title: '맥용 로컬 터미널 코딩 에이전트 추천: macOS 명령줄에서 쓸 10가지',
+  seoTitle: 'Mac용 터미널 코딩 에이전트 추천: 써볼 만한 10가지',
+  metaDescription: 'Mac에서 로컬 모델과 쓸 수 있는 터미널 코딩 에이전트 10가지 소개. Mercury CLI, Nanocoder, Codex CLI, Codewhale의 설치 방법과 라이선스를 정리했습니다.',
+  twitterDescription: 'Mac에서 어떤 터미널 코딩 에이전트를 고를까요? 설치 방법, 칩, 샌드박스 기준의 10가지와 앱 기록의 가격, 플랫폼, 라이선스를 정리했습니다.',
+  intro: '로컬 모델을 쓰는 Mac에서 터미널 코딩 에이전트를 실행하는 주요 방법은 열 가지로 나뉩니다. {app:mercury-cli}, {app:nanocoder}, {app:codex-cli}, {app:oh-my-pi}, {app:codewhale}, {app:autohand-code}, {app:devo}, {app:crush}입니다. 이 목록은 Mac 전용이므로 설치 방법, 칩 제한, 각 개발사가 설명하는 샌드박스를 기준으로 봅니다. 모든 기기를 다룬 내용은 [터미널 코딩 에이전트 목록](/power-local-llm/best-local-terminal-coding-agents)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 이 분류의 Mac 앱 {N}개가 모두 들어 있습니다. MCP 도구와 llama.cpp로 바로 연결되는 방법이 필요하다면 {app:fast-agent}도 추천합니다. Ollama도 쓸 수 있는 작은 네이티브 바이너리인 {app:fx}도 추천합니다.',
   audience: '자신의 Mac에서 실행되는 모델과 함께 쓸 명령줄 코딩 에이전트를 찾는 Mac 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 터미널 코딩 에이전트',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 터미널 코딩 에이전트 8가지를 설치 방법, 칩 제한, 샌드박스 기준으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 터미널 코딩 에이전트 10가지를 설치 방법, 칩 제한, 샌드박스 기준으로 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '터미널 코딩 에이전트는 터미널이나 다른 명령줄 앱에서 실행하는 프로그램으로, AI 모델의 도움을 받아 프로젝트를 읽고 파일을 수정하고 명령을 실행합니다. "로컬"은 모델이 자신의 Mac에서, 예를 들어 Ollama로 실행된다는 뜻입니다. 이 에이전트 대부분은 호스팅 모델도 쓸 수 있으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       'Apple silicon과 Intel 빌드, Homebrew 설치: {app:mercury-cli}. Homebrew나 npm으로 설치하는 무료 MIT 에이전트: {app:nanocoder}.',
@@ -32,6 +32,8 @@ export const copy: ListCopy = {
       '명령을 macOS 샌드박스에서 실행: {app:codewhale}. Apple silicon용 MLX 안내 경로: {app:autohand-code}.',
       'Homebrew로 설치하는 Pi 포크: {app:oh-my-pi}. Python 작업 공간이 있는 터미널·데스크톱 에이전트: {app:devo}. Charm의 터미널 앱: {app:crush}.',
       '에이전트는 파일을 수정하고 명령을 실행합니다. 버전 관리 중인 프로젝트 폴더에서 시작하고 각 도구의 승인 모드를 읽어 보십시오.',
+      'MCP 도구와 명령 하나로 llama.cpp 연결: {app:fast-agent}.',
+      'Ollama를 쓸 수 있는 작은 네이티브 바이너리: {app:fx}.',
     ],
   },
   which: {
@@ -42,6 +44,8 @@ export const copy: ListCopy = {
       '**이미 OpenAI의 Codex를 쓰고 있다면:** Homebrew cask와 `--oss` 로컬 모드를 갖춘 {app:codex-cli}.',
       '**macOS 샌드박스 안에서 명령 실행:** {app:codewhale}. **Apple silicon용 MLX 안내 경로:** {app:autohand-code}.',
       '**도구가 풍부한 Pi 포크:** {app:oh-my-pi}. **Python 작업 공간이 있는 터미널·데스크톱 에이전트:** {app:devo}. **Charm의 터미널 앱:** {app:crush}.',
+      '**MCP 도구와 실행 중인 llama.cpp 서버:** {app:fast-agent}.',
+      '**런타임 설치가 필요 없는 작은 네이티브 에이전트:** {app:fx}.',
       '**다른 컴퓨터 또는 오픈소스 라이선스만:** [Windows 목록](/power-local-llm/best-local-terminal-coding-agents-for-windows)과 [오픈소스 목록](/power-local-llm/best-local-terminal-coding-agents-open-source).',
       '**Mac의 에디터 플러그인 또는 범용 에이전트:** [Mac용 코드 어시스턴트 목록](/power-local-llm/best-local-ai-code-assistants-for-mac)과 [Mac용 에이전트 목록](/power-local-llm/best-local-ai-agents-for-mac).',
     ],
@@ -103,9 +107,23 @@ export const copy: ListCopy = {
       why: '**Crush는 Charm의 터미널 코딩 에이전트로, Mac에서 `brew install charmbracelet/tap/crush`, npm, Go로 설치합니다.** [README](https://github.com/charmbracelet/crush#readme)는 로컬 모델과 OpenAI 또는 Anthropic 호환 제공자를 쓸 수 있다고 설명하고, Ask, Yolo, Sysadmin이라는 권한 모드를 명시합니다.',
       skip: '일반적인 오픈소스 라이선스가 필요하거나 사용 지표를 원하지 않는다면 건너뛰십시오. FSL-1.1-MIT 라이선스는 고유한 조건이 있고, Charm의 [지표 페이지](https://next-docs.charm.land/crush/advanced/metrics.html)는 거부할 수 있는 가명 사용 지표를 설명합니다.',
     },
+      {
+      slug: 'fast-agent',
+      role: 'MCP와 llama.cpp 연결을 갖춘 Apache-2.0 에이전트',
+      bestFor: 'MCP 도구, llama.cpp 사용자',
+      why: '**fast-agent는 Mac에서 `uv`로 설치하고 실행 중인 llama.cpp 서버에 명령 하나로 연결하는 무료 Apache-2.0 터미널 에이전트 겸 MCP 클라이언트입니다.** [설치 가이드](https://fast-agent.ai/getting_started/installation/)는 Python 3.12 이상을 요구하고, [llama.cpp 가이드](https://fast-agent.ai/models/providers/llamacpp/)는 `fast-agent local`을 설명합니다.',
+      skip: 'Python 도구를 원하지 않거나 문서화된 권한 차단이 필요하다면 건너뛰십시오. [설치 가이드](https://fast-agent.ai/getting_started/installation/)는 Python 3.12 이상과 uv를 요구하며, [설정 참조 문서](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md)에 따르면 로컬 셸 접근이 켜진 상태에서는 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행됩니다.',
+    },
+      {
+      slug: 'fx',
+      role: 'Vercel Labs의 작은 네이티브 에이전트',
+      bestFor: '작은 바이너리, Ollama 사용자',
+      why: '**fx는 Vercel Labs의 무료 Apache-2.0 코딩 에이전트로, 네이티브 바이너리 하나에 macOS용 설치 스크립트를 제공합니다.** [README](https://github.com/vercel-labs/fx#readme)는 x86_64와 arm64 macOS를 명시하고, [연결 가이드](https://fx.sh/docs/configure-fx/custom-model-connections)는 Ollama에 연결하는 방법을 보여 줍니다.',
+      skip: '안정 버전이 필요하거나 모든 작업을 직접 승인하려면 건너뛰십시오. 프로젝트는 fx를 실험 단계로 표시하며, 기본 `auto` 모드는 일상 작업을 묻지 않고 실행하고 그 밖의 작업은 모델이 검사합니다. `ask` 모드는 [권한 페이지](https://fx.sh/docs/configure-fx/permissions)에 설명되어 있습니다.',
+    },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 10개 비교',
     text: '한 앱을 비교하려면 행을 가로로, 한 항목을 비교하려면 열을 세로로 읽으십시오. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -114,7 +132,7 @@ export const copy: ListCopy = {
       '**먼저 칩 제한을 확인하십시오.** Mercury CLI와 Codewhale는 Apple silicon과 Intel 빌드를 모두 명시하고, Autohand Code CLI는 Apple silicon용 MLX 경로를 명시합니다. 나머지 추천은 설치 전에 개발사 페이지에서 칩이나 macOS 제한을 확인하십시오.',
       '**되돌릴 수 있는 설치 방법을 고르십시오.** 개발사들은 Homebrew, npm, 설치 스크립트, 디스크 이미지를 안내합니다. Homebrew로 설치하면 brew 자체로 도구를 업데이트하고 제거할 수 있습니다.',
       '**에이전트와 모델을 구분하십시오.** 에이전트는 터미널에서 실행하는 프로그램이고, 모델은 Ollama, llama.cpp, LM Studio, MLX 또는 호스팅 서비스로 실행되며 생각을 담당합니다. 같은 에이전트도 모델에 따라 다르게 동작할 수 있으며 PromptQuorum은 이를 비교하지 않았습니다.',
-      '**샌드박스와 승인 모드를 읽으십시오.** Codewhale의 README는 macOS에서 세 가지 모드는 Seatbelt 샌드박스에서 명령을 실행하고 Full Access는 이를 끈다고 설명합니다. 다른 개발사는 승인 또는 권한 모드를 설명하므로 각각 무엇을 제어하는지 읽어 보십시오.',
+      '**샌드박스와 승인 모드를 읽으십시오.** Codewhale의 README는 macOS에서 세 가지 모드는 Seatbelt 샌드박스에서 명령을 실행하고 Full Access는 이를 끈다고 설명합니다. 다른 개발사는 승인 또는 권한 모드를 설명하므로 각각 무엇을 제어하는지 읽어 보십시오. 반면 fast-agent의 설정 참조 문서는 로컬 셸 접근이 켜져 있으면 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행된다고 설명합니다. fx의 기본값은 일상 작업을 묻지 않고 실행하는 auto 모드입니다.',
       '**작업이 어디서 이루어지는지 확인하십시오.** "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다. 하이브리드 에이전트는 프롬프트를 호스팅 모델로 보낼 수도 있고, Codewhale와 Crush는 원격 측정이나 사용 지표를 문서화하며 끄는 방법도 안내합니다. 시작하기 전에 제공자와 개인정보 설정을 확인하십시오.',
       '**라이선스와 업데이트 날짜를 보십시오.** 라이선스는 MIT와 Apache-2.0부터 FSL-1.1-MIT까지 다양하며, 3개월 넘게 업데이트가 없는 앱은 디렉터리 카드에 경고가 표시됩니다.',
     ],
@@ -128,7 +146,7 @@ export const copy: ListCopy = {
     content: [
       '가격, 라이선스, 플랫폼, 작업이 실행되는 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장되며, 표는 거기서 읽어 옵니다. 여기서 언급하는 라이선스는 에이전트 자체에 해당하며, 함께 실행하는 모델에는 각자의 라이선스가 있습니다.',
       '추천 내용은 각 개발사의 README, 사이트, 문서를 따르며 링크는 각 추천에 있습니다. 설치 방법, 칩 제한, 샌드박스 동작도 개발사가 밝힌 내용 그대로입니다. PromptQuorum은 이 목록을 위해 이 에이전트들을 직접 실행하거나 벤치마크하지 않았으므로 답변 품질, 속도, 특정 모델과의 궁합에 대해서는 아무것도 주장하지 않습니다.',
-      '앱은 PromptQuorum에 자체 리뷰가 있을 때만 목록에 올립니다. 추천 8가지는 이 목록을 작성하기 전 3개월 안에 날짜가 확인된 업데이트가 있는, 리뷰가 있고 보관 처리되지 않은 앱에서 골랐습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 "업데이트 없음"으로 표시하지 않습니다.',
+      '앱은 PromptQuorum에 자체 리뷰가 있을 때만 목록에 올립니다. 추천 10가지는 이 목록을 작성하기 전 3개월 안에 날짜가 확인된 업데이트가 있는, 리뷰가 있고 보관 처리되지 않은 앱에서 골랐습니다. 날짜가 확인된 업데이트가 없는 앱은 날짜 없이 표시하며 "업데이트 없음"으로 표시하지 않습니다.',
     ],
   },
   mistakes: {
@@ -146,11 +164,11 @@ export const copy: ListCopy = {
     title: '자주 묻는 질문',
     faqs: [
       { q: 'Mac에서 가장 좋은 터미널 코딩 에이전트는 무엇입니까?', a: '설치 방법과 에이전트를 얼마나 엄격히 제한하고 싶은지에 따라 다릅니다. Mercury CLI는 Apple silicon과 Intel 빌드를 명시하고, Nanocoder는 Homebrew로 설치하는 무료 MIT 에이전트이며, Codex CLI는 Homebrew cask이고, Codewhale는 명령을 macOS 샌드박스에서 실행합니다. PromptQuorum은 벤치마크를 하지 않았으므로 단 하나의 승자는 없습니다.' },
-      { q: 'Mac에 터미널 코딩 에이전트를 어떻게 설치합니까?', a: '개발사들은 Mercury CLI, Nanocoder, Oh My Pi, Autohand Code CLI, Crush에 Homebrew를, Codex CLI에 Homebrew cask를, 나머지 대부분에는 설치 스크립트나 npm을 안내합니다. Codewhale는 서명된 데스크톱 앱도 디스크 이미지로 제공합니다. 정확한 명령은 각 추천에 링크된 README에서 확인하십시오.' },
-      { q: '이 에이전트들은 Apple silicon과 Intel Mac에서 모두 실행됩니까?', a: '에이전트에 따라 다릅니다. Mercury CLI의 README는 두 칩을 모두 명시하고, Codewhale는 두 칩용 데스크톱 앱을 제공하며, Autohand Code CLI는 Apple silicon용 MLX 경로를 명시합니다. 나머지 추천에 대해 읽은 페이지에는 칩이 나와 있지 않으므로 개발사 페이지에서 자신의 Mac을 확인하십시오.' },
-      { q: 'Mac에서 로컬 모델로 터미널 코딩 에이전트를 실행할 수 있습니까?', a: '예. 개발사 페이지와 Ollama의 Codex 페이지에 따르면 여덟 가지 모두 로컬 모델을 가리키도록 설정할 수 있습니다. Codex CLI는 `--oss` 플래그, Mercury CLI는 `/localsetup` 또는 내장 엔진, Autohand Code CLI는 Ollama, llama.cpp, MLX를 씁니다. Mac이 담을 수 있는 모델 크기는 메모리에 달려 있으며 PromptQuorum은 속도를 측정하지 않았습니다.' },
-      { q: 'macOS에서 에이전트 명령을 위한 샌드박스가 있습니까?', a: 'Codewhale의 README는 Ask, Accept Edits, Auto-Review 모드가 macOS의 Seatbelt 샌드박스에서 명령을 실행하고 Full Access는 이를 끈다고 설명합니다. Devo의 README는 셸 실행이 설정된 샌드박스 프로필을 따른다고 설명합니다. 나머지 추천은 개발사가 승인 또는 권한 모드를 설명하므로 사용하기 전에 각각 읽어 보십시오.' },
-      { q: 'OpenCode와 Aider는 어디에 있습니까?', a: '둘 다 PromptQuorum에 자체 리뷰가 있습니다. OpenCode와 [Aider](/power-local-llm/aider-review)이며, 표에 마지막 업데이트 날짜와 함께 한 행으로 나오며, OpenCode 리뷰는 해당 행에서 열 수 있습니다. 8가지 추천은 선별한 목록이며 이 분류의 모든 에이전트를 줄 세운 순위가 아닙니다.' },
+      { q: 'Mac에 터미널 코딩 에이전트를 어떻게 설치합니까?', a: '개발사들은 Mercury CLI, Nanocoder, Oh My Pi, Autohand Code CLI, Crush에 Homebrew를, Codex CLI에 Homebrew cask를, 나머지 대부분에는 설치 스크립트나 npm을 안내합니다. Codewhale는 서명된 데스크톱 앱도 디스크 이미지로 제공합니다. 정확한 명령은 각 추천에 링크된 README에서 확인하십시오. fast-agent는 uv로, fx는 curl 설치 스크립트로 설치합니다.' },
+      { q: '이 에이전트들은 Apple silicon과 Intel Mac에서 모두 실행됩니까?', a: '에이전트에 따라 다릅니다. Mercury CLI의 README는 두 칩을 모두 명시하고, Codewhale는 두 칩용 데스크톱 앱을 제공하며, Autohand Code CLI는 Apple silicon용 MLX 경로를 명시합니다. 나머지 추천에 대해 읽은 페이지에는 칩이 나와 있지 않으므로 개발사 페이지에서 자신의 Mac을 확인하십시오. fx의 README는 x86_64와 arm64 macOS를 명시합니다.' },
+      { q: 'Mac에서 로컬 모델로 터미널 코딩 에이전트를 실행할 수 있습니까?', a: '예. 개발사 페이지와 Ollama의 Codex 페이지에 따르면 열 가지 모두 로컬 모델을 가리키도록 설정할 수 있습니다. Codex CLI는 `--oss` 플래그, Mercury CLI는 `/localsetup` 또는 내장 엔진, Autohand Code CLI는 Ollama, llama.cpp, MLX를 씁니다. Mac이 담을 수 있는 모델 크기는 메모리에 달려 있으며 PromptQuorum은 속도를 측정하지 않았습니다.' },
+      { q: 'macOS에서 에이전트 명령을 위한 샌드박스가 있습니까?', a: 'Codewhale의 README는 Ask, Accept Edits, Auto-Review 모드가 macOS의 Seatbelt 샌드박스에서 명령을 실행하고 Full Access는 이를 끈다고 설명합니다. Devo의 README는 셸 실행이 설정된 샌드박스 프로필을 따른다고 설명합니다. 나머지 추천은 개발사가 승인 또는 권한 모드를 설명하므로 사용하기 전에 각각 읽어 보십시오. 반면 fast-agent의 설정 참조 문서는 로컬 셸 접근이 켜져 있으면 Code Mode 샌드박스의 파일 작업이 권한 확인 없이 실행된다고 설명합니다. fx의 기본값은 일상 작업을 묻지 않고 실행하는 auto 모드입니다.' },
+      { q: 'OpenCode와 Aider는 어디에 있습니까?', a: '둘 다 PromptQuorum에 자체 리뷰가 있습니다. OpenCode와 [Aider](/power-local-llm/aider-review)이며, 표에 마지막 업데이트 날짜와 함께 한 행으로 나오며, OpenCode 리뷰는 해당 행에서 열 수 있습니다. 10가지 추천은 선별한 목록이며 이 분류의 모든 에이전트를 줄 세운 순위가 아닙니다.' },
       { q: '터미널 에이전트와 에디터 플러그인은 무엇이 다릅니까?', a: '터미널 에이전트는 명령줄 창에서 프로젝트 폴더를 대상으로 작동합니다. 파일을 읽고 수정하며 명령을 실행합니다. 에디터 플러그인은 VS Code, JetBrains 등 에디터 안에서 자동 완성, 채팅, 에이전트 패널을 더합니다. 그쪽은 [Mac용 로컬 AI 코드 어시스턴트 목록](/power-local-llm/best-local-ai-code-assistants-for-mac)을 보십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -161,6 +179,8 @@ export const copy: ListCopy = {
       '각 앱의 공식 웹사이트, README 또는 문서. 각 추천과 PromptQuorum 리뷰에서 링크됩니다.',
       '추천에서 인용한 1차 자료 페이지: [Mercury CLI README](https://github.com/Whq02/MercuryCLI#readme), [Mercury CLI 사이트](https://mercury-cli.ai), [Nanocoder 설치 가이드](https://github.com/Nano-Collective/nanocoder/blob/main/docs/getting-started/installation.md), [Nanocoder README](https://github.com/Nano-Collective/nanocoder#readme), [Codex CLI README](https://github.com/openai/codex#readme), [Ollama: Codex](https://docs.ollama.com/integrations/codex), [Oh My Pi README](https://github.com/can1357/oh-my-pi#readme), [Codewhale README](https://github.com/codewhale-hq/Codewhale#readme), [Autohand Code CLI README](https://github.com/autohandai/code-cli#readme), [Devo README](https://github.com/7df-lab/devo#readme), [Crush README](https://github.com/charmbracelet/crush#readme), [Crush 사용 지표](https://next-docs.charm.land/crush/advanced/metrics.html).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽어 오는 기록입니다.',
+      'fast-agent: [llama.cpp guide](https://fast-agent.ai/models/providers/llamacpp/), [README](https://github.com/evalstate/fast-agent#readme), [Installation](https://fast-agent.ai/getting_started/installation/), [Config reference](https://github.com/evalstate/fast-agent/blob/main/docs/docs/ref/config_file.md), [LICENSE](https://github.com/evalstate/fast-agent/blob/main/LICENSE).',
+      'fx: [README](https://github.com/vercel-labs/fx#readme), [Custom model connections](https://fx.sh/docs/configure-fx/custom-model-connections), [Permissions](https://fx.sh/docs/configure-fx/permissions), [LICENSE](https://github.com/vercel-labs/fx/blob/main/LICENSE).',
     ],
   },
   related: {

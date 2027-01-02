@@ -1,0 +1,50 @@
+// Local AI App Directory — MCPJam Inspector by MCPJam Inc. (layer: developer test bench for MCP servers)
+// Added 2027-01-02 (app intake). No maker outreach, no founder badge. No hands-on test.
+// Facts read 2027-01-02 from github.com/MCPJam/inspector (README, releases) and docs.mcpjam.com (installation, telemetry, playground)
+// and mcpjam.com/privacy-policy (MCPJam Inc., San Francisco). Locality hybrid: hosted models and usage telemetry.
+import type { ToolRecord } from './types'
+
+export const app: ToolRecord = {
+  slug: 'mcpjam',
+  name: 'MCPJam Inspector',
+  categories: ['dev-tools-testing-docs', 'mcp-servers-skills'],
+  interfaces: ['desktop', 'cli', 'web'],
+  locality: 'hybrid',
+  platforms: ['mac', 'win', 'linux', 'web', 'selfhosted'],
+  worksWith: ['MCP', 'Ollama', 'OpenAI', 'Anthropic'],
+  engine: 'external',
+  license: 'Apache-2.0',
+  price: 'freemium',
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true },
+  stars: 2400,
+  uses: ['build', 'agent'],
+  url: 'mcpjam.com',
+  storeLinks: { web: 'https://www.mcpjam.com/', github: 'https://github.com/MCPJam/inspector' },
+  installEffort: 'installer',
+  installOn: ['mac', 'win'],
+  installEvidence: 'Repository on 2027-01-02: MCPJam.Inspector.dmg and MCPJam-Inspector-Setup.exe; npx and Docker for other systems.',
+  hqCountry: 'US',
+  hqCountrySource: 'https://www.mcpjam.com/privacy-policy',
+  mcpSupport: true,
+  pqReview: { date: '2027-01-02', version: '3.40.1', versionSourceUrl: 'https://github.com/MCPJam/inspector/releases' },
+  verdict: 'Fits MCP server developers who want client emulation, OAuth debugging and evals; usage telemetry and credit-based hosted models, and PromptQuorum has not tested it.',
+  compare: { mcp: true, ollama: true, cliTool: true, webUi: true, desktopApp: true, dockerDeploy: true, mcpServer: true },
+  smallestLlm: { basis: 'smallest-named', model: 'llama3.2', externalServers: ['Ollama'], sourceUrl: 'https://docs.mcpjam.com/installation', readDate: '2027-01-02' },
+  tagline: {
+    en: 'Open-source test bench for MCP servers with client emulation, OAuth debugging, evals and an Ollama flag',
+    de: 'Open-Source-Prüfstand für MCP-Server mit Client-Nachbildung, OAuth-Debugging, Evals und Ollama-Option',
+    fr: 'Banc d’essai libre pour serveurs MCP : émulation de clients, débogage OAuth, évaluations et option Ollama',
+    es: 'Banco de pruebas de código abierto para servidores MCP con emulación de clientes, OAuth, evaluaciones y Ollama',
+    pt: 'Bancada de testes de código aberto para servidores MCP com emulação de clientes, OAuth, avaliações e Ollama',
+    ja: 'クライアント模擬、OAuthデバッグ、評価、Ollama対応のMCPサーバー向けオープンソース試験台',
+    zh: 'MCP服务器的开源测试台：客户端模拟、OAuth调试、评测和Ollama参数',
+    ar: 'منصة اختبار مفتوحة المصدر لخوادم MCP مع محاكاة العملاء وتصحيح OAuth والتقييم وخيار Ollama',
+    ko: '클라이언트 모사, OAuth 디버깅, 평가, Ollama 옵션을 갖춘 MCP 서버용 오픈 소스 시험대',
+  },
+  reviewSlug: 'mcpjam-review',
+  lastVerifiedDate: '2027-01-02',
+  lastUpstreamUpdate: '2027-01-02',
+  lastUpstreamUpdateSource: 'https://github.com/MCPJam/inspector/releases',
+  addedDate: '2027-01-02',
+  status: 'listed',
+}

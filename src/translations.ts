@@ -139,7 +139,7 @@ export const translations = {
     privacyS2Row2_2: "Cookieless analytics (Umami); session analytics (Microsoft Clarity, only after you allow “Analytics” or “Session recordings”)",
     privacyS2Row2_3: "Understand which pages are visited; improve the site",
     privacyS2Row2_4: "Umami: legitimate interest (Art. 6(1)(f) GDPR); Clarity: consent (Art. 6(1)(a) GDPR, § 25 TDDDG) — see §3 and §7",
-    privacyS2Closure: "We do not collect names, phone numbers, payment information or any special-category data under Art. 9 GDPR. IP addresses are processed only as described in this section.",
+    privacyS2Closure: "We do not collect phone numbers, payment information or any special-category data under Art. 9 GDPR. We collect a name only if you choose to add one to app feedback. IP addresses are processed only as described in this section.",
 
     // Section 3
     privacyS3Title: "Lawful basis for processing",
@@ -250,9 +250,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "Times the offer of browser push notifications and remembers your answer — only if you allow “Marketing”; deleted when you withdraw consent",
     privacyS7Row11Duration: "Until you clear browser data or withdraw consent",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "Remembers that you answered or closed the “Are you using this tool?” card on an app review page, so it is not shown again — written only when you click",
+    privacyS7Row12Duration: "“I'm using it”: until you clear browser data; otherwise until you close the tab",
     privacyS7Para2: "We do not use tracking pixels, fingerprinting, or third-party advertising cookies. Umami is cookieless and listed as “Necessary”. Everything else that is not strictly needed — session recordings, reading-behaviour storage and push notifications — runs only after you allow it in the cookie dialog.",
     privacyS7Para3: "Consent under the ePrivacy Directive (2002/58/EC): Umami sets no cookies and stores nothing on your device, so it is listed as “Necessary”. For any non-essential device storage and third-party tools (Analytics, Session recordings, Marketing), we request your consent beforehand; each category is off until you allow it, and you can change or withdraw your choice at any time via the “Cookie settings” link in the footer. The competent supervisory authority is the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, HBDI).",
     privacyS7Para4: "When you save a hardware profile in the AI software directory, we may also record an anonymized, bucketed usage event (for example, “RAM: 16–32 GB”) through Umami — never the exact figures you entered — and only if you have allowed Analytics.",
+    privacyS7Para5: "On app review pages we may ask whether you use the tool. If you answer “I'm using it”, we add one to a counter for that app and language; the counter holds no data about you and is stored with our processor Upstash (EU region). A salted hash of your IP address is kept for up to two hours to limit abuse (legitimate interest, Art. 6(1)(f) GDPR). Showing, answering or closing the card is also recorded in Umami, with the app, language and device type (mobile or desktop).",
 
     // Section 8
     privacyS8Title: "Your rights under GDPR",
@@ -467,7 +472,7 @@ export const translations = {
     privacyS2Row2_2: "Cookielose Analyse (Umami); Sitzungsanalyse (Microsoft Clarity, erst nachdem Sie „Analyse“ oder „Sitzungsaufzeichnungen“ erlauben)",
     privacyS2Row2_3: "Verstehen, welche Seiten besucht werden; Website verbessern",
     privacyS2Row2_4: "Umami: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO); Clarity: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 TDDDG) – siehe §3 und §7",
-    privacyS2Closure: "Wir erheben keine Namen, Telefonnummern, Zahlungsinformationen oder besonderen Kategorien von Daten gemäß Art. 9 DSGVO. IP-Adressen werden nur so verarbeitet, wie in diesem Abschnitt beschrieben.",
+    privacyS2Closure: "Wir erheben keine Telefonnummern, Zahlungsinformationen oder besonderen Kategorien von Daten gemäß Art. 9 DSGVO. Einen Namen erheben wir nur, wenn Sie ihn beim App-Feedback selbst angeben. IP-Adressen werden nur so verarbeitet, wie in diesem Abschnitt beschrieben.",
 
     // Section 3
     privacyS3Title: "Rechtliche Grundlage für die Verarbeitung",
@@ -578,9 +583,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "Bestimmt den Zeitpunkt des Angebots für Push-Benachrichtigungen im Browser und merkt sich Ihre Antwort – nur, wenn Sie „Marketing“ erlauben; wird bei Widerruf der Einwilligung gelöscht",
     privacyS7Row11Duration: "Bis Sie Ihre Browserdaten löschen oder Ihre Einwilligung widerrufen",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "Merkt sich, dass Sie die Karte „Nutzen Sie dieses Tool?“ auf einer App-Testseite beantwortet oder geschlossen haben, damit sie nicht erneut erscheint – wird nur bei Ihrem Klick gespeichert",
+    privacyS7Row12Duration: "„Ich nutze es“: bis Sie Ihre Browserdaten löschen; sonst bis Sie den Tab schließen",
     privacyS7Para2: "Wir verwenden keine Tracking-Pixel, kein Fingerprinting und keine Werbe-Cookies von Dritten. Umami arbeitet cookielos und wird als „Notwendig“ geführt. Alles Übrige, was nicht unbedingt erforderlich ist – Sitzungsaufzeichnungen, das Speichern von Lesegewohnheiten und Push-Benachrichtigungen – läuft erst, nachdem Sie es im Cookie-Dialog erlaubt haben.",
     privacyS7Para3: "Einwilligung nach der ePrivacy-Richtlinie (2002/58/EG): Umami setzt keine Cookies und speichert nichts auf Ihrem Gerät und wird deshalb als „Notwendig“ geführt. Für jede nicht unbedingt erforderliche Speicherung auf Ihrem Gerät und für Dienste Dritter (Analyse, Sitzungsaufzeichnungen, Marketing) holen wir vorher Ihre Einwilligung ein; jede Kategorie ist ausgeschaltet, bis Sie sie erlauben, und Sie können Ihre Auswahl jederzeit über den Link „Cookie-Einstellungen“ im Footer ändern oder widerrufen. Zuständige Aufsichtsbehörde ist der Hessische Beauftragte für Datenschutz und Informationsfreiheit (HBDI).",
     privacyS7Para4: "Wenn Sie ein Hardware-Profil im KI-Software-Verzeichnis speichern, erfassen wir über Umami zusätzlich ein anonymisiertes, kategorisiertes Nutzungsereignis (z. B. „RAM: 16–32 GB“) – niemals die von Ihnen eingegebenen genauen Werte – und nur, wenn Sie „Analyse“ erlaubt haben.",
+    privacyS7Para5: "Auf Testberichtsseiten zu Apps fragen wir Sie gegebenenfalls, ob Sie das Tool nutzen. Wenn Sie „Ich nutze es“ wählen, erhöhen wir einen Zähler für diese App und Sprache um eins; der Zähler enthält keine Daten über Sie und wird bei unserem Auftragsverarbeiter Upstash (EU-Region) gespeichert. Ein gesalzener Hash Ihrer IP-Adresse wird zur Missbrauchsbegrenzung bis zu zwei Stunden gespeichert (berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO). Das Anzeigen, Beantworten oder Schließen der Karte wird außerdem in Umami erfasst, mit App, Sprache und Gerätetyp (Mobilgerät oder Desktop).",
 
     // Section 8
     privacyS8Title: "Ihre Rechte nach der DSGVO",
@@ -803,7 +813,7 @@ export const translations = {
     privacyS2Row2_2: "Analyse sans cookies (Umami) ; analyse de session (Microsoft Clarity, uniquement après que vous avez autorisé « Analyses » ou « Enregistrements de session »)",
     privacyS2Row2_3: "Comprendre quelles pages sont visitées; améliorer le site",
     privacyS2Row2_4: "Umami : intérêt légitime (art. 6(1)(f) du RGPD) ; Clarity : consentement (art. 6(1)(a) du RGPD, § 25 TDDDG) — voir §3 et §7",
-    privacyS2Closure: "Nous ne collectons pas de noms, de numéros de téléphone, d'informations de paiement ni de catégories particulières de données au sens de l'art. 9 RGPD. Les adresses IP sont traitées uniquement comme décrit dans cette section.",
+    privacyS2Closure: "Nous ne collectons pas de numéros de téléphone, d'informations de paiement ni de catégories particulières de données au sens de l'art. 9 RGPD. Nous ne collectons un nom que si vous l'ajoutez à un avis sur une application. Les adresses IP sont traitées uniquement comme décrit dans cette section.",
 
     // Section 3
     privacyS3Title: "Fondement juridique du traitement",
@@ -914,9 +924,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "Détermine le moment où nous proposons les notifications push du navigateur et mémorise votre réponse — uniquement si vous autorisez « Marketing » ; supprimés si vous retirez votre consentement",
     privacyS7Row11Duration: "Jusqu'à ce que vous effaciez les données du navigateur ou retiriez votre consentement",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "Retient que vous avez répondu à la carte « Utilisez-vous cet outil ? » d’une page d’avis sur une application, ou que vous l’avez fermée, pour ne plus l’afficher — enregistré uniquement lorsque vous cliquez",
+    privacyS7Row12Duration: "« Je l’utilise » : jusqu’à la suppression des données du navigateur ; sinon jusqu’à la fermeture de l’onglet",
     privacyS7Para2: "Nous n'utilisons ni pixels de suivi, ni fingerprinting, ni cookies publicitaires tiers. Umami fonctionne sans cookie et figure parmi les « Nécessaires ». Tout le reste, qui n'est pas strictement indispensable — enregistrements de session, mémorisation du comportement de lecture et notifications push — ne s'exécute qu'après votre autorisation dans la fenêtre des cookies.",
     privacyS7Para3: "Consentement au titre de la directive ePrivacy (2002/58/CE) : Umami ne dépose aucun cookie et ne stocke rien sur votre appareil ; il figure donc parmi les « Nécessaires ». Pour tout stockage non essentiel sur votre appareil et pour les outils tiers (Analyses, Enregistrements de session, Marketing), nous demandons votre consentement au préalable ; chaque catégorie reste désactivée tant que vous ne l'autorisez pas, et vous pouvez modifier ou retirer votre choix à tout moment via le lien « Paramètres des cookies » en pied de page. L'autorité de contrôle compétente est le Commissaire à la protection des données et à la liberté d'information de Hesse (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, HBDI).",
     privacyS7Para4: "Lorsque vous enregistrez un profil matériel dans le répertoire de logiciels IA, nous pouvons également enregistrer, via Umami, un événement d'usage anonymisé et regroupé par tranches (par exemple « RAM : 16–32 Go ») — jamais les valeurs exactes que vous avez saisies — et uniquement si vous avez autorisé « Analyses ».",
+    privacyS7Para5: "Sur les pages d’avis sur des applications, nous pouvons vous demander si vous utilisez l’outil. Si vous répondez « Je l’utilise », nous ajoutons une unité à un compteur pour cette application et cette langue ; ce compteur ne contient aucune donnée vous concernant et est conservé chez notre sous-traitant Upstash (région UE). Un hachage salé de votre adresse IP est conservé jusqu’à deux heures pour limiter les abus (intérêt légitime, art. 6, par. 1, point f du RGPD). L’affichage, la réponse ou la fermeture de la carte sont également enregistrés dans Umami, avec l’application, la langue et le type d’appareil (mobile ou ordinateur).",
 
     // Section 8
     privacyS8Title: "Vos droits en vertu du RGPD",
@@ -1131,7 +1146,7 @@ export const translations = {
     privacyS2Row2_2: "クッキーレス分析（Umami）、セッション分析（Microsoft Clarity。「分析」または「セッション記録」を許可した場合のみ）",
     privacyS2Row2_3: "訪問されたページを理解する; サイトを改善する",
     privacyS2Row2_4: "Umami：正当な利益（GDPR第6条(1)(f)）、Clarity：同意（GDPR第6条(1)(a)、TDDDG第25条）— §3および§7を参照",
-    privacyS2Closure: "私たちは、氏名、電話番号、支払い情報、またはGDPR第9条に定める特別カテゴリーのデータを収集しません。IPアドレスは、このセクションに記載する範囲でのみ処理します。",
+    privacyS2Closure: "私たちは、電話番号、支払い情報、またはGDPR第9条に定める特別カテゴリーのデータを収集しません。氏名は、アプリへのフィードバックにご自身で記入した場合にのみ収集します。IPアドレスは、このセクションに記載する範囲でのみ処理します。",
 
     // Section 3
     privacyS3Title: "処理の法的根拠",
@@ -1242,9 +1257,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "ブラウザのプッシュ通知をご案内するタイミングを決め、お答えを記憶します — 「マーケティング」を許可した場合にのみ使用し、同意を撤回すると削除されます",
     privacyS7Row11Duration: "ブラウザデータを消去するか、同意を撤回するまで",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "アプリのレビューページに表示される「このツールを使っていますか？」のカードに回答した、または閉じたことを記憶し、再表示を防ぎます。クリックした場合にのみ保存されます",
+    privacyS7Row12Duration: "「使っています」：ブラウザデータを削除するまで。それ以外：タブを閉じるまで",
     privacyS7Para2: "当サイトは、トラッキングピクセル、フィンガープリンティング、第三者の広告cookieを使用しません。Umamiはcookieなしで動作し、「必須」に分類しています。厳密には必要でないその他のもの — セッション記録、閲覧行動の保存、プッシュ通知 — は、cookie設定ダイアログで許可していただいた後にのみ動作します。",
     privacyS7Para3: "ePrivacy指令（2002/58/EC）に基づく同意：Umamiはcookieを設定せず、お使いの端末に何も保存しないため、「必須」に分類しています。厳密には必要でない端末への保存および第三者ツール（分析、セッション記録、マーケティング）については、事前に同意をお願いしています。各カテゴリーは許可するまでオフで、選択内容はフッターの「Cookie設定」リンクからいつでも変更・撤回できます。管轄の監督機関は、ヘッセン州データ保護・情報自由コミッショナー（Der Hessische Beauftragte für Datenschutz und Informationsfreiheit、HBDI）です。",
     privacyS7Para4: "AIソフトウェアディレクトリでハードウェアプロファイルを保存すると、Umamiを通じて匿名化・区分化された利用イベント（例：「RAM：16〜32GB」）を記録する場合があります — 入力された正確な数値が記録されることはありません — また、「分析」を許可していただいている場合に限ります。",
+    privacyS7Para5: "アプリのレビューページでは、そのツールを使っているかをお尋ねすることがあります。「使っています」と回答すると、そのアプリと言語のカウンターに1を加えます。カウンターにはお客様に関するデータは含まれず、当社の処理者であるUpstash（EUリージョン）に保存されます。不正利用を制限するため、IPアドレスのソルト付きハッシュを最長2時間保持します（正当な利益、GDPR第6条第1項(f)）。カードの表示・回答・閉じる操作は、アプリ、言語、端末の種類（モバイルまたはデスクトップ）とともにUmamiにも記録されます。",
 
     // Section 8
     privacyS8Title: "GDPRの下での権利",
@@ -1459,7 +1479,7 @@ export const translations = {
     privacyS2Row2_2: "无Cookie分析（Umami）；会话分析（Microsoft Clarity，仅在您允许“分析”或“会话录制”后）",
     privacyS2Row2_3: "了解访问的页面; 改进网站",
     privacyS2Row2_4: "Umami：合法利益（GDPR第6(1)(f)条）；Clarity：同意（GDPR第6(1)(a)条、TDDDG第25条）— 参见第3节和第7节",
-    privacyS2Closure: "我们不收集姓名、电话号码、付款信息或 GDPR 第 9 条下的任何特殊类别数据。IP 地址仅按本节所述方式处理。",
+    privacyS2Closure: "我们不收集电话号码、付款信息或 GDPR 第 9 条下的任何特殊类别数据。仅当你在应用反馈中主动填写时，我们才会收集姓名。IP 地址仅按本节所述方式处理。",
 
     // Section 3
     privacyS3Title: "处理的法律依据",
@@ -1570,9 +1590,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "确定何时提示浏览器推送通知，并记住您的回答 — 仅在您允许“营销”时使用；撤回同意后删除",
     privacyS7Row11Duration: "直到您清除浏览器数据或撤回同意",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "记住您已在应用评测页面回答或关闭“您在用这个工具吗？”卡片，以免再次显示——仅在您点击时写入",
+    privacyS7Row12Duration: "“我正在用”：直到您清除浏览器数据；其他情况：直到您关闭标签页",
     privacyS7Para2: "我们不使用跟踪像素、指纹识别或第三方广告 Cookie。Umami 不使用 Cookie，并归为“必要”。其余并非严格必需的功能 — 会话录制、阅读行为存储和推送通知 — 仅在您于 Cookie 对话框中允许后才会运行。",
     privacyS7Para3: "ePrivacy 指令（2002/58/EC）下的同意：Umami 不设置 Cookie，也不在您的设备上存储任何内容，因此归为“必要”。对于所有非必需的设备存储和第三方工具（分析、会话录制、营销），我们会事先征求您的同意；每个类别在您允许之前均处于关闭状态，您可随时通过页脚的“Cookie 设置”链接更改或撤回选择。主管监管机构为黑森州数据保护与信息自由专员（Der Hessische Beauftragte für Datenschutz und Informationsfreiheit，HBDI）。",
     privacyS7Para4: "当您在 AI 软件目录中保存硬件配置时，我们可能会通过 Umami 记录一个匿名化、分档处理的使用事件（例如“RAM：16–32 GB”）— 绝不会记录您输入的确切数值 — 且仅在您已允许“分析”的情况下才会记录。",
+    privacyS7Para5: "在应用评测页面上，我们可能会询问您是否在使用该工具。如果您回答“我正在用”，我们会将该应用及语言的计数器加一；计数器不含任何关于您的数据，由我们的数据处理者 Upstash（欧盟区域）存储。为限制滥用，您 IP 地址的加盐哈希值最多保留两小时（合法利益，GDPR 第 6 条第 1 款 (f) 项）。卡片的显示、回答或关闭也会记录在 Umami 中，包括应用、语言和设备类型（移动端或桌面端）。",
 
     // Section 8
     privacyS8Title: "根据GDPR的权利",
@@ -1787,7 +1812,7 @@ export const translations = {
     privacyS2Row2_2: "Analítica sin cookies (Umami); análisis de sesiones (Microsoft Clarity, solo después de que permitas «Analítica» o «Grabaciones de sesión»)",
     privacyS2Row2_3: "Entender qué páginas se visitan; mejorar el sitio",
     privacyS2Row2_4: "Umami: interés legítimo (art. 6(1)(f) del RGPD); Clarity: consentimiento (art. 6(1)(a) del RGPD, § 25 TDDDG) — véase §3 y §7",
-    privacyS2Closure: "No recopilamos nombres, números de teléfono, información de pago ni datos de categorías especiales según el Art. 9 del RGPD. Las direcciones IP se tratan únicamente como se describe en esta sección.",
+    privacyS2Closure: "No recopilamos números de teléfono, información de pago ni datos de categorías especiales según el Art. 9 del RGPD. Solo recogemos un nombre si decides añadirlo a una opinión sobre una app. Las direcciones IP se tratan únicamente como se describe en esta sección.",
 
     // Section 3
     privacyS3Title: "Base jurídica del tratamiento",
@@ -1898,9 +1923,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "Determina cuándo te ofrecemos las notificaciones push del navegador y recuerda tu respuesta: solo si permites «Marketing»; se eliminan al retirar el consentimiento",
     privacyS7Row11Duration: "Hasta que borres los datos del navegador o retires el consentimiento",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "Recuerda que respondiste o cerraste la tarjeta «¿Usas esta herramienta?» en una página de análisis de una aplicación, para no volver a mostrarla; solo se guarda cuando haces clic",
+    privacyS7Row12Duration: "«La estoy usando»: hasta que borres los datos del navegador; en los demás casos, hasta que cierres la pestaña",
     privacyS7Para2: "No usamos píxeles de seguimiento, huellas digitales (fingerprinting) ni cookies publicitarias de terceros. Umami funciona sin cookies y figura como «Necesarias». Todo lo demás que no es estrictamente necesario (grabaciones de sesión, almacenamiento del comportamiento de lectura y notificaciones push) solo se ejecuta después de que lo permitas en el cuadro de cookies.",
     privacyS7Para3: "Consentimiento conforme a la Directiva ePrivacy (2002/58/CE): Umami no establece cookies ni almacena nada en tu dispositivo, por lo que figura como «Necesarias». Para cualquier almacenamiento no esencial en tu dispositivo y para las herramientas de terceros (Analítica, Grabaciones de sesión, Marketing) solicitamos antes tu consentimiento; cada categoría permanece desactivada hasta que la permitas, y puedes cambiar o retirar tu elección en cualquier momento desde el enlace «Configuración de cookies» del pie de página. La autoridad de control competente es el Comisionado de Protección de Datos y Libertad de Información de Hesse (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, HBDI).",
     privacyS7Para4: "Cuando guardas un perfil de hardware en el directorio de software de IA, también podemos registrar, mediante Umami, un evento de uso anonimizado y agrupado por rangos (por ejemplo, «RAM: 16–32 GB») — nunca las cifras exactas que introdujiste — y solo si has permitido «Analítica».",
+    privacyS7Para5: "En las páginas de análisis de aplicaciones podemos preguntarte si usas la herramienta. Si respondes «La estoy usando», sumamos uno a un contador de esa aplicación e idioma; el contador no contiene datos sobre ti y se guarda en nuestro encargado del tratamiento Upstash (región de la UE). Un hash con sal de tu dirección IP se conserva hasta dos horas para limitar abusos (interés legítimo, art. 6.1.f del RGPD). La visualización, la respuesta o el cierre de la tarjeta también se registran en Umami, con la aplicación, el idioma y el tipo de dispositivo (móvil u ordenador).",
 
     // Section 8
     privacyS8Title: "Tus derechos bajo el RGPD",
@@ -2115,7 +2145,7 @@ export const translations = {
     privacyS2Row2_2: "Análise sem cookies (Umami); análise de sessões (Microsoft Clarity, somente depois que você permitir «Análise» ou «Gravações de sessão»)",
     privacyS2Row2_3: "Entender quais páginas são visitadas; melhorar o site",
     privacyS2Row2_4: "Umami: interesse legítimo (art. 6(1)(f) do GDPR); Clarity: consentimento (art. 6(1)(a) do GDPR, § 25 TDDDG) — veja §3 e §7",
-    privacyS2Closure: "Não coletamos nomes, números de telefone, informações de pagamento nem dados de categorias especiais nos termos do Art. 9 do GDPR / Art. 11 da LGPD. Endereços IP são tratados apenas conforme descrito nesta seção.",
+    privacyS2Closure: "Não coletamos números de telefone, informações de pagamento nem dados de categorias especiais nos termos do Art. 9 do GDPR / Art. 11 da LGPD. Só coletamos um nome se você decidir incluí-lo em uma opinião sobre um app. Endereços IP são tratados apenas conforme descrito nesta seção.",
 
     // Section 3
     privacyS3Title: "Base jurídica para o tratamento",
@@ -2226,9 +2256,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "Define quando oferecemos as notificações push no navegador e lembra sua resposta — somente se você permitir «Marketing»; excluídos quando você retira o consentimento",
     privacyS7Row11Duration: "Até você limpar os dados do navegador ou retirar o consentimento",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "Lembra que você respondeu ou fechou o cartão “Você usa esta ferramenta?” em uma página de análise de aplicativo, para não exibi-lo de novo — gravado somente quando você clica",
+    privacyS7Row12Duration: "“Estou usando”: até você limpar os dados do navegador; nos demais casos, até fechar a aba",
     privacyS7Para2: "Não usamos pixels de rastreamento, fingerprinting nem cookies publicitários de terceiros. O Umami funciona sem cookies e é listado como «Necessários». Tudo o mais que não é estritamente necessário — gravações de sessão, armazenamento do comportamento de leitura e notificações push — só é executado depois que você permitir na caixa de cookies.",
     privacyS7Para3: "Consentimento nos termos da Diretiva ePrivacy (2002/58/CE): o Umami não define cookies nem armazena nada no seu dispositivo e, por isso, é listado como «Necessários». Para qualquer armazenamento não essencial no dispositivo e para ferramentas de terceiros (Análise, Gravações de sessão, Marketing), pedimos seu consentimento antes; cada categoria permanece desativada até você permitir, e você pode alterar ou retirar sua escolha a qualquer momento pelo link «Configurações de cookies» no rodapé. A autoridade de supervisão competente é o Comissário de Proteção de Dados e Liberdade de Informação de Hesse (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, HBDI).",
     privacyS7Para4: "Quando você salva um perfil de hardware no diretório de software de IA, também podemos registrar, por meio do Umami, um evento de uso anonimizado e agrupado por faixas (por exemplo, «RAM: 16–32 GB») — nunca os valores exatos que você inseriu — e somente se você tiver permitido «Análise».",
+    privacyS7Para5: "Nas páginas de análise de aplicativos, podemos perguntar se você usa a ferramenta. Se você responder “Estou usando”, somamos um a um contador daquele aplicativo e idioma; o contador não contém dados sobre você e é armazenado com nosso operador Upstash (região da UE). Um hash com salt do seu endereço IP é mantido por até duas horas para limitar abusos (legítimo interesse, art. 6º, n.º 1, alínea f do RGPD). A exibição, a resposta ou o fechamento do cartão também são registrados no Umami, com o aplicativo, o idioma e o tipo de dispositivo (celular ou computador).",
 
     // Section 8
     privacyS8Title: "Seus direitos sob a LGPD e o GDPR",
@@ -2443,7 +2478,7 @@ export const translations = {
     privacyS2Row2_2: "تحليلات بدون ملفات تعريف الارتباط (Umami)؛ تحليل الجلسات (Microsoft Clarity، فقط بعد أن تسمح بـ«التحليلات» أو «تسجيلات الجلسات»)",
     privacyS2Row2_3: "فهم الصفحات التي يُزارها؛ تحسين الموقع",
     privacyS2Row2_4: "Umami: المصلحة المشروعة (المادة 6(1)(و) من RGPD)؛ Clarity: الموافقة (المادة 6(1)(أ) من RGPD، § 25 TDDDG) — انظر §3 و§7",
-    privacyS2Closure: "لا نجمع أسماء أو أرقام هاتف أو معلومات دفع أو أي بيانات من الفئات الخاصة بموجب المادة 9 من GDPR. تُعالَج عناوين IP فقط على النحو الموصوف في هذا القسم.",
+    privacyS2Closure: "لا نجمع أرقام هاتف أو معلومات دفع أو أي بيانات من الفئات الخاصة بموجب المادة 9 من GDPR. ولا نجمع اسمًا إلا إذا اخترت إضافته إلى رأيك حول تطبيق. تُعالَج عناوين IP فقط على النحو الموصوف في هذا القسم.",
 
     // Section 3
     privacyS3Title: "الأساس القانوني للمعالجة",
@@ -2554,9 +2589,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "يحدد وقت عرض إشعارات الدفع في المتصفح ويتذكّر ردّك — فقط إذا سمحت بـ«التسويق»، ويُحذف عند سحب الموافقة",
     privacyS7Row11Duration: "حتى تمسح بيانات المتصفح أو تسحب الموافقة",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "يتذكّر أنك أجبت على بطاقة «هل تستخدم هذه الأداة؟» في صفحة مراجعة تطبيق أو أغلقتها، كي لا تظهر مرة أخرى — لا يُحفظ إلا عند النقر",
+    privacyS7Row12Duration: "«أنا أستخدمها»: حتى تمسح بيانات المتصفح؛ وفي غير ذلك حتى تغلق علامة التبويب",
     privacyS7Para2: "لا نستخدم بكسلات التتبع ولا بصمة المتصفح ولا ملفات تعريف ارتباط إعلانية تابعة لأطراف ثالثة. يعمل Umami بدون ملفات تعريف ارتباط ويُدرج ضمن «ضرورية». وكل ما عدا ذلك مما ليس ضروريًا بصرامة — تسجيلات الجلسات وتخزين سلوك القراءة وإشعارات الدفع — لا يعمل إلا بعد أن تسمح به في نافذة ملفات تعريف الارتباط.",
     privacyS7Para3: "الموافقة بموجب توجيه الخصوصية الإلكترونية (2002/58/EC): لا يضبط Umami أي ملفات تعريف ارتباط ولا يخزّن شيئًا على جهازك، لذا يُدرج ضمن «ضرورية». أما لأي تخزين غير ضروري على جهازك ولأدوات الأطراف الثالثة (التحليلات وتسجيلات الجلسات والتسويق) فنطلب موافقتك مسبقًا؛ وتبقى كل فئة معطّلة حتى تسمح بها، ويمكنك تغيير اختيارك أو سحبه في أي وقت عبر رابط «إعدادات ملفات تعريف الارتباط» في تذييل الصفحة. والجهة الرقابية المختصة هي مفوّض ولاية هسن لحماية البيانات وحرية المعلومات (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit، HBDI).",
     privacyS7Para4: "عند حفظ ملف تعريف للأجهزة في دليل برامج الذكاء الاصطناعي، قد نسجّل أيضًا عبر Umami حدث استخدام مجهول الهوية ومُصنَّف ضمن فئات (مثل \"RAM: 16–32 GB\") — ولا نسجّل أبدًا القيم الدقيقة التي أدخلتها — وذلك فقط في حال سمحت بـ«التحليلات».",
+    privacyS7Para5: "قد نسألك في صفحات مراجعة التطبيقات عمّا إذا كنت تستخدم الأداة. إذا أجبت «أنا أستخدمها»، نزيد بمقدار واحد عدّادًا خاصًا بذلك التطبيق وتلك اللغة؛ لا يحتوي العدّاد على أي بيانات عنك ويُخزَّن لدى معالج البيانات لدينا Upstash (منطقة الاتحاد الأوروبي). نحتفظ ببصمة مملّحة (salted hash) لعنوان IP الخاص بك لمدة تصل إلى ساعتين للحد من إساءة الاستخدام (المصلحة المشروعة، المادة 6(1)(f) من اللائحة العامة لحماية البيانات). كما يُسجَّل عرض البطاقة أو الإجابة عنها أو إغلاقها في Umami مع التطبيق واللغة ونوع الجهاز (جوال أو حاسوب).",
 
     // Section 8
     privacyS8Title: "حقوقك بموجب RGPD",
@@ -2771,7 +2811,7 @@ export const translations = {
     privacyS2Row2_2: "쿠키 없는 분석(Umami), 세션 분석(Microsoft Clarity, «분석» 또는 «세션 녹화»를 허용한 후에만)",
     privacyS2Row2_3: "방문 페이지 파악, 사이트 개선",
     privacyS2Row2_4: "Umami: 정당한 이익(GDPR 제6조 제1항 (f)호), Clarity: 동의(GDPR 제6조 제1항 (a)호, TDDDG 제25조) — §3 및 §7 참조",
-    privacyS2Closure: "당사는 이름, 전화번호, 결제 정보 또는 GDPR 제9조에 따른 특수 카테고리 데이터를 수집하지 않습니다. IP 주소는 이 섹션에 설명된 범위에서만 처리합니다.",
+    privacyS2Closure: "당사는 전화번호, 결제 정보 또는 GDPR 제9조에 따른 특수 카테고리 데이터를 수집하지 않습니다. 이름은 앱 피드백에 직접 입력한 경우에만 수집합니다. IP 주소는 이 섹션에 설명된 범위에서만 처리합니다.",
 
     // Section 3
     privacyS3Title: "처리의 법적 근거",
@@ -2882,9 +2922,14 @@ export const translations = {
     privacyS7Row11SetBy: "PromptQuorum (localStorage / sessionStorage)",
     privacyS7Row11Purpose: "브라우저 푸시 알림을 안내할 시점을 정하고 응답을 기억합니다 — «마케팅»을 허용하신 경우에만 사용되며, 동의를 철회하시면 삭제됩니다",
     privacyS7Row11Duration: "브라우저 데이터를 삭제하거나 동의를 철회할 때까지",
+    privacyS7Row12Cookie: "pq_reader_prompt_used, pq_reader_prompt_done",
+    privacyS7Row12SetBy: "PromptQuorum (localStorage / sessionStorage)",
+    privacyS7Row12Purpose: "앱 리뷰 페이지의 ‘이 도구를 사용하고 계신가요?’ 카드에 답했거나 닫았다는 사실을 기억해 다시 표시하지 않습니다. 클릭한 경우에만 저장됩니다",
+    privacyS7Row12Duration: "‘사용 중이에요’: 브라우저 데이터를 삭제할 때까지, 그 외에는 탭을 닫을 때까지",
     privacyS7Para2: "당사는 추적 픽셀, 핑거프린팅, 제3자 광고 쿠키를 사용하지 않습니다. Umami는 쿠키 없이 작동하며 «필수»로 분류됩니다. 그 밖에 반드시 필요하지는 않은 항목 — 세션 녹화, 열람 행동 저장, 푸시 알림 — 은 쿠키 대화상자에서 허용하신 후에만 실행됩니다.",
     privacyS7Para3: "ePrivacy 지침(2002/58/EC)에 따른 동의: Umami는 쿠키를 설정하지 않고 기기에 아무것도 저장하지 않으므로 «필수»로 분류됩니다. 반드시 필요하지는 않은 기기 저장과 제3자 도구(분석, 세션 녹화, 마케팅)에 대해서는 사전에 동의를 요청하며, 각 항목은 허용하시기 전까지 꺼져 있고, 푸터의 «쿠키 설정» 링크를 통해 언제든지 선택을 변경하거나 철회하실 수 있습니다. 관할 감독 기관은 헤센주 개인정보 보호 및 정보 자유 위원(Der Hessische Beauftragte für Datenschutz und Informationsfreiheit, HBDI)입니다.",
     privacyS7Para4: "AI 소프트웨어 디렉터리에서 하드웨어 프로필을 저장하면, Umami를 통해 익명화되고 구간화된 사용 이벤트(예: \"RAM: 16–32GB\")를 기록할 수 있습니다 — 입력하신 정확한 수치는 기록되지 않습니다 — 그리고 이는 «분석»을 허용하신 경우에만 해당됩니다.",
+    privacyS7Para5: "앱 리뷰 페이지에서 해당 도구를 사용하는지 여쭤볼 수 있습니다. ‘사용 중이에요’라고 답하시면 해당 앱과 언어의 카운터에 1을 더합니다. 카운터에는 귀하에 관한 데이터가 없으며 당사의 수탁처리자 Upstash(EU 리전)에 저장됩니다. 남용을 제한하기 위해 IP 주소의 솔트 해시를 최대 2시간 보관합니다(정당한 이익, GDPR 제6조 제1항 (f)호). 카드의 표시, 응답 또는 닫기는 앱, 언어, 기기 유형(모바일 또는 데스크톱)과 함께 Umami에도 기록됩니다.",
 
     // Section 8
     privacyS8Title: "GDPR에 따른 권리",
