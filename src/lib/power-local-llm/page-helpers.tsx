@@ -1186,6 +1186,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'paritok-review',
       'local-studio-review',
       'inferpal-review',
       'dodaios-review',
@@ -1285,6 +1286,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'laminar-review',
+      'agentfield-review',
+      'wigolo-review',
       'penguinharness-review',
       'agent-safehouse-review',
       'resident-review',
@@ -2226,6 +2230,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'sdnext-review',
       'ia-locale-facile-studio-review',
       'localpix-review',
       'conjure-review',

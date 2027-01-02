@@ -1511,6 +1511,11 @@ import { article as a_penguinharness_review } from './articles/penguinharness-re
 import { article as a_agent_safehouse_review } from './articles/agent-safehouse-review'
 import { article as a_siliconscope_review } from './articles/siliconscope-review'
 import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
+import { article as a_sdnext_review } from './articles/sdnext-review'
+import { article as a_paritok_review } from './articles/paritok-review'
+import { article as a_wigolo_review } from './articles/wigolo-review'
+import { article as a_agentfield_review } from './articles/agentfield-review'
+import { article as a_laminar_review } from './articles/laminar-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3059,6 +3064,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'agent-safehouse-review': a_agent_safehouse_review,
   'siliconscope-review': a_siliconscope_review,
   'x-anylabeling-review': a_x_anylabeling_review,
+  'sdnext-review': a_sdnext_review,
+  'paritok-review': a_paritok_review,
+  'wigolo-review': a_wigolo_review,
+  'agentfield-review': a_agentfield_review,
+  'laminar-review': a_laminar_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

@@ -1677,4 +1677,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'agent-safehouse-review': 'agent-safehouse-review',
   'siliconscope-review': 'siliconscope-review',
   'x-anylabeling-review': 'x-anylabeling-review',
+  'sdnext-review': 'sdnext-review',
+  'paritok-review': 'paritok-review',
+  'wigolo-review': 'wigolo-review',
+  'agentfield-review': 'agentfield-review',
+  'laminar-review': 'laminar-review',
 }

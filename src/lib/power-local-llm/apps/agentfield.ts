@@ -1,0 +1,51 @@
+// Local AI App Directory — AgentField (open-source framework and control plane for AI agents)
+// Added 2027-01-02 (owner intake). Read 2027-01-02: GitHub Agent-Field/agentfield (README, releases, telemetry docs), agentfield.ai (llms.txt, pricing, privacy, terms). Not installed or tested.
+// HQ CA: site footer reads "AgentField · Toronto" (GitHub org: Canada); the terms choose Delaware law.
+
+import type { ToolRecord } from './types'
+
+export const app: ToolRecord = {
+  slug: 'agentfield',
+  name: 'AgentField',
+  categories: ['agent-frameworks', 'multi-agent-orchestration'],
+  interfaces: ['cli', 'library', 'web', 'desktop'],
+  locality: 'hybrid',
+  platforms: ['mac', 'win', 'linux', 'selfhosted'],
+  worksWith: ['Ollama', 'vLLM', 'LM Studio', 'Claude Code', 'Codex', 'MCP', 'Docker'],
+  engine: 'external',
+  license: 'Apache-2.0',
+  price: 'free',
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
+  stars: 2741,
+  uses: ['agent', 'build', 'code'],
+  url: 'agentfield.ai',
+  storeLinks: { web: 'https://agentfield.ai', github: 'https://github.com/Agent-Field/agentfield' },
+  installEffort: 'installer',
+  installOn: ['mac', 'win'],
+  installEvidence: 'Checked 2027-01-02: release v0.1.147 assets include AgentField-0.1.147-arm64.dmg and AgentField-Setup-0.1.147.exe; the README documents curl -fsSL https://agentfield.ai/install.sh | bash.',
+  hqCountry: 'CA',
+  hqCountrySource: 'https://agentfield.ai/about',
+  mcpSupport: true,
+  exposesApi: true,
+  compare: { localLlm: true, ollama: true, multiAgent: true, memory: true, mcp: true, toolCalling: true },
+  smallestLlm: { basis: 'not-stated', externalServers: ['Ollama', 'LM Studio', 'vLLM'], sourceUrl: 'https://agentfield.ai/guides/best-coding-agent-for-local-llm', readDate: '2027-01-02' },
+  pqReview: { date: '2027-01-02', version: '0.1.147', versionSourceUrl: 'https://github.com/Agent-Field/agentfield/releases/tag/v0.1.147' },
+  verdict: 'Best for developers who want agents to run as services with queues, approvals and audit records; limited by a code-first design and telemetry that is on by default; not tested by PromptQuorum.',
+  lastUpstreamUpdate: '2026-12-21',
+  lastUpstreamUpdateSource: 'https://github.com/Agent-Field/agentfield/commits/main',
+  tagline: {
+    en: 'Open-source control plane that runs AI agents as services with approvals and audit records',
+    de: 'Open-Source-Steuerschicht, die KI-Agenten als Dienste mit Freigaben und Protokollen betreibt',
+    fr: 'Plan de contrôle open source : agents IA en services, avec validations et traces',
+    es: 'Plano de control de código abierto: agentes de IA como servicios con aprobaciones y registros',
+    pt: 'Plano de controle open source: agentes de IA como serviços com aprovações e registros',
+    ja: '承認と監査記録を備え、AIエージェントをサービスとして動かすOSSの制御基盤',
+    zh: '把 AI 智能体作为带审批与审计记录的服务运行的开源控制平面',
+    ar: 'طبقة تحكم مفتوحة المصدر تشغّل وكلاء الذكاء الاصطناعي كخدمات مع الموافقات وسجلات التدقيق',
+    ko: '승인과 감사 기록을 갖춘 AI 에이전트 서비스 실행용 오픈소스 컨트롤 플레인',
+  },
+  addedDate: '2027-01-02',
+  status: 'listed',
+  reviewSlug: 'agentfield-review',
+  lastVerifiedDate: '2027-01-02',
+}

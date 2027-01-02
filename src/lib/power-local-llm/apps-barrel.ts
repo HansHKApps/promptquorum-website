@@ -1269,6 +1269,11 @@ import { app as app_penguinharness } from './apps/penguinharness'
 import { app as app_agent_safehouse } from './apps/agent-safehouse'
 import { app as app_siliconscope } from './apps/siliconscope'
 import { app as app_x_anylabeling } from './apps/x-anylabeling'
+import { app as app_sdnext } from './apps/sdnext'
+import { app as app_paritok } from './apps/paritok'
+import { app as app_wigolo } from './apps/wigolo'
+import { app as app_agentfield } from './apps/agentfield'
+import { app as app_laminar } from './apps/laminar'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2526,6 +2531,11 @@ export const localAiApps: ToolRecord[] = [
   app_agent_safehouse,
   app_siliconscope,
   app_x_anylabeling,
+  app_sdnext,
+  app_paritok,
+  app_wigolo,
+  app_agentfield,
+  app_laminar,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
