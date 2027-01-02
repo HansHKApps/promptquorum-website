@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAI議事録アプリのおすすめ14選：通話の録音と要約',
-  seoTitle: 'Mac向けローカルAI議事録アプリのおすすめ14選',
-  metaDescription: 'ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ14選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。',
-  twitterDescription: 'Macにはどの議事録アプリを入れるべきでしょうか。ボットなしで通話を録音する14個のアプリを、macOSのバージョン、カレンダー連携、メニューバー、価格タイプ別に整理しました。情報はアプリの記録に基づきます。',
-  intro: 'Macで通話を録音し、文字起こしとメモを得る主な方法は、次の14個のアプリでほぼ網羅できます。{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:huiyi}、{app:talat}、{app:meeting-transcriber}、{app:biscotti}、{app:humla}、{app:dicta-actnow}、{app:muesli}、{app:openoats}、{app:aloe-scribe}、{app:ghosty-notes}、{app:prokoll}です。このリストはMac向けに選んでいます。各アプリが必要とするmacOSのバージョンとチップ、通話の音声をどう取り込むか、カレンダー連携やメニューバーのアイコンがあるかを、開発元の説明に沿って見ています。すべてのデバイスを見るには[議事録アプリの全デバイス向けリスト](/power-local-llm/best-local-ai-meeting-notes-apps)を、音声で文字を入力するなら[Mac向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-mac)を、録音をテキストに変えるなら[Mac向け音声テキスト変換のリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。価格タイプ、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはMacが記録にある議事録アプリ{N}個がすべて載っています。',
+  title: 'Mac向けローカルAI議事録アプリのおすすめ15選：通話の録音と要約',
+  seoTitle: 'Mac向けローカルAI議事録アプリのおすすめ15選',
+  metaDescription: 'ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ15選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。',
+  twitterDescription: 'Macにはどの議事録アプリを入れるべきでしょうか。ボットなしで通話を録音する15個のアプリを、macOSのバージョン、カレンダー連携、メニューバー、価格タイプ別に整理しました。情報はアプリの記録に基づきます。',
+  intro: 'Macで通話を録音し、文字起こしとメモを得る主な方法は、次の15個のアプリでほぼ網羅できます。{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:huiyi}、{app:talat}、{app:meeting-transcriber}、{app:biscotti}、{app:humla}、{app:dicta-actnow}、{app:muesli}、{app:openoats}、{app:aloe-scribe}、{app:ghosty-notes}、{app:prokoll}です。このリストはMac向けに選んでいます。各アプリが必要とするmacOSのバージョンとチップ、通話の音声をどう取り込むか、カレンダー連携やメニューバーのアイコンがあるかを、開発元の説明に沿って見ています。すべてのデバイスを見るには[議事録アプリの全デバイス向けリスト](/power-local-llm/best-local-ai-meeting-notes-apps)を、音声で文字を入力するなら[Mac向け音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps-for-mac)を、録音をテキストに変えるなら[Mac向け音声テキスト変換のリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。価格タイプ、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはMacが記録にある議事録アプリ{N}個がすべて載っています。ほかに{app:voxstudio}も選びました。',
   audience: '録音ボットを通話に参加させず、通話・インタビュー・講義を録音して文字起こしとメモを得たいMacユーザー',
   readTime: '9分で読める',
   primaryTerm: 'Mac向けローカルAI議事録アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向け議事録アプリ14個を、macOSのバージョン、通話の取り込み方、カレンダー連携、メニューバー、価格タイプで選びました。プラットフォーム、価格タイプ、ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'Mac向け議事録アプリ15個を、macOSのバージョン、通話の取り込み方、カレンダー連携、メニューバー、価格タイプで選びました。プラットフォーム、価格タイプ、ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: '議事録アプリは、通話を録音して文字起こしを作り、決定事項やタスクを含む要約を作ります。「ローカル」とは、アプリがその処理をWebサービスではなくお使いのMac上で行うことを指し、「ボットなし」とは録音用のボットが通話に参加しないことを指すだけです。オンライン機能を任意で備えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'カレンダーのリマインドと永久ライセンスの選択肢：{app:talat}。無料で、カレンダーを使った話者の割り当て：{app:biscotti}。',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
       '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
       '切り替えて使うローカルモードを持つメニューバー録音：{app:oats}（MIT）。',
-    ],
+      '{app:voxstudio}：ボットなしでMacに録音。要約にはローカルかクラウドのAIモデルが必要。',
+  ],
   },
   which: {
     title: 'まずmacOSとApple Siliconを確認し、次にカレンダー、メニューバー、価格で選ぶ',
@@ -56,7 +57,8 @@ export const copy: ListCopy = {
       '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
       '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
       '**Apple siliconで使うオープンソースのメニューバー録音：** {app:oats}でローカルモードを選びます。',
-    ],
+      '**ボットなしで録った会議を後で動画に編集：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -157,15 +159,22 @@ export const copy: ListCopy = {
       why: '**OATSは、[README](https://github.com/ariso-ai/oats)によると、ボットなしで会議を録音し、話者名付きの文字起こし・要約・タスクを返すMITライセンスの無料メニューバーアプリです。** ローカルモードでは、録音、文字起こし、話者ラベル、ノート作成がオフラインで動作します。',
       skip: 'モードを自分で選ぶ手間を避けたい場合は見送ってください。既定の接続先はArisoのクラウドで、音声が送られます。READMEによると、ローカルモードは多言語に対応せず、Mac版はApple siliconとmacOS 14以降が必要で、Windows版はプレビュー版です。',
     },
+    {
+      slug: 'voxstudio',
+      role: 'ボットなしの録音とライブメモ',
+      bestFor: '会議と動画編集',
+      why: '**[開発元](https://voxstudio.me/features/meeting-recorder-mac)によると、VoxStudioはZoom、Meet、Teamsの通話をボットなしでMacに録音し、文字とメモをライブ表示します。** 文字起こしと話者ラベルはMac上で処理し、要約は設定したAIモデルを使います。',
+      skip: '無制限の無料ライブ文字表示やオープンソースが欲しいなら不向きです。無料版のライブ文字起こしは各録音の最初の15分で、クラウドAIを使うと文章は提供元に送られます。参加型のMeet Botは有料のクラウド機能です。',
+    },
   ],
   table: {
-    title: '14個の候補の比較',
+    title: '15個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取っています。',
   },
   how: {
     title: 'macOSのバージョン、通話の取り込み方、処理が行われる場所で選ぶ',
     items: [
-      '**まずmacOSとチップを確認します。**開発元は14個の候補すべてでApple Siliconを挙げ、Intel Macも挙げるのはHuiYiだけです。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOats、HuiYiはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。',
+      '**まずmacOSとチップを確認します。**開発元は15個の候補すべてでApple Siliconを挙げ、Intel Macも挙げるのはHuiYiだけです。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOats、HuiYiはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。',
       '**システム音声の権限の確認画面が出ることを想定します。**ボットなしで通話の相手側を取り込むにはmacOSの権限が必要です。Meeting Transcriberはマイクとシステム音声の録音、Muesliは画面とシステム音声の録音、Biscottiはマイク、システム音声、カレンダーへのアクセスを求めます。「システム設定」の「プライバシーとセキュリティ」で許可してください。',
       '**4つの作業を分けて考えます。**取り込み、文字起こし、要約、保存は、それぞれ別の場所で動くことがあります。Meeting TranscriberはMac上で文字起こしをし、要約にクラウドサービスを選んだ場合にのみ文字起こしを送ります。HumlaとMuesliは任意のホスト型エンジンを挙げ、BiscottiとDictaが説明するMCPで接続したアシスタントは、読み取った内容を自社の提供元に送ります。「動作環境」の列にはローカルまたはハイブリッドが表示されます。',
       '**最初の本番の通話の前に、Wi-Fiを切ってテストします。**オンラインのうちにモデルをダウンロードし、Wi-Fiを切って短い録音を試し、文字起こしと要約が出ることを確認してください。Biscottiとtalatはオフラインで動くと述べ、Aloe ScribeとDictaは、モデルのダウンロードや更新の確認など挙げられた少数の作業のときだけオンラインになると述べています。',

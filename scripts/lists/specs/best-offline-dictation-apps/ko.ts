@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 13선',
-  seoTitle: '오프라인 받아쓰기 앱 추천 13선: Mac·Windows·스마트폰',
-  metaDescription: '내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 13개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 13개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 13개 앱으로 해결됩니다. {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex}, {app:heynixi}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 14선',
+  seoTitle: '오프라인 받아쓰기 앱 추천 14선: Mac·Windows·스마트폰',
+  metaDescription: '내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 14개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 14개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 14개 앱으로 해결됩니다. {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex}, {app:heynixi}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 {N}개 앱이 모두 나와 있습니다. {app:voxstudio}도 추천에 넣었습니다.',
   audience: '컴퓨터나 스마트폰의 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 기기에서 실행되기를 원하는 사람',
   readTime: '7분 읽기',
   primaryTerm: '오프라인 받아쓰기 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 받아쓰기 앱 13개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 받아쓰기 앱 14개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 데스크톱 앱: {app:handy}(Windows, macOS, Linux).',
@@ -37,7 +37,8 @@ export const copy: ListCopy = {
       'Windows의 음성 명령 포함 유료 받아쓰기: {app:braina}.',
       '텍스트의 이동 경로를 기록하는 무료 받아쓰기: {app:voiceflow}(Windows, Linux).',
       '다시 듣기를 지원하는 유료 Mac 받아쓰기: {app:vocaldi}.',
-    ],
+      '{app:voxstudio}: 받아쓰기와 파일 전사를 한 Mac 앱에서. 무료 받아쓰기는 2분 제한.',
+  ],
   },
   which: {
     title: '먼저 기기로 고르고, 그다음 가격과 용도로 고릅니다',
@@ -55,7 +56,8 @@ export const copy: ListCopy = {
       '**Windows나 Hyprland에서 긴 받아쓰기를 무료로:** {app:voiceflow}.',
       '**Mac에서 잘못 입력된 받아쓰기 다시 듣기:** {app:vocaldi}.',
       '**한 가지 기기만 쓸 때:** [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
-    ],
+      '**받아쓰기와 파일 전사를 한 앱에서:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -149,9 +151,16 @@ export const copy: ListCopy = {
       why: '**Vocaldi는 [공식 사이트](https://vocaldi.com)에 따르면 Mac의 Parakeet 모델로 음성을 커서 위치에 입력하는 메뉴 막대 앱입니다.** 기록에서 원본 녹음을 재생하고 다시 전사할 수 있으며, 무료 체험 후 일회성 라이선스로 판매됩니다.',
       skip: '오픈소스나 완성된 1.0 버전을 원한다면 적합하지 않습니다. 비공개 소스이며 유료 베타로 판매됩니다. Apple silicon과 macOS 14 이상이 필요합니다. 개인정보 처리방침에 따르면 원본 녹음 보관이 기본으로 켜져 있으므로 설정을 확인하십시오.',
     },
+    {
+      slug: 'voxstudio',
+      role: '전사·영상 편집과 함께 쓰는 받아쓰기',
+      bestFor: '받아쓰기와 파일 전사',
+      why: '**VoxStudio는 말한 내용을 앞에 있는 앱에 입력하며, [개발사](https://voxstudio.me/features/dictation-mac)에 따르면 음성 인식은 Mac에서 이뤄집니다.** 같은 앱에서 파일 전사와 회의 녹음도 됩니다.',
+      skip: '긴 무료 받아쓰기나 기본 상태에서 손대지 않은 글을 원하면 맞지 않습니다. 무료 등급은 1회 2분까지이고, [AI 문장 다듬기가 기본으로 켜져 있어](https://voxstudio.me/help/mac/dictation-permissions) 설정한 모델로 글을 보낼 수 있습니다. Mac App Store 버전은 다른 앱에 입력하지 않습니다.',
+    },
   ],
   table: {
-    title: '추천 13개 비교',
+    title: '추천 14개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

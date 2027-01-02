@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de dictée vocale hors ligne : 13 choix pour Mac, Windows, Linux et mobile',
+  title: 'Meilleures applications de dictée vocale hors ligne : 14 choix pour Mac, Windows, Linux et mobile',
   seoTitle: 'Meilleures applications de dictée vocale hors ligne',
-  metaDescription: 'Treize applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.',
-  twitterDescription: 'Quelle application de dictée vocale choisir ? Treize applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
-  intro: 'Treize applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées dictée.',
+  metaDescription: 'Quatorze applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.',
+  twitterDescription: 'Quelle application de dictée vocale choisir ? Quatorze applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
+  intro: 'Quatorze applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées dictée. Également retenu : {app:voxstudio}.',
   audience: 'Les personnes qui veulent dicter dans n’importe quelle appli sur ordinateur ou téléphone et préfèrent un modèle vocal qui tourne sur leur propre appareil',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de dictée vocale hors ligne',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Treize applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
+    one: 'Quatorze applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
     plain: 'Dicter, c’est parler et voir le texte saisi dans l’application que vous utilisez. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer votre voix à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».',
     items: [
       'Application de bureau gratuite pour la plupart : {app:handy} (Windows, macOS, Linux).',
@@ -37,7 +37,8 @@ export const copy: ListCopy = {
       'Dictée payante avec commandes vocales sous Windows : {app:braina}.',
       'Dictée gratuite qui consigne où va chaque texte : {app:voiceflow} (Windows et Linux).',
       'Dictée payante sur Mac avec réécoute : {app:vocaldi}.',
-    ],
+      '{app:voxstudio} : dictée et transcription de fichiers dans une app Mac ; dictée gratuite limitée à 2 minutes.',
+  ],
   },
   which: {
     title: 'Choisir d’abord l’appareil, puis le prix et le besoin',
@@ -55,7 +56,8 @@ export const copy: ListCopy = {
       '**Longues dictées sous Windows ou Hyprland, gratuitement :** {app:voiceflow}.',
       '**Mac, réécouter une dictée mal transcrite :** {app:vocaldi}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) et [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
-    ],
+      '**Dictée et transcription de fichiers dans une seule app :** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -149,9 +151,16 @@ export const copy: ListCopy = {
       why: '**Vocaldi est une application de la barre des menus du Mac qui, selon [le site de l’éditeur](https://vocaldi.com), insère votre parole à l’emplacement du curseur avec un modèle Parakeet exécuté sur le Mac.** Son historique peut rejouer l’enregistrement d’origine et le retranscrire ; une licence à paiement unique suit un essai gratuit.',
       skip: 'Passez votre chemin si vous voulez un logiciel libre ou une version 1.0 aboutie : le code est fermé et l’application est vendue en bêta payante. Elle exige Apple Silicon et macOS 14 ou plus récent. Selon la politique de confidentialité, la conservation des enregistrements d’origine est activée par défaut ; vérifiez ce réglage.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'La dictée avec la transcription et la vidéo',
+      bestFor: 'Dictée et transcription de fichiers',
+      why: '**VoxStudio saisit ce que vous dites dans l’application au premier plan et, selon [son éditeur](https://voxstudio.me/features/dictation-mac), reconnaît la parole sur votre Mac.** La même application transcrit aussi des fichiers et enregistre des réunions.',
+      skip: 'À éviter si vous voulez de longues dictées gratuites ou un texte intact par défaut : l’offre gratuite s’arrête à 2 minutes par dictée, et le [nettoyage du texte par IA est activé par défaut](https://voxstudio.me/help/mac/dictation-permissions) et peut envoyer le texte au modèle configuré. La version du Mac App Store ne saisit pas dans les autres applications.',
+    },
   ],
   table: {
-    title: 'Comparaison des 13 choix',
+    title: 'Comparaison des 14 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

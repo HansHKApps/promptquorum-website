@@ -12,11 +12,11 @@ import { copy as ko } from './best-offline-speech-to-text-apps/ko'
 // Dictation (typing by voice) and meeting notes get their own lists; this one is for audio and video files and live captions.
 // TranscribeIt pick added 2027-01-01 (softorbits.net product page, maker roundup and winget description read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Speech-to-Text Apps: 15 Picks for Audio and Video',
+  title: 'Best Offline Speech-to-Text Apps: 16 Picks for Audio and Video',
   seoTitle: 'Best Offline Speech-to-Text Apps for Audio and Video',
-  metaDescription: 'Fifteen speech-to-text apps that transcribe audio and video on your own device: Vibe, Buzz, OpenASR, Aiko, WhisperX and more. Price, platforms, licence.',
-  twitterDescription: 'Which speech-to-text app should you pick? Fifteen apps that transcribe on your own device, by platform and need, with price and licence from the app records.',
-  intro: 'Fifteen apps cover most ways to turn a recording into text on your own device: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} and {app:whisper-cpp}. This list tells you which one to pick for your computer, your phone or your own code. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged speech-to-text.',
+  metaDescription: 'Sixteen speech-to-text apps that transcribe audio and video on your own device: Vibe, Buzz, OpenASR, Aiko, WhisperX and more. Price, platforms, licence.',
+  twitterDescription: 'Which speech-to-text app should you pick? Sixteen apps that transcribe on your own device, by platform and need, with price and licence from the app records.',
+  intro: 'Sixteen apps cover most ways to turn a recording into text on your own device: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} and {app:whisper-cpp}. This list tells you which one to pick for your computer, your phone or your own code. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged speech-to-text. Also picked: {app:voxstudio}.',
   audience: 'People who want to turn interviews, lectures, calls and videos into text without uploading the audio to a transcription service',
   readTime: '7 min read',
   primaryTerm: 'offline speech-to-text apps',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Fifteen speech-to-text apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Sixteen speech-to-text apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'Speech-to-text turns spoken audio into written text. “Local” means the app does the work on your own computer or phone instead of sending the audio to a web service. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free desktop app for most people: {app:vibe-transcribe} (Windows, macOS, Linux).',
@@ -49,7 +49,8 @@ export const en: ListCopy = {
       'Recordings on Windows without an installer: {app:fully-local-transcribe}.',
       'Japanese minutes checked against the audio: {app:kea-voice} (Mac and Windows).',
       'Free, open-source transcripts with a term list: {app:local-transcriber}.',
-    ],
+      '{app:voxstudio}: files and recordings with a choice of four local models; free with limits, Apple silicon only.',
+  ],
   },
   which: {
     title: 'Which App for Which Need',
@@ -69,7 +70,8 @@ export const en: ListCopy = {
       '**Meetings that need minutes in Japanese:** {app:kea-voice}, free for personal use up to 45 minutes per meeting.',
       '**Recordings full of names and specialist terms, free:** {app:local-transcriber}.',
       '**One device only:** a separate list with its own picks exists for [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) and [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
-    ],
+      '**A choice of speech models and speaker labels in one window:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -177,9 +179,16 @@ export const en: ListCopy = {
       why: '**Local Transcriber is a free, AGPL-3.0 app that, according to [its maker](https://koiyal.com/tools/local-transcriber), transcribes and summarizes recordings on your computer.** It records in the app, uses faster-whisper, takes a glossary of names and terms and adds speaker labels, which the maker marks as experimental.',
       skip: 'Skip it if you want a signed Mac app or an Intel Mac build: the Mac download is unsigned and for Apple silicon. The maker calls the Linux build a test build, and says local-model summaries of very long recordings trim the middle, so read the transcript too.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Four Local Speech Models in One Mac App',
+      bestFor: 'Transcripts with a model choice',
+      why: '**VoxStudio is a Mac app that, according to [its maker](https://voxstudio.me/mac), transcribes files and recordings on your Mac with speaker labels.** Its [help page](https://voxstudio.me/help/mac/speech-models) lists four local models, Qwen3-ASR, Parakeet v3, Cohere Transcribe and Whisper v3 turbo, and it exports SRT, VTT, TXT, CSV and XLSX.',
+      skip: 'Skip it if you need an Intel Mac, open source or long free transcripts: it is closed source, asks for Apple silicon and stops at 15 minutes per file in the free tier. Lifetime is 49 US dollars once.',
+    },
   ],
   table: {
-    title: 'Comparison of the 15 Picks',
+    title: 'Comparison of the 16 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

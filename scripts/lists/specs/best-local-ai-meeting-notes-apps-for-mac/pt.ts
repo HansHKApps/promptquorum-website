@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de IA local para atas de reunião no Mac: 14 opções para chamadas e resumos',
+  title: 'Melhores apps de IA local para atas de reunião no Mac: 15 opções para chamadas e resumos',
   seoTitle: 'Melhores apps de IA local para atas de reunião no Mac',
-  metaDescription: 'Catorze apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, preço e licença.',
-  twitterDescription: 'Qual app de atas de reunião instalar no Mac? Catorze opções que gravam chamadas sem bot, por versão do macOS, calendário, barra de menus e tipo de preço, com dados dos registros dos apps.',
-  intro: 'Catorze apps cobrem as principais formas de gravar uma chamada e obter uma transcrição e notas no Mac: {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes} e {app:prokoll}. Esta lista é escolhida para o Mac: qual versão do macOS e qual chip cada app exige, como ela captura o áudio de uma chamada e se oferece integração com o calendário ou um ícone na barra de menus, conforme os desenvolvedores descrevem. Para todos os dispositivos, veja a [lista de notas de reunião para todos os dispositivos](/power-local-llm/best-local-ai-meeting-notes-apps); para digitar com a voz, a [lista de ditado para Mac](/power-local-llm/best-offline-dictation-apps-for-mac); e para transformar uma gravação em texto, a [lista de fala para texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). O tipo de preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps de notas de reunião com análise cujo registro cita o Mac.',
+  metaDescription: 'Quinze apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, preço e licença.',
+  twitterDescription: 'Qual app de atas de reunião instalar no Mac? Quinze opções que gravam chamadas sem bot, por versão do macOS, calendário, barra de menus e tipo de preço, com dados dos registros dos apps.',
+  intro: 'Quinze apps cobrem as principais formas de gravar uma chamada e obter uma transcrição e notas no Mac: {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:huiyi}, {app:talat}, {app:meeting-transcriber}, {app:biscotti}, {app:humla}, {app:dicta-actnow}, {app:muesli}, {app:openoats}, {app:aloe-scribe}, {app:ghosty-notes} e {app:prokoll}. Esta lista é escolhida para o Mac: qual versão do macOS e qual chip cada app exige, como ela captura o áudio de uma chamada e se oferece integração com o calendário ou um ícone na barra de menus, conforme os desenvolvedores descrevem. Para todos os dispositivos, veja a [lista de notas de reunião para todos os dispositivos](/power-local-llm/best-local-ai-meeting-notes-apps); para digitar com a voz, a [lista de ditado para Mac](/power-local-llm/best-offline-dictation-apps-for-mac); e para transformar uma gravação em texto, a [lista de fala para texto para Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). O tipo de preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps de notas de reunião com análise cujo registro cita o Mac. Também selecionado: {app:voxstudio}.',
   audience: 'Pessoas com Mac que querem gravar chamadas, entrevistas e aulas e obter uma transcrição e notas sem que um bot de gravação entre na chamada',
   readTime: '9 min de leitura',
   primaryTerm: 'apps de IA local para atas de reunião no Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Catorze apps de notas de reunião para Mac escolhidos por versão do macOS, captura de chamadas, calendário, barra de menus e tipo de preço, com plataformas, tipo de preço e licença lidos do registro de cada app.',
+    one: 'Quinze apps de notas de reunião para Mac escolhidos por versão do macOS, captura de chamadas, calendário, barra de menus e tipo de preço, com plataformas, tipo de preço e licença lidos do registro de cada app.',
     plain: 'Um app de notas de reunião grava uma chamada, escreve uma transcrição e depois um resumo com decisões ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio Mac e não em um serviço web, e “sem bot” significa apenas que nenhum gravador entra na chamada. Alguns apps também oferecem funções online opcionais, então confira a coluna Execução.',
     items: [
       'Lembretes do calendário e opção vitalícia: {app:talat}. Grátis, com associação de participantes pelo calendário: {app:biscotti}.',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       'Atas em japonês conferidas com o áudio: {app:kea-voice} (Mac e Windows).',
       'Transcrições gratuitas e abertas com lista de termos: {app:local-transcriber}.',
       'Gravador na barra de menus com um modo local que você ativa: {app:oats} (MIT).',
-    ],
+      '{app:voxstudio}: gravação sem bot no Mac; os resumos precisam de um modelo local ou na nuvem.',
+  ],
   },
   which: {
     title: 'Confira primeiro o macOS e o Apple silicon e depois escolha por calendário, barra de menus e preço',
@@ -56,7 +57,8 @@ export const copy: ListCopy = {
       '**Reuniões que precisam de ata em japonês:** {app:kea-voice}, gratuito para uso pessoal até 45 minutos por reunião.',
       '**Gravações cheias de nomes e termos técnicos, de graça:** {app:local-transcriber}.',
       '**Gravador de código aberto na barra de menus em Apple silicon:** {app:oats}, com o modo local selecionado.',
-    ],
+      '**Reuniões sem bot que depois viram vídeo editado:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -157,15 +159,22 @@ export const copy: ListCopy = {
       why: '**OATS é um app gratuito da barra de menus com licença MIT que, segundo o [README](https://github.com/ariso-ai/oats), grava reuniões sem bot e devolve uma transcrição com nomes dos falantes, um resumo e tarefas.** No modo local, gravação, transcrição, identificação de falantes e notas funcionam offline.',
       skip: 'Dispense se você não quer escolher o modo: o serviço padrão é a nuvem da Ariso, que recebe seu áudio. Segundo o README, o modo local não é multilíngue, o app de Mac exige Apple silicon e macOS 14 ou mais recente, e a versão para Windows é uma prévia.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Gravação sem bot com notas ao vivo',
+      bestFor: 'Reuniões e edição de vídeo',
+      why: '**Segundo o [desenvolvedor](https://voxstudio.me/features/meeting-recorder-mac), o VoxStudio grava chamadas do Zoom, Meet e Teams no seu Mac sem bot e mostra texto e notas ao vivo.** A transcrição e os falantes são processados no Mac; os resumos usam o modelo de IA configurado.',
+      skip: 'Não é para você se quer texto ao vivo grátis e ilimitado ou código aberto: o nível grátis mostra a transcrição ao vivo nos primeiros 15 minutos de cada gravação, e com IA na nuvem o texto vai para esse provedor. O Meet Bot visível é um recurso pago na nuvem.',
+    },
   ],
   table: {
-    title: 'Comparação das 14 opções',
+    title: 'Comparação das 15 opções',
     text: 'Leia uma linha na horizontal para comparar um app, ou uma coluna para baixo para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
     title: 'Escolha pela versão do macOS, pela captura de chamadas e pelo lugar onde o trabalho roda',
     items: [
-      '**Confira primeiro o macOS e o chip.** Os desenvolvedores indicam Apple silicon nas catorze opções, e só o HuiYi cita também Macs Intel: Aloe Scribe e Humla indicam macOS 13, Meeting Transcriber, Muesli, OpenOats e HuiYi macOS 14.2, e talat, Biscotti, Dicta e Prokoll macOS 15. O menu Apple, “Sobre Este Mac”, mostra os seus.',
+      '**Confira primeiro o macOS e o chip.** Os desenvolvedores indicam Apple silicon nas quinze opções, e só o HuiYi cita também Macs Intel: Aloe Scribe e Humla indicam macOS 13, Meeting Transcriber, Muesli, OpenOats e HuiYi macOS 14.2, e talat, Biscotti, Dicta e Prokoll macOS 15. O menu Apple, “Sobre Este Mac”, mostra os seus.',
       '**Conte com um pedido de permissão para o áudio do sistema.** Capturar o outro lado de uma chamada sem bot exige uma permissão do macOS: o Meeting Transcriber pede microfone e gravação do áudio do sistema, o Muesli gravação de tela e áudio do sistema, e o Biscotti microfone, áudio do sistema e acesso ao calendário. Conceda-as em Ajustes do Sistema, Privacidade e Segurança.',
       '**Separe as quatro tarefas.** Captura, transcrição, resumo e armazenamento podem rodar cada um em um lugar diferente: o Meeting Transcriber transcreve no Mac e só envia a transcrição a um serviço na nuvem se você escolher um para o resumo, Humla e Muesli indicam mecanismos hospedados opcionais, e um assistente que você conecte por MCP, como descrevem Biscotti e Dicta, envia o que lê ao próprio provedor. A coluna Execução mostra Local ou Híbrido.',
       '**Teste com o Wi-Fi desligado antes da primeira chamada de verdade.** Baixe os modelos enquanto estiver online, desligue o Wi-Fi, grave um teste curto e confira se uma transcrição e um resumo ainda aparecem; Biscotti e talat dizem que seus apps funcionam offline, e Aloe Scribe e Dicta dizem que só se conectam para poucas tarefas citadas, como baixar modelos e verificar atualizações.',

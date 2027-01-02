@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de edición de video con IA local: 9 opciones para cortar, subtitular y escalar',
-  seoTitle: 'Mejores apps para editar video con IA local: 9 opciones',
-  metaDescription: 'Nueve apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.',
-  twitterDescription: '¿Qué app elegir para editar video con IA local? Nueve opciones para cortar, subtitular, crear clips cortos y escalar, con precio y licencia tomados de los registros.',
-  intro: 'Nueve apps cubren la mayoría de las formas de cortar, subtitular, limpiar y escalar video con IA local en tu propio equipo: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} y {app:davinci-resolve-studio}. Esta lista te dice cuál elegir según tu sistema operativo, tu tarjeta gráfica y la tarea. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como edición de video.',
+  title: 'Mejores apps de edición de video con IA local: 10 opciones para cortar, subtitular y escalar',
+  seoTitle: 'Mejores apps para editar video con IA local: 10 opciones',
+  metaDescription: 'Diez apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.',
+  twitterDescription: '¿Qué app elegir para editar video con IA local? Diez opciones para cortar, subtitular, crear clips cortos y escalar, con precio y licencia tomados de los registros.',
+  intro: 'Diez apps cubren la mayoría de las formas de cortar, subtitular, limpiar y escalar video con IA local en tu propio equipo: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} y {app:davinci-resolve-studio}. Esta lista te dice cuál elegir según tu sistema operativo, tu tarjeta gráfica y la tarea. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como edición de video. También seleccionada: {app:voxstudio}.',
   audience: 'Personas que quieren cortar, subtitular, limpiar o escalar video en su propio equipo y necesitan una app que encaje con su sistema operativo, su tarjeta gráfica y su presupuesto',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de edición de video con IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve apps de edición de video elegidas por tarea y plataforma; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
+    one: 'Diez apps de edición de video elegidas por tarea y plataforma; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.',
     plain: 'Aquí, editar video significa cortar el material, añadir subtítulos, limpiarlo y escalarlo. «Local» quiere decir que la app hace ese trabajo en tu propio equipo en lugar de enviarlo a un servicio web. Algunas apps también ofrecen modelos en la nube o renderizado en la nube, así que revisa la columna «Ejecución».',
     items: [
       'Editores gratuitos con línea de tiempo: {app:kdenlive} (Windows, macOS, Linux) y {app:concat} (también Android).',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       'Restaurar video antiguo con pago único: {app:crisp-video} (Windows y Mac, copia gratuita para probar).',
       'Suite completa con herramientas de Neural Engine: {app:davinci-resolve-studio} (de pago).',
       'Crear un video nuevo a partir de un prompt de texto es otra tarea; consulta la guía de imagen y video en «Lecturas relacionadas».',
-    ],
+      '{app:voxstudio}: subtítulos y edición multipista en Apple silicon, gratis con límites de exportación.',
+  ],
   },
   which: {
     title: 'Qué app para cada tarea',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**Restaurar video antiguo o de baja resolución con pago único:** {app:crisp-video} (Windows y Mac, con copia gratuita para probar).',
       '**Una suite de pago para color, audio y edición con herramientas de Neural Engine:** {app:davinci-resolve-studio}.',
       '**Una lista más acotada:** hay una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) y [apps de código abierto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
-    ],
+      '**Charlas y reuniones que necesitan subtítulos:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**DaVinci Resolve Studio es la edición de pago de la suite de edición, color y audio de Blackmagic Design para Mac, Windows y Linux.** [La página de IA del desarrollador](https://www.blackmagicdesign.com/products/davinciresolve/ai) dice que Studio incluye todo lo de la versión gratuita más el DaVinci Neural Engine, y menciona herramientas como el reencuadre inteligente, Super Scale, IntelliSearch y el aislamiento de voz. Revisa las indicaciones del desarrollador y la columna «Ejecución» para saber dónde se ejecuta cada herramienta antes de procesar material privado.',
       skip: 'Descártalo si quieres una app gratuita: Studio es de pago, y según el desarrollador añade el Neural Engine a la versión gratuita de Resolve.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Edición desde la transcripción con subtítulos',
+      bestFor: 'Charlas y reuniones subtituladas',
+      why: '**VoxStudio es una app de Mac con un editor multipista que, según [su desarrollador](https://voxstudio.me/mac), trabaja desde la transcripción, añade subtítulos y exporta MP4 o ProRes sin marca de agua.** También exporta SRT, VTT y líneas de tiempo XML para Premiere Pro y Final Cut Pro.',
+      skip: 'No es para ti si usas un Mac Intel o necesitas muchas exportaciones gratis: el nivel gratis permite 10 exportaciones de vídeo al día de hasta 30 minutos, es de código cerrado y PromptQuorum no ha probado el editor.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de dictado por voz sin conexión: 13 opciones para Mac, Windows, Linux y móvil',
+  title: 'Mejores apps de dictado por voz sin conexión: 14 opciones para Mac, Windows, Linux y móvil',
   seoTitle: 'Mejores apps de dictado por voz sin conexión (Mac y móvil)',
-  metaDescription: 'Trece apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.',
-  twitterDescription: '¿Qué app de dictado por voz elegir? Trece apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.',
-  intro: 'Trece apps cubren las principales formas de escribir con la voz en tu propio dispositivo: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como dictado.',
+  metaDescription: 'Catorce apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.',
+  twitterDescription: '¿Qué app de dictado por voz elegir? Catorce apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.',
+  intro: 'Catorce apps cubren las principales formas de escribir con la voz en tu propio dispositivo: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} y {app:heynixi}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps etiquetadas como dictado. También seleccionada: {app:voxstudio}.',
   audience: 'Personas que quieren dictar en cualquier app del ordenador o del teléfono y prefieren un modelo de voz que se ejecute en su propio dispositivo',
   readTime: '7 min de lectura',
   primaryTerm: 'apps de dictado por voz sin conexión',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Trece apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
+    one: 'Catorce apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.',
     plain: 'Dictar es hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio ordenador o teléfono en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna «Ejecución».',
     items: [
       'App de escritorio gratuita para la mayoría: {app:handy} (Windows, macOS, Linux).',
@@ -37,7 +37,8 @@ export const copy: ListCopy = {
       'Dictado de pago con órdenes de voz en Windows: {app:braina}.',
       'Dictado gratuito que anota adónde va cada texto: {app:voiceflow} (Windows y Linux).',
       'Dictado de pago en Mac con reproducción: {app:vocaldi}.',
-    ],
+      '{app:voxstudio}: dictado y transcripción de archivos en una app de Mac; el dictado gratis se limita a 2 minutos.',
+  ],
   },
   which: {
     title: 'Elige primero por dispositivo, después por precio y necesidad',
@@ -55,7 +56,8 @@ export const copy: ListCopy = {
       '**Dictados largos en Windows o Hyprland, gratis:** {app:voiceflow}.',
       '**Mac, volver a escuchar un dictado que salió mal:** {app:vocaldi}.',
       '**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) y [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
-    ],
+      '**Dictado y transcripciones de archivos en una sola app:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -149,9 +151,16 @@ export const copy: ListCopy = {
       why: '**Vocaldi es una app de la barra de menús para Mac que, según [su web](https://vocaldi.com), escribe tu voz donde está el cursor con un modelo Parakeet en el propio Mac.** Su historial puede reproducir la grabación original y transcribirla de nuevo, y se vende con licencia de pago único tras una prueba gratuita.',
       skip: 'Descártala si quieres código abierto o una versión 1.0 terminada: es de código cerrado y se vende como beta de pago. Exige Apple silicon y macOS 14 o posterior. La política de privacidad dice que conservar las grabaciones originales viene activado, así que revisa ese ajuste.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Dictado junto a transcripción y vídeo',
+      bestFor: 'Dictado y transcripción de archivos',
+      why: '**VoxStudio escribe lo que dices en la app que tienes delante y, según [su desarrollador](https://voxstudio.me/features/dictation-mac), reconoce la voz en tu Mac.** La misma app transcribe archivos y graba reuniones.',
+      skip: 'No es para ti si quieres dictados largos gratis o el texto sin tocar por defecto: el nivel gratis se detiene en 2 minutos por dictado, y la [corrección con IA viene activada](https://voxstudio.me/help/mac/dictation-permissions) y puede enviar el texto al modelo configurado. La versión del Mac App Store no escribe en otras apps.',
+    },
   ],
   table: {
-    title: 'Comparación de las 13 opciones',
+    title: 'Comparación de las 14 opciones',
     text: 'Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

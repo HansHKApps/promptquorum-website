@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de IA local para atas de reunião: 16 opções para Mac, Windows, celular e servidor',
-  seoTitle: 'Melhores apps de IA local para atas de reunião: 16 opções',
-  metaDescription: 'Dezesseis apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço e licença.',
-  twitterDescription: 'Qual app de notas de reunião escolher? Dezesseis apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.',
-  intro: 'Dezesseis apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} e {app:prokoll}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta notas de reunião.',
+  title: 'Melhores apps de IA local para atas de reunião: 17 opções para Mac, Windows, celular e servidor',
+  seoTitle: 'Melhores apps de IA local para atas de reunião: 17 opções',
+  metaDescription: 'Dezessete apps de IA local que gravam, transcrevem e resumem suas reuniões no seu dispositivo: Yogurt, Meetily, StenoAI e mais. Preço e licença.',
+  twitterDescription: 'Qual app de notas de reunião escolher? Dezessete apps que gravam, transcrevem e resumem reuniões no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros.',
+  intro: 'Dezessete apps cobrem as principais formas de gravar uma reunião e obter transcrição e resumo no seu próprio computador ou celular, em vez de em um serviço na nuvem: {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} e {app:prokoll}. Esta lista é para reuniões, ou seja, gravar uma chamada ou uma sala e receber notas; para digitar com a voz veja a [lista de ditado](/power-local-llm/best-offline-dictation-apps), e para transformar qualquer gravação em texto, a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app, e a tabela final reúne os {N} apps com a etiqueta notas de reunião. Também selecionado: {app:voxstudio}.',
   audience: 'Pessoas que querem gravar reuniões, chamadas e entrevistas e obter uma transcrição e um resumo sem enviar o áudio para um serviço de notas na nuvem',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de IA local para atas de reunião',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Dezesseis apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.',
+    one: 'Dezessete apps de notas de reunião escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app.',
     plain: 'Um app de notas de reunião grava uma chamada ou uma reunião, escreve uma transcrição e depois um resumo com notas ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio computador ou celular em vez de em um serviço web, enquanto “sem bot” só significa que nenhum gravador entra na chamada. Alguns apps também oferecem mecanismos online opcionais, então confira a coluna Execução.',
     items: [
       'App gratuito para a maioria: {app:yogurt} (Mac, Windows, Linux).',
@@ -40,7 +40,8 @@ export const copy: ListCopy = {
       'Transcrições gratuitas e abertas com lista de termos: {app:local-transcriber}.',
       'Gravador na barra de menus com um modo local que você ativa: {app:oats} (MIT).',
       'Transcrições de reuniões grátis no Windows e no Linux: {app:voiceflow}.',
-    ],
+      '{app:voxstudio}: gravação sem bot no Mac; os resumos precisam de um modelo local ou na nuvem.',
+  ],
   },
   which: {
     title: 'Escolha primeiro pelo dispositivo, depois pelo preço e por quem escreve as notas',
@@ -61,7 +62,8 @@ export const copy: ListCopy = {
       '**Gravador de código aberto na barra de menus em Apple silicon:** {app:oats}, com o modo local selecionado.',
       '**Transcrições de reuniões grátis no Windows ou Linux:** {app:voiceflow}, com resumo por um modelo que você conecta.',
       '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-meeting-notes-apps-open-source).',
-    ],
+      '**Reuniões sem bot que depois viram vídeo editado:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -176,9 +178,16 @@ export const copy: ListCopy = {
       why: '**VoiceFlow é um app gratuito com licença MIT que, segundo o [README](https://github.com/infiniV/VoiceFlow), grava separadamente seu microfone e o som da chamada e transcreve no seu computador.** Não exige conta. Também é um app de ditado e pode escrever um resumo por meio de um serviço de IA que você conectar, como um servidor Ollama local.',
       skip: 'Dispense se você quer resumos sem conectar um modelo ou um app de Mac finalizado: o desenvolvedor considera o macOS experimental e marca como funcionando o Windows e o Linux com Hyprland. Os instaladores não são assinados, e um serviço de resumo na nuvem recebe a transcrição.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Gravação sem bot com notas ao vivo',
+      bestFor: 'Reuniões e edição de vídeo',
+      why: '**Segundo o [desenvolvedor](https://voxstudio.me/features/meeting-recorder-mac), o VoxStudio grava chamadas do Zoom, Meet e Teams no seu Mac sem bot e mostra texto e notas ao vivo.** A transcrição e os falantes são processados no Mac; os resumos usam o modelo de IA configurado.',
+      skip: 'Não é para você se quer texto ao vivo grátis e ilimitado ou código aberto: o nível grátis mostra a transcrição ao vivo nos primeiros 15 minutos de cada gravação, e com IA na nuvem o texto vai para esse provedor. O Meet Bot visível é um recurso pago na nuvem.',
+    },
   ],
   table: {
-    title: 'Comparação das 16 opções',
+    title: 'Comparação das 17 opções',
     text: 'Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de edição de vídeo com IA local: 9 opções para cortar, legendar e ampliar',
-  seoTitle: 'Melhores apps para editar vídeo com IA local: 9 opções',
-  metaDescription: 'Nove apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.',
-  twitterDescription: 'Qual app escolher para editar vídeo com IA local? Nove opções para cortar, legendar, criar clipes curtos e ampliar, com preço e licença tirados dos registros.',
-  intro: 'Nove apps cobrem a maioria das formas de cortar, legendar, limpar e ampliar vídeos com IA local no seu próprio computador: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} e {app:davinci-resolve-studio}. Esta lista diz qual escolher de acordo com o seu sistema operacional, a sua placa de vídeo e a tarefa. O preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps marcados como edição de vídeo.',
+  title: 'Melhores apps de edição de vídeo com IA local: 10 opções para cortar, legendar e ampliar',
+  seoTitle: 'Melhores apps para editar vídeo com IA local: 10 opções',
+  metaDescription: 'Dez apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.',
+  twitterDescription: 'Qual app escolher para editar vídeo com IA local? Dez opções para cortar, legendar, criar clipes curtos e ampliar, com preço e licença tirados dos registros.',
+  intro: 'Dez apps cobrem a maioria das formas de cortar, legendar, limpar e ampliar vídeos com IA local no seu próprio computador: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} e {app:davinci-resolve-studio}. Esta lista diz qual escolher de acordo com o seu sistema operacional, a sua placa de vídeo e a tarefa. O preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os {N} apps marcados como edição de vídeo. Também selecionado: {app:voxstudio}.',
   audience: 'Pessoas que querem cortar, legendar, limpar ou ampliar vídeos no próprio computador e precisam de um app que combine com o sistema operacional, a placa de vídeo e o orçamento',
   readTime: '8 min de leitura',
   primaryTerm: 'apps de edição de vídeo com IA local',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Nove apps de edição de vídeo escolhidos por tarefa e plataforma; o preço, as plataformas e a licença vêm do registro de cada app no diretório.',
+    one: 'Dez apps de edição de vídeo escolhidos por tarefa e plataforma; o preço, as plataformas e a licença vêm do registro de cada app no diretório.',
     plain: 'Editar vídeo aqui significa cortar o material, adicionar legendas, limpá-lo e ampliá-lo. “Local” quer dizer que o app faz esse trabalho no seu próprio computador, em vez de enviá-lo a um serviço web. Alguns apps também oferecem modelos na nuvem ou renderização na nuvem, então confira a coluna “Execução”.',
     items: [
       'Editores gratuitos com linha do tempo: {app:kdenlive} (Windows, macOS, Linux) e {app:concat} (também Android).',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       'Restaurar vídeos antigos com pagamento único: {app:crisp-video} (Windows e Mac, cópia gratuita para testar).',
       'Suíte completa com ferramentas do Neural Engine: {app:davinci-resolve-studio} (pago).',
       'Criar um vídeo novo a partir de um prompt de texto é outra tarefa; veja o guia de imagem e vídeo em “Leitura relacionada”.',
-    ],
+      '{app:voxstudio}: legendas e edição multitrilha em Apple silicon, grátis com limites de exportação.',
+  ],
   },
   which: {
     title: 'Qual app para cada tarefa',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**Restaurar vídeos antigos ou de baixa resolução com pagamento único:** {app:crisp-video} (Windows e Mac, com cópia gratuita para testar).',
       '**Uma suíte paga para cor, áudio e edição com ferramentas do Neural Engine:** {app:davinci-resolve-studio}.',
       '**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) e [apps de código aberto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
-    ],
+      '**Palestras e reuniões que precisam de legendas:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**O DaVinci Resolve Studio é a edição paga da suíte de edição, cor e áudio da Blackmagic Design para Mac, Windows e Linux.** [A página de IA do desenvolvedor](https://www.blackmagicdesign.com/products/davinciresolve/ai) diz que o Studio inclui tudo o que há na versão gratuita mais o DaVinci Neural Engine, e cita ferramentas como reenquadramento inteligente, Super Scale, IntelliSearch e isolamento de voz. Confira as indicações do desenvolvedor e a coluna “Execução” para saber onde cada ferramenta roda antes de processar material privado.',
       skip: 'Pule se quiser um app gratuito: o Studio é pago, e segundo o desenvolvedor ele acrescenta o Neural Engine à versão gratuita do Resolve.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Edição pela transcrição com legendas',
+      bestFor: 'Palestras e reuniões legendadas',
+      why: '**O VoxStudio é um app para Mac com editor multitrilha que, segundo o [desenvolvedor](https://voxstudio.me/mac), trabalha a partir da transcrição, adiciona legendas e exporta MP4 ou ProRes sem marca-d’água.** Também exporta SRT, VTT e linhas do tempo XML para Premiere Pro e Final Cut Pro.',
+      skip: 'Não é para você se usa Mac Intel ou precisa de muitas exportações grátis: o nível grátis permite 10 exportações de vídeo por dia de até 30 minutos, o código é fechado e o PromptQuorum não testou o editor.',
+    },
   ],
   table: {
-    title: 'Comparação das 9 opções',
+    title: 'Comparação das 10 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

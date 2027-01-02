@@ -13,11 +13,11 @@ import { copy as ko } from './best-offline-dictation-apps/ko'
 // Picks cover Mac, Windows, Linux, iPhone and Android so the page stands alone; the all-apps table is the `dictation` tag only.
 // HeyNixi pick added 2026-12-30 (heynixi.app, release notes v0.6.4, privacy page and EULA read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Dictation Apps: 13 Picks for Mac, Windows, Linux and Phone',
+  title: 'Best Offline Dictation Apps: 14 Picks for Mac, Windows, Linux and Phone',
   seoTitle: 'Best Offline Dictation Apps for Mac, Windows and Phone',
-  metaDescription: 'Thirteen dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms and licence.',
-  twitterDescription: 'Which dictation app should you pick? Thirteen apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.',
-  intro: 'Thirteen apps cover the main ways to type by voice on your own device: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} and {app:heynixi}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged dictation.',
+  metaDescription: 'Fourteen dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms and licence.',
+  twitterDescription: 'Which dictation app should you pick? Fourteen apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.',
+  intro: 'Fourteen apps cover the main ways to type by voice on your own device: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} and {app:heynixi}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged dictation. Also picked: {app:voxstudio}.',
   audience: 'People who want to dictate into any app on a computer or phone and prefer a speech model that runs on their own device',
   readTime: '7 min read',
   primaryTerm: 'offline dictation apps',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Thirteen dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
+    one: 'Fourteen dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.',
     plain: 'Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own computer or phone instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free desktop app for most people: {app:handy} (Windows, macOS, Linux).',
@@ -49,7 +49,8 @@ export const en: ListCopy = {
       'Paid dictation with voice commands on Windows: {app:braina}.',
       'Free dictation that records where each text went: {app:voiceflow} (Windows and Linux).',
       'Paid Mac dictation with replay: {app:vocaldi}.',
-    ],
+      '{app:voxstudio}: dictation and file transcription in one Mac app; free dictation is limited to 2 minutes.',
+  ],
   },
   which: {
     title: 'Pick by Device First, Then by Price and Need',
@@ -67,7 +68,8 @@ export const en: ListCopy = {
       '**Long dictations on Windows or Hyprland, free:** {app:voiceflow}.',
       '**Mac, replaying a dictation that came out wrong:** {app:vocaldi}.',
       '**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
-    ],
+      '**Dictation and file transcripts in one app:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -161,9 +163,16 @@ export const en: ListCopy = {
       why: '**Vocaldi is a Mac menu bar app that, according to [its site](https://vocaldi.com), types your speech at the cursor with a Parakeet model on the Mac.** Its history can play the original recording and transcribe it again, and it is sold with a one-time licence after a free trial.',
       skip: 'Skip it if you want open source or a finished 1.0 release: it is closed source and sold as a paid beta. It needs Apple silicon and macOS 14 or newer. The privacy policy says keeping original recordings is on by default, so check that setting.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Dictation Beside Transcription and Video',
+      bestFor: 'Dictation plus file transcripts',
+      why: '**VoxStudio types what you say into the app in front and, according to [its maker](https://voxstudio.me/features/dictation-mac), recognises the speech on your Mac.** The same app also transcribes files and records meetings.',
+      skip: 'Skip it if you want long free dictations or an untouched transcript by default: the free tier stops at 2 minutes per dictation, and [AI text cleanup is on by default](https://voxstudio.me/help/mac/dictation-permissions) and can send the text to your configured model. The Mac App Store edition does not type into other apps.',
+    },
   ],
   table: {
-    title: 'Comparison of the 13 Picks',
+    title: 'Comparison of the 14 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 视频剪辑应用推荐：9 款适合字幕、短片和画质放大的选择',
-  seoTitle: 'Mac 本地 AI 视频剪辑应用推荐：9 款字幕与短片',
-  metaDescription: '9 款 Mac 视频剪辑应用，用本地 AI 做字幕、短片和画质放大：Shotcut、Kdenlive、DaVinci Resolve Studio、BaoCut 等。含芯片、价格与许可证。',
-  twitterDescription: '在 Mac 上剪辑视频该选哪款应用？9 款可用本地 AI 做字幕、短片和画质放大的应用，按 macOS 版本、芯片和价格对比，数据来自应用记录。',
-  intro: '9 款应用基本涵盖了在 Mac 上用本地 AI 剪辑、加字幕和提升视频质量的主要方式：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:baocut}、{app:openscreen}、{app:topaz-video}、{app:crisp-video} 和 {app:videoproc-converter-ai}。本页只针对 Mac，因此重点看 macOS 版本、Apple silicon 与 Intel 芯片，以及各应用的安装方式；所有系统的选择见[全平台视频剪辑榜单](/power-local-llm/best-local-ai-video-editing-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了全部 {N} 款带有视频剪辑标签的 Mac 应用。',
+  title: 'Mac 本地 AI 视频剪辑应用推荐：10 款适合字幕、短片和画质放大的选择',
+  seoTitle: 'Mac 本地 AI 视频剪辑应用推荐：10 款字幕与短片',
+  metaDescription: '10 款 Mac 视频剪辑应用，用本地 AI 做字幕、短片和画质放大：Shotcut、Kdenlive、DaVinci Resolve Studio、BaoCut 等。含芯片、价格与许可证。',
+  twitterDescription: '在 Mac 上剪辑视频该选哪款应用？10 款可用本地 AI 做字幕、短片和画质放大的应用，按 macOS 版本、芯片和价格对比，数据来自应用记录。',
+  intro: '10 款应用基本涵盖了在 Mac 上用本地 AI 剪辑、加字幕和提升视频质量的主要方式：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:baocut}、{app:openscreen}、{app:topaz-video}、{app:crisp-video} 和 {app:videoproc-converter-ai}。本页只针对 Mac，因此重点看 macOS 版本、Apple silicon 与 Intel 芯片，以及各应用的安装方式；所有系统的选择见[全平台视频剪辑榜单](/power-local-llm/best-local-ai-video-editing-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了全部 {N} 款带有视频剪辑标签的 Mac 应用。另外入选：{app:voxstudio}。',
   audience: '想在 Mac 上用本地 AI 剪辑、加字幕、切短片或放大画质，并需要与自己的芯片、macOS 版本和预算相匹配的应用的用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 AI 视频剪辑应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按 macOS 版本、芯片、价格和任务挑选了 9 款 Mac 视频剪辑应用，平台、价格和许可证均读取自各应用的目录记录。',
+    one: '按 macOS 版本、芯片、价格和任务挑选了 10 款 Mac 视频剪辑应用，平台、价格和许可证均读取自各应用的目录记录。',
     plain: '这里的视频剪辑指剪切素材、添加字幕、制作短片和提升画质。“本地”指应用在你自己的 Mac 上完成这些工作，而不是交给网络服务。部分应用还提供云端模型或云端渲染，请查看“运行方式”一列。',
     items: [
       '可用语音识别生成字幕的免费编辑器：{app:shotcut}（通用版本）和 {app:kdenlive}（Apple silicon 与 Intel 安装包）。',
@@ -33,7 +33,8 @@ export const copy: ListCopy = {
       '长视频切短片：{app:autoclip}。录屏：{app:openscreen}。与你自行登录的云端编程智能体配合使用的编辑器：{app:baocut}。',
       '先确认你的芯片：AutoClip 的桌面应用和 BaoCut 的安装包面向 Apple silicon。',
       '根据文字提示生成全新视频是另一项任务，见“相关阅读”中的视频生成榜单。',
-    ],
+      '{app:voxstudio}：在 Apple 芯片上加字幕、做多轨剪辑，免费版有导出限制。',
+  ],
   },
   which: {
     title: '先按任务选择，再核对芯片和 macOS 版本',
@@ -47,7 +48,8 @@ export const copy: ListCopy = {
       '**更清晰、更大或更流畅的画面：**{app:topaz-video} 或 {app:videoproc-converter-ai}；在 Apple silicon 上处理动漫素材可看 {app:the-anime-scripter}。',
       '**以一次性价格修复老视频或低分辨率视频：**{app:crisp-video}（macOS 14 或更新版本的 Apple silicon，可先用免费版试用）。',
       '**其他系统或条件：**[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) 和[开源](/power-local-llm/best-local-ai-video-editing-apps-open-source)视频剪辑榜单。',
-    ],
+      '**需要字幕的演讲和会议：**{app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**VideoProc Converter AI 是适用于 Mac 和 Windows 的付费视频、图像和音频增强与转换工具。**[厂商页面](https://www.videoproc.com/video-converting-software/)列出了 AI 超分辨率、帧插值、防抖和降噪，称文件在你的电脑上处理，提到支持 M1 至 M5 的 Apple silicon，并提供免费试用。',
       skip: '如果你需要时间线编辑器就不适合，因为厂商把它定位为转换与增强工具。页面称付费许可证可解锁完整版，请先用试用版处理你自己的素材。“运行方式”一列显示为混合。',
     },
+    {
+      slug: 'voxstudio',
+      role: '基于转写稿剪辑并加字幕',
+      bestFor: '需要字幕的演讲和会议',
+      why: '**据[开发者](https://voxstudio.me/mac)介绍，VoxStudio 是带多轨编辑器的 Mac 应用，基于转写稿剪辑、添加字幕，并无水印导出 MP4 或 ProRes。**还可导出 SRT、VTT 以及供 Premiere Pro 和 Final Cut Pro 使用的 XML 时间线。',
+      skip: '如果你用 Intel Mac 或需要大量免费导出，请跳过：免费版每天 10 次视频导出，每次最长 30 分钟；它闭源，PromptQuorum 也没有测试过该编辑器。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 评测。所有信息均来自目录记录。',
   },
   how: {

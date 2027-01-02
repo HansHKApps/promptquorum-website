@@ -1298,6 +1298,7 @@ import { article as a_separatevocals_review } from './articles/separatevocals-re
 import { article as a_vocal2midi_review } from './articles/vocal2midi-review'
 import { article as a_harly_review } from './articles/harly-review'
 import { article as a_transcribeit_review } from './articles/transcribeit-review'
+import { article as a_voxstudio_review } from './articles/voxstudio-review'
 import { article as a_crisp_video_review } from './articles/crisp-video-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 import { article as a_nodetool_review } from './articles/nodetool-review'
@@ -2911,6 +2912,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'vocal2midi-review': a_vocal2midi_review,
   'harly-review': a_harly_review,
   'transcribeit-review': a_transcribeit_review,
+  'voxstudio-review': a_voxstudio_review,
   'crisp-video-review': a_crisp_video_review,
   'vieneu-tts-review': a_vieneu_tts_review,
   'nodetool-review': a_nodetool_review,

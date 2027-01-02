@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けオフライン文字起こしアプリおすすめ12選｜ファイル・字幕・ライブ字幕',
-  seoTitle: 'Mac向けオフライン文字起こしアプリ12選｜字幕・ライブ字幕',
-  metaDescription: 'Macで使えるオフライン文字起こしアプリ12個を紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。',
-  twitterDescription: 'Macではどの文字起こしアプリを選ぶべきか。ファイル、字幕、ライブ字幕に使える12個のアプリを、チップと用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: 'Macで録音をテキストに変える方法は、ほとんどが次の12個のアプリでカバーできます。{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:aiko}、{app:weesper-transcribe}、{app:whisper-mate}、{app:macparakeet}、{app:audioscript}、{app:mlx-audio}、{app:whisper-cpp}です。これは[オフライン文字起こしアプリ一覧](/power-local-llm/best-offline-speech-to-text-apps)のMac版で、macOSでのインストール方法や動かし方を基準に選びました。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の長い表にはmacOSに対応すると記録されたレビュー済みの{N}個のアプリをすべて載せています。',
+  title: 'Mac向けオフライン文字起こしアプリおすすめ13選｜ファイル・字幕・ライブ字幕',
+  seoTitle: 'Mac向けオフライン文字起こしアプリ13選｜字幕・ライブ字幕',
+  metaDescription: 'Macで使えるオフライン文字起こしアプリ13個を紹介します。Vibe、Aiko、MacParakeet、AudioScript、Whisper.cppなどを価格・チップ・ライセンスで比較します。',
+  twitterDescription: 'Macではどの文字起こしアプリを選ぶべきか。ファイル、字幕、ライブ字幕に使える13個のアプリを、チップと用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: 'Macで録音をテキストに変える方法は、ほとんどが次の13個のアプリでカバーできます。{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:aiko}、{app:weesper-transcribe}、{app:whisper-mate}、{app:macparakeet}、{app:audioscript}、{app:mlx-audio}、{app:whisper-cpp}です。これは[オフライン文字起こしアプリ一覧](/power-local-llm/best-offline-speech-to-text-apps)のMac版で、macOSでのインストール方法や動かし方を基準に選びました。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の長い表にはmacOSに対応すると記録されたレビュー済みの{N}個のアプリをすべて載せています。ほかに{app:voxstudio}も選びました。',
   audience: 'インタビュー、講義、通話、動画をテキストにしたい、またはMacで再生される音声に字幕を付けたい人で、音声を文字起こしサービスにアップロードしたくない人',
   readTime: '7分で読める',
   primaryTerm: 'Mac向けオフライン文字起こしアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'チップと用途別にMac向けに選んだ12個の文字起こしアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'チップと用途別にMac向けに選んだ13個の文字起こしアプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のMac上でアプリが処理することを指します。オンラインのエンジンや翻訳サービスを任意で使えるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '{app:vibe-transcribe}：ファイルとシステム音声向けの無料の直接ダウンロード版。{app:macparakeet}：無料でApple silicon専用、ファイル、リンク、会議向け。',
@@ -35,7 +35,8 @@ export const copy: ListCopy = {
       '端末やスクリプトからファイルを処理：{app:ostt}（Linux、macOS）。',
       '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
       '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
-    ],
+      '{app:voxstudio}：4つのローカルモデルから選べるファイル・録音の文字起こし。制限付き無料、Appleシリコン専用。',
+  ],
   },
   which: {
     title: 'Macの用途別に選ぶアプリ',
@@ -51,7 +52,8 @@ export const copy: ListCopy = {
       '**LinuxやMacの端末でファイルを文字起こし：**{app:ostt}。',
       '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
       '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
-    ],
+      '**音声モデルの選択と話者ラベルを1画面で：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -138,9 +140,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
       skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
     },
+    {
+      slug: 'voxstudio',
+      role: '4つのローカル音声モデルを選べるMacアプリ',
+      bestFor: 'モデルを選べる文字起こし',
+      why: '**VoxStudioは、[開発元](https://voxstudio.me/mac)によるとMac上でファイルや録音を話者ラベル付きで文字起こしするアプリです。** [ヘルプ](https://voxstudio.me/help/mac/speech-models)はQwen3-ASR、Parakeet v3、Cohere Transcribe、Whisper v3 turboの4モデルを挙げ、SRT、VTT、TXT、CSV、XLSXで書き出せます。',
+      skip: 'IntelのMac、オープンソース、長い無料文字起こしが必要なら不向きです。ソース非公開でAppleシリコンが必要、無料版は1ファイル15分までです。Lifetimeは49米ドルの買い切りです。',
+    },
   ],
   table: {
-    title: '12個の候補の比較',
+    title: '13個の候補の比較',
     text: '1行を横に読むと1つのアプリがわかり、1列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。',
   },
   how: {
@@ -161,7 +170,7 @@ export const copy: ListCopy = {
     title: '選定方法',
     content: [
       '価格、ライセンス、対応プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1か所だけ保存されています。このページはそこから読み取るため、アプリのレビューと食い違うことはありません。ここに書いたライセンスはアプリ本体のもので、アプリがダウンロードする音声モデルには別のライセンスがあります。',
-      '12個の候補はMac向けに選び、各開発元のウェブサイト、README、App Storeの掲載ページに基づいています。リンクは各候補に付けています。PromptQuorumはこのリストのためにこれらのアプリをMacで実行も計測もしていないため、精度や速度については何も主張しません。',
+      '13個の候補はMac向けに選び、各開発元のウェブサイト、README、App Storeの掲載ページに基づいています。リンクは各候補に付けています。PromptQuorumはこのリストのためにこれらのアプリをMacで実行も計測もしていないため、精度や速度については何も主張しません。',
       'アプリは、PromptQuorum自身のレビューがあるものだけを掲載し、記録に日付付きの更新がある場合にのみ候補にします。日付付きの更新がないアプリは日付なしで表示し、「更新なし」とは表示しません。',
     ],
   },

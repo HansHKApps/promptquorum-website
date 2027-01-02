@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIで使える動画編集アプリおすすめ9選：カット・字幕・アップスケール',
-  seoTitle: '動画編集向けローカルAIアプリ9選：カット・字幕・高画質化',
-  metaDescription: 'カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ9本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。',
-  twitterDescription: 'ローカルAIで動画を編集するなら、どのアプリを選ぶべきでしょうか。カット、字幕、ショートクリップ、アップスケールの用途別に9本を、アプリ記録の価格とライセンス付きで紹介します。',
-  intro: 'カット、字幕付け、クリーンアップ、アップスケールを自分のパソコン上のローカルAIで行う方法は、次の9本のアプリでほぼカバーできます：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video}、{app:davinci-resolve-studio}。このリストは、お使いのOS、グラフィックスカード、やりたい作業に合わせてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いた{N}個のアプリすべてを載せています。',
+  title: 'ローカルAIで使える動画編集アプリおすすめ10選：カット・字幕・アップスケール',
+  seoTitle: '動画編集向けローカルAIアプリ10選：カット・字幕・高画質化',
+  metaDescription: 'カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ10本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。',
+  twitterDescription: 'ローカルAIで動画を編集するなら、どのアプリを選ぶべきでしょうか。カット、字幕、ショートクリップ、アップスケールの用途別に10本を、アプリ記録の価格とライセンス付きで紹介します。',
+  intro: 'カット、字幕付け、クリーンアップ、アップスケールを自分のパソコン上のローカルAIで行う方法は、次の10本のアプリでほぼカバーできます：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video}、{app:davinci-resolve-studio}。このリストは、お使いのOS、グラフィックスカード、やりたい作業に合わせてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いた{N}個のアプリすべてを載せています。ほかに{app:voxstudio}も選びました。',
   audience: '自分のパソコンで動画のカット、字幕付け、クリーンアップ、アップスケールを行いたく、OS、グラフィックスカード、予算に合うアプリを探している方',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI動画編集アプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '動画編集アプリ9本を作業内容とプラットフォームで選び、価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '動画編集アプリ10本を作業内容とプラットフォームで選び、価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: 'ここでの動画編集とは、映像のカット、字幕の追加、クリーンアップ、アップスケールのことです。「ローカル」とは、Webサービスに送らず、自分のパソコン上でアプリが作業を行うという意味です。クラウドモデルやクラウドレンダリングを選べるアプリもあるため、「動作環境」列を確認してください。',
     items: [
       'タイムライン付きの無料エディター：{app:kdenlive}（Windows、macOS、Linux）と{app:concat}（Androidにも対応）。',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       '古い動画を買い切り価格で復元：{app:crisp-video}（WindowsとMac、無料版で試せます）。',
       'Neural Engineのツールを備えたスイート：{app:davinci-resolve-studio}（有料）。',
       'テキストのプロンプトから新しい動画を作るのは別の作業です。「関連記事」の画像・動画ガイドを参照してください。',
-    ],
+      '{app:voxstudio}：Appleシリコンで字幕とマルチトラック編集。書き出し制限付きで無料。',
+  ],
   },
   which: {
     title: '用途別に選ぶアプリ',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**古い動画や低解像度の動画を買い切り価格で復元：**{app:crisp-video}（WindowsとMac、無料版で試せます）。',
       '**Neural Engineのツールを備えた、カラー、オーディオ、編集のための有料スイート：**{app:davinci-resolve-studio}。',
       '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-video-editing-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
-    ],
+      '**字幕が必要な講演や会議：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**DaVinci Resolve Studioは、Blackmagic Designの編集・カラー・オーディオ用スイートの有料版で、Mac、Windows、Linuxに対応します。**[開発元のAIのページ](https://www.blackmagicdesign.com/products/davinciresolve/ai)には、Studioは無料版のすべてにDaVinci Neural Engineを加えたものと書かれており、スマートリフレーム、Super Scale、IntelliSearch、ボイスアイソレーションなどのツールが挙げられています。プライベートな素材を処理する前に、開発元の説明と「動作環境」列で各ツールがどこで動くかを確認してください。',
       skip: '無料のアプリがほしい場合は見送ってください。Studioは有料で、開発元によると、無料版のResolveにNeural Engineを加えたものです。',
     },
+    {
+      slug: 'voxstudio',
+      role: '文字起こしから編集して字幕を付ける',
+      bestFor: '講演や会議の字幕動画',
+      why: '**VoxStudioは、[開発元](https://voxstudio.me/mac)によると文字起こしを基に編集し、字幕を付け、透かしなしでMP4やProResを書き出すマルチトラックエディタを備えたMacアプリです。** SRT、VTT、Premiere ProとFinal Cut Pro向けのXMLも出力します。',
+      skip: 'IntelのMacや無料で大量に書き出したい場合は不向きです。無料版の動画書き出しは1日10回、各30分まで。ソース非公開で、PromptQuorumはエディタを試していません。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

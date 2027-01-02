@@ -13,11 +13,11 @@ import { copy as ko } from './best-offline-dictation-apps-for-mac/ko'
 // Picks chosen for the Mac: chip (Apple silicon vs Intel), macOS version, install route, price model; each verified on the maker's own page on 2026-12-26.
 // HeyNixi pick added 2026-12-30 (heynixi.app, release notes v0.6.4, privacy page and EULA read that day).
 export const en: ListCopy = {
-  title: 'Best Offline Dictation Apps for Mac: 11 Picks for Typing by Voice in Any Mac App',
-  seoTitle: 'Best Offline Dictation Apps for Mac: 11 Picks to Try',
-  metaDescription: 'Eleven Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.',
-  twitterDescription: 'Which dictation app should you pick on a Mac? Eleven apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.',
-  intro: 'Eleven apps cover the main ways to type by voice on a Mac: {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} and {app:heynixi}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged dictation.',
+  title: 'Best Offline Dictation Apps for Mac: 12 Picks for Typing by Voice in Any Mac App',
+  seoTitle: 'Best Offline Dictation Apps for Mac: 12 Picks to Try',
+  metaDescription: 'Twelve Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.',
+  twitterDescription: 'Which dictation app should you pick on a Mac? Twelve apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.',
+  intro: 'Twelve apps cover the main ways to type by voice on a Mac: {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} and {app:heynixi}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged dictation. Also picked: {app:voxstudio}.',
   audience: 'Mac users who want to dictate into any app and prefer a speech model that runs on their own Mac',
   readTime: '7 min read',
   primaryTerm: 'offline dictation apps for Mac',
@@ -36,7 +36,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eleven Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.',
+    one: 'Twelve Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.',
     plain: 'Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own Mac instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.',
     items: [
       'Free menu-bar app for Apple silicon Macs: {app:vocamac}. A free app that also runs on Windows and Linux: {app:handy}.',
@@ -47,7 +47,8 @@ export const en: ListCopy = {
       'Recordings and video files are a different job and have their own list: see the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
       'Scriptable hotkey dictation from the terminal: {app:ostt} (Linux, macOS).',
       'Paid Mac dictation with replay: {app:vocaldi}.',
-    ],
+      '{app:voxstudio}: dictation and file transcription in one Mac app; free dictation is limited to 2 minutes.',
+  ],
   },
   which: {
     title: 'Pick by Chip and macOS Version First, Then by Price and Extras',
@@ -62,7 +63,8 @@ export const en: ListCopy = {
       '**Dictate from the terminal and pipe the text into your own commands:** {app:ostt}.',
       '**German dictation with a local Mac mode:** {app:sprich}. **Another device:** the [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) and [Android](/power-local-llm/best-offline-dictation-apps-for-android) dictation lists.',
       '**Mac, replaying a dictation that came out wrong:** {app:vocaldi}.',
-    ],
+      '**Dictation and file transcripts in one app:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -142,9 +144,16 @@ export const en: ListCopy = {
       why: '**Vocaldi is a Mac menu bar app that, according to [its site](https://vocaldi.com), types your speech at the cursor with a Parakeet model on the Mac.** Its history can play the original recording and transcribe it again, and it is sold with a one-time licence after a free trial.',
       skip: 'Skip it if you want open source or a finished 1.0 release: it is closed source and sold as a paid beta. It needs Apple silicon and macOS 14 or newer. The privacy policy says keeping original recordings is on by default, so check that setting.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Dictation Beside Transcription and Video',
+      bestFor: 'Dictation plus file transcripts',
+      why: '**VoxStudio types what you say into the app in front and, according to [its maker](https://voxstudio.me/features/dictation-mac), recognises the speech on your Mac.** The same app also transcribes files and records meetings.',
+      skip: 'Skip it if you want long free dictations or an untouched transcript by default: the free tier stops at 2 minutes per dictation, and [AI text cleanup is on by default](https://voxstudio.me/help/mac/dictation-permissions) and can send the text to your configured model. The Mac App Store edition does not type into other apps.',
+    },
   ],
   table: {
-    title: 'Comparison of the 11 Picks',
+    title: 'Comparison of the 12 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
