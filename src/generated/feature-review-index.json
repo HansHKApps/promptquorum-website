@@ -6263,5 +6263,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "x-anylabeling-review",
     "url": "/power-local-llm/x-anylabeling-review"
+  },
+  "geti": {
+    "cluster": "power-local-llm",
+    "urlSlug": "geti-review",
+    "url": "/power-local-llm/geti-review"
   }
 }
