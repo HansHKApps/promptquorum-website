@@ -122797,6 +122797,87 @@
   },
   {
     "lang": "en",
+    "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+    "excerpt": "Harly review: free MIT applicant tracking you host yourself, with optional AI from Ollama or your own key and quotes behind scores. Setup and limits.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Harly Test: Selbst gehostete Recruiting-Software mit Belegen zum Score",
+    "excerpt": "Harly im Test der Quellen: kostenloses MIT-Bewerbermanagement zum Selbsthosten, optionale KI über Ollama oder eigenen Schlüssel und Zitate zum Score.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Harly : le recrutement auto-hébergé qui montre les preuves du score",
+    "excerpt": "Avis sur Harly : suivi des candidatures gratuit (MIT) à héberger vous-même, IA facultative via Ollama ou votre clé, citations derrière les notes.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Harlyレビュー：評価の根拠が見える自社運用の採用管理ツール",
+    "excerpt": "Harlyは自社サーバーで動かす無料（MIT）の採用管理システム。Ollamaや自分のAPIキーで使う任意のAIと、評価を支える引用、導入条件と注意点を整理します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Harly 评测：每个评分都附依据的自托管招聘管理系统",
+    "excerpt": "Harly 是可自行托管的免费（MIT）招聘管理系统，AI 可选，支持 Ollama 或自有 API 密钥，评分附引文依据。本文整理安装要求与使用限制。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Harly: selección de personal autoalojada que muestra las pruebas",
+    "excerpt": "Análisis de Harly: seguimiento de candidaturas gratuito (MIT) que alojas tú, con IA opcional vía Ollama o tu clave y citas que respaldan cada nota.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Harly: recrutamento auto-hospedado que mostra as evidências",
+    "excerpt": "Análise do Harly: acompanhamento de candidaturas gratuito (MIT) que você hospeda, com IA opcional via Ollama ou sua chave e citações em cada nota.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Harly: نظام توظيف ذاتي الاستضافة يعرض أدلة التقييم",
+    "excerpt": "مراجعة Harly: نظام مجاني (MIT) لتتبّع المتقدمين تستضيفه بنفسك، مع ذكاء اصطناعي اختياري عبر Ollama أو مفتاحك، واقتباسات تدعم كل تقييم وحدوده.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Harly 리뷰: 점수마다 근거를 보여주는 셀프 호스팅 채용 관리",
+    "excerpt": "Harly는 직접 호스팅하는 무료(MIT) 채용 관리 시스템입니다. Ollama나 자체 API 키로 쓰는 선택형 AI, 점수를 뒷받침하는 인용, 설치 조건과 한계를 정리합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/harly-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "TranscribeIt Review: Batch Transcripts on Your Windows PC With Parakeet V3",
     "excerpt": "TranscribeIt review: Windows batch transcription to TXT and SRT on your PC with Parakeet V3. Free daily limit, prices, requirements and privacy.",
     "publishDate": "2027-01-01",

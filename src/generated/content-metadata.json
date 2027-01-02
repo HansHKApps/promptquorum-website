@@ -28435,6 +28435,24 @@
       ],
       "images": []
     },
+    "harly-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "transcribeit-review": {
       "dateModified": "2027-01-01",
       "lastFactChecked": null,

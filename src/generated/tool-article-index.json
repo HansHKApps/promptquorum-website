@@ -51,6 +51,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kagent-review",
         "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
         "url": "/power-local-llm/kagent-review",
@@ -70,14 +78,6 @@
         "slug": "opensre-review",
         "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
         "url": "/power-local-llm/opensre-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "resume-matcher-review",
-        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
-        "url": "/power-local-llm/resume-matcher-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
@@ -18673,6 +18673,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "jadeai-review",
         "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
         "url": "/power-local-llm/jadeai-review",
@@ -18688,7 +18696,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "T3 Code": {
@@ -48021,6 +48029,20 @@
     "totalCount": 5,
     "capped": false
   },
+  "Harly": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Crisp Video": {
     "articles": [
       {
@@ -51472,7 +51494,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1132,
+    "totalCount": 1133,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55847,6 +55869,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "jadeai-review",
         "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
         "url": "/power-local-llm/jadeai-review",
@@ -55854,7 +55884,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "JadeAI": {

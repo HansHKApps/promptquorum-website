@@ -718,3 +718,77 @@
 - صفحة رسمية عن دعم أجهزة Apple Silicon وIntel.
 - https://lmstudio.ai/docs/app/user-interface/languages
 - القائمة الرسمية للغات الواجهة.
+
+## 2027-01-02 (vs origin/main)
+- Outlier Adds a Fourth Choice for Mac and Windows
+- **Outlier is a desktop app that runs open models on your own computer, and its free version includes the Nano and Lite models with no account.** It is closed source and made by Kerr & Company LLC. The facts below come from the maker; PromptQuorum did not test the app.
+- **Mac:** Apple silicon (M1 or newer) with macOS 15 or later; Intel Macs are not supported. Nano lists 6 GB of memory and Lite 12 GB.
+- **Windows:** Windows 10 22H2 or 11, 64-bit with AVX2. Only Nano and Lite run there, even with Pro.
+- **Price:** free to start. Pro is a one-time licence, $16.99 through 31 January 2027, then $39 ([pricing](https://outlier.host/pricing/), read 2 January 2027).
+- **Latest release:** 1.11.1048, 1 January 2027 ([releases](https://github.com/Outlier-host/outlier-app-releases/releases)). Read the [Outlier review](/power-local-llm/outlier-review) for network use and model details.
+- https://outlier.host/pricing/
+- Official page listing the free and Pro versions, prices and system requirements.
+- Outlier ist eine vierte Wahl für Mac und Windows
+- **Outlier ist eine Desktop-App, die offene Modelle auf Ihrem eigenen Rechner ausführt; die Gratisversion enthält die Modelle Nano und Lite ohne Konto.** Sie ist nicht quelloffen und stammt von Kerr & Company LLC. Die folgenden Angaben stammen vom Hersteller; PromptQuorum hat die App nicht getestet.
+- **Mac:** Apple Silicon (M1 oder neuer) mit macOS 15 oder neuer; Intel-Macs werden nicht unterstützt. Für Nano sind 6 GB Speicher angegeben, für Lite 12 GB.
+- **Windows:** Windows 10 22H2 oder 11, 64-Bit mit AVX2. Dort laufen nur Nano und Lite, auch mit Pro.
+- **Preis:** kostenlos zum Start. Pro ist eine Einmallizenz, 16,99 US-Dollar bis 31. Januar 2027, danach 39 US-Dollar ([Preise](https://outlier.host/pricing/), gelesen am 2. Januar 2027).
+- **Neueste Version:** 1.11.1048 vom 1. Januar 2027 ([Releases](https://github.com/Outlier-host/outlier-app-releases/releases)). Netzwerknutzung und Modelle erklärt die [Outlier-Rezension](/de/power-local-llm/outlier-review).
+- https://outlier.host/pricing/
+- Offizielle Seite mit Gratis- und Pro-Version, Preisen und Systemanforderungen.
+- Outlier, un quatrième choix pour Mac et Windows
+- **Outlier est une application de bureau qui exécute des modèles ouverts sur votre ordinateur ; sa version gratuite inclut les modèles Nano et Lite, sans compte.** Son code n’est pas ouvert et elle est éditée par Kerr & Company LLC. Les informations ci-dessous viennent de l’éditeur ; PromptQuorum n’a
+- **Mac :** Apple Silicon (M1 ou plus récent) avec macOS 15 ou plus récent ; les Mac Intel ne sont pas pris en charge. Nano indique 6 Go de mémoire et Lite 12 Go.
+- **Windows :** Windows 10 22H2 ou 11, 64 bits avec AVX2. Seuls Nano et Lite y fonctionnent, même avec Pro.
+- **Prix :** gratuit pour commencer. Pro est une licence payée une fois, 16,99 dollars jusqu’au 31 janvier 2027, puis 39 dollars ([tarifs](https://outlier.host/pricing/), lus le 2 janvier 2027).
+- **Dernière version :** 1.11.1048, 1er janvier 2027 ([versions](https://github.com/Outlier-host/outlier-app-releases/releases)). L’[avis sur Outlier](/fr/power-local-llm/outlier-review) détaille l’usage du réseau et les modèles.
+- https://outlier.host/pricing/
+- Page officielle présentant les versions gratuite et Pro, les prix et la configuration requise.
+- Outlierは、MacとWindows向けの4つ目の選択肢です
+- **Outlierは、オープンモデルを自分のコンピューターで動かすデスクトップアプリで、無料版にはアカウント不要のNanoとLiteが含まれます。** クローズドソースで、開発元はKerr & Company LLCです。以下は開発元の情報で、PromptQuorumはアプリを試していません。
+- **Mac：** macOS 15以降のAppleシリコン（M1以降）。Intel Macは非対応です。メモリはNanoが6 GB、Liteが12 GBとされています。
+- **Windows：** Windows 10 22H2または11（64ビット、AVX2対応）。Proでも利用できるのはNanoとLiteのみです。
+- **価格：** 無料で始められます。Proは買い切りで、2027年1月31日まで16.99ドル、その後39ドルです（[料金](https://outlier.host/pricing/)、2027年1月2日確認）。
+- **最新版：** 1.11.1048（2027年1月1日、[リリース](https://github.com/Outlier-host/outlier-app-releases/releases)）。通信とモデルの詳細は[Outlierレビュー](/ja/power-local-llm/outlier-review)をご覧ください。
+- https://outlier.host/pricing/
+- 無料版とPro版、価格、動作環境を掲載した公式ページ。
+- Outlier 是适用于 Mac 和 Windows 的第四个选择
+- **Outlier 是在你自己电脑上运行开放模型的桌面应用，免费版包含 Nano 和 Lite 模型，无需账户。** 它不开源，由 Kerr & Company LLC 开发。以下信息来自开发者，PromptQuorum 未测试该应用。
+- **Mac：** Apple 芯片（M1 或更新）且 macOS 15 或更高版本；不支持 Intel Mac。Nano 标明需要 6 GB 内存，Lite 需要 12 GB。
+- **Windows：** Windows 10 22H2 或 11，64 位并支持 AVX2。即使购买 Pro，也只能运行 Nano 和 Lite。
+- **价格：** 可免费开始使用。Pro 为一次性许可证，2027 年 1 月 31 日前 16.99 美元，之后 39 美元（[价格页面](https://outlier.host/pricing/)，2027 年 1 月 2 日查阅）。
+- **最新版本：** 1.11.1048，2027 年 1 月 1 日（[发布页面](https://github.com/Outlier-host/outlier-app-releases/releases)）。联网情况和模型详情见 [Outlier 评测](/zh/power-local-llm/outlier-review)。
+- https://outlier.host/pricing/
+- 列出免费版与 Pro 版、价格和系统要求的官方页面。
+- Outlier suma una cuarta opción para Mac y Windows
+- **Outlier es una app de escritorio que ejecuta modelos abiertos en tu propio equipo; su versión gratis incluye los modelos Nano y Lite sin cuenta.** Es de código cerrado y la desarrolla Kerr & Company LLC. Los datos siguientes son del desarrollador; PromptQuorum no probó la app.
+- **Mac:** Apple Silicon (M1 o posterior) con macOS 15 o posterior; los Mac con Intel no son compatibles. Nano indica 6 GB de memoria y Lite 12 GB.
+- **Windows:** Windows 10 22H2 u 11, 64 bits con AVX2. Allí solo funcionan Nano y Lite, incluso con Pro.
+- **Precio:** gratis para empezar. Pro es una licencia de pago único, 16,99 dólares hasta el 31 de enero de 2027 y después 39 dólares ([precios](https://outlier.host/pricing/), consultados el 2 de enero de 2027).
+- **Última versión:** 1.11.1048, 1 de enero de 2027 ([versiones](https://github.com/Outlier-host/outlier-app-releases/releases)). La [reseña de Outlier](/es/power-local-llm/outlier-review) detalla el uso de la red y los modelos.
+- https://outlier.host/pricing/
+- Página oficial con las versiones gratis y Pro, precios y requisitos del sistema.
+- Outlier는 Mac과 Windows에서 고를 수 있는 네 번째 선택지입니다
+- **Outlier는 공개 모델을 내 컴퓨터에서 실행하는 데스크톱 앱으로, 무료 버전에는 계정 없이 쓰는 Nano와 Lite 모델이 포함됩니다.** 소스가 공개되지 않은 앱이며 Kerr & Company LLC가 개발합니다. 아래 정보는 개발사 자료이며 PromptQuorum은 앱을 테스트하지 않았습니다.
+- **Mac:** macOS 15 이상의 Apple 실리콘(M1 이상). Intel Mac은 지원하지 않습니다. 메모리는 Nano 6 GB, Lite 12 GB로 안내됩니다.
+- **Windows:** Windows 10 22H2 또는 11, 64비트 AVX2. Pro를 구매해도 Nano와 Lite만 실행됩니다.
+- **가격:** 무료로 시작할 수 있습니다. Pro는 1회 구매 라이선스로 2027년 1월 31일까지 16.99달러, 이후 39달러입니다([가격](https://outlier.host/pricing/), 2027년 1월 2일 확인).
+- **최신 버전:** 1.11.1048, 2027년 1월 1일([릴리스](https://github.com/Outlier-host/outlier-app-releases/releases)). 네트워크 사용과 모델은 [Outlier 리뷰](/ko/power-local-llm/outlier-review)에서 확인하세요.
+- https://outlier.host/pricing/
+- 무료 버전과 Pro 버전, 가격, 시스템 요구 사항을 담은 공식 페이지.
+- O Outlier é uma quarta opção para Mac e Windows
+- **O Outlier é um app de desktop que roda modelos abertos no seu próprio computador; a versão grátis inclui os modelos Nano e Lite sem conta.** É de código fechado e desenvolvido pela Kerr & Company LLC. Os dados abaixo são do desenvolvedor; o PromptQuorum não testou o app.
+- **Mac:** Apple Silicon (M1 ou posterior) com macOS 15 ou posterior; Macs com Intel não são compatíveis. O Nano indica 6 GB de memória e o Lite 12 GB.
+- **Windows:** Windows 10 22H2 ou 11, 64 bits com AVX2. Nele rodam apenas Nano e Lite, mesmo com o Pro.
+- **Preço:** grátis para começar. O Pro é uma licença de pagamento único, US$ 16,99 até 31 de janeiro de 2027 e depois US$ 39 ([preços](https://outlier.host/pricing/), consultados em 2 de janeiro de 2027).
+- **Versão mais recente:** 1.11.1048, 1º de janeiro de 2027 ([versões](https://github.com/Outlier-host/outlier-app-releases/releases)). A [análise do Outlier](/pt/power-local-llm/outlier-review) detalha o uso de rede e os modelos.
+- https://outlier.host/pricing/
+- Página oficial com as versões grátis e Pro, preços e requisitos do sistema.
+- Outlier خيار رابع لأجهزة Mac وWindows
+- **Outlier تطبيق سطح مكتب يشغّل النماذج المفتوحة على جهازك، وتضم نسخته المجانية نموذجي Nano وLite دون حساب.** وهو مغلق المصدر وتطوّره Kerr & Company LLC. المعلومات التالية من المطوّر، ولم يختبر PromptQuorum التطبيق.
+- **Mac:** شرائح Apple Silicon (M1 أو أحدث) مع macOS 15 أو أحدث، ولا تُدعم أجهزة Mac بمعالج Intel. يذكر Nano ذاكرة 6 GB وLite ذاكرة 12 GB.
+- **Windows:** Windows 10 22H2 أو 11 بمعمارية 64 بت مع AVX2. ولا يعمل عليه سوى Nano وLite حتى مع Pro.
+- **السعر:** البدء مجاني. وPro رخصة تُدفع مرة واحدة، بسعر 16.99 دولارًا حتى 31 يناير 2027 ثم 39 دولارًا ([الأسعار](https://outlier.host/pricing/)، اطُّلع عليها في 2 يناير 2027).
+- **أحدث إصدار:** 1.11.1048 بتاريخ 1 يناير 2027 ([الإصدارات](https://github.com/Outlier-host/outlier-app-releases/releases)). وتشرح [مراجعة Outlier](/ar/power-local-llm/outlier-review) استخدام الشبكة والنماذج.
+- https://outlier.host/pricing/
+- الصفحة الرسمية للنسختين المجانية وPro والأسعار ومتطلبات النظام.

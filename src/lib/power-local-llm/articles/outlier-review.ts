@@ -1,7 +1,8 @@
 // Outlier Review: native Mac app for local AI chat and coding (Apple silicon)
 // Slug: outlier-review
 // Facts verified 2026-12-10 against outlier.host (home, /privacy.html, /terms.html, /about/, /help/, /developers/) and github.com/Outlier-host/outlier-app-releases/releases.
-// Version 1.11.1036 (Mac, 2026-12-25); Windows 1.11.1028 (2026-12-22). Stale-project warning OFF. Not hands-on tested. HQ US (privacy page).
+// Version 1.11.1048 (Mac and Windows, 2027-01-01; GitHub release).
+// 2027-01-02: maker email: Pro $16.99 until 31 January, then $39, no code (replaces the NEWYEAR27 lines below); confirmed on outlier.host/pricing/. Stale-project warning OFF. Not hands-on tested. HQ US (privacy page).
 // 2026-12-18: maker (Matthew Kerr) confirmed the review is accurate; Windows release, Pro sale price and maker comment added.
 // 2026-12-22: maker correction by email: Pro $19.50 (50% off) ends 2026-12-24 (US Eastern); 2026-12-25 to 2027-01-31 it is 33% off with code NEWYEAR, $26.13; regular price $39 once. Homepage still showed $19.50 on 2026-12-22.
 // 2026-12-25: maker correction by email: the New Year sale is 27% off with code NEWYEAR27 ($28.47) until 2027-01-31, not 33% with NEWYEAR. Ended 50% offer removed from the text.
@@ -126,7 +127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Price: a free version with two small models, and a Pro licence paid once ($39; $28.47 with code NEWYEAR27 through 31 January 2027).",
+          "Price: a free version with two small models, and a Pro licence paid once ($16.99 through 31 January 2027, then $39).",
           "Platform: Macs with an M1 chip or newer and macOS 15 or later; Intel Macs are not supported. On Windows 10 22H2 or 11 (64-bit, AVX2) only the free Nano and Lite models run for now.",
           "Engine: models run on the device through MLX, Apple’s machine-learning framework.",
           "Maker: Kerr & Company LLC in Grand Rapids, Michigan, a one-person project.",
@@ -177,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Attribute": "Version",
-            "Outlier": "Mac 1.11.1036 (25 December 2026); Windows 1.11.1028 (22 December 2026)"
+            "Outlier": "Mac / Windows 1.11.1048 (1 January 2027)"
           },
           {
             "Attribute": "Platforms",
@@ -213,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Models and Price",
         "content": [
-          "**The free version needs no account; Pro costs $39 once, with no subscription, and can be active on up to three Macs or PCs. Through 31 January 2027 the maker offers it at 27% off with code NEWYEAR27, for $28.47; after that it is $39 again.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro on Mac to 128K. On Windows, only Nano and Lite are available for now, even with Pro."
+          "**The free version needs no account; Pro is paid once, with no subscription, and can be active on up to three Macs or PCs. It costs $16.99 through 31 January 2027, with no code needed, then $39.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro on Mac to 128K. On Windows, only Nano and Lite are available for now, even with Pro."
         ],
         "columns": [
           "Tier",
@@ -320,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "From the Maker",
         "content": [
-          "Matthew Kerr, the maker of Outlier, confirmed that this review is accurate and sent two updates, the Windows release and the year-end price, which are applied. On 25 December 2026 a corrected New Year price followed, which is applied. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "Matthew Kerr, the maker of Outlier, confirmed that this review is accurate and sent two updates, the Windows release and the year-end price, which are applied. On 25 December 2026 a corrected New Year price followed, which is applied. On 2 January 2027 the maker reported the current price, $16.99 through 31 January with no code, which is applied. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
           "“The idea behind Outlier is one Mac app where chat, your files and web research all stay on your own computer, paid for once instead of every month. The file agent asks before it changes anything, Research cites its sources, and Pro’s local API lets tools like Claude Code use the same models on your Mac.”"
         ],
         "note": "— Matthew Kerr, maker of Outlier"
@@ -339,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How much does Outlier Pro cost?",
-            "a": "$39 once, with no subscription. Through 31 January 2027 the maker offers it at 27% off with code NEWYEAR27, for $28.47; after that it is $39 again."
+            "a": "$16.99 once through 31 January 2027, then $39, with no subscription and no code needed."
           },
           {
             "q": "Can I use my own OpenAI or Anthropic key?",
@@ -497,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung (39 US-Dollar; bis 31. Januar 2027 mit dem Code NEWYEAR27 für 28,47 US-Dollar).",
+          "Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung (16,99 US-Dollar bis 31. Januar 2027, danach 39 US-Dollar).",
           "Plattform: Macs ab M1-Chip mit macOS 15 oder neuer; Intel-Macs werden nicht unterstützt. Unter Windows 10 22H2 oder 11 (64 Bit, AVX2) laufen vorerst nur die Gratis-Modelle Nano und Lite.",
           "Engine: Die Modelle laufen über MLX, Apples Framework für maschinelles Lernen, auf dem Gerät.",
           "Anbieter: Kerr & Company LLC in Grand Rapids, Michigan, ein Ein-Personen-Projekt.",
@@ -548,7 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Merkmal": "Version",
-            "Outlier": "Mac 1.11.1036 (25. Dezember 2026); Windows 1.11.1028 (22. Dezember 2026)"
+            "Outlier": "Mac / Windows 1.11.1048 (1. Januar 2027)"
           },
           {
             "Merkmal": "Plattformen",
@@ -584,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelle und Preis",
         "content": [
-          "**Die Gratisversion braucht kein Konto; Pro kostet einmalig 39 US-Dollar ohne Abo und lässt sich auf bis zu drei Macs oder PCs aktivieren. Bis zum 31. Januar 2027 bietet der Anbieter Pro mit dem Code NEWYEAR27 um 27 % günstiger an, für 28,47 US-Dollar; danach kostet es wieder 39 US-Dollar.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis-Chats sind auf 8K Kontext begrenzt, Pro am Mac auf 128K. Unter Windows sind vorerst nur Nano und Lite verfügbar, auch mit Pro."
+          "**Die Gratisversion braucht kein Konto; Pro wird einmal bezahlt, ohne Abo, und lässt sich auf bis zu drei Macs oder PCs aktivieren. Bis zum 31. Januar 2027 kostet es 16,99 US-Dollar ohne Code, danach 39 US-Dollar.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis-Chats sind auf 8K Kontext begrenzt, Pro am Mac auf 128K. Unter Windows sind vorerst nur Nano und Lite verfügbar, auch mit Pro."
         ],
         "columns": [
           "Stufe",
@@ -691,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Vom Entwickler",
         "content": [
-          "Matthew Kerr, der Entwickler von Outlier, hat bestätigt, dass dieser Test zutrifft, und zwei Aktualisierungen geschickt, die Windows-Version und den Jahresendpreis; beide sind eingearbeitet. Am 25. Dezember 2026 folgte ein korrigierter Neujahrspreis, der eingearbeitet ist. Die Anmerkung unten stammt vom Entwickler selbst und ist keine unabhängige Einschätzung von PromptQuorum.",
+          "Matthew Kerr, der Entwickler von Outlier, hat bestätigt, dass dieser Test zutrifft, und zwei Aktualisierungen geschickt, die Windows-Version und den Jahresendpreis; beide sind eingearbeitet. Am 25. Dezember 2026 folgte ein korrigierter Neujahrspreis, der eingearbeitet ist. Am 2. Januar 2027 meldete der Hersteller den aktuellen Preis, 16,99 US-Dollar bis 31. Januar ohne Code; er ist übernommen. Die Anmerkung unten stammt vom Entwickler selbst und ist keine unabhängige Einschätzung von PromptQuorum.",
           "„Die Idee hinter Outlier ist eine Mac-App, in der Chat, Ihre Dateien und die Websuche alle auf Ihrem eigenen Rechner bleiben und die Sie einmal bezahlen statt jeden Monat. Der Datei-Agent fragt nach, bevor er etwas ändert, Research nennt seine Quellen, und die lokale API von Pro lässt Werkzeuge wie Claude Code dieselben Modelle auf Ihrem Mac nutzen.“"
         ],
         "note": "— Matthew Kerr, Entwickler von Outlier"
@@ -710,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was kostet Outlier Pro?",
-            "a": "Einmalig 39 US-Dollar, ohne Abo. Bis zum 31. Januar 2027 bietet der Anbieter Pro mit dem Code NEWYEAR27 um 27 % günstiger an, für 28,47 US-Dollar; danach kostet es wieder 39 US-Dollar."
+            "a": "Einmalig 16,99 US-Dollar bis 31. Januar 2027, danach 39 US-Dollar, ohne Abo und ohne Code."
           },
           {
             "q": "Kann ich meinen eigenen OpenAI- oder Anthropic-Schlüssel nutzen?",
@@ -868,7 +869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único (39 dólares; 28,47 dólares con el código NEWYEAR27 hasta el 31 de enero de 2027).",
+          "Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único (16,99 dólares hasta el 31 de enero de 2027, después 39 dólares).",
           "Plataforma: Mac con chip M1 o posterior y macOS 15 o superior; los Mac con Intel no son compatibles. En Windows 10 22H2 u 11 (64 bits, AVX2) por ahora solo se ejecutan los modelos gratuitos Nano y Lite.",
           "Motor: los modelos se ejecutan en el equipo con MLX, el framework de aprendizaje automático de Apple.",
           "Desarrollador: Kerr & Company LLC, en Grand Rapids (Michigan), un proyecto de una sola persona.",
@@ -919,7 +920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versión",
-            "Outlier": "Mac 1.11.1036 (25 de diciembre de 2026); Windows 1.11.1028 (22 de diciembre de 2026)"
+            "Outlier": "Mac / Windows 1.11.1048 (1 de enero de 2027)"
           },
           {
             "Característica": "Plataformas",
@@ -955,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelos y precio",
         "content": [
-          "**La versión gratis no requiere cuenta; Pro cuesta 39 dólares una sola vez, sin suscripción, y puede estar activa en hasta tres Mac o PC. Hasta el 31 de enero de 2027 el desarrollador lo ofrece con un 27 % de descuento con el código NEWYEAR27, por 28,47 dólares; después vuelve a costar 39 dólares.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8K y los de Pro en Mac, de 128K. En Windows, por ahora solo están disponibles Nano y Lite, incluso con Pro."
+          "**La versión gratis no requiere cuenta; Pro se paga una sola vez, sin suscripción, y puede estar activa en hasta tres Mac o PC. Cuesta 16,99 dólares hasta el 31 de enero de 2027, sin código, y después 39 dólares.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8K y los de Pro en Mac, de 128K. En Windows, por ahora solo están disponibles Nano y Lite, incluso con Pro."
         ],
         "columns": [
           "Nivel",
@@ -1062,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Del creador",
         "content": [
-          "Matthew Kerr, desarrollador de Outlier, confirmó que esta reseña es correcta y envió dos novedades, la versión para Windows y el precio de fin de año, que ya están aplicadas. El 25 de diciembre de 2026 llegó un precio de Año Nuevo corregido, ya aplicado. La nota de abajo son palabras del propio desarrollador, no una valoración independiente de PromptQuorum.",
+          "Matthew Kerr, desarrollador de Outlier, confirmó que esta reseña es correcta y envió dos novedades, la versión para Windows y el precio de fin de año, que ya están aplicadas. El 25 de diciembre de 2026 llegó un precio de Año Nuevo corregido, ya aplicado. El 2 de enero de 2027 el desarrollador comunicó el precio actual, 16,99 dólares hasta el 31 de enero sin código, que ya está aplicado. La nota de abajo son palabras del propio desarrollador, no una valoración independiente de PromptQuorum.",
           "«La idea de Outlier es una sola app para Mac donde el chat, tus archivos y la investigación en la web se quedan en tu propio equipo, y se paga una vez en lugar de cada mes. El agente de archivos pregunta antes de cambiar nada, Research cita sus fuentes y la API local de Pro permite que herramientas como Claude Code usen los mismos modelos en tu Mac.»"
         ],
         "note": "— Matthew Kerr, creador de Outlier"
@@ -1081,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cuánto cuesta Outlier Pro?",
-            "a": "39 dólares una sola vez, sin suscripción. Hasta el 31 de enero de 2027 el desarrollador lo ofrece con un 27 % de descuento con el código NEWYEAR27, por 28,47 dólares; después vuelve a costar 39 dólares."
+            "a": "16,99 dólares una sola vez hasta el 31 de enero de 2027 y después 39 dólares, sin suscripción y sin código."
           },
           {
             "q": "¿Puedo usar mi propia clave de OpenAI o Anthropic?",
@@ -1239,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois (39 dollars ; 28,47 dollars avec le code NEWYEAR27 jusqu’au 31 janvier 2027).",
+          "Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois (16,99 dollars jusqu’au 31 janvier 2027, puis 39 dollars).",
           "Plateforme : Mac avec puce M1 ou plus récente sous macOS 15 ou ultérieur ; les Mac Intel ne sont pas pris en charge. Sous Windows 10 22H2 ou 11 (64 bits, AVX2), seuls les modèles gratuits Nano et Lite tournent pour l’instant.",
           "Moteur : les modèles tournent sur l’appareil avec MLX, le framework d’apprentissage automatique d’Apple.",
           "Éditeur : Kerr & Company LLC à Grand Rapids (Michigan), projet d’une seule personne.",
@@ -1290,7 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Critère": "Version",
-            "Outlier": "Mac 1.11.1036 (25 décembre 2026) ; Windows 1.11.1028 (22 décembre 2026)"
+            "Outlier": "Mac / Windows 1.11.1048 (1er janvier 2027)"
           },
           {
             "Critère": "Plateformes",
@@ -1326,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modèles et prix",
         "content": [
-          "**La version gratuite ne demande pas de compte ; Pro coûte 39 dollars une seule fois, sans abonnement, et peut être activé sur trois Mac ou PC au maximum. Jusqu’au 31 janvier 2027, l’éditeur propose 27 % de réduction avec le code NEWYEAR27, soit 28,47 dollars ; ensuite, le prix revient à 39 dollars.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est limité à 8K en gratuit et 128K en Pro sur Mac. Sous Windows, seuls Nano et Lite sont disponibles pour l’instant, même avec Pro."
+          "**La version gratuite ne demande pas de compte ; Pro se paie une seule fois, sans abonnement, et peut être activé sur trois Mac ou PC au maximum. Il coûte 16,99 dollars jusqu’au 31 janvier 2027, sans code, puis 39 dollars.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est limité à 8K en gratuit et 128K en Pro sur Mac. Sous Windows, seuls Nano et Lite sont disponibles pour l’instant, même avec Pro."
         ],
         "columns": [
           "Niveau",
@@ -1433,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Le mot du créateur",
         "content": [
-          "Matthew Kerr, créateur d’Outlier, a confirmé que ce test est exact et a envoyé deux mises à jour, la version Windows et le prix de fin d’année, qui sont appliquées. Le 25 décembre 2026, un prix du Nouvel An corrigé a suivi ; il est appliqué. La note ci-dessous reprend les mots du créateur, pas une évaluation indépendante de PromptQuorum.",
+          "Matthew Kerr, créateur d’Outlier, a confirmé que ce test est exact et a envoyé deux mises à jour, la version Windows et le prix de fin d’année, qui sont appliquées. Le 25 décembre 2026, un prix du Nouvel An corrigé a suivi ; il est appliqué. Le 2 janvier 2027, le créateur a communiqué le prix actuel, 16,99 dollars jusqu’au 31 janvier sans code, qui est repris ici. La note ci-dessous reprend les mots du créateur, pas une évaluation indépendante de PromptQuorum.",
           "« L’idée d’Outlier, c’est une seule application Mac où le chat, vos fichiers et la recherche web restent sur votre propre ordinateur, payée une fois plutôt que chaque mois. L’agent de fichiers demande avant de modifier quoi que ce soit, Research cite ses sources, et l’API locale de Pro permet à des outils comme Claude Code d’utiliser les mêmes modèles sur votre Mac. »"
         ],
         "note": "— Matthew Kerr, créateur d’Outlier"
@@ -1452,7 +1453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Combien coûte Outlier Pro ?",
-            "a": "39 dollars une seule fois, sans abonnement. Jusqu’au 31 janvier 2027, l’éditeur propose 27 % de réduction avec le code NEWYEAR27, soit 28,47 dollars ; ensuite, le prix revient à 39 dollars."
+            "a": "16,99 dollars une seule fois jusqu’au 31 janvier 2027, puis 39 dollars, sans abonnement ni code."
           },
           {
             "q": "Puis-je utiliser ma clé OpenAI ou Anthropic ?",
@@ -1610,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります（39ドル。2027年1月31日まではコードNEWYEAR27で28.47ドル）。",
+          "価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります（2027年1月31日まで16.99ドル、その後39ドル）。",
           "対応環境：M1以降のチップとmacOS 15以降。Intel Macは非対応です。Windows 10 22H2または11（64ビット、AVX2対応）では、当面は無料のNanoとLiteのみ動作します。",
           "エンジン：Appleの機械学習フレームワークMLXで、モデルは端末内で動きます。",
           "開発元：米ミシガン州グランドラピッズのKerr & Company LLC。個人開発のプロジェクトです。",
@@ -1661,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "バージョン",
-            "Outlier": "Mac 1.11.1036（2026年12月25日）、Windows 1.11.1028（2026年12月22日）"
+            "Outlier": "Mac / Windows 1.11.1048 (2027年1月1日)"
           },
           {
             "項目": "対応環境",
@@ -1697,7 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "モデルと価格",
         "content": [
-          "**無料版はアカウント不要です。Proは39ドルの買い切りでサブスクリプションはなく、最大3台のMacまたはPCで有効化できます。開発元は2027年1月31日まで、コードNEWYEAR27で27％オフの28.47ドルで提供しています。その後は39ドルに戻ります。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、MacのProが128Kです。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。"
+          "**無料版はアカウント不要です。Proは買い切りでサブスクリプションはなく、最大3台のMacまたはPCで有効化できます。2027年1月31日まではコード不要で16.99ドル、その後は39ドルです。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、MacのProが128Kです。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。"
         ],
         "columns": [
           "区分",
@@ -1804,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "開発者より",
         "content": [
-          "Outlier開発者のMatthew Kerr氏は、このレビューの内容が正確であることを確認し、Windows版のリリースと年末の特別価格という2点の更新情報を寄せました。いずれも反映済みです。2026年12月25日には新年セール価格の訂正が届き、反映しました。以下は開発者自身の言葉であり、PromptQuorumの独自評価ではありません。",
+          "Outlier開発者のMatthew Kerr氏は、このレビューの内容が正確であることを確認し、Windows版のリリースと年末の特別価格という2点の更新情報を寄せました。いずれも反映済みです。2026年12月25日には新年セール価格の訂正が届き、反映しました。2027年1月2日には、現在の価格（1月31日までコード不要で16.99ドル）の連絡があり、反映しました。以下は開発者自身の言葉であり、PromptQuorumの独自評価ではありません。",
           "「Outlierの発想は、チャット、ファイル、ウェブ調査のすべてを自分のコンピューター上にとどめ、毎月ではなく一度だけ支払って使える、Mac向けの1つのアプリです。ファイルエージェントは変更する前に確認し、Researchは出典を示し、ProのローカルAPIを使えばClaude Codeのようなツールが同じモデルをMac上で利用できます。」"
         ],
         "note": "— Matthew Kerr氏、Outlier開発者"
@@ -1823,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Outlier Proはいくらですか？",
-            "a": "39ドルの買い切りで、サブスクリプションはありません。開発元は2027年1月31日まで、コードNEWYEAR27で27％オフの28.47ドルで提供しています。その後は39ドルに戻ります。"
+            "a": "買い切りで、2027年1月31日まで16.99ドル、その後39ドルです。サブスクリプションもコードも不要です。"
           },
           {
             "q": "自分のOpenAIやAnthropicのキーは使えますか？",
@@ -1981,7 +1982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único (US$ 39; US$ 28,47 com o código NEWYEAR27 até 31 de janeiro de 2027).",
+          "Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único (US$ 16,99 até 31 de janeiro de 2027, depois US$ 39).",
           "Plataforma: Macs com chip M1 ou mais novo e macOS 15 ou superior; Macs com Intel não são compatíveis. No Windows 10 22H2 ou 11 (64 bits, AVX2), por enquanto só rodam os modelos grátis Nano e Lite.",
           "Motor: os modelos rodam no dispositivo com MLX, o framework de aprendizado de máquina da Apple.",
           "Desenvolvedor: Kerr & Company LLC, em Grand Rapids (Michigan), projeto de uma só pessoa.",
@@ -2032,7 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Característica": "Versão",
-            "Outlier": "Mac 1.11.1036 (25 de dezembro de 2026); Windows 1.11.1028 (22 de dezembro de 2026)"
+            "Outlier": "Mac / Windows 1.11.1048 (1º de janeiro de 2027)"
           },
           {
             "Característica": "Plataformas",
@@ -2068,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "Modelos e preço",
         "content": [
-          "**A versão grátis não exige conta; o Pro custa US$ 39 uma única vez, sem assinatura, e pode ficar ativo em até três Macs ou PCs. Até 31 de janeiro de 2027, o desenvolvedor o oferece com 27% de desconto com o código NEWYEAR27, por US$ 28,47; depois volta a custar US$ 39.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro para Mac. No Windows, por enquanto só Nano e Lite estão disponíveis, mesmo com o Pro."
+          "**A versão grátis não exige conta; o Pro é pago uma única vez, sem assinatura, e pode ficar ativo em até três Macs ou PCs. Custa US$ 16,99 até 31 de janeiro de 2027, sem código, e depois US$ 39.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro para Mac. No Windows, por enquanto só Nano e Lite estão disponíveis, mesmo com o Pro."
         ],
         "columns": [
           "Nível",
@@ -2175,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "Do criador",
         "content": [
-          "Matthew Kerr, criador do Outlier, confirmou que esta análise está correta e enviou duas atualizações, a versão para Windows e o preço de fim de ano, que foram aplicadas. Em 25 de dezembro de 2026 chegou um preço de Ano-Novo corrigido, já aplicado. A nota abaixo traz as palavras do próprio criador, não uma avaliação independente da PromptQuorum.",
+          "Matthew Kerr, criador do Outlier, confirmou que esta análise está correta e enviou duas atualizações, a versão para Windows e o preço de fim de ano, que foram aplicadas. Em 25 de dezembro de 2026 chegou um preço de Ano-Novo corrigido, já aplicado. Em 2 de janeiro de 2027, o criador informou o preço atual, US$ 16,99 até 31 de janeiro sem código, já aplicado. A nota abaixo traz as palavras do próprio criador, não uma avaliação independente da PromptQuorum.",
           "“A ideia do Outlier é um só app para Mac em que o chat, seus arquivos e a pesquisa na web ficam no seu próprio computador, com pagamento único em vez de mensal. O agente de arquivos pergunta antes de alterar qualquer coisa, o Research cita suas fontes e a API local do Pro permite que ferramentas como o Claude Code usem os mesmos modelos no seu Mac.”"
         ],
         "note": "— Matthew Kerr, criador do Outlier"
@@ -2194,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quanto custa o Outlier Pro?",
-            "a": "US$ 39 uma única vez, sem assinatura. Até 31 de janeiro de 2027, o desenvolvedor o oferece com 27% de desconto com o código NEWYEAR27, por US$ 28,47; depois volta a custar US$ 39."
+            "a": "US$ 16,99 uma única vez até 31 de janeiro de 2027 e depois US$ 39, sem assinatura e sem código."
           },
           {
             "q": "Posso usar minha própria chave da OpenAI ou da Anthropic?",
@@ -2352,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة (39 دولارًا، و28.47 دولارًا بالرمز NEWYEAR27 حتى 31 يناير 2027).",
+          "السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة (16.99 دولارًا حتى 31 يناير 2027، ثم 39 دولارًا).",
           "المنصة: أجهزة Mac بشريحة M1 أو أحدث ونظام macOS 15 أو أحدث، ولا تُدعم أجهزة Intel. وعلى Windows 10 22H2 أو 11 (64 بت مع AVX2) يعمل حاليًا النموذجان المجانيان Nano وLite فقط.",
           "المحرك: تعمل النماذج على الجهاز عبر MLX، إطار تعلّم الآلة من Apple.",
           "المطوّر: شركة Kerr & Company LLC في غراند رابيدز بولاية ميشيغان، وهو مشروع شخص واحد.",
@@ -2403,7 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخاصية": "الإصدار",
-            "Outlier": "Mac 1.11.1036 (25 ديسمبر 2026)؛ Windows 1.11.1028 (22 ديسمبر 2026)"
+            "Outlier": "Mac / Windows 1.11.1048 (1 يناير 2027)"
           },
           {
             "الخاصية": "المنصات",
@@ -2439,7 +2440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "النماذج والسعر",
         "content": [
-          "**النسخة المجانية لا تتطلب حسابًا، ونسخة Pro بسعر 39 دولارًا تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac أو PC. وحتى 31 يناير 2027 يعرضها المطوّر بخصم 27% باستخدام الرمز NEWYEAR27 مقابل 28.47 دولارًا، ثم تعود إلى 39 دولارًا.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro على Mac. وعلى Windows يتوفر حاليًا Nano وLite فقط، حتى مع Pro."
+          "**النسخة المجانية لا تتطلب حسابًا، ونسخة Pro تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac أو PC. وسعرها 16.99 دولارًا حتى 31 يناير 2027 دون رمز، ثم 39 دولارًا.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro على Mac. وعلى Windows يتوفر حاليًا Nano وLite فقط، حتى مع Pro."
         ],
         "columns": [
           "الفئة",
@@ -2546,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "من المطوّر",
         "content": [
-          "أكّد Matthew Kerr، مطوّر Outlier، أن هذه المراجعة دقيقة، وأرسل تحديثين هما إصدار Windows وسعر نهاية العام، وقد طُبّقا. وفي 25 ديسمبر 2026 وصل تصحيح لسعر رأس السنة، وقد طُبّق. الملاحظة أدناه من كلام المطوّر نفسه، وليست تقييمًا مستقلًا من PromptQuorum.",
+          "أكّد Matthew Kerr، مطوّر Outlier، أن هذه المراجعة دقيقة، وأرسل تحديثين هما إصدار Windows وسعر نهاية العام، وقد طُبّقا. وفي 25 ديسمبر 2026 وصل تصحيح لسعر رأس السنة، وقد طُبّق. وفي 2 يناير 2027 أبلغ المطوّر بالسعر الحالي، 16.99 دولارًا حتى 31 يناير دون رمز، وقد طُبّق. الملاحظة أدناه من كلام المطوّر نفسه، وليست تقييمًا مستقلًا من PromptQuorum.",
           "«فكرة Outlier هي تطبيق واحد لجهاز Mac تبقى فيه المحادثة وملفاتك والبحث على الويب كلها على حاسوبك، ويُدفع ثمنه مرة واحدة بدل دفعه كل شهر. وكيل الملفات يسأل قبل أن يغيّر أي شيء، وResearch يذكر مصادره، وواجهة API المحلية في Pro تتيح لأدوات مثل Claude Code استخدام النماذج نفسها على جهاز Mac لديك.»"
         ],
         "note": "— Matthew Kerr، مطوّر Outlier"
@@ -2565,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كم تكلفة Outlier Pro؟",
-            "a": "39 دولارًا تُدفع مرة واحدة دون اشتراك. وحتى 31 يناير 2027 يعرضها المطوّر بخصم 27% باستخدام الرمز NEWYEAR27 مقابل 28.47 دولارًا، ثم تعود إلى 39 دولارًا."
+            "a": "16.99 دولارًا تُدفع مرة واحدة حتى 31 يناير 2027 ثم 39 دولارًا، دون اشتراك ودون رمز."
           },
           {
             "q": "هل يمكنني استخدام مفتاح OpenAI أو Anthropic الخاص بي؟",
@@ -2723,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "价格：免费版包含两个小模型，Pro 许可证一次性付费（39 美元；2027 年 1 月 31 日前使用代码 NEWYEAR27 为 28.47 美元）。",
+          "价格：免费版包含两个小模型，Pro 许可证一次性付费（2027 年 1 月 31 日前 16.99 美元，之后 39 美元）。",
           "平台：M1 或更新芯片、macOS 15 或更高版本；不支持 Intel Mac。在 Windows 10 22H2 或 11（64 位，支持 AVX2）上，目前只能运行免费的 Nano 和 Lite。",
           "引擎：模型通过苹果的机器学习框架 MLX 在设备上运行。",
           "开发者：位于美国密歇根州大急流城的 Kerr & Company LLC，为单人项目。",
@@ -2774,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "属性": "版本",
-            "Outlier": "Mac 1.11.1036（2026年12月25日）；Windows 1.11.1028（2026年12月22日）"
+            "Outlier": "Mac / Windows 1.11.1048 (2027年1月1日)"
           },
           {
             "属性": "平台",
@@ -2810,7 +2811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "模型与价格",
         "content": [
-          "**免费版无需账户；Pro 版一次性支付 39 美元，无订阅，最多可在三台 Mac 或 PC 上激活。开发者在 2027 年 1 月 31 日前提供 27% 折扣，使用代码 NEWYEAR27 价格为 28.47 美元，之后恢复为 39 美元。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Mac 上的 Pro 版为 128K。在 Windows 上目前只有 Nano 和 Lite 可用，即使购买 Pro 也一样。"
+          "**免费版无需账户；Pro 版一次性付费，无订阅，最多可在三台 Mac 或 PC 上激活。2027 年 1 月 31 日前价格为 16.99 美元，无需代码，之后为 39 美元。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Mac 上的 Pro 版为 128K。在 Windows 上目前只有 Nano 和 Lite 可用，即使购买 Pro 也一样。"
         ],
         "columns": [
           "档位",
@@ -2917,7 +2918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "开发者的话",
         "content": [
-          "Outlier 开发者 Matthew Kerr 确认本评测内容准确，并提供了两项更新：Windows 版发布和年末优惠价，均已采纳。2026 年 12 月 25 日又收到更正后的新年优惠价，已采纳。下方内容是开发者本人的话，不代表 PromptQuorum 的独立评估。",
+          "Outlier 开发者 Matthew Kerr 确认本评测内容准确，并提供了两项更新：Windows 版发布和年末优惠价，均已采纳。2026 年 12 月 25 日又收到更正后的新年优惠价，已采纳。2027 年 1 月 2 日，开发者告知当前价格（1 月 31 日前 16.99 美元，无需代码），已更新。下方内容是开发者本人的话，不代表 PromptQuorum 的独立评估。",
           "“Outlier 的理念是一款 Mac 应用，让聊天、你的文件和网络研究都留在你自己的电脑上，一次付费，而不是按月订阅。文件代理在改动任何内容之前都会先询问，Research 会注明来源，Pro 的本地 API 则让 Claude Code 等工具可以在你的 Mac 上使用同样的模型。”"
         ],
         "note": "— Matthew Kerr，Outlier 开发者"
@@ -2936,7 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Outlier Pro 多少钱？",
-            "a": "一次性 39 美元，无订阅。开发者在 2027 年 1 月 31 日前提供 27% 折扣，使用代码 NEWYEAR27 价格为 28.47 美元，之后恢复为 39 美元。"
+            "a": "一次性付费，2027 年 1 月 31 日前 16.99 美元，之后 39 美元，无订阅，也无需代码。"
           },
           {
             "q": "可以使用自己的 OpenAI 或 Anthropic 密钥吗？",
@@ -3094,7 +3095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다(39달러, 2027년 1월 31일까지 NEWYEAR27 코드로 28.47달러).",
+          "가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다(2027년 1월 31일까지 16.99달러, 이후 39달러).",
           "플랫폼: M1 이상 칩과 macOS 15 이상이 필요하며 Intel Mac은 지원하지 않습니다. Windows 10 22H2 또는 11(64비트, AVX2)에서는 당분간 무료 모델인 Nano와 Lite만 실행됩니다.",
           "엔진: 모델은 Apple의 머신러닝 프레임워크 MLX로 기기에서 실행됩니다.",
           "개발사: 미국 미시간주 그랜드래피즈의 Kerr & Company LLC이며 1인 프로젝트입니다.",
@@ -3145,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "속성": "버전",
-            "Outlier": "Mac 1.11.1036(2026년 12월 25일), Windows 1.11.1028(2026년 12월 22일)"
+            "Outlier": "Mac / Windows 1.11.1048 (2027년 1월 1일)"
           },
           {
             "속성": "플랫폼",
@@ -3181,7 +3182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "models-pricing",
         "title": "모델과 가격",
         "content": [
-          "**무료 버전은 계정이 필요 없습니다. Pro는 39달러를 한 번 결제하며 구독이 없고 Mac 또는 PC 세 대까지 활성화할 수 있습니다. 개발사는 2027년 1월 31일까지 NEWYEAR27 코드로 27% 할인된 28.47달러에 제공하며, 이후에는 다시 39달러입니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Mac의 Pro 128K입니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다."
+          "**무료 버전은 계정이 필요 없습니다. Pro는 한 번만 결제하며 구독이 없고 Mac 또는 PC 세 대까지 활성화할 수 있습니다. 2027년 1월 31일까지는 코드 없이 16.99달러, 이후에는 39달러입니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Mac의 Pro 128K입니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다."
         ],
         "columns": [
           "등급",
@@ -3288,7 +3289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "from-the-maker",
         "title": "개발자의 말",
         "content": [
-          "Outlier 개발자 Matthew Kerr는 이 리뷰가 정확하다고 확인했으며, Windows 버전 출시와 연말 가격이라는 두 가지 업데이트를 보내왔습니다. 두 내용 모두 반영했습니다. 2026년 12월 25일에는 수정된 새해 할인 가격을 보내와 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "Outlier 개발자 Matthew Kerr는 이 리뷰가 정확하다고 확인했으며, Windows 버전 출시와 연말 가격이라는 두 가지 업데이트를 보내왔습니다. 두 내용 모두 반영했습니다. 2026년 12월 25일에는 수정된 새해 할인 가격을 보내와 반영했습니다. 2027년 1월 2일에는 현재 가격(1월 31일까지 코드 없이 16.99달러)을 알려 왔으며 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
           "“Outlier의 아이디어는 채팅, 내 파일, 웹 리서치가 모두 내 컴퓨터 안에 머물고, 매달이 아니라 한 번만 결제하는 하나의 Mac 앱입니다. 파일 에이전트는 무엇이든 바꾸기 전에 먼저 묻고, Research는 출처를 밝히며, Pro의 로컬 API를 쓰면 Claude Code 같은 도구가 Mac에서 같은 모델을 사용할 수 있습니다.”"
         ],
         "note": "— Matthew Kerr, Outlier 개발자"
@@ -3307,7 +3308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Outlier Pro는 얼마입니까?",
-            "a": "39달러를 한 번 결제하며 구독이 없습니다. 개발사는 2027년 1월 31일까지 NEWYEAR27 코드로 27% 할인된 28.47달러에 제공하며, 이후에는 다시 39달러입니다."
+            "a": "2027년 1월 31일까지 16.99달러, 이후 39달러를 한 번 결제하며 구독도 코드도 필요 없습니다."
           },
           {
             "q": "내 OpenAI나 Anthropic 키를 사용할 수 있습니까?",

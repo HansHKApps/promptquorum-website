@@ -1,0 +1,47 @@
+
+## 2027-01-02 (vs origin/main)
+- Price: a free version with two small models, and a Pro licence paid once ($16.99 through 31 January 2027, then $39).
+- Mac / Windows 1.11.1048 (1 January 2027)
+- **The free version needs no account; Pro is paid once, with no subscription, and can be active on up to three Macs or PCs. It costs $16.99 through 31 January 2027, with no code needed, then $39.** The terms offer a 30-day refund. Free chats are limited to an 8K context, Pro on Mac to 128K. On Window
+- Matthew Kerr, the maker of Outlier, confirmed that this review is accurate and sent two updates, the Windows release and the year-end price, which are applied. On 25 December 2026 a corrected New Year price followed, which is applied. The note below is the maker’s own words, not PromptQuorum’s indep
+- $16.99 once through 31 January 2027, then $39, with no subscription and no code needed.
+- Preis: eine Gratisversion mit zwei kleinen Modellen und eine Pro-Lizenz als Einmalzahlung (16,99 US-Dollar bis 31. Januar 2027, danach 39 US-Dollar).
+- Mac / Windows 1.11.1048 (1. Januar 2027)
+- **Die Gratisversion braucht kein Konto; Pro wird einmal bezahlt, ohne Abo, und lässt sich auf bis zu drei Macs oder PCs aktivieren. Bis zum 31. Januar 2027 kostet es 16,99 US-Dollar ohne Code, danach 39 US-Dollar.** Die Nutzungsbedingungen sehen eine Rückerstattung innerhalb von 30 Tagen vor. Gratis
+- Matthew Kerr, der Entwickler von Outlier, hat bestätigt, dass dieser Test zutrifft, und zwei Aktualisierungen geschickt, die Windows-Version und den Jahresendpreis; beide sind eingearbeitet. Am 25. Dezember 2026 folgte ein korrigierter Neujahrspreis, der eingearbeitet ist. Die Anmerkung unten stammt
+- Einmalig 16,99 US-Dollar bis 31. Januar 2027, danach 39 US-Dollar, ohne Abo und ohne Code.
+- Precio: versión gratis con dos modelos pequeños y licencia Pro de pago único (16,99 dólares hasta el 31 de enero de 2027, después 39 dólares).
+- Mac / Windows 1.11.1048 (1 de enero de 2027)
+- **La versión gratis no requiere cuenta; Pro se paga una sola vez, sin suscripción, y puede estar activa en hasta tres Mac o PC. Cuesta 16,99 dólares hasta el 31 de enero de 2027, sin código, y después 39 dólares.** Las condiciones prevén reembolso en 30 días. Los chats gratis tienen un contexto de 8
+- Matthew Kerr, desarrollador de Outlier, confirmó que esta reseña es correcta y envió dos novedades, la versión para Windows y el precio de fin de año, que ya están aplicadas. El 25 de diciembre de 2026 llegó un precio de Año Nuevo corregido, ya aplicado. La nota de abajo son palabras del propio desa
+- 16,99 dólares una sola vez hasta el 31 de enero de 2027 y después 39 dólares, sin suscripción y sin código.
+- Prix : une version gratuite avec deux petits modèles, et une licence Pro payée une seule fois (16,99 dollars jusqu’au 31 janvier 2027, puis 39 dollars).
+- Mac / Windows 1.11.1048 (1er janvier 2027)
+- **La version gratuite ne demande pas de compte ; Pro se paie une seule fois, sans abonnement, et peut être activé sur trois Mac ou PC au maximum. Il coûte 16,99 dollars jusqu’au 31 janvier 2027, sans code, puis 39 dollars.** Les conditions prévoient un remboursement sous 30 jours. Le contexte est li
+- Matthew Kerr, créateur d’Outlier, a confirmé que ce test est exact et a envoyé deux mises à jour, la version Windows et le prix de fin d’année, qui sont appliquées. Le 25 décembre 2026, un prix du Nouvel An corrigé a suivi ; il est appliqué. La note ci-dessous reprend les mots du créateur, pas une é
+- 16,99 dollars une seule fois jusqu’au 31 janvier 2027, puis 39 dollars, sans abonnement ni code.
+- 価格：小型モデル2種が使える無料版と、買い切りのProライセンスがあります（2027年1月31日まで16.99ドル、その後39ドル）。
+- Mac / Windows 1.11.1048 (2027年1月1日)
+- **無料版はアカウント不要です。Proは買い切りでサブスクリプションはなく、最大3台のMacまたはPCで有効化できます。2027年1月31日まではコード不要で16.99ドル、その後は39ドルです。** 利用規約には30日間の返金が定められています。コンテキストは無料版が8K、MacのProが128Kです。Windowsでは当面、Proでも利用できるのはNanoとLiteのみです。
+- Outlier開発者のMatthew Kerr氏は、このレビューの内容が正確であることを確認し、Windows版のリリースと年末の特別価格という2点の更新情報を寄せました。いずれも反映済みです。2026年12月25日には新年セール価格の訂正が届き、反映しました。以下は開発者自身の言葉であり、PromptQuorumの独自評価ではありません。2027年1月2日には、現在の価格（1月31日までコード不要で16.99ドル）の連絡があり、反映しました。
+- 買い切りで、2027年1月31日まで16.99ドル、その後39ドルです。サブスクリプションもコードも不要です。
+- Preço: versão grátis com dois modelos pequenos e licença Pro com pagamento único (US$ 16,99 até 31 de janeiro de 2027, depois US$ 39).
+- Mac / Windows 1.11.1048 (1º de janeiro de 2027)
+- **A versão grátis não exige conta; o Pro é pago uma única vez, sem assinatura, e pode ficar ativo em até três Macs ou PCs. Custa US$ 16,99 até 31 de janeiro de 2027, sem código, e depois US$ 39.** Os termos preveem reembolso em 30 dias. O contexto é limitado a 8K na versão grátis e 128K no Pro para 
+- Matthew Kerr, criador do Outlier, confirmou que esta análise está correta e enviou duas atualizações, a versão para Windows e o preço de fim de ano, que foram aplicadas. Em 25 de dezembro de 2026 chegou um preço de Ano-Novo corrigido, já aplicado. A nota abaixo traz as palavras do próprio criador, n
+- US$ 16,99 uma única vez até 31 de janeiro de 2027 e depois US$ 39, sem assinatura e sem código.
+- السعر: نسخة مجانية بنموذجين صغيرين، ورخصة Pro تُدفع مرة واحدة (16.99 دولارًا حتى 31 يناير 2027، ثم 39 دولارًا).
+- Mac / Windows 1.11.1048 (1 يناير 2027)
+- **النسخة المجانية لا تتطلب حسابًا، ونسخة Pro تُدفع مرة واحدة دون اشتراك، ويمكن تفعيلها على ثلاثة أجهزة Mac أو PC. وسعرها 16.99 دولارًا حتى 31 يناير 2027 دون رمز، ثم 39 دولارًا.** تنص الشروط على استرداد خلال 30 يومًا. السياق محدود بـ 8K في المجانية و128K في Pro على Mac. وعلى Windows يتوفر حاليًا Nano
+- أكّد Matthew Kerr، مطوّر Outlier، أن هذه المراجعة دقيقة، وأرسل تحديثين هما إصدار Windows وسعر نهاية العام، وقد طُبّقا. وفي 25 ديسمبر 2026 وصل تصحيح لسعر رأس السنة، وقد طُبّق. الملاحظة أدناه من كلام المطوّر نفسه، وليست تقييمًا مستقلًا من PromptQuorum. وفي 2 يناير 2027 أبلغ المطوّر بالسعر الحالي، 16.9
+- 16.99 دولارًا تُدفع مرة واحدة حتى 31 يناير 2027 ثم 39 دولارًا، دون اشتراك ودون رمز.
+- 价格：免费版包含两个小模型，Pro 许可证一次性付费（2027 年 1 月 31 日前 16.99 美元，之后 39 美元）。
+- Mac / Windows 1.11.1048 (2027年1月1日)
+- **免费版无需账户；Pro 版一次性付费，无订阅，最多可在三台 Mac 或 PC 上激活。2027 年 1 月 31 日前价格为 16.99 美元，无需代码，之后为 39 美元。** 条款规定 30 天内可退款。免费版上下文上限为 8K，Mac 上的 Pro 版为 128K。在 Windows 上目前只有 Nano 和 Lite 可用，即使购买 Pro 也一样。
+- Outlier 开发者 Matthew Kerr 确认本评测内容准确，并提供了两项更新：Windows 版发布和年末优惠价，均已采纳。2026 年 12 月 25 日又收到更正后的新年优惠价，已采纳。下方内容是开发者本人的话，不代表 PromptQuorum 的独立评估。2027 年 1 月 2 日，开发者告知当前价格（1 月 31 日前 16.99 美元，无需代码），已更新。
+- 一次性付费，2027 年 1 月 31 日前 16.99 美元，之后 39 美元，无订阅，也无需代码。
+- 가격: 작은 모델 두 개를 쓰는 무료 버전과 1회 결제 Pro 라이선스가 있습니다(2027년 1월 31일까지 16.99달러, 이후 39달러).
+- Mac / Windows 1.11.1048 (2027년 1월 1일)
+- **무료 버전은 계정이 필요 없습니다. Pro는 한 번만 결제하며 구독이 없고 Mac 또는 PC 세 대까지 활성화할 수 있습니다. 2027년 1월 31일까지는 코드 없이 16.99달러, 이후에는 39달러입니다.** 약관에는 30일 환불이 명시되어 있습니다. 컨텍스트는 무료 8K, Mac의 Pro 128K입니다. Windows에서는 당분간 Pro를 써도 Nano와 Lite만 사용할 수 있습니다.
+- Outlier 개발자 Matthew Kerr는 이 리뷰가 정확하다고 확인했으며, Windows 버전 출시와 연말 가격이라는 두 가지 업데이트를 보내왔습니다. 두 내용 모두 반영했습니다. 2026년 12월 25일에는 수정된 새해 할인 가격을 보내와 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. 2027년 1월 2일에는 현재 가격(1월 31일까지 코드 없이 16.99달러)을 알려 왔으며 반영했습니다.
+- 2027년 1월 31일까지 16.99달러, 이후 39달러를 한 번 결제하며 구독도 코드도 필요 없습니다.
