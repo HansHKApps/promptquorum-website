@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "destbreso-cv-generator-review",
         "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
         "url": "/power-local-llm/destbreso-cv-generator-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/opensre-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "resume-matcher-review",
-        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
-        "url": "/power-local-llm/resume-matcher-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 975,
+    "totalCount": 976,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 397,
+    "totalCount": 398,
     "capped": true
   },
   "vLLM": {
@@ -5801,6 +5801,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -5816,7 +5824,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "OpenClaw": {
@@ -27459,6 +27467,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "appfl-review",
         "title": "APPFL Privacy: the Basic Sample Has DP and SSL Off",
         "url": "/power-local-llm/appfl-review",
@@ -27490,7 +27506,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "PyGPT": {
@@ -33905,6 +33921,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -33920,7 +33944,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Lithe": {
@@ -38716,6 +38740,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-evaluation-tools-2026",
         "title": "Best LLM Evaluation Tool 2026: Braintrust vs Weave vs Promptfoo",
@@ -38756,7 +38788,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Opik": {
@@ -44055,6 +44087,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ifixai-review",
         "title": "iFixAi Review: By Default a Second Provider Is the Judge",
         "url": "/power-local-llm/ifixai-review",
@@ -44078,7 +44118,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Hermes One": {
@@ -45368,9 +45408,17 @@
         "url": "/power-local-llm/opencompass-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-evaluation-tools",
+        "title": "Best Local LLM Evaluation Tools: 6 Picks for Prompts and Models",
+        "url": "/power-local-llm/best-local-llm-evaluation-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "OpenMed": {
