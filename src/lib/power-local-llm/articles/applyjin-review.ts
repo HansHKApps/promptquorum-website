@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Data Flow and Privacy",
         "content": [
           "**With only Ollama configured, the project's documentation says resume text stays on your machine and that there is no telemetry.** This is stated in the [guardrails file](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md).",
-          "Other functions use the network: job search, mail triage and any cloud model you add. The public site is a demo, and what you upload there goes to its server, not your computer. A separate research mode points generation at a local [vLLM](/power-local-llm/vllm-review) server and is marked experimental. For the basics of a local setup see [Ollama](/power-local-llm/ollama-local-ai-review)."
+          "Other functions use the network: job search, mail triage and any cloud model you add. The public site is a demo, and what you upload there goes to its server, not your computer. A separate research mode points generation at a local [vLLM](/power-local-llm/vllm-explained) server and is marked experimental. For the basics of a local setup see [Ollama](/power-local-llm/ollama-local-ai-review)."
         ],
         "callouts": [
           {
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Datenfluss und Datenschutz",
         "content": [
           "**Ist nur Ollama eingerichtet, bleibt der Lebenslauftext laut Projektdokumentation auf Ihrem Rechner, und es gibt keine Telemetrie.** So steht es in der [Datei zu den Schutzregeln](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md).",
-          "Andere Funktionen nutzen das Netz: Stellensuche, Mail-Auswertung und jedes Cloud-Modell, das Sie hinzufügen. Die öffentliche Seite ist eine Demo; was Sie dort hochladen, geht an deren Server und nicht auf Ihren Rechner. Ein separater Forschungsmodus nutzt einen lokalen [vLLM](/de/power-local-llm/vllm-review)-Server und gilt als experimentell. Zu den Grundlagen siehe [Ollama](/de/power-local-llm/ollama-local-ai-review)."
+          "Andere Funktionen nutzen das Netz: Stellensuche, Mail-Auswertung und jedes Cloud-Modell, das Sie hinzufügen. Die öffentliche Seite ist eine Demo; was Sie dort hochladen, geht an deren Server und nicht auf Ihren Rechner. Ein separater Forschungsmodus nutzt einen lokalen [vLLM](/de/power-local-llm/vllm-explained)-Server und gilt als experimentell. Zu den Grundlagen siehe [Ollama](/de/power-local-llm/ollama-local-ai-review)."
         ],
         "callouts": [
           {
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flujo de datos y privacidad",
         "content": [
           "**Con solo Ollama configurado, la documentación del proyecto dice que el texto del currículum no sale de tu equipo y que no hay telemetría.** Así lo indica el [archivo de salvaguardas](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md).",
-          "Otras funciones usan la red: búsqueda de empleo, clasificación del correo y cualquier modelo en la nube que añadas. El sitio público es una demo y lo que subas allí va a su servidor, no a tu equipo. Un modo de investigación aparte usa un servidor [vLLM](/es/power-local-llm/vllm-review) local y está marcado como experimental. Para lo básico, consulta [Ollama](/es/power-local-llm/ollama-local-ai-review)."
+          "Otras funciones usan la red: búsqueda de empleo, clasificación del correo y cualquier modelo en la nube que añadas. El sitio público es una demo y lo que subas allí va a su servidor, no a tu equipo. Un modo de investigación aparte usa un servidor [vLLM](/es/power-local-llm/vllm-explained) local y está marcado como experimental. Para lo básico, consulta [Ollama](/es/power-local-llm/ollama-local-ai-review)."
         ],
         "callouts": [
           {
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Flux de données et confidentialité",
         "content": [
           "**Avec Ollama seul, la documentation du projet indique que le texte du CV reste sur votre machine et qu’il n’y a aucune télémétrie.** C’est écrit dans le [fichier des garde-fous](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md).",
-          "D’autres fonctions utilisent le réseau : recherche d’offres, tri des e-mails et tout modèle cloud ajouté. Le site public est une démo : ce que vous y déposez va sur son serveur, pas sur votre ordinateur. Un mode recherche distinct pointe vers un serveur [vLLM](/fr/power-local-llm/vllm-review) local et est signalé comme expérimental. Pour les bases, voir [Ollama](/fr/power-local-llm/ollama-local-ai-review)."
+          "D’autres fonctions utilisent le réseau : recherche d’offres, tri des e-mails et tout modèle cloud ajouté. Le site public est une démo : ce que vous y déposez va sur son serveur, pas sur votre ordinateur. Un mode recherche distinct pointe vers un serveur [vLLM](/fr/power-local-llm/vllm-explained) local et est signalé comme expérimental. Pour les bases, voir [Ollama](/fr/power-local-llm/ollama-local-ai-review)."
         ],
         "callouts": [
           {
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "データの流れとプライバシー",
         "content": [
           "**Ollamaだけを設定した場合、職務経歴書の本文はPC内にとどまり、テレメトリもないとプロジェクトの文書は説明しています。** [ガードレールの文書](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md)に記載があります。",
-          "ほかの機能は通信します。求人検索、メールの仕分け、追加したクラウドのモデルです。公開サイトはデモで、そこにアップロードした内容は自分のPCではなくそのサーバーに送られます。別の研究モードはローカルの[vLLM](/ja/power-local-llm/vllm-review)サーバーを使い、実験的とされています。基本は[Ollama](/ja/power-local-llm/ollama-local-ai-review)をご覧ください。"
+          "ほかの機能は通信します。求人検索、メールの仕分け、追加したクラウドのモデルです。公開サイトはデモで、そこにアップロードした内容は自分のPCではなくそのサーバーに送られます。別の研究モードはローカルの[vLLM](/ja/power-local-llm/vllm-explained)サーバーを使い、実験的とされています。基本は[Ollama](/ja/power-local-llm/ollama-local-ai-review)をご覧ください。"
         ],
         "callouts": [
           {
@@ -1741,7 +1741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fluxo de dados e privacidade",
         "content": [
           "**Com apenas o Ollama configurado, a documentação do projeto diz que o texto do currículo fica no seu computador e que não há telemetria.** Isso consta no [arquivo de salvaguardas](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md).",
-          "Outras funções usam a rede: busca de vagas, triagem de e-mail e qualquer modelo de nuvem que você adicionar. O site público é uma demonstração, e o que você enviar lá vai para o servidor dele, não para o seu computador. Um modo de pesquisa separado usa um servidor [vLLM](/pt/power-local-llm/vllm-review) local e é marcado como experimental. Para o básico, veja [Ollama](/pt/power-local-llm/ollama-local-ai-review)."
+          "Outras funções usam a rede: busca de vagas, triagem de e-mail e qualquer modelo de nuvem que você adicionar. O site público é uma demonstração, e o que você enviar lá vai para o servidor dele, não para o seu computador. Um modo de pesquisa separado usa um servidor [vLLM](/pt/power-local-llm/vllm-explained) local e é marcado como experimental. Para o básico, veja [Ollama](/pt/power-local-llm/ollama-local-ai-review)."
         ],
         "callouts": [
           {
@@ -2034,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "تدفق البيانات والخصوصية",
         "content": [
           "**تقول وثائق المشروع إن نص السيرة يبقى على جهازك دون قياس عن بعد عند ضبط Ollama وحده.** ورد ذلك في [ملف الضوابط](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md).",
-          "تستخدم وظائف أخرى الشبكة: البحث عن الوظائف وفرز البريد وأي نموذج سحابي تضيفه. والموقع العام نسخة تجريبية، فما ترفعه هناك يذهب إلى خادمه لا إلى جهازك. وهناك وضع بحثي منفصل يستخدم خادم [vLLM](/ar/power-local-llm/vllm-review) محلياً وموصوف بأنه تجريبي. للأساسيات راجع [Ollama](/ar/power-local-llm/ollama-local-ai-review)."
+          "تستخدم وظائف أخرى الشبكة: البحث عن الوظائف وفرز البريد وأي نموذج سحابي تضيفه. والموقع العام نسخة تجريبية، فما ترفعه هناك يذهب إلى خادمه لا إلى جهازك. وهناك وضع بحثي منفصل يستخدم خادم [vLLM](/ar/power-local-llm/vllm-explained) محلياً وموصوف بأنه تجريبي. للأساسيات راجع [Ollama](/ar/power-local-llm/ollama-local-ai-review)."
         ],
         "callouts": [
           {
@@ -2327,7 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "数据流向与隐私",
         "content": [
           "**项目文档称，仅配置 Ollama 时，简历文本留在本机，且没有遥测。** 见[防护规则文件](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md)。",
-          "其他功能会联网：职位搜索、邮件分类以及你添加的云端模型。公开网站是演示版，在那里上传的内容会进入其服务器，而不是你的电脑。另有研究模式使用本地 [vLLM](/zh/power-local-llm/vllm-review) 服务，标注为实验性。基础知识见 [Ollama](/zh/power-local-llm/ollama-local-ai-review)。"
+          "其他功能会联网：职位搜索、邮件分类以及你添加的云端模型。公开网站是演示版，在那里上传的内容会进入其服务器，而不是你的电脑。另有研究模式使用本地 [vLLM](/zh/power-local-llm/vllm-explained) 服务，标注为实验性。基础知识见 [Ollama](/zh/power-local-llm/ollama-local-ai-review)。"
         ],
         "callouts": [
           {
@@ -2620,7 +2620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "데이터 흐름과 개인정보",
         "content": [
           "**Ollama만 설정하면 이력서 텍스트는 내 컴퓨터에 남고 원격 측정도 없다고 프로젝트 문서는 설명합니다.** [보호 규칙 파일](https://github.com/shamiquekhan/ApplyJin/blob/main/docs/GUARDRAILS.md)에 적혀 있습니다.",
-          "다른 기능은 네트워크를 씁니다. 채용 검색, 메일 분류, 추가한 클라우드 모델입니다. 공개 사이트는 데모이며 그곳에 올린 내용은 내 컴퓨터가 아니라 해당 서버로 갑니다. 별도의 연구 모드는 로컬 [vLLM](/ko/power-local-llm/vllm-review) 서버를 쓰며 실험 단계로 표시되어 있습니다. 기본 사항은 [Ollama](/ko/power-local-llm/ollama-local-ai-review)를 참고하십시오."
+          "다른 기능은 네트워크를 씁니다. 채용 검색, 메일 분류, 추가한 클라우드 모델입니다. 공개 사이트는 데모이며 그곳에 올린 내용은 내 컴퓨터가 아니라 해당 서버로 갑니다. 별도의 연구 모드는 로컬 [vLLM](/ko/power-local-llm/vllm-explained) 서버를 쓰며 실험 단계로 표시되어 있습니다. 기본 사항은 [Ollama](/ko/power-local-llm/ollama-local-ai-review)를 참고하십시오."
         ],
         "callouts": [
           {
