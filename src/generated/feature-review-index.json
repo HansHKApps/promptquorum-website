@@ -6273,5 +6273,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "fastsurfer-review",
     "url": "/power-local-llm/fastsurfer-review"
+  },
+  "mcpjam": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mcpjam-review",
+    "url": "/power-local-llm/mcpjam-review"
   }
 }

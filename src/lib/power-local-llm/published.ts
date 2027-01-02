@@ -1845,6 +1845,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'x-anylabeling-review',
   'ai-playground-review',
   'fastsurfer-review',
+  'mcpjam-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

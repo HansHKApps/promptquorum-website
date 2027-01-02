@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 952,
+    "totalCount": 953,
     "capped": true
   },
   "llama.cpp": {
@@ -51259,6 +51259,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "mcpjam-review",
+        "title": "MCPJam Inspector Review: Test One MCP Server the Way Many Clients See It",
+        "url": "/power-local-llm/mcpjam-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/ai-go-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1096,
+    "totalCount": 1097,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56042,6 +56042,20 @@
         "slug": "fastsurfer-review",
         "title": "FastSurfer Review: FreeSurfer-Compatible Brain MRI Analysis for Research",
         "url": "/power-local-llm/fastsurfer-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "MCPJam Inspector": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "mcpjam-review",
+        "title": "MCPJam Inspector Review: Test One MCP Server the Way Many Clients See It",
+        "url": "/power-local-llm/mcpjam-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
