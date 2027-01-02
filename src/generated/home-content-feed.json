@@ -36613,6 +36613,492 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Chat With Data Apps: 8 Picks",
+    "excerpt": "Ask your files and databases questions with your own model: Dux, DB-GPT, BambooAI and five more apps compared by data type, setup and data flow.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Mit Daten chatten: 8 lokale KI-Empfehlungen",
+    "excerpt": "Fragen an Dateien und Datenbanken mit eigenem Modell: Dux, DB-GPT, BambooAI und fünf weitere Apps nach Datenart, Einrichtung und Datenfluss.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Discuter avec ses données en local : 8 applis",
+    "excerpt": "Interrogez fichiers et bases avec votre modèle : Dux, DB-GPT, BambooAI et cinq autres applis comparées par type de données et flux de données.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "データと会話するローカルAI 8選",
+    "excerpt": "自分のモデルでファイルやデータベースに質問します。Dux、DB-GPT、BambooAIなど8つのアプリを、データの種類・設定・流れで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "用本地 AI 和数据对话：精选 8 款",
+    "excerpt": "用自己的模型向本地文件和数据库提问：按数据类型、部署方式和数据流向，对比 Dux、DB-GPT、BambooAI、SQLBot、Grist 等 8 款应用。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Chatear con tus datos en local: 8 apps",
+    "excerpt": "Pregunta a archivos y bases con tu propio modelo: Dux, DB-GPT, BambooAI y otras cinco apps comparadas por tipo de datos, ajustes y flujo de datos.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Conversar com seus dados em local: 8 apps",
+    "excerpt": "Pergunte a arquivos e bancos com seu modelo: Dux, DB-GPT, BambooAI e mais cinco apps comparados por tipo de dado, configuração e fluxo de dados.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "التحدث مع بياناتك محلياً: 8 تطبيقات",
+    "excerpt": "اسأل ملفاتك وقواعد بياناتك بنموذجك: مقارنة Dux وDB-GPT وBambooAI وخمسة تطبيقات أخرى حسب نوع البيانات والإعداد وتدفقها.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "데이터와 대화하는 로컬 AI 8가지",
+    "excerpt": "내 모델로 파일과 데이터베이스에 질문합니다. Dux, DB-GPT, BambooAI 등 8가지 앱을 데이터 종류, 설치, 데이터 흐름으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Voice Agents: 6 Picks",
+    "excerpt": "Build or run a live spoken AI agent: dograh, AIRI, Home Assistant Assist and three more, compared by use case, self-hosting and model choice.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Sprachagenten: 6 Empfehlungen",
+    "excerpt": "Live sprechende KI-Agenten bauen oder nutzen: dograh, AIRI, Home Assistant Assist und drei weitere verglichen nach Einsatz, Hosting und Modellwahl.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Agents vocaux à IA locale : 6 choix",
+    "excerpt": "Créez ou lancez un agent vocal en direct : dograh, AIRI, Home Assistant Assist et trois autres comparés par usage, hébergement et choix de modèle.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI音声エージェント6選",
+    "excerpt": "会話しながら動く音声AIを作る・使う。dograh、AIRI、Home Assistant Assistなど6つを、用途・自己ホスト・モデル選択で比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 语音代理：精选 6 款",
+    "excerpt": "搭建或运行实时对话的语音代理：按用途、自托管和模型选择对比 dograh、AIRI、Home Assistant Assist 等 6 款。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Agentes de voz con IA local: 6 opciones",
+    "excerpt": "Crea o usa un agente de voz en directo: dograh, AIRI, Home Assistant Assist y otros tres comparados por uso, alojamiento y elección de modelo.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Agentes de voz com IA local: 6 opções",
+    "excerpt": "Crie ou use um agente de voz ao vivo: dograh, AIRI, Home Assistant Assist e mais três comparados por uso, hospedagem e escolha do modelo de IA.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "وكلاء صوتيون بذكاء محلي: 6 خيارات",
+    "excerpt": "أنشئ أو شغّل وكيلاً صوتياً مباشراً: مقارنة dograh وAIRI وHome Assistant Assist وثلاثة آخرين حسب الاستخدام والاستضافة واختيار النموذج.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 음성 에이전트 추천 6가지",
+    "excerpt": "실시간으로 대화하는 음성 AI를 만들거나 씁니다. dograh, AIRI, Home Assistant Assist 등 6가지를 용도, 자체 호스팅, 모델 선택으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-voice-agents",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Voice Assistants: 8 Picks",
+    "excerpt": "Talk to your own AI: Home Assistant Assist, Open Voice OS, Jarvis and five more voice assistants compared by device, setup and what can stay local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Sprachassistenten: 8 Empfehlungen",
+    "excerpt": "Mit eigener KI sprechen: Home Assistant Assist, Open Voice OS, Jarvis und fünf weitere Sprachassistenten nach Gerät, Einrichtung und lokalem Betrieb.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Assistants vocaux à IA locale : 8 choix",
+    "excerpt": "Parlez à votre IA : Home Assistant Assist, Open Voice OS, Jarvis et cinq autres assistants vocaux comparés par appareil, réglage et usage local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI音声アシスタント8選",
+    "excerpt": "自分のAIに話しかけます。Home Assistant Assist、Open Voice OS、Jarvisなど音声アシスタント8つを、端末・設定・ローカル利用で比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 语音助手：精选 8 款",
+    "excerpt": "和自己的 AI 对话：从设备、设置和本地运行角度对比 Home Assistant Assist、Open Voice OS、Jarvis 等 8 款语音助手。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Asistentes de voz con IA local: 8 opciones",
+    "excerpt": "Habla con tu propia IA: Home Assistant Assist, Open Voice OS, Jarvis y otros cinco asistentes de voz comparados por dispositivo, ajustes y uso local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Assistentes de voz com IA local: 8 opções",
+    "excerpt": "Fale com sua própria IA: Home Assistant Assist, Open Voice OS, Jarvis e mais cinco assistentes de voz comparados por aparelho, ajuste e uso local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مساعدون صوتيون بذكاء محلي: 8 خيارات",
+    "excerpt": "تحدّث إلى ذكائك: مقارنة Home Assistant Assist وOpen Voice OS وJarvis وخمسة مساعدين صوتيين آخرين حسب الجهاز والإعداد والتشغيل المحلي.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 음성 비서 추천 8가지",
+    "excerpt": "내 AI와 대화합니다. Home Assistant Assist, Open Voice OS, Jarvis 등 음성 비서 8가지를 기기, 설정, 로컬 사용 기준으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Browser Assistants: 8 Picks",
+    "excerpt": "Use your own model inside the browser: Page Assist, Brave Leo, Nanobrowser and five more extensions and AI browsers, compared by job and data flow.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI für den Browser: 8 Empfehlungen",
+    "excerpt": "Eigenes Modell im Browser nutzen: Page Assist, Brave Leo, Nanobrowser und fünf weitere Erweiterungen und KI-Browser nach Aufgabe und Daten verglichen.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale dans le navigateur : 8 assistants",
+    "excerpt": "Utilisez votre modèle dans le navigateur : Page Assist, Brave Leo, Nanobrowser et cinq autres extensions et navigateurs, comparés par usage et données.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ブラウザで使うローカルAI 8選",
+    "excerpt": "自分のモデルをブラウザで使います。Page Assist、Brave Leo、Nanobrowserなど拡張機能とAIブラウザ8つを、用途とデータの流れで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "浏览器里的本地 AI 助手：精选 8 款",
+    "excerpt": "在浏览器里用自己的模型：从用途和数据流向对比 Page Assist、Brave Leo、Nanobrowser 等 8 款扩展和 AI 浏览器。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local en el navegador: 8 asistentes",
+    "excerpt": "Usa tu modelo dentro del navegador: Page Assist, Brave Leo, Nanobrowser y cinco extensiones y navegadores más, comparados por tarea y datos.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local no navegador: 8 assistentes",
+    "excerpt": "Use seu modelo dentro do navegador: Page Assist, Brave Leo, Nanobrowser e mais cinco extensões e navegadores, comparados por tarefa e dados.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "ذكاء محلي داخل المتصفح: 8 مساعدين",
+    "excerpt": "استخدم نموذجك داخل المتصفح: مقارنة Page Assist وBrave Leo وNanobrowser وخمس إضافات ومتصفحات ذكاء أخرى حسب المهمة وتدفق البيانات.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "브라우저에서 쓰는 로컬 AI 추천 8가지",
+    "excerpt": "브라우저에서 내 모델을 씁니다. Page Assist, Brave Leo, Nanobrowser 등 확장 프로그램과 AI 브라우저 8가지를 용도와 데이터 흐름으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
+    "excerpt": "Host your own AI bot: LangBot, AstrBot, NanoClaw and four more platforms for chat apps, support desks, team chat and forums, with local model options.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Chatbot-Plattformen mit lokaler KI: 7 Tipps",
+    "excerpt": "Eigenen KI-Bot hosten: LangBot, AstrBot, NanoClaw und vier weitere Plattformen für Messenger, Support, Teamchat und Foren, auch mit lokalen Modellen.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Chatbots à IA locale : 7 plateformes à héberger",
+    "excerpt": "Hébergez votre bot d’IA : LangBot, AstrBot, NanoClaw et quatre autres plateformes pour messageries, support, chat d’équipe et forums, en local aussi.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIチャットボット基盤7選",
+    "excerpt": "自分のサーバーでAIボットを運用。LangBot、AstrBot、NanoClawなど7つを、チャット、顧客対応、社内チャット、掲示板の用途別に比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 聊天机器人平台：精选 7 款",
+    "excerpt": "在自己的服务器上运行 AI 机器人：LangBot、AstrBot、NanoClaw 等 7 个平台，按聊天应用、客服、团队聊天和论坛对比。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Chatbots con IA local: 7 plataformas para alojar",
+    "excerpt": "Aloja tu propio bot de IA: LangBot, AstrBot, NanoClaw y cuatro plataformas más para mensajería, soporte, chat de equipo y foros, con modelos locales.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Chatbots com IA local: 7 plataformas para hospedar",
+    "excerpt": "Hospede seu próprio bot de IA: LangBot, AstrBot, NanoClaw e mais quatro plataformas para mensagens, suporte, chat de equipe e fóruns, em local também.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "منصات روبوتات دردشة بذكاء محلي: 7 خيارات",
+    "excerpt": "شغّل روبوت ذكاء على خادمك: مقارنة LangBot وAstrBot وNanoClaw وأربع منصات أخرى للمراسلة ودعم العملاء ودردشة الفرق والمنتديات بنماذج محلية.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 챗봇 플랫폼 추천 7가지",
+    "excerpt": "내 서버에서 AI 봇을 운영합니다. LangBot, AstrBot, NanoClaw 등 7개 플랫폼을 메신저, 고객지원, 팀 채팅, 게시판 용도별로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-chatbot-platforms",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+    "excerpt": "Set up local AI without typing commands: Pinokio, Stability Matrix, Plinth and four more installers compared by job, platform, licence and data flow.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste Installer für lokale KI: 7 Ein-Klick-Lösungen",
+    "excerpt": "Lokale KI ohne Befehle einrichten: Pinokio, Stability Matrix, Plinth und vier weitere Installer im Vergleich nach Aufgabe, System, Lizenz und Daten.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Installateurs d’IA locale : 7 choix en un clic",
+    "excerpt": "Installez une IA locale sans commandes : Pinokio, Stability Matrix, Plinth et quatre autres outils comparés par usage, système, licence et données.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIの簡単インストーラー7選",
+    "excerpt": "コマンドを打たずにローカルAIを導入。Pinokio、Stability Matrix、Plinthなど7本を用途、対応OS、ライセンス、データの扱いで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 一键安装工具：精选 7 款",
+    "excerpt": "不用敲命令就能部署本地 AI：从用途、支持系统、许可证和数据流向对比 Pinokio、Stability Matrix、Plinth 等 7 款安装工具。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Instaladores de IA local: 7 opciones en un clic",
+    "excerpt": "Monta IA local sin escribir comandos: Pinokio, Stability Matrix, Plinth y cuatro instaladores más comparados por uso, sistema, licencia y datos.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Instaladores de IA local: 7 opções em um clique",
+    "excerpt": "Monte IA local sem digitar comandos: Pinokio, Stability Matrix, Plinth e mais quatro instaladores comparados por uso, sistema, licença e dados.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل مثبّتات الذكاء المحلي: 7 خيارات بنقرة",
+    "excerpt": "ثبّت ذكاءً اصطناعياً محلياً دون كتابة أوامر: مقارنة Pinokio وStability Matrix وPlinth وأربع أدوات أخرى حسب المهمة والنظام والترخيص والبيانات.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 원클릭 설치 도구 추천 7가지",
+    "excerpt": "명령어 없이 로컬 AI를 설치합니다. Pinokio, Stability Matrix, Plinth 등 7가지를 용도, 지원 OS, 라이선스, 데이터 처리로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-one-click-installers",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local Multi-Agent Orchestration Tools: 6 Picks for Agent Teams",
     "excerpt": "Run teams of AI agents from your own computer: CrewAI, Open Multi-Agent, Agency Orchestrator, Paperclip, Archon and Eigent, compared by job and setup.",
     "publishDate": "2027-01-02",
