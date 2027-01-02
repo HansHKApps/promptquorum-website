@@ -28,7 +28,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 396,
+    "totalCount": 397,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 268,
+    "totalCount": 269,
     "capped": true
   },
   "LocalAI": {
@@ -18650,7 +18650,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -46522,7 +46522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -55736,7 +55736,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -57387,6 +57387,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-writing-document-apps-compared",
         "title": "Local AI Writing, Email and Document Tools Compared (2026)",
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
@@ -57448,17 +57456,9 @@
         "url": "/power-local-llm/sayit-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "enconvo-review",
-        "title": "Enconvo Review: An AI Assistant Inside Your Apps",
-        "url": "/power-local-llm/enconvo-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 23,
+    "totalCount": 24,
     "capped": true
   },
   "Applire": {
@@ -57473,6 +57473,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-writing-document-apps-compared",
         "title": "Local AI Writing, Email and Document Tools Compared (2026)",
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
@@ -57480,7 +57488,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "CV Generator by destbreso": {
@@ -57495,6 +57503,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-writing-document-apps-compared",
         "title": "Local AI Writing, Email and Document Tools Compared (2026)",
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
@@ -57502,7 +57518,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "ApplyJin": {
@@ -57517,6 +57533,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-writing-document-apps-compared",
         "title": "Local AI Writing, Email and Document Tools Compared (2026)",
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
@@ -57524,7 +57548,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   }
 }
