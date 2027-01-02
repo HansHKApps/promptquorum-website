@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "opensre-review",
+        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
+        "url": "/power-local-llm/opensre-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 952,
+    "totalCount": 953,
     "capped": true
   },
   "llama.cpp": {
@@ -51243,6 +51243,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "opensre-review",
+        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
+        "url": "/power-local-llm/opensre-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/braina-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "caretaky-review",
-        "title": "Caretaky Review: A Mac and Windows Cleaner a Local Model Can Drive",
-        "url": "/power-local-llm/caretaky-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1094,
+    "totalCount": 1095,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56011,6 +56011,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "OpenSRE": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "opensre-review",
+        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
+        "url": "/power-local-llm/opensre-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

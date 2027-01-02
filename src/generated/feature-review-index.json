@@ -6263,5 +6263,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "x-anylabeling-review",
     "url": "/power-local-llm/x-anylabeling-review"
+  },
+  "opensre": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opensre-review",
+    "url": "/power-local-llm/opensre-review"
   }
 }
