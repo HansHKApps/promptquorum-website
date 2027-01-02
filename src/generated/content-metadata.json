@@ -6095,7 +6095,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1294 listed projects."
+          "title": "The 14 categories of the directory, covering 1295 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -9283,7 +9283,7 @@
       ],
       "images": []
     },
-    "best-local-multi-agent-orchestration-tools": {
+    "best-local-data-labeling-tools": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9301,7 +9301,7 @@
       ],
       "images": []
     },
-    "best-local-ai-agent-memory-tools": {
+    "best-local-llm-gpu-monitoring-apps": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9319,7 +9319,7 @@
       ],
       "images": []
     },
-    "best-local-llm-runtimes": {
+    "best-local-ai-agent-sandboxes": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9337,7 +9337,7 @@
       ],
       "images": []
     },
-    "best-local-llm-routers-gateways": {
+    "best-local-ai-deep-research-tools": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9355,7 +9355,7 @@
       ],
       "images": []
     },
-    "best-local-llm-observability-tools": {
+    "best-local-ai-smart-home-apps": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -9373,7 +9373,61 @@
       ],
       "images": []
     },
-    "best-local-llm-evaluation-tools": {
+    "best-local-ai-developer-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-fine-tuning-tools": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-sdks": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-agent-frameworks": {
       "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2027-01-02",
@@ -28475,6 +28529,24 @@
       "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "harly-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
       "hasSections": true,
       "langs": [
         "en",

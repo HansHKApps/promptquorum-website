@@ -375,6 +375,15 @@ import { article as a_best_local_llm_runtimes } from './articles/best-local-llm-
 import { article as a_best_local_llm_routers_gateways } from './articles/best-local-llm-routers-gateways'
 import { article as a_best_local_llm_observability_tools } from './articles/best-local-llm-observability-tools'
 import { article as a_best_local_llm_evaluation_tools } from './articles/best-local-llm-evaluation-tools'
+import { article as a_best_local_data_labeling_tools } from './articles/best-local-data-labeling-tools'
+import { article as a_best_local_llm_gpu_monitoring_apps } from './articles/best-local-llm-gpu-monitoring-apps'
+import { article as a_best_local_ai_agent_sandboxes } from './articles/best-local-ai-agent-sandboxes'
+import { article as a_best_local_ai_deep_research_tools } from './articles/best-local-ai-deep-research-tools'
+import { article as a_best_local_ai_smart_home_apps } from './articles/best-local-ai-smart-home-apps'
+import { article as a_best_local_ai_developer_tools } from './articles/best-local-ai-developer-tools'
+import { article as a_best_local_ai_fine_tuning_tools } from './articles/best-local-ai-fine-tuning-tools'
+import { article as a_best_local_ai_sdks } from './articles/best-local-ai-sdks'
+import { article as a_best_local_ai_agent_frameworks } from './articles/best-local-ai-agent-frameworks'
 import { article as a_best_local_ai_resume_builders } from './articles/best-local-ai-resume-builders'
 import { article as a_best_local_rag_frameworks } from './articles/best-local-rag-frameworks'
 import { article as a_best_local_chat_with_documents_apps } from './articles/best-local-chat-with-documents-apps'
@@ -1281,6 +1290,7 @@ import { article as a_neuralnote_review } from './articles/neuralnote-review'
 import { article as a_waveprompt_review } from './articles/waveprompt-review'
 import { article as a_separatevocals_review } from './articles/separatevocals-review'
 import { article as a_vocal2midi_review } from './articles/vocal2midi-review'
+import { article as a_harly_review } from './articles/harly-review'
 import { article as a_transcribeit_review } from './articles/transcribeit-review'
 import { article as a_crisp_video_review } from './articles/crisp-video-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
@@ -1784,6 +1794,15 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'best-local-llm-routers-gateways': a_best_local_llm_routers_gateways,
   'best-local-llm-observability-tools': a_best_local_llm_observability_tools,
   'best-local-llm-evaluation-tools': a_best_local_llm_evaluation_tools,
+  'best-local-data-labeling-tools': a_best_local_data_labeling_tools,
+  'best-local-llm-gpu-monitoring-apps': a_best_local_llm_gpu_monitoring_apps,
+  'best-local-ai-agent-sandboxes': a_best_local_ai_agent_sandboxes,
+  'best-local-ai-deep-research-tools': a_best_local_ai_deep_research_tools,
+  'best-local-ai-smart-home-apps': a_best_local_ai_smart_home_apps,
+  'best-local-ai-developer-tools': a_best_local_ai_developer_tools,
+  'best-local-ai-fine-tuning-tools': a_best_local_ai_fine_tuning_tools,
+  'best-local-ai-sdks': a_best_local_ai_sdks,
+  'best-local-ai-agent-frameworks': a_best_local_ai_agent_frameworks,
   'best-local-ai-resume-builders': a_best_local_ai_resume_builders,
   'best-local-rag-frameworks': a_best_local_rag_frameworks,
   'best-local-chat-with-documents-apps': a_best_local_chat_with_documents_apps,
@@ -2874,6 +2893,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'waveprompt-review': a_waveprompt_review,
   'separatevocals-review': a_separatevocals_review,
   'vocal2midi-review': a_vocal2midi_review,
+  'harly-review': a_harly_review,
   'transcribeit-review': a_transcribeit_review,
   'crisp-video-review': a_crisp_video_review,
   'vieneu-tts-review': a_vieneu_tts_review,

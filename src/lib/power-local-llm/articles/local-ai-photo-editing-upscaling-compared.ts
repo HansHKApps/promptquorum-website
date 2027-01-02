@@ -114,6 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Building your own steps:** [chaiNNer](/power-local-llm/chainner-review) connects upscaling models as nodes. [Real-ESRGAN](/power-local-llm/real-esrgan-ai-image-upscaler-review) is the command-line project behind many upscalers, with no update since August 2024.`,
           `**Windows PC or Android phone, video too:** [ALH Pro](/power-local-llm/alh-pro-review) is free; its website and documentation are in Chinese.`,
           `**Quick enhancement on Apple devices:** [pcAI Photo Retouch](/power-local-llm/pcai-photo-retouch-review) works on the device according to its developer, but its last update was in February 2026.`,
+          `**Photos and video in one app on a Mac:** [Crisp Video](/power-local-llm/crisp-video-review) upscales and restores JPEG, PNG and HEIC photos one at a time in its free copy, according to its maker; it needs Apple silicon and macOS 14 or later.`,
         ],
       },
       howToChoose: {
@@ -308,6 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Eigene Abläufe bauen:** [chaiNNer](/de/power-local-llm/chainner-review) verbindet Upscaling-Modelle als Knoten. [Real-ESRGAN](/de/power-local-llm/real-esrgan-ai-image-upscaler-review) ist das Kommandozeilenprojekt hinter vielen Upscalern, ohne Update seit August 2024.`,
           `**Windows-PC oder Android-Handy, auch Video:** [ALH Pro](/de/power-local-llm/alh-pro-review) ist kostenlos; Website und Dokumentation sind auf Chinesisch.`,
           `**Schnelle Verbesserung auf Apple-Geräten:** [pcAI Photo Retouch](/de/power-local-llm/pcai-photo-retouch-review) arbeitet laut Entwickler auf dem Gerät, das letzte Update war jedoch im Februar 2026.`,
+          `**Fotos und Videos in einer App auf dem Mac:** [Crisp Video](/de/power-local-llm/crisp-video-review) skaliert laut Hersteller in der Gratisversion JPEG-, PNG- und HEIC-Fotos einzeln hoch und restauriert sie; nötig sind Apple Silicon und macOS 14 oder neuer.`,
         ],
       },
       howToChoose: {
@@ -504,6 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Construire ses propres chaînes :** [chaiNNer](/fr/power-local-llm/chainner-review) relie des modèles sous forme de nœuds. [Real-ESRGAN](/fr/power-local-llm/real-esrgan-ai-image-upscaler-review) est le projet en ligne de commande derrière de nombreux upscalers, sans mise à jour depuis août 2024.`,
           `**PC Windows ou téléphone Android, vidéo comprise :** [ALH Pro](/fr/power-local-llm/alh-pro-review) est gratuit ; son site et sa documentation sont en chinois.`,
           `**Amélioration rapide sur appareils Apple :** [pcAI Photo Retouch](/fr/power-local-llm/pcai-photo-retouch-review) fonctionne sur l’appareil selon son développeur, mais sa dernière mise à jour date de février 2026.`,
+          `**Photos et vidéos dans une seule app sur Mac :** selon son éditeur, [Crisp Video](/fr/power-local-llm/crisp-video-review) agrandit et restaure les photos JPEG, PNG et HEIC une à une dans sa version gratuite ; il faut Apple Silicon et macOS 14 ou plus récent.`,
         ],
       },
       howToChoose: {
@@ -698,6 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**処理手順を自分で組む：**[chaiNNer](/ja/power-local-llm/chainner-review)はモデルをノードでつなぎます。[Real-ESRGAN](/ja/power-local-llm/real-esrgan-ai-image-upscaler-review)は多くの拡大ツールの基盤となるコマンドラインのプロジェクトで、2024年8月以降更新がありません。`,
           `**Windows PCやAndroidで動画も：**[ALH Pro](/ja/power-local-llm/alh-pro-review)は無料ですが、サイトと文書は中国語です。`,
           `**Apple製品で手軽に補正：**[pcAI Photo Retouch](/ja/power-local-llm/pcai-photo-retouch-review)は開発者によると端末内で処理しますが、最終更新は2026年2月です。`,
+          `**Macで写真と動画を1つのアプリで扱う：** [Crisp Video](/ja/power-local-llm/crisp-video-review)は提供元によると、無料版でJPEG、PNG、HEICの写真を1枚ずつ高画質化・修復します。AppleシリコンとmacOS 14以降が必要です。`,
         ],
       },
       howToChoose: {
@@ -893,6 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**自己搭建流程：**[chaiNNer](/zh/power-local-llm/chainner-review) 用节点连接放大模型。[Real-ESRGAN](/zh/power-local-llm/real-esrgan-ai-image-upscaler-review) 是许多放大工具背后的命令行项目，自 2024 年 8 月以来没有更新。`,
           `**Windows 电脑或 Android 手机，还要处理视频：**[ALH Pro](/zh/power-local-llm/alh-pro-review) 免费，官网和文档为中文。`,
           `**在苹果设备上快速增强：**开发者称 [pcAI Photo Retouch](/zh/power-local-llm/pcai-photo-retouch-review) 在设备上处理，但其最后一次更新是在 2026 年 2 月。`,
+          `**在 Mac 上用一个应用处理照片和视频：** 据开发者介绍，[Crisp Video](/zh/power-local-llm/crisp-video-review) 的免费版一次处理一张 JPEG、PNG 或 HEIC 照片，进行放大和修复；需要 Apple 芯片和 macOS 14 或更高版本。`,
         ],
       },
       howToChoose: {
@@ -1087,6 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Crear tus propios pasos:** [chaiNNer](/es/power-local-llm/chainner-review) conecta modelos como nodos. [Real-ESRGAN](/es/power-local-llm/real-esrgan-ai-image-upscaler-review) es el proyecto de línea de comandos que usan muchos escaladores, sin actualizaciones desde agosto de 2024.`,
           `**PC con Windows o teléfono Android, también vídeo:** [ALH Pro](/es/power-local-llm/alh-pro-review) es gratis; su web y documentación están en chino.`,
           `**Mejora rápida en dispositivos Apple:** [pcAI Photo Retouch](/es/power-local-llm/pcai-photo-retouch-review) funciona en el dispositivo según su desarrollador, pero su última actualización fue en febrero de 2026.`,
+          `**Fotos y vídeo en una sola app en Mac:** según su desarrollador, [Crisp Video](/es/power-local-llm/crisp-video-review) amplía y restaura fotos JPEG, PNG y HEIC de una en una en su copia gratuita; necesita Apple Silicon y macOS 14 o posterior.`,
         ],
       },
       howToChoose: {
@@ -1281,6 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Montar seus próprios passos:** [chaiNNer](/pt/power-local-llm/chainner-review) liga modelos como nós. [Real-ESRGAN](/pt/power-local-llm/real-esrgan-ai-image-upscaler-review) é o projeto de linha de comando por trás de muitos upscalers, sem atualização desde agosto de 2024.`,
           `**PC com Windows ou celular Android, também vídeo:** [ALH Pro](/pt/power-local-llm/alh-pro-review) é gratuito; o site e a documentação são em chinês.`,
           `**Melhoria rápida em aparelhos Apple:** [pcAI Photo Retouch](/pt/power-local-llm/pcai-photo-retouch-review) roda no aparelho segundo o desenvolvedor, mas a última atualização foi em fevereiro de 2026.`,
+          `**Fotos e vídeo em um só app no Mac:** segundo o desenvolvedor, o [Crisp Video](/pt/power-local-llm/crisp-video-review) amplia e restaura fotos JPEG, PNG e HEIC uma por vez na versão grátis; exige Apple Silicon e macOS 14 ou posterior.`,
         ],
       },
       howToChoose: {
@@ -1475,6 +1482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**بناء خطوات خاصة بك:** يربط [chaiNNer](/ar/power-local-llm/chainner-review) النماذج على شكل عقد. أما [Real-ESRGAN](/ar/power-local-llm/real-esrgan-ai-image-upscaler-review) فهو مشروع سطر أوامر تقوم عليه أدوات كثيرة، ولم يُحدَّث منذ أغسطس 2024.`,
           `**حاسوب Windows أو هاتف Android مع الفيديو:** [ALH Pro](/ar/power-local-llm/alh-pro-review) مجاني، وموقعه ووثائقه بالصينية.`,
           `**تحسين سريع على أجهزة Apple:** يعمل [pcAI Photo Retouch](/ar/power-local-llm/pcai-photo-retouch-review) على الجهاز بحسب مطوّره، لكن آخر تحديث له كان في فبراير 2026.`,
+          `**الصور والفيديو في تطبيق واحد على Mac:** وفق مطوّره، يرفع [Crisp Video](/ar/power-local-llm/crisp-video-review) دقة صور JPEG وPNG وHEIC ويرمّمها صورة واحدة في كل مرة في النسخة المجانية؛ ويتطلب Apple Silicon وmacOS 14 أو أحدث.`,
         ],
       },
       howToChoose: {
@@ -1669,6 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**처리 단계를 직접 구성:** [chaiNNer](/ko/power-local-llm/chainner-review)는 모델을 노드로 연결합니다. [Real-ESRGAN](/ko/power-local-llm/real-esrgan-ai-image-upscaler-review)은 많은 업스케일러의 바탕이 되는 명령줄 프로젝트로, 2024년 8월 이후 업데이트가 없습니다.`,
           `**Windows PC나 Android 폰에서 영상까지:** [ALH Pro](/ko/power-local-llm/alh-pro-review)는 무료이며 웹사이트와 문서가 중국어입니다.`,
           `**Apple 기기에서 간편 보정:** [pcAI Photo Retouch](/ko/power-local-llm/pcai-photo-retouch-review)는 개발자 설명상 기기에서 처리하지만 마지막 업데이트가 2026년 2월입니다.`,
+          `**Mac에서 사진과 영상을 한 앱으로:** 개발사에 따르면 [Crisp Video](/ko/power-local-llm/crisp-video-review)는 무료 버전에서 JPEG, PNG, HEIC 사진을 한 장씩 업스케일하고 복원합니다. Apple 실리콘과 macOS 14 이상이 필요합니다.`,
         ],
       },
       howToChoose: {

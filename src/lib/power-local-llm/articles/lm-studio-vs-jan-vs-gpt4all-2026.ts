@@ -56,6 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cross-Platform Support', anchor: '#cross-platform' },
       { label: 'Verdict by Use Case', anchor: '#verdict' },
       { label: 'Where Ollama and AnythingLLM Fit', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: 'Regional Notes: Privacy Reviews', anchor: '#regional-context' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Sources', anchor: '#sources' },
@@ -188,6 +189,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Individual reviews** — [LM Studio review](/power-local-llm/lm-studio-review), [Jan review](/power-local-llm/jan-review) and [GPT4All review](/power-local-llm/gpt4all-review) cover each app in more depth.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier Adds a Fourth Choice for Mac and Windows',
+        content: '**Outlier is a desktop app that runs open models on your own computer, and its free version includes the Nano and Lite models with no account.** It is closed source and made by Kerr & Company LLC. The facts below come from the maker; PromptQuorum did not test the app.',
+        items: [
+          '**Mac:** Apple silicon (M1 or newer) with macOS 15 or later; Intel Macs are not supported. Nano lists 6 GB of memory and Lite 12 GB.',
+          '**Windows:** Windows 10 22H2 or 11, 64-bit with AVX2. Only Nano and Lite run there, even with Pro.',
+          '**Price:** free to start. Pro is a one-time licence, $16.99 through 31 January 2027, then $39 ([pricing](https://outlier.host/pricing/), read 2 January 2027).',
+          '**Latest release:** 1.11.1048, 1 January 2027 ([releases](https://github.com/Outlier-host/outlier-app-releases/releases)). Read the [Outlier review](/power-local-llm/outlier-review) for network use and model details.',
+        ],
+      },
       regionalContext: {
         id: 'regional-context',
         title: 'Regional Notes: Privacy Reviews in the EU, Japan and China',
@@ -289,6 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio: Pricing', description: 'Official plans for the optional Bionic cloud features.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan: macOS installation', description: 'Official page on Apple Silicon and Intel Mac support.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio: Interface languages', description: 'Official list of interface languages.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier: pricing', description: 'Official page listing the free and Pro versions, prices and system requirements.' },
         ],
       },
       relatedReading: {
@@ -371,6 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Plattform-Unterstützung', anchor: '#cross-platform' },
       { label: 'Verdikt nach Anwendungsfall', anchor: '#verdict' },
       { label: 'Wo Ollama und AnythingLLM einzuordnen sind', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: 'DACH-Kontext', anchor: '#regional-context' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Quellen', anchor: '#sources' },
@@ -503,6 +517,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Einzelne Reviews** — das [LM-Studio-Review](/de/power-local-llm/lm-studio-review), das [Jan-Review](/de/power-local-llm/jan-review) und das [GPT4All-Review](/de/power-local-llm/gpt4all-review) behandeln jede App ausführlicher.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier ist eine vierte Wahl für Mac und Windows',
+        content: '**Outlier ist eine Desktop-App, die offene Modelle auf Ihrem eigenen Rechner ausführt; die Gratisversion enthält die Modelle Nano und Lite ohne Konto.** Sie ist nicht quelloffen und stammt von Kerr & Company LLC. Die folgenden Angaben stammen vom Hersteller; PromptQuorum hat die App nicht getestet.',
+        items: [
+          '**Mac:** Apple Silicon (M1 oder neuer) mit macOS 15 oder neuer; Intel-Macs werden nicht unterstützt. Für Nano sind 6 GB Speicher angegeben, für Lite 12 GB.',
+          '**Windows:** Windows 10 22H2 oder 11, 64-Bit mit AVX2. Dort laufen nur Nano und Lite, auch mit Pro.',
+          '**Preis:** kostenlos zum Start. Pro ist eine Einmallizenz, 16,99 US-Dollar bis 31. Januar 2027, danach 39 US-Dollar ([Preise](https://outlier.host/pricing/), gelesen am 2. Januar 2027).',
+          '**Neueste Version:** 1.11.1048 vom 1. Januar 2027 ([Releases](https://github.com/Outlier-host/outlier-app-releases/releases)). Netzwerknutzung und Modelle erklärt die [Outlier-Rezension](/de/power-local-llm/outlier-review).',
+        ],
+      },
       regionalContext: {
         id: 'regional-context',
         title: 'DACH-Kontext: Datenschutzprüfung, BSI IT-Grundschutz und Mittelstand',
@@ -612,6 +637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio: Preise', description: 'Offizielle Tarife für die optionalen Cloud-Funktionen von Bionic.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan: macOS-Installation', description: 'Offizielle Seite zur Unterstützung von Apple Silicon und Intel-Macs.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio: Oberflächensprachen', description: 'Offizielle Liste der Oberflächensprachen.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier: Preise', description: 'Offizielle Seite mit Gratis- und Pro-Version, Preisen und Systemanforderungen.' },
         ],
       },
       relatedReading: {
@@ -692,6 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Plateformes prises en charge', anchor: '#cross-platform' },
       { label: 'Verdict par cas d\'usage', anchor: '#verdict' },
       { label: 'Où se placent Ollama et AnythingLLM', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: 'Considérations pour les francophones', anchor: '#regional-context' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Sources', anchor: '#sources' },
@@ -824,6 +851,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tests individuels** — le [test de LM Studio](/fr/power-local-llm/lm-studio-review), le [test de Jan](/fr/power-local-llm/jan-review) et le [test de GPT4All](/fr/power-local-llm/gpt4all-review) détaillent chaque app plus en profondeur.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier, un quatrième choix pour Mac et Windows',
+        content: '**Outlier est une application de bureau qui exécute des modèles ouverts sur votre ordinateur ; sa version gratuite inclut les modèles Nano et Lite, sans compte.** Son code n’est pas ouvert et elle est éditée par Kerr & Company LLC. Les informations ci-dessous viennent de l’éditeur ; PromptQuorum n’a pas testé l’application.',
+        items: [
+          '**Mac :** Apple Silicon (M1 ou plus récent) avec macOS 15 ou plus récent ; les Mac Intel ne sont pas pris en charge. Nano indique 6 Go de mémoire et Lite 12 Go.',
+          '**Windows :** Windows 10 22H2 ou 11, 64 bits avec AVX2. Seuls Nano et Lite y fonctionnent, même avec Pro.',
+          '**Prix :** gratuit pour commencer. Pro est une licence payée une fois, 16,99 dollars jusqu’au 31 janvier 2027, puis 39 dollars ([tarifs](https://outlier.host/pricing/), lus le 2 janvier 2027).',
+          '**Dernière version :** 1.11.1048, 1er janvier 2027 ([versions](https://github.com/Outlier-host/outlier-app-releases/releases)). L’[avis sur Outlier](/fr/power-local-llm/outlier-review) détaille l’usage du réseau et les modèles.',
+        ],
+      },
       regionalContext: {
         id: 'regional-context',
         title: 'Notes pour les francophones : RGPD, CNIL et usage en entreprise',
@@ -925,6 +963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio : tarifs', description: 'Formules officielles des fonctions cloud facultatives de Bionic.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan : installation sur macOS', description: 'Page officielle sur la prise en charge des Mac Apple Silicon et Intel.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio : langues d’interface', description: 'Liste officielle des langues d’interface.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier : tarifs', description: 'Page officielle présentant les versions gratuite et Pro, les prix et la configuration requise.' },
         ],
       },
       relatedReading: {
@@ -1005,6 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'クロスプラットフォーム対応', anchor: '#cross-platform' },
       { label: 'ユースケース別の結論', anchor: '#verdict' },
       { label: 'OllamaとAnythingLLMの位置づけ', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: '日本ユーザーのための活用ポイント', anchor: '#regional-context' },
       { label: '実践Tips', anchor: '#practical-tips' },
       { label: 'よくある質問', anchor: '#faq' },
@@ -1138,6 +1178,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**個別レビュー** — [LM Studioレビュー](/ja/power-local-llm/lm-studio-review)、[Janレビュー](/ja/power-local-llm/jan-review)、[GPT4Allレビュー](/ja/power-local-llm/gpt4all-review) で各アプリをさらに詳しく解説しています。',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlierは、MacとWindows向けの4つ目の選択肢です',
+        content: '**Outlierは、オープンモデルを自分のコンピューターで動かすデスクトップアプリで、無料版にはアカウント不要のNanoとLiteが含まれます。** クローズドソースで、開発元はKerr & Company LLCです。以下は開発元の情報で、PromptQuorumはアプリを試していません。',
+        items: [
+          '**Mac：** macOS 15以降のAppleシリコン（M1以降）。Intel Macは非対応です。メモリはNanoが6 GB、Liteが12 GBとされています。',
+          '**Windows：** Windows 10 22H2または11（64ビット、AVX2対応）。Proでも利用できるのはNanoとLiteのみです。',
+          '**価格：** 無料で始められます。Proは買い切りで、2027年1月31日まで16.99ドル、その後39ドルです（[料金](https://outlier.host/pricing/)、2027年1月2日確認）。',
+          '**最新版：** 1.11.1048（2027年1月1日、[リリース](https://github.com/Outlier-host/outlier-app-releases/releases)）。通信とモデルの詳細は[Outlierレビュー](/ja/power-local-llm/outlier-review)をご覧ください。',
+        ],
+      },
       regionalContext: {
         id: 'regional-context',
         title: '日本ユーザーのための地域別メモ：プライバシー審査の進め方',
@@ -1250,6 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio：料金', description: '任意のBionicクラウド機能の公式プラン。' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan：macOSへのインストール', description: 'Apple SiliconとIntel Macの対応状況を示す公式ページ。' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio：表示言語', description: '表示言語の公式一覧。' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier：料金', description: '無料版とPro版、価格、動作環境を掲載した公式ページ。' },
         ],
       },
       relatedReading: {
@@ -1330,6 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '跨平台支持', anchor: '#cross-platform' },
       { label: '按用例的最终判定', anchor: '#verdict' },
       { label: 'Ollama与AnythingLLM的定位', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: '中国企业的应用方案', anchor: '#regional-context' },
       { label: '实用建议', anchor: '#practical-tips' },
       { label: '常见问题', anchor: '#faq' },
@@ -1463,6 +1516,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**单独评测**——[LM Studio评测](/zh/power-local-llm/lm-studio-review)、[Jan评测](/zh/power-local-llm/jan-review)和[GPT4All评测](/zh/power-local-llm/gpt4all-review)对每款应用有更深入的介绍。',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier 是适用于 Mac 和 Windows 的第四个选择',
+        content: '**Outlier 是在你自己电脑上运行开放模型的桌面应用，免费版包含 Nano 和 Lite 模型，无需账户。** 它不开源，由 Kerr & Company LLC 开发。以下信息来自开发者，PromptQuorum 未测试该应用。',
+        items: [
+          '**Mac：** Apple 芯片（M1 或更新）且 macOS 15 或更高版本；不支持 Intel Mac。Nano 标明需要 6 GB 内存，Lite 需要 12 GB。',
+          '**Windows：** Windows 10 22H2 或 11，64 位并支持 AVX2。即使购买 Pro，也只能运行 Nano 和 Lite。',
+          '**价格：** 可免费开始使用。Pro 为一次性许可证，2027 年 1 月 31 日前 16.99 美元，之后 39 美元（[价格页面](https://outlier.host/pricing/)，2027 年 1 月 2 日查阅）。',
+          '**最新版本：** 1.11.1048，2027 年 1 月 1 日（[发布页面](https://github.com/Outlier-host/outlier-app-releases/releases)）。联网情况和模型详情见 [Outlier 评测](/zh/power-local-llm/outlier-review)。',
+        ],
+      },
       regionalContext: {
         id: 'regional-context',
         title: '中文用户须知：数据安全法、跨境数据与企业部署',
@@ -1575,6 +1639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio：价格', description: '可选Bionic云功能的官方套餐。' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan：macOS安装', description: '关于Apple Silicon和Intel Mac支持情况的官方页面。' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio：界面语言', description: '官方界面语言列表。' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier：价格', description: '列出免费版与 Pro 版、价格和系统要求的官方页面。' },
         ],
       },
       relatedReading: {
@@ -1655,6 +1720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Soporte multiplataforma', anchor: '#cross-platform' },
       { label: 'Veredicto por caso de uso', anchor: '#verdict' },
       { label: 'Dónde encajan Ollama y AnythingLLM', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Fuentes', anchor: '#sources' },
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
@@ -1786,6 +1852,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Reseñas individuales** — la [reseña de LM Studio](/es/power-local-llm/lm-studio-review), la [reseña de Jan](/es/power-local-llm/jan-review) y la [reseña de GPT4All](/es/power-local-llm/gpt4all-review) cubren cada app con más detalle.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier suma una cuarta opción para Mac y Windows',
+        content: '**Outlier es una app de escritorio que ejecuta modelos abiertos en tu propio equipo; su versión gratis incluye los modelos Nano y Lite sin cuenta.** Es de código cerrado y la desarrolla Kerr & Company LLC. Los datos siguientes son del desarrollador; PromptQuorum no probó la app.',
+        items: [
+          '**Mac:** Apple Silicon (M1 o posterior) con macOS 15 o posterior; los Mac con Intel no son compatibles. Nano indica 6 GB de memoria y Lite 12 GB.',
+          '**Windows:** Windows 10 22H2 u 11, 64 bits con AVX2. Allí solo funcionan Nano y Lite, incluso con Pro.',
+          '**Precio:** gratis para empezar. Pro es una licencia de pago único, 16,99 dólares hasta el 31 de enero de 2027 y después 39 dólares ([precios](https://outlier.host/pricing/), consultados el 2 de enero de 2027).',
+          '**Última versión:** 1.11.1048, 1 de enero de 2027 ([versiones](https://github.com/Outlier-host/outlier-app-releases/releases)). La [reseña de Outlier](/es/power-local-llm/outlier-review) detalla el uso de la red y los modelos.',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Preguntas frecuentes',
@@ -1869,6 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio: precios', description: 'Planes oficiales de las funciones en la nube opcionales de Bionic.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan: instalación en macOS', description: 'Página oficial sobre la compatibilidad con Mac Apple Silicon e Intel.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio: idiomas de interfaz', description: 'Lista oficial de idiomas de interfaz.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier: precios', description: 'Página oficial con las versiones gratis y Pro, precios y requisitos del sistema.' },
         ],
       },
       relatedReading: {
@@ -1949,6 +2027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '크로스플랫폼 지원', anchor: '#cross-platform' },
       { label: '사용 사례별 판정', anchor: '#verdict' },
       { label: 'Ollama와 AnythingLLM의 위치', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: '자주 묻는 질문', anchor: '#faq' },
       { label: '출처', anchor: '#sources' },
       { label: '관련 자료', anchor: '#related-reading' },
@@ -2080,6 +2159,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**개별 리뷰** — [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review), [Jan 리뷰](/ko/power-local-llm/jan-review), [GPT4All 리뷰](/ko/power-local-llm/gpt4all-review)에서 각 앱을 더 자세히 다룹니다.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier는 Mac과 Windows에서 고를 수 있는 네 번째 선택지입니다',
+        content: '**Outlier는 공개 모델을 내 컴퓨터에서 실행하는 데스크톱 앱으로, 무료 버전에는 계정 없이 쓰는 Nano와 Lite 모델이 포함됩니다.** 소스가 공개되지 않은 앱이며 Kerr & Company LLC가 개발합니다. 아래 정보는 개발사 자료이며 PromptQuorum은 앱을 테스트하지 않았습니다.',
+        items: [
+          '**Mac:** macOS 15 이상의 Apple 실리콘(M1 이상). Intel Mac은 지원하지 않습니다. 메모리는 Nano 6 GB, Lite 12 GB로 안내됩니다.',
+          '**Windows:** Windows 10 22H2 또는 11, 64비트 AVX2. Pro를 구매해도 Nano와 Lite만 실행됩니다.',
+          '**가격:** 무료로 시작할 수 있습니다. Pro는 1회 구매 라이선스로 2027년 1월 31일까지 16.99달러, 이후 39달러입니다([가격](https://outlier.host/pricing/), 2027년 1월 2일 확인).',
+          '**최신 버전:** 1.11.1048, 2027년 1월 1일([릴리스](https://github.com/Outlier-host/outlier-app-releases/releases)). 네트워크 사용과 모델은 [Outlier 리뷰](/ko/power-local-llm/outlier-review)에서 확인하세요.',
+        ],
+      },
       faq: {
         id: 'faq',
         title: '자주 묻는 질문',
@@ -2163,6 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio: 가격', description: '선택형 Bionic 클라우드 기능의 공식 요금제.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan: macOS 설치', description: 'Apple Silicon 및 Intel Mac 지원에 관한 공식 페이지.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio: 인터페이스 언어', description: '공식 인터페이스 언어 목록.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier: 가격', description: '무료 버전과 Pro 버전, 가격, 시스템 요구 사항을 담은 공식 페이지.' },
         ],
       },
       relatedReading: {
@@ -2243,6 +2334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Suporte multiplataforma', anchor: '#cross-platform' },
       { label: 'Veredito por caso de uso', anchor: '#verdict' },
       { label: 'Onde entram o Ollama e o AnythingLLM', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Fontes', anchor: '#sources' },
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
@@ -2374,6 +2466,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Análises individuais** — a [análise do LM Studio](/pt/power-local-llm/lm-studio-review), a [análise do Jan](/pt/power-local-llm/jan-review) e a [análise do GPT4All](/pt/power-local-llm/gpt4all-review) cobrem cada app com mais profundidade.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'O Outlier é uma quarta opção para Mac e Windows',
+        content: '**O Outlier é um app de desktop que roda modelos abertos no seu próprio computador; a versão grátis inclui os modelos Nano e Lite sem conta.** É de código fechado e desenvolvido pela Kerr & Company LLC. Os dados abaixo são do desenvolvedor; o PromptQuorum não testou o app.',
+        items: [
+          '**Mac:** Apple Silicon (M1 ou posterior) com macOS 15 ou posterior; Macs com Intel não são compatíveis. O Nano indica 6 GB de memória e o Lite 12 GB.',
+          '**Windows:** Windows 10 22H2 ou 11, 64 bits com AVX2. Nele rodam apenas Nano e Lite, mesmo com o Pro.',
+          '**Preço:** grátis para começar. O Pro é uma licença de pagamento único, US$ 16,99 até 31 de janeiro de 2027 e depois US$ 39 ([preços](https://outlier.host/pricing/), consultados em 2 de janeiro de 2027).',
+          '**Versão mais recente:** 1.11.1048, 1º de janeiro de 2027 ([versões](https://github.com/Outlier-host/outlier-app-releases/releases)). A [análise do Outlier](/pt/power-local-llm/outlier-review) detalha o uso de rede e os modelos.',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Perguntas frequentes',
@@ -2457,6 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio: preços', description: 'Planos oficiais dos recursos opcionais em nuvem do Bionic.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan: instalação no macOS', description: 'Página oficial sobre suporte a Macs Apple Silicon e Intel.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio: idiomas da interface', description: 'Lista oficial de idiomas da interface.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier: preços', description: 'Página oficial com as versões grátis e Pro, preços e requisitos do sistema.' },
         ],
       },
       relatedReading: {
@@ -2537,6 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'الدعم عبر المنصات', anchor: '#cross-platform' },
       { label: 'الحكم حسب حالة الاستخدام', anchor: '#verdict' },
       { label: 'أين يقع Ollama وAnythingLLM', anchor: '#ollama-anythingllm' },
+      { label: 'Outlier', anchor: '#outlier' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
       { label: 'المصادر', anchor: '#sources' },
       { label: 'قراءة ذات صلة', anchor: '#related-reading' },
@@ -2668,6 +2773,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**المراجعات الفردية** — [مراجعة LM Studio](/ar/power-local-llm/lm-studio-review) و[مراجعة Jan](/ar/power-local-llm/jan-review) و[مراجعة GPT4All](/ar/power-local-llm/gpt4all-review) تتناول كل تطبيق بمزيد من العمق.',
         ],
       },
+      outlier: {
+        id: 'outlier',
+        title: 'Outlier خيار رابع لأجهزة Mac وWindows',
+        content: '**Outlier تطبيق سطح مكتب يشغّل النماذج المفتوحة على جهازك، وتضم نسخته المجانية نموذجي Nano وLite دون حساب.** وهو مغلق المصدر وتطوّره Kerr & Company LLC. المعلومات التالية من المطوّر، ولم يختبر PromptQuorum التطبيق.',
+        items: [
+          '**Mac:** شرائح Apple Silicon (M1 أو أحدث) مع macOS 15 أو أحدث، ولا تُدعم أجهزة Mac بمعالج Intel. يذكر Nano ذاكرة 6 GB وLite ذاكرة 12 GB.',
+          '**Windows:** Windows 10 22H2 أو 11 بمعمارية 64 بت مع AVX2. ولا يعمل عليه سوى Nano وLite حتى مع Pro.',
+          '**السعر:** البدء مجاني. وPro رخصة تُدفع مرة واحدة، بسعر 16.99 دولارًا حتى 31 يناير 2027 ثم 39 دولارًا ([الأسعار](https://outlier.host/pricing/)، اطُّلع عليها في 2 يناير 2027).',
+          '**أحدث إصدار:** 1.11.1048 بتاريخ 1 يناير 2027 ([الإصدارات](https://github.com/Outlier-host/outlier-app-releases/releases)). وتشرح [مراجعة Outlier](/ar/power-local-llm/outlier-review) استخدام الشبكة والنماذج.',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'الأسئلة الشائعة',
@@ -2751,6 +2867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://lmstudio.ai/pricing', title: 'LM Studio: الأسعار', description: 'الخطط الرسمية لميزات Bionic السحابية الاختيارية.' },
           { url: 'https://docs.jan.ai/desktop/install/mac', title: 'Jan: التثبيت على macOS', description: 'صفحة رسمية عن دعم أجهزة Apple Silicon وIntel.' },
           { url: 'https://lmstudio.ai/docs/app/user-interface/languages', title: 'LM Studio: لغات الواجهة', description: 'القائمة الرسمية للغات الواجهة.' },
+          { url: 'https://outlier.host/pricing/', title: 'Outlier: الأسعار', description: 'الصفحة الرسمية للنسختين المجانية وPro والأسعار ومتطلبات النظام.' },
         ],
       },
       relatedReading: {
