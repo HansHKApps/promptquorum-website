@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 离线语音听写应用推荐：11 款可在任意 Mac 应用中语音输入的选择',
-  seoTitle: 'Mac 离线语音听写应用推荐：11 款可在任意应用输入',
-  metaDescription: '11 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。',
-  twitterDescription: '在 Mac 上该选哪款听写应用？11 款能在你自己的 Mac 上把语音输入到任意应用的应用，按芯片、macOS 版本和价格分类，信息来自应用记录。',
-  intro: '在 Mac 上用语音输入文字，主要有 11 款应用可选：{app:vocaldi}、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper} 和 {app:heynixi}。这份清单针对听写，也就是对着 Mac 上的任意应用说话输入；若要把录音转成文字，请使用 [Mac 版语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-mac)，其他设备请看[全设备听写列表](/power-local-llm/best-offline-dictation-apps)。价格、平台、许可证和最近更新均读取自各应用的目录记录，文末表格列出了所有 {N} 款支持 Mac 且带有“听写”标签的应用。',
+  title: 'Mac 离线语音听写应用推荐：12 款可在任意 Mac 应用中语音输入的选择',
+  seoTitle: 'Mac 离线语音听写应用推荐：12 款可在任意应用输入',
+  metaDescription: '12 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。',
+  twitterDescription: '在 Mac 上该选哪款听写应用？12 款能在你自己的 Mac 上把语音输入到任意应用的应用，按芯片、macOS 版本和价格分类，信息来自应用记录。',
+  intro: '在 Mac 上用语音输入文字，主要有 12 款应用可选：{app:vocaldi}、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper} 和 {app:heynixi}。这份清单针对听写，也就是对着 Mac 上的任意应用说话输入；若要把录音转成文字，请使用 [Mac 版语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-mac)，其他设备请看[全设备听写列表](/power-local-llm/best-offline-dictation-apps)。价格、平台、许可证和最近更新均读取自各应用的目录记录，文末表格列出了所有 {N} 款支持 Mac 且带有“听写”标签的应用。另外入选：{app:voxstudio}。',
   audience: '想在任意应用中语音输入、并更愿意使用在自己 Mac 上运行的语音模型的 Mac 用户',
   readTime: '阅读约7分钟',
   primaryTerm: 'Mac 离线听写应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按芯片、macOS 版本、价格和附加功能挑选的 11 款 Mac 听写应用，平台、价格和许可证均读取自各应用的目录记录。',
+    one: '按芯片、macOS 版本、价格和附加功能挑选的 12 款 Mac 听写应用，平台、价格和许可证均读取自各应用的目录记录。',
     plain: '听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的 Mac 上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。',
     items: [
       '面向 Apple 芯片 Mac 的免费菜单栏应用：{app:vocamac}。也能在 Windows 和 Linux 上用的免费应用：{app:handy}。',
@@ -35,7 +35,8 @@ export const copy: ListCopy = {
       '录音和视频文件是另一项任务，有单独的列表：请看 [Mac 版语音转文字列表](/power-local-llm/best-offline-speech-to-text-apps-for-mac)。',
       '终端里可脚本化的快捷键听写：{app:ostt}（Linux、macOS）。',
       '支持回放的 Mac 付费听写：{app:vocaldi}。',
-    ],
+      '{app:voxstudio}：语音输入和文件转写合于一个 Mac 应用；免费语音输入限 2 分钟。',
+  ],
   },
   which: {
     title: '先看芯片和 macOS 版本，再按价格和附加功能选择',
@@ -50,7 +51,8 @@ export const copy: ListCopy = {
       '**在终端听写并把文字交给自己的命令：**{app:ostt}。',
       '**德语听写，且在 Mac 上有本地模式：**{app:sprich}。**其他设备：**请看 [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows) 和 [Android](/power-local-llm/best-offline-dictation-apps-for-android) 听写列表。',
       '**在 Mac 上回放出错的听写：** {app:vocaldi}。',
-    ],
+      '**语音输入和文件转写二合一：**{app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -130,9 +132,16 @@ export const copy: ListCopy = {
       why: '**据[官网](https://vocaldi.com)介绍，Vocaldi 是一款 Mac 菜单栏应用，用本机的 Parakeet 模型把语音输入到光标处。** 历史记录可播放原始录音并重新转写；免费试用后以一次性许可出售。',
       skip: '如果你想要开源软件或成熟的 1.0 版本，请跳过：它闭源，并以付费测试版出售。需要 Apple silicon 和 macOS 14 或更高版本。隐私政策称默认保留原始录音，请检查该设置。',
     },
+    {
+      slug: 'voxstudio',
+      role: '语音输入兼顾转写和视频',
+      bestFor: '语音输入加文件转写',
+      why: '**VoxStudio 把你说的话输入到前台应用，据[开发者](https://voxstudio.me/features/dictation-mac)介绍，语音识别在 Mac 上完成。**同一应用还能转写文件、录制会议。',
+      skip: '如果你想要长时间免费语音输入，或默认不改动原文，请跳过：免费版每次语音输入最多 2 分钟，[AI 文字润色默认开启](https://voxstudio.me/help/mac/dictation-permissions)，可能把文字发给所配置的模型。Mac App Store 版不会向其他应用键入。',
+    },
   ],
   table: {
-    title: '11 款推荐应用对比',
+    title: '12 款推荐应用对比',
     text: '横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。',
   },
   how: {

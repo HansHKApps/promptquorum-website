@@ -191,6 +191,7 @@
     "scribekit",
     "vibe-transcribe",
     "vocatim",
+    "voxstudio",
     "weesper-transcribe"
   ],
   "aionui": [
@@ -975,7 +976,8 @@
     "yovoice"
   ],
   "cotabby": [
-    "lexicon"
+    "lexicon",
+    "writeamp"
   ],
   "cowagent": [
     "gaia"
@@ -2116,7 +2118,8 @@
     "beetroot",
     "cotabby",
     "grux-ai",
-    "lexicon"
+    "lexicon",
+    "writeamp"
   ],
   "kernelai": [
     "lelau",
@@ -2896,6 +2899,7 @@
     "murmure",
     "tonguetype",
     "vocaldi",
+    "voxstudio",
     "yap-dictation"
   ],
   "macwhisper": [
@@ -2926,6 +2930,7 @@
     "univocal",
     "vibe-transcribe",
     "vocatim",
+    "voxstudio",
     "weesper-neon-flow",
     "weesper-transcribe",
     "whisper-mate",
@@ -4244,7 +4249,8 @@
   ],
   "pretype": [
     "cotabby",
-    "reply-better-ai"
+    "reply-better-ai",
+    "writeamp"
   ],
   "private-llm": [
     "ai-on-device",
@@ -5240,6 +5246,7 @@
     "tero-subtitler",
     "transcribe-offline",
     "transcribeit",
+    "voxstudio",
     "whispaste",
     "whisper-mate",
     "whisperx"

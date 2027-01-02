@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的16款精选',
+  title: '本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的17款精选',
   seoTitle: '本地AI会议纪要应用推荐：Mac、Windows、手机',
-  metaDescription: '16款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。',
-  twitterDescription: '该选哪款会议纪要应用？16款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。',
-  intro: '要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这16款应用覆盖：{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes} 和 {app:prokoll}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 {N} 款应用。',
+  metaDescription: '17款在自己设备上录音、转写并总结会议的本地AI应用：Yogurt、Meetily、StenoAI 等，按价格、平台、许可证和适用场景对比，帮你选出合适的一款。',
+  twitterDescription: '该选哪款会议纪要应用？17款在自己设备上录音、转写并总结会议的应用，按平台和需求整理，价格与许可证来自应用记录。',
+  intro: '要在自己的电脑或手机上，而不是云服务里，录下会议并拿到转写和总结，主要方式基本被这17款应用覆盖：{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes} 和 {app:prokoll}。这份清单针对会议，也就是录下一次通话或一间会议室里的声音并拿回纪要；想用语音输入文字，请看[听写应用清单](/power-local-llm/best-offline-dictation-apps)，想把任意录音转成文字，请看[语音转文字应用清单](/power-local-llm/best-offline-speech-to-text-apps)。价格、平台、许可证和最近更新来自各应用的目录记录，文末表格列出了所有带会议纪要标签的 {N} 款应用。另外入选：{app:voxstudio}。',
   audience: '想录下会议、通话和访谈，并得到转写与总结，又不想把音频上传到云端记录服务的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地AI会议纪要应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑出的16款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑出的17款会议纪要应用，价格、平台和许可证均读取自各应用的目录记录。',
     plain: '会议纪要应用会录下一次通话或会议，先生成转写，再生成带笔记或待办事项的总结。“本地”指应用在你自己的电脑或手机上完成这些工作，而不是交给网络服务；“不拉机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线引擎，请留意“运行方式”一列。',
     items: [
       '适合大多数人的免费应用：{app:yogurt}（Mac、Windows、Linux）。',
@@ -40,7 +40,8 @@ export const copy: ListCopy = {
       '带术语列表的免费开源转写：{app:local-transcriber}。',
       '可切换到本地模式的菜单栏录音：{app:oats}（MIT）。',
       'Windows 和 Linux 上的免费会议转写：{app:voiceflow}。',
-    ],
+      '{app:voxstudio}：在 Mac 上无机器人录制；摘要需要本地或云端 AI 模型。',
+  ],
   },
   which: {
     title: '先按设备选，再按价格和谁来写笔记选',
@@ -61,7 +62,8 @@ export const copy: ListCopy = {
       '**Apple silicon 上的开源菜单栏录音：** {app:oats}，并选择本地模式。',
       '**在 Windows 或 Linux 上免费转写会议：** {app:voiceflow}，摘要由你连接的模型生成。',
       '**想缩小范围：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)各有一份单独的列表，有各自的推荐。',
-    ],
+      '**不派机器人录会议，之后再剪成视频：**{app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -176,9 +178,16 @@ export const copy: ListCopy = {
       why: '**据其 [README](https://github.com/infiniV/VoiceFlow)，VoiceFlow 是一款 MIT 许可的免费应用，分别录制麦克风和通话声音，并在你的电脑上转写。** 无需账户。它同时也是听写应用，还可通过你连接的 AI 服务（例如本地 Ollama 服务器）生成会议摘要。',
       skip: '如果你希望不连接模型就能生成摘要，或需要成熟的 Mac 应用，请跳过：开发者称 macOS 支持为实验性，并标注 Windows 和使用 Hyprland 的 Linux 可正常使用。安装包未签名；使用云端摘要服务时，转写文本会发送给该服务。',
     },
+    {
+      slug: 'voxstudio',
+      role: '无机器人录制加实时笔记',
+      bestFor: '会议加视频剪辑',
+      why: '**据[开发者](https://voxstudio.me/features/meeting-recorder-mac)介绍，VoxStudio 不派机器人即可在 Mac 上录制 Zoom、Meet 和 Teams 通话，并实时显示文字和笔记。**转写和说话人标签在 Mac 上处理，摘要使用你配置的 AI 模型。',
+      skip: '如果你想要不限时的免费实时文字或开源应用，请跳过：免费版只在每段录音的前 15 分钟显示实时转写，使用云端 AI 时文字会发给该服务商。可见的 Meet Bot 是付费云功能。',
+    },
   ],
   table: {
-    title: '16款推荐应用对比',
+    title: '17款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

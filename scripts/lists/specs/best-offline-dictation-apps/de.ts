@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Diktier-Apps: 13 Empfehlungen für Mac, Windows, Linux und Smartphone',
+  title: 'Beste Offline-Diktier-Apps: 14 Empfehlungen für Mac, Windows, Linux und Smartphone',
   seoTitle: 'Beste Diktier-Apps offline für Mac, Windows und Smartphone',
-  metaDescription: 'Dreizehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.',
-  twitterDescription: 'Welche Diktier-App passt zu Ihnen? Dreizehn Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Dreizehn Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Diktat auf.',
+  metaDescription: 'Vierzehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.',
+  twitterDescription: 'Welche Diktier-App passt zu Ihnen? Vierzehn Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Vierzehn Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} und {app:heynixi}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Diktat auf. Ebenfalls ausgewählt: {app:voxstudio}.',
   audience: 'Menschen, die in jede App auf Computer oder Smartphone diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Gerät läuft',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Diktier-Apps',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Dreizehn Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Vierzehn Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Desktop-App für die meisten: {app:handy} (Windows, macOS, Linux).',
@@ -37,7 +37,8 @@ export const copy: ListCopy = {
       'Kostenpflichtiges Diktat mit Sprachbefehlen unter Windows: {app:braina}.',
       'Kostenloses Diktat mit Nachweis, wohin jeder Text ging: {app:voiceflow} (Windows und Linux).',
       'Kostenpflichtiges Mac-Diktat mit Wiedergabe: {app:vocaldi}.',
-    ],
+      '{app:voxstudio}: Diktat und Datei-Transkription in einer Mac-App; kostenloses Diktat auf 2 Minuten begrenzt.',
+  ],
   },
   which: {
     title: 'Erst nach Gerät wählen, dann nach Preis und Bedarf',
@@ -55,7 +56,8 @@ export const copy: ListCopy = {
       '**Lange Diktate unter Windows oder Hyprland, kostenlos:** {app:voiceflow}.',
       '**Mac, ein misslungenes Diktat noch einmal abspielen:** {app:vocaldi}.',
       '**Nur ein bestimmtes Gerät:** Für [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) und [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
-    ],
+      '**Diktat und Datei-Transkripte in einer App:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -149,9 +151,16 @@ export const copy: ListCopy = {
       why: '**Vocaldi ist eine Menüleisten-App für den Mac, die laut [Website des Herstellers](https://vocaldi.com) Gesprochenes mit einem Parakeet-Modell auf dem Mac an der Cursorposition einfügt.** Der Verlauf kann die Originalaufnahme abspielen und erneut transkribieren; nach einer Testphase gibt es eine Einmal-Lizenz.',
       skip: 'Verzichten Sie darauf, wenn Sie Open Source oder eine fertige Version 1.0 wollen: Die App hat geschlossenen Quellcode und wird als kostenpflichtige Beta verkauft. Sie braucht Apple Silicon und macOS 14 oder neuer. Laut Datenschutzerklärung ist das Aufbewahren der Originalaufnahmen voreingestellt; prüfen Sie diese Einstellung.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Diktat neben Transkription und Video',
+      bestFor: 'Diktat plus Datei-Transkripte',
+      why: '**VoxStudio tippt Gesprochenes in die App im Vordergrund und erkennt die Sprache laut [Hersteller](https://voxstudio.me/features/dictation-mac) auf dem Mac.** Dieselbe App transkribiert auch Dateien und nimmt Meetings auf.',
+      skip: 'Nichts für Sie, wenn Sie lange Gratis-Diktate oder ab Werk einen unveränderten Text wollen: Die Gratisstufe stoppt bei 2 Minuten pro Diktat, und die [KI-Textbereinigung ist standardmäßig aktiv](https://voxstudio.me/help/mac/dictation-permissions) und kann den Text an Ihr eingestelltes Modell senden. Die Version aus dem Mac App Store tippt nicht in andere Apps.',
+    },
   ],
   table: {
-    title: 'Vergleich der 13 Empfehlungen',
+    title: 'Vergleich der 14 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

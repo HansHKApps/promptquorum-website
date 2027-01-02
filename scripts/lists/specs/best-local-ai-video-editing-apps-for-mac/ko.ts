@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 동영상 편집 앱 추천 9선: 자막, 클립, 업스케일',
-  seoTitle: 'Mac용 로컬 AI 동영상 편집 앱 9선: 자막과 클립',
-  metaDescription: '자막, 클립 만들기, 업스케일을 로컬 AI로 처리하는 Mac용 동영상 편집 앱 9개를 소개합니다. Shotcut, Kdenlive, DaVinci Resolve Studio 등. 가격과 라이선스.',
-  twitterDescription: 'Mac에서 동영상을 편집하려면 어떤 앱을 골라야 할까요? 자막, 짧은 클립, 업스케일을 로컬 AI로 처리하는 앱 9개를 macOS 빌드, 칩, 가격별로 앱 기록의 정보와 함께 소개합니다.',
-  intro: 'Mac에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 화질을 높이는 주요 방법은 다음 9개 앱으로 대부분 다룰 수 있습니다: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video}, {app:videoproc-converter-ai}. 이 목록은 Mac 전용이므로 macOS 빌드, Apple silicon과 Intel, 각 앱의 설치 방법을 살펴봅니다. 모든 운영체제는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 동영상 편집 태그가 붙은 Mac 앱 {N}개가 모두 나옵니다.',
+  title: 'Mac용 로컬 AI 동영상 편집 앱 추천 10선: 자막, 클립, 업스케일',
+  seoTitle: 'Mac용 로컬 AI 동영상 편집 앱 10선: 자막과 클립',
+  metaDescription: '자막, 클립 만들기, 업스케일을 로컬 AI로 처리하는 Mac용 동영상 편집 앱 10개를 소개합니다. Shotcut, Kdenlive, DaVinci Resolve Studio 등. 가격과 라이선스.',
+  twitterDescription: 'Mac에서 동영상을 편집하려면 어떤 앱을 골라야 할까요? 자막, 짧은 클립, 업스케일을 로컬 AI로 처리하는 앱 10개를 macOS 빌드, 칩, 가격별로 앱 기록의 정보와 함께 소개합니다.',
+  intro: 'Mac에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 화질을 높이는 주요 방법은 다음 10개 앱으로 대부분 다룰 수 있습니다: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video}, {app:videoproc-converter-ai}. 이 목록은 Mac 전용이므로 macOS 빌드, Apple silicon과 Intel, 각 앱의 설치 방법을 살펴봅니다. 모든 운영체제는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 마지막 표에는 동영상 편집 태그가 붙은 Mac 앱 {N}개가 모두 나옵니다. {app:voxstudio}도 추천에 넣었습니다.',
   audience: 'Mac에서 로컬 AI로 동영상을 자르고, 자막을 넣고, 클립을 만들거나 업스케일하려 하며 칩, macOS 버전, 예산에 맞는 앱이 필요한 분',
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 로컬 AI 동영상 편집 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'macOS 빌드, 칩, 가격, 작업 내용에 따라 Mac용 동영상 편집 앱 9개를 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
+    one: 'macOS 빌드, 칩, 가격, 작업 내용에 따라 Mac용 동영상 편집 앱 10개를 골랐으며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.',
     plain: '여기서 동영상 편집은 영상을 자르고, 자막을 넣고, 짧은 클립을 만들고, 화질을 높이는 일을 뜻합니다. “로컬”은 웹 서비스가 아니라 사용자의 Mac에서 그 작업을 처리한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 함께 제공하는 앱도 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '음성 인식 자막을 지원하는 무료 편집기: {app:shotcut}(유니버설 빌드)와 {app:kdenlive}(Apple silicon·Intel 설치 파일).',
@@ -33,7 +33,8 @@ export const copy: ListCopy = {
       '긴 영상을 클립으로: {app:autoclip}. 화면 녹화: {app:openscreen}. 직접 로그인하는 클라우드 코딩 에이전트와 함께 쓰는 편집기: {app:baocut}.',
       '먼저 칩을 확인하십시오. AutoClip의 데스크톱 앱과 BaoCut의 패키지는 Apple silicon을 대상으로 합니다.',
       '텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. “관련 글”의 영상 생성 목록을 참고하십시오.',
-    ],
+      '{app:voxstudio}: Apple 실리콘에서 자막과 다중 트랙 편집. 내보내기 한도 있는 무료.',
+  ],
   },
   which: {
     title: '먼저 작업으로 고르고, 그다음 칩과 macOS 버전을 확인하십시오',
@@ -47,7 +48,8 @@ export const copy: ListCopy = {
       '**더 선명하고, 더 크고, 더 부드러운 영상:** {app:topaz-video} 또는 {app:videoproc-converter-ai}, Apple silicon에서 애니메이션 영상은 {app:the-anime-scripter}.',
       '**오래된 영상이나 저해상도 영상을 한 번 결제 가격으로 복원:** {app:crisp-video}(macOS 14 이상의 Apple silicon, 무료 버전으로 체험 가능).',
       '**다른 운영체제나 조건:** [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)와 [오픈소스](/power-local-llm/best-local-ai-video-editing-apps-open-source) 동영상 편집 목록.',
-    ],
+      '**자막이 필요한 강연과 회의:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**VideoProc Converter AI는 Mac과 Windows용 유료 영상·이미지·오디오 개선 및 변환 앱입니다.** [제작사 페이지](https://www.videoproc.com/video-converting-software/)에는 AI 초해상도, 프레임 보간, 흔들림 보정, 노이즈 제거가 나와 있고, 파일을 컴퓨터에서 처리한다고 설명하며 M1부터 M5까지의 Apple silicon을 언급하고 무료 체험도 제공합니다.',
       skip: '타임라인 편집기가 필요하다면 맞지 않습니다. 제작사는 이 앱을 변환·개선 도구로 소개합니다. 페이지에 따르면 유료 라이선스로 전체 버전이 열리므로, 먼저 체험판으로 직접 찍은 영상을 시험하십시오. “실행 방식” 열은 하이브리드입니다.',
     },
+    {
+      slug: 'voxstudio',
+      role: '전사문 기반 편집과 자막',
+      bestFor: '자막이 필요한 강연과 회의',
+      why: '**[개발사](https://voxstudio.me/mac)에 따르면 VoxStudio는 전사문을 바탕으로 편집하고 자막을 넣으며 워터마크 없이 MP4·ProRes로 내보내는 다중 트랙 편집기를 갖춘 Mac 앱입니다.** SRT, VTT와 Premiere Pro·Final Cut Pro용 XML도 내보냅니다.',
+      skip: 'Intel Mac을 쓰거나 무료 내보내기가 많이 필요하면 맞지 않습니다. 무료 등급은 하루 영상 내보내기 10회(각 30분까지)이고, 비공개 소스이며 PromptQuorum은 편집기를 시험하지 않았습니다.',
+    },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져옵니다.',
   },
   how: {

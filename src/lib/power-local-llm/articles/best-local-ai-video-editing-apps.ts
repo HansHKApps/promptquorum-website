@@ -178,6 +178,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "Colour, audio and AI tools in one suite"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Captioned talks and meetings"
     }
   ],
   "de": [
@@ -216,6 +220,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "Farbe, Audio und KI-Werkzeuge in einer Suite"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Vorträge und Meetings mit Untertiteln"
     }
   ],
   "fr": [
@@ -254,6 +262,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "Étalonnage, audio et outils d’IA réunis"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Conférences et réunions sous-titrées"
     }
   ],
   "ja": [
@@ -292,6 +304,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "カラー、オーディオ、AIツールを1つに"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "講演や会議の字幕動画"
     }
   ],
   "zh": [
@@ -330,6 +346,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "调色、音频和 AI 工具合一"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "需要字幕的演讲和会议"
     }
   ],
   "es": [
@@ -368,6 +388,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "Color, audio y herramientas de IA en una suite"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Charlas y reuniones subtituladas"
     }
   ],
   "pt": [
@@ -406,6 +430,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "Cor, áudio e ferramentas de IA em uma suíte"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Palestras e reuniões legendadas"
     }
   ],
   "ar": [
@@ -444,6 +472,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "الألوان والصوت وأدوات الذكاء الاصطناعي في حزمة واحدة"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "المحاضرات والاجتماعات المترجَمة"
     }
   ],
   "ko": [
@@ -482,6 +514,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "davinci-resolve-studio",
       "bestFor": "색 보정, 오디오, AI 도구를 한 곳에서"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "자막이 필요한 강연과 회의"
     }
   ]
 }
@@ -498,11 +534,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling`,
+    title: `Best Local AI Video Editing Apps: 10 Picks for Cutting, Captions and Upscaling`,
     seoTitle: `Best Local AI Video Editing Apps: Cut, Caption, Upscale`,
-    intro: `Nine apps cover most ways to cut, caption, clean up and upscale video with local AI on your own computer: ${reviewLink('kdenlive', 'en')}, ${reviewLink('concat', 'en')}, ${reviewLink('autoclip', 'en')}, ${reviewLink('openscreen', 'en')}, ${reviewLink('frameshift', 'en')}, ${reviewLink('vapourkit', 'en')}, ${reviewLink('topaz-video', 'en')}, ${reviewLink('crisp-video', 'en')} and ${reviewLink('davinci-resolve-studio', 'en')}. This list tells you which one to pick for your operating system, your graphics card and the job. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged video editing.`,
-    metaDescription: `Nine apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.`,
-    twitterDescription: `Which app should you pick to edit video with local AI? Nine picks for cutting, captions, short clips and upscaling, with price and licence from the app records.`,
+    intro: `Ten apps cover most ways to cut, caption, clean up and upscale video with local AI on your own computer: ${reviewLink('kdenlive', 'en')}, ${reviewLink('concat', 'en')}, ${reviewLink('autoclip', 'en')}, ${reviewLink('openscreen', 'en')}, ${reviewLink('frameshift', 'en')}, ${reviewLink('vapourkit', 'en')}, ${reviewLink('topaz-video', 'en')}, ${reviewLink('crisp-video', 'en')} and ${reviewLink('davinci-resolve-studio', 'en')}. This list tells you which one to pick for your operating system, your graphics card and the job. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged video editing. Also picked: ${reviewLink('voxstudio', 'en')}.`,
+    metaDescription: `Ten apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.`,
+    twitterDescription: `Which app should you pick to edit video with local AI? Ten picks for cutting, captions, short clips and upscaling, with price and licence from the app records.`,
     audience: `People who want to cut, caption, clean up or upscale video on their own computer and need an app that fits their operating system, graphics card and budget`,
     readTime: `8 min read`,
     educationalLevel: 'Beginner',
@@ -544,7 +580,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: Paid Video Enhancer for Windows and Mac`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: Pay-Once Upscaler and Restorer for Mac and Windows`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Paid Suite With Neural Engine Tools`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `Comparison of the 9 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Transcript-Based Editing With Captions`, anchor: 'pick-voxstudio' },
+      { label: `Comparison of the 10 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All ${N} Video Editing Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -559,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nine video editing apps are picked by job and platform, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Ten video editing apps are picked by job and platform, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Video editing here means cutting footage, adding captions, cleaning it up and upscaling it. “Local” means the app does that work on your own computer instead of a web service. Some apps also offer cloud models or cloud rendering, so check the Runs column.` },
         ],
         items: [
@@ -569,6 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Restoring old or low-resolution video for a one-time price: ${reviewLink('crisp-video', 'en')} (Windows and Mac, free copy to try).`,
           `Professional suite with Neural Engine tools: ${reviewLink('davinci-resolve-studio', 'en')} (paid).`,
           `Making a new video from a text prompt is a different job; see the image and video guide under Related Reading.`,
+          `${reviewLink('voxstudio', 'en')}: captions and multi-track editing on Apple silicon, free with export limits.`,
         ],
       },
       whichApp: {
@@ -584,6 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Restoring old or low-resolution video for a one-time price:** ${reviewLink('crisp-video', 'en')} (Windows and Mac, with a free copy to try).`,
           `**A paid suite for colour, audio and editing with Neural Engine tools:** ${reviewLink('davinci-resolve-studio', 'en')}.`,
           `**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [open-source apps](/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
+          `**Talks and meetings that need captions:** ${reviewLink('voxstudio', 'en')}.`,
         ],
       },
       pick_kdenlive: {
@@ -667,9 +706,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want a free app: Studio is paid, and the maker says it adds the Neural Engine to the free version of Resolve.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Transcript-Based Editing With Captions`,
+        content: [
+          `**VoxStudio is a Mac app with a multi-track editor that, according to [its maker](https://voxstudio.me/mac), works from the transcript, adds captions and exports MP4 or ProRes without a watermark.** It also exports SRT, VTT and XML timelines for Premiere Pro and Final Cut Pro.`,
+          `${factsLine('voxstudio', 'en', LABELS.en)}`,
+          `Skip it if you use an Intel Mac or need many free exports: the free tier allows 10 video exports a day of up to 30 minutes each, it is closed source, and PromptQuorum has not tested the editor.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 9 Picks`,
+        title: `Comparison of the 10 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -753,8 +801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling`,
-      description: `Nine apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.`,
+      headline: `Best Local AI Video Editing Apps: 10 Picks for Cutting, Captions and Upscaling`,
+      description: `Ten apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -774,7 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Video Editing Apps: 10 Picks for Cutting, Captions and Upscaling`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -786,11 +834,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Beste lokale KI-Videoschnitt-Apps: 9 Empfehlungen für Schnitt, Untertitel und Hochskalierung`,
+    title: `Beste lokale KI-Videoschnitt-Apps: 10 Empfehlungen für Schnitt, Untertitel und Hochskalierung`,
     seoTitle: `Beste lokale KI-Apps für Videoschnitt und Untertitel`,
-    intro: `Neun Apps decken die meisten Wege ab, Videos mit lokaler KI auf dem eigenen Computer zu schneiden, zu untertiteln, zu bereinigen und hochzuskalieren: ${reviewLink('kdenlive', 'de')}, ${reviewLink('concat', 'de')}, ${reviewLink('autoclip', 'de')}, ${reviewLink('openscreen', 'de')}, ${reviewLink('frameshift', 'de')}, ${reviewLink('vapourkit', 'de')}, ${reviewLink('topaz-video', 'de')}, ${reviewLink('crisp-video', 'de')} und ${reviewLink('davinci-resolve-studio', 'de')}. Diese Liste sagt Ihnen, welche Sie für Ihr Betriebssystem, Ihre Grafikkarte und Ihre Aufgabe wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Videobearbeitung auf.`,
-    metaDescription: `Neun Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.`,
-    twitterDescription: `Welche App passt zum Videoschnitt mit lokaler KI? Neun Empfehlungen für Schnitt, Untertitel, Kurzclips und Hochskalierung, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Zehn Apps decken die meisten Wege ab, Videos mit lokaler KI auf dem eigenen Computer zu schneiden, zu untertiteln, zu bereinigen und hochzuskalieren: ${reviewLink('kdenlive', 'de')}, ${reviewLink('concat', 'de')}, ${reviewLink('autoclip', 'de')}, ${reviewLink('openscreen', 'de')}, ${reviewLink('frameshift', 'de')}, ${reviewLink('vapourkit', 'de')}, ${reviewLink('topaz-video', 'de')}, ${reviewLink('crisp-video', 'de')} und ${reviewLink('davinci-resolve-studio', 'de')}. Diese Liste sagt Ihnen, welche Sie für Ihr Betriebssystem, Ihre Grafikkarte und Ihre Aufgabe wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Videobearbeitung auf. Ebenfalls ausgewählt: ${reviewLink('voxstudio', 'de')}.`,
+    metaDescription: `Zehn Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.`,
+    twitterDescription: `Welche App passt zum Videoschnitt mit lokaler KI? Zehn Empfehlungen für Schnitt, Untertitel, Kurzclips und Hochskalierung, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die Videos auf dem eigenen Computer schneiden, untertiteln, bereinigen oder hochskalieren möchten und eine App suchen, die zu Betriebssystem, Grafikkarte und Budget passt`,
     readTime: `8 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -832,7 +880,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: Kostenpflichtiger Video-Enhancer für Windows und Mac`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: Einmalkauf-Tool zum Hochskalieren und Restaurieren für Mac und Windows`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Kostenpflichtige Suite mit Werkzeugen der Neural Engine`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `Vergleich der 9 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Schnitt am Transkript mit Untertiteln`, anchor: 'pick-voxstudio' },
+      { label: `Vergleich der 10 Empfehlungen`, anchor: 'picks-table' },
       { label: `So wählen Sie`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Videobearbeitungs-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -847,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neun Apps für den Videoschnitt, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zehn Apps für den Videoschnitt, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Videobearbeitung heißt hier: Material schneiden, Untertitel hinzufügen, es bereinigen und hochskalieren. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer erledigt, statt sie an einen Webdienst zu schicken. Manche Apps bieten zusätzlich Cloud-Modelle oder Cloud-Rendering; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -857,6 +906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren: ${reviewLink('crisp-video', 'de')} (Windows und Mac, kostenlose Version zum Testen).`,
           `Umfangreiche Suite mit Werkzeugen der Neural Engine: ${reviewLink('davinci-resolve-studio', 'de')} (kostenpflichtig).`,
           `Ein neues Video aus einem Text-Prompt zu erzeugen ist eine andere Aufgabe; siehe den Leitfaden zu Bild und Video unter „Weiterführende Artikel“.`,
+          `${reviewLink('voxstudio', 'de')}: Untertitel und Mehrspurschnitt auf Apple Silicon, kostenlos mit Exportlimits.`,
         ],
       },
       whichApp: {
@@ -872,6 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren:** ${reviewLink('crisp-video', 'de')} (Windows und Mac, mit kostenloser Version zum Testen).`,
           `**Eine kostenpflichtige Suite für Farbe, Audio und Schnitt mit Werkzeugen der Neural Engine:** ${reviewLink('davinci-resolve-studio', 'de')}.`,
           `**Eine engere Liste:** Für [Mac](/de/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/de/power-local-llm/best-local-ai-video-editing-apps-for-windows) und [Open-Source-Apps](/de/power-local-llm/best-local-ai-video-editing-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
+          `**Vorträge und Meetings, die Untertitel brauchen:** ${reviewLink('voxstudio', 'de')}.`,
         ],
       },
       pick_kdenlive: {
@@ -955,9 +1006,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie eine kostenlose App wollen: Studio ist kostenpflichtig, und laut Hersteller ergänzt es die kostenlose Resolve-Version um die Neural Engine.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Schnitt am Transkript mit Untertiteln`,
+        content: [
+          `**VoxStudio ist eine Mac-App mit Mehrspur-Editor, der laut [Hersteller](https://voxstudio.me/mac) am Transkript arbeitet, Untertitel hinzufügt und MP4 oder ProRes ohne Wasserzeichen exportiert.** Außerdem gibt es SRT, VTT und XML-Timelines für Premiere Pro und Final Cut Pro.`,
+          `${factsLine('voxstudio', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie einen Intel-Mac nutzen oder viele Gratis-Exporte brauchen: Die Gratisstufe erlaubt 10 Videoexporte pro Tag mit je bis zu 30 Minuten, die App ist Closed Source, und PromptQuorum hat den Editor nicht getestet.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 9 Empfehlungen`,
+        title: `Vergleich der 10 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1041,8 +1101,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Videoschnitt-Apps: 9 Empfehlungen für Schnitt, Untertitel und Hochskalierung`,
-      description: `Neun Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.`,
+      headline: `Beste lokale KI-Videoschnitt-Apps: 10 Empfehlungen für Schnitt, Untertitel und Hochskalierung`,
+      description: `Zehn Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1062,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Videoschnitt-Apps: 9 Empfehlungen für Schnitt, Untertitel und Hochskalierung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Videoschnitt-Apps: 10 Empfehlungen für Schnitt, Untertitel und Hochskalierung`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -1074,11 +1134,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Meilleures applications de montage vidéo avec IA locale : 9 choix pour couper, sous-titrer et agrandir`,
+    title: `Meilleures applications de montage vidéo avec IA locale : 10 choix pour couper, sous-titrer et agrandir`,
     seoTitle: `Meilleures applis de montage vidéo avec IA locale`,
-    intro: `Neuf applications couvrent la plupart des façons de couper, sous-titrer, nettoyer et agrandir une vidéo avec une IA locale sur votre propre ordinateur : ${reviewLink('kdenlive', 'fr')}, ${reviewLink('concat', 'fr')}, ${reviewLink('autoclip', 'fr')}, ${reviewLink('openscreen', 'fr')}, ${reviewLink('frameshift', 'fr')}, ${reviewLink('vapourkit', 'fr')}, ${reviewLink('topaz-video', 'fr')}, ${reviewLink('crisp-video', 'fr')} et ${reviewLink('davinci-resolve-studio', 'fr')}. Cette liste vous dit laquelle choisir selon votre système d’exploitation, votre carte graphique et la tâche. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications étiquetées montage vidéo.`,
-    metaDescription: `Neuf applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.`,
-    twitterDescription: `Quelle application choisir pour monter une vidéo avec une IA locale ? Neuf choix pour couper, sous-titrer, créer des clips courts et agrandir, avec prix et licence issus des fiches.`,
+    intro: `Dix applications couvrent la plupart des façons de couper, sous-titrer, nettoyer et agrandir une vidéo avec une IA locale sur votre propre ordinateur : ${reviewLink('kdenlive', 'fr')}, ${reviewLink('concat', 'fr')}, ${reviewLink('autoclip', 'fr')}, ${reviewLink('openscreen', 'fr')}, ${reviewLink('frameshift', 'fr')}, ${reviewLink('vapourkit', 'fr')}, ${reviewLink('topaz-video', 'fr')}, ${reviewLink('crisp-video', 'fr')} et ${reviewLink('davinci-resolve-studio', 'fr')}. Cette liste vous dit laquelle choisir selon votre système d’exploitation, votre carte graphique et la tâche. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les ${N} applications étiquetées montage vidéo. Également retenu : ${reviewLink('voxstudio', 'fr')}.`,
+    metaDescription: `Dix applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.`,
+    twitterDescription: `Quelle application choisir pour monter une vidéo avec une IA locale ? Dix choix pour couper, sous-titrer, créer des clips courts et agrandir, avec prix et licence issus des fiches.`,
     audience: `Les personnes qui veulent couper, sous-titrer, nettoyer ou agrandir des vidéos sur leur propre ordinateur et cherchent une application adaptée à leur système, leur carte graphique et leur budget`,
     readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1120,7 +1180,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: Amélioration vidéo payante pour Windows et Mac`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: Agrandissement et restauration à prix unique pour Mac et Windows`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Suite payante avec outils Neural Engine`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `Comparaison des 9 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Montage depuis la transcription avec sous-titres`, anchor: 'pick-voxstudio' },
+      { label: `Comparaison des 10 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de montage vidéo du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1135,7 +1196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Neuf applications de montage vidéo choisies selon la tâche et la plateforme ; le prix, les plateformes et la licence viennent de la fiche de chaque application dans le répertoire.` },
+          { type: 'one-sentence', text: `Dix applications de montage vidéo choisies selon la tâche et la plateforme ; le prix, les plateformes et la licence viennent de la fiche de chaque application dans le répertoire.` },
           { type: 'plain-terms', text: `Le montage vidéo désigne ici le fait de couper des images, d’ajouter des sous-titres, de les nettoyer et de les agrandir. « Local » signifie que l’application fait ce travail sur votre propre ordinateur au lieu de passer par un service web. Certaines applications proposent aussi des modèles cloud ou un rendu cloud ; vérifiez donc la colonne « Exécution ».` },
         ],
         items: [
@@ -1145,6 +1206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Restaurer de vieilles vidéos à prix unique : ${reviewLink('crisp-video', 'fr')} (Windows et Mac, version gratuite à essayer).`,
           `Suite complète avec outils Neural Engine : ${reviewLink('davinci-resolve-studio', 'fr')} (payant).`,
           `Créer une nouvelle vidéo à partir d’un prompt texte est une autre tâche ; voir le guide image et vidéo sous « À lire aussi ».`,
+          `${reviewLink('voxstudio', 'fr')} : sous-titres et montage multipiste sur Apple silicon, gratuit avec limites d’export.`,
         ],
       },
       whichApp: {
@@ -1160,6 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Restaurer des vidéos anciennes ou de faible résolution à prix unique :** ${reviewLink('crisp-video', 'fr')} (Windows et Mac, avec une version gratuite à essayer).`,
           `**Une suite payante pour l’étalonnage, l’audio et le montage avec des outils Neural Engine :** ${reviewLink('davinci-resolve-studio', 'fr')}.`,
           `**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/fr/power-local-llm/best-local-ai-video-editing-apps-for-windows) et [les applications libres](/fr/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
+          `**Des conférences et réunions à sous-titrer :** ${reviewLink('voxstudio', 'fr')}.`,
         ],
       },
       pick_kdenlive: {
@@ -1243,9 +1306,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez une application gratuite : Studio est payant, et d’après le développeur il ajoute le Neural Engine à la version gratuite de Resolve.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Montage depuis la transcription avec sous-titres`,
+        content: [
+          `**VoxStudio est une application Mac avec un éditeur multipiste qui, selon [son éditeur](https://voxstudio.me/mac), travaille à partir de la transcription, ajoute des sous-titres et exporte en MP4 ou ProRes sans filigrane.** Il exporte aussi SRT, VTT et des timelines XML pour Premiere Pro et Final Cut Pro.`,
+          `${factsLine('voxstudio', 'fr', LABELS.fr)}`,
+          `À éviter sur un Mac Intel ou s’il vous faut beaucoup d’exports gratuits : l’offre gratuite permet 10 exports vidéo par jour de 30 minutes maximum, le code est fermé et PromptQuorum n’a pas testé l’éditeur.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 9 choix`,
+        title: `Comparaison des 10 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1329,8 +1401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de montage vidéo avec IA locale : 9 choix pour couper, sous-titrer et agrandir`,
-      description: `Neuf applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.`,
+      headline: `Meilleures applications de montage vidéo avec IA locale : 10 choix pour couper, sous-titrer et agrandir`,
+      description: `Dix applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1350,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de montage vidéo avec IA locale : 9 choix pour couper, sous-titrer et agrandir`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de montage vidéo avec IA locale : 10 choix pour couper, sous-titrer et agrandir`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -1362,11 +1434,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `ローカルAIで使える動画編集アプリおすすめ9選：カット・字幕・アップスケール`,
-    seoTitle: `動画編集向けローカルAIアプリ9選：カット・字幕・高画質化`,
-    intro: `カット、字幕付け、クリーンアップ、アップスケールを自分のパソコン上のローカルAIで行う方法は、次の9本のアプリでほぼカバーできます：${reviewLink('kdenlive', 'ja')}、${reviewLink('concat', 'ja')}、${reviewLink('autoclip', 'ja')}、${reviewLink('openscreen', 'ja')}、${reviewLink('frameshift', 'ja')}、${reviewLink('vapourkit', 'ja')}、${reviewLink('topaz-video', 'ja')}、${reviewLink('crisp-video', 'ja')}、${reviewLink('davinci-resolve-studio', 'ja')}。このリストは、お使いのOS、グラフィックスカード、やりたい作業に合わせてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いた${N}個のアプリすべてを載せています。`,
-    metaDescription: `カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ9本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。`,
-    twitterDescription: `ローカルAIで動画を編集するなら、どのアプリを選ぶべきでしょうか。カット、字幕、ショートクリップ、アップスケールの用途別に9本を、アプリ記録の価格とライセンス付きで紹介します。`,
+    title: `ローカルAIで使える動画編集アプリおすすめ10選：カット・字幕・アップスケール`,
+    seoTitle: `動画編集向けローカルAIアプリ10選：カット・字幕・高画質化`,
+    intro: `カット、字幕付け、クリーンアップ、アップスケールを自分のパソコン上のローカルAIで行う方法は、次の10本のアプリでほぼカバーできます：${reviewLink('kdenlive', 'ja')}、${reviewLink('concat', 'ja')}、${reviewLink('autoclip', 'ja')}、${reviewLink('openscreen', 'ja')}、${reviewLink('frameshift', 'ja')}、${reviewLink('vapourkit', 'ja')}、${reviewLink('topaz-video', 'ja')}、${reviewLink('crisp-video', 'ja')}、${reviewLink('davinci-resolve-studio', 'ja')}。このリストは、お使いのOS、グラフィックスカード、やりたい作業に合わせてどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いた${N}個のアプリすべてを載せています。ほかに${reviewLink('voxstudio', 'ja')}も選びました。`,
+    metaDescription: `カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ10本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。`,
+    twitterDescription: `ローカルAIで動画を編集するなら、どのアプリを選ぶべきでしょうか。カット、字幕、ショートクリップ、アップスケールの用途別に10本を、アプリ記録の価格とライセンス付きで紹介します。`,
     audience: `自分のパソコンで動画のカット、字幕付け、クリーンアップ、アップスケールを行いたく、OS、グラフィックスカード、予算に合うアプリを探している方`,
     readTime: `8分で読める`,
     educationalLevel: 'Beginner',
@@ -1408,7 +1480,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: WindowsとMac向けの有料の動画高画質化アプリ`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: MacとWindows向けの買い切り型の動画アップスケール・復元アプリ`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Neural Engineのツールを備えた有料スイート`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `9つの候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 文字起こしから編集して字幕を付ける`, anchor: 'pick-voxstudio' },
+      { label: `10個の候補の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の動画編集アプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1423,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `動画編集アプリ9本を作業内容とプラットフォームで選び、価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `動画編集アプリ10本を作業内容とプラットフォームで選び、価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `ここでの動画編集とは、映像のカット、字幕の追加、クリーンアップ、アップスケールのことです。「ローカル」とは、Webサービスに送らず、自分のパソコン上でアプリが作業を行うという意味です。クラウドモデルやクラウドレンダリングを選べるアプリもあるため、「動作環境」列を確認してください。` },
         ],
         items: [
@@ -1433,6 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `古い動画を買い切り価格で復元：${reviewLink('crisp-video', 'ja')}（WindowsとMac、無料版で試せます）。`,
           `Neural Engineのツールを備えたスイート：${reviewLink('davinci-resolve-studio', 'ja')}（有料）。`,
           `テキストのプロンプトから新しい動画を作るのは別の作業です。「関連記事」の画像・動画ガイドを参照してください。`,
+          `${reviewLink('voxstudio', 'ja')}：Appleシリコンで字幕とマルチトラック編集。書き出し制限付きで無料。`,
         ],
       },
       whichApp: {
@@ -1448,6 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**古い動画や低解像度の動画を買い切り価格で復元：**${reviewLink('crisp-video', 'ja')}（WindowsとMac、無料版で試せます）。`,
           `**Neural Engineのツールを備えた、カラー、オーディオ、編集のための有料スイート：**${reviewLink('davinci-resolve-studio', 'ja')}。`,
           `**さらに絞り込むなら：**[Mac](/ja/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/ja/power-local-llm/best-local-ai-video-editing-apps-for-windows)、[オープンソース](/ja/power-local-llm/best-local-ai-video-editing-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。`,
+          `**字幕が必要な講演や会議：** ${reviewLink('voxstudio', 'ja')}。`,
         ],
       },
       pick_kdenlive: {
@@ -1531,9 +1606,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `無料のアプリがほしい場合は見送ってください。Studioは有料で、開発元によると、無料版のResolveにNeural Engineを加えたものです。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 文字起こしから編集して字幕を付ける`,
+        content: [
+          `**VoxStudioは、[開発元](https://voxstudio.me/mac)によると文字起こしを基に編集し、字幕を付け、透かしなしでMP4やProResを書き出すマルチトラックエディタを備えたMacアプリです。** SRT、VTT、Premiere ProとFinal Cut Pro向けのXMLも出力します。`,
+          `${factsLine('voxstudio', 'ja', LABELS.ja)}`,
+          `IntelのMacや無料で大量に書き出したい場合は不向きです。無料版の動画書き出しは1日10回、各30分まで。ソース非公開で、PromptQuorumはエディタを試していません。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9つの候補の比較`,
+        title: `10個の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1617,8 +1701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIで使える動画編集アプリおすすめ9選：カット・字幕・アップスケール`,
-      description: `カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ9本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。`,
+      headline: `ローカルAIで使える動画編集アプリおすすめ10選：カット・字幕・アップスケール`,
+      description: `カット、字幕付け、アップスケールをローカルAIで行える動画編集アプリ10本を紹介します。Kdenlive、Concat、AutoClip、Vapourkit、Topaz Videoなど。価格とライセンスを掲載。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1638,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIで使える動画編集アプリおすすめ9選：カット・字幕・アップスケール`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIで使える動画編集アプリおすすめ10選：カット・字幕・アップスケール`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -1650,11 +1734,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `最佳本地 AI 视频剪辑应用：9款剪辑、字幕与画质放大工具推荐`,
+    title: `最佳本地 AI 视频剪辑应用：10款剪辑、字幕与画质放大工具推荐`,
     seoTitle: `本地 AI 视频剪辑应用推荐：剪辑、字幕、画质放大`,
-    intro: `下面9款应用覆盖了在自己电脑上用本地 AI 剪辑、加字幕、清理和放大视频的大部分方式：${reviewLink('kdenlive', 'zh')}、${reviewLink('concat', 'zh')}、${reviewLink('autoclip', 'zh')}、${reviewLink('openscreen', 'zh')}、${reviewLink('frameshift', 'zh')}、${reviewLink('vapourkit', 'zh')}、${reviewLink('topaz-video', 'zh')}、${reviewLink('crisp-video', 'zh')} 和 ${reviewLink('davinci-resolve-studio', 'zh')}。本页告诉你，按操作系统、显卡和具体任务该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末的表格列出了所有带视频剪辑标签的 ${N} 款应用。`,
-    metaDescription: `精选9款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。`,
-    twitterDescription: `想用本地 AI 编辑视频，该选哪款应用？按剪辑、字幕、短视频切片和画质放大推荐9款，价格与许可证来自应用记录。`,
+    intro: `下面10款应用覆盖了在自己电脑上用本地 AI 剪辑、加字幕、清理和放大视频的大部分方式：${reviewLink('kdenlive', 'zh')}、${reviewLink('concat', 'zh')}、${reviewLink('autoclip', 'zh')}、${reviewLink('openscreen', 'zh')}、${reviewLink('frameshift', 'zh')}、${reviewLink('vapourkit', 'zh')}、${reviewLink('topaz-video', 'zh')}、${reviewLink('crisp-video', 'zh')} 和 ${reviewLink('davinci-resolve-studio', 'zh')}。本页告诉你，按操作系统、显卡和具体任务该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末的表格列出了所有带视频剪辑标签的 ${N} 款应用。另外入选：${reviewLink('voxstudio', 'zh')}。`,
+    metaDescription: `精选10款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。`,
+    twitterDescription: `想用本地 AI 编辑视频，该选哪款应用？按剪辑、字幕、短视频切片和画质放大推荐10款，价格与许可证来自应用记录。`,
     audience: `想在自己电脑上剪辑、加字幕、清理或放大视频，并需要一款适合自己操作系统、显卡和预算的应用的用户`,
     readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
@@ -1696,7 +1780,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: 适用于 Windows 和 Mac 的付费视频增强软件`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: 适用于 Mac 和 Windows 的买断制视频放大与修复软件`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: 带 Neural Engine 工具的付费套件`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `9款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 基于转写稿剪辑并加字幕`, anchor: 'pick-voxstudio' },
+      { label: `10款推荐应用对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款视频剪辑应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1711,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按任务和平台挑选9款视频剪辑应用，价格、平台和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按任务和平台挑选10款视频剪辑应用，价格、平台和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `这里的视频剪辑指剪切素材、添加字幕、清理画面和放大画质。“本地”表示应用在你自己的电脑上完成这些工作，而不是交给网络服务。部分应用也提供云端模型或云端渲染，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1721,6 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `以一次性价格修复老视频：${reviewLink('crisp-video', 'zh')}（Windows 和 Mac，可先用免费版试用）。`,
           `带 Neural Engine 工具的专业套件：${reviewLink('davinci-resolve-studio', 'zh')}（付费）。`,
           `根据文字提示生成全新视频是另一类任务，请参阅“相关阅读”中的图像与视频指南。`,
+          `${reviewLink('voxstudio', 'zh')}：在 Apple 芯片上加字幕、做多轨剪辑，免费版有导出限制。`,
         ],
       },
       whichApp: {
@@ -1736,6 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**以一次性价格修复老视频或低分辨率视频：**${reviewLink('crisp-video', 'zh')}（Windows 和 Mac，可先用免费版试用）。`,
           `**带 Neural Engine 工具、用于调色、音频和剪辑的付费套件：**${reviewLink('davinci-resolve-studio', 'zh')}。`,
           `**想缩小范围：**[Mac](/zh/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/zh/power-local-llm/best-local-ai-video-editing-apps-for-windows) 和[开源应用](/zh/power-local-llm/best-local-ai-video-editing-apps-open-source)各有一份单独的列表，有各自的推荐。`,
+          `**需要字幕的演讲和会议：**${reviewLink('voxstudio', 'zh')}。`,
         ],
       },
       pick_kdenlive: {
@@ -1819,9 +1906,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要免费应用，可以跳过：Studio 是付费的，据开发者说明，它是在免费版 Resolve 之上加入了 Neural Engine。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 基于转写稿剪辑并加字幕`,
+        content: [
+          `**据[开发者](https://voxstudio.me/mac)介绍，VoxStudio 是带多轨编辑器的 Mac 应用，基于转写稿剪辑、添加字幕，并无水印导出 MP4 或 ProRes。**还可导出 SRT、VTT 以及供 Premiere Pro 和 Final Cut Pro 使用的 XML 时间线。`,
+          `${factsLine('voxstudio', 'zh', LABELS.zh)}`,
+          `如果你用 Intel Mac 或需要大量免费导出，请跳过：免费版每天 10 次视频导出，每次最长 30 分钟；它闭源，PromptQuorum 也没有测试过该编辑器。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `9款推荐应用对比`,
+        title: `10款推荐应用对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1905,8 +2001,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地 AI 视频剪辑应用：9款剪辑、字幕与画质放大工具推荐`,
-      description: `精选9款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。`,
+      headline: `最佳本地 AI 视频剪辑应用：10款剪辑、字幕与画质放大工具推荐`,
+      description: `精选10款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -1926,7 +2022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地 AI 视频剪辑应用：9款剪辑、字幕与画质放大工具推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地 AI 视频剪辑应用：10款剪辑、字幕与画质放大工具推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -1938,11 +2034,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Mejores apps de edición de video con IA local: 9 opciones para cortar, subtitular y escalar`,
-    seoTitle: `Mejores apps para editar video con IA local: 9 opciones`,
-    intro: `Nueve apps cubren la mayoría de las formas de cortar, subtitular, limpiar y escalar video con IA local en tu propio equipo: ${reviewLink('kdenlive', 'es')}, ${reviewLink('concat', 'es')}, ${reviewLink('autoclip', 'es')}, ${reviewLink('openscreen', 'es')}, ${reviewLink('frameshift', 'es')}, ${reviewLink('vapourkit', 'es')}, ${reviewLink('topaz-video', 'es')}, ${reviewLink('crisp-video', 'es')} y ${reviewLink('davinci-resolve-studio', 'es')}. Esta lista te dice cuál elegir según tu sistema operativo, tu tarjeta gráfica y la tarea. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como edición de video.`,
-    metaDescription: `Nueve apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.`,
-    twitterDescription: `¿Qué app elegir para editar video con IA local? Nueve opciones para cortar, subtitular, crear clips cortos y escalar, con precio y licencia tomados de los registros.`,
+    title: `Mejores apps de edición de video con IA local: 10 opciones para cortar, subtitular y escalar`,
+    seoTitle: `Mejores apps para editar video con IA local: 10 opciones`,
+    intro: `Diez apps cubren la mayoría de las formas de cortar, subtitular, limpiar y escalar video con IA local en tu propio equipo: ${reviewLink('kdenlive', 'es')}, ${reviewLink('concat', 'es')}, ${reviewLink('autoclip', 'es')}, ${reviewLink('openscreen', 'es')}, ${reviewLink('frameshift', 'es')}, ${reviewLink('vapourkit', 'es')}, ${reviewLink('topaz-video', 'es')}, ${reviewLink('crisp-video', 'es')} y ${reviewLink('davinci-resolve-studio', 'es')}. Esta lista te dice cuál elegir según tu sistema operativo, tu tarjeta gráfica y la tarea. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como edición de video. También seleccionada: ${reviewLink('voxstudio', 'es')}.`,
+    metaDescription: `Diez apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.`,
+    twitterDescription: `¿Qué app elegir para editar video con IA local? Diez opciones para cortar, subtitular, crear clips cortos y escalar, con precio y licencia tomados de los registros.`,
     audience: `Personas que quieren cortar, subtitular, limpiar o escalar video en su propio equipo y necesitan una app que encaje con su sistema operativo, su tarjeta gráfica y su presupuesto`,
     readTime: `8 min de lectura`,
     educationalLevel: 'Beginner',
@@ -1984,7 +2080,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: Mejora de video de pago para Windows y Mac`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: Ampliación y restauración de pago único para Mac y Windows`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Suite de pago con herramientas de Neural Engine`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `Comparación de las 9 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Edición desde la transcripción con subtítulos`, anchor: 'pick-voxstudio' },
+      { label: `Comparación de las 10 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de edición de video del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1999,7 +2096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nueve apps de edición de video elegidas por tarea y plataforma; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Diez apps de edición de video elegidas por tarea y plataforma; el precio, las plataformas y la licencia salen del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `Aquí, editar video significa cortar el material, añadir subtítulos, limpiarlo y escalarlo. «Local» quiere decir que la app hace ese trabajo en tu propio equipo en lugar de enviarlo a un servicio web. Algunas apps también ofrecen modelos en la nube o renderizado en la nube, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2009,6 +2106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Restaurar video antiguo con pago único: ${reviewLink('crisp-video', 'es')} (Windows y Mac, copia gratuita para probar).`,
           `Suite completa con herramientas de Neural Engine: ${reviewLink('davinci-resolve-studio', 'es')} (de pago).`,
           `Crear un video nuevo a partir de un prompt de texto es otra tarea; consulta la guía de imagen y video en «Lecturas relacionadas».`,
+          `${reviewLink('voxstudio', 'es')}: subtítulos y edición multipista en Apple silicon, gratis con límites de exportación.`,
         ],
       },
       whichApp: {
@@ -2024,6 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Restaurar video antiguo o de baja resolución con pago único:** ${reviewLink('crisp-video', 'es')} (Windows y Mac, con copia gratuita para probar).`,
           `**Una suite de pago para color, audio y edición con herramientas de Neural Engine:** ${reviewLink('davinci-resolve-studio', 'es')}.`,
           `**Una lista más acotada:** hay una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/es/power-local-llm/best-local-ai-video-editing-apps-for-windows) y [apps de código abierto](/es/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
+          `**Charlas y reuniones que necesitan subtítulos:** ${reviewLink('voxstudio', 'es')}.`,
         ],
       },
       pick_kdenlive: {
@@ -2107,9 +2206,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si quieres una app gratuita: Studio es de pago, y según el desarrollador añade el Neural Engine a la versión gratuita de Resolve.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Edición desde la transcripción con subtítulos`,
+        content: [
+          `**VoxStudio es una app de Mac con un editor multipista que, según [su desarrollador](https://voxstudio.me/mac), trabaja desde la transcripción, añade subtítulos y exporta MP4 o ProRes sin marca de agua.** También exporta SRT, VTT y líneas de tiempo XML para Premiere Pro y Final Cut Pro.`,
+          `${factsLine('voxstudio', 'es', LABELS.es)}`,
+          `No es para ti si usas un Mac Intel o necesitas muchas exportaciones gratis: el nivel gratis permite 10 exportaciones de vídeo al día de hasta 30 minutos, es de código cerrado y PromptQuorum no ha probado el editor.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 9 opciones`,
+        title: `Comparación de las 10 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2193,8 +2301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de edición de video con IA local: 9 opciones para cortar, subtitular y escalar`,
-      description: `Nueve apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.`,
+      headline: `Mejores apps de edición de video con IA local: 10 opciones para cortar, subtitular y escalar`,
+      description: `Diez apps para cortar, subtitular y escalar video con IA local en tu equipo: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video y más. Precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2214,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de edición de video con IA local: 9 opciones para cortar, subtitular y escalar`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de edición de video con IA local: 10 opciones para cortar, subtitular y escalar`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -2226,11 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `Melhores apps de edição de vídeo com IA local: 9 opções para cortar, legendar e ampliar`,
-    seoTitle: `Melhores apps para editar vídeo com IA local: 9 opções`,
-    intro: `Nove apps cobrem a maioria das formas de cortar, legendar, limpar e ampliar vídeos com IA local no seu próprio computador: ${reviewLink('kdenlive', 'pt')}, ${reviewLink('concat', 'pt')}, ${reviewLink('autoclip', 'pt')}, ${reviewLink('openscreen', 'pt')}, ${reviewLink('frameshift', 'pt')}, ${reviewLink('vapourkit', 'pt')}, ${reviewLink('topaz-video', 'pt')}, ${reviewLink('crisp-video', 'pt')} e ${reviewLink('davinci-resolve-studio', 'pt')}. Esta lista diz qual escolher de acordo com o seu sistema operacional, a sua placa de vídeo e a tarefa. O preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como edição de vídeo.`,
-    metaDescription: `Nove apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.`,
-    twitterDescription: `Qual app escolher para editar vídeo com IA local? Nove opções para cortar, legendar, criar clipes curtos e ampliar, com preço e licença tirados dos registros.`,
+    title: `Melhores apps de edição de vídeo com IA local: 10 opções para cortar, legendar e ampliar`,
+    seoTitle: `Melhores apps para editar vídeo com IA local: 10 opções`,
+    intro: `Dez apps cobrem a maioria das formas de cortar, legendar, limpar e ampliar vídeos com IA local no seu próprio computador: ${reviewLink('kdenlive', 'pt')}, ${reviewLink('concat', 'pt')}, ${reviewLink('autoclip', 'pt')}, ${reviewLink('openscreen', 'pt')}, ${reviewLink('frameshift', 'pt')}, ${reviewLink('vapourkit', 'pt')}, ${reviewLink('topaz-video', 'pt')}, ${reviewLink('crisp-video', 'pt')} e ${reviewLink('davinci-resolve-studio', 'pt')}. Esta lista diz qual escolher de acordo com o seu sistema operacional, a sua placa de vídeo e a tarefa. O preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps marcados como edição de vídeo. Também selecionado: ${reviewLink('voxstudio', 'pt')}.`,
+    metaDescription: `Dez apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.`,
+    twitterDescription: `Qual app escolher para editar vídeo com IA local? Dez opções para cortar, legendar, criar clipes curtos e ampliar, com preço e licença tirados dos registros.`,
     audience: `Pessoas que querem cortar, legendar, limpar ou ampliar vídeos no próprio computador e precisam de um app que combine com o sistema operacional, a placa de vídeo e o orçamento`,
     readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2272,7 +2380,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: Aprimorador de vídeo pago para Windows e Mac`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: Ampliação e restauração com pagamento único para Mac e Windows`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Suíte paga com ferramentas do Neural Engine`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `Comparação das 9 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Edição pela transcrição com legendas`, anchor: 'pick-voxstudio' },
+      { label: `Comparação das 10 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de edição de vídeo do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2287,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nove apps de edição de vídeo escolhidos por tarefa e plataforma; o preço, as plataformas e a licença vêm do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Dez apps de edição de vídeo escolhidos por tarefa e plataforma; o preço, as plataformas e a licença vêm do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Editar vídeo aqui significa cortar o material, adicionar legendas, limpá-lo e ampliá-lo. “Local” quer dizer que o app faz esse trabalho no seu próprio computador, em vez de enviá-lo a um serviço web. Alguns apps também oferecem modelos na nuvem ou renderização na nuvem, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2297,6 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Restaurar vídeos antigos com pagamento único: ${reviewLink('crisp-video', 'pt')} (Windows e Mac, cópia gratuita para testar).`,
           `Suíte completa com ferramentas do Neural Engine: ${reviewLink('davinci-resolve-studio', 'pt')} (pago).`,
           `Criar um vídeo novo a partir de um prompt de texto é outra tarefa; veja o guia de imagem e vídeo em “Leitura relacionada”.`,
+          `${reviewLink('voxstudio', 'pt')}: legendas e edição multitrilha em Apple silicon, grátis com limites de exportação.`,
         ],
       },
       whichApp: {
@@ -2312,6 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Restaurar vídeos antigos ou de baixa resolução com pagamento único:** ${reviewLink('crisp-video', 'pt')} (Windows e Mac, com cópia gratuita para testar).`,
           `**Uma suíte paga para cor, áudio e edição com ferramentas do Neural Engine:** ${reviewLink('davinci-resolve-studio', 'pt')}.`,
           `**Uma lista mais específica:** há uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/pt/power-local-llm/best-local-ai-video-editing-apps-for-windows) e [apps de código aberto](/pt/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
+          `**Palestras e reuniões que precisam de legendas:** ${reviewLink('voxstudio', 'pt')}.`,
         ],
       },
       pick_kdenlive: {
@@ -2395,9 +2506,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Pule se quiser um app gratuito: o Studio é pago, e segundo o desenvolvedor ele acrescenta o Neural Engine à versão gratuita do Resolve.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Edição pela transcrição com legendas`,
+        content: [
+          `**O VoxStudio é um app para Mac com editor multitrilha que, segundo o [desenvolvedor](https://voxstudio.me/mac), trabalha a partir da transcrição, adiciona legendas e exporta MP4 ou ProRes sem marca-d’água.** Também exporta SRT, VTT e linhas do tempo XML para Premiere Pro e Final Cut Pro.`,
+          `${factsLine('voxstudio', 'pt', LABELS.pt)}`,
+          `Não é para você se usa Mac Intel ou precisa de muitas exportações grátis: o nível grátis permite 10 exportações de vídeo por dia de até 30 minutos, o código é fechado e o PromptQuorum não testou o editor.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 9 opções`,
+        title: `Comparação das 10 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2481,8 +2601,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de edição de vídeo com IA local: 9 opções para cortar, legendar e ampliar`,
-      description: `Nove apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.`,
+      headline: `Melhores apps de edição de vídeo com IA local: 10 opções para cortar, legendar e ampliar`,
+      description: `Dez apps para cortar, legendar e ampliar vídeos com IA local no seu computador: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video e mais. Preço, licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2502,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de edição de vídeo com IA local: 9 opções para cortar, legendar e ampliar`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de edição de vídeo com IA local: 10 opções para cortar, legendar e ampliar`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -2514,11 +2634,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات للقص والترجمة المصاحبة ورفع الدقة`,
+    title: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 10 خيارات للقص والترجمة المصاحبة ورفع الدقة`,
     seoTitle: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي`,
-    intro: `تغطي تسعة تطبيقات معظم طرق قص الفيديو وإضافة الترجمة المصاحبة وتنظيفه ورفع دقته بذكاء اصطناعي محلي على جهازك: ${reviewLink('kdenlive', 'ar')} و${reviewLink('concat', 'ar')} و${reviewLink('autoclip', 'ar')} و${reviewLink('openscreen', 'ar')} و${reviewLink('frameshift', 'ar')} و${reviewLink('vapourkit', 'ar')} و${reviewLink('topaz-video', 'ar')} و${reviewLink('crisp-video', 'ar')} و${reviewLink('davinci-resolve-studio', 'ar')}. تخبرك هذه القائمة بأيها تختار بحسب نظام التشغيل وبطاقة الرسوميات والمهمة. تأتي معلومات السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الموسومة بتحرير الفيديو وعددها ${N}.`,
-    metaDescription: `تسعة تطبيقات لقص الفيديو وإضافة الترجمة المصاحبة ورفع الدقة بذكاء اصطناعي محلي على جهازك: Kdenlive وConcat وAutoClip وVapourkit. السعر والترخيص.`,
-    twitterDescription: `أي تطبيق تختار لتحرير الفيديو بذكاء اصطناعي محلي؟ تسعة خيارات للقص والترجمة المصاحبة والمقاطع القصيرة ورفع الدقة، مع السعر والترخيص من سجلات التطبيقات.`,
+    intro: `تغطي عشرة تطبيقات معظم طرق قص الفيديو وإضافة الترجمة المصاحبة وتنظيفه ورفع دقته بذكاء اصطناعي محلي على جهازك: ${reviewLink('kdenlive', 'ar')} و${reviewLink('concat', 'ar')} و${reviewLink('autoclip', 'ar')} و${reviewLink('openscreen', 'ar')} و${reviewLink('frameshift', 'ar')} و${reviewLink('vapourkit', 'ar')} و${reviewLink('topaz-video', 'ar')} و${reviewLink('crisp-video', 'ar')} و${reviewLink('davinci-resolve-studio', 'ar')}. تخبرك هذه القائمة بأيها تختار بحسب نظام التشغيل وبطاقة الرسوميات والمهمة. تأتي معلومات السعر والمنصات والترخيص وآخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الموسومة بتحرير الفيديو وعددها ${N}. ومن اختياراتنا أيضًا ${reviewLink('voxstudio', 'ar')}.`,
+    metaDescription: `عشرة تطبيقات لقص الفيديو وإضافة الترجمة المصاحبة ورفع الدقة بذكاء اصطناعي محلي على جهازك: Kdenlive وConcat وAutoClip وVapourkit. السعر والترخيص.`,
+    twitterDescription: `أي تطبيق تختار لتحرير الفيديو بذكاء اصطناعي محلي؟ عشرة خيارات للقص والترجمة المصاحبة والمقاطع القصيرة ورفع الدقة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `من يريدون قص الفيديو وإضافة الترجمة المصاحبة وتنظيفه ورفع دقته على أجهزتهم، ويحتاجون إلى تطبيق يناسب نظام التشغيل وبطاقة الرسوميات والميزانية`,
     readTime: `8 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2560,7 +2680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: أداة مدفوعة لتحسين الفيديو على ويندوز وماك`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: أداة لرفع الدقة والترميم بسعر لمرة واحدة على ويندوز وماك`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: حزمة مدفوعة بأدوات Neural Engine`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `مقارنة الخيارات التسعة`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: تحرير من النص مع ترجمة نصية`, anchor: 'pick-voxstudio' },
+      { label: `مقارنة الخيارات العشرة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات تحرير الفيديو في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2575,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `تسعة تطبيقات لتحرير الفيديو مختارة بحسب المهمة والمنصة، وتُقرأ معلومات السعر والمنصات والترخيص من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `عشرة تطبيقات لتحرير الفيديو مختارة بحسب المهمة والمنصة، وتُقرأ معلومات السعر والمنصات والترخيص من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `يعني تحرير الفيديو هنا قص المادة وإضافة الترجمة المصاحبة وتنظيفها ورفع دقتها. و«محلي» يعني أن التطبيق ينجز هذا العمل على جهازك بدل إرساله إلى خدمة ويب. وتوفّر بعض التطبيقات أيضًا نماذج سحابية أو عرضًا سحابيًا، فراجع عمود «التشغيل».` },
         ],
         items: [
@@ -2585,6 +2706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `ترميم الفيديو القديم بسعر لمرة واحدة: ${reviewLink('crisp-video', 'ar')} (ويندوز وماك، مع نسخة مجانية للتجربة).`,
           `حزمة متكاملة بأدوات Neural Engine: ${reviewLink('davinci-resolve-studio', 'ar')} (مدفوع).`,
           `إنشاء فيديو جديد من وصف نصي مهمة مختلفة؛ راجع دليل الصور والفيديو ضمن «قراءات ذات صلة».`,
+          `${reviewLink('voxstudio', 'ar')}: ترجمة نصية وتحرير متعدد المسارات على معالج Apple، مجاني مع حدود للتصدير.`,
         ],
       },
       whichApp: {
@@ -2600,6 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ترميم الفيديو القديم أو منخفض الدقة بسعر لمرة واحدة:** ${reviewLink('crisp-video', 'ar')} (ويندوز وماك، مع نسخة مجانية للتجربة).`,
           `**حزمة مدفوعة للألوان والصوت والمونتاج بأدوات Neural Engine:** ${reviewLink('davinci-resolve-studio', 'ar')}.`,
           `**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-ai-video-editing-apps-for-mac) و[Windows](/ar/power-local-llm/best-local-ai-video-editing-apps-for-windows) و[التطبيقات مفتوحة المصدر](/ar/power-local-llm/best-local-ai-video-editing-apps-open-source).`,
+          `**محاضرات واجتماعات تحتاج إلى ترجمة نصية:** ${reviewLink('voxstudio', 'ar')}.`,
         ],
       },
       pick_kdenlive: {
@@ -2683,9 +2806,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إذا أردت تطبيقًا مجانيًا: Studio مدفوع، وبحسب المطوّر يضيف Neural Engine إلى النسخة المجانية من Resolve.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: تحرير من النص مع ترجمة نصية`,
+        content: [
+          `**VoxStudio تطبيق لماك بمحرر متعدد المسارات يعمل، بحسب [مطوّره](https://voxstudio.me/mac)، انطلاقًا من النص المفرَّغ ويضيف الترجمة النصية ويصدّر MP4 أو ProRes دون علامة مائية.** كما يصدّر SRT وVTT وخطوطًا زمنية XML لبرنامجي Premiere Pro وFinal Cut Pro.`,
+          `${factsLine('voxstudio', 'ar', LABELS.ar)}`,
+          `تجاوزه إن كان جهازك Intel أو احتجت إلى تصدير مجاني كثير: تسمح الفئة المجانية بعشر عمليات تصدير فيديو يوميًا حتى 30 دقيقة لكل منها، وهو مغلق المصدر، ولم تختبر PromptQuorum المحرر.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات التسعة`,
+        title: `مقارنة الخيارات العشرة`,
         content: `اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -2769,8 +2901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات للقص والترجمة المصاحبة ورفع الدقة`,
-      description: `تسعة تطبيقات لقص الفيديو وإضافة الترجمة المصاحبة ورفع الدقة بذكاء اصطناعي محلي على جهازك: Kdenlive وConcat وAutoClip وVapourkit. السعر والترخيص.`,
+      headline: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 10 خيارات للقص والترجمة المصاحبة ورفع الدقة`,
+      description: `عشرة تطبيقات لقص الفيديو وإضافة الترجمة المصاحبة ورفع الدقة بذكاء اصطناعي محلي على جهازك: Kdenlive وConcat وAutoClip وVapourkit. السعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -2790,7 +2922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 9 خيارات للقص والترجمة المصاحبة ورفع الدقة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي: 10 خيارات للقص والترجمة المصاحبة ورفع الدقة`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },
@@ -2802,11 +2934,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
-    title: `로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일`,
-    seoTitle: `로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일`,
-    intro: `컷 편집, 자막 생성, 화질 정리, 업스케일을 내 컴퓨터의 로컬 AI로 처리하는 방법은 다음 9개 앱으로 대부분 해결됩니다: ${reviewLink('kdenlive', 'ko')}, ${reviewLink('concat', 'ko')}, ${reviewLink('autoclip', 'ko')}, ${reviewLink('openscreen', 'ko')}, ${reviewLink('frameshift', 'ko')}, ${reviewLink('vapourkit', 'ko')}, ${reviewLink('topaz-video', 'ko')}, ${reviewLink('crisp-video', 'ko')}, ${reviewLink('davinci-resolve-studio', 'ko')}. 이 목록은 운영체제, 그래픽카드, 작업 종류에 맞는 앱을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 동영상 편집 태그가 붙은 ${N}개 앱이 모두 나와 있습니다.`,
-    metaDescription: `내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 9가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.`,
-    twitterDescription: `로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 할까요? 컷 편집, 자막, 숏폼 클립, 업스케일 용도별로 9가지를 앱 기록의 가격과 라이선스와 함께 소개합니다.`,
+    title: `로컬 AI 동영상 편집 앱 추천 10선: 컷 편집·자막·업스케일`,
+    seoTitle: `로컬 AI 동영상 편집 앱 추천 10선: 컷 편집·자막·업스케일`,
+    intro: `컷 편집, 자막 생성, 화질 정리, 업스케일을 내 컴퓨터의 로컬 AI로 처리하는 방법은 다음 10개 앱으로 대부분 해결됩니다: ${reviewLink('kdenlive', 'ko')}, ${reviewLink('concat', 'ko')}, ${reviewLink('autoclip', 'ko')}, ${reviewLink('openscreen', 'ko')}, ${reviewLink('frameshift', 'ko')}, ${reviewLink('vapourkit', 'ko')}, ${reviewLink('topaz-video', 'ko')}, ${reviewLink('crisp-video', 'ko')}, ${reviewLink('davinci-resolve-studio', 'ko')}. 이 목록은 운영체제, 그래픽카드, 작업 종류에 맞는 앱을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 동영상 편집 태그가 붙은 ${N}개 앱이 모두 나와 있습니다. ${reviewLink('voxstudio', 'ko')}도 추천에 넣었습니다.`,
+    metaDescription: `내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 10가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.`,
+    twitterDescription: `로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 할까요? 컷 편집, 자막, 숏폼 클립, 업스케일 용도별로 10가지를 앱 기록의 가격과 라이선스와 함께 소개합니다.`,
     audience: `내 컴퓨터에서 동영상을 컷 편집하거나 자막을 넣거나 화질을 정리하거나 업스케일하고 싶고, 운영체제와 그래픽카드와 예산에 맞는 앱이 필요한 분`,
     readTime: `8분 읽기`,
     educationalLevel: 'Beginner',
@@ -2848,7 +2980,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('topaz-video').name}: Windows와 Mac용 유료 영상 화질 개선 앱`, anchor: 'pick-topaz-video' },
       { label: `${toolOf('crisp-video').name}: Mac·Windows용 한 번 결제 영상 확대·복원 앱`, anchor: 'pick-crisp-video' },
       { label: `${toolOf('davinci-resolve-studio').name}: Neural Engine 도구를 갖춘 유료 스위트`, anchor: 'pick-davinci-resolve-studio' },
-      { label: `추천 9개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 전사문 기반 편집과 자막`, anchor: 'pick-voxstudio' },
+      { label: `추천 10개 비교`, anchor: 'picks-table' },
       { label: `고르는 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 동영상 편집 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2863,7 +2996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `동영상 편집 앱 9개를 작업과 플랫폼에 따라 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `동영상 편집 앱 10개를 작업과 플랫폼에 따라 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `여기서 동영상 편집은 영상 컷 편집, 자막 추가, 화질 정리, 업스케일을 뜻합니다. "로컬"은 웹 서비스로 보내지 않고 내 컴퓨터에서 앱이 직접 작업한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 제공하는 앱도 있으니 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -2873,6 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `오래된 영상을 한 번 결제 가격으로 복원: ${reviewLink('crisp-video', 'ko')}(Windows와 Mac, 무료 버전으로 체험 가능).`,
           `Neural Engine 도구를 갖춘 종합 스위트: ${reviewLink('davinci-resolve-studio', 'ko')}(유료).`,
           `텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. "관련 글"의 이미지·영상 가이드를 참고하십시오.`,
+          `${reviewLink('voxstudio', 'ko')}: Apple 실리콘에서 자막과 다중 트랙 편집. 내보내기 한도 있는 무료.`,
         ],
       },
       whichApp: {
@@ -2888,6 +3022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**오래된 영상이나 저해상도 영상을 한 번 결제 가격으로 복원:** ${reviewLink('crisp-video', 'ko')}(Windows와 Mac, 무료 버전으로 체험 가능).`,
           `**Neural Engine 도구를 갖춘 색 보정·오디오·편집용 유료 스위트:** ${reviewLink('davinci-resolve-studio', 'ko')}.`,
           `**범위를 좁히려면:** [Mac](/ko/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/ko/power-local-llm/best-local-ai-video-editing-apps-for-windows), [오픈소스 앱](/ko/power-local-llm/best-local-ai-video-editing-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
+          `**자막이 필요한 강연과 회의:** ${reviewLink('voxstudio', 'ko')}.`,
         ],
       },
       pick_kdenlive: {
@@ -2971,9 +3106,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `무료 앱을 원한다면 건너뛰십시오. Studio는 유료이며, 개발사에 따르면 무료 버전 Resolve에 Neural Engine을 더한 것입니다.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 전사문 기반 편집과 자막`,
+        content: [
+          `**[개발사](https://voxstudio.me/mac)에 따르면 VoxStudio는 전사문을 바탕으로 편집하고 자막을 넣으며 워터마크 없이 MP4·ProRes로 내보내는 다중 트랙 편집기를 갖춘 Mac 앱입니다.** SRT, VTT와 Premiere Pro·Final Cut Pro용 XML도 내보냅니다.`,
+          `${factsLine('voxstudio', 'ko', LABELS.ko)}`,
+          `Intel Mac을 쓰거나 무료 내보내기가 많이 필요하면 맞지 않습니다. 무료 등급은 하루 영상 내보내기 10회(각 30분까지)이고, 비공개 소스이며 PromptQuorum은 편집기를 시험하지 않았습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 9개 비교`,
+        title: `추천 10개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3057,8 +3201,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일`,
-      description: `내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 9가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.`,
+      headline: `로컬 AI 동영상 편집 앱 추천 10선: 컷 편집·자막·업스케일`,
+      description: `내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 10가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-video-editing-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3078,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-video-editing-apps' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 동영상 편집 앱 추천 10선: 컷 편집·자막·업스케일`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-video-editing-apps' },
       ],
     },
   },

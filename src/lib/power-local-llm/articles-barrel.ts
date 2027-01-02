@@ -1298,6 +1298,7 @@ import { article as a_separatevocals_review } from './articles/separatevocals-re
 import { article as a_vocal2midi_review } from './articles/vocal2midi-review'
 import { article as a_harly_review } from './articles/harly-review'
 import { article as a_transcribeit_review } from './articles/transcribeit-review'
+import { article as a_voxstudio_review } from './articles/voxstudio-review'
 import { article as a_crisp_video_review } from './articles/crisp-video-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 import { article as a_nodetool_review } from './articles/nodetool-review'
@@ -1574,6 +1575,7 @@ import { article as a_applyjin_review } from './articles/applyjin-review'
 import { article as a_open_accountant_review } from './articles/open-accountant-review'
 import { article as a_ofintech_desk_review } from './articles/ofintech-desk-review'
 import { article as a_rechly_review } from './articles/rechly-review'
+import { article as a_writeamp_review } from './articles/writeamp-review'
 import { article as a_boki_review } from './articles/boki-review'
 import { article as a_ragleap_core_review } from './articles/ragleap-core-review'
 import { article as a_ai_agent_vision_review } from './articles/ai-agent-vision-review'
@@ -2912,6 +2914,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'vocal2midi-review': a_vocal2midi_review,
   'harly-review': a_harly_review,
   'transcribeit-review': a_transcribeit_review,
+  'voxstudio-review': a_voxstudio_review,
   'crisp-video-review': a_crisp_video_review,
   'vieneu-tts-review': a_vieneu_tts_review,
   'nodetool-review': a_nodetool_review,
@@ -3189,6 +3192,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'ofintech-desk-review': a_ofintech_desk_review,
   'ai-agent-vision-review': a_ai_agent_vision_review,
   'rechly-review': a_rechly_review,
+  'writeamp-review': a_writeamp_review,
   'boki-review': a_boki_review,
   'ragleap-core-review': a_ragleap_core_review,
 }

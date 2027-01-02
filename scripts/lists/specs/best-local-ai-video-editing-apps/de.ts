@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Videoschnitt-Apps: 9 Empfehlungen für Schnitt, Untertitel und Hochskalierung',
+  title: 'Beste lokale KI-Videoschnitt-Apps: 10 Empfehlungen für Schnitt, Untertitel und Hochskalierung',
   seoTitle: 'Beste lokale KI-Apps für Videoschnitt und Untertitel',
-  metaDescription: 'Neun Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.',
-  twitterDescription: 'Welche App passt zum Videoschnitt mit lokaler KI? Neun Empfehlungen für Schnitt, Untertitel, Kurzclips und Hochskalierung, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Neun Apps decken die meisten Wege ab, Videos mit lokaler KI auf dem eigenen Computer zu schneiden, zu untertiteln, zu bereinigen und hochzuskalieren: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} und {app:davinci-resolve-studio}. Diese Liste sagt Ihnen, welche Sie für Ihr Betriebssystem, Ihre Grafikkarte und Ihre Aufgabe wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Videobearbeitung auf.',
+  metaDescription: 'Zehn Apps, mit denen Sie Videos lokal per KI schneiden, untertiteln und hochskalieren: Kdenlive, Concat, AutoClip, Vapourkit u. a. Preis, Lizenz.',
+  twitterDescription: 'Welche App passt zum Videoschnitt mit lokaler KI? Zehn Empfehlungen für Schnitt, Untertitel, Kurzclips und Hochskalierung, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Zehn Apps decken die meisten Wege ab, Videos mit lokaler KI auf dem eigenen Computer zu schneiden, zu untertiteln, zu bereinigen und hochzuskalieren: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} und {app:davinci-resolve-studio}. Diese Liste sagt Ihnen, welche Sie für Ihr Betriebssystem, Ihre Grafikkarte und Ihre Aufgabe wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Videobearbeitung auf. Ebenfalls ausgewählt: {app:voxstudio}.',
   audience: 'Menschen, die Videos auf dem eigenen Computer schneiden, untertiteln, bereinigen oder hochskalieren möchten und eine App suchen, die zu Betriebssystem, Grafikkarte und Budget passt',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Videoschnitt-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun Apps für den Videoschnitt, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn Apps für den Videoschnitt, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Videobearbeitung heißt hier: Material schneiden, Untertitel hinzufügen, es bereinigen und hochskalieren. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer erledigt, statt sie an einen Webdienst zu schicken. Manche Apps bieten zusätzlich Cloud-Modelle oder Cloud-Rendering; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Timeline-Editoren: {app:kdenlive} (Windows, macOS, Linux) und {app:concat} (auch Android).',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       'Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren: {app:crisp-video} (Windows und Mac, kostenlose Version zum Testen).',
       'Umfangreiche Suite mit Werkzeugen der Neural Engine: {app:davinci-resolve-studio} (kostenpflichtig).',
       'Ein neues Video aus einem Text-Prompt zu erzeugen ist eine andere Aufgabe; siehe den Leitfaden zu Bild und Video unter „Weiterführende Artikel“.',
-    ],
+      '{app:voxstudio}: Untertitel und Mehrspurschnitt auf Apple Silicon, kostenlos mit Exportlimits.',
+  ],
   },
   which: {
     title: 'Welche App für welche Aufgabe',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**Alte oder niedrig aufgelöste Videos zum Einmalpreis restaurieren:** {app:crisp-video} (Windows und Mac, mit kostenloser Version zum Testen).',
       '**Eine kostenpflichtige Suite für Farbe, Audio und Schnitt mit Werkzeugen der Neural Engine:** {app:davinci-resolve-studio}.',
       '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-video-editing-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
-    ],
+      '**Vorträge und Meetings, die Untertitel brauchen:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**DaVinci Resolve Studio ist die kostenpflichtige Ausgabe der Schnitt-, Farb- und Audio-Suite von Blackmagic Design für Mac, Windows und Linux.** [Die KI-Seite des Herstellers](https://www.blackmagicdesign.com/products/davinciresolve/ai) sagt, Studio enthalte alles aus der kostenlosen Version plus die DaVinci Neural Engine, und nennt Werkzeuge wie intelligentes Umformatieren, Super Scale, IntelliSearch und Stimmisolierung. Prüfen Sie die Hinweise des Herstellers und die Spalte „Ausführung“, um zu sehen, wo jedes Werkzeug läuft, bevor Sie privates Material verarbeiten.',
       skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose App wollen: Studio ist kostenpflichtig, und laut Hersteller ergänzt es die kostenlose Resolve-Version um die Neural Engine.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Schnitt am Transkript mit Untertiteln',
+      bestFor: 'Vorträge und Meetings mit Untertiteln',
+      why: '**VoxStudio ist eine Mac-App mit Mehrspur-Editor, der laut [Hersteller](https://voxstudio.me/mac) am Transkript arbeitet, Untertitel hinzufügt und MP4 oder ProRes ohne Wasserzeichen exportiert.** Außerdem gibt es SRT, VTT und XML-Timelines für Premiere Pro und Final Cut Pro.',
+      skip: 'Nichts für Sie, wenn Sie einen Intel-Mac nutzen oder viele Gratis-Exporte brauchen: Die Gratisstufe erlaubt 10 Videoexporte pro Tag mit je bis zu 30 Minuten, die App ist Closed Source, und PromptQuorum hat den Editor nicht getestet.',
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

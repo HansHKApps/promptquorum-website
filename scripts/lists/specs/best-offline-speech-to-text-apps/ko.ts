@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 15선',
-  seoTitle: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 15선',
-  metaDescription: '오디오와 영상을 내 기기에서 텍스트로 바꿔 주는 앱 15개를 소개합니다. Vibe, Buzz, OpenASR, Aiko, WhisperX 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 음성 텍스트 변환 앱을 골라야 할까요? 내 기기에서 작동하는 앱 15개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '녹음을 내 기기에서 텍스트로 바꾸는 방법은 대부분 다음 15개 앱으로 해결됩니다. {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx}, {app:whisper-cpp}입니다. 이 목록은 컴퓨터, 스마트폰, 직접 작성한 코드에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 음성 텍스트 변환 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 16선',
+  seoTitle: '오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 16선',
+  metaDescription: '오디오와 영상을 내 기기에서 텍스트로 바꿔 주는 앱 16개를 소개합니다. Vibe, Buzz, OpenASR, Aiko, WhisperX 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 음성 텍스트 변환 앱을 골라야 할까요? 내 기기에서 작동하는 앱 16개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '녹음을 내 기기에서 텍스트로 바꾸는 방법은 대부분 다음 16개 앱으로 해결됩니다. {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx}, {app:whisper-cpp}입니다. 이 목록은 컴퓨터, 스마트폰, 직접 작성한 코드에 각각 어떤 앱을 골라야 하는지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 음성 텍스트 변환 태그가 붙은 {N}개 앱이 모두 나와 있습니다. {app:voxstudio}도 추천에 넣었습니다.',
   audience: '오디오를 전사 서비스에 올리지 않고 인터뷰, 강의, 통화, 영상을 텍스트로 바꾸고 싶은 사람',
   readTime: '7분 읽기',
   primaryTerm: '오프라인 음성 텍스트 변환 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 음성 텍스트 변환 앱 15개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 음성 텍스트 변환 앱 16개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '음성 텍스트 변환은 말소리를 글로 바꾸는 기술입니다. "로컬"은 앱이 오디오를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 데스크톱 앱: {app:vibe-transcribe}(Windows, macOS, Linux).',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       '설치 프로그램 없이 Windows에서 녹음 전사: {app:fully-local-transcribe}.',
       '음성과 대조하는 일본어 회의록: {app:kea-voice}(Mac, Windows).',
       '용어 목록을 쓰는 무료 오픈소스 전사: {app:local-transcriber}.',
-    ],
+      '{app:voxstudio}: 로컬 모델 네 가지 중에서 골라 파일·녹음을 전사. 한도 있는 무료, Apple 실리콘 전용.',
+  ],
   },
   which: {
     title: '용도별로 고르는 앱',
@@ -58,7 +59,8 @@ export const copy: ListCopy = {
       '**일본어 회의록이 필요한 회의:** {app:kea-voice}. 개인 사용은 회의당 45분까지 무료입니다.',
       '**이름과 전문 용어가 많은 녹음을 무료로:** {app:local-transcriber}.',
       '**한 가지 기기만 쓸 때:** [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
-    ],
+      '**음성 모델 선택과 화자 구분을 한 창에서:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -166,9 +168,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriber는 [개발사](https://koiyal.com/tools/local-transcriber)에 따르면 녹음을 컴퓨터에서 전사하고 요약하는 AGPL-3.0 무료 앱입니다.** 앱에서 녹음하고 faster-whisper를 사용하며, 이름과 용어 목록을 등록할 수 있고 화자 표시를 추가합니다. 개발사는 화자 표시를 실험적 기능으로 표기합니다.',
       skip: '서명된 Mac 앱이나 Intel Mac 버전이 필요하다면 적합하지 않습니다. Mac 다운로드는 서명되지 않았고 Apple silicon용입니다. 개발사는 Linux 빌드를 테스트 빌드라고 하며, 아주 긴 녹음을 로컬 모델로 요약하면 중간 부분이 잘리므로 전사문도 확인하십시오.',
     },
+    {
+      slug: 'voxstudio',
+      role: '로컬 음성 모델 네 가지를 고를 수 있는 Mac 앱',
+      bestFor: '모델을 고르는 전사',
+      why: '**[개발사](https://voxstudio.me/mac)에 따르면 VoxStudio는 Mac에서 파일과 녹음을 화자 구분과 함께 전사합니다.** [도움말](https://voxstudio.me/help/mac/speech-models)은 Qwen3-ASR, Parakeet v3, Cohere Transcribe, Whisper v3 turbo 네 가지 로컬 모델을 안내하며 SRT, VTT, TXT, CSV, XLSX로 내보냅니다.',
+      skip: 'Intel Mac, 오픈소스, 긴 무료 전사가 필요하면 맞지 않습니다. 비공개 소스이고 Apple 실리콘이 필요하며 무료 등급은 파일당 15분까지입니다. Lifetime은 49달러 1회 결제입니다.',
+    },
   ],
   table: {
-    title: '추천 15개 비교',
+    title: '추천 16개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

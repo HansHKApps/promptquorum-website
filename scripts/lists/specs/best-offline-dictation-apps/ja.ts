@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'オフラインで使える音声入力アプリおすすめ13選｜Mac・Windows・Linux・スマホ',
-  seoTitle: 'オフライン音声入力アプリおすすめ13選｜Mac・Win・スマホ',
-  metaDescription: '話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ13個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える13個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '自分の端末で声から文字を入力する方法は、ほとんどが次の13個のアプリでカバーできます。{app:braina}、{app:voiceflow}、{app:vocaldi}、{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex}、{app:heynixi}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた{N}個のアプリをすべて載せています。',
+  title: 'オフラインで使える音声入力アプリおすすめ14選｜Mac・Windows・Linux・スマホ',
+  seoTitle: 'オフライン音声入力アプリおすすめ14選｜Mac・Win・スマホ',
+  metaDescription: '話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ14個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える14個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '自分の端末で声から文字を入力する方法は、ほとんどが次の14個のアプリでカバーできます。{app:braina}、{app:voiceflow}、{app:vocaldi}、{app:ostt}、{app:handy}、{app:voiceink}、{app:murmure}、{app:speechpulse}、{app:hyprwhspr}、{app:blitztext}、{app:futo-voice-input}、{app:hex}、{app:heynixi}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた{N}個のアプリをすべて載せています。ほかに{app:voxstudio}も選びました。',
   audience: 'パソコンやスマートフォンの任意のアプリに音声で入力したく、音声モデルを自分の端末で動かしたい人',
   readTime: '7分で読める',
   primaryTerm: 'オフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ13個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ14個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどの人向けの無料デスクトップアプリ：{app:handy}（Windows、macOS、Linux）。',
@@ -37,7 +37,8 @@ export const copy: ListCopy = {
       'Windowsの音声コマンド付き有料音声入力：{app:braina}。',
       '各テキストの行き先を記録する無料の音声入力：{app:voiceflow}（WindowsとLinux）。',
       '聞き直せる有料のMac音声入力：{app:vocaldi}。',
-    ],
+      '{app:voxstudio}：音声入力とファイル文字起こしを1つのMacアプリで。無料の音声入力は2分まで。',
+  ],
   },
   which: {
     title: 'まず端末で選び、次に価格と用途で選ぶ',
@@ -55,7 +56,8 @@ export const copy: ListCopy = {
       '**WindowsやHyprlandで長文を無料で音声入力：** {app:voiceflow}。',
       '**Macで、うまく入力できなかった発話を聞き直す：** {app:vocaldi}。',
       '**特定の端末だけ：**[Android](/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/power-local-llm/best-offline-dictation-apps-for-mac)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
-    ],
+      '**音声入力とファイル文字起こしを1つに：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -149,9 +151,16 @@ export const copy: ListCopy = {
       why: '**Vocaldiは、[公式サイト](https://vocaldi.com)によると、Mac上のParakeetモデルで話した内容をカーソル位置に入力するMacのメニューバーアプリです。** 履歴から元の録音を再生して文字起こしし直せます。無料試用後は買い切りライセンスです。',
       skip: 'オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。',
     },
+    {
+      slug: 'voxstudio',
+      role: '文字起こしと動画編集も兼ねる音声入力',
+      bestFor: '音声入力とファイル文字起こし',
+      why: '**VoxStudioは話した内容を手前のアプリに入力し、[開発元](https://voxstudio.me/features/dictation-mac)によると音声認識はMac上で行います。** 同じアプリでファイルの文字起こしと会議の録音もできます。',
+      skip: '長時間の無料音声入力や、初期状態で手を加えない文章が欲しいなら不向きです。無料版は1回2分まで、[AIによる文章整形は初期状態でオン](https://voxstudio.me/help/mac/dictation-permissions)で、設定中のモデルに文章を送ることがあります。Mac App Store版は他のアプリに直接入力しません。',
+    },
   ],
   table: {
-    title: '13個の候補の比較',
+    title: '14個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

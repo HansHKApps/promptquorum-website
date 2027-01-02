@@ -607,6 +607,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'respectaso': 'respectaso',
   'akatheon': 'akatheon',
   'transcribeit': 'transcribeit',
+  'voxstudio': 'voxstudio',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',
@@ -1231,6 +1232,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'ofintech-desk': 'ofintech-desk',
   'ai-agent-vision': 'ai-agent-vision',
   'rechly': 'rechly',
+  'writeamp': 'writeamp',
   'boki': 'boki',
   'ragleap-core': 'ragleap-core',
 }

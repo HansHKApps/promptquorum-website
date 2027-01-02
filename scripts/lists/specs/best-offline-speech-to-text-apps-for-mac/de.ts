@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Speech-to-Text-Apps für den Mac: 12 Empfehlungen für Dateien, Untertitel und Live-Untertitel',
-  seoTitle: 'Beste Offline-Speech-to-Text-Apps für den Mac: 12 Tipps',
-  metaDescription: 'Zwölf Speech-to-Text-Apps für den Mac, die auf Ihrem Gerät transkribieren: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp u. a. Preis, Chip, Lizenz.',
-  twitterDescription: 'Welche Speech-to-Text-App passt auf Ihren Mac? Zwölf Apps für Dateien, Untertitel und Live-Untertitel, nach Chip und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Zwölf Apps decken die meisten Wege ab, auf dem Mac eine Aufnahme in Text zu verwandeln: {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} und {app:whisper-cpp}. Das ist die Mac-Ausgabe der [Liste der Offline-Speech-to-Text-Apps](/power-local-llm/best-offline-speech-to-text-apps); die Empfehlungen sind danach gewählt, wie sich die Apps unter macOS installieren und ausführen lassen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die lange Tabelle am Ende führt alle {N} geprüften Apps auf, deren Eintrag macOS nennt.',
+  title: 'Beste Offline-Speech-to-Text-Apps für den Mac: 13 Empfehlungen für Dateien, Untertitel und Live-Untertitel',
+  seoTitle: 'Beste Offline-Speech-to-Text-Apps für den Mac: 13 Tipps',
+  metaDescription: 'Dreizehn Speech-to-Text-Apps für den Mac, die auf Ihrem Gerät transkribieren: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp u. a. Preis, Chip, Lizenz.',
+  twitterDescription: 'Welche Speech-to-Text-App passt auf Ihren Mac? Dreizehn Apps für Dateien, Untertitel und Live-Untertitel, nach Chip und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Dreizehn Apps decken die meisten Wege ab, auf dem Mac eine Aufnahme in Text zu verwandeln: {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} und {app:whisper-cpp}. Das ist die Mac-Ausgabe der [Liste der Offline-Speech-to-Text-Apps](/power-local-llm/best-offline-speech-to-text-apps); die Empfehlungen sind danach gewählt, wie sich die Apps unter macOS installieren und ausführen lassen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App, und die lange Tabelle am Ende führt alle {N} geprüften Apps auf, deren Eintrag macOS nennt. Ebenfalls ausgewählt: {app:voxstudio}.',
   audience: 'Mac-Nutzer, die Interviews, Vorlesungen, Gespräche und Videos in Text umwandeln oder den Ton ihres Macs mit Untertiteln versehen möchten, ohne ihn zu einem Transkriptionsdienst hochzuladen',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Speech-to-Text-Apps für den Mac',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Zwölf Speech-to-Text-Apps, nach Chip und Bedarf für den Mac ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Dreizehn Speech-to-Text-Apps, nach Chip und Bedarf für den Mac ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Speech-to-Text wandelt gesprochene Sprache in geschriebenen Text um. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Mac erledigt, statt den Ton an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines oder Übersetzungsdienste; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       '{app:vibe-transcribe}: kostenloser Direkt-Download für Dateien und Systemton. {app:macparakeet}: kostenlos, nur Apple Silicon, für Dateien, Links und Meetings.',
@@ -35,7 +35,8 @@ export const copy: ListCopy = {
       'Dateien aus Terminal oder Skript: {app:ostt} (Linux, macOS).',
       'Japanische Protokolle mit Abgleich am Ton: {app:kea-voice} (Mac und Windows).',
       'Kostenlose, quelloffene Transkripte mit Begriffsliste: {app:local-transcriber}.',
-    ],
+      '{app:voxstudio}: Dateien und Aufnahmen mit vier lokalen Modellen zur Wahl; kostenlos mit Limits, nur Apple Silicon.',
+  ],
   },
   which: {
     title: 'Welche App für welche Situation auf dem Mac',
@@ -51,7 +52,8 @@ export const copy: ListCopy = {
       '**Dateien im Terminal unter Linux oder auf dem Mac transkribieren:** {app:ostt}.',
       '**Meetings, die ein Protokoll auf Japanisch brauchen:** {app:kea-voice}, privat kostenlos bis 45 Minuten je Meeting.',
       '**Aufnahmen voller Namen und Fachbegriffe, kostenlos:** {app:local-transcriber}.',
-    ],
+      '**Wahl des Sprachmodells und Sprecherlabels in einem Fenster:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -138,9 +140,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriber ist eine kostenlose App unter AGPL-3.0, die laut [Hersteller](https://koiyal.com/tools/local-transcriber) Aufnahmen auf Ihrem Computer transkribiert und zusammenfasst.** Sie nimmt in der App auf, nutzt faster-whisper, verwendet ein Glossar für Namen und Fachbegriffe und ergänzt Sprecherkennzeichnungen, die der Hersteller als experimentell bezeichnet.',
       skip: 'Verzichten Sie darauf, wenn Sie eine signierte Mac-App oder eine Version für Intel-Macs wollen: Der Mac-Download ist unsigniert und für Apple Silicon. Den Linux-Build nennt der Hersteller einen Testbuild, und Zusammenfassungen sehr langer Aufnahmen durch ein lokales Modell kürzen den Mittelteil; lesen Sie daher auch das Transkript.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Vier lokale Sprachmodelle in einer Mac-App',
+      bestFor: 'Transkripte mit Modellwahl',
+      why: '**VoxStudio ist eine Mac-App, die laut [Hersteller](https://voxstudio.me/mac) Dateien und Aufnahmen auf dem Mac mit Sprecherkennzeichnung transkribiert.** Die [Hilfeseite](https://voxstudio.me/help/mac/speech-models) nennt vier lokale Modelle, Qwen3-ASR, Parakeet v3, Cohere Transcribe und Whisper v3 turbo; exportiert wird als SRT, VTT, TXT, CSV und XLSX.',
+      skip: 'Nichts für Sie, wenn Sie einen Intel-Mac, Open Source oder lange Gratis-Transkripte brauchen: Die App ist Closed Source, verlangt Apple Silicon und stoppt in der Gratisstufe bei 15 Minuten pro Datei. Lifetime kostet einmalig 49 US-Dollar.',
+    },
   ],
   table: {
-    title: 'Vergleich der 12 Empfehlungen',
+    title: 'Vergleich der 13 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {
@@ -161,7 +170,7 @@ export const copy: ListCopy = {
     title: 'So haben wir ausgewählt',
     content: [
       'Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort und kann der Rezension der App daher nicht widersprechen. Eine hier genannte Lizenz gilt für die App selbst; die Sprachmodelle, die eine App herunterlädt, haben eigene Lizenzen.',
-      'Die zwölf Empfehlungen sind für den Mac gewählt und folgen der Website, der README oder dem App-Store-Eintrag des jeweiligen Herstellers, die bei der Empfehlung verlinkt sind. PromptQuorum hat diese Apps für diese Liste auf keinem Mac ausgeführt oder gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
+      'Die dreizehn Empfehlungen sind für den Mac gewählt und folgen der Website, der README oder dem App-Store-Eintrag des jeweiligen Herstellers, die bei der Empfehlung verlinkt sind. PromptQuorum hat diese Apps für diese Liste auf keinem Mac ausgeführt oder gemessen und macht deshalb keine Aussage zu Genauigkeit oder Geschwindigkeit.',
       'Eine App erscheint nur mit eigener PromptQuorum-Rezension und wird nur dann zur Empfehlung, wenn ihr Eintrag ein datiertes Update zeigt. Apps ohne datiertes Update werden ohne Datum gezeigt, nie als „kein Update“.',
     ],
   },

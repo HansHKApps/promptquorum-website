@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 AI 会议纪要应用推荐：14 款通话录音与摘要应用',
-  seoTitle: 'Mac 本地 AI 会议纪要应用推荐：14 款精选',
-  metaDescription: '14 款无需机器人即可录制通话、生成转写与摘要的 Mac 应用，含 talat、Biscotti、Humla 等，并列出 macOS 版本、价格类型与许可证。',
-  twitterDescription: 'Mac 上该装哪款会议纪要应用？14 款无需机器人即可录制通话的应用，按 macOS 版本、日历、菜单栏和价格类型整理，信息来自应用记录。',
-  intro: '在 Mac 上录制通话并得到转写和纪要，主要方式可以由 14 款应用覆盖：{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:huiyi}、{app:talat}、{app:meeting-transcriber}、{app:biscotti}、{app:humla}、{app:dicta-actnow}、{app:muesli}、{app:openoats}、{app:aloe-scribe}、{app:ghosty-notes} 和 {app:prokoll}。这份清单专为 Mac 挑选：按开发者的说明，看每款应用需要哪个 macOS 版本和芯片、如何捕获通话音频，以及是否提供日历集成或菜单栏图标。想看所有设备，请见[适用于所有设备的会议纪要清单](/power-local-llm/best-local-ai-meeting-notes-apps)；想用语音输入文字，请见 [Mac 语音输入清单](/power-local-llm/best-offline-dictation-apps-for-mac)；想把录音转成文字，请见 [Mac 语音转文字清单](/power-local-llm/best-offline-speech-to-text-apps-for-mac)。价格类型、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了记录中包含 Mac 的全部 {N} 款已评测会议纪要应用。',
+  title: 'Mac 本地 AI 会议纪要应用推荐：15 款通话录音与摘要应用',
+  seoTitle: 'Mac 本地 AI 会议纪要应用推荐：15 款精选',
+  metaDescription: '15 款无需机器人即可录制通话、生成转写与摘要的 Mac 应用，含 talat、Biscotti、Humla 等，并列出 macOS 版本、价格类型与许可证。',
+  twitterDescription: 'Mac 上该装哪款会议纪要应用？15 款无需机器人即可录制通话的应用，按 macOS 版本、日历、菜单栏和价格类型整理，信息来自应用记录。',
+  intro: '在 Mac 上录制通话并得到转写和纪要，主要方式可以由 15 款应用覆盖：{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:huiyi}、{app:talat}、{app:meeting-transcriber}、{app:biscotti}、{app:humla}、{app:dicta-actnow}、{app:muesli}、{app:openoats}、{app:aloe-scribe}、{app:ghosty-notes} 和 {app:prokoll}。这份清单专为 Mac 挑选：按开发者的说明，看每款应用需要哪个 macOS 版本和芯片、如何捕获通话音频，以及是否提供日历集成或菜单栏图标。想看所有设备，请见[适用于所有设备的会议纪要清单](/power-local-llm/best-local-ai-meeting-notes-apps)；想用语音输入文字，请见 [Mac 语音输入清单](/power-local-llm/best-offline-dictation-apps-for-mac)；想把录音转成文字，请见 [Mac 语音转文字清单](/power-local-llm/best-offline-speech-to-text-apps-for-mac)。价格类型、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了记录中包含 Mac 的全部 {N} 款已评测会议纪要应用。另外入选：{app:voxstudio}。',
   audience: '想录制通话、访谈和讲座并得到转写和纪要，同时不希望有录音机器人加入通话的 Mac 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Mac 本地 AI 会议纪要应用',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按 macOS 版本、通话捕获方式、日历、菜单栏和价格类型挑选了 14 款 Mac 会议纪要应用；平台、价格类型和许可证来自每款应用的目录记录。',
+    one: '按 macOS 版本、通话捕获方式、日历、菜单栏和价格类型挑选了 15 款 Mac 会议纪要应用；平台、价格类型和许可证来自每款应用的目录记录。',
     plain: '会议纪要应用会录制通话，写出转写，再生成包含决定或待办事项的摘要。“本地”指应用在你自己的 Mac 上完成这些工作，而不是交给网络服务；“无机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线功能，请查看“运行方式”一列。',
     items: [
       '日历提醒和永久授权选项：{app:talat}。免费并借助日历匹配发言人：{app:biscotti}。',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       '可对照音频核查的日语纪要：{app:kea-voice}（Mac 和 Windows）。',
       '带术语列表的免费开源转写：{app:local-transcriber}。',
       '可切换到本地模式的菜单栏录音：{app:oats}（MIT）。',
-    ],
+      '{app:voxstudio}：在 Mac 上无机器人录制；摘要需要本地或云端 AI 模型。',
+  ],
   },
   which: {
     title: '先看 macOS 与 Apple 芯片，再按日历、菜单栏和价格挑选',
@@ -56,7 +57,8 @@ export const copy: ListCopy = {
       '**需要日语纪要的会议：** {app:kea-voice}，个人使用每场 45 分钟以内免费。',
       '**人名和专业术语多的录音，免费处理：** {app:local-transcriber}。',
       '**Apple silicon 上的开源菜单栏录音：** {app:oats}，并选择本地模式。',
-    ],
+      '**不派机器人录会议，之后再剪成视频：**{app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -157,15 +159,22 @@ export const copy: ListCopy = {
       why: '**据其 [README](https://github.com/ariso-ai/oats)，OATS 是一款 MIT 许可的免费菜单栏应用，无机器人录制会议，并给出带说话人姓名的转写、摘要和待办事项。** 在本地模式下，录音、转写、说话人标注和笔记均离线运行。',
       skip: '如果你不想自己选择模式，请跳过：默认后端是 Ariso 的云端，会接收你的音频。据 README，本地模式不支持多语言，Mac 版需要 Apple silicon 和 macOS 14 或更高版本，Windows 版为预览版。',
     },
+    {
+      slug: 'voxstudio',
+      role: '无机器人录制加实时笔记',
+      bestFor: '会议加视频剪辑',
+      why: '**据[开发者](https://voxstudio.me/features/meeting-recorder-mac)介绍，VoxStudio 不派机器人即可在 Mac 上录制 Zoom、Meet 和 Teams 通话，并实时显示文字和笔记。**转写和说话人标签在 Mac 上处理，摘要使用你配置的 AI 模型。',
+      skip: '如果你想要不限时的免费实时文字或开源应用，请跳过：免费版只在每段录音的前 15 分钟显示实时转写，使用云端 AI 时文字会发给该服务商。可见的 Meet Bot 是付费云功能。',
+    },
   ],
   table: {
-    title: '14 款推荐应用对比',
+    title: '15 款推荐应用对比',
     text: '横向阅读可比较同一款应用，纵向阅读可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '按 macOS 版本、通话捕获方式和处理发生的位置来选择',
     items: [
-      '**先确认 macOS 和芯片。**开发者为全部 14 款推荐应用列出了 Apple 芯片，只有 HuiYi 还提到 Intel Mac：Aloe Scribe 和 Humla 标注 macOS 13，Meeting Transcriber、Muesli、OpenOats 和 HuiYi 标注 macOS 14.2，talat、Biscotti、Dicta 和 Prokoll 标注 macOS 15。在苹果菜单中选择“关于本机”即可查看你的版本。',
+      '**先确认 macOS 和芯片。**开发者为全部 15 款推荐应用列出了 Apple 芯片，只有 HuiYi 还提到 Intel Mac：Aloe Scribe 和 Humla 标注 macOS 13，Meeting Transcriber、Muesli、OpenOats 和 HuiYi 标注 macOS 14.2，talat、Biscotti、Dicta 和 Prokoll 标注 macOS 15。在苹果菜单中选择“关于本机”即可查看你的版本。',
       '**预期会出现系统音频权限提示。**无需机器人捕获通话另一端的声音需要 macOS 权限：Meeting Transcriber 请求麦克风和系统音频录制，Muesli 请求“屏幕与系统音频录制”，Biscotti 请求麦克风、系统音频和日历访问。请在“系统设置”的“隐私与安全性”中授予。',
       '**把四件事分开看。**捕获、转写、摘要和存储可能各自在不同的地方运行：Meeting Transcriber 在 Mac 上转写，只有当你为摘要选择云服务时才会发送转写文本；Humla 和 Muesli 列出了可选的托管引擎；Biscotti 和 Dicta 所述通过 MCP 连接的助手，会把读取到的内容发送给它自己的提供方。“运行方式”一列显示本地或混合。',
       '**第一次正式通话前，先关闭 Wi-Fi 测试。**在联网时下载模型，关闭 Wi-Fi，录一段简短的测试，确认转写和摘要仍然能生成；Biscotti 和 talat 称它们可离线使用，Aloe Scribe 和 Dicta 称只会在下载模型、检查更新等少数列出的任务时联网。',

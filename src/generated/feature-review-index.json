@@ -3354,6 +3354,11 @@
     "urlSlug": "transcribeit-review",
     "url": "/power-local-llm/transcribeit-review"
   },
+  "voxstudio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voxstudio-review",
+    "url": "/power-local-llm/voxstudio-review"
+  },
   "martinloop": {
     "cluster": "power-local-llm",
     "urlSlug": "martinloop-review",
@@ -6473,6 +6478,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "rechly-review",
     "url": "/power-local-llm/rechly-review"
+  },
+  "writeamp": {
+    "cluster": "power-local-llm",
+    "urlSlug": "writeamp-review",
+    "url": "/power-local-llm/writeamp-review"
   },
   "boki": {
     "cluster": "power-local-llm",

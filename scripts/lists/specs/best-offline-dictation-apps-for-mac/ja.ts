@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けオフライン音声入力アプリおすすめ11選：どのMacアプリにも声で入力できる',
-  seoTitle: 'Mac向けオフライン音声入力アプリおすすめ11選と選び方',
-  metaDescription: 'Macでどのアプリにも声で文字入力できるオフライン対応アプリ11本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。',
-  twitterDescription: 'Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる11本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。',
-  intro: 'Macで声を使って文字入力する主な方法は、{app:vocaldi}、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper}、{app:heynixi}の11個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた{N}本をすべて掲載しています。',
+  title: 'Mac向けオフライン音声入力アプリおすすめ12選：どのMacアプリにも声で入力できる',
+  seoTitle: 'Mac向けオフライン音声入力アプリおすすめ12選と選び方',
+  metaDescription: 'Macでどのアプリにも声で文字入力できるオフライン対応アプリ12本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。',
+  twitterDescription: 'Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる12本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。',
+  intro: 'Macで声を使って文字入力する主な方法は、{app:vocaldi}、{app:ostt}、{app:vocamac}、{app:voiceink}、{app:handy}、{app:blitztext}、{app:talkify}、{app:open-wispr}、{app:muesli}、{app:superwhisper}、{app:heynixi}の12個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた{N}本をすべて掲載しています。ほかに{app:voxstudio}も選びました。',
   audience: 'どのアプリにも音声で入力したく、自分のMac上で動く音声モデルを使いたいMacユーザー',
   readTime: '7分で読める',
   primaryTerm: 'Mac向けオフライン音声入力アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'チップ、macOSのバージョン、価格、付加機能別に選んだ11個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: 'チップ、macOSのバージョン、価格、付加機能別に選んだ12個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のMacの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'Appleシリコン搭載Mac向けの無料メニューバーアプリ：{app:vocamac}。WindowsとLinuxでも使える無料アプリ：{app:handy}。',
@@ -35,7 +35,8 @@ export const copy: ListCopy = {
       '録音や動画ファイルは別の用途で、専用のリストがあります。[Mac向け文字起こしリスト](/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。',
       '端末から使うスクリプト可能な音声入力：{app:ostt}（Linux、macOS）。',
       '聞き直せる有料のMac音声入力：{app:vocaldi}。',
-    ],
+      '{app:voxstudio}：音声入力とファイル文字起こしを1つのMacアプリで。無料の音声入力は2分まで。',
+  ],
   },
   which: {
     title: 'まずチップとmacOSのバージョンで絞り、次に価格と付加機能で選ぶ',
@@ -50,7 +51,8 @@ export const copy: ListCopy = {
       '**端末で音声入力し、自分のコマンドに渡す：**{app:ostt}。',
       '**ドイツ語の音声入力とMacのローカルモード：**{app:sprich}。**ほかの端末：**[iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/power-local-llm/best-offline-dictation-apps-for-windows)、[Android](/power-local-llm/best-offline-dictation-apps-for-android)向けの音声入力リスト。',
       '**Macで、うまく入力できなかった発話を聞き直す：** {app:vocaldi}。',
-    ],
+      '**音声入力とファイル文字起こしを1つに：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -130,9 +132,16 @@ export const copy: ListCopy = {
       why: '**Vocaldiは、[公式サイト](https://vocaldi.com)によると、Mac上のParakeetモデルで話した内容をカーソル位置に入力するMacのメニューバーアプリです。** 履歴から元の録音を再生して文字起こしし直せます。無料試用後は買い切りライセンスです。',
       skip: 'オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。',
     },
+    {
+      slug: 'voxstudio',
+      role: '文字起こしと動画編集も兼ねる音声入力',
+      bestFor: '音声入力とファイル文字起こし',
+      why: '**VoxStudioは話した内容を手前のアプリに入力し、[開発元](https://voxstudio.me/features/dictation-mac)によると音声認識はMac上で行います。** 同じアプリでファイルの文字起こしと会議の録音もできます。',
+      skip: '長時間の無料音声入力や、初期状態で手を加えない文章が欲しいなら不向きです。無料版は1回2分まで、[AIによる文章整形は初期状態でオン](https://voxstudio.me/help/mac/dictation-permissions)で、設定中のモデルに文章を送ることがあります。Mac App Store版は他のアプリに直接入力しません。',
+    },
   ],
   table: {
-    title: '11個の推奨アプリの比較',
+    title: '12個の推奨アプリの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。',
   },
   how: {

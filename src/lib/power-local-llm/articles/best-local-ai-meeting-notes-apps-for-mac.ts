@@ -198,6 +198,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "Menu bar, local mode"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Meetings plus video editing"
     }
   ],
   "de": [
@@ -256,6 +260,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "Menüleiste, lokaler Modus"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Meetings plus Videoschnitt"
     }
   ],
   "fr": [
@@ -314,6 +322,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "Barre des menus, mode local"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Réunions et montage vidéo"
     }
   ],
   "ja": [
@@ -372,6 +384,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "メニューバー、ローカルモード"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "会議と動画編集"
     }
   ],
   "zh": [
@@ -430,6 +446,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "菜单栏，本地模式"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "会议加视频剪辑"
     }
   ],
   "es": [
@@ -488,6 +508,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "Barra de menús, modo local"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Reuniones y edición de vídeo"
     }
   ],
   "pt": [
@@ -546,6 +570,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "Barra de menus, modo local"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Reuniões e edição de vídeo"
     }
   ],
   "ar": [
@@ -604,6 +632,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "شريط القوائم ووضع محلي"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "الاجتماعات وتحرير الفيديو"
     }
   ],
   "ko": [
@@ -662,6 +694,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "oats",
       "bestFor": "메뉴 막대, 로컬 모드"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "회의와 영상 편집"
     }
   ]
 }
@@ -678,11 +714,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Local AI Meeting Notes Apps for Mac: 14 Picks for Calls and Summaries`,
-    seoTitle: `Best Local AI Meeting Notes Apps for Mac: 14 Picks`,
-    intro: `Fourteen apps cover the main ways to record a call and get a transcript and notes on a Mac: ${reviewLink('kea-voice', 'en')}, ${reviewLink('local-transcriber', 'en')}, ${reviewLink('oats', 'en')}, ${reviewLink('huiyi', 'en')}, ${reviewLink('talat', 'en')}, ${reviewLink('meeting-transcriber', 'en')}, ${reviewLink('biscotti', 'en')}, ${reviewLink('humla', 'en')}, ${reviewLink('dicta-actnow', 'en')}, ${reviewLink('muesli', 'en')}, ${reviewLink('openoats', 'en')}, ${reviewLink('aloe-scribe', 'en')}, ${reviewLink('ghosty-notes', 'en')} and ${reviewLink('prokoll', 'en')}. This list is picked for the Mac: which macOS version and chip each app needs, how it captures the audio of a call, and whether it offers calendar integration or a menu bar item, as the makers describe it. For every device see the [meeting notes list for all devices](/power-local-llm/best-local-ai-meeting-notes-apps), for typing by voice the [dictation list for Mac](/power-local-llm/best-offline-dictation-apps-for-mac), and for turning a recording into text the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). Price type, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} reviewed meeting-notes apps whose record names Mac.`,
-    metaDescription: `Fourteen Mac apps that record calls without a bot and write transcripts and summaries: talat, Biscotti, Humla and more. macOS version, price and licence.`,
-    twitterDescription: `Which meeting notes app should you install on a Mac? Fourteen picks that record calls without a bot, by macOS version, calendar, menu bar and price type, with facts from the app records.`,
+    title: `Best Local AI Meeting Notes Apps for Mac: 15 Picks for Calls and Summaries`,
+    seoTitle: `Best Local AI Meeting Notes Apps for Mac: 15 Picks`,
+    intro: `Fifteen apps cover the main ways to record a call and get a transcript and notes on a Mac: ${reviewLink('kea-voice', 'en')}, ${reviewLink('local-transcriber', 'en')}, ${reviewLink('oats', 'en')}, ${reviewLink('huiyi', 'en')}, ${reviewLink('talat', 'en')}, ${reviewLink('meeting-transcriber', 'en')}, ${reviewLink('biscotti', 'en')}, ${reviewLink('humla', 'en')}, ${reviewLink('dicta-actnow', 'en')}, ${reviewLink('muesli', 'en')}, ${reviewLink('openoats', 'en')}, ${reviewLink('aloe-scribe', 'en')}, ${reviewLink('ghosty-notes', 'en')} and ${reviewLink('prokoll', 'en')}. This list is picked for the Mac: which macOS version and chip each app needs, how it captures the audio of a call, and whether it offers calendar integration or a menu bar item, as the makers describe it. For every device see the [meeting notes list for all devices](/power-local-llm/best-local-ai-meeting-notes-apps), for typing by voice the [dictation list for Mac](/power-local-llm/best-offline-dictation-apps-for-mac), and for turning a recording into text the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac). Price type, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} reviewed meeting-notes apps whose record names Mac. Also picked: ${reviewLink('voxstudio', 'en')}.`,
+    metaDescription: `Fifteen Mac apps that record calls without a bot and write transcripts and summaries: talat, Biscotti, Humla and more. macOS version, price and licence.`,
+    twitterDescription: `Which meeting notes app should you install on a Mac? Fifteen picks that record calls without a bot, by macOS version, calendar, menu bar and price type, with facts from the app records.`,
     audience: `Mac users who want to record calls, interviews and lectures and get a transcript and notes without a recorder bot joining the call`,
     readTime: `9 min read`,
     educationalLevel: 'Beginner',
@@ -730,7 +766,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: Japanese Minutes You Can Check Against the Audio`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: Free Open-Source Transcripts With a Glossary for Names`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: Open-Source Menu Bar Recorder With a Local Mode`, anchor: 'pick-oats' },
-      { label: `Comparison of the 14 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Bot-Free Recording With Live Notes`, anchor: 'pick-voxstudio' },
+      { label: `Comparison of the 15 Picks`, anchor: 'picks-table' },
       { label: `Choose by macOS Version, Call Capture and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Mac Meeting-Notes Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -745,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Fourteen Mac meeting-notes apps are picked by macOS version, call capture, calendar, menu bar and price type, with platforms, price type and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Fifteen Mac meeting-notes apps are picked by macOS version, call capture, calendar, menu bar and price type, with platforms, price type and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `A meeting-notes app records a call, writes a transcript and then a summary with decisions or action items. “Local” means the app does that work on your own Mac instead of a web service, and “bot-free” only means that no recorder joins the call. Some apps also offer optional online features, so check the Runs column.` },
         ],
         items: [
@@ -760,6 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Japanese minutes checked against the audio: ${reviewLink('kea-voice', 'en')} (Mac and Windows).`,
           `Free, open-source transcripts with a term list: ${reviewLink('local-transcriber', 'en')}.`,
           `Menu bar recorder with a Local mode you switch on: ${reviewLink('oats', 'en')} (MIT).`,
+          `${reviewLink('voxstudio', 'en')}: bot-free recording on the Mac; summaries need a local or cloud AI model.`,
         ],
       },
       whichApp: {
@@ -779,6 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Meetings that need minutes in Japanese:** ${reviewLink('kea-voice', 'en')}, free for personal use up to 45 minutes per meeting.`,
           `**Recordings full of names and specialist terms, free:** ${reviewLink('local-transcriber', 'en')}.`,
           `**Open-source menu bar recorder on Apple silicon:** ${reviewLink('oats', 'en')}, with Local mode selected.`,
+          `**Meetings recorded without a bot that you later cut into video:** ${reviewLink('voxstudio', 'en')}.`,
         ],
       },
       pick_talat: {
@@ -907,9 +946,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it unless you are ready to choose the mode yourself: the default backend is Ariso’s cloud, which receives your audio. Local mode is not multi-language according to the README, the Mac app needs Apple silicon and macOS 14 or newer, and the Windows version is a release preview.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Bot-Free Recording With Live Notes`,
+        content: [
+          `**VoxStudio records Zoom, Meet and Teams calls on your Mac without a bot, according to [its maker](https://voxstudio.me/features/meeting-recorder-mac), and shows live text and notes.** Transcription and speaker labels run on the Mac; summaries use the AI model you configure.`,
+          `${factsLine('voxstudio', 'en', LABELS.en)}`,
+          `Skip it if you want unlimited free live text or an open-source app: the free tier shows live transcript for the first 15 minutes of each recording, and with a cloud AI service the transcript text goes to that provider. The visible Meet Bot is a paid cloud feature.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 14 Picks`,
+        title: `Comparison of the 15 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -918,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choose by macOS Version, Call Capture and Where the Work Runs`,
         items: [
-          `**Check macOS and the chip first.** The makers list Apple silicon for all fourteen picks, and only HuiYi also names Intel Macs: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli, OpenOats and HuiYi list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15. The Apple menu, About This Mac, shows yours.`,
+          `**Check macOS and the chip first.** The makers list Apple silicon for all fifteen picks, and only HuiYi also names Intel Macs: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli, OpenOats and HuiYi list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15. The Apple menu, About This Mac, shows yours.`,
           `**Expect a permission prompt for system audio.** Capturing the other side of a call without a bot needs a macOS permission: Meeting Transcriber asks for microphone and system audio recording, Muesli for Screen and System Audio Recording, and Biscotti for microphone, system audio and calendar access. Grant them in System Settings, Privacy and Security.`,
           `**Separate the four jobs.** Capture, transcription, summary and storage can each run in a different place: Meeting Transcriber transcribes on the Mac and sends the transcript to a cloud service only if you choose one for the summary, Humla and Muesli list optional hosted engines, and an assistant you connect through MCP, which Biscotti and Dicta describe, sends what it reads to its own provider. The Runs column shows Local or Hybrid.`,
           `**Test with Wi-Fi off before the first real call.** Download the models while you are online, switch Wi-Fi off, record a short test and check that a transcript and summary still appear; Biscotti and talat say theirs work offline, and Aloe Scribe and Dicta say they go online only for a few listed tasks such as model downloads and update checks.`,
@@ -992,8 +1040,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Meeting Notes Apps for Mac: 14 Picks for Calls and Summaries`,
-      description: `Fourteen Mac apps that record calls without a bot and write transcripts and summaries: talat, Biscotti, Humla and more. macOS version, price and licence.`,
+      headline: `Best Local AI Meeting Notes Apps for Mac: 15 Picks for Calls and Summaries`,
+      description: `Fifteen Mac apps that record calls without a bot and write transcripts and summaries: talat, Biscotti, Humla and more. macOS version, price and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -1013,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Meeting Notes Apps for Mac: 14 Picks for Calls and Summaries`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Meeting Notes Apps for Mac: 15 Picks for Calls and Summaries`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -1025,11 +1073,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 14 Empfehlungen für Gespräche und Zusammenfassungen`,
-    seoTitle: `Beste KI-Apps für Meeting-Notizen auf dem Mac: 14 Tipps`,
-    intro: `Vierzehn Apps decken die wichtigsten Wege ab, auf dem Mac ein Gespräch aufzunehmen und ein Transkript samt Notizen zu erhalten: ${reviewLink('kea-voice', 'de')}, ${reviewLink('local-transcriber', 'de')}, ${reviewLink('oats', 'de')}, ${reviewLink('huiyi', 'de')}, ${reviewLink('talat', 'de')}, ${reviewLink('meeting-transcriber', 'de')}, ${reviewLink('biscotti', 'de')}, ${reviewLink('humla', 'de')}, ${reviewLink('dicta-actnow', 'de')}, ${reviewLink('muesli', 'de')}, ${reviewLink('openoats', 'de')}, ${reviewLink('aloe-scribe', 'de')}, ${reviewLink('ghosty-notes', 'de')} und ${reviewLink('prokoll', 'de')}. Diese Liste ist für den Mac ausgewählt: welche macOS-Version und welchen Chip die App braucht, wie sie den Ton eines Gesprächs erfasst und ob sie Kalenderanbindung oder ein Menüleisten-Symbol bietet, so wie die Hersteller es beschreiben. Für alle Geräte gibt es die [Liste für Meeting-Notizen auf allen Geräten](/de/power-local-llm/best-local-ai-meeting-notes-apps), zum Tippen per Sprache die [Diktier-Liste für den Mac](/de/power-local-llm/best-offline-dictation-apps-for-mac) und zum Umwandeln einer Aufnahme in Text die [Speech-to-Text-Liste für den Mac](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac). Preisart, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} geprüften Meeting-Notizen-Apps auf, deren Eintrag den Mac nennt.`,
-    metaDescription: `Vierzehn Mac-Apps nehmen Gespräche ohne Bot auf und schreiben Transkript und Zusammenfassung: talat, Biscotti, Humla u. a. macOS-Version, Preisart, Lizenz.`,
-    twitterDescription: `Welche Meeting-Notizen-App gehört auf den Mac? Vierzehn Apps, die Gespräche ohne Bot aufnehmen, nach macOS-Version, Kalender, Menüleiste und Preisart, mit Angaben aus den App-Einträgen.`,
+    title: `Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 15 Empfehlungen für Gespräche und Zusammenfassungen`,
+    seoTitle: `Beste KI-Apps für Meeting-Notizen auf dem Mac: 15 Tipps`,
+    intro: `Fünfzehn Apps decken die wichtigsten Wege ab, auf dem Mac ein Gespräch aufzunehmen und ein Transkript samt Notizen zu erhalten: ${reviewLink('kea-voice', 'de')}, ${reviewLink('local-transcriber', 'de')}, ${reviewLink('oats', 'de')}, ${reviewLink('huiyi', 'de')}, ${reviewLink('talat', 'de')}, ${reviewLink('meeting-transcriber', 'de')}, ${reviewLink('biscotti', 'de')}, ${reviewLink('humla', 'de')}, ${reviewLink('dicta-actnow', 'de')}, ${reviewLink('muesli', 'de')}, ${reviewLink('openoats', 'de')}, ${reviewLink('aloe-scribe', 'de')}, ${reviewLink('ghosty-notes', 'de')} und ${reviewLink('prokoll', 'de')}. Diese Liste ist für den Mac ausgewählt: welche macOS-Version und welchen Chip die App braucht, wie sie den Ton eines Gesprächs erfasst und ob sie Kalenderanbindung oder ein Menüleisten-Symbol bietet, so wie die Hersteller es beschreiben. Für alle Geräte gibt es die [Liste für Meeting-Notizen auf allen Geräten](/de/power-local-llm/best-local-ai-meeting-notes-apps), zum Tippen per Sprache die [Diktier-Liste für den Mac](/de/power-local-llm/best-offline-dictation-apps-for-mac) und zum Umwandeln einer Aufnahme in Text die [Speech-to-Text-Liste für den Mac](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac). Preisart, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} geprüften Meeting-Notizen-Apps auf, deren Eintrag den Mac nennt. Ebenfalls ausgewählt: ${reviewLink('voxstudio', 'de')}.`,
+    metaDescription: `Fünfzehn Mac-Apps nehmen Gespräche ohne Bot auf und schreiben Transkript und Zusammenfassung: talat, Biscotti, Humla u. a. macOS-Version, Preisart, Lizenz.`,
+    twitterDescription: `Welche Meeting-Notizen-App gehört auf den Mac? Fünfzehn Apps, die Gespräche ohne Bot aufnehmen, nach macOS-Version, Kalender, Menüleiste und Preisart, mit Angaben aus den App-Einträgen.`,
     audience: `Mac-Nutzer, die Gespräche, Interviews und Vorlesungen aufnehmen und ein Transkript samt Notizen erhalten möchten, ohne dass ein Aufnahme-Bot dem Gespräch beitritt`,
     readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -1077,7 +1125,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: Japanische Protokolle, am Ton überprüfbar`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: Kostenlose Open-Source-Transkripte mit Namensglossar`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: Open-Source-Recorder in der Menüleiste mit lokalem Modus`, anchor: 'pick-oats' },
-      { label: `Vergleich der 14 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Aufnahme ohne Bot mit Live-Notizen`, anchor: 'pick-voxstudio' },
+      { label: `Vergleich der 15 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach macOS-Version, Gesprächserfassung und Ort der Verarbeitung wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Mac-Apps für Meeting-Notizen im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -1092,7 +1141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Vierzehn Mac-Apps für Meeting-Notizen, nach macOS-Version, Gesprächserfassung, Kalender, Menüleiste und Preisart ausgewählt; Plattformen, Preisart und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Fünfzehn Mac-Apps für Meeting-Notizen, nach macOS-Version, Gesprächserfassung, Kalender, Menüleiste und Preisart ausgewählt; Plattformen, Preisart und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Eine Meeting-Notizen-App nimmt ein Gespräch auf, schreibt ein Transkript und danach eine Zusammenfassung mit Beschlüssen oder Aufgaben. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Mac erledigt statt in einem Webdienst, und „ohne Bot“ heißt nur, dass kein Aufnahmedienst dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Funktionen; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -1107,6 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Japanische Protokolle mit Abgleich am Ton: ${reviewLink('kea-voice', 'de')} (Mac und Windows).`,
           `Kostenlose, quelloffene Transkripte mit Begriffsliste: ${reviewLink('local-transcriber', 'de')}.`,
           `Recorder in der Menüleiste mit lokalem Modus, den Sie einschalten: ${reviewLink('oats', 'de')} (MIT).`,
+          `${reviewLink('voxstudio', 'de')}: Aufnahme ohne Bot auf dem Mac; Zusammenfassungen brauchen ein lokales oder Cloud-Modell.`,
         ],
       },
       whichApp: {
@@ -1126,6 +1176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Meetings, die ein Protokoll auf Japanisch brauchen:** ${reviewLink('kea-voice', 'de')}, privat kostenlos bis 45 Minuten je Meeting.`,
           `**Aufnahmen voller Namen und Fachbegriffe, kostenlos:** ${reviewLink('local-transcriber', 'de')}.`,
           `**Quelloffener Recorder in der Menüleiste auf Apple Silicon:** ${reviewLink('oats', 'de')} mit gewähltem lokalem Modus.`,
+          `**Meetings ohne Bot aufnehmen und später als Video schneiden:** ${reviewLink('voxstudio', 'de')}.`,
         ],
       },
       pick_talat: {
@@ -1254,9 +1305,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie den Modus nicht selbst wählen möchten: Voreingestellt ist die Cloud von Ariso, die Ihren Ton empfängt. Der lokale Modus ist laut README nicht mehrsprachig, die Mac-App braucht Apple Silicon und macOS 14 oder neuer, und die Windows-Version ist eine Vorabversion.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Aufnahme ohne Bot mit Live-Notizen`,
+        content: [
+          `**VoxStudio nimmt Zoom-, Meet- und Teams-Gespräche laut [Hersteller](https://voxstudio.me/features/meeting-recorder-mac) ohne Bot auf dem Mac auf und zeigt Text und Notizen live.** Transkription und Sprecherlabels laufen auf dem Mac; Zusammenfassungen nutzen das eingestellte KI-Modell.`,
+          `${factsLine('voxstudio', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie unbegrenzten Gratis-Livetext oder Open Source wollen: Die Gratisstufe zeigt das Live-Transkript in den ersten 15 Minuten jeder Aufnahme, und bei einem Cloud-KI-Dienst geht der Transkripttext an den Anbieter. Der sichtbare Meet Bot ist eine kostenpflichtige Cloud-Funktion.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 14 Empfehlungen`,
+        title: `Vergleich der 15 Empfehlungen`,
         content: `Lesen Sie eine Zeile quer, um eine App zu vergleichen, oder eine Spalte nach unten, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1265,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Nach macOS-Version, Gesprächserfassung und Ort der Verarbeitung wählen`,
         items: [
-          `**Prüfen Sie zuerst macOS und den Chip.** Die Hersteller nennen bei allen vierzehn Empfehlungen Apple Silicon, und nur HuiYi nennt zusätzlich Intel-Macs: Aloe Scribe und Humla nennen macOS 13, Meeting Transcriber, Muesli, OpenOats und HuiYi macOS 14.2, talat, Biscotti, Dicta und Prokoll macOS 15. Das Apple-Menü, „Über diesen Mac“, zeigt Ihre Angaben.`,
+          `**Prüfen Sie zuerst macOS und den Chip.** Die Hersteller nennen bei allen fünfzehn Empfehlungen Apple Silicon, und nur HuiYi nennt zusätzlich Intel-Macs: Aloe Scribe und Humla nennen macOS 13, Meeting Transcriber, Muesli, OpenOats und HuiYi macOS 14.2, talat, Biscotti, Dicta und Prokoll macOS 15. Das Apple-Menü, „Über diesen Mac“, zeigt Ihre Angaben.`,
           `**Rechnen Sie mit einer Berechtigungsabfrage für den Systemton.** Die andere Seite eines Gesprächs ohne Bot zu erfassen, braucht eine macOS-Berechtigung: Meeting Transcriber fragt nach Mikrofon und Systemaudioaufnahme, Muesli nach Bildschirm- und Systemaudioaufnahme, Biscotti nach Mikrofon, Systemton und Kalenderzugriff. Erteilen Sie sie unter Systemeinstellungen, Datenschutz & Sicherheit.`,
           `**Trennen Sie die vier Aufgaben.** Erfassung, Transkription, Zusammenfassung und Speicherung können an verschiedenen Orten laufen: Meeting Transcriber transkribiert auf dem Mac und sendet das Transkript nur dann an einen Cloud-Dienst, wenn Sie einen für die Zusammenfassung wählen, Humla und Muesli nennen optionale gehostete Engines, und ein Assistent, den Sie über MCP verbinden, was Biscotti und Dicta beschreiben, sendet das Gelesene an seinen eigenen Anbieter. Die Spalte „Ausführung“ zeigt Lokal oder Hybrid.`,
           `**Testen Sie mit ausgeschaltetem WLAN vor dem ersten echten Gespräch.** Laden Sie die Modelle, solange Sie online sind, schalten Sie das WLAN aus, nehmen Sie eine kurze Probe auf und prüfen Sie, ob Transkript und Zusammenfassung trotzdem erscheinen; Biscotti und talat sagen, dass ihre Apps offline funktionieren, und Aloe Scribe und Dicta sagen, dass sie nur für wenige genannte Aufgaben wie Modell-Downloads und Update-Prüfungen online gehen.`,
@@ -1339,8 +1399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 14 Empfehlungen für Gespräche und Zusammenfassungen`,
-      description: `Vierzehn Mac-Apps nehmen Gespräche ohne Bot auf und schreiben Transkript und Zusammenfassung: talat, Biscotti, Humla u. a. macOS-Version, Preisart, Lizenz.`,
+      headline: `Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 15 Empfehlungen für Gespräche und Zusammenfassungen`,
+      description: `Fünfzehn Mac-Apps nehmen Gespräche ohne Bot auf und schreiben Transkript und Zusammenfassung: talat, Biscotti, Humla u. a. macOS-Version, Preisart, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1360,7 +1420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 14 Empfehlungen für Gespräche und Zusammenfassungen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Apps für Meeting-Notizen auf dem Mac: 15 Empfehlungen für Gespräche und Zusammenfassungen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -1372,11 +1432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications d’IA locale pour notes de réunion sur Mac : 14 choix pour les appels et les résumés`,
-    seoTitle: `Meilleures applis de notes de réunion sur Mac : 14 choix`,
-    intro: `Quatorze applications couvrent les principales façons d’enregistrer un appel et d’obtenir une transcription et des notes sur un Mac : ${reviewLink('kea-voice', 'fr')}, ${reviewLink('local-transcriber', 'fr')}, ${reviewLink('oats', 'fr')}, ${reviewLink('huiyi', 'fr')}, ${reviewLink('talat', 'fr')}, ${reviewLink('meeting-transcriber', 'fr')}, ${reviewLink('biscotti', 'fr')}, ${reviewLink('humla', 'fr')}, ${reviewLink('dicta-actnow', 'fr')}, ${reviewLink('muesli', 'fr')}, ${reviewLink('openoats', 'fr')}, ${reviewLink('aloe-scribe', 'fr')}, ${reviewLink('ghosty-notes', 'fr')} et ${reviewLink('prokoll', 'fr')}. Cette liste est choisie pour le Mac : quelle version de macOS et quelle puce chaque appli exige, comment elle capte le son d’un appel et si elle propose un lien avec le calendrier ou une icône dans la barre des menus, selon la description des éditeurs. Pour tous les appareils, voir la [liste de notes de réunion pour tous les appareils](/fr/power-local-llm/best-local-ai-meeting-notes-apps), pour taper à la voix la [liste de dictée pour Mac](/fr/power-local-llm/best-offline-dictation-apps-for-mac) et pour transformer un enregistrement en texte la [liste de reconnaissance vocale pour Mac](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac). Le type de prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque appli dans le répertoire, et le tableau final reprend les ${N} applications de notes de réunion disposant d’un avis dont la fiche cite le Mac.`,
-    metaDescription: `Quatorze applis Mac qui enregistrent les appels sans bot et rédigent transcription et résumé : talat, Biscotti, Humla… Version de macOS, prix et licence.`,
-    twitterDescription: `Quelle appli de notes de réunion installer sur un Mac ? Quatorze applis qui enregistrent les appels sans bot, par version de macOS, calendrier, barre des menus et type de prix, avec les infos des fiches.`,
+    title: `Meilleures applications d’IA locale pour notes de réunion sur Mac : 15 choix pour les appels et les résumés`,
+    seoTitle: `Meilleures applis de notes de réunion sur Mac : 15 choix`,
+    intro: `Quinze applications couvrent les principales façons d’enregistrer un appel et d’obtenir une transcription et des notes sur un Mac : ${reviewLink('kea-voice', 'fr')}, ${reviewLink('local-transcriber', 'fr')}, ${reviewLink('oats', 'fr')}, ${reviewLink('huiyi', 'fr')}, ${reviewLink('talat', 'fr')}, ${reviewLink('meeting-transcriber', 'fr')}, ${reviewLink('biscotti', 'fr')}, ${reviewLink('humla', 'fr')}, ${reviewLink('dicta-actnow', 'fr')}, ${reviewLink('muesli', 'fr')}, ${reviewLink('openoats', 'fr')}, ${reviewLink('aloe-scribe', 'fr')}, ${reviewLink('ghosty-notes', 'fr')} et ${reviewLink('prokoll', 'fr')}. Cette liste est choisie pour le Mac : quelle version de macOS et quelle puce chaque appli exige, comment elle capte le son d’un appel et si elle propose un lien avec le calendrier ou une icône dans la barre des menus, selon la description des éditeurs. Pour tous les appareils, voir la [liste de notes de réunion pour tous les appareils](/fr/power-local-llm/best-local-ai-meeting-notes-apps), pour taper à la voix la [liste de dictée pour Mac](/fr/power-local-llm/best-offline-dictation-apps-for-mac) et pour transformer un enregistrement en texte la [liste de reconnaissance vocale pour Mac](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac). Le type de prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque appli dans le répertoire, et le tableau final reprend les ${N} applications de notes de réunion disposant d’un avis dont la fiche cite le Mac. Également retenu : ${reviewLink('voxstudio', 'fr')}.`,
+    metaDescription: `Quinze applis Mac qui enregistrent les appels sans bot et rédigent transcription et résumé : talat, Biscotti, Humla… Version de macOS, prix et licence.`,
+    twitterDescription: `Quelle appli de notes de réunion installer sur un Mac ? Quinze applis qui enregistrent les appels sans bot, par version de macOS, calendrier, barre des menus et type de prix, avec les infos des fiches.`,
     audience: `Les utilisateurs de Mac qui veulent enregistrer des appels, des entretiens et des cours et obtenir une transcription et des notes sans qu’un bot d’enregistrement rejoigne l’appel`,
     readTime: `9 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1424,7 +1484,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: Comptes rendus en japonais à vérifier avec l’audio`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: Transcriptions libres et gratuites avec un glossaire des noms`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: Enregistreur libre dans la barre des menus, avec mode local`, anchor: 'pick-oats' },
-      { label: `Comparaison des 14 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Enregistrement sans bot avec notes en direct`, anchor: 'pick-voxstudio' },
+      { label: `Comparaison des 15 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la version de macOS, la capture des appels et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications Mac de notes de réunion du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1439,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Quatorze applications Mac de notes de réunion choisies selon la version de macOS, la capture des appels, le calendrier, la barre des menus et le type de prix, avec plateformes, type de prix et licence lus dans la fiche de chaque appli.` },
+          { type: 'one-sentence', text: `Quinze applications Mac de notes de réunion choisies selon la version de macOS, la capture des appels, le calendrier, la barre des menus et le type de prix, avec plateformes, type de prix et licence lus dans la fiche de chaque appli.` },
           { type: 'plain-terms', text: `Une appli de notes de réunion enregistre un appel, rédige une transcription puis un résumé avec les décisions ou les tâches. « Local » signifie que l’appli fait ce travail sur votre propre Mac et non sur un service web, et « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applis proposent aussi des fonctions en ligne facultatives : consultez donc la colonne Exécution.` },
         ],
         items: [
@@ -1454,6 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Comptes rendus japonais à vérifier avec l’audio : ${reviewLink('kea-voice', 'fr')} (Mac et Windows).`,
           `Transcriptions gratuites et libres avec une liste de termes : ${reviewLink('local-transcriber', 'fr')}.`,
           `Enregistreur de la barre des menus avec un mode local à activer : ${reviewLink('oats', 'fr')} (MIT).`,
+          `${reviewLink('voxstudio', 'fr')} : enregistrement sans bot sur le Mac ; les résumés demandent un modèle local ou cloud.`,
         ],
       },
       whichApp: {
@@ -1473,6 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Réunions qui exigent un compte rendu en japonais :** ${reviewLink('kea-voice', 'fr')}, gratuit pour un usage personnel jusqu’à 45 minutes par réunion.`,
           `**Enregistrements pleins de noms et de termes spécialisés, gratuitement :** ${reviewLink('local-transcriber', 'fr')}.`,
           `**Enregistreur libre dans la barre des menus sur Apple Silicon :** ${reviewLink('oats', 'fr')}, mode local sélectionné.`,
+          `**Des réunions sans bot que vous montez ensuite en vidéo :** ${reviewLink('voxstudio', 'fr')}.`,
         ],
       },
       pick_talat: {
@@ -1601,9 +1664,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous ne voulez pas choisir vous-même le mode : le service par défaut est le cloud d’Ariso, qui reçoit votre audio. Selon le README, le mode local n’est pas multilingue, l’application Mac exige Apple Silicon et macOS 14 ou plus récent, et la version Windows est une préversion.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Enregistrement sans bot avec notes en direct`,
+        content: [
+          `**Selon [son éditeur](https://voxstudio.me/features/meeting-recorder-mac), VoxStudio enregistre les appels Zoom, Meet et Teams sur votre Mac sans bot et affiche texte et notes en direct.** La transcription et les locuteurs sont traités sur le Mac ; les résumés utilisent le modèle d’IA configuré.`,
+          `${factsLine('voxstudio', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez un texte en direct gratuit et illimité ou de l’open source : l’offre gratuite affiche la transcription en direct pendant les 15 premières minutes de chaque enregistrement, et avec une IA cloud le texte part chez ce fournisseur. Le Meet Bot visible est une fonction cloud payante.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 14 choix`,
+        title: `Comparaison des 15 choix`,
         content: `Lisez une ligne en travers pour comparer une appli, ou une colonne vers le bas pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1612,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Choisir selon la version de macOS, la capture des appels et le lieu d’exécution`,
         items: [
-          `**Vérifiez d’abord macOS et la puce.** Les éditeurs indiquent Apple silicon pour les quatorze choix, et seul HuiYi cite aussi les Mac Intel : Aloe Scribe et Humla indiquent macOS 13, Meeting Transcriber, Muesli, OpenOats et HuiYi macOS 14.2, talat, Biscotti, Dicta et Prokoll macOS 15. Le menu Pomme, « À propos de ce Mac », affiche les vôtres.`,
+          `**Vérifiez d’abord macOS et la puce.** Les éditeurs indiquent Apple silicon pour les quinze choix, et seul HuiYi cite aussi les Mac Intel : Aloe Scribe et Humla indiquent macOS 13, Meeting Transcriber, Muesli, OpenOats et HuiYi macOS 14.2, talat, Biscotti, Dicta et Prokoll macOS 15. Le menu Pomme, « À propos de ce Mac », affiche les vôtres.`,
           `**Attendez-vous à une demande d’autorisation pour le son système.** Capter l’autre côté d’un appel sans bot exige une autorisation de macOS : Meeting Transcriber demande le micro et l’enregistrement de l’audio système, Muesli l’enregistrement de l’écran et de l’audio système, et Biscotti le micro, le son système et l’accès au calendrier. Accordez-les dans Réglages Système, Confidentialité et sécurité.`,
           `**Séparez les quatre tâches.** La capture, la transcription, le résumé et le stockage peuvent chacun s’exécuter ailleurs : Meeting Transcriber transcrit sur le Mac et n’envoie la transcription à un service cloud que si vous en choisissez un pour le résumé, Humla et Muesli citent des moteurs hébergés facultatifs, et un assistant que vous connectez via MCP, ce que décrivent Biscotti et Dicta, envoie ce qu’il lit à son propre fournisseur. La colonne Exécution indique Local ou Hybride.`,
           `**Testez avec le Wi-Fi coupé avant le premier vrai appel.** Téléchargez les modèles tant que vous êtes en ligne, coupez le Wi-Fi, enregistrez un court essai et vérifiez qu’une transcription et un résumé apparaissent toujours ; Biscotti et talat disent que leurs applis fonctionnent hors ligne, et Aloe Scribe et Dicta disent qu’elles ne se connectent que pour quelques tâches citées, comme le téléchargement de modèles et la vérification des mises à jour.`,
@@ -1686,8 +1758,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications d’IA locale pour notes de réunion sur Mac : 14 choix pour les appels et les résumés`,
-      description: `Quatorze applis Mac qui enregistrent les appels sans bot et rédigent transcription et résumé : talat, Biscotti, Humla… Version de macOS, prix et licence.`,
+      headline: `Meilleures applications d’IA locale pour notes de réunion sur Mac : 15 choix pour les appels et les résumés`,
+      description: `Quinze applis Mac qui enregistrent les appels sans bot et rédigent transcription et résumé : talat, Biscotti, Humla… Version de macOS, prix et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1707,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications d’IA locale pour notes de réunion sur Mac : 14 choix pour les appels et les résumés`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications d’IA locale pour notes de réunion sur Mac : 15 choix pour les appels et les résumés`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -1719,11 +1791,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac向けローカルAI議事録アプリのおすすめ14選：通話の録音と要約`,
-    seoTitle: `Mac向けローカルAI議事録アプリのおすすめ14選`,
-    intro: `Macで通話を録音し、文字起こしとメモを得る主な方法は、次の14個のアプリでほぼ網羅できます。${reviewLink('kea-voice', 'ja')}、${reviewLink('local-transcriber', 'ja')}、${reviewLink('oats', 'ja')}、${reviewLink('huiyi', 'ja')}、${reviewLink('talat', 'ja')}、${reviewLink('meeting-transcriber', 'ja')}、${reviewLink('biscotti', 'ja')}、${reviewLink('humla', 'ja')}、${reviewLink('dicta-actnow', 'ja')}、${reviewLink('muesli', 'ja')}、${reviewLink('openoats', 'ja')}、${reviewLink('aloe-scribe', 'ja')}、${reviewLink('ghosty-notes', 'ja')}、${reviewLink('prokoll', 'ja')}です。このリストはMac向けに選んでいます。各アプリが必要とするmacOSのバージョンとチップ、通話の音声をどう取り込むか、カレンダー連携やメニューバーのアイコンがあるかを、開発元の説明に沿って見ています。すべてのデバイスを見るには[議事録アプリの全デバイス向けリスト](/ja/power-local-llm/best-local-ai-meeting-notes-apps)を、音声で文字を入力するなら[Mac向け音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps-for-mac)を、録音をテキストに変えるなら[Mac向け音声テキスト変換のリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。価格タイプ、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはMacが記録にある議事録アプリ${N}個がすべて載っています。`,
-    metaDescription: `ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ14選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。`,
-    twitterDescription: `Macにはどの議事録アプリを入れるべきでしょうか。ボットなしで通話を録音する14個のアプリを、macOSのバージョン、カレンダー連携、メニューバー、価格タイプ別に整理しました。情報はアプリの記録に基づきます。`,
+    title: `Mac向けローカルAI議事録アプリのおすすめ15選：通話の録音と要約`,
+    seoTitle: `Mac向けローカルAI議事録アプリのおすすめ15選`,
+    intro: `Macで通話を録音し、文字起こしとメモを得る主な方法は、次の15個のアプリでほぼ網羅できます。${reviewLink('kea-voice', 'ja')}、${reviewLink('local-transcriber', 'ja')}、${reviewLink('oats', 'ja')}、${reviewLink('huiyi', 'ja')}、${reviewLink('talat', 'ja')}、${reviewLink('meeting-transcriber', 'ja')}、${reviewLink('biscotti', 'ja')}、${reviewLink('humla', 'ja')}、${reviewLink('dicta-actnow', 'ja')}、${reviewLink('muesli', 'ja')}、${reviewLink('openoats', 'ja')}、${reviewLink('aloe-scribe', 'ja')}、${reviewLink('ghosty-notes', 'ja')}、${reviewLink('prokoll', 'ja')}です。このリストはMac向けに選んでいます。各アプリが必要とするmacOSのバージョンとチップ、通話の音声をどう取り込むか、カレンダー連携やメニューバーのアイコンがあるかを、開発元の説明に沿って見ています。すべてのデバイスを見るには[議事録アプリの全デバイス向けリスト](/ja/power-local-llm/best-local-ai-meeting-notes-apps)を、音声で文字を入力するなら[Mac向け音声入力アプリのリスト](/ja/power-local-llm/best-offline-dictation-apps-for-mac)を、録音をテキストに変えるなら[Mac向け音声テキスト変換のリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。価格タイプ、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、末尾の表にはMacが記録にある議事録アプリ${N}個がすべて載っています。ほかに${reviewLink('voxstudio', 'ja')}も選びました。`,
+    metaDescription: `ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ15選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。`,
+    twitterDescription: `Macにはどの議事録アプリを入れるべきでしょうか。ボットなしで通話を録音する15個のアプリを、macOSのバージョン、カレンダー連携、メニューバー、価格タイプ別に整理しました。情報はアプリの記録に基づきます。`,
     audience: `録音ボットを通話に参加させず、通話・インタビュー・講義を録音して文字起こしとメモを得たいMacユーザー`,
     readTime: `9分で読める`,
     educationalLevel: 'Beginner',
@@ -1771,7 +1843,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: 音声で確かめられる日本語の議事録`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: 固有名詞の用語集が使える無料のオープンソース文字起こし`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: ローカルモードを備えたメニューバーのオープンソース録音アプリ`, anchor: 'pick-oats' },
-      { label: `14個の候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: ボットなしの録音とライブメモ`, anchor: 'pick-voxstudio' },
+      { label: `15個の候補の比較`, anchor: 'picks-table' },
       { label: `macOSのバージョン、通話の取り込み方、処理が行われる場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向け議事録アプリ${N}個すべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1786,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac向け議事録アプリ14個を、macOSのバージョン、通話の取り込み方、カレンダー連携、メニューバー、価格タイプで選びました。プラットフォーム、価格タイプ、ライセンスは各アプリのディレクトリ記録から取っています。` },
+          { type: 'one-sentence', text: `Mac向け議事録アプリ15個を、macOSのバージョン、通話の取り込み方、カレンダー連携、メニューバー、価格タイプで選びました。プラットフォーム、価格タイプ、ライセンスは各アプリのディレクトリ記録から取っています。` },
           { type: 'plain-terms', text: `議事録アプリは、通話を録音して文字起こしを作り、決定事項やタスクを含む要約を作ります。「ローカル」とは、アプリがその処理をWebサービスではなくお使いのMac上で行うことを指し、「ボットなし」とは録音用のボットが通話に参加しないことを指すだけです。オンライン機能を任意で備えるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1801,6 +1874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `音声で確認できる日本語議事録：${reviewLink('kea-voice', 'ja')}（MacとWindows）。`,
           `用語リストが使える無料のオープンソース文字起こし：${reviewLink('local-transcriber', 'ja')}。`,
           `切り替えて使うローカルモードを持つメニューバー録音：${reviewLink('oats', 'ja')}（MIT）。`,
+          `${reviewLink('voxstudio', 'ja')}：ボットなしでMacに録音。要約にはローカルかクラウドのAIモデルが必要。`,
         ],
       },
       whichApp: {
@@ -1820,6 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**日本語の議事録が必要な会議：** ${reviewLink('kea-voice', 'ja')}。個人利用は1会議45分まで無料です。`,
           `**人名や専門用語が多い録音を無料で：** ${reviewLink('local-transcriber', 'ja')}。`,
           `**Apple siliconで使うオープンソースのメニューバー録音：** ${reviewLink('oats', 'ja')}でローカルモードを選びます。`,
+          `**ボットなしで録った会議を後で動画に編集：** ${reviewLink('voxstudio', 'ja')}。`,
         ],
       },
       pick_talat: {
@@ -1948,9 +2023,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `モードを自分で選ぶ手間を避けたい場合は見送ってください。既定の接続先はArisoのクラウドで、音声が送られます。READMEによると、ローカルモードは多言語に対応せず、Mac版はApple siliconとmacOS 14以降が必要で、Windows版はプレビュー版です。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: ボットなしの録音とライブメモ`,
+        content: [
+          `**[開発元](https://voxstudio.me/features/meeting-recorder-mac)によると、VoxStudioはZoom、Meet、Teamsの通話をボットなしでMacに録音し、文字とメモをライブ表示します。** 文字起こしと話者ラベルはMac上で処理し、要約は設定したAIモデルを使います。`,
+          `${factsLine('voxstudio', 'ja', LABELS.ja)}`,
+          `無制限の無料ライブ文字表示やオープンソースが欲しいなら不向きです。無料版のライブ文字起こしは各録音の最初の15分で、クラウドAIを使うと文章は提供元に送られます。参加型のMeet Botは有料のクラウド機能です。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `14個の候補の比較`,
+        title: `15個の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1959,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `macOSのバージョン、通話の取り込み方、処理が行われる場所で選ぶ`,
         items: [
-          `**まずmacOSとチップを確認します。**開発元は14個の候補すべてでApple Siliconを挙げ、Intel Macも挙げるのはHuiYiだけです。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOats、HuiYiはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。`,
+          `**まずmacOSとチップを確認します。**開発元は15個の候補すべてでApple Siliconを挙げ、Intel Macも挙げるのはHuiYiだけです。Aloe ScribeとHumlaはmacOS 13、Meeting Transcriber、Muesli、OpenOats、HuiYiはmacOS 14.2、talat、Biscotti、Dicta、ProkollはmacOS 15と記載しています。お使いのMacの情報は、Appleメニューの「このMacについて」で確認できます。`,
           `**システム音声の権限の確認画面が出ることを想定します。**ボットなしで通話の相手側を取り込むにはmacOSの権限が必要です。Meeting Transcriberはマイクとシステム音声の録音、Muesliは画面とシステム音声の録音、Biscottiはマイク、システム音声、カレンダーへのアクセスを求めます。「システム設定」の「プライバシーとセキュリティ」で許可してください。`,
           `**4つの作業を分けて考えます。**取り込み、文字起こし、要約、保存は、それぞれ別の場所で動くことがあります。Meeting TranscriberはMac上で文字起こしをし、要約にクラウドサービスを選んだ場合にのみ文字起こしを送ります。HumlaとMuesliは任意のホスト型エンジンを挙げ、BiscottiとDictaが説明するMCPで接続したアシスタントは、読み取った内容を自社の提供元に送ります。「動作環境」の列にはローカルまたはハイブリッドが表示されます。`,
           `**最初の本番の通話の前に、Wi-Fiを切ってテストします。**オンラインのうちにモデルをダウンロードし、Wi-Fiを切って短い録音を試し、文字起こしと要約が出ることを確認してください。Biscottiとtalatはオフラインで動くと述べ、Aloe ScribeとDictaは、モデルのダウンロードや更新の確認など挙げられた少数の作業のときだけオンラインになると述べています。`,
@@ -2033,8 +2117,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けローカルAI議事録アプリのおすすめ14選：通話の録音と要約`,
-      description: `ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ14選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。`,
+      headline: `Mac向けローカルAI議事録アプリのおすすめ15選：通話の録音と要約`,
+      description: `ボットなしで通話を録音し、文字起こしと要約を作るMacアプリ15選。talat、Biscotti、Humlaなどを、必要なmacOSのバージョン、価格タイプ、ライセンスで整理しました。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -2054,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAI議事録アプリのおすすめ14選：通話の録音と要約`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けローカルAI議事録アプリのおすすめ15選：通話の録音と要約`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -2066,11 +2150,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac 本地 AI 会议纪要应用推荐：14 款通话录音与摘要应用`,
-    seoTitle: `Mac 本地 AI 会议纪要应用推荐：14 款精选`,
-    intro: `在 Mac 上录制通话并得到转写和纪要，主要方式可以由 14 款应用覆盖：${reviewLink('kea-voice', 'zh')}、${reviewLink('local-transcriber', 'zh')}、${reviewLink('oats', 'zh')}、${reviewLink('huiyi', 'zh')}、${reviewLink('talat', 'zh')}、${reviewLink('meeting-transcriber', 'zh')}、${reviewLink('biscotti', 'zh')}、${reviewLink('humla', 'zh')}、${reviewLink('dicta-actnow', 'zh')}、${reviewLink('muesli', 'zh')}、${reviewLink('openoats', 'zh')}、${reviewLink('aloe-scribe', 'zh')}、${reviewLink('ghosty-notes', 'zh')} 和 ${reviewLink('prokoll', 'zh')}。这份清单专为 Mac 挑选：按开发者的说明，看每款应用需要哪个 macOS 版本和芯片、如何捕获通话音频，以及是否提供日历集成或菜单栏图标。想看所有设备，请见[适用于所有设备的会议纪要清单](/zh/power-local-llm/best-local-ai-meeting-notes-apps)；想用语音输入文字，请见 [Mac 语音输入清单](/zh/power-local-llm/best-offline-dictation-apps-for-mac)；想把录音转成文字，请见 [Mac 语音转文字清单](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)。价格类型、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了记录中包含 Mac 的全部 ${N} 款已评测会议纪要应用。`,
-    metaDescription: `14 款无需机器人即可录制通话、生成转写与摘要的 Mac 应用，含 talat、Biscotti、Humla 等，并列出 macOS 版本、价格类型与许可证。`,
-    twitterDescription: `Mac 上该装哪款会议纪要应用？14 款无需机器人即可录制通话的应用，按 macOS 版本、日历、菜单栏和价格类型整理，信息来自应用记录。`,
+    title: `Mac 本地 AI 会议纪要应用推荐：15 款通话录音与摘要应用`,
+    seoTitle: `Mac 本地 AI 会议纪要应用推荐：15 款精选`,
+    intro: `在 Mac 上录制通话并得到转写和纪要，主要方式可以由 15 款应用覆盖：${reviewLink('kea-voice', 'zh')}、${reviewLink('local-transcriber', 'zh')}、${reviewLink('oats', 'zh')}、${reviewLink('huiyi', 'zh')}、${reviewLink('talat', 'zh')}、${reviewLink('meeting-transcriber', 'zh')}、${reviewLink('biscotti', 'zh')}、${reviewLink('humla', 'zh')}、${reviewLink('dicta-actnow', 'zh')}、${reviewLink('muesli', 'zh')}、${reviewLink('openoats', 'zh')}、${reviewLink('aloe-scribe', 'zh')}、${reviewLink('ghosty-notes', 'zh')} 和 ${reviewLink('prokoll', 'zh')}。这份清单专为 Mac 挑选：按开发者的说明，看每款应用需要哪个 macOS 版本和芯片、如何捕获通话音频，以及是否提供日历集成或菜单栏图标。想看所有设备，请见[适用于所有设备的会议纪要清单](/zh/power-local-llm/best-local-ai-meeting-notes-apps)；想用语音输入文字，请见 [Mac 语音输入清单](/zh/power-local-llm/best-offline-dictation-apps-for-mac)；想把录音转成文字，请见 [Mac 语音转文字清单](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)。价格类型、平台、许可证和最近更新来自每款应用的目录记录，文末表格列出了记录中包含 Mac 的全部 ${N} 款已评测会议纪要应用。另外入选：${reviewLink('voxstudio', 'zh')}。`,
+    metaDescription: `15 款无需机器人即可录制通话、生成转写与摘要的 Mac 应用，含 talat、Biscotti、Humla 等，并列出 macOS 版本、价格类型与许可证。`,
+    twitterDescription: `Mac 上该装哪款会议纪要应用？15 款无需机器人即可录制通话的应用，按 macOS 版本、日历、菜单栏和价格类型整理，信息来自应用记录。`,
     audience: `想录制通话、访谈和讲座并得到转写和纪要，同时不希望有录音机器人加入通话的 Mac 用户`,
     readTime: `阅读约9分钟`,
     educationalLevel: 'Beginner',
@@ -2118,7 +2202,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: 可对照音频核查的日语会议纪要`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: 带人名术语表的免费开源转写`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: 带本地模式的开源菜单栏录音应用`, anchor: 'pick-oats' },
-      { label: `14 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 无机器人录制加实时笔记`, anchor: 'pick-voxstudio' },
+      { label: `15 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按 macOS 版本、通话捕获方式和处理发生的位置来选择`, anchor: 'how-to-choose' },
       { label: `目录中的全部 ${N} 款 Mac 会议纪要应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -2133,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按 macOS 版本、通话捕获方式、日历、菜单栏和价格类型挑选了 14 款 Mac 会议纪要应用；平台、价格类型和许可证来自每款应用的目录记录。` },
+          { type: 'one-sentence', text: `按 macOS 版本、通话捕获方式、日历、菜单栏和价格类型挑选了 15 款 Mac 会议纪要应用；平台、价格类型和许可证来自每款应用的目录记录。` },
           { type: 'plain-terms', text: `会议纪要应用会录制通话，写出转写，再生成包含决定或待办事项的摘要。“本地”指应用在你自己的 Mac 上完成这些工作，而不是交给网络服务；“无机器人”只表示没有录音机器人加入通话。部分应用还提供可选的在线功能，请查看“运行方式”一列。` },
         ],
         items: [
@@ -2148,6 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `可对照音频核查的日语纪要：${reviewLink('kea-voice', 'zh')}（Mac 和 Windows）。`,
           `带术语列表的免费开源转写：${reviewLink('local-transcriber', 'zh')}。`,
           `可切换到本地模式的菜单栏录音：${reviewLink('oats', 'zh')}（MIT）。`,
+          `${reviewLink('voxstudio', 'zh')}：在 Mac 上无机器人录制；摘要需要本地或云端 AI 模型。`,
         ],
       },
       whichApp: {
@@ -2167,6 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**需要日语纪要的会议：** ${reviewLink('kea-voice', 'zh')}，个人使用每场 45 分钟以内免费。`,
           `**人名和专业术语多的录音，免费处理：** ${reviewLink('local-transcriber', 'zh')}。`,
           `**Apple silicon 上的开源菜单栏录音：** ${reviewLink('oats', 'zh')}，并选择本地模式。`,
+          `**不派机器人录会议，之后再剪成视频：**${reviewLink('voxstudio', 'zh')}。`,
         ],
       },
       pick_talat: {
@@ -2295,9 +2382,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你不想自己选择模式，请跳过：默认后端是 Ariso 的云端，会接收你的音频。据 README，本地模式不支持多语言，Mac 版需要 Apple silicon 和 macOS 14 或更高版本，Windows 版为预览版。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 无机器人录制加实时笔记`,
+        content: [
+          `**据[开发者](https://voxstudio.me/features/meeting-recorder-mac)介绍，VoxStudio 不派机器人即可在 Mac 上录制 Zoom、Meet 和 Teams 通话，并实时显示文字和笔记。**转写和说话人标签在 Mac 上处理，摘要使用你配置的 AI 模型。`,
+          `${factsLine('voxstudio', 'zh', LABELS.zh)}`,
+          `如果你想要不限时的免费实时文字或开源应用，请跳过：免费版只在每段录音的前 15 分钟显示实时转写，使用云端 AI 时文字会发给该服务商。可见的 Meet Bot 是付费云功能。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `14 款推荐应用对比`,
+        title: `15 款推荐应用对比`,
         content: `横向阅读可比较同一款应用，纵向阅读可比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -2306,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `按 macOS 版本、通话捕获方式和处理发生的位置来选择`,
         items: [
-          `**先确认 macOS 和芯片。**开发者为全部 14 款推荐应用列出了 Apple 芯片，只有 HuiYi 还提到 Intel Mac：Aloe Scribe 和 Humla 标注 macOS 13，Meeting Transcriber、Muesli、OpenOats 和 HuiYi 标注 macOS 14.2，talat、Biscotti、Dicta 和 Prokoll 标注 macOS 15。在苹果菜单中选择“关于本机”即可查看你的版本。`,
+          `**先确认 macOS 和芯片。**开发者为全部 15 款推荐应用列出了 Apple 芯片，只有 HuiYi 还提到 Intel Mac：Aloe Scribe 和 Humla 标注 macOS 13，Meeting Transcriber、Muesli、OpenOats 和 HuiYi 标注 macOS 14.2，talat、Biscotti、Dicta 和 Prokoll 标注 macOS 15。在苹果菜单中选择“关于本机”即可查看你的版本。`,
           `**预期会出现系统音频权限提示。**无需机器人捕获通话另一端的声音需要 macOS 权限：Meeting Transcriber 请求麦克风和系统音频录制，Muesli 请求“屏幕与系统音频录制”，Biscotti 请求麦克风、系统音频和日历访问。请在“系统设置”的“隐私与安全性”中授予。`,
           `**把四件事分开看。**捕获、转写、摘要和存储可能各自在不同的地方运行：Meeting Transcriber 在 Mac 上转写，只有当你为摘要选择云服务时才会发送转写文本；Humla 和 Muesli 列出了可选的托管引擎；Biscotti 和 Dicta 所述通过 MCP 连接的助手，会把读取到的内容发送给它自己的提供方。“运行方式”一列显示本地或混合。`,
           `**第一次正式通话前，先关闭 Wi-Fi 测试。**在联网时下载模型，关闭 Wi-Fi，录一段简短的测试，确认转写和摘要仍然能生成；Biscotti 和 talat 称它们可离线使用，Aloe Scribe 和 Dicta 称只会在下载模型、检查更新等少数列出的任务时联网。`,
@@ -2380,8 +2476,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 本地 AI 会议纪要应用推荐：14 款通话录音与摘要应用`,
-      description: `14 款无需机器人即可录制通话、生成转写与摘要的 Mac 应用，含 talat、Biscotti、Humla 等，并列出 macOS 版本、价格类型与许可证。`,
+      headline: `Mac 本地 AI 会议纪要应用推荐：15 款通话录音与摘要应用`,
+      description: `15 款无需机器人即可录制通话、生成转写与摘要的 Mac 应用，含 talat、Biscotti、Humla 等，并列出 macOS 版本、价格类型与许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -2401,7 +2497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 会议纪要应用推荐：14 款通话录音与摘要应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 本地 AI 会议纪要应用推荐：15 款通话录音与摘要应用`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -2413,11 +2509,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de IA local para notas de reuniones en Mac: 14 opciones para llamadas y resúmenes`,
-    seoTitle: `Mejores apps de notas de reuniones para Mac: 14 opciones`,
-    intro: `Catorce apps cubren las formas principales de grabar una llamada y obtener una transcripción y notas en un Mac: ${reviewLink('kea-voice', 'es')}, ${reviewLink('local-transcriber', 'es')}, ${reviewLink('oats', 'es')}, ${reviewLink('huiyi', 'es')}, ${reviewLink('talat', 'es')}, ${reviewLink('meeting-transcriber', 'es')}, ${reviewLink('biscotti', 'es')}, ${reviewLink('humla', 'es')}, ${reviewLink('dicta-actnow', 'es')}, ${reviewLink('muesli', 'es')}, ${reviewLink('openoats', 'es')}, ${reviewLink('aloe-scribe', 'es')}, ${reviewLink('ghosty-notes', 'es')} y ${reviewLink('prokoll', 'es')}. Esta lista está elegida para el Mac: qué versión de macOS y qué chip necesita cada app, cómo captura el audio de una llamada y si ofrece integración con el calendario o un icono en la barra de menús, tal como lo describen los desarrolladores. Para todos los dispositivos, mira la [lista de notas de reuniones para todos los dispositivos](/es/power-local-llm/best-local-ai-meeting-notes-apps); para escribir con la voz, la [lista de dictado para Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac); y para convertir una grabación en texto, la [lista de voz a texto para Mac](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac). El tipo de precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps de notas de reuniones con reseña cuyo registro menciona el Mac.`,
-    metaDescription: `Catorce apps para Mac que graban llamadas sin bot y escriben transcripciones y resúmenes: talat, Biscotti, Humla y más. macOS, tipo de precio y licencia.`,
-    twitterDescription: `¿Qué app de notas de reuniones instalar en el Mac? Catorce opciones que graban llamadas sin bot, por versión de macOS, calendario, barra de menús y tipo de precio, con datos de los registros de las apps.`,
+    title: `Mejores apps de IA local para notas de reuniones en Mac: 15 opciones para llamadas y resúmenes`,
+    seoTitle: `Mejores apps de notas de reuniones para Mac: 15 opciones`,
+    intro: `Quince apps cubren las formas principales de grabar una llamada y obtener una transcripción y notas en un Mac: ${reviewLink('kea-voice', 'es')}, ${reviewLink('local-transcriber', 'es')}, ${reviewLink('oats', 'es')}, ${reviewLink('huiyi', 'es')}, ${reviewLink('talat', 'es')}, ${reviewLink('meeting-transcriber', 'es')}, ${reviewLink('biscotti', 'es')}, ${reviewLink('humla', 'es')}, ${reviewLink('dicta-actnow', 'es')}, ${reviewLink('muesli', 'es')}, ${reviewLink('openoats', 'es')}, ${reviewLink('aloe-scribe', 'es')}, ${reviewLink('ghosty-notes', 'es')} y ${reviewLink('prokoll', 'es')}. Esta lista está elegida para el Mac: qué versión de macOS y qué chip necesita cada app, cómo captura el audio de una llamada y si ofrece integración con el calendario o un icono en la barra de menús, tal como lo describen los desarrolladores. Para todos los dispositivos, mira la [lista de notas de reuniones para todos los dispositivos](/es/power-local-llm/best-local-ai-meeting-notes-apps); para escribir con la voz, la [lista de dictado para Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac); y para convertir una grabación en texto, la [lista de voz a texto para Mac](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac). El tipo de precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps de notas de reuniones con reseña cuyo registro menciona el Mac. También seleccionada: ${reviewLink('voxstudio', 'es')}.`,
+    metaDescription: `Quince apps para Mac que graban llamadas sin bot y escriben transcripciones y resúmenes: talat, Biscotti, Humla y más. macOS, tipo de precio y licencia.`,
+    twitterDescription: `¿Qué app de notas de reuniones instalar en el Mac? Quince opciones que graban llamadas sin bot, por versión de macOS, calendario, barra de menús y tipo de precio, con datos de los registros de las apps.`,
     audience: `Personas con Mac que quieren grabar llamadas, entrevistas y clases y obtener una transcripción y notas sin que un bot de grabación se una a la llamada`,
     readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2465,7 +2561,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: Actas en japonés que puedes cotejar con el audio`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: Transcripciones gratis y de código abierto con glosario de nombres`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: Grabadora de código abierto en la barra de menús con modo local`, anchor: 'pick-oats' },
-      { label: `Comparación de las 14 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Grabación sin bot con notas en directo`, anchor: 'pick-voxstudio' },
+      { label: `Comparación de las 15 opciones`, anchor: 'picks-table' },
       { label: `Elige según la versión de macOS, la captura de llamadas y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de notas de reuniones para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2480,7 +2577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Catorce apps de notas de reuniones para Mac elegidas por versión de macOS, captura de llamadas, calendario, barra de menús y tipo de precio, con plataformas, tipo de precio y licencia leídos del registro de cada app.` },
+          { type: 'one-sentence', text: `Quince apps de notas de reuniones para Mac elegidas por versión de macOS, captura de llamadas, calendario, barra de menús y tipo de precio, con plataformas, tipo de precio y licencia leídos del registro de cada app.` },
           { type: 'plain-terms', text: `Una app de notas de reuniones graba una llamada, escribe una transcripción y después un resumen con decisiones o tareas. «Local» significa que la app hace ese trabajo en tu propio Mac y no en un servicio web, y «sin bot» solo significa que ningún grabador se une a la llamada. Algunas apps ofrecen además funciones en línea opcionales, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -2495,6 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Actas en japonés cotejables con el audio: ${reviewLink('kea-voice', 'es')} (Mac y Windows).`,
           `Transcripciones gratis y de código abierto con lista de términos: ${reviewLink('local-transcriber', 'es')}.`,
           `Grabadora en la barra de menús con un modo local que activas tú: ${reviewLink('oats', 'es')} (MIT).`,
+          `${reviewLink('voxstudio', 'es')}: grabación sin bot en el Mac; los resúmenes necesitan un modelo local o en la nube.`,
         ],
       },
       whichApp: {
@@ -2514,6 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Reuniones que necesitan un acta en japonés:** ${reviewLink('kea-voice', 'es')}, gratis para uso personal hasta 45 minutos por reunión.`,
           `**Grabaciones llenas de nombres y términos especializados, gratis:** ${reviewLink('local-transcriber', 'es')}.`,
           `**Grabadora de código abierto en la barra de menús en Apple silicon:** ${reviewLink('oats', 'es')}, con el modo local seleccionado.`,
+          `**Reuniones sin bot que luego editas como vídeo:** ${reviewLink('voxstudio', 'es')}.`,
         ],
       },
       pick_talat: {
@@ -2642,9 +2741,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si no quieres elegir tú el modo: el servicio predeterminado es la nube de Ariso, que recibe tu audio. Según el README, el modo local no es multilingüe, la app de Mac exige Apple silicon y macOS 14 o posterior, y la versión de Windows es preliminar.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Grabación sin bot con notas en directo`,
+        content: [
+          `**Según [su desarrollador](https://voxstudio.me/features/meeting-recorder-mac), VoxStudio graba llamadas de Zoom, Meet y Teams en tu Mac sin bot y muestra texto y notas en directo.** La transcripción y los hablantes se procesan en el Mac; los resúmenes usan el modelo de IA que configures.`,
+          `${factsLine('voxstudio', 'es', LABELS.es)}`,
+          `No es para ti si quieres texto en directo gratis e ilimitado o código abierto: el nivel gratis muestra la transcripción en directo los primeros 15 minutos de cada grabación, y con una IA en la nube el texto va a ese proveedor. El Meet Bot visible es una función de pago en la nube.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 14 opciones`,
+        title: `Comparación de las 15 opciones`,
         content: `Lee una fila en horizontal para comparar una app, o una columna hacia abajo para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2727,8 +2835,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de IA local para notas de reuniones en Mac: 14 opciones para llamadas y resúmenes`,
-      description: `Catorce apps para Mac que graban llamadas sin bot y escriben transcripciones y resúmenes: talat, Biscotti, Humla y más. macOS, tipo de precio y licencia.`,
+      headline: `Mejores apps de IA local para notas de reuniones en Mac: 15 opciones para llamadas y resúmenes`,
+      description: `Quince apps para Mac que graban llamadas sin bot y escriben transcripciones y resúmenes: talat, Biscotti, Humla y más. macOS, tipo de precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2748,7 +2856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de IA local para notas de reuniones en Mac: 14 opciones para llamadas y resúmenes`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de IA local para notas de reuniones en Mac: 15 opciones para llamadas y resúmenes`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -2760,11 +2868,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de IA local para atas de reunião no Mac: 14 opções para chamadas e resumos`,
+    title: `Melhores apps de IA local para atas de reunião no Mac: 15 opções para chamadas e resumos`,
     seoTitle: `Melhores apps de IA local para atas de reunião no Mac`,
-    intro: `Catorze apps cobrem as principais formas de gravar uma chamada e obter uma transcrição e notas no Mac: ${reviewLink('kea-voice', 'pt')}, ${reviewLink('local-transcriber', 'pt')}, ${reviewLink('oats', 'pt')}, ${reviewLink('huiyi', 'pt')}, ${reviewLink('talat', 'pt')}, ${reviewLink('meeting-transcriber', 'pt')}, ${reviewLink('biscotti', 'pt')}, ${reviewLink('humla', 'pt')}, ${reviewLink('dicta-actnow', 'pt')}, ${reviewLink('muesli', 'pt')}, ${reviewLink('openoats', 'pt')}, ${reviewLink('aloe-scribe', 'pt')}, ${reviewLink('ghosty-notes', 'pt')} e ${reviewLink('prokoll', 'pt')}. Esta lista é escolhida para o Mac: qual versão do macOS e qual chip cada app exige, como ela captura o áudio de uma chamada e se oferece integração com o calendário ou um ícone na barra de menus, conforme os desenvolvedores descrevem. Para todos os dispositivos, veja a [lista de notas de reunião para todos os dispositivos](/pt/power-local-llm/best-local-ai-meeting-notes-apps); para digitar com a voz, a [lista de ditado para Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac); e para transformar uma gravação em texto, a [lista de fala para texto para Mac](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac). O tipo de preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps de notas de reunião com análise cujo registro cita o Mac.`,
-    metaDescription: `Catorze apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, preço e licença.`,
-    twitterDescription: `Qual app de atas de reunião instalar no Mac? Catorze opções que gravam chamadas sem bot, por versão do macOS, calendário, barra de menus e tipo de preço, com dados dos registros dos apps.`,
+    intro: `Quinze apps cobrem as principais formas de gravar uma chamada e obter uma transcrição e notas no Mac: ${reviewLink('kea-voice', 'pt')}, ${reviewLink('local-transcriber', 'pt')}, ${reviewLink('oats', 'pt')}, ${reviewLink('huiyi', 'pt')}, ${reviewLink('talat', 'pt')}, ${reviewLink('meeting-transcriber', 'pt')}, ${reviewLink('biscotti', 'pt')}, ${reviewLink('humla', 'pt')}, ${reviewLink('dicta-actnow', 'pt')}, ${reviewLink('muesli', 'pt')}, ${reviewLink('openoats', 'pt')}, ${reviewLink('aloe-scribe', 'pt')}, ${reviewLink('ghosty-notes', 'pt')} e ${reviewLink('prokoll', 'pt')}. Esta lista é escolhida para o Mac: qual versão do macOS e qual chip cada app exige, como ela captura o áudio de uma chamada e se oferece integração com o calendário ou um ícone na barra de menus, conforme os desenvolvedores descrevem. Para todos os dispositivos, veja a [lista de notas de reunião para todos os dispositivos](/pt/power-local-llm/best-local-ai-meeting-notes-apps); para digitar com a voz, a [lista de ditado para Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac); e para transformar uma gravação em texto, a [lista de fala para texto para Mac](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac). O tipo de preço, as plataformas, a licença e a última atualização vêm do registro de cada app no diretório, e a tabela final reúne os ${N} apps de notas de reunião com análise cujo registro cita o Mac. Também selecionado: ${reviewLink('voxstudio', 'pt')}.`,
+    metaDescription: `Quinze apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, preço e licença.`,
+    twitterDescription: `Qual app de atas de reunião instalar no Mac? Quinze opções que gravam chamadas sem bot, por versão do macOS, calendário, barra de menus e tipo de preço, com dados dos registros dos apps.`,
     audience: `Pessoas com Mac que querem gravar chamadas, entrevistas e aulas e obter uma transcrição e notas sem que um bot de gravação entre na chamada`,
     readTime: `9 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2812,7 +2920,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: Atas em japonês que você confere com o áudio`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: Transcrições gratuitas e de código aberto com glossário de nomes`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: Gravador de código aberto na barra de menus com modo local`, anchor: 'pick-oats' },
-      { label: `Comparação das 14 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Gravação sem bot com notas ao vivo`, anchor: 'pick-voxstudio' },
+      { label: `Comparação das 15 opções`, anchor: 'picks-table' },
       { label: `Escolha pela versão do macOS, pela captura de chamadas e pelo lugar onde o trabalho roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de notas de reunião para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2827,7 +2936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Catorze apps de notas de reunião para Mac escolhidos por versão do macOS, captura de chamadas, calendário, barra de menus e tipo de preço, com plataformas, tipo de preço e licença lidos do registro de cada app.` },
+          { type: 'one-sentence', text: `Quinze apps de notas de reunião para Mac escolhidos por versão do macOS, captura de chamadas, calendário, barra de menus e tipo de preço, com plataformas, tipo de preço e licença lidos do registro de cada app.` },
           { type: 'plain-terms', text: `Um app de notas de reunião grava uma chamada, escreve uma transcrição e depois um resumo com decisões ou tarefas. “Local” significa que o app faz esse trabalho no seu próprio Mac e não em um serviço web, e “sem bot” significa apenas que nenhum gravador entra na chamada. Alguns apps também oferecem funções online opcionais, então confira a coluna Execução.` },
         ],
         items: [
@@ -2842,6 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Atas em japonês conferidas com o áudio: ${reviewLink('kea-voice', 'pt')} (Mac e Windows).`,
           `Transcrições gratuitas e abertas com lista de termos: ${reviewLink('local-transcriber', 'pt')}.`,
           `Gravador na barra de menus com um modo local que você ativa: ${reviewLink('oats', 'pt')} (MIT).`,
+          `${reviewLink('voxstudio', 'pt')}: gravação sem bot no Mac; os resumos precisam de um modelo local ou na nuvem.`,
         ],
       },
       whichApp: {
@@ -2861,6 +2971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Reuniões que precisam de ata em japonês:** ${reviewLink('kea-voice', 'pt')}, gratuito para uso pessoal até 45 minutos por reunião.`,
           `**Gravações cheias de nomes e termos técnicos, de graça:** ${reviewLink('local-transcriber', 'pt')}.`,
           `**Gravador de código aberto na barra de menus em Apple silicon:** ${reviewLink('oats', 'pt')}, com o modo local selecionado.`,
+          `**Reuniões sem bot que depois viram vídeo editado:** ${reviewLink('voxstudio', 'pt')}.`,
         ],
       },
       pick_talat: {
@@ -2989,9 +3100,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dispense se você não quer escolher o modo: o serviço padrão é a nuvem da Ariso, que recebe seu áudio. Segundo o README, o modo local não é multilíngue, o app de Mac exige Apple silicon e macOS 14 ou mais recente, e a versão para Windows é uma prévia.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Gravação sem bot com notas ao vivo`,
+        content: [
+          `**Segundo o [desenvolvedor](https://voxstudio.me/features/meeting-recorder-mac), o VoxStudio grava chamadas do Zoom, Meet e Teams no seu Mac sem bot e mostra texto e notas ao vivo.** A transcrição e os falantes são processados no Mac; os resumos usam o modelo de IA configurado.`,
+          `${factsLine('voxstudio', 'pt', LABELS.pt)}`,
+          `Não é para você se quer texto ao vivo grátis e ilimitado ou código aberto: o nível grátis mostra a transcrição ao vivo nos primeiros 15 minutos de cada gravação, e com IA na nuvem o texto vai para esse provedor. O Meet Bot visível é um recurso pago na nuvem.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 14 opções`,
+        title: `Comparação das 15 opções`,
         content: `Leia uma linha na horizontal para comparar um app, ou uma coluna para baixo para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -3000,7 +3120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Escolha pela versão do macOS, pela captura de chamadas e pelo lugar onde o trabalho roda`,
         items: [
-          `**Confira primeiro o macOS e o chip.** Os desenvolvedores indicam Apple silicon nas catorze opções, e só o HuiYi cita também Macs Intel: Aloe Scribe e Humla indicam macOS 13, Meeting Transcriber, Muesli, OpenOats e HuiYi macOS 14.2, e talat, Biscotti, Dicta e Prokoll macOS 15. O menu Apple, “Sobre Este Mac”, mostra os seus.`,
+          `**Confira primeiro o macOS e o chip.** Os desenvolvedores indicam Apple silicon nas quinze opções, e só o HuiYi cita também Macs Intel: Aloe Scribe e Humla indicam macOS 13, Meeting Transcriber, Muesli, OpenOats e HuiYi macOS 14.2, e talat, Biscotti, Dicta e Prokoll macOS 15. O menu Apple, “Sobre Este Mac”, mostra os seus.`,
           `**Conte com um pedido de permissão para o áudio do sistema.** Capturar o outro lado de uma chamada sem bot exige uma permissão do macOS: o Meeting Transcriber pede microfone e gravação do áudio do sistema, o Muesli gravação de tela e áudio do sistema, e o Biscotti microfone, áudio do sistema e acesso ao calendário. Conceda-as em Ajustes do Sistema, Privacidade e Segurança.`,
           `**Separe as quatro tarefas.** Captura, transcrição, resumo e armazenamento podem rodar cada um em um lugar diferente: o Meeting Transcriber transcreve no Mac e só envia a transcrição a um serviço na nuvem se você escolher um para o resumo, Humla e Muesli indicam mecanismos hospedados opcionais, e um assistente que você conecte por MCP, como descrevem Biscotti e Dicta, envia o que lê ao próprio provedor. A coluna Execução mostra Local ou Híbrido.`,
           `**Teste com o Wi-Fi desligado antes da primeira chamada de verdade.** Baixe os modelos enquanto estiver online, desligue o Wi-Fi, grave um teste curto e confira se uma transcrição e um resumo ainda aparecem; Biscotti e talat dizem que seus apps funcionam offline, e Aloe Scribe e Dicta dizem que só se conectam para poucas tarefas citadas, como baixar modelos e verificar atualizações.`,
@@ -3074,8 +3194,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de IA local para atas de reunião no Mac: 14 opções para chamadas e resumos`,
-      description: `Catorze apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, preço e licença.`,
+      headline: `Melhores apps de IA local para atas de reunião no Mac: 15 opções para chamadas e resumos`,
+      description: `Quinze apps para Mac que gravam chamadas sem bot e escrevem transcrições e resumos: talat, Biscotti, Humla e mais. Versão do macOS, preço e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -3095,7 +3215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de IA local para atas de reunião no Mac: 14 opções para chamadas e resumos`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de IA local para atas de reunião no Mac: 15 opções para chamadas e resumos`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -3107,10 +3227,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 14 خيارًا للمكالمات والملخصات`,
-    seoTitle: `أفضل 14 تطبيقًا محلية لمحاضر الاجتماعات على Mac`,
-    intro: `تغطي 14 تطبيقًا الطرق الرئيسية لتسجيل مكالمة والحصول على نص مفرَّغ وملاحظات على Mac: ${reviewLink('kea-voice', 'ar')} و${reviewLink('local-transcriber', 'ar')} و${reviewLink('oats', 'ar')} و${reviewLink('huiyi', 'ar')} و${reviewLink('talat', 'ar')} و${reviewLink('meeting-transcriber', 'ar')} و${reviewLink('biscotti', 'ar')} و${reviewLink('humla', 'ar')} و${reviewLink('dicta-actnow', 'ar')} و${reviewLink('muesli', 'ar')} و${reviewLink('openoats', 'ar')} و${reviewLink('aloe-scribe', 'ar')} و${reviewLink('ghosty-notes', 'ar')} و${reviewLink('prokoll', 'ar')}. اختيرت هذه القائمة لنظام Mac: أي إصدار من macOS وأي معالج يحتاجه كل تطبيق، وكيف يلتقط صوت المكالمة، وهل يوفّر تكاملًا مع التقويم أو أيقونة في شريط القوائم، كما يصفها المطوّرون. لرؤية كل الأجهزة راجع [قائمة محاضر الاجتماعات لكل الأجهزة](/ar/power-local-llm/best-local-ai-meeting-notes-apps)، وللكتابة بالصوت راجع [قائمة الإملاء على Mac](/ar/power-local-llm/best-offline-dictation-apps-for-mac)، ولتحويل تسجيل إلى نص راجع [قائمة تحويل الكلام إلى نص على Mac](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac). نوع السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات محاضر الاجتماعات المراجَعة البالغ عددها ${N} التي يذكر سجلها نظام Mac.`,
-    metaDescription: `14 تطبيقًا لنظام Mac تسجّل المكالمات دون روبوت وتكتب النص المفرَّغ والملخصات: talat وBiscotti وHumla وغيرها، مع إصدار macOS والسعر والترخيص.`,
+    title: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 15 خيارًا للمكالمات والملخصات`,
+    seoTitle: `أفضل 15 تطبيقًا محلية لمحاضر الاجتماعات على Mac`,
+    intro: `تغطي 15 تطبيقًا الطرق الرئيسية لتسجيل مكالمة والحصول على نص مفرَّغ وملاحظات على Mac: ${reviewLink('kea-voice', 'ar')} و${reviewLink('local-transcriber', 'ar')} و${reviewLink('oats', 'ar')} و${reviewLink('huiyi', 'ar')} و${reviewLink('talat', 'ar')} و${reviewLink('meeting-transcriber', 'ar')} و${reviewLink('biscotti', 'ar')} و${reviewLink('humla', 'ar')} و${reviewLink('dicta-actnow', 'ar')} و${reviewLink('muesli', 'ar')} و${reviewLink('openoats', 'ar')} و${reviewLink('aloe-scribe', 'ar')} و${reviewLink('ghosty-notes', 'ar')} و${reviewLink('prokoll', 'ar')}. اختيرت هذه القائمة لنظام Mac: أي إصدار من macOS وأي معالج يحتاجه كل تطبيق، وكيف يلتقط صوت المكالمة، وهل يوفّر تكاملًا مع التقويم أو أيقونة في شريط القوائم، كما يصفها المطوّرون. لرؤية كل الأجهزة راجع [قائمة محاضر الاجتماعات لكل الأجهزة](/ar/power-local-llm/best-local-ai-meeting-notes-apps)، وللكتابة بالصوت راجع [قائمة الإملاء على Mac](/ar/power-local-llm/best-offline-dictation-apps-for-mac)، ولتحويل تسجيل إلى نص راجع [قائمة تحويل الكلام إلى نص على Mac](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac). نوع السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول في النهاية جميع تطبيقات محاضر الاجتماعات المراجَعة البالغ عددها ${N} التي يذكر سجلها نظام Mac. ومن اختياراتنا أيضًا ${reviewLink('voxstudio', 'ar')}.`,
+    metaDescription: `15 تطبيقًا لنظام Mac تسجّل المكالمات دون روبوت وتكتب النص المفرَّغ والملخصات: talat وBiscotti وHumla وغيرها، مع إصدار macOS والسعر والترخيص.`,
     twitterDescription: `أي تطبيق لمحاضر الاجتماعات يجدر تثبيته على Mac؟ عشرة اختيارات تسجّل المكالمات دون روبوت، مرتبة حسب إصدار macOS والتقويم وشريط القوائم ونوع السعر، والمعلومات من سجلات التطبيقات.`,
     audience: `مستخدمو Mac الذين يريدون تسجيل المكالمات والمقابلات والمحاضرات والحصول على نص مفرَّغ وملاحظات دون أن ينضم روبوت تسجيل إلى المكالمة`,
     readTime: `9 دقائق للقراءة`,
@@ -3159,7 +3279,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: محاضر باليابانية يمكنك مطابقتها مع الصوت`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: تفريغ مجاني مفتوح المصدر مع مسرد للأسماء`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: مسجّل مفتوح المصدر في شريط القوائم مع وضع محلي`, anchor: 'pick-oats' },
-      { label: `مقارنة الخيارات 14`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: تسجيل بلا روبوت مع ملاحظات مباشرة`, anchor: 'pick-voxstudio' },
+      { label: `مقارنة الخيارات 15`, anchor: 'picks-table' },
       { label: `اختر حسب إصدار macOS وطريقة التقاط المكالمة ومكان تنفيذ العمل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات محاضر الاجتماعات على Mac في الدليل وعددها ${N}`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -3174,7 +3295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `اختيرت 14 تطبيقًا لمحاضر الاجتماعات على Mac حسب إصدار macOS وطريقة التقاط المكالمة والتقويم وشريط القوائم ونوع السعر، وتُقرأ المنصات ونوع السعر والترخيص من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `اختيرت 15 تطبيقًا لمحاضر الاجتماعات على Mac حسب إصدار macOS وطريقة التقاط المكالمة والتقويم وشريط القوائم ونوع السعر، وتُقرأ المنصات ونوع السعر والترخيص من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `يسجّل تطبيق محاضر الاجتماعات مكالمة ويكتب نصًا مفرَّغًا ثم ملخصًا بالقرارات أو المهام. تعني كلمة «محلي» أن التطبيق ينجز هذا العمل على جهاز Mac الخاص بك بدلًا من خدمة ويب، وتعني «دون روبوت» فقط أن أي روبوت تسجيل لا ينضم إلى المكالمة. وتقدّم بعض التطبيقات أيضًا ميزات اختيارية عبر الإنترنت، لذا راجع عمود التشغيل.` },
         ],
         items: [
@@ -3189,6 +3310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `محاضر يابانية تطابقها مع الصوت: ${reviewLink('kea-voice', 'ar')} (Mac وWindows).`,
           `تفريغ مجاني مفتوح المصدر مع قائمة مصطلحات: ${reviewLink('local-transcriber', 'ar')}.`,
           `مسجّل في شريط القوائم بوضع محلي تفعّله أنت: ${reviewLink('oats', 'ar')} (MIT).`,
+          `${reviewLink('voxstudio', 'ar')}: تسجيل على ماك دون روبوت؛ التلخيص يحتاج إلى نموذج محلي أو سحابي.`,
         ],
       },
       whichApp: {
@@ -3208,6 +3330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**اجتماعات تحتاج إلى محضر باليابانية:** ${reviewLink('kea-voice', 'ar')}، مجاني للاستخدام الشخصي حتى 45 دقيقة لكل اجتماع.`,
           `**تسجيلات مليئة بالأسماء والمصطلحات المتخصصة، مجانًا:** ${reviewLink('local-transcriber', 'ar')}.`,
           `**مسجّل مفتوح المصدر في شريط القوائم على Apple silicon:** ${reviewLink('oats', 'ar')} مع اختيار الوضع المحلي.`,
+          `**اجتماعات بلا روبوت تحرّرها لاحقًا كفيديو:** ${reviewLink('voxstudio', 'ar')}.`,
         ],
       },
       pick_talat: {
@@ -3336,9 +3459,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن كنت لا تريد اختيار الوضع بنفسك: الخدمة الافتراضية هي سحابة Ariso التي تستقبل صوتك. وبحسب README لا يدعم الوضع المحلي لغات متعددة، ويتطلب تطبيق Mac معالج Apple silicon ونظام macOS 14 أو أحدث، ونسخة Windows إصدار تمهيدي.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: تسجيل بلا روبوت مع ملاحظات مباشرة`,
+        content: [
+          `**بحسب [مطوّره](https://voxstudio.me/features/meeting-recorder-mac)، يسجّل VoxStudio مكالمات Zoom وMeet وTeams على ماك دون روبوت ويعرض النص والملاحظات مباشرة.** يجري التفريغ وتمييز المتحدثين على الجهاز، ويستخدم التلخيص نموذج الذكاء الذي تضبطه.`,
+          `${factsLine('voxstudio', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت نصًا مباشرًا مجانيًا بلا حدود أو تطبيقًا مفتوح المصدر: تعرض الفئة المجانية التفريغ المباشر لأول 15 دقيقة من كل تسجيل، ومع خدمة ذكاء سحابية يذهب النص إلى المزوّد. أما Meet Bot الظاهر فميزة سحابية مدفوعة.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات 14`,
+        title: `مقارنة الخيارات 15`,
         content: `اقرأ عبر الصف لمقارنة تطبيق واحد، أو أسفل العمود لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -3347,7 +3479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `اختر حسب إصدار macOS وطريقة التقاط المكالمة ومكان تنفيذ العمل`,
         items: [
-          `**تحقق من macOS والمعالج أولًا.** يذكر المطوّرون معالجات Apple للخيارات 14 كلها وHuiYi وحده يذكر أيضًا أجهزة Mac بمعالج Intel: يذكر Aloe Scribe وHumla إصدار macOS 13، ويذكر Meeting Transcriber وMuesli وOpenOats وHuiYi إصدار macOS 14.2، ويذكر talat وBiscotti وDicta وProkoll إصدار macOS 15. تعرض قائمة Apple ثم «حول هذا Mac» إصدار جهازك.`,
+          `**تحقق من macOS والمعالج أولًا.** يذكر المطوّرون معالجات Apple للخيارات 15 كلها وHuiYi وحده يذكر أيضًا أجهزة Mac بمعالج Intel: يذكر Aloe Scribe وHumla إصدار macOS 13، ويذكر Meeting Transcriber وMuesli وOpenOats وHuiYi إصدار macOS 14.2، ويذكر talat وBiscotti وDicta وProkoll إصدار macOS 15. تعرض قائمة Apple ثم «حول هذا Mac» إصدار جهازك.`,
           `**توقّع نافذة طلب إذن لصوت النظام.** يحتاج التقاط الطرف الآخر من المكالمة دون روبوت إلى إذن من macOS: يطلب Meeting Transcriber تسجيل الميكروفون وصوت النظام، ويطلب Muesli «تسجيل الشاشة والصوت من النظام»، ويطلب Biscotti الميكروفون وصوت النظام والوصول إلى التقويم. امنحها من «إعدادات النظام» ثم «الخصوصية والأمان».`,
           `**افصل بين المهام الأربع.** يمكن أن يعمل الالتقاط والتفريغ والملخص والتخزين كلٌّ في مكان مختلف: يفرّغ Meeting Transcriber على Mac ولا يرسل التفريغ إلى خدمة سحابية إلا إذا اخترتها للملخص، ويذكر Humla وMuesli محركات مستضافة اختيارية، والمساعد الذي تربطه عبر MCP، كما يصفه Biscotti وDicta، يرسل ما يقرؤه إلى مزوّده. ويعرض عمود التشغيل «محلي» أو «هجين».`,
           `**جرّب والـ Wi-Fi مطفأ قبل أول مكالمة حقيقية.** نزّل النماذج وأنت متصل، ثم أطفئ الـ Wi-Fi وسجّل اختبارًا قصيرًا وتحقق من أن النص المفرَّغ والملخص لا يزالان يظهران؛ يقول Biscotti وtalat إنهما يعملان دون اتصال، ويقول Aloe Scribe وDicta إنهما يتصلان بالإنترنت فقط لمهام قليلة مذكورة مثل تنزيل النماذج والتحقق من التحديثات.`,
@@ -3421,8 +3553,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 14 خيارًا للمكالمات والملخصات`,
-      description: `14 تطبيقًا لنظام Mac تسجّل المكالمات دون روبوت وتكتب النص المفرَّغ والملخصات: talat وBiscotti وHumla وغيرها، مع إصدار macOS والسعر والترخيص.`,
+      headline: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 15 خيارًا للمكالمات والملخصات`,
+      description: `15 تطبيقًا لنظام Mac تسجّل المكالمات دون روبوت وتكتب النص المفرَّغ والملخصات: talat وBiscotti وHumla وغيرها، مع إصدار macOS والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -3442,7 +3574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 14 خيارًا للمكالمات والملخصات`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي على Mac: 15 خيارًا للمكالمات والملخصات`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },
@@ -3454,11 +3586,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac용 로컬 AI 회의록 앱 추천 14선: 통화 녹음과 요약`,
-    seoTitle: `Mac용 로컬 AI 회의록 앱 추천 14선: 통화와 요약`,
-    intro: `Mac에서 통화를 녹음하고 전사와 회의록을 얻는 주요 방법은 다음 14개 앱으로 대부분 다룰 수 있습니다. ${reviewLink('kea-voice', 'ko')}, ${reviewLink('local-transcriber', 'ko')}, ${reviewLink('oats', 'ko')}, ${reviewLink('huiyi', 'ko')}, ${reviewLink('talat', 'ko')}, ${reviewLink('meeting-transcriber', 'ko')}, ${reviewLink('biscotti', 'ko')}, ${reviewLink('humla', 'ko')}, ${reviewLink('dicta-actnow', 'ko')}, ${reviewLink('muesli', 'ko')}, ${reviewLink('openoats', 'ko')}, ${reviewLink('aloe-scribe', 'ko')}, ${reviewLink('ghosty-notes', 'ko')}, ${reviewLink('prokoll', 'ko')}입니다. 이 목록은 Mac을 기준으로 골랐습니다. 개발사의 설명에 따라 각 앱에 필요한 macOS 버전과 칩, 통화 음성을 가져오는 방식, 캘린더 연동이나 메뉴 막대 아이콘 여부를 봅니다. 모든 기기는 [모든 기기용 회의록 앱 목록](/ko/power-local-llm/best-local-ai-meeting-notes-apps)에서, 음성으로 글을 입력하려면 [Mac용 음성 입력 앱 목록](/ko/power-local-llm/best-offline-dictation-apps-for-mac)에서, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 앱 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)에서 확인하십시오. 가격 유형, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록에 Mac이 있는 리뷰된 회의록 앱 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `봇 없이 통화를 녹음하고 전사와 요약을 만드는 Mac 앱 14개를 소개합니다. talat, Biscotti, Humla 등을 macOS 버전, 가격 유형, 라이선스로 정리했습니다.`,
-    twitterDescription: `Mac에는 어떤 회의록 앱을 설치해야 할까요? 봇 없이 통화를 녹음하는 앱 14개를 macOS 버전, 캘린더, 메뉴 막대, 가격 유형별로 정리했으며, 정보는 앱 기록에 근거합니다.`,
+    title: `Mac용 로컬 AI 회의록 앱 추천 15선: 통화 녹음과 요약`,
+    seoTitle: `Mac용 로컬 AI 회의록 앱 추천 15선: 통화와 요약`,
+    intro: `Mac에서 통화를 녹음하고 전사와 회의록을 얻는 주요 방법은 다음 15개 앱으로 대부분 다룰 수 있습니다. ${reviewLink('kea-voice', 'ko')}, ${reviewLink('local-transcriber', 'ko')}, ${reviewLink('oats', 'ko')}, ${reviewLink('huiyi', 'ko')}, ${reviewLink('talat', 'ko')}, ${reviewLink('meeting-transcriber', 'ko')}, ${reviewLink('biscotti', 'ko')}, ${reviewLink('humla', 'ko')}, ${reviewLink('dicta-actnow', 'ko')}, ${reviewLink('muesli', 'ko')}, ${reviewLink('openoats', 'ko')}, ${reviewLink('aloe-scribe', 'ko')}, ${reviewLink('ghosty-notes', 'ko')}, ${reviewLink('prokoll', 'ko')}입니다. 이 목록은 Mac을 기준으로 골랐습니다. 개발사의 설명에 따라 각 앱에 필요한 macOS 버전과 칩, 통화 음성을 가져오는 방식, 캘린더 연동이나 메뉴 막대 아이콘 여부를 봅니다. 모든 기기는 [모든 기기용 회의록 앱 목록](/ko/power-local-llm/best-local-ai-meeting-notes-apps)에서, 음성으로 글을 입력하려면 [Mac용 음성 입력 앱 목록](/ko/power-local-llm/best-offline-dictation-apps-for-mac)에서, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 앱 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)에서 확인하십시오. 가격 유형, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 기록에 Mac이 있는 리뷰된 회의록 앱 ${N}개가 모두 실려 있습니다. ${reviewLink('voxstudio', 'ko')}도 추천에 넣었습니다.`,
+    metaDescription: `봇 없이 통화를 녹음하고 전사와 요약을 만드는 Mac 앱 15개를 소개합니다. talat, Biscotti, Humla 등을 macOS 버전, 가격 유형, 라이선스로 정리했습니다.`,
+    twitterDescription: `Mac에는 어떤 회의록 앱을 설치해야 할까요? 봇 없이 통화를 녹음하는 앱 15개를 macOS 버전, 캘린더, 메뉴 막대, 가격 유형별로 정리했으며, 정보는 앱 기록에 근거합니다.`,
     audience: `녹음 봇이 통화에 참여하지 않게 하면서 통화, 인터뷰, 강의를 녹음해 전사와 회의록을 얻으려는 Mac 사용자`,
     readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
@@ -3506,7 +3638,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('kea-voice').name}: 음성과 대조해 확인하는 일본어 회의록`, anchor: 'pick-kea-voice' },
       { label: `${toolOf('local-transcriber').name}: 이름 용어집을 지원하는 무료 오픈소스 전사`, anchor: 'pick-local-transcriber' },
       { label: `${toolOf('oats').name}: 로컬 모드를 갖춘 오픈소스 메뉴 막대 녹음 앱`, anchor: 'pick-oats' },
-      { label: `추천 14개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 봇 없는 녹음과 실시간 메모`, anchor: 'pick-voxstudio' },
+      { label: `추천 15개 비교`, anchor: 'picks-table' },
       { label: `macOS 버전, 통화 가져오기 방식, 처리가 이루어지는 위치로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리에 있는 Mac용 회의록 앱 ${N}개 전체`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -3521,7 +3654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mac용 회의록 앱 14개를 macOS 버전, 통화 가져오기 방식, 캘린더, 메뉴 막대, 가격 유형으로 골랐으며, 플랫폼, 가격 유형, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.` },
+          { type: 'one-sentence', text: `Mac용 회의록 앱 15개를 macOS 버전, 통화 가져오기 방식, 캘린더, 메뉴 막대, 가격 유형으로 골랐으며, 플랫폼, 가격 유형, 라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.` },
           { type: 'plain-terms', text: `회의록 앱은 통화를 녹음해 전사를 만들고, 결정 사항이나 할 일이 담긴 요약을 만듭니다. "로컬"은 앱이 이 작업을 웹 서비스가 아니라 사용자의 Mac에서 처리한다는 뜻이고, "봇 없음"은 녹음 봇이 통화에 참여하지 않는다는 뜻일 뿐입니다. 일부 앱은 선택 사항인 온라인 기능도 제공하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -3536,6 +3669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `음성과 대조하는 일본어 회의록: ${reviewLink('kea-voice', 'ko')}(Mac, Windows).`,
           `용어 목록을 쓰는 무료 오픈소스 전사: ${reviewLink('local-transcriber', 'ko')}.`,
           `로컬 모드를 켜서 쓰는 메뉴 막대 녹음: ${reviewLink('oats', 'ko')}(MIT).`,
+          `${reviewLink('voxstudio', 'ko')}: Mac에서 봇 없이 녹음. 요약에는 로컬 또는 클라우드 AI 모델 필요.`,
         ],
       },
       whichApp: {
@@ -3555,6 +3689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**일본어 회의록이 필요한 회의:** ${reviewLink('kea-voice', 'ko')}. 개인 사용은 회의당 45분까지 무료입니다.`,
           `**이름과 전문 용어가 많은 녹음을 무료로:** ${reviewLink('local-transcriber', 'ko')}.`,
           `**Apple silicon의 오픈소스 메뉴 막대 녹음:** ${reviewLink('oats', 'ko')}에서 로컬 모드를 선택합니다.`,
+          `**봇 없이 녹음한 회의를 나중에 영상으로 편집:** ${reviewLink('voxstudio', 'ko')}.`,
         ],
       },
       pick_talat: {
@@ -3683,9 +3818,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `모드를 직접 선택하고 싶지 않다면 적합하지 않습니다. 기본 백엔드는 Ariso의 클라우드이며 음성이 전송됩니다. README에 따르면 로컬 모드는 다국어를 지원하지 않고, Mac 앱은 Apple silicon과 macOS 14 이상이 필요하며, Windows 버전은 프리뷰입니다.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 봇 없는 녹음과 실시간 메모`,
+        content: [
+          `**[개발사](https://voxstudio.me/features/meeting-recorder-mac)에 따르면 VoxStudio는 봇 없이 Zoom, Meet, Teams 통화를 Mac에 녹음하고 글과 메모를 실시간으로 보여 줍니다.** 전사와 화자 구분은 Mac에서 처리하고 요약은 설정한 AI 모델을 씁니다.`,
+          `${factsLine('voxstudio', 'ko', LABELS.ko)}`,
+          `제한 없는 무료 실시간 자막이나 오픈소스를 원하면 맞지 않습니다. 무료 등급의 실시간 전사는 녹음마다 처음 15분이며, 클라우드 AI를 쓰면 전사문이 해당 업체로 갑니다. 보이는 Meet Bot은 유료 클라우드 기능입니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 14개 비교`,
+        title: `추천 15개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 한 가지 항목을 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3694,7 +3838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `macOS 버전, 통화 가져오기 방식, 처리가 이루어지는 위치로 고릅니다`,
         items: [
-          `**먼저 macOS와 칩을 확인합니다.** 개발사는 추천 14개 모두에 Apple 실리콘을 명시했으며 Intel Mac도 언급한 앱은 HuiYi뿐입니다. Aloe Scribe와 Humla는 macOS 13, Meeting Transcriber, Muesli, OpenOats, HuiYi는 macOS 14.2, talat, Biscotti, Dicta, Prokoll은 macOS 15를 명시합니다. Apple 메뉴의 "이 Mac에 관하여"에서 확인할 수 있습니다.`,
+          `**먼저 macOS와 칩을 확인합니다.** 개발사는 추천 15개 모두에 Apple 실리콘을 명시했으며 Intel Mac도 언급한 앱은 HuiYi뿐입니다. Aloe Scribe와 Humla는 macOS 13, Meeting Transcriber, Muesli, OpenOats, HuiYi는 macOS 14.2, talat, Biscotti, Dicta, Prokoll은 macOS 15를 명시합니다. Apple 메뉴의 "이 Mac에 관하여"에서 확인할 수 있습니다.`,
           `**시스템 오디오 권한 안내가 나타날 것을 예상합니다.** 봇 없이 통화 상대의 음성을 가져오려면 macOS 권한이 필요합니다. Meeting Transcriber는 마이크와 시스템 오디오 녹음, Muesli는 화면 및 시스템 오디오 녹음, Biscotti는 마이크, 시스템 오디오, 캘린더 접근을 요청합니다. "시스템 설정"의 "개인정보 보호 및 보안"에서 허용하십시오.`,
           `**네 가지 작업을 나누어 봅니다.** 가져오기, 전사, 요약, 저장은 각각 다른 곳에서 실행될 수 있습니다. Meeting Transcriber는 Mac에서 전사하고 요약용 클라우드 서비스를 고른 경우에만 받아쓰기 내용을 보내며, Humla와 Muesli는 선택 사항인 호스팅 엔진을 명시하며, Biscotti와 Dicta가 설명하는 MCP로 연결한 어시스턴트는 읽은 내용을 자체 제공업체에 보냅니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시됩니다.`,
           `**첫 실제 통화 전에 Wi-Fi를 끄고 테스트합니다.** 온라인일 때 모델을 내려받고 Wi-Fi를 끈 뒤 짧게 녹음해 전사와 요약이 여전히 나오는지 확인하십시오. Biscotti와 talat은 오프라인으로 동작한다고 밝히고, Aloe Scribe와 Dicta는 모델 다운로드와 업데이트 확인 같은 몇 가지 명시된 작업 때만 온라인에 연결된다고 밝힙니다.`,
@@ -3768,8 +3912,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac용 로컬 AI 회의록 앱 추천 14선: 통화 녹음과 요약`,
-      description: `봇 없이 통화를 녹음하고 전사와 요약을 만드는 Mac 앱 14개를 소개합니다. talat, Biscotti, Humla 등을 macOS 버전, 가격 유형, 라이선스로 정리했습니다.`,
+      headline: `Mac용 로컬 AI 회의록 앱 추천 15선: 통화 녹음과 요약`,
+      description: `봇 없이 통화를 녹음하고 전사와 요약을 만드는 Mac 앱 15개를 소개합니다. talat, Biscotti, Humla 등을 macOS 버전, 가격 유형, 라이선스로 정리했습니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3789,7 +3933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 회의록 앱 추천 14선: 통화 녹음과 요약`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac용 로컬 AI 회의록 앱 추천 15선: 통화 녹음과 요약`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-meeting-notes-apps-for-mac' },
       ],
     },
   },

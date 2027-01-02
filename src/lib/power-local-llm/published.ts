@@ -1630,6 +1630,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'vocal2midi-review',
   'harly-review',
   'transcribeit-review',
+  'voxstudio-review',
   'crisp-video-review',
   'vieneu-tts-review',
   'nodetool-review',
@@ -1907,6 +1908,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'ofintech-desk-review',
   'ai-agent-vision-review',
   'rechly-review',
+  'writeamp-review',
   'boki-review',
   'ragleap-core-review',
 ])

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de transcrição offline para Mac: 12 opções para arquivos, legendas e legendas ao vivo',
-  seoTitle: 'Melhores apps de transcrição offline para Mac: 12 opções',
-  metaDescription: 'Doze apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.',
-  twitterDescription: 'Qual app de voz para texto escolher no Mac? Doze apps para arquivos, legendas e legendas ao vivo, por chip e necessidade, com preço e licença tirados dos registros.',
-  intro: 'Doze apps cobrem a maioria das formas de transformar uma gravação em texto no Mac: {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} e {app:whisper-cpp}. Esta é a edição para Mac da [lista de apps de transcrição offline](/power-local-llm/best-offline-speech-to-text-apps), com opções escolhidas pela forma como os apps são instalados e funcionam no macOS. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela longa no final reúne os {N} apps analisados cujo registro cita macOS.',
+  title: 'Melhores apps de transcrição offline para Mac: 13 opções para arquivos, legendas e legendas ao vivo',
+  seoTitle: 'Melhores apps de transcrição offline para Mac: 13 opções',
+  metaDescription: 'Treze apps de voz para texto para Mac que transcrevem no seu computador: Vibe, Aiko, MacParakeet, AudioScript, Whisper.cpp e mais. Preço, chip e licença.',
+  twitterDescription: 'Qual app de voz para texto escolher no Mac? Treze apps para arquivos, legendas e legendas ao vivo, por chip e necessidade, com preço e licença tirados dos registros.',
+  intro: 'Treze apps cobrem a maioria das formas de transformar uma gravação em texto no Mac: {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:aiko}, {app:weesper-transcribe}, {app:whisper-mate}, {app:macparakeet}, {app:audioscript}, {app:mlx-audio} e {app:whisper-cpp}. Esta é a edição para Mac da [lista de apps de transcrição offline](/power-local-llm/best-offline-speech-to-text-apps), com opções escolhidas pela forma como os apps são instalados e funcionam no macOS. Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela longa no final reúne os {N} apps analisados cujo registro cita macOS. Também selecionado: {app:voxstudio}.',
   audience: 'Usuários de Mac que querem transformar entrevistas, aulas, chamadas e vídeos em texto, ou legendar o áudio que o Mac reproduz, sem enviá-lo a um serviço de transcrição',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de transcrição offline para Mac',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Doze apps de voz para texto escolhidos para o Mac por chip e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
+    one: 'Treze apps de voz para texto escolhidos para o Mac por chip e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
     plain: 'Voz para texto transforma fala em texto escrito. “Local” significa que o app faz o trabalho no seu próprio Mac, em vez de enviar o áudio a um serviço na web. Alguns apps também oferecem mecanismos online ou serviços de tradução opcionais, então confira a coluna “Execução”.',
     items: [
       '{app:vibe-transcribe}: download direto gratuito, para arquivos e áudio do sistema. {app:macparakeet}: gratuito, só para Apple silicon, para arquivos, links e reuniões.',
@@ -35,7 +35,8 @@ export const copy: ListCopy = {
       'Arquivos pelo terminal ou por script: {app:ostt} (Linux, macOS).',
       'Atas em japonês conferidas com o áudio: {app:kea-voice} (Mac e Windows).',
       'Transcrições gratuitas e abertas com lista de termos: {app:local-transcriber}.',
-    ],
+      '{app:voxstudio}: arquivos e gravações com quatro modelos locais à escolha; grátis com limites, só Apple silicon.',
+  ],
   },
   which: {
     title: 'Qual app para cada situação no Mac',
@@ -51,7 +52,8 @@ export const copy: ListCopy = {
       '**Transcrever arquivos pelo terminal no Linux ou no Mac:** {app:ostt}.',
       '**Reuniões que precisam de ata em japonês:** {app:kea-voice}, gratuito para uso pessoal até 45 minutos por reunião.',
       '**Gravações cheias de nomes e termos técnicos, de graça:** {app:local-transcriber}.',
-    ],
+      '**Escolha de modelo de voz e falantes em uma só janela:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -138,9 +140,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriber é um app gratuito sob AGPL-3.0 que, segundo [o desenvolvedor](https://koiyal.com/tools/local-transcriber), transcreve e resume gravações no seu computador.** Ele grava no próprio app, usa faster-whisper, aceita um glossário de nomes e termos e adiciona rótulos de falantes, que o desenvolvedor marca como experimentais.',
       skip: 'Dispense se você quer um app de Mac assinado ou uma versão para Mac com Intel: o download para Mac não é assinado e é para Apple silicon. O desenvolvedor chama a versão Linux de versão de teste, e os resumos de gravações muito longas por um modelo local cortam o meio; leia também a transcrição.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Quatro modelos de voz locais em um app para Mac',
+      bestFor: 'Transcrições com modelo à escolha',
+      why: '**O VoxStudio é um app para Mac que, segundo o [desenvolvedor](https://voxstudio.me/mac), transcreve arquivos e gravações no seu Mac com identificação de falantes.** A [página de ajuda](https://voxstudio.me/help/mac/speech-models) lista quatro modelos locais, Qwen3-ASR, Parakeet v3, Cohere Transcribe e Whisper v3 turbo, com exportação em SRT, VTT, TXT, CSV e XLSX.',
+      skip: 'Não é para você se precisa de Mac Intel, código aberto ou transcrições longas grátis: o código é fechado, exige Apple silicon e o nível grátis para em 15 minutos por arquivo. O Lifetime custa 49 dólares uma vez.',
+    },
   ],
   table: {
-    title: 'Comparação das 12 opções',
+    title: 'Comparação das 13 opções',
     text: 'Leia uma linha para avaliar um app ou uma coluna para comparar um dado. Clicar no nome abre a análise do PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {
@@ -161,7 +170,7 @@ export const copy: ListCopy = {
     title: 'Como escolhemos',
     content: [
       'Preço, licença, plataformas, onde o trabalho roda e a data da última atualização ficam guardados uma só vez, no registro de cada app no diretório. Esta página lê esses dados de lá e, por isso, não pode contradizer a análise do app. Uma licença citada aqui vale para o app em si; os modelos de voz que um app baixa têm licenças próprias.',
-      'As doze opções foram escolhidas para o Mac e seguem o site, o README ou a página de loja de cada criador, com link na própria opção. O PromptQuorum não executou nem mediu esses apps em um Mac para esta lista e, por isso, não faz nenhuma afirmação sobre precisão ou velocidade.',
+      'As treze opções foram escolhidas para o Mac e seguem o site, o README ou a página de loja de cada criador, com link na própria opção. O PromptQuorum não executou nem mediu esses apps em um Mac para esta lista e, por isso, não faz nenhuma afirmação sobre precisão ou velocidade.',
       'Um app só aparece com análise própria do PromptQuorum e só vira opção quando o registro mostra uma atualização datada. Apps sem atualização datada aparecem sem data, nunca como “sem atualização”.',
     ],
   },

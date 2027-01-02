@@ -1463,6 +1463,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'vocal2midi-review': 'vocal2midi-review',
   'harly-review': 'harly-review',
   'transcribeit-review': 'transcribeit-review',
+  'voxstudio-review': 'voxstudio-review',
   'crisp-video-review': 'crisp-video-review',
   'vieneu-tts-review': 'vieneu-tts-review',
   'nodetool-review': 'nodetool-review',
@@ -1741,6 +1742,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'ofintech-desk-review': 'ofintech-desk-review',
   'ai-agent-vision-review': 'ai-agent-vision-review',
   'rechly-review': 'rechly-review',
+  'writeamp-review': 'writeamp-review',
   'boki-review': 'boki-review',
   'ragleap-core-review': 'ragleap-core-review',
 }

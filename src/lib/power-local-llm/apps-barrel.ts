@@ -687,6 +687,7 @@ import { app as app_prokoll } from './apps/prokoll'
 import { app as app_respectaso } from './apps/respectaso'
 import { app as app_akatheon } from './apps/akatheon'
 import { app as app_transcribeit } from './apps/transcribeit'
+import { app as app_voxstudio } from './apps/voxstudio'
 import { app as app_martinloop } from './apps/martinloop'
 import { app as app_vigil_soc } from './apps/vigil-soc'
 import { app as app_ilastik } from './apps/ilastik'
@@ -1310,6 +1311,7 @@ import { app as app_applyjin } from './apps/applyjin'
 import { app as app_open_accountant } from './apps/open-accountant'
 import { app as app_ofintech_desk } from './apps/ofintech-desk'
 import { app as app_rechly } from './apps/rechly'
+import { app as app_writeamp } from './apps/writeamp'
 import { app as app_boki } from './apps/boki'
 import { app as app_ragleap_core } from './apps/ragleap-core'
 import { app as app_ai_agent_vision } from './apps/ai-agent-vision'
@@ -1988,6 +1990,7 @@ export const localAiApps: ToolRecord[] = [
   app_respectaso,
   app_akatheon,
   app_transcribeit,
+  app_voxstudio,
   app_martinloop,
   app_vigil_soc,
   app_ilastik,
@@ -2612,6 +2615,7 @@ export const localAiApps: ToolRecord[] = [
   app_ofintech_desk,
   app_ai_agent_vision,
   app_rechly,
+  app_writeamp,
   app_boki,
   app_ragleap_core,
 ]
