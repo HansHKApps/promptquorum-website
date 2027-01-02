@@ -186,6 +186,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Replay a dictation, one-time price"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Dictation plus file transcripts"
     }
   ],
   "de": [
@@ -232,6 +236,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Diktat nachhören, Einmalkauf"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Diktat plus Datei-Transkripte"
     }
   ],
   "fr": [
@@ -278,6 +286,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Réécouter une dictée, achat unique"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Dictée et transcription de fichiers"
     }
   ],
   "ja": [
@@ -324,6 +336,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "聞き直し対応、買い切り"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "音声入力とファイル文字起こし"
     }
   ],
   "zh": [
@@ -370,6 +386,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "可回放听写，一次性购买"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "语音输入加文件转写"
     }
   ],
   "es": [
@@ -416,6 +436,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Reescuchar un dictado, pago único"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Dictado y transcripción de archivos"
     }
   ],
   "pt": [
@@ -462,6 +486,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Reouvir um ditado, pagamento único"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Ditado e transcrição de arquivos"
     }
   ],
   "ar": [
@@ -508,6 +536,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "إعادة سماع الإملاء، شراء لمرة واحدة"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "الإملاء وتفريغ الملفات"
     }
   ],
   "ko": [
@@ -554,6 +586,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "받아쓰기 다시 듣기, 일회 결제"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "받아쓰기와 파일 전사"
     }
   ]
 }
@@ -570,11 +606,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Offline Dictation Apps for Mac: 11 Picks for Typing by Voice in Any Mac App`,
-    seoTitle: `Best Offline Dictation Apps for Mac: 11 Picks to Try`,
-    intro: `Eleven apps cover the main ways to type by voice on a Mac: ${reviewLink('vocaldi', 'en')}, ${reviewLink('ostt', 'en')}, ${reviewLink('vocamac', 'en')}, ${reviewLink('voiceink', 'en')}, ${reviewLink('handy', 'en')}, ${reviewLink('blitztext', 'en')}, ${reviewLink('talkify', 'en')}, ${reviewLink('open-wispr', 'en')}, ${reviewLink('muesli', 'en')}, ${reviewLink('superwhisper', 'en')} and ${reviewLink('heynixi', 'en')}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged dictation.`,
-    metaDescription: `Eleven Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.`,
-    twitterDescription: `Which dictation app should you pick on a Mac? Eleven apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.`,
+    title: `Best Offline Dictation Apps for Mac: 12 Picks for Typing by Voice in Any Mac App`,
+    seoTitle: `Best Offline Dictation Apps for Mac: 12 Picks to Try`,
+    intro: `Twelve apps cover the main ways to type by voice on a Mac: ${reviewLink('vocaldi', 'en')}, ${reviewLink('ostt', 'en')}, ${reviewLink('vocamac', 'en')}, ${reviewLink('voiceink', 'en')}, ${reviewLink('handy', 'en')}, ${reviewLink('blitztext', 'en')}, ${reviewLink('talkify', 'en')}, ${reviewLink('open-wispr', 'en')}, ${reviewLink('muesli', 'en')}, ${reviewLink('superwhisper', 'en')} and ${reviewLink('heynixi', 'en')}. This list is for dictation, which means speaking into any app on your Mac; to turn recordings into text, use the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), and for other devices see the [dictation list for every device](/power-local-llm/best-offline-dictation-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} Mac apps tagged dictation. Also picked: ${reviewLink('voxstudio', 'en')}.`,
+    metaDescription: `Twelve Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.`,
+    twitterDescription: `Which dictation app should you pick on a Mac? Twelve apps that type your voice into any app on your own Mac, by chip, macOS version and price, with facts from the app records.`,
     audience: `Mac users who want to dictate into any app and prefer a speech model that runs on their own Mac`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -619,7 +655,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Free Dictation Plus Voice Commands on Apple Silicon Macs`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: Scriptable Hotkey Dictation for Terminal Users`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: Mac Dictation You Can Replay and Transcribe Again`, anchor: 'pick-vocaldi' },
-      { label: `Comparison of the 11 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Dictation Beside Transcription and Video`, anchor: 'pick-voxstudio' },
+      { label: `Comparison of the 12 Picks`, anchor: 'picks-table' },
       { label: `Choose by Chip, macOS Version, Price and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Mac Dictation Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -634,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Eleven Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Twelve Mac dictation apps are picked by chip, macOS version, price and extras, with platforms, price and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own Mac instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.` },
         ],
         items: [
@@ -646,6 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Recordings and video files are a different job and have their own list: see the [speech-to-text list for Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).`,
           `Scriptable hotkey dictation from the terminal: ${reviewLink('ostt', 'en')} (Linux, macOS).`,
           `Paid Mac dictation with replay: ${reviewLink('vocaldi', 'en')}.`,
+          `${reviewLink('voxstudio', 'en')}: dictation and file transcription in one Mac app; free dictation is limited to 2 minutes.`,
         ],
       },
       whichApp: {
@@ -662,6 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dictate from the terminal and pipe the text into your own commands:** ${reviewLink('ostt', 'en')}.`,
           `**German dictation with a local Mac mode:** ${reviewLink('sprich', 'en')}. **Another device:** the [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) and [Android](/power-local-llm/best-offline-dictation-apps-for-android) dictation lists.`,
           `**Mac, replaying a dictation that came out wrong:** ${reviewLink('vocaldi', 'en')}.`,
+          `**Dictation and file transcripts in one app:** ${reviewLink('voxstudio', 'en')}.`,
         ],
       },
       pick_vocamac: {
@@ -763,9 +802,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want open source or a finished 1.0 release: it is closed source and sold as a paid beta. It needs Apple silicon and macOS 14 or newer. The privacy policy says keeping original recordings is on by default, so check that setting.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Dictation Beside Transcription and Video`,
+        content: [
+          `**VoxStudio types what you say into the app in front and, according to [its maker](https://voxstudio.me/features/dictation-mac), recognises the speech on your Mac.** The same app also transcribes files and records meetings.`,
+          `${factsLine('voxstudio', 'en', LABELS.en)}`,
+          `Skip it if you want long free dictations or an untouched transcript by default: the free tier stops at 2 minutes per dictation, and [AI text cleanup is on by default](https://voxstudio.me/help/mac/dictation-permissions) and can send the text to your configured model. The Mac App Store edition does not type into other apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 11 Picks`,
+        title: `Comparison of the 12 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -848,8 +896,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Offline Dictation Apps for Mac: 11 Picks for Typing by Voice in Any Mac App`,
-      description: `Eleven Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.`,
+      headline: `Best Offline Dictation Apps for Mac: 12 Picks for Typing by Voice in Any Mac App`,
+      description: `Twelve Mac dictation apps that type your voice into any app: VocaMac, VoiceInk, Handy, Blitztext and more. Chip, macOS, price and licence per app.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -869,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps for Mac: 11 Picks for Typing by Voice in Any Mac App`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps for Mac: 12 Picks for Typing by Voice in Any Mac App`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -881,11 +929,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste Offline-Diktier-Apps für den Mac: 11 Empfehlungen zum Tippen per Sprache in jeder Mac-App`,
-    seoTitle: `Beste Diktier-Apps für den Mac offline: 11 Empfehlungen`,
-    intro: `Elf Apps decken die wichtigsten Wege ab, auf dem Mac per Sprache zu tippen: ${reviewLink('vocaldi', 'de')}, ${reviewLink('ostt', 'de')}, ${reviewLink('vocamac', 'de')}, ${reviewLink('voiceink', 'de')}, ${reviewLink('handy', 'de')}, ${reviewLink('blitztext', 'de')}, ${reviewLink('talkify', 'de')}, ${reviewLink('open-wispr', 'de')}, ${reviewLink('muesli', 'de')}, ${reviewLink('superwhisper', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Ihrem Mac; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für den Mac](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac) in Text um, und für andere Geräte gibt es die [Diktier-Liste für alle Geräte](/de/power-local-llm/best-offline-dictation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag Diktat auf.`,
-    metaDescription: `Elf Diktier-Apps für den Mac, die Ihre Stimme in jede App tippen: VocaMac, VoiceInk, Handy, Blitztext u. a. Chip, macOS, Preis und Lizenz je App.`,
-    twitterDescription: `Welche Diktier-App passt auf Ihren Mac? Elf Apps, die Ihre Stimme auf dem eigenen Mac in jede App tippen, nach Chip, macOS-Version und Preis, mit Angaben aus den App-Einträgen.`,
+    title: `Beste Offline-Diktier-Apps für den Mac: 12 Empfehlungen zum Tippen per Sprache in jeder Mac-App`,
+    seoTitle: `Beste Diktier-Apps für den Mac offline: 12 Empfehlungen`,
+    intro: `Zwölf Apps decken die wichtigsten Wege ab, auf dem Mac per Sprache zu tippen: ${reviewLink('vocaldi', 'de')}, ${reviewLink('ostt', 'de')}, ${reviewLink('vocamac', 'de')}, ${reviewLink('voiceink', 'de')}, ${reviewLink('handy', 'de')}, ${reviewLink('blitztext', 'de')}, ${reviewLink('talkify', 'de')}, ${reviewLink('open-wispr', 'de')}, ${reviewLink('muesli', 'de')}, ${reviewLink('superwhisper', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Ihrem Mac; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste für den Mac](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac) in Text um, und für andere Geräte gibt es die [Diktier-Liste für alle Geräte](/de/power-local-llm/best-offline-dictation-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Mac-Apps mit dem Tag Diktat auf. Ebenfalls ausgewählt: ${reviewLink('voxstudio', 'de')}.`,
+    metaDescription: `Zwölf Diktier-Apps für den Mac, die Ihre Stimme in jede App tippen: VocaMac, VoiceInk, Handy, Blitztext u. a. Chip, macOS, Preis und Lizenz je App.`,
+    twitterDescription: `Welche Diktier-App passt auf Ihren Mac? Zwölf Apps, die Ihre Stimme auf dem eigenen Mac in jede App tippen, nach Chip, macOS-Version und Preis, mit Angaben aus den App-Einträgen.`,
     audience: `Mac-Nutzer, die in jede App diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Mac läuft`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -930,7 +978,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Kostenloses Diktieren plus Sprachbefehle auf Macs mit Apple Silicon`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: Skriptfähiges Diktat per Taste für Terminal-Nutzer`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: Mac-Diktat zum Nachhören und erneuten Transkribieren`, anchor: 'pick-vocaldi' },
-      { label: `Vergleich der 11 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Diktat neben Transkription und Video`, anchor: 'pick-voxstudio' },
+      { label: `Vergleich der 12 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Chip, macOS-Version, Preis und Ausführungsort wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Mac-Diktier-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -945,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Elf Mac-Diktier-Apps, nach Chip, macOS-Version, Preis und Zusatzfunktionen ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Zwölf Mac-Diktier-Apps, nach Chip, macOS-Version, Preis und Zusatzfunktionen ausgewählt; Plattformen, Preis und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Mac erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -957,6 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Aufnahmen und Videodateien sind eine andere Aufgabe und haben eine eigene Liste: siehe die [Speech-to-Text-Liste für den Mac](/de/power-local-llm/best-offline-speech-to-text-apps-for-mac).`,
           `Skriptfähiges Diktat per Taste aus dem Terminal: ${reviewLink('ostt', 'de')} (Linux, macOS).`,
           `Kostenpflichtiges Mac-Diktat mit Wiedergabe: ${reviewLink('vocaldi', 'de')}.`,
+          `${reviewLink('voxstudio', 'de')}: Diktat und Datei-Transkription in einer Mac-App; kostenloses Diktat auf 2 Minuten begrenzt.`,
         ],
       },
       whichApp: {
@@ -973,6 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Im Terminal diktieren und den Text an eigene Befehle weitergeben:** ${reviewLink('ostt', 'de')}.`,
           `**Deutsches Diktat mit lokalem Mac-Modus:** ${reviewLink('sprich', 'de')}. **Ein anderes Gerät:** die Diktier-Listen für [iPhone](/de/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/de/power-local-llm/best-offline-dictation-apps-for-windows) und [Android](/de/power-local-llm/best-offline-dictation-apps-for-android).`,
           `**Mac, ein misslungenes Diktat noch einmal abspielen:** ${reviewLink('vocaldi', 'de')}.`,
+          `**Diktat und Datei-Transkripte in einer App:** ${reviewLink('voxstudio', 'de')}.`,
         ],
       },
       pick_vocamac: {
@@ -1074,9 +1125,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Open Source oder eine fertige Version 1.0 wollen: Die App hat geschlossenen Quellcode und wird als kostenpflichtige Beta verkauft. Sie braucht Apple Silicon und macOS 14 oder neuer. Laut Datenschutzerklärung ist das Aufbewahren der Originalaufnahmen voreingestellt; prüfen Sie diese Einstellung.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Diktat neben Transkription und Video`,
+        content: [
+          `**VoxStudio tippt Gesprochenes in die App im Vordergrund und erkennt die Sprache laut [Hersteller](https://voxstudio.me/features/dictation-mac) auf dem Mac.** Dieselbe App transkribiert auch Dateien und nimmt Meetings auf.`,
+          `${factsLine('voxstudio', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie lange Gratis-Diktate oder ab Werk einen unveränderten Text wollen: Die Gratisstufe stoppt bei 2 Minuten pro Diktat, und die [KI-Textbereinigung ist standardmäßig aktiv](https://voxstudio.me/help/mac/dictation-permissions) und kann den Text an Ihr eingestelltes Modell senden. Die Version aus dem Mac App Store tippt nicht in andere Apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 11 Empfehlungen`,
+        title: `Vergleich der 12 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1159,8 +1219,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste Offline-Diktier-Apps für den Mac: 11 Empfehlungen zum Tippen per Sprache in jeder Mac-App`,
-      description: `Elf Diktier-Apps für den Mac, die Ihre Stimme in jede App tippen: VocaMac, VoiceInk, Handy, Blitztext u. a. Chip, macOS, Preis und Lizenz je App.`,
+      headline: `Beste Offline-Diktier-Apps für den Mac: 12 Empfehlungen zum Tippen per Sprache in jeder Mac-App`,
+      description: `Zwölf Diktier-Apps für den Mac, die Ihre Stimme in jede App tippen: VocaMac, VoiceInk, Handy, Blitztext u. a. Chip, macOS, Preis und Lizenz je App.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1180,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps für den Mac: 11 Empfehlungen zum Tippen per Sprache in jeder Mac-App`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps für den Mac: 12 Empfehlungen zum Tippen per Sprache in jeder Mac-App`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -1192,11 +1252,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de dictée vocale hors ligne pour Mac : 11 choix pour saisir à la voix dans n’importe quelle appli`,
-    seoTitle: `Meilleures apps de dictée hors ligne pour Mac : 11 choix`,
-    intro: `Onze applications couvrent les principales façons de saisir du texte à la voix sur un Mac : ${reviewLink('vocaldi', 'fr')}, ${reviewLink('ostt', 'fr')}, ${reviewLink('vocamac', 'fr')}, ${reviewLink('voiceink', 'fr')}, ${reviewLink('handy', 'fr')}, ${reviewLink('blitztext', 'fr')}, ${reviewLink('talkify', 'fr')}, ${reviewLink('open-wispr', 'fr')}, ${reviewLink('muesli', 'fr')}, ${reviewLink('superwhisper', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli de votre Mac ; pour transformer des enregistrements en texte, utilisez la [liste de transcription pour Mac](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac), et pour les autres appareils la [liste de dictée pour tous les appareils](/fr/power-local-llm/best-offline-dictation-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications Mac étiquetées dictée.`,
-    metaDescription: `Onze apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.`,
-    twitterDescription: `Quelle application de dictée choisir sur Mac ? Onze applications qui saisissent votre voix dans n’importe quelle appli sur votre propre Mac, selon la puce, la version de macOS et le prix, avec des informations tirées des fiches du répertoire.`,
+    title: `Meilleures applications de dictée vocale hors ligne pour Mac : 12 choix pour saisir à la voix dans n’importe quelle appli`,
+    seoTitle: `Meilleures apps de dictée hors ligne pour Mac : 12 choix`,
+    intro: `Douze applications couvrent les principales façons de saisir du texte à la voix sur un Mac : ${reviewLink('vocaldi', 'fr')}, ${reviewLink('ostt', 'fr')}, ${reviewLink('vocamac', 'fr')}, ${reviewLink('voiceink', 'fr')}, ${reviewLink('handy', 'fr')}, ${reviewLink('blitztext', 'fr')}, ${reviewLink('talkify', 'fr')}, ${reviewLink('open-wispr', 'fr')}, ${reviewLink('muesli', 'fr')}, ${reviewLink('superwhisper', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli de votre Mac ; pour transformer des enregistrements en texte, utilisez la [liste de transcription pour Mac](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac), et pour les autres appareils la [liste de dictée pour tous les appareils](/fr/power-local-llm/best-offline-dictation-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications Mac étiquetées dictée. Également retenu : ${reviewLink('voxstudio', 'fr')}.`,
+    metaDescription: `Douze apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.`,
+    twitterDescription: `Quelle application de dictée choisir sur Mac ? Douze applications qui saisissent votre voix dans n’importe quelle appli sur votre propre Mac, selon la puce, la version de macOS et le prix, avec des informations tirées des fiches du répertoire.`,
     audience: `Les utilisateurs de Mac qui veulent dicter dans n’importe quelle appli et préfèrent un modèle vocal qui tourne sur leur propre Mac`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1241,7 +1301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Dictée gratuite et commandes vocales sur Mac Apple silicon`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: Dictée scriptable par raccourci pour le terminal`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: Dictée sur Mac à réécouter et retranscrire`, anchor: 'pick-vocaldi' },
-      { label: `Comparaison des 11 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: La dictée avec la transcription et la vidéo`, anchor: 'pick-voxstudio' },
+      { label: `Comparaison des 12 choix`, anchor: 'picks-table' },
       { label: `Choisir selon la puce, la version de macOS, le prix et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de dictée pour Mac du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1256,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Onze applications de dictée pour Mac sont choisies selon la puce, la version de macOS, le prix et les options, avec plateformes, prix et licence lus dans la fiche de chacune.` },
+          { type: 'one-sentence', text: `Douze applications de dictée pour Mac sont choisies selon la puce, la version de macOS, le prix et les options, avec plateformes, prix et licence lus dans la fiche de chacune.` },
           { type: 'plain-terms', text: `Dicter, c’est parler et obtenir le texte saisi dans l’appli que vous utilisez. « Local » signifie que l’application travaille sur votre propre Mac au lieu d’envoyer votre voix à un service web. Certaines applications proposent aussi des moteurs en ligne facultatifs : consultez donc la colonne Exécution.` },
         ],
         items: [
@@ -1268,6 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Les enregistrements et les fichiers vidéo sont un autre usage et ont leur propre liste : voir la [liste de transcription pour Mac](/fr/power-local-llm/best-offline-speech-to-text-apps-for-mac).`,
           `Dictée scriptable par raccourci depuis le terminal : ${reviewLink('ostt', 'fr')} (Linux, macOS).`,
           `Dictée payante sur Mac avec réécoute : ${reviewLink('vocaldi', 'fr')}.`,
+          `${reviewLink('voxstudio', 'fr')} : dictée et transcription de fichiers dans une app Mac ; dictée gratuite limitée à 2 minutes.`,
         ],
       },
       whichApp: {
@@ -1284,6 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dicter depuis le terminal et envoyer le texte à vos commandes :** ${reviewLink('ostt', 'fr')}.`,
           `**Dictée en allemand avec un mode local sur Mac :** ${reviewLink('sprich', 'fr')}. **Un autre appareil :** les listes de dictée pour [iPhone](/fr/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/fr/power-local-llm/best-offline-dictation-apps-for-windows) et [Android](/fr/power-local-llm/best-offline-dictation-apps-for-android).`,
           `**Mac, réécouter une dictée mal transcrite :** ${reviewLink('vocaldi', 'fr')}.`,
+          `**Dictée et transcription de fichiers dans une seule app :** ${reviewLink('voxstudio', 'fr')}.`,
         ],
       },
       pick_vocamac: {
@@ -1385,9 +1448,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez un logiciel libre ou une version 1.0 aboutie : le code est fermé et l’application est vendue en bêta payante. Elle exige Apple Silicon et macOS 14 ou plus récent. Selon la politique de confidentialité, la conservation des enregistrements d’origine est activée par défaut ; vérifiez ce réglage.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: La dictée avec la transcription et la vidéo`,
+        content: [
+          `**VoxStudio saisit ce que vous dites dans l’application au premier plan et, selon [son éditeur](https://voxstudio.me/features/dictation-mac), reconnaît la parole sur votre Mac.** La même application transcrit aussi des fichiers et enregistre des réunions.`,
+          `${factsLine('voxstudio', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez de longues dictées gratuites ou un texte intact par défaut : l’offre gratuite s’arrête à 2 minutes par dictée, et le [nettoyage du texte par IA est activé par défaut](https://voxstudio.me/help/mac/dictation-permissions) et peut envoyer le texte au modèle configuré. La version du Mac App Store ne saisit pas dans les autres applications.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 11 choix`,
+        title: `Comparaison des 12 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1470,8 +1542,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de dictée vocale hors ligne pour Mac : 11 choix pour saisir à la voix dans n’importe quelle appli`,
-      description: `Onze apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.`,
+      headline: `Meilleures applications de dictée vocale hors ligne pour Mac : 12 choix pour saisir à la voix dans n’importe quelle appli`,
+      description: `Douze apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1491,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne pour Mac : 11 choix pour saisir à la voix dans n’importe quelle appli`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne pour Mac : 12 choix pour saisir à la voix dans n’importe quelle appli`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -1503,11 +1575,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac向けオフライン音声入力アプリおすすめ11選：どのMacアプリにも声で入力できる`,
-    seoTitle: `Mac向けオフライン音声入力アプリおすすめ11選と選び方`,
-    intro: `Macで声を使って文字入力する主な方法は、${reviewLink('vocaldi', 'ja')}、${reviewLink('ostt', 'ja')}、${reviewLink('vocamac', 'ja')}、${reviewLink('voiceink', 'ja')}、${reviewLink('handy', 'ja')}、${reviewLink('blitztext', 'ja')}、${reviewLink('talkify', 'ja')}、${reviewLink('open-wispr', 'ja')}、${reviewLink('muesli', 'ja')}、${reviewLink('superwhisper', 'ja')}、${reviewLink('heynixi', 'ja')}の11個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/ja/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた${N}本をすべて掲載しています。`,
-    metaDescription: `Macでどのアプリにも声で文字入力できるオフライン対応アプリ11本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。`,
-    twitterDescription: `Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる11本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。`,
+    title: `Mac向けオフライン音声入力アプリおすすめ12選：どのMacアプリにも声で入力できる`,
+    seoTitle: `Mac向けオフライン音声入力アプリおすすめ12選と選び方`,
+    intro: `Macで声を使って文字入力する主な方法は、${reviewLink('vocaldi', 'ja')}、${reviewLink('ostt', 'ja')}、${reviewLink('vocamac', 'ja')}、${reviewLink('voiceink', 'ja')}、${reviewLink('handy', 'ja')}、${reviewLink('blitztext', 'ja')}、${reviewLink('talkify', 'ja')}、${reviewLink('open-wispr', 'ja')}、${reviewLink('muesli', 'ja')}、${reviewLink('superwhisper', 'ja')}、${reviewLink('heynixi', 'ja')}の12個のアプリでカバーできます。このリストは音声入力、つまりMacのどのアプリにも話しかけて入力する使い方が対象です。録音を文字にしたい場合は[Mac向け文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)を、ほかの端末については[全端末向け音声入力リスト](/ja/power-local-llm/best-offline-dictation-apps)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から読み取っており、末尾の表にはMac対応で「音声入力」タグが付いた${N}本をすべて掲載しています。ほかに${reviewLink('voxstudio', 'ja')}も選びました。`,
+    metaDescription: `Macでどのアプリにも声で文字入力できるオフライン対応アプリ12本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。`,
+    twitterDescription: `Macで使う音声入力アプリはどれがよいか。自分のMac上で声をどのアプリにも文字入力できる12本を、チップ、macOSのバージョン、価格別に紹介します。情報はアプリ記録から読み取っています。`,
     audience: `どのアプリにも音声で入力したく、自分のMac上で動く音声モデルを使いたいMacユーザー`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1552,7 +1624,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: 無料の音声入力と音声コマンド（Apple silicon搭載Mac）`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: 端末ユーザー向けのスクリプト可能な音声入力`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: 聞き直して再文字起こしできるMacの音声入力`, anchor: 'pick-vocaldi' },
-      { label: `11個の推奨アプリの比較`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 文字起こしと動画編集も兼ねる音声入力`, anchor: 'pick-voxstudio' },
+      { label: `12個の推奨アプリの比較`, anchor: 'picks-table' },
       { label: `チップ、macOSのバージョン、価格、動作場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにあるMac向け音声入力アプリ全${N}本`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1567,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `チップ、macOSのバージョン、価格、付加機能別に選んだ11個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `チップ、macOSのバージョン、価格、付加機能別に選んだ12個のMac向け音声入力アプリです。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のMacの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1579,6 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `録音や動画ファイルは別の用途で、専用のリストがあります。[Mac向け文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps-for-mac)をご覧ください。`,
           `端末から使うスクリプト可能な音声入力：${reviewLink('ostt', 'ja')}（Linux、macOS）。`,
           `聞き直せる有料のMac音声入力：${reviewLink('vocaldi', 'ja')}。`,
+          `${reviewLink('voxstudio', 'ja')}：音声入力とファイル文字起こしを1つのMacアプリで。無料の音声入力は2分まで。`,
         ],
       },
       whichApp: {
@@ -1595,6 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**端末で音声入力し、自分のコマンドに渡す：**${reviewLink('ostt', 'ja')}。`,
           `**ドイツ語の音声入力とMacのローカルモード：**${reviewLink('sprich', 'ja')}。**ほかの端末：**[iPhone](/ja/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/ja/power-local-llm/best-offline-dictation-apps-for-windows)、[Android](/ja/power-local-llm/best-offline-dictation-apps-for-android)向けの音声入力リスト。`,
           `**Macで、うまく入力できなかった発話を聞き直す：** ${reviewLink('vocaldi', 'ja')}。`,
+          `**音声入力とファイル文字起こしを1つに：** ${reviewLink('voxstudio', 'ja')}。`,
         ],
       },
       pick_vocamac: {
@@ -1696,9 +1771,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 文字起こしと動画編集も兼ねる音声入力`,
+        content: [
+          `**VoxStudioは話した内容を手前のアプリに入力し、[開発元](https://voxstudio.me/features/dictation-mac)によると音声認識はMac上で行います。** 同じアプリでファイルの文字起こしと会議の録音もできます。`,
+          `${factsLine('voxstudio', 'ja', LABELS.ja)}`,
+          `長時間の無料音声入力や、初期状態で手を加えない文章が欲しいなら不向きです。無料版は1回2分まで、[AIによる文章整形は初期状態でオン](https://voxstudio.me/help/mac/dictation-permissions)で、設定中のモデルに文章を送ることがあります。Mac App Store版は他のアプリに直接入力しません。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `11個の推奨アプリの比較`,
+        title: `12個の推奨アプリの比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。アプリ名をクリックすると、PromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から読み取っています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1781,8 +1865,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac向けオフライン音声入力アプリおすすめ11選：どのMacアプリにも声で入力できる`,
-      description: `Macでどのアプリにも声で文字入力できるオフライン対応アプリ11本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。`,
+      headline: `Mac向けオフライン音声入力アプリおすすめ12選：どのMacアプリにも声で入力できる`,
+      description: `Macでどのアプリにも声で文字入力できるオフライン対応アプリ12本を紹介。VocaMac、VoiceInk、Handy、Blitztextなど。チップ、macOS、価格、ライセンスを掲載。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1802,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac向けオフライン音声入力アプリおすすめ11選：どのMacアプリにも声で入力できる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac向けオフライン音声入力アプリおすすめ12選：どのMacアプリにも声で入力できる`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -1814,11 +1898,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac 离线语音听写应用推荐：11 款可在任意 Mac 应用中语音输入的选择`,
-    seoTitle: `Mac 离线语音听写应用推荐：11 款可在任意应用输入`,
-    intro: `在 Mac 上用语音输入文字，主要有 11 款应用可选：${reviewLink('vocaldi', 'zh')}、${reviewLink('ostt', 'zh')}、${reviewLink('vocamac', 'zh')}、${reviewLink('voiceink', 'zh')}、${reviewLink('handy', 'zh')}、${reviewLink('blitztext', 'zh')}、${reviewLink('talkify', 'zh')}、${reviewLink('open-wispr', 'zh')}、${reviewLink('muesli', 'zh')}、${reviewLink('superwhisper', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。这份清单针对听写，也就是对着 Mac 上的任意应用说话输入；若要把录音转成文字，请使用 [Mac 版语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)，其他设备请看[全设备听写列表](/zh/power-local-llm/best-offline-dictation-apps)。价格、平台、许可证和最近更新均读取自各应用的目录记录，文末表格列出了所有 ${N} 款支持 Mac 且带有“听写”标签的应用。`,
-    metaDescription: `11 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。`,
-    twitterDescription: `在 Mac 上该选哪款听写应用？11 款能在你自己的 Mac 上把语音输入到任意应用的应用，按芯片、macOS 版本和价格分类，信息来自应用记录。`,
+    title: `Mac 离线语音听写应用推荐：12 款可在任意 Mac 应用中语音输入的选择`,
+    seoTitle: `Mac 离线语音听写应用推荐：12 款可在任意应用输入`,
+    intro: `在 Mac 上用语音输入文字，主要有 12 款应用可选：${reviewLink('vocaldi', 'zh')}、${reviewLink('ostt', 'zh')}、${reviewLink('vocamac', 'zh')}、${reviewLink('voiceink', 'zh')}、${reviewLink('handy', 'zh')}、${reviewLink('blitztext', 'zh')}、${reviewLink('talkify', 'zh')}、${reviewLink('open-wispr', 'zh')}、${reviewLink('muesli', 'zh')}、${reviewLink('superwhisper', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。这份清单针对听写，也就是对着 Mac 上的任意应用说话输入；若要把录音转成文字，请使用 [Mac 版语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)，其他设备请看[全设备听写列表](/zh/power-local-llm/best-offline-dictation-apps)。价格、平台、许可证和最近更新均读取自各应用的目录记录，文末表格列出了所有 ${N} 款支持 Mac 且带有“听写”标签的应用。另外入选：${reviewLink('voxstudio', 'zh')}。`,
+    metaDescription: `12 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。`,
+    twitterDescription: `在 Mac 上该选哪款听写应用？12 款能在你自己的 Mac 上把语音输入到任意应用的应用，按芯片、macOS 版本和价格分类，信息来自应用记录。`,
     audience: `想在任意应用中语音输入、并更愿意使用在自己 Mac 上运行的语音模型的 Mac 用户`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -1863,7 +1947,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Apple silicon Mac 上的免费语音输入与语音命令`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: 面向终端用户的可脚本化听写`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: 可回放并重新转写的 Mac 听写`, anchor: 'pick-vocaldi' },
-      { label: `11 款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 语音输入兼顾转写和视频`, anchor: 'pick-voxstudio' },
+      { label: `12 款推荐应用对比`, anchor: 'picks-table' },
       { label: `按芯片、macOS 版本、价格和运行位置选择`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款 Mac 听写应用`, anchor: 'all-apps' },
       { label: `我们如何选择`, anchor: 'how-we-chose' },
@@ -1878,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按芯片、macOS 版本、价格和附加功能挑选的 11 款 Mac 听写应用，平台、价格和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按芯片、macOS 版本、价格和附加功能挑选的 12 款 Mac 听写应用，平台、价格和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的 Mac 上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。` },
         ],
         items: [
@@ -1890,6 +1975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `录音和视频文件是另一项任务，有单独的列表：请看 [Mac 版语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps-for-mac)。`,
           `终端里可脚本化的快捷键听写：${reviewLink('ostt', 'zh')}（Linux、macOS）。`,
           `支持回放的 Mac 付费听写：${reviewLink('vocaldi', 'zh')}。`,
+          `${reviewLink('voxstudio', 'zh')}：语音输入和文件转写合于一个 Mac 应用；免费语音输入限 2 分钟。`,
         ],
       },
       whichApp: {
@@ -1906,6 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**在终端听写并把文字交给自己的命令：**${reviewLink('ostt', 'zh')}。`,
           `**德语听写，且在 Mac 上有本地模式：**${reviewLink('sprich', 'zh')}。**其他设备：**请看 [iPhone](/zh/power-local-llm/best-offline-dictation-apps-for-iphone)、[Windows](/zh/power-local-llm/best-offline-dictation-apps-for-windows) 和 [Android](/zh/power-local-llm/best-offline-dictation-apps-for-android) 听写列表。`,
           `**在 Mac 上回放出错的听写：** ${reviewLink('vocaldi', 'zh')}。`,
+          `**语音输入和文件转写二合一：**${reviewLink('voxstudio', 'zh')}。`,
         ],
       },
       pick_vocamac: {
@@ -2007,9 +2094,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要开源软件或成熟的 1.0 版本，请跳过：它闭源，并以付费测试版出售。需要 Apple silicon 和 macOS 14 或更高版本。隐私政策称默认保留原始录音，请检查该设置。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 语音输入兼顾转写和视频`,
+        content: [
+          `**VoxStudio 把你说的话输入到前台应用，据[开发者](https://voxstudio.me/features/dictation-mac)介绍，语音识别在 Mac 上完成。**同一应用还能转写文件、录制会议。`,
+          `${factsLine('voxstudio', 'zh', LABELS.zh)}`,
+          `如果你想要长时间免费语音输入，或默认不改动原文，请跳过：免费版每次语音输入最多 2 分钟，[AI 文字润色默认开启](https://voxstudio.me/help/mac/dictation-permissions)，可能把文字发给所配置的模型。Mac App Store 版不会向其他应用键入。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `11 款推荐应用对比`,
+        title: `12 款推荐应用对比`,
         content: `横向阅读一行可以评估一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息都来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -2092,8 +2188,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 离线语音听写应用推荐：11 款可在任意 Mac 应用中语音输入的选择`,
-      description: `11 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。`,
+      headline: `Mac 离线语音听写应用推荐：12 款可在任意 Mac 应用中语音输入的选择`,
+      description: `12 款可在 Mac 上用语音向任意应用输入文字的听写应用：VocaMac、VoiceInk、Handy、Blitztext 等，列出芯片、macOS、价格与许可证。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -2113,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 离线语音听写应用推荐：11 款可在任意 Mac 应用中语音输入的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 离线语音听写应用推荐：12 款可在任意 Mac 应用中语音输入的选择`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -2125,11 +2221,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de dictado sin conexión para Mac: 11 opciones para escribir con la voz en cualquier app del Mac`,
-    seoTitle: `Mejores apps de dictado sin conexión para Mac: 11 opciones`,
-    intro: `Once apps cubren las principales formas de escribir con la voz en un Mac: ${reviewLink('vocaldi', 'es')}, ${reviewLink('ostt', 'es')}, ${reviewLink('vocamac', 'es')}, ${reviewLink('voiceink', 'es')}, ${reviewLink('handy', 'es')}, ${reviewLink('blitztext', 'es')}, ${reviewLink('talkify', 'es')}, ${reviewLink('open-wispr', 'es')}, ${reviewLink('muesli', 'es')}, ${reviewLink('superwhisper', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista es para el dictado, es decir, hablar en cualquier app de tu Mac; para convertir grabaciones en texto, usa la [lista de voz a texto para Mac](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac), y para otros dispositivos la [lista de dictado para todos los dispositivos](/es/power-local-llm/best-offline-dictation-apps). El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio; la tabla final reúne las ${N} apps para Mac etiquetadas como dictado.`,
-    metaDescription: `Once apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.`,
-    twitterDescription: `¿Qué app de dictado elegir en un Mac? Once apps que escriben tu voz en cualquier app de tu propio Mac, según el chip, la versión de macOS y el precio, con datos tomados de los registros de las apps.`,
+    title: `Mejores apps de dictado sin conexión para Mac: 12 opciones para escribir con la voz en cualquier app del Mac`,
+    seoTitle: `Mejores apps de dictado sin conexión para Mac: 12 opciones`,
+    intro: `Doce apps cubren las principales formas de escribir con la voz en un Mac: ${reviewLink('vocaldi', 'es')}, ${reviewLink('ostt', 'es')}, ${reviewLink('vocamac', 'es')}, ${reviewLink('voiceink', 'es')}, ${reviewLink('handy', 'es')}, ${reviewLink('blitztext', 'es')}, ${reviewLink('talkify', 'es')}, ${reviewLink('open-wispr', 'es')}, ${reviewLink('muesli', 'es')}, ${reviewLink('superwhisper', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista es para el dictado, es decir, hablar en cualquier app de tu Mac; para convertir grabaciones en texto, usa la [lista de voz a texto para Mac](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac), y para otros dispositivos la [lista de dictado para todos los dispositivos](/es/power-local-llm/best-offline-dictation-apps). El precio, las plataformas, la licencia y la última actualización proceden del registro de cada app en el directorio; la tabla final reúne las ${N} apps para Mac etiquetadas como dictado. También seleccionada: ${reviewLink('voxstudio', 'es')}.`,
+    metaDescription: `Doce apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.`,
+    twitterDescription: `¿Qué app de dictado elegir en un Mac? Doce apps que escriben tu voz en cualquier app de tu propio Mac, según el chip, la versión de macOS y el precio, con datos tomados de los registros de las apps.`,
     audience: `Usuarios de Mac que quieren dictar en cualquier app y prefieren un modelo de voz que se ejecute en su propio Mac`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2174,7 +2270,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Dictado gratis y comandos de voz en Mac con Apple silicon`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: Dictado programable con atajo para usuarios de terminal`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: Dictado en Mac que puedes volver a escuchar y transcribir`, anchor: 'pick-vocaldi' },
-      { label: `Comparación de las 11 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Dictado junto a transcripción y vídeo`, anchor: 'pick-voxstudio' },
+      { label: `Comparación de las 12 opciones`, anchor: 'picks-table' },
       { label: `Elige según el chip, la versión de macOS, el precio y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de dictado para Mac del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2189,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Once apps de dictado para Mac elegidas por chip, versión de macOS, precio y extras, con plataformas, precio y licencia leídos del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Doce apps de dictado para Mac elegidas por chip, versión de macOS, precio y extras, con plataformas, precio y licencia leídos del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `Dictar significa hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio Mac en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna Ejecución.` },
         ],
         items: [
@@ -2201,6 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Las grabaciones y los archivos de vídeo son otra tarea y tienen su propia lista: consulta la [lista de voz a texto para Mac](/es/power-local-llm/best-offline-speech-to-text-apps-for-mac).`,
           `Dictado programable con atajo desde el terminal: ${reviewLink('ostt', 'es')} (Linux, macOS).`,
           `Dictado de pago en Mac con reproducción: ${reviewLink('vocaldi', 'es')}.`,
+          `${reviewLink('voxstudio', 'es')}: dictado y transcripción de archivos en una app de Mac; el dictado gratis se limita a 2 minutos.`,
         ],
       },
       whichApp: {
@@ -2217,6 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dictar desde el terminal y pasar el texto a tus comandos:** ${reviewLink('ostt', 'es')}.`,
           `**Dictado en alemán con un modo local en Mac:** ${reviewLink('sprich', 'es')}. **Otro dispositivo:** las listas de dictado para [iPhone](/es/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/es/power-local-llm/best-offline-dictation-apps-for-windows) y [Android](/es/power-local-llm/best-offline-dictation-apps-for-android).`,
           `**Mac, volver a escuchar un dictado que salió mal:** ${reviewLink('vocaldi', 'es')}.`,
+          `**Dictado y transcripciones de archivos en una sola app:** ${reviewLink('voxstudio', 'es')}.`,
         ],
       },
       pick_vocamac: {
@@ -2318,9 +2417,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres código abierto o una versión 1.0 terminada: es de código cerrado y se vende como beta de pago. Exige Apple silicon y macOS 14 o posterior. La política de privacidad dice que conservar las grabaciones originales viene activado, así que revisa ese ajuste.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Dictado junto a transcripción y vídeo`,
+        content: [
+          `**VoxStudio escribe lo que dices en la app que tienes delante y, según [su desarrollador](https://voxstudio.me/features/dictation-mac), reconoce la voz en tu Mac.** La misma app transcribe archivos y graba reuniones.`,
+          `${factsLine('voxstudio', 'es', LABELS.es)}`,
+          `No es para ti si quieres dictados largos gratis o el texto sin tocar por defecto: el nivel gratis se detiene en 2 minutos por dictado, y la [corrección con IA viene activada](https://voxstudio.me/help/mac/dictation-permissions) y puede enviar el texto al modelo configurado. La versión del Mac App Store no escribe en otras apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 11 opciones`,
+        title: `Comparación de las 12 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre su reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2403,8 +2511,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de dictado sin conexión para Mac: 11 opciones para escribir con la voz en cualquier app del Mac`,
-      description: `Once apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.`,
+      headline: `Mejores apps de dictado sin conexión para Mac: 12 opciones para escribir con la voz en cualquier app del Mac`,
+      description: `Doce apps de dictado para Mac que escriben tu voz en cualquier app: VocaMac, VoiceInk, Handy, Blitztext y más. Chip, macOS, precio y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2424,7 +2532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado sin conexión para Mac: 11 opciones para escribir con la voz en cualquier app del Mac`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado sin conexión para Mac: 12 opciones para escribir con la voz en cualquier app del Mac`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -2436,11 +2544,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de ditado offline para Mac: 11 opções para digitar com a voz em qualquer app do Mac`,
-    seoTitle: `Melhores apps de ditado offline para Mac: 11 opções`,
-    intro: `Onze apps cobrem as principais formas de digitar com a voz em um Mac: ${reviewLink('vocaldi', 'pt')}, ${reviewLink('ostt', 'pt')}, ${reviewLink('vocamac', 'pt')}, ${reviewLink('voiceink', 'pt')}, ${reviewLink('handy', 'pt')}, ${reviewLink('blitztext', 'pt')}, ${reviewLink('talkify', 'pt')}, ${reviewLink('open-wispr', 'pt')}, ${reviewLink('muesli', 'pt')}, ${reviewLink('superwhisper', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista é para ditado, ou seja, falar em qualquer app do seu Mac; para transformar gravações em texto, use a [lista de voz para texto para Mac](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac), e para outros dispositivos a [lista de ditado para todos os dispositivos](/pt/power-local-llm/best-offline-dictation-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório; a tabela final reúne os ${N} apps para Mac marcados como ditado.`,
-    metaDescription: `Onze apps de ditado para Mac que digitam sua voz em qualquer app: VocaMac, VoiceInk, Handy, Blitztext e mais. Chip, macOS, preço e licença de cada app.`,
-    twitterDescription: `Qual app de ditado escolher no Mac? Onze apps que digitam sua voz em qualquer app do seu próprio Mac, por chip, versão do macOS e preço, com dados tirados dos registros dos apps.`,
+    title: `Melhores apps de ditado offline para Mac: 12 opções para digitar com a voz em qualquer app do Mac`,
+    seoTitle: `Melhores apps de ditado offline para Mac: 12 opções`,
+    intro: `Doze apps cobrem as principais formas de digitar com a voz em um Mac: ${reviewLink('vocaldi', 'pt')}, ${reviewLink('ostt', 'pt')}, ${reviewLink('vocamac', 'pt')}, ${reviewLink('voiceink', 'pt')}, ${reviewLink('handy', 'pt')}, ${reviewLink('blitztext', 'pt')}, ${reviewLink('talkify', 'pt')}, ${reviewLink('open-wispr', 'pt')}, ${reviewLink('muesli', 'pt')}, ${reviewLink('superwhisper', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista é para ditado, ou seja, falar em qualquer app do seu Mac; para transformar gravações em texto, use a [lista de voz para texto para Mac](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac), e para outros dispositivos a [lista de ditado para todos os dispositivos](/pt/power-local-llm/best-offline-dictation-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório; a tabela final reúne os ${N} apps para Mac marcados como ditado. Também selecionado: ${reviewLink('voxstudio', 'pt')}.`,
+    metaDescription: `Doze apps de ditado para Mac que digitam sua voz em qualquer app: VocaMac, VoiceInk, Handy, Blitztext e mais. Chip, macOS, preço e licença de cada app.`,
+    twitterDescription: `Qual app de ditado escolher no Mac? Doze apps que digitam sua voz em qualquer app do seu próprio Mac, por chip, versão do macOS e preço, com dados tirados dos registros dos apps.`,
     audience: `Usuários de Mac que querem ditar em qualquer app e preferem um modelo de voz que rode no próprio Mac`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2485,7 +2593,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Ditado grátis e comandos de voz em Macs com Apple silicon`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: Ditado programável por atalho para quem usa o terminal`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: Ditado no Mac que você pode ouvir e transcrever de novo`, anchor: 'pick-vocaldi' },
-      { label: `Comparação das 11 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Ditado junto com transcrição e vídeo`, anchor: 'pick-voxstudio' },
+      { label: `Comparação das 12 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo chip, pela versão do macOS, pelo preço e pelo lugar onde o app roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de ditado para Mac do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2500,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Onze apps de ditado para Mac escolhidos por chip, versão do macOS, preço e extras, com plataformas, preço e licença lidos do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Doze apps de ditado para Mac escolhidos por chip, versão do macOS, preço e extras, com plataformas, preço e licença lidos do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Ditar significa falar e ter o texto digitado no app que você está usando. “Local” significa que o app faz o trabalho no seu próprio Mac em vez de enviar sua voz a um serviço da web. Alguns apps também oferecem mecanismos online opcionais, então confira a coluna Execução.` },
         ],
         items: [
@@ -2512,6 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Gravações e arquivos de vídeo são outra tarefa e têm lista própria: veja a [lista de voz para texto para Mac](/pt/power-local-llm/best-offline-speech-to-text-apps-for-mac).`,
           `Ditado programável por atalho no terminal: ${reviewLink('ostt', 'pt')} (Linux, macOS).`,
           `Ditado pago no Mac com reprodução: ${reviewLink('vocaldi', 'pt')}.`,
+          `${reviewLink('voxstudio', 'pt')}: ditado e transcrição de arquivos em um app para Mac; ditado grátis limitado a 2 minutos.`,
         ],
       },
       whichApp: {
@@ -2528,6 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ditar pelo terminal e mandar o texto para seus comandos:** ${reviewLink('ostt', 'pt')}.`,
           `**Ditado em alemão com um modo local no Mac:** ${reviewLink('sprich', 'pt')}. **Outro dispositivo:** as listas de ditado para [iPhone](/pt/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/pt/power-local-llm/best-offline-dictation-apps-for-windows) e [Android](/pt/power-local-llm/best-offline-dictation-apps-for-android).`,
           `**Mac, ouvir de novo um ditado que saiu errado:** ${reviewLink('vocaldi', 'pt')}.`,
+          `**Ditado e transcrição de arquivos em um só app:** ${reviewLink('voxstudio', 'pt')}.`,
         ],
       },
       pick_vocamac: {
@@ -2629,9 +2740,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dispense se você quer código aberto ou uma versão 1.0 finalizada: o código é fechado e o app é vendido como beta pago. Exige Apple silicon e macOS 14 ou mais recente. A política de privacidade diz que manter as gravações originais vem ativado, então confira essa configuração.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Ditado junto com transcrição e vídeo`,
+        content: [
+          `**O VoxStudio digita o que você fala no app em primeiro plano e, segundo o [desenvolvedor](https://voxstudio.me/features/dictation-mac), reconhece a fala no seu Mac.** O mesmo app também transcreve arquivos e grava reuniões.`,
+          `${factsLine('voxstudio', 'pt', LABELS.pt)}`,
+          `Não é para você se quer ditados longos grátis ou o texto intocado por padrão: o nível grátis para em 2 minutos por ditado, e a [limpeza de texto com IA vem ligada](https://voxstudio.me/help/mac/dictation-permissions) e pode enviar o texto ao modelo configurado. A versão da Mac App Store não digita em outros apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 11 opções`,
+        title: `Comparação das 12 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar um dado. Clicar no nome abre a análise da PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2714,8 +2834,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de ditado offline para Mac: 11 opções para digitar com a voz em qualquer app do Mac`,
-      description: `Onze apps de ditado para Mac que digitam sua voz em qualquer app: VocaMac, VoiceInk, Handy, Blitztext e mais. Chip, macOS, preço e licença de cada app.`,
+      headline: `Melhores apps de ditado offline para Mac: 12 opções para digitar com a voz em qualquer app do Mac`,
+      description: `Doze apps de ditado para Mac que digitam sua voz em qualquer app: VocaMac, VoiceInk, Handy, Blitztext e mais. Chip, macOS, preço e licença de cada app.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2735,7 +2855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado offline para Mac: 11 opções para digitar com a voz em qualquer app do Mac`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado offline para Mac: 12 opções para digitar com a voz em qualquer app do Mac`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -2747,11 +2867,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 11 خيارًا للكتابة بالصوت في أي تطبيق`,
-    seoTitle: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 11 خيارًا`,
-    intro: `11 تطبيقًا تغطي الطرق الرئيسية للكتابة بالصوت على جهاز Mac: ${reviewLink('vocaldi', 'ar')} و${reviewLink('ostt', 'ar')} و${reviewLink('vocamac', 'ar')} و${reviewLink('voiceink', 'ar')} و${reviewLink('handy', 'ar')} و${reviewLink('blitztext', 'ar')} و${reviewLink('talkify', 'ar')} و${reviewLink('open-wispr', 'ar')} و${reviewLink('muesli', 'ar')}، ${reviewLink('superwhisper', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة مخصصة للإملاء، أي التحدث إلى أي تطبيق على جهاز Mac؛ ولتحويل التسجيلات إلى نص استخدم [قائمة تحويل الكلام إلى نص لجهاز Mac](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac)، وللأجهزة الأخرى انظر [قائمة الإملاء لجميع الأجهزة](/ar/power-local-llm/best-offline-dictation-apps). السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات Mac الـ ${N} الموسومة بالإملاء.`,
-    metaDescription: `11 تطبيقًا إملاء لجهاز Mac تكتب صوتك في أي تطبيق: VocaMac وVoiceInk وHandy وBlitztext وغيرها، مع الشريحة وإصدار macOS والسعر والترخيص.`,
-    twitterDescription: `أي تطبيق إملاء تختار على جهاز Mac؟ 11 تطبيقًا تكتب صوتك في أي تطبيق على جهازك، مرتبة حسب الشريحة وإصدار macOS والسعر، مع معلومات مأخوذة من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 12 خيارًا للكتابة بالصوت في أي تطبيق`,
+    seoTitle: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 12 خيارًا`,
+    intro: `12 تطبيقًا تغطي الطرق الرئيسية للكتابة بالصوت على جهاز Mac: ${reviewLink('vocaldi', 'ar')} و${reviewLink('ostt', 'ar')} و${reviewLink('vocamac', 'ar')} و${reviewLink('voiceink', 'ar')} و${reviewLink('handy', 'ar')} و${reviewLink('blitztext', 'ar')} و${reviewLink('talkify', 'ar')} و${reviewLink('open-wispr', 'ar')} و${reviewLink('muesli', 'ar')}، ${reviewLink('superwhisper', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة مخصصة للإملاء، أي التحدث إلى أي تطبيق على جهاز Mac؛ ولتحويل التسجيلات إلى نص استخدم [قائمة تحويل الكلام إلى نص لجهاز Mac](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac)، وللأجهزة الأخرى انظر [قائمة الإملاء لجميع الأجهزة](/ar/power-local-llm/best-offline-dictation-apps). السعر والمنصات والترخيص وآخر تحديث مأخوذة من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع تطبيقات Mac الـ ${N} الموسومة بالإملاء. ومن اختياراتنا أيضًا ${reviewLink('voxstudio', 'ar')}.`,
+    metaDescription: `12 تطبيقًا إملاء لجهاز Mac تكتب صوتك في أي تطبيق: VocaMac وVoiceInk وHandy وBlitztext وغيرها، مع الشريحة وإصدار macOS والسعر والترخيص.`,
+    twitterDescription: `أي تطبيق إملاء تختار على جهاز Mac؟ 12 تطبيقًا تكتب صوتك في أي تطبيق على جهازك، مرتبة حسب الشريحة وإصدار macOS والسعر، مع معلومات مأخوذة من سجلات التطبيقات.`,
     audience: `مستخدمو Mac الذين يريدون الإملاء في أي تطبيق ويفضلون نموذج كلام يعمل على جهاز Mac الخاص بهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -2796,7 +2916,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: إملاء مجاني وأوامر صوتية على أجهزة Mac بمعالج Apple silicon`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: إملاء قابل للبرمجة لمستخدمي الطرفية`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: إملاء على Mac يمكنك إعادة سماعه وتفريغه`, anchor: 'pick-vocaldi' },
-      { label: `مقارنة الخيارات 11`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: إملاء إلى جانب التفريغ والفيديو`, anchor: 'pick-voxstudio' },
+      { label: `مقارنة الخيارات 12`, anchor: 'picks-table' },
       { label: `اختر حسب الشريحة وإصدار macOS والسعر ومكان التشغيل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الإملاء لجهاز Mac في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -2811,7 +2932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `11 تطبيقًا إملاء لجهاز Mac، اخترناها حسب الشريحة وإصدار macOS والسعر والميزات الإضافية، مع المنصات والسعر والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `12 تطبيقًا إملاء لجهاز Mac، اخترناها حسب الشريحة وإصدار macOS والسعر والميزات الإضافية، مع المنصات والسعر والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `الإملاء يعني أن تتحدث فيُكتب النص داخل التطبيق الذي تستخدمه. «محلي» يعني أن التطبيق ينجز العمل على جهاز Mac الخاص بك بدل إرسال صوتك إلى خدمة على الويب. تقدّم بعض التطبيقات أيضًا محركات اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -2823,6 +2944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `التسجيلات وملفات الفيديو مهمة مختلفة ولها قائمتها الخاصة: انظر [قائمة تحويل الكلام إلى نص لجهاز Mac](/ar/power-local-llm/best-offline-speech-to-text-apps-for-mac).`,
           `إملاء باختصار قابل للبرمجة من الطرفية: ${reviewLink('ostt', 'ar')} (Linux وmacOS).`,
           `إملاء مدفوع على Mac مع إعادة التشغيل: ${reviewLink('vocaldi', 'ar')}.`,
+          `${reviewLink('voxstudio', 'ar')}: إملاء وتفريغ ملفات في تطبيق ماك واحد؛ الإملاء المجاني محدود بدقيقتين.`,
         ],
       },
       whichApp: {
@@ -2839,6 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**أملِ من الطرفية ومرّر النص إلى أوامرك:** ${reviewLink('ostt', 'ar')}.`,
           `**إملاء بالألمانية مع وضع محلي على Mac:** ${reviewLink('sprich', 'ar')}. **جهاز آخر:** قوائم الإملاء الخاصة بـ [iPhone](/ar/power-local-llm/best-offline-dictation-apps-for-iphone) و[Windows](/ar/power-local-llm/best-offline-dictation-apps-for-windows) و[Android](/ar/power-local-llm/best-offline-dictation-apps-for-android).`,
           `**على Mac، إعادة سماع إملاء خرج خاطئًا:** ${reviewLink('vocaldi', 'ar')}.`,
+          `**الإملاء وتفريغ الملفات في تطبيق واحد:** ${reviewLink('voxstudio', 'ar')}.`,
         ],
       },
       pick_vocamac: {
@@ -2940,9 +3063,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن أردت مصدرًا مفتوحًا أو إصدار 1.0 مكتملًا: مصدره مغلق ويُباع كنسخة تجريبية مدفوعة. يتطلب Apple silicon ونظام macOS 14 أو أحدث. وتقول سياسة الخصوصية إن الاحتفاظ بالتسجيلات الأصلية مفعّل افتراضيًا، فتحقق من هذا الإعداد.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: إملاء إلى جانب التفريغ والفيديو`,
+        content: [
+          `**يكتب VoxStudio ما تقوله داخل التطبيق الأمامي، ويتعرّف على الكلام على جهازك بحسب [مطوّره](https://voxstudio.me/features/dictation-mac).** والتطبيق نفسه يفرّغ الملفات ويسجّل الاجتماعات.`,
+          `${factsLine('voxstudio', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت إملاءً مجانيًا طويلًا أو نصًا دون تعديل افتراضيًا: تتوقف الفئة المجانية عند دقيقتين لكل إملاء، و[تنقيح النص بالذكاء الاصطناعي مفعّل افتراضيًا](https://voxstudio.me/help/mac/dictation-permissions) وقد يرسل النص إلى النموذج المضبوط. نسخة Mac App Store لا تكتب داخل التطبيقات الأخرى.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات 11`,
+        title: `مقارنة الخيارات 12`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -3025,8 +3157,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 11 خيارًا للكتابة بالصوت في أي تطبيق`,
-      description: `11 تطبيقًا إملاء لجهاز Mac تكتب صوتك في أي تطبيق: VocaMac وVoiceInk وHandy وBlitztext وغيرها، مع الشريحة وإصدار macOS والسعر والترخيص.`,
+      headline: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 12 خيارًا للكتابة بالصوت في أي تطبيق`,
+      description: `12 تطبيقًا إملاء لجهاز Mac تكتب صوتك في أي تطبيق: VocaMac وVoiceInk وHandy وBlitztext وغيرها، مع الشريحة وإصدار macOS والسعر والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -3046,7 +3178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 11 خيارًا للكتابة بالصوت في أي تطبيق`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الإملاء دون إنترنت لجهاز Mac: 12 خيارًا للكتابة بالصوت في أي تطبيق`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },
@@ -3058,11 +3190,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 11가지`,
-    seoTitle: `Mac 오프라인 받아쓰기 앱 추천: 음성으로 입력하는 11가지`,
-    intro: `Mac에서 음성으로 글자를 입력하는 주요 방법은 ${reviewLink('vocaldi', 'ko')}, ${reviewLink('ostt', 'ko')}, ${reviewLink('vocamac', 'ko')}, ${reviewLink('voiceink', 'ko')}, ${reviewLink('handy', 'ko')}, ${reviewLink('blitztext', 'ko')}, ${reviewLink('talkify', 'ko')}, ${reviewLink('open-wispr', 'ko')}, ${reviewLink('muesli', 'ko')}, ${reviewLink('superwhisper', 'ko')}, ${reviewLink('heynixi', 'ko')}의 11개 앱으로 다룰 수 있습니다. 이 목록은 받아쓰기, 즉 Mac의 어떤 앱에든 말해서 입력하는 용도를 다루며, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/ko/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Mac을 지원하고 받아쓰기 태그가 붙은 앱 ${N}개를 모두 실었습니다.`,
-    metaDescription: `Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 11개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.`,
-    twitterDescription: `Mac에서는 어떤 받아쓰기 앱을 골라야 할까요? 내 Mac에서 음성을 어떤 앱에든 입력해 주는 앱 11개를 칩, macOS 버전, 가격별로 소개하며, 정보는 앱 기록에서 가져왔습니다.`,
+    title: `Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 12가지`,
+    seoTitle: `Mac 오프라인 받아쓰기 앱 추천: 음성으로 입력하는 12가지`,
+    intro: `Mac에서 음성으로 글자를 입력하는 주요 방법은 ${reviewLink('vocaldi', 'ko')}, ${reviewLink('ostt', 'ko')}, ${reviewLink('vocamac', 'ko')}, ${reviewLink('voiceink', 'ko')}, ${reviewLink('handy', 'ko')}, ${reviewLink('blitztext', 'ko')}, ${reviewLink('talkify', 'ko')}, ${reviewLink('open-wispr', 'ko')}, ${reviewLink('muesli', 'ko')}, ${reviewLink('superwhisper', 'ko')}, ${reviewLink('heynixi', 'ko')}의 12개 앱으로 다룰 수 있습니다. 이 목록은 받아쓰기, 즉 Mac의 어떤 앱에든 말해서 입력하는 용도를 다루며, 녹음을 텍스트로 바꾸려면 [Mac용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)을, 다른 기기는 [전체 기기용 받아쓰기 목록](/ko/power-local-llm/best-offline-dictation-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 Mac을 지원하고 받아쓰기 태그가 붙은 앱 ${N}개를 모두 실었습니다. ${reviewLink('voxstudio', 'ko')}도 추천에 넣었습니다.`,
+    metaDescription: `Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 12개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.`,
+    twitterDescription: `Mac에서는 어떤 받아쓰기 앱을 골라야 할까요? 내 Mac에서 음성을 어떤 앱에든 입력해 주는 앱 12개를 칩, macOS 버전, 가격별로 소개하며, 정보는 앱 기록에서 가져왔습니다.`,
     audience: `어떤 앱에든 음성으로 입력하고 싶으며, 자신의 Mac에서 실행되는 음성 모델을 선호하는 Mac 사용자`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -3107,7 +3239,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('heynixi').name}: Apple silicon Mac용 무료 받아쓰기와 음성 명령`, anchor: 'pick-heynixi' },
       { label: `${toolOf('ostt').name}: 터미널 사용자를 위한 스크립트형 받아쓰기`, anchor: 'pick-ostt' },
       { label: `${toolOf('vocaldi').name}: 다시 듣고 다시 전사하는 Mac 받아쓰기`, anchor: 'pick-vocaldi' },
-      { label: `추천 앱 11개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 전사·영상 편집과 함께 쓰는 받아쓰기`, anchor: 'pick-voxstudio' },
+      { label: `추천 앱 12개 비교`, anchor: 'picks-table' },
       { label: `칩, macOS 버전, 가격, 실행 위치로 고르십시오`, anchor: 'how-to-choose' },
       { label: `디렉터리의 Mac용 받아쓰기 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -3122,7 +3255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `칩, macOS 버전, 가격, 부가 기능별로 고른 Mac용 받아쓰기 앱 11개이며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `칩, macOS 버전, 가격, 부가 기능별로 고른 Mac용 받아쓰기 앱 12개이며, 플랫폼, 가격, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 Mac에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -3134,6 +3267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `녹음과 동영상 파일은 다른 작업이며 별도 목록이 있습니다. [Mac용 음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps-for-mac)을 참고하십시오.`,
           `터미널의 스크립트형 단축키 받아쓰기: ${reviewLink('ostt', 'ko')}(Linux, macOS).`,
           `다시 듣기를 지원하는 유료 Mac 받아쓰기: ${reviewLink('vocaldi', 'ko')}.`,
+          `${reviewLink('voxstudio', 'ko')}: 받아쓰기와 파일 전사를 한 Mac 앱에서. 무료 받아쓰기는 2분 제한.`,
         ],
       },
       whichApp: {
@@ -3150,6 +3284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**터미널에서 받아쓰고 내 명령으로 넘기기:** ${reviewLink('ostt', 'ko')}.`,
           `**독일어 받아쓰기와 Mac 로컬 모드:** ${reviewLink('sprich', 'ko')}. **다른 기기:** [iPhone](/ko/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/ko/power-local-llm/best-offline-dictation-apps-for-windows), [Android](/ko/power-local-llm/best-offline-dictation-apps-for-android) 받아쓰기 목록.`,
           `**Mac에서 잘못 입력된 받아쓰기 다시 듣기:** ${reviewLink('vocaldi', 'ko')}.`,
+          `**받아쓰기와 파일 전사를 한 앱에서:** ${reviewLink('voxstudio', 'ko')}.`,
         ],
       },
       pick_vocamac: {
@@ -3251,9 +3386,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `오픈소스나 완성된 1.0 버전을 원한다면 적합하지 않습니다. 비공개 소스이며 유료 베타로 판매됩니다. Apple silicon과 macOS 14 이상이 필요합니다. 개인정보 처리방침에 따르면 원본 녹음 보관이 기본으로 켜져 있으므로 설정을 확인하십시오.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 전사·영상 편집과 함께 쓰는 받아쓰기`,
+        content: [
+          `**VoxStudio는 말한 내용을 앞에 있는 앱에 입력하며, [개발사](https://voxstudio.me/features/dictation-mac)에 따르면 음성 인식은 Mac에서 이뤄집니다.** 같은 앱에서 파일 전사와 회의 녹음도 됩니다.`,
+          `${factsLine('voxstudio', 'ko', LABELS.ko)}`,
+          `긴 무료 받아쓰기나 기본 상태에서 손대지 않은 글을 원하면 맞지 않습니다. 무료 등급은 1회 2분까지이고, [AI 문장 다듬기가 기본으로 켜져 있어](https://voxstudio.me/help/mac/dictation-permissions) 설정한 모델로 글을 보낼 수 있습니다. Mac App Store 버전은 다른 앱에 입력하지 않습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 앱 11개 비교`,
+        title: `추천 앱 12개 비교`,
         content: `행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3336,8 +3480,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 11가지`,
-      description: `Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 11개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.`,
+      headline: `Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 12가지`,
+      description: `Mac에서 어떤 앱에든 음성으로 글자를 입력하는 받아쓰기 앱 12개: VocaMac, VoiceInk, Handy, Blitztext 등. 칩, macOS, 가격, 라이선스를 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps-for-mac',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3357,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 11가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps-for-mac' },
+        { '@type': 'ListItem', position: 3, name: `Mac 오프라인 받아쓰기 앱 추천: 어떤 Mac 앱에든 음성으로 입력하는 12가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps-for-mac' },
       ],
     },
   },

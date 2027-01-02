@@ -3,7 +3,7 @@ import type { ListCopy } from '../../list-spec'
 export const copy: ListCopy = {
   title: 'Melhores apps de ditado por voz offline: 14 opções para Mac, Windows, Linux e celular',
   seoTitle: 'Melhores apps de ditado por voz offline para Mac e celular',
-  metaDescription: 'Catorze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.',
+  metaDescription: 'Catorze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Preço, plataformas e licença.',
   twitterDescription: 'Qual app de ditado por voz escolher? Catorze apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
   intro: 'Catorze apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} e {app:heynixi}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como ditado. Também selecionado: {app:voxstudio}.',
   audience: 'Pessoas que querem ditar em qualquer app do computador ou do celular e preferem um modelo de voz que rode no próprio dispositivo',

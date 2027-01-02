@@ -191,6 +191,7 @@
     "scribekit",
     "vibe-transcribe",
     "vocatim",
+    "voxstudio",
     "weesper-transcribe"
   ],
   "aionui": [
@@ -2896,6 +2897,7 @@
     "murmure",
     "tonguetype",
     "vocaldi",
+    "voxstudio",
     "yap-dictation"
   ],
   "macwhisper": [
@@ -2926,6 +2928,7 @@
     "univocal",
     "vibe-transcribe",
     "vocatim",
+    "voxstudio",
     "weesper-neon-flow",
     "weesper-transcribe",
     "whisper-mate",
@@ -5233,6 +5236,7 @@
     "tero-subtitler",
     "transcribe-offline",
     "transcribeit",
+    "voxstudio",
     "whispaste",
     "whisper-mate",
     "whisperx"

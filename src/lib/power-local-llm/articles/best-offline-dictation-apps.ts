@@ -194,6 +194,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Replay a dictation, one-time price"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Dictation plus file transcripts"
     }
   ],
   "de": [
@@ -248,6 +252,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Diktat nachhören, Einmalkauf"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Diktat plus Datei-Transkripte"
     }
   ],
   "fr": [
@@ -302,6 +310,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Réécouter une dictée, achat unique"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Dictée et transcription de fichiers"
     }
   ],
   "ja": [
@@ -356,6 +368,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "聞き直し対応、買い切り"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "音声入力とファイル文字起こし"
     }
   ],
   "zh": [
@@ -410,6 +426,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "可回放听写，一次性购买"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "语音输入加文件转写"
     }
   ],
   "es": [
@@ -464,6 +484,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Reescuchar un dictado, pago único"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Dictado y transcripción de archivos"
     }
   ],
   "pt": [
@@ -518,6 +542,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "Reouvir um ditado, pagamento único"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "Ditado e transcrição de arquivos"
     }
   ],
   "ar": [
@@ -572,6 +600,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "إعادة سماع الإملاء، شراء لمرة واحدة"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "الإملاء وتفريغ الملفات"
     }
   ],
   "ko": [
@@ -626,6 +658,10 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "vocaldi",
       "bestFor": "받아쓰기 다시 듣기, 일회 결제"
+    },
+    {
+      "slug": "voxstudio",
+      "bestFor": "받아쓰기와 파일 전사"
     }
   ]
 }
@@ -642,11 +678,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Best Offline Dictation Apps: 13 Picks for Mac, Windows, Linux and Phone`,
+    title: `Best Offline Dictation Apps: 14 Picks for Mac, Windows, Linux and Phone`,
     seoTitle: `Best Offline Dictation Apps for Mac, Windows and Phone`,
-    intro: `Thirteen apps cover the main ways to type by voice on your own device: ${reviewLink('braina', 'en')}, ${reviewLink('voiceflow', 'en')}, ${reviewLink('vocaldi', 'en')}, ${reviewLink('ostt', 'en')}, ${reviewLink('handy', 'en')}, ${reviewLink('voiceink', 'en')}, ${reviewLink('murmure', 'en')}, ${reviewLink('speechpulse', 'en')}, ${reviewLink('hyprwhspr', 'en')}, ${reviewLink('blitztext', 'en')}, ${reviewLink('futo-voice-input', 'en')}, ${reviewLink('hex', 'en')} and ${reviewLink('heynixi', 'en')}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged dictation.`,
-    metaDescription: `Thirteen dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms and licence.`,
-    twitterDescription: `Which dictation app should you pick? Thirteen apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.`,
+    intro: `Fourteen apps cover the main ways to type by voice on your own device: ${reviewLink('braina', 'en')}, ${reviewLink('voiceflow', 'en')}, ${reviewLink('vocaldi', 'en')}, ${reviewLink('ostt', 'en')}, ${reviewLink('handy', 'en')}, ${reviewLink('voiceink', 'en')}, ${reviewLink('murmure', 'en')}, ${reviewLink('speechpulse', 'en')}, ${reviewLink('hyprwhspr', 'en')}, ${reviewLink('blitztext', 'en')}, ${reviewLink('futo-voice-input', 'en')}, ${reviewLink('hex', 'en')} and ${reviewLink('heynixi', 'en')}. This list is for dictation, which means speaking into any app on a computer or phone; to turn recordings into text, use the [speech-to-text list](/power-local-llm/best-offline-speech-to-text-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} apps tagged dictation. Also picked: ${reviewLink('voxstudio', 'en')}.`,
+    metaDescription: `Fourteen dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms and licence.`,
+    twitterDescription: `Which dictation app should you pick? Fourteen apps that turn your voice into typed text on your own device, by platform and need, with price and licence from the app records.`,
     audience: `People who want to dictate into any app on a computer or phone and prefer a speech model that runs on their own device`,
     readTime: `7 min read`,
     educationalLevel: 'Beginner',
@@ -693,7 +729,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: Dictation and Voice Commands in One Windows Program`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: Free Dictation That Shows Where Your Text Went`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: Mac Dictation You Can Replay and Transcribe Again`, anchor: 'pick-vocaldi' },
-      { label: `Comparison of the 13 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Dictation Beside Transcription and Video`, anchor: 'pick-voxstudio' },
+      { label: `Comparison of the 14 Picks`, anchor: 'picks-table' },
       { label: `Choose by Device, Price and Where the Work Runs`, anchor: 'how-to-choose' },
       { label: `All ${N} Dictation Apps in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -708,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Thirteen dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.` },
+          { type: 'one-sentence', text: `Fourteen dictation apps are picked by device and need, with price, platforms and licence read from each app’s directory record.` },
           { type: 'plain-terms', text: `Dictation means speaking and having the text typed into whatever app you are using. “Local” means the app does the work on your own computer or phone instead of sending your voice to a web service. Some apps also offer optional online engines, so check the Runs column.` },
         ],
         items: [
@@ -722,6 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Paid dictation with voice commands on Windows: ${reviewLink('braina', 'en')}.`,
           `Free dictation that records where each text went: ${reviewLink('voiceflow', 'en')} (Windows and Linux).`,
           `Paid Mac dictation with replay: ${reviewLink('vocaldi', 'en')}.`,
+          `${reviewLink('voxstudio', 'en')}: dictation and file transcription in one Mac app; free dictation is limited to 2 minutes.`,
         ],
       },
       whichApp: {
@@ -741,6 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Long dictations on Windows or Hyprland, free:** ${reviewLink('voiceflow', 'en')}.`,
           `**Mac, replaying a dictation that came out wrong:** ${reviewLink('vocaldi', 'en')}.`,
           `**One device only:** a separate list with its own picks exists for [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) and [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).`,
+          `**Dictation and file transcripts in one app:** ${reviewLink('voxstudio', 'en')}.`,
         ],
       },
       pick_handy: {
@@ -860,9 +899,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you want open source or a finished 1.0 release: it is closed source and sold as a paid beta. It needs Apple silicon and macOS 14 or newer. The privacy policy says keeping original recordings is on by default, so check that setting.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Dictation Beside Transcription and Video`,
+        content: [
+          `**VoxStudio types what you say into the app in front and, according to [its maker](https://voxstudio.me/features/dictation-mac), recognises the speech on your Mac.** The same app also transcribes files and records meetings.`,
+          `${factsLine('voxstudio', 'en', LABELS.en)}`,
+          `Skip it if you want long free dictations or an untouched transcript by default: the free tier stops at 2 minutes per dictation, and [AI text cleanup is on by default](https://voxstudio.me/help/mac/dictation-permissions) and can send the text to your configured model. The Mac App Store edition does not type into other apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 13 Picks`,
+        title: `Comparison of the 14 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -944,8 +992,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Offline Dictation Apps: 13 Picks for Mac, Windows, Linux and Phone`,
-      description: `Thirteen dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms and licence.`,
+      headline: `Best Offline Dictation Apps: 14 Picks for Mac, Windows, Linux and Phone`,
+      description: `Fourteen dictation apps that type your voice into any app on your own device: Handy, VoiceInk, Murmure, Hex and more. Price, platforms and licence.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'en',
       datePublished: '2026-12-26',
@@ -965,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps: 13 Picks for Mac, Windows, Linux and Phone`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Best Offline Dictation Apps: 14 Picks for Mac, Windows, Linux and Phone`, item: 'https://www.promptquorum.com/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -977,11 +1025,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Beste Offline-Diktier-Apps: 13 Empfehlungen für Mac, Windows, Linux und Smartphone`,
+    title: `Beste Offline-Diktier-Apps: 14 Empfehlungen für Mac, Windows, Linux und Smartphone`,
     seoTitle: `Beste Diktier-Apps offline für Mac, Windows und Smartphone`,
-    intro: `Dreizehn Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: ${reviewLink('braina', 'de')}, ${reviewLink('voiceflow', 'de')}, ${reviewLink('vocaldi', 'de')}, ${reviewLink('ostt', 'de')}, ${reviewLink('handy', 'de')}, ${reviewLink('voiceink', 'de')}, ${reviewLink('murmure', 'de')}, ${reviewLink('speechpulse', 'de')}, ${reviewLink('hyprwhspr', 'de')}, ${reviewLink('blitztext', 'de')}, ${reviewLink('futo-voice-input', 'de')}, ${reviewLink('hex', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Diktat auf.`,
-    metaDescription: `Dreizehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
-    twitterDescription: `Welche Diktier-App passt zu Ihnen? Dreizehn Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
+    intro: `Vierzehn Apps decken die wichtigsten Wege ab, auf dem eigenen Gerät per Sprache zu tippen: ${reviewLink('braina', 'de')}, ${reviewLink('voiceflow', 'de')}, ${reviewLink('vocaldi', 'de')}, ${reviewLink('ostt', 'de')}, ${reviewLink('handy', 'de')}, ${reviewLink('voiceink', 'de')}, ${reviewLink('murmure', 'de')}, ${reviewLink('speechpulse', 'de')}, ${reviewLink('hyprwhspr', 'de')}, ${reviewLink('blitztext', 'de')}, ${reviewLink('futo-voice-input', 'de')}, ${reviewLink('hex', 'de')} und ${reviewLink('heynixi', 'de')}. Diese Liste gilt für das Diktieren, also das Sprechen in jede App auf Computer oder Smartphone; Aufnahmen wandeln Sie mit der [Speech-to-Text-Liste](/de/power-local-llm/best-offline-speech-to-text-apps) in Text um. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle ${N} Apps mit dem Tag Diktat auf. Ebenfalls ausgewählt: ${reviewLink('voxstudio', 'de')}.`,
+    metaDescription: `Vierzehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
+    twitterDescription: `Welche Diktier-App passt zu Ihnen? Vierzehn Apps, die Ihre Stimme auf dem eigenen Gerät in getippten Text verwandeln, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.`,
     audience: `Menschen, die in jede App auf Computer oder Smartphone diktieren möchten und ein Sprachmodell bevorzugen, das auf dem eigenen Gerät läuft`,
     readTime: `7 Min. Lesezeit`,
     educationalLevel: 'Beginner',
@@ -1028,7 +1076,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: Diktat und Sprachbefehle in einem Windows-Programm`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: Kostenloses Diktat, das zeigt, wohin Ihr Text ging`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: Mac-Diktat zum Nachhören und erneuten Transkribieren`, anchor: 'pick-vocaldi' },
-      { label: `Vergleich der 13 Empfehlungen`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Diktat neben Transkription und Video`, anchor: 'pick-voxstudio' },
+      { label: `Vergleich der 14 Empfehlungen`, anchor: 'picks-table' },
       { label: `Nach Gerät, Preis und Ausführungsort wählen`, anchor: 'how-to-choose' },
       { label: `Alle ${N} Diktier-Apps im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -1043,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Dreizehn Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
+          { type: 'one-sentence', text: `Vierzehn Diktier-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.` },
           { type: 'plain-terms', text: `Diktieren heißt: Sie sprechen, und der Text wird in die App getippt, die Sie gerade benutzen. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt Ihre Stimme an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.` },
         ],
         items: [
@@ -1057,6 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Kostenpflichtiges Diktat mit Sprachbefehlen unter Windows: ${reviewLink('braina', 'de')}.`,
           `Kostenloses Diktat mit Nachweis, wohin jeder Text ging: ${reviewLink('voiceflow', 'de')} (Windows und Linux).`,
           `Kostenpflichtiges Mac-Diktat mit Wiedergabe: ${reviewLink('vocaldi', 'de')}.`,
+          `${reviewLink('voxstudio', 'de')}: Diktat und Datei-Transkription in einer Mac-App; kostenloses Diktat auf 2 Minuten begrenzt.`,
         ],
       },
       whichApp: {
@@ -1076,6 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Lange Diktate unter Windows oder Hyprland, kostenlos:** ${reviewLink('voiceflow', 'de')}.`,
           `**Mac, ein misslungenes Diktat noch einmal abspielen:** ${reviewLink('vocaldi', 'de')}.`,
           `**Nur ein bestimmtes Gerät:** Für [Android](/de/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/de/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/de/power-local-llm/best-offline-dictation-apps-for-mac) und [Windows](/de/power-local-llm/best-offline-dictation-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
+          `**Diktat und Datei-Transkripte in einer App:** ${reviewLink('voxstudio', 'de')}.`,
         ],
       },
       pick_handy: {
@@ -1195,9 +1246,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Verzichten Sie darauf, wenn Sie Open Source oder eine fertige Version 1.0 wollen: Die App hat geschlossenen Quellcode und wird als kostenpflichtige Beta verkauft. Sie braucht Apple Silicon und macOS 14 oder neuer. Laut Datenschutzerklärung ist das Aufbewahren der Originalaufnahmen voreingestellt; prüfen Sie diese Einstellung.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Diktat neben Transkription und Video`,
+        content: [
+          `**VoxStudio tippt Gesprochenes in die App im Vordergrund und erkennt die Sprache laut [Hersteller](https://voxstudio.me/features/dictation-mac) auf dem Mac.** Dieselbe App transkribiert auch Dateien und nimmt Meetings auf.`,
+          `${factsLine('voxstudio', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie lange Gratis-Diktate oder ab Werk einen unveränderten Text wollen: Die Gratisstufe stoppt bei 2 Minuten pro Diktat, und die [KI-Textbereinigung ist standardmäßig aktiv](https://voxstudio.me/help/mac/dictation-permissions) und kann den Text an Ihr eingestelltes Modell senden. Die Version aus dem Mac App Store tippt nicht in andere Apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Vergleich der 13 Empfehlungen`,
+        title: `Vergleich der 14 Empfehlungen`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -1279,8 +1339,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste Offline-Diktier-Apps: 13 Empfehlungen für Mac, Windows, Linux und Smartphone`,
-      description: `Dreizehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
+      headline: `Beste Offline-Diktier-Apps: 14 Empfehlungen für Mac, Windows, Linux und Smartphone`,
+      description: `Vierzehn Diktier-Apps, die Ihre Sprache auf dem eigenen Gerät in jede App tippen: Handy, VoiceInk, Murmure, Hex u. a. Preis, Plattformen, Lizenz.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'de',
       datePublished: '2026-12-26',
@@ -1300,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps: 13 Empfehlungen für Mac, Windows, Linux und Smartphone`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Beste Offline-Diktier-Apps: 14 Empfehlungen für Mac, Windows, Linux und Smartphone`, item: 'https://www.promptquorum.com/de/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1312,11 +1372,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Meilleures applications de dictée vocale hors ligne : 13 choix pour Mac, Windows, Linux et mobile`,
+    title: `Meilleures applications de dictée vocale hors ligne : 14 choix pour Mac, Windows, Linux et mobile`,
     seoTitle: `Meilleures applications de dictée vocale hors ligne`,
-    intro: `Treize applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : ${reviewLink('braina', 'fr')}, ${reviewLink('voiceflow', 'fr')}, ${reviewLink('vocaldi', 'fr')}, ${reviewLink('ostt', 'fr')}, ${reviewLink('handy', 'fr')}, ${reviewLink('voiceink', 'fr')}, ${reviewLink('murmure', 'fr')}, ${reviewLink('speechpulse', 'fr')}, ${reviewLink('hyprwhspr', 'fr')}, ${reviewLink('blitztext', 'fr')}, ${reviewLink('futo-voice-input', 'fr')}, ${reviewLink('hex', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications étiquetées dictée.`,
-    metaDescription: `Treize applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
-    twitterDescription: `Quelle application de dictée vocale choisir ? Treize applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.`,
+    intro: `Quatorze applications couvrent les principales façons de saisir du texte à la voix sur votre propre appareil : ${reviewLink('braina', 'fr')}, ${reviewLink('voiceflow', 'fr')}, ${reviewLink('vocaldi', 'fr')}, ${reviewLink('ostt', 'fr')}, ${reviewLink('handy', 'fr')}, ${reviewLink('voiceink', 'fr')}, ${reviewLink('murmure', 'fr')}, ${reviewLink('speechpulse', 'fr')}, ${reviewLink('hyprwhspr', 'fr')}, ${reviewLink('blitztext', 'fr')}, ${reviewLink('futo-voice-input', 'fr')}, ${reviewLink('hex', 'fr')} et ${reviewLink('heynixi', 'fr')}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli sur ordinateur ou téléphone ; pour transformer des enregistrements en texte, utilisez la [liste de transcription](/fr/power-local-llm/best-offline-speech-to-text-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les ${N} applications étiquetées dictée. Également retenu : ${reviewLink('voxstudio', 'fr')}.`,
+    metaDescription: `Quatorze applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
+    twitterDescription: `Quelle application de dictée vocale choisir ? Quatorze applications qui transforment votre voix en texte saisi sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.`,
     audience: `Les personnes qui veulent dicter dans n’importe quelle appli sur ordinateur ou téléphone et préfèrent un modèle vocal qui tourne sur leur propre appareil`,
     readTime: `7 min de lecture`,
     educationalLevel: 'Beginner',
@@ -1363,7 +1423,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: Dictée et commandes vocales dans un seul programme Windows`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: Dictée gratuite qui indique où est allé votre texte`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: Dictée sur Mac à réécouter et retranscrire`, anchor: 'pick-vocaldi' },
-      { label: `Comparaison des 13 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: La dictée avec la transcription et la vidéo`, anchor: 'pick-voxstudio' },
+      { label: `Comparaison des 14 choix`, anchor: 'picks-table' },
       { label: `Choisir selon l’appareil, le prix et le lieu d’exécution`, anchor: 'how-to-choose' },
       { label: `Les ${N} applications de dictée du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -1378,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Treize applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.` },
+          { type: 'one-sentence', text: `Quatorze applications de dictée sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.` },
           { type: 'plain-terms', text: `Dicter, c’est parler et voir le texte saisi dans l’application que vous utilisez. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer votre voix à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».` },
         ],
         items: [
@@ -1392,6 +1453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dictée payante avec commandes vocales sous Windows : ${reviewLink('braina', 'fr')}.`,
           `Dictée gratuite qui consigne où va chaque texte : ${reviewLink('voiceflow', 'fr')} (Windows et Linux).`,
           `Dictée payante sur Mac avec réécoute : ${reviewLink('vocaldi', 'fr')}.`,
+          `${reviewLink('voxstudio', 'fr')} : dictée et transcription de fichiers dans une app Mac ; dictée gratuite limitée à 2 minutes.`,
         ],
       },
       whichApp: {
@@ -1411,6 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Longues dictées sous Windows ou Hyprland, gratuitement :** ${reviewLink('voiceflow', 'fr')}.`,
           `**Mac, réécouter une dictée mal transcrite :** ${reviewLink('vocaldi', 'fr')}.`,
           `**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Android](/fr/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/fr/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/fr/power-local-llm/best-offline-dictation-apps-for-mac) et [Windows](/fr/power-local-llm/best-offline-dictation-apps-for-windows).`,
+          `**Dictée et transcription de fichiers dans une seule app :** ${reviewLink('voxstudio', 'fr')}.`,
         ],
       },
       pick_handy: {
@@ -1530,9 +1593,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin si vous voulez un logiciel libre ou une version 1.0 aboutie : le code est fermé et l’application est vendue en bêta payante. Elle exige Apple Silicon et macOS 14 ou plus récent. Selon la politique de confidentialité, la conservation des enregistrements d’origine est activée par défaut ; vérifiez ce réglage.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: La dictée avec la transcription et la vidéo`,
+        content: [
+          `**VoxStudio saisit ce que vous dites dans l’application au premier plan et, selon [son éditeur](https://voxstudio.me/features/dictation-mac), reconnaît la parole sur votre Mac.** La même application transcrit aussi des fichiers et enregistre des réunions.`,
+          `${factsLine('voxstudio', 'fr', LABELS.fr)}`,
+          `À éviter si vous voulez de longues dictées gratuites ou un texte intact par défaut : l’offre gratuite s’arrête à 2 minutes par dictée, et le [nettoyage du texte par IA est activé par défaut](https://voxstudio.me/help/mac/dictation-permissions) et peut envoyer le texte au modèle configuré. La version du Mac App Store ne saisit pas dans les autres applications.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 13 choix`,
+        title: `Comparaison des 14 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -1614,8 +1686,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleures applications de dictée vocale hors ligne : 13 choix pour Mac, Windows, Linux et mobile`,
-      description: `Treize applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
+      headline: `Meilleures applications de dictée vocale hors ligne : 14 choix pour Mac, Windows, Linux et mobile`,
+      description: `Quatorze applis de dictée qui saisissent votre voix dans toute appli, sur votre appareil : Handy, VoiceInk, Murmure, Hex. Prix, plateformes, licence.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'fr',
       datePublished: '2026-12-26',
@@ -1635,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne : 13 choix pour Mac, Windows, Linux et mobile`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Meilleures applications de dictée vocale hors ligne : 14 choix pour Mac, Windows, Linux et mobile`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1647,11 +1719,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `オフラインで使える音声入力アプリおすすめ13選｜Mac・Windows・Linux・スマホ`,
-    seoTitle: `オフライン音声入力アプリおすすめ13選｜Mac・Win・スマホ`,
-    intro: `自分の端末で声から文字を入力する方法は、ほとんどが次の13個のアプリでカバーできます。${reviewLink('braina', 'ja')}、${reviewLink('voiceflow', 'ja')}、${reviewLink('vocaldi', 'ja')}、${reviewLink('ostt', 'ja')}、${reviewLink('handy', 'ja')}、${reviewLink('voiceink', 'ja')}、${reviewLink('murmure', 'ja')}、${reviewLink('speechpulse', 'ja')}、${reviewLink('hyprwhspr', 'ja')}、${reviewLink('blitztext', 'ja')}、${reviewLink('futo-voice-input', 'ja')}、${reviewLink('hex', 'ja')}、${reviewLink('heynixi', 'ja')}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた${N}個のアプリをすべて載せています。`,
-    metaDescription: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ13個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
-    twitterDescription: `どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える13個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
+    title: `オフラインで使える音声入力アプリおすすめ14選｜Mac・Windows・Linux・スマホ`,
+    seoTitle: `オフライン音声入力アプリおすすめ14選｜Mac・Win・スマホ`,
+    intro: `自分の端末で声から文字を入力する方法は、ほとんどが次の14個のアプリでカバーできます。${reviewLink('braina', 'ja')}、${reviewLink('voiceflow', 'ja')}、${reviewLink('vocaldi', 'ja')}、${reviewLink('ostt', 'ja')}、${reviewLink('handy', 'ja')}、${reviewLink('voiceink', 'ja')}、${reviewLink('murmure', 'ja')}、${reviewLink('speechpulse', 'ja')}、${reviewLink('hyprwhspr', 'ja')}、${reviewLink('blitztext', 'ja')}、${reviewLink('futo-voice-input', 'ja')}、${reviewLink('hex', 'ja')}、${reviewLink('heynixi', 'ja')}です。このリストは、パソコンやスマートフォンの任意のアプリに話しかけて入力する「音声入力」のためのものです。録音をテキストにしたい場合は、[文字起こしリスト](/ja/power-local-llm/best-offline-speech-to-text-apps)を使ってください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声入力タグの付いた${N}個のアプリをすべて載せています。ほかに${reviewLink('voxstudio', 'ja')}も選びました。`,
+    metaDescription: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ14個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
+    twitterDescription: `どの音声入力アプリを選ぶべきか。声を自分の端末で文字に変える14個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。`,
     audience: `パソコンやスマートフォンの任意のアプリに音声で入力したく、音声モデルを自分の端末で動かしたい人`,
     readTime: `7分で読める`,
     educationalLevel: 'Beginner',
@@ -1698,7 +1770,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: 音声入力と音声コマンドをまとめたWindowsソフト`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: テキストの行き先がわかる無料の音声入力`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: 聞き直して再文字起こしできるMacの音声入力`, anchor: 'pick-vocaldi' },
-      { label: `13個の候補の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 文字起こしと動画編集も兼ねる音声入力`, anchor: 'pick-voxstudio' },
+      { label: `14個の候補の比較`, anchor: 'picks-table' },
       { label: `端末、価格、処理の場所で選ぶ`, anchor: 'how-to-choose' },
       { label: `ディレクトリにある${N}個の音声入力アプリすべて`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -1713,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `端末と用途別に選んだ13個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
+          { type: 'one-sentence', text: `端末と用途別に選んだ14個の音声入力アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。` },
           { type: 'plain-terms', text: `音声入力は、話した内容を、いま使っているアプリにそのまま文字として入力する使い方です。「ローカル」とは、声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。` },
         ],
         items: [
@@ -1727,6 +1800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windowsの音声コマンド付き有料音声入力：${reviewLink('braina', 'ja')}。`,
           `各テキストの行き先を記録する無料の音声入力：${reviewLink('voiceflow', 'ja')}（WindowsとLinux）。`,
           `聞き直せる有料のMac音声入力：${reviewLink('vocaldi', 'ja')}。`,
+          `${reviewLink('voxstudio', 'ja')}：音声入力とファイル文字起こしを1つのMacアプリで。無料の音声入力は2分まで。`,
         ],
       },
       whichApp: {
@@ -1746,6 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**WindowsやHyprlandで長文を無料で音声入力：** ${reviewLink('voiceflow', 'ja')}。`,
           `**Macで、うまく入力できなかった発話を聞き直す：** ${reviewLink('vocaldi', 'ja')}。`,
           `**特定の端末だけ：**[Android](/ja/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/ja/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/ja/power-local-llm/best-offline-dictation-apps-for-mac)、[Windows](/ja/power-local-llm/best-offline-dictation-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。`,
+          `**音声入力とファイル文字起こしを1つに：** ${reviewLink('voxstudio', 'ja')}。`,
         ],
       },
       pick_handy: {
@@ -1865,9 +1940,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `オープンソースや完成版の1.0を求める場合は見送ってください。ソース非公開で、有料ベータとして販売されています。Apple siliconとmacOS 14以降が必要です。プライバシーポリシーによると元の録音の保存は初期状態でオンのため、設定を確認してください。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 文字起こしと動画編集も兼ねる音声入力`,
+        content: [
+          `**VoxStudioは話した内容を手前のアプリに入力し、[開発元](https://voxstudio.me/features/dictation-mac)によると音声認識はMac上で行います。** 同じアプリでファイルの文字起こしと会議の録音もできます。`,
+          `${factsLine('voxstudio', 'ja', LABELS.ja)}`,
+          `長時間の無料音声入力や、初期状態で手を加えない文章が欲しいなら不向きです。無料版は1回2分まで、[AIによる文章整形は初期状態でオン](https://voxstudio.me/help/mac/dictation-permissions)で、設定中のモデルに文章を送ることがあります。Mac App Store版は他のアプリに直接入力しません。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `13個の候補の比較`,
+        title: `14個の候補の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1949,8 +2033,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `オフラインで使える音声入力アプリおすすめ13選｜Mac・Windows・Linux・スマホ`,
-      description: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ13個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
+      headline: `オフラインで使える音声入力アプリおすすめ14選｜Mac・Windows・Linux・スマホ`,
+      description: `話した内容を自分の端末で任意のアプリに入力できる音声入力アプリ14個を紹介します。Handy、VoiceInk、Murmure、Hexなどを価格・対応OS・ライセンスで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'ja',
       datePublished: '2026-12-26',
@@ -1970,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `オフラインで使える音声入力アプリおすすめ13選｜Mac・Windows・Linux・スマホ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `オフラインで使える音声入力アプリおすすめ14選｜Mac・Windows・Linux・スマホ`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -1982,11 +2066,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的13款推荐`,
-    seoTitle: `最佳离线语音输入应用：适用于电脑和手机的13款推荐`,
-    intro: `在自己的设备上用语音打字，大多数方式都能由这13款应用覆盖：${reviewLink('braina', 'zh')}、${reviewLink('voiceflow', 'zh')}、${reviewLink('vocaldi', 'zh')}、${reviewLink('ostt', 'zh')}、${reviewLink('handy', 'zh')}、${reviewLink('voiceink', 'zh')}、${reviewLink('murmure', 'zh')}、${reviewLink('speechpulse', 'zh')}、${reviewLink('hyprwhspr', 'zh')}、${reviewLink('blitztext', 'zh')}、${reviewLink('futo-voice-input', 'zh')}、${reviewLink('hex', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 ${N} 款应用。`,
-    metaDescription: `13款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
-    twitterDescription: `该选哪款语音输入（听写）应用？13款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。`,
+    title: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的14款推荐`,
+    seoTitle: `最佳离线语音输入应用：适用于电脑和手机的14款推荐`,
+    intro: `在自己的设备上用语音打字，大多数方式都能由这14款应用覆盖：${reviewLink('braina', 'zh')}、${reviewLink('voiceflow', 'zh')}、${reviewLink('vocaldi', 'zh')}、${reviewLink('ostt', 'zh')}、${reviewLink('handy', 'zh')}、${reviewLink('voiceink', 'zh')}、${reviewLink('murmure', 'zh')}、${reviewLink('speechpulse', 'zh')}、${reviewLink('hyprwhspr', 'zh')}、${reviewLink('blitztext', 'zh')}、${reviewLink('futo-voice-input', 'zh')}、${reviewLink('hex', 'zh')} 和 ${reviewLink('heynixi', 'zh')}。本列表针对“听写”，也就是在电脑或手机上对着任意应用说话并输入文字；如果要把录音转成文字，请看[语音转文字列表](/zh/power-local-llm/best-offline-speech-to-text-apps)。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带听写标签的 ${N} 款应用。另外入选：${reviewLink('voxstudio', 'zh')}。`,
+    metaDescription: `14款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
+    twitterDescription: `该选哪款语音输入（听写）应用？14款在本机把声音变成文字的应用，按平台和需求分类，价格与许可证来自应用记录。`,
     audience: `想在电脑或手机上对任意应用语音输入，并且希望语音模型运行在自己设备上的人`,
     readTime: `阅读约7分钟`,
     educationalLevel: 'Beginner',
@@ -2033,7 +2117,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: 听写与语音命令合一的 Windows 软件`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: 会显示文本去向的免费听写`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: 可回放并重新转写的 Mac 听写`, anchor: 'pick-vocaldi' },
-      { label: `13款推荐应用对比`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 语音输入兼顾转写和视频`, anchor: 'pick-voxstudio' },
+      { label: `14款推荐应用对比`, anchor: 'picks-table' },
       { label: `按设备、价格和处理位置来选`, anchor: 'how-to-choose' },
       { label: `目录中全部 ${N} 款听写应用`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -2048,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `按设备和需求挑选的13款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。` },
+          { type: 'one-sentence', text: `按设备和需求挑选的14款听写应用，价格、支持平台和许可证均读取自各应用的目录记录。` },
           { type: 'plain-terms', text: `听写就是你说话，文字直接输入到你正在使用的应用里。“本地”指应用在你自己的电脑或手机上完成处理，而不是把声音发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。` },
         ],
         items: [
@@ -2062,6 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows 上带语音命令的付费听写：${reviewLink('braina', 'zh')}。`,
           `记录每段文本去向的免费听写：${reviewLink('voiceflow', 'zh')}（Windows 和 Linux）。`,
           `支持回放的 Mac 付费听写：${reviewLink('vocaldi', 'zh')}。`,
+          `${reviewLink('voxstudio', 'zh')}：语音输入和文件转写合于一个 Mac 应用；免费语音输入限 2 分钟。`,
         ],
       },
       whichApp: {
@@ -2081,6 +2167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**在 Windows 或 Hyprland 上免费长段听写：** ${reviewLink('voiceflow', 'zh')}。`,
           `**在 Mac 上回放出错的听写：** ${reviewLink('vocaldi', 'zh')}。`,
           `**只看某一种设备：**[安卓](/zh/power-local-llm/best-offline-dictation-apps-for-android)、[iPhone](/zh/power-local-llm/best-offline-dictation-apps-for-iphone)、[Mac](/zh/power-local-llm/best-offline-dictation-apps-for-mac) 和 [Windows](/zh/power-local-llm/best-offline-dictation-apps-for-windows) 各有一份单独的列表，有各自的推荐。`,
+          `**语音输入和文件转写二合一：**${reviewLink('voxstudio', 'zh')}。`,
         ],
       },
       pick_handy: {
@@ -2200,9 +2287,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你想要开源软件或成熟的 1.0 版本，请跳过：它闭源，并以付费测试版出售。需要 Apple silicon 和 macOS 14 或更高版本。隐私政策称默认保留原始录音，请检查该设置。`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 语音输入兼顾转写和视频`,
+        content: [
+          `**VoxStudio 把你说的话输入到前台应用，据[开发者](https://voxstudio.me/features/dictation-mac)介绍，语音识别在 Mac 上完成。**同一应用还能转写文件、录制会议。`,
+          `${factsLine('voxstudio', 'zh', LABELS.zh)}`,
+          `如果你想要长时间免费语音输入，或默认不改动原文，请跳过：免费版每次语音输入最多 2 分钟，[AI 文字润色默认开启](https://voxstudio.me/help/mac/dictation-permissions)，可能把文字发给所配置的模型。Mac App Store 版不会向其他应用键入。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `13款推荐应用对比`,
+        title: `14款推荐应用对比`,
         content: `横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -2284,8 +2380,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的13款推荐`,
-      description: `13款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
+      headline: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的14款推荐`,
+      description: `14款可在本机把语音直接输入任意应用的听写应用：Handy、VoiceInk、Murmure、Hex 等，按价格、支持平台和许可证对比，覆盖电脑和手机。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'zh',
       datePublished: '2026-12-26',
@@ -2305,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的13款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的14款推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -2317,11 +2413,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Mejores apps de dictado por voz sin conexión: 13 opciones para Mac, Windows, Linux y móvil`,
+    title: `Mejores apps de dictado por voz sin conexión: 14 opciones para Mac, Windows, Linux y móvil`,
     seoTitle: `Mejores apps de dictado por voz sin conexión (Mac y móvil)`,
-    intro: `Trece apps cubren las principales formas de escribir con la voz en tu propio dispositivo: ${reviewLink('braina', 'es')}, ${reviewLink('voiceflow', 'es')}, ${reviewLink('vocaldi', 'es')}, ${reviewLink('ostt', 'es')}, ${reviewLink('handy', 'es')}, ${reviewLink('voiceink', 'es')}, ${reviewLink('murmure', 'es')}, ${reviewLink('speechpulse', 'es')}, ${reviewLink('hyprwhspr', 'es')}, ${reviewLink('blitztext', 'es')}, ${reviewLink('futo-voice-input', 'es')}, ${reviewLink('hex', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como dictado.`,
-    metaDescription: `Trece apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
-    twitterDescription: `¿Qué app de dictado por voz elegir? Trece apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.`,
+    intro: `Catorce apps cubren las principales formas de escribir con la voz en tu propio dispositivo: ${reviewLink('braina', 'es')}, ${reviewLink('voiceflow', 'es')}, ${reviewLink('vocaldi', 'es')}, ${reviewLink('ostt', 'es')}, ${reviewLink('handy', 'es')}, ${reviewLink('voiceink', 'es')}, ${reviewLink('murmure', 'es')}, ${reviewLink('speechpulse', 'es')}, ${reviewLink('hyprwhspr', 'es')}, ${reviewLink('blitztext', 'es')}, ${reviewLink('futo-voice-input', 'es')}, ${reviewLink('hex', 'es')} y ${reviewLink('heynixi', 'es')}. Esta lista es para el dictado, es decir, hablar en cualquier app del ordenador o del teléfono; para convertir grabaciones en texto, usa la [lista de voz a texto](/es/power-local-llm/best-offline-speech-to-text-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las ${N} apps etiquetadas como dictado. También seleccionada: ${reviewLink('voxstudio', 'es')}.`,
+    metaDescription: `Catorce apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
+    twitterDescription: `¿Qué app de dictado por voz elegir? Catorce apps que convierten tu voz en texto escrito en tu propio dispositivo, por plataforma y necesidad, con precio y licencia tomados de los registros de las apps.`,
     audience: `Personas que quieren dictar en cualquier app del ordenador o del teléfono y prefieren un modelo de voz que se ejecute en su propio dispositivo`,
     readTime: `7 min de lectura`,
     educationalLevel: 'Beginner',
@@ -2368,7 +2464,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: Dictado y órdenes de voz en un solo programa de Windows`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: Dictado gratuito que muestra adónde fue tu texto`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: Dictado en Mac que puedes volver a escuchar y transcribir`, anchor: 'pick-vocaldi' },
-      { label: `Comparación de las 13 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Dictado junto a transcripción y vídeo`, anchor: 'pick-voxstudio' },
+      { label: `Comparación de las 14 opciones`, anchor: 'picks-table' },
       { label: `Elige según el dispositivo, el precio y dónde se ejecuta`, anchor: 'how-to-choose' },
       { label: `Las ${N} apps de dictado del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -2383,7 +2480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Trece apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.` },
+          { type: 'one-sentence', text: `Catorce apps de dictado elegidas por dispositivo y necesidad, con precio, plataformas y licencia leídos del registro de cada app en el directorio.` },
           { type: 'plain-terms', text: `Dictar es hablar y que el texto se escriba en la app que estás usando. «Local» significa que la app hace el trabajo en tu propio ordenador o teléfono en lugar de enviar tu voz a un servicio web. Algunas apps también ofrecen motores en línea opcionales, así que revisa la columna «Ejecución».` },
         ],
         items: [
@@ -2397,6 +2494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dictado de pago con órdenes de voz en Windows: ${reviewLink('braina', 'es')}.`,
           `Dictado gratuito que anota adónde va cada texto: ${reviewLink('voiceflow', 'es')} (Windows y Linux).`,
           `Dictado de pago en Mac con reproducción: ${reviewLink('vocaldi', 'es')}.`,
+          `${reviewLink('voxstudio', 'es')}: dictado y transcripción de archivos en una app de Mac; el dictado gratis se limita a 2 minutos.`,
         ],
       },
       whichApp: {
@@ -2416,6 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dictados largos en Windows o Hyprland, gratis:** ${reviewLink('voiceflow', 'es')}.`,
           `**Mac, volver a escuchar un dictado que salió mal:** ${reviewLink('vocaldi', 'es')}.`,
           `**Si solo usas un dispositivo:** hay una lista aparte, con sus propias opciones, para [Android](/es/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/es/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/es/power-local-llm/best-offline-dictation-apps-for-mac) y [Windows](/es/power-local-llm/best-offline-dictation-apps-for-windows).`,
+          `**Dictado y transcripciones de archivos en una sola app:** ${reviewLink('voxstudio', 'es')}.`,
         ],
       },
       pick_handy: {
@@ -2535,9 +2634,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártala si quieres código abierto o una versión 1.0 terminada: es de código cerrado y se vende como beta de pago. Exige Apple silicon y macOS 14 o posterior. La política de privacidad dice que conservar las grabaciones originales viene activado, así que revisa ese ajuste.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Dictado junto a transcripción y vídeo`,
+        content: [
+          `**VoxStudio escribe lo que dices en la app que tienes delante y, según [su desarrollador](https://voxstudio.me/features/dictation-mac), reconoce la voz en tu Mac.** La misma app transcribe archivos y graba reuniones.`,
+          `${factsLine('voxstudio', 'es', LABELS.es)}`,
+          `No es para ti si quieres dictados largos gratis o el texto sin tocar por defecto: el nivel gratis se detiene en 2 minutos por dictado, y la [corrección con IA viene activada](https://voxstudio.me/help/mac/dictation-permissions) y puede enviar el texto al modelo configurado. La versión del Mac App Store no escribe en otras apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 13 opciones`,
+        title: `Comparación de las 14 opciones`,
         content: `Lee una fila para comparar una app, o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -2619,8 +2727,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores apps de dictado por voz sin conexión: 13 opciones para Mac, Windows, Linux y móvil`,
-      description: `Trece apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
+      headline: `Mejores apps de dictado por voz sin conexión: 14 opciones para Mac, Windows, Linux y móvil`,
+      description: `Catorce apps de dictado que escriben tu voz en cualquier app desde tu dispositivo: Handy, VoiceInk, Murmure y Hex. Compara precio, plataformas y licencia.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'es',
       datePublished: '2026-12-26',
@@ -2640,7 +2748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado por voz sin conexión: 13 opciones para Mac, Windows, Linux y móvil`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Mejores apps de dictado por voz sin conexión: 14 opciones para Mac, Windows, Linux y móvil`, item: 'https://www.promptquorum.com/es/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -2652,11 +2760,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `Melhores apps de ditado por voz offline: 13 opções para Mac, Windows, Linux e celular`,
+    title: `Melhores apps de ditado por voz offline: 14 opções para Mac, Windows, Linux e celular`,
     seoTitle: `Melhores apps de ditado por voz offline para Mac e celular`,
-    intro: `Treze apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: ${reviewLink('braina', 'pt')}, ${reviewLink('voiceflow', 'pt')}, ${reviewLink('vocaldi', 'pt')}, ${reviewLink('ostt', 'pt')}, ${reviewLink('handy', 'pt')}, ${reviewLink('voiceink', 'pt')}, ${reviewLink('murmure', 'pt')}, ${reviewLink('speechpulse', 'pt')}, ${reviewLink('hyprwhspr', 'pt')}, ${reviewLink('blitztext', 'pt')}, ${reviewLink('futo-voice-input', 'pt')}, ${reviewLink('hex', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps marcados como ditado.`,
-    metaDescription: `Treze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.`,
-    twitterDescription: `Qual app de ditado por voz escolher? Treze apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.`,
+    intro: `Catorze apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: ${reviewLink('braina', 'pt')}, ${reviewLink('voiceflow', 'pt')}, ${reviewLink('vocaldi', 'pt')}, ${reviewLink('ostt', 'pt')}, ${reviewLink('handy', 'pt')}, ${reviewLink('voiceink', 'pt')}, ${reviewLink('murmure', 'pt')}, ${reviewLink('speechpulse', 'pt')}, ${reviewLink('hyprwhspr', 'pt')}, ${reviewLink('blitztext', 'pt')}, ${reviewLink('futo-voice-input', 'pt')}, ${reviewLink('hex', 'pt')} e ${reviewLink('heynixi', 'pt')}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/pt/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os ${N} apps marcados como ditado. Também selecionado: ${reviewLink('voxstudio', 'pt')}.`,
+    metaDescription: `Catorze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Preço, plataformas e licença.`,
+    twitterDescription: `Qual app de ditado por voz escolher? Catorze apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.`,
     audience: `Pessoas que querem ditar em qualquer app do computador ou do celular e preferem um modelo de voz que rode no próprio dispositivo`,
     readTime: `7 min de leitura`,
     educationalLevel: 'Beginner',
@@ -2703,7 +2811,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: Ditado e comandos de voz em um só programa para Windows`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: Ditado gratuito que mostra para onde foi seu texto`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: Ditado no Mac que você pode ouvir e transcrever de novo`, anchor: 'pick-vocaldi' },
-      { label: `Comparação das 13 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: Ditado junto com transcrição e vídeo`, anchor: 'pick-voxstudio' },
+      { label: `Comparação das 14 opções`, anchor: 'picks-table' },
       { label: `Escolha pelo dispositivo, pelo preço e pelo lugar onde o app roda`, anchor: 'how-to-choose' },
       { label: `Os ${N} apps de ditado do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -2718,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Treze apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
+          { type: 'one-sentence', text: `Catorze apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.` },
           { type: 'plain-terms', text: `Ditar é falar e ver o texto digitado no app que você está usando. “Local” significa que o app faz o trabalho no seu próprio computador ou celular, em vez de enviar a sua voz para um serviço na web. Alguns apps também oferecem motores online opcionais, então confira a coluna “Execução”.` },
         ],
         items: [
@@ -2732,6 +2841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Ditado pago com comandos de voz no Windows: ${reviewLink('braina', 'pt')}.`,
           `Ditado gratuito que registra para onde vai cada texto: ${reviewLink('voiceflow', 'pt')} (Windows e Linux).`,
           `Ditado pago no Mac com reprodução: ${reviewLink('vocaldi', 'pt')}.`,
+          `${reviewLink('voxstudio', 'pt')}: ditado e transcrição de arquivos em um app para Mac; ditado grátis limitado a 2 minutos.`,
         ],
       },
       whichApp: {
@@ -2751,6 +2861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Ditados longos no Windows ou no Hyprland, de graça:** ${reviewLink('voiceflow', 'pt')}.`,
           `**Mac, ouvir de novo um ditado que saiu errado:** ${reviewLink('vocaldi', 'pt')}.`,
           `**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Android](/pt/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/pt/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/pt/power-local-llm/best-offline-dictation-apps-for-mac) e [Windows](/pt/power-local-llm/best-offline-dictation-apps-for-windows).`,
+          `**Ditado e transcrição de arquivos em um só app:** ${reviewLink('voxstudio', 'pt')}.`,
         ],
       },
       pick_handy: {
@@ -2870,9 +2981,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Dispense se você quer código aberto ou uma versão 1.0 finalizada: o código é fechado e o app é vendido como beta pago. Exige Apple silicon e macOS 14 ou mais recente. A política de privacidade diz que manter as gravações originais vem ativado, então confira essa configuração.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: Ditado junto com transcrição e vídeo`,
+        content: [
+          `**O VoxStudio digita o que você fala no app em primeiro plano e, segundo o [desenvolvedor](https://voxstudio.me/features/dictation-mac), reconhece a fala no seu Mac.** O mesmo app também transcreve arquivos e grava reuniões.`,
+          `${factsLine('voxstudio', 'pt', LABELS.pt)}`,
+          `Não é para você se quer ditados longos grátis ou o texto intocado por padrão: o nível grátis para em 2 minutos por ditado, e a [limpeza de texto com IA vem ligada](https://voxstudio.me/help/mac/dictation-permissions) e pode enviar o texto ao modelo configurado. A versão da Mac App Store não digita em outros apps.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 13 opções`,
+        title: `Comparação das 14 opções`,
         content: `Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -2954,8 +3074,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores apps de ditado por voz offline: 13 opções para Mac, Windows, Linux e celular`,
-      description: `Treze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.`,
+      headline: `Melhores apps de ditado por voz offline: 14 opções para Mac, Windows, Linux e celular`,
+      description: `Catorze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Preço, plataformas e licença.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'pt-BR',
       datePublished: '2026-12-26',
@@ -2975,7 +3095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado por voz offline: 13 opções para Mac, Windows, Linux e celular`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `Melhores apps de ditado por voz offline: 14 opções para Mac, Windows, Linux e celular`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -2987,11 +3107,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 13 خيارًا لأجهزة Mac وWindows وLinux والهاتف`,
-    seoTitle: `أفضل 13 تطبيقًا للكتابة بالصوت (إملاء) دون إنترنت`,
-    intro: `تغطي 13 تطبيقًا أهم طرق الكتابة بالصوت على جهازك: ${reviewLink('braina', 'ar')} و${reviewLink('voiceflow', 'ar')} و${reviewLink('vocaldi', 'ar')} و${reviewLink('ostt', 'ar')} و${reviewLink('handy', 'ar')} و${reviewLink('voiceink', 'ar')} و${reviewLink('murmure', 'ar')} و${reviewLink('speechpulse', 'ar')} و${reviewLink('hyprwhspr', 'ar')} و${reviewLink('blitztext', 'ar')} و${reviewLink('futo-voice-input', 'ar')}، ${reviewLink('hex', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة للإملاء، أي التحدث إلى أي تطبيق على الحاسوب أو الهاتف؛ أما لتحويل التسجيلات إلى نص فاستخدم [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بالإملاء.`,
-    metaDescription: `13 تطبيقًا تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
-    twitterDescription: `أي تطبيق للكتابة بالصوت تختار؟ 13 تطبيقًا تحوّل صوتك إلى نص مكتوب على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.`,
+    title: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 14 خيارًا لأجهزة Mac وWindows وLinux والهاتف`,
+    seoTitle: `أفضل 14 تطبيقًا للكتابة بالصوت (إملاء) دون إنترنت`,
+    intro: `تغطي 14 تطبيقًا أهم طرق الكتابة بالصوت على جهازك: ${reviewLink('braina', 'ar')} و${reviewLink('voiceflow', 'ar')} و${reviewLink('vocaldi', 'ar')} و${reviewLink('ostt', 'ar')} و${reviewLink('handy', 'ar')} و${reviewLink('voiceink', 'ar')} و${reviewLink('murmure', 'ar')} و${reviewLink('speechpulse', 'ar')} و${reviewLink('hyprwhspr', 'ar')} و${reviewLink('blitztext', 'ar')} و${reviewLink('futo-voice-input', 'ar')}، ${reviewLink('hex', 'ar')} و${reviewLink('heynixi', 'ar')}. هذه القائمة للإملاء، أي التحدث إلى أي تطبيق على الحاسوب أو الهاتف؛ أما لتحويل التسجيلات إلى نص فاستخدم [قائمة تحويل الكلام إلى نص](/ar/power-local-llm/best-offline-speech-to-text-apps). يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ ${N} الموسومة بالإملاء. ومن اختياراتنا أيضًا ${reviewLink('voxstudio', 'ar')}.`,
+    metaDescription: `14 تطبيقًا تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
+    twitterDescription: `أي تطبيق للكتابة بالصوت تختار؟ 14 تطبيقًا تحوّل صوتك إلى نص مكتوب على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.`,
     audience: `من يريدون الإملاء داخل أي تطبيق على الحاسوب أو الهاتف ويفضلون نموذج صوت يعمل على جهازهم`,
     readTime: `7 دقائق للقراءة`,
     educationalLevel: 'Beginner',
@@ -3038,7 +3158,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: إملاء وأوامر صوتية في برنامج واحد لنظام Windows`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: إملاء مجاني يبيّن أين ذهب نصك`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: إملاء على Mac يمكنك إعادة سماعه وتفريغه`, anchor: 'pick-vocaldi' },
-      { label: `مقارنة الخيارات 13`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: إملاء إلى جانب التفريغ والفيديو`, anchor: 'pick-voxstudio' },
+      { label: `مقارنة الخيارات 14`, anchor: 'picks-table' },
       { label: `اختر حسب الجهاز والسعر ومكان التشغيل`, anchor: 'how-to-choose' },
       { label: `جميع تطبيقات الإملاء في الدليل (${N})`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -3053,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `13 تطبيقًا للإملاء، اخترناها حسب الجهاز والحاجة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
+          { type: 'one-sentence', text: `14 تطبيقًا للإملاء، اخترناها حسب الجهاز والحاجة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.` },
           { type: 'plain-terms', text: `الإملاء يعني أن تتحدث فيُكتب النص داخل التطبيق الذي تستخدمه. «محلي» يعني أن التطبيق ينجز العمل على حاسوبك أو هاتفك بدل إرسال صوتك إلى خدمة على الويب. تقدّم بعض التطبيقات أيضًا محركات اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل».` },
         ],
         items: [
@@ -3067,6 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `إملاء مدفوع مع أوامر صوتية على Windows: ${reviewLink('braina', 'ar')}.`,
           `إملاء مجاني يسجّل وجهة كل نص: ${reviewLink('voiceflow', 'ar')} (Windows وLinux).`,
           `إملاء مدفوع على Mac مع إعادة التشغيل: ${reviewLink('vocaldi', 'ar')}.`,
+          `${reviewLink('voxstudio', 'ar')}: إملاء وتفريغ ملفات في تطبيق ماك واحد؛ الإملاء المجاني محدود بدقيقتين.`,
         ],
       },
       whichApp: {
@@ -3086,6 +3208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**إملاء طويل مجاني على Windows أو Hyprland:** ${reviewLink('voiceflow', 'ar')}.`,
           `**على Mac، إعادة سماع إملاء خرج خاطئًا:** ${reviewLink('vocaldi', 'ar')}.`,
           `**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Android](/ar/power-local-llm/best-offline-dictation-apps-for-android) و[iPhone](/ar/power-local-llm/best-offline-dictation-apps-for-iphone) و[Mac](/ar/power-local-llm/best-offline-dictation-apps-for-mac) و[Windows](/ar/power-local-llm/best-offline-dictation-apps-for-windows).`,
+          `**الإملاء وتفريغ الملفات في تطبيق واحد:** ${reviewLink('voxstudio', 'ar')}.`,
         ],
       },
       pick_handy: {
@@ -3205,9 +3328,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `تجاوزه إن أردت مصدرًا مفتوحًا أو إصدار 1.0 مكتملًا: مصدره مغلق ويُباع كنسخة تجريبية مدفوعة. يتطلب Apple silicon ونظام macOS 14 أو أحدث. وتقول سياسة الخصوصية إن الاحتفاظ بالتسجيلات الأصلية مفعّل افتراضيًا، فتحقق من هذا الإعداد.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: إملاء إلى جانب التفريغ والفيديو`,
+        content: [
+          `**يكتب VoxStudio ما تقوله داخل التطبيق الأمامي، ويتعرّف على الكلام على جهازك بحسب [مطوّره](https://voxstudio.me/features/dictation-mac).** والتطبيق نفسه يفرّغ الملفات ويسجّل الاجتماعات.`,
+          `${factsLine('voxstudio', 'ar', LABELS.ar)}`,
+          `تجاوزه إن أردت إملاءً مجانيًا طويلًا أو نصًا دون تعديل افتراضيًا: تتوقف الفئة المجانية عند دقيقتين لكل إملاء، و[تنقيح النص بالذكاء الاصطناعي مفعّل افتراضيًا](https://voxstudio.me/help/mac/dictation-permissions) وقد يرسل النص إلى النموذج المضبوط. نسخة Mac App Store لا تكتب داخل التطبيقات الأخرى.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات 13`,
+        title: `مقارنة الخيارات 14`,
         content: `اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. كل المعلومات من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -3289,8 +3421,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 13 خيارًا لأجهزة Mac وWindows وLinux والهاتف`,
-      description: `13 تطبيقًا تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
+      headline: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 14 خيارًا لأجهزة Mac وWindows وLinux والهاتف`,
+      description: `14 تطبيقًا تكتب ما تقوله في أي تطبيق على جهازك: Handy وVoiceInk وMurmure وHex وغيرها. قارن السعر والمنصات والترخيص.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'ar',
       datePublished: '2026-12-26',
@@ -3310,7 +3442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 13 خيارًا لأجهزة Mac وWindows وLinux والهاتف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `أفضل تطبيقات الكتابة بالصوت دون اتصال: 14 خيارًا لأجهزة Mac وWindows وLinux والهاتف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
@@ -3322,11 +3454,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-26',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
-    title: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 13선`,
-    seoTitle: `오프라인 받아쓰기 앱 추천 13선: Mac·Windows·스마트폰`,
-    intro: `내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 13개 앱으로 해결됩니다. ${reviewLink('braina', 'ko')}, ${reviewLink('voiceflow', 'ko')}, ${reviewLink('vocaldi', 'ko')}, ${reviewLink('ostt', 'ko')}, ${reviewLink('handy', 'ko')}, ${reviewLink('voiceink', 'ko')}, ${reviewLink('murmure', 'ko')}, ${reviewLink('speechpulse', 'ko')}, ${reviewLink('hyprwhspr', 'ko')}, ${reviewLink('blitztext', 'ko')}, ${reviewLink('futo-voice-input', 'ko')}, ${reviewLink('hex', 'ko')}, ${reviewLink('heynixi', 'ko')}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 ${N}개 앱이 모두 나와 있습니다.`,
-    metaDescription: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 13개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
-    twitterDescription: `어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 13개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
+    title: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 14선`,
+    seoTitle: `오프라인 받아쓰기 앱 추천 14선: Mac·Windows·스마트폰`,
+    intro: `내 기기에서 목소리로 글자를 입력하는 방법은 대부분 다음 14개 앱으로 해결됩니다. ${reviewLink('braina', 'ko')}, ${reviewLink('voiceflow', 'ko')}, ${reviewLink('vocaldi', 'ko')}, ${reviewLink('ostt', 'ko')}, ${reviewLink('handy', 'ko')}, ${reviewLink('voiceink', 'ko')}, ${reviewLink('murmure', 'ko')}, ${reviewLink('speechpulse', 'ko')}, ${reviewLink('hyprwhspr', 'ko')}, ${reviewLink('blitztext', 'ko')}, ${reviewLink('futo-voice-input', 'ko')}, ${reviewLink('hex', 'ko')}, ${reviewLink('heynixi', 'ko')}입니다. 이 목록은 컴퓨터나 스마트폰의 어떤 앱에든 말해서 입력하는 받아쓰기를 위한 것이며, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/ko/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 받아쓰기 태그가 붙은 ${N}개 앱이 모두 나와 있습니다. ${reviewLink('voxstudio', 'ko')}도 추천에 넣었습니다.`,
+    metaDescription: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 14개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
+    twitterDescription: `어떤 받아쓰기 앱을 골라야 할까요? 내 기기에서 목소리를 글자로 바꿔 주는 앱 14개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.`,
     audience: `컴퓨터나 스마트폰의 어떤 앱에든 음성으로 입력하고 싶고, 음성 모델이 자신의 기기에서 실행되기를 원하는 사람`,
     readTime: `7분 읽기`,
     educationalLevel: 'Beginner',
@@ -3373,7 +3505,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('braina').name}: 받아쓰기와 음성 명령을 담은 Windows 프로그램`, anchor: 'pick-braina' },
       { label: `${toolOf('voiceflow').name}: 텍스트가 어디로 갔는지 보여 주는 무료 받아쓰기`, anchor: 'pick-voiceflow' },
       { label: `${toolOf('vocaldi').name}: 다시 듣고 다시 전사하는 Mac 받아쓰기`, anchor: 'pick-vocaldi' },
-      { label: `추천 13개 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('voxstudio').name}: 전사·영상 편집과 함께 쓰는 받아쓰기`, anchor: 'pick-voxstudio' },
+      { label: `추천 14개 비교`, anchor: 'picks-table' },
       { label: `기기, 가격, 작동 위치로 고릅니다`, anchor: 'how-to-choose' },
       { label: `디렉터리의 받아쓰기 앱 전체 ${N}개`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -3388,7 +3521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `기기와 용도별로 고른 받아쓰기 앱 13개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
+          { type: 'one-sentence', text: `기기와 용도별로 고른 받아쓰기 앱 14개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.` },
           { type: 'plain-terms', text: `받아쓰기는 말하면 지금 쓰고 있는 앱에 글자가 입력되는 방식입니다. "로컬"은 앱이 목소리를 웹 서비스로 보내지 않고 내 컴퓨터나 스마트폰에서 처리한다는 뜻입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.` },
         ],
         items: [
@@ -3402,6 +3535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Windows의 음성 명령 포함 유료 받아쓰기: ${reviewLink('braina', 'ko')}.`,
           `텍스트의 이동 경로를 기록하는 무료 받아쓰기: ${reviewLink('voiceflow', 'ko')}(Windows, Linux).`,
           `다시 듣기를 지원하는 유료 Mac 받아쓰기: ${reviewLink('vocaldi', 'ko')}.`,
+          `${reviewLink('voxstudio', 'ko')}: 받아쓰기와 파일 전사를 한 Mac 앱에서. 무료 받아쓰기는 2분 제한.`,
         ],
       },
       whichApp: {
@@ -3421,6 +3555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Windows나 Hyprland에서 긴 받아쓰기를 무료로:** ${reviewLink('voiceflow', 'ko')}.`,
           `**Mac에서 잘못 입력된 받아쓰기 다시 듣기:** ${reviewLink('vocaldi', 'ko')}.`,
           `**한 가지 기기만 쓸 때:** [Android](/ko/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/ko/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/ko/power-local-llm/best-offline-dictation-apps-for-mac), [Windows](/ko/power-local-llm/best-offline-dictation-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
+          `**받아쓰기와 파일 전사를 한 앱에서:** ${reviewLink('voxstudio', 'ko')}.`,
         ],
       },
       pick_handy: {
@@ -3540,9 +3675,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `오픈소스나 완성된 1.0 버전을 원한다면 적합하지 않습니다. 비공개 소스이며 유료 베타로 판매됩니다. Apple silicon과 macOS 14 이상이 필요합니다. 개인정보 처리방침에 따르면 원본 녹음 보관이 기본으로 켜져 있으므로 설정을 확인하십시오.`,
         ],
       },
+      pick_voxstudio: {
+        id: 'pick-voxstudio',
+        title: `${toolOf('voxstudio').name}: 전사·영상 편집과 함께 쓰는 받아쓰기`,
+        content: [
+          `**VoxStudio는 말한 내용을 앞에 있는 앱에 입력하며, [개발사](https://voxstudio.me/features/dictation-mac)에 따르면 음성 인식은 Mac에서 이뤄집니다.** 같은 앱에서 파일 전사와 회의 녹음도 됩니다.`,
+          `${factsLine('voxstudio', 'ko', LABELS.ko)}`,
+          `긴 무료 받아쓰기나 기본 상태에서 손대지 않은 글을 원하면 맞지 않습니다. 무료 등급은 1회 2분까지이고, [AI 문장 다듬기가 기본으로 켜져 있어](https://voxstudio.me/help/mac/dictation-permissions) 설정한 모델로 글을 보낼 수 있습니다. Mac App Store 버전은 다른 앱에 입력하지 않습니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 13개 비교`,
+        title: `추천 14개 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -3624,8 +3768,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 13선`,
-      description: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 13개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
+      headline: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 14선`,
+      description: `내 기기에서 말한 내용을 어떤 앱에든 바로 입력해 주는 받아쓰기 앱 14개를 소개합니다. Handy, VoiceInk, Murmure, Hex 등을 가격, 플랫폼, 라이선스로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps',
       inLanguage: 'ko',
       datePublished: '2026-12-26',
@@ -3645,7 +3789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 13선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps' },
+        { '@type': 'ListItem', position: 3, name: `오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 14선`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-offline-dictation-apps' },
       ],
     },
   },
