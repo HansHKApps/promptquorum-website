@@ -369,6 +369,7 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_llm_runtimes } from './articles/best-local-llm-runtimes'
 import { article as a_best_local_llm_routers_gateways } from './articles/best-local-llm-routers-gateways'
 import { article as a_best_local_llm_observability_tools } from './articles/best-local-llm-observability-tools'
 import { article as a_best_local_llm_evaluation_tools } from './articles/best-local-llm-evaluation-tools'
@@ -1775,6 +1776,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-llm-runtimes': a_best_local_llm_runtimes,
   'best-local-llm-routers-gateways': a_best_local_llm_routers_gateways,
   'best-local-llm-observability-tools': a_best_local_llm_observability_tools,
   'best-local-llm-evaluation-tools': a_best_local_llm_evaluation_tools,

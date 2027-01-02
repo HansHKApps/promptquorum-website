@@ -158,4 +158,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-llm-evaluation-tools': { cats: ['evaluation-benchmarking', 'prompt-tooling-evals'] },
   'best-local-llm-observability-tools': { cats: ['observability'] },
   'best-local-llm-routers-gateways': { cats: ['routers-gateways'] },
+  'best-local-llm-runtimes': { cats: ['runtimes-managers'] },
 }
