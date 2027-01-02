@@ -1681,4 +1681,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'synapseorch-review': 'synapseorch-review',
   'fast-agent-review': 'fast-agent-review',
   'areno-review': 'areno-review',
+  'okf-agent-memory-review': 'okf-agent-memory-review',
 }

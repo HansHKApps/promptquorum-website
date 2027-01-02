@@ -1273,6 +1273,7 @@ import { app as app_opensre } from './apps/opensre'
 import { app as app_synapseorch } from './apps/synapseorch'
 import { app as app_fast_agent } from './apps/fast-agent'
 import { app as app_areno } from './apps/areno'
+import { app as app_okf_agent_memory } from './apps/okf-agent-memory'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2534,6 +2535,7 @@ export const localAiApps: ToolRecord[] = [
   app_synapseorch,
   app_fast_agent,
   app_areno,
+  app_okf_agent_memory,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -6283,5 +6283,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "areno-review",
     "url": "/power-local-llm/areno-review"
+  },
+  "okf-agent-memory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "okf-agent-memory-review",
+    "url": "/power-local-llm/okf-agent-memory-review"
   }
 }

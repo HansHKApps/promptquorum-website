@@ -46475,6 +46475,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "okf-agent-memory-review",
+        "title": "OKF Agent Memory Review: Find the Rules for Any Source File",
+        "url": "/power-local-llm/okf-agent-memory-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -46512,17 +46520,9 @@
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
-        "url": "/power-local-llm/best-local-rag-frameworks",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 401,
+    "totalCount": 402,
     "capped": true
   },
   "AutoRAG": {
@@ -51259,6 +51259,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "okf-agent-memory-review",
+        "title": "OKF Agent Memory Review: Find the Rules for Any Source File",
+        "url": "/power-local-llm/okf-agent-memory-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "opensre-review",
         "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
         "url": "/power-local-llm/opensre-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/synapseorch-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agent-safehouse-review",
-        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
-        "url": "/power-local-llm/agent-safehouse-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1098,
+    "totalCount": 1099,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56086,6 +56086,20 @@
         "slug": "areno-review",
         "title": "AReno Review: Reinforcement Learning on a Single Mac or GPU",
         "url": "/power-local-llm/areno-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "OKF Agent Memory": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "okf-agent-memory-review",
+        "title": "OKF Agent Memory Review: Find the Rules for Any Source File",
+        "url": "/power-local-llm/okf-agent-memory-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }

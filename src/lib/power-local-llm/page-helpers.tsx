@@ -1186,6 +1186,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'okf-agent-memory-review',
       'fast-agent-review',
       'local-studio-review',
       'inferpal-review',

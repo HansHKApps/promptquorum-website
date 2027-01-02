@@ -1515,6 +1515,7 @@ import { article as a_opensre_review } from './articles/opensre-review'
 import { article as a_synapseorch_review } from './articles/synapseorch-review'
 import { article as a_fast_agent_review } from './articles/fast-agent-review'
 import { article as a_areno_review } from './articles/areno-review'
+import { article as a_okf_agent_memory_review } from './articles/okf-agent-memory-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3067,6 +3068,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'synapseorch-review': a_synapseorch_review,
   'fast-agent-review': a_fast_agent_review,
   'areno-review': a_areno_review,
+  'okf-agent-memory-review': a_okf_agent_memory_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

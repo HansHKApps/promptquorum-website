@@ -1193,6 +1193,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'synapseorch': 'synapseorch',
   'fast-agent': 'fast-agent',
   'areno': 'areno',
+  'okf-agent-memory': 'okf-agent-memory',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
