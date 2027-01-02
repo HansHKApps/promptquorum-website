@@ -157,4 +157,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-resume-builders': { cats: [], include: ['reactive-resume', 'resume-matcher', 'dossier'] },
   'best-local-ai-agent-frameworks': { cats: ['agent-frameworks'], exclude: ['atomic-chat', 'locally-uncensored', 'open-interpreter', 'cline', 'openhands', 'dify', 'web-search-mcp', 'multica', 'dreamserver', 'paperclip', 'mission-control', 'bloks', 'activepieces', 'hexabot', 'taskyon', 'pi-coding-agent', 'db-gpt', 'ruoyi-ai', 'fast-agent', 'goose', 'atomic-agent', 'rapr-ai'] },
   'best-local-ai-sdks': { cats: ['sdks-libraries'], exclude: ['openclaw', 'translate-books-with-llms', 'kition'] },
+  'best-local-ai-fine-tuning-tools': { cats: ['fine-tuning-lora', 'training-frameworks'], exclude: ['geti', 'onetrainer', 'lorax', 'cactus'] },
 }
