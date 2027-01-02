@@ -30,7 +30,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator, ApplyJin, JadeAI und Career-Ops decken weitere Arbeitsweisen ab, und alle neun können ein lokales Modell nutzen.',
+    one: 'Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator, ApplyJin, JadeAI und Career-Ops decken weitere Arbeitsweisen ab, und jede kann ein lokales Modell nutzen; bei JadeAI über einen OpenAI-kompatiblen Server.',
     plain: 'Ein lokaler KI-Lebenslauf-Builder hilft beim Schreiben oder Anpassen mit einem Sprachmodell auf Ihrem eigenen Computer, sodass der Text nicht an einen Cloud-KI-Dienst gehen muss. Das gilt nur, wenn Sie die App selbst betreiben und ein lokales Modell verbinden.',
     items: [
       'Schreiben, Vorlagen und Export: {app:reactive-resume}.',

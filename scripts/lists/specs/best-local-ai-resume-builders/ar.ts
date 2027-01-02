@@ -30,7 +30,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'Reactive Resume تبني السيرة، وResume Matcher تكيّفها، وDossier تدير البحث؛ وتغطي Resuma وApplire وCV Generator وApplyJin وJadeAI وCareer-Ops طرق عمل أخرى، ويمكن للتسعة استخدام نموذج محلي.',
+    one: 'Reactive Resume تبني السيرة، وResume Matcher تكيّفها، وDossier تدير البحث؛ وتغطي Resuma وApplire وCV Generator وApplyJin وJadeAI وCareer-Ops طرق عمل أخرى، ويمكن لكل منها استخدام نموذج محلي، وفي JadeAI عبر خادم متوافق مع OpenAI.',
     plain: 'أداة السيرة الذاتية بذكاء اصطناعي محلي تساعدك على الكتابة أو التعديل بنموذج لغوي يعمل على حاسوبك، فلا يلزم إرسال النص إلى خدمة ذكاء اصطناعي سحابية. ولا يصح ذلك إلا إذا شغّلت التطبيق بنفسك وربطت نموذجا محليا.',
     items: [
       'الكتابة والقوالب والتصدير: {app:reactive-resume}.',

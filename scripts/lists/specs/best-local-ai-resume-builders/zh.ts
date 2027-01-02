@@ -30,7 +30,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: 'Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator、ApplyJin、JadeAI 和 Career-Ops 适合其他工作方式，九款都能使用本地模型。',
+    one: 'Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator、ApplyJin、JadeAI 和 Career-Ops 适合其他工作方式，每款都能使用本地模型；JadeAI 需通过兼容 OpenAI 的服务器。',
     plain: '本地AI简历工具用运行在你自己电脑上的语言模型帮你撰写或改写简历，文字不必发送到云端AI服务。前提是你自己运行应用并连接本地模型。',
     items: [
       '撰写、模板和导出：{app:reactive-resume}。',

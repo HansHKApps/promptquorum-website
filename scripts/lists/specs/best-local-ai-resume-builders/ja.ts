@@ -30,7 +30,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJin、JadeAI、Career-Opsは別の使い方に対応し、9つともローカルモデルを使えます。',
+    one: 'Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJin、JadeAI、Career-Opsは別の使い方に対応し、どれもローカルモデルを使えます。JadeAIではOpenAI互換サーバーを使います。',
     plain: 'ローカルAIの履歴書作成ツールは、手元のコンピューターで動く言語モデルで文章の作成や調整を助けます。文章をクラウドのAIサービスに送る必要はありません。ただし、アプリを自分で実行し、ローカルモデルを接続した場合に限ります。',
     items: [
       '作成、テンプレート、出力：{app:reactive-resume}。',

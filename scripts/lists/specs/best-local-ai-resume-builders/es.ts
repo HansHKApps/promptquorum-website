@@ -30,7 +30,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator, ApplyJin, JadeAI y Career-Ops cubren otras formas de trabajar, y los nueve pueden usar un modelo local.',
+    one: 'Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator, ApplyJin, JadeAI y Career-Ops cubren otras formas de trabajar, y cada uno puede usar un modelo local; en JadeAI, mediante un servidor compatible con OpenAI.',
     plain: 'Un creador de currículum con IA local te ayuda a redactar o adaptar con un modelo de lenguaje que corre en tu equipo, así que el texto no tiene que ir a un servicio de IA en la nube. Eso solo se cumple si ejecutas la app tú mismo y conectas un modelo local.',
     items: [
       'Redacción, plantillas y exportación: {app:reactive-resume}.',

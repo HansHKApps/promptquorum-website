@@ -39,7 +39,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator, ApplyJin, JadeAI and Career-Ops cover other ways of working, and all nine can use a local model.',
+    one: 'Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator, ApplyJin, JadeAI and Career-Ops cover other ways of working, and each can use a local model; for JadeAI that means an OpenAI-compatible server.',
     plain: 'A local AI resume builder helps you write or adapt a resume with a language model that runs on your own computer, so the text need not go to a cloud AI service. That holds only when you run the app yourself and connect a local model.',
     items: [
       'Writing, templates and export: {app:reactive-resume}.',
