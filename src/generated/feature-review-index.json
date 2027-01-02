@@ -6194,6 +6194,16 @@
     "urlSlug": "resume-matcher-review",
     "url": "/power-local-llm/resume-matcher-review"
   },
+  "jadeai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "jadeai-review",
+    "url": "/power-local-llm/jadeai-review"
+  },
+  "career-ops": {
+    "cluster": "power-local-llm",
+    "urlSlug": "career-ops-review",
+    "url": "/power-local-llm/career-ops-review"
+  },
   "ostt": {
     "cluster": "power-local-llm",
     "urlSlug": "ostt-review",
@@ -6418,6 +6428,26 @@
     "cluster": "power-local-llm",
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
+  },
+  "resuma": {
+    "cluster": "power-local-llm",
+    "urlSlug": "resuma-review",
+    "url": "/power-local-llm/resuma-review"
+  },
+  "applire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applire-review",
+    "url": "/power-local-llm/applire-review"
+  },
+  "destbreso-cv-generator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "destbreso-cv-generator-review",
+    "url": "/power-local-llm/destbreso-cv-generator-review"
+  },
+  "applyjin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applyjin-review",
+    "url": "/power-local-llm/applyjin-review"
   },
   "open-accountant": {
     "cluster": "power-local-llm",
