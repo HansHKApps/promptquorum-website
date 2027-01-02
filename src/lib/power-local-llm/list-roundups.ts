@@ -156,4 +156,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-rag-frameworks': { cats: ['rag-frameworks'], include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane', 'surfsense'] },
   'best-local-ai-resume-builders': { cats: [], include: ['reactive-resume', 'resume-matcher', 'dossier', 'resuma', 'applire', 'destbreso-cv-generator', 'applyjin', 'jadeai', 'career-ops'] },
   'best-local-ai-agent-sandboxes': { cats: ['sandboxing'], include: ['toolhive'] },
+  'best-local-llm-gpu-monitoring-apps': { cats: ['gpu-monitoring'] },
 }

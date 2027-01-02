@@ -19,6 +19,28 @@ const PAGES = {
     ko: ['로컬 AI 에이전트 샌드박스', ['파일과 네트워크', '컨테이너', '내 컴퓨터']],
     ar: ['بيئات عزل محلية لوكلاء الذكاء الاصطناعي', ['الملفات والشبكة', 'الحاويات', 'على جهازك']],
   },
+  'best-local-llm-gpu-monitoring-apps': {
+    en: ['GPU Monitors for Local LLMs', ['GPU and memory', 'Mac and Linux', 'Your own machine']],
+    de: ['GPU-Monitore für lokale LLMs', ['GPU und Speicher', 'Mac und Linux', 'Eigener Rechner']],
+    fr: ['Moniteurs GPU pour LLM locaux', ['GPU et mémoire', 'Mac et Linux', 'Votre machine']],
+    es: ['Monitores de GPU para LLM locales', ['GPU y memoria', 'Mac y Linux', 'Tu propio equipo']],
+    pt: ['Monitores de GPU para LLMs locais', ['GPU e memória', 'Mac e Linux', 'Seu computador']],
+    ja: ['ローカルLLM向けGPUモニター', ['GPUとメモリ', 'MacとLinux', '自分のマシン']],
+    zh: ['本地LLM显卡监控工具', ['显卡与内存', 'Mac 与 Linux', '自己的电脑']],
+    ko: ['로컬 LLM용 GPU 모니터', ['GPU와 메모리', 'Mac과 Linux', '내 컴퓨터']],
+    ar: ['مراقبات GPU لنماذج LLM المحلية', ['GPU والذاكرة', 'Mac وLinux', 'على جهازك']],
+  },
+  'best-local-data-labeling-tools': {
+    en: ['Local Data Labeling Tools', ['Images and video', 'Text and audio', 'Your own machine']],
+    de: ['Lokale Tools für Datenlabeling', ['Bilder und Video', 'Text und Audio', 'Eigener Rechner']],
+    fr: ['Outils locaux d’annotation', ['Images et vidéo', 'Texte et audio', 'Votre machine']],
+    es: ['Etiquetado local de datos', ['Imágenes y vídeo', 'Texto y audio', 'Tu propio equipo']],
+    pt: ['Rotulagem local de dados', ['Imagens e vídeo', 'Texto e áudio', 'Seu computador']],
+    ja: ['ローカルのデータラベリング', ['画像と動画', 'テキストと音声', '自分のマシン']],
+    zh: ['本地数据标注工具', ['图像与视频', '文本与音频', '自己的电脑']],
+    ko: ['로컬 데이터 라벨링 도구', ['이미지와 영상', '텍스트와 음성', '내 컴퓨터']],
+    ar: ['أدوات ترميز البيانات المحلية', ['الصور والفيديو', 'النص والصوت', 'على جهازك']],
+  },
 }
 
 for (const [slug, L] of Object.entries(PAGES)) {

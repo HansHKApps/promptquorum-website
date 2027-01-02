@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 974,
+    "totalCount": 975,
     "capped": true
   },
   "llama.cpp": {
@@ -25119,6 +25119,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-gpu-monitoring-apps",
+        "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
+        "url": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives",
         "url": "/power-local-llm/best-local-llm-apps-mac",
@@ -25126,7 +25134,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "DocsGPT": {
@@ -33365,6 +33373,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-gpu-monitoring-apps",
+        "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
+        "url": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
         "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
@@ -33388,7 +33404,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Repomix": {
@@ -56556,9 +56572,17 @@
         "url": "/power-local-llm/siliconscope-review",
         "dateModified": "2027-01-01",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-gpu-monitoring-apps",
+        "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
+        "url": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "X-AnyLabeling": {

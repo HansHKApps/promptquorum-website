@@ -293672,5 +293672,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "995d5216-2ee2-44a2-b4b6-a17bf6bd36de",
+    "slug": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+    "date": "2027-01-02T10:37:14.912Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing"
+      }
+    ],
+    "reason": "New GPU monitoring list page",
+    "queries": [
+      "gpu monitor local llm",
+      "llm vram monitor",
+      "mac gpu monitor ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
