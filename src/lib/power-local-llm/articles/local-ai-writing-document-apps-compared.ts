@@ -191,6 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Related Reading`,
         items: [
+          `[Best Local AI Resume Builders](/power-local-llm/best-local-ai-resume-builders): which one to pick for writing, tailoring or a job search.`,
           `[Local AI app directory](/directory): browse all local AI apps and filter by category.`,
           `[Local AI Translation Apps Compared](/power-local-llm/local-ai-translation-apps-compared): if you mainly need translation.`,
           `[Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared): for extracting text from documents.`,
@@ -384,6 +385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Weiterlesen`,
         items: [
+          `[Beste lokale KI-Lebenslauf-Builder](/de/power-local-llm/best-local-ai-resume-builders): welches Werkzeug zum Schreiben, Anpassen oder für die Jobsuche.`,
           `[Verzeichnis lokaler KI-Apps](/de/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           `[Lokale KI-Übersetzer im Vergleich](/de/power-local-llm/local-ai-translation-apps-compared): wenn Sie vor allem übersetzen.`,
           `[Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared): um Text aus Dokumenten zu holen.`,
@@ -575,6 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `À lire aussi`,
         items: [
+          `[Meilleurs créateurs de CV avec IA locale](/fr/power-local-llm/best-local-ai-resume-builders) : lequel choisir pour rédiger, adapter ou chercher un emploi.`,
           `[Répertoire des applications d’IA locale](/fr/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.`,
           `[Traduction par IA locale](/fr/power-local-llm/local-ai-translation-apps-compared): si vous avez surtout besoin de traduire.`,
           `[Comparatif des analyseurs PDF locaux](/fr/power-local-llm/local-pdf-parsers-compared): pour extraire le texte de documents.`,
@@ -767,6 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `関連記事`,
         items: [
+          `[ローカルAIの履歴書作成ツールおすすめ](/ja/power-local-llm/best-local-ai-resume-builders)：作成、調整、転職活動の用途別。`,
           `[ローカルAIアプリ一覧](/ja/directory)：すべてのローカルAIアプリをカテゴリで絞り込めます。`,
           `[ローカルAI翻訳アプリ比較](/ja/power-local-llm/local-ai-translation-apps-compared): 主に翻訳が必要な場合。`,
           `[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared): 文書から文章を取り出したい場合。`,
@@ -958,6 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `延伸阅读`,
         items: [
+          `[最佳本地AI简历制作工具](/zh/power-local-llm/best-local-ai-resume-builders)：写简历、定制简历或管理求职各选哪一款。`,
           `[本地 AI 应用目录](/zh/directory)：浏览所有本地 AI 应用并按类别筛选。`,
           `[本地 AI 翻译应用对比](/zh/power-local-llm/local-ai-translation-apps-compared): 如果主要需要翻译。`,
           `[本地 PDF 解析器对比](/zh/power-local-llm/local-pdf-parsers-compared): 从文档中提取文字。`,
@@ -1149,6 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Para seguir leyendo`,
         items: [
+          `[Mejores creadores de currículum con IA local](/es/power-local-llm/best-local-ai-resume-builders): cuál elegir para redactar, adaptar o buscar empleo.`,
           `[Directorio de aplicaciones de IA local](/es/directory): explora todas las aplicaciones de IA local y filtra por categoría.`,
           `[Traducción con IA local](/es/power-local-llm/local-ai-translation-apps-compared): si sobre todo necesitas traducir.`,
           `[Comparativa de analizadores PDF locales](/es/power-local-llm/local-pdf-parsers-compared): para extraer texto de documentos.`,
@@ -1340,6 +1346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Leia também`,
         items: [
+          `[Melhores criadores de currículo com IA local](/pt/power-local-llm/best-local-ai-resume-builders): qual escolher para escrever, adaptar ou procurar emprego.`,
           `[Diretório de apps de IA local](/pt/directory): veja todos os apps de IA local e filtre por categoria.`,
           `[Tradução com IA local](/pt/power-local-llm/local-ai-translation-apps-compared): se você precisa sobretudo traduzir.`,
           `[Comparativo de parsers de PDF locais](/pt/power-local-llm/local-pdf-parsers-compared): para extrair texto de documentos.`,
@@ -1531,6 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `قراءة ذات صلة`,
         items: [
+          `[أفضل أدوات السيرة الذاتية بذكاء اصطناعي محلي](/ar/power-local-llm/best-local-ai-resume-builders): أيها تختار للكتابة أو التكييف أو البحث عن عمل.`,
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory): تصفّح كل التطبيقات وصنّفها حسب الفئة.`,
           `[مقارنة تطبيقات الترجمة المحلية](/ar/power-local-llm/local-ai-translation-apps-compared): إن كانت حاجتك الترجمة أساسًا.`,
           `[مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared): لاستخراج النص من المستندات.`,
@@ -1723,6 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `함께 읽기`,
         items: [
+          `[로컬 AI 이력서 작성 도구 추천](/ko/power-local-llm/best-local-ai-resume-builders): 작성, 맞춤 수정, 구직 관리 용도별 선택.`,
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 카테고리별로 살펴보실 수 있습니다.`,
           `[로컬 AI 번역 앱 비교](/ko/power-local-llm/local-ai-translation-apps-compared): 주로 번역이 필요할 때.`,
           `[로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared): 문서에서 글을 추출할 때.`,
