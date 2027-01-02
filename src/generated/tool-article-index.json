@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 975,
+    "totalCount": 976,
     "capped": true
   },
   "llama.cpp": {
@@ -42784,7 +42784,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 220,
+    "totalCount": 221,
     "capped": true
   },
   "DeerFlow": {
@@ -46600,7 +46600,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 412,
+    "totalCount": 413,
     "capped": true
   },
   "AutoRAG": {
@@ -51392,7 +51392,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1133,
+    "totalCount": 1134,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57656,6 +57656,20 @@
         "slug": "ofintech-desk-review",
         "title": "OfinTech Desk Review: Finance AI That Shows Where Figures Come From",
         "url": "/power-local-llm/ofintech-desk-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Rechly Desktop": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "rechly-review",
+        "title": "Rechly Desktop Review: Offline Invoicing With E-Invoice Export and Local AI",
+        "url": "/power-local-llm/rechly-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }

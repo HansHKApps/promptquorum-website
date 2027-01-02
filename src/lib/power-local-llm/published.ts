@@ -1883,6 +1883,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'applyjin-review',
   'open-accountant-review',
   'ofintech-desk-review',
+  'rechly-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

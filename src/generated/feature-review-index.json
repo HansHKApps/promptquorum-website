@@ -6458,5 +6458,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "ofintech-desk-review",
     "url": "/power-local-llm/ofintech-desk-review"
+  },
+  "rechly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rechly-review",
+    "url": "/power-local-llm/rechly-review"
   }
 }
