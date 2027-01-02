@@ -1845,6 +1845,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'x-anylabeling-review',
   'geti-review',
   'dstack-review',
+  'kagent-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kagent-review",
+        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
+        "url": "/power-local-llm/kagent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/best-free-open-source-local-ai-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 9 Picks for Multi-Step Tasks on Your Mac",
-        "url": "/power-local-llm/best-local-ai-agents-for-mac",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 952,
+    "totalCount": 953,
     "capped": true
   },
   "llama.cpp": {
@@ -51251,6 +51251,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kagent-review",
+        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
+        "url": "/power-local-llm/kagent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-studio-review",
         "title": "Local Studio Review: Coding Agents on Your Own Models and Machines",
         "url": "/power-local-llm/local-studio-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/ai-go-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1096,
+    "totalCount": 1097,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56043,6 +56043,28 @@
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "kagent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kagent-review",
+        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
+        "url": "/power-local-llm/kagent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],

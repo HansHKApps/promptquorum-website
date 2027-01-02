@@ -6273,5 +6273,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "dstack-review",
     "url": "/power-local-llm/dstack-review"
+  },
+  "kagent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kagent-review",
+    "url": "/power-local-llm/kagent-review"
   }
 }

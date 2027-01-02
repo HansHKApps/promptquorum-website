@@ -1271,6 +1271,7 @@ import { app as app_siliconscope } from './apps/siliconscope'
 import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_geti } from './apps/geti'
 import { app as app_dstack } from './apps/dstack'
+import { app as app_kagent } from './apps/kagent'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2530,6 +2531,7 @@ export const localAiApps: ToolRecord[] = [
   app_x_anylabeling,
   app_geti,
   app_dstack,
+  app_kagent,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
