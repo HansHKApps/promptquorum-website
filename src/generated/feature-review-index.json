@@ -6418,5 +6418,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
+  },
+  "applyjin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "applyjin-review",
+    "url": "/power-local-llm/applyjin-review"
   }
 }
