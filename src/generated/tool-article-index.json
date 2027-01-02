@@ -80,17 +80,9 @@
         "url": "/power-local-llm/opensre-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "resume-matcher-review",
-        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
-        "url": "/power-local-llm/resume-matcher-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 975,
+    "totalCount": 976,
     "capped": true
   },
   "llama.cpp": {
@@ -51422,7 +51414,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1132,
+    "totalCount": 1133,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
