@@ -1227,6 +1227,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'destbreso-cv-generator': 'destbreso-cv-generator',
   'applyjin': 'applyjin',
   'open-accountant': 'open-accountant',
+  'ofintech-desk': 'ofintech-desk',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

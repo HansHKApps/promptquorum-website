@@ -398,6 +398,10 @@
     "src/lib/power-local-llm/articles/open-accountant-review.ts": {
       "reason": "Open Accountant Pro ($99/yr, $20/mo) is billed by the vendor in USD through Polar; no local price is published.",
       "date": "2027-01-02"
+    },
+    "src/lib/power-local-llm/articles/ofintech-desk-review.ts": {
+      "reason": "OfinTech Desk hosted plans (Team $99/mo, Business $249/mo) are billed by the vendor in USD; no local price is published.",
+      "date": "2027-01-02"
     }
   }
 }

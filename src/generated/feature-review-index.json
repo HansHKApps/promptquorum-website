@@ -6453,5 +6453,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "open-accountant-review",
     "url": "/power-local-llm/open-accountant-review"
+  },
+  "ofintech-desk": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ofintech-desk-review",
+    "url": "/power-local-llm/ofintech-desk-review"
   }
 }

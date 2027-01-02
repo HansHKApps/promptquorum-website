@@ -51392,7 +51392,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1132,
+    "totalCount": 1133,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57642,6 +57642,20 @@
         "slug": "open-accountant-review",
         "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
         "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "OfinTech Desk": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ofintech-desk-review",
+        "title": "OfinTech Desk Review: Finance AI That Shows Where Figures Come From",
+        "url": "/power-local-llm/ofintech-desk-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }

@@ -798,6 +798,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'ofintech-desk-review',
       'open-accountant-review',
       'swanlab-review',
       'dstack-review',
