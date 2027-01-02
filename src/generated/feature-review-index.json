@@ -6278,5 +6278,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "google-ai-edge-eloquent-review",
     "url": "/power-local-llm/google-ai-edge-eloquent-review"
+  },
+  "swanlab": {
+    "cluster": "power-local-llm",
+    "urlSlug": "swanlab-review",
+    "url": "/power-local-llm/swanlab-review"
   }
 }

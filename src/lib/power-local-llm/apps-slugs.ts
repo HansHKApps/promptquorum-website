@@ -1192,6 +1192,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'agency-orchestrator': 'agency-orchestrator',
   'baml': 'baml',
   'google-ai-edge-eloquent': 'google-ai-edge-eloquent',
+  'swanlab': 'swanlab',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

@@ -1272,6 +1272,7 @@ import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_agency_orchestrator } from './apps/agency-orchestrator'
 import { app as app_baml } from './apps/baml'
 import { app as app_google_ai_edge_eloquent } from './apps/google-ai-edge-eloquent'
+import { app as app_swanlab } from './apps/swanlab'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2532,6 +2533,7 @@ export const localAiApps: ToolRecord[] = [
   app_agency_orchestrator,
   app_baml,
   app_google_ai_edge_eloquent,
+  app_swanlab,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
