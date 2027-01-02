@@ -6468,5 +6468,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "boki-review",
     "url": "/power-local-llm/boki-review"
+  },
+  "ragleap-core": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ragleap-core-review",
+    "url": "/power-local-llm/ragleap-core-review"
   }
 }

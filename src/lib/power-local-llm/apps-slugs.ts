@@ -1230,6 +1230,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'ofintech-desk': 'ofintech-desk',
   'rechly': 'rechly',
   'boki': 'boki',
+  'ragleap-core': 'ragleap-core',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
