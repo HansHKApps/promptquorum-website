@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Chat With Data Apps: 8 Picks",
+    "excerpt": "Ask your files and databases questions with your own model: Dux, DB-GPT, BambooAI and five more apps compared by data type, setup and data flow.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Mit Daten chatten: 8 lokale KI-Empfehlungen",
+    "excerpt": "Fragen an Dateien und Datenbanken mit eigenem Modell: Dux, DB-GPT, BambooAI und fünf weitere Apps nach Datenart, Einrichtung und Datenfluss.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Discuter avec ses données en local : 8 applis",
+    "excerpt": "Interrogez fichiers et bases avec votre modèle : Dux, DB-GPT, BambooAI et cinq autres applis comparées par type de données et flux de données.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "データと会話するローカルAI 8選",
+    "excerpt": "自分のモデルでファイルやデータベースに質問します。Dux、DB-GPT、BambooAIなど8つのアプリを、データの種類・設定・流れで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "用本地 AI 和数据对话：精选 8 款",
+    "excerpt": "用自己的模型向本地文件和数据库提问：按数据类型、部署方式和数据流向，对比 Dux、DB-GPT、BambooAI、SQLBot、Grist 等 8 款应用。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Chatear con tus datos en local: 8 apps",
+    "excerpt": "Pregunta a archivos y bases con tu propio modelo: Dux, DB-GPT, BambooAI y otras cinco apps comparadas por tipo de datos, ajustes y flujo de datos.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Conversar com seus dados em local: 8 apps",
+    "excerpt": "Pergunte a arquivos e bancos com seu modelo: Dux, DB-GPT, BambooAI e mais cinco apps comparados por tipo de dado, configuração e fluxo de dados.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "التحدث مع بياناتك محلياً: 8 تطبيقات",
+    "excerpt": "اسأل ملفاتك وقواعد بياناتك بنموذجك: مقارنة Dux وDB-GPT وBambooAI وخمسة تطبيقات أخرى حسب نوع البيانات والإعداد وتدفقها.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "데이터와 대화하는 로컬 AI 8가지",
+    "excerpt": "내 모델로 파일과 데이터베이스에 질문합니다. Dux, DB-GPT, BambooAI 등 8가지 앱을 데이터 종류, 설치, 데이터 흐름으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-chat-with-data-apps",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local AI Voice Agents: 6 Picks",
     "excerpt": "Build or run a live spoken AI agent: dograh, AIRI, Home Assistant Assist and three more, compared by use case, self-hosting and model choice.",
     "publishDate": "2027-01-02",

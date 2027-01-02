@@ -293752,5 +293752,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "14b98daf-afce-40a2-b8b4-cfa6fbb253cc",
+    "slug": "/power-local-llm/best-local-ai-chat-with-data-apps",
+    "date": "2027-01-02T12:08:22.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Chat With Data Apps: 8 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "chat with your data local",
+      "local text to sql",
+      "ask database questions ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

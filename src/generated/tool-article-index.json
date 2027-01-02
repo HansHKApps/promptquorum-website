@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chatbot-platforms",
         "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
         "url": "/power-local-llm/best-local-ai-chatbot-platforms",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/destbreso-cv-generator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "fx-review",
-        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
-        "url": "/power-local-llm/fx-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 980,
+    "totalCount": 981,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 270,
+    "totalCount": 271,
     "capped": true
   },
   "LocalAI": {
@@ -13475,6 +13475,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -13490,7 +13498,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "OpenRAG": {
@@ -26839,6 +26847,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -26846,7 +26862,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "SilverBullet": {
@@ -27443,6 +27459,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -27458,7 +27482,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Media Search": {
@@ -28161,6 +28185,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -28184,7 +28216,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Pinokio": {
@@ -31481,6 +31513,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -31496,7 +31536,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "BambooAI": {
@@ -31507,6 +31547,14 @@
         "title": "BambooAI Review: Verifiable Data Analysis Workbench with Local Models",
         "url": "/power-local-llm/bambooai-review",
         "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -31526,7 +31574,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "AIPOCH Open-Science": {
@@ -44123,6 +44171,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -44138,7 +44194,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "FunASR": {
@@ -44879,6 +44935,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-chat-with-data-apps",
+        "title": "Best Local AI Chat With Data Apps: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-chat-with-data-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -44886,7 +44950,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "WebLLM": {

@@ -2386,6 +2386,7 @@ const HUB_THEMES: Array<{
       'local-ai-browser-sidebars-compared',
       'best-local-ai-browser-assistants',
       'local-ai-chat-with-data-compared',
+      'best-local-ai-chat-with-data-apps',
       'local-ai-writing-document-apps-compared',
       'best-local-ai-resume-builders',
       'best-local-ai-writing-apps-for-windows',
