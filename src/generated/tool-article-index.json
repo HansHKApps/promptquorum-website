@@ -51235,6 +51235,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fastsurfer-review",
+        "title": "FastSurfer Review: FreeSurfer-Compatible Brain MRI Analysis for Research",
+        "url": "/power-local-llm/fastsurfer-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1095,
+    "totalCount": 1096,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56033,6 +56033,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "FastSurfer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fastsurfer-review",
+        "title": "FastSurfer Review: FreeSurfer-Compatible Brain MRI Analysis for Research",
+        "url": "/power-local-llm/fastsurfer-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

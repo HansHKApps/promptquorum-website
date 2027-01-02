@@ -6268,5 +6268,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "ai-playground-review",
     "url": "/power-local-llm/ai-playground-review"
+  },
+  "fastsurfer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fastsurfer-review",
+    "url": "/power-local-llm/fastsurfer-review"
   }
 }

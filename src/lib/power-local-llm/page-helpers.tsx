@@ -2226,6 +2226,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'fastsurfer-review',
       'ai-playground-review',
       'ia-locale-facile-studio-review',
       'localpix-review',

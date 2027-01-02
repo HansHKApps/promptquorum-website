@@ -1190,6 +1190,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'siliconscope': 'siliconscope',
   'x-anylabeling': 'x-anylabeling',
   'ai-playground': 'ai-playground',
+  'fastsurfer': 'fastsurfer',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
