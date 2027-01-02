@@ -1531,6 +1531,11 @@ import { article as a_archestra_review } from './articles/archestra-review'
 import { article as a_elephas_review } from './articles/elephas-review'
 import { article as a_sandboxd_review } from './articles/sandboxd-review'
 import { article as a_zinc_review } from './articles/zinc-review'
+import { article as a_darkmoon_review } from './articles/darkmoon-review'
+import { article as a_dstack_review } from './articles/dstack-review'
+import { article as a_geti_review } from './articles/geti-review'
+import { article as a_kagent_review } from './articles/kagent-review'
+import { article as a_versus_incident_review } from './articles/versus-incident-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3099,6 +3104,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'elephas-review': a_elephas_review,
   'sandboxd-review': a_sandboxd_review,
   'zinc-review': a_zinc_review,
+  'darkmoon-review': a_darkmoon_review,
+  'dstack-review': a_dstack_review,
+  'geti-review': a_geti_review,
+  'kagent-review': a_kagent_review,
+  'versus-incident-review': a_versus_incident_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

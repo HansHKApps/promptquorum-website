@@ -1289,6 +1289,11 @@ import { app as app_archestra } from './apps/archestra'
 import { app as app_elephas } from './apps/elephas'
 import { app as app_sandboxd } from './apps/sandboxd'
 import { app as app_zinc } from './apps/zinc'
+import { app as app_darkmoon } from './apps/darkmoon'
+import { app as app_dstack } from './apps/dstack'
+import { app as app_geti } from './apps/geti'
+import { app as app_kagent } from './apps/kagent'
+import { app as app_versus_incident } from './apps/versus-incident'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2566,6 +2571,11 @@ export const localAiApps: ToolRecord[] = [
   app_elephas,
   app_sandboxd,
   app_zinc,
+  app_darkmoon,
+  app_dstack,
+  app_geti,
+  app_kagent,
+  app_versus_incident,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

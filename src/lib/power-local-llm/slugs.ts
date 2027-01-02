@@ -1697,4 +1697,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'elephas-review': 'elephas-review',
   'sandboxd-review': 'sandboxd-review',
   'zinc-review': 'zinc-review',
+  'darkmoon-review': 'darkmoon-review',
+  'dstack-review': 'dstack-review',
+  'geti-review': 'geti-review',
+  'kagent-review': 'kagent-review',
+  'versus-incident-review': 'versus-incident-review',
 }

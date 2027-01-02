@@ -798,6 +798,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'dstack-review',
       'zinc-review',
       'siliconscope-review',
       'why-local-llm-refuses-harmless-requests',
@@ -1293,6 +1294,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'versus-incident-review',
+      'kagent-review',
+      'darkmoon-review',
       'sandboxd-review',
       'archestra-review',
       'reef-review',
@@ -1766,6 +1770,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'geti-review',
       'resume-matcher-review',
       'x-anylabeling-review',
       'ultrajournal-review',
