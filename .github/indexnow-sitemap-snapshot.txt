@@ -802,6 +802,7 @@ https://www.promptquorum.com/power-local-llm/home-generative-agent-review
 https://www.promptquorum.com/power-local-llm/honey-llm-review
 https://www.promptquorum.com/power-local-llm/horizon-review
 https://www.promptquorum.com/power-local-llm/hovor-review
+https://www.promptquorum.com/power-local-llm/huiyi-review
 https://www.promptquorum.com/power-local-llm/humla-review
 https://www.promptquorum.com/power-local-llm/hyperframes-review
 https://www.promptquorum.com/power-local-llm/hyperlink-nexa-review
@@ -1009,6 +1010,7 @@ https://www.promptquorum.com/power-local-llm/local-operator-review
 https://www.promptquorum.com/power-local-llm/local-pdf-parsers-compared
 https://www.promptquorum.com/power-local-llm/local-rag-for-private-business-data
 https://www.promptquorum.com/power-local-llm/local-rag-on-your-pdfs-step-by-step
+https://www.promptquorum.com/power-local-llm/local-studio-review
 https://www.promptquorum.com/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts
 https://www.promptquorum.com/power-local-llm/local-vision-models-llava-ollama
 https://www.promptquorum.com/power-local-llm/local-whisper-stt-comparison
@@ -1290,6 +1292,7 @@ https://www.promptquorum.com/power-local-llm/oriveo-review
 https://www.promptquorum.com/power-local-llm/orkas-review
 https://www.promptquorum.com/power-local-llm/osaurus-ai-review
 https://www.promptquorum.com/power-local-llm/oscilla-review
+https://www.promptquorum.com/power-local-llm/ostt-review
 https://www.promptquorum.com/power-local-llm/outlier-review
 https://www.promptquorum.com/power-local-llm/overtchat-review
 https://www.promptquorum.com/power-local-llm/ownai-review
@@ -1430,6 +1433,7 @@ https://www.promptquorum.com/power-local-llm/reply-better-ai-review
 https://www.promptquorum.com/power-local-llm/repomix-review
 https://www.promptquorum.com/power-local-llm/rescript-review
 https://www.promptquorum.com/power-local-llm/resident-review
+https://www.promptquorum.com/power-local-llm/resume-matcher-review
 https://www.promptquorum.com/power-local-llm/return-editor-review
 https://www.promptquorum.com/power-local-llm/riffado-review
 https://www.promptquorum.com/power-local-llm/rikai-translate-review
@@ -1659,6 +1663,7 @@ https://www.promptquorum.com/power-local-llm/vllm-mlx-review
 https://www.promptquorum.com/power-local-llm/vllm-omni-review
 https://www.promptquorum.com/power-local-llm/vllm-semantic-router-review
 https://www.promptquorum.com/power-local-llm/vlm-video-analytics-drones-edge
+https://www.promptquorum.com/power-local-llm/vocal2midi-review
 https://www.promptquorum.com/power-local-llm/vocalinux-review
 https://www.promptquorum.com/power-local-llm/vocamac-review
 https://www.promptquorum.com/power-local-llm/vocaphone-review
