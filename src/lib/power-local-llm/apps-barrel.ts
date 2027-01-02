@@ -1284,6 +1284,11 @@ import { app as app_fastsurfer } from './apps/fastsurfer'
 import { app as app_fx } from './apps/fx'
 import { app as app_mcpjam } from './apps/mcpjam'
 import { app as app_reef } from './apps/reef'
+import { app as app_agent_qa } from './apps/agent-qa'
+import { app as app_archestra } from './apps/archestra'
+import { app as app_elephas } from './apps/elephas'
+import { app as app_sandboxd } from './apps/sandboxd'
+import { app as app_zinc } from './apps/zinc'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2556,6 +2561,11 @@ export const localAiApps: ToolRecord[] = [
   app_fx,
   app_mcpjam,
   app_reef,
+  app_agent_qa,
+  app_archestra,
+  app_elephas,
+  app_sandboxd,
+  app_zinc,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

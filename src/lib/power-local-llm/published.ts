@@ -1858,6 +1858,11 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'fx-review',
   'mcpjam-review',
   'reef-review',
+  'agent-qa-review',
+  'archestra-review',
+  'elephas-review',
+  'sandboxd-review',
+  'zinc-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

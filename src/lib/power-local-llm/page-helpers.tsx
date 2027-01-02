@@ -798,6 +798,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'zinc-review',
       'siliconscope-review',
       'why-local-llm-refuses-harmless-requests',
       'fregata-review',
@@ -1075,6 +1076,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'elephas-review',
       'lilbee-review',
       'gno-review',
       'better-vault-review',
@@ -1186,6 +1188,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'agent-qa-review',
       'mcpjam-review',
       'fx-review',
       'okf-agent-memory-review',
@@ -1290,6 +1293,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'sandboxd-review',
+      'archestra-review',
       'reef-review',
       'synapseorch-review',
       'opensre-review',

@@ -1204,6 +1204,11 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'fx': 'fx',
   'mcpjam': 'mcpjam',
   'reef': 'reef',
+  'agent-qa': 'agent-qa',
+  'archestra': 'archestra',
+  'elephas': 'elephas',
+  'sandboxd': 'sandboxd',
+  'zinc': 'zinc',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

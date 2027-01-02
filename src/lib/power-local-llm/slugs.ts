@@ -1692,4 +1692,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'fx-review': 'fx-review',
   'mcpjam-review': 'mcpjam-review',
   'reef-review': 'reef-review',
+  'agent-qa-review': 'agent-qa-review',
+  'archestra-review': 'archestra-review',
+  'elephas-review': 'elephas-review',
+  'sandboxd-review': 'sandboxd-review',
+  'zinc-review': 'zinc-review',
 }
