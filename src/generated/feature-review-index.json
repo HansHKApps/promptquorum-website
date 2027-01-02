@@ -6268,5 +6268,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "agency-orchestrator-review",
     "url": "/power-local-llm/agency-orchestrator-review"
+  },
+  "baml": {
+    "cluster": "power-local-llm",
+    "urlSlug": "baml-review",
+    "url": "/power-local-llm/baml-review"
   }
 }

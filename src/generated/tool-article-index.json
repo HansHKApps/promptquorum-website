@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 953,
+    "totalCount": 954,
     "capped": true
   },
   "llama.cpp": {
@@ -51235,6 +51235,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "baml-review",
+        "title": "BAML Review: Typed AI Functions That Work With Local Models",
+        "url": "/power-local-llm/baml-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1095,
+    "totalCount": 1096,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -51733,6 +51733,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "baml-review",
+        "title": "BAML Review: Typed AI Functions That Work With Local Models",
+        "url": "/power-local-llm/baml-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alpaca-review",
         "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
         "url": "/power-local-llm/alpaca-review",
@@ -51764,7 +51772,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "lilbee": {
@@ -56020,6 +56028,28 @@
         "slug": "agency-orchestrator-review",
         "title": "Agency Orchestrator Review: A Team of AI Roles From One Sentence",
         "url": "/power-local-llm/agency-orchestrator-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "BAML": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "baml-review",
+        "title": "BAML Review: Typed AI Functions That Work With Local Models",
+        "url": "/power-local-llm/baml-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
