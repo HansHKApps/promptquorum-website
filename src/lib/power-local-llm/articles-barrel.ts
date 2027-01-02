@@ -1574,6 +1574,7 @@ import { article as a_applyjin_review } from './articles/applyjin-review'
 import { article as a_open_accountant_review } from './articles/open-accountant-review'
 import { article as a_ofintech_desk_review } from './articles/ofintech-desk-review'
 import { article as a_rechly_review } from './articles/rechly-review'
+import { article as a_writeamp_review } from './articles/writeamp-review'
 import { article as a_boki_review } from './articles/boki-review'
 import { article as a_ragleap_core_review } from './articles/ragleap-core-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
@@ -3187,6 +3188,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'open-accountant-review': a_open_accountant_review,
   'ofintech-desk-review': a_ofintech_desk_review,
   'rechly-review': a_rechly_review,
+  'writeamp-review': a_writeamp_review,
   'boki-review': a_boki_review,
   'ragleap-core-review': a_ragleap_core_review,
 }

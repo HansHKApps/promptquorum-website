@@ -1871,6 +1871,7 @@ const HUB_THEMES: Array<{
       'cellpose-review',
       'flymd-review',
       'pretype-review',
+      'writeamp-review',
       'taskuary-review',
       'starcat-review',
       'orbi-review',

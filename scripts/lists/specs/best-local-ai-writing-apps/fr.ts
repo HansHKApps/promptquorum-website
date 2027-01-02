@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications d’écriture avec IA locale : 8 choix pour réécrire et rédiger vos e-mails',
-  seoTitle: 'Meilleures applications d’écriture IA locale : 8 choix',
+  title: 'Meilleures applications d’écriture avec IA locale : 9 choix pour réécrire et rédiger vos e-mails',
+  seoTitle: 'Meilleures applications d’écriture IA locale : 9 choix',
   metaDescription: 'Applications d’écriture avec IA locale : Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra, Inboxly. Plateformes, prix, licence.',
-  twitterDescription: 'Quelle application choisir pour écrire, réécrire, corriger ou rédiger des e-mails avec une IA locale ? Huit applications par plateforme et par besoin, avec prix et licence tirés des fiches.',
-  intro: 'Huit applications couvrent la plupart des façons d’écrire, de réécrire, de corriger et de rédiger des e-mails avec un modèle sur votre propre ordinateur : {app:lexicon}, {app:cotabby}, {app:kerlig}, {app:gptlocalhost}, {app:thunderai}, {app:reply-better-ai}, {app:markra} et {app:inboxly}. Cette liste vous indique laquelle choisir selon l’endroit où vous écrivez : un éditeur avec sa propre fenêtre, n’importe quel champ de texte, Word, Thunderbird, un navigateur ou une messagerie Mac. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final présente les {N} applications portant l’étiquette écriture et e-mail.',
+  twitterDescription: 'Quelle application choisir pour écrire, réécrire, corriger ou rédiger des e-mails avec une IA locale ? Neuf applications par plateforme et par besoin, avec prix et licence tirés des fiches.',
+  intro: 'Neuf applications couvrent la plupart des façons d’écrire, de réécrire, de corriger et de rédiger des e-mails avec un modèle sur votre propre ordinateur : {app:lexicon}, {app:cotabby}, {app:writeamp}, {app:kerlig}, {app:gptlocalhost}, {app:thunderai}, {app:reply-better-ai}, {app:markra} et {app:inboxly}. Cette liste vous indique laquelle choisir selon l’endroit où vous écrivez : un éditeur avec sa propre fenêtre, n’importe quel champ de texte, Word, Thunderbird, un navigateur ou une messagerie Mac. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final présente les {N} applications portant l’étiquette écriture et e-mail.',
   audience: 'Les personnes qui veulent écrire, réécrire, corriger ou rédiger des e-mails avec un modèle sur leur propre ordinateur plutôt que de coller leur texte dans un chatbot en ligne',
   readTime: '8 min de lecture',
   primaryTerm: 'applications d’écriture avec IA locale',
@@ -23,12 +23,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Huit applications d’écriture avec IA locale, choisies selon l’endroit où vous écrivez, avec prix, plateformes et licence tirés de la fiche de chaque application.',
+    one: 'Neuf applications d’écriture avec IA locale, choisies selon l’endroit où vous écrivez, avec prix, plateformes et licence tirés de la fiche de chaque application.',
     plain: 'Une application d’écriture aide à écrire, réécrire, corriger ou rédiger des e-mails. « Local » signifie que le modèle tourne sur votre ordinateur, ou que l’application se connecte à un serveur de modèles que vous faites tourner, au lieu d’envoyer votre texte à un service en ligne. Beaucoup de ces applications peuvent aussi utiliser des modèles dans le cloud : vérifiez la colonne « Exécution ».',
     items: [
       'Application gratuite et polyvalente pour Windows, Mac et Linux : {app:lexicon}.',
       'E-mail : {app:thunderai} (Thunderbird), {app:reply-better-ai} (navigateur) ou {app:inboxly} (messagerie Mac).',
       'Mac, dans toute application : {app:cotabby} pour la complétion, {app:kerlig} pour une application d’écriture payante à raccourci clavier.',
+      'Saisie prédictive à achat unique : {app:writeamp} (macOS 14 ou plus récent, puce Apple).',
       'Word : {app:gptlocalhost}. Fichiers Markdown : {app:markra}.',
       'Le chat généraliste est un autre besoin et a sa propre liste : [Meilleures applications de chat avec IA locale](/power-local-llm/best-local-ai-chat-apps).',
     ],
@@ -38,14 +39,15 @@ export const copy: ListCopy = {
     text: '**Choisissez d’abord selon l’endroit où vous écrivez, puis selon la tâche.** Chaque ligne nomme l’application à essayer en premier.',
     items: [
       '**Corriger et réécrire dans un éditeur de bureau gratuit :** {app:lexicon}.',
-      '**Terminer vos phrases pendant la frappe dans d’autres applications Mac :** {app:cotabby} ; {app:pretype} est l’autre application Mac de complétion du tableau.',
+      '**Terminer vos phrases pendant la frappe dans d’autres applications Mac :** {app:cotabby} ; {app:pretype} est une autre application Mac de complétion du tableau.',
+      '**Payer une fois pour une saisie prédictive avec plusieurs tailles de modèle local :** {app:writeamp}.',
       '**Écrire, corriger ou répondre dans toute application Mac avec un raccourci clavier :** {app:kerlig}.',
       '**Écrire dans Microsoft Word avec votre propre serveur de modèles :** {app:gptlocalhost}.',
       '**Répondre aux e-mails et les reformuler dans Thunderbird :** {app:thunderai}.',
       '**Reformuler des brouillons et écrire des réponses dans une messagerie web ou d’autres champs de texte du navigateur :** {app:reply-better-ai}.',
       '**Lire et rédiger dans une messagerie Mac :** {app:inboxly}.',
       '**Modifier des fichiers Markdown avec des changements IA que vous validez :** {app:markra}.',
-      '**Un téléphone ou un assistant de messagerie web :** les huit choix tournent sur un ordinateur ; consultez la colonne « Plateformes » du tableau pour {app:local-ai-mail} et {app:inbox-zero}.',
+      '**Un téléphone ou un assistant de messagerie web :** les neuf choix tournent sur un ordinateur ; consultez la colonne « Plateformes » du tableau pour {app:local-ai-mail} et {app:inbox-zero}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) et [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows).',
     ],
   },
@@ -63,6 +65,13 @@ export const copy: ListCopy = {
       bestFor: 'Mac, terminer ses phrases en tapant',
       why: '**Cotabby est une application gratuite de la barre des menus du Mac qui propose les mots suivants en texte grisé dans d’autres applications.** [Le site du développeur](https://cotabby.app) indique que l’on accepte une suggestion avec la touche Tab et que l’on peut utiliser Apple Intelligence ou un modèle open source local. Le [README](https://github.com/FuJacob/cotabby) cite la licence AGPL-3.0 et un moteur optionnel qui se connecte à un point d’accès que vous configurez, par exemple un Ollama local.',
       skip: 'Passez votre chemin si vous n’avez pas de Mac, ou si vous voulez corriger ou réécrire un texte terminé : Cotabby complète ce que vous tapez. Le README mentionne l’autorisation d’accessibilité ; lisez ce dont l’application a besoin avant de l’installer.',
+    },
+    {
+      slug: 'writeamp',
+      role: 'Saisie prédictive Mac payante avec modèles locaux ou Apple Intelligence',
+      bestFor: 'Mac, saisie prédictive, achat unique',
+      why: '**WriteAmp est une application Mac payante de la barre des menus qui propose les mots suivants dans d’autres applications ; Tab les valide.** Selon le [site de l’éditeur](https://writeamp.site), les suggestions sont produites sur le Mac par un modèle local ou Apple Intelligence. Il indique macOS 14 ou plus récent sur puce Apple et une licence unique pour trois Mac au plus, après 30 jours d’essai.',
+      skip: 'À éviter si vous voulez une application gratuite ou open source. Les conditions présentent le code comme sous licence MIT, mais nous n’avons trouvé aucun dépôt public. Le site indique aussi que le contexte d’écran est activé par défaut : vérifiez ce réglage et les autorisations.',
     },
     {
       slug: 'kerlig',
@@ -108,13 +117,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparaison des 8 choix',
+    title: 'Comparaison des 9 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer un critère. Cliquez sur un nom pour ouvrir son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
     title: 'Comment choisir',
     items: [
-      '**Partez de l’endroit où vous écrivez.** Lexicon et Markra sont des éditeurs avec leur propre fenêtre ; Cotabby, Kerlig et Reply Better AI agissent dans d’autres applications ou pages web ; ThunderAI, GPTLocalhost et Inboxly se logent dans une messagerie ou dans Word.',
+      '**Partez de l’endroit où vous écrivez.** Lexicon et Markra sont des éditeurs avec leur propre fenêtre ; Cotabby, Kerlig et Reply Better AI agissent dans d’autres applications ou pages web ; ThunderAI, GPTLocalhost et Inboxly se logent dans une messagerie ou dans Word. WriteAmp fonctionne lui aussi dans d’autres applications, selon son éditeur.',
       '**Nommez la tâche.** La complétion termine votre phrase, un correcteur signale les erreurs, un outil de réécriture modifie une sélection et un outil de messagerie rédige une réponse ; les choix sont conçus surtout pour des tâches différentes.',
       '**Vérifiez où tourne le modèle.** La colonne « Exécution » du tableau indique Local ou Hybride. Les applications hybrides peuvent aussi envoyer du texte à un fournisseur cloud que vous configurez, et certaines exigent un serveur de modèles comme Ollama.',
       '**Lisez les autorisations.** Les applications qui agissent dans d’autres applications ou lisent vos e-mails demandent un accès au système ou au compte ; vérifiez la liste avant d’installer.',
@@ -123,7 +132,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: 'Les {N} applications d’écriture et d’e-mail du répertoire',
-    text: 'Ce tableau liste toutes les applications ayant un avis PromptQuorum et l’étiquette écriture et e-mail. Il contient aussi des éditeurs bureautiques, des générateurs de CV et des outils d’écriture spécialisés dont la fonction principale diffère des huit choix. Il se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.',
+    text: 'Ce tableau liste toutes les applications ayant un avis PromptQuorum et l’étiquette écriture et e-mail. Il contient aussi des éditeurs bureautiques, des générateurs de CV et des outils d’écriture spécialisés dont la fonction principale diffère des neuf choix. Il se remplit à partir du répertoire : les nouvelles applications apparaissent sans modification manuelle.',
   },
   method: {
     title: 'Comment nous avons choisi',
@@ -150,8 +159,8 @@ export const copy: ListCopy = {
       { q: 'Quelle est la meilleure application d’écriture avec IA locale ?', a: 'Pour la plupart des gens, Lexicon : gratuit, sous licence MIT, il corrige et réécrit sous Windows, Mac et Linux. Pour l’e-mail, ThunderAI (Thunderbird) ou Reply Better AI (navigateur) ; sur Mac, Cotabby ou Kerlig. Le bon choix dépend de l’endroit où vous écrivez et de la tâche dont vous avez besoin.' },
       { q: 'Existe-t-il une alternative locale à Grammarly ?', a: 'Lexicon est le choix qui intègre un correcteur : le site de son développeur décrit des vérifications LanguageTool pour l’orthographe, la grammaire et le style, plus un outil de réécriture qui utilise des modèles locaux. Reply Better AI reformule des brouillons dans les champs de texte du navigateur. Pour le côté modèles du remplacement de Grammarly, lisez [Remplacer Grammarly et Notion AI par un LLM local](/power-local-llm/replace-grammarly-notion-ai-with-local).' },
       { q: 'Quelles applications rédigent des réponses par e-mail avec un modèle local ?', a: 'ThunderAI (Thunderbird, avec Ollama ou un serveur compatible OpenAI), Reply Better AI (champs de texte du navigateur, avec le Gemini Nano local de Chrome, Ollama ou LM Studio), Kerlig (Mac, toute application, avec Apple Foundation Models, Ollama ou LM Studio) et Inboxly (messagerie Mac dont le développeur dit que les modèles tournent sur le Mac). Chacune peut aussi être réglée sur un fournisseur cloud : vérifiez le réglage du moteur.' },
-      { q: 'Lesquelles de ces applications sont gratuites, et lesquelles n’exigent aucun compte ?', a: 'Lexicon, Cotabby, ThunderAI, Reply Better AI et Markra sont indiquées comme gratuites. GPTLocalhost est freemium, Kerlig et Inboxly sont payantes. D’après les pages des développeurs, Lexicon, Cotabby et Reply Better AI n’exigent aucun compte ; vérifiez les autres pages avant de vous inscrire quelque part.' },
-      { q: 'Lesquelles fonctionnent sous Windows ou Linux ?', a: 'Dans la colonne « Plateformes », Lexicon, ThunderAI, Reply Better AI et Markra affichent Windows, Mac et Linux, et GPTLocalhost affiche Windows et Mac. Cotabby, Kerlig et Inboxly sont réservées au Mac. Le tableau indique les plateformes de chaque application étiquetée, y compris les applications web et mobiles.' },
+      { q: 'Lesquelles de ces applications sont gratuites, et lesquelles n’exigent aucun compte ?', a: 'Lexicon, Cotabby, ThunderAI, Reply Better AI et Markra sont indiquées comme gratuites. GPTLocalhost est freemium, Kerlig et Inboxly sont payantes. D’après les pages des développeurs, Lexicon, Cotabby et Reply Better AI n’exigent aucun compte ; vérifiez les autres pages avant de vous inscrire quelque part. WriteAmp est payant, avec une licence unique après 30 jours d’essai.' },
+      { q: 'Lesquelles fonctionnent sous Windows ou Linux ?', a: 'Dans la colonne « Plateformes », Lexicon, ThunderAI, Reply Better AI et Markra affichent Windows, Mac et Linux, et GPTLocalhost affiche Windows et Mac. Cotabby, Kerlig et Inboxly sont réservées au Mac. Le tableau indique les plateformes de chaque application étiquetée, y compris les applications web et mobiles. WriteAmp n’existe lui aussi que sur Mac.' },
       { q: 'Faut-il Ollama ou un autre serveur de modèles ?', a: 'Pas pour tous les choix. Lexicon télécharge ses propres modèles, Cotabby peut utiliser Apple Intelligence ou des modèles qu’elle télécharge, et Reply Better AI peut utiliser le Gemini Nano local de Chrome. GPTLocalhost se connecte à un serveur de modèles que vous faites tourner ou à un point d’accès cloud ; ThunderAI, Kerlig et Markra fonctionnent avec Ollama ou des fournisseurs cloud.' },
       { q: 'Un logiciel d’écriture local envoie-t-il mon texte quelque part ?', a: 'Cela dépend de l’application et du moteur que vous choisissez. La colonne « Exécution » indique Local ou Hybride, les moteurs cloud envoient le texte sélectionné au fournisseur que vous choisissez, et les téléchargements et vérifications de mise à jour utilisent le réseau (les développeurs de Lexicon et de Cotabby le disent). Lisez les notes sur les données et les autorisations de l’application avant de l’utiliser sur des e-mails ou des documents personnels.' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'PromptQuorum n’a, au moment de la rédaction, aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.' },

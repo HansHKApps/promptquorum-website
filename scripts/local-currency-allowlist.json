@@ -402,6 +402,9 @@
     "src/lib/power-local-llm/articles/ofintech-desk-review.ts": {
       "reason": "OfinTech Desk hosted plans (Team $99/mo, Business $249/mo) are billed by the vendor in USD; no local price is published.",
       "date": "2027-01-02"
+    },
+    "src/lib/power-local-llm/articles/writeamp-review.ts": {
+      "reason": "WriteAmp licence is billed only in USD by the vendor ($29 via Lemon Squeezy)."
     }
   }
 }

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '本地 AI 写作应用推荐：8 款适合润色、改写与写邮件的选择',
-  seoTitle: '本地 AI 写作应用推荐：润色、改写与邮件 8 款',
-  metaDescription: '8 款可在自己电脑上写作、润色、改写和起草邮件的本地 AI 应用：Lexicon、Cotabby、Kerlig、ThunderAI 等，按平台、价格和许可证对比。',
-  twitterDescription: '想用本地 AI 写作、改写、校对或起草邮件，该选哪款应用？8 款应用按平台和需求分类，价格与许可证来自应用记录。',
-  intro: '8 款应用基本涵盖了在自己电脑上用模型写作、改写、校对和起草邮件的各种方式：{app:lexicon}、{app:cotabby}、{app:kerlig}、{app:gptlocalhost}、{app:thunderai}、{app:reply-better-ai}、{app:markra} 和 {app:inboxly}。这份清单按“你在哪里写”来帮你选择：有独立窗口的编辑器、任意文本输入框、Word、Thunderbird、浏览器或 Mac 邮件应用。价格、平台、许可证和最近更新日期来自每款应用的目录记录，文末的表格列出了带有写作与邮件标签的全部 {N} 款应用。',
+  title: '本地 AI 写作应用推荐：9 款适合润色、改写与写邮件的选择',
+  seoTitle: '本地 AI 写作应用推荐：润色、改写与邮件 9 款',
+  metaDescription: '9 款可在自己电脑上写作、润色、改写和起草邮件的本地 AI 应用：Lexicon、Cotabby、Kerlig、ThunderAI 等，按平台、价格和许可证对比。',
+  twitterDescription: '想用本地 AI 写作、改写、校对或起草邮件，该选哪款应用？9 款应用按平台和需求分类，价格与许可证来自应用记录。',
+  intro: '9 款应用基本涵盖了在自己电脑上用模型写作、改写、校对和起草邮件的各种方式：{app:lexicon}、{app:cotabby}、{app:writeamp}、{app:kerlig}、{app:gptlocalhost}、{app:thunderai}、{app:reply-better-ai}、{app:markra} 和 {app:inboxly}。这份清单按“你在哪里写”来帮你选择：有独立窗口的编辑器、任意文本输入框、Word、Thunderbird、浏览器或 Mac 邮件应用。价格、平台、许可证和最近更新日期来自每款应用的目录记录，文末的表格列出了带有写作与邮件标签的全部 {N} 款应用。',
   audience: '想用自己电脑上的模型来写作、改写、校对或起草邮件，而不是把文字粘贴到网页聊天机器人里的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 写作应用',
@@ -23,12 +23,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '8 款本地 AI 写作应用按你写作的地点挑选，价格、平台和许可证来自每款应用的目录记录。',
+    one: '9 款本地 AI 写作应用按你写作的地点挑选，价格、平台和许可证来自每款应用的目录记录。',
     plain: '写作应用帮你写作、改写、校对或起草邮件。“本地”指模型在你自己的电脑上运行，或应用连接到你自己运行的模型服务器，而不是把文字发送给网络服务。其中许多应用也可以使用云端模型，请查看“运行方式”一列。',
     items: [
       'Windows、Mac 和 Linux 上免费而全面的应用：{app:lexicon}。',
       '邮件：{app:thunderai}（Thunderbird）、{app:reply-better-ai}（浏览器）或 {app:inboxly}（Mac 邮件应用）。',
       'Mac 上任意应用：输入补全用 {app:cotabby}，付费的快捷键写作应用用 {app:kerlig}。',
+      '一次买断的自动补全：{app:writeamp}（macOS 14 及以上，Apple 芯片）。',
       'Word：{app:gptlocalhost}。Markdown 文件：{app:markra}。',
       '通用聊天是另一类需求，有自己的清单：[本地 AI 聊天应用推荐](/power-local-llm/best-local-ai-chat-apps)。',
     ],
@@ -39,13 +40,14 @@ export const copy: ListCopy = {
     items: [
       '**在免费的桌面编辑器里校对和改写：**{app:lexicon}。',
       '**在 Mac 的其他应用里边打字边补全句子：**{app:cotabby}；表格中另一款 Mac 输入补全应用是 {app:pretype}。',
+      '**一次付费使用可选本地模型大小的自动补全：**{app:writeamp}。',
       '**在 Mac 任意应用中用快捷键写作、校对或回复：**{app:kerlig}。',
       '**用自己的模型服务器在 Microsoft Word 里写作：**{app:gptlocalhost}。',
       '**在 Thunderbird 里回复和改写邮件：**{app:thunderai}。',
       '**在网页邮箱或其他浏览器文本框里改写草稿、写回复：**{app:reply-better-ai}。',
       '**在 Mac 邮件应用里阅读并起草回复：**{app:inboxly}。',
       '**编辑 Markdown 文件，AI 的修改由你确认后才生效：**{app:markra}。',
-      '**手机或网页邮件助手：**这 8 款推荐都在电脑上运行；{app:local-ai-mail} 和 {app:inbox-zero} 请查看表格中的“平台”一列。',
+      '**手机或网页邮件助手：**这 9 款推荐都在电脑上运行；{app:local-ai-mail} 和 {app:inbox-zero} 请查看表格中的“平台”一列。',
       '**只看某一种设备：**[Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) 和 [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows) 各有一份单独的清单，附有各自的推荐。',
     ],
   },
@@ -63,6 +65,13 @@ export const copy: ListCopy = {
       bestFor: 'Mac 上边打字边补全句子',
       why: '**Cotabby 是一款免费的 Mac 菜单栏应用，在其他应用里以灰色文字提示接下来的词句。** [开发者网站](https://cotabby.app)说明按 Tab 键即可接受建议，并可使用 Apple Intelligence 或本地开源模型。[README](https://github.com/FuJacob/cotabby) 写明采用 AGPL-3.0 许可证，还有一个可选引擎，可连接到你自己配置的端点，例如本地的 Ollama。',
       skip: '如果你不用 Mac，或想校对、改写已经写完的文字，可以跳过：Cotabby 补全的是你正在输入的内容。README 提到了辅助功能权限，安装前请先看清它需要什么。',
+    },
+    {
+      slug: 'writeamp',
+      role: '使用本地模型或 Apple Intelligence 的付费 Mac 自动补全',
+      bestFor: 'Mac 付费补全，一次买断',
+      why: '**WriteAmp 是一款付费的 Mac 菜单栏应用，在其他应用中提示接下来的词语，按 Tab 采用。** 据[开发者网站](https://writeamp.site)介绍，提示由本地模型或 Apple Intelligence 在本机生成；要求 Apple 芯片和 macOS 14 或更高版本，30 天试用后为一次性许可，最多三台 Mac。',
+      skip: '如果你想要免费或开源应用，可以跳过。条款称源代码采用 MIT 许可，但我们未找到公开仓库。官网还说明屏幕上下文默认开启，请检查该设置和权限。',
     },
     {
       slug: 'kerlig',
@@ -108,13 +117,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '8 款推荐应用对比',
+    title: '9 款推荐应用对比',
     text: '横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {
     title: '如何选择',
     items: [
-      '**先看你在哪里写作。** Lexicon 和 Markra 是有自己窗口的编辑器；Cotabby、Kerlig 和 Reply Better AI 在其他应用或网页中工作；ThunderAI、GPTLocalhost 和 Inboxly 嵌在邮件客户端或 Word 里。',
+      '**先看你在哪里写作。** Lexicon 和 Markra 是有自己窗口的编辑器；Cotabby、Kerlig 和 Reply Better AI 在其他应用或网页中工作；ThunderAI、GPTLocalhost 和 Inboxly 嵌在邮件客户端或 Word 里。据开发者介绍，WriteAmp 也能在其他应用中使用。',
       '**再明确任务。** 输入补全是接着写完句子，校对是标出错误，改写是改动选中的内容，邮件工具是起草回复；这些推荐主要面向不同的任务。',
       '**确认模型在哪里运行。** 表中的“运行方式”一列显示本地或混合。混合型应用也可能把文字发送给你配置的云端服务商，有些还需要 Ollama 这样的模型服务器。',
       '**阅读权限说明。** 在其他应用中工作或读取邮件的应用会请求系统或账号权限，安装前请先核对清单。',
@@ -123,7 +132,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: '目录中全部 {N} 款写作与邮件应用',
-    text: '这张表列出了所有拥有 PromptQuorum 评测、并带有写作与邮件标签的应用。其中还包括办公编辑器、简历制作工具和专门的写作工具，它们的主要用途与这 8 款推荐不同。表格由目录自动生成，新应用无需手动编辑就会出现。',
+    text: '这张表列出了所有拥有 PromptQuorum 评测、并带有写作与邮件标签的应用。其中还包括办公编辑器、简历制作工具和专门的写作工具，它们的主要用途与这 9 款推荐不同。表格由目录自动生成，新应用无需手动编辑就会出现。',
   },
   method: {
     title: '我们如何挑选',
@@ -150,8 +159,8 @@ export const copy: ListCopy = {
       { q: '最好的本地 AI 写作应用是哪一款？', a: '大多数人选 Lexicon：免费、采用 MIT 许可证，可在 Windows、Mac 和 Linux 上校对和改写。邮件选 ThunderAI（Thunderbird）或 Reply Better AI（浏览器），Mac 上选 Cotabby 或 Kerlig。合适的选择取决于你在哪里写作以及需要什么任务。' },
       { q: '有 Grammarly 的本地替代品吗？', a: '内置校对功能的是 Lexicon：其开发者网站介绍了 LanguageTool 的拼写、语法和风格检查，以及使用本地模型的改写工具。Reply Better AI 可在浏览器文本框里改写草稿。关于替代 Grammarly 时的模型选择，请参阅[用本地 LLM 替代 Grammarly 和 Notion AI](/power-local-llm/replace-grammarly-notion-ai-with-local)。' },
       { q: '哪些应用可以用本地模型起草邮件回复？', a: 'ThunderAI（Thunderbird，配合 Ollama 或兼容 OpenAI 的服务器）、Reply Better AI（浏览器文本框，配合 Chrome 的设备端 Gemini Nano、Ollama 或 LM Studio）、Kerlig（Mac 任意应用，配合 Apple Foundation Models、Ollama 或 LM Studio）和 Inboxly（开发者称模型在 Mac 上运行的 Mac 邮件应用）。它们也都可以改设为云端服务商，请检查引擎设置。' },
-      { q: '这些应用中哪些免费，哪些不需要账号？', a: 'Lexicon、Cotabby、ThunderAI、Reply Better AI 和 Markra 记录为免费。GPTLocalhost 是免费增值，Kerlig 和 Inboxly 是付费。据开发者页面，Lexicon、Cotabby 和 Reply Better AI 不需要账号；其他应用请先查看其页面，再决定是否注册。' },
-      { q: '哪些应用可以在 Windows 或 Linux 上运行？', a: '在“平台”一列中，Lexicon、ThunderAI、Reply Better AI 和 Markra 显示 Windows、Mac 和 Linux，GPTLocalhost 显示 Windows 和 Mac。Cotabby、Kerlig 和 Inboxly 仅限 Mac。表格列出了所有带标签应用的平台，包括网页和手机应用。' },
+      { q: '这些应用中哪些免费，哪些不需要账号？', a: 'Lexicon、Cotabby、ThunderAI、Reply Better AI 和 Markra 记录为免费。GPTLocalhost 是免费增值，Kerlig 和 Inboxly 是付费。据开发者页面，Lexicon、Cotabby 和 Reply Better AI 不需要账号；其他应用请先查看其页面，再决定是否注册。WriteAmp 为付费应用，30 天试用后一次性购买许可。' },
+      { q: '哪些应用可以在 Windows 或 Linux 上运行？', a: '在“平台”一列中，Lexicon、ThunderAI、Reply Better AI 和 Markra 显示 Windows、Mac 和 Linux，GPTLocalhost 显示 Windows 和 Mac。Cotabby、Kerlig 和 Inboxly 仅限 Mac。表格列出了所有带标签应用的平台，包括网页和手机应用。WriteAmp 同样仅支持 Mac。' },
       { q: '我需要 Ollama 或其他模型服务器吗？', a: '并非每款推荐都需要。Lexicon 会下载自己的模型，Cotabby 可使用 Apple Intelligence 或它下载的模型，Reply Better AI 可使用 Chrome 的设备端 Gemini Nano。GPTLocalhost 连接你自己运行的模型服务器或云端端点；ThunderAI、Kerlig 和 Markra 则配合 Ollama 或云端服务商使用。' },
       { q: '本地写作软件会把我的文字发送到别处吗？', a: '这取决于应用和你选择的引擎。“运行方式”一列显示本地或混合，云端引擎会把你选中的文字发送给你选择的服务商，下载和检查更新也要用到网络（Lexicon 和 Cotabby 的开发者都这样说明）。在用它处理个人邮件或文档之前，请先阅读该应用关于数据和权限的说明。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的链接也不会带来佣金。' },

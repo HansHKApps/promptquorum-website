@@ -6469,6 +6469,11 @@
     "urlSlug": "rechly-review",
     "url": "/power-local-llm/rechly-review"
   },
+  "writeamp": {
+    "cluster": "power-local-llm",
+    "urlSlug": "writeamp-review",
+    "url": "/power-local-llm/writeamp-review"
+  },
   "boki": {
     "cluster": "power-local-llm",
     "urlSlug": "boki-review",

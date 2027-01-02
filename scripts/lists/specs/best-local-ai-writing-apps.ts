@@ -13,11 +13,11 @@ import { copy as ko } from './best-local-ai-writing-apps/ko'
 // replace-grammarly-notion-ai-with-local (which small models do grammar work), local-llm-email-and-calendar-automation (Thunderbird triage how-to), best-local-llms-business-writing (models, not apps),
 // best-local-ai-chat-apps (general chat) and best-local-ai-notes-apps (notes). Links them instead of repeating them.
 export const en: ListCopy = {
-  title: 'Best Local AI Writing Apps: 8 Picks for Rewriting and Email',
+  title: 'Best Local AI Writing Apps: 9 Picks for Rewriting and Email',
   seoTitle: 'Best Local AI Writing Apps for Rewriting and Email',
-  metaDescription: 'Eight local AI writing apps to pick from: Lexicon, Cotabby, Kerlig, GPTLocalhost, ThunderAI, Reply Better AI, Markra, Inboxly. Platforms, price, licence.',
-  twitterDescription: 'Which app should you pick to write, rewrite, proofread or draft email with a local AI model? Eight apps by platform and need, with price and licence from the app records.',
-  intro: 'Eight apps cover most ways to write, rewrite, proofread and draft email with a model on your own computer: {app:lexicon}, {app:cotabby}, {app:kerlig}, {app:gptlocalhost}, {app:thunderai}, {app:reply-better-ai}, {app:markra} and {app:inboxly}. This list tells you which one to pick by where you write: an editor with its own window, any text field, Word, Thunderbird, a browser or a Mac mail app. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged writing and email.',
+  metaDescription: 'Nine local AI writing apps to pick from, including Lexicon, Cotabby, WriteAmp, Kerlig and ThunderAI. Compare their platforms, price and licence.',
+  twitterDescription: 'Which app should you pick to write, rewrite, proofread or draft email with a local AI model? Nine apps by platform and need, with price and licence from the app records.',
+  intro: 'Nine apps cover most ways to write, rewrite, proofread and draft email with a model on your own computer: {app:lexicon}, {app:cotabby}, {app:writeamp}, {app:kerlig}, {app:gptlocalhost}, {app:thunderai}, {app:reply-better-ai}, {app:markra} and {app:inboxly}. This list tells you which one to pick by where you write: an editor with its own window, any text field, Word, Thunderbird, a browser or a Mac mail app. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged writing and email.',
   audience: 'People who want to write, rewrite, proofread or draft email with a model on their own computer instead of pasting text into a web chatbot',
   readTime: '8 min read',
   primaryTerm: 'local AI writing apps',
@@ -35,12 +35,13 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Eight local AI writing apps are picked by where you write, with price, platforms and licence read from each app’s directory record.',
+    one: 'Nine local AI writing apps are picked by where you write, with price, platforms and licence read from each app’s directory record.',
     plain: 'A writing app helps you write, rewrite, proofread or draft email. “Local” means the model runs on your own computer, or the app connects to a model server you run, instead of sending your text to a web service. Many of these apps can also use cloud models, so check the Runs column.',
     items: [
       'Free all-round app for Windows, Mac and Linux: {app:lexicon}.',
       'Email: {app:thunderai} (Thunderbird), {app:reply-better-ai} (browser) or {app:inboxly} (Mac mail app).',
       'Mac, in any app: {app:cotabby} for autocomplete, {app:kerlig} for a paid hotkey writing app.',
+      'Paid autocomplete you buy once: {app:writeamp} (macOS 14 or later, Apple silicon).',
       'Word: {app:gptlocalhost}. Markdown files: {app:markra}.',
       'General chat is a different job and has its own list: [Best Local AI Chat Apps](/power-local-llm/best-local-ai-chat-apps).',
     ],
@@ -51,13 +52,14 @@ export const en: ListCopy = {
     items: [
       '**Proofread and rewrite in a free desktop editor:** {app:lexicon}.',
       '**Finish your sentences as you type in other Mac apps:** {app:cotabby}; {app:pretype} is the other Mac autocomplete app in the table.',
+      '**Pay once for autocomplete with a choice of local model sizes:** {app:writeamp}.',
       '**Write, proofread or reply in any Mac app from a hotkey:** {app:kerlig}.',
       '**Write inside Microsoft Word with your own model server:** {app:gptlocalhost}.',
       '**Reply to and rewrite email in Thunderbird:** {app:thunderai}.',
       '**Rewrite drafts and write replies in webmail or other browser text fields:** {app:reply-better-ai}.',
       '**Read and draft in a Mac mail app:** {app:inboxly}.',
       '**Edit Markdown files with AI changes you approve:** {app:markra}.',
-      '**A phone or a web mail assistant:** the eight picks run on a computer, so check the Platforms column in the table for {app:local-ai-mail} and {app:inbox-zero}.',
+      '**A phone or a web mail assistant:** the nine picks run on a computer, so check the Platforms column in the table for {app:local-ai-mail} and {app:inbox-zero}.',
       '**One device only:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac) and [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows).',
     ],
   },
@@ -66,7 +68,7 @@ export const en: ListCopy = {
       slug: 'lexicon',
       role: 'Free Proofreading and Rewriting App for Windows, Mac and Linux',
       bestFor: 'Proofreading and rewriting',
-      why: '**Lexicon is a free desktop writing app for Windows, Mac and Linux that proofreads and rewrites on your own computer.** [The maker’s site](https://lexicon-writer.pages.dev) describes built-in LanguageTool checks for spelling, grammar and style, a rewrite tool with tone options, and either downloadable local models or your own Ollama or LM Studio server. The [README](https://github.com/AashishH15/Lexicon) shows an MIT licence for the app code; bundled dependencies and model weights carry their own licences.',
+      why: '**Lexicon is a free desktop writing app for Windows, Mac and Linux that proofreads and rewrites on your own computer.** [The maker’s site](https://lexicon-writer.pages.dev) describes built-in LanguageTool checks for spelling, grammar and style, a rewrite tool with tone options, and either downloadable local models or your own Ollama or LM Studio server. The [README](https://github.com/AashishH15/Lexicon) shows an MIT licence for the app code; bundled dependencies and model wnines carry their own licences.',
       skip: 'Skip it if you want suggestions inside your mail client or other apps: Lexicon is mainly its own editor window, and the maker lists a browser extension as a beta that needs the desktop app.',
     },
     {
@@ -75,6 +77,13 @@ export const en: ListCopy = {
       bestFor: 'Mac, finishing sentences as you type',
       why: '**Cotabby is a free Mac menu bar app that suggests the next words as ghost text in other apps.** [The maker’s site](https://cotabby.app) says you accept a suggestion with Tab and can use Apple Intelligence or a local open-source model. The [README](https://github.com/FuJacob/cotabby) names an AGPL-3.0 licence and an optional engine that connects to an endpoint you configure, such as a local Ollama.',
       skip: 'Skip it if you are not on a Mac, or if you want to proofread or rewrite finished text: it completes what you are typing. The README lists the Accessibility permission, so read what it needs before you install.',
+    },
+    {
+      slug: 'writeamp',
+      role: 'Paid Mac Autocomplete With Local Models or Apple Intelligence',
+      bestFor: 'Mac, paid autocomplete, pay once',
+      why: '**WriteAmp is a paid Mac menu bar app that suggests your next words in other apps, and Tab accepts them.** [The maker’s site](https://writeamp.site) says suggestions are generated on the Mac by a local model or Apple Intelligence, names macOS 14 or later on Apple silicon, and sells a one-time licence for up to three Macs after a 30-day trial.',
+      skip: 'Skip it if you want a free or open-source app. The maker’s terms call the source MIT-licensed, but we found no public repository. The site also says screen context is on by default, so check that setting and the permissions.',
     },
     {
       slug: 'kerlig',
@@ -120,13 +129,13 @@ export const en: ListCopy = {
     },
   ],
   table: {
-    title: 'Comparison of the 8 Picks',
+    title: 'Comparison of the 9 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
     title: 'How to Choose',
     items: [
-      '**Start with where you write.** Lexicon and Markra are editors with their own window; Cotabby, Kerlig and Reply Better AI work inside other apps or web pages; ThunderAI, GPTLocalhost and Inboxly sit in a mail client or in Word.',
+      '**Start with where you write.** Lexicon and Markra are editors with their own window; Cotabby, Kerlig and Reply Better AI work inside other apps or web pages; ThunderAI, GPTLocalhost and Inboxly sit in a mail client or in Word. WriteAmp also works inside other apps, according to its maker.',
       '**Name the job.** Autocomplete finishes your sentence, a proofreader marks errors, a rewriter changes a selection and a mail tool drafts a reply, and the picks are built mainly for different ones.',
       '**Check where the model runs.** The Runs column in the table shows Local or Hybrid. Hybrid apps can also send text to a cloud provider you configure, and some need a model server such as Ollama.',
       '**Read the permissions.** Apps that work across other apps or read mail ask for system or account access, so check the list before you install.',
@@ -135,7 +144,7 @@ export const en: ListCopy = {
   },
   all: {
     title: 'All {N} Writing and Email Apps in the Directory',
-    text: 'This table lists every app with a PromptQuorum review that is tagged writing and email. It also contains office editors, résumé builders and specialised writing tools whose main job differs from the eight picks. It fills itself from the directory, so new apps appear without a manual edit.',
+    text: 'This table lists every app with a PromptQuorum review that is tagged writing and email. It also contains office editors, résumé builders and specialised writing tools whose main job differs from the nine picks. It fills itself from the directory, so new apps appear without a manual edit.',
   },
   method: {
     title: 'How We Chose',
@@ -162,8 +171,8 @@ export const en: ListCopy = {
       { q: 'What is the best local AI writing app?', a: 'For most people, Lexicon: it is free, MIT-licensed and proofreads and rewrites on Windows, Mac and Linux. For email, ThunderAI (Thunderbird) or Reply Better AI (browser); on a Mac, Cotabby or Kerlig. The right pick depends on where you write and which job you need.' },
       { q: 'Is there a local alternative to Grammarly?', a: 'Lexicon is the pick with a built-in proofreader: its maker’s site describes LanguageTool checks for spelling, grammar and style plus a rewrite tool that uses local models. Reply Better AI rewrites drafts in browser text fields. For the model side of replacing Grammarly, see [Replace Grammarly and Notion AI with a Local LLM](/power-local-llm/replace-grammarly-notion-ai-with-local).' },
       { q: 'Which apps draft email replies with a local model?', a: 'ThunderAI (Thunderbird, with Ollama or an OpenAI-compatible server), Reply Better AI (browser text fields, with Chrome’s on-device Gemini Nano, Ollama or LM Studio), Kerlig (Mac, any app, with Apple Foundation Models, Ollama or LM Studio) and Inboxly (a Mac mail app whose maker says its models run on the Mac). Each can also be set to a cloud provider, so check the engine setting.' },
-      { q: 'Which of these apps are free, and which need no account?', a: 'Lexicon, Cotabby, ThunderAI, Reply Better AI and Markra are listed as free. GPTLocalhost is freemium, and Kerlig and Inboxly are paid. The makers’ pages say Lexicon, Cotabby and Reply Better AI need no account; check the other pages before you sign up for anything.' },
-      { q: 'Which apps run on Windows or Linux?', a: 'In the Platforms column, Lexicon, ThunderAI, Reply Better AI and Markra show Windows, Mac and Linux, and GPTLocalhost shows Windows and Mac. Cotabby, Kerlig and Inboxly are Mac only. The table lists the platforms of every tagged app, including web and phone apps.' },
+      { q: 'Which of these apps are free, and which need no account?', a: 'Lexicon, Cotabby, ThunderAI, Reply Better AI and Markra are listed as free. GPTLocalhost is freemium, and Kerlig and Inboxly are paid. The makers’ pages say Lexicon, Cotabby and Reply Better AI need no account; check the other pages before you sign up for anything. WriteAmp is paid, with a one-time licence after a 30-day trial.' },
+      { q: 'Which apps run on Windows or Linux?', a: 'In the Platforms column, Lexicon, ThunderAI, Reply Better AI and Markra show Windows, Mac and Linux, and GPTLocalhost shows Windows and Mac. Cotabby, Kerlig and Inboxly are Mac only. The table lists the platforms of every tagged app, including web and phone apps. WriteAmp is Mac only too.' },
       { q: 'Do I need Ollama or another model server?', a: 'Not for every pick. Lexicon downloads its own models, Cotabby can use Apple Intelligence or models it downloads, and Reply Better AI can use Chrome’s on-device Gemini Nano. GPTLocalhost connects to a model server you run or to a cloud endpoint, and ThunderAI, Kerlig and Markra work with Ollama or cloud providers.' },
       { q: 'Does local writing software send my text anywhere?', a: 'It depends on the app and the engine you choose. The Runs column shows Local or Hybrid, cloud engines send the text you select to the provider you choose, and downloads and update checks use the network (the makers of Lexicon and Cotabby say so). Read an app’s data and permission notes before you use it on personal mail or documents.' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },

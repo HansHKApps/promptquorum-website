@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac용 로컬 AI 글쓰기 앱 추천 8선: 자동완성, 문장 다듬기, 이메일',
-  seoTitle: 'Mac용 로컬 AI 글쓰기 앱 8선: 자동완성·이메일',
-  metaDescription: 'Mac에서 로컬 모델로 글을 쓰는 앱 8개를 소개합니다. Kerlig, Cotabby, Pretype, Lexicon 등을 macOS 버전, 가격, 라이선스로 비교합니다.',
-  twitterDescription: 'Mac에서는 어떤 로컬 AI 글쓰기 앱을 골라야 할까요? 자동완성, 문장 다듬기, 이메일용 앱 8개를 macOS 버전, 가격, 라이선스로 비교하고 앱 기록의 정보를 담았습니다.',
-  intro: '내 Mac의 모델로 글을 쓰는 주요 방법을 {app:kerlig}, {app:cotabby}, {app:pretype}, {app:lexicon}, {app:inboxly}, {app:thunderai}, {app:gptlocalhost}, {app:pagekin} 8개 앱으로 다룹니다. 이 목록은 macOS에서의 글쓰기를 다루며, 일부 앱은 다른 Mac 앱 안에서도 그대로 동작합니다. 모든 컴퓨터용은 [전체 컴퓨터용 목록](/power-local-llm/best-local-ai-writing-apps)을, Windows는 [Windows용 목록](/power-local-llm/best-local-ai-writing-apps-for-windows)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 맨 아래 표에는 글쓰기·이메일 태그가 붙은 Mac 앱 전체 {N}개가 있습니다.',
+  title: 'Mac용 로컬 AI 글쓰기 앱 추천 9선: 자동완성, 문장 다듬기, 이메일',
+  seoTitle: 'Mac용 로컬 AI 글쓰기 앱 9선: 자동완성·이메일',
+  metaDescription: 'Mac에서 로컬 모델로 글을 쓰는 앱 9개를 소개합니다. Kerlig, Cotabby, Pretype, Lexicon 등을 macOS 버전, 가격, 라이선스로 비교합니다.',
+  twitterDescription: 'Mac에서는 어떤 로컬 AI 글쓰기 앱을 골라야 할까요? 자동완성, 문장 다듬기, 이메일용 앱 9개를 macOS 버전, 가격, 라이선스로 비교하고 앱 기록의 정보를 담았습니다.',
+  intro: '내 Mac의 모델로 글을 쓰는 주요 방법을 {app:kerlig}, {app:cotabby}, {app:pretype}, {app:writeamp}, {app:lexicon}, {app:inboxly}, {app:thunderai}, {app:gptlocalhost}, {app:pagekin} 9개 앱으로 다룹니다. 이 목록은 macOS에서의 글쓰기를 다루며, 일부 앱은 다른 Mac 앱 안에서도 그대로 동작합니다. 모든 컴퓨터용은 [전체 컴퓨터용 목록](/power-local-llm/best-local-ai-writing-apps)을, Windows는 [Windows용 목록](/power-local-llm/best-local-ai-writing-apps-for-windows)을 보십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 맨 아래 표에는 글쓰기·이메일 태그가 붙은 Mac 앱 전체 {N}개가 있습니다.',
   audience: '웹 챗봇에 글을 붙여 넣는 대신 자기 Mac의 모델로 글을 쓰고, 다듬고, 교정하고, 이메일 초안을 쓰고 싶은 Mac 사용자',
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 로컬 AI 글쓰기 앱',
@@ -23,10 +23,11 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Mac용 로컬 AI 글쓰기 앱 8개를 글 쓰는 곳, macOS 버전, 가격으로 골랐으며, 플랫폼·가격·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: 'Mac용 로컬 AI 글쓰기 앱 9개를 글 쓰는 곳, macOS 버전, 가격으로 골랐으며, 플랫폼·가격·라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '글쓰기 앱은 글을 쓰고, 다듬고, 교정하고, 이메일 초안을 쓰는 일을 돕습니다. "로컬"은 텍스트를 웹 서비스로 보내지 않고, 모델이 내 Mac에서 실행되거나 내가 직접 돌리는 모델 서버에 앱이 연결된다는 뜻입니다. 이 가운데 여러 앱은 클라우드 모델도 쓸 수 있으므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '다른 Mac 앱에서 쓰는 무료 자동완성: {app:cotabby}(macOS 14 이상) 또는 {app:pretype}(macOS 26, Apple silicon).',
+      '1회 결제 자동완성: {app:writeamp}(macOS 14 이상, Apple 실리콘).',
       '다른 앱에서 쓰는 유료 단축키 글쓰기 앱: {app:kerlig}. 무료 교정·문장 다듬기 앱: {app:lexicon}.',
       '이메일: {app:inboxly}(Mac 메일 앱, 베타) 또는 {app:thunderai}(Thunderbird 애드온).',
       'Word: {app:gptlocalhost}. 중국어 또는 영어 장편 소설: {app:pagekin}.',
@@ -38,6 +39,7 @@ export const copy: ListCopy = {
     text: '**먼저 앱이 다른 Mac 앱 안에서 동작해야 하는지 한 곳에서만 쓰면 되는지 정하고, 그다음 macOS 버전을 확인하십시오.** 이 페이지는 Mac만 다루며, 나머지는 [전체 컴퓨터용 목록](/power-local-llm/best-local-ai-writing-apps)과 [Windows용 목록](/power-local-llm/best-local-ai-writing-apps-for-windows)에 있고, 아래 각 줄에는 가장 먼저 써 볼 앱을 적었습니다.',
     items: [
       '**다른 앱에서 입력하면서 무료로 문장을 이어 가기:** macOS 14 이상이면 {app:cotabby}, macOS 26의 Apple silicon을 쓰며 내 글에서 배우는 제안을 원하면 {app:pretype}.',
+      '**로컬 모델 크기를 고를 수 있는 자동완성을 한 번 결제로 쓰기:** {app:writeamp}.',
       '**선택한 텍스트를 다른 앱에서도 단축키로 다듬고, 교정하고, 답장하기:** 한 번만 결제하는 {app:kerlig}.',
       '**자체 무료 편집기에서 교정하고 문장 바꾸기:** Apple silicon과 Intel용 Mac 빌드가 있는 {app:lexicon}.',
       '**최근 Mac에서 전용 메일 앱으로 답장 초안 쓰기:** {app:inboxly}. **Thunderbird 안에서 이메일 쓰기와 다듬기:** {app:thunderai}.',
@@ -67,6 +69,13 @@ export const copy: ListCopy = {
       bestFor: 'macOS 26, 내 문체에 맞는 제안',
       why: '**Pretype은 커서 위치에 고스트 텍스트를 보여 주고 Tab 키로 다음 단어를 받아들이는 MIT 라이선스의 무료 Mac 앱입니다.** [README](https://github.com/nikiomori/pretype)는 Apple silicon의 macOS 26 이상을 요구하며, Homebrew나 ZIP 파일로 설치하고, 기본 모델은 Mac에서 실행되며, 호스팅 제공업체나 Ollama 같은 로컬 서버는 선택 사항이고 기본값은 꺼짐이라고 밝힙니다.',
       skip: 'Mac이 macOS 26을 실행하지 못하거나 Intel 칩이라면 건너뛰십시오. README에 따르면 Pretype은 로컬 저널에서 학습하며 이를 지우거나 끌 수 있습니다. 개인적인 글에 쓰기 전에 이 설정을 확인하십시오.',
+    },
+    {
+      slug: 'writeamp',
+      role: '로컬 모델 또는 Apple Intelligence를 쓰는 유료 Mac 자동완성',
+      bestFor: 'Mac 유료 자동완성, 1회 결제',
+      why: '**WriteAmp는 다른 앱에서 다음 단어를 제안하고 Tab으로 수락하는 유료 Mac 메뉴 막대 앱입니다.** [개발사 사이트](https://writeamp.site)에 따르면 제안은 로컬 모델이나 Apple Intelligence로 Mac에서 생성됩니다. Apple 실리콘과 macOS 14 이상이 필요하며, 30일 체험 후 Mac 3대까지 쓰는 1회 결제 라이선스를 판매합니다.',
+      skip: '무료나 오픈소스 앱을 원한다면 맞지 않습니다. 약관은 소스 코드가 MIT 라이선스라고 하지만 공개 저장소를 찾지 못했습니다. 화면 문맥이 기본으로 켜져 있다고 안내하므로 이 설정과 권한을 확인하세요.',
     },
     {
       slug: 'lexicon',
@@ -105,13 +114,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 앱 8개 비교',
+    title: '추천 앱 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '글 쓰는 곳, macOS 버전, 권한, 실행 위치로 고르십시오',
     items: [
-      '**먼저 글을 쓰는 곳을 정하십시오.** Cotabby와 Pretype은 다른 앱 안에서, Kerlig는 선택한 텍스트에 단축키로 동작하고, Lexicon과 Pagekin은 자체 창이며, Inboxly·ThunderAI·GPTLocalhost는 메일 앱, Thunderbird, Word 안에 있습니다.',
+      '**먼저 글을 쓰는 곳을 정하십시오.** Cotabby와 Pretype은 다른 앱 안에서, Kerlig는 선택한 텍스트에 단축키로 동작하고, Lexicon과 Pagekin은 자체 창이며, Inboxly·ThunderAI·GPTLocalhost는 메일 앱, Thunderbird, Word 안에 있습니다. 개발사에 따르면 WriteAmp도 다른 앱 안에서 동작합니다.',
       '**macOS 버전과 칩을 확인하십시오.** 개발사가 밝힌 조건은 Cotabby가 macOS 14 이상, Inboxly가 Apple silicon의 macOS 15 이상, Pretype이 Apple silicon의 macOS 26, Kerlig가 Apple silicon과 Intel의 macOS 12 이상입니다.',
       '**설치 방법을 살펴보십시오.** 추천 앱은 DMG, Homebrew cask, 스토어 배지 형태로 제공되며, Lexicon과 Pagekin의 README는 Mac 빌드가 서명되지 않았거나 공증되지 않았다고 밝히므로 개발사 페이지의 링크로만 내려받으십시오.',
       '**권한 목록을 읽으십시오.** 자동완성·단축키 앱은 손쉬운 사용 권한을 요청하며, Cotabby 사이트는 입력 모니터링과 화면 기록도 열거합니다. 허용하기 전에 각 요청을 읽으십시오.',
@@ -148,9 +157,9 @@ export const copy: ListCopy = {
       { q: 'Mac에서 가장 좋은 로컬 AI 글쓰기 앱은 무엇입니까?', a: '글을 쓰는 곳과 macOS 버전에 따라 다릅니다. Cotabby는 macOS 14 이상의 무료 자동완성, Kerlig는 다른 앱에서 쓰는 유료 단축키 앱, Lexicon은 무료 교정 앱이며, Inboxly·ThunderAI·GPTLocalhost는 메일 앱, Thunderbird, Word를 맡습니다. 위의 각 추천 앱에 이유를 적었습니다.' },
       { q: 'Mac에는 이미 내장 글쓰기 도구가 있지 않습니까?', a: '있습니다. Apple의 [Mac 가이드](https://support.apple.com/guide/mac-help/use-writing-tools-mchldcd6c260/mac)에 따르면 글쓰기 도구(Writing Tools)는 선택한 텍스트를 쓰고 다듬고 문서를 교정·요약하는 것을 돕고, Apple Intelligence와 함께 동작하며, Apple Intelligence는 모든 언어와 지역에서 제공되지는 않습니다. 이 목록은 별도의 앱을 다루며, 개발사는 로컬 모델 선택, 단축키, 메일 앱 같은 추가 기능을 설명합니다. PromptQuorum은 이를 내장 기능과 비교하지 않았습니다.' },
       { q: 'Mac에서 Grammarly를 대신할 로컬 앱이 있습니까?', a: 'Lexicon에는 교정 기능이 내장되어 있습니다. [README](https://github.com/AashishH15/Lexicon)는 로컬 LanguageTool로 입력 중에 검사하고, 문장 바꾸기 도구와 내려받을 수 있는 로컬 모델을 제공하며, Apple silicon과 Intel용 Mac 빌드가 있다고 설명합니다. [Kerlig 사이트](https://kerlig.com)는 "Fix spelling and grammar"를 어떤 앱에서든 쓰는 동작으로 열거합니다. 어떤 모델이 문법 작업을 하는지는 [Grammarly와 Notion AI를 로컬 LLM으로 대체하기](/power-local-llm/replace-grammarly-notion-ai-with-local)를 보십시오.' },
-      { q: '이 앱들 가운데 Apple silicon Mac이나 최신 macOS가 필요한 앱은 무엇입니까?', a: '앱마다 다릅니다. 개발사에 따르면 Pretype은 Apple silicon의 macOS 26, Inboxly는 Apple silicon의 macOS 15 이상, Cotabby는 Apple silicon을 권장하는 macOS 14 이상이며 Apple Intelligence 엔진은 macOS 26이 필요합니다. Kerlig는 Apple silicon과 Intel의 macOS 12 이상, Lexicon과 Pagekin은 두 종류 칩용 빌드를 제공하며, GPTLocalhost는 Apple silicon을 포함한 Word 2019 또는 Microsoft 365를 밝힙니다.' },
-      { q: '이 앱들 가운데 다른 Mac 앱 안에서 동작하는 것은 무엇입니까?', a: '개발사에 따르면 Cotabby와 Pretype은 다른 앱의 커서 위치에 제안을 보여 주고, Kerlig는 다른 앱에서 선택한 텍스트에 단축키로 동작합니다. Cotabby 사이트는 편집 가능한 거의 모든 텍스트 입력란에서 동작하며 비밀번호 입력란과 터미널에서는 동작하지 않는다고 밝힙니다. Lexicon과 Pagekin은 자체 창이며, Inboxly·ThunderAI·GPTLocalhost는 메일 앱, Thunderbird, Word 안에서 동작합니다. 다른 앱 위에서 동작하는 앱은 macOS 권한을 요청하므로 각 요청을 읽으십시오.' },
-      { q: '이 Mac 글쓰기 앱 가운데 무료인 것은 무엇입니까?', a: 'Cotabby, Pretype, Lexicon, ThunderAI, Pagekin이 무료로 등록되어 있습니다. GPTLocalhost는 프리미엄(freemium)이고 Kerlig와 Inboxly는 유료이며, 개발사는 Kerlig를 1회 구매, Inboxly를 무료 체험 뒤 1회 라이선스로 설명합니다. 연결하는 클라우드 모델은 각 제공업체가 요금을 청구합니다.' },
+      { q: '이 앱들 가운데 Apple silicon Mac이나 최신 macOS가 필요한 앱은 무엇입니까?', a: '앱마다 다릅니다. 개발사에 따르면 Pretype은 Apple silicon의 macOS 26, Inboxly는 Apple silicon의 macOS 15 이상, Cotabby는 Apple silicon을 권장하는 macOS 14 이상이며 Apple Intelligence 엔진은 macOS 26이 필요합니다. Kerlig는 Apple silicon과 Intel의 macOS 12 이상, Lexicon과 Pagekin은 두 종류 칩용 빌드를 제공하며, GPTLocalhost는 Apple silicon을 포함한 Word 2019 또는 Microsoft 365를 밝힙니다. WriteAmp는 Apple 실리콘과 macOS 14 이상이 필요합니다.' },
+      { q: '이 앱들 가운데 다른 Mac 앱 안에서 동작하는 것은 무엇입니까?', a: '개발사에 따르면 Cotabby와 Pretype은 다른 앱의 커서 위치에 제안을 보여 주고, Kerlig는 다른 앱에서 선택한 텍스트에 단축키로 동작합니다. Cotabby 사이트는 편집 가능한 거의 모든 텍스트 입력란에서 동작하며 비밀번호 입력란과 터미널에서는 동작하지 않는다고 밝힙니다. Lexicon과 Pagekin은 자체 창이며, Inboxly·ThunderAI·GPTLocalhost는 메일 앱, Thunderbird, Word 안에서 동작합니다. 다른 앱 위에서 동작하는 앱은 macOS 권한을 요청하므로 각 요청을 읽으십시오. 개발사에 따르면 WriteAmp도 다른 앱 안에서 동작합니다.' },
+      { q: '이 Mac 글쓰기 앱 가운데 무료인 것은 무엇입니까?', a: 'Cotabby, Pretype, Lexicon, ThunderAI, Pagekin이 무료로 등록되어 있습니다. GPTLocalhost는 프리미엄(freemium)이고 Kerlig와 Inboxly는 유료이며, 개발사는 Kerlig를 1회 구매, Inboxly를 무료 체험 뒤 1회 라이선스로 설명합니다. 연결하는 클라우드 모델은 각 제공업체가 요금을 청구합니다. WriteAmp는 유료이며 30일 체험 후 1회 결제 라이선스입니다.' },
       { q: '이 앱들은 내 텍스트를 어딘가로 보냅니까? 메일 계정이 필요합니까?', a: '앱과 선택한 엔진에 따라 다릅니다. "실행 방식" 열에는 로컬 또는 하이브리드가 표시되고, 클라우드 엔진은 선택한 텍스트를 고른 제공업체로 보내며, 모델 다운로드와 업데이트 확인에는 네트워크를 씁니다. Inboxly는 앱 비밀번호 또는 인증 코드로 메일 계정에 연결하고, ThunderAI는 이미 계정이 들어 있는 Thunderbird 안에서 동작하며, 나머지 추천 앱의 개발사는 입력하거나 선택한 텍스트에 대한 작업을 설명합니다. 개인 메일이나 문서에 쓰기 전에 각 페이지를 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱들과 제휴 관계가 없으며, 여기의 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],

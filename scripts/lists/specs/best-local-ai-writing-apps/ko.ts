@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 글쓰기 앱 추천 8선: 교정, 문장 다듬기, 이메일 작성',
-  seoTitle: '로컬 AI 글쓰기 앱 추천 8선: 교정·다듬기·이메일',
-  metaDescription: '내 컴퓨터에서 글쓰기, 교정, 이메일 초안 작성을 도와주는 로컬 AI 앱 8개를 소개합니다. Lexicon, Cotabby, Kerlig 등을 플랫폼, 가격, 라이선스로 비교합니다.',
-  twitterDescription: '로컬 AI로 글을 쓰고 다듬고 교정하고 이메일 초안을 쓰려면 어떤 앱을 골라야 할까요? 플랫폼과 용도별 8개 앱을 가격과 라이선스와 함께 소개합니다.',
-  intro: '내 컴퓨터의 모델로 글을 쓰고, 다듬고, 교정하고, 이메일 초안을 쓰는 방법은 대부분 다음 8개 앱으로 다룰 수 있습니다. {app:lexicon}, {app:cotabby}, {app:kerlig}, {app:gptlocalhost}, {app:thunderai}, {app:reply-better-ai}, {app:markra}, {app:inboxly}입니다. 이 목록은 별도 창이 있는 편집기, 모든 텍스트 입력란, Word, Thunderbird, 브라우저, Mac용 메일 앱 중 어디에서 쓰느냐에 따라 무엇을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 글쓰기·이메일 태그가 붙은 {N}개 앱을 모두 실었습니다.',
+  title: '로컬 AI 글쓰기 앱 추천 9선: 교정, 문장 다듬기, 이메일 작성',
+  seoTitle: '로컬 AI 글쓰기 앱 추천 9선: 교정·다듬기·이메일',
+  metaDescription: '내 컴퓨터에서 글쓰기, 교정, 이메일 초안 작성을 도와주는 로컬 AI 앱 9개를 소개합니다. Lexicon, Cotabby, Kerlig 등을 플랫폼, 가격, 라이선스로 비교합니다.',
+  twitterDescription: '로컬 AI로 글을 쓰고 다듬고 교정하고 이메일 초안을 쓰려면 어떤 앱을 골라야 할까요? 플랫폼과 용도별 9개 앱을 가격과 라이선스와 함께 소개합니다.',
+  intro: '내 컴퓨터의 모델로 글을 쓰고, 다듬고, 교정하고, 이메일 초안을 쓰는 방법은 대부분 다음 9개 앱으로 다룰 수 있습니다. {app:lexicon}, {app:cotabby}, {app:writeamp}, {app:kerlig}, {app:gptlocalhost}, {app:thunderai}, {app:reply-better-ai}, {app:markra}, {app:inboxly}입니다. 이 목록은 별도 창이 있는 편집기, 모든 텍스트 입력란, Word, Thunderbird, 브라우저, Mac용 메일 앱 중 어디에서 쓰느냐에 따라 무엇을 고를지 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 글쓰기·이메일 태그가 붙은 {N}개 앱을 모두 실었습니다.',
   audience: '웹 챗봇에 글을 붙여 넣는 대신 자기 컴퓨터의 모델로 글을 쓰고, 다듬고, 교정하고, 이메일 초안을 쓰고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 글쓰기 앱',
@@ -23,12 +23,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '글을 쓰는 곳별로 고른 8개의 로컬 AI 글쓰기 앱입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '글을 쓰는 곳별로 고른 9개의 로컬 AI 글쓰기 앱입니다. 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '글쓰기 앱은 글을 쓰고, 다듬고, 교정하고, 이메일 초안을 쓰는 일을 돕습니다. “로컬”은 글을 웹 서비스로 보내지 않고 모델이 내 컴퓨터에서 동작하거나, 앱이 내가 운영하는 모델 서버에 연결된다는 뜻입니다. 클라우드 모델도 쓸 수 있는 앱이 많으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       'Windows, Mac, Linux에서 쓰는 무료 만능 앱: {app:lexicon}.',
       '이메일: {app:thunderai}(Thunderbird), {app:reply-better-ai}(브라우저), {app:inboxly}(Mac 메일 앱).',
       'Mac, 모든 앱: 자동완성은 {app:cotabby}, 단축키로 쓰는 유료 글쓰기 앱은 {app:kerlig}.',
+      '1회 결제 자동완성: {app:writeamp}(macOS 14 이상, Apple 실리콘).',
       'Word: {app:gptlocalhost}. Markdown 파일: {app:markra}.',
       '일반 대화는 다른 용도이며 별도 목록이 있습니다. [로컬 AI 채팅 앱 추천](/power-local-llm/best-local-ai-chat-apps).',
     ],
@@ -38,14 +39,15 @@ export const copy: ListCopy = {
     text: '**먼저 글을 쓰는 곳으로, 그다음 작업으로 고르십시오.** 각 줄은 가장 먼저 써 볼 앱을 알려 줍니다.',
     items: [
       '**무료 데스크톱 편집기에서 교정하고 다듬기:** {app:lexicon}.',
-      '**Mac의 다른 앱에서 입력하면서 문장 완성하기:** {app:cotabby}. 표에 있는 또 하나의 Mac용 자동완성 앱은 {app:pretype}입니다.',
+      '**Mac의 다른 앱에서 입력하면서 문장 완성하기:** {app:cotabby}. 표에 있는 또 다른 Mac용 자동완성 앱은 {app:pretype}입니다.',
+      '**로컬 모델 크기를 고를 수 있는 자동완성을 한 번 결제로 쓰기:** {app:writeamp}.',
       '**Mac의 모든 앱에서 단축키로 쓰고, 교정하고, 답장하기:** {app:kerlig}.',
       '**내 모델 서버로 Microsoft Word 안에서 글쓰기:** {app:gptlocalhost}.',
       '**Thunderbird에서 메일에 답장하고 다듬기:** {app:thunderai}.',
       '**웹메일이나 브라우저의 다른 입력란에서 초안을 다듬고 답장 쓰기:** {app:reply-better-ai}.',
       '**Mac 메일 앱에서 읽고 답장 초안 쓰기:** {app:inboxly}.',
       '**AI의 수정 사항을 확인하고 승인하며 Markdown 파일 편집하기:** {app:markra}.',
-      '**스마트폰이나 웹 메일 어시스턴트:** 8개 추천은 컴퓨터에서 동작합니다. {app:local-ai-mail}과 {app:inbox-zero}는 표의 “플랫폼” 열을 확인하십시오.',
+      '**스마트폰이나 웹 메일 어시스턴트:** 9개 추천은 컴퓨터에서 동작합니다. {app:local-ai-mail}과 {app:inbox-zero}는 표의 “플랫폼” 열을 확인하십시오.',
       '**한 가지 기기만 쓸 때:** [Mac](/power-local-llm/best-local-ai-writing-apps-for-mac)과 [Windows](/power-local-llm/best-local-ai-writing-apps-for-windows)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
@@ -63,6 +65,13 @@ export const copy: ListCopy = {
       bestFor: 'Mac에서 입력하며 문장 완성',
       why: '**Cotabby는 다른 앱에서 다음 단어를 회색 글자로 제안하는 무료 Mac 메뉴 막대 앱입니다.** [개발자 사이트](https://cotabby.app)에는 Tab 키로 제안을 수락하고 Apple Intelligence 또는 로컬 오픈소스 모델을 쓸 수 있다고 적혀 있습니다. [README](https://github.com/FuJacob/cotabby)에는 AGPL-3.0 라이선스와, 직접 설정한 엔드포인트(예: 로컬 Ollama)에 연결하는 선택형 엔진이 나와 있습니다.',
       skip: 'Mac을 쓰지 않거나 이미 쓴 글을 교정하고 다듬고 싶다면 건너뛰십시오. Cotabby는 입력 중인 문장을 완성합니다. README에는 손쉬운 사용 권한이 나와 있으므로, 설치 전에 필요한 권한을 확인하십시오.',
+    },
+    {
+      slug: 'writeamp',
+      role: '로컬 모델 또는 Apple Intelligence를 쓰는 유료 Mac 자동완성',
+      bestFor: 'Mac 유료 자동완성, 1회 결제',
+      why: '**WriteAmp는 다른 앱에서 다음 단어를 제안하고 Tab으로 수락하는 유료 Mac 메뉴 막대 앱입니다.** [개발사 사이트](https://writeamp.site)에 따르면 제안은 로컬 모델이나 Apple Intelligence로 Mac에서 생성됩니다. Apple 실리콘과 macOS 14 이상이 필요하며, 30일 체험 후 Mac 3대까지 쓰는 1회 결제 라이선스를 판매합니다.',
+      skip: '무료나 오픈소스 앱을 원한다면 맞지 않습니다. 약관은 소스 코드가 MIT 라이선스라고 하지만 공개 저장소를 찾지 못했습니다. 화면 문맥이 기본으로 켜져 있다고 안내하므로 이 설정과 권한을 확인하세요.',
     },
     {
       slug: 'kerlig',
@@ -108,13 +117,13 @@ export const copy: ListCopy = {
     },
   ],
   table: {
-    title: '추천 8개 비교',
+    title: '추천 9개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
     title: '고르는 방법',
     items: [
-      '**먼저 글을 쓰는 곳으로 고르십시오.** Lexicon과 Markra는 자체 창이 있는 편집기이고, Cotabby, Kerlig, Reply Better AI는 다른 앱이나 웹페이지 안에서 동작하며, ThunderAI, GPTLocalhost, Inboxly는 메일 프로그램이나 Word 안에서 쓰입니다.',
+      '**먼저 글을 쓰는 곳으로 고르십시오.** Lexicon과 Markra는 자체 창이 있는 편집기이고, Cotabby, Kerlig, Reply Better AI는 다른 앱이나 웹페이지 안에서 동작하며, ThunderAI, GPTLocalhost, Inboxly는 메일 프로그램이나 Word 안에서 쓰입니다. 개발사에 따르면 WriteAmp도 다른 앱 안에서 동작합니다.',
       '**작업을 정하십시오.** 자동완성은 문장을 이어 주고, 교정은 오류를 표시하고, 다듬기는 선택한 부분을 바꾸고, 메일 도구는 답장 초안을 씁니다. 추천 앱은 주로 서로 다른 작업을 위해 만들어졌습니다.',
       '**모델이 어디에서 실행되는지 확인하십시오.** 표의 “실행 방식” 열에는 로컬 또는 하이브리드가 표시됩니다. 하이브리드 앱은 내가 설정한 클라우드 제공업체로 텍스트를 보낼 수도 있고, 일부는 Ollama 같은 모델 서버가 필요합니다.',
       '**권한을 읽으십시오.** 다른 앱 안에서 동작하거나 메일을 읽는 앱은 시스템 또는 계정 접근 권한을 요청하므로, 설치 전에 목록을 확인하십시오.',
@@ -123,7 +132,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: '디렉터리의 글쓰기·이메일 앱 전체 {N}개',
-    text: '이 표에는 PromptQuorum 리뷰가 있고 글쓰기·이메일 태그가 붙은 앱을 모두 실었습니다. 오피스 편집기, 이력서 작성 도구, 주된 용도가 8개 추천과 다른 전문 글쓰기 도구도 포함됩니다. 표는 디렉터리에서 자동으로 채워지므로 새 앱은 직접 수정하지 않아도 나타납니다.',
+    text: '이 표에는 PromptQuorum 리뷰가 있고 글쓰기·이메일 태그가 붙은 앱을 모두 실었습니다. 오피스 편집기, 이력서 작성 도구, 주된 용도가 9개 추천과 다른 전문 글쓰기 도구도 포함됩니다. 표는 디렉터리에서 자동으로 채워지므로 새 앱은 직접 수정하지 않아도 나타납니다.',
   },
   method: {
     title: '선정 방법',
@@ -150,8 +159,8 @@ export const copy: ListCopy = {
       { q: '로컬 AI로 쓸 수 있는 가장 좋은 글쓰기 앱은 무엇입니까?', a: '대부분의 사람에게는 Lexicon입니다. 무료이고 MIT 라이선스이며 Windows, Mac, Linux에서 교정과 다듬기를 합니다. 이메일에는 ThunderAI(Thunderbird)나 Reply Better AI(브라우저), Mac에서는 Cotabby나 Kerlig가 맞습니다. 알맞은 선택은 글을 쓰는 곳과 필요한 작업에 따라 달라집니다.' },
       { q: 'Grammarly를 대신할 로컬 앱이 있습니까?', a: '교정 기능이 내장된 추천은 Lexicon입니다. 개발자 사이트에는 맞춤법, 문법, 문체를 위한 LanguageTool 검사와 로컬 모델을 쓰는 다듬기 도구가 소개되어 있습니다. Reply Better AI는 브라우저 입력란에서 초안을 다듬습니다. Grammarly 대체에서 모델 쪽 이야기는 [Grammarly와 Notion AI를 로컬 LLM으로 대체하기](/power-local-llm/replace-grammarly-notion-ai-with-local)를 참고하십시오.' },
       { q: '로컬 모델로 이메일 답장 초안을 쓰는 앱은 무엇입니까?', a: 'ThunderAI(Thunderbird, Ollama 또는 OpenAI 호환 서버), Reply Better AI(브라우저 입력란, Chrome의 온디바이스 Gemini Nano, Ollama 또는 LM Studio), Kerlig(Mac, 모든 앱, Apple Foundation Models, Ollama 또는 LM Studio), Inboxly(개발자가 모델이 Mac에서 실행된다고 밝히는 Mac 메일 앱)입니다. 모두 클라우드 제공업체로 설정할 수도 있으므로 엔진 설정을 확인하십시오.' },
-      { q: '이 앱들 중 무료인 것과 계정이 필요 없는 것은 무엇입니까?', a: 'Lexicon, Cotabby, ThunderAI, Reply Better AI, Markra는 무료로 기록되어 있습니다. GPTLocalhost는 프리미엄이고 Kerlig와 Inboxly는 유료입니다. 개발자 페이지에 따르면 Lexicon, Cotabby, Reply Better AI는 계정이 필요 없습니다. 나머지는 어딘가에 가입하기 전에 각 페이지를 확인하십시오.' },
-      { q: 'Windows나 Linux에서 쓸 수 있는 앱은 무엇입니까?', a: '“플랫폼” 열에서 Lexicon, ThunderAI, Reply Better AI, Markra는 Windows, Mac, Linux로 표시되고 GPTLocalhost는 Windows와 Mac으로 표시됩니다. Cotabby, Kerlig, Inboxly는 Mac 전용입니다. 표에는 웹과 스마트폰 앱을 포함해 태그가 붙은 모든 앱의 플랫폼이 나와 있습니다.' },
+      { q: '이 앱들 중 무료인 것과 계정이 필요 없는 것은 무엇입니까?', a: 'Lexicon, Cotabby, ThunderAI, Reply Better AI, Markra는 무료로 기록되어 있습니다. GPTLocalhost는 프리미엄이고 Kerlig와 Inboxly는 유료입니다. 개발자 페이지에 따르면 Lexicon, Cotabby, Reply Better AI는 계정이 필요 없습니다. 나머지는 어딘가에 가입하기 전에 각 페이지를 확인하십시오. WriteAmp는 유료이며 30일 체험 후 1회 결제 라이선스입니다.' },
+      { q: 'Windows나 Linux에서 쓸 수 있는 앱은 무엇입니까?', a: '“플랫폼” 열에서 Lexicon, ThunderAI, Reply Better AI, Markra는 Windows, Mac, Linux로 표시되고 GPTLocalhost는 Windows와 Mac으로 표시됩니다. Cotabby, Kerlig, Inboxly는 Mac 전용입니다. 표에는 웹과 스마트폰 앱을 포함해 태그가 붙은 모든 앱의 플랫폼이 나와 있습니다. WriteAmp도 Mac 전용입니다.' },
       { q: 'Ollama 같은 모델 서버가 꼭 필요합니까?', a: '모든 추천에 필요한 것은 아닙니다. Lexicon은 자체 모델을 내려받고, Cotabby는 Apple Intelligence나 내려받은 모델을 쓸 수 있으며, Reply Better AI는 Chrome의 온디바이스 Gemini Nano를 쓸 수 있습니다. GPTLocalhost는 직접 운영하는 모델 서버나 클라우드 엔드포인트에 연결하고, ThunderAI, Kerlig, Markra는 Ollama나 클라우드 제공업체와 함께 씁니다.' },
       { q: '로컬 글쓰기 소프트웨어는 내 텍스트를 어딘가로 보냅니까?', a: '앱과 선택한 엔진에 따라 다릅니다. “실행 방식” 열에 로컬 또는 하이브리드가 표시되고, 클라우드 엔진은 선택한 텍스트를 내가 고른 제공업체로 보내며, 다운로드와 업데이트 확인에는 네트워크가 쓰입니다(Lexicon과 Cotabby의 개발자가 이렇게 밝히고 있습니다). 개인 메일이나 문서에 쓰기 전에 앱의 데이터 및 권한 안내를 읽으십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점 기준으로 PromptQuorum은 이 페이지의 앱과 제휴 관계가 없으며, 여기에 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
