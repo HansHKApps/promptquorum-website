@@ -1251,6 +1251,7 @@ const HUB_THEMES: Array<{
       'bodega-one-code-review',
       't3-code-review',
       'local-llm-code-development-compared',
+      'best-local-ai-sdks',
       'best-local-ai-workflow-builders-open-source',
       'best-local-ai-workflow-builders-for-windows',
       'best-local-ai-workflow-builders-for-mac',
