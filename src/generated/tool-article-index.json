@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "destbreso-cv-generator-review",
+        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
+        "url": "/power-local-llm/destbreso-cv-generator-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fx-review",
         "title": "fx Review: A Small Native Coding Agent for Your Terminal",
         "url": "/power-local-llm/fx-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "timesheetme-review",
-        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
-        "url": "/power-local-llm/timesheetme-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 967,
+    "totalCount": 968,
     "capped": true
   },
   "llama.cpp": {
@@ -51369,14 +51369,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "dstack-review",
-        "title": "dstack Review: Serve Models on Your Own GPU Servers",
-        "url": "/power-local-llm/dstack-review",
+        "slug": "destbreso-cv-generator-review",
+        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
+        "url": "/power-local-llm/destbreso-cv-generator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
     ],
-    "totalCount": 1125,
+    "totalCount": 1126,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57352,6 +57352,20 @@
         "slug": "swanlab-review",
         "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
         "url": "/power-local-llm/swanlab-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "CV Generator by destbreso": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "destbreso-cv-generator-review",
+        "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
+        "url": "/power-local-llm/destbreso-cv-generator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }

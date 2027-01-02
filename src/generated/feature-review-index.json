@@ -6418,5 +6418,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
+  },
+  "destbreso-cv-generator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "destbreso-cv-generator-review",
+    "url": "/power-local-llm/destbreso-cv-generator-review"
   }
 }

@@ -1542,6 +1542,7 @@ import { article as a_baml_review } from './articles/baml-review'
 import { article as a_escriptorium_review } from './articles/escriptorium-review'
 import { article as a_google_ai_edge_eloquent_review } from './articles/google-ai-edge-eloquent-review'
 import { article as a_swanlab_review } from './articles/swanlab-review'
+import { article as a_destbreso_cv_generator_review } from './articles/destbreso-cv-generator-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3121,6 +3122,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'escriptorium-review': a_escriptorium_review,
   'google-ai-edge-eloquent-review': a_google_ai_edge_eloquent_review,
   'swanlab-review': a_swanlab_review,
+  'destbreso-cv-generator-review': a_destbreso_cv_generator_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
