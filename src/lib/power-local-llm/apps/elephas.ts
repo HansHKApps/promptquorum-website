@@ -22,7 +22,7 @@ export const app: ToolRecord = {
   stars: null,
   addedDate: '2027-01-02',
   status: 'listed',
-  uses: ['documents', 'chat'],
+  uses: ['docs', 'chat'],
   url: 'elephas.app',
   storeLinks: {
     web: 'https://elephas.app',

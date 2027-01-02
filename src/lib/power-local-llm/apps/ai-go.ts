@@ -38,7 +38,7 @@ export const app: ToolRecord = {
     ar: 'تطبيق مكتبي وخادم يشغّل النماذج المحلية ويتصل بالسحابية ويجمع حواسيب شبكتك',
     ko: '로컬 모델을 실행하고 클라우드 모델을 연결하며 네트워크의 컴퓨터를 묶는 데스크톱 앱 겸 서버',
   },
-  menuLanguages: { count: 8, sourceUrl: 'https://github.com/lablup/backend.ai-go-releases/releases/tag/v2.0.0', readDate: '2027-01-01' },
+  menuLanguages: { count: '8', sourceUrl: 'https://github.com/lablup/backend.ai-go-releases/releases/tag/v2.0.0', readDate: '2027-01-01' },
   smallestLlm: { basis: 'smallest-named', model: 'Qwen3-4B', paramSize: '4B', memoryNeed: '8 GB RAM', externalServers: ['Ollama', 'LM Studio', 'vLLM'], sourceUrl: 'https://go.backend.ai/en/manual/reference/faq/', readDate: '2027-01-01' },
   mcpSupport: true,
   exposesApi: true,
