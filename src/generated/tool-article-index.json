@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fx-review",
         "title": "fx Review: A Small Native Coding Agent for Your Terminal",
         "url": "/power-local-llm/fx-review",
@@ -71,14 +79,6 @@
         "title": "Voik Review: Mac Voice Agent That Runs on Your Own Ollama Model",
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "timesheetme-review",
-        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
-        "url": "/power-local-llm/timesheetme-review",
-        "dateModified": "2026-12-29",
         "tier": "about"
       }
     ],
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 396,
+    "totalCount": 395,
     "capped": true
   },
   "vLLM": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 472,
+    "totalCount": 471,
     "capped": true
   },
   "Atomic Chat": {
@@ -20161,14 +20161,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "resuma-review",
-        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
-        "url": "/power-local-llm/resuma-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
@@ -20198,9 +20190,17 @@
         "url": "/power-local-llm/atlarix-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-chat-with-documents-apps",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 639,
+    "totalCount": 638,
     "capped": true
   },
   "Qdrant": {
@@ -46569,22 +46569,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "resuma-review",
-        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
-        "url": "/power-local-llm/resuma-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "swanlab-review",
         "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
         "url": "/power-local-llm/swanlab-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "agent-safehouse-review",
+        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
+        "url": "/power-local-llm/agent-safehouse-review",
+        "dateModified": "2027-01-01",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 410,
+    "totalCount": 409,
     "capped": true
   },
   "AutoRAG": {
@@ -51337,6 +51337,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "archestra-review",
         "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
         "url": "/power-local-llm/archestra-review",
@@ -51364,14 +51372,6 @@
         "slug": "darkmoon-review",
         "title": "Darkmoon Review: AI Penetration Testing With Local Models",
         "url": "/power-local-llm/darkmoon-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dstack-review",
-        "title": "dstack Review: Serve Models on Your Own GPU Servers",
-        "url": "/power-local-llm/dstack-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
@@ -57359,13 +57359,13 @@
     "totalCount": 1,
     "capped": false
   },
-  "Resuma": {
+  "Applire": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "resuma-review",
-        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
-        "url": "/power-local-llm/resuma-review",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -57376,73 +57376,9 @@
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "why-local-llm-refuses-harmless-requests",
-        "title": "Why Does Your Local LLM Refuse Harmless Requests? (2026)",
-        "url": "/power-local-llm/why-local-llm-refuses-harmless-requests",
-        "dateModified": "2026-12-29",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "clearminutes-review",
-        "title": "Clearminutes Review: Free Meeting Notes With AI Summaries",
-        "url": "/power-local-llm/clearminutes-review",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-app-with-built-in-rag",
-        "title": "Best Local AI Apps With Built-In RAG: 3 Picks to Chat With Your Files",
-        "url": "/power-local-llm/local-ai-app-with-built-in-rag",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "apache-maka-review",
-        "title": "Apache Maka Review: Sandboxed AI Agents on Local Models",
-        "url": "/power-local-llm/apache-maka-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gaia-review",
-        "title": "GAIA Review: A Self-Hostable Assistant for Your Inbox",
-        "url": "/power-local-llm/gaia-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-assistant-review",
-        "title": "Open Assistant Review: Self-Hosted Agent for Mail, Files",
-        "url": "/power-local-llm/open-assistant-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sayit-review",
-        "title": "SayIt Review: Free Offline Voice Input for Windows, Mac",
-        "url": "/power-local-llm/sayit-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "enconvo-review",
-        "title": "Enconvo Review: An AI Assistant Inside Your Apps",
-        "url": "/power-local-llm/enconvo-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 23,
-    "capped": true
+    "totalCount": 2,
+    "capped": false
   }
 }

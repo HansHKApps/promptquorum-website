@@ -1876,6 +1876,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'google-ai-edge-eloquent-review',
   'swanlab-review',
   'resuma-review',
+  'applire-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

@@ -1775,6 +1775,7 @@ const HUB_THEMES: Array<{
     colorDot: 'bg-amber-400',
     slugs: [
       'resuma-review',
+      'applire-review',
       'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
