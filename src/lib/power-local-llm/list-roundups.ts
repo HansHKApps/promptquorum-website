@@ -155,4 +155,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-chat-with-documents-apps': { cats: ['document-pdf-chat'], include: ['off-grid-ai', 'kernelai'], exclude: ['presenton', 'genoffice', 'guaardvark', 'stratosort', 'rag-assistant-for-zotero', 'synthadoc', 'stella', 'return-editor', 'solomd', 'synaplan', 'morphik-core', 'openrag', 'quivr'] },
   'best-local-rag-frameworks': { cats: ['rag-frameworks'], include: ['privategpt', 'langchain', 'ragflow'], exclude: ['longmemory', 'vane', 'surfsense'] },
   'best-local-ai-resume-builders': { cats: [], include: ['reactive-resume', 'resume-matcher', 'dossier'] },
+  'best-local-ai-agent-frameworks': { cats: ['agent-frameworks'], exclude: ['atomic-chat', 'locally-uncensored', 'open-interpreter', 'cline', 'openhands', 'dify', 'web-search-mcp', 'multica', 'dreamserver', 'paperclip', 'mission-control', 'bloks', 'activepieces', 'hexabot', 'taskyon', 'pi-coding-agent', 'db-gpt', 'ruoyi-ai', 'fast-agent', 'goose', 'atomic-agent', 'rapr-ai'] },
 }
