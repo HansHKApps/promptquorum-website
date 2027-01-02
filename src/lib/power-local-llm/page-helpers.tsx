@@ -1140,6 +1140,7 @@ const HUB_THEMES: Array<{
       'best-local-rag-frameworks-for-windows',
       'best-local-rag-frameworks-for-mac',
       'local-ai-search-apps-compared',
+      'best-local-ai-deep-research-tools',
       'local-ai-notes-apps-compared',
       'best-local-ai-search-apps-open-source',
       'best-local-ai-search-apps-for-windows',

@@ -160,4 +160,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-fine-tuning-tools': { cats: ['fine-tuning-lora', 'training-frameworks'], exclude: ['geti', 'onetrainer', 'lorax', 'cactus'] },
   'best-local-ai-developer-tools': { cats: ['dev-tools-testing-docs'] },
   'best-local-ai-smart-home-apps': { cats: ['smart-home-ai'] },
+  'best-local-ai-deep-research-tools': { cats: ['search-deep-research'], exclude: ['oleafly'] },
 }
