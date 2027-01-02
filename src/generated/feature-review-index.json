@@ -6278,5 +6278,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "zinc-review",
     "url": "/power-local-llm/zinc-review"
+  },
+  "elephas": {
+    "cluster": "power-local-llm",
+    "urlSlug": "elephas-review",
+    "url": "/power-local-llm/elephas-review"
   }
 }

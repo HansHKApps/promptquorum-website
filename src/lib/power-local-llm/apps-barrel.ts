@@ -1272,6 +1272,7 @@ import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_agent_qa } from './apps/agent-qa'
 import { app as app_sandboxd } from './apps/sandboxd'
 import { app as app_zinc } from './apps/zinc'
+import { app as app_elephas } from './apps/elephas'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2532,6 +2533,7 @@ export const localAiApps: ToolRecord[] = [
   app_agent_qa,
   app_sandboxd,
   app_zinc,
+  app_elephas,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

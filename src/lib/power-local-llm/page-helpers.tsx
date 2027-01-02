@@ -1076,6 +1076,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'elephas-review',
       'lilbee-review',
       'gno-review',
       'better-vault-review',
