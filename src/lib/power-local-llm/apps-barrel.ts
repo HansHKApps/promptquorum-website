@@ -1273,6 +1273,7 @@ import { app as app_agency_orchestrator } from './apps/agency-orchestrator'
 import { app as app_baml } from './apps/baml'
 import { app as app_google_ai_edge_eloquent } from './apps/google-ai-edge-eloquent'
 import { app as app_swanlab } from './apps/swanlab'
+import { app as app_escriptorium } from './apps/escriptorium'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2534,6 +2535,7 @@ export const localAiApps: ToolRecord[] = [
   app_baml,
   app_google_ai_edge_eloquent,
   app_swanlab,
+  app_escriptorium,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

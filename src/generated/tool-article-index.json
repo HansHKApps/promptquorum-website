@@ -49647,6 +49647,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "escriptorium-review",
+        "title": "eScriptorium Review: Train Models on Historical Manuscripts",
+        "url": "/power-local-llm/escriptorium-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-windows",
         "title": "Best Local LLM Inference Engines for Windows: 8 Picks by GPU and NPU",
         "url": "/power-local-llm/best-local-inference-engines-for-windows",
@@ -49662,7 +49670,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Kronk": {
@@ -51251,6 +51259,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "escriptorium-review",
+        "title": "eScriptorium Review: Train Models on Historical Manuscripts",
+        "url": "/power-local-llm/escriptorium-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "google-ai-edge-eloquent-review",
         "title": "Google AI Edge Eloquent Review: Free On-Device Dictation",
         "url": "/power-local-llm/google-ai-edge-eloquent-review",
@@ -51296,17 +51312,9 @@
         "url": "/power-local-llm/swanlab-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agent-safehouse-review",
-        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
-        "url": "/power-local-llm/agent-safehouse-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1098,
+    "totalCount": 1099,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56099,6 +56107,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "eScriptorium": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "escriptorium-review",
+        "title": "eScriptorium Review: Train Models on Historical Manuscripts",
+        "url": "/power-local-llm/escriptorium-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kraken-review",
+        "title": "Kraken OCR Review: Trainable OCR for Historical Scripts",
+        "url": "/power-local-llm/kraken-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

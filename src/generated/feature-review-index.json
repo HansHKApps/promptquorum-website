@@ -6283,5 +6283,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
+  },
+  "escriptorium": {
+    "cluster": "power-local-llm",
+    "urlSlug": "escriptorium-review",
+    "url": "/power-local-llm/escriptorium-review"
   }
 }
