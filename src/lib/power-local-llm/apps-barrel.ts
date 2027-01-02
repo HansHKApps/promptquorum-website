@@ -1271,6 +1271,7 @@ import { app as app_siliconscope } from './apps/siliconscope'
 import { app as app_x_anylabeling } from './apps/x-anylabeling'
 import { app as app_agent_qa } from './apps/agent-qa'
 import { app as app_sandboxd } from './apps/sandboxd'
+import { app as app_zinc } from './apps/zinc'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2530,6 +2531,7 @@ export const localAiApps: ToolRecord[] = [
   app_x_anylabeling,
   app_agent_qa,
   app_sandboxd,
+  app_zinc,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -51283,6 +51283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "zinc-review",
+        "title": "ZINC Review: One Binary to Run Large Local Models on AMD Radeon",
+        "url": "/power-local-llm/zinc-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agent-safehouse-review",
         "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
         "url": "/power-local-llm/agent-safehouse-review",
@@ -51296,17 +51304,9 @@
         "url": "/power-local-llm/ai-go-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1096,
+    "totalCount": 1097,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56051,6 +56051,28 @@
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "ZINC": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "zinc-review",
+        "title": "ZINC Review: One Binary to Run Large Local Models on AMD Radeon",
+        "url": "/power-local-llm/zinc-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
         "tier": "about"
       }
     ],

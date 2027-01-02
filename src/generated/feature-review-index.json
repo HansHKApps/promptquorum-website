@@ -6273,5 +6273,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "sandboxd-review",
     "url": "/power-local-llm/sandboxd-review"
+  },
+  "zinc": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zinc-review",
+    "url": "/power-local-llm/zinc-review"
   }
 }

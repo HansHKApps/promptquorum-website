@@ -1679,4 +1679,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'x-anylabeling-review': 'x-anylabeling-review',
   'agent-qa-review': 'agent-qa-review',
   'sandboxd-review': 'sandboxd-review',
+  'zinc-review': 'zinc-review',
 }
