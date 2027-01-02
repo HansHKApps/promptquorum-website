@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 967,
+    "totalCount": 968,
     "capped": true
   },
   "llama.cpp": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 471,
+    "totalCount": 472,
     "capped": true
   },
   "Atomic Chat": {
@@ -3918,7 +3918,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 62,
     "capped": true
   },
   "ShellGPT": {
@@ -9780,7 +9780,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "Zed": {
@@ -10236,7 +10236,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 119,
+    "totalCount": 120,
     "capped": true
   },
   "MaxKB": {
@@ -41177,6 +41177,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
         "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
@@ -41216,7 +41224,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Markra": {
@@ -46553,6 +46561,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "geti-review",
         "title": "Geti Review: Train Computer Vision Models on Your Own PC",
         "url": "/power-local-llm/geti-review",
@@ -46582,17 +46598,9 @@
         "url": "/power-local-llm/ostt-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swanlab-review",
-        "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
-        "url": "/power-local-llm/swanlab-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 410,
+    "totalCount": 411,
     "capped": true
   },
   "AutoRAG": {
@@ -47158,9 +47166,17 @@
         "url": "/power-local-llm/nono-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Whispering": {
@@ -56434,9 +56450,17 @@
         "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SiliconScope": {
@@ -57051,6 +57075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
         "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
@@ -57082,7 +57114,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "ZINC": {

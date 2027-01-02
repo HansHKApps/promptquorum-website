@@ -1266,6 +1266,7 @@ const HUB_THEMES: Array<{
       'best-local-ai-code-assistants-for-mac',
       'local-mcp-servers-compared',
       'local-ai-agents-compared',
+      'best-local-ai-agent-sandboxes',
       'best-local-computer-use-agents-for-mac',
       'best-local-ai-agents-open-source',
       'best-local-ai-agents-for-windows',

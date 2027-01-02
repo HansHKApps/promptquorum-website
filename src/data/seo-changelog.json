@@ -293652,5 +293652,25 @@
       "t14": "2027-01-15",
       "t28": "2027-01-29"
     }
+  },
+  {
+    "id": "583d08b3-247d-4c99-9155-2b66a595e965",
+    "slug": "/power-local-llm/best-local-ai-agent-sandboxes",
+    "date": "2027-01-02T08:55:51.607Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine"
+      }
+    ],
+    "reason": "New best agent sandboxes list page",
+    "queries": [
+      "ai agent sandbox",
+      "sandbox ai agent locally",
+      "agent sandbox mac"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
