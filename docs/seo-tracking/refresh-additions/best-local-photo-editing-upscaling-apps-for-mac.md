@@ -1,0 +1,197 @@
+
+## 2027-01-02 (vs origin/main)
+- Photos and video in one app
+- Fotos und Videos in einer App
+- Photos et vidéos dans une seule app
+- Fotos y vídeo en una sola app
+- Fotos e vídeo em um só app
+- الصور والفيديو في تطبيق واحد
+- Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version
+- Nine apps cover the main ways to edit and upscale photos with local AI on a Mac: ${reviewLink('darktable', 'en')}, ${reviewLink('rapidraw', 'en')}, ${reviewLink('rembrandt', 'en')}, ${reviewLink('pixelmator-pro', 'en')}, ${reviewLink('on1-photo-raw', 'en')}, ${reviewLink('topaz-gigapixel', 'en')}, $
+- Nine photo editing and upscaling apps for Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel and more, with macOS version and install.
+- Which photo editing or upscaling app should you pick on a Mac? Nine apps sorted by chip, macOS version and install route, with facts from the makers and the app records.
+- Upscaling: Upscayl (free download, macOS 12 or newer) or Topaz Gigapixel (subscription; 16 GB of memory on Apple silicon). Crisp Video also upscales photos on Apple silicon from macOS 14, free for one photo at a time.
+- ${toolOf('crisp-video').name}: Photo and Video Upscaler With a Free Copy for Apple Silicon
+- Comparison of the 9 Picks
+- Nine Mac photo editing and upscaling apps are picked by chip, macOS version, install route and what stays on the Mac, with price, platforms and licence read from each app’s directory record.
+- Upscaling: ${reviewLink('upscayl', 'en')} is a free download, ${reviewLink('topaz-gigapixel', 'en')} is a paid subscription with local and cloud rendering. Photos and video: ${reviewLink('crisp-video', 'en')} has a free copy for one photo at a time and a one-time Pro licence.
+- **Upscaling only:** ${reviewLink('upscayl', 'en')} for a free download from macOS 12, or ${reviewLink('topaz-gigapixel', 'en')} for a paid subscription app with local and cloud rendering. ${reviewLink('crisp-video', 'en')} also covers video, from macOS 14 on Apple silicon.
+- ${toolOf('crisp-video').name}: Photo and Video Upscaler With a Free Copy for Apple Silicon
+- **Crisp Video upscales and restores still photos and video on a Mac, and its maker states that photo upscales never carry a mark.** [Its home page](https://crispvideo.app/) says you can drop in a JPEG, PNG or HEIC file and that the work happens on your own computer, and [its pricing page](https://cr
+- ${factsLine('crisp-video', 'en', LABELS.en)}
+- Skip it on an Intel Mac or a macOS before 14: the maker lists Apple silicon (M1 or later) and macOS 14.0 or later. Photo Max uses an optional download of about 4.6 GB, activating and checking a Pro licence needs the internet, the app is closed source and PromptQuorum did not test its output.
+- Comparison of the 9 Picks
+- **Check your chip and macOS version first.** The makers state their own limits: darktable lists an arm64 download and no official Intel releases, Rembrandt has Apple silicon and Intel DMGs, Topaz Gigapixel lists an M-series minimum and Intel Macs from 2016, ON1 Photo RAW lists Apple silicon and a fo
+- **Choose how you want to install.** Pixelmator Pro comes from the Mac App Store; Upscayl and AI CutoutWerk have Mac App Store listings, and Upscayl also offers a DMG and a Homebrew cask; darktable and Rembrandt are DMG downloads, and darktable also lists MacPorts; RapidRAW, ON1 Photo RAW and Topaz G
+- **Check the price model.** darktable and Rembrandt are free, RapidRAW has a free core, Upscayl’s site calls it free, ON1 Photo RAW and Pixelmator Pro offer a one-time purchase, Topaz Gigapixel sells monthly or annual plans, and AI CutoutWerk is free with in-app purchases. Amounts change, so read the
+- It depends on the app. Pixelmator Pro is sold in the Mac App Store, and Upscayl and AI CutoutWerk have store listings, while darktable, Rembrandt, RapidRAW, ON1 Photo RAW and Topaz Gigapixel are downloads from the maker. Upscayl’s site calls the app free while its store listing carries a price, so c
+- Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version
+- Nine photo editing and upscaling apps for Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel and more, with macOS version and install.
+- Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version
+- Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac: 9 Empfehlungen nach Chip und macOS-Version
+- Neun Apps decken die wichtigsten Wege ab, auf dem Mac mit lokaler KI Fotos zu bearbeiten und hochzuskalieren: ${reviewLink('darktable', 'de')}, ${reviewLink('rapidraw', 'de')}, ${reviewLink('rembrandt', 'de')}, ${reviewLink('pixelmator-pro', 'de')}, ${reviewLink('on1-photo-raw', 'de')}, ${reviewLink
+- Neun Foto-Apps für den Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel u. a. Mit macOS-Version, Installationsweg und Lizenz je App.
+- Welche App passt zum Bearbeiten oder Hochskalieren von Fotos auf Ihrem Mac? Neun Apps nach Chip, macOS-Version und Installationsweg sortiert, mit Angaben der Hersteller und aus den App-Einträgen.
+- Hochskalieren: Upscayl (kostenloser Download, macOS 12 oder neuer) oder Topaz Gigapixel (Abo; 16 GB Speicher auf Apple Silicon). Crisp Video skaliert auf Apple Silicon ab macOS 14 ebenfalls Fotos hoch, kostenlos ein Foto nach dem anderen.
+- ${toolOf('crisp-video').name}: Upscaler für Fotos und Videos mit Gratisversion für Apple Silicon
+- Vergleich der 9 Empfehlungen
+- Neun Foto-Apps für den Mac, nach Chip, macOS-Version, Installationsweg und dem, was auf dem Mac bleibt, ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.
+- Hochskalieren: ${reviewLink('upscayl', 'de')} ist ein kostenloser Download, ${reviewLink('topaz-gigapixel', 'de')} ein kostenpflichtiges Abo mit lokalem und Cloud-Rendering. Fotos und Videos: ${reviewLink('crisp-video', 'de')} hat eine Gratisversion für ein Foto nach dem anderen und eine Pro-Lizenz 
+- **Nur Hochskalieren:** ${reviewLink('upscayl', 'de')} als kostenloser Download ab macOS 12 oder ${reviewLink('topaz-gigapixel', 'de')} als kostenpflichtige Abo-App mit lokalem und Cloud-Rendering. ${reviewLink('crisp-video', 'de')} deckt ab macOS 14 auf Apple Silicon zusätzlich Videos ab.
+- ${toolOf('crisp-video').name}: Upscaler für Fotos und Videos mit Gratisversion für Apple Silicon
+- **Crisp Video skaliert auf dem Mac Fotos und Videos hoch und restauriert sie; laut Hersteller tragen hochskalierte Fotos nie eine Markierung.** Laut [Startseite](https://crispvideo.app/) ziehen Sie eine JPEG-, PNG- oder HEIC-Datei hinein und die Verarbeitung läuft auf Ihrem eigenen Rechner; laut [Pr
+- ${factsLine('crisp-video', 'de', LABELS.de)}
+- Verzichten Sie darauf, wenn Sie einen Intel-Mac oder ein macOS vor Version 14 nutzen: Der Hersteller nennt Apple Silicon (M1 oder neuer) und macOS 14.0 oder neuer. Photo Max nutzt einen optionalen Download von etwa 4,6 GB, Aktivierung und Prüfung der Pro-Lizenz brauchen Internet, die App ist nicht q
+- Vergleich der 9 Empfehlungen
+- **Prüfen Sie zuerst Chip und macOS-Version.** Die Hersteller nennen ihre Grenzen selbst: darktable nennt einen arm64-Download und keine offiziellen Intel-Versionen, Rembrandt hat DMGs für Apple Silicon und Intel, Topaz Gigapixel nennt einen M-Chip als Minimum und Intel-Macs ab 2016, ON1 Photo RAW ne
+- **Entscheiden Sie, wie Sie installieren möchten.** Pixelmator Pro kommt aus dem Mac App Store; Upscayl und AI CutoutWerk haben Einträge im Mac App Store, und Upscayl bietet auch ein DMG und ein Homebrew-Cask; darktable und Rembrandt sind DMG-Downloads, und darktable nennt zusätzlich MacPorts; RapidR
+- **Prüfen Sie das Preismodell.** darktable und Rembrandt sind kostenlos, RapidRAW hat einen kostenlosen Kern, die Website von Upscayl nennt die App kostenlos, ON1 Photo RAW und Pixelmator Pro bieten einen Einmalkauf, Topaz Gigapixel verkauft Monats- oder Jahrespläne, und AI CutoutWerk ist kostenlos m
+- Das hängt von der App ab. Pixelmator Pro wird im Mac App Store verkauft, und Upscayl und AI CutoutWerk haben Store-Einträge, während darktable, Rembrandt, RapidRAW, ON1 Photo RAW und Topaz Gigapixel Downloads beim Hersteller sind. Die Website von Upscayl nennt die App kostenlos, während der Store-Ei
+- Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac: 9 Empfehlungen nach Chip und macOS-Version
+- Neun Foto-Apps für den Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel u. a. Mit macOS-Version, Installationsweg und Lizenz je App.
+- Beste lokale KI-Apps für Fotobearbeitung und Hochskalieren auf dem Mac: 9 Empfehlungen nach Chip und macOS-Version
+- Meilleures applications locales de retouche photo et d’upscaling pour Mac : 9 choix selon la puce et macOS
+- Neuf applications couvrent les principales façons de retoucher et d’agrandir des photos avec une IA locale sur un Mac : ${reviewLink('darktable', 'fr')}, ${reviewLink('rapidraw', 'fr')}, ${reviewLink('rembrandt', 'fr')}, ${reviewLink('pixelmator-pro', 'fr')}, ${reviewLink('on1-photo-raw', 'fr')}, ${
+- Neuf apps photo pour Mac : darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel et d’autres, avec version de macOS, installation et licence.
+- Quelle application choisir sur un Mac pour retoucher ou agrandir des photos ? Neuf applications classées par puce, version de macOS et mode d’installation, avec les informations des éditeurs et des fiches.
+- Agrandir : Upscayl (téléchargement gratuit, macOS 12 ou plus récent) ou Topaz Gigapixel (abonnement ; 16 Go de mémoire sur Apple silicon). Crisp Video agrandit aussi des photos sur Apple Silicon dès macOS 14, gratuitement une photo à la fois.
+- ${toolOf('crisp-video').name}: Upscaler photo et vidéo avec version gratuite pour Apple Silicon
+- Neuf applications photo pour Mac, choisies selon la puce, la version de macOS, le mode d’installation et ce qui reste sur le Mac, avec prix, plateformes et licence lus dans la fiche de chaque application.
+- Agrandir : ${reviewLink('upscayl', 'fr')} se télécharge gratuitement, ${reviewLink('topaz-gigapixel', 'fr')} est un abonnement payant avec rendu local et rendu cloud. Photos et vidéos : ${reviewLink('crisp-video', 'fr')} propose une version gratuite, une photo à la fois, et une licence Pro en achat 
+- **Agrandir uniquement :** ${reviewLink('upscayl', 'fr')} en téléchargement gratuit dès macOS 12, ou ${reviewLink('topaz-gigapixel', 'fr')}, application payante par abonnement avec rendu local et rendu cloud. ${reviewLink('crisp-video', 'fr')} couvre aussi la vidéo, dès macOS 14 sur Apple Silicon.
+- ${toolOf('crisp-video').name}: Upscaler photo et vidéo avec version gratuite pour Apple Silicon
+- **Crisp Video agrandit et restaure des photos et des vidéos sur Mac, et son éditeur indique que les photos agrandies ne portent jamais de marque.** Selon sa [page d’accueil](https://crispvideo.app/), vous y déposez un fichier JPEG, PNG ou HEIC et le traitement se fait sur votre ordinateur ; selon sa
+- ${factsLine('crisp-video', 'fr', LABELS.fr)}
+- Passez votre chemin sur un Mac Intel ou un macOS antérieur à 14 : l’éditeur indique Apple Silicon (M1 ou plus récent) et macOS 14.0 ou plus récent. Photo Max utilise un téléchargement facultatif d’environ 4,6 Go, l’activation et la vérification de la licence Pro passent par Internet, l’application n
+- **Vérifiez d’abord la puce et la version de macOS.** Les éditeurs indiquent eux-mêmes leurs limites : darktable cite un téléchargement arm64 et aucune version officielle pour Intel, Rembrandt propose des DMG pour Apple silicon et Intel, Topaz Gigapixel indique une puce M comme minimum et des Mac Int
+- **Choisissez le mode d’installation.** Pixelmator Pro vient du Mac App Store ; Upscayl et AI CutoutWerk ont des fiches sur le Mac App Store, et Upscayl propose aussi un DMG et un cask Homebrew ; darktable et Rembrandt sont des téléchargements DMG, et darktable cite aussi MacPorts ; RapidRAW, ON1 Pho
+- **Vérifiez le modèle de prix.** darktable et Rembrandt sont gratuits, RapidRAW a un cœur gratuit, le site d’Upscayl le présente comme gratuit, ON1 Photo RAW et Pixelmator Pro proposent un achat unique, Topaz Gigapixel vend des formules mensuelles ou annuelles, et AI CutoutWerk est gratuit avec achat
+- Cela dépend de l’application. Pixelmator Pro se vend sur le Mac App Store, et Upscayl et AI CutoutWerk ont des fiches de boutique, tandis que darktable, Rembrandt, RapidRAW, ON1 Photo RAW et Topaz Gigapixel se téléchargent chez l’éditeur. Le site d’Upscayl présente l’application comme gratuite alors
+- Meilleures applications locales de retouche photo et d’upscaling pour Mac : 9 choix selon la puce et macOS
+- Neuf apps photo pour Mac : darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel et d’autres, avec version de macOS, installation et licence.
+- Meilleures applications locales de retouche photo et d’upscaling pour Mac : 9 choix selon la puce et macOS
+- Mac向けローカルAI写真編集・高画質化アプリおすすめ9選：チップとmacOSのバージョンで選ぶ
+- Mac向けローカルAI写真編集・高画質化アプリ9選
+- Macでローカルのまま写真を編集したり高画質化したりする主な方法は、${reviewLink('darktable', 'ja')}、${reviewLink('rapidraw', 'ja')}、${reviewLink('rembrandt', 'ja')}、${reviewLink('pixelmator-pro', 'ja')}、${reviewLink('on1-photo-raw', 'ja')}、${reviewLink('topaz-gigapixel', 'ja')}、${reviewLink('upscayl', 'ja')}、${reviewLink('crisp-vid
+- Macで使える写真編集・高画質化アプリ9本を紹介。darktable、RapidRAW、Rembrandt、Pixelmator Pro、Topaz Gigapixelなど。macOSのバージョンと入手方法を掲載。
+- Macで写真の編集や高画質化に使うアプリはどれを選ぶ？ チップ、macOSのバージョン、入手方法で分けた9本を、提供元の情報とアプリ記録をもとに紹介します。
+- 高画質化：Upscayl（無料でダウンロード、macOS 12以降）またはTopaz Gigapixel（サブスクリプション、Appleシリコンでは16 GBのメモリ）。Crisp VideoもmacOS 14以降のAppleシリコンで写真を高画質化でき、1枚ずつなら無料です。
+- ${toolOf('crisp-video').name}: 無料版があるApple Silicon向けの写真・動画高画質化アプリ
+- Mac向けの写真編集・高画質化アプリ9本を、チップ、macOSのバージョン、入手方法、Macの中に残る処理で選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。
+- 高画質化：${reviewLink('upscayl', 'ja')}は無料でダウンロードでき、${reviewLink('topaz-gigapixel', 'ja')}はローカルとクラウドの両方でレンダリングできる有料のサブスクリプションです。写真と動画：${reviewLink('crisp-video', 'ja')}には写真を1枚ずつ処理する無料版と、買い切りのProライセンスがあります。
+- **高画質化だけ：**macOS 12から無料でダウンロードできる${reviewLink('upscayl', 'ja')}、またはローカルとクラウドの両方でレンダリングできる有料サブスクリプションの${reviewLink('topaz-gigapixel', 'ja')}。${reviewLink('crisp-video', 'ja')}は動画にも対応します（Appleシリコン、macOS 14以降）。
+- ${toolOf('crisp-video').name}: 無料版があるApple Silicon向けの写真・動画高画質化アプリ
+- **Crisp Videoは、Macで写真と動画を高画質化・修復するアプリで、提供元は高画質化した写真にマークは入らないとしています。** [トップページ](https://crispvideo.app/)によると、JPEG、PNG、HEICのファイルをドロップすると自分のコンピューター上で処理されます。[料金ページ](https://crispvideo.app/pricing/)によると、無料版は写真を1枚ずつ処理し、買い切りのProで一括処理と生成型のPhoto Maxモードが加わります。
+- ${factsLine('crisp-video', 'ja', LABELS.ja)}
+- Intel Macや macOS 14より前の場合は向きません。提供元はAppleシリコン（M1以降）とmacOS 14.0以降を挙げています。Photo Maxは約4.6 GBの追加ダウンロードを使い、Proライセンスの有効化と確認にはインターネットが必要で、アプリはオープンソースではなく、PromptQuorumは出力を試していません。
+- **まずチップとmacOSのバージョンを確認する。** 提供元が自ら条件を示しています。darktableはarm64のダウンロードのみでIntel向けの公式版なし、RembrandtはAppleシリコン向けとIntel向けのDMG、Topaz GigapixelはMシリーズのチップと2016年以降のIntel Mac、ON1 Photo RAWはAppleシリコンと4コアのIntelプロセッサ、RapidRAWはAppleシリコンでmacOS 14以降です。Pixelmator ProはmacOS 26、UpscaylとAI CutoutWerkはmacOS 12です。Crisp Video
+- **入手方法を選ぶ。** Pixelmator ProはMac App Store、UpscaylとAI CutoutWerkにはMac App Storeの掲載ページがあり、UpscaylにはDMGとHomebrewのcaskもあります。darktableとRembrandtはDMGのダウンロードで、darktableはMacPortsも挙げています。RapidRAW、ON1 Photo RAW、Topaz Gigapixelは提供元からダウンロードします。Crisp Videoは提供元からDMGをダウンロードします。
+- **価格の形を確認する。** darktableとRembrandtは無料、RapidRAWは中核機能が無料、Upscaylのサイトは無料としており、ON1 Photo RAWとPixelmator Proには買い切りがあり、Topaz Gigapixelは月額または年額のプラン、AI CutoutWerkはアプリ内課金つきの無料です。金額は変わるため、提供元のページで確認してください。Crisp Videoには無料版と買い切りのProライセンスがあります。
+- アプリによって異なります。Pixelmator ProはMac App Storeで販売され、UpscaylとAI CutoutWerkにはストアの掲載ページがあり、darktable、Rembrandt、RapidRAW、ON1 Photo RAW、Topaz Gigapixelは提供元からのダウンロードです。Upscaylのサイトは無料としていますが、ストアの掲載ページには価格があるため、支払う前に入手方法を比べてください。Crisp Videoも提供元からのダウンロードです。
+- Mac向けローカルAI写真編集・高画質化アプリおすすめ9選：チップとmacOSのバージョンで選ぶ
+- Macで使える写真編集・高画質化アプリ9本を紹介。darktable、RapidRAW、Rembrandt、Pixelmator Pro、Topaz Gigapixelなど。macOSのバージョンと入手方法を掲載。
+- Mac向けローカルAI写真編集・高画質化アプリおすすめ9選：チップとmacOSのバージョンで選ぶ
+- Mac 本地 AI 照片编辑与放大应用推荐：按芯片和 macOS 版本选出 9 款
+- Mac 本地 AI 照片编辑与放大应用推荐：9 款
+- 在 Mac 上用本地 AI 编辑和放大照片，主要方式可以由 9 款应用覆盖：${reviewLink('darktable', 'zh')}、${reviewLink('rapidraw', 'zh')}、${reviewLink('rembrandt', 'zh')}、${reviewLink('pixelmator-pro', 'zh')}、${reviewLink('on1-photo-raw', 'zh')}、${reviewLink('topaz-gigapixel', 'zh')}、${reviewLink('upscayl', 'zh')}、${reviewLink('crisp
+- 精选 9 款 Mac 照片编辑与放大应用：darktable、RapidRAW、Rembrandt、Pixelmator Pro、Topaz Gigapixel 等，并列出 macOS 版本与安装方式。
+- 在 Mac 上该选哪款照片编辑或放大应用？按芯片、macOS 版本和安装方式整理出 9 款，信息来自开发者和应用记录。
+- 放大：Upscayl（免费下载，macOS 12 或更新）或 Topaz Gigapixel（订阅；Apple 芯片需 16 GB 内存）。Crisp Video 也能在 macOS 14 及以上的 Apple 芯片 Mac 上放大照片，一次一张免费。
+- ${toolOf('crisp-video').name}: 面向 Apple 芯片、提供免费版的照片与视频放大应用
+- 按芯片、macOS 版本、安装方式和哪些处理留在 Mac 上，选出 9 款 Mac 照片编辑与放大应用，价格、平台和许可证读取自各应用的目录记录。
+- 放大：${reviewLink('upscayl', 'zh')} 可免费下载，${reviewLink('topaz-gigapixel', 'zh')} 是同时支持本地与云端渲染的付费订阅。照片和视频：${reviewLink('crisp-video', 'zh')} 提供一次处理一张照片的免费版和一次性购买的 Pro 许可证。
+- **只做放大：**从 macOS 12 起可免费下载的 ${reviewLink('upscayl', 'zh')}，或支持本地与云端渲染的付费订阅应用 ${reviewLink('topaz-gigapixel', 'zh')}。${reviewLink('crisp-video', 'zh')} 还支持视频（Apple 芯片，macOS 14 及以上）。
+- ${toolOf('crisp-video').name}: 面向 Apple 芯片、提供免费版的照片与视频放大应用
+- **Crisp Video 可在 Mac 上放大和修复照片与视频，开发者称放大后的照片不带任何标记。** 据其[首页](https://crispvideo.app/)，拖入 JPEG、PNG 或 HEIC 文件即可，处理在你自己的电脑上完成；据其[价格页面](https://crispvideo.app/pricing/)，免费版一次处理一张照片，Pro 版一次性购买，增加批量处理和生成式 Photo Max 模式。
+- ${factsLine('crisp-video', 'zh', LABELS.zh)}
+- 如果你用 Intel Mac 或 macOS 14 之前的系统，请跳过：开发者列出 Apple 芯片（M1 或更新）和 macOS 14.0 或更高版本。Photo Max 需要约 4.6 GB 的可选下载，Pro 许可证的激活和校验需要联网，该应用不开源，PromptQuorum 未测试其输出效果。
+- **先确认芯片和 macOS 版本。** 开发者自行标明了限制：darktable 列出 arm64 下载且没有官方 Intel 版本，Rembrandt 有 Apple 芯片和 Intel 的 DMG，Topaz Gigapixel 列出 M 系列最低要求和 2016 年起的 Intel Mac，ON1 Photo RAW 列出 Apple 芯片和四核 Intel 处理器，RapidRAW 列出 Apple 芯片上 macOS 14 或更新。Pixelmator Pro 标明 macOS 26；Upscayl 和 AI CutoutWerk 标明 macOS 12。Crisp Video 列
+- **选择安装方式。** Pixelmator Pro 来自 Mac App Store；Upscayl 和 AI CutoutWerk 有 Mac App Store 列表，Upscayl 还提供 DMG 和 Homebrew cask；darktable 和 Rembrandt 是 DMG 下载，darktable 还列出 MacPorts；RapidRAW、ON1 Photo RAW 和 Topaz Gigapixel 从开发者处下载。Crisp Video 从开发者处下载 DMG。
+- **确认价格模式。** darktable 和 Rembrandt 免费，RapidRAW 核心免费，Upscayl 的网站称其免费，ON1 Photo RAW 和 Pixelmator Pro 提供一次性购买，Topaz Gigapixel 出售按月或按年方案，AI CutoutWerk 免费但含应用内购买。金额会变，请在开发者页面查看。Crisp Video 提供免费版和一次性购买的 Pro 许可证。
+- 取决于应用。Pixelmator Pro 在 Mac App Store 销售，Upscayl 和 AI CutoutWerk 有商店列表，而 darktable、Rembrandt、RapidRAW、ON1 Photo RAW 和 Topaz Gigapixel 是从开发者处下载。Upscayl 的网站称该应用免费，而商店列表带有价格，所以付款前请比较不同渠道。Crisp Video 也从开发者处下载。
+- Mac 本地 AI 照片编辑与放大应用推荐：按芯片和 macOS 版本选出 9 款
+- 精选 9 款 Mac 照片编辑与放大应用：darktable、RapidRAW、Rembrandt、Pixelmator Pro、Topaz Gigapixel 等，并列出 macOS 版本与安装方式。
+- Mac 本地 AI 照片编辑与放大应用推荐：按芯片和 macOS 版本选出 9 款
+- Mejores apps locales de edición y ampliación de fotos con IA para Mac: 9 opciones según chip y versión de macOS
+- Nueve apps cubren las principales formas de editar y ampliar fotos con IA local en un Mac: ${reviewLink('darktable', 'es')}, ${reviewLink('rapidraw', 'es')}, ${reviewLink('rembrandt', 'es')}, ${reviewLink('pixelmator-pro', 'es')}, ${reviewLink('on1-photo-raw', 'es')}, ${reviewLink('topaz-gigapixel',
+- Nueve apps para editar y ampliar fotos en Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel y más, con versión de macOS e instalación.
+- ¿Qué app elegir en un Mac para editar o ampliar fotos? Nueve apps ordenadas por chip, versión de macOS y forma de instalación, con datos de los desarrolladores y de los registros de las apps.
+- Ampliar: Upscayl (descarga gratuita, macOS 12 o posterior) o Topaz Gigapixel (suscripción; 16 GB de memoria en Apple silicon). Crisp Video también amplía fotos en Apple Silicon desde macOS 14, gratis una foto cada vez.
+- ${toolOf('crisp-video').name}: Ampliador de fotos y vídeo con copia gratis para Apple Silicon
+- Comparación de las 9 opciones
+- Nueve apps de fotos para Mac, elegidas por chip, versión de macOS, forma de instalación y lo que se queda en el Mac, con precio, plataformas y licencia leídos del registro de cada app.
+- Ampliar: ${reviewLink('upscayl', 'es')} es una descarga gratuita, ${reviewLink('topaz-gigapixel', 'es')} es una suscripción de pago con renderizado local y en la nube. Fotos y vídeo: ${reviewLink('crisp-video', 'es')} tiene una copia gratuita para una foto cada vez y una licencia Pro de pago único.
+- **Solo ampliar:** ${reviewLink('upscayl', 'es')} como descarga gratuita desde macOS 12, o ${reviewLink('topaz-gigapixel', 'es')}, una app de pago por suscripción con renderizado local y en la nube. ${reviewLink('crisp-video', 'es')} cubre además el vídeo, desde macOS 14 en Apple Silicon.
+- ${toolOf('crisp-video').name}: Ampliador de fotos y vídeo con copia gratis para Apple Silicon
+- **Crisp Video amplía y restaura fotos y vídeos en un Mac, y su desarrollador indica que las fotos ampliadas nunca llevan marca.** Según su [página de inicio](https://crispvideo.app/), arrastras un archivo JPEG, PNG o HEIC y el trabajo se hace en tu propio equipo; según su [página de precios](https:/
+- ${factsLine('crisp-video', 'es', LABELS.es)}
+- Descártala en un Mac con Intel o con un macOS anterior al 14: el desarrollador indica Apple Silicon (M1 o posterior) y macOS 14.0 o posterior. Photo Max usa una descarga opcional de unos 4,6 GB, activar y comprobar la licencia Pro requiere internet, la app no es de código abierto y PromptQuorum no p
+- Comparación de las 9 opciones
+- **Comprueba primero el chip y la versión de macOS.** Los desarrolladores indican sus propios límites: darktable cita una descarga arm64 y ninguna versión oficial para Intel, Rembrandt ofrece DMG para Apple silicon e Intel, Topaz Gigapixel indica un chip M como mínimo y Mac con Intel de 2016 o poster
+- **Elige cómo quieres instalar.** Pixelmator Pro viene de la Mac App Store; Upscayl y AI CutoutWerk tienen fichas en la Mac App Store, y Upscayl ofrece además un DMG y un cask de Homebrew; darktable y Rembrandt son descargas DMG, y darktable cita también MacPorts; RapidRAW, ON1 Photo RAW y Topaz Giga
+- **Comprueba el modelo de precio.** darktable y Rembrandt son gratuitos, RapidRAW tiene un núcleo gratuito, el sitio de Upscayl lo presenta como gratuito, ON1 Photo RAW y Pixelmator Pro ofrecen compra única, Topaz Gigapixel vende planes mensuales o anuales, y AI CutoutWerk es gratis con compras integ
+- Depende de la app. Pixelmator Pro se vende en la Mac App Store, y Upscayl y AI CutoutWerk tienen fichas en la tienda, mientras que darktable, Rembrandt, RapidRAW, ON1 Photo RAW y Topaz Gigapixel se descargan del desarrollador. El sitio de Upscayl presenta la app como gratuita mientras que su ficha d
+- Mejores apps locales de edición y ampliación de fotos con IA para Mac: 9 opciones según chip y versión de macOS
+- Nueve apps para editar y ampliar fotos en Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel y más, con versión de macOS e instalación.
+- Mejores apps locales de edición y ampliación de fotos con IA para Mac: 9 opciones según chip y versión de macOS
+- Melhores apps locais de edição e ampliação de fotos com IA para Mac: 9 opções por chip e versão do macOS
+- Nove apps cobrem as principais formas de editar e ampliar fotos com IA local em um Mac: ${reviewLink('darktable', 'pt')}, ${reviewLink('rapidraw', 'pt')}, ${reviewLink('rembrandt', 'pt')}, ${reviewLink('pixelmator-pro', 'pt')}, ${reviewLink('on1-photo-raw', 'pt')}, ${reviewLink('topaz-gigapixel', 'p
+- Nove apps para editar e ampliar fotos no Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel e mais, com versão do macOS e instalação.
+- Qual app escolher no Mac para editar ou ampliar fotos? Nove apps ordenados por chip, versão do macOS e forma de instalação, com dados dos desenvolvedores e dos registros dos apps.
+- Ampliar: Upscayl (download gratuito, macOS 12 ou posterior) ou Topaz Gigapixel (assinatura; 16 GB de memória em Apple silicon). O Crisp Video também amplia fotos no Apple Silicon a partir do macOS 14, grátis uma foto por vez.
+- ${toolOf('crisp-video').name}: Ampliador de fotos e vídeo com versão grátis para Apple Silicon
+- Nove apps de fotos para Mac, escolhidos por chip, versão do macOS, forma de instalação e o que fica no Mac, com preço, plataformas e licença lidos do registro de cada app.
+- Ampliar: o ${reviewLink('upscayl', 'pt')} é um download gratuito, o ${reviewLink('topaz-gigapixel', 'pt')} é uma assinatura paga com renderização local e na nuvem. Fotos e vídeo: ${reviewLink('crisp-video', 'pt')} tem versão grátis para uma foto por vez e licença Pro de pagamento único.
+- **Só ampliar:** ${reviewLink('upscayl', 'pt')} como download gratuito a partir do macOS 12, ou ${reviewLink('topaz-gigapixel', 'pt')}, um app pago por assinatura com renderização local e na nuvem. ${reviewLink('crisp-video', 'pt')} também cobre vídeo, a partir do macOS 14 no Apple Silicon.
+- ${toolOf('crisp-video').name}: Ampliador de fotos e vídeo com versão grátis para Apple Silicon
+- **O Crisp Video amplia e restaura fotos e vídeos no Mac, e o desenvolvedor afirma que as fotos ampliadas nunca levam marca.** Segundo a [página inicial](https://crispvideo.app/), você solta um arquivo JPEG, PNG ou HEIC e o trabalho é feito no seu próprio computador; segundo a [página de preços](http
+- ${factsLine('crisp-video', 'pt', LABELS.pt)}
+- Descarte em um Mac com Intel ou com macOS anterior ao 14: o desenvolvedor indica Apple Silicon (M1 ou posterior) e macOS 14.0 ou posterior. O Photo Max usa um download opcional de cerca de 4,6 GB, ativar e verificar a licença Pro exige internet, o app não é de código aberto e o PromptQuorum não test
+- **Confira primeiro o chip e a versão do macOS.** Os desenvolvedores informam os próprios limites: o darktable cita um download arm64 e nenhuma versão oficial para Intel, o Rembrandt oferece DMGs para Apple silicon e Intel, o Topaz Gigapixel indica um chip M como mínimo e Macs com Intel de 2016 ou po
+- **Escolha como quer instalar.** O Pixelmator Pro vem da Mac App Store; o Upscayl e o AI CutoutWerk têm fichas na Mac App Store, e o Upscayl também oferece um DMG e um cask do Homebrew; darktable e Rembrandt são downloads DMG, e o darktable cita ainda o MacPorts; RapidRAW, ON1 Photo RAW e Topaz Gigap
+- **Confira o modelo de preço.** darktable e Rembrandt são gratuitos, o RapidRAW tem um núcleo gratuito, o site do Upscayl o apresenta como gratuito, ON1 Photo RAW e Pixelmator Pro oferecem compra única, o Topaz Gigapixel vende planos mensais ou anuais, e o AI CutoutWerk é grátis com compras no app. O
+- Depende do app. O Pixelmator Pro é vendido na Mac App Store, e o Upscayl e o AI CutoutWerk têm fichas na loja, enquanto darktable, Rembrandt, RapidRAW, ON1 Photo RAW e Topaz Gigapixel são downloads do desenvolvedor. O site do Upscayl apresenta o app como gratuito, enquanto a ficha da loja tem preço;
+- Melhores apps locais de edição e ampliação de fotos com IA para Mac: 9 opções por chip e versão do macOS
+- Nove apps para editar e ampliar fotos no Mac: darktable, RapidRAW, Rembrandt, Pixelmator Pro, Topaz Gigapixel e mais, com versão do macOS e instalação.
+- Melhores apps locais de edição e ampliação de fotos com IA para Mac: 9 opções por chip e versão do macOS
+- أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac: 9 اختيارات حسب الشريحة وإصدار macOS
+- تغطي تسعة تطبيقات الطرق الرئيسية لتحرير الصور وتكبيرها بالذكاء الاصطناعي المحلي على جهاز Mac: ${reviewLink('darktable', 'ar')} و${reviewLink('rapidraw', 'ar')} و${reviewLink('rembrandt', 'ar')} و${reviewLink('pixelmator-pro', 'ar')} و${reviewLink('on1-photo-raw', 'ar')} و${reviewLink('topaz-gigapixe
+- تسعة تطبيقات لتحرير الصور وتكبيرها على Mac: darktable وRapidRAW وRembrandt وPixelmator Pro وTopaz Gigapixel وغيرها، مع إصدار macOS وطريقة التثبيت.
+- أي تطبيق لتحرير الصور أو تكبيرها تختار على جهاز Mac؟ تسعة تطبيقات مرتبة حسب الشريحة وإصدار macOS وطريقة التثبيت، بمعلومات من المطوّرين وسجلات التطبيقات.
+- التكبير: Upscayl (تنزيل مجاني، macOS 12 أو أحدث) أو Topaz Gigapixel (اشتراك؛ ذاكرة 16 GB على Apple silicon). يرفع Crisp Video أيضًا دقة الصور على Apple Silicon من macOS 14، مجانًا صورة واحدة في كل مرة.
+- ${toolOf('crisp-video').name}: مكبّر للصور والفيديو بنسخة مجانية لشرائح Apple Silicon
+- اختيرت تسعة تطبيقات لتحرير الصور وتكبيرها على Mac حسب الشريحة وإصدار macOS وطريقة التثبيت وما يبقى على الجهاز، مع قراءة السعر والمنصات والرخصة من سجل كل تطبيق في الدليل.
+- التكبير: ${reviewLink('upscayl', 'ar')} تنزيل مجاني، و${reviewLink('topaz-gigapixel', 'ar')} اشتراك مدفوع بعرض محلي وسحابي. الصور والفيديو: يوفّر ${reviewLink('crisp-video', 'ar')} نسخة مجانية لصورة واحدة في كل مرة ورخصة Pro تُشترى مرة واحدة.
+- **التكبير فقط:** ${reviewLink('upscayl', 'ar')} تنزيلًا مجانيًا من macOS 12، أو ${reviewLink('topaz-gigapixel', 'ar')} تطبيقًا باشتراك مدفوع بعرض محلي وسحابي. ويغطي ${reviewLink('crisp-video', 'ar')} الفيديو أيضًا، من macOS 14 على Apple Silicon.
+- ${toolOf('crisp-video').name}: مكبّر للصور والفيديو بنسخة مجانية لشرائح Apple Silicon
+- **يرفع Crisp Video دقة الصور والفيديو ويرمّمها على Mac، ويذكر مطوّره أن الصور المكبّرة لا تحمل أي علامة.** وفق [صفحته الرئيسية](https://crispvideo.app/) تُفلت ملف JPEG أو PNG أو HEIC وتتم المعالجة على حاسوبك، ووفق [صفحة الأسعار](https://crispvideo.app/pricing/) تعالج النسخة المجانية صورة واحدة في كل
+- ${factsLine('crisp-video', 'ar', LABELS.ar)}
+- تجاوزه إذا كان جهازك Mac بمعالج Intel أو بإصدار macOS أقدم من 14: يذكر المطوّر Apple Silicon (M1 أو أحدث) وmacOS 14.0 أو أحدث. يستخدم Photo Max تنزيلًا اختياريًا بحجم نحو 4.6 GB، ويحتاج تفعيل رخصة Pro والتحقق منها إلى الإنترنت، والتطبيق ليس مفتوح المصدر، ولم يختبر PromptQuorum نتائجه.
+- **تحقق من الشريحة وإصدار macOS أولًا.** يذكر المطوّرون حدودهم بأنفسهم: يذكر darktable تنزيلًا بمعمارية arm64 ولا إصدارات رسمية لـ Intel، ولدى Rembrandt ملفا DMG لـ Apple silicon ولـ Intel، ويذكر Topaz Gigapixel حدًّا أدنى من سلسلة M وأجهزة Intel من 2016، ويذكر ON1 Photo RAW نظام Apple silicon ومعالج
+- **اختر طريقة التثبيت.** يأتي Pixelmator Pro من Mac App Store؛ ولدى Upscayl وAI CutoutWerk صفحتان في Mac App Store، ويوفّر Upscayl أيضًا ملف DMG وأمر Homebrew cask؛ أما darktable وRembrandt فتنزيلان بصيغة DMG، ويذكر darktable أيضًا MacPorts؛ وتُنزَّل RapidRAW وON1 Photo RAW وTopaz Gigapixel من المطوّ
+- **تحقق من نموذج السعر.** darktable وRembrandt مجانيان، وRapidRAW له نواة مجانية، وموقع Upscayl يصفه بالمجاني، ويوفّر ON1 Photo RAW وPixelmator Pro شراءً لمرة واحدة، ويبيع Topaz Gigapixel خططًا شهرية أو سنوية، وAI CutoutWerk مجاني مع مشتريات داخل التطبيق. المبالغ تتغير، فاقرأها في صفحة المطوّر. ولدى 
+- يعتمد ذلك على التطبيق. يُباع Pixelmator Pro في Mac App Store، ولدى Upscayl وAI CutoutWerk صفحتان في المتجر، بينما darktable وRembrandt وRapidRAW وON1 Photo RAW وTopaz Gigapixel تنزيلات من المطوّر. يصف موقع Upscayl التطبيق بأنه مجاني بينما تحمل صفحته في المتجر سعرًا، فقارن الطرق قبل أن تدفع. ويُنزَّل
+- أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac: 9 اختيارات حسب الشريحة وإصدار macOS
+- تسعة تطبيقات لتحرير الصور وتكبيرها على Mac: darktable وRapidRAW وRembrandt وPixelmator Pro وTopaz Gigapixel وغيرها، مع إصدار macOS وطريقة التثبيت.
+- أفضل تطبيقات تحرير الصور وتكبيرها محليًا بالذكاء الاصطناعي لجهاز Mac: 9 اختيارات حسب الشريحة وإصدار macOS
+- Mac용 로컬 AI 사진 편집·업스케일 앱 추천 9가지: 칩과 macOS 버전 기준
+- Mac용 로컬 AI 사진 편집·업스케일 앱 추천 9가지
+- Mac에서 로컬 AI로 사진을 편집하고 업스케일하는 주요 방법은 9개 앱으로 정리됩니다: ${reviewLink('darktable', 'ko')}, ${reviewLink('rapidraw', 'ko')}, ${reviewLink('rembrandt', 'ko')}, ${reviewLink('pixelmator-pro', 'ko')}, ${reviewLink('on1-photo-raw', 'ko')}, ${reviewLink('topaz-gigapixel', 'ko')}, ${reviewLink('upscayl', 'ko')}, 
+- Mac용 사진 편집·업스케일 앱 9개: darktable, RapidRAW, Rembrandt, Pixelmator Pro 등. macOS 버전과 설치 방법을 앱별로 정리했습니다.
+- Mac에서 사진 편집이나 업스케일 앱은 무엇을 고를까요? 칩, macOS 버전, 설치 방법별로 정리한 9개 앱을 개발사와 앱 기록의 정보로 소개합니다.
+- 업스케일: Upscayl(무료 다운로드, macOS 12 이상) 또는 Topaz Gigapixel(구독, Apple 실리콘에서 메모리 16 GB). Crisp Video도 macOS 14 이상의 Apple 실리콘에서 사진을 업스케일하며 한 장씩은 무료입니다.
+- ${toolOf('crisp-video').name}: 무료 버전이 있는 Apple 실리콘용 사진·영상 업스케일 앱
+- Mac용 사진 편집·업스케일 앱 9개를 칩, macOS 버전, 설치 방법, Mac에 남는 처리로 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.
+- 업스케일: ${reviewLink('upscayl', 'ko')}은 무료로 다운로드할 수 있고, ${reviewLink('topaz-gigapixel', 'ko')}은 로컬과 클라우드 렌더링을 모두 제공하는 유료 구독입니다. 사진과 영상: ${reviewLink('crisp-video', 'ko')}에는 사진을 한 장씩 처리하는 무료 버전과 1회 구매 Pro 라이선스가 있습니다.
+- **업스케일만:** macOS 12부터 무료로 다운로드할 수 있는 ${reviewLink('upscayl', 'ko')}, 또는 로컬과 클라우드 렌더링을 제공하는 유료 구독 앱 ${reviewLink('topaz-gigapixel', 'ko')}. ${reviewLink('crisp-video', 'ko')}는 영상도 다룹니다(Apple 실리콘, macOS 14 이상).
+- ${toolOf('crisp-video').name}: 무료 버전이 있는 Apple 실리콘용 사진·영상 업스케일 앱
+- **Crisp Video는 Mac에서 사진과 영상을 업스케일하고 복원하며, 개발사는 업스케일한 사진에는 표시가 붙지 않는다고 밝힙니다.** [홈페이지](https://crispvideo.app/)에 따르면 JPEG, PNG, HEIC 파일을 끌어다 놓으면 내 컴퓨터에서 처리되고, [가격 페이지](https://crispvideo.app/pricing/)에 따르면 무료 버전은 사진을 한 장씩 처리하며 1회 구매하는 Pro에는 일괄 처리와 생성형 Photo Max 모드가 추가됩니다.
+- ${factsLine('crisp-video', 'ko', LABELS.ko)}
+- Intel Mac이나 macOS 14 이전이라면 맞지 않습니다. 개발사는 Apple 실리콘(M1 이상)과 macOS 14.0 이상을 명시합니다. Photo Max는 약 4.6 GB의 선택 다운로드를 사용하고, Pro 라이선스의 활성화와 확인에는 인터넷이 필요하며, 앱은 오픈 소스가 아니고 PromptQuorum은 결과물을 테스트하지 않았습니다.
+- **먼저 칩과 macOS 버전을 확인하십시오.** 개발사가 직접 한계를 밝힙니다. darktable은 arm64 다운로드를 제시하고 공식 Intel 릴리스가 없으며, Rembrandt는 Apple 실리콘용과 Intel용 DMG가 있고, Topaz Gigapixel은 M 시리즈 최소와 2016년 이후의 Intel Mac을 제시하며, ON1 Photo RAW는 Apple 실리콘과 4코어 Intel 프로세서를, RapidRAW는 Apple 실리콘에서 macOS 14 이상을 제시합니다. Pixelmator Pro는 macOS 26, Ups
+- **설치 방법을 고르십시오.** Pixelmator Pro는 Mac App Store에서 받습니다. Upscayl과 AI CutoutWerk는 Mac App Store 목록이 있고, Upscayl은 DMG와 Homebrew cask도 제공합니다. darktable과 Rembrandt는 DMG 다운로드이며 darktable은 MacPorts도 제시합니다. RapidRAW, ON1 Photo RAW, Topaz Gigapixel은 개발사에서 내려받습니다. Crisp Video는 개발사에서 DMG를 내려받습니다.
+- **가격 방식을 확인하십시오.** darktable과 Rembrandt는 무료, RapidRAW는 핵심 기능이 무료, Upscayl 사이트는 무료라고 하며, ON1 Photo RAW와 Pixelmator Pro는 1회 구매를 제공하고, Topaz Gigapixel은 월간 또는 연간 요금제를 판매하며, AI CutoutWerk는 앱 내 구입이 있는 무료입니다. 금액은 바뀌므로 개발사 페이지에서 확인하십시오. Crisp Video에는 무료 버전과 1회 구매 Pro 라이선스가 있습니다.
+- 앱에 따라 다릅니다. Pixelmator Pro는 Mac App Store에서 판매되고, Upscayl과 AI CutoutWerk는 스토어 목록이 있으며, darktable, Rembrandt, RapidRAW, ON1 Photo RAW, Topaz Gigapixel은 개발사에서 내려받습니다. Upscayl 사이트는 앱을 무료라고 하지만 스토어 목록에는 가격이 있으므로, 결제하기 전에 경로를 비교하십시오. Crisp Video도 개발사에서 내려받습니다.
+- Mac용 로컬 AI 사진 편집·업스케일 앱 추천 9가지: 칩과 macOS 버전 기준
+- Mac용 사진 편집·업스케일 앱 9개: darktable, RapidRAW, Rembrandt, Pixelmator Pro 등. macOS 버전과 설치 방법을 앱별로 정리했습니다.
+- Mac용 로컬 AI 사진 편집·업스케일 앱 추천 9가지: 칩과 macOS 버전 기준

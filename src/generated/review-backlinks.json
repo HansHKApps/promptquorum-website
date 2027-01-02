@@ -525,6 +525,7 @@
   ],
   "bankmcp": [
     "daily-stock-analysis",
+    "open-accountant",
     "vibe-trading"
   ],
   "bark": [
@@ -4922,7 +4923,8 @@
     "bambooai"
   ],
   "taxhacker": [
-    "bankmcp"
+    "bankmcp",
+    "open-accountant"
   ],
   "tensorrt-llm": [
     "flashinfer",

@@ -27,9 +27,49 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
         "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-sdks",
+        "title": "Best Local AI SDKs: 4 Picks for Adding AI to Your App",
+        "url": "/power-local-llm/best-local-ai-sdks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -40,49 +80,9 @@
         "url": "/power-local-llm/destbreso-cv-generator-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "fx-review",
-        "title": "fx Review: A Small Native Coding Agent for Your Terminal",
-        "url": "/power-local-llm/fx-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kagent-review",
-        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
-        "url": "/power-local-llm/kagent-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-accountant-review",
-        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
-        "url": "/power-local-llm/open-accountant-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "opensre-review",
-        "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
-        "url": "/power-local-llm/opensre-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "resume-matcher-review",
-        "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
-        "url": "/power-local-llm/resume-matcher-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 977,
+    "totalCount": 985,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 397,
+    "totalCount": 401,
     "capped": true
   },
   "vLLM": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 473,
+    "totalCount": 475,
     "capped": true
   },
   "Atomic Chat": {
@@ -3918,7 +3918,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 62,
     "capped": true
   },
   "ShellGPT": {
@@ -4911,6 +4911,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
         "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
@@ -4972,17 +4980,9 @@
         "url": "/power-local-llm/agent-zero-review",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "autogen-review",
-        "title": "AutoGen Review: Archived Status & the AG2 Fork",
-        "url": "/power-local-llm/autogen-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "CrewAI": {
@@ -4993,6 +4993,14 @@
         "title": "CrewAI Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/crewai-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -5058,17 +5066,9 @@
         "url": "/power-local-llm/dspy-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-code-development-compared",
-        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-        "url": "/power-local-llm/local-llm-code-development-compared",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "AutoGen": {
@@ -5139,22 +5139,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "intentkit-review",
         "title": "IntentKit Review: Self-Hosted Agent Cluster With Built-In APIs",
         "url": "/power-local-llm/intentkit-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agent-zero-review",
-        "title": "Agent Zero Review: Features, Install, Alternatives",
-        "url": "/power-local-llm/agent-zero-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 18,
     "capped": true
   },
   "Microsoft Agent Framework": {
@@ -5165,6 +5165,14 @@
         "title": "Microsoft Agent Framework Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/microsoft-agent-framework-review",
         "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -5224,7 +5232,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "Semantic Kernel": {
@@ -5271,6 +5279,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "brainsoup-review",
         "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
         "url": "/power-local-llm/brainsoup-review",
@@ -5300,18 +5316,10 @@
         "url": "/power-local-llm/pydantic-ai-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "leon-ai-review",
-        "title": "Leon AI Review: Features, Install, Alternatives",
-        "url": "/power-local-llm/leon-ai-review",
-        "dateModified": "2026-09-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "LangGraph": {
     "articles": [
@@ -5321,6 +5329,14 @@
         "title": "LangGraph Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langgraph-review",
         "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -5386,17 +5402,9 @@
         "url": "/power-local-llm/mission-control-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agno-review",
-        "title": "Agno Review: Build Python Agents on Your Own Runtime",
-        "url": "/power-local-llm/agno-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 29,
     "capped": true
   },
   "Letta (formerly MemGPT)": {
@@ -5429,6 +5437,14 @@
         "title": "Pydantic AI Review: Features, Structured Outputs, Alternatives",
         "url": "/power-local-llm/pydantic-ai-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -5472,7 +5488,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "SuperAGI": {
@@ -6182,7 +6198,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 82,
+    "totalCount": 83,
     "capped": true
   },
   "faster-whisper": {
@@ -6291,6 +6307,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "boki-review",
         "title": "BOKI Review: Local Bookkeeping Where AI Prepares Drafts for Your Approval",
         "url": "/power-local-llm/boki-review",
@@ -6336,25 +6368,9 @@
         "url": "/power-local-llm/braina-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "fully-local-transcribe-review",
-        "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
-        "url": "/power-local-llm/fully-local-transcribe-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ia-locale-facile-studio-review",
-        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
-        "url": "/power-local-llm/ia-locale-facile-studio-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 608,
+    "totalCount": 610,
     "capped": true
   },
   "Piper TTS": {
@@ -9780,7 +9796,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "Zed": {
@@ -10236,7 +10252,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 119,
+    "totalCount": 121,
     "capped": true
   },
   "MaxKB": {
@@ -11624,6 +11640,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "moe-vs-small-models-low-memory",
         "title": "Big and Squeezed or Small and Sharp? Local LLMs for Small Computers (2026)",
@@ -11686,17 +11710,9 @@
         "url": "/local-llms/create-custom-local-models",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "fine-tuning-local-llms-lora",
-        "title": "LoRA Fine-Tuning for Local LLMs 2026: Unsloth, TRL and MLX Guide",
-        "url": "/local-llms/fine-tuning-local-llms-lora",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "LLaMA-Factory": {
@@ -11707,6 +11723,14 @@
         "title": "LLaMA-Factory Review: Fine-Tune 100+ LLMs via Web UI",
         "url": "/power-local-llm/llama-factory-review",
         "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -11772,18 +11796,10 @@
         "url": "/power-local-llm/litgpt-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "songe-review",
-        "title": "Songe: Its Own Check Refused 5 of 6 Measured Dreams",
-        "url": "/power-local-llm/songe-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "litellm": {
     "articles": [
@@ -12023,6 +12039,14 @@
     "articles": [
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps-open-source",
         "title": "Best Open-Source Local AI Search Apps: 8 Picks by Licence, From MIT to GPL",
         "url": "/power-local-llm/best-local-ai-search-apps-open-source",
@@ -12054,7 +12078,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Agentic Inbox": {
@@ -13817,6 +13841,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-raspberry-pi",
         "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
         "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
@@ -13840,7 +13872,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Hillnote": {
@@ -14079,6 +14111,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-security-camera-apps",
         "title": "Best Local AI Security Camera Apps: 8 Picks for Your Own Hardware",
         "url": "/power-local-llm/best-local-ai-security-camera-apps",
@@ -14102,7 +14142,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "PicoClaw": {
@@ -14431,6 +14471,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cvat-review",
         "title": "CVAT Review: Community Edition for Team Data Labeling",
         "url": "/power-local-llm/cvat-review",
@@ -14470,7 +14518,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "OpenWork": {
@@ -16419,6 +16467,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-search-apps",
         "title": "Best Local AI Search Apps: 9 Picks for Files, Notes and the Web",
         "url": "/power-local-llm/best-local-ai-search-apps",
@@ -16480,17 +16536,9 @@
         "url": "/power-local-llm/vane-review",
         "dateModified": "2026-09-14",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-search-apps-open-source",
-        "title": "Best Open-Source Local AI Search Apps: 8 Picks by Licence, From MIT to GPL",
-        "url": "/power-local-llm/best-local-ai-search-apps-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 32,
+    "totalCount": 33,
     "capped": true
   },
   "Linkwarden": {
@@ -16737,6 +16785,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-android",
         "title": "Best Local AI Personal Assistants for Android: 8 Picks for Tasks and Messages on a Phone",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-android",
@@ -16798,17 +16854,9 @@
         "url": "/power-local-llm/nuxiva-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "wingman-ai-review",
-        "title": "Wingman AI Review: A Game Voice Copilot That Can Run Fully Local",
-        "url": "/power-local-llm/wingman-ai-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "Home Generative Agent": {
@@ -16819,6 +16867,14 @@
         "title": "Home Generative Agent Review: AI Agent for Home Assistant",
         "url": "/power-local-llm/home-generative-agent-review",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -16838,7 +16894,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Ente Photos": {
@@ -18308,6 +18364,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "is-lm-studio-safe",
         "title": "Is LM Studio Safe? Privacy, Security Flaws and Settings (2026)",
@@ -18362,17 +18426,9 @@
         "url": "/power-local-llm/opencreator-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openscreen-review",
-        "title": "OpenScreen Review: The Original Download Is Archived",
-        "url": "/power-local-llm/openscreen-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "WebBrain": {
@@ -18665,6 +18721,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "jadeai-review",
         "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
         "url": "/power-local-llm/jadeai-review",
@@ -18680,7 +18744,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "T3 Code": {
@@ -19367,6 +19431,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -19414,7 +19486,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "LongMemory": {
@@ -21134,7 +21206,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -22388,7 +22460,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22418,7 +22490,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22488,7 +22560,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22542,7 +22614,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -22588,7 +22660,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23825,6 +23897,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
+        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
+        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -23864,7 +23944,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "ReadAnyDoc": {
@@ -24874,7 +24954,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24960,7 +25040,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25022,7 +25102,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -25119,6 +25199,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-gpu-monitoring-apps",
+        "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
+        "url": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama and Alternatives",
         "url": "/power-local-llm/best-local-llm-apps-mac",
@@ -25126,7 +25214,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "DocsGPT": {
@@ -26625,6 +26713,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "swanlab-review",
         "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
         "url": "/power-local-llm/swanlab-review",
@@ -26678,17 +26774,9 @@
         "url": "/local-llms/best-llm-fine-tuning-framework",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hermes-agent-review-2026",
-        "title": "Hermes Agent Review: Self-Hosted AI Agent",
-        "url": "/power-local-llm/hermes-agent-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Grist": {
@@ -26752,9 +26840,17 @@
         "url": "/power-local-llm/netron-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-developer-tools",
+        "title": "Best Local AI Developer Tools: 4 Picks for Your Workflow",
+        "url": "/power-local-llm/best-local-ai-developer-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Turnstone": {
@@ -28395,6 +28491,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-security-camera-apps",
         "title": "Best Local AI Security Camera Apps: 8 Picks for Your Own Hardware",
         "url": "/power-local-llm/best-local-ai-security-camera-apps",
@@ -28456,17 +28560,9 @@
         "url": "/power-local-llm/clearcam-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lightnvr-review",
-        "title": "lightNVR Review: A Camera Recorder for 256 MB Boards",
-        "url": "/power-local-llm/lightnvr-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "GPT Researcher": {
@@ -28477,6 +28573,14 @@
         "title": "GPT Researcher Review: Cited Research Reports With Ollama",
         "url": "/power-local-llm/gpt-researcher-review",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -28512,7 +28616,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Fish Speech": {
@@ -31945,6 +32049,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-deep-research-tools",
+        "title": "Best Local AI Deep Research Tools: 5 Picks for Cited Answers",
+        "url": "/power-local-llm/best-local-ai-deep-research-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -31968,7 +32080,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Cindy": {
@@ -33143,6 +33255,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fiftyone-review",
         "title": "FiftyOne Review: Find Bad Labels and Model Errors in Vision Data",
         "url": "/power-local-llm/fiftyone-review",
@@ -33166,7 +33286,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Browser MCP": {
@@ -33365,6 +33485,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-llm-gpu-monitoring-apps",
+        "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
+        "url": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
         "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
@@ -33388,7 +33516,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Repomix": {
@@ -33399,6 +33527,14 @@
         "title": "Repomix Review: Pack Your Codebase Into One AI-Ready File",
         "url": "/power-local-llm/repomix-review",
         "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-developer-tools",
+        "title": "Best Local AI Developer Tools: 4 Picks for Your Workflow",
+        "url": "/power-local-llm/best-local-ai-developer-tools",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -33458,7 +33594,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "Atlas": {
@@ -33557,6 +33693,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fiftyone-review",
         "title": "FiftyOne Review: Find Bad Labels and Model Errors in Vision Data",
         "url": "/power-local-llm/fiftyone-review",
@@ -33588,7 +33732,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "FiftyOne": {
@@ -33600,9 +33744,17 @@
         "url": "/power-local-llm/fiftyone-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Claude-Mem": {
@@ -33701,6 +33853,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "h2ogpt-review-2026",
         "title": "h2oGPT Review: Features, Setup, and Why the Project Is Archived",
         "url": "/power-local-llm/h2ogpt-review",
@@ -33724,7 +33884,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Agenta": {
@@ -34233,6 +34393,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fed-biomed-review",
         "title": "Fed-BioMed pip Nodes Skip Code Review by Default",
         "url": "/power-local-llm/fed-biomed-review",
@@ -34248,7 +34416,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Kibitz": {
@@ -36714,9 +36882,17 @@
         "url": "/power-local-llm/cellpose-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Torrix": {
@@ -37268,7 +37444,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40222,7 +40398,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -41185,6 +41361,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
         "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
@@ -41224,7 +41408,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Markra": {
@@ -41682,7 +41866,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42721,6 +42905,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-smart-home-apps",
+        "title": "Best Local AI Smart Home Apps: 5 Picks for Voice and Cameras",
+        "url": "/power-local-llm/best-local-ai-smart-home-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-raspberry-pi",
         "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
         "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
@@ -42774,17 +42966,9 @@
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
-        "url": "/power-local-llm/best-local-terminal-coding-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 222,
+    "totalCount": 223,
     "capped": true
   },
   "DeerFlow": {
@@ -43146,7 +43330,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43232,7 +43416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43528,6 +43712,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-fine-tuning-framework-2026",
         "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
@@ -43590,18 +43782,10 @@
         "url": "/local-llms/fine-tuning-local-llms-lora",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-vs-nvidia-gpu-local-llm",
-        "title": "Apple Silicon vs NVIDIA GPU for Local LLMs 2026: Performance, Cost, Workflow Compared",
-        "url": "/local-llms/apple-silicon-vs-nvidia-gpu-local-llm",
-        "dateModified": "2026-11-28",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "BISHENG": {
     "articles": [
@@ -43661,6 +43845,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-sdks",
+        "title": "Best Local AI SDKs: 4 Picks for Adding AI to Your App",
+        "url": "/power-local-llm/best-local-ai-sdks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
@@ -43692,7 +43884,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "CodeCompanion.nvim": {
@@ -44329,6 +44521,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-frameworks",
+        "title": "Best Local AI Agent Frameworks: 5 Picks for Building Your Own",
+        "url": "/power-local-llm/best-local-ai-agent-frameworks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-multi-agent-orchestration-compared",
         "title": "Local AI Multi-Agent Orchestration Compared: Kinds, Platforms and Licences",
         "url": "/power-local-llm/local-ai-multi-agent-orchestration-compared",
@@ -44352,7 +44552,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Mem0": {
@@ -44828,9 +45028,17 @@
         "url": "/power-local-llm/codeburn-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-developer-tools",
+        "title": "Best Local AI Developer Tools: 4 Picks for Your Workflow",
+        "url": "/power-local-llm/best-local-ai-developer-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Cog": {
@@ -45059,6 +45267,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-sdks",
+        "title": "Best Local AI SDKs: 4 Picks for Adding AI to Your App",
+        "url": "/power-local-llm/best-local-ai-sdks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -45066,7 +45282,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Hex": {
@@ -46561,6 +46777,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-developer-tools",
+        "title": "Best Local AI Developer Tools: 4 Picks for Your Workflow",
+        "url": "/power-local-llm/best-local-ai-developer-tools",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "career-ops-review",
         "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
         "url": "/power-local-llm/career-ops-review",
@@ -46582,25 +46814,9 @@
         "url": "/power-local-llm/local-studio-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "okf-agent-memory-review",
-        "title": "OKF Agent Memory Review: Find the Rules for Any Source File",
-        "url": "/power-local-llm/okf-agent-memory-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ostt-review",
-        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
-        "url": "/power-local-llm/ostt-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 413,
+    "totalCount": 415,
     "capped": true
   },
   "AutoRAG": {
@@ -47166,9 +47382,17 @@
         "url": "/power-local-llm/nono-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Whispering": {
@@ -47941,6 +48165,20 @@
     "totalCount": 5,
     "capped": false
   },
+  "Harly": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Crisp Video": {
     "articles": [
       {
@@ -47977,6 +48215,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-photo-editing-upscaling-apps-for-mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
+        "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-video-editing-compared",
         "title": "Local AI Video Editing Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-video-editing-compared",
@@ -47984,7 +48238,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 7,
     "capped": false
   },
   "VieNeu-TTS": {
@@ -49763,6 +50017,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-sdks",
+        "title": "Best Local AI SDKs: 4 Picks for Adding AI to Your App",
+        "url": "/power-local-llm/best-local-ai-sdks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -49770,7 +50032,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "LocalMiniDrama": {
@@ -51113,6 +51375,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-fine-tuning-tools",
+        "title": "Best Local AI Fine-Tuning Tools: 5 Picks for Your Own Model",
+        "url": "/power-local-llm/best-local-ai-fine-tuning-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -51120,7 +51390,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Suparagent": {
@@ -51392,7 +51662,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1136,
+    "totalCount": 1137,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -51835,6 +52105,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-sdks",
+        "title": "Best Local AI SDKs: 4 Picks for Adding AI to Your App",
+        "url": "/power-local-llm/best-local-ai-sdks",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alpaca-review",
         "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
         "url": "/power-local-llm/alpaca-review",
@@ -51856,18 +52134,10 @@
         "url": "/power-local-llm/ollama-local-ai-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mlx-serve-review",
-        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
-        "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "lilbee": {
     "articles": [
@@ -55767,6 +56037,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "harly-review",
+        "title": "Harly Review: Self-Hosted Hiring Software That Shows Score Evidence",
+        "url": "/power-local-llm/harly-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "jadeai-review",
         "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
         "url": "/power-local-llm/jadeai-review",
@@ -55774,7 +56052,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "JadeAI": {
@@ -56518,9 +56796,17 @@
         "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SiliconScope": {
@@ -56532,9 +56818,17 @@
         "url": "/power-local-llm/siliconscope-review",
         "dateModified": "2027-01-01",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-gpu-monitoring-apps",
+        "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
+        "url": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "X-AnyLabeling": {
@@ -56546,9 +56840,17 @@
         "url": "/power-local-llm/x-anylabeling-review",
         "dateModified": "2027-01-01",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SD.Next": {
@@ -57014,9 +57316,17 @@
         "url": "/power-local-llm/mcpjam-review",
         "dateModified": "2027-01-02",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-developer-tools",
+        "title": "Best Local AI Developer Tools: 4 Picks for Your Workflow",
+        "url": "/power-local-llm/best-local-ai-developer-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Reef": {
@@ -57135,6 +57445,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agent-sandboxes",
+        "title": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine",
+        "url": "/power-local-llm/best-local-ai-agent-sandboxes",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
         "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
@@ -57166,7 +57484,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "ZINC": {
@@ -57260,9 +57578,17 @@
         "url": "/power-local-llm/geti-review",
         "dateModified": "2027-01-02",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "kagent": {
@@ -57375,6 +57701,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-sdks",
+        "title": "Best Local AI SDKs: 4 Picks for Adding AI to Your App",
+        "url": "/power-local-llm/best-local-ai-sdks",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -57382,7 +57716,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "eScriptorium": {
