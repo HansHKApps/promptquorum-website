@@ -160,4 +160,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-llm-routers-gateways': { cats: ['routers-gateways'] },
   'best-local-llm-runtimes': { cats: ['runtimes-managers'] },
   'best-local-ai-agent-memory-tools': { cats: ['agent-memory'] },
+  'best-local-multi-agent-orchestration-tools': { cats: ['multi-agent-orchestration'] },
 }

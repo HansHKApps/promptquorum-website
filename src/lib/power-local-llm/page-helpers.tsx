@@ -1263,6 +1263,7 @@ const HUB_THEMES: Array<{
       'best-local-terminal-coding-agents-for-windows',
       'best-local-terminal-coding-agents-for-mac',
       'local-ai-multi-agent-orchestration-compared',
+      'best-local-multi-agent-orchestration-tools',
       'local-ai-agent-memory-compared',
       'best-local-ai-agent-memory-tools',
       'local-ai-terminal-coding-agents-compared',
