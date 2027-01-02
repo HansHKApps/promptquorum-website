@@ -101,7 +101,7 @@ export const copy: GuideCopy = {
       { q: 'أي خوادم MCP مجانية أو مفتوحة المصدر؟', a: 'يمنح الجدول كل تطبيق وسم سعر (مجاني أو فريميوم أو مدفوع) ووسم ترخيص، فيمكنك قراءة أي من العمودين من الأعلى إلى الأسفل. ومجاني لا يعني دائمًا مفتوح المصدر، وبعض التطبيقات المفتوحة المصدر لها إصدارات مدفوعة أو خدمات سحابية مدفوعة. وقد تحمل النماذج التي ينزّلها التطبيق أو يستدعيها تراخيص خاصة بها.' },
       { q: 'هل تعمل خوادم MCP مع نموذج محلي مثل Ollama؟', a: 'يعمل النموذج في العميل الذي تربطه لا في الخادم، لذا اختر عميلًا يدعم MCP ونموذجك المحلي. يذكر [موقع 5ire](https://5ire.app) أن Ollama بين مزوّدي النماذج لديه، ويعرض [دليل إعداد Ollama مع MCP](/power-local-llm/local-ai-agents-with-mcp) إعدادًا يعمل. وبعض الأدوات، مثل ماسح المهارات {app:skillspector}، تستطيع أيضًا استدعاء نموذج محلي لتحليلها الخاص.' },
       { q: 'هل تثبيت خوادم MCP آمن؟', a: 'ليس تلقائيًا. يعمل الخادم المحلي بصلاحيات حسابك، لذا قد يقرأ خادم معيب أو خبيث ملفات أو ينفّذ أوامر. وتوصي [أفضل ممارسات أمان MCP](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) الرسمية بتقييد الوصول: ثبّت من صفحة المطوّر، واقرأ ما يستطيع الخادم الوصول إليه، وامنحه أضيق صلاحية تعمل. وهذا الدليل ليس تدقيقًا أمنيًا لأي تطبيق.' },
-      { q: 'أي خادم MCP أختار؟', a: 'يقارن هذا الدليل الأنواع ولا يتضمن ترتيبًا. وللحصول على ثماني ترشيحات مع أسبابها اقرأ [قائمة خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/power-local-llm/best-local-mcp-servers)، أو القائمة الخاصة بنظام واحد: [Mac](/power-local-llm/best-local-mcp-servers-for-mac) أو [Windows](/power-local-llm/best-local-mcp-servers-for-windows) أو [Linux](/power-local-llm/best-local-mcp-servers-for-linux) أو [الاستخدام دون اتصال](/power-local-llm/best-local-mcp-servers-offline).' },
+      { q: 'أي خادم MCP أختار؟', a: 'يقارن هذا الدليل الأنواع ولا يتضمن ترتيبًا. وللحصول على 12 ترشيحًا مع أسبابها اقرأ [قائمة خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/power-local-llm/best-local-mcp-servers)، أو القائمة الخاصة بنظام واحد: [Mac](/power-local-llm/best-local-mcp-servers-for-mac) أو [Windows](/power-local-llm/best-local-mcp-servers-for-windows) أو [Linux](/power-local-llm/best-local-mcp-servers-for-linux) أو [الاستخدام دون اتصال](/power-local-llm/best-local-mcp-servers-offline).' },
     ],
   },
   sources: {
@@ -121,7 +121,7 @@ export const copy: GuideCopy = {
   related: {
     title: 'قراءات ذات صلة',
     items: [
-      '[أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/power-local-llm/best-local-mcp-servers): القائمة التي تضم ثماني ترشيحات مع أسبابها؛ وهذا الدليل يقارن الأنواع ولا يتضمن ترشيحات.',
+      '[أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/power-local-llm/best-local-mcp-servers): القائمة التي تضم 12 ترشيحًا مع أسبابها؛ وهذا الدليل يقارن الأنواع ولا يتضمن ترشيحات.',
       '[أفضل خوادم MCP المحلية لنظام Mac](/power-local-llm/best-local-mcp-servers-for-mac): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.',
       '[أفضل خوادم MCP المحلية لنظام Windows](/power-local-llm/best-local-mcp-servers-for-windows): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.',
       '[أفضل خوادم MCP لنظام Linux](/power-local-llm/best-local-mcp-servers-for-linux): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.',

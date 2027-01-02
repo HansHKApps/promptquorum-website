@@ -101,7 +101,7 @@ export const copy: GuideCopy = {
       { q: '哪些MCP服务器是免费或开源的？', a: '表中每个应用都有价格标签（免费、免费增值或付费）和许可证标签，你可以沿任一列向下阅读。免费不一定意味着开源，有些开源应用也有付费版本或付费云服务。应用下载或调用的模型可能有各自的许可证。' },
       { q: 'MCP服务器能配合Ollama这样的本地模型使用吗？', a: '模型在你所连接的客户端中运行，而不是在服务器中，所以请选择同时支持MCP和你本地模型的客户端。[5ire官网](https://5ire.app)把Ollama列为其模型提供方之一，[Ollama MCP配置指南](/power-local-llm/local-ai-agents-with-mcp)展示了可行的配置。有些工具，例如技能扫描器{app:skillspector}，也可以调用本地模型来完成自己的分析。' },
       { q: '安装MCP服务器安全吗？', a: '不一定。本地服务器以你账户的权限运行，所以有缺陷或恶意的服务器可能读取文件或运行命令。官方的[MCP安全最佳实践](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)建议限制访问：从开发者自己的页面安装，先看服务器能访问什么，并授予能正常工作的最小权限。本指南不是对任何应用的安全审计。' },
-      { q: '我应该选哪个MCP服务器？', a: '本指南对比的是类型，没有排名。想看附理由的八项推荐，请阅读[面向本地AI的MCP服务器与技能列表](/power-local-llm/best-local-mcp-servers)，或按系统查看：[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)或[离线使用](/power-local-llm/best-local-mcp-servers-offline)。' },
+      { q: '我应该选哪个MCP服务器？', a: '本指南对比的是类型，没有排名。想看附理由的12 项推荐，请阅读[面向本地AI的MCP服务器与技能列表](/power-local-llm/best-local-mcp-servers)，或按系统查看：[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)或[离线使用](/power-local-llm/best-local-mcp-servers-offline)。' },
     ],
   },
   sources: {
@@ -121,7 +121,7 @@ export const copy: GuideCopy = {
   related: {
     title: '相关阅读',
     items: [
-      '[面向本地AI的MCP服务器与技能推荐](/power-local-llm/best-local-mcp-servers)：附八项推荐及理由的列表；本指南对比类型，没有推荐。',
+      '[面向本地AI的MCP服务器与技能推荐](/power-local-llm/best-local-mcp-servers)：附12 项推荐及理由的列表；本指南对比类型，没有推荐。',
       '[适合Mac的本地MCP服务器推荐](/power-local-llm/best-local-mcp-servers-for-mac)：针对一个系统、有独立推荐的单独列表。',
       '[适合Windows的本地MCP服务器推荐](/power-local-llm/best-local-mcp-servers-for-windows)：针对一个系统、有独立推荐的单独列表。',
       '[适合Linux的MCP服务器推荐](/power-local-llm/best-local-mcp-servers-for-linux)：针对一个系统、有独立推荐的单独列表。',

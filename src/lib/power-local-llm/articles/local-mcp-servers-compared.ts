@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Which MCP servers are free or open source?`, a: `The table gives every app a Price label (Free, Freemium or Paid) and a Licence label, so you can read down either column. Free does not always mean open source, and some open-source apps have paid editions or paid cloud services. Models an app downloads or calls can carry their own licences.` },
           { q: `Do MCP servers work with a local model such as Ollama?`, a: `The model runs in the client you connect, not in the server, so choose a client that supports MCP and your local model. The [5ire website](https://5ire.app) lists Ollama among its model providers, and the [Ollama MCP setup guide](/power-local-llm/local-ai-agents-with-mcp) shows a working setup. Some tools, such as the skill scanner ${reviewLink('skillspector', 'en')}, can also call a local model for their own analysis.` },
           { q: `Are MCP servers safe to install?`, a: `Not automatically. A local server runs with your account’s privileges, so a faulty or malicious one could read files or run commands. The official [MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) recommend restricted access, so install from the maker’s own page, read what the server can reach and give it the narrowest access that works. This guide is not a security audit of any app.` },
-          { q: `Which MCP server should I pick?`, a: `This guide compares kinds and has no ranking. For eight picks with reasons, read the [list of MCP servers and skills for local AI](/power-local-llm/best-local-mcp-servers), or use the list for one system: [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) or [offline use](/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `Which MCP server should I pick?`, a: `This guide compares kinds and has no ranking. For 12 picks with reasons, read the [list of MCP servers and skills for local AI](/power-local-llm/best-local-mcp-servers), or use the list for one system: [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) or [offline use](/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -185,7 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Related Reading`,
         items: [
-          `[Best MCP Servers and Skills for Local AI](/power-local-llm/best-local-mcp-servers): the list with eight picks and reasons; this guide compares kinds and has no picks.`,
+          `[Best MCP Servers and Skills for Local AI](/power-local-llm/best-local-mcp-servers): the list with 12 picks and reasons; this guide compares kinds and has no picks.`,
           `[Best Local MCP Servers for Mac](/power-local-llm/best-local-mcp-servers-for-mac): a separate list with its own picks for one system.`,
           `[Best Local MCP Servers for Windows](/power-local-llm/best-local-mcp-servers-for-windows): a separate list with its own picks for one system.`,
           `[Best MCP Servers for Linux](/power-local-llm/best-local-mcp-servers-for-linux): a separate list with its own picks for one system.`,
@@ -377,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Welche MCP-Server sind kostenlos oder Open Source?`, a: `Die Tabelle gibt jeder App eine Preisbezeichnung (Kostenlos, Freemium oder Kostenpflichtig) und ein Lizenzlabel, sodass Sie beide Spalten von oben nach unten lesen können. Kostenlos heißt nicht immer Open Source, und manche Open-Source-Apps haben bezahlte Editionen oder bezahlte Cloud-Dienste. Modelle, die eine App herunterlädt oder aufruft, können eigene Lizenzen tragen.` },
           { q: `Funktionieren MCP-Server mit einem lokalen Modell wie Ollama?`, a: `Das Modell läuft im Client, den Sie verbinden, nicht im Server, wählen Sie also einen Client, der MCP und Ihr lokales Modell unterstützt. Die [Website von 5ire](https://5ire.app) nennt Ollama unter ihren Modellanbietern, und die [Anleitung zum Ollama-MCP-Setup](/de/power-local-llm/local-ai-agents-with-mcp) zeigt einen funktionierenden Aufbau. Manche Werkzeuge, etwa der Skill-Scanner ${reviewLink('skillspector', 'de')}, können auch ein lokales Modell für ihre eigene Analyse aufrufen.` },
           { q: `Sind MCP-Server sicher zu installieren?`, a: `Nicht automatisch. Ein lokaler Server läuft mit den Rechten Ihres Kontos, daher könnte ein fehlerhafter oder bösartiger Dateien lesen oder Befehle ausführen. Die offiziellen [MCP-Sicherheitshinweise](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) empfehlen eingeschränkten Zugriff: Installieren Sie von der Seite des Herstellers, lesen Sie, worauf der Server zugreifen kann, und geben Sie ihm den engsten Zugriff, der funktioniert. Dieser Vergleich ist keine Sicherheitsprüfung einer App.` },
-          { q: `Welchen MCP-Server soll ich wählen?`, a: `Dieser Vergleich ordnet nach Arten und hat keine Rangliste. Für acht Empfehlungen mit Begründung lesen Sie die [Liste der MCP-Server und Skills für lokale KI](/de/power-local-llm/best-local-mcp-servers) oder die Liste für ein System: [Mac](/de/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/de/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/de/power-local-llm/best-local-mcp-servers-for-linux) oder [Offline-Nutzung](/de/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `Welchen MCP-Server soll ich wählen?`, a: `Dieser Vergleich ordnet nach Arten und hat keine Rangliste. Für 12 Empfehlungen mit Begründung lesen Sie die [Liste der MCP-Server und Skills für lokale KI](/de/power-local-llm/best-local-mcp-servers) oder die Liste für ein System: [Mac](/de/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/de/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/de/power-local-llm/best-local-mcp-servers-for-linux) oder [Offline-Nutzung](/de/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Weiterführende Artikel`,
         items: [
-          `[Beste MCP-Server und Skills für lokale KI](/de/power-local-llm/best-local-mcp-servers): die Liste mit acht Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.`,
+          `[Beste MCP-Server und Skills für lokale KI](/de/power-local-llm/best-local-mcp-servers): die Liste mit 12 Empfehlungen und Begründung; dieser Vergleich ordnet nach Arten und hat keine Empfehlungen.`,
           `[Beste lokale MCP-Server für den Mac](/de/power-local-llm/best-local-mcp-servers-for-mac): eine eigene Liste mit eigenen Empfehlungen für ein System.`,
           `[Beste lokale MCP-Server für Windows](/de/power-local-llm/best-local-mcp-servers-for-windows): eine eigene Liste mit eigenen Empfehlungen für ein System.`,
           `[Beste MCP-Server für Linux](/de/power-local-llm/best-local-mcp-servers-for-linux): eine eigene Liste mit eigenen Empfehlungen für ein System.`,
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quels serveurs MCP sont gratuits ou open source ?`, a: `Le tableau donne à chaque application une étiquette de prix (Gratuit, Freemium ou Payant) et une étiquette de licence, que vous pouvez lire colonne par colonne. Gratuit ne veut pas toujours dire open source, et certaines applications open source ont des éditions payantes ou des services cloud payants. Les modèles qu’une application télécharge ou appelle peuvent avoir leurs propres licences.` },
           { q: `Les serveurs MCP fonctionnent-ils avec un modèle local comme Ollama ?`, a: `Le modèle s’exécute dans le client que vous connectez, pas dans le serveur ; choisissez donc un client compatible MCP et votre modèle local. Le [site de 5ire](https://5ire.app) cite Ollama parmi ses fournisseurs de modèles, et le [guide d’installation d’Ollama avec MCP](/fr/power-local-llm/local-ai-agents-with-mcp) montre une configuration qui fonctionne. Certains outils, comme le scanner de skills ${reviewLink('skillspector', 'fr')}, peuvent aussi appeler un modèle local pour leur propre analyse.` },
           { q: `Les serveurs MCP sont-ils sûrs à installer ?`, a: `Pas automatiquement. Un serveur local s’exécute avec les droits de votre compte ; un serveur défectueux ou malveillant pourrait donc lire des fichiers ou exécuter des commandes. Les [bonnes pratiques de sécurité MCP](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) officielles recommandent un accès restreint : installez depuis la page de l’éditeur, lisez ce à quoi le serveur peut accéder et donnez-lui l’accès le plus étroit qui fonctionne. Ce comparatif n’est pas un audit de sécurité d’une application.` },
-          { q: `Quel serveur MCP dois-je choisir ?`, a: `Ce comparatif classe par types et n’a pas de classement. Pour huit choix avec leurs raisons, lisez la [liste des serveurs MCP et skills pour IA locale](/fr/power-local-llm/best-local-mcp-servers), ou la liste pour un système : [Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/fr/power-local-llm/best-local-mcp-servers-for-linux) ou [usage hors ligne](/fr/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `Quel serveur MCP dois-je choisir ?`, a: `Ce comparatif classe par types et n’a pas de classement. Pour 12 choix avec leurs raisons, lisez la [liste des serveurs MCP et skills pour IA locale](/fr/power-local-llm/best-local-mcp-servers), ou la liste pour un système : [Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/fr/power-local-llm/best-local-mcp-servers-for-linux) ou [usage hors ligne](/fr/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `À lire aussi`,
         items: [
-          `[Meilleurs serveurs MCP et skills pour IA locale](/fr/power-local-llm/best-local-mcp-servers) : la liste avec huit choix et leurs raisons ; ce comparatif classe par types et n’a pas de choix.`,
+          `[Meilleurs serveurs MCP et skills pour IA locale](/fr/power-local-llm/best-local-mcp-servers) : la liste avec 12 choix et leurs raisons ; ce comparatif classe par types et n’a pas de choix.`,
           `[Meilleurs serveurs MCP locaux pour Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac) : une liste distincte avec ses propres choix pour un système.`,
           `[Meilleurs serveurs MCP locaux pour Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows) : une liste distincte avec ses propres choix pour un système.`,
           `[Meilleurs serveurs MCP pour Linux](/fr/power-local-llm/best-local-mcp-servers-for-linux) : une liste distincte avec ses propres choix pour un système.`,
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `無料またはオープンソースのMCPサーバーはどれですか？`, a: `表では各アプリに価格ラベル（無料、フリーミアム、有料）とライセンスラベルが付いているため、どちらの列も上から下へ読めます。無料が常にオープンソースを意味するわけではなく、有料版や有料のクラウドサービスを持つオープンソースのアプリもあります。アプリがダウンロードまたは呼び出すモデルには、別のライセンスが付くことがあります。` },
           { q: `MCPサーバーはOllamaのようなローカルモデルで使えますか？`, a: `モデルはサーバーではなく、接続するクライアントで動くため、MCPと自分のローカルモデルの両方に対応したクライアントを選びます。[5ireのサイト](https://5ire.app)はモデルプロバイダーの1つとしてOllamaを挙げており、[OllamaのMCP設定ガイド](/ja/power-local-llm/local-ai-agents-with-mcp)に動作する設定例があります。スキルスキャナーの${reviewLink('skillspector', 'ja')}のように、自身の分析にローカルモデルを呼び出せるツールもあります。` },
           { q: `MCPサーバーを導入しても安全ですか？`, a: `自動的に安全とは言えません。ローカルのサーバーは自分のアカウントの権限で動くため、不具合のあるサーバーや悪意のあるサーバーはファイルを読んだりコマンドを実行したりする可能性があります。公式の[MCPセキュリティのベストプラクティス](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)はアクセスの制限を勧めています。開発元のページから導入し、何にアクセスできるかを読み、動く範囲で最も狭いアクセス権を与えてください。このガイドは個々のアプリのセキュリティ監査ではありません。` },
-          { q: `どのMCPサーバーを選べばよいですか？`, a: `このガイドは種類を比べるもので、ランキングはありません。理由付きの8つのおすすめは[ローカルAI向けMCPサーバーとスキルの一覧](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。システム別の一覧もあります：[Mac](/ja/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/ja/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/ja/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン利用](/ja/power-local-llm/best-local-mcp-servers-offline)。` },
+          { q: `どのMCPサーバーを選べばよいですか？`, a: `このガイドは種類を比べるもので、ランキングはありません。理由付きの12個のおすすめは[ローカルAI向けMCPサーバーとスキルの一覧](/ja/power-local-llm/best-local-mcp-servers)をご覧ください。システム別の一覧もあります：[Mac](/ja/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/ja/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/ja/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン利用](/ja/power-local-llm/best-local-mcp-servers-offline)。` },
         ],
       },
       sources: {
@@ -827,7 +827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `関連記事`,
         items: [
-          `[ローカルAI向けMCPサーバーとスキルのおすすめ](/ja/power-local-llm/best-local-mcp-servers)：理由付きの8つのおすすめを載せた一覧。このガイドは種類を比べるもので、おすすめはありません。`,
+          `[ローカルAI向けMCPサーバーとスキルのおすすめ](/ja/power-local-llm/best-local-mcp-servers)：理由付きの12個のおすすめを載せた一覧。このガイドは種類を比べるもので、おすすめはありません。`,
           `[Mac向けローカルMCPサーバーのおすすめ](/ja/power-local-llm/best-local-mcp-servers-for-mac)：1つのシステム向けに、独自のおすすめを載せた別の一覧。`,
           `[Windows向けローカルMCPサーバーのおすすめ](/ja/power-local-llm/best-local-mcp-servers-for-windows)：1つのシステム向けに、独自のおすすめを載せた別の一覧。`,
           `[Linux向けMCPサーバーのおすすめ](/ja/power-local-llm/best-local-mcp-servers-for-linux)：1つのシステム向けに、独自のおすすめを載せた別の一覧。`,
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `哪些MCP服务器是免费或开源的？`, a: `表中每个应用都有价格标签（免费、免费增值或付费）和许可证标签，你可以沿任一列向下阅读。免费不一定意味着开源，有些开源应用也有付费版本或付费云服务。应用下载或调用的模型可能有各自的许可证。` },
           { q: `MCP服务器能配合Ollama这样的本地模型使用吗？`, a: `模型在你所连接的客户端中运行，而不是在服务器中，所以请选择同时支持MCP和你本地模型的客户端。[5ire官网](https://5ire.app)把Ollama列为其模型提供方之一，[Ollama MCP配置指南](/zh/power-local-llm/local-ai-agents-with-mcp)展示了可行的配置。有些工具，例如技能扫描器${reviewLink('skillspector', 'zh')}，也可以调用本地模型来完成自己的分析。` },
           { q: `安装MCP服务器安全吗？`, a: `不一定。本地服务器以你账户的权限运行，所以有缺陷或恶意的服务器可能读取文件或运行命令。官方的[MCP安全最佳实践](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)建议限制访问：从开发者自己的页面安装，先看服务器能访问什么，并授予能正常工作的最小权限。本指南不是对任何应用的安全审计。` },
-          { q: `我应该选哪个MCP服务器？`, a: `本指南对比的是类型，没有排名。想看附理由的八项推荐，请阅读[面向本地AI的MCP服务器与技能列表](/zh/power-local-llm/best-local-mcp-servers)，或按系统查看：[Mac](/zh/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/zh/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/zh/power-local-llm/best-local-mcp-servers-for-linux)或[离线使用](/zh/power-local-llm/best-local-mcp-servers-offline)。` },
+          { q: `我应该选哪个MCP服务器？`, a: `本指南对比的是类型，没有排名。想看附理由的12 项推荐，请阅读[面向本地AI的MCP服务器与技能列表](/zh/power-local-llm/best-local-mcp-servers)，或按系统查看：[Mac](/zh/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/zh/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/zh/power-local-llm/best-local-mcp-servers-for-linux)或[离线使用](/zh/power-local-llm/best-local-mcp-servers-offline)。` },
         ],
       },
       sources: {
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `相关阅读`,
         items: [
-          `[面向本地AI的MCP服务器与技能推荐](/zh/power-local-llm/best-local-mcp-servers)：附八项推荐及理由的列表；本指南对比类型，没有推荐。`,
+          `[面向本地AI的MCP服务器与技能推荐](/zh/power-local-llm/best-local-mcp-servers)：附12 项推荐及理由的列表；本指南对比类型，没有推荐。`,
           `[适合Mac的本地MCP服务器推荐](/zh/power-local-llm/best-local-mcp-servers-for-mac)：针对一个系统、有独立推荐的单独列表。`,
           `[适合Windows的本地MCP服务器推荐](/zh/power-local-llm/best-local-mcp-servers-for-windows)：针对一个系统、有独立推荐的单独列表。`,
           `[适合Linux的MCP服务器推荐](/zh/power-local-llm/best-local-mcp-servers-for-linux)：针对一个系统、有独立推荐的单独列表。`,
@@ -1233,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `¿Qué servidores MCP son gratuitos o de código abierto?`, a: `La tabla da a cada app una etiqueta de precio (Gratis, Freemium o De pago) y una etiqueta de licencia, así que puedes leer cualquiera de las dos columnas de arriba abajo. Gratis no siempre significa código abierto, y algunas apps de código abierto tienen ediciones de pago o servicios en la nube de pago. Los modelos que una app descarga o llama pueden tener sus propias licencias.` },
           { q: `¿Funcionan los servidores MCP con un modelo local como Ollama?`, a: `El modelo se ejecuta en el cliente que conectas, no en el servidor, así que elige un cliente que admita MCP y tu modelo local. El [sitio de 5ire](https://5ire.app) cita Ollama entre sus proveedores de modelos, y la [guía de configuración de Ollama con MCP](/es/power-local-llm/local-ai-agents-with-mcp) muestra una configuración que funciona. Algunas herramientas, como el escáner de skills ${reviewLink('skillspector', 'es')}, también pueden llamar a un modelo local para su propio análisis.` },
           { q: `¿Es seguro instalar servidores MCP?`, a: `No automáticamente. Un servidor local se ejecuta con los privilegios de tu cuenta, así que uno defectuoso o malicioso podría leer archivos o ejecutar comandos. Las [prácticas de seguridad de MCP](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) oficiales recomiendan un acceso restringido: instala desde la página del desarrollador, lee a qué puede acceder el servidor y dale el acceso más estrecho que funcione. Esta comparativa no es una auditoría de seguridad de ninguna app.` },
-          { q: `¿Qué servidor MCP debería elegir?`, a: `Esta comparativa ordena por tipos y no tiene ranking. Para ocho recomendaciones con sus motivos, lee la [lista de servidores MCP y skills para IA local](/es/power-local-llm/best-local-mcp-servers) o la lista para un sistema: [Mac](/es/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/es/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/es/power-local-llm/best-local-mcp-servers-for-linux) o [uso sin conexión](/es/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `¿Qué servidor MCP debería elegir?`, a: `Esta comparativa ordena por tipos y no tiene ranking. Para 12 recomendaciones con sus motivos, lee la [lista de servidores MCP y skills para IA local](/es/power-local-llm/best-local-mcp-servers) o la lista para un sistema: [Mac](/es/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/es/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/es/power-local-llm/best-local-mcp-servers-for-linux) o [uso sin conexión](/es/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -1255,7 +1255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Lecturas relacionadas`,
         items: [
-          `[Mejores servidores MCP y skills para IA local](/es/power-local-llm/best-local-mcp-servers): la lista con ocho recomendaciones y sus motivos; esta comparativa ordena por tipos y no tiene recomendaciones.`,
+          `[Mejores servidores MCP y skills para IA local](/es/power-local-llm/best-local-mcp-servers): la lista con 12 recomendaciones y sus motivos; esta comparativa ordena por tipos y no tiene recomendaciones.`,
           `[Mejores servidores MCP locales para Mac](/es/power-local-llm/best-local-mcp-servers-for-mac): una lista aparte con sus propias recomendaciones para un sistema.`,
           `[Mejores servidores MCP locales para Windows](/es/power-local-llm/best-local-mcp-servers-for-windows): una lista aparte con sus propias recomendaciones para un sistema.`,
           `[Mejores servidores MCP para Linux](/es/power-local-llm/best-local-mcp-servers-for-linux): una lista aparte con sus propias recomendaciones para un sistema.`,
@@ -1447,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `Quais servidores MCP são gratuitos ou de código aberto?`, a: `A tabela dá a cada app um rótulo de preço (Gratuito, Freemium ou Pago) e um rótulo de licença, então você pode ler qualquer uma das colunas de cima para baixo. Gratuito nem sempre significa código aberto, e alguns apps de código aberto têm edições pagas ou serviços em nuvem pagos. Os modelos que um app baixa ou chama podem ter licenças próprias.` },
           { q: `Os servidores MCP funcionam com um modelo local como o Ollama?`, a: `O modelo roda no cliente que você conecta, não no servidor, então escolha um cliente que aceite MCP e o seu modelo local. O [site do 5ire](https://5ire.app) cita o Ollama entre seus provedores de modelos, e o [guia de configuração do Ollama com MCP](/pt/power-local-llm/local-ai-agents-with-mcp) mostra uma configuração que funciona. Algumas ferramentas, como o scanner de skills ${reviewLink('skillspector', 'pt')}, também podem chamar um modelo local para a própria análise.` },
           { q: `É seguro instalar servidores MCP?`, a: `Não automaticamente. Um servidor local roda com os privilégios da sua conta, então um servidor com defeito ou malicioso poderia ler arquivos ou executar comandos. As [práticas de segurança do MCP](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) oficiais recomendam acesso restrito: instale pela página do desenvolvedor, leia ao que o servidor pode acessar e dê a ele o acesso mais restrito que funcione. Esta comparação não é uma auditoria de segurança de nenhum app.` },
-          { q: `Qual servidor MCP devo escolher?`, a: `Esta comparação organiza por tipos e não tem ranking. Para oito recomendações com os motivos, leia a [lista de servidores MCP e skills para IA local](/pt/power-local-llm/best-local-mcp-servers) ou a lista para um sistema: [Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/pt/power-local-llm/best-local-mcp-servers-for-linux) ou [uso offline](/pt/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `Qual servidor MCP devo escolher?`, a: `Esta comparação organiza por tipos e não tem ranking. Para 12 recomendações com os motivos, leia a [lista de servidores MCP e skills para IA local](/pt/power-local-llm/best-local-mcp-servers) ou a lista para um sistema: [Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/pt/power-local-llm/best-local-mcp-servers-for-linux) ou [uso offline](/pt/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -1469,7 +1469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `Leitura relacionada`,
         items: [
-          `[Melhores servidores MCP e skills para IA local](/pt/power-local-llm/best-local-mcp-servers): a lista com oito recomendações e os motivos; esta comparação organiza por tipos e não tem recomendações.`,
+          `[Melhores servidores MCP e skills para IA local](/pt/power-local-llm/best-local-mcp-servers): a lista com 12 recomendações e os motivos; esta comparação organiza por tipos e não tem recomendações.`,
           `[Melhores servidores MCP locais para Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac): uma lista separada com recomendações próprias para um sistema.`,
           `[Melhores servidores MCP locais para Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows): uma lista separada com recomendações próprias para um sistema.`,
           `[Melhores servidores MCP para Linux](/pt/power-local-llm/best-local-mcp-servers-for-linux): uma lista separada com recomendações próprias para um sistema.`,
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `أي خوادم MCP مجانية أو مفتوحة المصدر؟`, a: `يمنح الجدول كل تطبيق وسم سعر (مجاني أو فريميوم أو مدفوع) ووسم ترخيص، فيمكنك قراءة أي من العمودين من الأعلى إلى الأسفل. ومجاني لا يعني دائمًا مفتوح المصدر، وبعض التطبيقات المفتوحة المصدر لها إصدارات مدفوعة أو خدمات سحابية مدفوعة. وقد تحمل النماذج التي ينزّلها التطبيق أو يستدعيها تراخيص خاصة بها.` },
           { q: `هل تعمل خوادم MCP مع نموذج محلي مثل Ollama؟`, a: `يعمل النموذج في العميل الذي تربطه لا في الخادم، لذا اختر عميلًا يدعم MCP ونموذجك المحلي. يذكر [موقع 5ire](https://5ire.app) أن Ollama بين مزوّدي النماذج لديه، ويعرض [دليل إعداد Ollama مع MCP](/ar/power-local-llm/local-ai-agents-with-mcp) إعدادًا يعمل. وبعض الأدوات، مثل ماسح المهارات ${reviewLink('skillspector', 'ar')}، تستطيع أيضًا استدعاء نموذج محلي لتحليلها الخاص.` },
           { q: `هل تثبيت خوادم MCP آمن؟`, a: `ليس تلقائيًا. يعمل الخادم المحلي بصلاحيات حسابك، لذا قد يقرأ خادم معيب أو خبيث ملفات أو ينفّذ أوامر. وتوصي [أفضل ممارسات أمان MCP](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) الرسمية بتقييد الوصول: ثبّت من صفحة المطوّر، واقرأ ما يستطيع الخادم الوصول إليه، وامنحه أضيق صلاحية تعمل. وهذا الدليل ليس تدقيقًا أمنيًا لأي تطبيق.` },
-          { q: `أي خادم MCP أختار؟`, a: `يقارن هذا الدليل الأنواع ولا يتضمن ترتيبًا. وللحصول على ثماني ترشيحات مع أسبابها اقرأ [قائمة خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-mcp-servers)، أو القائمة الخاصة بنظام واحد: [Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac) أو [Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows) أو [Linux](/ar/power-local-llm/best-local-mcp-servers-for-linux) أو [الاستخدام دون اتصال](/ar/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `أي خادم MCP أختار؟`, a: `يقارن هذا الدليل الأنواع ولا يتضمن ترتيبًا. وللحصول على 12 ترشيحًا مع أسبابها اقرأ [قائمة خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-mcp-servers)، أو القائمة الخاصة بنظام واحد: [Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac) أو [Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows) أو [Linux](/ar/power-local-llm/best-local-mcp-servers-for-linux) أو [الاستخدام دون اتصال](/ar/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -1683,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `قراءات ذات صلة`,
         items: [
-          `[أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-mcp-servers): القائمة التي تضم ثماني ترشيحات مع أسبابها؛ وهذا الدليل يقارن الأنواع ولا يتضمن ترشيحات.`,
+          `[أفضل خوادم MCP والمهارات للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-local-mcp-servers): القائمة التي تضم 12 ترشيحًا مع أسبابها؛ وهذا الدليل يقارن الأنواع ولا يتضمن ترشيحات.`,
           `[أفضل خوادم MCP المحلية لنظام Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.`,
           `[أفضل خوادم MCP المحلية لنظام Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.`,
           `[أفضل خوادم MCP لنظام Linux](/ar/power-local-llm/best-local-mcp-servers-for-linux): قائمة منفصلة بترشيحاتها الخاصة لنظام واحد.`,
@@ -1875,7 +1875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: `어떤 MCP 서버가 무료이거나 오픈소스입니까?`, a: `표는 앱마다 가격 표시(무료, 프리미엄, 유료)와 라이선스 표기를 보여 주므로 어느 열이든 위에서 아래로 읽을 수 있습니다. 무료가 항상 오픈소스를 뜻하지는 않으며, 유료 에디션이나 유료 클라우드 서비스를 가진 오픈소스 앱도 있습니다. 앱이 내려받거나 호출하는 모델에는 별도의 라이선스가 있을 수 있습니다.` },
           { q: `MCP 서버는 Ollama 같은 로컬 모델과 함께 쓸 수 있습니까?`, a: `모델은 서버가 아니라 연결하는 클라이언트에서 실행되므로, MCP와 내 로컬 모델을 모두 지원하는 클라이언트를 고르십시오. [5ire 웹사이트](https://5ire.app)는 모델 제공자 중 하나로 Ollama를 나열하고, [Ollama MCP 설정 가이드](/ko/power-local-llm/local-ai-agents-with-mcp)는 작동하는 설정을 보여 줍니다. 스킬 스캐너 ${reviewLink('skillspector', 'ko')}처럼 자체 분석에 로컬 모델을 호출할 수 있는 도구도 있습니다.` },
           { q: `MCP 서버를 설치해도 안전합니까?`, a: `자동으로 안전하지는 않습니다. 로컬 서버는 내 계정의 권한으로 실행되므로, 결함이 있거나 악의적인 서버는 파일을 읽거나 명령을 실행할 수 있습니다. 공식 [MCP 보안 모범 사례](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)는 접근 제한을 권장합니다. 개발사 페이지에서 설치하고, 서버가 무엇에 접근할 수 있는지 읽고, 작동하는 범위에서 가장 좁은 접근 권한을 주십시오. 이 가이드는 어떤 앱에 대한 보안 감사도 아닙니다.` },
-          { q: `어떤 MCP 서버를 골라야 합니까?`, a: `이 가이드는 종류를 비교하며 순위가 없습니다. 이유가 있는 여덟 가지 추천은 [로컬 AI용 MCP 서버와 스킬 목록](/ko/power-local-llm/best-local-mcp-servers)을 읽거나, 시스템별 목록을 이용하십시오: [Mac](/ko/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/ko/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/ko/power-local-llm/best-local-mcp-servers-for-linux), [오프라인 사용](/ko/power-local-llm/best-local-mcp-servers-offline).` },
+          { q: `어떤 MCP 서버를 골라야 합니까?`, a: `이 가이드는 종류를 비교하며 순위가 없습니다. 이유가 있는 12가지 추천은 [로컬 AI용 MCP 서버와 스킬 목록](/ko/power-local-llm/best-local-mcp-servers)을 읽거나, 시스템별 목록을 이용하십시오: [Mac](/ko/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/ko/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/ko/power-local-llm/best-local-mcp-servers-for-linux), [오프라인 사용](/ko/power-local-llm/best-local-mcp-servers-offline).` },
         ],
       },
       sources: {
@@ -1897,7 +1897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: `관련 글`,
         items: [
-          `[로컬 AI용 MCP 서버와 스킬 추천](/ko/power-local-llm/best-local-mcp-servers): 이유가 있는 여덟 가지 추천을 담은 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.`,
+          `[로컬 AI용 MCP 서버와 스킬 추천](/ko/power-local-llm/best-local-mcp-servers): 이유가 있는 12가지 추천을 담은 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.`,
           `[Mac용 로컬 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-for-mac): 한 시스템을 위한 자체 추천이 있는 별도 목록입니다.`,
           `[Windows용 로컬 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-for-windows): 한 시스템을 위한 자체 추천이 있는 별도 목록입니다.`,
           `[Linux용 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-for-linux): 한 시스템을 위한 자체 추천이 있는 별도 목록입니다.`,

@@ -101,7 +101,7 @@ export const copy: GuideCopy = {
       { q: '어떤 MCP 서버가 무료이거나 오픈소스입니까?', a: '표는 앱마다 가격 표시(무료, 프리미엄, 유료)와 라이선스 표기를 보여 주므로 어느 열이든 위에서 아래로 읽을 수 있습니다. 무료가 항상 오픈소스를 뜻하지는 않으며, 유료 에디션이나 유료 클라우드 서비스를 가진 오픈소스 앱도 있습니다. 앱이 내려받거나 호출하는 모델에는 별도의 라이선스가 있을 수 있습니다.' },
       { q: 'MCP 서버는 Ollama 같은 로컬 모델과 함께 쓸 수 있습니까?', a: '모델은 서버가 아니라 연결하는 클라이언트에서 실행되므로, MCP와 내 로컬 모델을 모두 지원하는 클라이언트를 고르십시오. [5ire 웹사이트](https://5ire.app)는 모델 제공자 중 하나로 Ollama를 나열하고, [Ollama MCP 설정 가이드](/power-local-llm/local-ai-agents-with-mcp)는 작동하는 설정을 보여 줍니다. 스킬 스캐너 {app:skillspector}처럼 자체 분석에 로컬 모델을 호출할 수 있는 도구도 있습니다.' },
       { q: 'MCP 서버를 설치해도 안전합니까?', a: '자동으로 안전하지는 않습니다. 로컬 서버는 내 계정의 권한으로 실행되므로, 결함이 있거나 악의적인 서버는 파일을 읽거나 명령을 실행할 수 있습니다. 공식 [MCP 보안 모범 사례](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)는 접근 제한을 권장합니다. 개발사 페이지에서 설치하고, 서버가 무엇에 접근할 수 있는지 읽고, 작동하는 범위에서 가장 좁은 접근 권한을 주십시오. 이 가이드는 어떤 앱에 대한 보안 감사도 아닙니다.' },
-      { q: '어떤 MCP 서버를 골라야 합니까?', a: '이 가이드는 종류를 비교하며 순위가 없습니다. 이유가 있는 여덟 가지 추천은 [로컬 AI용 MCP 서버와 스킬 목록](/power-local-llm/best-local-mcp-servers)을 읽거나, 시스템별 목록을 이용하십시오: [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux), [오프라인 사용](/power-local-llm/best-local-mcp-servers-offline).' },
+      { q: '어떤 MCP 서버를 골라야 합니까?', a: '이 가이드는 종류를 비교하며 순위가 없습니다. 이유가 있는 12가지 추천은 [로컬 AI용 MCP 서버와 스킬 목록](/power-local-llm/best-local-mcp-servers)을 읽거나, 시스템별 목록을 이용하십시오: [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux), [오프라인 사용](/power-local-llm/best-local-mcp-servers-offline).' },
     ],
   },
   sources: {
@@ -121,7 +121,7 @@ export const copy: GuideCopy = {
   related: {
     title: '관련 글',
     items: [
-      '[로컬 AI용 MCP 서버와 스킬 추천](/power-local-llm/best-local-mcp-servers): 이유가 있는 여덟 가지 추천을 담은 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
+      '[로컬 AI용 MCP 서버와 스킬 추천](/power-local-llm/best-local-mcp-servers): 이유가 있는 12가지 추천을 담은 목록입니다. 이 가이드는 종류를 비교하며 추천은 없습니다.',
       '[Mac용 로컬 MCP 서버 추천](/power-local-llm/best-local-mcp-servers-for-mac): 한 시스템을 위한 자체 추천이 있는 별도 목록입니다.',
       '[Windows용 로컬 MCP 서버 추천](/power-local-llm/best-local-mcp-servers-for-windows): 한 시스템을 위한 자체 추천이 있는 별도 목록입니다.',
       '[Linux용 MCP 서버 추천](/power-local-llm/best-local-mcp-servers-for-linux): 한 시스템을 위한 자체 추천이 있는 별도 목록입니다.',
