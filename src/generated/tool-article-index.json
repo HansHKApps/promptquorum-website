@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fx-review",
         "title": "fx Review: A Small Native Coding Agent for Your Terminal",
         "url": "/power-local-llm/fx-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "timesheetme-review",
-        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
-        "url": "/power-local-llm/timesheetme-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 967,
+    "totalCount": 968,
     "capped": true
   },
   "llama.cpp": {
@@ -51337,6 +51337,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "archestra-review",
         "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
         "url": "/power-local-llm/archestra-review",
@@ -51366,17 +51374,9 @@
         "url": "/power-local-llm/darkmoon-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dstack-review",
-        "title": "dstack Review: Serve Models on Your Own GPU Servers",
-        "url": "/power-local-llm/dstack-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 1125,
+    "totalCount": 1126,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57357,6 +57357,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Applire": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "applire-review",
+        "title": "Applire Review: Tailored CVs With Dates Copied by Code",
+        "url": "/power-local-llm/applire-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }
