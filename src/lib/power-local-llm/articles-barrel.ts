@@ -1552,6 +1552,7 @@ import { article as a_resuma_review } from './articles/resuma-review'
 import { article as a_applire_review } from './articles/applire-review'
 import { article as a_destbreso_cv_generator_review } from './articles/destbreso-cv-generator-review'
 import { article as a_applyjin_review } from './articles/applyjin-review'
+import { article as a_open_accountant_review } from './articles/open-accountant-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3141,6 +3142,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'applire-review': a_applire_review,
   'destbreso-cv-generator-review': a_destbreso_cv_generator_review,
   'applyjin-review': a_applyjin_review,
+  'open-accountant-review': a_open_accountant_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

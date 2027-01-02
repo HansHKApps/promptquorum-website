@@ -59,6 +59,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "opensre-review",
         "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
         "url": "/power-local-llm/opensre-review",
@@ -70,14 +78,6 @@
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "synapseorch-review",
-        "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
-        "url": "/power-local-llm/synapseorch-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
@@ -20177,6 +20177,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -20214,17 +20222,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "atlarix-review",
-        "title": "Atlarix Review: A Cloud AI Agent with Local Roots",
-        "url": "/power-local-llm/atlarix-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 639,
+    "totalCount": 640,
     "capped": true
   },
   "Qdrant": {
@@ -51472,7 +51472,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1131,
+    "totalCount": 1132,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57753,6 +57753,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Open Accountant": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

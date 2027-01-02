@@ -6448,5 +6448,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "applyjin-review",
     "url": "/power-local-llm/applyjin-review"
+  },
+  "open-accountant": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-accountant-review",
+    "url": "/power-local-llm/open-accountant-review"
   }
 }
