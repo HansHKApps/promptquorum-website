@@ -6263,5 +6263,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "x-anylabeling-review",
     "url": "/power-local-llm/x-anylabeling-review"
+  },
+  "ai-playground": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ai-playground-review",
+    "url": "/power-local-llm/ai-playground-review"
   }
 }
