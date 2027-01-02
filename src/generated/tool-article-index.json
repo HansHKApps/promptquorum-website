@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fx-review",
         "title": "fx Review: A Small Native Coding Agent for Your Terminal",
         "url": "/power-local-llm/fx-review",
@@ -13078,7 +13086,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 161,
+    "totalCount": 162,
     "capped": true
   },
   "FluidVoice": {
@@ -18645,6 +18653,14 @@
         "title": "Reactive Resume Review: Free Open-Source Resume Builder",
         "url": "/power-local-llm/reactive-resume-review",
         "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -46521,6 +46537,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-writing-apps-for-windows",
         "title": "Best Local AI Writing Apps for Windows: 8 Picks for Word, Email and Markdown",
         "url": "/power-local-llm/best-local-ai-writing-apps-for-windows",
@@ -46582,17 +46606,9 @@
         "url": "/power-local-llm/swanlab-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agent-safehouse-review",
-        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
-        "url": "/power-local-llm/agent-safehouse-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 409,
+    "totalCount": 410,
     "capped": true
   },
   "AutoRAG": {
@@ -55744,6 +55760,14 @@
         "slug": "resume-matcher-review",
         "title": "Resume Matcher Review: Tailor Each Application With a Local Model",
         "url": "/power-local-llm/resume-matcher-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
       },

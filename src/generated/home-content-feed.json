@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Resume Builders: 3 Picks for Writing and Tailoring",
+    "excerpt": "Build and tailor your resume with a local model: Reactive Resume, Resume Matcher and Dossier compared by use, platforms, licence and data flow.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen",
+    "excerpt": "Lebenslauf mit lokalem Modell erstellen und anpassen: Reactive Resume, Resume Matcher und Dossier nach Zweck, Plattformen, Lizenz und Datenfluss.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter",
+    "excerpt": "Créez et adaptez votre CV avec un modèle local : Reactive Resume, Resume Matcher et Dossier comparés par usage, plateformes, licence et données.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIで履歴書・職務経歴書を作る：おすすめ3選",
+    "excerpt": "ローカルモデルで職務経歴書を作成・調整。Reactive Resume、Resume Matcher、Dossierを用途、対応OS、ライセンス、データの流れで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "最佳本地AI简历制作工具：写简历与定制简历的3个推荐",
+    "excerpt": "用本地模型制作和定制简历：按用途、支持平台、许可证和数据流向比较 Reactive Resume、Resume Matcher 和 Dossier。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar",
+    "excerpt": "Crea y adapta tu currículum con un modelo local: Reactive Resume, Resume Matcher y Dossier comparados por uso, plataformas, licencia y datos.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar",
+    "excerpt": "Crie e adapte seu currículo com um modelo local: Reactive Resume, Resume Matcher e Dossier comparados por uso, plataformas, licença e dados.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف",
+    "excerpt": "أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: مقارنة بين Reactive Resume وResume Matcher وDossier من حيث الاستخدام والمنصات والرخصة ومسار البيانات.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지",
+    "excerpt": "로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume, Resume Matcher, Dossier를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-resume-builders",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
     "excerpt": "10 RAG frameworks for building document search on your own machine: LlamaIndex, LangChain, Haystack, RAGFlow and more, by platform and licence.",
     "publishDate": "2027-01-01",
