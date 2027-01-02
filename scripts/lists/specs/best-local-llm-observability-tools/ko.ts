@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ko', SRC, {
+  title: '로컬 LLM 관측성 도구 추천: 추적과 비용을 위한 7선',
+  seo: '로컬 LLM 관측성 도구 추천 7선, 용도별 비교 가이드',
+  meta: 'LLM 앱과 코딩 에이전트의 동작 확인. Langfuse, Phoenix, Opik, MLflow, OpenLIT, Claude DevTools, CodeBurn을 용도와 기본 설정으로 비교합니다.',
+  tw: '추적, 평가, AI 코딩 비용을 확인하는 자체 호스팅·로컬 도구 7가지.',
+  intro: '앱을 추적하려면 {app:langfuse}, {app:phoenix}, {app:opik}, {app:mlflow}, {app:openlit} 중에서 고르세요. 내 컴퓨터의 AI 코딩 세션을 되짚으려면 {app:claude-devtools}가 Claude Code가 한 일을, {app:codeburn}이 세션 비용을 보여 줍니다. 사용 보고나 열린 로그인처럼 바꿔야 할 기본 설정이 있는 도구가 있어 각 항목에 확인할 점을 적었습니다. 마지막 표에는 관측성으로 분류한 디렉터리의 리뷰 완료 앱 {N}개가 나옵니다.',
+  audience: 'LLM 앱이나 AI 코딩 에이전트를 운영하며 추적과 비용을 자신의 컴퓨터나 서버에서 보려는 개발자',
+  term: '로컬 LLM 관측성',
+  kw: ['로컬 LLM 관측성', 'LLM 추적 자체 호스팅', '오픈소스 LLM 모니터링', 'Langfuse 대안 자체 호스팅', 'Claude Code 비용 추적', 'Ollama 추적'],
+  lead: '**대부분의 팀에는 추적, 평가, 디버깅이 가능한 자체 호스팅 플랫폼 Langfuse를 추천합니다. pip로 빠르게 시작하려면 Arize Phoenix, AI 코딩 비용을 보려면 CodeBurn입니다.**',
+  q: '로컬 LLM 관측성 도구는 무엇이 좋나요?',
+  a: '팀용 추적 플랫폼으로는 Langfuse를 추천합니다. Arize Phoenix는 pip로 시작하고, Opik은 실패를 테스트 사례로 만들며, MLflow는 기존 ML 기록과 함께 쓰고, OpenLIT은 OpenTelemetry를 씁니다. Claude DevTools는 Claude Code 로그를, CodeBurn은 비용 추정을 맡습니다.',
+  one: 'Langfuse, Phoenix, Opik, MLflow, OpenLIT은 LLM 앱의 동작을 기록하고, Claude DevTools와 CodeBurn은 AI 코딩 세션을 살핍니다.',
+  plain: '관측성이란 모델 호출을 모두 기록해, 답이 어디서 잘못됐고 얼마가 들었는지 찾을 수 있게 하는 것입니다.',
+  caveat: '추적 기록에는 프롬프트와 답변이 담기므로 저장 서버를 보호하세요.',
+  picks: [
+    ['오픈소스 LLM 엔지니어링 플랫폼', '팀용 추적 플랫폼', '**Langfuse는 LLM 앱을 추적, 평가, 디버깅하는 자체 호스팅 플랫폼입니다.** 핵심은 MIT 라이선스이며 [저장소](https://github.com/langfuse/langfuse)의 일부 기업 기능은 별도 상용 라이선스입니다. Docker Compose나 Kubernetes로 실행합니다.', '작은 단일 설치를 원하면 맞지 않습니다. ClickHouse를 쓰는 서버 구성입니다.'],
+    ['pip로 설치하는 추적과 평가', '내 컴퓨터에서 빠른 시작', '**Arize Phoenix는 LLM 앱을 추적하고 평가하며, 개발사는 자체 호스팅이 무료이고 기능 제한이 없다고 설명합니다.** [문서](https://arize.com/docs/phoenix/self-hosting)에 따르면 OpenTelemetry로 추적을 받고 pip로 시작합니다.', 'OSI 인정 오픈소스 라이선스가 필요하면 맞지 않습니다. [Elastic License 2.0](https://arize.com/docs/phoenix/self-hosting/license)입니다. 웹 화면은 [끄기](https://arize.com/docs/phoenix/self-hosting/security/privacy) 전까지 기본 분석을 수집합니다.'],
+    ['추적이 테스트 사례가 되는 도구', '실패를 테스트로 만들기', '**Opik은 추적을 모아 실패를 테스트 사례로 바꾸고 새 버전을 채점하는 Comet의 Apache-2.0 플랫폼입니다.** [저장소](https://github.com/comet-ml/opik)에 Docker와 Kubernetes 설치가 설명되어 있습니다.', '여러 사람이 개별 계정이 필요하면 맞지 않습니다. [자체 호스팅 개요](https://www.comet.com/docs/opik/self-host/overview)는 사용자 관리가 없다고 밝힙니다. [일일 사용 보고](https://github.com/comet-ml/opik/blob/main/apps/opik-documentation/documentation/fern/docs-v2/self-host/configure/anonymous_usage_statistics.mdx)는 기본으로 켜져 있고 끌 수 있습니다.'],
+    ['기존 실험 기록과 함께하는 추적', '모델 학습도 하는 팀', '**MLflow는 머신러닝 실행 기록과 함께 LLM 추적, 평가, 프롬프트를 남기는 Apache-2.0 플랫폼입니다.** 이 [프로젝트](https://github.com/mlflow/mlflow)는 LF Projects에 속합니다.', '기본 상태의 보호를 기대하면 맞지 않습니다. [보안 정책](https://github.com/mlflow/mlflow/blob/master/SECURITY.md)에 따르면 인증이 없는 서버에 접근할 수 있는 누구나 데이터를 읽고 바꿀 수 있습니다. 로그인을 켜고 최신 버전을 쓰세요.'],
+    ['OpenTelemetry 기반 추적과 평가', 'OpenTelemetry를 쓰는 팀', '**OpenLIT은 OpenTelemetry로 AI 앱의 동작을 기록하고 결과를 채점하는 Apache-2.0 플랫폼입니다.** [저장소](https://github.com/openlit/openlit)는 GPU 모니터링도 설명합니다.', '다른 사람이 접근하기 전에 기본 로그인과 데이터베이스 비밀번호를 바꾸고, 제공되는 [Docker Compose 파일](https://github.com/openlit/openlit/blob/main/docker-compose.yml)의 원격 측정 설정을 확인하세요.'],
+    ['Claude Code 세션 뷰어', 'Claude Code가 한 일 확인', '**Claude DevTools는 Claude Code 로그를 파일, 명령, 토큰 사용의 타임라인으로 보여 주는 MIT 라이선스의 무료 데스크톱 앱입니다.** [저장소](https://github.com/matt1398/claude-devtools)에서 macOS, Windows, Linux 설치 파일을 제공합니다.', '다른 에이전트나 운영 중인 앱에는 쓸 수 없습니다. Docker에서는 포트를 내 컴퓨터로 제한하세요. 제공되는 [Compose 파일](https://github.com/matt1398/claude-devtools/blob/v0.6.0/docker-compose.yml)은 호스트 주소를 지정하지 않습니다.'],
+    ['AI 코딩 도구 비용 추적기', 'AI 코딩 비용 파악', '**CodeBurn은 내 컴퓨터의 AI 코딩 도구 세션 파일을 읽어 프로젝트와 모델별 토큰 사용량과 추정 비용을 보여 줍니다.** [저장소](https://github.com/getagentseal/codeburn)에 따르면 MIT 라이선스로 무료입니다.', '금액은 청구서가 아닌 추정치입니다. 데스크톱 앱은 원격 측정이 켜진 채 시작하거나 한 번 묻습니다. [개인정보 설정](https://codeburn.app/docs/privacy)을 확인하세요.'],
+  ],
+  how: ['**무엇을 볼지 정하세요.** 내 앱인지, 쓰고 있는 코딩 에이전트인지 정합니다.', '**서버에 누가 접근하는지 확인하세요.** 일부 도구는 로그인을 켜거나 바꿔야 합니다.', '**사용 보고를 확인하세요.** 호스트 이름이나 집계가 비공개여야 하면 끄세요.', '**저장 공간을 계획하세요.** 추적 기록은 늘어나고 프롬프트 원문을 담습니다.'],
+  allTitle: '디렉터리의 모든 LLM 관측성 도구',
+  allText: '표에는 관측성으로 분류한 리뷰 완료 앱 {N}개가 알파벳순으로 나옵니다. 실행을 기록하는 게이트웨이와 학습 추적 도구도 포함됩니다.',
+  mistakes: ['**기본 설치를 그대로 공개하기.** 로그인과 비밀번호를 바꾸고 포트는 로컬로 두세요.', '**계획 없이 민감한 텍스트 기록하기.** 무엇을 얼마나 보관할지 정하세요.', '**비용 표시를 청구서로 읽기.** 공개 가격으로 추정한 값입니다.'],
+  faqs: [
+    ['로컬 LLM 관측성 도구는 무엇이 좋나요?', '팀 플랫폼은 Langfuse, pip로 빠른 시작은 Arize Phoenix, 실패를 테스트로 만들려면 Opik, 코딩 비용은 CodeBurn입니다.'],
+    ['Ollama 호출을 추적할 수 있나요?', '일부 도구로 가능합니다. OpenLIT은 Ollama 추적을 명시하고, Phoenix 등은 코드에서 보내는 OpenTelemetry 추적을 받습니다. 방법은 각 리뷰를 보세요.'],
+    ['데이터를 외부로 보내나요?', '기본으로 사용 통계를 보내는 도구가 있습니다. Phoenix, Opik, MLflow, OpenLIT, CodeBurn은 각각 설정을 확인하세요.'],
+    ['무료인가요?', '일곱 가지 모두 비용 없이 쓸 수 있습니다. 일부 개발사는 클라우드나 기업용 상품도 판매합니다.'],
+    ['서버가 필요한가요?', '플랫폼은 내 컴퓨터라도 서버로 실행합니다. Claude DevTools와 CodeBurn은 파일을 읽는 로컬 앱입니다.'],
+    ['추적과 평가는 같은가요?', '아닙니다. 추적은 일어난 일을 기록하고 평가는 답을 채점합니다. 둘 다 제공하는 플랫폼도 있습니다.'],
+  ],
+  about: ['LLM 관측성', '추적', '로컬 AI'],
+  guides: ['[로컬 LLM 평가 도구 추천](/power-local-llm/best-local-llm-evaluation-tools): 답을 채점하는 도구.', '[로컬 모델 학습·운영 도구 비교](/power-local-llm/local-llm-train-operate-compared): 관측성이 포함된 기능 표.'],
+})

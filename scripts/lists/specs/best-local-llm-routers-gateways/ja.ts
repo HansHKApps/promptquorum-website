@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ja', SRC, {
+  title: 'ローカルLLMルーター／ゲートウェイのおすすめ：1つのエンドポイントに6選',
+  seo: 'ローカルLLMゲートウェイおすすめ6選を用途別に比較',
+  meta: 'ローカルとクラウドのモデルを1つのAPIアドレスにまとめる。LiteLLM、Bifrost、llama-swap、Olla、vLLM Semantic Router、New APIを用途と初期設定で比較。',
+  tw: 'ローカルモデル向けのセルフホスト型ルーター／ゲートウェイ6種と選び方。',
+  intro: '多数のプロバイダーを1つのインターフェースで呼ぶなら{app:litellm}、Web画面のあるゲートウェイなら{app:bifrost}、必要時にローカルモデルを読み込むなら{app:llama-swap}、複数のモデルサーバーに負荷を分けるなら{app:olla}、依頼の内容でモデルを選ぶなら{app:vllm-semantic-router}、ユーザー・キー・利用枠の管理なら{app:new-api}です。まずアクセス設定を確認してください。ログインなしやサンプルのパスワードで起動するものがあります。末尾の表は、ルーター／ゲートウェイに分類した当ディレクトリのレビュー済みアプリ{N}件です。',
+  audience: 'モデルサーバーを1台以上運用し、単一の接続先、フェイルオーバー、アクセス制御を置きたい人',
+  term: 'ローカルLLM ルーター',
+  kw: ['ローカルLLM ルーター', 'LLMゲートウェイ セルフホスト', 'Ollama ロードバランサー', 'OpenAI互換プロキシ', 'llama-swap 代替', 'LiteLLM 代替', 'ローカルLLM ゲートウェイ'],
+  lead: '**多くの開発者にはLiteLLMがおすすめです。多数のプロバイダーとローカルサーバーをOpenAI互換の1つの窓口にできます。1台でモデルを切り替えるならllama-swap、複数台の分散ならOllaです。**',
+  q: 'ローカルLLMのルーターやゲートウェイはどれがおすすめですか？',
+  a: '多数のプロバイダーを1つにまとめるならLiteLLMです。BifrostはWeb画面、llama-swapはオンデマンド読み込み、Ollaは複数サーバーの分散、vLLM Semantic Routerは内容による選択、New APIはユーザーと利用枠の管理に向きます。',
+  one: 'LiteLLMは接続、BifrostはWeb画面、llama-swapはモデル切り替え、Ollaは負荷分散、vLLM Semantic Routerは内容による選択、New APIはユーザー管理です。',
+  plain: 'ルーターやゲートウェイは、アプリが接続する唯一の窓口で、依頼を適切なモデルやサーバーに渡します。',
+  caveat: '経路がクラウドに向いていれば、依頼はネットワークの外に出ます。',
+  picks: [
+    ['多数のプロバイダーへの共通窓口', '複数プロバイダーを同じ方法で呼ぶ', '**LiteLLMは、多数のLLMプロバイダーをOpenAI互換の1つのインターフェースで呼び出すオープンソースのゲートウェイ兼Pythonライブラリです。**中核はMITライセンスで、[リポジトリ](https://github.com/BerriAI/litellm)では企業向けコードを別ライセンスにしています。', '自分のサーバーへ振り分けるだけなら、より小さいプロキシで足ります。バージョンを固定し、更新前にプロジェクトのセキュリティ情報を確認してください。'],
+    ['Web画面のあるゲートウェイ', 'ブラウザで設定する', '**Bifrostは、ローカルのOllamaやvLLMとクラウドモデルへ1つのアドレスで依頼を送り、フォールバックもできるApache-2.0のゲートウェイです。**[リポジトリ](https://github.com/maximhq/bifrost)はWeb画面も説明しています。Enterprise版は別売りです。', '最初にパスワードを設定してください。[セットアップ手順](https://docs.getbifrost.ai/quickstart/gateway/setting-up)によると新規インスタンスにはありません。依頼と回答は[既定で記録](https://docs.getbifrost.ai/features/observability/default)されます。'],
+    ['1台向けモデル切り替え', '必要時にローカルモデルを切り替える', '**llama-swapは、OpenAIとAnthropic互換の1つのアドレスの裏でローカルモデルサーバーを必要時に起動する、MITライセンスの無料プロキシです。**[リポジトリ](https://github.com/mostlygeek/llama-swap)の説明どおり、推論サーバーは自分で用意し、名前でモデルを選びます。', '画面で設定したい人には向きません。設定ファイルを書きます。既定では[全インターフェースで待ち受け](https://github.com/mostlygeek/llama-swap/blob/main/llama-swap.go)、キーも不要なので両方設定してください。'],
+    ['モデルサーバー向けプロキシと負荷分散', '複数サーバーに負荷を分ける', '**Ollaは複数のモデルサーバーの前に1つのアドレスを置き、障害時に切り替えるApache-2.0の無料プロキシです。**[リポジトリ](https://github.com/thushan/olla)によるとOllama、LM Studio、vLLM、llama.cppに対応します。', 'ログイン機能が必要なら向きません。[セキュリティガイド](https://thushan.github.io/olla/configuration/practices/security/)は認証もTLSも内蔵していないとしています。前段にリバースプロキシを置いてください。'],
+    ['依頼内容を読むルーター', '内容でモデルを選ぶ', '**vLLM Semantic Routerは依頼を読み取り、ルールで選んだローカルかクラウドのモデルへ送ります。**[リポジトリ](https://github.com/vllm-project/semantic-router)によると、ダッシュボード付きのApache-2.0の無料Docker構成です。', 'サーバーが1台なら向きません。単純なプロキシよりかなり重い構成です。[ドキュメントの例](https://vllm-sr.ai/docs/installation/configuration/)は全インターフェースで待ち受けるため、APIキーを設定するか自分のPCに限定してください。'],
+    ['ユーザーと利用枠を持つゲートウェイ', 'アカウントと利用枠で共有', '**New APIは、AIプロバイダーと自分のモデルサーバーを1つのアドレスにまとめ、ユーザー、APIキー、利用枠、利用ログを扱います。**[リポジトリ](https://github.com/QuantumNous/new-api)によるとAGPL-3.0に帰属表示の条件を加えて無料です。', '初回起動前に[Composeファイル](https://github.com/QuantumNous/new-api/blob/main/docker-compose.yml)のサンプルパスワードを変え、こまめに更新してください。2026年に[セキュリティ勧告](https://github.com/QuantumNous/new-api/security/advisories)が公開されています。'],
+  ],
+  how: ['**課題を決めます。**多数のプロバイダー、モデル切り替え、負荷分散、内容による振り分け、アカウント管理のどれかです。', '**何よりアクセス設定。**待ち受けアドレス、キー、パスワードを確認します。', '**記録する範囲を決めます。**ゲートウェイはすべてのプロンプトを扱います。', '**バージョンを固定し、**更新前にリリースノートを読みます。'],
+  allTitle: 'ディレクトリのルーター／ゲートウェイ一覧',
+  allText: '表は、ルーター／ゲートウェイに分類したレビュー済みアプリ{N}件をアルファベット順に並べています。プロバイダー切り替えツールからクラスター向けゲートウェイまで含みます。',
+  mistakes: ['**キーなしでポートをネットワーク全体に開く。**', '**ローカルのゲートウェイならデータも外に出ないと考える。**クラウド経路ではプロンプトが送られます。', '**サーバー1台にルーターを足す。**アプリを直接サーバーに向けてください。'],
+  faqs: [
+    ['ローカルLLMのゲートウェイはどれがおすすめですか？', '多数のプロバイダーならLiteLLM、Web画面ならBifrost、1台ならllama-swap、複数サーバーならOllaです。'],
+    ['Ollama 1台にルーターは必要ですか？', '多くの場合は不要です。複数のサーバー、プロバイダー、ユーザーがあるときに役立ちます。'],
+    ['llama-swapとOllaの違いは？', 'llama-swapはモデルサーバーを必要時に起動して切り替え、Ollaは起動済みのサーバーへ依頼を振り分けます。'],
+    ['無料ですか？', '6つとも無料で使えます。BifrostとLiteLLMには有料の企業向け機能もあります。'],
+    ['インターネットに公開できますか？', '既定の設定では避けてください。先に認証とTLSを設定するか、私的ネットワーク内に置きます。'],
+    ['ローカルとクラウドを振り分けられますか？', 'LiteLLM、Bifrost、vLLM Semantic Routerなどができます。クラウド経路で何が外に出るか確認してください。'],
+  ],
+  about: ['LLMゲートウェイ', 'モデルルーティング', 'ローカルAI'],
+  guides: ['[ローカルLLMルーターとゲートウェイの比較](/power-local-llm/local-llm-routers-gateways-compared)：8種類の分類、対応環境、ライセンス。', '[ローカルLLMの可観測性ツールのおすすめ](/power-local-llm/best-local-llm-observability-tools)：通過する内容を確認する。'],
+})
