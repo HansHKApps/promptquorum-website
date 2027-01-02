@@ -118,7 +118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Origin: open source under Apache 2.0, in the CNCF Sandbox.",
           "Tools: ready-made servers for Kubernetes, Helm, Istio, Argo, Prometheus, Grafana and Cilium.",
-          "Default model provider: OpenAI, so set another one if data must stay inside.",
+          "Model choice: OpenAI by default, or your own Ollama server to keep the model in house.",
           "Price: no charge for the software."
         ],
         "callouts": [
@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Herkunft: Open Source unter Apache 2.0, in der CNCF Sandbox.",
           "Werkzeuge: fertige Server für Kubernetes, Helm, Istio, Argo, Prometheus, Grafana und Cilium.",
-          "Standard-Modellanbieter: OpenAI; für interne Daten einen anderen wählen.",
+          "Modellwahl: OpenAI als Standard oder ein eigener Ollama-Server im Haus.",
           "Preis: Die Software ist kostenlos."
         ],
         "callouts": [
@@ -761,7 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Origine : open source sous Apache 2.0, projet Sandbox de la CNCF.",
           "Outils : serveurs prêts pour Kubernetes, Helm, Istio, Argo, Prometheus, Grafana et Cilium.",
-          "Fournisseur par défaut : OpenAI ; changez-en si les données doivent rester chez vous.",
+          "Choix du modèle : OpenAI par défaut, ou votre propre serveur Ollama chez vous.",
           "Prix : logiciel gratuit."
         ],
         "callouts": [
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Origen: código abierto con Apache 2.0, proyecto Sandbox de la CNCF.",
           "Herramientas: servidores para Kubernetes, Helm, Istio, Argo, Prometheus, Grafana y Cilium.",
-          "Proveedor por defecto: OpenAI; cámbialo si los datos deben quedarse dentro.",
+          "Modelo a elegir: OpenAI por defecto, o tu propio servidor Ollama en casa.",
           "Precio: el software es gratis."
         ],
         "callouts": [
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Origem: código aberto sob Apache 2.0, projeto Sandbox da CNCF.",
           "Ferramentas: servidores para Kubernetes, Helm, Istio, Argo, Prometheus, Grafana e Cilium.",
-          "Provedor padrão: OpenAI; troque se os dados precisam ficar internos.",
+          "Escolha de modelo: OpenAI por padrão, ou seu próprio servidor Ollama interno.",
           "Preço: o software é gratuito."
         ],
         "callouts": [
@@ -1625,7 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "出自：Apache 2.0のオープンソースでCNCF Sandbox。",
           "ツール：Kubernetes、Helm、Istio、Argo、Prometheus、Grafana、Cilium向けを同梱。",
-          "既定のモデル提供元はOpenAI。社内にデータを留めるなら変更が必要です。",
+          "モデルは選択式。既定はOpenAIで、自社のOllamaサーバーも使えます。",
           "価格：ソフトウェアは無料。"
         ],
         "callouts": [
@@ -1913,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "来源：Apache 2.0 开源，CNCF Sandbox 项目。",
           "工具：自带面向 Kubernetes、Helm、Istio、Argo、Prometheus、Grafana、Cilium 的服务器。",
-          "默认模型提供方是 OpenAI，数据需留在内部时应改用其他方案。",
+          "模型可选：默认 OpenAI，也可使用自有 Ollama 服务器。",
           "价格：软件免费。"
         ],
         "callouts": [
@@ -2201,7 +2201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "المصدر: مفتوح برخصة Apache 2.0 ضمن CNCF Sandbox.",
           "الأدوات: خوادم جاهزة لـ Kubernetes وHelm وIstio وArgo وPrometheus وGrafana وCilium.",
-          "المزود الافتراضي OpenAI، فغيّره إن وجب بقاء البيانات في الداخل.",
+          "اختيار النموذج: OpenAI افتراضياً أو خادم Ollama الخاص بك.",
           "السعر: البرنامج مجاني."
         ],
         "callouts": [
@@ -2489,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "출처: Apache 2.0 오픈 소스, CNCF Sandbox.",
           "도구: Kubernetes, Helm, Istio, Argo, Prometheus, Grafana, Cilium용 서버 포함.",
-          "기본 모델 제공자는 OpenAI이므로 데이터를 내부에 두려면 바꾸세요.",
+          "모델 선택: 기본은 OpenAI이며 직접 운영하는 Ollama 서버도 쓸 수 있습니다.",
           "가격: 소프트웨어는 무료."
         ],
         "callouts": [

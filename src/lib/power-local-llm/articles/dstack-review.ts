@@ -206,7 +206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "**With only SSH fleets, jobs and model requests stay on your own machines and network.** Adding a cloud backend or dstack Sky moves workloads to those providers.",
+          "**With only SSH fleets, jobs and model requests can stay on your own machines and network.** Adding a cloud backend or dstack Sky moves workloads to those providers.",
           "The server sends error reports to Sentry only when you configure a Sentry address, according to the server code and deployment guide."
         ],
         "callouts": [
@@ -567,7 +567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "**Nur mit SSH-Fleets bleiben Jobs und Modellanfragen auf eigenen Rechnern und im eigenen Netz.** Mit Cloud-Backend oder dstack Sky wandern Lasten zu diesen Anbietern.",
+          "**Nur mit SSH-Fleets können Jobs und Modellanfragen auf eigenen Rechnern und im eigenen Netz bleiben.** Mit Cloud-Backend oder dstack Sky wandern Lasten zu diesen Anbietern.",
           "Fehlerberichte an Sentry sendet der Server laut Code und Deployment-Anleitung nur, wenn Sie eine Sentry-Adresse eintragen."
         ],
         "callouts": [
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "**Avec des flottes SSH seules, tâches et requêtes restent sur vos machines et votre réseau.** Un backend cloud ou dstack Sky déplace les charges chez ces fournisseurs.",
+          "**Avec des flottes SSH seules, tâches et requêtes peuvent rester sur vos machines et votre réseau.** Un backend cloud ou dstack Sky déplace les charges chez ces fournisseurs.",
           "D’après le code et le guide de déploiement, le serveur n’envoie des rapports d’erreur à Sentry que si vous indiquez une adresse Sentry."
         ],
         "callouts": [
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "**Solo con flotas SSH, los trabajos y las peticiones se quedan en tus equipos y tu red.** Un backend en la nube o dstack Sky lleva la carga a esos proveedores.",
+          "**Solo con flotas SSH, los trabajos y las peticiones pueden quedarse en tus equipos y tu red.** Un backend en la nube o dstack Sky lleva la carga a esos proveedores.",
           "Según el código y la guía de despliegue, el servidor solo envía informes de error a Sentry si configuras una dirección de Sentry."
         ],
         "callouts": [
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "**Apenas com frotas SSH, tarefas e requisições ficam nas suas máquinas e na sua rede.** Um backend de nuvem ou o dstack Sky leva a carga a esses provedores.",
+          "**Apenas com frotas SSH, tarefas e requisições podem ficar nas suas máquinas e na sua rede.** Um backend de nuvem ou o dstack Sky leva a carga a esses provedores.",
           "Segundo o código e o guia de implantação, o servidor só envia relatórios de erro ao Sentry se você configurar um endereço do Sentry."
         ],
         "callouts": [
@@ -1743,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "**SSHフリートだけなら、ジョブもモデルへの要求も自社の機器とネットワーク内にとどまります。** クラウドやdstack Skyを使うと処理は各事業者に移ります。",
+          "**SSHフリートだけなら、ジョブもモデルへの要求も自社の機器とネットワーク内にとどめられます。** クラウドやdstack Skyを使うと処理は各事業者に移ります。",
           "コードと導入ガイドによれば、Sentryのアドレスを設定したときだけサーバーはSentryへエラー報告を送ります。"
         ],
         "callouts": [
@@ -2037,7 +2037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "**仅用 SSH 集群时，任务和模型请求留在自己的机器和网络内。** 接入云后端或 dstack Sky 后，负载会交给相应服务商。",
+          "**仅用 SSH 集群时，任务和模型请求可以留在自己的机器和网络内。** 接入云后端或 dstack Sky 后，负载会交给相应服务商。",
           "根据服务器代码和部署指南，只有配置了 Sentry 地址，服务器才向 Sentry 发送错误报告。"
         ],
         "callouts": [
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "مسار البيانات والخصوصية",
         "content": [
-          "**مع أساطيل SSH وحدها تبقى المهام وطلبات النماذج داخل أجهزتك وشبكتك.** وعند إضافة سحابة أو dstack Sky تنتقل الأحمال إلى أولئك المزودين.",
+          "**مع أساطيل SSH وحدها يمكن أن تبقى المهام وطلبات النماذج داخل أجهزتك وشبكتك.** وعند إضافة سحابة أو dstack Sky تنتقل الأحمال إلى أولئك المزودين.",
           "وفق شيفرة الخادم ودليل النشر، لا يرسل الخادم تقارير أخطاء إلى Sentry إلا إذا ضبطت عنوان Sentry."
         ],
         "callouts": [
@@ -2625,7 +2625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "**SSH 플릿만 쓰면 작업과 모델 요청이 내 장비와 네트워크 안에 남습니다.** 클라우드 백엔드나 dstack Sky를 쓰면 해당 업체로 옮겨 갑니다.",
+          "**SSH 플릿만 쓰면 작업과 모델 요청이 내 장비와 네트워크 안에 둘 수 있습니다.** 클라우드 백엔드나 dstack Sky를 쓰면 해당 업체로 옮겨 갑니다.",
           "서버 코드와 배포 안내에 따르면 Sentry 주소를 설정한 경우에만 서버가 Sentry로 오류 보고를 보냅니다."
         ],
         "callouts": [

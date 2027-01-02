@@ -43,7 +43,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoon runs security agents against a target you are allowed to test and records each finding with its command and output.** **A local model keeps target data on your side.**",
+    "leadAnswerBlock": "**Darkmoon runs security agents against a target you are allowed to test and records each finding with its command and output.** **A local model can keep target data on your side.**",
     "quickAnswerTop": {
       "en": {
         "question": "Can Darkmoon run on a local model?",
@@ -122,7 +122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence: Community edition under AGPL-3.0; Pro is listed at EUR 149 per month, billed annually.",
           "Local models: the maker names Qwen3-Coder-30B on one 24 GB GPU as the efficient option.",
           "Reference setup: the maker tunes the tool around cloud Claude Opus models.",
-          "Evidence: the maker reports no independent benchmark."
+          "Evidence: the maker publishes its own benchmark runs."
         ],
         "callouts": [
           {
@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoon setzt Sicherheitsagenten auf ein Ziel an, das Sie testen dürfen, und dokumentiert jeden Fund mit Befehl und Ausgabe.** **Mit lokalem Modell bleiben Zieldaten bei Ihnen.**",
+    "leadAnswerBlock": "**Darkmoon setzt Sicherheitsagenten auf ein Ziel an, das Sie testen dürfen, und dokumentiert jeden Fund mit Befehl und Ausgabe.** **Mit lokalem Modell können Zieldaten bei Ihnen bleiben.**",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft Darkmoon mit einem lokalen Modell?",
@@ -481,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Lizenz: Community-Edition unter AGPL-3.0; Pro ist mit 149 EUR pro Monat bei jährlicher Zahlung gelistet.",
           "Lokale Modelle: Als effiziente Wahl nennt der Hersteller Qwen3-Coder-30B auf einer 24-GB-GPU.",
           "Referenz: Das Werkzeug ist laut Hersteller auf Claude-Opus-Cloudmodelle abgestimmt.",
-          "Belege: Laut Hersteller gibt es keinen unabhängigen Benchmark."
+          "Belege: Der Hersteller veröffentlicht eigene Benchmarkläufe."
         ],
         "callouts": [
           {
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoon lance des agents de sécurité sur une cible que vous avez le droit de tester et consigne chaque constat avec sa commande.** **Avec un modèle local, les données restent chez vous.**",
+    "leadAnswerBlock": "**Darkmoon lance des agents de sécurité sur une cible que vous avez le droit de tester et consigne chaque constat avec sa commande.** **Avec un modèle local, les données peuvent rester chez vous.**",
     "quickAnswerTop": {
       "fr": {
         "question": "Darkmoon fonctionne-t-il avec un modèle local ?",
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licence : édition Community sous AGPL-3.0 ; Pro affichée à 149 EUR par mois, facturée à l’année.",
           "Modèles locaux : l’éditeur cite Qwen3-Coder-30B sur un GPU de 24 Go comme option efficace.",
           "Référence : l’outil est réglé sur les modèles cloud Claude Opus, selon l’éditeur.",
-          "Preuves : l’éditeur indique qu’il n’existe aucun benchmark indépendant."
+          "Preuves : l’éditeur publie ses propres essais comparatifs."
         ],
         "callouts": [
           {
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoon lanza agentes de seguridad contra un objetivo que puedes probar y registra cada hallazgo con su comando y salida.** **Con un modelo local, los datos se quedan contigo.**",
+    "leadAnswerBlock": "**Darkmoon lanza agentes de seguridad contra un objetivo que puedes probar y registra cada hallazgo con su comando y salida.** **Con un modelo local, los datos pueden quedarse contigo.**",
     "quickAnswerTop": {
       "es": {
         "question": "¿Funciona Darkmoon con un modelo local?",
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licencia: edición Community con AGPL-3.0; Pro figura a 149 EUR al mes con pago anual.",
           "Modelos locales: como opción eficiente el fabricante cita Qwen3-Coder-30B en una GPU de 24 GB.",
           "Referencia: según el fabricante, está ajustada a los modelos en la nube Claude Opus.",
-          "Evidencia: el fabricante indica que no hay benchmark independiente."
+          "Evidencia: el fabricante publica sus propias pruebas de referencia."
         ],
         "callouts": [
           {
@@ -1278,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**O Darkmoon lança agentes de segurança contra um alvo que você pode testar e registra cada achado com comando e saída.** **Com modelo local, os dados ficam com você.**",
+    "leadAnswerBlock": "**O Darkmoon lança agentes de segurança contra um alvo que você pode testar e registra cada achado com comando e saída.** **Com modelo local, os dados podem ficar com você.**",
     "quickAnswerTop": {
       "pt": {
         "question": "O Darkmoon funciona com modelo local?",
@@ -1357,7 +1357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Licença: edição Community sob AGPL-3.0; a Pro aparece a 149 EUR por mês, cobrada anualmente.",
           "Modelos locais: como opção eficiente, o fabricante cita o Qwen3-Coder-30B em uma GPU de 24 GB.",
           "Referência: segundo o fabricante, é ajustado para os modelos em nuvem Claude Opus.",
-          "Evidência: o fabricante informa que não há benchmark independente."
+          "Evidência: o fabricante publica os próprios testes de referência."
         ],
         "callouts": [
           {
@@ -1570,7 +1570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoonは、テストを許可された対象にセキュリティエージェントを走らせ、発見ごとにコマンドと出力を残します。** **ローカルモデルなら対象のデータは手元にとどまります。**",
+    "leadAnswerBlock": "**Darkmoonは、テストを許可された対象にセキュリティエージェントを走らせ、発見ごとにコマンドと出力を残します。** **ローカルモデルなら対象のデータを手元に置けます。**",
     "quickAnswerTop": {
       "ja": {
         "question": "Darkmoonはローカルモデルで動きますか",
@@ -1649,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ライセンス：Community版はAGPL-3.0。Proは年払いで月149ユーロと掲載されています。",
           "ローカルモデル：効率的な選択肢として24GBのGPU1枚でのQwen3-Coder-30Bを挙げています。",
           "基準構成：開発元はクラウドのClaude Opus向けに調整しているとしています。",
-          "根拠：開発元によれば独立したベンチマークはありません。"
+          "根拠：開発元は自社のベンチマーク結果を公開しています。"
         ],
         "callouts": [
           {
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoon 让安全智能体对您有权测试的目标开展评估，每项发现都附命令与输出。** **使用本地模型时，目标数据留在本地。**",
+    "leadAnswerBlock": "**Darkmoon 让安全智能体对您有权测试的目标开展评估，每项发现都附命令与输出。** **使用本地模型时，目标数据可以留在本地。**",
     "quickAnswerTop": {
       "zh": {
         "question": "Darkmoon 能用本地模型吗",
@@ -1941,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "许可证：社区版采用 AGPL-3.0；Pro 标价每月 149 欧元，按年计费。",
           "本地模型：开发方把单张 24 GB 显卡运行 Qwen3-Coder-30B 列为高效选项。",
           "参考配置：开发方称工具针对云端 Claude Opus 模型调校。",
-          "证据：开发方表示目前没有独立基准测试。"
+          "证据：开发方公开了自己的基准测试记录。"
         ],
         "callouts": [
           {
@@ -2154,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**يطلق Darkmoon وكلاء أمنيين على هدف يحق لك اختباره ويوثّق كل نتيجة بأمرها ومخرجاتها.** **ومع نموذج محلي تبقى بيانات الهدف لديك.**",
+    "leadAnswerBlock": "**يطلق Darkmoon وكلاء أمنيين على هدف يحق لك اختباره ويوثّق كل نتيجة بأمرها ومخرجاتها.** **ومع نموذج محلي يمكن أن تبقى بيانات الهدف لديك.**",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل Darkmoon بنموذج محلي؟",
@@ -2233,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الترخيص: الإصدار المجتمعي برخصة AGPL-3.0، وسعر Pro المعلن 149 يورو شهرياً تُدفع سنوياً.",
           "النماذج المحلية: تذكر الشركة Qwen3-Coder-30B على بطاقة 24 جيجابايت خياراً فعالاً.",
           "الإعداد المرجعي: تقول الشركة إن الأداة مضبوطة على نماذج Claude Opus السحابية.",
-          "الأدلة: تذكر الشركة أنه لا يوجد قياس مرجعي مستقل."
+          "الأدلة: تنشر الشركة نتائج قياساتها المرجعية الخاصة."
         ],
         "callouts": [
           {
@@ -2446,7 +2446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "current_hardware_mentioned": [
       "24 GB GPU"
     ],
-    "leadAnswerBlock": "**Darkmoon은 테스트 권한이 있는 대상에 보안 에이전트를 실행하고 발견마다 명령과 출력을 남깁니다.** **로컬 모델을 쓰면 대상 데이터가 내 쪽에 남습니다.**",
+    "leadAnswerBlock": "**Darkmoon은 테스트 권한이 있는 대상에 보안 에이전트를 실행하고 발견마다 명령과 출력을 남깁니다.** **로컬 모델을 쓰면 대상 데이터를 내 쪽에 둘 수 있습니다.**",
     "quickAnswerTop": {
       "ko": {
         "question": "Darkmoon은 로컬 모델로 동작하나요",
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "라이선스: Community 판은 AGPL-3.0. Pro는 연간 결제 기준 월 149유로로 표시됩니다.",
           "로컬 모델: 개발사는 24GB GPU 한 장의 Qwen3-Coder-30B를 효율적인 선택으로 꼽습니다.",
           "기준 구성: 개발사는 클라우드 Claude Opus에 맞춰 조정했다고 합니다.",
-          "근거: 개발사에 따르면 독립 벤치마크는 없습니다."
+          "근거: 개발사는 자체 벤치마크 결과를 공개합니다."
         ],
         "callouts": [
           {
