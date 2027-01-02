@@ -1513,6 +1513,7 @@ import { article as a_siliconscope_review } from './articles/siliconscope-review
 import { article as a_x_anylabeling_review } from './articles/x-anylabeling-review'
 import { article as a_agency_orchestrator_review } from './articles/agency-orchestrator-review'
 import { article as a_baml_review } from './articles/baml-review'
+import { article as a_google_ai_edge_eloquent_review } from './articles/google-ai-edge-eloquent-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3063,6 +3064,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'x-anylabeling-review': a_x_anylabeling_review,
   'agency-orchestrator-review': a_agency_orchestrator_review,
   'baml-review': a_baml_review,
+  'google-ai-edge-eloquent-review': a_google_ai_edge_eloquent_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

@@ -51243,6 +51243,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "google-ai-edge-eloquent-review",
+        "title": "Google AI Edge Eloquent Review: Free On-Device Dictation",
+        "url": "/power-local-llm/google-ai-edge-eloquent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/ai-go-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "akatheon-review",
-        "title": "Akatheon Review: One Shared Memory for Your AI Agents",
-        "url": "/power-local-llm/akatheon-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1096,
+    "totalCount": 1097,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56063,6 +56063,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Google AI Edge Eloquent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "google-ai-edge-eloquent-review",
+        "title": "Google AI Edge Eloquent Review: Free On-Device Dictation",
+        "url": "/power-local-llm/google-ai-edge-eloquent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

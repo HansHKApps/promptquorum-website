@@ -1679,4 +1679,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'x-anylabeling-review': 'x-anylabeling-review',
   'agency-orchestrator-review': 'agency-orchestrator-review',
   'baml-review': 'baml-review',
+  'google-ai-edge-eloquent-review': 'google-ai-edge-eloquent-review',
 }

@@ -6273,5 +6273,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "baml-review",
     "url": "/power-local-llm/baml-review"
+  },
+  "google-ai-edge-eloquent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "google-ai-edge-eloquent-review",
+    "url": "/power-local-llm/google-ai-edge-eloquent-review"
   }
 }
