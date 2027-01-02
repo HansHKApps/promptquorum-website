@@ -1740,6 +1740,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'applyjin-review': 'applyjin-review',
   'open-accountant-review': 'open-accountant-review',
   'ofintech-desk-review': 'ofintech-desk-review',
+  'ai-agent-vision-review': 'ai-agent-vision-review',
   'rechly-review': 'rechly-review',
   'writeamp-review': 'writeamp-review',
   'boki-review': 'boki-review',

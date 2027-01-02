@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地 AI 搜索应用：9款适合搜索文件、笔记和网页的推荐',
-  seoTitle: '最佳本地 AI 搜索应用：文件、笔记、网页9款推荐',
-  metaDescription: '9款本地 AI 搜索应用，可搜索文件、笔记和网页：GNO、Omni、PixaFind、QMD、Smart Connections、Vane 等。对比平台、价格和许可证。',
-  twitterDescription: '该选哪款本地 AI 搜索应用？9款可搜索文件、笔记、手机或网页的应用，附应用记录中的价格、平台和许可证。',
-  intro: '想用本地 AI 搜索自己的文件、笔记和文档，或从网页获得带出处的回答，下面9款应用基本涵盖了常见做法：{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:refto} 和 {app:media-search}。这份清单帮你判断，哪一款适合你的电脑、笔记或手机。价格、平台、许可证和最近更新都取自各应用的目录记录，文末的表格列出了带有“本地搜索”标签的全部 {N} 款应用。',
+  title: '最佳本地 AI 搜索应用：10款适合搜索文件、笔记和网页的推荐',
+  seoTitle: '最佳本地 AI 搜索应用：文件、笔记、网页10款推荐',
+  metaDescription: '10款本地 AI 搜索应用，可搜索文件、笔记和网页：GNO、Omni、PixaFind、QMD、Smart Connections、Vane 等。对比平台、价格和许可证。',
+  twitterDescription: '该选哪款本地 AI 搜索应用？10款可搜索文件、笔记、手机或网页的应用，附应用记录中的价格、平台和许可证。',
+  intro: '想用本地 AI 搜索自己的文件、笔记和文档，或从网页获得带出处的回答，下面10款应用基本涵盖了常见做法：{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:ai-agent-vision}、{app:refto} 和 {app:media-search}。这份清单帮你判断，哪一款适合你的电脑、笔记或手机。价格、平台、许可证和最近更新都取自各应用的目录记录，文末的表格列出了带有“本地搜索”标签的全部 {N} 款应用。',
   audience: '想用运行在自己电脑、手机或服务器上的应用，查找自己的文件、笔记和文档，或从网页获得带出处回答的人',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 搜索',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '9款本地 AI 搜索应用按搜索对象和运行位置挑选，价格、平台和许可证取自各应用的目录记录。',
+    one: '10款本地 AI 搜索应用按搜索对象和运行位置挑选，价格、平台和许可证取自各应用的目录记录。',
     plain: '本地 AI 搜索应用会为你的文件、笔记或资料来源建立索引，既能按确切词语查找，也能按含义查找，有的还会给出带出处的回答。“本地”指应用及其索引运行在你自己的电脑、手机或服务器上，并可使用你自己托管的模型。有些应用还会用到托管模型或网页搜索，请留意“运行方式”一列。',
     items: [
       '按含义找文件：Mac 用 {app:omni}，Windows、Mac 或 Linux 用 {app:pixafind}，Android 用 {app:media-search}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       '在 Obsidian 里：{app:smart-connections}。从自己的服务器获得带出处的网页回答：{app:vane}。',
       '要搜索 Slack、Drive 等工作应用的团队：{app:onyx}。',
       '把保存的图片、PDF和网页放进一个资料库，支持Mac和测试版Windows：{app:refto}。',
+      "在视频中查找物体和动作（Windows + NVIDIA 显卡）：{app:ai-agent-vision}。",
       '与少量文档聊天是另一类任务，“与数据聊天”那一页专门介绍。',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**用一个搜索智能体查文件、邮件和聊天：**{app:autorag}；据其[官网](https://dazziapp.com/)，你的查询和检索到的片段会发送给你选择的模型提供方，也可以是本地的 Ollama 端点。',
       '**团队的工作应用，如 Slack 和 Drive：**{app:onyx}。**Android 手机：**{app:media-search}。',
       '**把保存的图片、PDF和网页放进一个资料库：**{app:refto}，支持 Mac 和测试版 Windows 的付费应用。',
+      "**在视频文件里找某个片段（Windows + NVIDIA 显卡）：**{app:ai-agent-vision}。",
       '**与少量文档聊天，而不是搜索整个资料库：**见 [本地 AI 与数据聊天：应用对比](/power-local-llm/local-ai-chat-with-data-compared)。**搜索屏幕历史：**{app:screenpipe} 和 {app:screenmind} 会保存可搜索的屏幕历史，属于另一类任务。',
       '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-search-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-search-apps-open-source)各有一份单独的列表，有各自的推荐。',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Refto 是一款付费、闭源的应用，把图片、视频、音频、PDF、文档和网页集中放进一个资料库，并按内容所呈现和所讲述的内容来查找。**[下载页面](https://refto.one/app/download)列出Apple芯片上的macOS 15及以上版本，以及64位Windows 10（2004或更新）或11的测试版。据[开发者官网](https://refto.one)介绍，AI默认在你的电脑上运行，资料库也留在本机。其[文档](https://refto.one/app/docs/for-agents)介绍了内置的本地MCP服务器，默认关闭。[价格页面](https://refto.one/app/pricing)写明每台电脑可免费试用15天，之后一次性购买并包含更新。',
       skip: '想要免费或开源应用，或需要Linux、Intel Mac的人请跳过：Windows版为测试版，暂无语音转文字，也缺少部分Mac功能。开发者称Windows安装程序尚未进行代码签名，因此Windows可能会发出警告；下载需要注册免费账号。其[隐私政策](https://refto.one/privacy)说明了可选的Cloud AI（测试版）：开启前一直关闭，开启后会把你所选项目的缩小副本发送到云服务。索引敏感文件前，请先阅读隐私政策。',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "在 NVIDIA 电脑上搜索视频内容",
+      bestFor: "在自己的录像中查找物体和动作",
+      why: "**AI Agent Vision 是一款 Windows 应用，可按文字描述、参考图片或动作顺序搜索视频，视觉模型在本机运行。**[产品页面](https://oxsionsoft.com/ai-agent-vision.html)列明需要 64 位 Windows 10 或 11，以及显存至少 6 GB 的 NVIDIA RTX 20 至 50 系列显卡。免费版每次搜索一个不超过 5 分钟的视频；Pro 版增加文件夹搜索和报告。",
+      skip: "如果你要搜索的是文档，或没有合适的 NVIDIA 显卡，就不适合：它只分析画面，不识别语音。软件不开源，2027年1月2日时未标出 Pro 版价格，[用户指南](https://oxsionsoft.com/ai-agent-vision-docs.html)称许可证验证需要联网。",
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向读一行可以了解一款应用，纵向读一列可以比较同一项信息。点击名称可打开它的 PromptQuorum 评测。所有信息均取自目录记录。',
   },
   how: {

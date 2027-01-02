@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Suchapps: 9 Empfehlungen für Dateien, Notizen und das Web',
+  title: 'Beste lokale KI-Suchapps: 10 Empfehlungen für Dateien, Notizen und das Web',
   seoTitle: 'Beste lokale KI-Suchapps für Dateien, Notizen und Web',
-  metaDescription: 'Neun lokale KI-Suchapps für Dateien, Notizen und das Web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane u. a. Plattformen, Preis und Lizenz.',
-  twitterDescription: 'Welche lokale KI-Suchapp passt zu Ihnen? Neun Apps, die Ihre Dateien, Notizen, Ihr Smartphone oder das Web durchsuchen, mit Preis, Plattformen und Lizenz aus den App-Einträgen.',
-  intro: 'Neun Apps decken die meisten Wege ab, die eigenen Dateien, Notizen und Dokumente mit lokaler KI zu durchsuchen oder belegte Antworten aus dem Web zu bekommen: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:refto} und {app:media-search}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer, Ihre Notizen oder Ihr Smartphone wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Lokale Suche“ auf.',
+  metaDescription: 'Zehn lokale KI-Suchapps für Dateien, Notizen und das Web: GNO, Omni, PixaFind, QMD, Smart Connections, Vane u. a. Plattformen, Preis und Lizenz.',
+  twitterDescription: 'Welche lokale KI-Suchapp passt zu Ihnen? Zehn Apps, die Ihre Dateien, Notizen, Ihr Smartphone oder das Web durchsuchen, mit Preis, Plattformen und Lizenz aus den App-Einträgen.',
+  intro: 'Zehn Apps decken die meisten Wege ab, die eigenen Dateien, Notizen und Dokumente mit lokaler KI zu durchsuchen oder belegte Antworten aus dem Web zu bekommen: {app:gno}, {app:omni}, {app:pixafind}, {app:qmd}, {app:smart-connections}, {app:vane}, {app:onyx}, {app:ai-agent-vision}, {app:refto} und {app:media-search}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer, Ihre Notizen oder Ihr Smartphone wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „Lokale Suche“ auf.',
   audience: 'Menschen, die in ihren eigenen Dateien, Notizen und Dokumenten etwas finden oder belegte Antworten aus dem Web erhalten wollen, mit einer App, die auf dem eigenen Computer, Smartphone oder Server läuft',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Suche',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Neun lokale KI-Suchapps, ausgewählt nach dem, was Sie durchsuchen, und nach dem Betriebsort; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zehn lokale KI-Suchapps, ausgewählt nach dem, was Sie durchsuchen, und nach dem Betriebsort; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine lokale KI-Suchapp baut einen Index über Ihre Dateien, Notizen oder Quellen auf und findet Dinge nach Bedeutung und nicht nur nach exakten Wörtern, teils mit einer Antwort, die ihre Quellen nennt. „Lokal“ heißt, dass die App und ihr Index auf Ihrem eigenen Computer, Smartphone oder Server laufen und ein Modell nutzen können, das Sie selbst betreiben. Manche nutzen zusätzlich gehostete Modelle oder die Websuche; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Dateien nach Bedeutung: {app:omni} am Mac, {app:pixafind} unter Windows, Mac oder Linux, {app:media-search} unter Android.',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'In Obsidian: {app:smart-connections}. Belegte Web-Antworten vom eigenen Server: {app:vane}.',
       'Ein Team, das Slack, Drive und ähnliche Arbeits-Apps durchsucht: {app:onyx}.',
       'Gespeicherte Bilder, PDFs und Webseiten in einer Bibliothek, auf dem Mac oder unter Windows (Beta): {app:refto}.',
+      "Videodateien nach Objekten und Handlungen durchsuchen, unter Windows mit NVIDIA-Karte: {app:ai-agent-vision}.",
       'Mit wenigen Dokumenten zu chatten ist eine andere Aufgabe; die Seite „Chat mit Ihren Daten“ deckt sie ab.',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**Dateien, Mails und Chats über einen Such-Agenten:** {app:autorag}; laut ihrer [Website](https://dazziapp.com/) gehen Ihre Anfrage und die gefundenen Auszüge an den Modellanbieter Ihrer Wahl, der auch ein lokaler Ollama-Endpunkt sein kann.',
       '**Die Arbeits-Apps eines Teams wie Slack und Drive:** {app:onyx}. **Ein Android-Smartphone:** {app:media-search}.',
       '**Gespeicherte Bilder, PDFs und Webseiten in einer Bibliothek:** {app:refto}, eine kostenpflichtige App für Mac und, als Beta, Windows.',
+      "**Eine Szene in Videodateien finden, unter Windows mit NVIDIA-Karte:** {app:ai-agent-vision}.",
       '**Mit wenigen Dokumenten chatten, statt eine ganze Bibliothek zu durchsuchen:** siehe [Lokale KI: Chat mit Ihren Daten im Vergleich](/power-local-llm/local-ai-chat-with-data-compared). **Den Bildschirmverlauf durchsuchen:** {app:screenpipe} und {app:screenmind} führen einen durchsuchbaren Verlauf Ihres Bildschirms, das ist eine andere Aufgabe.',
       '**Eine engere Liste:** Für [Mac](/power-local-llm/best-local-ai-search-apps-for-mac), [Windows](/power-local-llm/best-local-ai-search-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-search-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Refto ist eine kostenpflichtige Closed-Source-App, die Bilder, Videos, Audio, PDFs, Dokumente und Webseiten in einer Bibliothek hält und sie danach findet, was sie zeigen und sagen.** Die [Downloadseite](https://refto.one/app/download) nennt macOS 15 oder neuer auf Apple Silicon und, als Beta, Windows 10 (ab 2004) oder 11 mit 64 Bit. Laut der [Website des Herstellers](https://refto.one) läuft die KI standardmäßig auf Ihrem Computer, und die Bibliothek bleibt dort. Die [Dokumentation](https://refto.one/app/docs/for-agents) beschreibt einen eingebauten lokalen MCP-Server, der standardmäßig ausgeschaltet ist. Die [Preisseite](https://refto.one/app/pricing) nennt 15 Tage kostenlose Testzeit pro Computer, danach einen Einmalkauf mit enthaltenen Updates.',
       skip: 'Verzichten Sie darauf, wenn Sie eine kostenlose oder Open-Source-App, Linux oder einen Intel-Mac brauchen: Die Windows-Version ist eine Beta, noch ohne Speech-to-Text und ohne einige Mac-Funktionen. Laut Hersteller ist der Windows-Installer noch nicht codesigniert, sodass Windows warnen kann, und für den Download ist ein kostenloses Konto nötig. Die [Datenschutzerklärung](https://refto.one/privacy) beschreibt eine optionale Cloud AI (Beta), die aus ist, bis Sie sie einschalten, und dann verkleinerte Kopien der von Ihnen gewählten Inhalte an einen Cloud-Dienst sendet. Lesen Sie die Datenschutzerklärung, bevor Sie sensible Dateien indizieren.',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "Suche in Videodateien auf einem NVIDIA-PC",
+      bestFor: "Objekte und Handlungen in eigenen Aufnahmen finden",
+      why: "**AI Agent Vision ist eine Windows-App, die Videodateien per Beschreibung, Referenzbild oder Handlungsabfolge mit einem Bildmodell auf Ihrem PC durchsucht.** Die [Herstellerseite](https://oxsionsoft.com/ai-agent-vision.html) nennt Windows 10 oder 11 (64-Bit) und eine NVIDIA-RTX-Karte der Serien 20 bis 50 mit mindestens 6 GB Videospeicher. Die Gratisversion durchsucht jeweils ein Video bis 5 Minuten; Pro ergänzt Ordner und Berichte.",
+      skip: "Verzichten Sie darauf, wenn Sie Dokumente durchsuchen oder keine passende NVIDIA-Karte haben: Die App wertet nur Videobilder aus und erkennt keine Sprache. Sie ist nicht quelloffen, ein Pro-Preis war am 2. Januar 2027 nicht angegeben, und laut [Handbuch](https://oxsionsoft.com/ai-agent-vision-docs.html) braucht die Lizenzprüfung Internet.",
+    },
   ],
   table: {
-    title: 'Vergleich der 9 Empfehlungen',
+    title: 'Vergleich der 10 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

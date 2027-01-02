@@ -802,6 +802,7 @@ const HUB_THEMES: Array<{
       'boki-review',
       'rechly-review',
       'ofintech-desk-review',
+      'ai-agent-vision-review',
       'open-accountant-review',
       'swanlab-review',
       'dstack-review',

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI検索アプリおすすめ9選：ファイル・ノート・Webを検索',
-  seoTitle: 'ローカルAI検索アプリおすすめ9選｜ファイル・ノート・Web',
-  metaDescription: 'ファイル、ノート、Webを検索できるローカルAI検索アプリ9選。GNO、Omni、PixaFind、QMD、Smart Connections、Vaneなど。対応OS、価格、ライセンスを比較。',
-  twitterDescription: 'どのローカルAI検索アプリを選ぶべきか。ファイル、ノート、スマートフォン、Webを検索できる9つのアプリを、アプリ記録の価格・対応OS・ライセンスとあわせて紹介します。',
-  intro: '自分のファイル、ノート、文書をローカルAIで検索する方法や、出典付きの回答をWebから得る方法は、次の9つのアプリでほぼカバーできます。{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:refto}、{app:media-search}です。このリストは、お使いのパソコン、ノート、スマートフォンに合うものを選ぶためのものです。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「ローカル検索」タグの付いた{N}個のアプリをすべて載せています。',
+  title: 'ローカルAI検索アプリおすすめ10選：ファイル・ノート・Webを検索',
+  seoTitle: 'ローカルAI検索アプリおすすめ10選｜ファイル・ノート・Web',
+  metaDescription: 'ファイル、ノート、Webを検索できるローカルAI検索アプリ10選。GNO、Omni、PixaFind、QMD、Smart Connections、Vaneなど。対応OS、価格、ライセンスを比較。',
+  twitterDescription: 'どのローカルAI検索アプリを選ぶべきか。ファイル、ノート、スマートフォン、Webを検索できる10個のアプリを、アプリ記録の価格・対応OS・ライセンスとあわせて紹介します。',
+  intro: '自分のファイル、ノート、文書をローカルAIで検索する方法や、出典付きの回答をWebから得る方法は、次の10個のアプリでほぼカバーできます。{app:gno}、{app:omni}、{app:pixafind}、{app:qmd}、{app:smart-connections}、{app:vane}、{app:onyx}、{app:ai-agent-vision}、{app:refto}、{app:media-search}です。このリストは、お使いのパソコン、ノート、スマートフォンに合うものを選ぶためのものです。価格、対応OS、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には「ローカル検索」タグの付いた{N}個のアプリをすべて載せています。',
   audience: '自分のパソコン、スマートフォン、サーバーで動くアプリを使って、自分のファイル・ノート・文書を検索したい人、またはWebから出典付きの回答を得たい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI検索',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'ローカルAI検索アプリ9本を、何を検索するかと動作場所で選び、価格・対応OS・ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'ローカルAI検索アプリ10本を、何を検索するかと動作場所で選び、価格・対応OS・ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: 'ローカルAI検索アプリは、ファイル、ノート、情報源の索引を作り、正確な単語だけでなく意味でも探し、出典を示した回答を返すものもあります。「ローカル」とは、アプリと索引が自分のパソコン、スマートフォン、サーバーで動き、自分でホストするモデルを使えるという意味です。ホスト型モデルやWeb検索を併用するアプリもあるので、「動作環境」の列を確認してください。',
     items: [
       '意味でファイルを探す：Macは{app:omni}、Windows・Mac・Linuxは{app:pixafind}、Androidは{app:media-search}。',
@@ -31,6 +31,7 @@ export const copy: ListCopy = {
       'Obsidianの中では{app:smart-connections}。自分のサーバーから出典付きのWeb回答を得るなら{app:vane}。',
       'SlackやDriveなどの業務アプリを横断検索するチームには{app:onyx}。',
       '保存した画像、PDF、Webページを1つのライブラリに（Mac、Windowsはベータ）：{app:refto}。',
+      "動画内の物体や動作を検索（Windows＋NVIDIA GPU）：{app:ai-agent-vision}。",
       '少数の文書とチャットする用途は別の仕事で、「データとチャット」のページが扱っています。',
     ],
   },
@@ -45,6 +46,7 @@ export const copy: ListCopy = {
       '**ファイル、メール、チャットを1つの検索エージェントで：**{app:autorag}。[公式サイト](https://dazziapp.com/)によると、クエリと取得した抜粋は選んだモデル提供元に送られ、ローカルのOllamaエンドポイントも選べます。',
       '**SlackやDriveなどチームの業務アプリ：**{app:onyx}。**Androidスマートフォン：**{app:media-search}。',
       '**保存した画像、PDF、Webページを1つのライブラリに：**{app:refto}。Macと、ベータ版のWindowsに対応する有料アプリです。',
+      "**動画ファイル内の場面を探す（Windows＋NVIDIA GPU）：**{app:ai-agent-vision}。",
       '**ライブラリ全体の検索ではなく、少数の文書とのチャット：**[ローカルAIでデータとチャット：アプリ比較](/power-local-llm/local-ai-chat-with-data-compared)を参照してください。**画面の履歴を検索する：**{app:screenpipe}と{app:screenmind}は画面の検索可能な履歴を残すもので、別の仕事です。',
       '**さらに絞り込むなら：**[Mac](/power-local-llm/best-local-ai-search-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-search-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-search-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**Reftoは、画像、動画、音声、PDF、書類、Webページを1つのライブラリにまとめ、写っているものや語られている内容から探せる、有料・クローズドソースのアプリです。**[ダウンロードページ](https://refto.one/app/download)には、Appleシリコン搭載のmacOS 15以降と、ベータ版として64ビットのWindows 10（2004以降）または11が記載されています。[提供元のサイト](https://refto.one)によると、AIは標準でお使いのコンピュータ上で動き、ライブラリもそこに残ります。[ドキュメント](https://refto.one/app/docs/for-agents)には、標準ではオフになっている内蔵のローカルMCPサーバーが説明されています。[料金ページ](https://refto.one/app/pricing)には、コンピュータごとの15日間の無料体験のあと、アップデート込みの買い切りになると書かれています。',
       skip: '無料またはオープンソースのアプリ、Linux、Intel搭載Macが必要な場合は避けてください。Windows版はベータで、音声の文字起こしがまだなく、Mac版の一部の機能もありません。提供元によるとWindows版インストーラーはまだコード署名されていないため、Windowsが警告を出すことがあります。ダウンロードには無料アカウントが必要です。[プライバシーポリシー](https://refto.one/privacy)には、オンにするまで無効な任意のCloud AI（ベータ）があり、オンにすると選んだアイテムの縮小コピーがクラウドサービスに送られると書かれています。機密性のあるファイルを索引に入れる前に、プライバシーポリシーをお読みください。',
     },
+    {
+      slug: 'ai-agent-vision',
+      role: "NVIDIA搭載PCで動画の中身を検索",
+      bestFor: "手元の録画から物体や動作を探す",
+      why: "**AI Agent Visionは、説明文、参照画像、動作の順序で動画を検索し、画像モデルをPC内で動かすWindowsアプリです。**[製品ページ](https://oxsionsoft.com/ai-agent-vision.html)は、64ビットのWindows 10または11と、VRAM 6 GB以上のNVIDIA RTX 20～50シリーズを挙げています。無料版は5分以内の動画を1本ずつ検索でき、Pro版でフォルダー検索とレポートが加わります。",
+      skip: "文書を検索したい場合や、対応するNVIDIA GPUがない場合は避けてください。解析するのは映像だけで、音声は認識しません。ソースは非公開で、2027年1月2日時点でPro版の価格は記載がなく、[利用ガイド](https://oxsionsoft.com/ai-agent-vision-docs.html)によるとライセンス確認には通信が必要です。",
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読むと1つのアプリがわかり、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録から取っています。',
   },
   how: {
