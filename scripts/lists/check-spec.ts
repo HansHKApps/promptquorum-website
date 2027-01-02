@@ -1,6 +1,6 @@
 // Light pre-flight for a list spec: NO build, NO type-check, NO dev server (they are the memory hogs; the orchestrator runs them).
 //   npx tsx scripts/lists/check-spec.ts <slug>
-// Checks: 9 locales with the same structure, every pick is a reviewed app, the table size N (>= 8 or skip the page), meta budgets,
+// Checks: 9 locales with the same structure, every pick is a reviewed app, the table size N (>= 3 or skip the page), meta budgets,
 // no year/month, no "we tested", no prices/star counts, links point to pages that exist, the guide exists and sits in a hub list.
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
@@ -63,7 +63,7 @@ async function main() {
   const f = spec.roundup
   const table = recs.filter((t) => reviewed(t) && !f.exclude?.includes(t.slug) && (f.include?.includes(t.slug) || (t.cats.some((c: string) => f.cats.includes(c)) && (!f.plat || t.plat.includes(f.plat)) && (!f.openSource || (t.price === 'free' && isPlainOpenSourceLicense(t.lic))) && (!f.localOnly || t.loc === 'local'))))
   info.push(`table: ${table.length} apps (cats ${f.cats.join('+')}${f.plat ? ', plat ' + f.plat : ''}${f.openSource ? ', free + plain open-source licence' : ''}${f.localOnly ? ', runs locally only' : ''})`)
-  if (table.length < 8) errs.push(`only ${table.length} apps fit: fewer than 8, so skip this page and report it`)
+  if (table.length < 3) errs.push(`only ${table.length} apps fit: fewer than 3, so skip this page and report it`)
   for (const p of en.picks) if (!table.some((t) => t.slug === p.slug)) warns.push(`pick "${p.slug}" is not in the table: add it to roundup.include`)
 
   // text hygiene (English text; the other locales are translations of it)

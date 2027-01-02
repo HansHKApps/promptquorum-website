@@ -6291,6 +6291,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -6344,17 +6352,9 @@
         "url": "/power-local-llm/oats-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "refto-review",
-        "title": "Refto Review: On-Device AI Search for Images, Videos and PDFs on Mac and Windows",
-        "url": "/power-local-llm/refto-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 606,
+    "totalCount": 607,
     "capped": true
   },
   "Piper TTS": {
@@ -8281,6 +8281,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
         "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
@@ -8342,17 +8350,9 @@
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 56,
+    "totalCount": 57,
     "capped": true
   },
   "ComfyUI": {
@@ -8363,6 +8363,14 @@
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -8428,17 +8436,9 @@
         "url": "/power-local-llm/mix-studio-review",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mold-review",
-        "title": "Mold Review: Free Local Image and Video Generator",
-        "url": "/power-local-llm/mold-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
       }
     ],
-    "totalCount": 58,
+    "totalCount": 59,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -8449,6 +8449,14 @@
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -8514,17 +8522,9 @@
         "url": "/power-local-llm/lm-mini-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "controlnet-review",
-        "title": "ControlNet Review: Structural Control for Stable Diffusion",
-        "url": "/power-local-llm/controlnet-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Invoke AI": {
@@ -11295,6 +11295,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
         "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
@@ -11342,7 +11350,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "MacWhisper": {
@@ -17637,6 +17645,14 @@
     "articles": [
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -17652,7 +17668,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "NVIDIA Dynamo": {
@@ -21142,7 +21158,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -22396,7 +22412,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22426,7 +22442,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22496,7 +22512,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22550,7 +22566,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -22596,7 +22612,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23833,6 +23849,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
+        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
+        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -23872,7 +23896,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "ReadAnyDoc": {
@@ -24727,6 +24751,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
         "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
@@ -24766,7 +24798,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Guaardvark": {
@@ -24882,7 +24914,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24968,7 +25000,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25030,7 +25062,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -28071,6 +28103,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "1panel-review",
         "title": "1Panel Review: Ollama and AI Agents on Your Own Linux Server",
         "url": "/power-local-llm/1panel-review",
@@ -28102,7 +28142,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "DeepChat": {
@@ -37276,7 +37316,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40230,7 +40270,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -41690,7 +41730,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43154,7 +43194,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43240,7 +43280,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps-for-mac",
-        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46569,6 +46609,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "career-ops-review",
         "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
         "url": "/power-local-llm/career-ops-review",
@@ -46598,17 +46646,9 @@
         "url": "/power-local-llm/okf-agent-memory-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ostt-review",
-        "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
-        "url": "/power-local-llm/ostt-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 412,
+    "totalCount": 413,
     "capped": true
   },
   "AutoRAG": {
@@ -47999,6 +48039,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-photo-editing-upscaling-apps-for-mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps for Mac: 9 Picks by Chip and macOS Version",
+        "url": "/power-local-llm/best-local-photo-editing-upscaling-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-video-editing-compared",
         "title": "Local AI Video Editing Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-video-editing-compared",
@@ -48006,7 +48062,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 7,
     "capped": false
   },
   "VieNeu-TTS": {
@@ -51321,6 +51377,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -51328,7 +51392,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Verdict": {
@@ -52557,6 +52621,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -52564,7 +52636,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Mix Studio": {
@@ -56311,6 +56383,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-one-click-installers",
+        "title": "Best Local AI Installers: 7 One-Click Setup Picks",
+        "url": "/power-local-llm/best-local-ai-one-click-installers",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
         "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
@@ -56342,7 +56422,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "OATS": {

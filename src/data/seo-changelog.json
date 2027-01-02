@@ -293652,5 +293652,25 @@
       "t14": "2027-01-15",
       "t28": "2027-01-29"
     }
+  },
+  {
+    "id": "948b5812-9063-48f4-bc13-0cae33b1718d",
+    "slug": "/power-local-llm/best-local-ai-one-click-installers",
+    "date": "2027-01-02T11:18:19.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Installers: 7 One-Click Setup Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai installer",
+      "one click local ai",
+      "pinokio alternative"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
