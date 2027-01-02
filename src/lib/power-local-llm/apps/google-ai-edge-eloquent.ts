@@ -11,6 +11,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'hybrid',
   platforms: ['ios', 'ipados'],
+  worksWith: null,
   engine: 'builtin',
   license: 'Proprietary (closed source)',
   price: 'free',
