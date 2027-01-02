@@ -369,6 +369,15 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_data_labeling_tools } from './articles/best-local-data-labeling-tools'
+import { article as a_best_local_llm_gpu_monitoring_apps } from './articles/best-local-llm-gpu-monitoring-apps'
+import { article as a_best_local_ai_agent_sandboxes } from './articles/best-local-ai-agent-sandboxes'
+import { article as a_best_local_ai_deep_research_tools } from './articles/best-local-ai-deep-research-tools'
+import { article as a_best_local_ai_smart_home_apps } from './articles/best-local-ai-smart-home-apps'
+import { article as a_best_local_ai_developer_tools } from './articles/best-local-ai-developer-tools'
+import { article as a_best_local_ai_fine_tuning_tools } from './articles/best-local-ai-fine-tuning-tools'
+import { article as a_best_local_ai_sdks } from './articles/best-local-ai-sdks'
+import { article as a_best_local_ai_agent_frameworks } from './articles/best-local-ai-agent-frameworks'
 import { article as a_best_local_ai_resume_builders } from './articles/best-local-ai-resume-builders'
 import { article as a_best_local_rag_frameworks } from './articles/best-local-rag-frameworks'
 import { article as a_best_local_chat_with_documents_apps } from './articles/best-local-chat-with-documents-apps'
@@ -1773,6 +1782,15 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-data-labeling-tools': a_best_local_data_labeling_tools,
+  'best-local-llm-gpu-monitoring-apps': a_best_local_llm_gpu_monitoring_apps,
+  'best-local-ai-agent-sandboxes': a_best_local_ai_agent_sandboxes,
+  'best-local-ai-deep-research-tools': a_best_local_ai_deep_research_tools,
+  'best-local-ai-smart-home-apps': a_best_local_ai_smart_home_apps,
+  'best-local-ai-developer-tools': a_best_local_ai_developer_tools,
+  'best-local-ai-fine-tuning-tools': a_best_local_ai_fine_tuning_tools,
+  'best-local-ai-sdks': a_best_local_ai_sdks,
+  'best-local-ai-agent-frameworks': a_best_local_ai_agent_frameworks,
   'best-local-ai-resume-builders': a_best_local_ai_resume_builders,
   'best-local-rag-frameworks': a_best_local_rag_frameworks,
   'best-local-chat-with-documents-apps': a_best_local_chat_with_documents_apps,

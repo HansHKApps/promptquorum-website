@@ -293652,5 +293652,65 @@
       "t14": "2027-01-15",
       "t28": "2027-01-29"
     }
+  },
+  {
+    "id": "583d08b3-247d-4c99-9155-2b66a595e965",
+    "slug": "/power-local-llm/best-local-ai-agent-sandboxes",
+    "date": "2027-01-02T08:55:51.607Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Agent Sandboxes: Clear Limits on Your Own Machine"
+      }
+    ],
+    "reason": "New best agent sandboxes list page",
+    "queries": [
+      "ai agent sandbox",
+      "sandbox ai agent locally",
+      "agent sandbox mac"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "995d5216-2ee2-44a2-b4b6-a17bf6bd36de",
+    "slug": "/power-local-llm/best-local-llm-gpu-monitoring-apps",
+    "date": "2027-01-02T10:37:14.912Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing"
+      }
+    ],
+    "reason": "New GPU monitoring list page",
+    "queries": [
+      "gpu monitor local llm",
+      "llm vram monitor",
+      "mac gpu monitor ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0962ab6b-1368-4cdd-b7b8-4090094407d1",
+    "slug": "/power-local-llm/best-local-data-labeling-tools",
+    "date": "2027-01-02T10:42:54.911Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine"
+      }
+    ],
+    "reason": "New data labeling list page",
+    "queries": [
+      "local data labeling tool",
+      "self hosted annotation tool",
+      "offline image annotation"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
