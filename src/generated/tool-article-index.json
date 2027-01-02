@@ -51227,6 +51227,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "darkmoon-review",
+        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
+        "url": "/power-local-llm/darkmoon-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dstack-review",
         "title": "dstack Review: Serve Models on Your Own GPU Servers",
         "url": "/power-local-llm/dstack-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/agent-safehouse-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ai-go-review",
-        "title": "AI:GO Review: Split Big Models Across Your Macs",
-        "url": "/power-local-llm/ai-go-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1097,
+    "totalCount": 1098,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56056,6 +56056,28 @@
         "slug": "kagent-review",
         "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
         "url": "/power-local-llm/kagent-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Darkmoon": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "darkmoon-review",
+        "title": "Darkmoon Review: AI Penetration Testing With Local Models",
+        "url": "/power-local-llm/darkmoon-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },

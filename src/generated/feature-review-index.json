@@ -6278,5 +6278,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "kagent-review",
     "url": "/power-local-llm/kagent-review"
+  },
+  "darkmoon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "darkmoon-review",
+    "url": "/power-local-llm/darkmoon-review"
   }
 }

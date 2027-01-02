@@ -1514,6 +1514,7 @@ import { article as a_x_anylabeling_review } from './articles/x-anylabeling-revi
 import { article as a_geti_review } from './articles/geti-review'
 import { article as a_dstack_review } from './articles/dstack-review'
 import { article as a_kagent_review } from './articles/kagent-review'
+import { article as a_darkmoon_review } from './articles/darkmoon-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3065,6 +3066,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'geti-review': a_geti_review,
   'dstack-review': a_dstack_review,
   'kagent-review': a_kagent_review,
+  'darkmoon-review': a_darkmoon_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
