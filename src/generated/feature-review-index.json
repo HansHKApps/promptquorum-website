@@ -6198,5 +6198,70 @@
     "cluster": "power-local-llm",
     "urlSlug": "local-studio-review",
     "url": "/power-local-llm/local-studio-review"
+  },
+  "ai-go": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ai-go-review",
+    "url": "/power-local-llm/ai-go-review"
+  },
+  "fully-local-transcribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fully-local-transcribe-review",
+    "url": "/power-local-llm/fully-local-transcribe-review"
+  },
+  "kea-voice": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kea-voice-review",
+    "url": "/power-local-llm/kea-voice-review"
+  },
+  "local-transcriber": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-transcriber-review",
+    "url": "/power-local-llm/local-transcriber-review"
+  },
+  "voiceflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voiceflow-review",
+    "url": "/power-local-llm/voiceflow-review"
+  },
+  "vocaldi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocaldi-review",
+    "url": "/power-local-llm/vocaldi-review"
+  },
+  "ia-locale-facile-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ia-locale-facile-studio-review",
+    "url": "/power-local-llm/ia-locale-facile-studio-review"
+  },
+  "oats": {
+    "cluster": "power-local-llm",
+    "urlSlug": "oats-review",
+    "url": "/power-local-llm/oats-review"
+  },
+  "braina": {
+    "cluster": "power-local-llm",
+    "urlSlug": "braina-review",
+    "url": "/power-local-llm/braina-review"
+  },
+  "penguinharness": {
+    "cluster": "power-local-llm",
+    "urlSlug": "penguinharness-review",
+    "url": "/power-local-llm/penguinharness-review"
+  },
+  "agent-safehouse": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agent-safehouse-review",
+    "url": "/power-local-llm/agent-safehouse-review"
+  },
+  "siliconscope": {
+    "cluster": "power-local-llm",
+    "urlSlug": "siliconscope-review",
+    "url": "/power-local-llm/siliconscope-review"
+  },
+  "x-anylabeling": {
+    "cluster": "power-local-llm",
+    "urlSlug": "x-anylabeling-review",
+    "url": "/power-local-llm/x-anylabeling-review"
   }
 }

@@ -1830,6 +1830,19 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'resume-matcher-review',
   'ostt-review',
   'local-studio-review',
+  'ai-go-review',
+  'fully-local-transcribe-review',
+  'kea-voice-review',
+  'local-transcriber-review',
+  'voiceflow-review',
+  'vocaldi-review',
+  'ia-locale-facile-studio-review',
+  'oats-review',
+  'braina-review',
+  'penguinharness-review',
+  'agent-safehouse-review',
+  'siliconscope-review',
+  'x-anylabeling-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

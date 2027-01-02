@@ -1176,6 +1176,19 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'resume-matcher': 'resume-matcher',
   'ostt': 'ostt',
   'local-studio': 'local-studio',
+  'ai-go': 'ai-go',
+  'fully-local-transcribe': 'fully-local-transcribe',
+  'kea-voice': 'kea-voice',
+  'local-transcriber': 'local-transcriber',
+  'voiceflow': 'voiceflow',
+  'vocaldi': 'vocaldi',
+  'ia-locale-facile-studio': 'ia-locale-facile-studio',
+  'oats': 'oats',
+  'braina': 'braina',
+  'penguinharness': 'penguinharness',
+  'agent-safehouse': 'agent-safehouse',
+  'siliconscope': 'siliconscope',
+  'x-anylabeling': 'x-anylabeling',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
