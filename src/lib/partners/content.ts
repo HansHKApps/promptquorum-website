@@ -100,15 +100,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Languages', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Pages', value: 'About 18,000', note: 'Site-wide' },
       ],
-      metricsAsOf: 'Google Search numbers above cover 4 to 31 December 2026.',
+      metricsAsOf: 'Google Search and Umami figures cover 4 to 31 December 2026. Microsoft Clarity figures date from mid-November 2026.',
       countriesIntro:
         'Readers do not sit in one market. Japan, the United States, South Korea and Germany each deliver 13 to 15 percent of Google Search clicks, and together account for more than half. Every page exists in all 9 languages, so companies selling into Japan, Korea, Germany or France can reach readers there in their own language. The live country breakdown below updates automatically.',
       whoHeading: 'Who is reading',
       who: [
         'Most visitors use a laptop or desktop; Windows, macOS, iOS, Android and Linux all appear in the device mix.',
         'Readers search for specific tools and setups: LM Studio, Open WebUI, SillyTavern, KoboldCpp, Automatic1111, Home Assistant, DGX Spark, eGPU builds.',
-        'About a quarter of visitors arrive through privacy-focused search engines such as DuckDuckGo, Brave, Ecosia and Qwant (Umami, 1 to 8 and 14 to 20 Nov 2026).',
-        'About 40 to 50% of visitors browse in a language other than English (Umami, 1 to 8 and 14 to 20 Nov 2026).',
+        'About a quarter of visitors arrive through privacy-focused search engines such as DuckDuckGo, Brave, Ecosia and Qwant (Umami, 4 to 31 December 2026).',
+        'About half of visitors browse in a language other than English (Umami, 4 to 31 December 2026).',
       ],
       whatHeading: 'What they read',
       what: [
@@ -119,9 +119,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: 'Where the audience comes from',
       from:
-        'Search is the main channel. Google referred about 51%, DuckDuckGo about 17%, Bing about 8% and Brave about 6% of visitors (Umami, 1 to 8 and 14 to 20 Nov 2026). PromptQuorum pages also appear as cited sources inside Google’s AI answers.',
+        'Search is the main channel. Google referred about 49%, DuckDuckGo about 17%, Bing about 8% and Brave about 7% of visitors (Umami, 4 to 31 December 2026). PromptQuorum pages also appear as cited sources inside Google’s AI answers.',
       footnote:
-        'Figures are from Google Search Console (28 days to 31 December 2026), Umami (1 to 8 and 14 to 20 November 2026) and Microsoft Clarity (mid-November 2026). Visit and page-view figures include some automated traffic; Microsoft Clarity flags roughly 20 to 35 percent of sessions as bots.',
+        'Figures are from Google Search Console and Umami (4 to 31 December 2026) and Microsoft Clarity (mid-November 2026). Visit and page-view figures include some automated traffic; Microsoft Clarity flags roughly 20 to 35 percent of sessions as bots.',
     },
     stats: {
       heading: 'Live traffic',
@@ -179,15 +179,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Sprachen', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Seiten', value: 'Etwa 18.000', note: 'Website-weit' },
       ],
-      metricsAsOf: 'Die Zahlen zur Google-Suche oben beziehen sich auf den 4. bis 31. Dezember 2026.',
+      metricsAsOf: 'Die Zahlen zu Google-Suche und Umami beziehen sich auf den 4. bis 31. Dezember 2026. Die Zahlen von Microsoft Clarity stammen von Mitte November 2026.',
       countriesIntro:
         'Die Leserschaft konzentriert sich nicht auf einen Markt. Japan, die USA, Südkorea und Deutschland liefern jeweils 13 bis 15 Prozent der Google-Suchklicks und zusammen mehr als die Hälfte. Jede Seite existiert in allen 9 Sprachen, sodass Unternehmen, die nach Japan, Korea, Deutschland oder Frankreich verkaufen, Leser dort in ihrer eigenen Sprache erreichen können. Die Länderaufstellung unten aktualisiert sich automatisch live.',
       whoHeading: 'Wer liest',
       who: [
         'Die meisten Besucher nutzen Laptop oder Desktop; Windows, macOS, iOS, Android und Linux sind alle im Geräte-Mix vertreten.',
         'Leser suchen nach konkreten Tools und Setups: LM Studio, Open WebUI, SillyTavern, KoboldCpp, Automatic1111, Home Assistant, DGX Spark, eGPU-Aufbauten.',
-        'Etwa ein Viertel der Besucher kommt über datenschutzorientierte Suchmaschinen wie DuckDuckGo, Brave, Ecosia und Qwant (Umami, 1. bis 8. und 14. bis 20. November 2026).',
-        'Etwa 40 bis 50 % der Besucher nutzen die Seite in einer anderen Sprache als Englisch (Umami, 1. bis 8. und 14. bis 20. November 2026).',
+        'Etwa ein Viertel der Besucher kommt über datenschutzorientierte Suchmaschinen wie DuckDuckGo, Brave, Ecosia und Qwant (Umami, 4. bis 31. Dezember 2026).',
+        'Etwa die Hälfte der Besucher nutzt die Seite in einer anderen Sprache als Englisch (Umami, 4. bis 31. Dezember 2026).',
       ],
       whatHeading: 'Was gelesen wird',
       what: [
@@ -198,9 +198,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: 'Woher die Leserschaft kommt',
       from:
-        'Die Suche ist der wichtigste Kanal. Google verwies etwa 51 %, DuckDuckGo etwa 17 %, Bing etwa 8 % und Brave etwa 6 % der Besucher (Umami, 1. bis 8. und 14. bis 20. November 2026). PromptQuorum-Seiten erscheinen außerdem als zitierte Quellen in den KI-Antworten von Google.',
+        'Die Suche ist der wichtigste Kanal. Google verwies etwa 49 %, DuckDuckGo etwa 17 %, Bing etwa 8 % und Brave etwa 7 % der Besucher (Umami, 4. bis 31. Dezember 2026). PromptQuorum-Seiten erscheinen außerdem als zitierte Quellen in den KI-Antworten von Google.',
       footnote:
-        'Die Zahlen stammen aus der Google Search Console (28 Tage bis 31. Dezember 2026), aus Umami (1. bis 8. und 14. bis 20. November 2026) und aus Microsoft Clarity (Mitte November 2026). Die Zahlen zu Besuchen und Seitenaufrufen enthalten einen Anteil automatisierten Datenverkehrs; Microsoft Clarity stuft etwa 20 bis 35 Prozent der Sitzungen als Bots ein.',
+        'Die Zahlen stammen aus der Google Search Console und aus Umami (4. bis 31. Dezember 2026) sowie aus Microsoft Clarity (Mitte November 2026). Die Zahlen zu Besuchen und Seitenaufrufen enthalten einen Anteil automatisierten Datenverkehrs; Microsoft Clarity stuft etwa 20 bis 35 Prozent der Sitzungen als Bots ein.',
     },
     stats: {
       heading: 'Live-Zugriffszahlen',
@@ -258,15 +258,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Langues', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Pages', value: 'Environ 18 000', note: "Sur l'ensemble du site" },
       ],
-      metricsAsOf: 'Les chiffres de recherche Google ci-dessus portent sur la période du 4 au 31 décembre 2026.',
+      metricsAsOf: 'Les chiffres de recherche Google et d’Umami portent sur la période du 4 au 31 décembre 2026. Ceux de Microsoft Clarity datent de mi-novembre 2026.',
       countriesIntro:
         "Les lecteurs ne se concentrent pas sur un seul marché. Le Japon, les États-Unis, la Corée du Sud et l'Allemagne apportent chacun 13 à 15 % des clics de recherche Google, et plus de la moitié ensemble. Chaque page existe dans les 9 langues, donc les entreprises qui vendent au Japon, en Corée, en Allemagne ou en France peuvent atteindre ces lecteurs dans leur propre langue. Le détail par pays en direct ci-dessous se met à jour automatiquement.",
       whoHeading: 'Qui lit',
       who: [
         "La plupart des visiteurs utilisent un ordinateur portable ou de bureau ; Windows, macOS, iOS, Android et Linux figurent tous dans le mix d'appareils.",
         'Les lecteurs recherchent des outils et configurations précis : LM Studio, Open WebUI, SillyTavern, KoboldCpp, Automatic1111, Home Assistant, DGX Spark, montages eGPU.',
-        "Environ un quart des visiteurs arrive via des moteurs de recherche axés sur la confidentialité comme DuckDuckGo, Brave, Ecosia et Qwant (Umami, du 1er au 8 et du 14 au 20 novembre 2026).",
-        "Environ 40 à 50 % des visiteurs naviguent dans une langue autre que l'anglais (Umami, du 1er au 8 et du 14 au 20 novembre 2026).",
+        "Environ un quart des visiteurs arrive via des moteurs de recherche axés sur la confidentialité comme DuckDuckGo, Brave, Ecosia et Qwant (Umami, du 4 au 31 décembre 2026).",
+        'Environ la moitié des visiteurs naviguent dans une langue autre que l’anglais (Umami, du 4 au 31 décembre 2026).',
       ],
       whatHeading: "Ce qu'ils lisent",
       what: [
@@ -277,9 +277,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: "D'où vient l'audience",
       from:
-        "La recherche est le canal principal. Google a dirigé environ 51 %, DuckDuckGo environ 17 %, Bing environ 8 % et Brave environ 6 % des visiteurs (Umami, du 1er au 8 et du 14 au 20 novembre 2026). Les pages de PromptQuorum apparaissent aussi comme sources citées dans les réponses IA de Google.",
+        'La recherche est le canal principal. Google a dirigé environ 49 %, DuckDuckGo environ 17 %, Bing environ 8 % et Brave environ 7 % des visiteurs (Umami, du 4 au 31 décembre 2026). Les pages de PromptQuorum apparaissent aussi comme sources citées dans les réponses IA de Google.',
       footnote:
-        "Les chiffres proviennent de Google Search Console (28 jours jusqu’au 31 décembre 2026), d'Umami (du 1er au 8 et du 14 au 20 novembre 2026) et de Microsoft Clarity (mi-novembre 2026). Les chiffres de visites et de pages vues incluent une part de trafic automatisé ; Microsoft Clarity signale environ 20 à 35 % des sessions comme des bots.",
+        'Les chiffres proviennent de Google Search Console et d’Umami (du 4 au 31 décembre 2026) ainsi que de Microsoft Clarity (mi-novembre 2026). Les chiffres de visites et de pages vues incluent une part de trafic automatisé ; Microsoft Clarity signale environ 20 à 35 % des sessions comme des bots.',
     },
     stats: {
       heading: 'Trafic en direct',
@@ -337,15 +337,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: '対応言語数', value: '9言語', note: 'EN、DE、FR、ES、PT、JA、KO、ZH、AR' },
         { label: 'ページ数', value: '約18,000ページ', note: 'サイト全体' },
       ],
-      metricsAsOf: '上記のGoogle検索の数値は2026年12月4日〜31日のものです。',
+      metricsAsOf: 'Google検索とUmamiの数値は2026年12月4日〜31日、Microsoft Clarityの数値は2026年11月中旬のものです。',
       countriesIntro:
         '読者は一つの市場に集中していません。日本、米国、韓国、ドイツはそれぞれGoogle検索クリックの13〜15%を占め、合計で半分を超えます。すべてのページは9言語で公開されているため、日本、韓国、ドイツ、フランスに販路を持つ企業は、それぞれの言語で読者にアプローチできます。下にある国別の内訳はライブで自動更新されます。',
       whoHeading: '読者層の特徴',
       who: [
         '訪問者の多くはノートPCまたはデスクトップを使用しています。Windows、macOS、iOS、Android、Linuxがいずれもデバイスの内訳に含まれます。',
         '読者はLM Studio、Open WebUI、SillyTavern、KoboldCpp、Automatic1111、Home Assistant、DGX Spark、eGPU構成など、具体的なツールや構成を検索しています。',
-        '訪問者の約4分の1は、DuckDuckGo、Brave、Ecosia、Qwantなどプライバシー重視の検索エンジンから訪れています（Umami、2026年11月1日〜8日および14日〜20日）。',
-        '訪問者の約40〜50%は英語以外の言語で閲覧しています（Umami、2026年11月1日〜8日および14日〜20日）。',
+        '訪問者の約4分の1は、DuckDuckGo、Brave、Ecosia、Qwantなどプライバシー重視の検索エンジンから訪れています（Umami、2026年12月4日〜31日）。',
+        '訪問者の約半数は英語以外の言語で閲覧しています（Umami、2026年12月4日〜31日）。',
       ],
       whatHeading: '読まれているコンテンツ',
       what: [
@@ -356,9 +356,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: '読者の流入元',
       from:
-        '検索が主要な流入経路です。訪問者のうちGoogleからが約51%、DuckDuckGoが約17%、Bingが約8%、Braveが約6%でした（Umami、2026年11月1日〜8日および14日〜20日）。PromptQuorumのページは、GoogleのAI回答内で引用元としても表示されています。',
+        '検索が主要な流入経路です。訪問者のうちGoogleからが約49%、DuckDuckGoが約17%、Bingが約8%、Braveが約7%でした（Umami、2026年12月4日〜31日）。PromptQuorumのページは、GoogleのAI回答内で引用元としても表示されています。',
       footnote:
-        'これらの数値はGoogle Search Console（2026年12月31日までの28日間）、Umami（2026年11月1日〜8日および14日〜20日）、Microsoft Clarity（2026年11月中旬）によるものです。訪問数とページビューの数値には一部の自動化されたトラフィックが含まれており、Microsoft Clarityはセッションの約20〜35%をボットと判定しています。',
+        'これらの数値はGoogle Search ConsoleとUmami（2026年12月4日〜31日）、Microsoft Clarity（2026年11月中旬）によるものです。訪問数とページビューの数値には一部の自動化されたトラフィックが含まれており、Microsoft Clarityはセッションの約20〜35%をボットと判定しています。',
     },
     stats: {
       heading: 'ライブアクセス状況',
@@ -415,15 +415,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: '支持语言数', value: '9 种', note: 'EN、DE、FR、ES、PT、JA、KO、ZH、AR' },
         { label: '页面数', value: '约 18,000 个', note: '覆盖全站' },
       ],
-      metricsAsOf: '以上 Google 搜索数据的统计期间为 2026 年 12 月 4 日至 31 日。',
+      metricsAsOf: 'Google 搜索和 Umami 数据的统计期间为 2026 年 12 月 4 日至 31 日；Microsoft Clarity 数据为 2026 年 11 月中旬的数据。',
       countriesIntro:
         '读者并不集中在单一市场。日本、美国、韩国和德国各占 Google 搜索点击量的 13% 至 15%，合计超过一半。每个页面都提供全部 9 种语言版本，因此面向日本、韩国、德国或法国销售的企业可以用当地语言接触这些读者。下方的实时国家/地区分布会自动更新。',
       whoHeading: '读者画像',
       who: [
         '大多数访问者使用笔记本电脑或台式机；Windows、macOS、iOS、Android 和 Linux 均出现在设备分布中。',
         '读者会搜索具体的工具和配置：LM Studio、Open WebUI、SillyTavern、KoboldCpp、Automatic1111、Home Assistant、DGX Spark、eGPU 方案。',
-        '约四分之一的访问者通过 DuckDuckGo、Brave、Ecosia、Qwant 等注重隐私的搜索引擎到达（Umami，2026 年 11 月 1 日至 8 日及 14 日至 20 日）。',
-        '约 40% 至 50% 的访问者使用非英语语言浏览（Umami，2026 年 11 月 1 日至 8 日及 14 日至 20 日）。',
+        '约四分之一的访问者通过 DuckDuckGo、Brave、Ecosia、Qwant 等注重隐私的搜索引擎到达（Umami，2026 年 12 月 4 日至 31 日）。',
+        '约一半的访问者使用非英语语言浏览（Umami，2026 年 12 月 4 日至 31 日）。',
       ],
       whatHeading: '读者阅读的内容',
       what: [
@@ -434,9 +434,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: '读者来源',
       from:
-        '搜索是主要渠道。Google 带来约 51% 的访问者，DuckDuckGo 约 17%，Bing 约 8%，Brave 约 6%（Umami，2026 年 11 月 1 日至 8 日及 14 日至 20 日）。PromptQuorum 的页面也作为引用来源出现在 Google 的 AI 回答中。',
+        '搜索是主要渠道。Google 带来约 49% 的访问者，DuckDuckGo 约 17%，Bing 约 8%，Brave 约 7%（Umami，2026 年 12 月 4 日至 31 日）。PromptQuorum 的页面也作为引用来源出现在 Google 的 AI 回答中。',
       footnote:
-        '数据来自 Google Search Console（截至 2026 年 12 月 31 日的 28 天）、Umami（2026 年 11 月 1 日至 8 日及 14 日至 20 日）和 Microsoft Clarity（2026 年 11 月中旬）。访问量和页面浏览量数据包含部分自动化流量；Microsoft Clarity 将约 20% 至 35% 的会话标记为机器人。',
+        '数据来自 Google Search Console 和 Umami（2026 年 12 月 4 日至 31 日）以及 Microsoft Clarity（2026 年 11 月中旬）。访问量和页面浏览量数据包含部分自动化流量；Microsoft Clarity 将约 20% 至 35% 的会话标记为机器人。',
     },
     stats: {
       heading: '实时访问数据',
@@ -494,15 +494,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Idiomas', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Páginas', value: 'Unas 18.000', note: 'En todo el sitio' },
       ],
-      metricsAsOf: 'Las cifras de búsqueda de Google de arriba corresponden del 4 al 31 de diciembre de 2026.',
+      metricsAsOf: 'Las cifras de búsqueda de Google y de Umami corresponden del 4 al 31 de diciembre de 2026. Las de Microsoft Clarity son de mediados de noviembre de 2026.',
       countriesIntro:
         'Los lectores no se concentran en un solo mercado. Japón, Estados Unidos, Corea del Sur y Alemania aportan, cada uno, entre el 13 % y el 15 % de los clics de búsqueda de Google, y juntos superan la mitad del total. Cada página existe en los 9 idiomas, así que las empresas que venden en Japón, Corea, Alemania o Francia pueden llegar a esos lectores en su propio idioma. El desglose por país en vivo, más abajo, se actualiza automáticamente.',
       whoHeading: 'Quién lee',
       who: [
         'La mayoría de los visitantes usan portátil o escritorio; Windows, macOS, iOS, Android y Linux aparecen todos en la mezcla de dispositivos.',
         'Los lectores buscan herramientas y configuraciones concretas: LM Studio, Open WebUI, SillyTavern, KoboldCpp, Automatic1111, Home Assistant, DGX Spark, montajes con eGPU.',
-        'Alrededor de una cuarta parte de los visitantes llega a través de buscadores centrados en la privacidad como DuckDuckGo, Brave, Ecosia y Qwant (Umami, del 1 al 8 y del 14 al 20 de noviembre de 2026).',
-        'Entre el 40 % y el 50 % de los visitantes navega en un idioma distinto del inglés (Umami, del 1 al 8 y del 14 al 20 de noviembre de 2026).',
+        'Alrededor de una cuarta parte de los visitantes llega a través de buscadores centrados en la privacidad como DuckDuckGo, Brave, Ecosia y Qwant (Umami, del 4 al 31 de diciembre de 2026).',
+        'Alrededor de la mitad de los visitantes navega en un idioma distinto del inglés (Umami, del 4 al 31 de diciembre de 2026).',
       ],
       whatHeading: 'Qué leen',
       what: [
@@ -513,9 +513,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: 'De dónde viene la audiencia',
       from:
-        'La búsqueda es el canal principal. Google dirigió alrededor del 51 %, DuckDuckGo alrededor del 17 %, Bing alrededor del 8 % y Brave alrededor del 6 % de los visitantes (Umami, del 1 al 8 y del 14 al 20 de noviembre de 2026). Las páginas de PromptQuorum también aparecen como fuentes citadas dentro de las respuestas de IA de Google.',
+        'La búsqueda es el canal principal. Google dirigió alrededor del 49 %, DuckDuckGo alrededor del 17 %, Bing alrededor del 8 % y Brave alrededor del 7 % de los visitantes (Umami, del 4 al 31 de diciembre de 2026). Las páginas de PromptQuorum también aparecen como fuentes citadas dentro de las respuestas de IA de Google.',
       footnote:
-        'Las cifras provienen de Google Search Console (28 días hasta el 31 de diciembre de 2026), de Umami (del 1 al 8 y del 14 al 20 de noviembre de 2026) y de Microsoft Clarity (mediados de noviembre de 2026). Las cifras de visitas y de páginas vistas incluyen algo de tráfico automatizado; Microsoft Clarity marca como bots aproximadamente entre el 20 % y el 35 % de las sesiones.',
+        'Las cifras provienen de Google Search Console y Umami (del 4 al 31 de diciembre de 2026) y de Microsoft Clarity (mediados de noviembre de 2026). Las cifras de visitas y de páginas vistas incluyen algo de tráfico automatizado; Microsoft Clarity marca como bots aproximadamente entre el 20 % y el 35 % de las sesiones.',
     },
     stats: {
       heading: 'Tráfico en directo',
@@ -573,15 +573,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Idiomas', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Páginas', value: 'Cerca de 18.000', note: 'Em todo o site' },
       ],
-      metricsAsOf: 'Os números de busca do Google acima se referem ao período de 4 a 31 de dezembro de 2026.',
+      metricsAsOf: 'Os números de busca do Google e do Umami se referem ao período de 4 a 31 de dezembro de 2026. Os do Microsoft Clarity são de meados de novembro de 2026.',
       countriesIntro:
         'Os leitores não estão concentrados em um único mercado. Japão, Estados Unidos, Coreia do Sul e Alemanha respondem, cada um, por 13% a 15% dos cliques de busca do Google, somando mais da metade. Cada página existe nos 9 idiomas, então empresas que vendem para Japão, Coreia, Alemanha ou França podem alcançar esses leitores no próprio idioma deles. O detalhamento por país em tempo real, abaixo, se atualiza automaticamente.',
       whoHeading: 'Quem lê',
       who: [
         'A maioria dos visitantes usa notebook ou desktop; Windows, macOS, iOS, Android e Linux aparecem todos na combinação de dispositivos.',
         'Os leitores buscam ferramentas e configurações específicas: LM Studio, Open WebUI, SillyTavern, KoboldCpp, Automatic1111, Home Assistant, DGX Spark, montagens com eGPU.',
-        'Cerca de um quarto dos visitantes chega por buscadores focados em privacidade, como DuckDuckGo, Brave, Ecosia e Qwant (Umami, de 1 a 8 e de 14 a 20 de novembro de 2026).',
-        'Entre 40% e 50% dos visitantes navegam em um idioma diferente do inglês (Umami, de 1 a 8 e de 14 a 20 de novembro de 2026).',
+        'Cerca de um quarto dos visitantes chega por buscadores focados em privacidade, como DuckDuckGo, Brave, Ecosia e Qwant (Umami, de 4 a 31 de dezembro de 2026).',
+        'Cerca de metade dos visitantes navega em um idioma diferente do inglês (Umami, de 4 a 31 de dezembro de 2026).',
       ],
       whatHeading: 'O que eles leem',
       what: [
@@ -592,9 +592,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: 'De onde vem a audiência',
       from:
-        'A busca é o principal canal. O Google encaminhou cerca de 51%, o DuckDuckGo cerca de 17%, o Bing cerca de 8% e o Brave cerca de 6% dos visitantes (Umami, de 1 a 8 e de 14 a 20 de novembro de 2026). As páginas do PromptQuorum também aparecem como fontes citadas nas respostas de IA do Google.',
+        'A busca é o principal canal. O Google encaminhou cerca de 49%, o DuckDuckGo cerca de 17%, o Bing cerca de 8% e o Brave cerca de 7% dos visitantes (Umami, de 4 a 31 de dezembro de 2026). As páginas do PromptQuorum também aparecem como fontes citadas nas respostas de IA do Google.',
       footnote:
-        'Os números vêm do Google Search Console (28 dias até 31 de dezembro de 2026), do Umami (de 1 a 8 e de 14 a 20 de novembro de 2026) e do Microsoft Clarity (meados de novembro de 2026). Os números de visitas e de visualizações de página incluem algum tráfego automatizado; o Microsoft Clarity sinaliza como bots cerca de 20% a 35% das sessões.',
+        'Os números vêm do Google Search Console e do Umami (de 4 a 31 de dezembro de 2026) e do Microsoft Clarity (meados de novembro de 2026). Os números de visitas e de visualizações de página incluem algum tráfego automatizado; o Microsoft Clarity sinaliza como bots cerca de 20% a 35% das sessões.',
     },
     stats: {
       heading: 'Tráfego ao vivo',
@@ -652,15 +652,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'اللغات', value: '9', note: 'EN، DE، FR، ES، PT، JA، KO، ZH، AR' },
         { label: 'الصفحات', value: 'حوالي 18,000', note: 'على مستوى الموقع كله' },
       ],
-      metricsAsOf: 'أرقام بحث Google أعلاه تغطي الفترة من 4 إلى 31 ديسمبر 2026.',
+      metricsAsOf: 'أرقام بحث Google وUmami تغطي الفترة من 4 إلى 31 ديسمبر 2026، أما أرقام Microsoft Clarity فتعود إلى منتصف نوفمبر 2026.',
       countriesIntro:
         'لا يتركّز القرّاء في سوق واحدة. تساهم كل من اليابان والولايات المتحدة وكوريا الجنوبية وألمانيا بنسبة 13 إلى 15 بالمئة من نقرات بحث Google، ومجتمعة تتجاوز النصف. كل صفحة متوفرة بجميع 9 لغات، لذا يمكن للشركات التي تبيع في اليابان أو كوريا أو ألمانيا أو فرنسا الوصول إلى القرّاء هناك بلغتهم الخاصة. يتحدّث التوزيع المباشر حسب الدولة أدناه تلقائيًا.',
       whoHeading: 'من هم القرّاء',
       who: [
         'يستخدم معظم الزوّار حاسوبًا محمولًا أو مكتبيًا؛ وتظهر أنظمة Windows و macOS و iOS و Android و Linux جميعها في توزيع الأجهزة.',
         'يبحث القرّاء عن أدوات وتهيئات محدّدة: LM Studio، Open WebUI، SillyTavern، KoboldCpp، Automatic1111، Home Assistant، DGX Spark، تجهيزات eGPU.',
-        'يصل نحو ربع الزوّار عبر محركات بحث تُركّز على الخصوصية مثل DuckDuckGo و Brave و Ecosia و Qwant (Umami، من 1 إلى 8 ومن 14 إلى 20 نوفمبر 2026).',
-        'يتصفّح نحو 40 إلى 50% من الزوّار الموقع بلغة غير الإنجليزية (Umami، من 1 إلى 8 ومن 14 إلى 20 نوفمبر 2026).',
+        'يصل نحو ربع الزوّار عبر محركات بحث تُركّز على الخصوصية مثل DuckDuckGo و Brave و Ecosia و Qwant (Umami، من 4 إلى 31 ديسمبر 2026).',
+        'يتصفّح نحو نصف الزوّار الموقع بلغة غير الإنجليزية (Umami، من 4 إلى 31 ديسمبر 2026).',
       ],
       whatHeading: 'ماذا يقرؤون',
       what: [
@@ -671,9 +671,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: 'من أين تأتي هذه الجماهير',
       from:
-        'البحث هو القناة الرئيسية. أحالت Google نحو 51% من الزوّار، وDuckDuckGo نحو 17%، وBing نحو 8%، وBrave نحو 6% (Umami، من 1 إلى 8 ومن 14 إلى 20 نوفمبر 2026). تظهر صفحات PromptQuorum أيضًا كمصادر مُقتبَسة داخل إجابات الذكاء الاصطناعي من Google.',
+        'البحث هو القناة الرئيسية. أحالت Google نحو 49% من الزوّار، وDuckDuckGo نحو 17%، وBing نحو 8%، وBrave نحو 7% (Umami، من 4 إلى 31 ديسمبر 2026). تظهر صفحات PromptQuorum أيضًا كمصادر مُقتبَسة داخل إجابات الذكاء الاصطناعي من Google.',
       footnote:
-        'الأرقام مأخوذة من Google Search Console (28 يومًا حتى 31 ديسمبر 2026) ومن Umami (من 1 إلى 8 ومن 14 إلى 20 نوفمبر 2026) ومن Microsoft Clarity (منتصف نوفمبر 2026). تتضمن أرقام الزيارات ومشاهدات الصفحات جزءًا من الزيارات الآلية؛ وتصنّف Microsoft Clarity نحو 20 إلى 35% من الجلسات على أنها روبوتات.',
+        'الأرقام مأخوذة من Google Search Console وUmami (من 4 إلى 31 ديسمبر 2026) ومن Microsoft Clarity (منتصف نوفمبر 2026). تتضمن أرقام الزيارات ومشاهدات الصفحات جزءًا من الزيارات الآلية؛ وتصنّف Microsoft Clarity نحو 20 إلى 35% من الجلسات على أنها روبوتات.',
     },
     stats: {
       heading: 'حركة الزيارات المباشرة',
@@ -731,15 +731,15 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: '지원 언어', value: '9개', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: '페이지 수', value: '약 18,000개', note: '사이트 전체' },
       ],
-      metricsAsOf: '위의 Google 검색 수치는 2026년 12월 4일~31일 기준입니다.',
+      metricsAsOf: 'Google 검색 및 Umami 수치는 2026년 12월 4일~31일 기준이며, Microsoft Clarity 수치는 2026년 11월 중순 기준입니다.',
       countriesIntro:
         '독자는 한 시장에 집중되어 있지 않습니다. 일본, 미국, 한국, 독일이 각각 Google 검색 클릭의 13~15%를 차지하며, 합산하면 전체의 절반을 넘습니다. 모든 페이지는 9개 언어로 제공되므로, 일본·한국·독일·프랑스에 제품을 판매하는 기업은 해당 지역 독자에게 그들의 언어로 다가갈 수 있습니다. 아래의 실시간 국가별 현황은 자동으로 갱신됩니다.',
       whoHeading: '독자층의 특징',
       who: [
         '대부분의 방문자는 노트북이나 데스크톱을 사용합니다. Windows, macOS, iOS, Android, Linux가 모두 기기 구성에 포함되어 있습니다.',
         '독자들은 LM Studio, Open WebUI, SillyTavern, KoboldCpp, Automatic1111, Home Assistant, DGX Spark, eGPU 구성 등 구체적인 도구와 설정을 검색합니다.',
-        '방문자의 약 4분의 1은 DuckDuckGo, Brave, Ecosia, Qwant 등 프라이버시 중심 검색엔진을 통해 유입됩니다(Umami, 2026년 11월 1일~8일 및 14일~20일).',
-        '방문자의 약 40~50%는 영어가 아닌 언어로 사이트를 이용합니다(Umami, 2026년 11월 1일~8일 및 14일~20일).',
+        '방문자의 약 4분의 1은 DuckDuckGo, Brave, Ecosia, Qwant 등 프라이버시 중심 검색엔진을 통해 유입됩니다(Umami, 2026년 12월 4일~31일).',
+        '방문자의 약 절반은 영어가 아닌 언어로 사이트를 이용합니다(Umami, 2026년 12월 4일~31일).',
       ],
       whatHeading: '읽는 콘텐츠',
       what: [
@@ -750,9 +750,9 @@ export const partnersContent: Record<Language, PartnersContent> = {
       ],
       fromHeading: '독자의 유입 경로',
       from:
-        '검색이 주요 유입 경로입니다. 방문자 중 Google이 약 51%, DuckDuckGo가 약 17%, Bing이 약 8%, Brave가 약 6%를 차지했습니다(Umami, 2026년 11월 1일~8일 및 14일~20일). PromptQuorum의 페이지는 Google의 AI 답변 안에서 인용 출처로도 나타납니다.',
+        '검색이 주요 유입 경로입니다. 방문자 중 Google이 약 49%, DuckDuckGo가 약 17%, Bing이 약 8%, Brave가 약 7%를 차지했습니다(Umami, 2026년 12월 4일~31일). PromptQuorum의 페이지는 Google의 AI 답변 안에서 인용 출처로도 나타납니다.',
       footnote:
-        '수치는 Google Search Console(2026년 12월 31일까지의 28일간), Umami(2026년 11월 1일~8일 및 14일~20일), Microsoft Clarity(2026년 11월 중순)에서 가져온 것입니다. 방문 및 페이지뷰 수치에는 일부 자동화된 트래픽이 포함되어 있으며, Microsoft Clarity는 세션의 약 20~35%를 봇으로 분류합니다.',
+        '수치는 Google Search Console과 Umami(2026년 12월 4일~31일), Microsoft Clarity(2026년 11월 중순)에서 가져온 것입니다. 방문 및 페이지뷰 수치에는 일부 자동화된 트래픽이 포함되어 있으며, Microsoft Clarity는 세션의 약 20~35%를 봇으로 분류합니다.',
     },
     stats: {
       heading: '실시간 방문 현황',
