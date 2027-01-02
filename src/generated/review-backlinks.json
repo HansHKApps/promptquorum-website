@@ -1207,6 +1207,9 @@
     "home-assistant-assist"
   ],
   "dossier": [
+    "applire",
+    "applyjin",
+    "resuma",
     "resume-matcher"
   ],
   "draw-things": [
@@ -4418,7 +4421,11 @@
     "kerlig"
   ],
   "reactive-resume": [
+    "applire",
+    "applyjin",
+    "destbreso-cv-generator",
     "dossier",
+    "resuma",
     "resume-matcher"
   ],
   "real-esrgan": [
@@ -4471,6 +4478,12 @@
   ],
   "rescript": [
     "vidbee"
+  ],
+  "resume-matcher": [
+    "applire",
+    "applyjin",
+    "destbreso-cv-generator",
+    "resuma"
   ],
   "return-editor": [
     "stella"
