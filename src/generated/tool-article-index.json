@@ -35298,10 +35298,18 @@
         "url": "/power-local-llm/best-offline-speech-to-text-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 9,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "MartinLoop": {
     "articles": [
