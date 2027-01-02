@@ -1186,6 +1186,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'mcpjam-review',
+      'fx-review',
       'okf-agent-memory-review',
       'fast-agent-review',
       'paritok-review',
@@ -1288,6 +1290,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'reef-review',
       'synapseorch-review',
       'opensre-review',
       'areno-review',
@@ -2235,6 +2238,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'fastsurfer-review',
+      'ai-playground-review',
       'sdnext-review',
       'ia-locale-facile-studio-review',
       'localpix-review',

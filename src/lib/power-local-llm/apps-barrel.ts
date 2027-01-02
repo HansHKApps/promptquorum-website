@@ -1279,6 +1279,11 @@ import { app as app_fast_agent } from './apps/fast-agent'
 import { app as app_okf_agent_memory } from './apps/okf-agent-memory'
 import { app as app_opensre } from './apps/opensre'
 import { app as app_synapseorch } from './apps/synapseorch'
+import { app as app_ai_playground } from './apps/ai-playground'
+import { app as app_fastsurfer } from './apps/fastsurfer'
+import { app as app_fx } from './apps/fx'
+import { app as app_mcpjam } from './apps/mcpjam'
+import { app as app_reef } from './apps/reef'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2546,6 +2551,11 @@ export const localAiApps: ToolRecord[] = [
   app_okf_agent_memory,
   app_opensre,
   app_synapseorch,
+  app_ai_playground,
+  app_fastsurfer,
+  app_fx,
+  app_mcpjam,
+  app_reef,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

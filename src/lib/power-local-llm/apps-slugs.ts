@@ -1199,6 +1199,11 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'okf-agent-memory': 'okf-agent-memory',
   'opensre': 'opensre',
   'synapseorch': 'synapseorch',
+  'ai-playground': 'ai-playground',
+  'fastsurfer': 'fastsurfer',
+  'fx': 'fx',
+  'mcpjam': 'mcpjam',
+  'reef': 'reef',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

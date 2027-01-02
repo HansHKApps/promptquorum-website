@@ -1687,4 +1687,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'okf-agent-memory-review': 'okf-agent-memory-review',
   'opensre-review': 'opensre-review',
   'synapseorch-review': 'synapseorch-review',
+  'ai-playground-review': 'ai-playground-review',
+  'fastsurfer-review': 'fastsurfer-review',
+  'fx-review': 'fx-review',
+  'mcpjam-review': 'mcpjam-review',
+  'reef-review': 'reef-review',
 }

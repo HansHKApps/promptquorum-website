@@ -1853,6 +1853,11 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'okf-agent-memory-review',
   'opensre-review',
   'synapseorch-review',
+  'ai-playground-review',
+  'fastsurfer-review',
+  'fx-review',
+  'mcpjam-review',
+  'reef-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

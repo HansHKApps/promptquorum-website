@@ -1521,6 +1521,11 @@ import { article as a_fast_agent_review } from './articles/fast-agent-review'
 import { article as a_okf_agent_memory_review } from './articles/okf-agent-memory-review'
 import { article as a_opensre_review } from './articles/opensre-review'
 import { article as a_synapseorch_review } from './articles/synapseorch-review'
+import { article as a_ai_playground_review } from './articles/ai-playground-review'
+import { article as a_fastsurfer_review } from './articles/fastsurfer-review'
+import { article as a_fx_review } from './articles/fx-review'
+import { article as a_mcpjam_review } from './articles/mcpjam-review'
+import { article as a_reef_review } from './articles/reef-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3079,6 +3084,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'okf-agent-memory-review': a_okf_agent_memory_review,
   'opensre-review': a_opensre_review,
   'synapseorch-review': a_synapseorch_review,
+  'ai-playground-review': a_ai_playground_review,
+  'fastsurfer-review': a_fastsurfer_review,
+  'fx-review': a_fx_review,
+  'mcpjam-review': a_mcpjam_review,
+  'reef-review': a_reef_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
