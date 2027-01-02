@@ -1678,4 +1678,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'siliconscope-review': 'siliconscope-review',
   'x-anylabeling-review': 'x-anylabeling-review',
   'opensre-review': 'opensre-review',
+  'synapseorch-review': 'synapseorch-review',
 }

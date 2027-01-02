@@ -6268,5 +6268,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "opensre-review",
     "url": "/power-local-llm/opensre-review"
+  },
+  "synapseorch": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synapseorch-review",
+    "url": "/power-local-llm/synapseorch-review"
   }
 }

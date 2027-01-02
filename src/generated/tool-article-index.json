@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "synapseorch-review",
+        "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
+        "url": "/power-local-llm/synapseorch-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
         "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-local-rag-tools",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-free-open-source-local-ai-apps",
-        "title": "Best Free and Open Source Local AI Apps: 8 Picks for Chat, Voice, Images and Code",
-        "url": "/power-local-llm/best-free-open-source-local-ai-apps",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 953,
+    "totalCount": 954,
     "capped": true
   },
   "llama.cpp": {
@@ -10970,7 +10970,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "Docker Model Runner": {
@@ -51267,6 +51267,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "synapseorch-review",
+        "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
+        "url": "/power-local-llm/synapseorch-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agent-safehouse-review",
         "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
         "url": "/power-local-llm/agent-safehouse-review",
@@ -51288,17 +51296,9 @@
         "url": "/power-local-llm/akatheon-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1095,
+    "totalCount": 1096,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56020,6 +56020,28 @@
         "slug": "opensre-review",
         "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
         "url": "/power-local-llm/opensre-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "SynapseOrch": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "synapseorch-review",
+        "title": "SynapseOrch Review: Agents That Answer as OpenAI Models",
+        "url": "/power-local-llm/synapseorch-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
