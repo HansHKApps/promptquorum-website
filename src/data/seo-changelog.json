@@ -293692,5 +293692,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "3685102f-174e-43da-9e9b-e8d5d6ccaa9c",
+    "slug": "/power-local-llm/best-local-ai-browser-assistants",
+    "date": "2027-01-02T11:47:56.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Browser Assistants: 8 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai browser extension",
+      "ollama browser extension",
+      "ai browser local model"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

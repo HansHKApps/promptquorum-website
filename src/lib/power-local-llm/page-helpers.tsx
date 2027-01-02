@@ -2382,6 +2382,7 @@ const HUB_THEMES: Array<{
       'best-offline-translation-apps-for-mac',
       'best-offline-translation-apps',
       'local-ai-browser-sidebars-compared',
+      'best-local-ai-browser-assistants',
       'local-ai-chat-with-data-compared',
       'local-ai-writing-document-apps-compared',
       'best-local-ai-resume-builders',

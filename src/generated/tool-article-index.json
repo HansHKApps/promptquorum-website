@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chatbot-platforms",
         "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
         "url": "/power-local-llm/best-local-ai-chatbot-platforms",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/kagent-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-accountant-review",
-        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
-        "url": "/power-local-llm/open-accountant-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 977,
+    "totalCount": 978,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants-open-source",
-        "title": "Best Open-Source Local AI Code Assistants: 8 Picks and What Each Licence Means",
-        "url": "/power-local-llm/best-local-ai-code-assistants-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 397,
+    "totalCount": 398,
     "capped": true
   },
   "vLLM": {
@@ -909,6 +909,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chatbot-platforms",
         "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
         "url": "/power-local-llm/best-local-ai-chatbot-platforms",
@@ -970,17 +978,9 @@
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
-        "url": "/power-local-llm/best-local-ai-agents-open-source",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 474,
+    "totalCount": 475,
     "capped": true
   },
   "Atomic Chat": {
@@ -2927,6 +2927,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chat-apps",
         "title": "Best Local AI Chat Apps: 9 Picks for Desktop, Phone and Browser",
         "url": "/power-local-llm/best-local-ai-chat-apps",
@@ -2990,7 +2998,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "LastBrowser": {
@@ -3027,6 +3035,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-browser-sidebars-compared",
         "title": "Local AI Browser Sidebars Compared (2026)",
         "url": "/power-local-llm/local-ai-browser-sidebars-compared",
@@ -3050,7 +3066,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Chatbox": {
@@ -6291,6 +6307,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chatbot-platforms",
         "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
         "url": "/power-local-llm/best-local-ai-chatbot-platforms",
@@ -6344,17 +6368,9 @@
         "url": "/power-local-llm/fully-local-transcribe-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ia-locale-facile-studio-review",
-        "title": "IA Locale Facile Studio Review: French Studio, Four Languages",
-        "url": "/power-local-llm/ia-locale-facile-studio-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 608,
+    "totalCount": 609,
     "capped": true
   },
   "Piper TTS": {
@@ -14787,6 +14803,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-computer-use-agents",
         "title": "Best Local AI Computer and Browser Agents: 10 Picks for Clicking, Typing and Forms",
         "url": "/power-local-llm/best-local-computer-use-agents",
@@ -14848,17 +14872,9 @@
         "url": "/power-local-llm/local-ai-agents-compared",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "browser-mcp-review",
-        "title": "Browser MCP Review: Agents in Your Signed-In Chrome",
-        "url": "/power-local-llm/browser-mcp-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "PageGrok": {
@@ -14873,6 +14889,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-browser-sidebars-compared",
         "title": "Local AI Browser Sidebars Compared (2026)",
         "url": "/power-local-llm/local-ai-browser-sidebars-compared",
@@ -14880,7 +14904,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "CC Switch": {
@@ -18403,6 +18427,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-browser-sidebars-compared",
         "title": "Local AI Browser Sidebars Compared (2026)",
         "url": "/power-local-llm/local-ai-browser-sidebars-compared",
@@ -18426,7 +18458,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "NativeMind": {
@@ -20049,14 +20081,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-ai-notes-apps",
-        "title": "Best Local AI Notes Apps and Plugins: 8 Picks for Obsidian and More",
-        "url": "/power-local-llm/best-local-ai-notes-apps",
-        "dateModified": "2026-12-26",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 24,
+    "totalCount": 25,
     "capped": true
   },
   "openai-edge-tts": {
@@ -23689,6 +23721,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-browser-sidebars-compared",
         "title": "Local AI Browser Sidebars Compared (2026)",
         "url": "/power-local-llm/local-ai-browser-sidebars-compared",
@@ -23696,7 +23736,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "QwenPaw": {
@@ -51937,6 +51977,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-chat-apps-for-linux",
         "title": "Best Local AI Chat Apps for Linux: 10 Picks for Flatpak, AppImage and Docker",
         "url": "/power-local-llm/best-local-ai-chat-apps-for-linux",
@@ -51998,18 +52046,10 @@
         "url": "/power-local-llm/ollama-local-ai-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mlx-serve-review",
-        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
-        "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "lilbee": {
     "articles": [
@@ -52587,6 +52627,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-browser-assistants",
+        "title": "Best Local AI Browser Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-computer-use-agents-compared",
         "title": "Local AI Computer-Use Agents Compared: Kinds, Platforms and Approvals",
         "url": "/power-local-llm/local-ai-computer-use-agents-compared",
@@ -52618,7 +52666,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "NeoMind": {

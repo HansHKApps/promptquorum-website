@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Browser Assistants: 8 Picks",
+    "excerpt": "Use your own model inside the browser: Page Assist, Brave Leo, Nanobrowser and five more extensions and AI browsers, compared by job and data flow.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI für den Browser: 8 Empfehlungen",
+    "excerpt": "Eigenes Modell im Browser nutzen: Page Assist, Brave Leo, Nanobrowser und fünf weitere Erweiterungen und KI-Browser nach Aufgabe und Daten verglichen.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale dans le navigateur : 8 assistants",
+    "excerpt": "Utilisez votre modèle dans le navigateur : Page Assist, Brave Leo, Nanobrowser et cinq autres extensions et navigateurs, comparés par usage et données.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ブラウザで使うローカルAI 8選",
+    "excerpt": "自分のモデルをブラウザで使います。Page Assist、Brave Leo、Nanobrowserなど拡張機能とAIブラウザ8つを、用途とデータの流れで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "浏览器里的本地 AI 助手：精选 8 款",
+    "excerpt": "在浏览器里用自己的模型：从用途和数据流向对比 Page Assist、Brave Leo、Nanobrowser 等 8 款扩展和 AI 浏览器。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local en el navegador: 8 asistentes",
+    "excerpt": "Usa tu modelo dentro del navegador: Page Assist, Brave Leo, Nanobrowser y cinco extensiones y navegadores más, comparados por tarea y datos.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local no navegador: 8 assistentes",
+    "excerpt": "Use seu modelo dentro do navegador: Page Assist, Brave Leo, Nanobrowser e mais cinco extensões e navegadores, comparados por tarefa e dados.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "ذكاء محلي داخل المتصفح: 8 مساعدين",
+    "excerpt": "استخدم نموذجك داخل المتصفح: مقارنة Page Assist وBrave Leo وNanobrowser وخمس إضافات ومتصفحات ذكاء أخرى حسب المهمة وتدفق البيانات.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "브라우저에서 쓰는 로컬 AI 추천 8가지",
+    "excerpt": "브라우저에서 내 모델을 씁니다. Page Assist, Brave Leo, Nanobrowser 등 확장 프로그램과 AI 브라우저 8가지를 용도와 데이터 흐름으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-browser-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks",
     "excerpt": "Host your own AI bot: LangBot, AstrBot, NanoClaw and four more platforms for chat apps, support desks, team chat and forums, with local model options.",
     "publishDate": "2027-01-02",
