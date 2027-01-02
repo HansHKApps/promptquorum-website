@@ -6077,7 +6077,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2027-01-01",
+      "dateModified": "2027-01-02",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6095,7 +6095,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1256 listed projects."
+          "title": "The 14 categories of the directory, covering 1286 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -32615,6 +32615,546 @@
       "dateModified": "2027-01-01",
       "lastFactChecked": null,
       "publishDate": "2027-01-01",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "sdnext-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "paritok-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "wigolo-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "agentfield-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "laminar-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "areno-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "fast-agent-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "okf-agent-memory-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "opensre-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "synapseorch-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ai-playground-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "fastsurfer-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "fx-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "mcpjam-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "reef-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "agent-qa-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "archestra-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "elephas-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "sandboxd-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "zinc-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "darkmoon-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "dstack-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "geti-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "kagent-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "versus-incident-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "agency-orchestrator-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "baml-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "escriptorium-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "google-ai-edge-eloquent-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "swanlab-review": {
+      "dateModified": "2027-01-02",
+      "lastFactChecked": null,
+      "publishDate": "2027-01-02",
       "hasSections": true,
       "langs": [
         "en",

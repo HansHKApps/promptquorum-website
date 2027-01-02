@@ -52,7 +52,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 964,
+    "totalCount": 966,
     "capped": true
   },
   "llama.cpp": {
@@ -200,7 +200,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -224,7 +224,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -232,7 +232,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -396,7 +396,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -490,7 +490,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -762,7 +762,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -824,7 +824,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -832,7 +832,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -910,7 +910,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -949,6 +949,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
         "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
@@ -958,7 +966,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -966,16 +974,8 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-apps-for-ipad",
-        "title": "Best Local AI Apps for iPad: 8 Picks for Chat, Voice, Notes, Images and Reading",
-        "url": "/power-local-llm/best-local-ai-apps-for-ipad",
         "dateModified": "2026-12-26",
         "tier": "about"
       }
@@ -1230,7 +1230,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -1286,7 +1286,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1294,7 +1294,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -1768,7 +1768,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -2084,7 +2084,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -2092,7 +2092,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -2100,7 +2100,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -3416,7 +3416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -3424,7 +3424,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -4272,7 +4272,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4280,7 +4280,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4288,7 +4288,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4296,7 +4296,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4490,7 +4490,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4498,7 +4498,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4506,7 +4506,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4514,7 +4514,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5596,7 +5596,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5604,7 +5604,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5848,7 +5848,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5918,7 +5918,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6940,7 +6940,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -7748,7 +7748,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -8182,7 +8182,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -8228,7 +8228,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -8282,7 +8282,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8290,7 +8290,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8384,7 +8384,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8392,7 +8392,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8400,7 +8400,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8408,7 +8408,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8454,7 +8454,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8532,7 +8532,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8540,7 +8540,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8570,7 +8570,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8634,7 +8634,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -8733,22 +8733,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mold-review",
-        "title": "Mold Review: Free Local Image and Video Generator",
-        "url": "/power-local-llm/mold-review",
-        "dateModified": "2026-12-25",
+        "slug": "best-local-image-generation-apps",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
+        "url": "/power-local-llm/best-local-image-generation-apps",
+        "dateModified": "2026-12-26",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "amuse-review",
-        "title": "Amuse AI Review: Images and Video on AMD Ryzen AI NPUs",
-        "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 19,
     "capped": true
   },
   "Real-ESRGAN": {
@@ -8850,7 +8850,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -8866,7 +8866,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -10020,7 +10020,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10166,7 +10166,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10174,7 +10174,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10396,7 +10396,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10404,7 +10404,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10436,7 +10436,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -10598,7 +10598,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10606,7 +10606,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10900,7 +10900,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10908,7 +10908,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10916,7 +10916,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10924,7 +10924,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -11226,7 +11226,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -11242,7 +11242,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -11296,7 +11296,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -11304,7 +11304,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12178,7 +12178,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -12378,7 +12378,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -12386,7 +12386,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12642,7 +12642,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12718,7 +12718,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13328,7 +13328,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13336,7 +13336,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13382,7 +13382,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13390,7 +13390,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -14410,7 +14410,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -15362,7 +15362,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15370,7 +15370,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -15540,7 +15540,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -15964,7 +15964,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -17836,7 +17836,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18550,7 +18550,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -19066,7 +19066,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -19808,7 +19808,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20194,13 +20194,13 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 637,
+    "totalCount": 638,
     "capped": true
   },
   "Qdrant": {
@@ -20224,7 +20224,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20232,7 +20232,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20334,7 +20334,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -20388,7 +20388,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20396,7 +20396,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20404,7 +20404,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20696,7 +20696,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20834,7 +20834,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20998,7 +20998,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -21050,7 +21050,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -21058,7 +21058,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -21172,7 +21172,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -21180,7 +21180,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -21210,7 +21210,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -21512,7 +21512,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -23350,7 +23350,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -24142,7 +24142,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24150,7 +24150,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24196,7 +24196,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24204,7 +24204,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24212,7 +24212,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24242,7 +24242,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24704,7 +24704,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24728,7 +24728,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -24758,7 +24758,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24766,7 +24766,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25066,7 +25066,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26852,7 +26852,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26868,7 +26868,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26930,7 +26930,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines-for-mac",
-        "title": "Best Local LLM Inference Engines for Mac: 8 Picks for Apple Silicon",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
         "url": "/power-local-llm/best-local-inference-engines-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27076,7 +27076,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27084,7 +27084,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27092,7 +27092,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27100,7 +27100,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -28690,7 +28690,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -28698,7 +28698,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29004,7 +29004,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29020,7 +29020,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29028,7 +29028,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29636,7 +29636,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29644,7 +29644,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29652,7 +29652,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29762,7 +29762,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29770,7 +29770,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29778,7 +29778,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29786,7 +29786,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29808,7 +29808,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29824,7 +29824,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -29832,7 +29832,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -30206,7 +30206,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -30856,7 +30856,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -31652,7 +31652,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -31682,7 +31682,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -31854,7 +31854,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -32350,7 +32350,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32358,7 +32358,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32366,7 +32366,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32558,7 +32558,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -32596,7 +32596,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -32618,7 +32618,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32626,7 +32626,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32634,7 +32634,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32718,7 +32718,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -32726,7 +32726,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -32912,7 +32912,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32920,7 +32920,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32928,7 +32928,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33052,7 +33052,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -33060,7 +33060,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -33166,7 +33166,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33182,7 +33182,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -33388,7 +33388,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33396,7 +33396,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33404,7 +33404,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33762,7 +33762,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34338,7 +34338,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34346,7 +34346,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34354,7 +34354,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34370,7 +34370,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -34400,7 +34400,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -34408,7 +34408,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34416,7 +34416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34576,7 +34576,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34592,7 +34592,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34894,7 +34894,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34902,7 +34902,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34910,7 +34910,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -35720,7 +35720,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36358,7 +36358,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -36366,7 +36366,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36374,7 +36374,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37932,7 +37932,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37940,7 +37940,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37948,7 +37948,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -37964,7 +37964,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38136,7 +38136,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38144,7 +38144,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38152,7 +38152,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38240,7 +38240,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38248,7 +38248,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38256,7 +38256,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38532,7 +38532,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38540,7 +38540,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38756,7 +38756,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38772,7 +38772,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38780,7 +38780,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38788,7 +38788,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -38810,7 +38810,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38818,7 +38818,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39516,7 +39516,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39524,7 +39524,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39638,7 +39638,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39646,7 +39646,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39916,7 +39916,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -39924,7 +39924,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40038,7 +40038,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40054,7 +40054,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40062,7 +40062,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40236,7 +40236,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40244,7 +40244,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40260,7 +40260,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -40374,7 +40374,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40382,7 +40382,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40390,7 +40390,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40504,7 +40504,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -40520,7 +40520,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40528,7 +40528,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41018,7 +41018,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -41102,7 +41102,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -41132,7 +41132,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41140,7 +41140,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41148,7 +41148,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41156,7 +41156,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41468,7 +41468,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41476,7 +41476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41484,7 +41484,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41574,7 +41574,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41582,7 +41582,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -41606,7 +41606,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -42138,7 +42138,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42358,7 +42358,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42436,7 +42436,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42474,7 +42474,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42482,7 +42482,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42684,7 +42684,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42700,7 +42700,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42708,7 +42708,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42716,7 +42716,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42724,7 +42724,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42746,7 +42746,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42800,7 +42800,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42808,7 +42808,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42816,7 +42816,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -42848,7 +42848,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -43292,7 +43292,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43368,7 +43368,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -43376,7 +43376,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -43384,7 +43384,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -43578,7 +43578,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -43586,7 +43586,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -43708,7 +43708,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43716,7 +43716,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-windows",
-        "title": "Best Local Terminal Coding Agents for Windows: 8 Picks for PowerShell and WSL",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43724,7 +43724,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43732,7 +43732,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43824,7 +43824,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44094,7 +44094,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -44408,7 +44408,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44416,7 +44416,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44590,7 +44590,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -44598,7 +44598,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -44756,7 +44756,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44876,7 +44876,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44884,7 +44884,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -44892,7 +44892,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45122,7 +45122,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -45152,7 +45152,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45354,7 +45354,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45746,7 +45746,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45754,7 +45754,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46392,7 +46392,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46408,7 +46408,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -46830,7 +46830,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46906,7 +46906,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46960,7 +46960,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46968,7 +46968,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46976,7 +46976,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47444,7 +47444,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47452,7 +47452,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47976,7 +47976,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47984,7 +47984,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47992,7 +47992,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48000,7 +48000,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders",
-        "title": "Best Local AI Workflow Builders: 8 Picks for Automating Tasks",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
         "url": "/power-local-llm/best-local-ai-workflow-builders",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48016,7 +48016,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -48024,7 +48024,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -48054,7 +48054,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48076,7 +48076,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48084,7 +48084,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48288,7 +48288,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48304,7 +48304,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48312,7 +48312,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48832,7 +48832,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -49158,7 +49158,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-for-mac",
-        "title": "Best Local Terminal Coding Agents for Mac: 8 Picks for the Command Line on macOS",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
         "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49290,7 +49290,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -49602,7 +49602,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -49618,7 +49618,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -49656,8 +49656,16 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ocr-apps",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
+        "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
       },
@@ -49679,14 +49687,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
-        "url": "/power-local-llm/best-local-ocr-apps",
+        "slug": "best-local-ocr-apps-for-windows",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
+        "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Kronk": {
@@ -49732,7 +49740,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -49740,7 +49748,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -50078,7 +50086,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-inference-engines",
-        "title": "Best Local LLM Inference Engines: 8 Picks by Hardware and Need",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
         "url": "/power-local-llm/best-local-inference-engines",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50376,7 +50384,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50480,7 +50488,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50724,7 +50732,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50830,7 +50838,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -50896,7 +50904,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -50904,7 +50912,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51184,7 +51192,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-mac",
-        "title": "Best Local AI Workflow Builders for Mac: 8 Picks for Automating Tasks on Your Mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51192,7 +51200,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-for-windows",
-        "title": "Best Local AI Workflow Builders for Windows: 8 Picks for Automating Tasks on Your PC",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51200,7 +51208,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51376,7 +51384,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents-open-source",
-        "title": "Best Open-Source Terminal Coding Agents: 8 Picks for Local Models",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51384,7 +51392,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 8 Picks for the Command Line",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
         "url": "/power-local-llm/best-local-terminal-coding-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51544,7 +51552,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51874,7 +51882,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps",
-        "title": "Best Local OCR Apps: 8 Picks for Scans, Screenshots and PDFs",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51938,7 +51946,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-mac",
-        "title": "Best Local OCR Apps for Mac: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51946,7 +51954,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ocr-apps-for-windows",
-        "title": "Best Local OCR Apps for Windows: 8 Picks for Screenshots, Scans and PDFs",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
         "url": "/power-local-llm/best-local-ocr-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52496,7 +52504,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52504,7 +52512,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52520,7 +52528,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -52528,7 +52536,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -52730,7 +52738,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps-for-mac",
-        "title": "Best Local AI Image Generator Apps for Mac: 8 Picks by Chip and macOS Version",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
         "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52738,7 +52746,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52754,7 +52762,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -52954,7 +52962,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-workflow-builders-open-source",
-        "title": "Best Open-Source Local AI Workflow Builders: 8 Picks and Their Licences",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
         "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -53192,7 +53200,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-linux",
-        "title": "Best MCP Servers for Linux: 8 Picks for Terminal, Docker and Headless Machines",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
         "url": "/power-local-llm/best-local-mcp-servers-for-linux",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -53568,7 +53576,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -53786,7 +53794,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -53954,7 +53962,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54054,7 +54062,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54526,7 +54534,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -54708,7 +54716,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -54796,7 +54804,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -54804,7 +54812,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55468,7 +55476,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-mac",
-        "title": "Best Local MCP Servers for Mac: 9 Picks for Mail, Notes, Code and Mac Apps",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
         "url": "/power-local-llm/best-local-mcp-servers-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55476,7 +55484,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55484,7 +55492,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55514,7 +55522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers-for-windows",
-        "title": "Best Local MCP Servers for Windows: 10 Picks for Desktop Control, Memory, Code and Containers",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
         "url": "/power-local-llm/best-local-mcp-servers-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55522,7 +55530,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-mcp-servers",
-        "title": "Best MCP Servers and Skills for Local AI: 10 Picks for Files, Mail, Code and Browser",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
         "url": "/power-local-llm/best-local-mcp-servers",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55544,7 +55552,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 12 Picks for Computer and Phone",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
         "url": "/power-local-llm/best-local-chat-with-documents-apps",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -55552,7 +55560,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-mac",
-        "title": "Best Local Chat With Documents Apps for Mac: 9 Picks for Asking Your Files on a Mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -55560,7 +55568,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-chat-with-documents-apps-for-windows",
-        "title": "Best Local Chat With Documents Apps for Windows: 9 Picks for Asking Your Files on a PC",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
         "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56136,7 +56144,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-image-generation-apps",
-        "title": "Best Local AI Image Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-image-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56144,7 +56152,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps-for-windows",
-        "title": "Best Local AI Video Generator Apps for Windows: 9 Picks by GPU and VRAM",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
         "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56152,7 +56160,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-video-generation-apps",
-        "title": "Best Local AI Video Generator Apps: 9 Picks for Windows, Mac and Linux",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
         "url": "/power-local-llm/best-local-video-generation-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56314,7 +56322,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 10 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56330,7 +56338,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 9 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56338,7 +56346,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 10 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56417,6 +56425,38 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-image-generation-apps-for-mac",
+        "title": "Best Local AI Image Generator Apps for Mac: 9 Picks by Chip and macOS Version",
+        "url": "/power-local-llm/best-local-image-generation-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-image-generation-apps",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
+        "url": "/power-local-llm/best-local-image-generation-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
+        "url": "/power-local-llm/best-local-video-generation-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "stability-matrix-review",
         "title": "Stability Matrix Review: One Model Folder, Many UIs",
         "url": "/power-local-llm/stability-matrix-review",
@@ -56448,7 +56488,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 9,
     "capped": false
   },
   "Paritok": {
@@ -56482,9 +56522,41 @@
         "url": "/power-local-llm/wigolo-review",
         "dateModified": "2027-01-02",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-linux",
+        "title": "Best MCP Servers for Linux: 9 Picks for Terminal, Docker and Headless Machines",
+        "url": "/power-local-llm/best-local-mcp-servers-for-linux",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-mac",
+        "title": "Best Local MCP Servers for Mac: 10 Picks for Mail, Notes, Code and Mac Apps",
+        "url": "/power-local-llm/best-local-mcp-servers-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers-for-windows",
+        "title": "Best Local MCP Servers for Windows: 11 Picks for Desktop Control, Memory, Code and Containers",
+        "url": "/power-local-llm/best-local-mcp-servers-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-mcp-servers",
+        "title": "Best MCP Servers and Skills for Local AI: 11 Picks for Files, Mail, Code and Browser",
+        "url": "/power-local-llm/best-local-mcp-servers",
+        "dateModified": "2026-12-26",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 5,
     "capped": false
   },
   "AgentField": {
@@ -56557,6 +56629,38 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents-for-mac",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
+        "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents-for-windows",
+        "title": "Best Local Terminal Coding Agents for Windows: 9 Picks for PowerShell and WSL",
+        "url": "/power-local-llm/best-local-terminal-coding-agents-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents-open-source",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
+        "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
+        "url": "/power-local-llm/best-local-terminal-coding-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -56564,7 +56668,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 6,
     "capped": false
   },
   "OKF Agent Memory": {
@@ -56615,6 +56719,38 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders-for-mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders-for-windows",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
+        "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders-open-source",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
+        "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
+        "url": "/power-local-llm/best-local-ai-workflow-builders",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -56622,7 +56758,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 6,
     "capped": false
   },
   "AI Playground": {
@@ -56637,6 +56773,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-image-generation-apps",
+        "title": "Best Local AI Image Generator Apps: 11 Picks for Windows, Mac and Linux",
+        "url": "/power-local-llm/best-local-image-generation-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps-for-windows",
+        "title": "Best Local AI Video Generator Apps for Windows: 11 Picks by GPU and VRAM",
+        "url": "/power-local-llm/best-local-video-generation-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-video-generation-apps",
+        "title": "Best Local AI Video Generator Apps: 11 Picks for Windows, Mac and Linux",
+        "url": "/power-local-llm/best-local-video-generation-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -56644,7 +56804,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 5,
     "capped": false
   },
   "FastSurfer": {
@@ -56673,6 +56833,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents-for-mac",
+        "title": "Best Local Terminal Coding Agents for Mac: 10 Picks for the Command Line on macOS",
+        "url": "/power-local-llm/best-local-terminal-coding-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents-open-source",
+        "title": "Best Open-Source Terminal Coding Agents: 10 Picks for Local Models",
+        "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-terminal-coding-agents",
+        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
+        "url": "/power-local-llm/best-local-terminal-coding-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -56680,7 +56864,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 5,
     "capped": false
   },
   "MCPJam Inspector": {
@@ -56767,6 +56951,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-chat-with-documents-apps",
+        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-chat-with-documents-apps-for-mac",
+        "title": "Best Local Chat With Documents Apps for Mac: 10 Picks for Asking Your Files on a Mac",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-chat-with-documents-apps-for-windows",
+        "title": "Best Local Chat With Documents Apps for Windows: 10 Picks for Asking Your Files on a PC",
+        "url": "/power-local-llm/best-local-chat-with-documents-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -56774,7 +56982,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 5,
     "capped": false
   },
   "sandboxd": {
@@ -56789,6 +56997,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-mac",
+        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-open-source",
+        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "url": "/power-local-llm/best-local-ai-agents-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents",
+        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "url": "/power-local-llm/best-local-ai-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -56796,7 +57028,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 5,
     "capped": false
   },
   "ZINC": {
@@ -56811,6 +57043,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-inference-engines-for-mac",
+        "title": "Best Local LLM Inference Engines for Mac: 9 Picks for Apple Silicon",
+        "url": "/power-local-llm/best-local-inference-engines-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-inference-engines",
+        "title": "Best Local LLM Inference Engines: 9 Picks by Hardware and Need",
+        "url": "/power-local-llm/best-local-inference-engines",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -56818,7 +57066,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "Darkmoon": {
@@ -56935,6 +57183,38 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders-for-mac",
+        "title": "Best Local AI Workflow Builders for Mac: 10 Picks for Automating Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-workflow-builders-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders-for-windows",
+        "title": "Best Local AI Workflow Builders for Windows: 10 Picks for Automating Tasks on Your PC",
+        "url": "/power-local-llm/best-local-ai-workflow-builders-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders-open-source",
+        "title": "Best Open-Source Local AI Workflow Builders: 10 Picks and Their Licences",
+        "url": "/power-local-llm/best-local-ai-workflow-builders-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-workflow-builders",
+        "title": "Best Local AI Workflow Builders: 10 Picks for Automating Tasks",
+        "url": "/power-local-llm/best-local-ai-workflow-builders",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -56942,7 +57222,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 6,
     "capped": false
   },
   "BAML": {
@@ -56979,6 +57259,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ocr-apps-for-mac",
+        "title": "Best Local OCR Apps for Mac: 9 Picks for Screenshots, Scans and PDFs",
+        "url": "/power-local-llm/best-local-ocr-apps-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ocr-apps-for-windows",
+        "title": "Best Local OCR Apps for Windows: 9 Picks for Screenshots, Scans and PDFs",
+        "url": "/power-local-llm/best-local-ocr-apps-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ocr-apps",
+        "title": "Best Local OCR Apps: 9 Picks for Scans, Screenshots and PDFs",
+        "url": "/power-local-llm/best-local-ocr-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kraken-review",
         "title": "Kraken OCR Review: Trainable OCR for Historical Scripts",
         "url": "/power-local-llm/kraken-review",
@@ -56986,7 +57290,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 5,
     "capped": false
   },
   "Google AI Edge Eloquent": {
