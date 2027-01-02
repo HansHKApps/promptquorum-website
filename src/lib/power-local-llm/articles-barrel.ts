@@ -369,6 +369,12 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_local_ai_chat_with_data_apps } from './articles/best-local-ai-chat-with-data-apps'
+import { article as a_best_local_ai_voice_agents } from './articles/best-local-ai-voice-agents'
+import { article as a_best_local_ai_voice_assistants } from './articles/best-local-ai-voice-assistants'
+import { article as a_best_local_ai_browser_assistants } from './articles/best-local-ai-browser-assistants'
+import { article as a_best_local_ai_chatbot_platforms } from './articles/best-local-ai-chatbot-platforms'
+import { article as a_best_local_ai_one_click_installers } from './articles/best-local-ai-one-click-installers'
 import { article as a_best_local_multi_agent_orchestration_tools } from './articles/best-local-multi-agent-orchestration-tools'
 import { article as a_best_local_ai_agent_memory_tools } from './articles/best-local-ai-agent-memory-tools'
 import { article as a_best_local_llm_runtimes } from './articles/best-local-llm-runtimes'
@@ -1792,6 +1798,12 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-local-ai-chat-with-data-apps': a_best_local_ai_chat_with_data_apps,
+  'best-local-ai-voice-agents': a_best_local_ai_voice_agents,
+  'best-local-ai-voice-assistants': a_best_local_ai_voice_assistants,
+  'best-local-ai-browser-assistants': a_best_local_ai_browser_assistants,
+  'best-local-ai-chatbot-platforms': a_best_local_ai_chatbot_platforms,
+  'best-local-ai-one-click-installers': a_best_local_ai_one_click_installers,
   'best-local-multi-agent-orchestration-tools': a_best_local_multi_agent_orchestration_tools,
   'best-local-ai-agent-memory-tools': a_best_local_ai_agent_memory_tools,
   'best-local-llm-runtimes': a_best_local_llm_runtimes,

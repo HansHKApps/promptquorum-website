@@ -1138,6 +1138,7 @@
     "nodetool",
     "openrag",
     "ragflow",
+    "ragleap-core",
     "ruoyi-ai",
     "sim",
     "tale",
@@ -3413,6 +3414,10 @@
     "pocketbot",
     "solair-ai"
   ],
+  "ofintech-desk": [
+    "boki",
+    "rechly"
+  ],
   "olares": [
     "1panel"
   ],
@@ -3564,6 +3569,10 @@
     "kibitz",
     "martinloop",
     "specstory"
+  ],
+  "open-accountant": [
+    "boki",
+    "ofintech-desk"
   ],
   "open-design": [
     "algernon",
@@ -4394,6 +4403,7 @@
     "morphik-core",
     "openrag",
     "pipeshub",
+    "ragleap-core",
     "ruoyi-ai",
     "self-hosted-ai-starter-kit",
     "weknora"
@@ -4924,7 +4934,9 @@
   ],
   "taxhacker": [
     "bankmcp",
-    "open-accountant"
+    "ofintech-desk",
+    "open-accountant",
+    "rechly"
   ],
   "tensorrt-llm": [
     "flashinfer",

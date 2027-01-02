@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -293709,6 +293709,126 @@
       "local data labeling tool",
       "self hosted annotation tool",
       "offline image annotation"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "948b5812-9063-48f4-bc13-0cae33b1718d",
+    "slug": "/power-local-llm/best-local-ai-one-click-installers",
+    "date": "2027-01-02T11:18:19.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Installers: 7 One-Click Setup Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai installer",
+      "one click local ai",
+      "pinokio alternative"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0f37c882-f2cb-41b8-b6a5-14e6ec015072",
+    "slug": "/power-local-llm/best-local-ai-chatbot-platforms",
+    "date": "2027-01-02T11:32:50.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Chatbot Platforms: 7 Self-Hosted Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "self hosted ai chatbot",
+      "local ai chatbot platform",
+      "discord bot ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "3685102f-174e-43da-9e9b-e8d5d6ccaa9c",
+    "slug": "/power-local-llm/best-local-ai-browser-assistants",
+    "date": "2027-01-02T11:47:56.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Browser Assistants: 8 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai browser extension",
+      "ollama browser extension",
+      "ai browser local model"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "80bb8e1d-ebf2-497e-a2c4-89b00a9fd846",
+    "slug": "/power-local-llm/best-local-ai-voice-assistants",
+    "date": "2027-01-02T11:51:57.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Voice Assistants: 8 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai voice assistant",
+      "offline voice assistant",
+      "self hosted voice assistant"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "a7c138ee-efab-4171-8860-8a05e412e64b",
+    "slug": "/power-local-llm/best-local-ai-voice-agents",
+    "date": "2027-01-02T11:58:27.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Voice Agents: 6 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai voice agent",
+      "self hosted voice agent",
+      "open source voice agent platform"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "14b98daf-afce-40a2-b8b4-cfa6fbb253cc",
+    "slug": "/power-local-llm/best-local-ai-chat-with-data-apps",
+    "date": "2027-01-02T12:08:22.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Chat With Data Apps: 8 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "chat with your data local",
+      "local text to sql",
+      "ask database questions ollama"
     ],
     "baseline": null,
     "deployedAt": null
