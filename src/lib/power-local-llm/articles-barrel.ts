@@ -1536,6 +1536,11 @@ import { article as a_dstack_review } from './articles/dstack-review'
 import { article as a_geti_review } from './articles/geti-review'
 import { article as a_kagent_review } from './articles/kagent-review'
 import { article as a_versus_incident_review } from './articles/versus-incident-review'
+import { article as a_agency_orchestrator_review } from './articles/agency-orchestrator-review'
+import { article as a_baml_review } from './articles/baml-review'
+import { article as a_escriptorium_review } from './articles/escriptorium-review'
+import { article as a_google_ai_edge_eloquent_review } from './articles/google-ai-edge-eloquent-review'
+import { article as a_swanlab_review } from './articles/swanlab-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -3109,6 +3114,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'geti-review': a_geti_review,
   'kagent-review': a_kagent_review,
   'versus-incident-review': a_versus_incident_review,
+  'agency-orchestrator-review': a_agency_orchestrator_review,
+  'baml-review': a_baml_review,
+  'escriptorium-review': a_escriptorium_review,
+  'google-ai-edge-eloquent-review': a_google_ai_edge_eloquent_review,
+  'swanlab-review': a_swanlab_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

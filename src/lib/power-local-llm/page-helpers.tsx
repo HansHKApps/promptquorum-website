@@ -798,6 +798,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'swanlab-review',
       'dstack-review',
       'zinc-review',
       'siliconscope-review',
@@ -1294,6 +1295,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'baml-review',
+      'agency-orchestrator-review',
       'versus-incident-review',
       'kagent-review',
       'darkmoon-review',
@@ -1770,6 +1773,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'escriptorium-review',
       'geti-review',
       'resume-matcher-review',
       'x-anylabeling-review',
@@ -1928,6 +1932,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'google-ai-edge-eloquent-review',
       'ostt-review',
       'huiyi-review',
       'local-transcriber-review',

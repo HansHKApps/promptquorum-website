@@ -1868,6 +1868,11 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'geti-review',
   'kagent-review',
   'versus-incident-review',
+  'agency-orchestrator-review',
+  'baml-review',
+  'escriptorium-review',
+  'google-ai-edge-eloquent-review',
+  'swanlab-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

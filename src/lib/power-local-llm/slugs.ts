@@ -1702,4 +1702,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'geti-review': 'geti-review',
   'kagent-review': 'kagent-review',
   'versus-incident-review': 'versus-incident-review',
+  'agency-orchestrator-review': 'agency-orchestrator-review',
+  'baml-review': 'baml-review',
+  'escriptorium-review': 'escriptorium-review',
+  'google-ai-edge-eloquent-review': 'google-ai-edge-eloquent-review',
+  'swanlab-review': 'swanlab-review',
 }
