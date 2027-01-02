@@ -51,6 +51,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "destbreso-cv-generator-review",
         "title": "CV Generator by destbreso Review: One Career Record, a Tailored CV per Job",
         "url": "/power-local-llm/destbreso-cv-generator-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/harly-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kagent-review",
-        "title": "kagent Review: AI Agents Inside Your Kubernetes Cluster",
-        "url": "/power-local-llm/kagent-review",
-        "dateModified": "2027-01-02",
-        "tier": "about"
       }
     ],
-    "totalCount": 978,
+    "totalCount": 979,
     "capped": true
   },
   "llama.cpp": {
@@ -100,6 +100,14 @@
         "slug": "best-local-ai-browser-assistants",
         "title": "Best Local AI Browser Assistants: 8 Picks",
         "url": "/power-local-llm/best-local-ai-browser-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
         "dateModified": "2027-01-02",
         "tier": "about"
       },
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/best-local-ai-code-assistants-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-code-assistants-for-windows",
-        "title": "Best Local AI Code Assistants for Windows: 8 Picks for Visual Studio, VS Code and More",
-        "url": "/power-local-llm/best-local-ai-code-assistants-for-windows",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 398,
+    "totalCount": 399,
     "capped": true
   },
   "vLLM": {
@@ -980,7 +980,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 475,
+    "totalCount": 476,
     "capped": true
   },
   "Atomic Chat": {
@@ -2327,6 +2327,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-windows",
         "title": "Best Local AI Personal Assistants for Windows: 9 Picks for PCs, GPUs and Approvals",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-windows",
@@ -2388,17 +2396,9 @@
         "url": "/power-local-llm/home-assistant-assist-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "build-local-voice-assistant-2026",
-        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
-        "url": "/power-local-llm/build-local-voice-assistant",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Open WebUI": {
@@ -2484,7 +2484,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 90,
+    "totalCount": 91,
     "capped": true
   },
   "LibreChat": {
@@ -6043,22 +6043,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cowork-os-review",
         "title": "CoWork OS Review: A Desktop AI Agent That Asks First",
         "url": "/power-local-llm/cowork-os-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hermes-router-review",
-        "title": "Hermes Router Review: Wallet and Admin Sign-Up Come First",
-        "url": "/power-local-llm/hermes-router-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 23,
     "capped": true
   },
   "Msty Go": {
@@ -6331,6 +6331,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
@@ -6360,17 +6368,9 @@
         "url": "/power-local-llm/braina-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "fully-local-transcribe-review",
-        "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
-        "url": "/power-local-llm/fully-local-transcribe-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 609,
+    "totalCount": 610,
     "capped": true
   },
   "Piper TTS": {
@@ -13102,7 +13102,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 162,
+    "totalCount": 163,
     "capped": true
   },
   "FluidVoice": {
@@ -13749,6 +13749,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android: 6 Private Apps Compared",
         "url": "/power-local-llm/best-local-llm-apps-android",
@@ -13796,7 +13804,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Phantasm": {
@@ -13841,6 +13849,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-raspberry-pi",
         "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
         "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
@@ -13864,7 +13880,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Hillnote": {
@@ -15641,6 +15657,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-linux",
         "title": "Best Local AI Apps for Linux: 8 Picks for Chat, Voice, Images and Code",
         "url": "/power-local-llm/best-local-ai-apps-for-linux",
@@ -15672,7 +15696,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Oleafly": {
@@ -16769,6 +16793,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-android",
         "title": "Best Local AI Personal Assistants for Android: 8 Picks for Tasks and Messages on a Phone",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-android",
@@ -16830,17 +16862,9 @@
         "url": "/power-local-llm/nuxiva-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "wingman-ai-review",
-        "title": "Wingman AI Review: A Game Voice Copilot That Can Run Fully Local",
-        "url": "/power-local-llm/wingman-ai-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "Home Generative Agent": {
@@ -31327,6 +31351,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "heynixi-review",
         "title": "HeyNixi Review: Free Voice Typing and Voice Commands",
         "url": "/power-local-llm/heynixi-review",
@@ -31340,17 +31372,9 @@
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-android",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-personal-assistants-for-iphone",
-        "title": "Best Local AI Personal Assistants for iPhone: 8 Picks for Tasks and Messages on a Phone",
-        "url": "/power-local-llm/best-local-ai-personal-assistants-for-iphone",
-        "dateModified": "2026-12-26",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "HolaOS": {
@@ -34611,6 +34635,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-offline-dictation-apps-for-mac",
         "title": "Best Offline Dictation Apps for Mac: 11 Picks for Typing by Voice in Any Mac App",
         "url": "/power-local-llm/best-offline-dictation-apps-for-mac",
@@ -34634,7 +34666,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Ghosty Notes": {
@@ -42841,6 +42873,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-apps-for-raspberry-pi",
         "title": "Best Local AI Apps for Raspberry Pi: 8 Picks for Voice, Agents, Documents and Cameras",
         "url": "/power-local-llm/best-local-ai-apps-for-raspberry-pi",
@@ -42894,17 +42934,9 @@
         "url": "/power-local-llm/best-local-terminal-coding-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-terminal-coding-agents",
-        "title": "Best Local Terminal Coding Agents: 10 Picks for the Command Line",
-        "url": "/power-local-llm/best-local-terminal-coding-agents",
-        "dateModified": "2026-12-26",
-        "tier": "about"
       }
     ],
-    "totalCount": 220,
+    "totalCount": 221,
     "capped": true
   },
   "DeerFlow": {
@@ -48751,6 +48783,14 @@
     "articles": [
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-ai-personal-assistants-for-windows",
         "title": "Best Local AI Personal Assistants for Windows: 9 Picks for PCs, GPUs and Approvals",
         "url": "/power-local-llm/best-local-ai-personal-assistants-for-windows",
@@ -48774,7 +48814,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Wingman AI": {
@@ -48786,9 +48826,17 @@
         "url": "/power-local-llm/wingman-ai-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "OvertChat": {
@@ -52333,6 +52381,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-ai-voice-assistants",
+        "title": "Best Local AI Voice Assistants: 8 Picks",
+        "url": "/power-local-llm/best-local-ai-voice-assistants",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -52340,7 +52396,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Janus": {

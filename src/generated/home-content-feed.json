@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local AI Voice Assistants: 8 Picks",
+    "excerpt": "Talk to your own AI: Home Assistant Assist, Open Voice OS, Jarvis and five more voice assistants compared by device, setup and what can stay local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale KI-Sprachassistenten: 8 Empfehlungen",
+    "excerpt": "Mit eigener KI sprechen: Home Assistant Assist, Open Voice OS, Jarvis und fünf weitere Sprachassistenten nach Gerät, Einrichtung und lokalem Betrieb.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Assistants vocaux à IA locale : 8 choix",
+    "excerpt": "Parlez à votre IA : Home Assistant Assist, Open Voice OS, Jarvis et cinq autres assistants vocaux comparés par appareil, réglage et usage local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI音声アシスタント8選",
+    "excerpt": "自分のAIに話しかけます。Home Assistant Assist、Open Voice OS、Jarvisなど音声アシスタント8つを、端末・設定・ローカル利用で比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 语音助手：精选 8 款",
+    "excerpt": "和自己的 AI 对话：从设备、设置和本地运行角度对比 Home Assistant Assist、Open Voice OS、Jarvis 等 8 款语音助手。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Asistentes de voz con IA local: 8 opciones",
+    "excerpt": "Habla con tu propia IA: Home Assistant Assist, Open Voice OS, Jarvis y otros cinco asistentes de voz comparados por dispositivo, ajustes y uso local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Assistentes de voz com IA local: 8 opções",
+    "excerpt": "Fale com sua própria IA: Home Assistant Assist, Open Voice OS, Jarvis e mais cinco assistentes de voz comparados por aparelho, ajuste e uso local.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مساعدون صوتيون بذكاء محلي: 8 خيارات",
+    "excerpt": "تحدّث إلى ذكائك: مقارنة Home Assistant Assist وOpen Voice OS وJarvis وخمسة مساعدين صوتيين آخرين حسب الجهاز والإعداد والتشغيل المحلي.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 음성 비서 추천 8가지",
+    "excerpt": "내 AI와 대화합니다. Home Assistant Assist, Open Voice OS, Jarvis 등 음성 비서 8가지를 기기, 설정, 로컬 사용 기준으로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-ai-voice-assistants",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best Local AI Browser Assistants: 8 Picks",
     "excerpt": "Use your own model inside the browser: Page Assist, Brave Leo, Nanobrowser and five more extensions and AI browsers, compared by job and data flow.",
     "publishDate": "2027-01-02",

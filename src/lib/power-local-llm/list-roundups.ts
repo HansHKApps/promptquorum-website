@@ -158,4 +158,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-one-click-installers': { cats: ['one-click-installers'] },
   'best-local-ai-chatbot-platforms': { cats: ['chat-app-bots'] },
   'best-local-ai-browser-assistants': { cats: ['browser-sidebars'] },
+  'best-local-ai-voice-assistants': { cats: ['voice-assistants'] },
 }

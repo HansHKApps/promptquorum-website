@@ -293712,5 +293712,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "80bb8e1d-ebf2-497e-a2c4-89b00a9fd846",
+    "slug": "/power-local-llm/best-local-ai-voice-assistants",
+    "date": "2027-01-02T11:51:57.000Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local AI Voice Assistants: 8 Picks"
+      }
+    ],
+    "reason": "New list page",
+    "queries": [
+      "local ai voice assistant",
+      "offline voice assistant",
+      "self hosted voice assistant"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
