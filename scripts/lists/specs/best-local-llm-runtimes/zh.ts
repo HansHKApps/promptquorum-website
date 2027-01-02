@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('zh', SRC, {
+  title: '本地大模型运行时与模型管理器精选：运行模型的7款工具',
+  seo: '本地大模型运行时精选：7款模型管理器对比与选择指南',
+  meta: '下载并运行本地模型：Ollama、LM Studio、Jan、Lemonade、llama.app、RamaLama 与 Docker Model Runner，按界面、平台和许可证对比，帮你按使用习惯选择。',
+  tw: '下载、管理并运行本地模型的七种方式，以及如何选择。',
+  intro: '对多数人来说，{app:ollama} 是最简单的起点。需要图形界面选 {app:lm-studio} 或 {app:jan}，使用 AMD 硬件选 {app:lemonade}，想要 llama.cpp 的小型菜单栏界面选 {app:llama-app}，本来就用容器则选 {app:ramalama} 或 {app:docker-model-runner}。七款都能在自己的电脑上运行模型，其中一些也能连接云服务。文末表格列出目录中标记为运行时与模型管理器的 {N} 款已评测应用。',
+  audience: '想在自己的电脑上下载和运行语言模型、并挑选合适工具的用户',
+  term: '本地大模型运行时',
+  kw: ['本地大模型运行时', '本地运行大模型', 'Ollama 替代', 'LM Studio 与 Ollama', '本地模型管理器', 'Docker Model Runner 替代', 'AMD 大模型服务器'],
+  lead: '**对多数人来说，首选是 Ollama：一条命令即可下载并运行模型，还提供本地 API。想要图形应用选 LM Studio 或 Jan，AMD 硬件选 Lemonade。**',
+  q: '本地大模型运行时哪个好？',
+  a: '想要简单的命令行和本地 API，首选 Ollama。LM Studio 和 Jan 提供图形应用，Lemonade 面向 AMD 硬件，llama.app 是 llama.cpp 的小型界面，RamaLama 和 Docker Model Runner 借助容器运行。',
+  one: 'Ollama 是简单的默认选择；LM Studio 和 Jan 提供图形应用；Lemonade、llama.app、RamaLama 和 Docker Model Runner 面向 AMD、托盘应用和容器。',
+  plain: '运行时负责加载模型文件并回应请求；模型管理器还负责下载和整理模型。',
+  caveat: '能连接云服务的运行时，只有坚持使用本地模型才算本地运行。',
+  picks: [
+    ['带本地 API 的命令行运行时', '简单起步并给其他应用提供 API', '**Ollama 是 MIT 许可的免费工具，下载开放模型、运行并提供本地 API。**据其[仓库](https://github.com/ollama/ollama)，它也有桌面应用。', '想在窗口里调每一项引擎参数的人，图形应用更合适。'],
+    ['带模型浏览器的图形应用', '完善的图形应用', '**LM Studio 是免费桌面应用，以图形界面下载和运行模型，带模型浏览器和兼容 OpenAI 的本地服务器。**开发方[称工作中也可免费使用](https://lmstudio.ai/blog/free-for-work)。', '需要开源软件则不适合：据其[条款](https://lmstudio.ai/app-terms)它是专有软件。'],
+    ['开源桌面聊天应用', '开源图形应用', '**Jan 是免费应用，用内置的 llama.cpp 引擎在你的电脑上运行模型，云服务商为可选项。**其[许可证文件](https://github.com/janhq/jan/blob/main/LICENSE)是附加署名请求的 Apache 2.0 变体。', '需要无桌面界面的服务器则不适合。'],
+    ['面向 AMD 等硬件的本地服务器', 'AMD Ryzen AI 或 Radeon 电脑', '**Lemonade 是 Apache-2.0 免费本地 AI 服务器，通过兼容 OpenAI 的 API 提供对话、视觉、图像和语音模型。**据 [README](https://github.com/lemonade-sdk/lemonade)，AMD 赞助该项目。', '安装前请在 README 中查看适合你芯片的后端；并非每种模型格式都能在每台设备上运行。'],
+    ['llama.cpp 团队的小型应用', 'llama.cpp 的托盘应用', '**Llama（llama.app）是面向 Mac 和 Windows 11 的 MIT 许可免费应用，安装 llama.cpp、按内存推荐模型并提供本地 API。**信息来自 [llama.app](https://llama.app) 及其代码仓库。', 'Linux 用户或想要成熟版本者不适合：目前是早期 0.x 版本。'],
+    ['在容器中运行模型', '使用 Podman 或 Docker 的用户', '**RamaLama 是 MIT 许可的免费命令行工具，在匹配你 GPU 的容器中运行模型。**据 [README](https://github.com/containers/ramalama/blob/v0.26.0/README.md)，在 Podman 或 Docker 下运行时没有网络访问。', '想要图形应用则不适合。请使用完整的“发布者/模型”名称；隔离仅在安装 Podman 或 Docker 时生效。'],
+    ['Docker 内的模型命令', '已经使用 Docker 的团队', '**Docker Model Runner 可用 `docker model` 命令拉取并运行模型。**它是 Docker Desktop 和 Docker Engine 的一部分，据其[仓库](https://github.com/docker/model-runner)使用 llama.cpp 或 vLLM。', '不用 Docker 就用不上。Docker Desktop 对较大企业有单独的[许可条款](https://docs.docker.com/subscription/desktop-license/)，请查看。'],
+  ],
+  how: ['**先选操作方式：**命令行、图形应用或容器。', '**检查硬件。**GPU 品牌和内存决定可用后端与模型大小。', '**工作使用要看许可证。**', '**没有访问控制时，API 只限本机。**'],
+  allTitle: '目录中的全部运行时与模型管理器',
+  allText: '表格按字母顺序列出标记为运行时与模型管理器的 {N} 款已评测应用，其中包括模型挑选工具、路由器和 SDK。',
+  mistakes: ['**下载超过内存的模型。**拉取前先看大小。', '**同时运行两个运行时抢同一块显存。**', '**不设密钥就把 API 开放到网络。**'],
+  faqs: [
+    ['本地大模型运行时哪个好？', '命令行和 API 选 Ollama，图形应用选 LM Studio 或 Jan，AMD 硬件选 Lemonade。'],
+    ['Ollama 还是 LM Studio？', 'Ollama 开源，以命令行和 API 为主；LM Studio 是带模型浏览器的专有图形应用。'],
+    ['它们免费吗？', '七款都能免费使用。Docker Desktop 对部分组织收费，LM Studio 为专有软件。'],
+    ['能离线运行吗？', '下载好的本地模型无需联网即可运行，云功能需要联网。'],
+    ['和推理引擎有什么区别？', 'llama.cpp、vLLM 等引擎负责计算；运行时或管理器在其上增加下载、界面和 API。'],
+    ['容器场景选哪个？', '用 Podman 或 Docker 选 RamaLama，已经使用 Docker 可选 Docker Model Runner。'],
+  ],
+  about: ['大模型运行时', '模型管理器', '本地 AI'],
+  guides: ['[本地大模型推理引擎精选](/power-local-llm/best-local-inference-engines)：底层引擎。', '[本地推理引擎、运行时与网关对比](/power-local-llm/local-llm-run-serve-compared)：功能表。', '[本地大模型路由与网关精选](/power-local-llm/best-local-llm-routers-gateways)：多台服务器前的统一地址。'],
+})

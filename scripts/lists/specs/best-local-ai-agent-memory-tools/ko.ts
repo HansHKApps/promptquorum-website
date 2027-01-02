@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('ko', SRC, {
+  title: '로컬 AI 에이전트 메모리 도구 추천: 기억하는 에이전트를 위한 6선',
+  seo: '로컬 AI 에이전트 메모리 도구 추천 6선, 용도별 비교',
+  meta: '직접 관리하는 에이전트 기억. Basic Memory, Engram, Hindsight, Mem0, cognee, mcp-memory-service를 용도, 저장 방식, 라이선스로 비교.',
+  tw: '직접 운영할 수 있는 AI 에이전트 메모리 도구 6가지와 선택법.',
+  intro: 'Markdown 파일 기억은 {app:basic-memory}, 여러 코딩 에이전트의 공용 저장소는 {app:engram}, 메모리 서버는 {app:hindsight}, 직접 만든 에이전트에 기억을 더하려면 {app:mem0}, 지식 그래프는 {app:cognee}, MCP와 REST로 공유하려면 {app:mcp-memory-service}를 고르세요. 저장 위치는 개인정보 문제의 절반일 뿐입니다. 기억을 읽는 클라우드 모델도 내용을 받습니다. 마지막 표에는 에이전트 메모리로 분류한 디렉터리의 리뷰 완료 앱 {N}개가 나옵니다.',
+  audience: '세션을 넘어 기억하게 하면서 저장소는 내 컴퓨터에 두려는 개발자와 에이전트 사용자',
+  term: '로컬 AI 에이전트 메모리',
+  kw: ['로컬 AI 에이전트 메모리', 'MCP 메모리 서버', 'Claude Code 기억', '에이전트 메모리 자체 호스팅', 'Mem0 대안', 'Ollama 메모리', '오픈소스 에이전트 메모리'],
+  lead: '**가장 좋은 로컬 메모리 도구는 작업 방식에 달렸습니다. 읽을 수 있는 Markdown은 Basic Memory, 코딩 에이전트는 Engram, 로컬 모델과 쓰는 메모리 서버는 Hindsight입니다.**',
+  q: '로컬 AI 에이전트 메모리 도구는 무엇이 좋나요?',
+  a: '읽을 수 있는 Markdown 기억은 Basic Memory, 코딩 에이전트는 Engram, 자체 호스팅 서버는 Hindsight를 추천합니다. Mem0은 직접 만든 에이전트, cognee는 지식 그래프, mcp-memory-service는 MCP·REST 공유에 맞습니다.',
+  one: 'Basic Memory는 Markdown, Engram은 코딩 에이전트, Hindsight는 서버, Mem0은 라이브러리, cognee는 그래프, mcp-memory-service는 MCP 공유입니다.',
+  plain: '메모리 도구는 AI 어시스턴트가 배운 것을 저장해 다음 세션이 처음부터 시작하지 않고 찾아보게 합니다.',
+  caveat: '클라우드 모델은 에이전트가 기억에서 꺼낸 내용을 전달받습니다.',
+  picks: [
+    ['Markdown 파일 기억', '읽고 고칠 수 있는 노트', '**Basic Memory는 AI 어시스턴트의 기억을 디스크의 Markdown 파일로 두고 MCP로 제공합니다.** [저장소](https://github.com/basicmachines-co/basic-memory)에 따르면 노트 속 링크로 지식 그래프를 만듭니다.', '먼저 업데이트 방식을 정하세요. [README](https://github.com/basicmachines-co/basic-memory#readme)에 따르면 uv·Homebrew 설치는 기본으로 자동 업데이트합니다. 유료 클라우드도 있습니다.'],
+    ['코딩 에이전트 공용 기억', '여러 에이전트, 저장소 하나', '**Engram은 단일 Go 프로그램으로 내 컴퓨터의 SQLite 파일을 코딩 에이전트 공용 기억으로 씁니다.** [저장소](https://github.com/Gentleman-Programming/engram)에 Claude Code, Codex, OpenCode 등의 설정 명령이 있습니다.', '저장 내용은 모델 제공업체에 갈 수 있습니다. [개인정보 문서](https://github.com/Gentleman-Programming/engram/blob/main/docs/privacy.md)는 연결한 에이전트가 기억을 보낼 수 있다고 밝힙니다.'],
+    ['자체 호스팅 메모리 서버', '로컬 모델과 쓰는 메모리 서버', '**Hindsight는 에이전트가 보낸 내용을 사실로 정리해 API, SDK, MCP로 돌려주는 MIT 라이선스 무료 메모리 서버입니다.** [문서](https://hindsight.ai/oss/developer/configuration)는 Ollama, LM Studio, llama.cpp를 다룹니다.', '인증을 켜세요. 설정 문서에 따르면 기본은 꺼져 있습니다. 포트는 내 컴퓨터로 제한하세요.'],
+    ['직접 만든 에이전트용 기억 계층', '내 코드에 기억 추가', '**Mem0은 라이브러리나 자체 호스팅 서버로 쓰는 Apache-2.0 기억 계층입니다.** [저장소](https://github.com/mem0ai/mem0)에 따르면 라이브러리는 모델과 임베딩 모두 Ollama로 실행할 수 있습니다. 저희 리뷰에서는 자체 호스팅 서버에서 Ollama 제공자를 찾지 못했습니다.', '쓰기 전에 설정하세요. 라이브러리는 기본으로 OpenAI를 호출하고 [원격 측정](https://github.com/mem0ai/mem0/blob/main/mem0/memory/telemetry.py)은 `MEM0_TELEMETRY=False`를 설정해야 꺼집니다.'],
+    ['지식 그래프 기억', '문서와 코드로 기억 만들기', '**cognee는 문서, 코드, 대화로 자체 호스팅 지식 그래프를 만드는 Apache-2.0 무료 Python 라이브러리입니다.** 설치는 [저장소](https://github.com/topoteretes/cognee)에 설명되어 있습니다.', '모델 설정을 확인하세요. 기본값은 텍스트를 외부 언어 모델로 보냅니다. 남겨야 하면 로컬 모델을 설정하세요.'],
+    ['MCP·REST 공유 기억', '여러 에이전트와 앱이 함께 사용', '**mcp-memory-service는 여러 에이전트가 MCP와 REST로 함께 쓰는 Apache-2.0 무료 메모리 서버입니다.** [저장소](https://github.com/doobidoo/mcp-memory-service)에 따르면 HTTP 서버는 기본으로 내 컴퓨터에서만 대기합니다.', '최신 버전을 설치하고 인증을 유지하세요. [보안 권고](https://github.com/doobidoo/mcp-memory-service/security/advisories)에는 이전 버전의 치명적 결함이 있습니다.'],
+  ],
+  how: ['**형태를 고르세요.** 읽는 파일, 공용 데이터베이스, 서버, 라이브러리 중에서.', '**텍스트의 경로를 확인하세요.** 어떤 모델이 기억을 읽고 어디서 도는지.', '**포트에서 대기하는 것은 보호하세요.**', '**정리를 계획하세요.** 틀리거나 오래된 기억은 다음 세션을 잘못 이끕니다.'],
+  allTitle: '디렉터리의 모든 에이전트 메모리 도구',
+  allText: '표에는 에이전트 메모리로 분류한 리뷰 완료 앱 {N}개가 알파벳순으로 나옵니다. 세션 기록 도구와 화면 기억 앱도 포함됩니다.',
+  mistakes: ['**로컬 저장이면 비공개라고 생각하기.** 클라우드 모델은 꺼낸 기억을 봅니다.', '**비밀 정보 저장하기.** 키와 비밀번호는 넣지 마세요.', '**로그인 없는 메모리 서버**를 공유 네트워크에서 실행하기.'],
+  faqs: [
+    ['로컬 AI 에이전트 메모리 도구는 무엇이 좋나요?', 'Markdown 파일은 Basic Memory, 코딩 에이전트는 Engram, 서버는 Hindsight입니다. 라이브러리, 그래프, 공유는 Mem0, cognee, mcp-memory-service가 맡습니다.'],
+    ['기억을 완전히 로컬로 돌릴 수 있나요?', '여섯 가지 모두 저장소는 로컬로 둘 수 있습니다. 모델은 Hindsight, Mem0, cognee를 로컬 모델로 설정할 수 있습니다. 각 리뷰를 보세요.'],
+    ['Claude Code와 쓸 수 있는 것은?', 'Engram, Basic Memory 등 여러 도구가 MCP나 설정 명령으로 연결됩니다. Claude Code는 클라우드 모델을 쓰므로 꺼낸 기억이 전달됩니다.'],
+    ['무료인가요?', '직접 운영하면 여섯 가지 모두 무료입니다. Basic Memory와 Mem0은 유료 서비스도 있습니다.'],
+    ['RAG와 같은가요?', '겹치는 부분이 있습니다. RAG는 제공한 문서를 검색하고, 메모리는 세션에서 일어난 일도 저장합니다.'],
+    ['틀린 기억은 어떻게 지우나요?', '도구마다 다릅니다. Markdown 방식은 파일을 고치고, 다른 것은 화면이나 API를 씁니다.'],
+  ],
+  about: ['에이전트 메모리', 'MCP', '로컬 AI'],
+  guides: ['[로컬 AI 에이전트 메모리 비교](/power-local-llm/local-ai-agent-memory-compared): 유형, 저장 방식, 라이선스.', '[로컬 MCP 서버 추천](/power-local-llm/best-local-mcp-servers): 에이전트에 연결하는 다른 도구.'],
+})

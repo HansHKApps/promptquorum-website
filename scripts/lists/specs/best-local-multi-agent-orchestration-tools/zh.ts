@@ -1,0 +1,41 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('zh', SRC, {
+  title: '本地多智能体编排工具精选：组建智能体团队的6款工具',
+  seo: '本地多智能体编排工具精选：6款按任务对比与选择指南',
+  meta: '在自己的电脑上运行 AI 智能体团队：CrewAI、Open Multi-Agent、Agency Orchestrator、Paperclip、Archon 与 Eigent，按任务和安装方式对比。',
+  tw: '六款让多个 AI 智能体协作的工具，以及各自适合什么任务。',
+  intro: '用 Python 组建智能体团队选 {app:crewai}，用 TypeScript 选 {app:open-multi-agent}，在可视化画布上使用现成角色选 {app:agency-orchestrator}，用预算和审批管理智能体选 {app:paperclip}，可重复的编程流程选 {app:archon}，桌面端智能体团队选 {app:eigent}。编排器可以在本机运行，但智能体背后的模型未必在本机，请确认每个智能体调用的是哪个模型。文末表格列出目录中标记为多智能体编排的 {N} 款已评测应用。',
+  audience: '希望让多个 AI 智能体分担任务、并在自己电脑或服务器上运行的开发者和技术用户',
+  term: '本地多智能体编排',
+  kw: ['本地多智能体编排', '多智能体框架', 'CrewAI 替代', '本地 AI 智能体团队', '多智能体 Ollama', '开源智能体编排器', '运行多个 AI 智能体'],
+  lead: '**最合适的本地多智能体工具取决于你的开发方式：Python 选 CrewAI，TypeScript 选 Open Multi-Agent，可视化画布选 Agency Orchestrator，按预算和审批管理选 Paperclip。**',
+  q: '本地多智能体编排工具哪个好？',
+  a: 'Python 团队首选 CrewAI，TypeScript 用 Open Multi-Agent，可视化画布用 Agency Orchestrator，管理智能体用 Paperclip。Archon 适合重复的编程流程，Eigent 是支持本地模型的桌面智能体团队。',
+  one: 'CrewAI 面向 Python，Open Multi-Agent 面向 TypeScript，Agency Orchestrator 是画布，Paperclip 做管理，Archon 跑编程流程，Eigent 用于桌面。',
+  plain: '编排器决定哪个 AI 智能体做哪一步，并把结果交给下一个。',
+  caveat: '智能体越多，模型调用越多，长时间运行前请设好上限。',
+  picks: [
+    ['Python 智能体团队', '用 Python 开发的人', '**CrewAI 是 MIT 许可的免费 Python 框架，给智能体分配角色和任务并组成团队运行。**安装和示例见[仓库](https://github.com/crewAIInc/crewAI)。', '先决定是否用平台：开源框架之外还有付费托管服务 CrewAI AMP。'],
+    ['TypeScript 智能体团队', '用 TypeScript 开发的人', '**Open Multi-Agent 是协调多个智能体并提供审批关卡的 TypeScript 库。**用法见其[仓库](https://github.com/open-multi-agent/open-multi-agent)。', '请隔离 shell 工具：[文档](https://github.com/open-multi-agent/open-multi-agent/blob/main/docs/sandbox-and-shell.md)说明它以进程权限运行。'],
+    ['画布上的现成角色', '不想写代码的入门者', '**Agency Orchestrator 是 Apache-2.0 的免费工具，在可视化画布上连接现成的 AI 角色。**据其[仓库](https://github.com/jnMetaCode/agency-orchestrator)，可使用 Ollama。', '先用你的模型试一试：作者提示，较弱的本地模型分多步处理可能不如一次调用。'],
+    ['按预算管理智能体', '监督智能体工作的人', '**Paperclip 是 MIT 许可的免费智能体控制面板，带预算和审批。**[仓库](https://github.com/paperclipai/paperclip)介绍一条命令启动。', '智能体和模型需自备：Paperclip 不附带模型，费用取决于你接入的服务。'],
+    ['可重复的编程流程', '反复执行的编码任务', '**Archon 是 MIT 许可的工具，用 YAML 工作流驱动 Claude Code、Codex 或 Pi 等编程智能体。**详见[仓库](https://github.com/coleam00/Archon)。', '请在一次性环境中运行：[安全页面](https://archon.diy/reference/security/)说明 Claude 不经权限确认即运行，git worktree 并非沙箱。'],
+    ['桌面智能体团队', '想要应用窗口的人', '**Eigent 是 Apache-2.0 桌面应用，由智能体团队处理任务，支持本地模型。**厂商在[文档](https://www.eigent.ai/docs/local-model)中说明。', '先看账号要求：[快速入门](https://www.eigent.ai/docs/quick-start)要求登录；不用账号则需 Docker 和源代码。'],
+  ],
+  how: ['**从一个智能体开始。**只有某一步需要独立角色时才增加。', '**选择界面：**库、画布、网页控制台还是桌面应用。', '**先限制权限，**再给智能体 shell 或文件访问。', '**关注费用和时长。**每个智能体都会增加模型调用。'],
+  allTitle: '目录中的全部多智能体编排工具',
+  allText: '表格按字母顺序列出标记为多智能体编排的 {N} 款已评测应用，其中包括编程智能体管理工具。',
+  mistakes: ['**靠增加智能体弥补糟糕的提示词。**一个清晰的任务往往更好。', '**给每个智能体主力电脑的完整 shell 权限。**', '**以为本地就是离线。**云端模型会收到任务内容。'],
+  faqs: [
+    ['本地多智能体编排工具哪个好？', 'Python 选 CrewAI，TypeScript 选 Open Multi-Agent，画布选 Agency Orchestrator，管理选 Paperclip。Archon 和 Eigent 分别面向编程流程和桌面。'],
+    ['能用本地模型吗？', '多款可以，如支持 Ollama 的 Agency Orchestrator 和支持本地模型的 Eigent。小模型处理长链条可能吃力。'],
+    ['需要会编程吗？', 'CrewAI 和 Open Multi-Agent 是面向开发者的库。Agency Orchestrator 和 Eigent 提供可视化界面。'],
+    ['它们免费吗？', '开源版本可免费使用，但调用付费模型需要付费。Eigent 另有付费套餐。'],
+    ['框架和编排器有什么区别？', '框架是构建智能体的代码，编排器负责分工协调；这里有几款两者兼具。'],
+    ['让智能体执行命令安全吗？', '需要设限：凡是能改文件的操作，请用审批、容器或单独的电脑。'],
+  ],
+  about: ['多智能体系统', 'AI 智能体', '本地 AI'],
+  guides: ['[本地 AI 多智能体编排对比](/power-local-llm/local-ai-multi-agent-orchestration-compared)：类型、许可证与部署。', '[本地 AI 智能体记忆工具精选](/power-local-llm/best-local-ai-agent-memory-tools)：让智能体跨次运行记住内容。'],
+})

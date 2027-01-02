@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI写真編集・アップスケールアプリおすすめ8選：PC・Mac向け',
-  seoTitle: 'ローカルAI写真編集・アップスケールアプリおすすめ8選',
-  metaDescription: '自分のPCで写真を編集・修復・アップスケールするローカルAIアプリ8選。Upscayl、darktable、Kokon、chaiNNer、Topaz Photoなどを価格とライセンス付きで紹介します。',
-  twitterDescription: '写真の編集・修復・アップスケールにはどのアプリを選ぶべきでしょうか。用途とプラットフォーム別の8本を、アプリ記録に基づく価格とライセンス付きで紹介します。',
-  intro: '写真を自分のコンピューター上でローカルAIにより編集・修復・アップスケールする主な方法は、次の8本のアプリでカバーできます：{app:upscayl}、{app:topaz-photo}、{app:darktable}、{app:calibraw}、{app:kokon}、{app:chainner}、{app:pixelmator-pro}、{app:unbagrnd}。このリストでは、OS、グラフィックボード、用途（小さな画像の拡大、RAWファイルの現像、顔や傷の修復、写真の一部の変更、背景の切り抜き）に合わせて選ぶアプリを示します。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表には編集・アップスケールのタグが付いた{N}個の写真アプリすべてを掲載しています。',
+  title: 'ローカルAI写真編集・アップスケールアプリおすすめ9選：PC・Mac向け',
+  seoTitle: 'ローカルAI写真編集・アップスケールアプリおすすめ9選',
+  metaDescription: '自分のPCで写真を編集・修復・アップスケールするローカルAIアプリ9選。Upscayl、darktable、Kokon、chaiNNer、Topaz Photoなどを価格とライセンス付きで紹介します。',
+  twitterDescription: '写真の編集・修復・アップスケールにはどのアプリを選ぶべきでしょうか。用途とプラットフォーム別の9本を、アプリ記録に基づく価格とライセンス付きで紹介します。',
+  intro: '写真を自分のコンピューター上でローカルAIにより編集・修復・アップスケールする主な方法は、次の9本のアプリでカバーできます：{app:upscayl}、{app:crisp-video}、{app:topaz-photo}、{app:darktable}、{app:calibraw}、{app:kokon}、{app:chainner}、{app:pixelmator-pro}、{app:unbagrnd}。このリストでは、OS、グラフィックボード、用途（小さな画像の拡大、RAWファイルの現像、顔や傷の修復、写真の一部の変更、背景の切り抜き）に合わせて選ぶアプリを示します。価格、プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取得しており、末尾の表には編集・アップスケールのタグが付いた{N}個の写真アプリすべてを掲載しています。',
   audience: '写真を自分のコンピューター上で編集・修復・アップスケールしたく、OS・グラフィックボード・予算に合うアプリを探している方',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI写真編集・アップスケールアプリ',
@@ -15,7 +15,7 @@ export const copy: ListCopy = {
     question: '自分のコンピューターで写真を編集・修復・アップスケールするには、どのアプリを選べばよいですか。',
     answer: '用途とグラフィックボードによります。画像の拡大に使える無料アプリはUpscayl、無料のRAWエディターはdarktableとCalibRaw、写真の一部を文章の指示で変えるのがKokonです。有料の補正アプリはTopaz Photo、Mac・iPad向けエディターはPixelmator Pro、処理をつなぐツールはchaiNNer、背景削除はunbagrndです。',
     bullets: [
-      '画像を無料で拡大：Upscayl（Windows、macOS、Linux。無料、AGPL-3.0）。',
+      '画像を無料で拡大：Upscayl（Windows、macOS、Linux。無料、AGPL-3.0）。Crisp VideoもmacOS 14以降のAppleシリコンで写真を高画質化でき、1枚ずつなら無料です。',
       'RAWファイルを無料で現像：darktable（GPL-3.0）またはCalibRaw（GPL-3.0-or-later、PCとAndroid）。',
       '写真の一部を説明文で変更：Kokon（無料、AGPL-3.0）。背景の切り抜き：unbagrnd（無料、MIT）。',
       '有料：ノイズ・シャープネス・拡大・顔の補正はTopaz Photo（Mac、Windows）、Mac・iPad向けはPixelmator Pro。',
@@ -24,10 +24,10 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '写真アプリ8本を用途とプラットフォーム別に選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
+    one: '写真アプリ9本を用途とプラットフォーム別に選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。',
     plain: 'アップスケールは画像を拡大し、足りない細部をモデルが補う処理です。修復はノイズ、傷、顔を整える作業、編集は明るさ、色、内容を変える作業を指します。「ローカル」とは、Webサービスではなく自分のコンピューター上でアプリが処理することです。オプションのクラウド機能を持つアプリもあるため、「動作環境」列を確認してください。',
     items: [
-      '画像を無料で拡大：{app:upscayl}（Windows、macOS、Linux）。',
+      '画像を無料で拡大：{app:upscayl}（Windows、macOS、Linux）。写真と動画：{app:crisp-video}には、Macで写真を1枚ずつ処理する無料版と、買い切りのProライセンスがあります。',
       'RAWファイルを無料で現像：PCなら{app:darktable}、PCまたはAndroidなら{app:calibraw}。',
       '写真の一部を説明文で変更：{app:kokon}。背景を切り抜く：{app:unbagrnd}。',
       '有料：{app:topaz-photo}（Mac、Windows）と{app:pixelmator-pro}（Mac、iPad）。',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     title: '用途別に選ぶアプリ',
     text: '**まず用途、次にお使いのコンピューターで選びます。** 各行に、最初に試すアプリを挙げています。',
     items: [
-      '**小さな画像を無料で拡大：**{app:upscayl}。',
+      '**小さな画像を無料で拡大：**{app:upscayl}。{app:crisp-video}は動画にも対応します（Appleシリコン、macOS 14以降）。',
       '**ノイズ除去、シャープ化、顔の復元、ほこりや傷の修復（有料）：**{app:topaz-photo}。',
       '**RAWファイルを無料で現像：**PCなら{app:darktable}、Androidアプリも欲しいなら{app:calibraw}。',
       '**写真の一部を説明して変更・削除・置換：**{app:kokon}（性能の高いグラフィックボードを搭載したコンピューター向け）。',
@@ -106,16 +106,23 @@ export const copy: ListCopy = {
       why: '**unbagrndは、macOS、Windows、Linux、Android向けの無料のMITライセンス背景削除ツールです。**READMEには、ニューラルネットワークが自分のマシン上で動作し、アカウントもクラウドAPIも不要で、初回セットアップ後はインターネット接続が要らないと書かれています。デスクトップ版は新しいリリースがないかGitHubを確認します。',
       skip: '本格的なエディターが欲しい場合は不向きです。切り抜きに特化しています。MacではApple siliconが必要で、AndroidアプリにはREADMEによると広告が表示されます。',
     },
+    {
+      slug: 'crisp-video',
+      role: '無料版があるMac向けの写真・動画高画質化アプリ',
+      bestFor: 'Macで写真と動画を扱う',
+      why: '**Crisp Videoは、Macで写真と動画を高画質化・修復するアプリで、提供元は高画質化した写真にマークは入らないとしています。** [トップページ](https://crispvideo.app/)によると、JPEG、PNG、HEICのファイルをドロップすると自分のコンピューター上で処理されます。[料金ページ](https://crispvideo.app/pricing/)によると、無料版は写真を1枚ずつ処理し、買い切りのProで一括処理と生成型のPhoto Maxモードが加わります。',
+      skip: 'Windowsで写真を扱う場合は別のアプリを選んでください。提供元が写真の高画質化を説明しているのはMacのみです。Intel Macや macOS 14より前の場合は向きません。提供元はAppleシリコン（M1以降）とmacOS 14.0以降を挙げています。Photo Maxは約4.6 GBの追加ダウンロードを使い、Proライセンスの有効化と確認にはインターネットが必要で、アプリはオープンソースではなく、PromptQuorumは出力を試していません。',
+    },
   ],
   table: {
-    title: '8つの候補の比較',
+    title: '9つの候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録に基づいています。',
   },
   how: {
     title: '選び方',
     items: [
       '**まず用途を決めます。**画像の拡大、RAWの現像、顔の修復、背景の切り抜きは別の機能で、上の候補もそのように分けています。',
-      '**アプリのページでハードウェア条件を確認します。**UpscaylはVulkan対応のグラフィックボード、Kokonは必要なグラフィックメモリを挙げており、chaiNNerはバックエンドがCPUに切り替わると説明しています。',
+      '**アプリのページでハードウェア条件を確認します。**UpscaylはVulkan対応のグラフィックボード、Kokonは必要なグラフィックメモリを挙げており、chaiNNerはバックエンドがCPUに切り替わると説明しています。Crisp VideoはAppleシリコンとmacOS 14以降を挙げています。',
       '**処理がどこで行われるか確認します。**「動作環境」列にはローカルまたはハイブリッドと表示されます。Topaz Photo（クラウドレンダリングはオプション）やPixelmator Pro（Appleによると一部の機能はインターネット接続が必要）のようなハイブリッドのアプリは、オンラインのサービスも使えます。',
       '**ライセンスとモデルの条件を読みます。**無料アプリでも、成果物の商用利用が自由とは限りません。Kokonの公式サイトでは、既定モデルの画像は非商用向けとされています。',
       '**更新日を確認します。**3か月以上更新のないアプリには、ディレクトリのタイルと、候補についてはこのページに警告が表示されます。',
@@ -147,13 +154,13 @@ export const copy: ListCopy = {
   faq: {
     title: 'よくある質問',
     faqs: [
-      { q: '写真をアップスケールするとき、最初に試すローカルアプリはどれですか。', a: 'まず試すならUpscaylが向いています。無料で、AGPL-3.0ライセンス、Windows・macOS・Linuxで動作します。有料ならTopaz Photo、アップスケールをほかの工程とつなぎたいならchaiNNerが向いています。GitHubのページによると、UpscaylにはVulkan対応のグラフィックボードが必要です。' },
+      { q: '写真をアップスケールするとき、最初に試すローカルアプリはどれですか。', a: 'まず試すならUpscaylが向いています。無料で、AGPL-3.0ライセンス、Windows・macOS・Linuxで動作します。有料ならTopaz Photo、アップスケールをほかの工程とつなぎたいならchaiNNerが向いています。GitHubのページによると、UpscaylにはVulkan対応のグラフィックボードが必要です。Crisp VideoもmacOS 14以降のAppleシリコンで写真を高画質化でき、1枚ずつなら無料です。' },
       { q: '古い写真や傷んだ写真を修復できるアプリはどれですか。', a: 'Topaz Photoはページで顔の復元とほこり・傷の修復を挙げており、chaiNNerには顔の修復用ノードがあります。{app:pcai-photo-retouch}はiPhone、iPad、Macでの古い写真の修復を挙げていますが、頼る前に表で最終更新日を確認してください。モデルが加える細部は推測なので、結果は元の写真と比較してください。' },
       { q: 'RAWファイルを現像できるアプリはどれですか。', a: '候補のRAWエディターはdarktableとCalibRawの2本で、どちらも無料です。CalibRawはAndroidでも動作します。末尾の表には、{app:rembrandt}や{app:rapidraw}など、AIツールを備えたRAWエディターがほかにも載っています。' },
       { q: 'グラフィックボードは必要ですか。', a: 'アプリによります。GitHubのページによるとUpscaylにはVulkan対応のグラフィックボードが必要で、Kokonの公式サイトには必要なグラフィックメモリが載っており、chaiNNerの公式サイトではバックエンドがCPUに切り替わると説明されています。darktableのリリースノートによると、GPU推論に失敗した場合はCPUで再試行します。最新の要件は各アプリのページで確認してください。' },
-      { q: 'Mac、iPhone、Androidで動くアプリはどれですか。', a: '候補の8本はいずれもMac版を挙げていますが、要件は確認してください。Kokonの公式サイトはApple siliconとmacOSの最低バージョンを挙げてMac版をベータとしており、unbagrndのREADMEはApple siliconのみとしています。Pixelmator ProはiPadでも動き、CalibRawとunbagrndはAndroidでも動きます。iPhoneでは、背景用の{app:ai-cutoutwerk}やアップスケール用の{app:localsr}などが表に載っています。' },
+      { q: 'Mac、iPhone、Androidで動くアプリはどれですか。', a: '候補の9本はいずれもMac版を挙げていますが、要件は確認してください。Kokonの公式サイトはApple siliconとmacOSの最低バージョンを挙げてMac版をベータとしており、unbagrndのREADMEはApple siliconのみとしています。Pixelmator ProはiPadでも動き、CalibRawとunbagrndはAndroidでも動きます。iPhoneでは、背景用の{app:ai-cutoutwerk}やアップスケール用の{app:localsr}などが表に載っています。' },
       { q: 'AIのアップスケールで失われた細部を復元できますか。', a: 'アップスケーラーが加えるのはモデルが推測した細部で、カメラが捉えた細部ではありません。そのため顔、文字、細かい模様が元と異なる場合があります。元のファイルを残し、正確さが必要な用途に使う前に両方を比較してください。' },
-      { q: '成果物を商用利用できますか。', a: 'アプリのライセンスと、読み込むモデルのライセンスによります。Upscayl、darktable、CalibRaw、Kokon、chaiNNer、unbagrndは無料、Topaz PhotoとPixelmator Proは有料と記録されていますが、Kokonの公式サイトでは既定モデルの画像は非商用向けとされています。成果物を販売・公開する前に条件を読んでください。これは一般的な情報であり、法的助言ではありません。' },
+      { q: '成果物を商用利用できますか。', a: 'アプリのライセンスと、読み込むモデルのライセンスによります。Upscayl、darktable、CalibRaw、Kokon、chaiNNer、unbagrndは無料、Topaz PhotoとPixelmator Proは有料と記録されていますが、Kokonの公式サイトでは既定モデルの画像は非商用向けとされています。成果物を販売・公開する前に条件を読んでください。Crisp Videoには無料版と有料のProライセンスがあります。これは一般的な情報であり、法的助言ではありません。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクで報酬が発生することはありません。' },
     ],
   },

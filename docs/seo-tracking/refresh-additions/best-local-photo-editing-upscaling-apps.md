@@ -1,0 +1,194 @@
+
+## 2027-01-02 (vs origin/main)
+- Photos and video on a Mac
+- Fotos und Videos auf dem Mac
+- Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac
+- Best Local AI Photo Editing and Upscaling Apps: 9 Picks
+- Nine apps cover the main ways to edit, restore and upscale photos with local AI on your own computer: ${reviewLink('upscayl', 'en')}, ${reviewLink('crisp-video', 'en')}, ${reviewLink('topaz-photo', 'en')}, ${reviewLink('darktable', 'en')}, ${reviewLink('calibraw', 'en')}, ${reviewLink('kokon', 'en')
+- Nine local AI apps to edit, restore and upscale photos on your computer: Upscayl, darktable, Kokon, chaiNNer, Topaz Photo and more. Price and licence.
+- Which app should you pick to edit, restore or upscale photos on your own computer? Nine picks by job and platform, with price and licence from the app records.
+- Enlarge images for free: Upscayl (Windows, macOS, Linux; free, AGPL-3.0). Crisp Video also upscales photos on Apple silicon from macOS 14, free for one photo at a time.
+- ${toolOf('crisp-video').name}: Photo and Video Upscaler With a Free Copy for the Mac
+- Comparison of the 9 Picks
+- Nine photo apps are picked by job and platform, with price, platforms and licence read from each app’s directory record.
+- Enlarge images for free: ${reviewLink('upscayl', 'en')} (Windows, macOS, Linux). Photos and video: ${reviewLink('crisp-video', 'en')} has, on a Mac, a free copy for one photo at a time and a one-time Pro licence.
+- **Enlarge a small image, free:** ${reviewLink('upscayl', 'en')}. ${reviewLink('crisp-video', 'en')} also covers video, from macOS 14 on Apple silicon.
+- ${toolOf('crisp-video').name}: Photo and Video Upscaler With a Free Copy for the Mac
+- **Crisp Video upscales and restores still photos and video on a Mac, and its maker states that photo upscales never carry a mark.** [Its home page](https://crispvideo.app/) says you can drop in a JPEG, PNG or HEIC file and that the work happens on your own computer, and [its pricing page](https://cr
+- ${factsLine('crisp-video', 'en', LABELS.en)}
+- For photos on Windows, pick another app: the maker describes the photo upscaling for the Mac only. Skip it on an Intel Mac or a macOS before 14: the maker lists Apple silicon (M1 or later) and macOS 14.0 or later. Photo Max uses an optional download of about 4.6 GB, activating and checking a Pro lic
+- Comparison of the 9 Picks
+- **Check the hardware line on the app’s page.** Upscayl names a Vulkan-compatible graphics card and Kokon lists the graphics memory it needs, while chaiNNer says its backends fall back to the CPU. Crisp Video lists Apple silicon and macOS 14 or later.
+- Upscayl is a good first choice: it is free, AGPL-3.0 licensed and runs on Windows, macOS and Linux. Topaz Photo is the paid option, and chaiNNer fits if you want to chain upscaling with other steps. Upscayl’s GitHub page says it needs a Vulkan-compatible graphics card. Crisp Video also upscales phot
+- All nine picks list a Mac version, but check the requirements: Kokon’s site names Apple silicon and a minimum macOS version and marks the Mac version beta, and unbagrnd’s README says Apple silicon only. Pixelmator Pro also runs on iPad, CalibRaw and unbagrnd on Android, and for iPhone the table list
+- That depends on the licence of the app and of the model it loads. Upscayl, darktable, CalibRaw, Kokon, chaiNNer and unbagrnd are listed as free and Topaz Photo and Pixelmator Pro as paid, but Kokon’s site says images from its default model are for non-commercial use. Read the terms before you sell o
+- Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac
+- Nine local AI apps to edit, restore and upscale photos on your computer: Upscayl, darktable, Kokon, chaiNNer, Topaz Photo and more. Price and licence.
+- Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac
+- Beste lokale KI-Apps für Fotobearbeitung und Upscaling: 9 Empfehlungen für PC und Mac
+- Neun Apps decken die wichtigsten Wege ab, Fotos mit lokaler KI auf dem eigenen Computer zu bearbeiten, zu restaurieren und hochzuskalieren: ${reviewLink('upscayl', 'de')}, ${reviewLink('crisp-video', 'de')}, ${reviewLink('topaz-photo', 'de')}, ${reviewLink('darktable', 'de')}, ${reviewLink('calibraw
+- Neun lokale KI-Apps zum Bearbeiten, Restaurieren und Hochskalieren von Fotos auf Ihrem Computer: Upscayl, darktable, Kokon, chaiNNer u. a. Preis, Lizenz.
+- Welche App passt, um Fotos auf dem eigenen Computer zu bearbeiten, zu restaurieren oder hochzuskalieren? Neun Empfehlungen nach Aufgabe und Plattform, mit Preis und Lizenz aus den App-Einträgen.
+- Bilder kostenlos vergrößern: Upscayl (Windows, macOS, Linux; kostenlos, AGPL-3.0). Crisp Video skaliert auf Apple Silicon ab macOS 14 ebenfalls Fotos hoch, kostenlos ein Foto nach dem anderen.
+- ${toolOf('crisp-video').name}: Upscaler für Fotos und Videos mit Gratisversion für den Mac
+- Vergleich der 9 Empfehlungen
+- Neun Foto-Apps, nach Aufgabe und Plattform ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.
+- Bilder kostenlos vergrößern: ${reviewLink('upscayl', 'de')} (Windows, macOS, Linux). Fotos und Videos: ${reviewLink('crisp-video', 'de')} hat auf dem Mac eine Gratisversion für ein Foto nach dem anderen und eine Pro-Lizenz als Einmalkauf.
+- **Ein kleines Bild vergrößern, kostenlos:** ${reviewLink('upscayl', 'de')}. ${reviewLink('crisp-video', 'de')} deckt ab macOS 14 auf Apple Silicon zusätzlich Videos ab.
+- ${toolOf('crisp-video').name}: Upscaler für Fotos und Videos mit Gratisversion für den Mac
+- **Crisp Video skaliert auf dem Mac Fotos und Videos hoch und restauriert sie; laut Hersteller tragen hochskalierte Fotos nie eine Markierung.** Laut [Startseite](https://crispvideo.app/) ziehen Sie eine JPEG-, PNG- oder HEIC-Datei hinein und die Verarbeitung läuft auf Ihrem eigenen Rechner; laut [Pr
+- ${factsLine('crisp-video', 'de', LABELS.de)}
+- Für Fotos unter Windows wählen Sie eine andere App: Der Hersteller beschreibt das Hochskalieren von Fotos nur für den Mac. Verzichten Sie darauf, wenn Sie einen Intel-Mac oder ein macOS vor Version 14 nutzen: Der Hersteller nennt Apple Silicon (M1 oder neuer) und macOS 14.0 oder neuer. Photo Max nut
+- Vergleich der 9 Empfehlungen
+- **Prüfen Sie die Hardware-Angabe auf der Seite der App.** Upscayl nennt eine Vulkan-fähige Grafikkarte, Kokon den benötigten Grafikspeicher, chaiNNer dagegen schreibt, dass seine Backends auf die CPU ausweichen. Crisp Video nennt Apple Silicon und macOS 14 oder neuer.
+- Upscayl ist ein guter Einstieg: kostenlos, unter AGPL-3.0 lizenziert und für Windows, macOS und Linux verfügbar. Topaz Photo ist die kostenpflichtige Option, chaiNNer passt, wenn Sie Upscaling mit weiteren Schritten verketten möchten. Laut GitHub-Seite braucht Upscayl eine Vulkan-fähige Grafikkarte.
+- Alle neun Empfehlungen führen eine Mac-Version, prüfen Sie aber die Anforderungen: Die Kokon-Website nennt Apple Silicon und eine macOS-Mindestversion und kennzeichnet die Mac-Version als Beta, und die unbagrnd-README nennt nur Apple Silicon. Pixelmator Pro läuft zusätzlich auf dem iPad, CalibRaw un
+- Das hängt von der Lizenz der App und des geladenen Modells ab. Upscayl, darktable, CalibRaw, Kokon, chaiNNer und unbagrnd sind als kostenlos eingetragen, Topaz Photo und Pixelmator Pro als kostenpflichtig, doch laut Website sind Bilder des Kokon-Standardmodells für die nicht kommerzielle Nutzung ged
+- Beste lokale KI-Apps für Fotobearbeitung und Upscaling: 9 Empfehlungen für PC und Mac
+- Neun lokale KI-Apps zum Bearbeiten, Restaurieren und Hochskalieren von Fotos auf Ihrem Computer: Upscayl, darktable, Kokon, chaiNNer u. a. Preis, Lizenz.
+- Beste lokale KI-Apps für Fotobearbeitung und Upscaling: 9 Empfehlungen für PC und Mac
+- Meilleures applications d’IA locale pour retoucher et agrandir ses photos : 9 choix pour PC et Mac
+- Neuf applications couvrent les principales façons de retoucher, restaurer et agrandir des photos avec une IA locale sur votre propre ordinateur : ${reviewLink('upscayl', 'fr')}, ${reviewLink('crisp-video', 'fr')}, ${reviewLink('topaz-photo', 'fr')}, ${reviewLink('darktable', 'fr')}, ${reviewLink('ca
+- Neuf applis d’IA locale pour retoucher, restaurer et agrandir vos photos sur votre ordinateur : Upscayl, darktable, Kokon, chaiNNer. Prix et licence.
+- Quelle appli choisir pour retoucher, restaurer ou agrandir des photos sur votre propre ordinateur ? Neuf choix par usage et par plateforme, avec prix et licence tirés des fiches.
+- Agrandir des images gratuitement : Upscayl (Windows, macOS, Linux ; gratuit, AGPL-3.0). Crisp Video agrandit aussi des photos sur Apple Silicon dès macOS 14, gratuitement une photo à la fois.
+- ${toolOf('crisp-video').name}: Upscaler photo et vidéo avec version gratuite pour Mac
+- Neuf applications photo sont choisies selon la tâche et la plateforme ; prix, plateformes et licence sont lus dans la fiche de chaque application.
+- Agrandir des images gratuitement : ${reviewLink('upscayl', 'fr')} (Windows, macOS, Linux). Photos et vidéos : ${reviewLink('crisp-video', 'fr')} propose sur Mac une version gratuite, une photo à la fois, et une licence Pro en achat unique.
+- **Agrandir une petite image, gratuitement :** ${reviewLink('upscayl', 'fr')}. ${reviewLink('crisp-video', 'fr')} couvre aussi la vidéo, dès macOS 14 sur Apple Silicon.
+- ${toolOf('crisp-video').name}: Upscaler photo et vidéo avec version gratuite pour Mac
+- **Crisp Video agrandit et restaure des photos et des vidéos sur Mac, et son éditeur indique que les photos agrandies ne portent jamais de marque.** Selon sa [page d’accueil](https://crispvideo.app/), vous y déposez un fichier JPEG, PNG ou HEIC et le traitement se fait sur votre ordinateur ; selon sa
+- ${factsLine('crisp-video', 'fr', LABELS.fr)}
+- Pour des photos sous Windows, choisissez une autre app : l’éditeur ne décrit l’agrandissement des photos que pour le Mac. Passez votre chemin sur un Mac Intel ou un macOS antérieur à 14 : l’éditeur indique Apple Silicon (M1 ou plus récent) et macOS 14.0 ou plus récent. Photo Max utilise un télécharg
+- **Vérifiez la configuration matérielle sur la page de l’application.** Upscayl cite une carte graphique compatible Vulkan et Kokon la mémoire graphique requise, tandis que chaiNNer indique que ses moteurs se rabattent sur le processeur. Crisp Video indique Apple Silicon et macOS 14 ou plus récent.
+- Upscayl est un bon premier choix : l’appli est gratuite, sous licence AGPL-3.0 et fonctionne sous Windows, macOS et Linux. Topaz Photo est l’option payante, et chaiNNer convient si vous voulez enchaîner l’upscaling avec d’autres étapes. D’après sa page GitHub, Upscayl exige une carte graphique compa
+- Les neuf choix indiquent une version Mac, mais vérifiez la configuration : le site de Kokon cite une puce Apple silicon et une version minimale de macOS et signale la version Mac en bêta, et le README d’unbagrnd précise Apple silicon uniquement. Pixelmator Pro fonctionne aussi sur iPad, CalibRaw et 
+- Cela dépend de la licence de l’appli et de celle du modèle chargé. Upscayl, darktable, CalibRaw, Kokon, chaiNNer et unbagrnd sont indiqués comme gratuits, Topaz Photo et Pixelmator Pro comme payants, mais le site de Kokon indique que les images de son modèle par défaut sont destinées à un usage non 
+- Meilleures applications d’IA locale pour retoucher et agrandir ses photos : 9 choix pour PC et Mac
+- Neuf applis d’IA locale pour retoucher, restaurer et agrandir vos photos sur votre ordinateur : Upscayl, darktable, Kokon, chaiNNer. Prix et licence.
+- Meilleures applications d’IA locale pour retoucher et agrandir ses photos : 9 choix pour PC et Mac
+- ローカルAI写真編集・アップスケールアプリおすすめ9選：PC・Mac向け
+- ローカルAI写真編集・アップスケールアプリおすすめ9選
+- 写真を自分のコンピューター上でローカルAIにより編集・修復・アップスケールする主な方法は、次の9本のアプリでカバーできます：${reviewLink('upscayl', 'ja')}、${reviewLink('crisp-video', 'ja')}、${reviewLink('topaz-photo', 'ja')}、${reviewLink('darktable', 'ja')}、${reviewLink('calibraw', 'ja')}、${reviewLink('kokon', 'ja')}、${reviewLink('chainner', 'ja')}、${reviewLin
+- 自分のPCで写真を編集・修復・アップスケールするローカルAIアプリ9選。Upscayl、darktable、Kokon、chaiNNer、Topaz Photoなどを価格とライセンス付きで紹介します。
+- 写真の編集・修復・アップスケールにはどのアプリを選ぶべきでしょうか。用途とプラットフォーム別の9本を、アプリ記録に基づく価格とライセンス付きで紹介します。
+- 画像を無料で拡大：Upscayl（Windows、macOS、Linux。無料、AGPL-3.0）。Crisp VideoもmacOS 14以降のAppleシリコンで写真を高画質化でき、1枚ずつなら無料です。
+- ${toolOf('crisp-video').name}: 無料版があるMac向けの写真・動画高画質化アプリ
+- 写真アプリ9本を用途とプラットフォーム別に選びました。価格、プラットフォーム、ライセンスは各アプリのディレクトリ記録から取得しています。
+- 画像を無料で拡大：${reviewLink('upscayl', 'ja')}（Windows、macOS、Linux）。写真と動画：${reviewLink('crisp-video', 'ja')}には、Macで写真を1枚ずつ処理する無料版と、買い切りのProライセンスがあります。
+- **小さな画像を無料で拡大：**${reviewLink('upscayl', 'ja')}。${reviewLink('crisp-video', 'ja')}は動画にも対応します（Appleシリコン、macOS 14以降）。
+- ${toolOf('crisp-video').name}: 無料版があるMac向けの写真・動画高画質化アプリ
+- **Crisp Videoは、Macで写真と動画を高画質化・修復するアプリで、提供元は高画質化した写真にマークは入らないとしています。** [トップページ](https://crispvideo.app/)によると、JPEG、PNG、HEICのファイルをドロップすると自分のコンピューター上で処理されます。[料金ページ](https://crispvideo.app/pricing/)によると、無料版は写真を1枚ずつ処理し、買い切りのProで一括処理と生成型のPhoto Maxモードが加わります。
+- ${factsLine('crisp-video', 'ja', LABELS.ja)}
+- Windowsで写真を扱う場合は別のアプリを選んでください。提供元が写真の高画質化を説明しているのはMacのみです。Intel Macや macOS 14より前の場合は向きません。提供元はAppleシリコン（M1以降）とmacOS 14.0以降を挙げています。Photo Maxは約4.6 GBの追加ダウンロードを使い、Proライセンスの有効化と確認にはインターネットが必要で、アプリはオープンソースではなく、PromptQuorumは出力を試していません。
+- **アプリのページでハードウェア条件を確認します。**UpscaylはVulkan対応のグラフィックボード、Kokonは必要なグラフィックメモリを挙げており、chaiNNerはバックエンドがCPUに切り替わると説明しています。Crisp VideoはAppleシリコンとmacOS 14以降を挙げています。
+- まず試すならUpscaylが向いています。無料で、AGPL-3.0ライセンス、Windows・macOS・Linuxで動作します。有料ならTopaz Photo、アップスケールをほかの工程とつなぎたいならchaiNNerが向いています。GitHubのページによると、UpscaylにはVulkan対応のグラフィックボードが必要です。Crisp VideoもmacOS 14以降のAppleシリコンで写真を高画質化でき、1枚ずつなら無料です。
+- 候補の9本はいずれもMac版を挙げていますが、要件は確認してください。Kokonの公式サイトはApple siliconとmacOSの最低バージョンを挙げてMac版をベータとしており、unbagrndのREADMEはApple siliconのみとしています。Pixelmator ProはiPadでも動き、CalibRawとunbagrndはAndroidでも動きます。iPhoneでは、背景用の${reviewLink('ai-cutoutwerk', 'ja')}やアップスケール用の${reviewLink('localsr', 'ja')}などが表に載っています。
+- アプリのライセンスと、読み込むモデルのライセンスによります。Upscayl、darktable、CalibRaw、Kokon、chaiNNer、unbagrndは無料、Topaz PhotoとPixelmator Proは有料と記録されていますが、Kokonの公式サイトでは既定モデルの画像は非商用向けとされています。成果物を販売・公開する前に条件を読んでください。これは一般的な情報であり、法的助言ではありません。Crisp Videoには無料版と有料のProライセンスがあります。
+- ローカルAI写真編集・アップスケールアプリおすすめ9選：PC・Mac向け
+- 自分のPCで写真を編集・修復・アップスケールするローカルAIアプリ9選。Upscayl、darktable、Kokon、chaiNNer、Topaz Photoなどを価格とライセンス付きで紹介します。
+- ローカルAI写真編集・アップスケールアプリおすすめ9選：PC・Mac向け
+- 本地 AI 照片编辑与画质放大应用推荐 9 款：适合 PC 和 Mac
+- 本地 AI 照片编辑与画质放大应用推荐 9 款：PC 和 Mac
+- 9 款应用覆盖了在自己电脑上用本地 AI 编辑、修复和放大照片的主要方式：${reviewLink('upscayl', 'zh')}、${reviewLink('crisp-video', 'zh')}、${reviewLink('topaz-photo', 'zh')}、${reviewLink('darktable', 'zh')}、${reviewLink('calibraw', 'zh')}、${reviewLink('kokon', 'zh')}、${reviewLink('chainner', 'zh')}、${reviewLink('pixelmator-pro', 'zh')
+- 为在自己电脑上编辑、修复和放大照片挑选的 9 款本地 AI 应用：Upscayl、darktable、Kokon、chaiNNer、Topaz Photo 等，附价格和许可证。
+- 想在自己的电脑上编辑、修复或放大照片，该选哪款应用？按用途和平台挑选的 9 款推荐，价格和许可证取自应用记录。
+- 免费放大图片：Upscayl（Windows、macOS、Linux；免费，AGPL-3.0）。Crisp Video 也能在 macOS 14 及以上的 Apple 芯片 Mac 上放大照片，一次一张免费。
+- ${toolOf('crisp-video').name}: 面向 Mac、提供免费版的照片与视频放大应用
+- 按用途和平台挑选了 9 款照片应用，价格、平台和许可证均取自每款应用的目录记录。
+- 免费放大图片：${reviewLink('upscayl', 'zh')}（Windows、macOS、Linux）。照片和视频：${reviewLink('crisp-video', 'zh')} 在 Mac 上提供一次处理一张照片的免费版和一次性购买的 Pro 许可证。
+- **免费放大小图：**${reviewLink('upscayl', 'zh')}。${reviewLink('crisp-video', 'zh')} 还支持视频（Apple 芯片，macOS 14 及以上）。
+- ${toolOf('crisp-video').name}: 面向 Mac、提供免费版的照片与视频放大应用
+- **Crisp Video 可在 Mac 上放大和修复照片与视频，开发者称放大后的照片不带任何标记。** 据其[首页](https://crispvideo.app/)，拖入 JPEG、PNG 或 HEIC 文件即可，处理在你自己的电脑上完成；据其[价格页面](https://crispvideo.app/pricing/)，免费版一次处理一张照片，Pro 版一次性购买，增加批量处理和生成式 Photo Max 模式。
+- ${factsLine('crisp-video', 'zh', LABELS.zh)}
+- 如果要在 Windows 上处理照片，请选择其他应用：开发者只针对 Mac 介绍了照片放大功能。如果你用 Intel Mac 或 macOS 14 之前的系统，请跳过：开发者列出 Apple 芯片（M1 或更新）和 macOS 14.0 或更高版本。Photo Max 需要约 4.6 GB 的可选下载，Pro 许可证的激活和校验需要联网，该应用不开源，PromptQuorum 未测试其输出效果。
+- **查看应用页面上的硬件要求。**Upscayl 需要支持 Vulkan 的显卡，Kokon 列出了所需的显存，而 chaiNNer 称其后端会回退到 CPU。Crisp Video 列出 Apple 芯片和 macOS 14 或更高版本。
+- 可以先试 Upscayl：免费，采用 AGPL-3.0 许可证，可在 Windows、macOS 和 Linux 上运行。Topaz Photo 是付费选择，想把放大和其他步骤串起来则适合 chaiNNer。根据其 GitHub 页面，Upscayl 需要支持 Vulkan 的显卡。Crisp Video 也能在 macOS 14 及以上的 Apple 芯片 Mac 上放大照片，一次一张免费。
+- 9 款推荐都列有 Mac 版，但请核对要求：Kokon 官网写明需要 Apple 芯片和最低 macOS 版本，并把 Mac 版标为测试版；unbagrnd 的 README 称仅支持 Apple 芯片。Pixelmator Pro 还能在 iPad 上运行，CalibRaw 和 unbagrnd 能在 Android 上运行；iPhone 方面，表格列出了去背景的 ${reviewLink('ai-cutoutwerk', 'zh')} 和放大的 ${reviewLink('localsr', 'zh')} 等应用。
+- 这取决于应用的许可证以及它所加载模型的许可证。记录中 Upscayl、darktable、CalibRaw、Kokon、chaiNNer 和 unbagrnd 为免费，Topaz Photo 和 Pixelmator Pro 为付费，但 Kokon 官网称其默认模型生成的图片仅限非商业用途。出售或发布成果之前请先阅读条款；以上为一般信息，不构成法律意见。Crisp Video 提供免费版和付费的 Pro 许可证。
+- 本地 AI 照片编辑与画质放大应用推荐 9 款：适合 PC 和 Mac
+- 为在自己电脑上编辑、修复和放大照片挑选的 9 款本地 AI 应用：Upscayl、darktable、Kokon、chaiNNer、Topaz Photo 等，附价格和许可证。
+- 本地 AI 照片编辑与画质放大应用推荐 9 款：适合 PC 和 Mac
+- Mejores apps de IA local para editar y ampliar fotos: 9 opciones para PC y Mac
+- Nueve apps cubren las formas principales de editar, restaurar y ampliar fotos con IA local en tu propio equipo: ${reviewLink('upscayl', 'es')}, ${reviewLink('crisp-video', 'es')}, ${reviewLink('topaz-photo', 'es')}, ${reviewLink('darktable', 'es')}, ${reviewLink('calibraw', 'es')}, ${reviewLink('kok
+- Nueve apps de IA local para editar, restaurar y ampliar fotos en tu propio equipo: Upscayl, darktable, Kokon, chaiNNer y más. Precio y licencia.
+- ¿Qué app elegir para editar, restaurar o ampliar fotos en tu propio equipo? Nueve opciones por tarea y plataforma, con precio y licencia tomados de los registros de las apps.
+- Ampliar imágenes gratis: Upscayl (Windows, macOS, Linux; gratis, AGPL-3.0). Crisp Video también amplía fotos en Apple Silicon desde macOS 14, gratis una foto cada vez.
+- ${toolOf('crisp-video').name}: Ampliador de fotos y vídeo con copia gratis para Mac
+- Comparación de las 9 opciones
+- Nueve apps de fotos elegidas por tarea y plataforma; el precio, las plataformas y la licencia se leen del registro de cada app.
+- Ampliar imágenes gratis: ${reviewLink('upscayl', 'es')} (Windows, macOS, Linux). Fotos y vídeo: ${reviewLink('crisp-video', 'es')} tiene en Mac una copia gratuita para una foto cada vez y una licencia Pro de pago único.
+- **Ampliar una imagen pequeña, gratis:** ${reviewLink('upscayl', 'es')}. ${reviewLink('crisp-video', 'es')} cubre además el vídeo, desde macOS 14 en Apple Silicon.
+- ${toolOf('crisp-video').name}: Ampliador de fotos y vídeo con copia gratis para Mac
+- **Crisp Video amplía y restaura fotos y vídeos en un Mac, y su desarrollador indica que las fotos ampliadas nunca llevan marca.** Según su [página de inicio](https://crispvideo.app/), arrastras un archivo JPEG, PNG o HEIC y el trabajo se hace en tu propio equipo; según su [página de precios](https:/
+- ${factsLine('crisp-video', 'es', LABELS.es)}
+- Para fotos en Windows, elige otra app: el desarrollador describe la ampliación de fotos solo para Mac. Descártala en un Mac con Intel o con un macOS anterior al 14: el desarrollador indica Apple Silicon (M1 o posterior) y macOS 14.0 o posterior. Photo Max usa una descarga opcional de unos 4,6 GB, ac
+- Comparación de las 9 opciones
+- **Revisa los requisitos de hardware en la página de la app.** Upscayl cita una tarjeta gráfica compatible con Vulkan y Kokon la memoria gráfica que necesita, mientras que chaiNNer dice que sus motores recurren a la CPU. Crisp Video indica Apple Silicon y macOS 14 o posterior.
+- Upscayl es una buena primera opción: es gratuita, tiene licencia AGPL-3.0 y funciona en Windows, macOS y Linux. Topaz Photo es la opción de pago, y chaiNNer encaja si quieres encadenar el escalado con otros pasos. Según su página de GitHub, Upscayl necesita una tarjeta gráfica compatible con Vulkan.
+- Las nueve opciones listan una versión para Mac, pero revisa los requisitos: el sitio de Kokon cita Apple silicon y una versión mínima de macOS y marca la versión de Mac como beta, y el README de unbagrnd dice que solo funciona con Apple silicon. Pixelmator Pro también funciona en iPad, CalibRaw y un
+- Depende de la licencia de la app y de la del modelo que cargue. Upscayl, darktable, CalibRaw, Kokon, chaiNNer y unbagrnd figuran como gratuitos y Topaz Photo y Pixelmator Pro como de pago, pero el sitio de Kokon indica que las imágenes de su modelo predeterminado son para uso no comercial. Lee las c
+- Mejores apps de IA local para editar y ampliar fotos: 9 opciones para PC y Mac
+- Nueve apps de IA local para editar, restaurar y ampliar fotos en tu propio equipo: Upscayl, darktable, Kokon, chaiNNer y más. Precio y licencia.
+- Mejores apps de IA local para editar y ampliar fotos: 9 opciones para PC y Mac
+- Melhores apps de IA local para editar e ampliar fotos: 9 opções para PC e Mac
+- Nove apps cobrem as principais formas de editar, restaurar e ampliar fotos com IA local no seu próprio computador: ${reviewLink('upscayl', 'pt')}, ${reviewLink('crisp-video', 'pt')}, ${reviewLink('topaz-photo', 'pt')}, ${reviewLink('darktable', 'pt')}, ${reviewLink('calibraw', 'pt')}, ${reviewLink('
+- Nove apps de IA local para editar, restaurar e ampliar fotos no seu computador: Upscayl, darktable, Kokon, chaiNNer e mais. Preço e licença de cada um.
+- Qual app escolher para editar, restaurar ou ampliar fotos no seu próprio computador? Nove opções por tarefa e plataforma, com preço e licença tirados dos registros dos apps.
+- Ampliar imagens de graça: Upscayl (Windows, macOS, Linux; grátis, AGPL-3.0). O Crisp Video também amplia fotos no Apple Silicon a partir do macOS 14, grátis uma foto por vez.
+- ${toolOf('crisp-video').name}: Ampliador de fotos e vídeo com versão grátis para Mac
+- Nove apps de fotos escolhidos por tarefa e plataforma; preço, plataformas e licença são lidos do registro de cada app.
+- Ampliar imagens de graça: ${reviewLink('upscayl', 'pt')} (Windows, macOS, Linux). Fotos e vídeo: ${reviewLink('crisp-video', 'pt')} tem, no Mac, versão grátis para uma foto por vez e licença Pro de pagamento único.
+- **Ampliar uma imagem pequena, de graça:** ${reviewLink('upscayl', 'pt')}. ${reviewLink('crisp-video', 'pt')} também cobre vídeo, a partir do macOS 14 no Apple Silicon.
+- ${toolOf('crisp-video').name}: Ampliador de fotos e vídeo com versão grátis para Mac
+- **O Crisp Video amplia e restaura fotos e vídeos no Mac, e o desenvolvedor afirma que as fotos ampliadas nunca levam marca.** Segundo a [página inicial](https://crispvideo.app/), você solta um arquivo JPEG, PNG ou HEIC e o trabalho é feito no seu próprio computador; segundo a [página de preços](http
+- ${factsLine('crisp-video', 'pt', LABELS.pt)}
+- Para fotos no Windows, escolha outro app: o desenvolvedor descreve a ampliação de fotos só para o Mac. Descarte em um Mac com Intel ou com macOS anterior ao 14: o desenvolvedor indica Apple Silicon (M1 ou posterior) e macOS 14.0 ou posterior. O Photo Max usa um download opcional de cerca de 4,6 GB, 
+- **Confira os requisitos de hardware na página do app.** O Upscayl cita uma placa de vídeo compatível com Vulkan e o Kokon a memória gráfica necessária, enquanto o chaiNNer diz que os motores dele recorrem à CPU. O Crisp Video indica Apple Silicon e macOS 14 ou posterior.
+- O Upscayl é uma boa primeira escolha: é gratuito, tem licença AGPL-3.0 e roda em Windows, macOS e Linux. O Topaz Photo é a opção paga, e o chaiNNer serve se você quer encadear o upscaling com outras etapas. Segundo a página dele no GitHub, o Upscayl precisa de uma placa de vídeo compatível com Vulka
+- As nove opções listam uma versão para Mac, mas confira os requisitos: o site do Kokon cita Apple silicon e uma versão mínima do macOS e marca a versão de Mac como beta, e o README do unbagrnd diz que só funciona com Apple silicon. O Pixelmator Pro também roda no iPad, e CalibRaw e unbagrnd no Androi
+- Depende da licença do app e da do modelo que ele carrega. Upscayl, darktable, CalibRaw, Kokon, chaiNNer e unbagrnd constam como gratuitos e Topaz Photo e Pixelmator Pro como pagos, mas o site do Kokon diz que as imagens do modelo padrão são para uso não comercial. Leia os termos antes de vender ou p
+- Melhores apps de IA local para editar e ampliar fotos: 9 opções para PC e Mac
+- Nove apps de IA local para editar, restaurar e ampliar fotos no seu computador: Upscayl, darktable, Kokon, chaiNNer e mais. Preço e licença de cada um.
+- Melhores apps de IA local para editar e ampliar fotos: 9 opções para PC e Mac
+- أفضل تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي: 9 خيارات لأجهزة الكمبيوتر وMac
+- تسعة تطبيقات تغطي الطرق الرئيسية لتحرير الصور واستعادتها ورفع دقتها بالذكاء الاصطناعي المحلي على حاسوبك: ${reviewLink('upscayl', 'ar')}، ${reviewLink('crisp-video', 'ar')} و${reviewLink('topaz-photo', 'ar')} و${reviewLink('darktable', 'ar')} و${reviewLink('calibraw', 'ar')} و${reviewLink('kokon', 'a
+- تسعة تطبيقات ذكاء اصطناعي محلي لتحرير الصور واستعادتها ورفع دقتها على حاسوبك: Upscayl وdarktable وKokon وchaiNNer وغيرها، مع السعر والرخصة.
+- أي تطبيق تختار لتحرير الصور أو استعادتها أو رفع دقتها على حاسوبك؟ تسعة خيارات حسب المهمة والمنصة، مع السعر والرخصة من سجلات التطبيقات.
+- تكبير الصور مجانًا: Upscayl (Windows وmacOS وLinux؛ مجاني، AGPL-3.0). يرفع Crisp Video أيضًا دقة الصور على Apple Silicon من macOS 14، مجانًا صورة واحدة في كل مرة.
+- ${toolOf('crisp-video').name}: مكبّر للصور والفيديو بنسخة مجانية لأجهزة Mac
+- تسعة تطبيقات للصور اخترناها حسب المهمة والمنصة، وتُقرأ أسعارها ومنصاتها ورخصها من سجل كل تطبيق في الدليل.
+- تكبير الصور مجانًا: ${reviewLink('upscayl', 'ar')} (Windows وmacOS وLinux). الصور والفيديو: يوفّر ${reviewLink('crisp-video', 'ar')} على Mac نسخة مجانية لصورة واحدة في كل مرة ورخصة Pro تُشترى مرة واحدة.
+- **تكبير صورة صغيرة مجانًا:** ${reviewLink('upscayl', 'ar')}. ويغطي ${reviewLink('crisp-video', 'ar')} الفيديو أيضًا، من macOS 14 على Apple Silicon.
+- ${toolOf('crisp-video').name}: مكبّر للصور والفيديو بنسخة مجانية لأجهزة Mac
+- **يرفع Crisp Video دقة الصور والفيديو ويرمّمها على Mac، ويذكر مطوّره أن الصور المكبّرة لا تحمل أي علامة.** وفق [صفحته الرئيسية](https://crispvideo.app/) تُفلت ملف JPEG أو PNG أو HEIC وتتم المعالجة على حاسوبك، ووفق [صفحة الأسعار](https://crispvideo.app/pricing/) تعالج النسخة المجانية صورة واحدة في كل
+- ${factsLine('crisp-video', 'ar', LABELS.ar)}
+- للصور على Windows اختر تطبيقًا آخر: فالمطوّر يصف تكبير الصور على Mac فقط. تجاوزه إذا كان جهازك Mac بمعالج Intel أو بإصدار macOS أقدم من 14: يذكر المطوّر Apple Silicon (M1 أو أحدث) وmacOS 14.0 أو أحدث. يستخدم Photo Max تنزيلًا اختياريًا بحجم نحو 4.6 GB، ويحتاج تفعيل رخصة Pro والتحقق منها إلى الإنترنت
+- **راجع متطلبات العتاد في صفحة التطبيق.** يذكر Upscayl بطاقة رسومات تدعم Vulkan، ويذكر Kokon ذاكرة الرسومات المطلوبة، بينما يقول chaiNNer إن محركاته تعود إلى المعالج. ويذكر Crisp Video شرائح Apple Silicon وmacOS 14 أو أحدث.
+- يُعدّ Upscayl بداية جيدة: مجاني، برخصة AGPL-3.0، ويعمل على Windows وmacOS وLinux. أما Topaz Photo فهو الخيار المدفوع، ويناسب chaiNNer من يريد ربط رفع الدقة بخطوات أخرى. وبحسب صفحة Upscayl على GitHub فهو يحتاج إلى بطاقة رسومات تدعم Vulkan. يرفع Crisp Video أيضًا دقة الصور على Apple Silicon من macOS 1
+- تذكر الخيارات التسعة كلها نسخة لـ Mac، لكن راجع المتطلبات: يذكر موقع Kokon شريحة Apple silicon وحدًّا أدنى لإصدار macOS ويصف نسخة Mac بأنها تجريبية، ويقول README الخاص بـ unbagrnd إنه يعمل على Apple silicon فقط. ويعمل Pixelmator Pro أيضًا على iPad، وCalibRaw وunbagrnd على Android؛ أما iPhone فيعرض ا
+- يعتمد ذلك على رخصة التطبيق ورخصة النموذج الذي يحمّله. يُدرَج Upscayl وdarktable وCalibRaw وKokon وchaiNNer وunbagrnd كتطبيقات مجانية، وTopaz Photo وPixelmator Pro كتطبيقين مدفوعين، لكن موقع Kokon يقول إن صور نموذجه الافتراضي مخصصة للاستخدام غير التجاري. اقرأ الشروط قبل بيع النتائج أو نشرها؛ وهذه معل
+- أفضل تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي: 9 خيارات لأجهزة الكمبيوتر وMac
+- تسعة تطبيقات ذكاء اصطناعي محلي لتحرير الصور واستعادتها ورفع دقتها على حاسوبك: Upscayl وdarktable وKokon وchaiNNer وغيرها، مع السعر والرخصة.
+- أفضل تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي: 9 خيارات لأجهزة الكمبيوتر وMac
+- 로컬 AI 사진 편집·업스케일링 앱 추천 9선: PC·Mac용
+- 로컬 AI 사진 편집·업스케일링 앱 추천 9선: PC·Mac용
+- 내 컴퓨터에서 로컬 AI로 사진을 편집·복원·확대하는 주요 방법은 다음 9개 앱으로 대부분 해결됩니다: ${reviewLink('upscayl', 'ko')}, ${reviewLink('crisp-video', 'ko')}, ${reviewLink('topaz-photo', 'ko')}, ${reviewLink('darktable', 'ko')}, ${reviewLink('calibraw', 'ko')}, ${reviewLink('kokon', 'ko')}, ${reviewLink('chainner', 'ko')}, ${review
+- 내 컴퓨터에서 사진을 편집·복원·확대하는 로컬 AI 앱 9선. Upscayl, darktable, Kokon, chaiNNer, Topaz Photo 등을 가격과 라이선스와 함께 소개합니다.
+- 내 컴퓨터에서 사진을 편집하거나 복원하거나 확대하려면 어떤 앱을 골라야 할까요? 용도와 플랫폼별 9개 추천과 앱 기록에 따른 가격·라이선스를 정리했습니다.
+- 이미지를 무료로 확대: Upscayl(Windows, macOS, Linux, 무료, AGPL-3.0). Crisp Video도 macOS 14 이상의 Apple 실리콘에서 사진을 업스케일하며 한 장씩은 무료입니다.
+- ${toolOf('crisp-video').name}: 무료 버전이 있는 Mac용 사진·영상 업스케일 앱
+- 사진 앱 9개를 작업과 플랫폼별로 골랐으며, 가격·플랫폼·라이선스는 각 앱의 디렉터리 기록에서 가져옵니다.
+- 이미지를 무료로 확대: ${reviewLink('upscayl', 'ko')}(Windows, macOS, Linux). 사진과 영상: ${reviewLink('crisp-video', 'ko')}에는 Mac에서 사진을 한 장씩 처리하는 무료 버전과 1회 구매 Pro 라이선스가 있습니다.
+- **작은 이미지를 무료로 확대:** ${reviewLink('upscayl', 'ko')}. ${reviewLink('crisp-video', 'ko')}는 영상도 다룹니다(Apple 실리콘, macOS 14 이상).
+- ${toolOf('crisp-video').name}: 무료 버전이 있는 Mac용 사진·영상 업스케일 앱
+- **Crisp Video는 Mac에서 사진과 영상을 업스케일하고 복원하며, 개발사는 업스케일한 사진에는 표시가 붙지 않는다고 밝힙니다.** [홈페이지](https://crispvideo.app/)에 따르면 JPEG, PNG, HEIC 파일을 끌어다 놓으면 내 컴퓨터에서 처리되고, [가격 페이지](https://crispvideo.app/pricing/)에 따르면 무료 버전은 사진을 한 장씩 처리하며 1회 구매하는 Pro에는 일괄 처리와 생성형 Photo Max 모드가 추가됩니다.
+- ${factsLine('crisp-video', 'ko', LABELS.ko)}
+- Windows에서 사진을 작업하려면 다른 앱을 고르십시오. 개발사는 사진 업스케일을 Mac에 대해서만 설명합니다. Intel Mac이나 macOS 14 이전이라면 맞지 않습니다. 개발사는 Apple 실리콘(M1 이상)과 macOS 14.0 이상을 명시합니다. Photo Max는 약 4.6 GB의 선택 다운로드를 사용하고, Pro 라이선스의 활성화와 확인에는 인터넷이 필요하며, 앱은 오픈 소스가 아니고 PromptQuorum은 결과물을 테스트하지 않았습니다.
+- **앱 페이지에서 하드웨어 요건을 확인하십시오.** Upscayl은 Vulkan 지원 그래픽카드를, Kokon은 필요한 그래픽 메모리를 밝히고 있으며, chaiNNer는 백엔드가 CPU로 전환된다고 설명합니다. Crisp Video는 Apple 실리콘과 macOS 14 이상을 명시합니다.
+- Upscayl로 시작하기 좋습니다. 무료이고 AGPL-3.0 라이선스이며 Windows, macOS, Linux에서 실행됩니다. 유료 선택지는 Topaz Photo이고, 확대를 다른 단계와 이어 붙이려면 chaiNNer가 맞습니다. GitHub 페이지에 따르면 Upscayl에는 Vulkan을 지원하는 그래픽카드가 필요합니다. Crisp Video도 macOS 14 이상의 Apple 실리콘에서 사진을 업스케일하며 한 장씩은 무료입니다.
+- 추천 9개 앱은 모두 Mac 버전이 있지만 요건은 확인하십시오. Kokon 공식 사이트는 Apple silicon과 최소 macOS 버전을 명시하고 Mac 버전을 베타로 표시하며, unbagrnd README는 Apple silicon만 지원한다고 밝힙니다. Pixelmator Pro는 iPad에서도, CalibRaw와 unbagrnd는 Android에서도 실행됩니다. iPhone용으로는 배경 제거용 ${reviewLink('ai-cutoutwerk', 'ko')}, 확대용 ${reviewLink('localsr', 'ko')} 같
+- 앱의 라이선스와 앱이 불러오는 모델의 라이선스에 따라 다릅니다. 기록상 Upscayl, darktable, CalibRaw, Kokon, chaiNNer, unbagrnd는 무료이고 Topaz Photo와 Pixelmator Pro는 유료이지만, Kokon 공식 사이트는 기본 모델이 만든 이미지를 비상업적 용도용이라고 밝힙니다. 결과물을 판매하거나 게시하기 전에 약관을 읽으십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다. Crisp Video에는 무료 버전과 유료 Pro 라이선스가 있습니다.
+- 로컬 AI 사진 편집·업스케일링 앱 추천 9선: PC·Mac용
+- 내 컴퓨터에서 사진을 편집·복원·확대하는 로컬 AI 앱 9선. Upscayl, darktable, Kokon, chaiNNer, Topaz Photo 등을 가격과 라이선스와 함께 소개합니다.
+- 로컬 AI 사진 편집·업스케일링 앱 추천 9선: PC·Mac용

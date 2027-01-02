@@ -1,0 +1,42 @@
+import { build } from '../../list-build'
+import { SRC } from './src'
+
+export const copy = build('pt', SRC, {
+  title: 'Melhores runtimes e gerenciadores de LLM local: 7 opções para rodar modelos',
+  seo: 'Runtimes de LLM local: 7 gerenciadores comparados',
+  meta: 'Baixe e rode modelos locais: Ollama, LM Studio, Jan, Lemonade, llama.app, RamaLama e Docker Model Runner, por interface, plataforma e licença.',
+  tw: 'Sete formas de baixar, gerenciar e rodar modelos localmente, e qual combina com você.',
+  intro: 'Para a maioria, o {app:ollama} é o começo mais simples. Escolha o {app:lm-studio} ou o {app:jan} para um app gráfico, o {app:lemonade} para hardware AMD, o {app:llama-app} como pequena interface de barra de menu para o llama.cpp, e o {app:ramalama} ou o {app:docker-model-runner} se você já trabalha com contêineres. Os sete rodam modelos no seu computador; alguns também se conectam à nuvem. A tabela no fim lista os {N} aplicativos analisados do nosso diretório marcados como runtimes e gerenciadores de modelos.',
+  audience: 'Quem quer baixar e rodar modelos no próprio computador e escolher uma ferramenta que combine com seu jeito de trabalhar',
+  term: 'runtime de LLM local',
+  kw: ['runtime de LLM local', 'rodar LLM localmente', 'alternativa ao Ollama', 'LM Studio ou Ollama', 'gerenciador de modelos local', 'alternativa ao Docker Model Runner', 'servidor de LLM AMD'],
+  lead: '**Para a maioria, o melhor runtime de LLM local é o Ollama: um comando baixa e roda um modelo e oferece uma API local. LM Studio ou Jan trazem app gráfico, e o Lemonade mira hardware AMD.**',
+  q: 'Qual é o melhor runtime de LLM local?',
+  a: 'O Ollama é nossa escolha para uma linha de comando simples com API local. LM Studio e Jan oferecem apps gráficos, o Lemonade mira hardware AMD, o llama.app é uma pequena interface para o llama.cpp, e RamaLama e Docker Model Runner usam contêineres.',
+  one: 'O Ollama é a opção simples; LM Studio e Jan trazem apps gráficos; Lemonade, llama.app, RamaLama e Docker Model Runner cobrem AMD, bandeja do sistema e contêineres.',
+  plain: 'Um runtime carrega um arquivo de modelo e responde a pedidos; um gerenciador também baixa e organiza os modelos.',
+  caveat: 'Um runtime com acesso à nuvem só é local se você ficar nos modelos locais.',
+  picks: [
+    ['Runtime de linha de comando com API local', 'Começo simples e API para outros apps', '**O Ollama é uma ferramenta gratuita sob licença MIT que baixa modelos abertos, roda e oferece uma API local.** Segundo o [repositório](https://github.com/ollama/ollama), há também um app de desktop.', 'Deixe de lado se quiser ajustar cada parâmetro do motor em uma janela: um app gráfico serve melhor.'],
+    ['App gráfico com navegador de modelos', 'Um app gráfico bem acabado', '**O LM Studio é um app de desktop gratuito que baixa e roda modelos com interface gráfica, navegador de modelos e servidor local compatível com OpenAI.** O desenvolvedor [informa que é gratuito também no trabalho](https://lmstudio.ai/blog/free-for-work).', 'Deixe de lado se precisar de código aberto: o app é proprietário segundo os [termos](https://lmstudio.ai/app-terms).'],
+    ['App de chat de código aberto', 'Um app gráfico open source', '**O Jan é um app gratuito que roda modelos no seu computador com um motor llama.cpp embutido e provedores de nuvem opcionais.** O [arquivo de licença](https://github.com/janhq/jan/blob/main/LICENSE) é uma variante do Apache 2.0 com pedido de atribuição.', 'Deixe de lado se precisar de um servidor sem interface de desktop.'],
+    ['Servidor local para AMD e outros hardwares', 'Computadores AMD Ryzen AI ou Radeon', '**O Lemonade é um servidor de IA local gratuito Apache-2.0 que serve modelos de chat, visão, imagem e voz com API compatível com OpenAI.** Segundo o [README](https://github.com/lemonade-sdk/lemonade), a AMD patrocina o projeto.', 'Veja no README quais backends servem ao seu chip; nem todo formato roda em todo aparelho.'],
+    ['Pequeno app da equipe do llama.cpp', 'Um app de bandeja para o llama.cpp', '**O Llama (llama.app) é um app gratuito sob licença MIT para Mac e Windows 11 que instala o llama.cpp, recomenda modelos conforme a memória e oferece uma API local.** Os detalhes vêm de [llama.app](https://llama.app) e seus repositórios.', 'Não serve no Linux nem para quem quer versão madura: são versões 0.x iniciais.'],
+    ['Rodar modelos em contêineres', 'Usuários de Podman ou Docker', '**O RamaLama é uma ferramenta de linha de comando gratuita sob licença MIT que roda modelos em contêineres ajustados à sua GPU.** O [README](https://github.com/containers/ramalama/blob/v0.26.0/README.md) diz que com Podman ou Docker a execução não tem acesso à rede.', 'Deixe de lado se quiser app gráfico. Use nomes completos editor/modelo; o isolamento só vale com Podman ou Docker.'],
+    ['Comandos de modelos dentro do Docker', 'Equipes que já usam Docker', '**O Docker Model Runner permite baixar e rodar modelos com comandos `docker model`.** Faz parte do Docker Desktop e Docker Engine e usa llama.cpp ou vLLM segundo o [repositório](https://github.com/docker/model-runner).', 'Não serve sem Docker. O Docker Desktop tem [termos de licença](https://docs.docker.com/subscription/desktop-license/) próprios para empresas maiores; confira.'],
+  ],
+  how: ['**Escolha primeiro a interface:** linha de comando, app gráfico ou contêineres.', '**Confira o hardware.** GPU e memória decidem backends e tamanhos de modelo.', '**Confira a licença** se for para o trabalho.', '**Mantenha a API local** enquanto não houver controle de acesso.'],
+  allTitle: 'Todos os runtimes e gerenciadores de modelos do diretório',
+  allText: 'A tabela lista em ordem alfabética os {N} aplicativos analisados marcados como runtimes e gerenciadores de modelos, incluindo buscadores de modelos, roteadores e SDKs.',
+  mistakes: ['**Baixar um modelo maior que a memória.** Confira o tamanho antes.', '**Deixar dois runtimes disputando a mesma memória de GPU.**', '**Abrir a API na rede** sem chave.'],
+  faqs: [
+    ['Qual é o melhor runtime de LLM local?', 'Ollama para linha de comando e API, LM Studio ou Jan para app gráfico, Lemonade para hardware AMD.'],
+    ['Ollama ou LM Studio?', 'O Ollama é open source e focado em comandos e API. O LM Studio é um app gráfico proprietário com navegador de modelos.'],
+    ['São gratuitos?', 'Os sete podem ser usados sem custo. O Docker Desktop tem planos pagos para algumas organizações e o LM Studio é proprietário.'],
+    ['Funcionam offline?', 'Modelos locais já baixados rodam sem conexão. Recursos de nuvem precisam dela.'],
+    ['Qual a diferença para um motor de inferência?', 'Um motor como llama.cpp ou vLLM faz o cálculo; um runtime ou gerenciador acrescenta downloads, interface e API.'],
+    ['Qual serve para contêineres?', 'RamaLama com Podman ou Docker, ou Docker Model Runner se você já usa Docker.'],
+  ],
+  about: ['Runtime de LLM', 'Gerenciador de modelos', 'IA local'],
+  guides: ['[Melhores motores de inferência de LLM local](/power-local-llm/best-local-inference-engines): os motores por baixo.', '[Motores, runtimes e gateways locais comparados](/power-local-llm/local-llm-run-serve-compared): tabela de recursos.', '[Melhores roteadores e gateways de LLM local](/power-local-llm/best-local-llm-routers-gateways): um endereço à frente de vários servidores.'],
+})
