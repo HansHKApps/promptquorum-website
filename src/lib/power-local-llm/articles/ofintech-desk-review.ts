@@ -269,10 +269,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "No. The README says connectors read data and that approved entries become a journal file for you to import."
           },
           {
-            "q": "Which local model do I need?",
-            "a": "We found no model or size named by the maker. Try your own model on a copy of your data and check the answers."
-          },
-          {
             "q": "Can it read scanned documents?",
             "a": "The README says search reads scans with built-in OCR. Desktop OCR from source needs Tesseract installed."
           }
@@ -562,10 +558,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Bucht es in mein Buchhaltungssystem?",
             "a": "Nein. Laut README lesen die Konnektoren nur, und freigegebene Buchungen werden zu einer Journaldatei, die Sie selbst importieren."
-          },
-          {
-            "q": "Welches lokale Modell brauche ich?",
-            "a": "Wir fanden kein vom Anbieter genanntes Modell und keine Größe. Probieren Sie Ihr Modell an einer Datenkopie und prüfen Sie die Antworten."
           },
           {
             "q": "Liest es gescannte Dokumente?",
@@ -859,10 +851,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "No. Según el README, los conectores solo leen y los asientos aprobados se convierten en un diario que importas tú."
           },
           {
-            "q": "¿Qué modelo local necesito?",
-            "a": "No encontramos ningún modelo ni tamaño indicado por el autor. Prueba el tuyo con una copia de los datos y revisa las respuestas."
-          },
-          {
             "q": "¿Lee documentos escaneados?",
             "a": "El README dice que la búsqueda lee escaneos con OCR integrado. Al compilar la app de escritorio desde el código hace falta Tesseract."
           }
@@ -1152,10 +1140,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Passe-t-il des écritures dans mon logiciel comptable ?",
             "a": "Non. Selon le README, les connecteurs lisent seulement et les écritures approuvées forment un journal que vous importez."
-          },
-          {
-            "q": "Quel modèle local faut-il ?",
-            "a": "Nous n’avons trouvé aucun modèle ni taille indiqués par l’éditeur. Essayez le vôtre sur une copie des données et vérifiez les réponses."
           },
           {
             "q": "Lit-il les documents numérisés ?",
@@ -1449,10 +1433,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "登録しません。READMEによるとコネクタは読み取り専用で、承認した仕訳は自分で取り込む仕訳帳ファイルになります。"
           },
           {
-            "q": "どのローカルモデルが必要ですか？",
-            "a": "開発元が挙げるモデル名やサイズは見つかりませんでした。データのコピーで試し、回答を確認してください。"
-          },
-          {
             "q": "スキャンした文書は読めますか？",
             "a": "READMEによると検索は内蔵OCRでスキャンを読み取ります。ソースからデスクトップ版を作る場合はTesseractが必要です。"
           }
@@ -1742,10 +1722,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Ele lança no meu sistema contábil?",
             "a": "Não. Segundo o README, os conectores só leem, e os lançamentos aprovados viram um diário que você importa."
-          },
-          {
-            "q": "Qual modelo local eu preciso?",
-            "a": "Não encontramos modelo nem tamanho indicados pelo autor. Teste o seu em uma cópia dos dados e confira as respostas."
           },
           {
             "q": "Ele lê documentos digitalizados?",
@@ -2039,10 +2015,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "لا. وفق README تقرأ الموصلات فقط، وتتحول القيود المعتمدة إلى ملف يومية تستورده بنفسك."
           },
           {
-            "q": "أي نموذج محلي أحتاج؟",
-            "a": "لم نجد اسم نموذج أو حجمًا يذكره المطوّر. جرّب نموذجك على نسخة من البيانات وراجع الإجابات."
-          },
-          {
             "q": "هل يقرأ المستندات الممسوحة ضوئيًا؟",
             "a": "يقول README إن البحث يقرأ الصور الممسوحة بتقنية OCR مدمجة. يتطلب بناء تطبيق سطح المكتب من المصدر أداة Tesseract."
           }
@@ -2334,10 +2306,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "不会。据 README，连接器只读取数据，批准的分录会生成日记账文件，由你自行导入。"
           },
           {
-            "q": "需要哪种本地模型？",
-            "a": "我们没有找到开发方指定的模型或规模。请用数据副本试用自己的模型并核对回答。"
-          },
-          {
             "q": "能读取扫描文档吗？",
             "a": "README 称搜索功能内置 OCR 读取扫描件。从源码构建桌面版时需要安装 Tesseract。"
           }
@@ -2627,10 +2595,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "회계 프로그램에 전표를 입력합니까?",
             "a": "입력하지 않습니다. README에 따르면 커넥터는 읽기만 하며, 승인한 전표는 직접 가져오는 분개장 파일이 됩니다."
-          },
-          {
-            "q": "어떤 로컬 모델이 필요합니까?",
-            "a": "개발사가 지정한 모델이나 크기는 찾지 못했습니다. 데이터 사본으로 시험하고 답변을 확인하십시오."
           },
           {
             "q": "스캔 문서를 읽을 수 있습니까?",
