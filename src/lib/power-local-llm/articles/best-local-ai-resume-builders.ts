@@ -154,6 +154,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Running a whole job search"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "A desktop app with a local model"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "CV and letter from old CVs"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "Many versions from one record"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "Non-commercial use from a terminal"
     }
   ],
   "de": [
@@ -168,6 +184,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Die gesamte Jobsuche führen"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "Desktop-App mit lokalem Modell"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "Unterlagen aus alten Lebensläufen"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "Viele Fassungen aus einem Werdegang"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "Nichtkommerziell im Terminal"
     }
   ],
   "fr": [
@@ -182,6 +214,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Gérer toute la recherche d’emploi"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "Application de bureau avec modèle local"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "CV et lettre depuis d’anciens CV"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "Plusieurs versions depuis un parcours"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "Usage non commercial en terminal"
     }
   ],
   "ja": [
@@ -196,6 +244,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "転職活動全体の管理"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "ローカルモデルのあるデスクトップアプリ"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "過去の書類から一式を作成"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "1つの記録から複数の版"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "非商用でターミナルを使う人"
     }
   ],
   "zh": [
@@ -210,6 +274,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "管理整个求职过程"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "带本地模型的桌面应用"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "用旧简历生成一套材料"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "一份记录生成多个版本"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "终端中的非商业使用"
     }
   ],
   "es": [
@@ -224,6 +304,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Llevar toda la búsqueda de empleo"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "Escritorio con modelo local"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "Currículum y carta desde antiguos"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "Varias versiones desde una trayectoria"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "Uso no comercial desde terminal"
     }
   ],
   "pt": [
@@ -238,6 +334,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "Conduzir toda a busca de emprego"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "Desktop com modelo local"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "Currículo e carta de antigos"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "Várias versões de um histórico"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "Uso não comercial no terminal"
     }
   ],
   "ar": [
@@ -252,6 +364,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "إدارة البحث عن عمل كله"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "تطبيق مكتبي بنموذج محلي"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "سيرة ورسالة من سير قديمة"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "نسخ متعددة من سجل واحد"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "استخدام غير تجاري من الطرفية"
     }
   ],
   "ko": [
@@ -266,6 +394,22 @@ const PICKS: Record<Language, Array<{ slug: string; bestFor: string }>> = {
     {
       "slug": "dossier",
       "bestFor": "구직 활동 전체 관리"
+    },
+    {
+      "slug": "resuma",
+      "bestFor": "로컬 모델이 있는 데스크톱 앱"
+    },
+    {
+      "slug": "applire",
+      "bestFor": "예전 이력서로 서류 만들기"
+    },
+    {
+      "slug": "destbreso-cv-generator",
+      "bestFor": "기록 하나로 여러 버전"
+    },
+    {
+      "slug": "applyjin",
+      "bestFor": "터미널에서 비상업 용도"
     }
   ]
 }
@@ -282,14 +426,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Best Local AI Resume Builders: 3 Picks for Writing and Tailoring`,
+    title: `Best Local AI Resume Builders: 7 Picks for Writing and Tailoring`,
     heroImage: '/images/best-local-ai-resume-builders-hero-en.webp',
-    seoTitle: `Best Local AI Resume Builders: 3 Picks With Ollama`,
-    intro: `Pick ${reviewLink('reactive-resume', 'en')} to design and write a resume, ${reviewLink('resume-matcher', 'en')} to tailor it to each job ad, and ${reviewLink('dossier', 'en')} to run a whole job search in one place. All three are free, open source and can use a model on your own computer through Ollama. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} resume builders in our directory.`,
-    metaDescription: `Build and tailor your resume with a local model: Reactive Resume, Resume Matcher and Dossier compared by use, platforms, licence and data flow.`,
-    twitterDescription: `Three free resume builders that work with a local model through Ollama, and which one to pick.`,
+    seoTitle: `Best Local AI Resume Builders: 7 Picks With Ollama`,
+    intro: `Pick ${reviewLink('reactive-resume', 'en')} to design and write a resume, ${reviewLink('resume-matcher', 'en')} to tailor it to each job ad, ${reviewLink('dossier', 'en')} to run a whole job search, ${reviewLink('resuma', 'en')} for a desktop app, ${reviewLink('applire', 'en')} to turn old CVs into a CV and cover letter, ${reviewLink('destbreso-cv-generator', 'en')} for many versions from one career record and ${reviewLink('applyjin', 'en')} for non-commercial work from a terminal. All seven are free to use; six are open source, while ApplyJin is source-available for non-commercial use only. Each can use a model on your own computer when you run it yourself and set it up that way. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all ${N} resume builders in our directory.`,
+    metaDescription: `Build and tailor your resume with a local model: seven tools, from Reactive Resume to ApplyJin, compared by use, platform, licence and data flow.`,
+    twitterDescription: `Seven resume builders that can work with a local model, and which one to pick for your task.`,
     audience: `Job seekers who want AI help with a resume or cover letter and want to keep the text on their own computer`,
-    readTime: `6 min read`,
+    readTime: `9 min read`,
     educationalLevel: 'Beginner',
     primaryTerm: `local AI resume builder`,
     targetKeywords: [
@@ -307,11 +451,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: `What is the best local AI resume builder?`,
-        answer: `Reactive Resume is our pick for building the resume itself, with templates and PDF or Word export. Resume Matcher is the pick for tailoring it to a job ad, and Dossier for managing a whole job search. Each can use a local model through Ollama.`,
+        answer: `Reactive Resume is our pick for building the resume itself and Resume Matcher for tailoring it to a job ad. Dossier manages a whole job search, Resuma is a desktop app, Applire writes a CV and cover letter from old CVs, CV Generator makes versions from one record and ApplyJin suits non-commercial terminal users.`,
         bullets: [
           `Write and design a resume: Reactive Resume (free, MIT; online, iOS, Android or self-hosted).`,
           `Tailor it to each job ad: Resume Matcher (free, Apache-2.0; you run it yourself).`,
           `Run a job search: Dossier (free, AGPL-3.0; Windows, Linux or self-hosted).`,
+          `Desktop app with its own local model: Resuma (free, GPL-3.0; Windows, macOS, Linux).`,
+          `CV and cover letter from old CVs: Applire (free, AGPL-3.0; Mac, Windows or self-hosted; beta).`,
+          `Many versions from one record: CV Generator by destbreso (free, MIT; web or self-hosted).`,
+          `Terminal assistant for non-commercial use: ApplyJin (CC BY-NC 4.0, source-available).`,
           `To keep the text on your machine, self-host and connect a local model.`,
         ],
       },
@@ -322,7 +470,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Resume and Cover-Letter Builder With Templates`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Tailoring One Resume to Each Job Ad`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Job Search Workspace With Tailored Documents`, anchor: 'pick-dossier' },
-      { label: `Comparison of the 3 Picks`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: Desktop Resume Builder With Encrypted Files`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: CV and Cover Letter From Your Old CVs`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: One Career Record, a Tailored CV per Job`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: Job Application Assistant You Run From a Terminal`, anchor: 'pick-applyjin' },
+      { label: `Comparison of the 7 Picks`, anchor: 'picks-table' },
       { label: `How to Choose`, anchor: 'how-to-choose' },
       { label: `All Resume Builders in the Directory`, anchor: 'all-apps' },
       { label: `How We Chose`, anchor: 'how-we-chose' },
@@ -337,13 +489,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `TL;DR`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume builds the resume, Resume Matcher tailors it to a job ad and Dossier manages the whole search; all three can use a local model.` },
+          { type: 'one-sentence', text: `Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator and ApplyJin cover other ways of working, and all seven can use a local model.` },
           { type: 'plain-terms', text: `A local AI resume builder helps you write or adapt a resume with a language model that runs on your own computer, so the text need not go to a cloud AI service. That holds only when you run the app yourself and connect a local model.` },
         ],
         items: [
           `Writing, templates and export: ${reviewLink('reactive-resume', 'en')}.`,
           `One master resume, one tailored copy per job ad: ${reviewLink('resume-matcher', 'en')}.`,
           `Tailored documents plus application tracking: ${reviewLink('dossier', 'en')}.`,
+          `A desktop program with encrypted resume files: ${reviewLink('resuma', 'en')}.`,
+          `CV and cover letter built from your old CVs: ${reviewLink('applire', 'en')}.`,
+          `One career record, a tailored CV per job: ${reviewLink('destbreso-cv-generator', 'en')}.`,
+          `Tailoring from a terminal, non-commercial use: ${reviewLink('applyjin', 'en')}.`,
           `With a cloud provider, your resume text is sent to that provider.`,
         ],
       },
@@ -355,6 +511,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Making a good-looking resume from scratch:** ${reviewLink('reactive-resume', 'en')}.`,
           `**Adapting an existing resume to many job ads:** ${reviewLink('resume-matcher', 'en')}.`,
           `**Keeping postings, documents and application status together:** ${reviewLink('dossier', 'en')}.`,
+          `**Working in a normal desktop program:** ${reviewLink('resuma', 'en')}.`,
+          `**Turning several old CVs into a CV and cover letter for one ad:** ${reviewLink('applire', 'en')}.`,
+          `**Keeping one complete career record and making a version per job:** ${reviewLink('destbreso-cv-generator', 'en')}.`,
+          `**Scripting your applications for non-commercial use:** ${reviewLink('applyjin', 'en')}.`,
           `**Working in a browser or on a phone without a server:** ${reviewLink('reactive-resume', 'en')} has a hosted service; it stores your documents on the operator’s servers.`,
         ],
       },
@@ -385,9 +545,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Skip it if you need a Mac desktop app or a non-English interface: the desktop app is for Windows and Linux. With a hosted model, [resume import sends the whole file text](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) to it.`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: Desktop Resume Builder With Encrypted Files`,
+        content: [
+          `**Resuma is a free, GPL-3.0 desktop resume builder that keeps your resume files encrypted on your computer.** According to its [privacy policy](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md), the default model runs on your computer through llama.cpp, and Ollama, LM Studio or a cloud API are options. The [README](https://github.com/nikolchaa/resuma) lists tailoring to a job ad, four templates and PDF and plain-text export.`,
+          `${factsLine('resuma', 'en', LABELS.en)}`,
+          `Skip it if you need cover letters or want to import an old PDF or Word resume: we found no such function in the sources read on 2 January 2027. The [website](https://resuma.download/) states 8 GB of RAM as the minimum for local AI.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: CV and Cover Letter From Your Old CVs`,
+        content: [
+          `**Applire turns your old CVs and a job ad into a CV and cover letter.** According to the [project](https://github.com/Applire/Applire), it asks about what is missing and shows what each line rests on, and its [architecture document](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md) says employers and dates are copied from your profile, not written by the model. It is free under AGPL-3.0 and works with Ollama or a cloud model.`,
+          `${factsLine('applire', 'en', LABELS.en)}`,
+          `Skip it if you want finished software or another language than German or English: it is a beta. The [maker says](https://github.com/Applire/Applire#which-ai) it has not measured models running on your own computer, and that you should read everything before you send it.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: One Career Record, a Tailored CV per Job`,
+        content: [
+          `**CV Generator keeps your career history in one record and writes a tailored CV from it for each job.** According to its [README](https://github.com/destbreso/cv-generator), it is MIT-licensed, has 18 templates and can generate in 13 languages. You can use the hosted site or run your own copy with Ollama.`,
+          `${factsLine('destbreso-cv-generator', 'en', LABELS.en)}`,
+          `Skip it if you want a local model without running anything yourself: according to the [privacy policy](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md), the hosted site offers cloud providers only and your CV data passes through the app’s API route to the provider you choose. Ollama works on your own copy, started from a terminal, and no cover-letter function is listed.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: Job Application Assistant You Run From a Terminal`,
+        content: [
+          `**ApplyJin tailors a resume and drafts a cover letter for each job ad from a career record you enter once.** According to the [project](https://github.com/shamiquekhan/ApplyJin), you run it yourself with a local model through Ollama or vLLM, or with a cloud service, and you click submit yourself.`,
+          `${factsLine('applyjin', 'en', LABELS.en)}`,
+          `Skip it for commercial use: its [CC BY-NC 4.0 licence](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) is source-available for non-commercial use, not open source. The [shipped model chain](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) tries Gemini first if a key is set, so leave cloud keys empty for local use. Setup needs a terminal.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparison of the 3 Picks`,
+        title: `Comparison of the 7 Picks`,
         content: `Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.`,
         columns: pickColumns(LABELS.en),
         rows: pickRows(PICKS.en, 'en', LABELS.en),
@@ -396,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `How to Choose`,
         items: [
-          `**Decide where the text may go.** For a fully local setup, run the app yourself and connect Ollama or another local server.`,
+          `**Decide where the text may go.** For a fully local setup, run the app yourself and connect Ollama or another local server, or use Resuma’s local model.`,
           `**Check your computer.** The [Dossier provider guide](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) suggests a 7B model with about 6 GB of memory and calls its suggestions not yet benchmarked.`,
           `**Check the export format you need.** Some application forms ask for Word, not PDF.`,
           `**Read every AI edit.** Check dates, employers, numbers and skills before you send anything.`,
@@ -413,7 +609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `How We Chose`,
         content: [
           `Price, licence, platforms, where the work runs and the last update date are stored once, in each app’s directory record. This page reads them from there.`,
-          `The picks follow each maker’s website, README or documentation, and are chosen by the task each app is built for. PromptQuorum did not install or test these apps, so it makes no claim about writing quality, hiring-software results or speed.`,
+          `The picks follow each maker’s website, README or documentation, and are chosen by the task each app is built for. PromptQuorum did not install or test these apps, so it makes no claim about writing quality, hiring-software results or speed. The sources for Resuma, Applire, CV Generator and ApplyJin were read on 2 January 2027.`,
           `An app is only listed with its own PromptQuorum review. The picks are not ranked against each other.`,
         ],
       },
@@ -431,8 +627,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Frequently Asked Questions`,
         faqs: [
           { q: `What is the best local AI resume builder?`, a: `Reactive Resume for building and designing the resume, Resume Matcher for tailoring it to job ads and Dossier for managing a job search. The choice depends on which of these tasks you need most.` },
-          { q: `Can I write a resume with AI without uploading it to a cloud?`, a: `Yes. Run one of these apps on your own computer or server and connect a local model such as one served by Ollama. If you choose a cloud provider or a hosted service, your text leaves your computer.` },
-          { q: `Are these resume builders free?`, a: `All three are listed as free and open source. Hosting a server or using a paid AI provider can cost money.` },
+          { q: `Can I write a resume with AI without uploading it to a cloud?`, a: `Yes. Run one of these apps on your own computer or server and use a local model, for example one served by Ollama. With CV Generator this needs your own copy, and with ApplyJin you leave the cloud keys empty. If you choose a cloud provider or a hosted service, your text leaves your computer.` },
+          { q: `Are these resume builders free?`, a: `All seven can be used without paying for the app. Six are listed as open source; ApplyJin is source-available under CC BY-NC 4.0, so commercial use needs a separate licence from its author. Hosting a server or using a paid AI provider can cost money.` },
           { q: `Which local model do I need?`, a: `Resume Matcher’s maker lists Llama 3.2 as one Ollama option, and Dossier’s provider guide suggests qwen2.5:7b with about 6 GB of memory. Neither is a tested minimum from PromptQuorum.` },
           { q: `Will an AI resume builder get me past hiring software?`, a: `No tool can promise that. Keyword checks show gaps between your resume and a job ad; the decision stays with the employer.` },
         ],
@@ -444,6 +640,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume README](https://github.com/reactive-resume/reactive-resume): features, licence and AI providers.`,
           `[Resume Matcher repository](https://github.com/srbhr/Resume-Matcher): features, setup and licence.`,
           `[Dossier repository](https://github.com/AienTech/dossier): features, platforms and privacy notes.`,
+          `[Resuma privacy policy](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) and [README](https://github.com/nikolchaa/resuma): local model, encryption and features.`,
+          `[Applire repository](https://github.com/Applire/Applire): features, setup and model guidance.`,
+          `[CV Generator privacy policy](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): hosted site and local Ollama use.`,
+          `[ApplyJin repository](https://github.com/shamiquekhan/ApplyJin): features, licence and model configuration.`,
         ],
       },
       relatedReading: {
@@ -454,14 +654,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume review](/power-local-llm/reactive-resume-review): setup, privacy and limits.`,
           `[Resume Matcher review](/power-local-llm/resume-matcher-review): data flow and setup.`,
           `[Dossier review](/power-local-llm/dossier-review): what to check before installing.`,
+          `[Resuma review](/power-local-llm/resuma-review): setup and encryption.`,
+          `[Applire review](/power-local-llm/applire-review): evidence checks and data flow.`,
+          `[CV Generator review](/power-local-llm/destbreso-cv-generator-review): hosted site or your own copy.`,
+          `[ApplyJin review](/power-local-llm/applyjin-review): configuration and licence.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Best Local AI Resume Builders: 3 Picks for Writing and Tailoring`,
-      description: `Build and tailor your resume with a local model: Reactive Resume, Resume Matcher and Dossier compared by use, platforms, licence and data flow.`,
+      headline: `Best Local AI Resume Builders: 7 Picks for Writing and Tailoring`,
+      description: `Build and tailor your resume with a local model: seven tools, from Reactive Resume to ApplyJin, compared by use, platform, licence and data flow.`,
       url: 'https://www.promptquorum.com/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'en',
       datePublished: '2027-01-02',
@@ -481,7 +685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Home`, item: 'https://www.promptquorum.com' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Best Local AI Resume Builders: 3 Picks for Writing and Tailoring`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Best Local AI Resume Builders: 7 Picks for Writing and Tailoring`, item: 'https://www.promptquorum.com/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -493,14 +697,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen`,
+    title: `Beste lokale KI-Lebenslauf-Builder: 7 Empfehlungen zum Schreiben und Anpassen`,
     heroImage: '/images/best-local-ai-resume-builders-hero-de.webp',
-    seoTitle: `Lebenslauf mit lokaler KI: 3 Empfehlungen mit Ollama`,
-    intro: `Wählen Sie ${reviewLink('reactive-resume', 'de')} zum Gestalten und Schreiben, ${reviewLink('resume-matcher', 'de')} zum Anpassen an jede Stellenanzeige und ${reviewLink('dossier', 'de')}, um die gesamte Jobsuche an einem Ort zu führen. Alle drei sind kostenlos, quelloffen und können über Ollama ein Modell auf Ihrem eigenen Computer nutzen. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App; die Tabelle am Ende führt alle ${N} Lebenslauf-Werkzeuge unseres Verzeichnisses auf.`,
-    metaDescription: `Lebenslauf mit lokalem Modell erstellen und anpassen: Reactive Resume, Resume Matcher und Dossier nach Zweck, Plattformen, Lizenz und Datenfluss.`,
-    twitterDescription: `Drei kostenlose Lebenslauf-Werkzeuge, die über Ollama mit lokalem Modell arbeiten, und welches Sie wählen sollten.`,
+    seoTitle: `Lebenslauf mit lokaler KI: 7 Empfehlungen mit Ollama`,
+    intro: `Wählen Sie ${reviewLink('reactive-resume', 'de')} zum Gestalten und Schreiben, ${reviewLink('resume-matcher', 'de')} zum Anpassen an jede Stellenanzeige, ${reviewLink('dossier', 'de')} für die gesamte Jobsuche, ${reviewLink('resuma', 'de')} als Desktop-App, ${reviewLink('applire', 'de')}, um aus alten Lebensläufen Lebenslauf und Anschreiben zu machen, ${reviewLink('destbreso-cv-generator', 'de')} für viele Fassungen aus einem Werdegang und ${reviewLink('applyjin', 'de')} für die nichtkommerzielle Arbeit im Terminal. Alle sieben sind kostenlos nutzbar; sechs sind quelloffen, bei ApplyJin ist der Quellcode einsehbar, die Nutzung aber nur nichtkommerziell erlaubt. Jedes kann ein Modell auf Ihrem Computer nutzen, wenn Sie es selbst betreiben und so einrichten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App; die Tabelle am Ende führt alle ${N} Lebenslauf-Werkzeuge unseres Verzeichnisses auf.`,
+    metaDescription: `Lebenslauf mit lokalem Modell erstellen und anpassen: sieben Werkzeuge, von Reactive Resume bis ApplyJin, nach Zweck, Plattform, Lizenz und Datenfluss.`,
+    twitterDescription: `Sieben Lebenslauf-Werkzeuge, die mit einem lokalen Modell arbeiten können, und welches zu Ihrer Aufgabe passt.`,
     audience: `Bewerberinnen und Bewerber, die KI-Hilfe bei Lebenslauf oder Anschreiben möchten und den Text auf dem eigenen Computer behalten wollen`,
-    readTime: `6 Min. Lesezeit`,
+    readTime: `9 Min. Lesezeit`,
     educationalLevel: 'Beginner',
     primaryTerm: `Lebenslauf mit lokaler KI`,
     targetKeywords: [
@@ -518,11 +722,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: `Welcher ist der beste lokale KI-Lebenslauf-Builder?`,
-        answer: `Für den Lebenslauf selbst empfehlen wir Reactive Resume mit Vorlagen und Export als PDF oder Word. Zum Anpassen an eine Anzeige Resume Matcher, zum Verwalten der gesamten Jobsuche Dossier. Alle können über Ollama ein lokales Modell nutzen.`,
+        answer: `Für den Lebenslauf selbst empfehlen wir Reactive Resume, zum Anpassen an eine Anzeige Resume Matcher. Dossier verwaltet die ganze Jobsuche, Resuma ist eine Desktop-App, Applire schreibt Lebenslauf und Anschreiben aus alten Lebensläufen, CV Generator erzeugt Fassungen aus einem Datensatz und ApplyJin passt zu nichtkommerziellen Terminal-Nutzern.`,
         bullets: [
           `Schreiben und gestalten: Reactive Resume (kostenlos, MIT; online, iOS, Android oder selbst gehostet).`,
           `An jede Anzeige anpassen: Resume Matcher (kostenlos, Apache-2.0; Sie betreiben es selbst).`,
           `Jobsuche führen: Dossier (kostenlos, AGPL-3.0; Windows, Linux oder selbst gehostet).`,
+          `Desktop-App mit eigenem lokalen Modell: Resuma (kostenlos, GPL-3.0; Windows, macOS, Linux).`,
+          `Lebenslauf und Anschreiben aus alten Lebensläufen: Applire (kostenlos, AGPL-3.0; Mac, Windows oder selbst gehostet; Beta).`,
+          `Viele Fassungen aus einem Werdegang: CV Generator by destbreso (kostenlos, MIT; Web oder selbst gehostet).`,
+          `Terminal-Assistent für nichtkommerzielle Nutzung: ApplyJin (CC BY-NC 4.0, Quellcode einsehbar).`,
           `Damit der Text bei Ihnen bleibt: selbst hosten und ein lokales Modell verbinden.`,
         ],
       },
@@ -533,7 +741,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Lebenslauf- und Anschreiben-Builder mit Vorlagen`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Einen Lebenslauf an jede Anzeige anpassen`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Arbeitsplatz für die Jobsuche mit angepassten Unterlagen`, anchor: 'pick-dossier' },
-      { label: `Die 3 Empfehlungen im Vergleich`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: Desktop-Lebenslauf-Builder mit verschlüsselten Dateien`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: Lebenslauf und Anschreiben aus alten Lebensläufen`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: Ein Werdegang, je Stelle ein angepasster Lebenslauf`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: Bewerbungsassistent für das Terminal`, anchor: 'pick-applyjin' },
+      { label: `Die 7 Empfehlungen im Vergleich`, anchor: 'picks-table' },
       { label: `So wählen Sie aus`, anchor: 'how-to-choose' },
       { label: `Alle Lebenslauf-Werkzeuge im Verzeichnis`, anchor: 'all-apps' },
       { label: `So haben wir ausgewählt`, anchor: 'how-we-chose' },
@@ -548,13 +760,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Zusammenfassung`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an Anzeigen an und Dossier verwaltet die ganze Suche; alle drei können ein lokales Modell nutzen.` },
+          { type: 'one-sentence', text: `Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator und ApplyJin decken weitere Arbeitsweisen ab, und alle sieben können ein lokales Modell nutzen.` },
           { type: 'plain-terms', text: `Ein lokaler KI-Lebenslauf-Builder hilft beim Schreiben oder Anpassen mit einem Sprachmodell auf Ihrem eigenen Computer, sodass der Text nicht an einen Cloud-KI-Dienst gehen muss. Das gilt nur, wenn Sie die App selbst betreiben und ein lokales Modell verbinden.` },
         ],
         items: [
           `Schreiben, Vorlagen und Export: ${reviewLink('reactive-resume', 'de')}.`,
           `Ein Stammlebenslauf, eine angepasste Kopie je Anzeige: ${reviewLink('resume-matcher', 'de')}.`,
           `Angepasste Unterlagen plus Bewerbungsübersicht: ${reviewLink('dossier', 'de')}.`,
+          `Ein Desktop-Programm mit verschlüsselten Dateien: ${reviewLink('resuma', 'de')}.`,
+          `Lebenslauf und Anschreiben aus Ihren alten Lebensläufen: ${reviewLink('applire', 'de')}.`,
+          `Ein Werdegang, eine angepasste Fassung je Stelle: ${reviewLink('destbreso-cv-generator', 'de')}.`,
+          `Anpassen im Terminal, nichtkommerziell: ${reviewLink('applyjin', 'de')}.`,
           `Bei einem Cloud-Anbieter geht Ihr Lebenslauftext an diesen Anbieter.`,
         ],
       },
@@ -566,6 +782,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Einen ansprechenden Lebenslauf neu erstellen:** ${reviewLink('reactive-resume', 'de')}.`,
           `**Einen vorhandenen Lebenslauf an viele Anzeigen anpassen:** ${reviewLink('resume-matcher', 'de')}.`,
           `**Anzeigen, Unterlagen und Bewerbungsstand zusammenhalten:** ${reviewLink('dossier', 'de')}.`,
+          `**In einem normalen Desktop-Programm arbeiten:** ${reviewLink('resuma', 'de')}.`,
+          `**Aus mehreren alten Lebensläufen Unterlagen für eine Anzeige machen:** ${reviewLink('applire', 'de')}.`,
+          `**Einen vollständigen Werdegang pflegen und je Stelle eine Fassung erzeugen:** ${reviewLink('destbreso-cv-generator', 'de')}.`,
+          `**Bewerbungen im Terminal vorbereiten, nichtkommerziell:** ${reviewLink('applyjin', 'de')}.`,
           `**Im Browser oder am Handy ohne eigenen Server:** ${reviewLink('reactive-resume', 'de')} hat einen gehosteten Dienst; dieser speichert Ihre Dokumente auf Servern des Betreibers.`,
         ],
       },
@@ -596,9 +816,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Nichts für Sie, wenn Sie eine Mac-Desktop-App oder eine deutsche Oberfläche brauchen: Die Desktop-App gibt es für Windows und Linux, die Oberfläche ist englisch. Bei einem gehosteten Modell [sendet der Lebenslauf-Import den gesamten Dateitext](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) dorthin.`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: Desktop-Lebenslauf-Builder mit verschlüsselten Dateien`,
+        content: [
+          `**Resuma ist ein kostenloser Lebenslauf-Builder für den Desktop unter GPL-3.0, der Ihre Dateien verschlüsselt auf Ihrem Computer speichert.** Laut [Datenschutzerklärung](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) läuft das Standardmodell über llama.cpp auf Ihrem Rechner; Ollama, LM Studio oder eine Cloud-API sind möglich. Die [README](https://github.com/nikolchaa/resuma) nennt Anpassen an eine Stellenanzeige, vier Vorlagen sowie Export als PDF und Text.`,
+          `${factsLine('resuma', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie Anschreiben brauchen oder einen alten Lebenslauf als PDF oder Word einlesen möchten: In den am 2. Januar 2027 gelesenen Quellen haben wir keine solche Funktion gefunden. Die [Website](https://resuma.download/) nennt 8 GB RAM als Minimum für lokale KI.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: Lebenslauf und Anschreiben aus alten Lebensläufen`,
+        content: [
+          `**Applire macht aus Ihren alten Lebensläufen und einer Stellenanzeige Lebenslauf und Anschreiben.** Laut [Projekt](https://github.com/Applire/Applire) fragt es nach Fehlendem und zeigt, worauf jede Zeile beruht; laut [Architekturdokument](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md) werden Arbeitgeber und Daten aus Ihrem Profil kopiert und nicht vom Modell geschrieben. Es ist unter AGPL-3.0 kostenlos und arbeitet mit Ollama oder einem Cloud-Modell.`,
+          `${factsLine('applire', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie fertige Software oder eine andere Sprache als Deutsch oder Englisch brauchen: Es ist eine Beta. Der [Hersteller sagt](https://github.com/Applire/Applire#which-ai), er habe lokal laufende Modelle nicht gemessen, und man solle vor dem Versenden alles lesen.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: Ein Werdegang, je Stelle ein angepasster Lebenslauf`,
+        content: [
+          `**CV Generator hält Ihren Werdegang in einem Datensatz und schreibt daraus für jede Stelle einen angepassten Lebenslauf.** Laut [README](https://github.com/destbreso/cv-generator) steht er unter MIT-Lizenz, bietet 18 Vorlagen und kann in 13 Sprachen erzeugen. Sie nutzen die gehostete Seite oder betreiben eine eigene Kopie mit Ollama.`,
+          `${factsLine('destbreso-cv-generator', 'de', LABELS.de)}`,
+          `Nichts für Sie, wenn Sie ein lokales Modell möchten, ohne selbst etwas zu betreiben: Laut [Datenschutzerklärung](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md) bietet die gehostete Seite nur Cloud-Anbieter, und Ihre Daten laufen über die API-Route der App zum gewählten Anbieter. Ollama funktioniert mit einer eigenen Kopie, die im Terminal gestartet wird; eine Anschreiben-Funktion ist nicht aufgeführt.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: Bewerbungsassistent für das Terminal`,
+        content: [
+          `**ApplyJin passt für jede Stellenanzeige einen Lebenslauf an und entwirft ein Anschreiben, aus einem einmal erfassten Werdegang.** Laut [Projekt](https://github.com/shamiquekhan/ApplyJin) betreiben Sie es selbst mit einem lokalen Modell über Ollama oder vLLM oder mit einem Cloud-Dienst, und Sie klicken selbst auf Absenden.`,
+          `${factsLine('applyjin', 'de', LABELS.de)}`,
+          `Nicht für kommerzielle Nutzung: Die [Lizenz CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) erlaubt die Nutzung des einsehbaren Quellcodes nur nichtkommerziell und ist keine Open-Source-Lizenz. Die [mitgelieferte Modellkette](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) versucht zuerst Gemini, wenn ein Schlüssel gesetzt ist; lassen Sie für die lokale Nutzung die Cloud-Schlüssel leer. Die Einrichtung braucht ein Terminal.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Die 3 Empfehlungen im Vergleich`,
+        title: `Die 7 Empfehlungen im Vergleich`,
         content: `Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.`,
         columns: pickColumns(LABELS.de),
         rows: pickRows(PICKS.de, 'de', LABELS.de),
@@ -607,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `So wählen Sie aus`,
         items: [
-          `**Legen Sie fest, wohin der Text darf.** Vollständig lokal heißt: App selbst betreiben und Ollama oder einen anderen lokalen Server verbinden.`,
+          `**Legen Sie fest, wohin der Text darf.** Vollständig lokal heißt: App selbst betreiben und Ollama oder einen anderen lokalen Server verbinden oder das lokale Modell von Resuma nutzen.`,
           `**Prüfen Sie Ihren Computer.** Der [Anbieter-Leitfaden von Dossier](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) schlägt ein 7B-Modell mit etwa 6 GB Speicher vor und bezeichnet die Vorschläge als noch nicht gemessen.`,
           `**Prüfen Sie das benötigte Exportformat.** Manche Bewerbungsportale verlangen Word statt PDF.`,
           `**Lesen Sie jede KI-Änderung.** Prüfen Sie Daten, Arbeitgeber, Zahlen und Fähigkeiten vor dem Versenden.`,
@@ -624,7 +880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `So haben wir ausgewählt`,
         content: [
           `Preis, Lizenz, Plattformen, Ausführungsort und Datum des letzten Updates stehen einmal im Verzeichniseintrag der App. Diese Seite liest sie von dort.`,
-          `Die Empfehlungen folgen der Website, der README oder der Dokumentation des Herstellers und richten sich nach der Aufgabe, für die jede App gebaut ist. PromptQuorum hat diese Apps weder installiert noch getestet und macht deshalb keine Aussage zu Textqualität, Ergebnissen in Bewerbersoftware oder Geschwindigkeit.`,
+          `Die Empfehlungen folgen der Website, der README oder der Dokumentation des Herstellers und richten sich nach der Aufgabe, für die jede App gebaut ist. PromptQuorum hat diese Apps weder installiert noch getestet und macht deshalb keine Aussage zu Textqualität, Ergebnissen in Bewerbersoftware oder Geschwindigkeit. Die Quellen zu Resuma, Applire, CV Generator und ApplyJin wurden am 2. Januar 2027 gelesen.`,
           `Eine App erscheint nur mit eigener PromptQuorum-Rezension. Die Empfehlungen sind nicht gegeneinander gerankt.`,
         ],
       },
@@ -642,8 +898,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Häufig gestellte Fragen`,
         faqs: [
           { q: `Welcher ist der beste lokale KI-Lebenslauf-Builder?`, a: `Reactive Resume zum Erstellen und Gestalten, Resume Matcher zum Anpassen an Stellenanzeigen und Dossier zum Verwalten der Jobsuche. Entscheidend ist, welche dieser Aufgaben Sie am meisten brauchen.` },
-          { q: `Kann ich einen Lebenslauf mit KI schreiben, ohne ihn in eine Cloud hochzuladen?`, a: `Ja. Betreiben Sie eine dieser Apps auf eigenem Computer oder Server und verbinden Sie ein lokales Modell, etwa über Ollama. Bei einem Cloud-Anbieter oder gehosteten Dienst verlässt der Text Ihren Rechner.` },
-          { q: `Sind diese Lebenslauf-Werkzeuge kostenlos?`, a: `Alle drei sind als kostenlos und quelloffen erfasst. Ein eigener Server oder ein kostenpflichtiger KI-Anbieter kann Geld kosten.` },
+          { q: `Kann ich einen Lebenslauf mit KI schreiben, ohne ihn in eine Cloud hochzuladen?`, a: `Ja. Betreiben Sie eine dieser Apps auf eigenem Computer oder Server und nutzen Sie ein lokales Modell, etwa über Ollama. Beim CV Generator braucht das eine eigene Kopie, bei ApplyJin lassen Sie die Cloud-Schlüssel leer. Bei einem Cloud-Anbieter oder gehosteten Dienst verlässt der Text Ihren Rechner.` },
+          { q: `Sind diese Lebenslauf-Werkzeuge kostenlos?`, a: `Alle sieben lassen sich nutzen, ohne für die App zu zahlen. Sechs sind als quelloffen erfasst; ApplyJin steht unter CC BY-NC 4.0 mit einsehbarem Quellcode, kommerzielle Nutzung braucht eine eigene Lizenz des Autors. Ein eigener Server oder ein kostenpflichtiger KI-Anbieter kann Geld kosten.` },
           { q: `Welches lokale Modell brauche ich?`, a: `Der Hersteller von Resume Matcher führt Llama 3.2 als eine Ollama-Option auf, der Anbieter-Leitfaden von Dossier schlägt qwen2.5:7b mit etwa 6 GB Speicher vor. Beides ist kein von PromptQuorum getestetes Minimum.` },
           { q: `Bringt mich ein KI-Lebenslauf durch die Bewerbersoftware?`, a: `Das kann kein Werkzeug versprechen. Keyword-Prüfungen zeigen Lücken zwischen Lebenslauf und Anzeige; die Entscheidung trifft der Arbeitgeber.` },
         ],
@@ -655,6 +911,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README von Reactive Resume](https://github.com/reactive-resume/reactive-resume): Funktionen, Lizenz und KI-Anbieter.`,
           `[Repository von Resume Matcher](https://github.com/srbhr/Resume-Matcher): Funktionen, Einrichtung und Lizenz.`,
           `[Repository von Dossier](https://github.com/AienTech/dossier): Funktionen, Plattformen und Datenschutzhinweise.`,
+          `[Datenschutzerklärung von Resuma](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) und [README](https://github.com/nikolchaa/resuma): lokales Modell, Verschlüsselung und Funktionen.`,
+          `[Repository von Applire](https://github.com/Applire/Applire): Funktionen, Einrichtung und Hinweise zu Modellen.`,
+          `[Datenschutzerklärung von CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): gehostete Seite und lokale Nutzung mit Ollama.`,
+          `[Repository von ApplyJin](https://github.com/shamiquekhan/ApplyJin): Funktionen, Lizenz und Modellkonfiguration.`,
         ],
       },
       relatedReading: {
@@ -665,14 +925,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Rezension zu Reactive Resume](/de/power-local-llm/reactive-resume-review): Einrichtung, Datenschutz und Grenzen.`,
           `[Rezension zu Resume Matcher](/de/power-local-llm/resume-matcher-review): Datenfluss und Einrichtung.`,
           `[Rezension zu Dossier](/de/power-local-llm/dossier-review): vor der Installation prüfen.`,
+          `[Rezension zu Resuma](/de/power-local-llm/resuma-review): Einrichtung und Verschlüsselung.`,
+          `[Rezension zu Applire](/de/power-local-llm/applire-review): Belegprüfung und Datenfluss.`,
+          `[Rezension zu CV Generator](/de/power-local-llm/destbreso-cv-generator-review): gehostete Seite oder eigene Kopie.`,
+          `[Rezension zu ApplyJin](/de/power-local-llm/applyjin-review): Konfiguration und Lizenz.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen`,
-      description: `Lebenslauf mit lokalem Modell erstellen und anpassen: Reactive Resume, Resume Matcher und Dossier nach Zweck, Plattformen, Lizenz und Datenfluss.`,
+      headline: `Beste lokale KI-Lebenslauf-Builder: 7 Empfehlungen zum Schreiben und Anpassen`,
+      description: `Lebenslauf mit lokalem Modell erstellen und anpassen: sieben Werkzeuge, von Reactive Resume bis ApplyJin, nach Zweck, Plattform, Lizenz und Datenfluss.`,
       url: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'de',
       datePublished: '2027-01-02',
@@ -692,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Startseite`, item: 'https://www.promptquorum.com/de' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/de/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Lebenslauf-Builder: 3 Empfehlungen zum Schreiben und Anpassen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Beste lokale KI-Lebenslauf-Builder: 7 Empfehlungen zum Schreiben und Anpassen`, item: 'https://www.promptquorum.com/de/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -704,14 +968,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter`,
+    title: `Meilleurs créateurs de CV avec IA locale : 7 choix pour rédiger et adapter`,
     heroImage: '/images/best-local-ai-resume-builders-hero-fr.webp',
-    seoTitle: `CV avec IA locale : 3 outils compatibles Ollama`,
-    intro: `Choisissez ${reviewLink('reactive-resume', 'fr')} pour rédiger et mettre en page un CV, ${reviewLink('resume-matcher', 'fr')} pour l’adapter à chaque offre et ${reviewLink('dossier', 'fr')} pour suivre toute la recherche d’emploi au même endroit. Les trois sont gratuits, open source et peuvent utiliser un modèle sur votre ordinateur via Ollama. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application ; le tableau final réunit les ${N} outils de CV de notre répertoire.`,
-    metaDescription: `Créez et adaptez votre CV avec un modèle local : Reactive Resume, Resume Matcher et Dossier comparés par usage, plateformes, licence et données.`,
-    twitterDescription: `Trois outils de CV gratuits qui fonctionnent avec un modèle local via Ollama, et lequel choisir.`,
+    seoTitle: `CV avec IA locale : 7 outils compatibles avec Ollama`,
+    intro: `Choisissez ${reviewLink('reactive-resume', 'fr')} pour rédiger et mettre en page un CV, ${reviewLink('resume-matcher', 'fr')} pour l’adapter à chaque offre, ${reviewLink('dossier', 'fr')} pour suivre toute la recherche d’emploi, ${reviewLink('resuma', 'fr')} pour une application de bureau, ${reviewLink('applire', 'fr')} pour tirer un CV et une lettre de vos anciens CV, ${reviewLink('destbreso-cv-generator', 'fr')} pour plusieurs versions à partir d’un seul parcours et ${reviewLink('applyjin', 'fr')} pour un usage non commercial en terminal. Les sept s’utilisent gratuitement ; six sont open source, tandis qu’ApplyJin a un code consultable réservé à l’usage non commercial. Chacun peut utiliser un modèle sur votre ordinateur si vous l’exécutez vous-même et le configurez ainsi. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application ; le tableau final réunit les ${N} outils de CV de notre répertoire.`,
+    metaDescription: `Créez et adaptez votre CV avec un modèle local : sept outils, de Reactive Resume à ApplyJin, comparés par usage, plateforme, licence et données.`,
+    twitterDescription: `Sept outils de CV capables de fonctionner avec un modèle local, et lequel choisir selon la tâche.`,
     audience: `Personnes en recherche d’emploi qui veulent l’aide de l’IA pour un CV ou une lettre et garder le texte sur leur ordinateur`,
-    readTime: `5 min de lecture`,
+    readTime: `8 min de lecture`,
     educationalLevel: 'Beginner',
     primaryTerm: `créateur de CV IA locale`,
     targetKeywords: [
@@ -729,11 +993,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: `Quel est le meilleur créateur de CV avec IA locale ?`,
-        answer: `Reactive Resume est notre choix pour le CV lui-même, avec modèles de mise en page et export PDF ou Word. Resume Matcher pour l’adapter à une offre, Dossier pour gérer toute la recherche. Chacun peut utiliser un modèle local via Ollama.`,
+        answer: `Pour le CV lui-même, nous recommandons Reactive Resume, et Resume Matcher pour l’adapter à une offre. Dossier gère toute la recherche d’emploi, Resuma est une application de bureau, Applire rédige CV et lettre à partir d’anciens CV, CV Generator produit des versions à partir d’une fiche unique et ApplyJin convient aux utilisateurs du terminal hors usage commercial.`,
         bullets: [
           `Rédiger et mettre en page : Reactive Resume (gratuit, MIT ; en ligne, iOS, Android ou auto-hébergé).`,
           `Adapter à chaque offre : Resume Matcher (gratuit, Apache-2.0 ; vous l’exécutez vous-même).`,
           `Suivre la recherche : Dossier (gratuit, AGPL-3.0 ; Windows, Linux ou auto-hébergé).`,
+          `Application de bureau avec son modèle local : Resuma (gratuit, GPL-3.0 ; Windows, macOS, Linux).`,
+          `CV et lettre à partir d’anciens CV : Applire (gratuit, AGPL-3.0 ; Mac, Windows ou auto-hébergé ; bêta).`,
+          `Plusieurs versions depuis un seul parcours : CV Generator by destbreso (gratuit, MIT ; web ou auto-hébergé).`,
+          `Assistant en terminal pour usage non commercial : ApplyJin (CC BY-NC 4.0, code consultable).`,
           `Pour garder le texte chez vous, hébergez l’outil et connectez un modèle local.`,
         ],
       },
@@ -744,7 +1012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Créateur de CV et de lettres avec modèles`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Adapter un CV à chaque offre`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Espace de recherche d’emploi avec documents adaptés`, anchor: 'pick-dossier' },
-      { label: `Comparaison des 3 choix`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: Créateur de CV de bureau aux fichiers chiffrés`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: CV et lettre à partir de vos anciens CV`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: Un seul parcours, un CV adapté par poste`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: Assistant de candidature à lancer en terminal`, anchor: 'pick-applyjin' },
+      { label: `Comparaison des 7 choix`, anchor: 'picks-table' },
       { label: `Comment choisir`, anchor: 'how-to-choose' },
       { label: `Tous les outils de CV du répertoire`, anchor: 'all-apps' },
       { label: `Comment nous avons choisi`, anchor: 'how-we-chose' },
@@ -759,13 +1031,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Points clés`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume construit le CV, Resume Matcher l’adapte à une offre et Dossier gère toute la recherche ; les trois peuvent utiliser un modèle local.` },
+          { type: 'one-sentence', text: `Reactive Resume construit le CV, Resume Matcher l’adapte et Dossier gère la recherche ; Resuma, Applire, CV Generator et ApplyJin couvrent d’autres façons de travailler, et les sept peuvent utiliser un modèle local.` },
           { type: 'plain-terms', text: `Un créateur de CV avec IA locale vous aide à rédiger ou adapter un CV avec un modèle de langage exécuté sur votre ordinateur ; le texte n’a pas besoin d’aller vers un service d’IA en ligne. Cela suppose d’exécuter vous-même l’application et de connecter un modèle local.` },
         ],
         items: [
           `Rédaction, modèles et export : ${reviewLink('reactive-resume', 'fr')}.`,
           `Un CV de base, une copie adaptée par offre : ${reviewLink('resume-matcher', 'fr')}.`,
           `Documents adaptés et suivi des candidatures : ${reviewLink('dossier', 'fr')}.`,
+          `Un programme de bureau aux fichiers chiffrés : ${reviewLink('resuma', 'fr')}.`,
+          `CV et lettre construits à partir de vos anciens CV : ${reviewLink('applire', 'fr')}.`,
+          `Un seul parcours, un CV adapté par poste : ${reviewLink('destbreso-cv-generator', 'fr')}.`,
+          `Adaptation en terminal, usage non commercial : ${reviewLink('applyjin', 'fr')}.`,
           `Avec un fournisseur cloud, le texte de votre CV lui est envoyé.`,
         ],
       },
@@ -777,6 +1053,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Créer un CV soigné à partir de zéro :** ${reviewLink('reactive-resume', 'fr')}.`,
           `**Adapter un CV existant à de nombreuses offres :** ${reviewLink('resume-matcher', 'fr')}.`,
           `**Réunir offres, documents et état des candidatures :** ${reviewLink('dossier', 'fr')}.`,
+          `**Travailler dans un programme de bureau classique :** ${reviewLink('resuma', 'fr')}.`,
+          `**Transformer plusieurs anciens CV en un CV et une lettre pour une offre :** ${reviewLink('applire', 'fr')}.`,
+          `**Tenir un parcours complet et produire une version par poste :** ${reviewLink('destbreso-cv-generator', 'fr')}.`,
+          `**Préparer ses candidatures en terminal, hors usage commercial :** ${reviewLink('applyjin', 'fr')}.`,
           `**Travailler dans le navigateur ou sur téléphone sans serveur :** ${reviewLink('reactive-resume', 'fr')} propose un service hébergé, qui conserve vos documents sur les serveurs de l’exploitant.`,
         ],
       },
@@ -807,9 +1087,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Passez votre chemin s’il vous faut une application de bureau Mac ou une interface en français : l’application de bureau vise Windows et Linux, l’interface est en anglais. Avec un modèle hébergé, [l’import de CV envoie tout le texte du fichier](https://github.com/AienTech/dossier/blob/main/PRIVACY.md) à ce modèle.`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: Créateur de CV de bureau aux fichiers chiffrés`,
+        content: [
+          `**Resuma est un créateur de CV de bureau gratuit sous GPL-3.0 qui garde vos fichiers chiffrés sur votre ordinateur.** Selon sa [politique de confidentialité](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md), le modèle par défaut tourne sur votre machine via llama.cpp ; Ollama, LM Studio ou une API cloud sont possibles. Le [README](https://github.com/nikolchaa/resuma) cite l’adaptation à une offre, quatre modèles de mise en page et l’export en PDF et en texte brut.`,
+          `${factsLine('resuma', 'fr', LABELS.fr)}`,
+          `Passez votre chemin s’il vous faut des lettres de motivation ou importer un ancien CV en PDF ou Word : nous n’avons pas trouvé cette fonction dans les sources lues le 2 janvier 2027. Le [site](https://resuma.download/) indique 8 Go de RAM au minimum pour l’IA locale.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: CV et lettre à partir de vos anciens CV`,
+        content: [
+          `**Applire transforme vos anciens CV et une offre en CV et lettre de motivation.** Selon le [projet](https://github.com/Applire/Applire), il demande ce qui manque et montre sur quoi repose chaque ligne ; son [document d’architecture](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md) indique que les employeurs et les dates sont copiés de votre profil et non écrits par le modèle. Gratuit sous AGPL-3.0, il fonctionne avec Ollama ou un modèle cloud.`,
+          `${factsLine('applire', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez un logiciel finalisé ou une autre langue que l’allemand ou l’anglais : c’est une bêta. L’[éditeur précise](https://github.com/Applire/Applire#which-ai) ne pas avoir mesuré les modèles exécutés sur votre ordinateur et qu’il faut tout relire avant l’envoi.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: Un seul parcours, un CV adapté par poste`,
+        content: [
+          `**CV Generator conserve votre parcours dans une fiche unique et en tire un CV adapté à chaque poste.** Selon son [README](https://github.com/destbreso/cv-generator), il est sous licence MIT, propose 18 modèles et génère en 13 langues. Vous utilisez le site hébergé ou votre propre copie avec Ollama.`,
+          `${factsLine('destbreso-cv-generator', 'fr', LABELS.fr)}`,
+          `Passez votre chemin si vous voulez un modèle local sans rien exécuter vous-même : selon la [politique de confidentialité](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md), le site hébergé ne propose que des fournisseurs cloud et vos données passent par la route API de l’application vers le fournisseur choisi. Ollama fonctionne sur votre propre copie, lancée en terminal, et aucune fonction de lettre n’est mentionnée.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: Assistant de candidature à lancer en terminal`,
+        content: [
+          `**ApplyJin adapte un CV et rédige une lettre pour chaque offre à partir d’un parcours saisi une fois.** Selon le [projet](https://github.com/shamiquekhan/ApplyJin), vous l’exécutez vous-même avec un modèle local via Ollama ou vLLM, ou avec un service cloud, et c’est vous qui cliquez sur envoyer.`,
+          `${factsLine('applyjin', 'fr', LABELS.fr)}`,
+          `Pas pour un usage commercial : sa [licence CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) rend le code consultable pour un usage non commercial et n’est pas open source. La [chaîne de modèles fournie](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) essaie Gemini en premier si une clé est définie ; laissez les clés cloud vides pour rester en local. L’installation demande un terminal.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparaison des 3 choix`,
+        title: `Comparaison des 7 choix`,
         content: `Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.`,
         columns: pickColumns(LABELS.fr),
         rows: pickRows(PICKS.fr, 'fr', LABELS.fr),
@@ -818,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Comment choisir`,
         items: [
-          `**Décidez où le texte peut aller.** Pour une configuration entièrement locale, exécutez l’application vous-même et connectez Ollama ou un autre serveur local.`,
+          `**Décidez où le texte peut aller.** Pour une configuration entièrement locale, exécutez l’application vous-même et connectez Ollama ou un autre serveur local, ou utilisez le modèle local de Resuma.`,
           `**Vérifiez votre ordinateur.** Le [guide des fournisseurs de Dossier](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) suggère un modèle 7B avec environ 6 Go de mémoire et précise que ses suggestions ne sont pas encore mesurées.`,
           `**Vérifiez le format d’export requis.** Certains formulaires demandent du Word, pas du PDF.`,
           `**Relisez chaque modification de l’IA.** Dates, employeurs, chiffres et compétences, avant tout envoi.`,
@@ -835,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Comment nous avons choisi`,
         content: [
           `Le prix, la licence, les plateformes, le lieu d’exécution et la date de dernière mise à jour sont enregistrés une seule fois, dans la fiche de chaque application. Cette page les lit à cet endroit.`,
-          `Les choix suivent le site web, le README ou la documentation de chaque éditeur, selon la tâche pour laquelle chaque application est conçue. PromptQuorum n’a ni installé ni testé ces applications et ne fait donc aucune affirmation sur la qualité des textes, les résultats dans les logiciels de recrutement ou la vitesse.`,
+          `Les choix suivent le site web, le README ou la documentation de chaque éditeur, selon la tâche pour laquelle chaque application est conçue. PromptQuorum n’a ni installé ni testé ces applications et ne fait donc aucune affirmation sur la qualité des textes, les résultats dans les logiciels de recrutement ou la vitesse. Les sources sur Resuma, Applire, CV Generator et ApplyJin ont été lues le 2 janvier 2027.`,
           `Une application n’est listée que si elle a son propre avis PromptQuorum. Les choix ne sont pas classés entre eux.`,
         ],
       },
@@ -853,8 +1169,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Questions fréquentes`,
         faqs: [
           { q: `Quel est le meilleur créateur de CV avec IA locale ?`, a: `Reactive Resume pour construire et mettre en page le CV, Resume Matcher pour l’adapter aux offres et Dossier pour gérer la recherche d’emploi. Tout dépend de la tâche dont vous avez le plus besoin.` },
-          { q: `Puis-je rédiger un CV avec l’IA sans l’envoyer dans le cloud ?`, a: `Oui. Exécutez l’une de ces applications sur votre ordinateur ou serveur et connectez un modèle local, par exemple servi par Ollama. Avec un fournisseur cloud ou un service hébergé, le texte quitte votre ordinateur.` },
-          { q: `Ces créateurs de CV sont-ils gratuits ?`, a: `Les trois sont répertoriés comme gratuits et open source. Héberger un serveur ou utiliser un fournisseur d’IA payant peut coûter de l’argent.` },
+          { q: `Puis-je rédiger un CV avec l’IA sans l’envoyer dans le cloud ?`, a: `Oui. Exécutez l’une de ces applications sur votre ordinateur ou serveur et utilisez un modèle local, par exemple servi par Ollama. Avec CV Generator, il faut votre propre copie ; avec ApplyJin, laissez les clés cloud vides. Avec un fournisseur cloud ou un service hébergé, votre texte quitte votre machine.` },
+          { q: `Ces créateurs de CV sont-ils gratuits ?`, a: `Les sept s’utilisent sans payer l’application. Six sont répertoriés comme open source ; ApplyJin, sous CC BY-NC 4.0, a un code consultable et un usage commercial demande une licence séparée auprès de son auteur. Héberger un serveur ou utiliser une IA payante peut coûter de l’argent.` },
           { q: `Quel modèle local me faut-il ?`, a: `L’éditeur de Resume Matcher mentionne Llama 3.2 parmi les options Ollama, et le guide de Dossier suggère qwen2.5:7b avec environ 6 Go de mémoire. Aucun n’est un minimum testé par PromptQuorum.` },
           { q: `Un CV fait avec l’IA passera-t-il les logiciels de recrutement ?`, a: `Aucun outil ne peut le promettre. La vérification des mots-clés montre les écarts entre votre CV et l’offre ; la décision revient à l’employeur.` },
         ],
@@ -866,6 +1182,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README de Reactive Resume](https://github.com/reactive-resume/reactive-resume) : fonctions, licence et fournisseurs d’IA.`,
           `[Dépôt de Resume Matcher](https://github.com/srbhr/Resume-Matcher) : fonctions, installation et licence.`,
           `[Dépôt de Dossier](https://github.com/AienTech/dossier) : fonctions, plateformes et confidentialité.`,
+          `[Politique de confidentialité de Resuma](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) et [README](https://github.com/nikolchaa/resuma) : modèle local, chiffrement et fonctions.`,
+          `[Dépôt d’Applire](https://github.com/Applire/Applire) : fonctions, installation et conseils sur les modèles.`,
+          `[Politique de confidentialité de CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md) : site hébergé et usage local avec Ollama.`,
+          `[Dépôt d’ApplyJin](https://github.com/shamiquekhan/ApplyJin) : fonctions, licence et configuration des modèles.`,
         ],
       },
       relatedReading: {
@@ -876,14 +1196,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Avis sur Reactive Resume](/fr/power-local-llm/reactive-resume-review) : installation, confidentialité et limites.`,
           `[Avis sur Resume Matcher](/fr/power-local-llm/resume-matcher-review) : flux de données et installation.`,
           `[Avis sur Dossier](/fr/power-local-llm/dossier-review) : à vérifier avant d’installer.`,
+          `[Fiche Resuma](/fr/power-local-llm/resuma-review) : installation et chiffrement.`,
+          `[Fiche Applire](/fr/power-local-llm/applire-review) : vérification des preuves et données.`,
+          `[Fiche CV Generator](/fr/power-local-llm/destbreso-cv-generator-review) : site hébergé ou copie personnelle.`,
+          `[Fiche ApplyJin](/fr/power-local-llm/applyjin-review) : configuration et licence.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter`,
-      description: `Créez et adaptez votre CV avec un modèle local : Reactive Resume, Resume Matcher et Dossier comparés par usage, plateformes, licence et données.`,
+      headline: `Meilleurs créateurs de CV avec IA locale : 7 choix pour rédiger et adapter`,
+      description: `Créez et adaptez votre CV avec un modèle local : sept outils, de Reactive Resume à ApplyJin, comparés par usage, plateforme, licence et données.`,
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'fr',
       datePublished: '2027-01-02',
@@ -903,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Accueil`, item: 'https://www.promptquorum.com/fr' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/fr/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Meilleurs créateurs de CV avec IA locale : 3 choix pour rédiger et adapter`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Meilleurs créateurs de CV avec IA locale : 7 choix pour rédiger et adapter`, item: 'https://www.promptquorum.com/fr/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -915,14 +1239,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `ローカルAIで履歴書・職務経歴書を作る：おすすめ3選`,
+    title: `ローカルAIで履歴書・職務経歴書を作る：おすすめ7選`,
     heroImage: '/images/best-local-ai-resume-builders-hero-ja.webp',
-    seoTitle: `職務経歴書をローカルAIで作成：Ollama対応3選`,
-    intro: `作成とデザインには${reviewLink('reactive-resume', 'ja')}、求人ごとの調整には${reviewLink('resume-matcher', 'ja')}、転職活動全体の管理には${reviewLink('dossier', 'ja')}を選びます。3つとも無料のオープンソースで、Ollamaを通じて手元のコンピューターのモデルを使えます。価格、対応環境、ライセンス、最終更新は各アプリのディレクトリ記録によります。末尾の表にはディレクトリ内の履歴書作成ツール全${N}件を掲載しています。`,
-    metaDescription: `ローカルモデルで職務経歴書を作成・調整。Reactive Resume、Resume Matcher、Dossierを用途、対応OS、ライセンス、データの流れで比較します。`,
-    twitterDescription: `Ollama経由のローカルモデルで使える無料の履歴書作成ツール3選と、その選び方。`,
+    seoTitle: `職務経歴書をローカルAIで作成：Ollama対応7選`,
+    intro: `作成とデザインには${reviewLink('reactive-resume', 'ja')}、求人ごとの調整には${reviewLink('resume-matcher', 'ja')}、転職活動全体の管理には${reviewLink('dossier', 'ja')}、デスクトップアプリなら${reviewLink('resuma', 'ja')}、過去の経歴書から職務経歴書とカバーレターを作るなら${reviewLink('applire', 'ja')}、1つの経歴から複数の版を作るなら${reviewLink('destbreso-cv-generator', 'ja')}、非商用でターミナルから使うなら${reviewLink('applyjin', 'ja')}を選びます。7つとも無料で使えます。6つはオープンソースで、ApplyJinはソースを閲覧できる非商用ライセンスです。いずれも自分で実行してそう設定すれば、手元のコンピューターのモデルを使えます。価格、対応環境、ライセンス、最終更新は各アプリのディレクトリ記録によります。末尾の表にはディレクトリ内の履歴書作成ツール全${N}件を掲載しています。`,
+    metaDescription: `ローカルモデルで職務経歴書を作成・調整。Reactive ResumeからApplyJinまで7つのツールを、用途、対応OS、ライセンス、データの流れで比較します。`,
+    twitterDescription: `ローカルモデルで使える履歴書作成ツール7選と、作業に合わせた選び方。`,
     audience: `職務経歴書やカバーレターにAIの助けがほしく、文章は自分のコンピューターに置いておきたい求職者・転職希望者`,
-    readTime: `6分で読める`,
+    readTime: `9分で読める`,
     educationalLevel: 'Beginner',
     primaryTerm: `ローカルAI 職務経歴書 作成`,
     targetKeywords: [
@@ -940,11 +1264,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: `ローカルAIで使える履歴書作成ツールはどれがおすすめですか？`,
-        answer: `書類そのものの作成には、テンプレートとPDF・Word出力を備えたReactive Resumeをおすすめします。求人への調整はResume Matcher、転職活動全体の管理はDossierです。いずれもOllama経由でローカルモデルを使えます。`,
+        answer: `書類そのものの作成にはReactive Resume、求人への調整にはResume Matcherをおすすめします。Dossierは転職活動全体を管理し、Resumaはデスクトップアプリ、Applireは過去の経歴書から職務経歴書とカバーレターを作り、CV Generatorは1つの記録から複数の版を作ります。ApplyJinは非商用でターミナルを使う人向けです。`,
         bullets: [
           `作成とデザイン：Reactive Resume（無料、MIT。オンライン、iOS、Android、セルフホスト）。`,
           `求人ごとの調整：Resume Matcher（無料、Apache-2.0。自分で実行します）。`,
           `活動全体の管理：Dossier（無料、AGPL-3.0。Windows、Linux、セルフホスト）。`,
+          `ローカルモデル内蔵のデスクトップアプリ：Resuma（無料、GPL-3.0。Windows、macOS、Linux）。`,
+          `過去の経歴書から書類一式：Applire（無料、AGPL-3.0。Mac、Windows、セルフホスト。ベータ版）。`,
+          `1つの経歴から複数の版：CV Generator by destbreso（無料、MIT。Webまたはセルフホスト）。`,
+          `非商用向けのターミナルツール：ApplyJin（CC BY-NC 4.0、ソース閲覧可）。`,
           `文章を手元に置くには、自分で実行してローカルモデルを接続します。`,
         ],
       },
@@ -955,7 +1283,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: テンプレート付きの履歴書・カバーレター作成`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: 求人ごとに経歴書を調整`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: 書類調整ができる転職活動ワークスペース`, anchor: 'pick-dossier' },
-      { label: `おすすめ3件の比較`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: 暗号化ファイル対応のデスクトップ版作成ツール`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: 過去の経歴書から職務経歴書とカバーレター`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: 1つの経歴から求人ごとの書類を作る`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: ターミナルで動かす応募支援ツール`, anchor: 'pick-applyjin' },
+      { label: `おすすめ7件の比較`, anchor: 'picks-table' },
       { label: `選び方`, anchor: 'how-to-choose' },
       { label: `ディレクトリ内の履歴書作成ツール一覧`, anchor: 'all-apps' },
       { label: `選定方法`, anchor: 'how-we-chose' },
@@ -970,13 +1302,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `重要ポイント`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動全体を管理します。3つともローカルモデルを使えます。` },
+          { type: 'one-sentence', text: `Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJinは別の使い方に対応し、7つともローカルモデルを使えます。` },
           { type: 'plain-terms', text: `ローカルAIの履歴書作成ツールは、手元のコンピューターで動く言語モデルで文章の作成や調整を助けます。文章をクラウドのAIサービスに送る必要はありません。ただし、アプリを自分で実行し、ローカルモデルを接続した場合に限ります。` },
         ],
         items: [
           `作成、テンプレート、出力：${reviewLink('reactive-resume', 'ja')}。`,
           `基本の経歴を1つ用意し、求人ごとに調整版を作成：${reviewLink('resume-matcher', 'ja')}。`,
           `調整した書類と応募管理：${reviewLink('dossier', 'ja')}。`,
+          `ファイルを暗号化するデスクトップアプリ：${reviewLink('resuma', 'ja')}。`,
+          `過去の経歴書から職務経歴書とカバーレター：${reviewLink('applire', 'ja')}。`,
+          `1つの経歴から求人ごとの版：${reviewLink('destbreso-cv-generator', 'ja')}。`,
+          `ターミナルでの調整、非商用：${reviewLink('applyjin', 'ja')}。`,
           `クラウド事業者を使うと、経歴の文章はその事業者に送られます。`,
         ],
       },
@@ -986,10 +1322,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**いちばん時間がかかる作業で選びます。** 各行は最初に試すアプリです。`,
         items: [
           `**見栄えのよい書類を一から作る：** ${reviewLink('reactive-resume', 'ja')}。`,
-          `**手元の経歴を多くの求人に合わせる：** ${reviewLink('resume-matcher', 'ja')}。`,
+          `**手元の経歴を多くの求人に合わせる：** ${reviewLink('resume-matcher', 'ja')}。日本語の画面で使う場合、Resume Matcherの公式リポジトリは日本語の画面を掲載しています。日本の応募書類の様式に合うかは、出力して確認してください。`,
           `**求人、書類、応募状況をまとめる：** ${reviewLink('dossier', 'ja')}。`,
+          `**通常のデスクトップソフトとして使う：** ${reviewLink('resuma', 'ja')}。`,
+          `**複数の過去の経歴書から1つの求人向けの書類を作る：** ${reviewLink('applire', 'ja')}。`,
+          `**経歴を1か所にまとめ、求人ごとの版を作る：** ${reviewLink('destbreso-cv-generator', 'ja')}。`,
+          `**非商用で、ターミナルから応募準備をする：** ${reviewLink('applyjin', 'ja')}。`,
           `**サーバーなしでブラウザーやスマホで使う：** ${reviewLink('reactive-resume', 'ja')}にはホスト型サービスがあり、書類は運営者のサーバーに保存されます。`,
-          `**日本語の画面で使う：** ${reviewLink('resume-matcher', 'ja')}の公式リポジトリは日本語の画面を掲載しています。日本の応募書類の様式に合うかは、出力して確認してください。`,
         ],
       },
       pick_reactive_resume: {
@@ -1019,9 +1358,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac用デスクトップアプリや日本語の画面が必要な人には向きません。デスクトップ版はWindowsとLinux向けで、画面は英語です。ホスト型モデルを使うと、[経歴書の取り込み時にファイル全文が送られます](https://github.com/AienTech/dossier/blob/main/PRIVACY.md)。`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: 暗号化ファイル対応のデスクトップ版作成ツール`,
+        content: [
+          `**Resumaは、書類ファイルを手元のコンピューターに暗号化して保存する、GPL-3.0の無料デスクトップ版履歴書作成ツールです。** [プライバシーポリシー](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md)によると、初期設定のモデルはllama.cppで手元の環境で動き、Ollama、LM Studio、クラウドAPIも選べます。[README](https://github.com/nikolchaa/resuma)には求人への調整、4種類のテンプレート、PDFとテキスト出力が挙げられています。`,
+          `${factsLine('resuma', 'ja', LABELS.ja)}`,
+          `カバーレターが必要な人や、過去のPDF・Word書類を取り込みたい人には向きません。2027年1月2日に確認した資料にその機能は見つかりませんでした。READMEが挙げるフォントはラテン文字とキリル文字向けなので、日本語の書類は出力して確かめてください。[公式サイト](https://resuma.download/)はローカルAIの最低要件を8 GB RAMとしています。`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: 過去の経歴書から職務経歴書とカバーレター`,
+        content: [
+          `**Applireは、過去の経歴書と求人情報から職務経歴書とカバーレターを作ります。** [プロジェクト](https://github.com/Applire/Applire)によると、不足している点を質問し、各行の根拠を表示します。[設計文書](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md)では、勤務先と日付はモデルが書かず、プロフィールからコピーするとされています。AGPL-3.0で無料、Ollamaかクラウドモデルで動きます。`,
+          `${factsLine('applire', 'ja', LABELS.ja)}`,
+          `完成版のソフトや日本語の書類が必要な人には向きません。ベータ版で、取り込みと出力はドイツ語と英語です。[開発元は](https://github.com/Applire/Applire#which-ai)手元で動くモデルは測定していないとし、送る前にすべて読むよう述べています。`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: 1つの経歴から求人ごとの書類を作る`,
+        content: [
+          `**CV Generatorは経歴を1つの記録にまとめ、求人ごとに調整した書類を作ります。** [README](https://github.com/destbreso/cv-generator)によるとMITライセンスで、18種類のテンプレートがあり、日本語を含む13言語で生成できます。公開サイトを使うか、自分で実行してOllamaを接続します。`,
+          `${factsLine('destbreso-cv-generator', 'ja', LABELS.ja)}`,
+          `自分で何も動かさずにローカルモデルを使いたい人には向きません。[プライバシーポリシー](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)によると、公開サイトで選べるのはクラウド事業者だけで、経歴データはアプリのAPIを経由して選んだ事業者に送られます。Ollamaはターミナルで起動した自分のコピーで使えます。カバーレター機能の記載はありません。`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: ターミナルで動かす応募支援ツール`,
+        content: [
+          `**ApplyJinは、一度入力した経歴をもとに、求人ごとに経歴書を調整しカバーレターを下書きします。** [プロジェクト](https://github.com/shamiquekhan/ApplyJin)によると、OllamaやvLLMのローカルモデル、またはクラウドサービスを使って自分で実行し、送信は自分で行います。`,
+          `${factsLine('applyjin', 'ja', LABELS.ja)}`,
+          `商用利用には向きません。[CC BY-NC 4.0ライセンス](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE)はソースを閲覧できる非商用向けのもので、オープンソースではありません。[同梱のモデル設定](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml)はキーがあると最初にGeminiを試すため、ローカルで使うならクラウドのキーは空にします。導入にはターミナルが必要です。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `おすすめ3件の比較`,
+        title: `おすすめ7件の比較`,
         content: `行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録によります。`,
         columns: pickColumns(LABELS.ja),
         rows: pickRows(PICKS.ja, 'ja', LABELS.ja),
@@ -1030,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `選び方`,
         items: [
-          `**文章をどこまで出してよいか決めます。** 完全にローカルにするには、アプリを自分で実行し、Ollamaなどのローカルサーバーを接続します。`,
+          `**文章をどこまで出してよいか決めます。** 完全にローカルにするには、アプリを自分で実行し、Ollamaなどのローカルサーバーを接続します。Resumaは内蔵のローカルモデルも使えます。`,
           `**コンピューターを確認します。** [Dossierの提供元ガイド](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider)は約6 GBのメモリを使う7Bモデルを提案し、提案は未測定だとしています。`,
           `**必要な出力形式を確認します。** 応募フォームによってはPDFではなくWordを求められます。`,
           `**AIの修正はすべて読みます。** 送る前に日付、会社名、数字、スキルを確認します。`,
@@ -1047,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `選定方法`,
         content: [
           `価格、ライセンス、プラットフォーム、動作場所、最終更新日は、各アプリのディレクトリ記録に1か所だけ保存されています。このページはそこから読み込みます。`,
-          `候補は各開発元のWebサイト、README、ドキュメントに基づき、各アプリが想定する作業で選んでいます。PromptQuorumはこれらのアプリをインストールもテストもしていないため、文章の品質、採用管理システムでの結果、速度については何も主張しません。`,
+          `候補は各開発元のWebサイト、README、ドキュメントに基づき、各アプリが想定する作業で選んでいます。PromptQuorumはこれらのアプリをインストールもテストもしていないため、文章の品質、採用管理システムでの結果、速度については何も主張しません。Resuma、Applire、CV Generator、ApplyJinの資料は2027年1月2日に確認しました。`,
           `PromptQuorum自身のレビューがあるアプリだけを掲載しています。候補同士に順位はありません。`,
         ],
       },
@@ -1065,8 +1440,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `よくある質問`,
         faqs: [
           { q: `ローカルAIで使える履歴書作成ツールはどれがおすすめですか？`, a: `作成とデザインはReactive Resume、求人への調整はResume Matcher、転職活動の管理はDossierです。どの作業がいちばん必要かで選びます。` },
-          { q: `クラウドに送らずにAIで職務経歴書を書けますか？`, a: `はい。これらのアプリを自分のコンピューターやサーバーで実行し、Ollamaなどのローカルモデルを接続します。クラウド事業者やホスト型サービスを使うと、文章は外部に送られます。` },
-          { q: `これらのツールは無料ですか？`, a: `3つとも無料のオープンソースとして記録されています。サーバーの運用や有料のAI事業者には費用がかかる場合があります。` },
+          { q: `クラウドに送らずにAIで職務経歴書を書けますか？`, a: `はい。これらのアプリを自分のコンピューターやサーバーで実行し、Ollamaなどのローカルモデルを使います。CV Generatorは自分のコピーが必要で、ApplyJinはクラウドのキーを空にします。クラウド事業者やホスト型サービスを使うと、文章は外部に送られます。` },
+          { q: `これらのツールは無料ですか？`, a: `7つともアプリ自体は無料で使えます。6つはオープンソースとして記録されています。ApplyJinはCC BY-NC 4.0のソース閲覧可ライセンスで、商用利用には作者の別ライセンスが必要です。サーバーの運用や有料のAI事業者には費用がかかる場合があります。` },
           { q: `どのローカルモデルが必要ですか？`, a: `Resume Matcherの開発元はOllamaの選択肢の1つとしてLlama 3.2を挙げ、Dossierのガイドは約6 GBのメモリを使うqwen2.5:7bを提案しています。どちらもPromptQuorumがテストした最低要件ではありません。` },
           { q: `AIで作った書類なら採用管理システムを通過できますか？`, a: `それを約束できるツールはありません。キーワード確認は書類と求人の差を示すもので、判断するのは採用側です。` },
         ],
@@ -1078,6 +1453,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive ResumeのREADME](https://github.com/reactive-resume/reactive-resume)：機能、ライセンス、AI提供元。`,
           `[Resume Matcherのリポジトリ](https://github.com/srbhr/Resume-Matcher)：機能、導入、ライセンス。`,
           `[Dossierのリポジトリ](https://github.com/AienTech/dossier)：機能、対応環境、プライバシー。`,
+          `[Resumaのプライバシーポリシー](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md)と[README](https://github.com/nikolchaa/resuma)：ローカルモデル、暗号化、機能。`,
+          `[Applireのリポジトリ](https://github.com/Applire/Applire)：機能、導入、モデルの案内。`,
+          `[CV Generatorのプライバシーポリシー](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)：公開サイトとOllamaでのローカル利用。`,
+          `[ApplyJinのリポジトリ](https://github.com/shamiquekhan/ApplyJin)：機能、ライセンス、モデル設定。`,
         ],
       },
       relatedReading: {
@@ -1088,14 +1467,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resumeレビュー](/ja/power-local-llm/reactive-resume-review)：導入、プライバシー、制限。`,
           `[Resume Matcherレビュー](/ja/power-local-llm/resume-matcher-review)：データの流れと導入。`,
           `[Dossierレビュー](/ja/power-local-llm/dossier-review)：導入前の確認点。`,
+          `[Resumaレビュー](/ja/power-local-llm/resuma-review)：導入と暗号化。`,
+          `[Applireレビュー](/ja/power-local-llm/applire-review)：根拠の確認とデータの流れ。`,
+          `[CV Generatorレビュー](/ja/power-local-llm/destbreso-cv-generator-review)：公開サイトか自分のコピーか。`,
+          `[ApplyJinレビュー](/ja/power-local-llm/applyjin-review)：設定とライセンス。`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `ローカルAIで履歴書・職務経歴書を作る：おすすめ3選`,
-      description: `ローカルモデルで職務経歴書を作成・調整。Reactive Resume、Resume Matcher、Dossierを用途、対応OS、ライセンス、データの流れで比較します。`,
+      headline: `ローカルAIで履歴書・職務経歴書を作る：おすすめ7選`,
+      description: `ローカルモデルで職務経歴書を作成・調整。Reactive ResumeからApplyJinまで7つのツールを、用途、対応OS、ライセンス、データの流れで比較します。`,
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'ja',
       datePublished: '2027-01-02',
@@ -1115,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `ホーム`, item: 'https://www.promptquorum.com/ja' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ja/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `ローカルAIで履歴書・職務経歴書を作る：おすすめ3選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `ローカルAIで履歴書・職務経歴書を作る：おすすめ7選`, item: 'https://www.promptquorum.com/ja/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1127,14 +1510,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `最佳本地AI简历制作工具：写简历与定制简历的3个推荐`,
+    title: `最佳本地AI简历制作工具：写简历与定制简历的7个推荐`,
     heroImage: '/images/best-local-ai-resume-builders-hero-zh.webp',
-    seoTitle: `本地AI简历工具推荐：支持Ollama的3款`,
-    intro: `设计和撰写简历选 ${reviewLink('reactive-resume', 'zh')}，按招聘启事定制选 ${reviewLink('resume-matcher', 'zh')}，集中管理整个求职过程选 ${reviewLink('dossier', 'zh')}。三款都免费、开源，并可通过 Ollama 使用你自己电脑上的模型。价格、平台、许可证和最近更新来自各应用的目录记录；文末表格列出目录中全部 ${N} 款简历工具。`,
-    metaDescription: `用本地模型制作和定制简历：按用途、支持平台、许可证和数据流向比较 Reactive Resume、Resume Matcher 和 Dossier。`,
-    twitterDescription: `三款可通过 Ollama 使用本地模型的免费简历工具，以及该选哪一款。`,
+    seoTitle: `本地AI简历工具推荐：支持 Ollama 的7款简历软件`,
+    intro: `设计和撰写简历选 ${reviewLink('reactive-resume', 'zh')}，按招聘启事定制选 ${reviewLink('resume-matcher', 'zh')}，集中管理整个求职过程选 ${reviewLink('dossier', 'zh')}，想要桌面应用选 ${reviewLink('resuma', 'zh')}，把旧简历变成简历和求职信选 ${reviewLink('applire', 'zh')}，用一份经历生成多个版本选 ${reviewLink('destbreso-cv-generator', 'zh')}，在终端里做非商业使用选 ${reviewLink('applyjin', 'zh')}。七款都可免费使用；其中六款开源，ApplyJin 则是源码可见、仅限非商业使用。只要自行运行并作相应设置，每一款都能使用你自己电脑上的模型。价格、平台、许可证和最近更新来自各应用的目录记录；文末表格列出目录中全部 ${N} 款简历工具。`,
+    metaDescription: `用本地模型制作和定制简历：从 Reactive Resume 到 ApplyJin 共七款工具，按用途、支持平台、许可证和数据流向进行比较。`,
+    twitterDescription: `七款可以使用本地模型的简历工具，以及按任务该选哪一款。`,
     audience: `希望借助AI写简历或求职信、并把文字留在自己电脑上的求职者`,
-    readTime: `阅读约5分钟`,
+    readTime: `阅读约8分钟`,
     educationalLevel: 'Beginner',
     primaryTerm: `本地AI简历制作工具`,
     targetKeywords: [
@@ -1152,11 +1535,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: `最好的本地AI简历工具是哪一款？`,
-        answer: `制作简历本身，我们推荐 Reactive Resume，它有模板，可导出 PDF 或 Word。按招聘启事定制选 Resume Matcher，管理整个求职过程选 Dossier。三款都能通过 Ollama 使用本地模型。`,
+        answer: `制作简历本身，我们推荐 Reactive Resume；按招聘启事定制选 Resume Matcher。Dossier 管理整个求职过程，Resuma 是桌面应用，Applire 用旧简历撰写简历和求职信，CV Generator 从一份记录生成多个版本，ApplyJin 适合在终端里做非商业使用的人。`,
         bullets: [
           `撰写和设计：Reactive Resume（免费，MIT；在线、iOS、Android 或自托管）。`,
           `按招聘启事定制：Resume Matcher（免费，Apache-2.0；需自己运行）。`,
           `管理求职过程：Dossier（免费，AGPL-3.0；Windows、Linux 或自托管）。`,
+          `自带本地模型的桌面应用：Resuma（免费，GPL-3.0；Windows、macOS、Linux）。`,
+          `用旧简历生成简历和求职信：Applire（免费，AGPL-3.0；Mac、Windows 或自托管；测试版）。`,
+          `一份经历多个版本：CV Generator by destbreso（免费，MIT；网页或自托管）。`,
+          `非商业用途的终端助手：ApplyJin（CC BY-NC 4.0，源码可见）。`,
           `想让文字留在本机，请自行运行并连接本地模型。`,
         ],
       },
@@ -1167,7 +1554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: 带模板的简历与求职信制作工具`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: 按招聘启事定制简历`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: 带定制文档的求职工作台`, anchor: 'pick-dossier' },
-      { label: `3个推荐对比`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: 文件加密的桌面简历制作工具`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: 用旧简历生成简历和求职信`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: 一份经历，按职位生成定制简历`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: 在终端运行的求职助手`, anchor: 'pick-applyjin' },
+      { label: `7个推荐对比`, anchor: 'picks-table' },
       { label: `如何选择`, anchor: 'how-to-choose' },
       { label: `目录中的全部简历工具`, anchor: 'all-apps' },
       { label: `我们如何挑选`, anchor: 'how-we-chose' },
@@ -1182,13 +1573,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `核心要点`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume 负责制作简历，Resume Matcher 负责按招聘启事定制，Dossier 负责管理整个求职过程；三款都能使用本地模型。` },
+          { type: 'one-sentence', text: `Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator 和 ApplyJin 适合其他工作方式，七款都能使用本地模型。` },
           { type: 'plain-terms', text: `本地AI简历工具用运行在你自己电脑上的语言模型帮你撰写或改写简历，文字不必发送到云端AI服务。前提是你自己运行应用并连接本地模型。` },
         ],
         items: [
           `撰写、模板和导出：${reviewLink('reactive-resume', 'zh')}。`,
           `一份主简历，每个职位一份定制版：${reviewLink('resume-matcher', 'zh')}。`,
           `定制文档加申请跟踪：${reviewLink('dossier', 'zh')}。`,
+          `简历文件加密保存的桌面程序：${reviewLink('resuma', 'zh')}。`,
+          `用旧简历生成简历和求职信：${reviewLink('applire', 'zh')}。`,
+          `一份经历，每个职位一份定制版：${reviewLink('destbreso-cv-generator', 'zh')}。`,
+          `在终端里定制，非商业使用：${reviewLink('applyjin', 'zh')}。`,
           `如果使用云端服务商，简历文字会发送给该服务商。`,
         ],
       },
@@ -1200,6 +1595,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**从零做一份好看的简历：** ${reviewLink('reactive-resume', 'zh')}。`,
           `**把现有简历改写给多个职位：** ${reviewLink('resume-matcher', 'zh')}。`,
           `**把招聘启事、文档和申请状态放在一起：** ${reviewLink('dossier', 'zh')}。`,
+          `**想用普通的桌面软件：** ${reviewLink('resuma', 'zh')}。`,
+          `**把多份旧简历整理成针对一个职位的简历和求职信：** ${reviewLink('applire', 'zh')}。`,
+          `**维护一份完整经历，按职位生成版本：** ${reviewLink('destbreso-cv-generator', 'zh')}。`,
+          `**非商业用途，在终端里准备求职材料：** ${reviewLink('applyjin', 'zh')}。`,
           `**不搭服务器、在浏览器或手机上使用：** ${reviewLink('reactive-resume', 'zh')} 提供托管服务，文档保存在运营方的服务器上。`,
         ],
       },
@@ -1230,9 +1629,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `如果你需要 Mac 桌面应用或中文界面，这款不适合：桌面版面向 Windows 和 Linux，界面为英文。使用托管模型时，[导入简历会把整个文件的文字发送给该模型](https://github.com/AienTech/dossier/blob/main/PRIVACY.md)。`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: 文件加密的桌面简历制作工具`,
+        content: [
+          `**Resuma 是采用 GPL-3.0 的免费桌面简历工具，简历文件加密保存在你的电脑上。** 据其[隐私政策](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md)，默认模型通过 llama.cpp 在本机运行，也可选 Ollama、LM Studio 或云端 API。[README](https://github.com/nikolchaa/resuma) 列出按招聘启事定制、四种模板以及 PDF 和纯文本导出。`,
+          `${factsLine('resuma', 'zh', LABELS.zh)}`,
+          `如果你需要求职信，或想导入旧的 PDF、Word 简历，这款不适合：2027年1月2日查阅的资料中没有找到这类功能。README 列出的字体面向拉丁和西里尔文字，中文简历请先试导出。[官网](https://resuma.download/)称本地AI最低需要 8 GB 内存。`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: 用旧简历生成简历和求职信`,
+        content: [
+          `**Applire 用你的旧简历和招聘启事生成简历和求职信。** 据[项目说明](https://github.com/Applire/Applire)，它会询问缺少的信息，并显示每一行的依据；[架构文档](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md)称雇主和日期从你的资料中复制，而不是由模型撰写。它以 AGPL-3.0 免费提供，支持 Ollama 或云端模型。`,
+          `${factsLine('applire', 'zh', LABELS.zh)}`,
+          `如果你想要成熟软件或中文简历，这款不适合：它是测试版，读取和输出为德语和英语。[开发者表示](https://github.com/Applire/Applire#which-ai)尚未测量在本机运行的模型，发送前应通读全部内容。`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: 一份经历，按职位生成定制简历`,
+        content: [
+          `**CV Generator 把你的经历保存在一份记录里，并按每个职位生成定制简历。** 据其 [README](https://github.com/destbreso/cv-generator)，它采用 MIT 许可证，有 18 个模板，可用包括中文在内的 13 种语言生成。你可以使用托管网站，或自行运行并连接 Ollama。`,
+          `${factsLine('destbreso-cv-generator', 'zh', LABELS.zh)}`,
+          `如果你不想自己运行任何东西却要用本地模型，这款不适合：据[隐私政策](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)，托管网站只提供云端服务商，简历数据会经应用的 API 路由发送给所选服务商。Ollama 只在你在终端启动的自有副本上可用，功能列表中没有求职信。`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: 在终端运行的求职助手`,
+        content: [
+          `**ApplyJin 根据你录入一次的经历，为每个招聘启事定制简历并起草求职信。** 据[项目说明](https://github.com/shamiquekhan/ApplyJin)，你自行运行它，可用 Ollama 或 vLLM 的本地模型，也可用云端服务，提交按钮由你自己点击。`,
+          `${factsLine('applyjin', 'zh', LABELS.zh)}`,
+          `不适合商业用途：其 [CC BY-NC 4.0 许可证](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE)属于源码可见、仅限非商业使用，并非开源。[自带的模型链](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml)在设置了密钥时会先尝试 Gemini，本地使用请把云端密钥留空。安装需要使用终端。`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `3个推荐对比`,
+        title: `7个推荐对比`,
         content: `横向阅读一行可以了解一款应用，纵向阅读一列可以比较同一项信息。点击名称可打开PromptQuorum的评测。所有信息均来自目录记录。`,
         columns: pickColumns(LABELS.zh),
         rows: pickRows(PICKS.zh, 'zh', LABELS.zh),
@@ -1241,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `如何选择`,
         items: [
-          `**先决定文字可以发到哪里。** 要完全本地运行，请自己运行应用并连接 Ollama 或其他本地服务器。`,
+          `**先决定文字可以发到哪里。** 要完全本地运行，请自己运行应用并连接 Ollama 或其他本地服务器。也可以使用 Resuma 的本地模型。`,
           `**检查你的电脑。** [Dossier 的服务商指南](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider)建议使用约需 6 GB 内存的 7B 模型，并说明这些建议尚未经过实测。`,
           `**确认需要的导出格式。** 有些申请表要求 Word 而不是 PDF。`,
           `**逐条阅读AI的修改。** 发送前核对日期、公司、数字和技能。`,
@@ -1258,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `我们如何挑选`,
         content: [
           `价格、许可证、平台、运行位置和最近更新日期只在各应用的目录记录中保存一次。本页从那里读取。`,
-          `推荐依据各开发方的网站、README或文档，并按每款应用面向的任务来挑选。PromptQuorum没有安装或测试这些应用，因此不对文字质量、招聘系统结果或速度作任何断言。`,
+          `推荐依据各开发方的网站、README或文档，并按每款应用面向的任务来挑选。PromptQuorum没有安装或测试这些应用，因此不对文字质量、招聘系统结果或速度作任何断言。Resuma、Applire、CV Generator 和 ApplyJin 的资料于2027年1月2日查阅。`,
           `只有拥有PromptQuorum自己评测的应用才会入选。推荐之间没有排名。`,
         ],
       },
@@ -1276,8 +1711,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `常见问题`,
         faqs: [
           { q: `最好的本地AI简历工具是哪一款？`, a: `制作和设计简历选 Reactive Resume，按招聘启事定制选 Resume Matcher，管理求职过程选 Dossier。取决于你最需要哪项工作。` },
-          { q: `能不上传到云端就用AI写简历吗？`, a: `可以。在自己的电脑或服务器上运行其中一款应用，并连接由 Ollama 等提供的本地模型。如果使用云端服务商或托管服务，文字会离开你的电脑。` },
-          { q: `这些简历工具免费吗？`, a: `三款在目录中均记录为免费开源。运行服务器或使用付费AI服务商可能产生费用。` },
+          { q: `能不上传到云端就用AI写简历吗？`, a: `可以。在自己的电脑或服务器上运行其中一款应用并使用本地模型，例如由 Ollama 提供的模型。CV Generator 需要运行自己的副本，ApplyJin 需要把云端密钥留空。如果使用云端服务商或托管服务，文字会离开你的电脑。` },
+          { q: `这些简历工具免费吗？`, a: `七款使用应用本身都不用付费。六款记录为开源；ApplyJin 采用 CC BY-NC 4.0，源码可见，商业使用需向作者另行取得许可。运行服务器或使用付费AI服务商可能产生费用。` },
           { q: `需要什么本地模型？`, a: `Resume Matcher 的开发者把 Llama 3.2 列为 Ollama 的可选模型之一，Dossier 的指南建议约需 6 GB 内存的 qwen2.5:7b。两者都不是 PromptQuorum 实测的最低要求。` },
           { q: `用AI做的简历能通过招聘系统筛选吗？`, a: `没有工具能保证。关键词检查能显示简历与招聘启事之间的差距，决定权在用人单位。` },
         ],
@@ -1289,6 +1724,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume 的 README](https://github.com/reactive-resume/reactive-resume)：功能、许可证和AI服务商。`,
           `[Resume Matcher 代码仓库](https://github.com/srbhr/Resume-Matcher)：功能、安装和许可证。`,
           `[Dossier 代码仓库](https://github.com/AienTech/dossier)：功能、平台和隐私说明。`,
+          `[Resuma 隐私政策](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md)和 [README](https://github.com/nikolchaa/resuma)：本地模型、加密和功能。`,
+          `[Applire 代码仓库](https://github.com/Applire/Applire)：功能、安装和模型说明。`,
+          `[CV Generator 隐私政策](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)：托管网站与 Ollama 本地使用。`,
+          `[ApplyJin 代码仓库](https://github.com/shamiquekhan/ApplyJin)：功能、许可证和模型配置。`,
         ],
       },
       relatedReading: {
@@ -1299,14 +1738,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume 评测](/zh/power-local-llm/reactive-resume-review)：安装、隐私和限制。`,
           `[Resume Matcher 评测](/zh/power-local-llm/resume-matcher-review)：数据流向和安装。`,
           `[Dossier 评测](/zh/power-local-llm/dossier-review)：安装前需要确认的事项。`,
+          `[Resuma 评测](/zh/power-local-llm/resuma-review)：安装和加密。`,
+          `[Applire 评测](/zh/power-local-llm/applire-review)：依据核对与数据流向。`,
+          `[CV Generator 评测](/zh/power-local-llm/destbreso-cv-generator-review)：托管网站还是自有副本。`,
+          `[ApplyJin 评测](/zh/power-local-llm/applyjin-review)：配置和许可证。`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `最佳本地AI简历制作工具：写简历与定制简历的3个推荐`,
-      description: `用本地模型制作和定制简历：按用途、支持平台、许可证和数据流向比较 Reactive Resume、Resume Matcher 和 Dossier。`,
+      headline: `最佳本地AI简历制作工具：写简历与定制简历的7个推荐`,
+      description: `用本地模型制作和定制简历：从 Reactive Resume 到 ApplyJin 共七款工具，按用途、支持平台、许可证和数据流向进行比较。`,
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'zh',
       datePublished: '2027-01-02',
@@ -1326,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `首页`, item: 'https://www.promptquorum.com/zh' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/zh/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `最佳本地AI简历制作工具：写简历与定制简历的3个推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `最佳本地AI简历制作工具：写简历与定制简历的7个推荐`, item: 'https://www.promptquorum.com/zh/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1338,14 +1781,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar`,
+    title: `Mejores creadores de currículum con IA local: 7 opciones para redactar y adaptar`,
     heroImage: '/images/best-local-ai-resume-builders-hero-es.webp',
-    seoTitle: `Currículum con IA local: 3 opciones con Ollama`,
-    intro: `Elige ${reviewLink('reactive-resume', 'es')} para diseñar y redactar un currículum, ${reviewLink('resume-matcher', 'es')} para adaptarlo a cada oferta y ${reviewLink('dossier', 'es')} para llevar toda la búsqueda de empleo en un solo lugar. Los tres son gratuitos, de código abierto y pueden usar un modelo en tu equipo mediante Ollama. El precio, las plataformas, la licencia y la última actualización salen del registro de cada app; la tabla final reúne los ${N} creadores de currículum de nuestro directorio.`,
-    metaDescription: `Crea y adapta tu currículum con un modelo local: Reactive Resume, Resume Matcher y Dossier comparados por uso, plataformas, licencia y datos.`,
-    twitterDescription: `Tres creadores de currículum gratuitos que funcionan con un modelo local mediante Ollama, y cuál elegir.`,
+    seoTitle: `Currículum con IA local: 7 creadores que usan Ollama`,
+    intro: `Elige ${reviewLink('reactive-resume', 'es')} para diseñar y redactar el currículum, ${reviewLink('resume-matcher', 'es')} para adaptarlo a cada oferta, ${reviewLink('dossier', 'es')} para llevar toda la búsqueda de empleo, ${reviewLink('resuma', 'es')} como aplicación de escritorio, ${reviewLink('applire', 'es')} para sacar currículum y carta de tus currículums antiguos, ${reviewLink('destbreso-cv-generator', 'es')} para varias versiones desde una sola trayectoria y ${reviewLink('applyjin', 'es')} para uso no comercial desde la terminal. Los siete se pueden usar gratis; seis son de código abierto y ApplyJin tiene código visible solo para uso no comercial. Cada uno puede usar un modelo en tu equipo si lo ejecutas tú y lo configuras así. Precio, plataformas, licencia y última actualización salen de la ficha de cada aplicación; la tabla final reúne los ${N} creadores de currículum de nuestro directorio.`,
+    metaDescription: `Crea y adapta tu currículum con un modelo local: siete herramientas, de Reactive Resume a ApplyJin, comparadas por uso, plataforma, licencia y datos.`,
+    twitterDescription: `Siete creadores de currículum que pueden usar un modelo local, y cuál elegir según la tarea.`,
     audience: `Personas que buscan empleo, quieren ayuda de la IA con el currículum o la carta y prefieren que el texto se quede en su equipo`,
-    readTime: `6 min de lectura`,
+    readTime: `9 min de lectura`,
     educationalLevel: 'Beginner',
     primaryTerm: `creador de currículum con IA local`,
     targetKeywords: [
@@ -1363,11 +1806,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: `¿Cuál es el mejor creador de currículum con IA local?`,
-        answer: `Reactive Resume es nuestra opción para el currículum en sí, con plantillas y exportación a PDF o Word. Resume Matcher para adaptarlo a una oferta y Dossier para gestionar toda la búsqueda. Cada uno puede usar un modelo local mediante Ollama.`,
+        answer: `Para el currículum en sí recomendamos Reactive Resume, y Resume Matcher para adaptarlo a una oferta. Dossier gestiona toda la búsqueda, Resuma es una aplicación de escritorio, Applire redacta currículum y carta a partir de currículums antiguos, CV Generator crea versiones desde un registro y ApplyJin encaja con quien usa la terminal sin fines comerciales.`,
         bullets: [
           `Redactar y diseñar: Reactive Resume (gratis, MIT; en línea, iOS, Android o autoalojado).`,
           `Adaptar a cada oferta: Resume Matcher (gratis, Apache-2.0; lo ejecutas tú).`,
           `Llevar la búsqueda: Dossier (gratis, AGPL-3.0; Windows, Linux o autoalojado).`,
+          `Aplicación de escritorio con modelo local propio: Resuma (gratis, GPL-3.0; Windows, macOS, Linux).`,
+          `Currículum y carta desde currículums antiguos: Applire (gratis, AGPL-3.0; Mac, Windows o autoalojado; beta).`,
+          `Varias versiones desde una trayectoria: CV Generator by destbreso (gratis, MIT; web o autoalojado).`,
+          `Asistente de terminal para uso no comercial: ApplyJin (CC BY-NC 4.0, código visible).`,
           `Para que el texto no salga de tu equipo, autoaloja y conecta un modelo local.`,
         ],
       },
@@ -1378,7 +1825,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Creador de currículum y cartas con plantillas`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Adaptar un currículum a cada oferta`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Espacio de búsqueda de empleo con documentos adaptados`, anchor: 'pick-dossier' },
-      { label: `Comparación de las 3 opciones`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: Creador de currículum de escritorio con archivos cifrados`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: Currículum y carta desde tus currículums antiguos`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: Una trayectoria, un currículum adaptado por puesto`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: Asistente de candidaturas para la terminal`, anchor: 'pick-applyjin' },
+      { label: `Comparativa de las 7 opciones`, anchor: 'picks-table' },
       { label: `Cómo elegir`, anchor: 'how-to-choose' },
       { label: `Todos los creadores de currículum del directorio`, anchor: 'all-apps' },
       { label: `Cómo elegimos`, anchor: 'how-we-chose' },
@@ -1393,13 +1844,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Puntos clave`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume crea el currículum, Resume Matcher lo adapta a una oferta y Dossier gestiona toda la búsqueda; los tres pueden usar un modelo local.` },
+          { type: 'one-sentence', text: `Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator y ApplyJin cubren otras formas de trabajar, y los siete pueden usar un modelo local.` },
           { type: 'plain-terms', text: `Un creador de currículum con IA local te ayuda a redactar o adaptar con un modelo de lenguaje que corre en tu equipo, así que el texto no tiene que ir a un servicio de IA en la nube. Eso solo se cumple si ejecutas la app tú mismo y conectas un modelo local.` },
         ],
         items: [
           `Redacción, plantillas y exportación: ${reviewLink('reactive-resume', 'es')}.`,
           `Un currículum base y una copia adaptada por oferta: ${reviewLink('resume-matcher', 'es')}.`,
           `Documentos adaptados y seguimiento de candidaturas: ${reviewLink('dossier', 'es')}.`,
+          `Un programa de escritorio con archivos cifrados: ${reviewLink('resuma', 'es')}.`,
+          `Currículum y carta a partir de tus currículums antiguos: ${reviewLink('applire', 'es')}.`,
+          `Una trayectoria, un currículum adaptado por puesto: ${reviewLink('destbreso-cv-generator', 'es')}.`,
+          `Adaptación desde la terminal, uso no comercial: ${reviewLink('applyjin', 'es')}.`,
           `Con un proveedor en la nube, el texto de tu currículum se le envía.`,
         ],
       },
@@ -1411,6 +1866,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Crear desde cero un currículum con buen diseño:** ${reviewLink('reactive-resume', 'es')}.`,
           `**Adaptar un currículum existente a muchas ofertas:** ${reviewLink('resume-matcher', 'es')}.`,
           `**Tener juntas ofertas, documentos y estado de las candidaturas:** ${reviewLink('dossier', 'es')}.`,
+          `**Trabajar en un programa de escritorio normal:** ${reviewLink('resuma', 'es')}.`,
+          `**Convertir varios currículums antiguos en currículum y carta para una oferta:** ${reviewLink('applire', 'es')}.`,
+          `**Mantener una trayectoria completa y generar una versión por puesto:** ${reviewLink('destbreso-cv-generator', 'es')}.`,
+          `**Preparar candidaturas desde la terminal sin fines comerciales:** ${reviewLink('applyjin', 'es')}.`,
           `**Trabajar en el navegador o el móvil sin servidor:** ${reviewLink('reactive-resume', 'es')} tiene un servicio alojado, que guarda tus documentos en servidores del operador.`,
         ],
       },
@@ -1441,9 +1900,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Descártalo si necesitas una app de escritorio para Mac o una interfaz en español: la app de escritorio es para Windows y Linux y la interfaz está en inglés. Con un modelo alojado, [al importar el currículum se envía todo el texto del archivo](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: Creador de currículum de escritorio con archivos cifrados`,
+        content: [
+          `**Resuma es un creador de currículum de escritorio, gratuito y con licencia GPL-3.0, que guarda tus archivos cifrados en tu equipo.** Según su [política de privacidad](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md), el modelo por defecto se ejecuta en tu ordenador mediante llama.cpp; Ollama, LM Studio o una API en la nube son opcionales. El [README](https://github.com/nikolchaa/resuma) menciona adaptación a una oferta, cuatro plantillas y exportación a PDF y texto.`,
+          `${factsLine('resuma', 'es', LABELS.es)}`,
+          `No es para ti si necesitas cartas de presentación o importar un currículum antiguo en PDF o Word: no encontramos esa función en las fuentes leídas el 2 de enero de 2027. La [web](https://resuma.download/) indica 8 GB de RAM como mínimo para la IA local.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: Currículum y carta desde tus currículums antiguos`,
+        content: [
+          `**Applire convierte tus currículums antiguos y una oferta en currículum y carta de presentación.** Según el [proyecto](https://github.com/Applire/Applire), pregunta por lo que falta y muestra en qué se basa cada línea; su [documento de arquitectura](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md) dice que empresas y fechas se copian de tu perfil y no las escribe el modelo. Es gratis bajo AGPL-3.0 y funciona con Ollama o un modelo en la nube.`,
+          `${factsLine('applire', 'es', LABELS.es)}`,
+          `No es para ti si quieres un programa terminado o un idioma distinto del alemán o el inglés: es una beta. El [autor indica](https://github.com/Applire/Applire#which-ai) que no ha medido modelos ejecutados en tu equipo y que debes leerlo todo antes de enviarlo.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: Una trayectoria, un currículum adaptado por puesto`,
+        content: [
+          `**CV Generator guarda tu trayectoria en un solo registro y escribe a partir de él un currículum adaptado a cada puesto.** Según su [README](https://github.com/destbreso/cv-generator), tiene licencia MIT, 18 plantillas y genera en 13 idiomas. Puedes usar el sitio alojado o tu propia copia con Ollama.`,
+          `${factsLine('destbreso-cv-generator', 'es', LABELS.es)}`,
+          `No es para ti si quieres un modelo local sin ejecutar nada: según la [política de privacidad](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md), el sitio alojado solo ofrece proveedores en la nube y tus datos pasan por la ruta API de la aplicación hasta el proveedor elegido. Ollama funciona en tu propia copia, arrancada desde la terminal, y no figura ninguna función de carta.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: Asistente de candidaturas para la terminal`,
+        content: [
+          `**ApplyJin adapta un currículum y redacta una carta para cada oferta a partir de una trayectoria que introduces una vez.** Según el [proyecto](https://github.com/shamiquekhan/ApplyJin), lo ejecutas tú con un modelo local mediante Ollama o vLLM, o con un servicio en la nube, y tú pulsas enviar.`,
+          `${factsLine('applyjin', 'es', LABELS.es)}`,
+          `No para uso comercial: su [licencia CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) deja ver el código para uso no comercial y no es de código abierto. La [cadena de modelos incluida](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) prueba primero Gemini si hay una clave; deja vacías las claves en la nube para el uso local. La instalación requiere terminal.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparación de las 3 opciones`,
+        title: `Comparativa de las 7 opciones`,
         content: `Lee una fila para valorar una app, o una columna para comparar un dato. Al hacer clic en el nombre se abre la reseña de PromptQuorum. Todos los datos proceden de los registros del directorio.`,
         columns: pickColumns(LABELS.es),
         rows: pickRows(PICKS.es, 'es', LABELS.es),
@@ -1452,7 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Cómo elegir`,
         items: [
-          `**Decide adónde puede ir el texto.** Para una configuración totalmente local, ejecuta la app tú mismo y conecta Ollama u otro servidor local.`,
+          `**Decide adónde puede ir el texto.** Para una configuración totalmente local, ejecuta la app tú mismo y conecta Ollama u otro servidor local, o usa el modelo local de Resuma.`,
           `**Revisa tu equipo.** La [guía de proveedores de Dossier](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) sugiere un modelo 7B con unos 6 GB de memoria y advierte que sus sugerencias aún no están medidas.`,
           `**Comprueba el formato de exportación que necesitas.** Algunos formularios piden Word y no PDF.`,
           `**Lee cada cambio de la IA.** Fechas, empresas, cifras y habilidades, antes de enviar nada.`,
@@ -1469,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Cómo elegimos`,
         content: [
           `El precio, la licencia, las plataformas, dónde se ejecuta y la fecha de la última actualización se guardan una sola vez, en el registro de cada app. Esta página los lee de ahí.`,
-          `Las opciones siguen el sitio web, el README o la documentación de cada desarrollador, según la tarea para la que está hecha cada app. PromptQuorum no instaló ni probó estas apps, por lo que no afirma nada sobre la calidad del texto, los resultados en programas de selección ni la velocidad.`,
+          `Las opciones siguen el sitio web, el README o la documentación de cada desarrollador, según la tarea para la que está hecha cada app. PromptQuorum no instaló ni probó estas apps, por lo que no afirma nada sobre la calidad del texto, los resultados en programas de selección ni la velocidad. Las fuentes sobre Resuma, Applire, CV Generator y ApplyJin se leyeron el 2 de enero de 2027.`,
           `Una app solo aparece si tiene su propia reseña de PromptQuorum. Las opciones no se clasifican entre sí.`,
         ],
       },
@@ -1487,8 +1982,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Preguntas frecuentes`,
         faqs: [
           { q: `¿Cuál es el mejor creador de currículum con IA local?`, a: `Reactive Resume para crear y diseñar el currículum, Resume Matcher para adaptarlo a ofertas y Dossier para gestionar la búsqueda de empleo. Depende de cuál de esas tareas necesites más.` },
-          { q: `¿Puedo escribir un currículum con IA sin subirlo a la nube?`, a: `Sí. Ejecuta una de estas apps en tu equipo o servidor y conecta un modelo local, por ejemplo servido con Ollama. Si eliges un proveedor en la nube o un servicio alojado, el texto sale de tu equipo.` },
-          { q: `¿Son gratuitos estos creadores de currículum?`, a: `Los tres figuran como gratuitos y de código abierto. Mantener un servidor o usar un proveedor de IA de pago puede costar dinero.` },
+          { q: `¿Puedo escribir un currículum con IA sin subirlo a la nube?`, a: `Sí. Ejecuta una de estas aplicaciones en tu equipo o servidor y usa un modelo local, por ejemplo servido por Ollama. Con CV Generator necesitas tu propia copia y con ApplyJin dejas vacías las claves en la nube. Si eliges un proveedor en la nube o un servicio alojado, tu texto sale de tu equipo.` },
+          { q: `¿Son gratuitos estos creadores de currículum?`, a: `Los siete se pueden usar sin pagar por la aplicación. Seis figuran como código abierto; ApplyJin, con CC BY-NC 4.0, tiene el código visible y el uso comercial requiere otra licencia de su autor. Mantener un servidor o usar una IA de pago puede costar dinero.` },
           { q: `¿Qué modelo local necesito?`, a: `El desarrollador de Resume Matcher menciona Llama 3.2 como una de las opciones con Ollama, y la guía de Dossier sugiere qwen2.5:7b con unos 6 GB de memoria. Ninguno es un mínimo probado por PromptQuorum.` },
           { q: `¿Un currículum con IA superará los programas de selección?`, a: `Ninguna herramienta puede prometerlo. La revisión de palabras clave muestra diferencias entre tu currículum y la oferta; la decisión es de la empresa.` },
         ],
@@ -1500,6 +1995,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README de Reactive Resume](https://github.com/reactive-resume/reactive-resume): funciones, licencia y proveedores de IA.`,
           `[Repositorio de Resume Matcher](https://github.com/srbhr/Resume-Matcher): funciones, instalación y licencia.`,
           `[Repositorio de Dossier](https://github.com/AienTech/dossier): funciones, plataformas y privacidad.`,
+          `[Política de privacidad de Resuma](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) y [README](https://github.com/nikolchaa/resuma): modelo local, cifrado y funciones.`,
+          `[Repositorio de Applire](https://github.com/Applire/Applire): funciones, instalación y orientación sobre modelos.`,
+          `[Política de privacidad de CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): sitio alojado y uso local con Ollama.`,
+          `[Repositorio de ApplyJin](https://github.com/shamiquekhan/ApplyJin): funciones, licencia y configuración de modelos.`,
         ],
       },
       relatedReading: {
@@ -1510,14 +2009,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reseña de Reactive Resume](/es/power-local-llm/reactive-resume-review): instalación, privacidad y límites.`,
           `[Reseña de Resume Matcher](/es/power-local-llm/resume-matcher-review): flujo de datos e instalación.`,
           `[Reseña de Dossier](/es/power-local-llm/dossier-review): qué revisar antes de instalar.`,
+          `[Reseña de Resuma](/es/power-local-llm/resuma-review): instalación y cifrado.`,
+          `[Reseña de Applire](/es/power-local-llm/applire-review): comprobación de pruebas y datos.`,
+          `[Reseña de CV Generator](/es/power-local-llm/destbreso-cv-generator-review): sitio alojado o copia propia.`,
+          `[Reseña de ApplyJin](/es/power-local-llm/applyjin-review): configuración y licencia.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar`,
-      description: `Crea y adapta tu currículum con un modelo local: Reactive Resume, Resume Matcher y Dossier comparados por uso, plataformas, licencia y datos.`,
+      headline: `Mejores creadores de currículum con IA local: 7 opciones para redactar y adaptar`,
+      description: `Crea y adapta tu currículum con un modelo local: siete herramientas, de Reactive Resume a ApplyJin, comparadas por uso, plataforma, licencia y datos.`,
       url: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'es',
       datePublished: '2027-01-02',
@@ -1537,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Inicio`, item: 'https://www.promptquorum.com/es' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/es/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Mejores creadores de currículum con IA local: 3 opciones para redactar y adaptar`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Mejores creadores de currículum con IA local: 7 opciones para redactar y adaptar`, item: 'https://www.promptquorum.com/es/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1549,14 +2052,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar`,
+    title: `Melhores criadores de currículo com IA local: 7 opções para escrever e adaptar`,
     heroImage: '/images/best-local-ai-resume-builders-hero-pt.webp',
-    seoTitle: `Currículo com IA local: 3 opções com Ollama`,
-    intro: `Escolha ${reviewLink('reactive-resume', 'pt')} para desenhar e escrever um currículo, ${reviewLink('resume-matcher', 'pt')} para adaptá-lo a cada vaga e ${reviewLink('dossier', 'pt')} para conduzir toda a busca de emprego em um só lugar. Os três são gratuitos, de código aberto e podem usar um modelo no seu computador pelo Ollama. Preço, plataformas, licença e última atualização vêm do registro de cada app; a tabela no fim reúne os ${N} criadores de currículo do nosso diretório.`,
-    metaDescription: `Crie e adapte seu currículo com um modelo local: Reactive Resume, Resume Matcher e Dossier comparados por uso, plataformas, licença e dados.`,
-    twitterDescription: `Três criadores de currículo gratuitos que funcionam com um modelo local pelo Ollama, e qual escolher.`,
+    seoTitle: `Currículo com IA local: 7 ferramentas que usam o Ollama`,
+    intro: `Escolha ${reviewLink('reactive-resume', 'pt')} para desenhar e escrever o currículo, ${reviewLink('resume-matcher', 'pt')} para adaptá-lo a cada vaga, ${reviewLink('dossier', 'pt')} para cuidar de toda a busca de emprego, ${reviewLink('resuma', 'pt')} como aplicativo de desktop, ${reviewLink('applire', 'pt')} para transformar currículos antigos em currículo e carta, ${reviewLink('destbreso-cv-generator', 'pt')} para várias versões a partir de um único histórico e ${reviewLink('applyjin', 'pt')} para uso não comercial no terminal. Os sete podem ser usados de graça; seis são de código aberto, e o ApplyJin tem código visível apenas para uso não comercial. Cada um pode usar um modelo no seu computador se você mesmo o executar e configurar assim. Preço, plataformas, licença e última atualização vêm da ficha de cada aplicativo; a tabela no fim lista todas as ${N} ferramentas de currículo do nosso diretório.`,
+    metaDescription: `Crie e adapte seu currículo com um modelo local: sete ferramentas, do Reactive Resume ao ApplyJin, comparadas por uso, plataforma, licença e dados.`,
+    twitterDescription: `Sete ferramentas de currículo que podem usar um modelo local, e qual escolher para cada tarefa.`,
     audience: `Quem procura emprego, quer ajuda de IA no currículo ou na carta e prefere manter o texto no próprio computador`,
-    readTime: `6 min de leitura`,
+    readTime: `8 min de leitura`,
     educationalLevel: 'Beginner',
     primaryTerm: `criador de currículo com IA local`,
     targetKeywords: [
@@ -1574,11 +2077,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: `Qual é o melhor criador de currículo com IA local?`,
-        answer: `O Reactive Resume é nossa escolha para o currículo em si, com modelos de layout e exportação em PDF ou Word. O Resume Matcher para adaptá-lo a uma vaga e o Dossier para gerenciar toda a busca. Cada um pode usar um modelo local pelo Ollama.`,
+        answer: `Para o currículo em si, recomendamos o Reactive Resume, e o Resume Matcher para adaptá-lo a uma vaga. O Dossier gerencia a busca inteira, o Resuma é um aplicativo de desktop, o Applire escreve currículo e carta a partir de currículos antigos, o CV Generator cria versões de um único registro e o ApplyJin serve a quem usa o terminal sem fins comerciais.`,
         bullets: [
           `Escrever e desenhar: Reactive Resume (grátis, MIT; online, iOS, Android ou auto-hospedado).`,
           `Adaptar a cada vaga: Resume Matcher (grátis, Apache-2.0; você mesmo executa).`,
           `Conduzir a busca: Dossier (grátis, AGPL-3.0; Windows, Linux ou auto-hospedado).`,
+          `Aplicativo de desktop com modelo local próprio: Resuma (grátis, GPL-3.0; Windows, macOS, Linux).`,
+          `Currículo e carta a partir de currículos antigos: Applire (grátis, AGPL-3.0; Mac, Windows ou auto-hospedado; beta).`,
+          `Várias versões de um histórico: CV Generator by destbreso (grátis, MIT; web ou auto-hospedado).`,
+          `Assistente de terminal para uso não comercial: ApplyJin (CC BY-NC 4.0, código visível).`,
           `Para o texto ficar com você, hospede por conta própria e conecte um modelo local.`,
         ],
       },
@@ -1589,7 +2096,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: Criador de currículo e cartas com modelos de layout`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: Adaptar um currículo a cada vaga`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: Central da busca de emprego com documentos adaptados`, anchor: 'pick-dossier' },
-      { label: `Comparação das 3 opções`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: Criador de currículo de desktop com arquivos criptografados`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: Currículo e carta a partir dos seus currículos antigos`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: Um histórico, um currículo adaptado por vaga`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: Assistente de candidaturas para o terminal`, anchor: 'pick-applyjin' },
+      { label: `Comparação das 7 opções`, anchor: 'picks-table' },
       { label: `Como escolher`, anchor: 'how-to-choose' },
       { label: `Todos os criadores de currículo do diretório`, anchor: 'all-apps' },
       { label: `Como escolhemos`, anchor: 'how-we-chose' },
@@ -1604,13 +2115,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Pontos principais`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `O Reactive Resume cria o currículo, o Resume Matcher adapta a uma vaga e o Dossier gerencia toda a busca; os três podem usar um modelo local.` },
+          { type: 'one-sentence', text: `O Reactive Resume cria o currículo, o Resume Matcher o adapta e o Dossier gerencia a busca; Resuma, Applire, CV Generator e ApplyJin cobrem outras formas de trabalhar, e os sete podem usar um modelo local.` },
           { type: 'plain-terms', text: `Um criador de currículo com IA local ajuda a escrever ou adaptar com um modelo de linguagem que roda no seu computador, então o texto não precisa ir para um serviço de IA na nuvem. Isso só vale se você executar o app e conectar um modelo local.` },
         ],
         items: [
           `Escrita, modelos e exportação: ${reviewLink('reactive-resume', 'pt')}.`,
           `Um currículo base e uma cópia adaptada por vaga: ${reviewLink('resume-matcher', 'pt')}.`,
           `Documentos adaptados e acompanhamento das candidaturas: ${reviewLink('dossier', 'pt')}.`,
+          `Um programa de desktop com arquivos criptografados: ${reviewLink('resuma', 'pt')}.`,
+          `Currículo e carta montados a partir dos seus currículos antigos: ${reviewLink('applire', 'pt')}.`,
+          `Um histórico, um currículo adaptado por vaga: ${reviewLink('destbreso-cv-generator', 'pt')}.`,
+          `Adaptação pelo terminal, uso não comercial: ${reviewLink('applyjin', 'pt')}.`,
           `Com um provedor na nuvem, o texto do currículo é enviado a ele.`,
         ],
       },
@@ -1622,6 +2137,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Criar do zero um currículo bem desenhado:** ${reviewLink('reactive-resume', 'pt')}.`,
           `**Adaptar um currículo pronto a muitas vagas:** ${reviewLink('resume-matcher', 'pt')}.`,
           `**Manter vagas, documentos e status das candidaturas juntos:** ${reviewLink('dossier', 'pt')}.`,
+          `**Trabalhar em um programa de desktop comum:** ${reviewLink('resuma', 'pt')}.`,
+          `**Transformar vários currículos antigos em currículo e carta para uma vaga:** ${reviewLink('applire', 'pt')}.`,
+          `**Manter um histórico completo e gerar uma versão por vaga:** ${reviewLink('destbreso-cv-generator', 'pt')}.`,
+          `**Preparar candidaturas no terminal sem fins comerciais:** ${reviewLink('applyjin', 'pt')}.`,
           `**Usar no navegador ou no celular sem servidor:** o ${reviewLink('reactive-resume', 'pt')} tem um serviço hospedado, que guarda seus documentos em servidores do operador.`,
         ],
       },
@@ -1652,9 +2171,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Não é para você se precisar de app de desktop para Mac ou interface em português: o app de desktop é para Windows e Linux e a interface é em inglês. Com um modelo hospedado, [a importação do currículo envia todo o texto do arquivo](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: Criador de currículo de desktop com arquivos criptografados`,
+        content: [
+          `**O Resuma é um criador de currículo para desktop, gratuito sob GPL-3.0, que guarda seus arquivos criptografados no seu computador.** Segundo a [política de privacidade](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md), o modelo padrão roda na sua máquina pelo llama.cpp; Ollama, LM Studio ou uma API na nuvem são opcionais. O [README](https://github.com/nikolchaa/resuma) cita adaptação a uma vaga, quatro modelos de layout e exportação em PDF e texto.`,
+          `${factsLine('resuma', 'pt', LABELS.pt)}`,
+          `Não é para você se precisa de cartas de apresentação ou quer importar um currículo antigo em PDF ou Word: não encontramos essa função nas fontes lidas em 2 de janeiro de 2027. O [site](https://resuma.download/) informa 8 GB de RAM como mínimo para a IA local.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: Currículo e carta a partir dos seus currículos antigos`,
+        content: [
+          `**O Applire transforma currículos antigos e uma vaga em currículo e carta de apresentação.** Segundo o [projeto](https://github.com/Applire/Applire), ele pergunta o que falta e mostra em que se apoia cada linha; o [documento de arquitetura](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md) diz que empregadores e datas são copiados do seu perfil, não escritos pelo modelo. É gratuito sob AGPL-3.0 e funciona com Ollama ou um modelo na nuvem.`,
+          `${factsLine('applire', 'pt', LABELS.pt)}`,
+          `Não é para você se quer um software pronto ou outro idioma além de alemão ou inglês: é uma versão beta. O [criador afirma](https://github.com/Applire/Applire#which-ai) que não mediu modelos rodando no seu computador e que se deve ler tudo antes de enviar.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: Um histórico, um currículo adaptado por vaga`,
+        content: [
+          `**O CV Generator guarda sua trajetória em um único registro e escreve a partir dele um currículo adaptado a cada vaga.** Segundo o [README](https://github.com/destbreso/cv-generator), tem licença MIT, 18 modelos de layout e gera em 13 idiomas. Você usa o site hospedado ou roda sua própria cópia com Ollama.`,
+          `${factsLine('destbreso-cv-generator', 'pt', LABELS.pt)}`,
+          `Não é para você se quer um modelo local sem rodar nada: segundo a [política de privacidade](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md), o site hospedado oferece apenas provedores na nuvem e seus dados passam pela rota de API do app até o provedor escolhido. O Ollama funciona na sua própria cópia, iniciada pelo terminal, e nenhuma função de carta é listada.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: Assistente de candidaturas para o terminal`,
+        content: [
+          `**O ApplyJin adapta um currículo e redige uma carta para cada vaga a partir de um histórico que você informa uma vez.** Segundo o [projeto](https://github.com/shamiquekhan/ApplyJin), você o executa com um modelo local via Ollama ou vLLM, ou com um serviço na nuvem, e é você quem clica em enviar.`,
+          `${factsLine('applyjin', 'pt', LABELS.pt)}`,
+          `Não para uso comercial: a [licença CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) deixa o código visível para uso não comercial e não é de código aberto. A [cadeia de modelos incluída](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) tenta primeiro o Gemini se houver uma chave; deixe as chaves de nuvem vazias para uso local. A instalação exige terminal.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `Comparação das 3 opções`,
+        title: `Comparação das 7 opções`,
         content: `Leia uma linha para avaliar um app, ou uma coluna para comparar uma informação. Clicar no nome abre a análise do PromptQuorum. Todas as informações vêm dos registros do diretório.`,
         columns: pickColumns(LABELS.pt),
         rows: pickRows(PICKS.pt, 'pt', LABELS.pt),
@@ -1663,7 +2218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `Como escolher`,
         items: [
-          `**Decida para onde o texto pode ir.** Para um uso totalmente local, execute o app e conecte o Ollama ou outro servidor local.`,
+          `**Decida para onde o texto pode ir.** Para um uso totalmente local, execute o app e conecte o Ollama ou outro servidor local, ou use o modelo local do Resuma.`,
           `**Confira seu computador.** O [guia de provedores do Dossier](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) sugere um modelo 7B com cerca de 6 GB de memória e avisa que as sugestões ainda não foram medidas.`,
           `**Confira o formato de exportação necessário.** Alguns formulários pedem Word, não PDF.`,
           `**Leia cada alteração da IA.** Datas, empregadores, números e habilidades, antes de enviar.`,
@@ -1680,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Como escolhemos`,
         content: [
           `Preço, licença, plataformas, onde o app roda e a data da última atualização ficam guardados uma única vez, no registro de cada app. Esta página os lê de lá.`,
-          `As opções seguem o site, o README ou a documentação de cada desenvolvedor, conforme a tarefa para a qual cada app foi feito. O PromptQuorum não instalou nem testou esses apps, por isso não afirma nada sobre a qualidade do texto, resultados em sistemas de recrutamento ou velocidade.`,
+          `As opções seguem o site, o README ou a documentação de cada desenvolvedor, conforme a tarefa para a qual cada app foi feito. O PromptQuorum não instalou nem testou esses apps, por isso não afirma nada sobre a qualidade do texto, resultados em sistemas de recrutamento ou velocidade. As fontes sobre Resuma, Applire, CV Generator e ApplyJin foram lidas em 2 de janeiro de 2027.`,
           `Um app só aparece se tiver uma análise própria do PromptQuorum. As opções não são classificadas entre si.`,
         ],
       },
@@ -1698,8 +2253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `Perguntas frequentes`,
         faqs: [
           { q: `Qual é o melhor criador de currículo com IA local?`, a: `Reactive Resume para criar e desenhar o currículo, Resume Matcher para adaptá-lo a vagas e Dossier para gerenciar a busca de emprego. Depende de qual tarefa você mais precisa.` },
-          { q: `Posso escrever um currículo com IA sem enviá-lo para a nuvem?`, a: `Sim. Execute um desses apps no seu computador ou servidor e conecte um modelo local, por exemplo via Ollama. Com um provedor na nuvem ou serviço hospedado, o texto sai do seu computador.` },
-          { q: `Esses criadores de currículo são gratuitos?`, a: `Os três constam como gratuitos e de código aberto. Manter um servidor ou usar um provedor de IA pago pode custar dinheiro.` },
+          { q: `Posso escrever um currículo com IA sem enviá-lo para a nuvem?`, a: `Sim. Rode um desses aplicativos no seu computador ou servidor e use um modelo local, por exemplo servido pelo Ollama. No CV Generator é preciso ter sua própria cópia e no ApplyJin deixe vazias as chaves de nuvem. Com um provedor na nuvem ou serviço hospedado, o texto sai do seu computador.` },
+          { q: `Esses criadores de currículo são gratuitos?`, a: `Os sete podem ser usados sem pagar pelo aplicativo. Seis são registrados como código aberto; o ApplyJin, sob CC BY-NC 4.0, tem código visível e o uso comercial exige outra licença do autor. Manter um servidor ou usar IA paga pode custar dinheiro.` },
           { q: `De qual modelo local eu preciso?`, a: `O desenvolvedor do Resume Matcher lista o Llama 3.2 como uma das opções no Ollama, e o guia do Dossier sugere qwen2.5:7b com cerca de 6 GB de memória. Nenhum é um mínimo testado pelo PromptQuorum.` },
           { q: `Um currículo feito com IA passa nos sistemas de recrutamento?`, a: `Nenhuma ferramenta pode prometer isso. A verificação de palavras-chave mostra lacunas entre o currículo e a vaga; a decisão é da empresa.` },
         ],
@@ -1711,6 +2266,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[README do Reactive Resume](https://github.com/reactive-resume/reactive-resume): recursos, licença e provedores de IA.`,
           `[Repositório do Resume Matcher](https://github.com/srbhr/Resume-Matcher): recursos, instalação e licença.`,
           `[Repositório do Dossier](https://github.com/AienTech/dossier): recursos, plataformas e privacidade.`,
+          `[Política de privacidade do Resuma](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) e [README](https://github.com/nikolchaa/resuma): modelo local, criptografia e recursos.`,
+          `[Repositório do Applire](https://github.com/Applire/Applire): recursos, instalação e orientação sobre modelos.`,
+          `[Política de privacidade do CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): site hospedado e uso local com Ollama.`,
+          `[Repositório do ApplyJin](https://github.com/shamiquekhan/ApplyJin): recursos, licença e configuração de modelos.`,
         ],
       },
       relatedReading: {
@@ -1721,14 +2280,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Análise do Reactive Resume](/pt/power-local-llm/reactive-resume-review): instalação, privacidade e limites.`,
           `[Análise do Resume Matcher](/pt/power-local-llm/resume-matcher-review): fluxo de dados e instalação.`,
           `[Análise do Dossier](/pt/power-local-llm/dossier-review): o que conferir antes de instalar.`,
+          `[Análise do Resuma](/pt/power-local-llm/resuma-review): instalação e criptografia.`,
+          `[Análise do Applire](/pt/power-local-llm/applire-review): checagem de evidências e dados.`,
+          `[Análise do CV Generator](/pt/power-local-llm/destbreso-cv-generator-review): site hospedado ou cópia própria.`,
+          `[Análise do ApplyJin](/pt/power-local-llm/applyjin-review): configuração e licença.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar`,
-      description: `Crie e adapte seu currículo com um modelo local: Reactive Resume, Resume Matcher e Dossier comparados por uso, plataformas, licença e dados.`,
+      headline: `Melhores criadores de currículo com IA local: 7 opções para escrever e adaptar`,
+      description: `Crie e adapte seu currículo com um modelo local: sete ferramentas, do Reactive Resume ao ApplyJin, comparadas por uso, plataforma, licença e dados.`,
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'pt-BR',
       datePublished: '2027-01-02',
@@ -1748,7 +2311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `Início`, item: 'https://www.promptquorum.com/pt' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/pt/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `Melhores criadores de currículo com IA local: 3 opções para escrever e adaptar`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `Melhores criadores de currículo com IA local: 7 opções para escrever e adaptar`, item: 'https://www.promptquorum.com/pt/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1760,14 +2323,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف`,
+    title: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 7 خيارات للكتابة والتكييف`,
     heroImage: '/images/best-local-ai-resume-builders-hero-ar.webp',
-    seoTitle: `سيرة ذاتية بذكاء اصطناعي محلي: 3 خيارات مع Ollama`,
-    intro: `اختر ${reviewLink('reactive-resume', 'ar')} لتصميم السيرة الذاتية وكتابتها، و${reviewLink('resume-matcher', 'ar')} لتكييفها مع كل إعلان وظيفة، و${reviewLink('dossier', 'ar')} لإدارة رحلة البحث عن عمل كلها في مكان واحد. الثلاثة مجانية ومفتوحة المصدر ويمكنها استخدام نموذج على حاسوبك عبر Ollama. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق، ويضم الجدول في النهاية جميع أدوات السيرة الذاتية في دليلنا وعددها ${N}.`,
-    metaDescription: `أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: مقارنة بين Reactive Resume وResume Matcher وDossier من حيث الاستخدام والمنصات والرخصة ومسار البيانات.`,
-    twitterDescription: `ثلاث أدوات مجانية للسيرة الذاتية تعمل بنموذج محلي عبر Ollama، وأيها تختار.`,
+    seoTitle: `سيرة ذاتية بذكاء اصطناعي محلي: 7 خيارات مع Ollama`,
+    intro: `اختر ${reviewLink('reactive-resume', 'ar')} لتصميم السيرة الذاتية وكتابتها، و${reviewLink('resume-matcher', 'ar')} لتكييفها مع كل إعلان وظيفة، و${reviewLink('dossier', 'ar')} لإدارة رحلة البحث عن عمل كلها، و${reviewLink('resuma', 'ar')} إن أردت تطبيقا مكتبيا، و${reviewLink('applire', 'ar')} لتحويل سيرك القديمة إلى سيرة ورسالة تقديم، و${reviewLink('destbreso-cv-generator', 'ar')} لنسخ متعددة من سجل مهني واحد، و${reviewLink('applyjin', 'ar')} للاستخدام غير التجاري من الطرفية. يمكن استخدام السبعة مجانا؛ ستة منها مفتوحة المصدر، أما ApplyJin فشيفرته متاحة للاطلاع وللاستخدام غير التجاري فقط. ويمكن لكل منها استخدام نموذج على حاسوبك إذا شغّلتها بنفسك وضبطتها على ذلك. السعر والمنصات والرخصة وآخر تحديث مأخوذة من سجل كل تطبيق، ويضم الجدول في النهاية جميع أدوات السيرة الذاتية في دليلنا وعددها ${N}.`,
+    metaDescription: `أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: سبع أدوات من Reactive Resume إلى ApplyJin مقارنة حسب الاستخدام والمنصات والرخصة ومسار البيانات.`,
+    twitterDescription: `سبع أدوات للسيرة الذاتية يمكنها العمل بنموذج محلي، وأيها تختار بحسب المهمة.`,
     audience: `الباحثون عن عمل الذين يريدون مساعدة الذكاء الاصطناعي في السيرة الذاتية أو رسالة التقديم مع بقاء النص على حواسيبهم`,
-    readTime: `6 دقائق للقراءة`,
+    readTime: `9 دقائق للقراءة`,
     educationalLevel: 'Beginner',
     primaryTerm: `إنشاء سيرة ذاتية بذكاء اصطناعي محلي`,
     targetKeywords: [
@@ -1785,11 +2348,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: `ما أفضل أداة لإنشاء السيرة الذاتية بذكاء اصطناعي محلي؟`,
-        answer: `نرشّح Reactive Resume لإنشاء السيرة نفسها، ففيها قوالب وتصدير بصيغة PDF أو Word. وResume Matcher لتكييفها مع إعلان وظيفة، وDossier لإدارة البحث عن عمل كله. ويمكن لكل منها استخدام نموذج محلي عبر Ollama.`,
+        answer: `نرشّح Reactive Resume لإنشاء السيرة نفسها، وResume Matcher لتكييفها مع إعلان وظيفة. وتدير Dossier البحث عن عمل كله، وResuma تطبيق مكتبي، وApplire تكتب سيرة ورسالة من سيرك القديمة، وCV Generator ينشئ نسخا من سجل واحد، وApplyJin تناسب مستخدمي الطرفية لأغراض غير تجارية.`,
         bullets: [
           `الكتابة والتصميم: Reactive Resume (مجانية، MIT؛ عبر الإنترنت أو iOS أو Android أو استضافة ذاتية).`,
           `التكييف مع كل إعلان: Resume Matcher (مجانية، Apache-2.0؛ تشغّلها بنفسك).`,
           `إدارة البحث: Dossier (مجانية، AGPL-3.0؛ Windows أو Linux أو استضافة ذاتية).`,
+          `تطبيق مكتبي بنموذج محلي خاص: Resuma (مجانية، GPL-3.0؛ Windows وmacOS وLinux).`,
+          `سيرة ورسالة من السير القديمة: Applire (مجانية، AGPL-3.0؛ Mac أو Windows أو استضافة ذاتية؛ تجريبية).`,
+          `نسخ متعددة من سجل واحد: CV Generator by destbreso (مجانية، MIT؛ ويب أو استضافة ذاتية).`,
+          `مساعد في الطرفية للاستخدام غير التجاري: ApplyJin (CC BY-NC 4.0، شيفرة متاحة للاطلاع).`,
           `ليبقى النص على جهازك، شغّل الأداة بنفسك واربط نموذجا محليا.`,
         ],
       },
@@ -1800,7 +2367,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: أداة سيرة ذاتية ورسائل تقديم بقوالب`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: تكييف السيرة مع كل إعلان`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: مساحة عمل للبحث عن وظيفة بمستندات مكيّفة`, anchor: 'pick-dossier' },
-      { label: `مقارنة الخيارات الثلاثة`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: أداة سيرة ذاتية مكتبية بملفات مشفّرة`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: سيرة ورسالة تقديم من سيرك القديمة`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: سجل مهني واحد وسيرة مكيّفة لكل وظيفة`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: مساعد طلبات توظيف يُشغَّل من الطرفية`, anchor: 'pick-applyjin' },
+      { label: `مقارنة الخيارات السبعة`, anchor: 'picks-table' },
       { label: `كيف تختار`, anchor: 'how-to-choose' },
       { label: `جميع أدوات السيرة الذاتية في الدليل`, anchor: 'all-apps' },
       { label: `كيف اخترنا`, anchor: 'how-we-chose' },
@@ -1815,13 +2386,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `النقاط الرئيسية`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume تبني السيرة، وResume Matcher تكيّفها مع الإعلان، وDossier تدير رحلة البحث كلها؛ ويمكن للثلاثة استخدام نموذج محلي.` },
+          { type: 'one-sentence', text: `Reactive Resume تبني السيرة، وResume Matcher تكيّفها، وDossier تدير البحث؛ وتغطي Resuma وApplire وCV Generator وApplyJin طرق عمل أخرى، ويمكن للسبعة استخدام نموذج محلي.` },
           { type: 'plain-terms', text: `أداة السيرة الذاتية بذكاء اصطناعي محلي تساعدك على الكتابة أو التعديل بنموذج لغوي يعمل على حاسوبك، فلا يلزم إرسال النص إلى خدمة ذكاء اصطناعي سحابية. ولا يصح ذلك إلا إذا شغّلت التطبيق بنفسك وربطت نموذجا محليا.` },
         ],
         items: [
           `الكتابة والقوالب والتصدير: ${reviewLink('reactive-resume', 'ar')}.`,
           `سيرة أساسية واحدة ونسخة مكيّفة لكل إعلان: ${reviewLink('resume-matcher', 'ar')}.`,
           `مستندات مكيّفة مع تتبع الطلبات: ${reviewLink('dossier', 'ar')}.`,
+          `برنامج مكتبي يشفّر ملفات السيرة: ${reviewLink('resuma', 'ar')}.`,
+          `سيرة ورسالة تقديم من سيرك القديمة: ${reviewLink('applire', 'ar')}.`,
+          `سجل مهني واحد ونسخة مكيّفة لكل وظيفة: ${reviewLink('destbreso-cv-generator', 'ar')}.`,
+          `التكييف من الطرفية للاستخدام غير التجاري: ${reviewLink('applyjin', 'ar')}.`,
           `عند استخدام مزوّد سحابي يُرسل نص سيرتك إليه.`,
         ],
       },
@@ -1833,6 +2408,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**إنشاء سيرة أنيقة من الصفر:** ${reviewLink('reactive-resume', 'ar')}.`,
           `**تكييف سيرة موجودة مع إعلانات كثيرة:** ${reviewLink('resume-matcher', 'ar')}.`,
           `**جمع الإعلانات والمستندات وحالة الطلبات:** ${reviewLink('dossier', 'ar')}.`,
+          `**العمل في برنامج مكتبي عادي:** ${reviewLink('resuma', 'ar')}.`,
+          `**تحويل عدة سير قديمة إلى سيرة ورسالة لإعلان واحد:** ${reviewLink('applire', 'ar')}.`,
+          `**الاحتفاظ بسجل مهني كامل وإنشاء نسخة لكل وظيفة:** ${reviewLink('destbreso-cv-generator', 'ar')}.`,
+          `**تحضير الطلبات من الطرفية لأغراض غير تجارية:** ${reviewLink('applyjin', 'ar')}.`,
           `**العمل في المتصفح أو الهاتف دون خادم:** لدى ${reviewLink('reactive-resume', 'ar')} خدمة مستضافة تحفظ مستنداتك على خوادم المشغّل.`,
         ],
       },
@@ -1863,9 +2442,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `لا تناسبك إن احتجت إلى تطبيق مكتبي لنظام Mac أو واجهة عربية: التطبيق المكتبي لنظامي Windows وLinux والواجهة بالإنجليزية. ومع نموذج مستضاف [يُرسل استيراد السيرة نص الملف كاملا](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: أداة سيرة ذاتية مكتبية بملفات مشفّرة`,
+        content: [
+          `**Resuma أداة مكتبية مجانية برخصة GPL-3.0 لإنشاء السيرة الذاتية، تحفظ ملفاتك مشفّرة على حاسوبك.** وفق [سياسة الخصوصية](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) يعمل النموذج الافتراضي على جهازك عبر llama.cpp، ويمكن اختيار Ollama أو LM Studio أو واجهة سحابية. ويذكر [ملف README](https://github.com/nikolchaa/resuma) التكييف مع إعلان وظيفة وأربعة قوالب وتصديرا بصيغتي PDF ونص عادي.`,
+          `${factsLine('resuma', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن احتجت إلى رسائل تقديم أو أردت استيراد سيرة قديمة بصيغة PDF أو Word: لم نجد هذه الوظيفة في المصادر المقروءة في 2 يناير 2027. والخطوط المذكورة في README للنصوص اللاتينية والسيريلية، فجرّب التصدير قبل الاعتماد عليها بالعربية. ويذكر [الموقع](https://resuma.download/) أن الحد الأدنى للذكاء الاصطناعي المحلي هو 8 GB من الذاكرة.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: سيرة ورسالة تقديم من سيرك القديمة`,
+        content: [
+          `**تحوّل Applire سيرك القديمة وإعلان الوظيفة إلى سيرة ورسالة تقديم.** وفق [المشروع](https://github.com/Applire/Applire) تسأل عمّا ينقص وتعرض ما يستند إليه كل سطر، وتذكر [وثيقة البنية](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md) أن جهات العمل والتواريخ تُنسخ من ملفك ولا يكتبها النموذج. وهي مجانية برخصة AGPL-3.0 وتعمل مع Ollama أو نموذج سحابي.`,
+          `${factsLine('applire', 'ar', LABELS.ar)}`,
+          `لا تناسبك إن أردت برنامجا مكتملا أو سيرة بالعربية: فهي نسخة تجريبية، والقراءة والكتابة بالألمانية والإنجليزية. ويقول [المطور](https://github.com/Applire/Applire#which-ai) إنه لم يقس النماذج التي تعمل على حاسوبك، وإن عليك قراءة كل شيء قبل الإرسال.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: سجل مهني واحد وسيرة مكيّفة لكل وظيفة`,
+        content: [
+          `**يحفظ CV Generator مسيرتك في سجل واحد ويكتب منه سيرة مكيّفة لكل وظيفة.** وفق [ملف README](https://github.com/destbreso/cv-generator) رخصته MIT، وفيه 18 قالبا ويولّد بـ13 لغة منها العربية. تستخدم الموقع المستضاف أو تشغّل نسختك مع Ollama.`,
+          `${factsLine('destbreso-cv-generator', 'ar', LABELS.ar)}`,
+          `لا يناسبك إن أردت نموذجا محليا دون أن تشغّل شيئا: وفق [سياسة الخصوصية](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md) لا يقدم الموقع المستضاف سوى مزوّدين سحابيين، وتمر بياناتك عبر مسار API الخاص بالتطبيق إلى المزوّد الذي تختاره. ويعمل Ollama مع نسختك التي تشغّلها من الطرفية، ولا تُذكر وظيفة لرسائل التقديم.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: مساعد طلبات توظيف يُشغَّل من الطرفية`,
+        content: [
+          `**تكيّف ApplyJin سيرة وتصوغ رسالة تقديم لكل إعلان من سجل مهني تدخله مرة واحدة.** وفق [المشروع](https://github.com/shamiquekhan/ApplyJin) تشغّلها بنفسك بنموذج محلي عبر Ollama أو vLLM أو بخدمة سحابية، وأنت من يضغط زر الإرسال.`,
+          `${factsLine('applyjin', 'ar', LABELS.ar)}`,
+          `ليست للاستخدام التجاري: [رخصة CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) تتيح الشيفرة للاطلاع والاستخدام غير التجاري وليست رخصة مفتوحة المصدر. و[سلسلة النماذج المرفقة](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) تجرّب Gemini أولا إن وُجد مفتاح، فاترك المفاتيح السحابية فارغة للاستخدام المحلي. ويتطلب الإعداد استخدام الطرفية.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `مقارنة الخيارات الثلاثة`,
+        title: `مقارنة الخيارات السبعة`,
         content: `اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. يفتح النقر على الاسم مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.`,
         columns: pickColumns(LABELS.ar),
         rows: pickRows(PICKS.ar, 'ar', LABELS.ar),
@@ -1874,7 +2489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `كيف تختار`,
         items: [
-          `**حدّد إلى أين يمكن أن يذهب النص.** لإعداد محلي بالكامل شغّل التطبيق بنفسك واربط Ollama أو خادما محليا آخر.`,
+          `**حدّد إلى أين يمكن أن يذهب النص.** لإعداد محلي بالكامل شغّل التطبيق بنفسك واربط Ollama أو خادما محليا آخر، أو استخدم النموذج المحلي في Resuma.`,
           `**تحقق من حاسوبك.** يقترح [دليل المزوّدين في Dossier](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider) نموذج 7B بنحو 6 GB من الذاكرة، ويذكر أن اقتراحاته لم تُقَس بعد.`,
           `**تحقق من صيغة التصدير المطلوبة.** بعض نماذج التقديم تطلب Word لا PDF.`,
           `**اقرأ كل تعديل يقترحه الذكاء الاصطناعي.** راجع التواريخ وجهات العمل والأرقام والمهارات قبل الإرسال.`,
@@ -1891,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `كيف اخترنا`,
         content: [
           `يُخزَّن السعر والرخصة والمنصات ومكان التشغيل وتاريخ آخر تحديث مرة واحدة في سجل كل تطبيق، وتقرأها هذه الصفحة من هناك.`,
-          `تتبع الخيارات موقع كل مطور أو ملف README أو وثائقه، وقد اختيرت بحسب المهمة التي صُمم لها كل تطبيق. لم تثبّت PromptQuorum هذه التطبيقات ولم تختبرها، لذلك لا تدّعي شيئا عن جودة الكتابة أو النتائج في أنظمة التوظيف أو السرعة.`,
+          `تتبع الخيارات موقع كل مطور أو ملف README أو وثائقه، وقد اختيرت بحسب المهمة التي صُمم لها كل تطبيق. لم تثبّت PromptQuorum هذه التطبيقات ولم تختبرها، لذلك لا تدّعي شيئا عن جودة الكتابة أو النتائج في أنظمة التوظيف أو السرعة. قُرئت مصادر Resuma وApplire وCV Generator وApplyJin في 2 يناير 2027.`,
           `لا يُدرج التطبيق إلا إذا كانت له مراجعة خاصة من PromptQuorum. والخيارات غير مرتبة بعضها مقابل بعض.`,
         ],
       },
@@ -1909,8 +2524,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `الأسئلة الشائعة`,
         faqs: [
           { q: `ما أفضل أداة لإنشاء السيرة الذاتية بذكاء اصطناعي محلي؟`, a: `Reactive Resume لإنشاء السيرة وتصميمها، وResume Matcher لتكييفها مع الإعلانات، وDossier لإدارة البحث عن عمل. ويتوقف الاختيار على المهمة التي تحتاجها أكثر.` },
-          { q: `هل يمكنني كتابة سيرة ذاتية بالذكاء الاصطناعي دون رفعها إلى السحابة؟`, a: `نعم. شغّل أحد هذه التطبيقات على حاسوبك أو خادمك واربط نموذجا محليا مثل الذي يوفره Ollama. أما مع مزوّد سحابي أو خدمة مستضافة فيغادر النص جهازك.` },
-          { q: `هل أدوات السيرة الذاتية هذه مجانية؟`, a: `الثلاثة مسجلة على أنها مجانية ومفتوحة المصدر. وقد يكلّف تشغيل خادم أو استخدام مزوّد ذكاء اصطناعي مدفوع مالا.` },
+          { q: `هل يمكنني كتابة سيرة ذاتية بالذكاء الاصطناعي دون رفعها إلى السحابة؟`, a: `نعم. شغّل أحد هذه التطبيقات على حاسوبك أو خادمك واستخدم نموذجا محليا مثل الذي يوفره Ollama. ويتطلب CV Generator تشغيل نسختك، وفي ApplyJin اترك المفاتيح السحابية فارغة. أما مع مزوّد سحابي أو خدمة مستضافة فيغادر النص جهازك.` },
+          { q: `هل أدوات السيرة الذاتية هذه مجانية؟`, a: `يمكن استخدام السبعة دون دفع ثمن التطبيق. ستة منها مسجلة على أنها مفتوحة المصدر، وApplyJin برخصة CC BY-NC 4.0 شيفرتها متاحة للاطلاع، ويتطلب الاستخدام التجاري رخصة منفصلة من مؤلفها. وقد يكلّف تشغيل خادم أو استخدام مزوّد ذكاء اصطناعي مدفوع مالا.` },
           { q: `أي نموذج محلي أحتاج؟`, a: `يذكر مطور Resume Matcher النموذج Llama 3.2 ضمن خيارات Ollama، ويقترح دليل Dossier النموذج qwen2.5:7b بنحو 6 GB من الذاكرة. وليس أي منهما حدا أدنى اختبرته PromptQuorum.` },
           { q: `هل تجتاز السيرة المكتوبة بالذكاء الاصطناعي أنظمة التوظيف؟`, a: `لا تستطيع أي أداة أن تعد بذلك. يبيّن فحص الكلمات المفتاحية الفجوات بين سيرتك والإعلان، والقرار لصاحب العمل.` },
         ],
@@ -1922,6 +2537,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ملف README لـ Reactive Resume](https://github.com/reactive-resume/reactive-resume): الميزات والرخصة ومزوّدو الذكاء الاصطناعي.`,
           `[مستودع Resume Matcher](https://github.com/srbhr/Resume-Matcher): الميزات والإعداد والرخصة.`,
           `[مستودع Dossier](https://github.com/AienTech/dossier): الميزات والمنصات وملاحظات الخصوصية.`,
+          `[سياسة خصوصية Resuma](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md) و[ملف README](https://github.com/nikolchaa/resuma): النموذج المحلي والتشفير والميزات.`,
+          `[مستودع Applire](https://github.com/Applire/Applire): الميزات والإعداد وإرشادات النماذج.`,
+          `[سياسة خصوصية CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): الموقع المستضاف والاستخدام المحلي مع Ollama.`,
+          `[مستودع ApplyJin](https://github.com/shamiquekhan/ApplyJin): الميزات والرخصة وإعداد النماذج.`,
         ],
       },
       relatedReading: {
@@ -1932,14 +2551,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[مراجعة Reactive Resume](/ar/power-local-llm/reactive-resume-review): الإعداد والخصوصية والحدود.`,
           `[مراجعة Resume Matcher](/ar/power-local-llm/resume-matcher-review): مسار البيانات والإعداد.`,
           `[مراجعة Dossier](/ar/power-local-llm/dossier-review): ما تتحقق منه قبل التثبيت.`,
+          `[مراجعة Resuma](/ar/power-local-llm/resuma-review): الإعداد والتشفير.`,
+          `[مراجعة Applire](/ar/power-local-llm/applire-review): التحقق من الأدلة ومسار البيانات.`,
+          `[مراجعة CV Generator](/ar/power-local-llm/destbreso-cv-generator-review): الموقع المستضاف أو نسختك.`,
+          `[مراجعة ApplyJin](/ar/power-local-llm/applyjin-review): الإعداد والرخصة.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف`,
-      description: `أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: مقارنة بين Reactive Resume وResume Matcher وDossier من حيث الاستخدام والمنصات والرخصة ومسار البيانات.`,
+      headline: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 7 خيارات للكتابة والتكييف`,
+      description: `أنشئ سيرتك الذاتية وكيّفها بنموذج محلي: سبع أدوات من Reactive Resume إلى ApplyJin مقارنة حسب الاستخدام والمنصات والرخصة ومسار البيانات.`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'ar',
       datePublished: '2027-01-02',
@@ -1959,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `الرئيسية`, item: 'https://www.promptquorum.com/ar' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ar/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 3 خيارات للكتابة والتكييف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `أفضل أدوات إنشاء السيرة الذاتية بالذكاء الاصطناعي المحلي: 7 خيارات للكتابة والتكييف`, item: 'https://www.promptquorum.com/ar/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
@@ -1971,14 +2594,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-07-02',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
-    title: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지`,
+    title: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 7가지`,
     heroImage: '/images/best-local-ai-resume-builders-hero-ko.webp',
-    seoTitle: `로컬 AI 이력서 도구 추천: Ollama 지원 3선`,
-    intro: `이력서를 디자인하고 작성하려면 ${reviewLink('reactive-resume', 'ko')}, 채용 공고마다 맞추려면 ${reviewLink('resume-matcher', 'ko')}, 구직 활동 전체를 한곳에서 관리하려면 ${reviewLink('dossier', 'ko')}를 선택합니다. 세 가지 모두 무료 오픈소스이며 Ollama를 통해 내 컴퓨터의 모델을 사용할 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 이력서 도구 ${N}개가 모두 실려 있습니다.`,
-    metaDescription: `로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume, Resume Matcher, Dossier를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.`,
-    twitterDescription: `Ollama를 통해 로컬 모델로 쓸 수 있는 무료 이력서 도구 3가지와 선택 방법입니다.`,
+    seoTitle: `로컬 AI 이력서 도구 추천: Ollama 지원 7선`,
+    intro: `이력서를 디자인하고 작성하려면 ${reviewLink('reactive-resume', 'ko')}, 채용 공고마다 맞추려면 ${reviewLink('resume-matcher', 'ko')}, 구직 활동 전체를 관리하려면 ${reviewLink('dossier', 'ko')}, 데스크톱 앱이 필요하면 ${reviewLink('resuma', 'ko')}, 예전 이력서로 이력서와 자기소개서를 만들려면 ${reviewLink('applire', 'ko')}, 경력 기록 하나로 여러 버전을 만들려면 ${reviewLink('destbreso-cv-generator', 'ko')}, 비상업 용도로 터미널에서 쓰려면 ${reviewLink('applyjin', 'ko')}을 선택합니다. 일곱 가지 모두 무료로 쓸 수 있습니다. 여섯 가지는 오픈소스이고 ApplyJin은 비상업 용도에 한해 소스가 공개된 라이선스입니다. 직접 실행하고 그렇게 설정하면 모두 내 컴퓨터의 모델을 사용할 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 이력서 도구 ${N}개가 모두 실려 있습니다.`,
+    metaDescription: `로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume부터 ApplyJin까지 7가지 도구를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.`,
+    twitterDescription: `로컬 모델로 쓸 수 있는 이력서 도구 7가지와 작업별 선택 방법입니다.`,
     audience: `이력서나 자기소개서에 AI의 도움을 받되 글은 내 컴퓨터에 두고 싶은 구직자`,
-    readTime: `6분 읽기`,
+    readTime: `9분 읽기`,
     educationalLevel: 'Beginner',
     primaryTerm: `로컬 AI 이력서 작성 도구`,
     targetKeywords: [
@@ -1996,11 +2619,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: `가장 좋은 로컬 AI 이력서 작성 도구는 무엇입니까?`,
-        answer: `이력서 자체를 만들 때는 템플릿과 PDF·Word 내보내기를 갖춘 Reactive Resume를 추천합니다. 공고에 맞춘 수정은 Resume Matcher, 구직 활동 전체 관리는 Dossier입니다. 모두 Ollama를 통해 로컬 모델을 사용할 수 있습니다.`,
+        answer: `이력서 자체를 만들 때는 Reactive Resume, 공고에 맞춘 수정은 Resume Matcher를 추천합니다. Dossier는 구직 활동 전체를 관리하고, Resuma는 데스크톱 앱이며, Applire는 예전 이력서로 이력서와 자기소개서를 만들고, CV Generator는 기록 하나에서 여러 버전을 만듭니다. ApplyJin은 비상업 용도로 터미널을 쓰는 사람에게 맞습니다.`,
         bullets: [
           `작성과 디자인: Reactive Resume(무료, MIT, 온라인·iOS·Android·자체 호스팅).`,
           `공고별 맞춤: Resume Matcher(무료, Apache-2.0, 직접 실행).`,
           `구직 관리: Dossier(무료, AGPL-3.0, Windows·Linux·자체 호스팅).`,
+          `자체 로컬 모델이 있는 데스크톱 앱: Resuma(무료, GPL-3.0, Windows·macOS·Linux).`,
+          `예전 이력서로 이력서와 자기소개서: Applire(무료, AGPL-3.0, Mac·Windows·자체 호스팅, 베타).`,
+          `경력 기록 하나로 여러 버전: CV Generator by destbreso(무료, MIT, 웹·자체 호스팅).`,
+          `비상업 용도의 터미널 도구: ApplyJin(CC BY-NC 4.0, 소스 공개).`,
           `글을 내 컴퓨터에 두려면 직접 실행하고 로컬 모델을 연결합니다.`,
         ],
       },
@@ -2011,7 +2638,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: `${toolOf('reactive-resume').name}: 템플릿을 갖춘 이력서·자기소개서 작성 도구`, anchor: 'pick-reactive-resume' },
       { label: `${toolOf('resume-matcher').name}: 공고마다 이력서 맞추기`, anchor: 'pick-resume-matcher' },
       { label: `${toolOf('dossier').name}: 맞춤 문서를 지원하는 구직 작업 공간`, anchor: 'pick-dossier' },
-      { label: `추천 3가지 비교`, anchor: 'picks-table' },
+      { label: `${toolOf('resuma').name}: 암호화 파일을 쓰는 데스크톱 이력서 작성 도구`, anchor: 'pick-resuma' },
+      { label: `${toolOf('applire').name}: 예전 이력서로 만드는 이력서와 자기소개서`, anchor: 'pick-applire' },
+      { label: `${toolOf('destbreso-cv-generator').name}: 경력 기록 하나로 공고별 이력서`, anchor: 'pick-destbreso-cv-generator' },
+      { label: `${toolOf('applyjin').name}: 터미널에서 실행하는 입사 지원 도우미`, anchor: 'pick-applyjin' },
+      { label: `추천 7가지 비교`, anchor: 'picks-table' },
       { label: `선택 방법`, anchor: 'how-to-choose' },
       { label: `디렉터리의 모든 이력서 도구`, anchor: 'all-apps' },
       { label: `선정 방법`, anchor: 'how-we-chose' },
@@ -2026,13 +2657,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `핵심 내용`,
         isTldr: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: `Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동 전체를 관리합니다. 세 가지 모두 로컬 모델을 사용할 수 있습니다.` },
+          { type: 'one-sentence', text: `Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin은 다른 작업 방식에 맞고, 일곱 가지 모두 로컬 모델을 사용할 수 있습니다.` },
           { type: 'plain-terms', text: `로컬 AI 이력서 도구는 내 컴퓨터에서 실행되는 언어 모델로 이력서 작성과 수정을 돕습니다. 글을 클라우드 AI 서비스로 보낼 필요가 없습니다. 다만 앱을 직접 실행하고 로컬 모델을 연결한 경우에 한합니다.` },
         ],
         items: [
           `작성, 템플릿, 내보내기: ${reviewLink('reactive-resume', 'ko')}.`,
           `기본 이력서 하나와 공고별 맞춤본: ${reviewLink('resume-matcher', 'ko')}.`,
           `맞춤 문서와 지원 현황 관리: ${reviewLink('dossier', 'ko')}.`,
+          `파일을 암호화하는 데스크톱 프로그램: ${reviewLink('resuma', 'ko')}.`,
+          `예전 이력서로 만드는 이력서와 자기소개서: ${reviewLink('applire', 'ko')}.`,
+          `경력 기록 하나, 공고별 맞춤본: ${reviewLink('destbreso-cv-generator', 'ko')}.`,
+          `터미널에서 맞춤 수정, 비상업 용도: ${reviewLink('applyjin', 'ko')}.`,
           `클라우드 제공업체를 쓰면 이력서 글이 그 업체로 전송됩니다.`,
         ],
       },
@@ -2042,10 +2677,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `**시간이 가장 많이 드는 작업을 기준으로 고릅니다.** 각 줄은 먼저 써 볼 앱입니다.`,
         items: [
           `**보기 좋은 이력서를 처음부터 만들기:** ${reviewLink('reactive-resume', 'ko')}.`,
-          `**기존 이력서를 여러 공고에 맞추기:** ${reviewLink('resume-matcher', 'ko')}.`,
+          `**기존 이력서를 여러 공고에 맞추기:** ${reviewLink('resume-matcher', 'ko')}. 한국어 화면으로 쓰려는 경우, Resume Matcher의 공식 저장소는 한국어 화면을 제공한다고 안내합니다. 국내 채용 양식에 맞는지는 내보낸 결과로 확인하십시오.`,
           `**공고, 문서, 지원 상태를 함께 관리하기:** ${reviewLink('dossier', 'ko')}.`,
+          `**일반 데스크톱 프로그램으로 작업하기:** ${reviewLink('resuma', 'ko')}.`,
+          `**여러 예전 이력서로 한 공고용 서류 만들기:** ${reviewLink('applire', 'ko')}.`,
+          `**전체 경력을 한곳에 두고 공고별 버전 만들기:** ${reviewLink('destbreso-cv-generator', 'ko')}.`,
+          `**비상업 용도로 터미널에서 지원 준비하기:** ${reviewLink('applyjin', 'ko')}.`,
           `**서버 없이 브라우저나 휴대전화에서 쓰기:** ${reviewLink('reactive-resume', 'ko')}는 호스팅 서비스를 제공하며 문서는 운영자의 서버에 저장됩니다.`,
-          `**한국어 화면으로 쓰기:** ${reviewLink('resume-matcher', 'ko')}의 공식 저장소는 한국어 화면을 제공한다고 안내합니다. 국내 채용 양식에 맞는지는 내보낸 결과로 확인하십시오.`,
         ],
       },
       pick_reactive_resume: {
@@ -2075,9 +2713,45 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `Mac 데스크톱 앱이나 한국어 화면이 필요하면 맞지 않습니다. 데스크톱 앱은 Windows와 Linux용이며 화면은 영어입니다. 호스팅 모델을 쓰면 [이력서를 가져올 때 파일의 전체 글이 전송됩니다](https://github.com/AienTech/dossier/blob/main/PRIVACY.md).`,
         ],
       },
+      pick_resuma: {
+        id: 'pick-resuma',
+        title: `${toolOf('resuma').name}: 암호화 파일을 쓰는 데스크톱 이력서 작성 도구`,
+        content: [
+          `**Resuma는 이력서 파일을 내 컴퓨터에 암호화해 저장하는 GPL-3.0 무료 데스크톱 이력서 작성 도구입니다.** [개인정보 처리방침](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md)에 따르면 기본 모델은 llama.cpp로 내 컴퓨터에서 실행되며 Ollama, LM Studio, 클라우드 API도 선택할 수 있습니다. [README](https://github.com/nikolchaa/resuma)에는 공고 맞춤 수정, 템플릿 4종, PDF와 텍스트 내보내기가 나와 있습니다.`,
+          `${factsLine('resuma', 'ko', LABELS.ko)}`,
+          `자기소개서가 필요하거나 예전 PDF·Word 이력서를 가져오려면 맞지 않습니다. 2027년 1월 2일에 확인한 자료에서는 그런 기능을 찾지 못했습니다. README가 안내하는 글꼴은 라틴·키릴 문자용이므로 한글 이력서는 내보내기를 먼저 확인하십시오. [웹사이트](https://resuma.download/)는 로컬 AI의 최소 사양을 RAM 8 GB로 안내합니다.`,
+        ],
+      },
+      pick_applire: {
+        id: 'pick-applire',
+        title: `${toolOf('applire').name}: 예전 이력서로 만드는 이력서와 자기소개서`,
+        content: [
+          `**Applire는 예전 이력서와 채용 공고로 이력서와 자기소개서를 만듭니다.** [프로젝트 설명](https://github.com/Applire/Applire)에 따르면 빠진 내용을 질문하고 각 줄의 근거를 보여 주며, [설계 문서](https://github.com/Applire/Applire/blob/main/docs/ARCHITECTURE.md)는 회사와 날짜를 모델이 쓰지 않고 프로필에서 복사한다고 설명합니다. AGPL-3.0 무료이며 Ollama나 클라우드 모델로 동작합니다.`,
+          `${factsLine('applire', 'ko', LABELS.ko)}`,
+          `완성된 소프트웨어나 한국어 이력서가 필요하면 맞지 않습니다. 베타이며 입력과 출력은 독일어와 영어입니다. [개발자는](https://github.com/Applire/Applire#which-ai) 내 컴퓨터에서 실행하는 모델은 측정하지 않았으며 보내기 전에 모두 읽으라고 안내합니다.`,
+        ],
+      },
+      pick_destbreso_cv_generator: {
+        id: 'pick-destbreso-cv-generator',
+        title: `${toolOf('destbreso-cv-generator').name}: 경력 기록 하나로 공고별 이력서`,
+        content: [
+          `**CV Generator는 경력을 하나의 기록에 담고 공고마다 맞춘 이력서를 씁니다.** [README](https://github.com/destbreso/cv-generator)에 따르면 MIT 라이선스이며 템플릿 18종이 있고 한국어를 포함한 13개 언어로 생성합니다. 호스팅 사이트를 쓰거나 직접 실행해 Ollama를 연결합니다.`,
+          `${factsLine('destbreso-cv-generator', 'ko', LABELS.ko)}`,
+          `직접 실행하지 않고 로컬 모델을 쓰려면 맞지 않습니다. [개인정보 처리방침](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)에 따르면 호스팅 사이트는 클라우드 제공업체만 지원하며 이력서 데이터는 앱의 API 경로를 거쳐 선택한 업체로 전송됩니다. Ollama는 터미널에서 실행한 내 사본에서 동작하며, 자기소개서 기능은 안내되어 있지 않습니다.`,
+        ],
+      },
+      pick_applyjin: {
+        id: 'pick-applyjin',
+        title: `${toolOf('applyjin').name}: 터미널에서 실행하는 입사 지원 도우미`,
+        content: [
+          `**ApplyJin은 한 번 입력한 경력으로 공고마다 이력서를 맞추고 자기소개서 초안을 씁니다.** [프로젝트 설명](https://github.com/shamiquekhan/ApplyJin)에 따르면 Ollama나 vLLM의 로컬 모델 또는 클라우드 서비스로 직접 실행하며, 제출은 사용자가 누릅니다.`,
+          `${factsLine('applyjin', 'ko', LABELS.ko)}`,
+          `상업 용도에는 맞지 않습니다. [CC BY-NC 4.0 라이선스](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE)는 비상업 용도의 소스 공개 라이선스이며 오픈소스가 아닙니다. [기본 제공 모델 순서](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml)는 키가 설정되어 있으면 Gemini를 먼저 시도하므로 로컬로 쓰려면 클라우드 키를 비워 두십시오. 설치에는 터미널이 필요합니다.`,
+        ],
+      },
       picksTable: {
         id: 'picks-table',
-        title: `추천 3가지 비교`,
+        title: `추천 7가지 비교`,
         content: `행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.`,
         columns: pickColumns(LABELS.ko),
         rows: pickRows(PICKS.ko, 'ko', LABELS.ko),
@@ -2086,7 +2760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-to-choose',
         title: `선택 방법`,
         items: [
-          `**글이 어디까지 나가도 되는지 정합니다.** 완전히 로컬로 쓰려면 앱을 직접 실행하고 Ollama 등 로컬 서버를 연결합니다.`,
+          `**글이 어디까지 나가도 되는지 정합니다.** 완전히 로컬로 쓰려면 앱을 직접 실행하고 Ollama 등 로컬 서버를 연결합니다. Resuma의 로컬 모델을 쓸 수도 있습니다.`,
           `**컴퓨터 사양을 확인합니다.** [Dossier의 제공업체 안내](https://github.com/AienTech/dossier/wiki/Choosing-an-AI-provider)는 메모리 약 6 GB가 필요한 7B 모델을 제안하며, 제안이 아직 측정되지 않았다고 밝힙니다.`,
           `**필요한 내보내기 형식을 확인합니다.** 일부 지원 양식은 PDF가 아닌 Word를 요구합니다.`,
           `**AI의 수정 사항을 모두 읽습니다.** 보내기 전에 날짜, 회사, 수치, 기술을 확인합니다.`,
@@ -2103,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `선정 방법`,
         content: [
           `가격, 라이선스, 플랫폼, 실행 위치, 마지막 업데이트 날짜는 각 앱의 디렉터리 기록에 한 번만 저장됩니다. 이 페이지는 그곳에서 읽어 옵니다.`,
-          `추천은 각 개발사의 웹사이트, README, 문서를 따르며 각 앱이 목적으로 하는 작업을 기준으로 골랐습니다. PromptQuorum은 이 앱들을 설치하거나 시험하지 않았으므로 글의 품질, 채용 시스템 결과, 속도에 대해 어떤 주장도 하지 않습니다.`,
+          `추천은 각 개발사의 웹사이트, README, 문서를 따르며 각 앱이 목적으로 하는 작업을 기준으로 골랐습니다. PromptQuorum은 이 앱들을 설치하거나 시험하지 않았으므로 글의 품질, 채용 시스템 결과, 속도에 대해 어떤 주장도 하지 않습니다. Resuma, Applire, CV Generator, ApplyJin의 자료는 2027년 1월 2일에 확인했습니다.`,
           `PromptQuorum 자체 리뷰가 있는 앱만 실립니다. 추천끼리는 순위를 매기지 않습니다.`,
         ],
       },
@@ -2121,8 +2795,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: `자주 묻는 질문`,
         faqs: [
           { q: `가장 좋은 로컬 AI 이력서 작성 도구는 무엇입니까?`, a: `작성과 디자인은 Reactive Resume, 공고별 맞춤은 Resume Matcher, 구직 관리는 Dossier입니다. 어떤 작업이 가장 필요한지에 따라 고릅니다.` },
-          { q: `클라우드에 올리지 않고 AI로 이력서를 쓸 수 있습니까?`, a: `네. 이 앱 중 하나를 내 컴퓨터나 서버에서 실행하고 Ollama 등의 로컬 모델을 연결하면 됩니다. 클라우드 제공업체나 호스팅 서비스를 쓰면 글이 컴퓨터 밖으로 나갑니다.` },
-          { q: `이 이력서 도구들은 무료입니까?`, a: `세 가지 모두 무료 오픈소스로 기록되어 있습니다. 서버 운영이나 유료 AI 제공업체 이용에는 비용이 들 수 있습니다.` },
+          { q: `클라우드에 올리지 않고 AI로 이력서를 쓸 수 있습니까?`, a: `네. 이 앱 중 하나를 내 컴퓨터나 서버에서 실행하고 Ollama 등의 로컬 모델을 사용하면 됩니다. CV Generator는 직접 실행하는 사본이 필요하고, ApplyJin은 클라우드 키를 비워 둡니다. 클라우드 제공업체나 호스팅 서비스를 쓰면 글이 컴퓨터 밖으로 나갑니다.` },
+          { q: `이 이력서 도구들은 무료입니까?`, a: `일곱 가지 모두 앱 비용 없이 쓸 수 있습니다. 여섯 가지는 오픈소스로 기록되어 있고, ApplyJin은 CC BY-NC 4.0의 소스 공개 라이선스여서 상업 용도에는 개발자의 별도 라이선스가 필요합니다. 서버 운영이나 유료 AI 제공업체 이용에는 비용이 들 수 있습니다.` },
           { q: `어떤 로컬 모델이 필요합니까?`, a: `Resume Matcher 개발사는 Ollama 선택지 중 하나로 Llama 3.2를 안내하고, Dossier 안내는 메모리 약 6 GB의 qwen2.5:7b를 제안합니다. 둘 다 PromptQuorum이 시험한 최소 사양은 아닙니다.` },
           { q: `AI로 만든 이력서는 채용 시스템을 통과합니까?`, a: `어떤 도구도 약속할 수 없습니다. 키워드 점검은 이력서와 공고의 차이를 보여 줄 뿐이며 결정은 채용하는 쪽이 합니다.` },
         ],
@@ -2134,6 +2808,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume README](https://github.com/reactive-resume/reactive-resume): 기능, 라이선스, AI 제공업체.`,
           `[Resume Matcher 저장소](https://github.com/srbhr/Resume-Matcher): 기능, 설치, 라이선스.`,
           `[Dossier 저장소](https://github.com/AienTech/dossier): 기능, 플랫폼, 개인정보 안내.`,
+          `[Resuma 개인정보 처리방침](https://github.com/nikolchaa/resuma/blob/main/PRIVACY.md)과 [README](https://github.com/nikolchaa/resuma): 로컬 모델, 암호화, 기능.`,
+          `[Applire 저장소](https://github.com/Applire/Applire): 기능, 설치, 모델 안내.`,
+          `[CV Generator 개인정보 처리방침](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): 호스팅 사이트와 Ollama 로컬 사용.`,
+          `[ApplyJin 저장소](https://github.com/shamiquekhan/ApplyJin): 기능, 라이선스, 모델 설정.`,
         ],
       },
       relatedReading: {
@@ -2144,14 +2822,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Reactive Resume 리뷰](/ko/power-local-llm/reactive-resume-review): 설치, 개인정보, 한계.`,
           `[Resume Matcher 리뷰](/ko/power-local-llm/resume-matcher-review): 데이터 흐름과 설치.`,
           `[Dossier 리뷰](/ko/power-local-llm/dossier-review): 설치 전 확인 사항.`,
+          `[Resuma 리뷰](/ko/power-local-llm/resuma-review): 설치와 암호화.`,
+          `[Applire 리뷰](/ko/power-local-llm/applire-review): 근거 확인과 데이터 흐름.`,
+          `[CV Generator 리뷰](/ko/power-local-llm/destbreso-cv-generator-review): 호스팅 사이트와 직접 실행.`,
+          `[ApplyJin 리뷰](/ko/power-local-llm/applyjin-review): 설정과 라이선스.`,
         ],
       },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지`,
-      description: `로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume, Resume Matcher, Dossier를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.`,
+      headline: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 7가지`,
+      description: `로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume부터 ApplyJin까지 7가지 도구를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.`,
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-resume-builders',
       inLanguage: 'ko',
       datePublished: '2027-01-02',
@@ -2171,7 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: `홈`, item: 'https://www.promptquorum.com/ko' },
         { '@type': 'ListItem', position: 2, name: 'Power Local LLM', item: 'https://www.promptquorum.com/ko/power-local-llm' },
-        { '@type': 'ListItem', position: 3, name: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 3가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-resume-builders' },
+        { '@type': 'ListItem', position: 3, name: `로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 7가지`, item: 'https://www.promptquorum.com/ko/power-local-llm/best-local-ai-resume-builders' },
       ],
     },
   },
