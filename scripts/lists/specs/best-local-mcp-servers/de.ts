@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste MCP-Server und Skills für lokale KI: 11 Empfehlungen für Dateien, Mail, Code und Browser',
-  seoTitle: 'Beste MCP-Server und Skills für lokale KI: 11 Tipps',
-  metaDescription: 'Elf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.',
-  twitterDescription: 'Welche MCP-Server und Skills passen zu lokaler KI? Elf Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.',
-  intro: 'Elf Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} und {app:skillspector}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „MCP-Server und Skills“ auf.',
+  title: 'Beste MCP-Server und Skills für lokale KI: 12 Empfehlungen für Dateien, Mail, Code und Browser',
+  seoTitle: 'Beste MCP-Server und Skills für lokale KI: 12 Tipps',
+  metaDescription: 'Zwölf MCP-Server und Skill-Werkzeuge für lokale KI: ToolHive, QMD, LocalMCP, Basic Memory, Codanna u. a. Zugriff, Plattformen, Lizenz im Überblick.',
+  twitterDescription: 'Welche MCP-Server und Skills passen zu lokaler KI? Zwölf Werkzeuge für Notizen, Mac-Mail, Code, Gedächtnis, Browser und Skill-Prüfung, mit Preis, Plattformen und Lizenz.',
+  intro: 'Zwölf Werkzeuge decken die wichtigsten Wege ab, einer lokalen KI-App Zugriff auf Ihre Notizen, Mac-Daten, Ihren Code, Browser und ein Gedächtnis zu geben und die Skills zu prüfen, die sie lädt: {app:respectaso}, {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} und {app:skillspector}. Diese Liste sagt Ihnen, welches Sie wählen sollten, je nachdem, worauf Ihr KI-Werkzeug zugreifen soll. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag „MCP-Server und Skills“ auf. {app:respectaso} ist die Empfehlung für App-Store-Keywords: Der MCP-Server braucht das kostenpflichtige Pro, läuft nur auf dem Mac und ruft Store-Daten über das Netz ab.',
   audience: 'Menschen, die eine lokale KI-App oder einen Coding-Agenten betreiben, ihm Zugriff auf Dateien, Notizen, Mac-Daten, Code, Browser oder ein Gedächtnis geben und die geladenen Skills prüfen möchten',
   readTime: '10 Min. Lesezeit',
   primaryTerm: 'beste MCP-Server für lokale KI',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       'Code: Codanna (kostenlos, Apache-2.0). Gedächtnis über Sitzungen hinweg: Basic Memory (Freemium, AGPL-3.0).',
       'Ihr angemeldeter Browser: Browser MCP (kostenlos, Apache-2.0).',
       'Skills für Coding-Agenten: ECC (Freemium, MIT), vorher mit SkillSpector (kostenlos, Apache-2.0) geprüft. Container für Server: ToolHive (Freemium, Apache-2.0).',
+      'App-Store-Keywords: RespectASO (MCP-Server nur mit kostenpflichtigem Pro, nur Mac, online).',
     ],
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Elf MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Zwölf MCP-Server und Skill-Werkzeuge, ausgewählt danach, worauf sie einer lokalen KI-App Zugriff geben; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'MCP (Model Context Protocol) ist ein offener Standard, mit dem eine KI-App externe Werkzeuge und Daten nutzt; ein MCP-Server ist das Programm, das sie bereitstellt. Ein Skill ist ein Paket aus Anweisungen und manchmal Code, das ein Coding-Agent lädt. Beide laufen mit dem Zugriff, den Sie ihnen geben, deshalb zählt mehr, was sie erreichen können, als ihr Name.',
     items: [
       'Daten: {app:qmd} für Notizen und Dokumente, {app:localmcp} für Mail und Kalender auf dem Mac, {app:basic-memory} als Gedächtnis über Sitzungen hinweg.',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       'Server betreiben: {app:toolhive} startet jeden Server in einem eigenen Container.',
       'Jeder Server läuft mit dem Zugriff, den Sie ihm geben; lesen Sie, was er erreichen kann, bevor Sie ihn verbinden.',
       'Websuche ohne API-Schlüssel: {app:wigolo}.',
+      'App-Store-Keywords: {app:respectaso}, dessen MCP-Server das kostenpflichtige Pro braucht und nur auf dem Mac läuft.',
     ],
   },
   which: {
@@ -50,6 +52,7 @@ export const copy: ListCopy = {
       '**Websuche für ein lokales Modell:** siehe die [Rezension von web-search-mcp](/power-local-llm/web-search-mcp-review); das [GitHub-Repository](https://github.com/mrkrsl/web-search-mcp) zeigt den letzten Commit im August 2025, prüfen Sie das Projekt also, bevor Sie sich darauf verlassen.',
       '**Eine engere Liste:** Für den [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), den [Offline-Einsatz](/power-local-llm/best-local-mcp-servers-offline) und [Linux](/power-local-llm/best-local-mcp-servers-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
       '**Aktuelle Websuche und Seitenabruf für Ihren Agenten:** {app:wigolo}.',
+      '**Keywords für App Store und Google Play (Mac, Pro kostenpflichtig):** {app:respectaso}.',
     ],
   },
   picks: [
@@ -130,9 +133,16 @@ export const copy: ListCopy = {
       why: '**Wigolo ist ein kostenloser MCP-Server unter AGPL-3.0, der einem KI-Agenten Websuche, Seitenabruf und Crawling vom eigenen Rechner aus ermöglicht, ohne API-Schlüssel.** Laut [README](https://github.com/KnockOutEZ/wigolo#readme) bleiben Ranking, Embeddings und Cache auf Ihrem Gerät, ein lokales Modell über Ollama ist optional, und die Installation läuft mit `npx wigolo init` ab Node.js 22.',
       skip: 'Verzichten Sie darauf, wenn Sie offline arbeiten müssen: Ihre Anfragen erreichen die öffentlichen Suchmaschinen und Websites, die Sie ansprechen. Das Projekt bezeichnet sich als öffentliche Beta eines einzelnen Entwicklers und bittet Unternehmen und kommerzielle Nutzer, eine kommerzielle Lizenz zu nehmen oder es zu sponsern.',
     },
+    {
+      slug: 'respectaso',
+      role: 'Keyword-Arbeit für App Store und Google Play aus Ihrem KI-Client',
+      bestFor: 'Keywords für App-Stores',
+      why: '**RespectASO ist eine Mac-App für App-Store-Optimierung, deren kostenpflichtige Pro-Version einen MCP-Server enthält: Ein KI-Client kann damit Keywords recherchieren, Konkurrenten prüfen und Store-Texte für den App Store und Google Play entwerfen.** Laut [MCP-Seite des Herstellers](https://respectaso.com/aso-mcp/) läuft der Server auf Ihrem Mac und speichert oder sendet Änderungen an den Stores nur, wenn Sie das in den Einstellungen aktivieren. Die [Einrichtungsanleitung](https://respectaso.com/docs/mcp/) nennt unter anderem Claude Desktop, Claude Code, Codex und VS Code als Clients.',
+      skip: 'Nichts für Sie, wenn Sie keine Apps veröffentlichen, Windows oder Linux nutzen oder kostenlos arbeiten wollen: Der MCP-Server braucht das kostenpflichtige Pro und läuft nur in der Mac-App (Apple Silicon, macOS 12 oder neuer). Store-Daten werden über das Netz von Apple und Google abgerufen, offline funktioniert das also nicht, und Ihr KI-Client kann die Ergebnisse an ein gehostetes Modell senden.',
+    },
   ],
   table: {
-    title: 'Vergleich der 11 Empfehlungen',
+    title: 'Vergleich der 12 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

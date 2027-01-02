@@ -1091,6 +1091,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'ghosty-notes-review': 'ghosty-notes-review',
   'voik-review': 'voik-review',
   'prokoll-review': 'prokoll-review',
+  'respectaso-review': 'respectaso-review',
   'akatheon-review': 'akatheon-review',
   'timesheetme-review': 'timesheetme-review',
   'caretaky-review': 'caretaky-review',

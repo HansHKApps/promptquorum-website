@@ -684,6 +684,7 @@ import { app as app_heynixi } from './apps/heynixi'
 import { app as app_ghosty_notes } from './apps/ghosty-notes'
 import { app as app_voik } from './apps/voik'
 import { app as app_prokoll } from './apps/prokoll'
+import { app as app_respectaso } from './apps/respectaso'
 import { app as app_akatheon } from './apps/akatheon'
 import { app as app_transcribeit } from './apps/transcribeit'
 import { app as app_martinloop } from './apps/martinloop'
@@ -1971,6 +1972,7 @@ export const localAiApps: ToolRecord[] = [
   app_ghosty_notes,
   app_voik,
   app_prokoll,
+  app_respectaso,
   app_akatheon,
   app_transcribeit,
   app_martinloop,

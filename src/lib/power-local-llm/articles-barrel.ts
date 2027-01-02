@@ -925,6 +925,7 @@ import { article as a_heynixi_review } from './articles/heynixi-review'
 import { article as a_ghosty_notes_review } from './articles/ghosty-notes-review'
 import { article as a_voik_review } from './articles/voik-review'
 import { article as a_prokoll_review } from './articles/prokoll-review'
+import { article as a_respectaso_review } from './articles/respectaso-review'
 import { article as a_akatheon_review } from './articles/akatheon-review'
 import { article as a_timesheetme_review } from './articles/timesheetme-review'
 import { article as a_caretaky_review } from './articles/caretaky-review'
@@ -2503,6 +2504,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'ghosty-notes-review': a_ghosty_notes_review,
   'voik-review': a_voik_review,
   'prokoll-review': a_prokoll_review,
+  'respectaso-review': a_respectaso_review,
   'akatheon-review': a_akatheon_review,
   'timesheetme-review': a_timesheetme_review,
   'caretaky-review': a_caretaky_review,

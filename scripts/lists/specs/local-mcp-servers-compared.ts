@@ -114,7 +114,7 @@ export const en: GuideCopy = {
       { q: 'Which MCP servers are free or open source?', a: 'The table gives every app a Price label (Free, Freemium or Paid) and a Licence label, so you can read down either column. Free does not always mean open source, and some open-source apps have paid editions or paid cloud services. Models an app downloads or calls can carry their own licences.' },
       { q: 'Do MCP servers work with a local model such as Ollama?', a: 'The model runs in the client you connect, not in the server, so choose a client that supports MCP and your local model. The [5ire website](https://5ire.app) lists Ollama among its model providers, and the [Ollama MCP setup guide](/power-local-llm/local-ai-agents-with-mcp) shows a working setup. Some tools, such as the skill scanner {app:skillspector}, can also call a local model for their own analysis.' },
       { q: 'Are MCP servers safe to install?', a: 'Not automatically. A local server runs with your account’s privileges, so a faulty or malicious one could read files or run commands. The official [MCP security best practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) recommend restricted access, so install from the maker’s own page, read what the server can reach and give it the narrowest access that works. This guide is not a security audit of any app.' },
-      { q: 'Which MCP server should I pick?', a: 'This guide compares kinds and has no ranking. For eight picks with reasons, read the [list of MCP servers and skills for local AI](/power-local-llm/best-local-mcp-servers), or use the list for one system: [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) or [offline use](/power-local-llm/best-local-mcp-servers-offline).' },
+      { q: 'Which MCP server should I pick?', a: 'This guide compares kinds and has no ranking. For 12 picks with reasons, read the [list of MCP servers and skills for local AI](/power-local-llm/best-local-mcp-servers), or use the list for one system: [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux) or [offline use](/power-local-llm/best-local-mcp-servers-offline).' },
     ],
   },
   sources: {
@@ -134,7 +134,7 @@ export const en: GuideCopy = {
   related: {
     title: 'Related Reading',
     items: [
-      '[Best MCP Servers and Skills for Local AI](/power-local-llm/best-local-mcp-servers): the list with eight picks and reasons; this guide compares kinds and has no picks.',
+      '[Best MCP Servers and Skills for Local AI](/power-local-llm/best-local-mcp-servers): the list with 12 picks and reasons; this guide compares kinds and has no picks.',
       '[Best Local MCP Servers for Mac](/power-local-llm/best-local-mcp-servers-for-mac): a separate list with its own picks for one system.',
       '[Best Local MCP Servers for Windows](/power-local-llm/best-local-mcp-servers-for-windows): a separate list with its own picks for one system.',
       '[Best MCP Servers for Linux](/power-local-llm/best-local-mcp-servers-for-linux): a separate list with its own picks for one system.',

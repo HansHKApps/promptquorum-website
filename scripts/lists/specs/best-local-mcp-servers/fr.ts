@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs serveurs MCP et skills pour l’IA locale : 11 choix pour les fichiers, les e-mails, le code et le navigateur',
-  seoTitle: 'Meilleurs serveurs MCP et skills pour IA locale : 11 choix',
-  metaDescription: 'Onze serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.',
-  twitterDescription: 'Quels serveurs MCP et skills choisir pour l’IA locale ? Onze outils pour les notes, le courrier du Mac, le code, la mémoire, le navigateur et le contrôle des skills, avec prix, plateformes et licence.',
-  intro: 'Onze outils couvrent les principales façons de donner à une application d’IA locale l’accès à vos notes, aux données de votre Mac, à votre code, à votre navigateur et à une mémoire, et de contrôler les skills qu’elle charge : {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} et {app:skillspector}. Cette liste vous dit lequel choisir selon ce que votre outil d’IA doit atteindre. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les {N} applications étiquetées serveurs MCP et skills.',
+  title: 'Meilleurs serveurs MCP et skills pour l’IA locale : 12 choix pour les fichiers, les e-mails, le code et le navigateur',
+  seoTitle: 'Meilleurs serveurs MCP et skills pour IA locale : 12 choix',
+  metaDescription: 'Douze serveurs MCP et outils de skills pour l’IA locale : ToolHive, QMD, LocalMCP, Basic Memory, Codanna et d’autres. Accès, plateformes, licence.',
+  twitterDescription: 'Quels serveurs MCP et skills choisir pour l’IA locale ? Douze outils pour les notes, le courrier du Mac, le code, la mémoire, le navigateur et le contrôle des skills, avec prix, plateformes et licence.',
+  intro: 'Douze outils couvrent les principales façons de donner à une application d’IA locale l’accès à vos notes, aux données de votre Mac, à votre code, à votre navigateur et à une mémoire, et de contrôler les skills qu’elle charge : {app:respectaso}, {app:wigolo}, {app:caretaky}, {app:tabroost}, {app:qmd}, {app:localmcp}, {app:basic-memory}, {app:codanna}, {app:browser-mcp}, {app:toolhive}, {app:ecc} et {app:skillspector}. Cette liste vous dit lequel choisir selon ce que votre outil d’IA doit atteindre. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final recense les {N} applications étiquetées serveurs MCP et skills. {app:respectaso} est le choix pour les mots-clés des boutiques d’apps : son serveur MCP exige la version Pro payante, ne fonctionne que sur Mac et récupère les données en ligne.',
   audience: 'Les personnes qui utilisent une application d’IA locale ou un agent de code et veulent lui donner accès à leurs fichiers, notes, données du Mac, code, navigateur ou mémoire, et contrôler les skills qu’elle charge',
   readTime: '10 min de lecture',
   primaryTerm: 'meilleurs serveurs MCP pour IA locale',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       'Code : Codanna (gratuit, Apache-2.0). Mémoire d’une session à l’autre : Basic Memory (freemium, AGPL-3.0).',
       'Votre navigateur connecté : Browser MCP (gratuit, Apache-2.0).',
       'Skills pour agents de code : ECC (freemium, MIT), analysé d’abord avec SkillSpector (gratuit, Apache-2.0). Conteneurs pour les serveurs : ToolHive (freemium, Apache-2.0).',
+      'Mots-clés des boutiques : RespectASO (serveur MCP réservé à la version Pro payante, Mac uniquement, en ligne).',
     ],
   },
   tldr: {
     title: 'Points clés',
-    one: 'Onze serveurs MCP et outils de skills, choisis selon ce qu’ils permettent d’atteindre à une application d’IA locale ; prix, plateformes et licence viennent de la fiche de chaque application.',
+    one: 'Douze serveurs MCP et outils de skills, choisis selon ce qu’ils permettent d’atteindre à une application d’IA locale ; prix, plateformes et licence viennent de la fiche de chaque application.',
     plain: 'MCP (Model Context Protocol) est un standard ouvert qui permet à une application d’IA d’utiliser des outils et des données extérieurs, et un serveur MCP est le programme qui les fournit. Un skill est un paquet d’instructions, parfois de code, qu’un agent de code charge. Les deux fonctionnent avec l’accès que vous leur donnez : ce qu’ils peuvent atteindre compte plus que leur nom.',
     items: [
       'Données : {app:qmd} pour les notes et documents, {app:localmcp} pour le courrier et l’agenda du Mac, {app:basic-memory} pour la mémoire d’une session à l’autre.',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       'Faire tourner des serveurs : {app:toolhive} lance chaque serveur dans son propre conteneur.',
       'Chaque serveur fonctionne avec l’accès que vous lui donnez ; lisez ce qu’il peut atteindre avant de le connecter.',
       'Recherche web sans clé API : {app:wigolo}.',
+      'Mots-clés des boutiques d’apps : {app:respectaso}, dont le serveur MCP exige la version Pro payante et ne fonctionne que sur Mac.',
     ],
   },
   which: {
@@ -50,6 +52,7 @@ export const copy: ListCopy = {
       '**Une recherche web pour un modèle local :** voir l’[avis sur web-search-mcp](/power-local-llm/web-search-mcp-review) ; son [dépôt GitHub](https://github.com/mrkrsl/web-search-mcp) montre le dernier commit en août 2025, vérifiez donc le projet avant de vous y fier.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), l’[usage hors ligne](/power-local-llm/best-local-mcp-servers-offline) et [Linux](/power-local-llm/best-local-mcp-servers-for-linux).',
       '**Recherche web en direct et lecture de pages pour votre agent :** {app:wigolo}.',
+      '**Mots-clés App Store et Google Play (Mac, Pro payant) :** {app:respectaso}.',
     ],
   },
   picks: [
@@ -130,9 +133,16 @@ export const copy: ListCopy = {
       why: '**Wigolo est un serveur MCP gratuit sous AGPL-3.0 qui donne à un agent IA la recherche web, la lecture de pages et le crawl depuis votre ordinateur, sans clé API.** Selon son [README](https://github.com/KnockOutEZ/wigolo#readme), le classement, les embeddings et le cache restent sur votre machine, un modèle local via Ollama est facultatif, et il s’installe avec `npx wigolo init` à partir de Node.js 22.',
       skip: 'Passez votre chemin si vous devez travailler hors ligne : vos requêtes atteignent les moteurs de recherche publics et les sites visés. Le projet se présente comme une bêta publique maintenue par un seul développeur et demande aux entreprises et aux usages commerciaux de prendre une licence commerciale ou de le sponsoriser.',
     },
+    {
+      slug: 'respectaso',
+      role: 'Travail sur les mots-clés App Store et Google Play depuis votre client d’IA',
+      bestFor: 'Mots-clés des boutiques d’apps',
+      why: '**RespectASO est une app Mac d’optimisation pour les boutiques d’applications dont l’édition Pro payante comprend un serveur MCP : un client d’IA peut ainsi rechercher des mots-clés, observer les concurrents et rédiger des textes de fiche pour l’App Store et Google Play.** Selon sa [page MCP](https://respectaso.com/aso-mcp/), le serveur tourne sur votre Mac et n’enregistre ou n’envoie de modifications aux boutiques que si vous l’activez dans les réglages. Son [guide de configuration](https://respectaso.com/docs/mcp/) cite notamment Claude Desktop, Claude Code, Codex et VS Code parmi les clients.',
+      skip: 'Passez votre chemin si vous ne publiez pas d’apps, si vous utilisez Windows ou Linux ou si vous voulez un outil gratuit : le serveur MCP exige la version Pro payante et ne fonctionne que dans l’app Mac (Apple silicon, macOS 12 ou plus récent). Les données des boutiques sont récupérées en ligne auprès d’Apple et de Google, il ne fonctionne donc pas hors connexion, et votre client d’IA peut transmettre les réponses à un modèle hébergé.',
+    },
   ],
   table: {
-    title: 'Comparaison des 11 choix',
+    title: 'Comparaison des 12 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

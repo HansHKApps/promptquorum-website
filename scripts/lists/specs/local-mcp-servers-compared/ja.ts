@@ -101,7 +101,7 @@ export const copy: GuideCopy = {
       { q: '無料またはオープンソースのMCPサーバーはどれですか？', a: '表では各アプリに価格ラベル（無料、フリーミアム、有料）とライセンスラベルが付いているため、どちらの列も上から下へ読めます。無料が常にオープンソースを意味するわけではなく、有料版や有料のクラウドサービスを持つオープンソースのアプリもあります。アプリがダウンロードまたは呼び出すモデルには、別のライセンスが付くことがあります。' },
       { q: 'MCPサーバーはOllamaのようなローカルモデルで使えますか？', a: 'モデルはサーバーではなく、接続するクライアントで動くため、MCPと自分のローカルモデルの両方に対応したクライアントを選びます。[5ireのサイト](https://5ire.app)はモデルプロバイダーの1つとしてOllamaを挙げており、[OllamaのMCP設定ガイド](/power-local-llm/local-ai-agents-with-mcp)に動作する設定例があります。スキルスキャナーの{app:skillspector}のように、自身の分析にローカルモデルを呼び出せるツールもあります。' },
       { q: 'MCPサーバーを導入しても安全ですか？', a: '自動的に安全とは言えません。ローカルのサーバーは自分のアカウントの権限で動くため、不具合のあるサーバーや悪意のあるサーバーはファイルを読んだりコマンドを実行したりする可能性があります。公式の[MCPセキュリティのベストプラクティス](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)はアクセスの制限を勧めています。開発元のページから導入し、何にアクセスできるかを読み、動く範囲で最も狭いアクセス権を与えてください。このガイドは個々のアプリのセキュリティ監査ではありません。' },
-      { q: 'どのMCPサーバーを選べばよいですか？', a: 'このガイドは種類を比べるもので、ランキングはありません。理由付きの8つのおすすめは[ローカルAI向けMCPサーバーとスキルの一覧](/power-local-llm/best-local-mcp-servers)をご覧ください。システム別の一覧もあります：[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン利用](/power-local-llm/best-local-mcp-servers-offline)。' },
+      { q: 'どのMCPサーバーを選べばよいですか？', a: 'このガイドは種類を比べるもので、ランキングはありません。理由付きの12個のおすすめは[ローカルAI向けMCPサーバーとスキルの一覧](/power-local-llm/best-local-mcp-servers)をご覧ください。システム別の一覧もあります：[Mac](/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/power-local-llm/best-local-mcp-servers-for-windows)、[Linux](/power-local-llm/best-local-mcp-servers-for-linux)、[オフライン利用](/power-local-llm/best-local-mcp-servers-offline)。' },
     ],
   },
   sources: {
@@ -121,7 +121,7 @@ export const copy: GuideCopy = {
   related: {
     title: '関連記事',
     items: [
-      '[ローカルAI向けMCPサーバーとスキルのおすすめ](/power-local-llm/best-local-mcp-servers)：理由付きの8つのおすすめを載せた一覧。このガイドは種類を比べるもので、おすすめはありません。',
+      '[ローカルAI向けMCPサーバーとスキルのおすすめ](/power-local-llm/best-local-mcp-servers)：理由付きの12個のおすすめを載せた一覧。このガイドは種類を比べるもので、おすすめはありません。',
       '[Mac向けローカルMCPサーバーのおすすめ](/power-local-llm/best-local-mcp-servers-for-mac)：1つのシステム向けに、独自のおすすめを載せた別の一覧。',
       '[Windows向けローカルMCPサーバーのおすすめ](/power-local-llm/best-local-mcp-servers-for-windows)：1つのシステム向けに、独自のおすすめを載せた別の一覧。',
       '[Linux向けMCPサーバーのおすすめ](/power-local-llm/best-local-mcp-servers-for-linux)：1つのシステム向けに、独自のおすすめを載せた別の一覧。',

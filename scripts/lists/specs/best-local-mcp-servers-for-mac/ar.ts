@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل خوادم MCP المحلية لنظام Mac: 10 خيارات للبريد والملاحظات والشيفرة وتطبيقات Mac',
-  seoTitle: 'أفضل خوادم MCP لنظام Mac: 10 خيارات للذكاء الاصطناعي',
-  metaDescription: 'عشرة خوادم MCP لنظام Mac: LocalMCP وKeeploop وPeekaboo وQMD وMinutes وEngram وغيرها، حسب إصدار macOS وطريقة التثبيت والعملاء المذكورين والرخصة.',
-  twitterDescription: 'أي خوادم MCP تختار على جهاز Mac؟ عشر أدوات للبريد والملاحظات والاجتماعات والشيفرة والذاكرة والتحكم بالتطبيقات، حسب إصدار macOS وطريقة التثبيت والعملاء الذين يذكرهم كل مطوّر.',
-  intro: 'تغطي عشر أدوات الطرق الرئيسية لربط عميل ذكاء اصطناعي على جهاز Mac بتطبيقات Mac وملاحظاتك واجتماعاتك وشيفرتك وذاكرتك: {app:wigolo}، {app:caretaky} و{app:localmcp} و{app:keeploop} و{app:peekaboo} و{app:qmd} و{app:minutes} و{app:engram} و{app:repomix} و{app:toolhive}. هذه القائمة لتثبيتات Mac، لذلك تعتمد على إصدار macOS والمعالج وطريقة التثبيت والعملاء الذين يذكرهم كل مطوّر؛ أما [القائمة لجميع الأنظمة](/power-local-llm/best-local-mcp-servers) فتغطي المشهد الأوسع. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول في النهاية جميع تطبيقات Mac البالغ عددها {N} الموسومة بخوادم MCP والمهارات.',
+  title: 'أفضل خوادم MCP المحلية لنظام Mac: 11 خيارًا للبريد والملاحظات والشيفرة وتطبيقات Mac',
+  seoTitle: 'أفضل خوادم MCP لنظام Mac: 11 خيارًا للذكاء الاصطناعي',
+  metaDescription: '11 خادم MCP لنظام Mac: LocalMCP وKeeploop وPeekaboo وQMD وMinutes وEngram وغيرها، حسب إصدار macOS وطريقة التثبيت والعملاء المذكورين والرخصة.',
+  twitterDescription: 'أي خوادم MCP تختار على جهاز Mac؟ 11 أداة للبريد والملاحظات والاجتماعات والشيفرة والذاكرة والتحكم بالتطبيقات، حسب إصدار macOS وطريقة التثبيت والعملاء الذين يذكرهم كل مطوّر.',
+  intro: 'تغطي 11 أداة الطرق الرئيسية لربط عميل ذكاء اصطناعي على جهاز Mac بتطبيقات Mac وملاحظاتك واجتماعاتك وشيفرتك وذاكرتك: {app:respectaso}، {app:wigolo}، {app:caretaky} و{app:localmcp} و{app:keeploop} و{app:peekaboo} و{app:qmd} و{app:minutes} و{app:engram} و{app:repomix} و{app:toolhive}. هذه القائمة لتثبيتات Mac، لذلك تعتمد على إصدار macOS والمعالج وطريقة التثبيت والعملاء الذين يذكرهم كل مطوّر؛ أما [القائمة لجميع الأنظمة](/power-local-llm/best-local-mcp-servers) فتغطي المشهد الأوسع. يأتي السعر والمنصات والرخصة وآخر تحديث من سجل كل تطبيق في الدليل، ويضم الجدول في النهاية جميع تطبيقات Mac البالغ عددها {N} الموسومة بخوادم MCP والمهارات. أما {app:respectaso} فهو الخيار لكلمات متاجر التطبيقات: خادم MCP فيه يحتاج إلى Pro المدفوعة، ويعمل على Mac فقط، ويجلب بيانات المتاجر عبر الشبكة.',
   audience: 'مستخدمو Mac الذين يشغّلون تطبيق ذكاء اصطناعي محليًا أو وكيل برمجة ويريدون منحه وصولًا إلى تطبيقات Mac أو الملاحظات أو الاجتماعات أو الشيفرة أو الذاكرة',
   readTime: '9 دقائق للقراءة',
   primaryTerm: 'أفضل خوادم MCP لنظام Mac',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       'الملاحظات والمستندات: QMD (مجاني، MIT). الاجتماعات والمذكرات الصوتية بصيغة Markdown: Minutes (مجاني، MIT، Homebrew).',
       'ذاكرة لوكلاء البرمجة: Engram (مجاني، MIT). الشيفرة في ملف واحد: Repomix (مجاني، MIT).',
       'الخوادم داخل حاويات: ToolHive (فريميوم، Apache-2.0)، ويحتاج إلى بيئة حاويات مثل Docker Desktop.',
+      'كلمات المتاجر: RespectASO (خادم MCP يحتاج إلى Pro المدفوعة، على Mac فقط، عبر الإنترنت).',
     ],
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'اخترنا عشرة خوادم MCP لنظام Mac حسب إصدار macOS والمعالج وطريقة التثبيت والعملاء الذين يذكرهم كل مطوّر، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق.',
+    one: 'اخترنا 11 خادم MCP لنظام Mac حسب إصدار macOS والمعالج وطريقة التثبيت والعملاء الذين يذكرهم كل مطوّر، مع السعر والمنصات والرخصة المقروءة من سجل كل تطبيق.',
     plain: 'MCP (Model Context Protocol) معيار مفتوح يتيح لتطبيق ذكاء اصطناعي استخدام أدوات وبيانات خارجية، وخادم MCP هو البرنامج الذي يوفّرها. على Mac قد يأتي هذا الخادم من Mac App Store أو من صورة قرص أو من Homebrew أو من npm، ويطلب منك macOS الموافقة على صلاحيات مثل تسجيل الشاشة وإمكانية الوصول. يعمل الخادم بالصلاحيات التي تمنحها له، لذلك ما يستطيع الوصول إليه أهم من اسمه.',
     items: [
       'تطبيقات Mac: يصل {app:localmcp} و{app:keeploop} إلى البريد والتقويم والملاحظات وجهات الاتصال؛ ويرى {app:peekaboo} تطبيقات Mac ويشغّلها.',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       'تحقق أولًا من إصدار macOS والمعالج: يذكر المطورون macOS 15 أو أحدث لـ LocalMCP وPeekaboo، ومعالج Apple silicon مع macOS 26 أو أحدث لـ Keeploop.',
       'كل خادم يعمل بالصلاحيات التي تمنحها له، فاقرأ ما يستطيع الوصول إليه قبل أن تربطه.',
       'بحث في الويب دون مفتاح API: {app:wigolo}.',
+      'كلمات متاجر التطبيقات: {app:respectaso}، ويحتاج خادم MCP فيه إلى Pro المدفوعة ويعمل على Mac فقط.',
     ],
   },
   which: {
@@ -48,6 +50,7 @@ export const copy: ListCopy = {
       '**خوادم محفوظة في حاويات منفصلة:** {app:toolhive}، ويحتاج إلى Docker Desktop أو Podman Desktop أو Colima أو Rancher Desktop. **نموذج قرار على جهاز Mac بمعالج Apple silicon:** {app:verdict}، بحسب [موقع المطوّر](https://verdict.pymodel.com).',
       '**نظام آخر أو شرط آخر:** قوائم [Windows](/power-local-llm/best-local-mcp-servers-for-windows) و[Linux](/power-local-llm/best-local-mcp-servers-for-linux) و[الخوادم التي تعمل دون إنترنت](/power-local-llm/best-local-mcp-servers-offline).',
       '**بحث مباشر في الويب وجلب الصفحات لوكيلك:** {app:wigolo}.',
+      '**كلمات App Store وGoogle Play المفتاحية (Mac، نسخة Pro مدفوعة):** {app:respectaso}.',
     ],
   },
   picks: [
@@ -121,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Wigolo خادم MCP مجاني بترخيص AGPL-3.0 يمنح وكيل الذكاء الاصطناعي البحث في الويب وجلب الصفحات والزحف من جهازك دون مفتاح API.** بحسب [README](https://github.com/KnockOutEZ/wigolo#readme) يبقى ترتيب النتائج والتضمينات والذاكرة المؤقتة على جهازك، والنموذج المحلي عبر Ollama اختياري، ويُثبَّت بالأمر `npx wigolo init` على Node.js 22 أو أحدث.',
       skip: 'تجاوزه إذا احتجت إلى العمل دون اتصال: فاستعلاماتك تصل إلى محركات البحث العامة والمواقع المستهدفة. يصف المشروع نفسه بأنه نسخة تجريبية عامة يصونها مطور واحد، ويطلب من الشركات والمستخدمين التجاريين الحصول على ترخيص تجاري أو رعايته.',
     },
+    {
+      slug: 'respectaso',
+      role: 'بحث كلمات App Store من عميل الذكاء الاصطناعي على Mac',
+      bestFor: 'الكلمات المفتاحية لمتاجر التطبيقات',
+      why: '**RespectASO تطبيق Mac لتحسين الظهور في متاجر التطبيقات، وتتضمن نسخة Pro المدفوعة منه خادم MCP، فيستطيع عميل الذكاء الاصطناعي بحث الكلمات المفتاحية ومتابعة المنافسين وصياغة نصوص صفحة المتجر في App Store وGoogle Play.** وفق [صفحة MCP](https://respectaso.com/aso-mcp/)، يعمل الخادم على جهاز Mac لديك ولا يحفظ التغييرات أو يرسلها إلى المتاجر إلا إذا فعّلت ذلك في الإعدادات. ويذكر [دليل الإعداد](https://respectaso.com/docs/mcp/) من بين العملاء Claude Desktop وClaude Code وCodex وVS Code.',
+      skip: 'تجاوزه إن كنت لا تنشر تطبيقات، أو تستخدم Windows أو Linux، أو تريده مجانًا: خادم MCP يحتاج إلى نسخة Pro المدفوعة ولا يعمل إلا في تطبيق Mac (معالج Apple silicon وmacOS 12 أو أحدث). تُجلب بيانات المتاجر عبر الشبكة من Apple وGoogle، لذلك لا يعمل دون اتصال، وقد يرسل عميل الذكاء الاصطناعي ما يعيده الخادم إلى نموذج مستضاف.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات العشرة',
+    title: 'مقارنة الخيارات الـ11',
     text: 'اقرأ الصف لتقييم تطبيق واحد، أو العمود لمقارنة معلومة واحدة. النقر على الاسم يفتح مراجعة PromptQuorum. جميع المعلومات مأخوذة من سجلات الدليل.',
   },
   how: {
@@ -167,10 +177,10 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ما أفضل خوادم MCP لنظام Mac؟', a: 'يعتمد ذلك على ما يجب أن يصل إليه عميل الذكاء الاصطناعي لديك. يصل LocalMCP وKeeploop إلى تطبيقات Mac مثل البريد والتقويم والملاحظات، ويتيح Peekaboo لوكيل رؤية تطبيقات Mac وتشغيلها، وتغطي QMD وMinutes وEngram وRepomix الملاحظات والاجتماعات والذاكرة والشيفرة، ويشغّل ToolHive الخوادم داخل حاويات. ابدأ بواحد وأضف غيره عند الحاجة فقط.' },
       { q: 'أي تطبيقات الذكاء الاصطناعي على Mac تعمل مع هذه الخوادم؟', a: 'يذكر المطورون عملاء مختلفين: يظهر Claude Code في صفحات LocalMCP وKeeploop وPeekaboo وQMD، ويظهر Claude Desktop في صفحتي QMD وRepomix، ويظهر Cursor وCodex في عدة صفحات أخرى. ويذكر Keeploop أيضًا ChatGPT وVS Code، ويدرج ToolHive تطبيق LM Studio. تحقق من عميلك في صفحة المطوّر قبل التثبيت.' },
-      { q: 'هل أحتاج إلى Node.js أو Homebrew لتثبيتها؟', a: 'ليس لجميعها. يأتي LocalMCP من Mac App Store، ويُثبَّت Keeploop وToolHive من صورة قرص. يوفّر Engram وMinutes وRepomix وPeekaboo طريقة Homebrew، ويُثبَّت QMD بـ npm أو Bun، وطريقتا npm وnpx تحتاجان إلى Node.js الذي تذكر له صفحتا QMD وPeekaboo الإصدار 22 أو أحدث.' },
-      { q: 'أي هذه الخوادم يعمل على Mac فقط؟', a: 'تذكر سجلات الدليل Mac فقط لـ LocalMCP وKeeploop وPeekaboo، وكذلك لـ Verdict الذي ليس من الخيارات. أما الخيارات الأخرى فتذكر أنظمة أكثر؛ لها راجع [قائمة Windows](/power-local-llm/best-local-mcp-servers-for-windows) و[قائمة Linux](/power-local-llm/best-local-mcp-servers-for-linux)، وتحقق من صفحة المطوّر لنظامك.' },
+      { q: 'هل أحتاج إلى Node.js أو Homebrew لتثبيتها؟', a: 'ليس لجميعها. يأتي LocalMCP من Mac App Store، ويُثبَّت Keeploop وToolHive وRespectASO من صورة قرص. يوفّر Engram وMinutes وRepomix وPeekaboo طريقة Homebrew، ويُثبَّت QMD بـ npm أو Bun، وطريقتا npm وnpx تحتاجان إلى Node.js الذي تذكر له صفحتا QMD وPeekaboo الإصدار 22 أو أحدث.' },
+      { q: 'أي هذه الخوادم يعمل على Mac فقط؟', a: 'تذكر سجلات الدليل Mac فقط لـ LocalMCP وKeeploop وPeekaboo وRespectASO، وكذلك لـ Verdict الذي ليس من الخيارات. أما الخيارات الأخرى فتذكر أنظمة أكثر؛ لها راجع [قائمة Windows](/power-local-llm/best-local-mcp-servers-for-windows) و[قائمة Linux](/power-local-llm/best-local-mcp-servers-for-linux)، وتحقق من صفحة المطوّر لنظامك.' },
       { q: 'ما صلاحيات macOS التي تطلبها؟', a: 'تذكر الصفحات التي قرأناها لهذه القائمة قليلًا منها. يذكر [README الخاص بـ Peekaboo](https://github.com/openclaw/Peekaboo#readme) تسجيل الشاشة وإمكانية الوصول، وتقول [صفحة LocalMCP في App Store](https://apps.apple.com/us/app/localmcp/id6811374818) إن الملاحظات وiMessage تحتاجان إلى إذن الأتمتة في macOS. اقرأ كل تنبيه قبل أن تسمح، وامنح الوصول لتطبيق ثبّته من صفحة المطوّر فقط.' },
-      { q: 'هل تعمل هذه الخوادم على Mac بمعالج Intel؟', a: 'يعتمد ذلك على التطبيق. يذكر Keeploop معالج Apple silicon، ويذكر Minutes أجهزة Mac بمعالج Apple silicon، ويوفّر ToolHive ملف DMG لمعالج Apple silicon أو Intel؛ أما الصفحات التي قرأناها للخيارات الأخرى فلا تذكر أي معالج. تحقق من معالجك عبر «حول هذا Mac» ومن صفحة المطوّر قبل التثبيت. ويذكر Caretaky كليهما. ويُستثنى من ذلك Wigolo، إذ تعرض [صفحة إصدارات](https://github.com/KnockOutEZ/wigolo/releases) Wigolo ملفات macOS لشرائح Apple ولمعالجات Intel.' },
+      { q: 'هل تعمل هذه الخوادم على Mac بمعالج Intel؟', a: 'يعتمد ذلك على التطبيق. يذكر Keeploop وRespectASO معالج Apple silicon، ويذكر Minutes أجهزة Mac بمعالج Apple silicon، ويوفّر ToolHive ملف DMG لمعالج Apple silicon أو Intel؛ أما الصفحات التي قرأناها للخيارات الأخرى فلا تذكر أي معالج. تحقق من معالجك عبر «حول هذا Mac» ومن صفحة المطوّر قبل التثبيت. ويذكر Caretaky كليهما. ويُستثنى من ذلك Wigolo، إذ تعرض [صفحة إصدارات](https://github.com/KnockOutEZ/wigolo/releases) Wigolo ملفات macOS لشرائح Apple ولمعالجات Intel.' },
       { q: 'هل ترسل خوادم MCP بياناتي إلى الإنترنت؟', a: 'يعمل الخادم على جهاز Mac لديك، لكن عميل الذكاء الاصطناعي الذي تربطه يتلقى ما يعيده الخادم وقد يمرّره إلى نموذج مستضاف. يعرض عمود «التشغيل» محليًا أو هجينًا، وقد يستخدم التطبيق الهجين خدمات سحابية في بعض الميزات، مثل ملخصات Minutes الاختيارية أو خدمة الاتصال في Keeploop.' },
       { q: 'هل يربح PromptQuorum من هذه الروابط؟', a: 'وقت الكتابة لا تربط PromptQuorum علاقة تسويق بالعمولة بالتطبيقات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.' },
     ],

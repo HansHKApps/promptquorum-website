@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '맥용 로컬 MCP 서버 추천 10선: 메일·메모·코드·맥 앱에 연결하기',
-  seoTitle: '맥용 MCP 서버 추천 10선: 로컬 AI 도구 정리',
-  metaDescription: '맥에서 쓸 MCP 서버 10가지를 소개합니다. LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram 등을 macOS 버전, 설치 방법, 라이선스별로 비교합니다.',
-  twitterDescription: '맥에서는 어떤 MCP 서버를 고를까요? 메일, 메모, 회의, 코드, 메모리, 앱 제어를 위한 10가지 도구를 macOS 버전, 설치 방법, 각 개발사가 밝힌 클라이언트별로 정리했습니다.',
-  intro: '맥의 AI 클라이언트를 맥 앱, 메모, 회의, 코드, 메모리에 연결하는 주요 방법을 다음 10가지 도구가 다룹니다. {app:wigolo}, {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix}, {app:toolhive}입니다. 이 목록은 맥 설치를 기준으로 하므로 macOS 버전, 칩, 설치 방법, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 맥 앱 {N}개를 모두 실었습니다.',
+  title: '맥용 로컬 MCP 서버 추천 11선: 메일·메모·코드·맥 앱에 연결하기',
+  seoTitle: '맥용 MCP 서버 추천 11선: 로컬 AI 도구 정리',
+  metaDescription: '맥에서 쓸 MCP 서버 11가지를 소개합니다. LocalMCP, Keeploop, Peekaboo, QMD, Minutes, Engram 등을 macOS 버전, 설치 방법, 라이선스별로 비교합니다.',
+  twitterDescription: '맥에서는 어떤 MCP 서버를 고를까요? 메일, 메모, 회의, 코드, 메모리, 앱 제어를 위한 11가지 도구를 macOS 버전, 설치 방법, 각 개발사가 밝힌 클라이언트별로 정리했습니다.',
+  intro: '맥의 AI 클라이언트를 맥 앱, 메모, 회의, 코드, 메모리에 연결하는 주요 방법을 다음 11가지 도구가 다룹니다. {app:respectaso}, {app:wigolo}, {app:caretaky}, {app:localmcp}, {app:keeploop}, {app:peekaboo}, {app:qmd}, {app:minutes}, {app:engram}, {app:repomix}, {app:toolhive}입니다. 이 목록은 맥 설치를 기준으로 하므로 macOS 버전, 칩, 설치 방법, 각 개발사가 밝힌 클라이언트에 따라 고릅니다. 모든 시스템을 아우르는 선택은 [전체 시스템 목록](/power-local-llm/best-local-mcp-servers)에서 볼 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 MCP 서버와 스킬 태그가 붙은 맥 앱 {N}개를 모두 실었습니다. 앱 스토어 키워드에는 {app:respectaso}를 추천합니다. MCP 서버는 유료 Pro가 필요하고 맥에서만 실행되며, 스토어 데이터를 네트워크로 가져옵니다.',
   audience: '맥에서 로컬 AI 앱이나 코딩 에이전트를 실행하며 맥 앱, 메모, 회의, 코드, 메모리에 대한 접근 권한을 주고 싶은 사용자',
   readTime: '9분 읽기',
   primaryTerm: '맥 MCP 서버 추천',
@@ -21,11 +21,12 @@ export const copy: ListCopy = {
       '메모와 문서: QMD(무료, MIT). 회의와 음성 메모를 Markdown으로: Minutes(무료, MIT, Homebrew).',
       '코딩 에이전트의 메모리: Engram(무료, MIT). 코드를 파일 하나로 묶기: Repomix(무료, MIT).',
       '서버를 컨테이너에서 실행: ToolHive(프리미엄, Apache-2.0). Docker Desktop 같은 컨테이너 환경이 필요합니다.',
+      '스토어 키워드: RespectASO(MCP 서버는 유료 Pro 필요, 맥 전용, 네트워크 필요).',
     ],
   },
   tldr: {
     title: '핵심 내용',
-    one: '맥에 맞춰 macOS 버전, 칩, 설치 방법, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 10개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '맥에 맞춰 macOS 버전, 칩, 설치 방법, 각 개발사가 밝힌 클라이언트를 기준으로 MCP 서버 11개를 골랐으며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: 'MCP(Model Context Protocol)는 AI 앱이 외부 도구와 데이터를 쓸 수 있게 하는 개방형 표준이고, MCP 서버는 그것을 제공하는 프로그램입니다. 맥에서는 이런 서버를 맥 앱 스토어, 디스크 이미지, Homebrew, npm으로 설치할 수 있으며, macOS는 화면 기록이나 손쉬운 사용 같은 접근 허용을 요청합니다. 서버는 사용자가 준 권한으로 실행되므로 이름보다 무엇에 접근할 수 있는지가 더 중요합니다.',
     items: [
       '맥 앱: {app:localmcp}와 {app:keeploop}은 메일, 캘린더, 메모, 연락처에 접근하고, {app:peekaboo}는 맥 앱을 보고 조작합니다.',
@@ -34,6 +35,7 @@ export const copy: ListCopy = {
       '먼저 macOS 버전과 칩을 확인하십시오. 개발사는 LocalMCP와 Peekaboo에 macOS 15 이상, Keeploop에 Apple silicon과 macOS 26 이상을 밝힙니다.',
       '모든 서버는 사용자가 준 권한으로 실행되므로, 연결하기 전에 무엇에 접근할 수 있는지 확인하십시오.',
       'API 키 없는 웹 검색: {app:wigolo}.',
+      '앱 스토어 키워드: {app:respectaso}. MCP 서버는 유료 Pro가 필요하고 맥에서만 실행됩니다.',
     ],
   },
   which: {
@@ -48,6 +50,7 @@ export const copy: ListCopy = {
       '**서버를 별도 컨테이너에 두기:** {app:toolhive}. Docker Desktop, Podman Desktop, Colima, Rancher Desktop 중 하나가 필요합니다. **Apple silicon 맥에서 판단 모델 실행하기:** {app:verdict}([개발사 사이트](https://verdict.pymodel.com) 기준).',
       '**다른 시스템이나 조건:** [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [Linux](/power-local-llm/best-local-mcp-servers-for-linux), [인터넷 없이 쓰는 서버](/power-local-llm/best-local-mcp-servers-offline) 목록을 보십시오.',
       '**에이전트에 실시간 웹 검색과 페이지 가져오기를 제공하려면:** {app:wigolo}.',
+      '**App Store·Google Play 키워드(맥, 유료 Pro):** {app:respectaso}.',
     ],
   },
   picks: [
@@ -121,9 +124,16 @@ export const copy: ListCopy = {
       why: '**Wigolo는 API 키 없이 AI 에이전트에 내 컴퓨터에서의 웹 검색, 페이지 가져오기, 크롤링을 제공하는 AGPL-3.0 무료 MCP 서버입니다.** [README](https://github.com/KnockOutEZ/wigolo#readme)에 따르면 검색 순위 지정, 임베딩, 캐시는 내 컴퓨터에 남고, Ollama를 통한 로컬 모델은 선택 사항이며, Node.js 22 이상에서 `npx wigolo init`으로 설치합니다.',
       skip: '오프라인으로 작업해야 한다면 건너뛰십시오. 검색어는 공개 검색 엔진과 대상 사이트로 전달됩니다. 프로젝트는 개발자 한 명이 유지하는 공개 베타라고 밝히며, 기업과 상업 사용자에게는 상업용 라이선스를 구매하거나 후원해 달라고 요청합니다.',
     },
+    {
+      slug: 'respectaso',
+      role: '맥의 AI 클라이언트에서 하는 App Store 키워드 조사',
+      bestFor: '앱 스토어 키워드',
+      why: '**RespectASO는 앱 스토어 최적화용 맥 앱으로, 유료 Pro 버전에 MCP 서버가 들어 있습니다. AI 클라이언트에서 키워드를 조사하고 경쟁 앱을 살펴보고 App Store와 Google Play의 스토어 문구 초안을 만들 수 있습니다.** [MCP 소개 페이지](https://respectaso.com/aso-mcp/)에 따르면 서버는 사용자의 맥에서 실행되며, 설정에서 켠 경우에만 스토어에 변경 내용을 저장하거나 보냅니다. [설정 가이드](https://respectaso.com/docs/mcp/)는 클라이언트로 Claude Desktop, Claude Code, Codex, VS Code 등을 듭니다.',
+      skip: '앱을 출시하지 않거나, Windows·Linux를 쓰거나, 무료를 원한다면 맞지 않습니다. MCP 서버는 유료 Pro가 필요하고 맥 앱(Apple silicon, macOS 12 이상)에서만 실행됩니다. 스토어 데이터는 네트워크로 Apple과 Google에서 가져오므로 오프라인에서는 쓸 수 없고, AI 클라이언트가 결과를 클라우드 모델로 보낼 수 있습니다.',
+    },
   ],
   table: {
-    title: '추천 앱 10개 비교',
+    title: '추천 앱 11개 비교',
     text: '행을 가로로 읽으면 앱 하나를, 열을 세로로 읽으면 항목 하나를 비교할 수 있습니다. 이름을 클릭하면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {
@@ -167,10 +177,10 @@ export const copy: ListCopy = {
     faqs: [
       { q: '맥에서 쓰기 좋은 MCP 서버는 무엇입니까?', a: 'AI 클라이언트가 무엇에 접근해야 하는지에 따라 다릅니다. LocalMCP와 Keeploop은 메일, 캘린더, 메모 같은 맥 앱에 접근하고, Peekaboo는 에이전트가 맥 앱을 보고 조작하게 합니다. QMD, Minutes, Engram, Repomix는 메모, 회의, 메모리, 코드를 맡고, ToolHive는 서버를 컨테이너에서 실행합니다. 하나로 시작해 필요할 때만 더하십시오.' },
       { q: '맥의 어떤 AI 앱이 이 서버들과 함께 작동합니까?', a: '개발사마다 밝힌 클라이언트가 다릅니다. Claude Code는 LocalMCP, Keeploop, Peekaboo, QMD 페이지에, Claude Desktop은 QMD와 Repomix 페이지에 나오고, Cursor와 Codex는 그 밖의 여러 페이지에 나옵니다. Keeploop은 ChatGPT와 VS Code도 밝히고, ToolHive는 LM Studio를 듭니다. 설치 전에 개발사 페이지에서 사용하는 클라이언트를 확인하십시오.' },
-      { q: '설치하려면 Node.js나 Homebrew가 필요합니까?', a: '모두 필요한 것은 아닙니다. LocalMCP는 맥 앱 스토어에서, Keeploop과 ToolHive는 디스크 이미지로 설치합니다. Engram, Minutes, Repomix, Peekaboo는 Homebrew를 제공하고 QMD는 npm 또는 Bun으로 설치하며, npm과 npx 방식에는 Node.js가 필요하고 QMD와 Peekaboo 페이지는 22 이상을 밝힙니다.' },
-      { q: '이 서버들 중 맥에서만 실행되는 것은 무엇입니까?', a: '디렉터리 기록에는 LocalMCP, Keeploop, Peekaboo가 맥만 올라 있고, 추천 대상이 아닌 Verdict도 마찬가지입니다. 나머지 추천은 더 많은 시스템을 기록하고 있으며, 그쪽은 [Windows 목록](/power-local-llm/best-local-mcp-servers-for-windows)과 [Linux 목록](/power-local-llm/best-local-mcp-servers-for-linux)을 보고, 사용하는 시스템은 개발사 페이지에서 확인하십시오.' },
+      { q: '설치하려면 Node.js나 Homebrew가 필요합니까?', a: '모두 필요한 것은 아닙니다. LocalMCP는 맥 앱 스토어에서, Keeploop, ToolHive, RespectASO는 디스크 이미지로 설치합니다. Engram, Minutes, Repomix, Peekaboo는 Homebrew를 제공하고 QMD는 npm 또는 Bun으로 설치하며, npm과 npx 방식에는 Node.js가 필요하고 QMD와 Peekaboo 페이지는 22 이상을 밝힙니다.' },
+      { q: '이 서버들 중 맥에서만 실행되는 것은 무엇입니까?', a: '디렉터리 기록에는 LocalMCP, Keeploop, Peekaboo, RespectASO가 맥만 올라 있고, 추천 대상이 아닌 Verdict도 마찬가지입니다. 나머지 추천은 더 많은 시스템을 기록하고 있으며, 그쪽은 [Windows 목록](/power-local-llm/best-local-mcp-servers-for-windows)과 [Linux 목록](/power-local-llm/best-local-mcp-servers-for-linux)을 보고, 사용하는 시스템은 개발사 페이지에서 확인하십시오.' },
       { q: '어떤 macOS 권한을 요청합니까?', a: '이 목록을 위해 읽은 페이지에서 밝히는 권한은 많지 않습니다. [Peekaboo README](https://github.com/openclaw/Peekaboo#readme)는 화면 기록과 손쉬운 사용을 들고, [LocalMCP 앱 스토어 설명](https://apps.apple.com/us/app/localmcp/id6811374818)은 메모와 iMessage에 macOS 자동화 동의가 필요하다고 밝힙니다. 허용하기 전에 각 요청을 읽고, 개발사 페이지에서 설치한 앱에만 접근을 허용하십시오.' },
-      { q: '이 서버들은 Intel 맥에서 작동합니까?', a: '앱마다 다릅니다. Keeploop은 Apple silicon을, Minutes는 Apple silicon 맥을 밝히고, ToolHive는 Apple silicon 또는 Intel용 DMG를 제공합니다. 나머지 추천에 대해 읽은 페이지에는 칩 언급이 없습니다. 설치하기 전에 “이 Mac에 관하여”에서 칩을 확인하고 개발사 페이지도 확인하십시오. Caretaky는 둘 다 명시합니다. 예외는 Wigolo로, 이 앱의 [릴리스 페이지](https://github.com/KnockOutEZ/wigolo/releases)에는 Apple silicon과 Intel용 macOS 파일이 있습니다.' },
+      { q: '이 서버들은 Intel 맥에서 작동합니까?', a: '앱마다 다릅니다. Keeploop과 RespectASO는 Apple silicon을, Minutes는 Apple silicon 맥을 밝히고, ToolHive는 Apple silicon 또는 Intel용 DMG를 제공합니다. 나머지 추천에 대해 읽은 페이지에는 칩 언급이 없습니다. 설치하기 전에 “이 Mac에 관하여”에서 칩을 확인하고 개발사 페이지도 확인하십시오. Caretaky는 둘 다 명시합니다. 예외는 Wigolo로, 이 앱의 [릴리스 페이지](https://github.com/KnockOutEZ/wigolo/releases)에는 Apple silicon과 Intel용 macOS 파일이 있습니다.' },
       { q: 'MCP 서버는 내 데이터를 온라인으로 보냅니까?', a: '서버는 맥에서 실행되지만, 연결한 AI 클라이언트는 서버가 돌려주는 내용을 받아 호스팅 모델로 넘길 수 있습니다. 실행 방식 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 앱은 Minutes의 선택 요약이나 Keeploop의 연결 서비스처럼 일부 기능에서 클라우드 서비스를 쓸 수 있습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: 'PromptQuorum은 작성 시점에 이 페이지의 앱과 제휴 관계가 없으며, 여기에 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -189,7 +199,7 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.',
       '[로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 비교하는 가이드로, MCP 서버가 연결되는 대상을 다룹니다.',
-      '[로컬 AI용 MCP 서버·스킬 추천 11선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
+      '[로컬 AI용 MCP 서버·스킬 추천 12선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
       '[Windows용 로컬 MCP 서버](/power-local-llm/best-local-mcp-servers-for-windows), [Linux용](/power-local-llm/best-local-mcp-servers-for-linux), [오프라인용](/power-local-llm/best-local-mcp-servers-offline): 다른 시스템과 인터넷 없이 쓰는 경우를 위한 자매 목록.',
       '[로컬 AI 에이전트](/power-local-llm/best-local-ai-agents), [로컬 컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [로컬 터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [로컬 AI 코드 어시스턴트](/power-local-llm/best-local-ai-code-assistants): 이 서버를 쓰는 도구의 인접 목록.',
       '[Ollama와 MCP 설정: 로컬 모델을 파일·데이터베이스·API에 연결하기](/power-local-llm/local-ai-agents-with-mcp): MCP로 로컬 모델을 연결하는 설정 가이드.',

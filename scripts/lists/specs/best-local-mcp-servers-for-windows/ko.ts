@@ -231,7 +231,7 @@ export const copy: ListCopy = {
     items: [
       '[로컬 AI 앱 디렉터리](/directory): 모든 로컬 AI 앱을 둘러보고 카테고리별로 걸러 볼 수 있습니다.',
       '[로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교](/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 비교하는 가이드로, MCP 서버가 연결되는 대상을 다룹니다.',
-      '[로컬 AI용 MCP 서버·스킬 추천 11선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
+      '[로컬 AI용 MCP 서버·스킬 추천 12선](/power-local-llm/best-local-mcp-servers): 모든 시스템을 대상으로 한 상위 목록.',
       '[맥용 로컬 MCP 서버](/power-local-llm/best-local-mcp-servers-for-mac), [Linux용](/power-local-llm/best-local-mcp-servers-for-linux), [오프라인용](/power-local-llm/best-local-mcp-servers-offline): 다른 시스템과 인터넷 없이 쓰는 경우를 위한 자매 목록.',
       '[로컬 AI 에이전트](/power-local-llm/best-local-ai-agents), [로컬 컴퓨터 사용 에이전트](/power-local-llm/best-local-computer-use-agents), [로컬 터미널 코딩 에이전트](/power-local-llm/best-local-terminal-coding-agents), [로컬 AI 코드 어시스턴트](/power-local-llm/best-local-ai-code-assistants): 이 서버를 쓰는 도구의 인접 목록.',
       '[Ollama와 MCP 설정: 로컬 모델을 파일·데이터베이스·API에 연결하기](/power-local-llm/local-ai-agents-with-mcp): MCP로 로컬 모델을 연결하는 설정 가이드.',

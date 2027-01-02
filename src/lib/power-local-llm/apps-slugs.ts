@@ -604,6 +604,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'ghosty-notes': 'ghosty-notes',
   'voik': 'voik',
   'prokoll': 'prokoll',
+  'respectaso': 'respectaso',
   'akatheon': 'akatheon',
   'transcribeit': 'transcribeit',
   'martinloop': 'martinloop',
