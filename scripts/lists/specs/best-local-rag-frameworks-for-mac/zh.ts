@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac 本地 RAG 框架推荐：8 个可安装并在其上构建的选择',
-  seoTitle: 'Mac 本地 RAG 框架推荐：8 个安装方式清晰的选择',
-  metaDescription: '适用于 Mac 的 8 个 RAG 框架：lilbee、PrivateGPT、LlamaIndex、Haystack 等，列出每个工具的芯片、Python 版本、安装方式和许可证。',
-  twitterDescription: 'Mac 上该装哪个 RAG 框架？按芯片、Python 版本和安装方式整理 8 个选择，安装信息均来自各厂商自己的页面。',
-  intro: '8 个工具涵盖了在 Mac 上针对自己的文件做问答的主要方式：{app:lilbee}、{app:privategpt}、{app:llamaindex}、{app:haystack}、{app:txtai}、{app:cocoindex}、{app:vespa} 和 {app:langchain}。本榜单针对 RAG 框架，也就是供你在其上开发或自行运行的库、引擎和服务器；如果想要开箱即用、能和文件对话的应用，请看[Mac 文档对话应用榜单](/power-local-llm/best-local-chat-with-documents-apps-for-mac)。范围更广的[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)会针对任何电脑比较聊天应用、框架和向量数据库。安装方式来自各厂商自己的页面，文末表格列出目录中归为 RAG 框架的全部 {N} 个 Mac 工具。',
+  title: 'Mac 本地 RAG 框架推荐：9 个可安装并在其上构建的选择',
+  seoTitle: 'Mac 本地 RAG 框架推荐：9 个安装方式清晰的选择',
+  metaDescription: '适用于 Mac 的 9 个 RAG 框架：lilbee、PrivateGPT、LlamaIndex、Haystack 等，列出每个工具的芯片、Python 版本、安装方式和许可证。',
+  twitterDescription: 'Mac 上该装哪个 RAG 框架？按芯片、Python 版本和安装方式整理 9 个选择，安装信息均来自各厂商自己的页面。',
+  intro: '9 个工具涵盖了在 Mac 上针对自己的文件做问答的主要方式：{app:ragleap-core}、{app:lilbee}、{app:privategpt}、{app:llamaindex}、{app:haystack}、{app:txtai}、{app:cocoindex}、{app:vespa} 和 {app:langchain}。本榜单针对 RAG 框架，也就是供你在其上开发或自行运行的库、引擎和服务器；如果想要开箱即用、能和文件对话的应用，请看[Mac 文档对话应用榜单](/power-local-llm/best-local-chat-with-documents-apps-for-mac)。范围更广的[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)会针对任何电脑比较聊天应用、框架和向量数据库。安装方式来自各厂商自己的页面，文末表格列出目录中归为 RAG 框架的全部 {N} 个 Mac 工具。',
   audience: '想用自己 Mac 上运行的模型，对自己的文档构建或运行检索的 Mac 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 RAG 框架',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按芯片、安装方式、Python 版本和需要写多少代码，挑选了 8 个 Mac 上的 RAG 工具，安装信息均取自各厂商自己的页面。',
+    one: '按芯片、安装方式、Python 版本和需要写多少代码，挑选了 9 个 Mac 上的 RAG 工具，安装信息均取自各厂商自己的页面。',
     plain: 'RAG（检索增强生成）指模型根据从你自己的文件中找到的段落来回答，而不是只凭记忆。框架是一套工具：把文件切成段落、建立索引，再把最合适的段落交给模型。“本地”指模型和索引都在你自己的 Mac 上运行；有些工具也能调用在线模型，所以请看“运行方式”一列。',
     items: [
       'Apple silicon Mac 上一次安装：{app:lilbee}。Homebrew 加你自己的模型服务器：{app:privategpt}。',
       '可在其上开发的 Python 库：{app:llamaindex}、{app:haystack} 和 {app:txtai}。更大应用里的检索：{app:langchain}。',
       '让索引跟上不断变化的文件：{app:cocoindex}。在 Docker 或 Podman Desktop 中运行的搜索引擎：{app:vespa}。',
       'Intel Mac：{app:cocoindex} 和 {app:vespa} 写明 macOS 上的 x86_64，{app:lilbee} 只列出 Apple silicon。',
-      '成品应用而不是框架另有专门榜单：请看[Mac 文档对话应用榜单](/power-local-llm/best-local-chat-with-documents-apps-for-mac)。',
+      '成品应用而不是框架另有专门榜单：请看[Mac 文档对话应用榜单](/power-local-llm/best-local-chat-with-documents-apps-for-mac)。', '面向 Docker Desktop、带审批式助手的服务器：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -43,7 +43,7 @@ export const copy: ListCopy = {
       '**文件经常变化，索引必须跟上：**{app:cocoindex}。**在 RAG 之下放一个搜索引擎：**{app:vespa}。',
       '**检索只是更大的智能体或应用的一部分：**{app:langchain}。',
       '**Intel Mac：**{app:cocoindex} 和 {app:vespa} 写明 macOS 上的 x86_64；{app:lilbee} 只列出 Apple silicon 版本。',
-      '**想要成品应用而不是框架：**[Mac 文档对话应用榜单](/power-local-llm/best-local-chat-with-documents-apps-for-mac)和[Mac 搜索应用榜单](/power-local-llm/best-local-ai-search-apps-for-mac)。**其他电脑：**[Windows](/power-local-llm/best-local-rag-frameworks-for-windows) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 的框架榜单。',
+      '**想要成品应用而不是框架：**[Mac 文档对话应用榜单](/power-local-llm/best-local-chat-with-documents-apps-for-mac)和[Mac 搜索应用榜单](/power-local-llm/best-local-ai-search-apps-for-mac)。**其他电脑：**[Windows](/power-local-llm/best-local-rag-frameworks-for-windows) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 的框架榜单。', '**在 Docker Desktop 中获得带出处的回答和经批准的操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -103,9 +103,12 @@ export const copy: ListCopy = {
       why: '**LangChain 是 MIT 许可的 Python 框架，用于 LLM 应用，其 RAG 页面涵盖嵌入、向量存储和检索。**[安装页面](https://docs.langchain.com/oss/python/langchain/install)要求 Python 3.11 或更新版本，可用 pip 或 uv 安装；[RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)展示了 Ollama 和 Hugging Face 嵌入，以及把数据保存在本地的 Chroma 向量存储。',
       skip: '如果你想要一个同时包含检索和本地模型支持的软件包，请跳过：[安装页面](https://docs.langchain.com/oss/python/langchain/install)说明各项集成位于单独的提供商软件包中，并且没有写明任何操作系统。',
     },
+    { slug: 'ragleap-core', role: '带审批式助手的文档问答服务器', bestFor: '带出处的回答与操作',
+      why: '**RagLeap Core 是自行托管的 MIT 许可服务器。其 README 称，它依据你的文档回答问题并指向来源文件。** [README](https://github.com/ragleap/ragleap-core) 列出了混合检索、操作需经你批准的助手、基于 Ollama 的本地选项，以及以 Python 包 ragleap-rag 发布的检索引擎。',
+      skip: '如果你想要原生 Mac 应用，或开发者已在 Mac 上验证过的安装方式，请跳过：它需要 Docker Desktop，README 称 macOS 桌面环境尚未验证。如果希望文本留在自己的 Mac 上，安装时请选择 Ollama。' },
   ],
   table: {
-    title: '8 个推荐工具对比',
+    title: '9 个推荐工具对比',
     text: '横向读一行可以了解一个工具，纵向读一列可以比较同一项信息。点击名称可打开 PromptQuorum 的评测。表中的所有信息均来自目录记录。',
   },
   how: {
@@ -113,7 +116,7 @@ export const copy: ListCopy = {
     items: [
       '**先确认芯片。**[lilbee 网站](https://lilbee.sh)在 macOS 上只列出 Apple silicon 版本，[CocoIndex 安装页面](https://cocoindex.io/docs/getting_started/installation)列出 arm64 和 x86_64，[Vespa 本地指南](https://docs.vespa.ai/en/basics/deploy-an-application-local.html)列出 x86_64 或 arm64。',
       '**确认 Python 版本。**LlamaIndex、Haystack、LangChain 和 txtai 要求 Python 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，txtai 的安装页面建议使用虚拟环境，这个习惯同样适用于其他库。',
-      '**选一个你真正会维护的安装方式。**这些库用 pip 或 uv 安装，lilbee 和 PrivateGPT 用 Homebrew，Vespa 则通过 Docker Desktop 或 Podman Desktop。',
+      '**选一个你真正会维护的安装方式。**这些库用 pip 或 uv 安装，lilbee 和 PrivateGPT 用 Homebrew，Vespa 则通过 Docker Desktop 或 Podman Desktop。RagLeap Core 用脚本安装，在 Docker Desktop 中运行。',
       '**决定模型在哪里运行。**LlamaIndex 的默认模型配置用的是 OpenAI 的模型并需要密钥，PrivateGPT 需要一个在运行的 OpenAI 兼容模型服务器（例如 Ollama），“运行方式”一列显示本地或混合。',
       '**预留安装页面提到的额外项目。**txtai 列出了面向旧版 Faiss 和音频流水线的 Homebrew 软件包，Haystack 则在某项功能需要之前不安装可选依赖。',
       '**用你自己的文件测试。**PromptQuorum 没有运行或测量这些工具，所以先索引一个小文件夹，再把答案和原文段落对照。',
@@ -147,11 +150,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Mac 上最好的本地 RAG 框架是哪个？', a: '取决于你的芯片，以及你想写多少代码。lilbee 是 Apple silicon 上一次安装就能用的选择，PrivateGPT 用 Homebrew 安装并架在 Ollama 之类的模型服务器上，LlamaIndex、Haystack 和 txtai 则是可以在其上开发的 Python 库。上面每个推荐都给出了理由。' },
       { q: '这些框架能在 Apple silicon 上运行吗？', a: '各厂商的说法不同。lilbee 只列出 Apple silicon 版本，CocoIndex 列出 arm64 上的 macOS 11.0 或更新版本，Vespa 的本地指南列出容器引擎中的 arm64。LlamaIndex、Haystack、LangChain 和 txtai 是 Python 软件包，它们的安装页面没有写明芯片；如果某个依赖安装失败，请到该项目的问题追踪页面查看你所用芯片的情况。' },
-      { q: '在 Mac 上用 RAG 框架需要 Docker 吗？', a: '在这些推荐中，只有 Vespa 需要容器引擎：其本地指南要求 Docker Desktop 或 Podman Desktop 处于运行状态，并至少有 4 GB 内存。其余的用 Homebrew、pip 或 uv 安装，Haystack 和 txtai 也把 Docker 作为可选方式。' },
+      { q: '在 Mac 上用 RAG 框架需要 Docker 吗？', a: '在这些推荐中，Vespa 和 RagLeap Core 需要容器引擎。Vespa 的本地指南要求 Docker Desktop 或 Podman Desktop 处于运行状态，并至少有 4 GB 内存。其余的用 Homebrew、pip 或 uv 安装，Haystack 和 txtai 也把 Docker 作为可选方式。RagLeap Core 用脚本安装，在 Docker Desktop 中运行。' },
       { q: 'Mac 上的 RAG 库需要哪个 Python 版本？', a: 'LlamaIndex、Haystack 和 LangChain 在 PyPI 或文档中列出 Python 3.11 或更新版本，txtai 写的是 3.11+，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的 README 用 Python 3.11 安装。请使用虚拟环境，让项目与 Mac 上的其他 Python 工具保持分离。' },
       { q: 'RAG 框架和向量数据库有什么区别？', a: '框架负责加载文件、切分、生成嵌入、检索段落并调用模型，而向量数据库负责存储嵌入并找出最接近的结果。[LangChain 的 RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)把向量存储描述为持久保存文档片段及其嵌入的部分。Vespa 介于两者之间，[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)则对向量数据库做了比较。' },
       { q: '这些工具在 Mac 上能使用本地模型吗？', a: '可以，但方式各不相同。LlamaIndex 的安装页面展示了 Ollama 和 Hugging Face 嵌入，txtai 的 README 提到 llama.cpp，LangChain 的 RAG 页面展示了 Ollama 嵌入，lilbee 通过 llama.cpp 运行模型，PrivateGPT 则连接你自己运行的模型服务器。“运行方式”一列显示本地或混合，混合型工具也可以调用在线模型。' },
-      { q: '这些 RAG 框架哪些是免费的？', a: 'lilbee、PrivateGPT、LlamaIndex、Haystack、txtai、Vespa 和 LangChain 登记为免费，CocoIndex 登记为 freemium，因为其厂商提到有付费的 Plus 服务。托管模型的提供商可能对自己的 API 收费，而 LlamaIndex 的默认配置使用 OpenAI 模型，所以请确认你接入的是哪个模型。' },
+      { q: '这些 RAG 框架哪些是免费的？', a: 'lilbee、PrivateGPT、LlamaIndex、Haystack、txtai、Vespa 和 LangChain 登记为免费，CocoIndex 登记为 freemium，因为其厂商提到有付费的 Plus 服务。托管模型的提供商可能对自己的 API 收费，而 LlamaIndex 的默认配置使用 OpenAI 模型，所以请确认你接入的是哪个模型。RagLeap Core 同样列为免费。' },
       { q: 'PromptQuorum 会从这些链接赚钱吗？', a: '截至撰写时，PromptQuorum 与本页的工具没有任何联盟关系，这里的任何链接都不会带来佣金。' },
     ],
   },

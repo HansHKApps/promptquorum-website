@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Linux向けローカルRAGフレームワークのおすすめ8選：導入して土台にできるツール',
-  seoTitle: 'Linux向けローカルRAGフレームワークのおすすめ8選',
-  metaDescription: 'Linux向けRAGフレームワーク8本：lilbee、PrivateGPT、DocsGPT、RAGFlow、Difyなどの導入方法、Dockerの要否、CPUアーキテクチャ、ライセンスを整理します。',
-  twitterDescription: 'LinuxにはどのRAGフレームワークを入れるべきか。導入方法、Dockerの要否、ハードウェア、CPUアーキテクチャで8本を整理し、各開発元のページから確認した情報を載せています。',
-  intro: '自分のファイルに質問して答えを得る仕組みをLinuxで作る主な方法を、8つのツールでカバーします。{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:ragflow}、{app:dify}、{app:maxkb}、{app:onyx}、{app:cocoindex}です。このリストの対象はRAGフレームワーク、つまり自分で組み込んだり運用したりするライブラリ、エンジン、サーバーで、完成済みのアプリは[Linux向けローカルAIアプリ一覧](/power-local-llm/best-local-ai-apps-for-linux)をご覧ください。より広い[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)では、チャットアプリ、フレームワーク、ベクトルデータベースをあらゆるパソコン向けに比較しています。導入方法は各開発元のページに基づき、末尾の表にはディレクトリでRAGフレームワークに分類されたLinux向けツール{N}本をすべて載せています。',
+  title: 'Linux向けローカルRAGフレームワークのおすすめ9選：導入して土台にできるツール',
+  seoTitle: 'Linux向けローカルRAGフレームワークのおすすめ9選',
+  metaDescription: 'Linux向けRAGフレームワーク9本：lilbee、PrivateGPT、DocsGPT、RAGFlow、Difyなどの導入方法、Dockerの要否、CPUアーキテクチャ、ライセンスを整理します。',
+  twitterDescription: 'LinuxにはどのRAGフレームワークを入れるべきか。導入方法、Dockerの要否、ハードウェア、CPUアーキテクチャで9本を整理し、各開発元のページから確認した情報を載せています。',
+  intro: '自分のファイルに質問して答えを得る仕組みをLinuxで作る主な方法を、9つのツールでカバーします。{app:ragleap-core}、{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:ragflow}、{app:dify}、{app:maxkb}、{app:onyx}、{app:cocoindex}です。このリストの対象はRAGフレームワーク、つまり自分で組み込んだり運用したりするライブラリ、エンジン、サーバーで、完成済みのアプリは[Linux向けローカルAIアプリ一覧](/power-local-llm/best-local-ai-apps-for-linux)をご覧ください。より広い[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)では、チャットアプリ、フレームワーク、ベクトルデータベースをあらゆるパソコン向けに比較しています。導入方法は各開発元のページに基づき、末尾の表にはディレクトリでRAGフレームワークに分類されたLinux向けツール{N}本をすべて載せています。',
   audience: '自分のマシンやサーバー上のモデルで、自分のドキュメントに対する検索を組み立てたり運用したりしたいLinuxユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Linux向けローカルRAGフレームワーク',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Linux向けRAGツール8本を、導入方法、CPUアーキテクチャ、Dockerとハードウェアの要否、書くコードの量で選び、導入情報は各開発元のページから確認しています。',
+    one: 'Linux向けRAGツール9本を、導入方法、CPUアーキテクチャ、Dockerとハードウェアの要否、書くコードの量で選び、導入情報は各開発元のページから確認しています。',
     plain: 'RAG（検索拡張生成）とは、モデルが記憶だけに頼らず、自分のファイルから見つけた箇所をもとに答える仕組みです。フレームワークは、ファイルを区切って索引化し、最適な箇所をモデルに渡す道具一式です。「ローカル」はモデルと索引が自分のマシンやサーバー上で動くことを指しますが、オンラインのモデルも呼び出せるツールがあるため、「動作環境」の列を確認してください。',
     items: [
       'Linux向けの導入方法が多い1本：{app:lilbee}。uvと自前のモデルサーバー：{app:privategpt}。Dockerベースのサーバー：{app:docsgpt}。',
       'Dockerで展開するサーバー：{app:ragflow}、{app:dify}、{app:maxkb}、{app:onyx}。変わり続けるファイルに追従するPythonライブラリ：{app:cocoindex}。',
       'アーキテクチャ：{app:lilbee}はLinux版をx86_64のみ挙げ、{app:cocoindex}はx86_64とarm64を挙げています。',
       'ハードウェア：{app:ragflow}はCPU 4コア、RAM 16GB、空きディスク50GBを推奨し、{app:dify}はCPU 2コア以上とRAM 4GiB以上を挙げています。',
-      'フレームワークではなく完成済みのアプリは別のリストがあります：[Linux向けローカルAIアプリ一覧](/power-local-llm/best-local-ai-apps-for-linux)をご覧ください。',
+      'フレームワークではなく完成済みのアプリは別のリストがあります：[Linux向けローカルAIアプリ一覧](/power-local-llm/best-local-ai-apps-for-linux)をご覧ください。', '承認制アシスタントを備えたDocker Engine向けサーバー：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**Dockerベースのドキュメント回答サーバー：**{app:docsgpt}。**余裕のあるDockerホストでの本格的なドキュメント解析：**{app:ragflow}。',
       '**ワークフローとナレッジベースを1つのサーバーで：**{app:dify}。**docker runコマンド1つのナレッジベースサーバー：**{app:maxkb}。**チームの連携アプリをまたぐ検索：**{app:onyx}。',
       '**Pythonを書き、ファイルが頻繁に変わる：**{app:cocoindex}。',
-      '**フレームワークではなく完成済みのアプリ：**[Linux向けローカルAIアプリ一覧](/power-local-llm/best-local-ai-apps-for-linux)。**別のパソコン：**[Mac](/power-local-llm/best-local-rag-frameworks-for-mac)と[Windows](/power-local-llm/best-local-rag-frameworks-for-windows)向けのフレームワーク一覧。',
+      '**フレームワークではなく完成済みのアプリ：**[Linux向けローカルAIアプリ一覧](/power-local-llm/best-local-ai-apps-for-linux)。**別のパソコン：**[Mac](/power-local-llm/best-local-rag-frameworks-for-mac)と[Windows](/power-local-llm/best-local-rag-frameworks-for-windows)向けのフレームワーク一覧。', '**Dockerホストで出典付きの回答と承認制の操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -102,9 +102,12 @@ export const copy: ListCopy = {
       why: '**CocoIndexは、増分インデックス作成のためのApache-2.0ライセンスのPythonフレームワークで、変更された入力だけを再処理するため、ドキュメントの索引が最新に保たれます。**[導入ページ](https://cocoindex.io/docs/getting_started/installation)はPython 3.11〜3.13と、x86_64またはarm64でglibc 2.28以降のLinuxを挙げており、[README](https://github.com/cocoindex-io/cocoindex)はPDFに対するベクトル索引付きの検索パイプラインを示しています。',
       skip: '完成済みの質問応答ツールが欲しい場合は見送ってください。索引を用意して更新するもので、READMEの例の一覧にはPDFからRAG用インデックスを作るパイプラインと、付属のチャットモデルではなくsentence-transformersを使うコード埋め込みの例が含まれています。[トップページ](https://cocoindex.io)にはオープンソースのフレームワークと並んで有料のPlusも載っており、ディレクトリではフリーミアムに分類しています。',
     },
+    { slug: 'ragleap-core', role: '承認制アシスタントを備えた文書回答サーバー', bestFor: '出典付きの回答と操作',
+      why: '**RagLeap CoreはMITライセンスで自分で運用するサーバーです。READMEによると、自分の文書から回答し、元のファイルを示します。** [README](https://github.com/ragleap/ragleap-core)には、ハイブリッド検索、承認を待ってから操作するアシスタント、Ollamaを使うローカル構成、そしてPythonパッケージragleap-ragとして公開されている検索エンジンが挙げられています。',
+      skip: '開発元がLinuxデスクトップで確認した導入方法を求める方には向きません。Docker Engineが必要で、READMEによるとLinuxデスクトップはまだ検証されていません。標準の設定はクラウドのモデルを使うため、テキストをサーバー内に置きたい場合はOllamaを選んでください。' },
   ],
   table: {
-    title: '8つの推奨ツールの比較',
+    title: '9つの推奨ツールの比較',
     text: '行を横に読むと1つのツールを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。表の情報はすべてディレクトリの記録に基づいています。',
   },
   how: {
@@ -146,11 +149,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Linux向けのおすすめのローカルRAGフレームワークは？', a: 'プログラム、ライブラリ、サーバーのどれが欲しいかで変わります。lilbeeはx86_64向けの1回の導入で済む選択肢、PrivateGPTはuvで入れてOllamaなどのモデルサーバーに載せるもの、DocsGPTはDockerで動かすもの、RAGFlow、Dify、MaxKB、Onyxはセルフホスト型サーバーで、CocoIndexは土台にできるPythonライブラリです。それぞれの理由は上の各項目に書いています。' },
       { q: 'これらのフレームワークはarm64のLinuxで動きますか？', a: '開発元によって答えが違います。lilbeeはLinux版をx86_64のみ挙げ、CocoIndexはx86_64またはarm64でglibc 2.28以降を挙げています。サーバー型の推奨ツールについては、あてにする前に、開発元のイメージやパッケージの一覧で自分のアーキテクチャを確認してください。' },
-      { q: 'LinuxでRAGフレームワークを使うのにDockerは必要ですか？', a: 'DocsGPTのワンコマンドのインストーラーはDockerが必須で、pipでの導入も文書化されています（Python 3.12以降と自前のPostgreSQL、Redis）。RAGFlowはDocker 24.0.0以降とCompose v2.26.1以降、Difyは稼働中のDockerデーモンとCompose v2.35.0以降を挙げ、MaxKBはdocker runコマンドで導入し、OnyxはDockerとKubernetesでの展開を挙げています。lilbee、PrivateGPT、CocoIndexはコンテナなしの導入を挙げており、lilbeeはDockerイメージも用意しています。' },
+      { q: 'LinuxでRAGフレームワークを使うのにDockerは必要ですか？', a: 'DocsGPTのワンコマンドのインストーラーはDockerが必須で、pipでの導入も文書化されています（Python 3.12以降と自前のPostgreSQL、Redis）。RAGFlowはDocker 24.0.0以降とCompose v2.26.1以降、Difyは稼働中のDockerデーモンとCompose v2.35.0以降を挙げ、MaxKBはdocker runコマンドで導入し、OnyxはDockerとKubernetesでの展開を挙げています。lilbee、PrivateGPT、CocoIndexはコンテナなしの導入を挙げており、lilbeeはDockerイメージも用意しています。RagLeap CoreはLinuxではDocker Engineが必要です。' },
       { q: 'これらのサーバーにはどのくらいのハードウェアが必要ですか？', a: 'RAGFlowのREADMEは開始構成としてCPU 4コア、RAM 16GB、空きディスク50GBを推奨し、DifyのREADMEはCPU 2コア以上とRAM 4GiB以上を挙げ、OnyxのREADMEはLiteモードがメモリー1GB未満で動く一方、ドキュメントのインデックス化は行わないと述べています。RAGFlowのREADMEが述べるとおり、ローカルモデルにはそれに加えてリソースが必要です。' },
       { q: 'RAGフレームワークとベクトルデータベースの違いは何ですか？', a: 'フレームワークはファイルを読み込んで分割し、埋め込みを作り、該当箇所を取り出してモデルを呼び出します。ベクトルデータベースは埋め込みを保存し、近いものを探します。[LangChainのRAGのページ](https://docs.langchain.com/oss/python/langchain/rag)は、ベクトルストアを文書の断片とその埋め込みを保持する部分と説明しています。[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)ではベクトルデータベースも比較しています。' },
       { q: 'これらのツールはLinuxでローカルモデルを使えますか？', a: '使えますが、方法はそれぞれ違います。lilbeeはCUDA版やROCm版で自分でモデルを動かし、PrivateGPTとDocsGPTはOllamaなどのモデルサーバーに接続し、OnyxはOllama、LiteLLM、vLLMを挙げ、RAGFlowとDifyではモデル提供元を追加します。「動作環境」の列にはローカルまたはハイブリッドと表示され、ハイブリッドのツールはオンラインのモデルも呼び出せます。' },
-      { q: 'これらのRAGフレームワークのうち、無料のものはどれですか？', a: 'lilbee、PrivateGPT、RAGFlowは無料として登録されており、DocsGPT、Dify、MaxKB、Onyx、CocoIndexはフリーミアムです。DocsGPT、Onyx、CocoIndexは、各自のページで有料やエンタープライズの選択肢に言及しています。ホスト型モデルの提供元は自社のAPIに課金することがあるため、接続するモデルを確認してください。' },
+      { q: 'これらのRAGフレームワークのうち、無料のものはどれですか？', a: 'lilbee、PrivateGPT、RAGFlowは無料として登録されており、DocsGPT、Dify、MaxKB、Onyx、CocoIndexはフリーミアムです。DocsGPT、Onyx、CocoIndexは、各自のページで有料やエンタープライズの選択肢に言及しています。ホスト型モデルの提供元は自社のAPIに課金することがあるため、接続するモデルを確認してください。RagLeap Coreも無料に分類されています。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: 'PromptQuorumは、執筆時点でこのページのツールとアフィリエイト関係になく、ここにあるどのリンクも報酬を生みません。' },
     ],
   },

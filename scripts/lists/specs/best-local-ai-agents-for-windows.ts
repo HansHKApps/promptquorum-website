@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-agents-for-windows/ko'
 // Autonomous task agents only; picks chosen for Windows: installer signing and SmartScreen, Windows version and x64, npm or PowerShell install route, OS sandbox on Windows, price model.
 // Each pick was read on the maker's own page, README or release notes on 2026-12-26.
 export const en: ListCopy = {
-  title: 'Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC',
-  seoTitle: 'Best Local AI Agents for Windows: 10 Picks for a PC',
-  metaDescription: 'Ten local AI agents for Windows that do multi-step tasks: Atomic Agent, Zeraix, Aiden, Local, Abu and more. Installer, signing, price, licence per app.',
-  twitterDescription: 'Which local AI agent should you pick on Windows? Ten agents compared by installer, signing, price, licence and the approval and sandbox behaviour the makers document.',
-  intro: 'Ten apps cover the main ways to let a local AI agent do multi-step tasks on Windows: {app:penguinharness}, {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} and {app:kruvo}. This list is for agents that carry out a task on your PC; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged autonomous agents.',
+  title: 'Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC',
+  seoTitle: 'Best Local AI Agents for Windows: 11 Picks for a PC',
+  metaDescription: 'Eleven local AI agents for Windows that do multi-step tasks: Atomic Agent, Zeraix, Aiden, Local, Abu and more. Installer, signing, price, licence per app.',
+  twitterDescription: 'Which local AI agent should you pick on Windows? Eleven agents compared by installer, signing, price, licence and the approval and sandbox behaviour the makers document.',
+  intro: 'Eleven apps cover the main ways to let a local AI agent do multi-step tasks on Windows: {app:ragleap-core}, {app:penguinharness}, {app:voik}, {app:atomic-agent}, {app:zeraix}, {app:aiden}, {app:local-by-base-compute}, {app:local-operator}, {app:abu}, {app:cowork-os} and {app:kruvo}. This list is for agents that carry out a task on your PC; for every device see the [local AI agents list](/power-local-llm/best-local-ai-agents). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Windows apps tagged autonomous agents.',
   audience: 'Windows users who want an agent that carries out multi-step tasks on their own PC, and want to know the installer, signing and permissions of each one',
   readTime: '9 min read',
   primaryTerm: 'local ai agents for windows',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Ten local AI agents for Windows are picked by installer, signing, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.',
+    one: 'Eleven local AI agents for Windows are picked by installer, signing, price and how much they may do on their own, with platforms, price and licence read from each app’s directory record.',
     plain: 'A local AI agent takes a goal, plans the steps, uses tools such as files, a shell or a browser and keeps going until the job is done, which a chat window does not. “Local” means the app runs on your own PC and can use a model you host. Many also offer hosted models, so check the Runs column.',
     items: [
       'A signed Windows download in developer preview: {app:atomic-agent}. A free Apache-2.0 workspace for Windows 10 and 11: {app:zeraix}.',
@@ -44,7 +44,7 @@ export const en: ListCopy = {
       'A desktop agent with four access profiles: {app:cowork-os}. A closed-source agent with .exe and .msi installers: {app:kruvo}.',
       'Operating apps by voice with your own Ollama model or cloud key: {app:voik} (closed source, paid after 7 days).',
       'Before you connect real files or accounts, read each app’s approval and sandbox settings; coding agents, browser agents and phone assistants are separate jobs with their own lists.',
-      'Building your own agents on a model you choose: {app:penguinharness}.',
+      'Building your own agents on a model you choose: {app:penguinharness}.', 'Self-hosted assistants with an approval step, run in Docker Desktop on Windows: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -58,7 +58,7 @@ export const en: ListCopy = {
       '**Open models on your own PC with no account:** {app:local-by-base-compute} and {app:zeraix}, whose makers say the local core needs no account. **Approval profiles you can tune:** {app:cowork-os} and {app:local-operator}.',
       '**You want to speak a task and choose the model yourself, including a local Ollama model:** {app:voik}.',
       '**Your own agents with browser and desktop control:** {app:penguinharness}.',
-      '**Another job or device:** [Mac](/power-local-llm/best-local-ai-agents-for-mac) and [open-source](/power-local-llm/best-local-ai-agents-open-source) agent lists, [computer-use agents](/power-local-llm/best-local-computer-use-agents), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).',
+      '**Another job or device:** [Mac](/power-local-llm/best-local-ai-agents-for-mac) and [open-source](/power-local-llm/best-local-ai-agents-open-source) agent lists, [computer-use agents](/power-local-llm/best-local-computer-use-agents), [terminal coding agents](/power-local-llm/best-local-terminal-coding-agents) and [personal assistants](/power-local-llm/best-local-ai-personal-assistants).', '**Document answers and approval-gated actions in Docker Desktop:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -132,9 +132,12 @@ export const en: ListCopy = {
       why: '**PenguinHarness is a free, Apache-2.0 workbench that, according to [its maker](https://github.com/Prism-Shadow/penguin-harness), runs AI agents with plugins, MCP servers, editable memory and scheduled tasks.** Agents can operate a browser and desktop programs. It ships as a desktop app for Mac, Windows and Linux, a web app and a command line, with cloud models or a server you run.',
       skip: 'Skip it if you need a published privacy policy or a stable release: PromptQuorum found no privacy policy on the maker’s site or repository (read on 2 January 2027), and the security policy says the project is before version 1.0. Agents can run commands, so check the sandbox and permission mode first. A cloud model receives your prompts and the files an agent reads.',
     },
+    { slug: 'ragleap-core', role: 'Self-Hosted Assistants That Act After Your Approval', bestFor: 'Document answers plus approved actions',
+      why: '**RagLeap Core is MIT-licensed server software that, according to its README, answers from your own documents and lets role-based AI assistants propose actions for your approval.** The [README](https://github.com/ragleap/ragleap-core) says autonomy is off by default, chat and embeddings can run locally with Ollama, and one command installs it with Docker.',
+      skip: 'Skip it if you do not want Docker: on Windows the README asks for Docker Desktop with WSL 2 and Git for Windows, and says the installer has been run on two Windows machines so far. Choose Ollama at setup if text should stay on your PC.' },
   ],
   table: {
-    title: 'Comparison of the 10 Picks',
+    title: 'Comparison of the 11 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {
@@ -178,8 +181,8 @@ export const en: ListCopy = {
       { q: 'Which of these local AI agents have a signed Windows installer?', a: 'Atomic Agent’s README says its Windows binaries are Authenticode-signed. Abu’s README, CoWork OS’s README and Kruvo’s download page say their Windows installers are not signed and SmartScreen can warn, and the pages read for Zeraix, Local, Local Operator and Aiden do not say, so check the maker’s page before you install. Voik’s site says its Windows beta is not signed.' },
       { q: 'Does a local AI agent on Windows run inside a sandbox?', a: 'Not always. Abu’s README says Windows has no OS-enforced sandbox and describes shell containment there as advisory, and Zeraix’s README says approval modes do not replace sandbox isolation. PromptQuorum has not checked these statements, so keep a backup in every case.' },
       { q: 'Which of these Windows agents run the model on the PC itself?', a: 'Several can. According to the makers, Atomic Agent runs models through llama.cpp, Zeraix downloads and runs GGUF models, Local runs open models on your computer, and Aiden, Local Operator, CoWork OS, Kruvo and Abu can use Ollama. The Runs column shows Local or Hybrid, and a hybrid agent can also use hosted models. Voik’s site says it can use a local model through Ollama or a compatible program.' },
-      { q: 'Which of these Windows agents are free and open source?', a: 'Atomic Agent (MIT), Local Operator (MIT), CoWork OS (MIT), Zeraix (Apache-2.0), Abu (Apache-2.0) and Aiden (AGPL-3.0) publish their licence, while Local and Kruvo are closed source. Abu is listed as freemium because of an Enterprise edition, and Kruvo is listed as freemium as well. Check each review for limits and optional paid parts. Voik is closed source and, with your own AI, is paid after 7 free days.' },
-      { q: 'Do I need Node.js or PowerShell to install these agents?', a: 'Only for some. Aiden’s README lists Node.js 20 or 22 and an npm install, and Atomic Agent, Local Operator and CoWork OS document PowerShell commands, while Zeraix, Abu and Kruvo offer an installer. Open the maker’s page linked in each pick for the current way to install.' },
+      { q: 'Which of these Windows agents are free and open source?', a: 'Atomic Agent (MIT), Local Operator (MIT), CoWork OS (MIT), Zeraix (Apache-2.0), Abu (Apache-2.0) and Aiden (AGPL-3.0) publish their licence, while Local and Kruvo are closed source. Abu is listed as freemium because of an Enterprise edition, and Kruvo is listed as freemium as well. Check each review for limits and optional paid parts. Voik is closed source and, with your own AI, is paid after 7 free days. RagLeap Core is free and MIT-licensed as well.' },
+      { q: 'Do I need Node.js or PowerShell to install these agents?', a: 'Only for some. Aiden’s README lists Node.js 20 or 22 and an npm install, and Atomic Agent, Local Operator and CoWork OS document PowerShell commands, while Zeraix, Abu and Kruvo offer an installer. Open the maker’s page linked in each pick for the current way to install. RagLeap Core’s Windows route is a PowerShell command and needs Docker Desktop.' },
       { q: 'Where are agents that write code, browse the web or work as personal assistants?', a: 'They have their own lists. Agents that write code in a terminal are in the [terminal coding agents list](/power-local-llm/best-local-terminal-coding-agents), agents that control a screen or a browser are in the [computer-use agents list](/power-local-llm/best-local-computer-use-agents), and agents for mail and notes are in the [personal assistants list](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'Does PromptQuorum earn money from these links?', a: 'PromptQuorum has no affiliate relationship with the apps on this page at the time of writing, and no link here earns a commission.' },
     ],

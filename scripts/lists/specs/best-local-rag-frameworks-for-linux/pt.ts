@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores frameworks RAG locais para Linux: 8 opções para instalar e usar como base',
-  seoTitle: 'Melhores frameworks RAG locais para Linux: 8 opções',
-  metaDescription: 'Oito frameworks RAG para Linux: lilbee, PrivateGPT, DocsGPT, RAGFlow e Dify, com instalação, necessidade de Docker, arquitetura de CPU e licença.',
-  twitterDescription: 'Qual framework RAG instalar no Linux? Oito opções organizadas por forma de instalação, necessidade de Docker, hardware e arquitetura de CPU, com dados da página de cada desenvolvedor.',
-  intro: 'Oito ferramentas cobrem as principais formas de criar respostas sobre seus próprios arquivos no Linux: {app:lilbee}, {app:privategpt}, {app:docsgpt}, {app:ragflow}, {app:dify}, {app:maxkb}, {app:onyx} e {app:cocoindex}. Esta lista é de frameworks RAG, isto é, bibliotecas, mecanismos e servidores sobre os quais você constrói ou que você mesmo executa; para um app pronto, use a [lista de apps de IA local para Linux](/power-local-llm/best-local-ai-apps-for-linux). O guia mais amplo [Melhores ferramentas RAG locais](/local-llms/best-local-rag-tools) compara apps de chat, frameworks e bancos de dados vetoriais para qualquer computador. As formas de instalação vêm da página de cada desenvolvedor, e a tabela final reúne as {N} ferramentas de Linux do diretório marcadas como frameworks RAG.',
+  title: 'Melhores frameworks RAG locais para Linux: 9 opções para instalar e usar como base',
+  seoTitle: 'Melhores frameworks RAG locais para Linux: 9 opções',
+  metaDescription: 'Nove frameworks RAG para Linux: lilbee, PrivateGPT, DocsGPT, RAGFlow e Dify, com instalação, necessidade de Docker, arquitetura de CPU e licença.',
+  twitterDescription: 'Qual framework RAG instalar no Linux? Nove opções organizadas por forma de instalação, necessidade de Docker, hardware e arquitetura de CPU, com dados da página de cada desenvolvedor.',
+  intro: 'Nove ferramentas cobrem as principais formas de criar respostas sobre seus próprios arquivos no Linux: {app:ragleap-core}, {app:lilbee}, {app:privategpt}, {app:docsgpt}, {app:ragflow}, {app:dify}, {app:maxkb}, {app:onyx} e {app:cocoindex}. Esta lista é de frameworks RAG, isto é, bibliotecas, mecanismos e servidores sobre os quais você constrói ou que você mesmo executa; para um app pronto, use a [lista de apps de IA local para Linux](/power-local-llm/best-local-ai-apps-for-linux). O guia mais amplo [Melhores ferramentas RAG locais](/local-llms/best-local-rag-tools) compara apps de chat, frameworks e bancos de dados vetoriais para qualquer computador. As formas de instalação vêm da página de cada desenvolvedor, e a tabela final reúne as {N} ferramentas de Linux do diretório marcadas como frameworks RAG.',
   audience: 'Usuários de Linux que querem criar ou executar recuperação sobre seus próprios documentos com modelos na própria máquina ou servidor',
   readTime: '8 min de leitura',
   primaryTerm: 'frameworks RAG locais para Linux',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Oito ferramentas RAG para Linux escolhidas por forma de instalação, arquitetura de CPU, necessidade de Docker e de hardware e quanto você quer programar, com dados de instalação lidos na página de cada desenvolvedor.',
+    one: 'Nove ferramentas RAG para Linux escolhidas por forma de instalação, arquitetura de CPU, necessidade de Docker e de hardware e quanto você quer programar, com dados de instalação lidos na página de cada desenvolvedor.',
     plain: 'RAG (geração aumentada por recuperação) significa que um modelo responde a partir de trechos encontrados nos seus próprios arquivos, e não só da memória dele. Um framework é o conjunto de ferramentas que divide os arquivos em trechos, os indexa e entrega os melhores a um modelo. “Local” significa que o modelo e o índice rodam na sua própria máquina ou servidor; várias ferramentas também podem chamar modelos online, então confira a coluna Execução.',
     items: [
       'Uma instalação com muitos caminhos no Linux: {app:lilbee}. uv mais o seu próprio servidor de modelos: {app:privategpt}. Um servidor com Docker: {app:docsgpt}.',
       'Servidores que você implanta com Docker: {app:ragflow}, {app:dify}, {app:maxkb} e {app:onyx}. Uma biblioteca Python que acompanha arquivos que mudam: {app:cocoindex}.',
       'Arquitetura: {app:lilbee} cita compilações de Linux só para x86_64, e {app:cocoindex} cita x86_64 e arm64.',
       'Hardware: {app:ragflow} recomenda 4 núcleos de CPU, 16 GB de RAM e 50 GB de disco livre, e {app:dify} cita pelo menos 2 núcleos de CPU e 4 GiB de RAM.',
-      'Um app pronto em vez de um framework tem a sua própria lista: veja a [lista de apps de IA local para Linux](/power-local-llm/best-local-ai-apps-for-linux).',
+      'Um app pronto em vez de um framework tem a sua própria lista: veja a [lista de apps de IA local para Linux](/power-local-llm/best-local-ai-apps-for-linux).', 'Um servidor para Docker Engine com assistentes sob aprovação: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**Um servidor de respostas sobre documentos com Docker:** {app:docsgpt}. **Análise profunda de documentos em um host Docker com recursos sobrando:** {app:ragflow}.',
       '**Fluxos de trabalho e uma base de conhecimento em um só servidor:** {app:dify}. **Um servidor de base de conhecimento com um comando docker run:** {app:maxkb}. **Busca nos apps conectados de uma equipe:** {app:onyx}.',
       '**Você escreve Python e seus arquivos mudam com frequência:** {app:cocoindex}.',
-      '**Um app pronto em vez de um framework:** a [lista de apps de IA local para Linux](/power-local-llm/best-local-ai-apps-for-linux). **Outro computador:** as listas de frameworks para [Mac](/power-local-llm/best-local-rag-frameworks-for-mac) e [Windows](/power-local-llm/best-local-rag-frameworks-for-windows).',
+      '**Um app pronto em vez de um framework:** a [lista de apps de IA local para Linux](/power-local-llm/best-local-ai-apps-for-linux). **Outro computador:** as listas de frameworks para [Mac](/power-local-llm/best-local-rag-frameworks-for-mac) e [Windows](/power-local-llm/best-local-rag-frameworks-for-windows).', '**Respostas com fonte e ações aprovadas em um host Docker:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -102,9 +102,12 @@ export const copy: ListCopy = {
       why: '**O CocoIndex é um framework Python com licença Apache-2.0 para indexação incremental: ele reprocessa só as entradas que mudaram, de modo que um índice dos seus documentos se mantém atualizado.** [A página de instalação](https://cocoindex.io/docs/getting_started/installation) cita Python 3.11 a 3.13 e Linux em x86_64 ou arm64 com glibc 2.28 ou mais recente, e o [README](https://github.com/cocoindex-io/cocoindex) mostra um pipeline de recuperação sobre PDFs com um índice vetorial.',
       skip: 'Descarte-o se você quer uma ferramenta de perguntas e respostas pronta: ele prepara e atualiza o índice, e a lista de exemplos do README inclui um pipeline de PDF para um índice RAG e um exemplo de embeddings de código que usa sentence-transformers em vez de um modelo de chat incluído. [A página inicial](https://cocoindex.io) também cita uma oferta paga Plus ao lado do framework de código aberto, e o diretório o lista como freemium.',
     },
+    { slug: 'ragleap-core', role: 'Servidor de respostas sobre documentos com assistentes sob aprovação', bestFor: 'Respostas com fonte e ações',
+      why: '**RagLeap Core é um servidor com licença MIT que você mesmo hospeda e que, segundo o README, responde a partir dos seus documentos apontando o arquivo de origem.** O [README](https://github.com/ragleap/ragleap-core) cita busca híbrida, assistentes cujas ações aguardam a sua aprovação, uma opção local com o Ollama e o mecanismo de recuperação publicado como o pacote Python ragleap-rag.',
+      skip: 'Não é para você se procura uma instalação verificada pelo desenvolvedor em um desktop Linux: ele precisa do Docker Engine, e o README diz que desktops Linux ainda não foram verificados. A configuração padrão usa um modelo na nuvem; escolha o Ollama se o texto precisar ficar no seu servidor.' },
   ],
   table: {
-    title: 'Comparação das 8 opções',
+    title: 'Comparação das 9 opções',
     text: 'Leia uma linha para comparar uma ferramenta ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados da tabela vêm dos registros do diretório.',
   },
   how: {
@@ -146,11 +149,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Qual é o melhor framework RAG local para Linux?', a: 'Depende de você querer um programa, uma biblioteca ou um servidor. O lilbee é a escolha de instalação única para x86_64, o PrivateGPT se instala com uv sobre um servidor de modelos como o Ollama, o DocsGPT roda no Docker, RAGFlow, Dify, MaxKB e Onyx são servidores auto-hospedados, e o CocoIndex é a biblioteca Python para construir. As opções acima dão o motivo de cada uma.' },
       { q: 'Estes frameworks rodam em Linux arm64?', a: 'Os desenvolvedores respondem de formas diferentes. O lilbee cita compilações de Linux só para x86_64, e o CocoIndex cita x86_64 ou arm64 com glibc 2.28 ou mais recente. Para as opções do tipo servidor, confira a lista de imagens ou pacotes do desenvolvedor para a sua arquitetura antes de contar com elas.' },
-      { q: 'Preciso de Docker no Linux para um framework RAG?', a: 'O instalador de um só comando do DocsGPT exige Docker, e uma instalação com pip também está documentada (Python 3.12 ou mais recente com o seu próprio PostgreSQL e Redis). O RAGFlow cita Docker 24.0.0 ou mais recente e Compose v2.26.1 ou mais recente, o Dify cita um daemon do Docker em execução e Compose v2.35.0 ou mais recente, o MaxKB se instala com um comando docker run, e o Onyx cita implantações com Docker e Kubernetes. lilbee, PrivateGPT e CocoIndex citam instalações sem contêiner, e o lilbee também oferece imagens Docker.' },
+      { q: 'Preciso de Docker no Linux para um framework RAG?', a: 'O instalador de um só comando do DocsGPT exige Docker, e uma instalação com pip também está documentada (Python 3.12 ou mais recente com o seu próprio PostgreSQL e Redis). O RAGFlow cita Docker 24.0.0 ou mais recente e Compose v2.26.1 ou mais recente, o Dify cita um daemon do Docker em execução e Compose v2.35.0 ou mais recente, o MaxKB se instala com um comando docker run, e o Onyx cita implantações com Docker e Kubernetes. lilbee, PrivateGPT e CocoIndex citam instalações sem contêiner, e o lilbee também oferece imagens Docker. No Linux, o RagLeap Core precisa do Docker Engine.' },
       { q: 'De quanto hardware estes servidores precisam?', a: 'O README do RAGFlow recomenda uma configuração inicial de 4 núcleos de CPU, 16 GB de RAM e 50 GB de disco livre, o README do Dify cita pelo menos 2 núcleos de CPU e 4 GiB de RAM, e o README do Onyx diz que o modo Lite precisa de menos de 1 GB de memória, mas não indexa documentos. Modelos locais precisam de recursos adicionais, como observa o README do RAGFlow.' },
       { q: 'Qual a diferença entre um framework RAG e um banco de dados vetorial?', a: 'Um framework carrega arquivos, divide-os, cria embeddings, recupera trechos e chama um modelo, enquanto um banco de dados vetorial armazena os embeddings e encontra os mais próximos. [A página de RAG do LangChain](https://docs.langchain.com/oss/python/langchain/rag) descreve um armazenamento vetorial como a parte que guarda os trechos de documentos e seus embeddings. O guia [Melhores ferramentas RAG locais](/local-llms/best-local-rag-tools) compara bancos de dados vetoriais.' },
       { q: 'Estas ferramentas podem usar modelos locais no Linux?', a: 'Sim, de formas diferentes. O lilbee executa os modelos por conta própria com compilações CUDA ou ROCm, PrivateGPT e DocsGPT se conectam a um servidor de modelos como o Ollama, o Onyx cita Ollama, LiteLLM e vLLM, e no RAGFlow e no Dify você adiciona provedores de modelos. A coluna Execução mostra Local ou Híbrido, e uma ferramenta híbrida também pode chamar modelos online.' },
-      { q: 'Quais destes frameworks RAG são gratuitos?', a: 'lilbee, PrivateGPT e RAGFlow constam como gratuitos, e DocsGPT, Dify, MaxKB, Onyx e CocoIndex como freemium; DocsGPT, Onyx e CocoIndex citam opções pagas ou empresariais nas próprias páginas. Um provedor de modelos hospedados pode cobrar pela própria API, então confira qual modelo você conecta.' },
+      { q: 'Quais destes frameworks RAG são gratuitos?', a: 'lilbee, PrivateGPT e RAGFlow constam como gratuitos, e DocsGPT, Dify, MaxKB, Onyx e CocoIndex como freemium; DocsGPT, Onyx e CocoIndex citam opções pagas ou empresariais nas próprias páginas. Um provedor de modelos hospedados pode cobrar pela própria API, então confira qual modelo você conecta. O RagLeap Core também consta como gratuito.' },
       { q: 'A PromptQuorum ganha dinheiro com estes links?', a: 'A PromptQuorum não tem nenhuma relação de afiliação com as ferramentas desta página no momento da redação, e nenhum link aqui gera comissão.' },
     ],
   },

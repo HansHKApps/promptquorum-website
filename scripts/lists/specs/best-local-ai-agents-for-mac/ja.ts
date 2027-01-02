@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAIエージェントおすすめ11選：Mac上で複数ステップの作業を任せる',
-  seoTitle: 'Mac向けローカルAIエージェントおすすめ11選と選び方',
-  metaDescription: 'Macで複数ステップの作業を任せられるローカルAIエージェント11個を紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。',
-  twitterDescription: 'MacにはどのローカルAIエージェントが向いている？チップ、入手方法、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで11個を比較します。',
-  intro: 'MacでローカルAIエージェントに複数ステップの作業を任せる主な方法を、11個のアプリで押さえます：{app:sandboxd}、{app:penguinharness}、{app:voik}、{app:abu}、{app:grux-ai}、{app:local-by-base-compute}、{app:coil}、{app:cogitae}、{app:eigent}、{app:agenvoy}、{app:zeraix}。このリストはMac上で作業を実行するエージェントが対象です。すべての端末を対象にした一覧は[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には「自律エージェント」タグが付いたMacアプリ{N}件を載せています。',
+  title: 'Mac向けローカルAIエージェントおすすめ12選：Mac上で複数ステップの作業を任せる',
+  seoTitle: 'Mac向けローカルAIエージェントおすすめ12選と選び方',
+  metaDescription: 'Macで複数ステップの作業を任せられるローカルAIエージェント12個を紹介。Abu、Grux AI、Local、Coil、Cogitaeなど。チップ、入手方法、価格、ライセンスを整理します。',
+  twitterDescription: 'MacにはどのローカルAIエージェントが向いている？チップ、入手方法、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで12個を比較します。',
+  intro: 'MacでローカルAIエージェントに複数ステップの作業を任せる主な方法を、12個のアプリで押さえます：{app:ragleap-core}、{app:sandboxd}、{app:penguinharness}、{app:voik}、{app:abu}、{app:grux-ai}、{app:local-by-base-compute}、{app:coil}、{app:cogitae}、{app:eigent}、{app:agenvoy}、{app:zeraix}。このリストはMac上で作業を実行するエージェントが対象です。すべての端末を対象にした一覧は[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取得しており、末尾の表には「自律エージェント」タグが付いたMacアプリ{N}件を載せています。',
   audience: '自分のMac上で複数ステップの作業をこなすエージェントを探し、各アプリのチップ、入手方法、権限を知りたいMacユーザー',
   readTime: '9分で読める',
   primaryTerm: 'Mac向けローカルAIエージェント',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けローカルAIエージェント11個を、チップ、入手方法、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録によります。',
+    one: 'Mac向けローカルAIエージェント12個を、チップ、入手方法、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録によります。',
     plain: 'ローカルAIエージェントは、目標を受け取って手順を計画し、ファイル、シェル、ブラウザなどのツールを使って作業が終わるまで進めます。チャット画面だけではできないことです。「ローカル」とは、アプリが自分のMac上で動き、自分でホストするモデルも使えるという意味です。クラウドのモデルも使えるアプリが多いので、「動作環境」列を確認してください。',
     items: [
       'macOSのサンドボックス付きオープンソース：{app:abu}。シェルコマンドを元に戻せる無料MITアプリ：{app:grux-ai}。',
@@ -34,7 +34,7 @@ export const copy: ListCopy = {
       '自分のOllamaモデルやクラウドキーで、音声でアプリを操作：{app:voik}（クローズドソース、7日後は有料）。',
       '実際のファイルやアカウントをつなぐ前に、各アプリの承認とサンドボックスの設定を読んでください。コーディングエージェント、ブラウザエージェント、スマホ向けアシスタントは別の用途で、それぞれ専用のリストがあります。',
       '選んだモデルで自分のエージェントを作る：{app:penguinharness}。',
-      '定期実行のエージェントと小さなアプリを個別のコンテナで：{app:sandboxd}。',
+      '定期実行のエージェントと小さなアプリを個別のコンテナで：{app:sandboxd}。', '承認の手順があるセルフホスト型アシスタントをMacのDocker Desktopで：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -49,7 +49,7 @@ export const copy: ListCopy = {
       '**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**{app:voik}。',
       '**ブラウザーやデスクトップも操作する自作エージェント：** {app:penguinharness}。',
       '**別の用途や別の端末：**[Windows](/power-local-llm/best-local-ai-agents-for-windows)と[オープンソース](/power-local-llm/best-local-ai-agents-open-source)のリスト、[コンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ターミナル型コーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/power-local-llm/best-local-ai-personal-assistants)。',
-      '**それぞれ専用のDockerコンテナで動くエージェントと小さなアプリ：**{app:sandboxd}。',
+      '**それぞれ専用のDockerコンテナで動くエージェントと小さなアプリ：**{app:sandboxd}。', '**Docker Desktopで文書回答と承認制の操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -130,9 +130,12 @@ export const copy: ListCopy = {
       why: '**sandboxdはMITライセンスの無料ツールで、[README](https://github.com/tastyeffectco/sandboxd)によれば、自分のパソコンやサーバー上の分離されたコンテナでAIエージェントを動かし、アプリを作ります。** エージェントはスケジュールに沿って作業でき、Ollama、LM Studio、その他の互換エンドポイントに接続できます。1コマンドのインストールにはDocker（Compose）とgitが必要で、macOSとWindows向けのデスクトップ版プレビューもあります。',
       skip: 'Dockerを使いたくない場合や、最初から堅く締めた構成が必要な場合は向きません。READMEによれば、APIの認証は既定で無効で、分離は仮想マシンではなくコンテナによるものです。エンジンはDockerソケットをマウントし、セルフホスト環境は無効にしない限り匿名の利用情報を送信します。デスクトップ版は未署名のプレビューとされています。',
     },
+    { slug: 'ragleap-core', role: '承認を受けてから動くセルフホスト型アシスタント', bestFor: '文書への回答と承認制の操作',
+      why: '**RagLeap CoreはMITライセンスのサーバーソフトで、READMEによると自分の文書をもとに回答し、役割ごとのAIアシスタントが操作を提案して、利用者の承認を待ちます。** [README](https://github.com/ragleap/ragleap-core)は、自律動作は初期状態でオフであること、チャットと埋め込みはOllamaでローカル実行できること、Docker上に1つのコマンドで導入できることを説明しています。',
+      skip: 'ネイティブのMacアプリや、開発元がMacで確認した導入方法を求める方には向きません。Docker Desktopが必要で、READMEによるとmacOSのデスクトップはまだ検証されていません。テキストをMac内に置きたい場合は導入時にOllamaを選んでください。' },
   ],
   table: {
-    title: '11個のおすすめの比較',
+    title: '12個のおすすめの比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューを開きます。情報はすべてディレクトリ記録によります。',
   },
   how: {
@@ -176,7 +179,7 @@ export const copy: ListCopy = {
       { q: 'これらのローカルAIエージェントのうち、Intel Macで動くものは？', a: 'AbuとEigentは、READMEとダウンロードページによればIntel向けビルドを別に提供しています。CogitaeはIntel Macを挙げていますが、変更履歴ではMLXモデルがApple silicon向けとされています。Grux AI、Coil、Local、ZeraixはApple siliconと記載し、AgenvoyのREADMEにはチップの記載がありません。お使いのMacについては開発元のページで確認してください。Voikの公式サイトが対応としているのはApple siliconのみです。sandboxdの最新のmacOSデスクトップ版プレビューはx64（Intel）向けのDMGです。' },
       { q: 'macOSのサンドボックスがあれば、ローカルAIエージェントがファイルを壊すのを防げますか？', a: '被害を抑えられることはありますが、リスクをなくすアプリはありません。開発元によると、AbuはSeatbeltでシェルコマンドのファイルアクセスをワークスペースに限定し、Agenvoyはsandbox-execの下でコマンドを実行し、承認しない限りネットワークをオフにします。PromptQuorumはこれらの保護機能を確認していません。Grux AIは代わりに元に戻す機能とログを説明しています。いずれの場合もバックアップを取ってください。' },
       { q: 'これらのMac向けエージェントのうち、Mac上でモデルを動かすものは？', a: '複数あります。開発元によると、CoilはApple silicon上でオープンウェイトのモデルを、Localは自分のコンピューター上でオープンモデルを、CogitaeはApple silicon上でMLXモデルを、Grux AIはOllama経由でローカルモデルを動かし、ZeraixはGGUFモデルをダウンロードして動かします。Abu、Agenvoy、EigentはOllamaを使えます。「動作環境」列にはローカルかハイブリッドかが出ており、ハイブリッドのエージェントはホスト型モデルも使えます。Voikは公式サイトによると、Ollamaなどの互換プログラムでローカルモデルを利用できます。sandboxdはOllamaまたはLM Studioを使えます。' },
-      { q: 'これらのMac向けエージェントのうち、無料でオープンソースのものは？', a: 'Grux AI（MIT）、Abu（Apache-2.0）、Eigent（Apache-2.0）、Zeraix（Apache-2.0）、Agenvoy（AGPL-3.0）はライセンスを公開しており、Local、Coil、Cogitaeはクローズドソースです。AbuとEigentはEnterprise版や有料プランがあるためフリーミアムと分類され、Coilはページによれば買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。sandboxdはMITライセンスで公開され、任意の有料ホスティングがあるためフリーミアムに分類されています。' },
+      { q: 'これらのMac向けエージェントのうち、無料でオープンソースのものは？', a: 'Grux AI（MIT）、Abu（Apache-2.0）、Eigent（Apache-2.0）、Zeraix（Apache-2.0）、Agenvoy（AGPL-3.0）はライセンスを公開しており、Local、Coil、Cogitaeはクローズドソースです。AbuとEigentはEnterprise版や有料プランがあるためフリーミアムと分類され、Coilはページによれば買い切りの有料アプリです。制限や任意の有料部分は各レビューで確認してください。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。sandboxdはMITライセンスで公開され、任意の有料ホスティングがあるためフリーミアムに分類されています。RagLeap CoreはMITライセンスを公開しており、無料に分類されています。' },
       { q: 'これらのローカルAIエージェントはMac App Storeで入手できますか？', a: 'Coilの開発元ページは、入手先としてMac App Storeを挙げています。このリストのために読んだほかのページは、直接ダウンロード、DMG、Homebrew、1行のインストールコマンドを説明しており、Cogitaeのページは配布方法を述べていません。ストアの掲載は変わるので、現在の入手方法は各おすすめにリンクした開発元のページで確認してください。' },
       { q: 'コードを書くエージェント、ウェブを操作するエージェント、パーソナルアシスタントはどこにありますか？', a: 'それぞれ専用のリストがあります。ターミナルでコードを書くエージェントは[ターミナル型コーディングエージェントのリスト](/power-local-llm/best-local-terminal-coding-agents)、画面やブラウザを操作するエージェントは[コンピューター操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)、メールやメモを扱うエージェントは[パーソナルアシスタントのリスト](/power-local-llm/best-local-ai-personal-assistants)にあります。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか？', a: '執筆時点で、PromptQuorumはこのページのアプリとアフィリエイト関係になく、ここにあるリンクは報酬を生みません。' },

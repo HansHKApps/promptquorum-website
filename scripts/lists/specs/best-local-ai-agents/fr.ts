@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs agents IA locaux : 11 choix pour les tâches en plusieurs étapes et l’automatisation',
-  seoTitle: 'Meilleurs agents IA locaux : 11 choix pour vos tâches',
-  metaDescription: 'Onze agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.',
-  twitterDescription: 'Quel agent IA local choisir ? Onze applications pour des tâches en plusieurs étapes sur votre ordinateur ou serveur, avec plateformes, prix, licence et le comportement de validation et de bac à sable décrit par les éditeurs.',
-  intro: 'Onze applications couvrent la plupart des façons de confier des tâches en plusieurs étapes à un agent IA local sur votre propre ordinateur ou serveur : {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} et {app:deerflow}. Cette liste vous dit lequel choisir, où il tourne et ce qu’il peut faire seul. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final réunit les {N} applications marquées agents autonomes.',
+  title: 'Meilleurs agents IA locaux : 12 choix pour les tâches en plusieurs étapes et l’automatisation',
+  seoTitle: 'Meilleurs agents IA locaux : 12 choix pour vos tâches',
+  metaDescription: 'Douze agents IA locaux pour des tâches en plusieurs étapes sur votre ordinateur ou serveur : Kruvo, Abu, Eigent, Agent Zero. Plateformes, prix, licence.',
+  twitterDescription: 'Quel agent IA local choisir ? Douze applications pour des tâches en plusieurs étapes sur votre ordinateur ou serveur, avec plateformes, prix, licence et le comportement de validation et de bac à sable décrit par les éditeurs.',
+  intro: 'Douze applications couvrent la plupart des façons de confier des tâches en plusieurs étapes à un agent IA local sur votre propre ordinateur ou serveur : {app:ragleap-core}, {app:sandboxd}, {app:penguinharness}, {app:voik}, {app:kruvo}, {app:abu}, {app:eigent}, {app:local-by-base-compute}, {app:agenvoy}, {app:agent-zero}, {app:capka} et {app:deerflow}. Cette liste vous dit lequel choisir, où il tourne et ce qu’il peut faire seul. Prix, plateformes, licence et dernière mise à jour viennent de la fiche de chaque application dans le répertoire ; le tableau final réunit les {N} applications marquées agents autonomes.',
   audience: 'Les personnes qui veulent un agent qui mène des tâches en plusieurs étapes sur leur propre ordinateur ou serveur, et qui veulent savoir à quoi chacun peut accéder',
   readTime: '9 min de lecture',
   primaryTerm: 'agents IA locaux',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Onze agents IA locaux choisis selon l’endroit où ils tournent et ce qu’ils peuvent faire seuls ; prix, plateformes et licence sont lus dans la fiche de chaque application.',
+    one: 'Douze agents IA locaux choisis selon l’endroit où ils tournent et ce qu’ils peuvent faire seuls ; prix, plateformes et licence sont lus dans la fiche de chaque application.',
     plain: 'Un agent IA local reçoit un objectif, planifie les étapes, utilise des outils comme des fichiers, un shell ou un navigateur et continue jusqu’à la fin du travail, ce qu’une fenêtre de chat ne fait pas. « Local » signifie que l’application tourne sur votre propre ordinateur ou serveur et peut utiliser un modèle que vous hébergez. Beaucoup proposent aussi des modèles hébergés : vérifiez la colonne Exécution.',
     items: [
       'Agents de bureau qui demandent d’abord : {app:kruvo} (Windows, macOS, Linux) et {app:abu} (Mac, Windows).',
@@ -33,7 +33,7 @@ export const copy: ListCopy = {
       'Piloter des applis à la voix avec votre modèle Ollama ou votre clé cloud : {app:voik} (code fermé, payant après 7 jours).',
       'Les agents de code, les agents de navigateur et les assistants personnels sont d’autres usages ; le guide du code et la liste des assistants les couvrent.',
       'Créer vos agents sur le modèle de votre choix : {app:penguinharness}.',
-      'Des agents planifiés et de petites applis, chacun dans son conteneur : {app:sandboxd}.',
+      'Des agents planifiés et de petites applis, chacun dans son conteneur : {app:sandboxd}.', 'Réponses sur documents et assistants sous validation sur votre propre serveur : {app:ragleap-core}.',
     ],
   },
   which: {
@@ -49,7 +49,7 @@ export const copy: ListCopy = {
       '**Vous voulez dicter une tâche et choisir le modèle, y compris un modèle Ollama local :** {app:voik}.',
       '**Vos propres agents avec pilotage du navigateur et du bureau :** {app:penguinharness}.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows) et [les agents open source](/power-local-llm/best-local-ai-agents-open-source).',
-      '**Des agents et de petites applis qui tournent chacun dans leur conteneur Docker :** {app:sandboxd}.',
+      '**Des agents et de petites applis qui tournent chacun dans leur conteneur Docker :** {app:sandboxd}.', '**Réponses sur documents et actions que vous validez, sur votre serveur :** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -130,9 +130,12 @@ export const copy: ListCopy = {
       why: '**sandboxd est un outil gratuit sous licence MIT qui, d’après son [README](https://github.com/tastyeffectco/sandboxd), exécute des agents IA et construit des applications dans des conteneurs séparés sur votre ordinateur ou serveur.** Les agents peuvent exécuter des tâches planifiées, et vous pouvez connecter Ollama, LM Studio ou d’autres points d’accès compatibles. L’installation en une commande demande Docker avec Compose et git, et des préversions de bureau existent pour macOS et Windows.',
       skip: 'À éviter si vous ne voulez pas de Docker ou s’il vous faut une installation verrouillée d’emblée : le README indique que l’authentification de l’API est désactivée par défaut et que l’isolation repose sur des conteneurs, pas sur des machines virtuelles. Le moteur monte le socket Docker, les installations auto-hébergées envoient une télémétrie anonyme sauf si vous la désactivez, et le projet présente ses versions de bureau comme des préversions non signées.',
     },
+    { slug: 'ragleap-core', role: 'Des assistants auto-hébergés qui agissent après votre accord', bestFor: 'Réponses sur documents et actions validées',
+      why: '**RagLeap Core est un logiciel serveur sous licence MIT qui, selon son README, répond à partir de vos propres documents et laisse des assistants IA par métier proposer des actions soumises à votre validation.** Le [README](https://github.com/ragleap/ragleap-core) indique que l’autonomie est désactivée par défaut, que le chat et les embeddings peuvent tourner en local avec Ollama et qu’une seule commande l’installe avec Docker.',
+      skip: 'Passez votre chemin si vous voulez une application de bureau avec une fenêtre de discussion : il tourne dans Docker et le README indique que le tableau de bord n’a pas encore d’écran de chat. La configuration par défaut utilise un modèle cloud ; choisissez Ollama à l’installation si le texte doit rester sur votre serveur.' },
   ],
   table: {
-    title: 'Comparaison des 11 choix',
+    title: 'Comparaison des 12 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis de PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
@@ -178,7 +181,7 @@ export const copy: ListCopy = {
       { q: 'Comment gérer les clés d’API d’un agent IA local ?', a: 'Là où le fournisseur le permet, utilisez une clé distincte avec un plafond de dépenses pour chaque agent, et ne collez jamais une clé qui protège aussi d’autres services. Selon le README d’Agenvoy, les clés sont dans le trousseau du système, et selon la politique de confidentialité de Kruvo, les clés de modèle restent dans un coffre local sur votre ordinateur ; ce sont des déclarations des éditeurs, que PromptQuorum n’a pas vérifiées. Un modèle hébergé reçoit tout de même le texte, et parfois des captures d’écran, que vous lui envoyez.' },
       { q: 'Puis-je faire tourner un agent IA local sur mon propre serveur, et de quel matériel a-t-il besoin ?', a: 'Oui : Agent Zero et DeerFlow tournent sous Docker, Capka demande un serveur Linux avec Docker, et Agenvoy tourne comme un seul binaire sous macOS ou Linux. La plupart des choix n’indiquent pas de minimum fixe, car le modèle choisi le décide ; la documentation de DeerFlow et de Capka indique des tailles de serveur. Si vous connectez un modèle hébergé avec votre propre clé, le travail du modèle passe chez ce fournisseur.' },
       { q: 'Un agent IA local envoie-t-il mes données quelque part ?', a: 'Cela peut arriver. La colonne Exécution indique Local ou Hybride ; parmi les choix, seul Local by Base Compute est classé Local, et même lui propose des modèles cloud optionnels et une recherche web qui passe par un tiers. Un agent hybride peut utiliser un modèle hébergé, qui reçoit le texte envoyé, et la recherche web, les canaux de discussion et les comptes connectés envoient des données à ces services ; lisez donc la section sur les données de l’avis avant de connecter de vrais fichiers.' },
-      { q: 'Les agents IA locaux coûtent-ils de l’argent, et PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'Onze des onze choix affichent un prix gratuit ou gratuit pour commencer dans les informations sous chaque choix. Selon l’éditeur de Kruvo, l’application locale est gratuite ; selon l’éditeur de Local by Base Compute, il n’y a ni compte ni frais par jeton ; les huit autres sont sous licence open source (MIT, Apache-2.0 ou AGPL-3.0). Un modèle hébergé est facturé à l’usage, un serveur a un coût, et Kruvo et Eigent proposent des offres payantes, tandis que selon le README d’Abu son édition Enterprise nécessite une licence. PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission. Voik est à code fermé et, avec votre IA, est payant après 7 jours gratuits.' },
+      { q: 'Les agents IA locaux coûtent-ils de l’argent, et PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'Onze des douze choix affichent un prix gratuit ou gratuit pour commencer dans les informations sous chaque choix. Selon l’éditeur de Kruvo, l’application locale est gratuite ; selon l’éditeur de Local by Base Compute, il n’y a ni compte ni frais par jeton ; les neuf autres sont sous licence open source (MIT, Apache-2.0 ou AGPL-3.0). Un modèle hébergé est facturé à l’usage, un serveur a un coût, et Kruvo et Eigent proposent des offres payantes, tandis que selon le README d’Abu son édition Enterprise nécessite une licence. PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page au moment de la rédaction, et aucun lien ici ne rapporte de commission. Voik est à code fermé et, avec votre IA, est payant après 7 jours gratuits.' },
     ],
   },
   sources: {

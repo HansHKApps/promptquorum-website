@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleurs agents IA locaux open source : 10 choix et ce que signifie chaque licence',
-  seoTitle: 'Meilleurs agents IA locaux open source : 10 par licence',
-  metaDescription: 'Dix agents IA locaux open source comparés par licence : Apache Maka, Mercury Agent, Agent Zero, Atomic Agent. Licence, prix et installation par appli.',
-  twitterDescription: 'Quel agent IA local open source choisir ? Dix agents comparés selon la licence, le prix, l’installation et les autorisations et bacs à sable décrits par les éditeurs.',
-  intro: 'Dix applications montrent ce que l’open source change pour un agent IA local qui mène une tâche sur votre ordinateur : {app:sandboxd}, {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} et {app:agenvoy}. Chaque choix indique la licence lue dans son dépôt et ce qu’elle permet ou non ; pour tous les appareils et toutes les licences, voyez la [liste des agents IA locaux](/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applications d’agents open source avec l’étiquette agents autonomes.',
+  title: 'Meilleurs agents IA locaux open source : 11 choix et ce que signifie chaque licence',
+  seoTitle: 'Meilleurs agents IA locaux open source : 11 par licence',
+  metaDescription: 'Onze agents IA locaux open source comparés par licence : Apache Maka, Mercury Agent, Agent Zero, Atomic Agent. Licence, prix et installation par appli.',
+  twitterDescription: 'Quel agent IA local open source choisir ? Onze agents comparés selon la licence, le prix, l’installation et les autorisations et bacs à sable décrits par les éditeurs.',
+  intro: 'Onze applications montrent ce que l’open source change pour un agent IA local qui mène une tâche sur votre ordinateur : {app:ragleap-core}, {app:sandboxd}, {app:penguinharness}, {app:apache-maka}, {app:mercury-agent}, {app:agent-zero}, {app:atomic-agent}, {app:abu}, {app:openhuman}, {app:lexora} et {app:agenvoy}. Chaque choix indique la licence lue dans son dépôt et ce qu’elle permet ou non ; pour tous les appareils et toutes les licences, voyez la [liste des agents IA locaux](/power-local-llm/best-local-ai-agents). Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application, et le tableau final liste les {N} applications d’agents open source avec l’étiquette agents autonomes.',
   audience: 'Personnes qui cherchent un agent IA local dont elles peuvent lire le code source et qui veulent savoir ce que permet chaque licence et ce qui relève d’autres conditions',
   readTime: '9 min de lecture',
   primaryTerm: 'agents IA locaux open source',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Dix agents IA locaux open source choisis selon la famille de licence, la gouvernance et la possibilité de vérifier une version, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.',
+    one: 'Onze agents IA locaux open source choisis selon la famille de licence, la gouvernance et la possibilité de vérifier une version, avec le prix, les plateformes et la licence lus dans la fiche de chaque application.',
     plain: 'Un agent IA local reçoit un objectif, planifie les étapes, utilise des outils comme des fichiers, un shell ou un navigateur et continue jusqu’à la fin de la tâche, ce qu’une fenêtre de chat ne fait pas. Open source signifie que le code est publié sous une licence que vous pouvez lire, et c’est la licence qui décide de ce que vous pouvez en faire. Elle ne dit pas si l’agent est sûr ni s’il envoie des données quelque part ; vérifiez donc la colonne « Exécution » et les notes de chaque application.',
     items: [
       'Apache-2.0 en incubation dans une fondation : {app:apache-maka}. MIT avec trois modes d’autorisation : {app:mercury-agent}.',
@@ -33,7 +33,7 @@ export const copy: ListCopy = {
       'AGPL-3.0 avec une voie par autorisation écrite : {app:lexora}. AGPL-3.0 ou licence commerciale dans un seul binaire Go : {app:agenvoy}.',
       'Open source ne veut dire ni audité ni privé : lisez la licence, les réglages d’autorisation et les notes sur les données avant de connecter de vrais fichiers ou comptes.',
       'Créer vos agents sur le modèle de votre choix : {app:penguinharness}.',
-      'Des agents planifiés et de petites applis, chacun dans son conteneur : {app:sandboxd}.',
+      'Des agents planifiés et de petites applis, chacun dans son conteneur : {app:sandboxd}.', 'Serveur MIT pour les réponses sur documents et des assistants sous validation : {app:ragleap-core}.',
     ],
   },
   which: {
@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**Des versions vérifiables :** {app:atomic-agent} documente des sommes de contrôle signées et des attestations de build, et {app:apache-maka} dit que ses versions officielles sont des archives source signées. **Une édition payante à côté du code ouvert :** {app:abu}.',
       '**Vos propres agents avec pilotage du navigateur et du bureau :** {app:penguinharness}.',
       '**Une autre tâche ou un autre appareil :** les listes pour [Mac](/power-local-llm/best-local-ai-agents-for-mac) et [Windows](/power-local-llm/best-local-ai-agents-for-windows), les [agents de contrôle de l’ordinateur](/power-local-llm/best-local-computer-use-agents), les [agents de code en terminal](/power-local-llm/best-local-terminal-coding-agents) et les [assistants personnels](/power-local-llm/best-local-ai-personal-assistants).',
-      '**Des agents et de petites applis qui tournent chacun dans leur conteneur Docker :** {app:sandboxd}.',
+      '**Des agents et de petites applis qui tournent chacun dans leur conteneur Docker :** {app:sandboxd}.', '**Du code MIT pour des assistants qui répondent d’après vos documents et attendent votre accord :** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -121,15 +121,18 @@ export const copy: ListCopy = {
       why: '**sandboxd est un outil gratuit sous licence MIT qui, d’après son [README](https://github.com/tastyeffectco/sandboxd), exécute des agents IA et construit des applications dans des conteneurs séparés sur votre ordinateur ou serveur.** Les agents peuvent exécuter des tâches planifiées, et vous pouvez connecter Ollama, LM Studio ou d’autres points d’accès compatibles. L’installation en une commande demande Docker avec Compose et git, et des préversions de bureau existent pour macOS et Windows.',
       skip: 'À éviter si vous ne voulez pas de Docker ou s’il vous faut une installation verrouillée d’emblée : le README indique que l’authentification de l’API est désactivée par défaut et que l’isolation repose sur des conteneurs, pas sur des machines virtuelles. Le moteur monte le socket Docker, les installations auto-hébergées envoient une télémétrie anonyme sauf si vous la désactivez, et le projet présente ses versions de bureau comme des préversions non signées.',
     },
+    { slug: 'ragleap-core', role: 'Des assistants auto-hébergés qui agissent après votre accord', bestFor: 'Réponses sur documents et actions validées',
+      why: '**RagLeap Core est un logiciel serveur sous licence MIT qui, selon son README, répond à partir de vos propres documents et laisse des assistants IA par métier proposer des actions soumises à votre validation.** Le [README](https://github.com/ragleap/ragleap-core) indique que l’autonomie est désactivée par défaut, que le chat et les embeddings peuvent tourner en local avec Ollama et qu’une seule commande l’installe avec Docker.',
+      skip: 'Passez votre chemin si vous voulez une application de bureau avec une fenêtre de discussion : il tourne dans Docker et le README indique que le tableau de bord n’a pas encore d’écran de chat. La configuration par défaut utilise un modèle cloud ; choisissez Ollama à l’installation si le texte doit rester sur votre serveur.' },
   ],
   table: {
-    title: 'Comparaison des 10 choix',
+    title: 'Comparaison des 11 choix',
     text: 'Lisez une ligne pour comparer une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {
     title: 'Choisir selon la famille de licence, la gouvernance, les versions vérifiables et ce que vous comptez faire du code',
     items: [
-      '**Lisez le fichier de licence, pas le badge.** Chaque licence de cette page a été lue dans le fichier LICENSE du dépôt de l’éditeur : MIT pour Mercury Agent, Agent Zero et Atomic Agent, Apache-2.0 pour Apache Maka et Abu, GPL-3.0 pour OpenHuman et AGPL-3.0 pour Lexora et Agenvoy. sandboxd est également sous MIT d’après son fichier LICENSE.',
+      '**Lisez le fichier de licence, pas le badge.** Chaque licence de cette page a été lue dans le fichier LICENSE du dépôt de l’éditeur : MIT pour Mercury Agent, Agent Zero et Atomic Agent, Apache-2.0 pour Apache Maka et Abu, GPL-3.0 pour OpenHuman et AGPL-3.0 pour Lexora et Agenvoy. sandboxd est également sous MIT d’après son fichier LICENSE. RagLeap Core est lui aussi sous MIT, selon son fichier LICENSE.',
       '**Décidez de ce que vous ferez du code.** MIT et Apache-2.0 sont des licences permissives qui permettent la réutilisation à certaines conditions, comme conserver la mention de droit d’auteur, tandis que GPL-3.0 et AGPL-3.0 attachent des conditions de partage du code à ce que vous distribuez ou proposez comme service ; le texte de la licence fait foi, et ce n’est pas un conseil juridique.',
       '**Vérifiez ce qui n’est pas sous la licence ouverte.** Le README d’Abu dit que l’édition Enterprise exige une licence, celui de Lexora qu’un dérivé propriétaire demande une autorisation écrite, et celui d’Agenvoy cite une licence commerciale ; le code ouvert n’est donc pas forcément tout le produit.',
       '**Regardez comment vérifier une version.** Le README d’Atomic Agent documente des sommes de contrôle signées et des attestations de build, et celui d’Apache Maka dit que les versions officielles Apache sont des archives source signées tandis que ses installeurs sont des builds de commodité.',
@@ -164,10 +167,10 @@ export const copy: ListCopy = {
     title: 'Questions fréquentes',
     faqs: [
       { q: 'Quel est le meilleur agent IA local open source ?', a: 'Cela dépend de ce que vous voulez faire du code. Apache Maka est le projet Apache-2.0 en incubation dans une fondation, Mercury Agent, Agent Zero et Atomic Agent sont sous MIT, OpenHuman sous GPL-3.0, et Lexora et Agenvoy sous AGPL-3.0 avec une voie documentée vers d’autres conditions. Les choix ci-dessus donnent la raison de chacun.' },
-      { q: 'Lesquels de ces agents ont une licence permissive et lesquels du copyleft ?', a: 'Les fichiers LICENSE des dépôts indiquent MIT pour Mercury Agent, Agent Zero et Atomic Agent, Apache-2.0 pour Apache Maka et Abu, GPL-3.0 pour OpenHuman et AGPL-3.0 pour Lexora et Agenvoy. MIT et Apache-2.0 sont permissives, GPL-3.0 et AGPL-3.0 sont des licences copyleft, et le texte de la licence fait foi pour ce que vous pouvez faire. sandboxd est également sous MIT d’après son fichier LICENSE.' },
+      { q: 'Lesquels de ces agents ont une licence permissive et lesquels du copyleft ?', a: 'Les fichiers LICENSE des dépôts indiquent MIT pour Mercury Agent, Agent Zero et Atomic Agent, Apache-2.0 pour Apache Maka et Abu, GPL-3.0 pour OpenHuman et AGPL-3.0 pour Lexora et Agenvoy. MIT et Apache-2.0 sont permissives, GPL-3.0 et AGPL-3.0 sont des licences copyleft, et le texte de la licence fait foi pour ce que vous pouvez faire. sandboxd est également sous MIT d’après son fichier LICENSE. RagLeap Core est lui aussi sous MIT, selon son fichier LICENSE.' },
       { q: 'Puis-je utiliser ces agents open source à titre commercial ?', a: 'Les README diffèrent. Celui d’Abu dit qu’Apache 2.0 couvre l’usage commercial avec conservation des mentions de droit d’auteur et que l’édition Enterprise exige une licence, celui de Lexora qu’un usage commercial n’exige pas de licence distincte si vous respectez l’AGPL, et celui d’Agenvoy qu’une licence commerciale existe pour un usage qui ne peut pas respecter l’AGPL. Pour les autres, lisez le fichier LICENSE ; PromptQuorum n’est pas un cabinet d’avocats et ceci n’est pas un conseil juridique.' },
       { q: 'Lesquels de ces agents open source exécutent le modèle sur mon ordinateur ?', a: 'Plusieurs le peuvent. D’après les éditeurs, Atomic Agent exécute des modèles via llama.cpp, Apache Maka, Mercury Agent et Agenvoy citent Ollama et LM Studio, OpenHuman cite Ollama, LM Studio et MLX, Agent Zero propose une option de modèle local, et Lexora propose un module de modèles locaux. La colonne « Exécution » indique Local ou Hybride, et un agent hybride peut aussi utiliser des modèles hébergés. sandboxd cite aussi Ollama et LM Studio.' },
-      { q: 'Open source, est-ce la même chose que gratuit ?', a: 'Non, une licence dit ce que vous pouvez faire du code et le prix est une autre question. Les fiches classent huit de ces choix comme gratuits et Abu comme freemium, dont le README dit qu’une édition Enterprise exige une licence, et le README de Lexora dit que les crédits de modèle ne sont pas inclus et que les fournisseurs facturent séparément. sandboxd est lui aussi classé freemium, en raison d’un hébergement payant facultatif.' },
+      { q: 'Open source, est-ce la même chose que gratuit ?', a: 'Non, une licence dit ce que vous pouvez faire du code et le prix est une autre question. Les fiches classent neuf de ces choix comme gratuits et Abu comme freemium, dont le README dit qu’une édition Enterprise exige une licence, et le README de Lexora dit que les crédits de modèle ne sont pas inclus et que les fournisseurs facturent séparément. sandboxd est lui aussi classé freemium, en raison d’un hébergement payant facultatif.' },
       { q: 'Lesquels de ces agents ont des téléchargements vérifiables ?', a: 'Le README d’Atomic Agent documente un fichier de sommes de contrôle signé, une attestation de build GitHub pour chaque fichier, un binaire macOS notarisé et des binaires Windows signés Authenticode. Le README d’Apache Maka dit que ses versions officielles sont des archives source signées et ses installeurs des builds de commodité, et les autres README lus pour cette liste ne décrivent pas d’étape de vérification. L’exception est sandboxd : son README indique que, si cosign est installé, l’installeur vérifie que les images préconstruites sont signées avec cosign et accompagnées d’une attestation de provenance.' },
       { q: 'Où trouver les agents pour Mac ou Windows, ou ceux qui écrivent du code ou naviguent sur le web ?', a: 'Ils ont leurs propres listes : [Mac](/power-local-llm/best-local-ai-agents-for-mac), [Windows](/power-local-llm/best-local-ai-agents-for-windows), [agents de code en terminal](/power-local-llm/best-local-terminal-coding-agents), [agents de contrôle de l’ordinateur](/power-local-llm/best-local-computer-use-agents) et [assistants personnels](/power-local-llm/best-local-ai-personal-assistants).' },
       { q: 'PromptQuorum gagne-t-il de l’argent avec ces liens ?', a: 'Au moment de la rédaction, PromptQuorum n’a aucune relation d’affiliation avec les applications de cette page, et aucun lien ici ne rapporte de commission.' },

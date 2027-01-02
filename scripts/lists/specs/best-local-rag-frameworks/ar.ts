@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-rag-frameworks-for-mac/ar'
 
 export const copy: ListCopy = {
-  title: 'أفضل أطر RAG المحلية: 10 مكتبات وخوادم للبناء عليها',
-  seoTitle: 'أطر RAG المحلية: 10 مكتبات وخوادم للبناء عليها',
-  metaDescription: '10 أطر RAG لبناء البحث في المستندات على جهازك: LlamaIndex وLangChain وHaystack وRAGFlow وغيرها، مقارنة حسب المنصة والترخيص ومكان التشغيل.',
-  twitterDescription: 'عشر مكتبات وخوادم ومحركات للبحث في مستنداتك، مع المنصة والترخيص ومكان التشغيل ومعلومات التثبيت من كل مطور.',
-  intro: 'تغطي عشرة أطر الطرق الرئيسية لبناء الإجابة عن الأسئلة من مستنداتك: {app:llamaindex} و{app:langchain} و{app:haystack} و{app:txtai} و{app:privategpt} و{app:ragflow} و{app:lilbee} و{app:vespa} و{app:cocoindex} و{app:openrag}. وهي مكتبات وخوادم ومحركات تبني عليها أو تشغلها بنفسك؛ أما التطبيق الجاهز فتجده في [تطبيقات الدردشة مع المستندات](/power-local-llm/best-local-chat-with-documents-apps). ولكل من [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) و[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) و[Linux](/power-local-llm/best-local-rag-frameworks-for-linux) قائمة بتفاصيل التثبيت. يضم الجدول في النهاية كل المدخلات ({N}) المصنفة أطر RAG في الدليل.',
+  title: 'أفضل أطر RAG المحلية: 11 خيارًا من المكتبات والخوادم للبناء عليها',
+  seoTitle: 'أطر RAG المحلية: 11 مكتبة وخادمًا للبناء عليها',
+  metaDescription: '11 إطارًا RAG لبناء البحث في المستندات على جهازك: LlamaIndex وLangChain وHaystack وRAGFlow وغيرها، مقارنة حسب المنصة والترخيص ومكان التشغيل.',
+  twitterDescription: '11 خيارًا من المكتبات والخوادم والمحركات للبحث في مستنداتك، مع المنصة والترخيص ومكان التشغيل ومعلومات التثبيت من كل مطور.',
+  intro: 'تغطي 11 إطارًا الطرق الرئيسية لبناء الإجابة عن الأسئلة من مستنداتك: {app:ragleap-core} و{app:llamaindex} و{app:langchain} و{app:haystack} و{app:txtai} و{app:privategpt} و{app:ragflow} و{app:lilbee} و{app:vespa} و{app:cocoindex} و{app:openrag}. وهي مكتبات وخوادم ومحركات تبني عليها أو تشغلها بنفسك؛ أما التطبيق الجاهز فتجده في [تطبيقات الدردشة مع المستندات](/power-local-llm/best-local-chat-with-documents-apps). ولكل من [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) و[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) و[Linux](/power-local-llm/best-local-rag-frameworks-for-linux) قائمة بتفاصيل التثبيت. يضم الجدول في النهاية كل المدخلات ({N}) المصنفة أطر RAG في الدليل.',
   audience: 'المطورون الذين يريدون بناء أو تشغيل البحث في مستنداتهم بنماذج على أجهزتهم',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'أطر RAG المحلية',
@@ -25,13 +25,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'عشرة أطر للبحث في مستنداتك، مختارة حسب النوع وطريقة التثبيت والترخيص ومكان التشغيل.',
+    one: '11 إطارًا للبحث في مستنداتك، مختارة حسب النوع وطريقة التثبيت والترخيص ومكان التشغيل.',
     plain: 'يعني RAG (التوليد المعزز بالاسترجاع) أن النموذج يجيب من مقاطع في ملفاتك لا من ذاكرته فقط. والإطار هو العدة التي تقسم الملفات وتفهرسها وتسلم أنسب المقاطع للنموذج. و«محلي» يعني أن النموذج والفهرس يعملان على جهازك؛ وبعض الأطر يستطيع استدعاء نماذج عبر الإنترنت، فراجع عمود «التشغيل».',
     items: [
       'مكتبات تبرمج بها: {app:llamaindex} و{app:langchain} و{app:haystack} و{app:txtai} و{app:cocoindex}.',
       'خوادم ومنصات: {app:privategpt} و{app:ragflow} و{app:openrag}.',
       'محركات: {app:vespa} للبحث تحت تطبيقك، و{app:lilbee} للاسترجاع من ملف تنفيذي.',
-      'عدة خيارات هجينة، أي يمكنها استخدام نماذج عبر الإنترنت أيضًا.',
+      'عدة خيارات هجينة، أي يمكنها استخدام نماذج عبر الإنترنت أيضًا.', 'خادم تستضيفه بنفسك بمساعدين ينتظرون موافقتك: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -41,7 +41,7 @@ export const copy: ListCopy = {
       'برنامج أو خدمة بلغة Python: {app:llamaindex} أو {app:haystack} أو {app:txtai} أو {app:langchain}.',
       'خادم ويب يفتحه فريقك في المتصفح: {app:ragflow} أو {app:openrag}.',
       'واجهة API فوق خادم نماذج تشغله بالفعل: {app:privategpt}.',
-      'مجموعات كبيرة أو متغيرة: {app:vespa} للبحث و{app:cocoindex} لإبقاء الفهرس محدثًا.',
+      'مجموعات كبيرة أو متغيرة: {app:vespa} للبحث و{app:cocoindex} لإبقاء الفهرس محدثًا.', '**إجابات من المستندات ومساعدون يتصرّفون بعد موافقتك:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -75,15 +75,18 @@ export const copy: ListCopy = {
     { slug: 'openrag', role: 'منصة متكاملة مع Langflow وOpenSearch', bestFor: 'حزمة مجمعة جاهزة',
       why: '**OpenRAG منصة برخصة Apache-2.0 تجمع Langflow وDocling وOpenSearch للبحث والدردشة مع مستنداتك.** يذكر [دليل البدء](https://docs.openr.ag/quickstart) Python 3.13 وuv، ويحتاج Windows إلى WSL 2.',
       skip: 'تحقق قبل الاعتماد على نماذج محلية: الدليل يستخدم مفتاح OpenAI، ولا يذكر هو ولا [README](https://github.com/langflow-ai/openrag) Ollama.' },
+    { slug: 'ragleap-core', role: 'خادم إجابات من المستندات بمساعدين يعملون بموافقتك', bestFor: 'إجابات بمصدرها وإجراءات',
+      why: '**RagLeap Core خادم برخصة MIT تستضيفه بنفسك ويجيب، بحسب README، من مستنداتك مع الإشارة إلى الملف المصدر.** يذكر [README](https://github.com/ragleap/ragleap-core) البحث الهجين، ومساعدين تنتظر إجراءاتهم موافقتك، وخيارًا محليًا عبر Ollama، ومحرك الاسترجاع المنشور كحزمة Python باسم ragleap-rag.',
+      skip: 'لا يناسبك إذا أردت تطبيق سطح مكتب بنافذة دردشة: فهو يعمل في Docker، ويذكر README أن لوحة التحكم لا تحوي شاشة دردشة بعد. الإعداد الافتراضي يستخدم نموذجًا سحابيًا، فاختر Ollama عند التثبيت إن أردت أن يبقى النص على خادمك.' },
   ],
-  table: { title: 'مقارنة الخيارات العشرة', text: 'المنصات والسعر والترخيص وآخر تحديث من سجل كل أداة في الدليل.' },
+  table: { title: 'مقارنة الخيارات الـ11', text: 'المنصات والسعر والترخيص وآخر تحديث من سجل كل أداة في الدليل.' },
   how: {
     title: 'كيف تختار',
     items: [
       '**مكتبة أم خادم أم محرك.** المكتبة داخل شيفرتك، والخادم يعمل مستقلًا، والمحرك يخزن ويبحث.',
       '**النماذج الافتراضية.** تحقق منها قبل فهرسة ملفات خاصة.',
       '**ثقل التثبيت.** pip خفيف، أما حزم Docker فتحتاج ذاكرة ومساحة.',
-      '**الترخيص.** تذكر العشرة جميعها MIT أو Apache 2.0 للإطار، وللنماذج تراخيصها.',
+      '**الترخيص.** تذكر الأطر الـ11 جميعها MIT أو Apache 2.0 للإطار، وللنماذج تراخيصها.',
     ],
   },
   all: { title: 'كل أطر RAG في الدليل ({N})', text: 'كل مدخل مراجَع ومصنف إطار RAG. المدخلات دون تحديث حديث تحمل تنبيهًا.' },
@@ -91,7 +94,7 @@ export const copy: ListCopy = {
     title: 'كيف اخترنا',
     content: [
       'يشترط في الخيار وجود مراجعة من PromptQuorum، وإمكانية بناء أو تشغيل البحث في ملفاتك، وتحديث خلال الأشهر الثلاثة الأخيرة. هذه اختيارات تحريرية لمهام مختلفة وليست ترتيبًا مقاسًا. السعر والترخيص والمنصات وآخر تحديث من سجل الدليل.',
-      'معلومات التثبيت من صفحة التثبيت أو README أو وثائق المطور، مرتبطة في الخيارات وقُرئت في 26 ديسمبر 2026. لم يشغّل PromptQuorum هذه الأدوات ولم يقسها لهذه القائمة، ولا يدّعي شيئًا عن جودة الإجابات أو السرعة.',
+      'معلومات التثبيت من صفحة التثبيت أو README أو وثائق المطور، مرتبطة في الخيارات وقُرئت في 26 ديسمبر 2026. لم يشغّل PromptQuorum هذه الأدوات ولم يقسها لهذه القائمة، ولا يدّعي شيئًا عن جودة الإجابات أو السرعة. وقُرئ README الخاص بـ RagLeap Core في 2 يناير 2027.',
     ],
   },
   mistakes: {
@@ -109,7 +112,7 @@ export const copy: ListCopy = {
       { q: 'ما الفرق بين إطار RAG وقاعدة بيانات المتجهات؟', a: 'الإطار يحمّل الملفات ويقسمها وينشئ التضمينات ويسترجع المقاطع ويستدعي النموذج، أما قاعدة المتجهات فتخزن التضمينات وتجد أقربها. يقارن دليل [أفضل أدوات RAG المحلية](/local-llms/best-local-rag-tools) قواعد المتجهات.' },
       { q: 'هل يمكنها استخدام نماذج محلية؟', a: 'تصف LlamaIndex وLangChain وHaystack وtxtai وPrivateGPT وlilbee إعدادات محلية. وفي RAGFlow تدخل خدمة النماذج بنفسك، ويستخدم دليل بدء OpenRAG مفتاح OpenAI.' },
       { q: 'أيها مجاني؟', a: 'كلها مسجلة مجانية ما عدا CocoIndex المجاني جزئيًا. وقد يتقاضى مزود النماذج المستضافة رسومًا على API.' },
-      { q: 'هل أحتاج Docker؟', a: 'يعمل RAGFlow وVespa في حاويات، ويطلب دليل Windows لـ OpenRAG برنامج Docker Desktop. أما المكتبات فتثبت بـ pip.' },
+      { q: 'هل أحتاج Docker؟', a: 'يعمل RAGFlow وVespa في حاويات، ويطلب دليل Windows لـ OpenRAG برنامج Docker Desktop. أما المكتبات فتثبت بـ pip. ويعمل RagLeap Core أيضًا باستخدام Docker.' },
       { q: 'أي نظام تشغيل أنسب؟', a: 'تعمل المكتبات على Windows وMac وLinux. وتظهر قيود التثبيت في قوائم [Windows](/power-local-llm/best-local-rag-frameworks-for-windows) و[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) و[Linux](/power-local-llm/best-local-rag-frameworks-for-linux).' },
       { q: 'هل يربح PromptQuorum من هذه الروابط؟', a: 'لا توجد علاقة تسويق بالعمولة بين PromptQuorum وأدوات هذه الصفحة وقت كتابتها، ولا يدر أي رابط عمولة.' },
     ],
@@ -117,7 +120,7 @@ export const copy: ListCopy = {
   sources: {
     title: 'المصادر',
     items: [
-      'صفحة التثبيت أو README أو وثائق كل أداة، مرتبطة في خيارها، قُرئت في 26 ديسمبر 2026.',
+      'صفحة التثبيت أو README أو وثائق كل أداة، مرتبطة في خيارها، قُرئت في 26 ديسمبر 2026. وقُرئ README الخاص بـ RagLeap Core في 2 يناير 2027.',
       '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلي](/directory): السجلات التي تقرؤها هذه الصفحة.',
     ],
   },
