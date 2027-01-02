@@ -6283,5 +6283,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "elephas-review",
     "url": "/power-local-llm/elephas-review"
+  },
+  "archestra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "archestra-review",
+    "url": "/power-local-llm/archestra-review"
   }
 }

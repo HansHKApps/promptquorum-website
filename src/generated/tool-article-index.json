@@ -51243,6 +51243,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "archestra-review",
+        "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
+        "url": "/power-local-llm/archestra-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "elephas-review",
         "title": "Elephas Review: Private Document Answers With Page Citations",
         "url": "/power-local-llm/elephas-review",
@@ -51296,17 +51304,9 @@
         "url": "/power-local-llm/zinc-review",
         "dateModified": "2027-01-02",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agent-safehouse-review",
-        "title": "Agent Safehouse Review: One Script Fences In Coding Agents on Mac",
-        "url": "/power-local-llm/agent-safehouse-review",
-        "dateModified": "2027-01-01",
-        "tier": "about"
       }
     ],
-    "totalCount": 1098,
+    "totalCount": 1099,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -56099,6 +56099,36 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Archestra": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "archestra-review",
+        "title": "Archestra Review: One Self-Hosted Platform for Chat, MCP and Agents",
+        "url": "/power-local-llm/archestra-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   }
 }
