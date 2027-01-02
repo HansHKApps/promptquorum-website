@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as ref } from '../best-local-ai-photo-libraries/ja'
 
 export const copy: ListCopy = {
-  title: 'ローカルAIで履歴書・職務経歴書を作る：おすすめ7選',
-  seoTitle: '職務経歴書をローカルAIで作成：Ollama対応7選',
-  metaDescription: 'ローカルモデルで職務経歴書を作成・調整。Reactive ResumeからApplyJinまで7つのツールを、用途、対応OS、ライセンス、データの流れで比較します。',
-  twitterDescription: 'ローカルモデルで使える履歴書作成ツール7選と、作業に合わせた選び方。',
-  intro: '作成とデザインには{app:reactive-resume}、求人ごとの調整には{app:resume-matcher}、転職活動全体の管理には{app:dossier}、デスクトップアプリなら{app:resuma}、過去の経歴書から職務経歴書とカバーレターを作るなら{app:applire}、1つの経歴から複数の版を作るなら{app:destbreso-cv-generator}、非商用でターミナルから使うなら{app:applyjin}を選びます。7つとも無料で使えます。6つはオープンソースで、ApplyJinはソースを閲覧できる非商用ライセンスです。いずれも自分で実行してそう設定すれば、手元のコンピューターのモデルを使えます。価格、対応環境、ライセンス、最終更新は各アプリのディレクトリ記録によります。末尾の表にはディレクトリ内の履歴書作成ツール全{N}件を掲載しています。',
+  title: 'ローカルAIで履歴書・職務経歴書を作る：おすすめ9選',
+  seoTitle: '職務経歴書をローカルAIで作る：無料の作成ツール9選',
+  metaDescription: 'ローカルモデルで職務経歴書を作成・調整。Reactive ResumeからApplyJinまで9つのツールを、用途、対応OS、ライセンス、データの流れで比較します。',
+  twitterDescription: 'ローカルモデルで使える履歴書作成ツール9選と、作業に合わせた選び方。',
+  intro: '作成とデザインには{app:reactive-resume}、求人ごとの調整には{app:resume-matcher}、転職活動全体の管理には{app:dossier}、デスクトップアプリなら{app:resuma}、過去の経歴書から職務経歴書とカバーレターを作るなら{app:applire}、1つの経歴から複数の版を作るなら{app:destbreso-cv-generator}、非商用でターミナルから使うなら{app:applyjin}を選びます。デスクトップ編集には{app:jadeai}、AIコーディングツール内の作業には{app:career-ops}です。9つとも無料で使えます。8つはオープンソースで、ApplyJinはソースを閲覧できる非商用ライセンスです。いずれも自分で実行してそう設定すれば、手元のコンピューターのモデルを使えます。JadeAIの文書はOpenAI互換サーバーを挙げていますが、Ollamaの記載はありません。価格、対応環境、ライセンス、最終更新は各アプリのディレクトリ記録によります。末尾の表にはディレクトリ内の履歴書作成ツール全{N}件を掲載しています。',
   audience: '職務経歴書やカバーレターにAIの助けがほしく、文章は自分のコンピューターに置いておきたい求職者・転職希望者',
   readTime: '9分で読める',
   primaryTerm: 'ローカルAI 職務経歴書 作成',
@@ -14,7 +14,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**多くの人に向くローカルAIの履歴書作成ツールは、作成とデザインならReactive Resumeです。1つの基本経歴を求人ごとに調整するならResume Matcher、調整、カバーレター、応募管理をまとめるならDossierを選びます。**',
   quickAnswer: {
     question: 'ローカルAIで使える履歴書作成ツールはどれがおすすめですか？',
-    answer: '書類そのものの作成にはReactive Resume、求人への調整にはResume Matcherをおすすめします。Dossierは転職活動全体を管理し、Resumaはデスクトップアプリ、Applireは過去の経歴書から職務経歴書とカバーレターを作り、CV Generatorは1つの記録から複数の版を作ります。ApplyJinは非商用でターミナルを使う人向けです。',
+    answer: '書類そのものの作成にはReactive Resume、求人への調整にはResume Matcherをおすすめします。Dossierは転職活動全体を管理し、Resumaはデスクトップアプリ、Applireは過去の経歴書から職務経歴書とカバーレターを作り、CV Generatorは1つの記録から複数の版を作ります。ApplyJinは非商用でターミナルを使う人向けです。JadeAIはデスクトップエディターで、Career-OpsはAIコーディングツール内で動きます。',
     bullets: [
       '作成とデザイン：Reactive Resume（無料、MIT。オンライン、iOS、Android、セルフホスト）。',
       '求人ごとの調整：Resume Matcher（無料、Apache-2.0。自分で実行します）。',
@@ -23,12 +23,14 @@ export const copy: ListCopy = {
       '過去の経歴書から書類一式：Applire（無料、AGPL-3.0。Mac、Windows、セルフホスト。ベータ版）。',
       '1つの経歴から複数の版：CV Generator by destbreso（無料、MIT。Webまたはセルフホスト）。',
       '非商用向けのターミナルツール：ApplyJin（CC BY-NC 4.0、ソース閲覧可）。',
+      'パソコンで編集：JadeAI（無料、Apache-2.0。Mac、Windows、Docker）。',
+      'AIコーディングツールで作業：Career-Ops（無料、MIT。Mac、Windows、Linux）。',
       '文章を手元に置くには、自分で実行してローカルモデルを接続します。',
     ],
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJinは別の使い方に対応し、7つともローカルモデルを使えます。',
+    one: 'Reactive Resumeは書類を作り、Resume Matcherは求人に合わせ、Dossierは活動を管理します。Resuma、Applire、CV Generator、ApplyJin、JadeAI、Career-Opsは別の使い方に対応し、9つともローカルモデルを使えます。',
     plain: 'ローカルAIの履歴書作成ツールは、手元のコンピューターで動く言語モデルで文章の作成や調整を助けます。文章をクラウドのAIサービスに送る必要はありません。ただし、アプリを自分で実行し、ローカルモデルを接続した場合に限ります。',
     items: [
       '作成、テンプレート、出力：{app:reactive-resume}。',
@@ -38,6 +40,8 @@ export const copy: ListCopy = {
       '過去の経歴書から職務経歴書とカバーレター：{app:applire}。',
       '1つの経歴から求人ごとの版：{app:destbreso-cv-generator}。',
       'ターミナルでの調整、非商用：{app:applyjin}。',
+      '1ページPDF出力のあるデスクトップ編集：{app:jadeai}。',
+      'AIコーディングツールを使った端末での就活：{app:career-ops}。',
       'クラウド事業者を使うと、経歴の文章はその事業者に送られます。',
     ],
   },
@@ -52,6 +56,8 @@ export const copy: ListCopy = {
       '**複数の過去の経歴書から1つの求人向けの書類を作る：** {app:applire}。',
       '**経歴を1か所にまとめ、求人ごとの版を作る：** {app:destbreso-cv-generator}。',
       '**非商用で、ターミナルから応募準備をする：** {app:applyjin}。',
+      '**MacやWindowsのアプリで経歴書を編集する：**{app:jadeai}。',
+      '**端末で求人を採点し経歴書を下書きする：**{app:career-ops}。',
       '**サーバーなしでブラウザーやスマホで使う：** {app:reactive-resume}にはホスト型サービスがあり、書類は運営者のサーバーに保存されます。',
     ],
   },
@@ -105,8 +111,22 @@ export const copy: ListCopy = {
       why: '**ApplyJinは、一度入力した経歴をもとに、求人ごとに経歴書を調整しカバーレターを下書きします。** [プロジェクト](https://github.com/shamiquekhan/ApplyJin)によると、OllamaやvLLMのローカルモデル、またはクラウドサービスを使って自分で実行し、送信は自分で行います。',
       skip: '商用利用には向きません。[CC BY-NC 4.0ライセンス](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE)はソースを閲覧できる非商用向けのもので、オープンソースではありません。[同梱のモデル設定](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml)はキーがあると最初にGeminiを試すため、ローカルで使うならクラウドのキーは空にします。導入にはターミナルが必要です。',
     },
+    {
+      slug: 'jadeai',
+      role: 'テンプレート付きのデスクトップ経歴書エディター',
+      bestFor: 'MacやWindowsでの編集',
+      why: '**JadeAIは、MacとWindowsのインストーラーとDockerイメージがある無料（Apache-2.0）の経歴書エディターです。** [README](https://github.com/LingyiChen-AI/JadeAI)には50テンプレート、ドラッグ＆ドロップ、1ページPDF、求人照合、カバーレター、模擬面接が挙げられています。',
+      skip: 'Ollamaの設定手順が必要な人には向きません。[README](https://github.com/LingyiChen-AI/JadeAI)が挙げるのはOpenAI互換エンドポイントです。インストーラーは未署名のため、初回起動時に警告が出ると記載されています（2027年1月2日確認）。',
+    },
+    {
+      slug: 'career-ops',
+      role: 'AIコーディングツール内の就活エージェント',
+      bestFor: '端末で多くの求人をふるいにかける',
+      why: '**Career-Opsは、求人を経歴書と照らして採点する無料（MIT）の指示文とスクリプトです。** [README](https://github.com/career-ops-hq/career-ops)によると、調整した経歴書とカバーレターを下書きし、送信は利用者が行います。Claude CodeやCodexなどで動き、Ollamaも使えます。',
+      skip: '画面操作のアプリを求める人には向きません。ターミナル、Node.js、AIコーディングツールが必要です。[README](https://github.com/career-ops-hq/career-ops)によると、経歴書を含め読ませた内容はそのモデル提供元に送られます。',
+    },
   ],
-  table: { title: 'おすすめ7件の比較', text: ref.table.text },
+  table: { title: 'おすすめ9件の比較', text: ref.table.text },
   how: {
     title: '選び方',
     items: [
@@ -138,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ローカルAIで使える履歴書作成ツールはどれがおすすめですか？', a: '作成とデザインはReactive Resume、求人への調整はResume Matcher、転職活動の管理はDossierです。どの作業がいちばん必要かで選びます。' },
       { q: 'クラウドに送らずにAIで職務経歴書を書けますか？', a: 'はい。これらのアプリを自分のコンピューターやサーバーで実行し、Ollamaなどのローカルモデルを使います。CV Generatorは自分のコピーが必要で、ApplyJinはクラウドのキーを空にします。クラウド事業者やホスト型サービスを使うと、文章は外部に送られます。' },
-      { q: 'これらのツールは無料ですか？', a: '7つともアプリ自体は無料で使えます。6つはオープンソースとして記録されています。ApplyJinはCC BY-NC 4.0のソース閲覧可ライセンスで、商用利用には作者の別ライセンスが必要です。サーバーの運用や有料のAI事業者には費用がかかる場合があります。' },
+      { q: 'これらのツールは無料ですか？', a: '9つともアプリ自体は無料で使えます。8つはオープンソースとして記録されています。ApplyJinはCC BY-NC 4.0のソース閲覧可ライセンスで、商用利用には作者の別ライセンスが必要です。サーバーの運用や有料のAI事業者には費用がかかる場合があります。' },
       { q: 'どのローカルモデルが必要ですか？', a: 'Resume Matcherの開発元はOllamaの選択肢の1つとしてLlama 3.2を挙げ、Dossierのガイドは約6 GBのメモリを使うqwen2.5:7bを提案しています。どちらもPromptQuorumがテストした最低要件ではありません。' },
       { q: 'AIで作った書類なら採用管理システムを通過できますか？', a: 'それを約束できるツールはありません。キーワード確認は書類と求人の差を示すもので、判断するのは採用側です。' },
     ],
@@ -153,6 +173,8 @@ export const copy: ListCopy = {
       '[Applireのリポジトリ](https://github.com/Applire/Applire)：機能、導入、モデルの案内。',
       '[CV Generatorのプライバシーポリシー](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)：公開サイトとOllamaでのローカル利用。',
       '[ApplyJinのリポジトリ](https://github.com/shamiquekhan/ApplyJin)：機能、ライセンス、モデル設定。',
+      '[JadeAIのリポジトリ](https://github.com/LingyiChen-AI/JadeAI)：機能、インストーラー、ライセンス。',
+      '[Career-Opsのリポジトリ](https://github.com/career-ops-hq/career-ops)：機能、導入、データの流れ。',
     ],
   },
   related: {
@@ -166,6 +188,8 @@ export const copy: ListCopy = {
       '[Applireレビュー](/power-local-llm/applire-review)：根拠の確認とデータの流れ。',
       '[CV Generatorレビュー](/power-local-llm/destbreso-cv-generator-review)：公開サイトか自分のコピーか。',
       '[ApplyJinレビュー](/power-local-llm/applyjin-review)：設定とライセンス。',
+      '[JadeAIレビュー](/power-local-llm/jadeai-review)：導入とデータの流れ。',
+      '[Career-Opsレビュー](/power-local-llm/career-ops-review)：導入、モデル、データの流れ。',
     ],
   },
   breadcrumbHome: ref.breadcrumbHome,

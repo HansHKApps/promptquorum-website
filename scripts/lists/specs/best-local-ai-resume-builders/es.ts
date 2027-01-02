@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as ref } from '../best-local-ai-photo-libraries/es'
 
 export const copy: ListCopy = {
-  title: 'Mejores creadores de currículum con IA local: 7 opciones para redactar y adaptar',
-  seoTitle: 'Currículum con IA local: 7 creadores que usan Ollama',
-  metaDescription: 'Crea y adapta tu currículum con un modelo local: siete herramientas, de Reactive Resume a ApplyJin, comparadas por uso, plataforma, licencia y datos.',
-  twitterDescription: 'Siete creadores de currículum que pueden usar un modelo local, y cuál elegir según la tarea.',
-  intro: 'Elige {app:reactive-resume} para diseñar y redactar el currículum, {app:resume-matcher} para adaptarlo a cada oferta, {app:dossier} para llevar toda la búsqueda de empleo, {app:resuma} como aplicación de escritorio, {app:applire} para sacar currículum y carta de tus currículums antiguos, {app:destbreso-cv-generator} para varias versiones desde una sola trayectoria y {app:applyjin} para uso no comercial desde la terminal. Los siete se pueden usar gratis; seis son de código abierto y ApplyJin tiene código visible solo para uso no comercial. Cada uno puede usar un modelo en tu equipo si lo ejecutas tú y lo configuras así. Precio, plataformas, licencia y última actualización salen de la ficha de cada aplicación; la tabla final reúne los {N} creadores de currículum de nuestro directorio.',
+  title: 'Mejores creadores de currículum con IA local: 9 opciones para redactar y adaptar',
+  seoTitle: 'Currículum con IA local: 9 opciones gratuitas a elegir',
+  metaDescription: 'Crea y adapta tu currículum con un modelo local: nueve herramientas, de Reactive Resume a ApplyJin, comparadas por uso, plataforma, licencia y datos.',
+  twitterDescription: 'Nueve creadores de currículum que pueden usar un modelo local, y cuál elegir según la tarea.',
+  intro: 'Elige {app:reactive-resume} para diseñar y redactar el currículum, {app:resume-matcher} para adaptarlo a cada oferta, {app:dossier} para llevar toda la búsqueda de empleo, {app:resuma} como aplicación de escritorio, {app:applire} para sacar currículum y carta de tus currículums antiguos, {app:destbreso-cv-generator} para varias versiones desde una sola trayectoria y {app:applyjin} para uso no comercial desde la terminal. Usa {app:jadeai} como editor de escritorio y {app:career-ops} dentro de una herramienta de programación con IA. Los nueve se pueden usar gratis; ocho son de código abierto y ApplyJin tiene código visible solo para uso no comercial. Cada uno puede usar un modelo en tu equipo si lo ejecutas tú y lo configuras así. La documentación de JadeAI cita servidores compatibles con OpenAI, sin nombrar Ollama. Precio, plataformas, licencia y última actualización salen de la ficha de cada aplicación; la tabla final reúne los {N} creadores de currículum de nuestro directorio.',
   audience: 'Personas que buscan empleo, quieren ayuda de la IA con el currículum o la carta y prefieren que el texto se quede en su equipo',
   readTime: '9 min de lectura',
   primaryTerm: 'creador de currículum con IA local',
@@ -14,7 +14,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**El mejor creador de currículum con IA local para la mayoría es Reactive Resume si quieres redactar y diseñar. Elige Resume Matcher para adaptar un currículum base a cada oferta, y Dossier para juntar adaptación, cartas y seguimiento de candidaturas.**',
   quickAnswer: {
     question: '¿Cuál es el mejor creador de currículum con IA local?',
-    answer: 'Para el currículum en sí recomendamos Reactive Resume, y Resume Matcher para adaptarlo a una oferta. Dossier gestiona toda la búsqueda, Resuma es una aplicación de escritorio, Applire redacta currículum y carta a partir de currículums antiguos, CV Generator crea versiones desde un registro y ApplyJin encaja con quien usa la terminal sin fines comerciales.',
+    answer: 'Para el currículum en sí recomendamos Reactive Resume, y Resume Matcher para adaptarlo a una oferta. Dossier gestiona toda la búsqueda, Resuma es una aplicación de escritorio, Applire redacta currículum y carta a partir de currículums antiguos, CV Generator crea versiones desde un registro y ApplyJin encaja con quien usa la terminal sin fines comerciales. JadeAI es un editor de escritorio y Career-Ops funciona dentro de una herramienta de programación con IA.',
     bullets: [
       'Redactar y diseñar: Reactive Resume (gratis, MIT; en línea, iOS, Android o autoalojado).',
       'Adaptar a cada oferta: Resume Matcher (gratis, Apache-2.0; lo ejecutas tú).',
@@ -23,12 +23,14 @@ export const copy: ListCopy = {
       'Currículum y carta desde currículums antiguos: Applire (gratis, AGPL-3.0; Mac, Windows o autoalojado; beta).',
       'Varias versiones desde una trayectoria: CV Generator by destbreso (gratis, MIT; web o autoalojado).',
       'Asistente de terminal para uso no comercial: ApplyJin (CC BY-NC 4.0, código visible).',
+      'Editar en el escritorio: JadeAI (gratis, Apache-2.0; Mac, Windows o Docker).',
+      'Trabajar en una herramienta de IA: Career-Ops (gratis, MIT; Mac, Windows, Linux).',
       'Para que el texto no salga de tu equipo, autoaloja y conecta un modelo local.',
     ],
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator y ApplyJin cubren otras formas de trabajar, y los siete pueden usar un modelo local.',
+    one: 'Reactive Resume crea el currículum, Resume Matcher lo adapta y Dossier gestiona la búsqueda; Resuma, Applire, CV Generator, ApplyJin, JadeAI y Career-Ops cubren otras formas de trabajar, y los nueve pueden usar un modelo local.',
     plain: 'Un creador de currículum con IA local te ayuda a redactar o adaptar con un modelo de lenguaje que corre en tu equipo, así que el texto no tiene que ir a un servicio de IA en la nube. Eso solo se cumple si ejecutas la app tú mismo y conectas un modelo local.',
     items: [
       'Redacción, plantillas y exportación: {app:reactive-resume}.',
@@ -38,6 +40,8 @@ export const copy: ListCopy = {
       'Currículum y carta a partir de tus currículums antiguos: {app:applire}.',
       'Una trayectoria, un currículum adaptado por puesto: {app:destbreso-cv-generator}.',
       'Adaptación desde la terminal, uso no comercial: {app:applyjin}.',
+      'Editor de escritorio con PDF de una página: {app:jadeai}.',
+      'Búsqueda de empleo desde la terminal con tu herramienta de IA: {app:career-ops}.',
       'Con un proveedor en la nube, el texto de tu currículum se le envía.',
     ],
   },
@@ -52,6 +56,8 @@ export const copy: ListCopy = {
       '**Convertir varios currículums antiguos en currículum y carta para una oferta:** {app:applire}.',
       '**Mantener una trayectoria completa y generar una versión por puesto:** {app:destbreso-cv-generator}.',
       '**Preparar candidaturas desde la terminal sin fines comerciales:** {app:applyjin}.',
+      '**Editar un currículum en una app para Mac o Windows:** {app:jadeai}.',
+      '**Puntuar ofertas y redactar un currículum desde la terminal:** {app:career-ops}.',
       '**Trabajar en el navegador o el móvil sin servidor:** {app:reactive-resume} tiene un servicio alojado, que guarda tus documentos en servidores del operador.',
     ],
   },
@@ -105,8 +111,22 @@ export const copy: ListCopy = {
       why: '**ApplyJin adapta un currículum y redacta una carta para cada oferta a partir de una trayectoria que introduces una vez.** Según el [proyecto](https://github.com/shamiquekhan/ApplyJin), lo ejecutas tú con un modelo local mediante Ollama o vLLM, o con un servicio en la nube, y tú pulsas enviar.',
       skip: 'No para uso comercial: su [licencia CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) deja ver el código para uso no comercial y no es de código abierto. La [cadena de modelos incluida](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) prueba primero Gemini si hay una clave; deja vacías las claves en la nube para el uso local. La instalación requiere terminal.',
     },
+    {
+      slug: 'jadeai',
+      role: 'Editor de escritorio de currículum con plantillas',
+      bestFor: 'Editar en Mac o Windows',
+      why: '**JadeAI es un editor de currículum gratuito (Apache-2.0) con instaladores para Mac y Windows e imagen de Docker.** Su [README](https://github.com/LingyiChen-AI/JadeAI) enumera 50 plantillas, arrastrar y soltar, PDF de una página, comparación con la oferta, cartas y entrevistas simuladas.',
+      skip: 'Descártalo si necesitas una configuración de Ollama documentada: el [README](https://github.com/LingyiChen-AI/JadeAI) cita puntos de acceso compatibles con OpenAI. También indica que los instaladores no están firmados, así que macOS y Windows avisan al primer arranque (leído el 2 de enero de 2027).',
+    },
+    {
+      slug: 'career-ops',
+      role: 'Agente de empleo dentro de una herramienta de IA',
+      bestFor: 'Filtrar muchas ofertas desde la terminal',
+      why: '**Career-Ops es un conjunto gratuito de instrucciones y scripts (MIT) que puntúa una oferta frente a tu currículum.** Según su [README](https://github.com/career-ops-hq/career-ops), redacta currículum adaptado y carta, y tú pulsas Enviar. Funciona en Claude Code o Codex, entre otros, y puede usar Ollama.',
+      skip: 'Descártalo si quieres una app de clics: necesita terminal, Node.js y una herramienta de programación con IA. Lo que esta lee, incluido tu currículum, va a su proveedor de modelo, según el [README](https://github.com/career-ops-hq/career-ops).',
+    },
   ],
-  table: { title: 'Comparativa de las 7 opciones', text: ref.table.text },
+  table: { title: 'Comparativa de las 9 opciones', text: ref.table.text },
   how: {
     title: 'Cómo elegir',
     items: [
@@ -138,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '¿Cuál es el mejor creador de currículum con IA local?', a: 'Reactive Resume para crear y diseñar el currículum, Resume Matcher para adaptarlo a ofertas y Dossier para gestionar la búsqueda de empleo. Depende de cuál de esas tareas necesites más.' },
       { q: '¿Puedo escribir un currículum con IA sin subirlo a la nube?', a: 'Sí. Ejecuta una de estas aplicaciones en tu equipo o servidor y usa un modelo local, por ejemplo servido por Ollama. Con CV Generator necesitas tu propia copia y con ApplyJin dejas vacías las claves en la nube. Si eliges un proveedor en la nube o un servicio alojado, tu texto sale de tu equipo.' },
-      { q: '¿Son gratuitos estos creadores de currículum?', a: 'Los siete se pueden usar sin pagar por la aplicación. Seis figuran como código abierto; ApplyJin, con CC BY-NC 4.0, tiene el código visible y el uso comercial requiere otra licencia de su autor. Mantener un servidor o usar una IA de pago puede costar dinero.' },
+      { q: '¿Son gratuitos estos creadores de currículum?', a: 'Los nueve se pueden usar sin pagar por la aplicación. Ocho figuran como código abierto; ApplyJin, con CC BY-NC 4.0, tiene el código visible y el uso comercial requiere otra licencia de su autor. Mantener un servidor o usar una IA de pago puede costar dinero.' },
       { q: '¿Qué modelo local necesito?', a: 'El desarrollador de Resume Matcher menciona Llama 3.2 como una de las opciones con Ollama, y la guía de Dossier sugiere qwen2.5:7b con unos 6 GB de memoria. Ninguno es un mínimo probado por PromptQuorum.' },
       { q: '¿Un currículum con IA superará los programas de selección?', a: 'Ninguna herramienta puede prometerlo. La revisión de palabras clave muestra diferencias entre tu currículum y la oferta; la decisión es de la empresa.' },
     ],
@@ -153,6 +173,8 @@ export const copy: ListCopy = {
       '[Repositorio de Applire](https://github.com/Applire/Applire): funciones, instalación y orientación sobre modelos.',
       '[Política de privacidad de CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): sitio alojado y uso local con Ollama.',
       '[Repositorio de ApplyJin](https://github.com/shamiquekhan/ApplyJin): funciones, licencia y configuración de modelos.',
+      '[Repositorio de JadeAI](https://github.com/LingyiChen-AI/JadeAI): funciones, instaladores y licencia.',
+      '[Repositorio de Career-Ops](https://github.com/career-ops-hq/career-ops): funciones, instalación y datos.',
     ],
   },
   related: {
@@ -166,6 +188,8 @@ export const copy: ListCopy = {
       '[Reseña de Applire](/power-local-llm/applire-review): comprobación de pruebas y datos.',
       '[Reseña de CV Generator](/power-local-llm/destbreso-cv-generator-review): sitio alojado o copia propia.',
       '[Reseña de ApplyJin](/power-local-llm/applyjin-review): configuración y licencia.',
+      '[Reseña de JadeAI](/power-local-llm/jadeai-review): instalación y datos.',
+      '[Reseña de Career-Ops](/power-local-llm/career-ops-review): instalación, modelos y datos.',
     ],
   },
   breadcrumbHome: ref.breadcrumbHome,

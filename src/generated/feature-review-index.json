@@ -6194,6 +6194,16 @@
     "urlSlug": "resume-matcher-review",
     "url": "/power-local-llm/resume-matcher-review"
   },
+  "jadeai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "jadeai-review",
+    "url": "/power-local-llm/jadeai-review"
+  },
+  "career-ops": {
+    "cluster": "power-local-llm",
+    "urlSlug": "career-ops-review",
+    "url": "/power-local-llm/career-ops-review"
+  },
   "ostt": {
     "cluster": "power-local-llm",
     "urlSlug": "ostt-review",

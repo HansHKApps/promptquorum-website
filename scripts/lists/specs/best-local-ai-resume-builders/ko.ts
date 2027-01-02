@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as ref } from '../best-local-ai-photo-libraries/ko'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 7가지',
-  seoTitle: '로컬 AI 이력서 도구 추천: Ollama 지원 7선',
-  metaDescription: '로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume부터 ApplyJin까지 7가지 도구를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.',
-  twitterDescription: '로컬 모델로 쓸 수 있는 이력서 도구 7가지와 작업별 선택 방법입니다.',
-  intro: '이력서를 디자인하고 작성하려면 {app:reactive-resume}, 채용 공고마다 맞추려면 {app:resume-matcher}, 구직 활동 전체를 관리하려면 {app:dossier}, 데스크톱 앱이 필요하면 {app:resuma}, 예전 이력서로 이력서와 자기소개서를 만들려면 {app:applire}, 경력 기록 하나로 여러 버전을 만들려면 {app:destbreso-cv-generator}, 비상업 용도로 터미널에서 쓰려면 {app:applyjin}을 선택합니다. 일곱 가지 모두 무료로 쓸 수 있습니다. 여섯 가지는 오픈소스이고 ApplyJin은 비상업 용도에 한해 소스가 공개된 라이선스입니다. 직접 실행하고 그렇게 설정하면 모두 내 컴퓨터의 모델을 사용할 수 있습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 이력서 도구 {N}개가 모두 실려 있습니다.',
+  title: '로컬 AI 이력서 작성 도구 추천: 작성과 맞춤 수정에 좋은 9가지',
+  seoTitle: '로컬 AI 이력서 작성 도구 추천: 무료 도구 9선',
+  metaDescription: '로컬 모델로 이력서를 만들고 맞춤 수정하세요. Reactive Resume부터 ApplyJin까지 9가지 도구를 용도, 플랫폼, 라이선스, 데이터 흐름으로 비교합니다.',
+  twitterDescription: '로컬 모델로 쓸 수 있는 이력서 도구 9가지와 작업별 선택 방법입니다.',
+  intro: '이력서를 디자인하고 작성하려면 {app:reactive-resume}, 채용 공고마다 맞추려면 {app:resume-matcher}, 구직 활동 전체를 관리하려면 {app:dossier}, 데스크톱 앱이 필요하면 {app:resuma}, 예전 이력서로 이력서와 자기소개서를 만들려면 {app:applire}, 경력 기록 하나로 여러 버전을 만들려면 {app:destbreso-cv-generator}, 비상업 용도로 터미널에서 쓰려면 {app:applyjin}을 선택합니다. 데스크톱 편집기는 {app:jadeai}, AI 코딩 도구 안의 작업은 {app:career-ops}입니다. 아홉 가지 모두 무료로 쓸 수 있습니다. 여덟 가지는 오픈소스이고 ApplyJin은 비상업 용도에 한해 소스가 공개된 라이선스입니다. 직접 실행하고 그렇게 설정하면 모두 내 컴퓨터의 모델을 사용할 수 있습니다. JadeAI 문서는 OpenAI 호환 서버를 안내하며 Ollama는 언급하지 않습니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져오며, 끝의 표에는 디렉터리의 이력서 도구 {N}개가 모두 실려 있습니다.',
   audience: '이력서나 자기소개서에 AI의 도움을 받되 글은 내 컴퓨터에 두고 싶은 구직자',
   readTime: '9분 읽기',
   primaryTerm: '로컬 AI 이력서 작성 도구',
@@ -14,7 +14,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**대부분의 사용자에게 이력서를 작성하고 디자인하기에 가장 알맞은 로컬 AI 도구는 Reactive Resume입니다. 기본 이력서를 공고마다 맞추려면 Resume Matcher, 맞춤 수정과 자기소개서, 지원 관리를 함께 하려면 Dossier를 선택합니다.**',
   quickAnswer: {
     question: '가장 좋은 로컬 AI 이력서 작성 도구는 무엇입니까?',
-    answer: '이력서 자체를 만들 때는 Reactive Resume, 공고에 맞춘 수정은 Resume Matcher를 추천합니다. Dossier는 구직 활동 전체를 관리하고, Resuma는 데스크톱 앱이며, Applire는 예전 이력서로 이력서와 자기소개서를 만들고, CV Generator는 기록 하나에서 여러 버전을 만듭니다. ApplyJin은 비상업 용도로 터미널을 쓰는 사람에게 맞습니다.',
+    answer: '이력서 자체를 만들 때는 Reactive Resume, 공고에 맞춘 수정은 Resume Matcher를 추천합니다. Dossier는 구직 활동 전체를 관리하고, Resuma는 데스크톱 앱이며, Applire는 예전 이력서로 이력서와 자기소개서를 만들고, CV Generator는 기록 하나에서 여러 버전을 만듭니다. ApplyJin은 비상업 용도로 터미널을 쓰는 사람에게 맞습니다. JadeAI는 데스크톱 편집기이고 Career-Ops는 AI 코딩 도구 안에서 작동합니다.',
     bullets: [
       '작성과 디자인: Reactive Resume(무료, MIT, 온라인·iOS·Android·자체 호스팅).',
       '공고별 맞춤: Resume Matcher(무료, Apache-2.0, 직접 실행).',
@@ -23,12 +23,14 @@ export const copy: ListCopy = {
       '예전 이력서로 이력서와 자기소개서: Applire(무료, AGPL-3.0, Mac·Windows·자체 호스팅, 베타).',
       '경력 기록 하나로 여러 버전: CV Generator by destbreso(무료, MIT, 웹·자체 호스팅).',
       '비상업 용도의 터미널 도구: ApplyJin(CC BY-NC 4.0, 소스 공개).',
+      '컴퓨터에서 편집: JadeAI(무료, Apache-2.0, Mac·Windows·Docker).',
+      'AI 코딩 도구에서 작업: Career-Ops(무료, MIT, Mac·Windows·Linux).',
       '글을 내 컴퓨터에 두려면 직접 실행하고 로컬 모델을 연결합니다.',
     ],
   },
   tldr: {
     title: '핵심 내용',
-    one: 'Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin은 다른 작업 방식에 맞고, 일곱 가지 모두 로컬 모델을 사용할 수 있습니다.',
+    one: 'Reactive Resume는 이력서를 만들고, Resume Matcher는 공고에 맞추며, Dossier는 구직 활동을 관리합니다. Resuma, Applire, CV Generator, ApplyJin, JadeAI, Career-Ops는 다른 작업 방식에 맞고, 아홉 가지 모두 로컬 모델을 사용할 수 있습니다.',
     plain: '로컬 AI 이력서 도구는 내 컴퓨터에서 실행되는 언어 모델로 이력서 작성과 수정을 돕습니다. 글을 클라우드 AI 서비스로 보낼 필요가 없습니다. 다만 앱을 직접 실행하고 로컬 모델을 연결한 경우에 한합니다.',
     items: [
       '작성, 템플릿, 내보내기: {app:reactive-resume}.',
@@ -38,6 +40,8 @@ export const copy: ListCopy = {
       '예전 이력서로 만드는 이력서와 자기소개서: {app:applire}.',
       '경력 기록 하나, 공고별 맞춤본: {app:destbreso-cv-generator}.',
       '터미널에서 맞춤 수정, 비상업 용도: {app:applyjin}.',
+      '한 페이지 PDF를 내보내는 데스크톱 편집기: {app:jadeai}.',
+      'AI 코딩 도구로 터미널에서 구직: {app:career-ops}.',
       '클라우드 제공업체를 쓰면 이력서 글이 그 업체로 전송됩니다.',
     ],
   },
@@ -52,6 +56,8 @@ export const copy: ListCopy = {
       '**여러 예전 이력서로 한 공고용 서류 만들기:** {app:applire}.',
       '**전체 경력을 한곳에 두고 공고별 버전 만들기:** {app:destbreso-cv-generator}.',
       '**비상업 용도로 터미널에서 지원 준비하기:** {app:applyjin}.',
+      '**Mac이나 Windows 앱에서 이력서 편집:** {app:jadeai}.',
+      '**터미널에서 공고 평가와 이력서 초안 작성:** {app:career-ops}.',
       '**서버 없이 브라우저나 휴대전화에서 쓰기:** {app:reactive-resume}는 호스팅 서비스를 제공하며 문서는 운영자의 서버에 저장됩니다.',
     ],
   },
@@ -105,8 +111,22 @@ export const copy: ListCopy = {
       why: '**ApplyJin은 한 번 입력한 경력으로 공고마다 이력서를 맞추고 자기소개서 초안을 씁니다.** [프로젝트 설명](https://github.com/shamiquekhan/ApplyJin)에 따르면 Ollama나 vLLM의 로컬 모델 또는 클라우드 서비스로 직접 실행하며, 제출은 사용자가 누릅니다.',
       skip: '상업 용도에는 맞지 않습니다. [CC BY-NC 4.0 라이선스](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE)는 비상업 용도의 소스 공개 라이선스이며 오픈소스가 아닙니다. [기본 제공 모델 순서](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml)는 키가 설정되어 있으면 Gemini를 먼저 시도하므로 로컬로 쓰려면 클라우드 키를 비워 두십시오. 설치에는 터미널이 필요합니다.',
     },
+    {
+      slug: 'jadeai',
+      role: '템플릿을 갖춘 데스크톱 이력서 편집기',
+      bestFor: 'Mac이나 Windows에서 편집',
+      why: '**JadeAI는 Mac·Windows 설치 파일과 Docker 이미지를 제공하는 무료(Apache-2.0) 이력서 편집기입니다.** [README](https://github.com/LingyiChen-AI/JadeAI)는 템플릿 50종, 드래그 앤 드롭, 한 페이지 PDF, 공고 비교, 자기소개서, 모의 면접을 안내합니다.',
+      skip: '문서화된 Ollama 설정이 필요하면 맞지 않습니다. [README](https://github.com/LingyiChen-AI/JadeAI)가 언급하는 것은 OpenAI 호환 엔드포인트입니다. 설치 파일에 서명이 없어 처음 실행할 때 경고가 뜬다고도 안내합니다(2027년 1월 2일 확인).',
+    },
+    {
+      slug: 'career-ops',
+      role: 'AI 코딩 도구 안의 구직 에이전트',
+      bestFor: '터미널에서 많은 공고 선별',
+      why: '**Career-Ops는 공고를 이력서와 비교해 점수를 매기는 무료(MIT) 지시문과 스크립트 모음입니다.** [README](https://github.com/career-ops-hq/career-ops)에 따르면 맞춤 이력서와 자기소개서 초안을 만들고 제출은 본인이 합니다. Claude Code나 Codex 등에서 작동하며 Ollama도 쓸 수 있습니다.',
+      skip: '클릭해서 쓰는 앱을 원하면 맞지 않습니다. 터미널, Node.js, AI 코딩 도구가 필요합니다. [README](https://github.com/career-ops-hq/career-ops)에 따르면 이력서를 포함해 읽힌 내용은 그 모델 제공업체로 전송됩니다.',
+    },
   ],
-  table: { title: '추천 7가지 비교', text: ref.table.text },
+  table: { title: '추천 9가지 비교', text: ref.table.text },
   how: {
     title: '선택 방법',
     items: [
@@ -138,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '가장 좋은 로컬 AI 이력서 작성 도구는 무엇입니까?', a: '작성과 디자인은 Reactive Resume, 공고별 맞춤은 Resume Matcher, 구직 관리는 Dossier입니다. 어떤 작업이 가장 필요한지에 따라 고릅니다.' },
       { q: '클라우드에 올리지 않고 AI로 이력서를 쓸 수 있습니까?', a: '네. 이 앱 중 하나를 내 컴퓨터나 서버에서 실행하고 Ollama 등의 로컬 모델을 사용하면 됩니다. CV Generator는 직접 실행하는 사본이 필요하고, ApplyJin은 클라우드 키를 비워 둡니다. 클라우드 제공업체나 호스팅 서비스를 쓰면 글이 컴퓨터 밖으로 나갑니다.' },
-      { q: '이 이력서 도구들은 무료입니까?', a: '일곱 가지 모두 앱 비용 없이 쓸 수 있습니다. 여섯 가지는 오픈소스로 기록되어 있고, ApplyJin은 CC BY-NC 4.0의 소스 공개 라이선스여서 상업 용도에는 개발자의 별도 라이선스가 필요합니다. 서버 운영이나 유료 AI 제공업체 이용에는 비용이 들 수 있습니다.' },
+      { q: '이 이력서 도구들은 무료입니까?', a: '아홉 가지 모두 앱 비용 없이 쓸 수 있습니다. 여덟 가지는 오픈소스로 기록되어 있고, ApplyJin은 CC BY-NC 4.0의 소스 공개 라이선스여서 상업 용도에는 개발자의 별도 라이선스가 필요합니다. 서버 운영이나 유료 AI 제공업체 이용에는 비용이 들 수 있습니다.' },
       { q: '어떤 로컬 모델이 필요합니까?', a: 'Resume Matcher 개발사는 Ollama 선택지 중 하나로 Llama 3.2를 안내하고, Dossier 안내는 메모리 약 6 GB의 qwen2.5:7b를 제안합니다. 둘 다 PromptQuorum이 시험한 최소 사양은 아닙니다.' },
       { q: 'AI로 만든 이력서는 채용 시스템을 통과합니까?', a: '어떤 도구도 약속할 수 없습니다. 키워드 점검은 이력서와 공고의 차이를 보여 줄 뿐이며 결정은 채용하는 쪽이 합니다.' },
     ],
@@ -153,6 +173,8 @@ export const copy: ListCopy = {
       '[Applire 저장소](https://github.com/Applire/Applire): 기능, 설치, 모델 안내.',
       '[CV Generator 개인정보 처리방침](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): 호스팅 사이트와 Ollama 로컬 사용.',
       '[ApplyJin 저장소](https://github.com/shamiquekhan/ApplyJin): 기능, 라이선스, 모델 설정.',
+      '[JadeAI 저장소](https://github.com/LingyiChen-AI/JadeAI): 기능, 설치 파일, 라이선스.',
+      '[Career-Ops 저장소](https://github.com/career-ops-hq/career-ops): 기능, 설치, 데이터 흐름.',
     ],
   },
   related: {
@@ -166,6 +188,8 @@ export const copy: ListCopy = {
       '[Applire 리뷰](/power-local-llm/applire-review): 근거 확인과 데이터 흐름.',
       '[CV Generator 리뷰](/power-local-llm/destbreso-cv-generator-review): 호스팅 사이트와 직접 실행.',
       '[ApplyJin 리뷰](/power-local-llm/applyjin-review): 설정과 라이선스.',
+      '[JadeAI 리뷰](/power-local-llm/jadeai-review): 설치와 데이터 흐름.',
+      '[Career-Ops 리뷰](/power-local-llm/career-ops-review): 설치, 모델, 데이터 흐름.',
     ],
   },
   breadcrumbHome: ref.breadcrumbHome,

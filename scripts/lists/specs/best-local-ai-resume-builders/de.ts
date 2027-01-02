@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as ref } from '../best-local-ai-photo-libraries/de'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Lebenslauf-Builder: 7 Empfehlungen zum Schreiben und Anpassen',
-  seoTitle: 'Lebenslauf mit lokaler KI: 7 Empfehlungen mit Ollama',
-  metaDescription: 'Lebenslauf mit lokalem Modell erstellen und anpassen: sieben Werkzeuge, von Reactive Resume bis ApplyJin, nach Zweck, Plattform, Lizenz und Datenfluss.',
-  twitterDescription: 'Sieben Lebenslauf-Werkzeuge, die mit einem lokalen Modell arbeiten können, und welches zu Ihrer Aufgabe passt.',
-  intro: 'Wählen Sie {app:reactive-resume} zum Gestalten und Schreiben, {app:resume-matcher} zum Anpassen an jede Stellenanzeige, {app:dossier} für die gesamte Jobsuche, {app:resuma} als Desktop-App, {app:applire}, um aus alten Lebensläufen Lebenslauf und Anschreiben zu machen, {app:destbreso-cv-generator} für viele Fassungen aus einem Werdegang und {app:applyjin} für die nichtkommerzielle Arbeit im Terminal. Alle sieben sind kostenlos nutzbar; sechs sind quelloffen, bei ApplyJin ist der Quellcode einsehbar, die Nutzung aber nur nichtkommerziell erlaubt. Jedes kann ein Modell auf Ihrem Computer nutzen, wenn Sie es selbst betreiben und so einrichten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App; die Tabelle am Ende führt alle {N} Lebenslauf-Werkzeuge unseres Verzeichnisses auf.',
+  title: 'Beste lokale KI-Lebenslauf-Builder: 9 Empfehlungen zum Schreiben und Anpassen',
+  seoTitle: 'Lebenslauf mit lokaler KI: 9 kostenlose Empfehlungen',
+  metaDescription: 'Lebenslauf mit lokalem Modell erstellen und anpassen: neun Werkzeuge, von Reactive Resume bis ApplyJin, nach Zweck, Plattform, Lizenz und Datenfluss.',
+  twitterDescription: 'Neun Lebenslauf-Werkzeuge, die mit einem lokalen Modell arbeiten können, und welches zu Ihrer Aufgabe passt.',
+  intro: 'Wählen Sie {app:reactive-resume} zum Gestalten und Schreiben, {app:resume-matcher} zum Anpassen an jede Stellenanzeige, {app:dossier} für die gesamte Jobsuche, {app:resuma} als Desktop-App, {app:applire}, um aus alten Lebensläufen Lebenslauf und Anschreiben zu machen, {app:destbreso-cv-generator} für viele Fassungen aus einem Werdegang und {app:applyjin} für die nichtkommerzielle Arbeit im Terminal. {app:jadeai} passt als Desktop-Editor, {app:career-ops} für die Arbeit in einem KI-Coding-Tool. Alle neun sind kostenlos nutzbar; acht sind quelloffen, bei ApplyJin ist der Quellcode einsehbar, die Nutzung aber nur nichtkommerziell erlaubt. Jedes kann ein Modell auf Ihrem Computer nutzen, wenn Sie es selbst betreiben und so einrichten. Die Dokumentation von JadeAI nennt OpenAI-kompatible Server, nicht Ollama. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag jeder App; die Tabelle am Ende führt alle {N} Lebenslauf-Werkzeuge unseres Verzeichnisses auf.',
   audience: 'Bewerberinnen und Bewerber, die KI-Hilfe bei Lebenslauf oder Anschreiben möchten und den Text auf dem eigenen Computer behalten wollen',
   readTime: '9 Min. Lesezeit',
   primaryTerm: 'Lebenslauf mit lokaler KI',
@@ -14,7 +14,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**Für die meisten ist Reactive Resume der beste lokale KI-Lebenslauf-Builder zum Schreiben und Gestalten. Resume Matcher passt einen Stammlebenslauf an jede Anzeige an, Dossier hält Anpassung, Anschreiben und Bewerbungsübersicht zusammen.**',
   quickAnswer: {
     question: 'Welcher ist der beste lokale KI-Lebenslauf-Builder?',
-    answer: 'Für den Lebenslauf selbst empfehlen wir Reactive Resume, zum Anpassen an eine Anzeige Resume Matcher. Dossier verwaltet die ganze Jobsuche, Resuma ist eine Desktop-App, Applire schreibt Lebenslauf und Anschreiben aus alten Lebensläufen, CV Generator erzeugt Fassungen aus einem Datensatz und ApplyJin passt zu nichtkommerziellen Terminal-Nutzern.',
+    answer: 'Für den Lebenslauf selbst empfehlen wir Reactive Resume, zum Anpassen an eine Anzeige Resume Matcher. Dossier verwaltet die ganze Jobsuche, Resuma ist eine Desktop-App, Applire schreibt Lebenslauf und Anschreiben aus alten Lebensläufen, CV Generator erzeugt Fassungen aus einem Datensatz und ApplyJin passt zu nichtkommerziellen Terminal-Nutzern. JadeAI ist ein Desktop-Editor, Career-Ops läuft in einem KI-Coding-Tool.',
     bullets: [
       'Schreiben und gestalten: Reactive Resume (kostenlos, MIT; online, iOS, Android oder selbst gehostet).',
       'An jede Anzeige anpassen: Resume Matcher (kostenlos, Apache-2.0; Sie betreiben es selbst).',
@@ -23,12 +23,14 @@ export const copy: ListCopy = {
       'Lebenslauf und Anschreiben aus alten Lebensläufen: Applire (kostenlos, AGPL-3.0; Mac, Windows oder selbst gehostet; Beta).',
       'Viele Fassungen aus einem Werdegang: CV Generator by destbreso (kostenlos, MIT; Web oder selbst gehostet).',
       'Terminal-Assistent für nichtkommerzielle Nutzung: ApplyJin (CC BY-NC 4.0, Quellcode einsehbar).',
+      'Am Desktop bearbeiten: JadeAI (kostenlos, Apache-2.0; Mac, Windows oder Docker).',
+      'Im KI-Coding-Tool arbeiten: Career-Ops (kostenlos, MIT; Mac, Windows, Linux).',
       'Damit der Text bei Ihnen bleibt: selbst hosten und ein lokales Modell verbinden.',
     ],
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator und ApplyJin decken weitere Arbeitsweisen ab, und alle sieben können ein lokales Modell nutzen.',
+    one: 'Reactive Resume erstellt den Lebenslauf, Resume Matcher passt ihn an und Dossier verwaltet die Suche; Resuma, Applire, CV Generator, ApplyJin, JadeAI und Career-Ops decken weitere Arbeitsweisen ab, und alle neun können ein lokales Modell nutzen.',
     plain: 'Ein lokaler KI-Lebenslauf-Builder hilft beim Schreiben oder Anpassen mit einem Sprachmodell auf Ihrem eigenen Computer, sodass der Text nicht an einen Cloud-KI-Dienst gehen muss. Das gilt nur, wenn Sie die App selbst betreiben und ein lokales Modell verbinden.',
     items: [
       'Schreiben, Vorlagen und Export: {app:reactive-resume}.',
@@ -38,6 +40,8 @@ export const copy: ListCopy = {
       'Lebenslauf und Anschreiben aus Ihren alten Lebensläufen: {app:applire}.',
       'Ein Werdegang, eine angepasste Fassung je Stelle: {app:destbreso-cv-generator}.',
       'Anpassen im Terminal, nichtkommerziell: {app:applyjin}.',
+      'Desktop-Editor mit Ein-Seiten-PDF: {app:jadeai}.',
+      'Jobsuche im Terminal mit Ihrem KI-Coding-Tool: {app:career-ops}.',
       'Bei einem Cloud-Anbieter geht Ihr Lebenslauftext an diesen Anbieter.',
     ],
   },
@@ -52,6 +56,8 @@ export const copy: ListCopy = {
       '**Aus mehreren alten Lebensläufen Unterlagen für eine Anzeige machen:** {app:applire}.',
       '**Einen vollständigen Werdegang pflegen und je Stelle eine Fassung erzeugen:** {app:destbreso-cv-generator}.',
       '**Bewerbungen im Terminal vorbereiten, nichtkommerziell:** {app:applyjin}.',
+      '**Lebenslauf in einer Mac- oder Windows-App bearbeiten:** {app:jadeai}.',
+      '**Anzeigen bewerten und Lebenslauf im Terminal entwerfen:** {app:career-ops}.',
       '**Im Browser oder am Handy ohne eigenen Server:** {app:reactive-resume} hat einen gehosteten Dienst; dieser speichert Ihre Dokumente auf Servern des Betreibers.',
     ],
   },
@@ -105,8 +111,22 @@ export const copy: ListCopy = {
       why: '**ApplyJin passt für jede Stellenanzeige einen Lebenslauf an und entwirft ein Anschreiben, aus einem einmal erfassten Werdegang.** Laut [Projekt](https://github.com/shamiquekhan/ApplyJin) betreiben Sie es selbst mit einem lokalen Modell über Ollama oder vLLM oder mit einem Cloud-Dienst, und Sie klicken selbst auf Absenden.',
       skip: 'Nicht für kommerzielle Nutzung: Die [Lizenz CC BY-NC 4.0](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) erlaubt die Nutzung des einsehbaren Quellcodes nur nichtkommerziell und ist keine Open-Source-Lizenz. Die [mitgelieferte Modellkette](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) versucht zuerst Gemini, wenn ein Schlüssel gesetzt ist; lassen Sie für die lokale Nutzung die Cloud-Schlüssel leer. Die Einrichtung braucht ein Terminal.',
     },
+    {
+      slug: 'jadeai',
+      role: 'Desktop-Editor für Lebensläufe mit Vorlagen',
+      bestFor: 'Bearbeiten auf Mac oder Windows',
+      why: '**JadeAI ist ein kostenloser Lebenslauf-Editor (Apache-2.0) mit Installern für Mac und Windows und einem Docker-Image.** Die [README](https://github.com/LingyiChen-AI/JadeAI) nennt 50 Vorlagen, Drag-and-drop, Ein-Seiten-PDF, Stellenabgleich, Anschreiben und Probeinterviews.',
+      skip: 'Nichts für Sie, wenn Sie eine dokumentierte Ollama-Einrichtung brauchen: Die [README](https://github.com/LingyiChen-AI/JadeAI) nennt OpenAI-kompatible Endpunkte. Laut README sind die Installer nicht signiert, daher warnen macOS und Windows beim ersten Start (gelesen am 2. Januar 2027).',
+    },
+    {
+      slug: 'career-ops',
+      role: 'Jobsuche-Agent in einem KI-Coding-Tool',
+      bestFor: 'Viele Anzeigen im Terminal prüfen',
+      why: '**Career-Ops ist eine kostenlose Sammlung aus Prompts und Skripten (MIT), die Anzeigen anhand Ihres Lebenslaufs bewertet.** Laut [README](https://github.com/career-ops-hq/career-ops) entwirft sie angepassten Lebenslauf und Anschreiben; auf Senden klicken Sie selbst. Sie läuft in Tools wie Claude Code oder Codex und kann Ollama nutzen.',
+      skip: 'Nichts für Sie, wenn Sie klicken statt tippen möchten: Die Einrichtung braucht Terminal, Node.js und ein KI-Coding-Tool. Was dieses liest, auch der Lebenslauf, geht laut [README](https://github.com/career-ops-hq/career-ops) an dessen Modellanbieter.',
+    },
   ],
-  table: { title: 'Die 7 Empfehlungen im Vergleich', text: ref.table.text },
+  table: { title: 'Die 9 Empfehlungen im Vergleich', text: ref.table.text },
   how: {
     title: 'So wählen Sie aus',
     items: [
@@ -138,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Welcher ist der beste lokale KI-Lebenslauf-Builder?', a: 'Reactive Resume zum Erstellen und Gestalten, Resume Matcher zum Anpassen an Stellenanzeigen und Dossier zum Verwalten der Jobsuche. Entscheidend ist, welche dieser Aufgaben Sie am meisten brauchen.' },
       { q: 'Kann ich einen Lebenslauf mit KI schreiben, ohne ihn in eine Cloud hochzuladen?', a: 'Ja. Betreiben Sie eine dieser Apps auf eigenem Computer oder Server und nutzen Sie ein lokales Modell, etwa über Ollama. Beim CV Generator braucht das eine eigene Kopie, bei ApplyJin lassen Sie die Cloud-Schlüssel leer. Bei einem Cloud-Anbieter oder gehosteten Dienst verlässt der Text Ihren Rechner.' },
-      { q: 'Sind diese Lebenslauf-Werkzeuge kostenlos?', a: 'Alle sieben lassen sich nutzen, ohne für die App zu zahlen. Sechs sind als quelloffen erfasst; ApplyJin steht unter CC BY-NC 4.0 mit einsehbarem Quellcode, kommerzielle Nutzung braucht eine eigene Lizenz des Autors. Ein eigener Server oder ein kostenpflichtiger KI-Anbieter kann Geld kosten.' },
+      { q: 'Sind diese Lebenslauf-Werkzeuge kostenlos?', a: 'Alle neun lassen sich nutzen, ohne für die App zu zahlen. Acht sind als quelloffen erfasst; ApplyJin steht unter CC BY-NC 4.0 mit einsehbarem Quellcode, kommerzielle Nutzung braucht eine eigene Lizenz des Autors. Ein eigener Server oder ein kostenpflichtiger KI-Anbieter kann Geld kosten.' },
       { q: 'Welches lokale Modell brauche ich?', a: 'Der Hersteller von Resume Matcher führt Llama 3.2 als eine Ollama-Option auf, der Anbieter-Leitfaden von Dossier schlägt qwen2.5:7b mit etwa 6 GB Speicher vor. Beides ist kein von PromptQuorum getestetes Minimum.' },
       { q: 'Bringt mich ein KI-Lebenslauf durch die Bewerbersoftware?', a: 'Das kann kein Werkzeug versprechen. Keyword-Prüfungen zeigen Lücken zwischen Lebenslauf und Anzeige; die Entscheidung trifft der Arbeitgeber.' },
     ],
@@ -153,6 +173,8 @@ export const copy: ListCopy = {
       '[Repository von Applire](https://github.com/Applire/Applire): Funktionen, Einrichtung und Hinweise zu Modellen.',
       '[Datenschutzerklärung von CV Generator](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): gehostete Seite und lokale Nutzung mit Ollama.',
       '[Repository von ApplyJin](https://github.com/shamiquekhan/ApplyJin): Funktionen, Lizenz und Modellkonfiguration.',
+      '[JadeAI-Repository](https://github.com/LingyiChen-AI/JadeAI): Funktionen, Installer und Lizenz.',
+      '[Career-Ops-Repository](https://github.com/career-ops-hq/career-ops): Funktionen, Einrichtung und Datenfluss.',
     ],
   },
   related: {
@@ -166,6 +188,8 @@ export const copy: ListCopy = {
       '[Rezension zu Applire](/power-local-llm/applire-review): Belegprüfung und Datenfluss.',
       '[Rezension zu CV Generator](/power-local-llm/destbreso-cv-generator-review): gehostete Seite oder eigene Kopie.',
       '[Rezension zu ApplyJin](/power-local-llm/applyjin-review): Konfiguration und Lizenz.',
+      '[Rezension zu JadeAI](/power-local-llm/jadeai-review): Installation und Datenfluss.',
+      '[Rezension zu Career-Ops](/power-local-llm/career-ops-review): Einrichtung, Modelle und Datenfluss.',
     ],
   },
   breadcrumbHome: ref.breadcrumbHome,

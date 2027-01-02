@@ -1175,6 +1175,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'cedesk': 'cedesk',
   'huiyi': 'huiyi',
   'resume-matcher': 'resume-matcher',
+  'jadeai': 'jadeai',
+  'career-ops': 'career-ops',
   'ostt': 'ostt',
   'local-studio': 'local-studio',
   'ai-go': 'ai-go',

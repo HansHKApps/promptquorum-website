@@ -1498,6 +1498,8 @@ import { article as a_ygor_review } from './articles/ygor-review'
 import { article as a_why_local_llm_refuses_harmless_requests } from './articles/why-local-llm-refuses-harmless-requests'
 import { article as a_huiyi_review } from './articles/huiyi-review'
 import { article as a_resume_matcher_review } from './articles/resume-matcher-review'
+import { article as a_career_ops_review } from './articles/career-ops-review'
+import { article as a_jadeai_review } from './articles/jadeai-review'
 import { article as a_ostt_review } from './articles/ostt-review'
 import { article as a_local_studio_review } from './articles/local-studio-review'
 import { article as a_ai_go_review } from './articles/ai-go-review'
@@ -3082,6 +3084,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'why-local-llm-refuses-harmless-requests': a_why_local_llm_refuses_harmless_requests,
   'huiyi-review': a_huiyi_review,
   'resume-matcher-review': a_resume_matcher_review,
+  'career-ops-review': a_career_ops_review,
+  'jadeai-review': a_jadeai_review,
   'ostt-review': a_ostt_review,
   'local-studio-review': a_local_studio_review,
   'ai-go-review': a_ai_go_review,

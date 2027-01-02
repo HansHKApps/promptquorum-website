@@ -1209,6 +1209,7 @@
   "dossier": [
     "applire",
     "applyjin",
+    "career-ops",
     "resuma",
     "resume-matcher"
   ],
@@ -4425,6 +4426,7 @@
     "applyjin",
     "destbreso-cv-generator",
     "dossier",
+    "jadeai",
     "resuma",
     "resume-matcher"
   ],
@@ -4482,7 +4484,9 @@
   "resume-matcher": [
     "applire",
     "applyjin",
+    "career-ops",
     "destbreso-cv-generator",
+    "jadeai",
     "resuma"
   ],
   "return-editor": [

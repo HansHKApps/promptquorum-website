@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as ref } from '../best-local-ai-photo-libraries/zh'
 
 export const copy: ListCopy = {
-  title: '最佳本地AI简历制作工具：写简历与定制简历的7个推荐',
-  seoTitle: '本地AI简历工具推荐：支持 Ollama 的7款简历软件',
-  metaDescription: '用本地模型制作和定制简历：从 Reactive Resume 到 ApplyJin 共七款工具，按用途、支持平台、许可证和数据流向进行比较。',
-  twitterDescription: '七款可以使用本地模型的简历工具，以及按任务该选哪一款。',
-  intro: '设计和撰写简历选 {app:reactive-resume}，按招聘启事定制选 {app:resume-matcher}，集中管理整个求职过程选 {app:dossier}，想要桌面应用选 {app:resuma}，把旧简历变成简历和求职信选 {app:applire}，用一份经历生成多个版本选 {app:destbreso-cv-generator}，在终端里做非商业使用选 {app:applyjin}。七款都可免费使用；其中六款开源，ApplyJin 则是源码可见、仅限非商业使用。只要自行运行并作相应设置，每一款都能使用你自己电脑上的模型。价格、平台、许可证和最近更新来自各应用的目录记录；文末表格列出目录中全部 {N} 款简历工具。',
+  title: '最佳本地AI简历制作工具：写简历与定制简历的9个推荐',
+  seoTitle: '本地AI简历工具推荐：写简历与定制的9款免费选择',
+  metaDescription: '用本地模型制作和定制简历：从 Reactive Resume 到 ApplyJin 共九款工具，按用途、支持平台、许可证和数据流向进行比较。',
+  twitterDescription: '九款可以使用本地模型的简历工具，以及按任务该选哪一款。',
+  intro: '设计和撰写简历选 {app:reactive-resume}，按招聘启事定制选 {app:resume-matcher}，集中管理整个求职过程选 {app:dossier}，想要桌面应用选 {app:resuma}，把旧简历变成简历和求职信选 {app:applire}，用一份经历生成多个版本选 {app:destbreso-cv-generator}，在终端里做非商业使用选 {app:applyjin}。想用桌面编辑器选 {app:jadeai}，在AI编程工具中操作选 {app:career-ops}。九款都可免费使用；其中八款开源，ApplyJin 则是源码可见、仅限非商业使用。只要自行运行并作相应设置，每一款都能使用你自己电脑上的模型。JadeAI 的文档提到兼容 OpenAI 的服务器，没有提到 Ollama。价格、平台、许可证和最近更新来自各应用的目录记录；文末表格列出目录中全部 {N} 款简历工具。',
   audience: '希望借助AI写简历或求职信、并把文字留在自己电脑上的求职者',
   readTime: '阅读约8分钟',
   primaryTerm: '本地AI简历制作工具',
@@ -14,7 +14,7 @@ export const copy: ListCopy = {
   leadAnswerBlock: '**对大多数人来说，撰写和设计简历最合适的本地AI工具是 Reactive Resume。要按每个招聘启事定制一份主简历，选 Resume Matcher；要把定制、求职信和申请跟踪放在一起，选 Dossier。**',
   quickAnswer: {
     question: '最好的本地AI简历工具是哪一款？',
-    answer: '制作简历本身，我们推荐 Reactive Resume；按招聘启事定制选 Resume Matcher。Dossier 管理整个求职过程，Resuma 是桌面应用，Applire 用旧简历撰写简历和求职信，CV Generator 从一份记录生成多个版本，ApplyJin 适合在终端里做非商业使用的人。',
+    answer: '制作简历本身，我们推荐 Reactive Resume；按招聘启事定制选 Resume Matcher。Dossier 管理整个求职过程，Resuma 是桌面应用，Applire 用旧简历撰写简历和求职信，CV Generator 从一份记录生成多个版本，ApplyJin 适合在终端里做非商业使用的人。JadeAI 是桌面编辑器，Career-Ops 在AI编程工具中运行。',
     bullets: [
       '撰写和设计：Reactive Resume（免费，MIT；在线、iOS、Android 或自托管）。',
       '按招聘启事定制：Resume Matcher（免费，Apache-2.0；需自己运行）。',
@@ -23,12 +23,14 @@ export const copy: ListCopy = {
       '用旧简历生成简历和求职信：Applire（免费，AGPL-3.0；Mac、Windows 或自托管；测试版）。',
       '一份经历多个版本：CV Generator by destbreso（免费，MIT；网页或自托管）。',
       '非商业用途的终端助手：ApplyJin（CC BY-NC 4.0，源码可见）。',
+      '在电脑上编辑：JadeAI（免费，Apache-2.0；Mac、Windows 或 Docker）。',
+      '在AI编程工具中操作：Career-Ops（免费，MIT；Mac、Windows、Linux）。',
       '想让文字留在本机，请自行运行并连接本地模型。',
     ],
   },
   tldr: {
     title: '核心要点',
-    one: 'Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator 和 ApplyJin 适合其他工作方式，七款都能使用本地模型。',
+    one: 'Reactive Resume 制作简历，Resume Matcher 按招聘启事定制，Dossier 管理求职过程；Resuma、Applire、CV Generator、ApplyJin、JadeAI 和 Career-Ops 适合其他工作方式，九款都能使用本地模型。',
     plain: '本地AI简历工具用运行在你自己电脑上的语言模型帮你撰写或改写简历，文字不必发送到云端AI服务。前提是你自己运行应用并连接本地模型。',
     items: [
       '撰写、模板和导出：{app:reactive-resume}。',
@@ -38,6 +40,8 @@ export const copy: ListCopy = {
       '用旧简历生成简历和求职信：{app:applire}。',
       '一份经历，每个职位一份定制版：{app:destbreso-cv-generator}。',
       '在终端里定制，非商业使用：{app:applyjin}。',
+      '可导出一页 PDF 的桌面编辑器：{app:jadeai}。',
+      '用AI编程工具在终端里求职：{app:career-ops}。',
       '如果使用云端服务商，简历文字会发送给该服务商。',
     ],
   },
@@ -52,6 +56,8 @@ export const copy: ListCopy = {
       '**把多份旧简历整理成针对一个职位的简历和求职信：** {app:applire}。',
       '**维护一份完整经历，按职位生成版本：** {app:destbreso-cv-generator}。',
       '**非商业用途，在终端里准备求职材料：** {app:applyjin}。',
+      '**在 Mac 或 Windows 应用中编辑简历：**{app:jadeai}。',
+      '**在终端里给招聘启事评分并起草简历：**{app:career-ops}。',
       '**不搭服务器、在浏览器或手机上使用：** {app:reactive-resume} 提供托管服务，文档保存在运营方的服务器上。',
     ],
   },
@@ -105,8 +111,22 @@ export const copy: ListCopy = {
       why: '**ApplyJin 根据你录入一次的经历，为每个招聘启事定制简历并起草求职信。** 据[项目说明](https://github.com/shamiquekhan/ApplyJin)，你自行运行它，可用 Ollama 或 vLLM 的本地模型，也可用云端服务，提交按钮由你自己点击。',
       skip: '不适合商业用途：其 [CC BY-NC 4.0 许可证](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE)属于源码可见、仅限非商业使用，并非开源。[自带的模型链](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml)在设置了密钥时会先尝试 Gemini，本地使用请把云端密钥留空。安装需要使用终端。',
     },
+    {
+      slug: 'jadeai',
+      role: '带模板的桌面简历编辑器',
+      bestFor: '在 Mac 或 Windows 上编辑',
+      why: '**JadeAI 是一款免费（Apache-2.0）的简历编辑器，提供 Mac、Windows 安装包和 Docker 镜像。** 其 [README](https://github.com/LingyiChen-AI/JadeAI) 列出 50 个模板、拖放编辑、一页 PDF 导出、职位匹配、求职信和模拟面试。',
+      skip: '需要有文档说明的 Ollama 配置时不适合：[README](https://github.com/LingyiChen-AI/JadeAI) 提到的是兼容 OpenAI 的接口。README 还说明安装包未签名，首次启动时 macOS 和 Windows 会发出警告（2027年1月2日查阅）。',
+    },
+    {
+      slug: 'career-ops',
+      role: '在AI编程工具中运行的求职智能体',
+      bestFor: '在终端里筛选大量招聘启事',
+      why: '**Career-Ops 是一套免费（MIT）的提示词和脚本，对照你的简历为招聘启事评分。** 据其 [README](https://github.com/career-ops-hq/career-ops)，它起草定制简历和求职信，由你自己提交。可在 Claude Code、Codex 等工具中运行，也能使用 Ollama。',
+      skip: '想要点选操作的应用时不适合：需要终端、Node.js 和AI编程工具。据 [README](https://github.com/career-ops-hq/career-ops)，该工具读取的内容（包括简历）会发给其模型服务商。',
+    },
   ],
-  table: { title: '7个推荐对比', text: ref.table.text },
+  table: { title: '9个推荐对比', text: ref.table.text },
   how: {
     title: '如何选择',
     items: [
@@ -138,7 +158,7 @@ export const copy: ListCopy = {
     faqs: [
       { q: '最好的本地AI简历工具是哪一款？', a: '制作和设计简历选 Reactive Resume，按招聘启事定制选 Resume Matcher，管理求职过程选 Dossier。取决于你最需要哪项工作。' },
       { q: '能不上传到云端就用AI写简历吗？', a: '可以。在自己的电脑或服务器上运行其中一款应用并使用本地模型，例如由 Ollama 提供的模型。CV Generator 需要运行自己的副本，ApplyJin 需要把云端密钥留空。如果使用云端服务商或托管服务，文字会离开你的电脑。' },
-      { q: '这些简历工具免费吗？', a: '七款使用应用本身都不用付费。六款记录为开源；ApplyJin 采用 CC BY-NC 4.0，源码可见，商业使用需向作者另行取得许可。运行服务器或使用付费AI服务商可能产生费用。' },
+      { q: '这些简历工具免费吗？', a: '九款使用应用本身都不用付费。八款记录为开源；ApplyJin 采用 CC BY-NC 4.0，源码可见，商业使用需向作者另行取得许可。运行服务器或使用付费AI服务商可能产生费用。' },
       { q: '需要什么本地模型？', a: 'Resume Matcher 的开发者把 Llama 3.2 列为 Ollama 的可选模型之一，Dossier 的指南建议约需 6 GB 内存的 qwen2.5:7b。两者都不是 PromptQuorum 实测的最低要求。' },
       { q: '用AI做的简历能通过招聘系统筛选吗？', a: '没有工具能保证。关键词检查能显示简历与招聘启事之间的差距，决定权在用人单位。' },
     ],
@@ -153,6 +173,8 @@ export const copy: ListCopy = {
       '[Applire 代码仓库](https://github.com/Applire/Applire)：功能、安装和模型说明。',
       '[CV Generator 隐私政策](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md)：托管网站与 Ollama 本地使用。',
       '[ApplyJin 代码仓库](https://github.com/shamiquekhan/ApplyJin)：功能、许可证和模型配置。',
+      '[JadeAI 代码仓库](https://github.com/LingyiChen-AI/JadeAI)：功能、安装包和许可证。',
+      '[Career-Ops 代码仓库](https://github.com/career-ops-hq/career-ops)：功能、安装与数据流向。',
     ],
   },
   related: {
@@ -166,6 +188,8 @@ export const copy: ListCopy = {
       '[Applire 评测](/power-local-llm/applire-review)：依据核对与数据流向。',
       '[CV Generator 评测](/power-local-llm/destbreso-cv-generator-review)：托管网站还是自有副本。',
       '[ApplyJin 评测](/power-local-llm/applyjin-review)：配置和许可证。',
+      '[JadeAI 评测](/power-local-llm/jadeai-review)：安装与数据流向。',
+      '[Career-Ops 评测](/power-local-llm/career-ops-review)：安装、模型与数据流向。',
     ],
   },
   breadcrumbHome: ref.breadcrumbHome,

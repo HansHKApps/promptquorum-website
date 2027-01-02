@@ -28,7 +28,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 972,
+    "totalCount": 974,
     "capped": true
   },
   "llama.cpp": {
@@ -18650,7 +18650,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -18665,6 +18665,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "jadeai-review",
+        "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
+        "url": "/power-local-llm/jadeai-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dossier-review",
         "title": "Dossier Review: Resume Import Sends the Whole File",
         "url": "/power-local-llm/dossier-review",
@@ -18672,7 +18680,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "T3 Code": {
@@ -46522,7 +46530,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -46548,6 +46556,14 @@
         "slug": "agent-qa-review",
         "title": "Agent QA Review: Plain-Language App Tests That Learn From Every Run",
         "url": "/power-local-llm/agent-qa-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
@@ -46582,17 +46598,9 @@
         "url": "/power-local-llm/ostt-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "resuma-review",
-        "title": "Resuma Review: Local AI Resume Builder With Encrypted Files",
-        "url": "/power-local-llm/resuma-review",
-        "dateModified": "2027-01-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 411,
+    "totalCount": 412,
     "capped": true
   },
   "AutoRAG": {
@@ -51384,7 +51392,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1129,
+    "totalCount": 1131,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -55736,7 +55744,83 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "jadeai-review",
+        "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
+        "url": "/power-local-llm/jadeai-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 5,
+    "capped": false
+  },
+  "JadeAI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "jadeai-review",
+        "title": "JadeAI Review: Resume Builder With One-Page PDF Export",
+        "url": "/power-local-llm/jadeai-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
+        "url": "/power-local-llm/best-local-ai-resume-builders",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Career-Ops": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "career-ops-review",
+        "title": "Career-Ops Review: A Job Search Agent That Tailors Your CV to Each Role",
+        "url": "/power-local-llm/career-ops-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-resume-builders",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -57388,7 +57472,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -57474,7 +57558,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -57504,7 +57588,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"
@@ -57534,7 +57618,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-resume-builders",
-        "title": "Best Local AI Resume Builders: 7 Picks for Writing and Tailoring",
+        "title": "Best Local AI Resume Builders: 9 Picks for Writing and Tailoring",
         "url": "/power-local-llm/best-local-ai-resume-builders",
         "dateModified": "2027-01-02",
         "tier": "about"

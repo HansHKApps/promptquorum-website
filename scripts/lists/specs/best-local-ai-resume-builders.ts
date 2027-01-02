@@ -9,13 +9,13 @@ import { copy as ar } from './best-local-ai-resume-builders/ar'
 import { copy as ko } from './best-local-ai-resume-builders/ko'
 
 // Resume builders (2027-01-02, owner request). Question answered: "which local AI resume builder do I pick?"
-// To add a tool: add a pick in all 9 copies, add its slug to roundup.include, move the count (7) up, regenerate.
+// To add a tool: add a pick in all 9 copies, add its slug to roundup.include, move the count (9) up, regenerate.
 export const en: ListCopy = {
-  title: 'Best Local AI Resume Builders: 7 Picks for Writing and Tailoring',
-  seoTitle: 'Best Local AI Resume Builders: 7 Picks With Ollama',
-  metaDescription: 'Build and tailor your resume with a local model: seven tools, from Reactive Resume to ApplyJin, compared by use, platform, licence and data flow.',
-  twitterDescription: 'Seven resume builders that can work with a local model, and which one to pick for your task.',
-  intro: 'Pick {app:reactive-resume} to design and write a resume, {app:resume-matcher} to tailor it to each job ad, {app:dossier} to run a whole job search, {app:resuma} for a desktop app, {app:applire} to turn old CVs into a CV and cover letter, {app:destbreso-cv-generator} for many versions from one career record and {app:applyjin} for non-commercial work from a terminal. All seven are free to use; six are open source, while ApplyJin is source-available for non-commercial use only. Each can use a model on your own computer when you run it yourself and set it up that way. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} resume builders in our directory.',
+  title: 'Best Local AI Resume Builders: 9 Picks for Writing and Tailoring',
+  seoTitle: 'Best Local AI Resume Builders: 9 Free Picks Compared',
+  metaDescription: 'Build and tailor your resume with a local model: nine tools, from Reactive Resume to ApplyJin, compared by use, platform, licence and data flow.',
+  twitterDescription: 'Nine resume builders that can work with a local model, and which one to pick for your task.',
+  intro: 'Pick {app:reactive-resume} to design and write a resume, {app:resume-matcher} to tailor it to each job ad, {app:dossier} to run a whole job search, {app:resuma} for a desktop app, {app:applire} to turn old CVs into a CV and cover letter, {app:destbreso-cv-generator} for many versions from one career record and {app:applyjin} for non-commercial work from a terminal. Use {app:jadeai} for a desktop editor and {app:career-ops} inside an AI coding tool. All nine are free to use; eight are open source, while ApplyJin is source-available for non-commercial use only. Each can use a model on your own computer when you run it yourself and set it up that way. JadeAI’s documentation names OpenAI-compatible servers, not Ollama. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} resume builders in our directory.',
   audience: 'Job seekers who want AI help with a resume or cover letter and want to keep the text on their own computer',
   readTime: '9 min read',
   primaryTerm: 'local AI resume builder',
@@ -23,7 +23,7 @@ export const en: ListCopy = {
   leadAnswerBlock: '**The best local AI resume builder for most people is Reactive Resume for writing and design. Pick Resume Matcher to tailor one master resume to each job ad, and Dossier to keep tailoring, cover letters and application tracking together.**',
   quickAnswer: {
     question: 'What is the best local AI resume builder?',
-    answer: 'Reactive Resume is our pick for building the resume itself and Resume Matcher for tailoring it to a job ad. Dossier manages a whole job search, Resuma is a desktop app, Applire writes a CV and cover letter from old CVs, CV Generator makes versions from one record and ApplyJin suits non-commercial terminal users.',
+    answer: 'Reactive Resume is our pick for building the resume itself and Resume Matcher for tailoring it to a job ad. Dossier manages a whole job search, Resuma is a desktop app, Applire writes a CV and cover letter from old CVs, CV Generator makes versions from one record and ApplyJin suits non-commercial terminal users. JadeAI is a desktop editor, and Career-Ops runs inside an AI coding tool.',
     bullets: [
       'Write and design a resume: Reactive Resume (free, MIT; online, iOS, Android or self-hosted).',
       'Tailor it to each job ad: Resume Matcher (free, Apache-2.0; you run it yourself).',
@@ -32,12 +32,14 @@ export const en: ListCopy = {
       'CV and cover letter from old CVs: Applire (free, AGPL-3.0; Mac, Windows or self-hosted; beta).',
       'Many versions from one record: CV Generator by destbreso (free, MIT; web or self-hosted).',
       'Terminal assistant for non-commercial use: ApplyJin (CC BY-NC 4.0, source-available).',
+      'Edit on your desktop: JadeAI (free, Apache-2.0; Mac, Windows or Docker).',
+      'Work in an AI coding tool: Career-Ops (free, MIT; Mac, Windows, Linux).',
       'To keep the text on your machine, self-host and connect a local model.',
     ],
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator and ApplyJin cover other ways of working, and all seven can use a local model.',
+    one: 'Reactive Resume builds the resume, Resume Matcher tailors it and Dossier manages the search; Resuma, Applire, CV Generator, ApplyJin, JadeAI and Career-Ops cover other ways of working, and all nine can use a local model.',
     plain: 'A local AI resume builder helps you write or adapt a resume with a language model that runs on your own computer, so the text need not go to a cloud AI service. That holds only when you run the app yourself and connect a local model.',
     items: [
       'Writing, templates and export: {app:reactive-resume}.',
@@ -47,6 +49,8 @@ export const en: ListCopy = {
       'CV and cover letter built from your old CVs: {app:applire}.',
       'One career record, a tailored CV per job: {app:destbreso-cv-generator}.',
       'Tailoring from a terminal, non-commercial use: {app:applyjin}.',
+      'Desktop editor with a one-page PDF export: {app:jadeai}.',
+      'Job search from a terminal with your AI coding tool: {app:career-ops}.',
       'With a cloud provider, your resume text is sent to that provider.',
     ],
   },
@@ -61,6 +65,8 @@ export const en: ListCopy = {
       '**Turning several old CVs into a CV and cover letter for one ad:** {app:applire}.',
       '**Keeping one complete career record and making a version per job:** {app:destbreso-cv-generator}.',
       '**Scripting your applications for non-commercial use:** {app:applyjin}.',
+      '**Editing a resume in a Mac or Windows app:** {app:jadeai}.',
+      '**Scoring job ads and drafting a CV from a terminal:** {app:career-ops}.',
       '**Working in a browser or on a phone without a server:** {app:reactive-resume} has a hosted service; it stores your documents on the operator’s servers.',
     ],
   },
@@ -114,8 +120,22 @@ export const en: ListCopy = {
       why: '**ApplyJin tailors a resume and drafts a cover letter for each job ad from a career record you enter once.** According to the [project](https://github.com/shamiquekhan/ApplyJin), you run it yourself with a local model through Ollama or vLLM, or with a cloud service, and you click submit yourself.',
       skip: 'Skip it for commercial use: its [CC BY-NC 4.0 licence](https://github.com/shamiquekhan/ApplyJin/blob/main/LICENSE) is source-available for non-commercial use, not open source. The [shipped model chain](https://github.com/shamiquekhan/ApplyJin/blob/main/config/llm_config.example.yml) tries Gemini first if a key is set, so leave cloud keys empty for local use. Setup needs a terminal.',
     },
+    {
+      slug: 'jadeai',
+      role: 'Desktop Resume Editor With Templates',
+      bestFor: 'Editing on Mac or Windows',
+      why: '**JadeAI is a free, Apache-2.0 resume editor with installers for Mac and Windows and a Docker image.** Its [README](https://github.com/LingyiChen-AI/JadeAI) lists 50 templates, drag-and-drop editing, a one-page PDF export, job-ad matching, cover letters and mock interviews.',
+      skip: 'Skip it if you need a documented Ollama setup: the [README](https://github.com/LingyiChen-AI/JadeAI) names OpenAI-compatible endpoints. It also says the installers are not signed, so macOS and Windows warn at the first start (read 2 January 2027).',
+    },
+    {
+      slug: 'career-ops',
+      role: 'Job Search Agent Inside an AI Coding Tool',
+      bestFor: 'Screening many job ads from a terminal',
+      why: '**Career-Ops is a free, MIT-licensed set of prompts and scripts that scores a job ad against your CV.** According to its [README](https://github.com/career-ops-hq/career-ops), it drafts a tailored CV and cover letter, and you press Submit yourself. It runs in tools such as Claude Code or Codex and can use Ollama.',
+      skip: 'Skip it if you want a point-and-click app: setup needs a terminal, Node.js and an AI coding tool. What that tool reads, your CV included, goes to its model provider, per the [README](https://github.com/career-ops-hq/career-ops).',
+    },
   ],
-  table: { title: 'Comparison of the 7 Picks', text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.' },
+  table: { title: 'Comparison of the 9 Picks', text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.' },
   how: {
     title: 'How to Choose',
     items: [
@@ -147,7 +167,7 @@ export const en: ListCopy = {
     faqs: [
       { q: 'What is the best local AI resume builder?', a: 'Reactive Resume for building and designing the resume, Resume Matcher for tailoring it to job ads and Dossier for managing a job search. The choice depends on which of these tasks you need most.' },
       { q: 'Can I write a resume with AI without uploading it to a cloud?', a: 'Yes. Run one of these apps on your own computer or server and use a local model, for example one served by Ollama. With CV Generator this needs your own copy, and with ApplyJin you leave the cloud keys empty. If you choose a cloud provider or a hosted service, your text leaves your computer.' },
-      { q: 'Are these resume builders free?', a: 'All seven can be used without paying for the app. Six are listed as open source; ApplyJin is source-available under CC BY-NC 4.0, so commercial use needs a separate licence from its author. Hosting a server or using a paid AI provider can cost money.' },
+      { q: 'Are these resume builders free?', a: 'All nine can be used without paying for the app. Eight are listed as open source; ApplyJin is source-available under CC BY-NC 4.0, so commercial use needs a separate licence from its author. Hosting a server or using a paid AI provider can cost money.' },
       { q: 'Which local model do I need?', a: 'Resume Matcher’s maker lists Llama 3.2 as one Ollama option, and Dossier’s provider guide suggests qwen2.5:7b with about 6 GB of memory. Neither is a tested minimum from PromptQuorum.' },
       { q: 'Will an AI resume builder get me past hiring software?', a: 'No tool can promise that. Keyword checks show gaps between your resume and a job ad; the decision stays with the employer.' },
     ],
@@ -162,6 +182,8 @@ export const en: ListCopy = {
       '[Applire repository](https://github.com/Applire/Applire): features, setup and model guidance.',
       '[CV Generator privacy policy](https://github.com/destbreso/cv-generator/blob/main/PRIVACY.md): hosted site and local Ollama use.',
       '[ApplyJin repository](https://github.com/shamiquekhan/ApplyJin): features, licence and model configuration.',
+      '[JadeAI repository](https://github.com/LingyiChen-AI/JadeAI): features, installers and licence.',
+      '[Career-Ops repository](https://github.com/career-ops-hq/career-ops): features, setup and data flow.',
     ],
   },
   related: {
@@ -175,6 +197,8 @@ export const en: ListCopy = {
       '[Applire review](/power-local-llm/applire-review): evidence checks and data flow.',
       '[CV Generator review](/power-local-llm/destbreso-cv-generator-review): hosted site or your own copy.',
       '[ApplyJin review](/power-local-llm/applyjin-review): configuration and licence.',
+      '[JadeAI review](/power-local-llm/jadeai-review): install and data flow.',
+      '[Career-Ops review](/power-local-llm/career-ops-review): setup, models and data flow.',
     ],
   },
   breadcrumbHome: 'Home',
@@ -188,7 +212,7 @@ export const spec: ListSpec = {
   publishDate: '2027-01-02',
   nextRefreshDue: '2027-07-02',
   hero: true,
-  roundup: { cats: [], include: ['reactive-resume', 'resume-matcher', 'dossier', 'resuma', 'applire', 'destbreso-cv-generator', 'applyjin'] },
+  roundup: { cats: [], include: ['reactive-resume', 'resume-matcher', 'dossier', 'resuma', 'applire', 'destbreso-cv-generator', 'applyjin', 'jadeai', 'career-ops'] },
   guideSlug: 'local-ai-writing-document-apps-compared',
   copy: { en, de, fr, ja, zh, es, pt, ar, ko },
 }
