@@ -326,7 +326,7 @@
       "date": "2026-12-24"
     },
     "src/lib/power-local-llm/articles/outlier-review.ts": {
-      "reason": "All dollar amounts are the Outlier Pro licence price ($39, $28.47 with the maker's code), billed by Kerr & Company LLC in US dollars on outlier.host; no hardware or retail prices.",
+      "reason": "All dollar amounts are the Outlier Pro licence price ($16.99 until 31 January 2027, then $39), billed by Kerr & Company LLC in US dollars on outlier.host; no hardware or retail prices.",
       "date": "2026-12-25"
     },
     "src/lib/power-local-llm/articles/flowise-ai-visual-workflow-builder-review.ts": {

@@ -311,7 +311,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],
       article: 'local-ai-photo-editing-upscaling-compared',
-      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg', 'calibraw', 'rembrandt', 'nextgenup', 'darktable', 'rapidraw', 'acdsee-photo-studio-ultimate', 'aftershoot', 'kokon', 'on1-photo-raw', 'photomator', 'rollfilm', 'snapotter', 'waifu2x-extension-gui', 'frameshift'],
+      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg', 'calibraw', 'rembrandt', 'nextgenup', 'darktable', 'rapidraw', 'acdsee-photo-studio-ultimate', 'aftershoot', 'kokon', 'on1-photo-raw', 'photomator', 'rollfilm', 'snapotter', 'waifu2x-extension-gui', 'frameshift', 'crisp-video'],
       labelKey: 'segPhotoEdit',
       attributes: [
         { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
