@@ -929,6 +929,7 @@ const HUB_THEMES: Array<{
       'best-local-inference-engines-for-mac',
       'best-local-inference-engines',
       'local-llm-train-operate-compared',
+      'best-local-data-labeling-tools',
       'amd-gaia-review',
       'foundry-local-review',
       'ollama-review',

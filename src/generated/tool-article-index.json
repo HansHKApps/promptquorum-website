@@ -14431,6 +14431,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cvat-review",
         "title": "CVAT Review: Community Edition for Team Data Labeling",
         "url": "/power-local-llm/cvat-review",
@@ -14470,7 +14478,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "OpenWork": {
@@ -26633,6 +26641,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "swanlab-review",
         "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
         "url": "/power-local-llm/swanlab-review",
@@ -26686,17 +26702,9 @@
         "url": "/local-llms/best-llm-fine-tuning-framework",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "hermes-agent-review-2026",
-        "title": "Hermes Agent Review: Self-Hosted AI Agent",
-        "url": "/power-local-llm/hermes-agent-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Grist": {
@@ -33151,6 +33159,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fiftyone-review",
         "title": "FiftyOne Review: Find Bad Labels and Model Errors in Vision Data",
         "url": "/power-local-llm/fiftyone-review",
@@ -33174,7 +33190,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Browser MCP": {
@@ -33573,6 +33589,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fiftyone-review",
         "title": "FiftyOne Review: Find Bad Labels and Model Errors in Vision Data",
         "url": "/power-local-llm/fiftyone-review",
@@ -33604,7 +33628,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "FiftyOne": {
@@ -33616,9 +33640,17 @@
         "url": "/power-local-llm/fiftyone-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Claude-Mem": {
@@ -34249,6 +34281,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fed-biomed-review",
         "title": "Fed-BioMed pip Nodes Skip Code Review by Default",
         "url": "/power-local-llm/fed-biomed-review",
@@ -34264,7 +34304,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Kibitz": {
@@ -36730,9 +36770,17 @@
         "url": "/power-local-llm/cellpose-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Torrix": {
@@ -56594,9 +56642,17 @@
         "url": "/power-local-llm/x-anylabeling-review",
         "dateModified": "2027-01-01",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SD.Next": {
@@ -57316,9 +57372,17 @@
         "url": "/power-local-llm/geti-review",
         "dateModified": "2027-01-02",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-data-labeling-tools",
+        "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+        "url": "/power-local-llm/best-local-data-labeling-tools",
+        "dateModified": "2027-01-02",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "kagent": {

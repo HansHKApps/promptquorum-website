@@ -293692,5 +293692,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "0962ab6b-1368-4cdd-b7b8-4090094407d1",
+    "slug": "/power-local-llm/best-local-data-labeling-tools",
+    "date": "2027-01-02T10:42:54.911Z",
+    "fields": [
+      {
+        "field": "page",
+        "old": "(no page)",
+        "new": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine"
+      }
+    ],
+    "reason": "New data labeling list page",
+    "queries": [
+      "local data labeling tool",
+      "self hosted annotation tool",
+      "offline image annotation"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

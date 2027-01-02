@@ -36613,6 +36613,87 @@
   },
   {
     "lang": "en",
+    "title": "Best Local Data Labeling Tools: Build Datasets on Your Own Machine",
+    "excerpt": "Label data on your own machine: Labelme, X-AnyLabeling, Label Studio, CVAT and more compared by data type, team use, platform, price and licence.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Beste lokale Tools für Datenlabeling: Datensätze auf dem eigenen Rechner",
+    "excerpt": "Daten auf eigener Hardware labeln: Labelme, X-AnyLabeling, Label Studio, CVAT und mehr nach Datentyp, Teamnutzung, Plattform, Preis und Lizenz.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/de/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Meilleurs outils locaux d’annotation : créez vos jeux de données chez vous",
+    "excerpt": "Annotez vos données sur votre machine : Labelme, X-AnyLabeling, Label Studio, CVAT et autres comparés par type de données, équipe, prix et licence.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/fr/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルで使えるデータラベリングツールおすすめ：自分のマシンでデータセット作成",
+    "excerpt": "自分のマシンでデータにラベル付け。Labelme、X-AnyLabeling、Label Studio、CVATなどを、データの種類、チーム利用、対応OS、価格、ライセンスで比較します。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ja/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地数据标注工具推荐：在自己的机器上构建数据集",
+    "excerpt": "在自己的机器上标注数据：按数据类型、团队协作、支持系统、价格和许可证，对比 Labelme、X-AnyLabeling、Label Studio、CVAT 等工具。",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/zh/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Las mejores herramientas locales de etiquetado: crea datasets en tu equipo",
+    "excerpt": "Etiqueta datos en tu propio equipo: Labelme, X-AnyLabeling, Label Studio, CVAT y más, comparadas por tipo de datos, equipo, precio y licencia.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/es/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Melhores ferramentas locais de rotulagem: crie datasets no seu computador",
+    "excerpt": "Rotule dados no seu computador: Labelme, X-AnyLabeling, Label Studio, CVAT e outras, comparadas por tipo de dado, equipe, plataforma, preço e licença.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/pt/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أفضل أدوات ترميز البيانات المحلية: ابنِ مجموعات بياناتك على جهازك",
+    "excerpt": "رمّز بياناتك على جهازك: مقارنة Labelme وX-AnyLabeling وLabel Studio وCVAT وغيرها حسب نوع البيانات والعمل الجماعي والسعر والترخيص.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ar/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 데이터 라벨링 도구 추천: 내 컴퓨터에서 데이터셋 만들기",
+    "excerpt": "내 컴퓨터에서 데이터를 라벨링하세요. Labelme, X-AnyLabeling, Label Studio, CVAT 등을 데이터 유형, 팀 사용, 시스템, 가격, 라이선스로 비교합니다.",
+    "publishDate": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "url": "/ko/power-local-llm/best-local-data-labeling-tools",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Best GPU Monitors for Local LLMs: See What Your Hardware Is Doing",
     "excerpt": "See GPU and memory use while local models run: SiliconScope, LLM Radar and 1Panel compared by platform, price, licence, readouts and last update.",
     "publishDate": "2027-01-02",
