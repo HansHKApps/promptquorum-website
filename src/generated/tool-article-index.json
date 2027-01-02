@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 988,
+    "totalCount": 990,
     "capped": true
   },
   "llama.cpp": {
@@ -122,7 +122,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -208,7 +208,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -958,7 +958,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -966,7 +966,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -974,7 +974,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4046,7 +4046,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4054,7 +4054,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4062,7 +4062,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4070,7 +4070,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4304,7 +4304,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4482,7 +4482,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4522,7 +4522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4568,7 +4568,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4584,7 +4584,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4654,7 +4654,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4662,7 +4662,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4670,7 +4670,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4740,7 +4740,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4748,7 +4748,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4826,7 +4826,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4834,7 +4834,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4842,7 +4842,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -4920,7 +4920,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -4936,7 +4936,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5612,7 +5612,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5620,7 +5620,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -5942,7 +5942,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -6339,9 +6339,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "boki-review",
+        "title": "BOKI Review: Local Bookkeeping Where AI Prepares Drafts for Your Approval",
+        "url": "/power-local-llm/boki-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "huiyi-review",
         "title": "HuiYi Review: Meeting Captions and Speaker Names on Your Device",
         "url": "/power-local-llm/huiyi-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ragleap-core-review",
+        "title": "RagLeap Core Review: Self-Hosted AI Staff With a Built-In Approval Step",
+        "url": "/power-local-llm/ragleap-core-review",
         "dateModified": "2027-01-02",
         "tier": "mentioned"
       },
@@ -6360,25 +6376,9 @@
         "url": "/power-local-llm/ai-go-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "braina-review",
-        "title": "Braina Review: Voice Control, Dictation and Local Models on PC",
-        "url": "/power-local-llm/braina-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "fully-local-transcribe-review",
-        "title": "Fully Local Transcribe Review: Unzip and Transcribe on Windows",
-        "url": "/power-local-llm/fully-local-transcribe-review",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 609,
+    "totalCount": 611,
     "capped": true
   },
   "Piper TTS": {
@@ -10044,7 +10044,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10052,7 +10052,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10284,7 +10284,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -10786,7 +10786,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12682,7 +12682,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12750,7 +12750,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -12758,7 +12758,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -13514,7 +13514,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -13522,7 +13522,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -17004,7 +17004,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -17512,7 +17512,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
@@ -17916,7 +17916,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18622,7 +18622,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -18630,7 +18630,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -20454,7 +20454,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -21262,7 +21262,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -22654,7 +22654,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -24940,7 +24940,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25002,7 +25002,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25118,7 +25118,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25262,7 +25262,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -25270,7 +25270,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -26996,7 +26996,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27004,7 +27004,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27012,7 +27012,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -27842,7 +27842,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29642,7 +29642,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -29650,7 +29650,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29658,7 +29658,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -29666,7 +29666,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32518,7 +32518,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32526,7 +32526,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -32534,7 +32534,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33534,7 +33534,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -33978,7 +33978,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34816,7 +34816,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34824,7 +34824,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -34832,7 +34832,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -36006,7 +36006,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38012,7 +38012,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38850,7 +38850,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -38858,7 +38858,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -40486,7 +40486,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43080,7 +43080,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 222,
+    "totalCount": 224,
     "capped": true
   },
   "DeerFlow": {
@@ -43096,7 +43096,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -43458,7 +43458,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45568,7 +45568,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -45924,7 +45924,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -45932,7 +45932,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -45940,7 +45940,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -46394,7 +46394,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -47016,7 +47016,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 414,
+    "totalCount": 415,
     "capped": true
   },
   "AutoRAG": {
@@ -47384,7 +47384,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48439,6 +48439,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-photo-editing-upscaling-apps",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
+        "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-photo-editing-upscaling-compared",
         "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
@@ -48454,7 +48462,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "VieNeu-TTS": {
@@ -48812,7 +48820,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48820,7 +48828,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48828,7 +48836,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48836,7 +48844,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -48994,7 +49002,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51020,7 +51028,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51028,7 +51036,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -51370,7 +51378,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "mentioned"
@@ -51878,7 +51886,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1133,
+    "totalCount": 1137,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -52368,7 +52376,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks",
-        "title": "Best Local RAG Frameworks: 10 Libraries and Servers to Build On",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
         "url": "/power-local-llm/best-local-rag-frameworks",
         "dateModified": "2027-01-01",
         "tier": "about"
@@ -52376,7 +52384,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-linux",
-        "title": "Best Local RAG Frameworks for Linux: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52384,7 +52392,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-mac",
-        "title": "Best Local RAG Frameworks for Mac: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -52392,7 +52400,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-rag-frameworks-for-windows",
-        "title": "Best Local RAG Frameworks for Windows: 8 Picks to Install and Build On",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
         "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54100,7 +54108,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-photo-editing-upscaling-apps",
-        "title": "Best Local AI Photo Editing and Upscaling Apps: 8 Picks for PC and Mac",
+        "title": "Best Local AI Photo Editing and Upscaling Apps: 9 Picks for PC and Mac",
         "url": "/power-local-llm/best-local-photo-editing-upscaling-apps",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54502,7 +54510,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -54602,7 +54610,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56954,7 +56962,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56962,7 +56970,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-windows",
-        "title": "Best Local AI Agents for Windows: 10 Picks for Multi-Step Tasks on Your PC",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
         "url": "/power-local-llm/best-local-ai-agents-for-windows",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56970,7 +56978,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -56978,7 +56986,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -57670,7 +57678,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-for-mac",
-        "title": "Best Local AI Agents for Mac: 11 Picks for Multi-Step Tasks on Your Mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
         "url": "/power-local-llm/best-local-ai-agents-for-mac",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -57678,7 +57686,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents-open-source",
-        "title": "Best Open-Source Local AI Agents: 10 Picks and What Each Licence Means",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
         "url": "/power-local-llm/best-local-ai-agents-open-source",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -57686,7 +57694,7 @@
       {
         "cluster": "power-local-llm",
         "slug": "best-local-ai-agents",
-        "title": "Best Local AI Agents: 11 Picks for Multi-Step Tasks and Automation",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
         "url": "/power-local-llm/best-local-ai-agents",
         "dateModified": "2026-12-26",
         "tier": "about"
@@ -58206,5 +58214,133 @@
     ],
     "totalCount": 1,
     "capped": false
+  },
+  "OfinTech Desk": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ofintech-desk-review",
+        "title": "OfinTech Desk Review: Finance AI That Shows Where Figures Come From",
+        "url": "/power-local-llm/ofintech-desk-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Rechly Desktop": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "rechly-review",
+        "title": "Rechly Desktop Review: Offline Invoicing With E-Invoice Export and Local AI",
+        "url": "/power-local-llm/rechly-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "BOKI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "boki-review",
+        "title": "BOKI Review: Local Bookkeeping Where AI Prepares Drafts for Your Approval",
+        "url": "/power-local-llm/boki-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "RagLeap Core": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ragleap-core-review",
+        "title": "RagLeap Core Review: Self-Hosted AI Staff With a Built-In Approval Step",
+        "url": "/power-local-llm/ragleap-core-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-rag-frameworks",
+        "title": "Best Local RAG Frameworks: 11 Libraries and Servers to Build On",
+        "url": "/power-local-llm/best-local-rag-frameworks",
+        "dateModified": "2027-01-01",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-mac",
+        "title": "Best Local AI Agents for Mac: 12 Picks for Multi-Step Tasks on Your Mac",
+        "url": "/power-local-llm/best-local-ai-agents-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-for-windows",
+        "title": "Best Local AI Agents for Windows: 11 Picks for Multi-Step Tasks on Your PC",
+        "url": "/power-local-llm/best-local-ai-agents-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents-open-source",
+        "title": "Best Open-Source Local AI Agents: 11 Picks and What Each Licence Means",
+        "url": "/power-local-llm/best-local-ai-agents-open-source",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-ai-agents",
+        "title": "Best Local AI Agents: 12 Picks for Multi-Step Tasks and Automation",
+        "url": "/power-local-llm/best-local-ai-agents",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-rag-frameworks-for-linux",
+        "title": "Best Local RAG Frameworks for Linux: 9 Picks to Install and Build On",
+        "url": "/power-local-llm/best-local-rag-frameworks-for-linux",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-rag-frameworks-for-mac",
+        "title": "Best Local RAG Frameworks for Mac: 9 Picks to Install and Build On",
+        "url": "/power-local-llm/best-local-rag-frameworks-for-mac",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-rag-frameworks-for-windows",
+        "title": "Best Local RAG Frameworks for Windows: 9 Picks to Install and Build On",
+        "url": "/power-local-llm/best-local-rag-frameworks-for-windows",
+        "dateModified": "2026-12-26",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 11,
+    "capped": true
   }
 }

@@ -6458,5 +6458,25 @@
     "cluster": "power-local-llm",
     "urlSlug": "open-accountant-review",
     "url": "/power-local-llm/open-accountant-review"
+  },
+  "ofintech-desk": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ofintech-desk-review",
+    "url": "/power-local-llm/ofintech-desk-review"
+  },
+  "rechly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rechly-review",
+    "url": "/power-local-llm/rechly-review"
+  },
+  "boki": {
+    "cluster": "power-local-llm",
+    "urlSlug": "boki-review",
+    "url": "/power-local-llm/boki-review"
+  },
+  "ragleap-core": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ragleap-core-review",
+    "url": "/power-local-llm/ragleap-core-review"
   }
 }

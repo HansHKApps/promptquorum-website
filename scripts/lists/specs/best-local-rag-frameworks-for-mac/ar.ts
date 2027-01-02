@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل أطر RAG المحلية لجهاز Mac: 8 خيارات للتثبيت والبناء عليها',
-  seoTitle: 'أفضل أطر RAG المحلية لجهاز Mac: 8 خيارات للتثبيت',
-  metaDescription: 'ثمانية أطر RAG لجهاز Mac: lilbee وPrivateGPT وLlamaIndex وHaystack وغيرها، مع الشريحة وإصدار Python وطريقة التثبيت والرخصة لكل أداة.',
-  twitterDescription: 'أي إطار RAG تثبّته على جهاز Mac؟ ثمانية خيارات مرتبة حسب الشريحة وإصدار Python وطريقة التثبيت، مع معلومات التثبيت من صفحة كل مطوّر.',
-  intro: 'تغطي ثماني أدوات الطرق الرئيسية للإجابة عن الأسئلة حول ملفاتك الخاصة على جهاز Mac: {app:lilbee} و{app:privategpt} و{app:llamaindex} و{app:haystack} و{app:txtai} و{app:cocoindex} و{app:vespa} و{app:langchain}. هذه القائمة مخصصة لأطر RAG، أي المكتبات والمحركات والخوادم التي تبني عليها أو تشغّلها بنفسك؛ وللحصول على تطبيق جاهز يتحدث مع ملفاتك استخدم [قائمة الدردشة مع المستندات لجهاز Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac). ويقارن الدليل الأوسع [أفضل أدوات RAG المحلية](/local-llms/best-local-rag-tools) تطبيقات الدردشة والأطر وقواعد البيانات المتجهية لأي حاسوب. وتأتي طرق التثبيت من صفحة كل مطوّر، ويعرض الجدول في النهاية جميع أدوات Mac البالغ عددها {N} في الدليل والمصنفة كأطر RAG.',
+  title: 'أفضل أطر RAG المحلية لجهاز Mac: 9 خيارات للتثبيت والبناء عليها',
+  seoTitle: 'أفضل أطر RAG المحلية لجهاز Mac: 9 خيارات للتثبيت',
+  metaDescription: 'تسعة أطر RAG لجهاز Mac: lilbee وPrivateGPT وLlamaIndex وHaystack وغيرها، مع الشريحة وإصدار Python وطريقة التثبيت والرخصة لكل أداة.',
+  twitterDescription: 'أي إطار RAG تثبّته على جهاز Mac؟ تسعة خيارات مرتبة حسب الشريحة وإصدار Python وطريقة التثبيت، مع معلومات التثبيت من صفحة كل مطوّر.',
+  intro: 'تغطي تسع أدوات الطرق الرئيسية للإجابة عن الأسئلة حول ملفاتك الخاصة على جهاز Mac: {app:ragleap-core} و{app:lilbee} و{app:privategpt} و{app:llamaindex} و{app:haystack} و{app:txtai} و{app:cocoindex} و{app:vespa} و{app:langchain}. هذه القائمة مخصصة لأطر RAG، أي المكتبات والمحركات والخوادم التي تبني عليها أو تشغّلها بنفسك؛ وللحصول على تطبيق جاهز يتحدث مع ملفاتك استخدم [قائمة الدردشة مع المستندات لجهاز Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac). ويقارن الدليل الأوسع [أفضل أدوات RAG المحلية](/local-llms/best-local-rag-tools) تطبيقات الدردشة والأطر وقواعد البيانات المتجهية لأي حاسوب. وتأتي طرق التثبيت من صفحة كل مطوّر، ويعرض الجدول في النهاية جميع أدوات Mac البالغ عددها {N} في الدليل والمصنفة كأطر RAG.',
   audience: 'مستخدمو Mac الذين يريدون بناء أو تشغيل بحث في مستنداتهم الخاصة بنماذج تعمل على جهازهم',
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'أطر RAG المحلية لجهاز Mac',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: 'ثماني أدوات RAG لجهاز Mac اختيرت حسب الشريحة وطريقة التثبيت وإصدار Python ومقدار الشيفرة التي تريد كتابتها، مع معلومات التثبيت المقروءة من صفحة كل مطوّر.',
+    one: 'تسع أدوات RAG لجهاز Mac اختيرت حسب الشريحة وطريقة التثبيت وإصدار Python ومقدار الشيفرة التي تريد كتابتها، مع معلومات التثبيت المقروءة من صفحة كل مطوّر.',
     plain: 'RAG (التوليد المعزَّز بالاسترجاع) يعني أن النموذج يجيب من مقاطع يعثر عليها في ملفاتك الخاصة بدل الاعتماد على ذاكرته وحدها. الإطار هو صندوق الأدوات الذي يقسّم الملفات إلى مقاطع ويفهرسها ويسلّم أفضلها إلى النموذج. و«محلي» يعني أن النموذج والفهرس يعملان على جهاز Mac الخاص بك؛ ويمكن لعدة أدوات استدعاء نماذج عبر الإنترنت أيضًا، لذلك راجع عمود التشغيل.',
     items: [
       'تثبيت واحد على Mac بشريحة Apple silicon: {app:lilbee}. Homebrew مع خادم النماذج الخاص بك: {app:privategpt}.',
       'مكتبات Python للبناء عليها: {app:llamaindex} و{app:haystack} و{app:txtai}. البحث داخل تطبيق أكبر: {app:langchain}.',
       'فهرس يتبع الملفات المتغيرة: {app:cocoindex}. محرك بحث في Docker أو Podman Desktop: {app:vespa}.',
       'جهاز Mac بمعالج Intel: يذكر {app:cocoindex} و{app:vespa} معمارية x86_64 على macOS؛ ويذكر {app:lilbee} شريحة Apple silicon فقط.',
-      'التطبيق الجاهز بدل الإطار له قائمته الخاصة: راجع [قائمة الدردشة مع المستندات لجهاز Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac).',
+      'التطبيق الجاهز بدل الإطار له قائمته الخاصة: راجع [قائمة الدردشة مع المستندات لجهاز Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac).', 'خادم لبرنامج Docker Desktop بمساعدين ينتظرون موافقتك: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -43,7 +43,7 @@ export const copy: ListCopy = {
       '**ملفاتك تتغير كثيرًا ويجب أن يتبعها الفهرس:** {app:cocoindex}. **محرك بحث تحت طبقة الاسترجاع لديك:** {app:vespa}.',
       '**البحث جزء من وكيل أو تطبيق أكبر:** {app:langchain}.',
       '**جهاز Mac بمعالج Intel:** يذكر {app:cocoindex} و{app:vespa} معمارية x86_64 على macOS؛ ويذكر {app:lilbee} إصدارًا لشريحة Apple silicon فقط.',
-      '**تطبيق جاهز بدل الإطار:** [قائمة الدردشة مع المستندات لجهاز Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) و[تطبيقات البحث لجهاز Mac](/power-local-llm/best-local-ai-search-apps-for-mac). **حاسوب آخر:** قوائم الأطر لـ[Windows](/power-local-llm/best-local-rag-frameworks-for-windows) و[Linux](/power-local-llm/best-local-rag-frameworks-for-linux).',
+      '**تطبيق جاهز بدل الإطار:** [قائمة الدردشة مع المستندات لجهاز Mac](/power-local-llm/best-local-chat-with-documents-apps-for-mac) و[تطبيقات البحث لجهاز Mac](/power-local-llm/best-local-ai-search-apps-for-mac). **حاسوب آخر:** قوائم الأطر لـ[Windows](/power-local-llm/best-local-rag-frameworks-for-windows) و[Linux](/power-local-llm/best-local-rag-frameworks-for-linux).', '**إجابات بمصدرها وإجراءات بموافقتك داخل Docker Desktop:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -103,9 +103,12 @@ export const copy: ListCopy = {
       why: '**LangChain إطار Python برخصة MIT لتطبيقات LLM، وتغطي صفحته عن RAG التضمينات ومخازن المتجهات والاسترجاع.** تشترط [صفحة التثبيت](https://docs.langchain.com/oss/python/langchain/install) الإصدار 3.11 من Python أو أحدث ويُثبَّت بـ pip أو uv، وتعرض [صفحة RAG](https://docs.langchain.com/oss/python/langchain/rag) تضمينات Ollama وHugging Face ومخزن Chroma يحفظ البيانات محليًا.',
       skip: 'تجاوزه إذا كنت تريد حزمة واحدة تجمع الاسترجاع ودعم النماذج المحلية: تقول [صفحة التثبيت](https://docs.langchain.com/oss/python/langchain/install) إن التكاملات موجودة في حزم مزوّدين منفصلة، ولا تذكر أي نظام تشغيل.',
     },
+    { slug: 'ragleap-core', role: 'خادم إجابات من المستندات بمساعدين يعملون بموافقتك', bestFor: 'إجابات بمصدرها وإجراءات',
+      why: '**RagLeap Core خادم برخصة MIT تستضيفه بنفسك ويجيب، بحسب README، من مستنداتك مع الإشارة إلى الملف المصدر.** يذكر [README](https://github.com/ragleap/ragleap-core) البحث الهجين، ومساعدين تنتظر إجراءاتهم موافقتك، وخيارًا محليًا عبر Ollama، ومحرك الاسترجاع المنشور كحزمة Python باسم ragleap-rag.',
+      skip: 'لا يناسبك إذا أردت تطبيق Mac أصليًا أو تثبيتًا تحقّق منه المطوّر على Mac: فهو يحتاج إلى Docker Desktop، ويذكر README أن أجهزة macOS المكتبية لم يُتحقق منها بعد. اختر Ollama عند التثبيت إن أردت أن يبقى النص على جهازك.' },
   ],
   table: {
-    title: 'مقارنة الخيارات الثمانية',
+    title: 'مقارنة الخيارات التسعة',
     text: 'اقرأ صفًا لتقييم أداة واحدة، أو عمودًا لمقارنة معلومة واحدة. انقر على الاسم لفتح مراجعة PromptQuorum. جميع معلومات الجدول من سجلات الدليل.',
   },
   how: {
@@ -113,7 +116,7 @@ export const copy: ListCopy = {
     items: [
       '**تحقق أولًا من شريحتك.** يذكر [موقع lilbee](https://lilbee.sh) لـ macOS إصدارًا لشريحة Apple silicon فقط، وتذكر [صفحة تثبيت CocoIndex](https://cocoindex.io/docs/getting_started/installation) كلًّا من arm64 وx86_64، ويذكر [الدليل المحلي لـ Vespa](https://docs.vespa.ai/en/basics/deploy-an-application-local.html) x86_64 أو arm64.',
       '**تحقق من إصدار Python.** تذكر LlamaIndex وHaystack وLangChain وtxtai الإصدار 3.11 أو أحدث، وتذكر CocoIndex من 3.11 إلى 3.13، وتوصي صفحة تثبيت txtai ببيئة افتراضية، وهي عادة تناسب المكتبات الأخرى أيضًا.',
-      '**اختر طريقة التثبيت التي ستواظب عليها فعلًا.** تُثبَّت المكتبات بـ pip أو uv، وlilbee وPrivateGPT بـ Homebrew، وVespa عبر Docker Desktop أو Podman Desktop.',
+      '**اختر طريقة التثبيت التي ستواظب عليها فعلًا.** تُثبَّت المكتبات بـ pip أو uv، وlilbee وPrivateGPT بـ Homebrew، وVespa عبر Docker Desktop أو Podman Desktop. أما RagLeap Core فيُثبَّت بسكربت ويعمل داخل Docker Desktop.',
       '**حدّد أين يعمل النموذج.** إعداد LlamaIndex الافتراضي يستخدم نماذج OpenAI ويحتاج مفتاحًا، ويحتاج PrivateGPT إلى خادم نماذج متوافق مع OpenAI قيد التشغيل مثل Ollama، ويعرض عمود التشغيل «محلي» أو «هجين».',
       '**خطّط للإضافات التي تذكرها صفحة التثبيت.** يذكر txtai حزم Homebrew لإصدارات Faiss الأقدم ولخطوط معالجة الصوت، ويترك Haystack الاعتماديات الاختيارية حتى تحتاجها ميزة ما.',
       '**اختبر على ملفاتك أنت.** لم تشغّل PromptQuorum هذه الأدوات ولم تقِسها، لذا افهرس مجلدًا صغيرًا أولًا وقارن الإجابات بالمقاطع المصدرية.',
@@ -147,11 +150,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'ما أفضل إطار RAG محلي لجهاز Mac؟', a: 'يعتمد ذلك على شريحتك وعلى مقدار الشيفرة التي تريد كتابتها. lilbee هو خيار التثبيت الواحد لشريحة Apple silicon، وPrivateGPT يُثبَّت بـ Homebrew فوق خادم نماذج مثل Ollama، أما LlamaIndex وHaystack وtxtai فهي مكتبات Python التي تبني عليها. وتذكر الخيارات أعلاه سبب كل واحد.' },
       { q: 'هل تعمل هذه الأطر على Apple silicon؟', a: 'تختلف إجابات المطوّرين. يذكر lilbee إصدارًا لشريحة Apple silicon فقط، وتذكر CocoIndex نظام macOS 11.0 أو أحدث على arm64، ويذكر الدليل المحلي لـ Vespa معمارية arm64 داخل محرك حاويات. أما LlamaIndex وHaystack وLangChain وtxtai فهي حزم Python لا تذكر صفحات تثبيتها أي شريحة؛ فإذا فشل تثبيت اعتمادية ما، فراجع متتبع المشكلات في المشروع لشريحتك.' },
-      { q: 'هل أحتاج Docker على Mac لإطار RAG؟', a: 'من بين هذه الخيارات يحتاج Vespa وحده إلى محرك حاويات: يشترط دليله المحلي تشغيل Docker Desktop أو Podman Desktop مع 4 GB على الأقل من الذاكرة. أما الباقي فيُثبَّت بـ Homebrew أو pip أو uv، ويصف Haystack وtxtai كذلك Docker كخيار.' },
+      { q: 'هل أحتاج Docker على Mac لإطار RAG؟', a: 'من بين هذه الخيارات يحتاج Vespa وRagLeap Core إلى محرك حاويات. يشترط دليل Vespa المحلي تشغيل Docker Desktop أو Podman Desktop مع 4 GB على الأقل من الذاكرة. أما الباقي فيُثبَّت بـ Homebrew أو pip أو uv، ويصف Haystack وtxtai كذلك Docker كخيار. أما RagLeap Core فيُثبَّت بسكربت ويعمل داخل Docker Desktop.' },
       { q: 'ما إصدار Python الذي تحتاجه مكتبات RAG على Mac؟', a: 'تذكر LlamaIndex وHaystack وLangChain الإصدار 3.11 أو أحدث على PyPI أو في وثائقها، ويقول txtai إنه 3.11+، وتذكر CocoIndex من 3.11 إلى 3.13، ويثبَّت PrivateGPT في README بـ Python 3.11. استخدم بيئة افتراضية لإبقاء المشروع منفصلًا عن أدوات Python الأخرى على جهازك.' },
       { q: 'ما الفرق بين إطار RAG وقاعدة بيانات متجهية؟', a: 'يحمّل الإطار الملفات ويقسّمها وينشئ التضمينات ويسترجع المقاطع ويستدعي نموذجًا، بينما تخزّن قاعدة البيانات المتجهية التضمينات وتجد الأقرب منها. وتصف [صفحة RAG في LangChain](https://docs.langchain.com/oss/python/langchain/rag) مخزن المتجهات بأنه الجزء الذي يحفظ مقاطع المستندات وتضميناتها. ويقع Vespa بين الاثنين، ويقارن دليل [أفضل أدوات RAG المحلية](/local-llms/best-local-rag-tools) قواعد البيانات المتجهية.' },
       { q: 'هل تستطيع هذه الأدوات استخدام نماذج محلية على Mac؟', a: 'نعم، لكن بطرق مختلفة. تعرض صفحة تثبيت LlamaIndex كلًّا من Ollama وتضمينات Hugging Face، ويذكر README الخاص بـ txtai مكتبة llama.cpp، وتعرض صفحة RAG في LangChain تضمينات Ollama، ويشغّل lilbee النماذج عبر llama.cpp، ويتصل PrivateGPT بخادم نماذج تشغّله أنت. ويعرض عمود التشغيل «محلي» أو «هجين»، ويمكن للأداة الهجينة استدعاء نماذج عبر الإنترنت أيضًا.' },
-      { q: 'أي من أطر RAG هذه مجاني؟', a: 'تُسجَّل lilbee وPrivateGPT وLlamaIndex وHaystack وtxtai وVespa وLangChain كمجانية، وتُسجَّل CocoIndex كـ freemium لأن مطوّرها يذكر عرض Plus مدفوعًا. وقد يفرض مزوّد نماذج مستضافة رسومًا على واجهته الخاصة، ويستخدم إعداد LlamaIndex الافتراضي نماذج OpenAI، لذا تحقق من النموذج الذي تربطه.' },
+      { q: 'أي من أطر RAG هذه مجاني؟', a: 'تُسجَّل lilbee وPrivateGPT وLlamaIndex وHaystack وtxtai وVespa وLangChain كمجانية، وتُسجَّل CocoIndex كـ freemium لأن مطوّرها يذكر عرض Plus مدفوعًا. وقد يفرض مزوّد نماذج مستضافة رسومًا على واجهته الخاصة، ويستخدم إعداد LlamaIndex الافتراضي نماذج OpenAI، لذا تحقق من النموذج الذي تربطه. ويُدرج RagLeap Core أيضًا بوصفه مجانيًا.' },
       { q: 'هل تكسب PromptQuorum مالًا من هذه الروابط؟', a: 'ليست لدى PromptQuorum وقت الكتابة أي علاقة تسويق بالعمولة مع الأدوات في هذه الصفحة، ولا يدرّ أي رابط هنا عمولة.' },
     ],
   },

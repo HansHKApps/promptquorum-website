@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルRAGフレームワークおすすめ8選：インストールして土台にできるもの',
-  seoTitle: 'Mac向けローカルRAGフレームワーク8選：導入方法で選ぶ',
-  metaDescription: 'Mac向けのRAGフレームワーク8選。lilbee、PrivateGPT、LlamaIndex、Haystackなどを、チップ、Pythonのバージョン、導入方法、ライセンス別に紹介します。',
-  twitterDescription: 'MacにはどのRAGフレームワークを入れるべきでしょうか。チップ、Pythonのバージョン、導入方法で選んだ8つを、各メーカーのページにある導入情報とともに紹介します。',
-  intro: '自分のファイルへの質問に答える仕組みをMacで作る主な方法は、8つのツールでカバーできます：{app:lilbee}、{app:privategpt}、{app:llamaindex}、{app:haystack}、{app:txtai}、{app:cocoindex}、{app:vespa}、{app:langchain}です。このリストの対象はRAGフレームワーク、つまり自分で組み込む、または自分で動かすライブラリ、エンジン、サーバーです。ファイルと対話できる完成済みのアプリが欲しい場合は、[Mac向けドキュメントチャット一覧](/power-local-llm/best-local-chat-with-documents-apps-for-mac)をご覧ください。より広い[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)では、チャットアプリ、フレームワーク、ベクトルデータベースをあらゆるコンピューター向けに比較しています。導入方法は各メーカーのページに基づき、末尾の表にはディレクトリでRAGフレームワークに分類されたMac向けツール全{N}本を載せています。',
+  title: 'Mac向けローカルRAGフレームワークおすすめ9選：インストールして土台にできるもの',
+  seoTitle: 'Mac向けローカルRAGフレームワーク9選：導入方法で選ぶ',
+  metaDescription: 'Mac向けのRAGフレームワーク9選。lilbee、PrivateGPT、LlamaIndex、Haystackなどを、チップ、Pythonのバージョン、導入方法、ライセンス別に紹介します。',
+  twitterDescription: 'MacにはどのRAGフレームワークを入れるべきでしょうか。チップ、Pythonのバージョン、導入方法で選んだ9つを、各メーカーのページにある導入情報とともに紹介します。',
+  intro: '自分のファイルへの質問に答える仕組みをMacで作る主な方法は、9つのツールでカバーできます：{app:ragleap-core}、{app:lilbee}、{app:privategpt}、{app:llamaindex}、{app:haystack}、{app:txtai}、{app:cocoindex}、{app:vespa}、{app:langchain}です。このリストの対象はRAGフレームワーク、つまり自分で組み込む、または自分で動かすライブラリ、エンジン、サーバーです。ファイルと対話できる完成済みのアプリが欲しい場合は、[Mac向けドキュメントチャット一覧](/power-local-llm/best-local-chat-with-documents-apps-for-mac)をご覧ください。より広い[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)では、チャットアプリ、フレームワーク、ベクトルデータベースをあらゆるコンピューター向けに比較しています。導入方法は各メーカーのページに基づき、末尾の表にはディレクトリでRAGフレームワークに分類されたMac向けツール全{N}本を載せています。',
   audience: '自分のMac上で動くモデルを使い、手元のドキュメントに対する検索を構築または運用したいMacユーザー',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルRAGフレームワーク',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けのRAGツール8つを、チップ、導入方法、Pythonのバージョン、書くコードの量で選びました。導入情報は各メーカーのページから読み取っています。',
+    one: 'Mac向けのRAGツール9つを、チップ、導入方法、Pythonのバージョン、書くコードの量で選びました。導入情報は各メーカーのページから読み取っています。',
     plain: 'RAG（検索拡張生成）とは、モデルが記憶だけでなく、自分のファイルから見つけた箇所をもとに答える仕組みです。フレームワークは、ファイルを区切ってインデックス化し、良い箇所をモデルに渡す道具一式です。「ローカル」とは、モデルとインデックスが自分のMac上で動くことです。オンラインのモデルも呼び出せるツールがあるため、「動作環境」列を確認してください。',
     items: [
       'Apple siliconのMacで1回のインストール：{app:lilbee}。Homebrewと自分のモデルサーバー：{app:privategpt}。',
       '土台にするPythonライブラリ：{app:llamaindex}、{app:haystack}、{app:txtai}。大きなアプリの中の検索：{app:langchain}。',
       '変わり続けるファイルに追従するインデックス：{app:cocoindex}。DockerかPodman Desktopで動かす検索エンジン：{app:vespa}。',
       'IntelのMac：{app:cocoindex}と{app:vespa}はmacOSでのx86_64を挙げ、{app:lilbee}はApple siliconだけを挙げています。',
-      'フレームワークではなく完成済みのアプリには別のリストがあります：[Mac向けドキュメントチャット一覧](/power-local-llm/best-local-chat-with-documents-apps-for-mac)をご覧ください。',
+      'フレームワークではなく完成済みのアプリには別のリストがあります：[Mac向けドキュメントチャット一覧](/power-local-llm/best-local-chat-with-documents-apps-for-mac)をご覧ください。', '承認制アシスタントを備えたDocker Desktop向けサーバー：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -43,7 +43,7 @@ export const copy: ListCopy = {
       '**ファイルがよく変わり、インデックスが追従する必要がある：**{app:cocoindex}。**RAGの下に検索エンジンを置きたい：**{app:vespa}。',
       '**検索が大きなエージェントやアプリの一部：**{app:langchain}。',
       '**IntelのMac：**{app:cocoindex}と{app:vespa}はmacOSでのx86_64を挙げ、{app:lilbee}はApple silicon版だけを挙げています。',
-      '**フレームワークではなく完成済みのアプリ：**[Mac向けドキュメントチャット一覧](/power-local-llm/best-local-chat-with-documents-apps-for-mac)と[Mac向け検索アプリ](/power-local-llm/best-local-ai-search-apps-for-mac)。**別のコンピューター：**[Windows](/power-local-llm/best-local-rag-frameworks-for-windows)と[Linux](/power-local-llm/best-local-rag-frameworks-for-linux)のフレームワーク一覧。',
+      '**フレームワークではなく完成済みのアプリ：**[Mac向けドキュメントチャット一覧](/power-local-llm/best-local-chat-with-documents-apps-for-mac)と[Mac向け検索アプリ](/power-local-llm/best-local-ai-search-apps-for-mac)。**別のコンピューター：**[Windows](/power-local-llm/best-local-rag-frameworks-for-windows)と[Linux](/power-local-llm/best-local-rag-frameworks-for-linux)のフレームワーク一覧。', '**Docker Desktopで出典付きの回答と承認制の操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -103,9 +103,12 @@ export const copy: ListCopy = {
       why: '**LangChainは、LLMアプリ向けのMITライセンスのPythonフレームワークで、RAGのページでは埋め込み、ベクトルストア、検索を扱っています。**[インストールのページ](https://docs.langchain.com/oss/python/langchain/install)はPython 3.11以降を求め、pipまたはuvで入れます。[RAGのページ](https://docs.langchain.com/oss/python/langchain/rag)にはOllamaとHugging Faceの埋め込み、データをローカルに保存するChromaのベクトルストアの例があります。',
       skip: '検索とローカルモデルへの対応を1つのパッケージで済ませたいなら見送ってください。[インストールのページ](https://docs.langchain.com/oss/python/langchain/install)によれば連携は別々のプロバイダーパッケージにあり、このページもOSを挙げていません。',
     },
+    { slug: 'ragleap-core', role: '承認制アシスタントを備えた文書回答サーバー', bestFor: '出典付きの回答と操作',
+      why: '**RagLeap CoreはMITライセンスで自分で運用するサーバーです。READMEによると、自分の文書から回答し、元のファイルを示します。** [README](https://github.com/ragleap/ragleap-core)には、ハイブリッド検索、承認を待ってから操作するアシスタント、Ollamaを使うローカル構成、そしてPythonパッケージragleap-ragとして公開されている検索エンジンが挙げられています。',
+      skip: 'ネイティブのMacアプリや、開発元がMacで確認した導入方法を求める方には向きません。Docker Desktopが必要で、READMEによるとmacOSのデスクトップはまだ検証されていません。テキストをMac内に置きたい場合は導入時にOllamaを選んでください。' },
   ],
   table: {
-    title: '8つの推奨ツールの比較',
+    title: '9つの推奨ツールの比較',
     text: '行を横に読むと1つのツールを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。表の情報はすべてディレクトリの記録によるものです。',
   },
   how: {
@@ -113,7 +116,7 @@ export const copy: ListCopy = {
     items: [
       '**最初にチップを確認します。**[lilbeeのサイト](https://lilbee.sh)がmacOS向けに挙げるのはApple silicon版だけで、[CocoIndexのインストールのページ](https://cocoindex.io/docs/getting_started/installation)はarm64とx86_64を、[Vespaのローカル向け手順](https://docs.vespa.ai/en/basics/deploy-an-application-local.html)はx86_64またはarm64を挙げています。',
       '**Pythonのバージョンを確認します。**LlamaIndex、Haystack、LangChain、txtaiはPython 3.11以降を、CocoIndexは3.11〜3.13を挙げ、txtaiのインストールのページは仮想環境を勧めています。この習慣は他のライブラリにも合います。',
-      '**実際に維持できる導入方法を選びます。**ライブラリはpipまたはuv、lilbeeとPrivateGPTはHomebrew、VespaはDocker DesktopまたはPodman Desktop経由で導入します。',
+      '**実際に維持できる導入方法を選びます。**ライブラリはpipまたはuv、lilbeeとPrivateGPTはHomebrew、VespaはDocker DesktopまたはPodman Desktop経由で導入します。RagLeap Coreはスクリプトで導入し、Docker Desktopで動作します。',
       '**モデルをどこで動かすかを決めます。**LlamaIndexの既定のモデル設定はOpenAIのもので、キーが必要です。PrivateGPTにはOllamaのようなOpenAI互換のモデルサーバーの起動が必要で、「動作環境」列にはローカルまたはハイブリッドと表示されます。',
       '**インストールのページが挙げる追加項目を見込みます。**txtaiは、古いFaissと音声パイプライン向けのHomebrewパッケージを挙げ、Haystackはオプションの依存関係を機能が必要とするまで入れません。',
       '**自分のファイルで試します。**PromptQuorumはこれらのツールを実行も計測もしていないため、まず小さなフォルダーをインデックス化し、答えを元の箇所と見比べてください。',
@@ -147,11 +150,11 @@ export const copy: ListCopy = {
     faqs: [
       { q: 'Mac向けのおすすめローカルRAGフレームワークはどれですか。', a: 'チップと、どれだけコードを書くかで変わります。lilbeeはApple silicon向けの1回で済む選択肢、PrivateGPTはHomebrewでOllamaなどのモデルサーバーの上に入れるもの、LlamaIndex、Haystack、txtaiは土台にできるPythonライブラリです。それぞれの理由は上の推奨に書いています。' },
       { q: 'これらのフレームワークはApple siliconで動きますか。', a: 'メーカーごとに答えが違います。lilbeeはApple silicon版だけを挙げ、CocoIndexはarm64でmacOS 11.0以降を挙げ、Vespaのローカル向け手順はコンテナエンジンの中でのarm64を挙げています。LlamaIndex、Haystack、LangChain、txtaiはインストールのページがチップを挙げていないPythonパッケージです。依存関係のインストールに失敗したら、そのプロジェクトのイシュートラッカーでお使いのチップの情報を確認してください。' },
-      { q: 'MacでRAGフレームワークを使うのにDockerは必要ですか。', a: 'この推奨のうちコンテナエンジンが必要なのはVespaだけで、ローカル向けの手順は少なくとも4 GBのメモリを確保したDocker DesktopまたはPodman Desktopの起動を求めています。ほかはHomebrew、pip、uvで入り、HaystackとtxtaiはDockerも選択肢として紹介しています。' },
+      { q: 'MacでRAGフレームワークを使うのにDockerは必要ですか。', a: 'この推奨のうちコンテナエンジンが必要なのはVespaとRagLeap Coreです。Vespaのローカル向けの手順は少なくとも4 GBのメモリを確保したDocker DesktopまたはPodman Desktopの起動を求めています。ほかはHomebrew、pip、uvで入り、HaystackとtxtaiはDockerも選択肢として紹介しています。RagLeap Coreはスクリプトで導入し、Docker Desktopで動作します。' },
       { q: 'MacでRAGライブラリにはどのPythonのバージョンが必要ですか。', a: 'LlamaIndex、Haystack、LangChainはPyPIまたはドキュメントでPython 3.11以降を挙げ、txtaiは3.11+、CocoIndexは3.11〜3.13を挙げ、PrivateGPTのREADMEはPython 3.11を指定してインストールします。プロジェクトをMacの他のPythonツールと分けるため、仮想環境を使ってください。' },
       { q: 'RAGフレームワークとベクトルデータベースの違いは何ですか。', a: 'フレームワークはファイルを読み込み、区切り、埋め込みを作り、箇所を検索してモデルを呼び出します。ベクトルデータベースは埋め込みを保存して近いものを探します。[LangChainのRAGのページ](https://docs.langchain.com/oss/python/langchain/rag)は、ベクトルストアを文書の断片とその埋め込みを保持する部分と説明しています。Vespaはその中間にあたり、[ローカルRAGツールのおすすめ](/local-llms/best-local-rag-tools)ではベクトルデータベースを比較しています。' },
       { q: 'これらのツールはMacでローカルのモデルを使えますか。', a: 'はい、ただし方法はそれぞれ違います。LlamaIndexのインストールのページはOllamaとHugging Faceの埋め込みを、txtaiのREADMEはllama.cppを、LangChainのRAGのページはOllamaの埋め込みを示しています。lilbeeはllama.cpp経由でモデルを動かし、PrivateGPTは自分で動かすモデルサーバーに接続します。「動作環境」列にはローカルまたはハイブリッドと表示され、ハイブリッドのツールはオンラインのモデルも呼び出せます。' },
-      { q: 'これらのRAGフレームワークのうち無料のものはどれですか。', a: 'lilbee、PrivateGPT、LlamaIndex、Haystack、txtai、Vespa、LangChainは無料として登録されており、CocoIndexはメーカーが有料のPlusの提供に触れているためフリーミアムです。ホスト型のモデルの提供元は自社のAPIに課金することがあり、LlamaIndexの既定の構成はOpenAIのモデルを使うため、どのモデルを接続するか確認してください。' },
+      { q: 'これらのRAGフレームワークのうち無料のものはどれですか。', a: 'lilbee、PrivateGPT、LlamaIndex、Haystack、txtai、Vespa、LangChainは無料として登録されており、CocoIndexはメーカーが有料のPlusの提供に触れているためフリーミアムです。ホスト型のモデルの提供元は自社のAPIに課金することがあり、LlamaIndexの既定の構成はOpenAIのモデルを使うため、どのモデルを接続するか確認してください。RagLeap Coreも無料に分類されています。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: 'PromptQuorumは、執筆時点でこのページのツールとアフィリエイト関係になく、ここにあるリンクから報酬が発生することもありません。' },
     ],
   },

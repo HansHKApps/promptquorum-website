@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 RAG 框架推荐：8 个可安装、可在其上开发的选择',
-  seoTitle: 'Windows 本地 RAG 框架推荐：8 个可安装选择',
-  metaDescription: 'Windows 适用的 8 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtai 等，列出安装方式、是否需要 WSL 或 Docker、Python 版本和许可证。',
-  twitterDescription: '在 Windows 上该装哪个 RAG 框架？按安装方式、是否需要 WSL 或 Docker 以及 Python 版本整理出 8 个选择，信息均来自各开发者自己的页面。',
-  intro: '八个工具涵盖了在 Windows 上对自己的文件做问答的主要做法：{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:openrag}、{app:txtai}、{app:cocoindex}、{app:vespa} 和 {app:haystack}。本清单针对 RAG 框架，也就是你自己在其上开发或自己运行的库、引擎和服务器；如果想要一个现成的、能与你的文件对话的应用，请看 [Windows 文档对话应用清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。范围更广的 [本地 RAG 工具推荐](/local-llms/best-local-rag-tools)则针对所有电脑比较对话应用、框架和向量数据库。安装方式取自各开发者的页面，文末的表格列出了目录中归为 RAG 框架的全部 {N} 个 Windows 工具。',
+  title: 'Windows 本地 RAG 框架推荐：9 个可安装、可在其上开发的选择',
+  seoTitle: 'Windows 本地 RAG 框架推荐：9 个可安装选择',
+  metaDescription: 'Windows 适用的 9 个 RAG 框架：lilbee、PrivateGPT、DocsGPT、OpenRAG、txtai 等，列出安装方式、是否需要 WSL 或 Docker、Python 版本和许可证。',
+  twitterDescription: '在 Windows 上该装哪个 RAG 框架？按安装方式、是否需要 WSL 或 Docker 以及 Python 版本整理出 9 个选择，信息均来自各开发者自己的页面。',
+  intro: '九个工具涵盖了在 Windows 上对自己的文件做问答的主要做法：{app:ragleap-core}、{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:openrag}、{app:txtai}、{app:cocoindex}、{app:vespa} 和 {app:haystack}。本清单针对 RAG 框架，也就是你自己在其上开发或自己运行的库、引擎和服务器；如果想要一个现成的、能与你的文件对话的应用，请看 [Windows 文档对话应用清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。范围更广的 [本地 RAG 工具推荐](/local-llms/best-local-rag-tools)则针对所有电脑比较对话应用、框架和向量数据库。安装方式取自各开发者的页面，文末的表格列出了目录中归为 RAG 框架的全部 {N} 个 Windows 工具。',
   audience: '想用自己电脑上的模型，对自己的文档构建或运行检索的 Windows 用户',
   readTime: '阅读约8分钟',
   primaryTerm: 'Windows 本地 RAG 框架',
@@ -24,14 +24,14 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装方式、是否需要 WSL 和 Docker、Python 版本以及想写多少代码，选出 8 个 Windows RAG 工具，安装信息读自各开发者自己的页面。',
+    one: '按安装方式、是否需要 WSL 和 Docker、Python 版本以及想写多少代码，选出 9 个 Windows RAG 工具，安装信息读自各开发者自己的页面。',
     plain: 'RAG（检索增强生成）是指模型依据在你自己文件中找到的段落作答，而不只是凭记忆。框架是一套工具：把文件切成段落、建立索引，再把最合适的段落交给模型。“本地”是指模型和索引都在你自己的电脑上运行；有些工具也能调用在线模型，所以请看“运行方式”一列。',
     items: [
       '用 Scoop 或 PowerShell 一次安装：{app:lilbee}。基于 Docker 的服务器：{app:docsgpt}。uv 加上你自己的模型服务器：{app:privategpt}。',
       '需要 WSL 2 和 Docker Desktop 的一体化平台：{app:openrag}。在 Docker Desktop 或 Podman Desktop 中运行的搜索引擎：{app:vespa}。',
       '可以在其上开发的 Python 库：{app:txtai}、{app:cocoindex} 和 {app:haystack}。',
-      '{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:openrag}、{app:txtai}、{app:cocoindex} 和 {app:vespa} 的开发者提到了 Windows；{app:haystack} 的安装页面没有提到任何操作系统。',
-      '想要现成应用而不是框架，另有专门的清单：见 [Windows 文档对话应用清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。',
+      '{app:ragleap-core}、{app:lilbee}、{app:privategpt}、{app:docsgpt}、{app:openrag}、{app:txtai}、{app:cocoindex} 和 {app:vespa} 的开发者提到了 Windows；{app:haystack} 的安装页面没有提到任何操作系统。',
+      '想要现成应用而不是框架，另有专门的清单：见 [Windows 文档对话应用清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)。', '面向 WSL 2 上的 Docker Desktop、带审批式助手的服务器：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**uv 加上 Ollama 之类自己的模型服务器：**{app:privategpt}。**能接受 WSL 2 和 Docker Desktop 的一体化平台：**{app:openrag}。',
       '**你会写 Python，想用本地模型：**{app:txtai} 或 {app:haystack}。**文件经常变化，索引必须跟上：**{app:cocoindex}。',
       '**放在检索下面的搜索引擎：**{app:vespa}，使用其指南提到的 Windows 10 Pro 配置。',
-      '**想要现成应用而不是框架：**[Windows 文档对话应用清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)和 [Windows 搜索应用](/power-local-llm/best-local-ai-search-apps-for-windows)。**换一台电脑：**[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 的框架清单。',
+      '**想要现成应用而不是框架：**[Windows 文档对话应用清单](/power-local-llm/best-local-chat-with-documents-apps-for-windows)和 [Windows 搜索应用](/power-local-llm/best-local-ai-search-apps-for-windows)。**换一台电脑：**[Mac](/power-local-llm/best-local-rag-frameworks-for-mac) 和 [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 的框架清单。', '**如果可以接受 Docker Desktop 和 WSL 2，即可获得带出处的回答和经批准的操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -102,16 +102,19 @@ export const copy: ListCopy = {
       why: '**Haystack 是 deepset 推出的、采用 Apache-2.0 许可证的 Python 框架，用于搜索和 RAG 应用。**[其安装页面](https://docs.haystack.deepset.ai/docs/installation)列出用 pip、uv 和 conda-forge 安装，[PyPI](https://pypi.org/project/haystack-ai/) 将其列为与操作系统无关并要求 Python 3.11 或更新版本，[README](https://github.com/deepset-ai/haystack) 在集成中提到本地模型，并把 Docker 镜像列为安装方式。',
       skip: '如果你想要专为 Windows 写的说明，就先不要选它：[安装页面](https://docs.haystack.deepset.ai/docs/installation)没有提到任何操作系统。同一页面称可选依赖默认不会安装，缺少时会抛出 ImportError 并指出要补装的包。',
     },
+    { slug: 'ragleap-core', role: '带审批式助手的文档问答服务器', bestFor: '带出处的回答与操作',
+      why: '**RagLeap Core 是自行托管的 MIT 许可服务器。其 README 称，它依据你的文档回答问题并指向来源文件。** [README](https://github.com/ragleap/ragleap-core) 列出了混合检索、操作需经你批准的助手、基于 Ollama 的本地选项，以及以 Python 包 ragleap-rag 发布的检索引擎。',
+      skip: '如果你不想用 Docker，请跳过：在 Windows 上，README 要求带 WSL 2 的 Docker Desktop 和 Git for Windows，并称安装脚本目前只在两台 Windows 电脑上运行过。如果希望文本留在自己的电脑上，安装时请选择 Ollama。' },
   ],
   table: {
-    title: '8 个推荐工具对比',
+    title: '9 个推荐工具对比',
     text: '横向读一行可以了解一个工具，纵向读一列可以比较同一项信息。点击名称可打开其 PromptQuorum 评测。表中所有信息都来自目录记录。',
   },
   how: {
     title: '按安装方式、是否需要 WSL 和 Docker、Python 版本以及模型运行位置选择',
     items: [
       '**先确认它在 Windows 上怎么安装。**[lilbee 的网站](https://lilbee.sh)列出 Scoop、PowerShell 脚本和直接下载，[PrivateGPT 的 README](https://github.com/zylon-ai/private-gpt) 在 PowerShell 中使用 uv，[DocsGPT 的 README](https://github.com/arc53/DocsGPT) 使用会检查 Docker 的 PowerShell 脚本，[OpenRAG 的快速入门](https://docs.openr.ag/quickstart)则要求使用 WSL。',
-      '**确认是否需要 Docker 或 WSL。**DocsGPT 的一键安装脚本需要 Docker（文档中也有 pip 安装方式），OpenRAG 需要 WSL 2 加 Docker Desktop，Vespa 需要 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存；lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 的安装页面列出的则是 pip、uv、Scoop 或下载。',
+      '**确认是否需要 Docker 或 WSL。**DocsGPT 的一键安装脚本需要 Docker（文档中也有 pip 安装方式），OpenRAG 需要 WSL 2 加 Docker Desktop，Vespa 需要 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存；lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 的安装页面列出的则是 pip、uv、Scoop 或下载。RagLeap Core 需要带 WSL 2 的 Docker Desktop。',
       '**确认 Python 版本。**txtai 和 Haystack 列出 Python 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的命令把 Python 3.11 传给 uv，OpenRAG 的快速入门列出 Python 3.13；所以请让每个项目使用各自的虚拟环境。',
       '**决定模型在哪里运行。**PrivateGPT 需要 Ollama 之类正在运行的兼容 OpenAI 的模型服务器，DocsGPT 列出通过 Ollama、vLLM 和其他兼容 OpenAI 的服务器使用本地模型，OpenRAG 的快速入门使用 OpenAI 密钥，“运行方式”一列显示本地或混合。',
       '**为安装页面提到的额外要求留出准备。**txtai 的可选依赖需要 C++ Build Tools，lilbee 面向旧 CPU 的 CUDA 版本需要 NVIDIA 驱动 551.61 或更新版本，而它的 Windows 版本没有代码签名，所以首次运行时 SmartScreen 可能会发出警告。',
@@ -145,12 +148,12 @@ export const copy: ListCopy = {
     title: '常见问题',
     faqs: [
       { q: 'Windows 上最好的本地 RAG 框架是哪个？', a: '取决于你想怎么安装，以及想写多少代码。lilbee 是一次安装就能用的选择，DocsGPT 用 PowerShell 脚本安装并在 Docker 中运行，PrivateGPT 用 uv 安装并依托 Ollama 之类的模型服务器，txtai、CocoIndex 和 Haystack 则是可以在其上开发的 Python 库。上面各条推荐都写明了理由。' },
-      { q: '在 Windows 上使用 RAG 框架需要 WSL 吗？', a: '在这八个推荐中，OpenRAG 的开发者称 Windows 需要 WSL：它的快速入门这样说，Windows 指南则列出了 WSL 2 加 Ubuntu 和 Docker Desktop。其他推荐的开发者页面给出的是用 Scoop、PowerShell、uv、pip 或 Docker 的 Windows 做法。' },
-      { q: '在 Windows 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。OpenRAG 需要启用 WSL 集成的 Docker Desktop，Vespa 需要运行中的 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存。lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 列出的是不用容器的安装方式，Haystack 还把 Docker 镜像作为一种选项介绍。' },
+      { q: '在 Windows 上使用 RAG 框架需要 WSL 吗？', a: '在这九个推荐中，OpenRAG 和 RagLeap Core 的开发者提到了 WSL。OpenRAG 的快速入门称 Windows 需要 WSL，其 Windows 指南列出了 WSL 2 加 Ubuntu 和 Docker Desktop；RagLeap Core 的 README 称 Docker Desktop 需要 WSL 2。其他推荐的开发者页面给出的是用 Scoop、PowerShell、uv、pip 或 Docker 的 Windows 做法。' },
+      { q: '在 Windows 上使用 RAG 框架需要 Docker 吗？', a: 'DocsGPT 的一键安装脚本需要 Docker，文档中也有 pip 安装方式（Python 3.12 或更新版本，以及你自己的 PostgreSQL 和 Redis）。OpenRAG 需要启用 WSL 集成的 Docker Desktop，Vespa 需要运行中的 Docker Desktop 或 Podman Desktop 以及至少 4 GB 内存。lilbee、PrivateGPT、txtai、CocoIndex 和 Haystack 列出的是不用容器的安装方式，Haystack 还把 Docker 镜像作为一种选项介绍。RagLeap Core 需要带 WSL 2 的 Docker Desktop。' },
       { q: '在 Windows 上，RAG 库需要哪个 Python 版本？', a: 'txtai 写的是 3.11+，Haystack 在 PyPI 上列出 3.11 或更新版本，CocoIndex 列出 3.11 到 3.13，PrivateGPT 的 README 用 Python 3.11 安装，OpenRAG 的快速入门列出 3.13。请为每个项目使用单独的虚拟环境，避免版本冲突。' },
       { q: 'RAG 框架和向量数据库有什么区别？', a: '框架负责加载文件、切分、生成嵌入、检索段落并调用模型，向量数据库则负责存储嵌入并找出最接近的几条。[LangChain 的 RAG 页面](https://docs.langchain.com/oss/python/langchain/rag)把向量存储描述为持久保存文档片段及其嵌入的部分。Vespa 介于两者之间，[本地 RAG 工具推荐](/local-llms/best-local-rag-tools)中也比较了向量数据库。' },
       { q: '这些工具在 Windows 上能使用本地模型吗？', a: '可以，但方式各不相同。txtai 的 README 提到 llama.cpp，lilbee 自己运行模型并列出面向 Windows 的 Vulkan 和 CUDA 构建，PrivateGPT 和 DocsGPT 连接 Ollama 之类的模型服务器，OpenRAG 的快速入门使用 OpenAI 密钥。“运行方式”一列显示本地或混合，混合型工具也可以调用在线模型。' },
-      { q: '这些 RAG 框架中哪些是免费的？', a: 'lilbee、PrivateGPT、OpenRAG、txtai、Vespa 和 Haystack 登记为免费，DocsGPT 和 CocoIndex 登记为免费增值，因为它们的开发者提到了付费选项。托管模型的提供方可能对自己的 API 收费，OpenRAG 的快速入门又使用 OpenAI 密钥，所以请确认你连接的是哪个模型。' },
+      { q: '这些 RAG 框架中哪些是免费的？', a: 'lilbee、PrivateGPT、OpenRAG、txtai、Vespa 和 Haystack 登记为免费，DocsGPT 和 CocoIndex 登记为免费增值，因为它们的开发者提到了付费选项。托管模型的提供方可能对自己的 API 收费，OpenRAG 的快速入门又使用 OpenAI 密钥，所以请确认你连接的是哪个模型。RagLeap Core 同样列为免费。' },
       { q: 'PromptQuorum 会从这些链接中获利吗？', a: '截至撰写时，PromptQuorum 与本页的工具没有任何联盟营销关系，这里的任何链接都不会带来佣金。' },
     ],
   },

@@ -2,11 +2,11 @@ import type { ListCopy } from '../../list-spec'
 import { copy as base } from '../best-local-rag-frameworks-for-mac/ko'
 
 export const copy: ListCopy = {
-  title: '로컬 RAG 프레임워크 추천: 개발 기반이 되는 10선',
-  seoTitle: '로컬 RAG 프레임워크 10선: 라이브러리와 서버 비교',
-  metaDescription: '내 컴퓨터에서 문서 검색을 만드는 RAG 프레임워크 10개. LlamaIndex, LangChain, Haystack, RAGFlow 등을 지원 OS, 라이선스, 실행 위치로 비교합니다.',
-  twitterDescription: '내 문서를 검색하기 위한 라이브러리, 서버, 엔진 10개를 지원 OS, 라이선스, 실행 위치, 개발사 설치 정보와 함께 소개합니다.',
-  intro: '내 문서에 질문하는 시스템을 만드는 주요 방법을 프레임워크 10개로 소개합니다: {app:llamaindex}, {app:langchain}, {app:haystack}, {app:txtai}, {app:privategpt}, {app:ragflow}, {app:lilbee}, {app:vespa}, {app:cocoindex}, {app:openrag}. 모두 개발 기반으로 쓰거나 직접 운영하는 라이브러리, 서버, 엔진입니다. 완성형 앱은 [문서 대화 앱](/power-local-llm/best-local-chat-with-documents-apps) 목록을 보십시오. 설치 세부 사항은 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows), [Mac](/power-local-llm/best-local-rag-frameworks-for-mac), [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 목록에 있습니다. 끝의 표에는 RAG 프레임워크로 분류된 항목 {N}개가 모두 있습니다.',
+  title: '로컬 RAG 프레임워크 추천: 개발 기반이 되는 11선',
+  seoTitle: '로컬 RAG 프레임워크 11선: 라이브러리와 서버 비교',
+  metaDescription: '내 컴퓨터에서 문서 검색을 만드는 RAG 프레임워크 11개. LlamaIndex, LangChain, Haystack, RAGFlow 등을 지원 OS, 라이선스, 실행 위치로 비교합니다.',
+  twitterDescription: '내 문서를 검색하기 위한 라이브러리, 서버, 엔진 11개를 지원 OS, 라이선스, 실행 위치, 개발사 설치 정보와 함께 소개합니다.',
+  intro: '내 문서에 질문하는 시스템을 만드는 주요 방법을 프레임워크 11개로 소개합니다: {app:ragleap-core}, {app:llamaindex}, {app:langchain}, {app:haystack}, {app:txtai}, {app:privategpt}, {app:ragflow}, {app:lilbee}, {app:vespa}, {app:cocoindex}, {app:openrag}. 모두 개발 기반으로 쓰거나 직접 운영하는 라이브러리, 서버, 엔진입니다. 완성형 앱은 [문서 대화 앱](/power-local-llm/best-local-chat-with-documents-apps) 목록을 보십시오. 설치 세부 사항은 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows), [Mac](/power-local-llm/best-local-rag-frameworks-for-mac), [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 목록에 있습니다. 끝의 표에는 RAG 프레임워크로 분류된 항목 {N}개가 모두 있습니다.',
   audience: '내 하드웨어의 모델로 내 문서 검색을 만들거나 운영하려는 개발자',
   readTime: '8분 읽기',
   primaryTerm: '로컬 RAG 프레임워크',
@@ -25,13 +25,13 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '내 문서를 검색하는 프레임워크 10개를 종류, 설치 방법, 라이선스, 실행 위치로 골랐습니다.',
+    one: '내 문서를 검색하는 프레임워크 11개를 종류, 설치 방법, 라이선스, 실행 위치로 골랐습니다.',
     plain: 'RAG(검색 증강 생성)는 모델이 기억에만 의존하지 않고 내 파일에서 찾은 구절로 답하는 방식입니다. 프레임워크는 파일을 나누고 색인한 뒤 가장 알맞은 구절을 모델에 전달합니다. “로컬”은 모델과 색인이 내 하드웨어에서 실행된다는 뜻입니다. 온라인 모델도 쓸 수 있는 것이 있으니 “실행 방식” 열을 확인하십시오.',
     items: [
       '코드에서 쓰는 라이브러리: {app:llamaindex}, {app:langchain}, {app:haystack}, {app:txtai}, {app:cocoindex}.',
       '서버와 플랫폼: {app:privategpt}, {app:ragflow}, {app:openrag}.',
       '엔진: 내 애플리케이션의 검색 기반은 {app:vespa}, 실행 파일 하나의 검색은 {app:lilbee}.',
-      '여러 추천 항목은 하이브리드로 온라인 모델도 사용할 수 있습니다.',
+      '여러 추천 항목은 하이브리드로 온라인 모델도 사용할 수 있습니다.', '승인형 도우미를 갖춘 셀프 호스팅 서버: {app:ragleap-core}.',
     ],
   },
   which: {
@@ -41,7 +41,7 @@ export const copy: ListCopy = {
       'Python 스크립트나 서비스: {app:llamaindex}, {app:haystack}, {app:txtai}, {app:langchain}.',
       '팀이 브라우저로 쓰는 웹 서버: {app:ragflow}, {app:openrag}.',
       '이미 운영 중인 모델 서버 위의 API: {app:privategpt}.',
-      '크거나 자주 바뀌는 자료: 검색은 {app:vespa}, 색인 최신 유지는 {app:cocoindex}.',
+      '크거나 자주 바뀌는 자료: 검색은 {app:vespa}, 색인 최신 유지는 {app:cocoindex}.', '**문서 답변과 승인 후에 행동하는 도우미:** {app:ragleap-core}.',
     ],
   },
   picks: [
@@ -75,15 +75,18 @@ export const copy: ListCopy = {
     { slug: 'openrag', role: 'Langflow와 OpenSearch를 묶은 플랫폼', bestFor: '미리 조립된 스택',
       why: '**OpenRAG는 Langflow, Docling, OpenSearch를 묶어 문서 검색과 대화를 제공하는 Apache-2.0 플랫폼입니다.** [빠른 시작](https://docs.openr.ag/quickstart)은 Python 3.13과 uv를 안내하며 Windows는 WSL 2가 필요합니다.',
       skip: '로컬 모델을 계획한다면 먼저 확인하십시오. 빠른 시작은 OpenAI 키를 사용하며 [README](https://github.com/langflow-ai/openrag)에도 Ollama 언급이 없습니다.' },
+    { slug: 'ragleap-core', role: '승인형 도우미를 갖춘 문서 답변 서버', bestFor: '출처가 있는 답변과 작업',
+      why: '**RagLeap Core는 직접 호스팅하는 MIT 라이선스 서버로, README에 따르면 내 문서에서 답하고 원본 파일을 알려 줍니다.** [README](https://github.com/ragleap/ragleap-core)는 하이브리드 검색, 승인을 기다려 작업하는 도우미, Ollama를 쓰는 로컬 옵션, Python 패키지 ragleap-rag로 배포되는 검색 엔진을 소개합니다.',
+      skip: '채팅 창이 있는 데스크톱 앱을 원한다면 맞지 않습니다. Docker에서 실행되며, README에 따르면 대시보드에는 아직 채팅 화면이 없습니다. 기본 설정은 클라우드 모델을 사용하므로 텍스트를 내 서버에 두려면 설치할 때 Ollama를 선택하세요.' },
   ],
-  table: { title: '추천 10개 비교', text: '각 도구의 디렉터리 기록에서 읽은 플랫폼, 가격, 라이선스, 최종 업데이트입니다.' },
+  table: { title: '추천 11개 비교', text: '각 도구의 디렉터리 기록에서 읽은 플랫폼, 가격, 라이선스, 최종 업데이트입니다.' },
   how: {
     title: '고르는 방법',
     items: [
       '**라이브러리, 서버, 엔진.** 라이브러리는 내 코드 안에, 서버는 단독으로, 엔진은 저장과 검색을 담당합니다.',
       '**기본 모델.** 비공개 파일을 색인하기 전에 확인하십시오.',
       '**설치 부담.** pip은 가볍고 Docker 스택은 메모리와 디스크가 필요합니다.',
-      '**라이선스.** 10개 모두 프레임워크 라이선스가 MIT 또는 Apache 2.0이며 모델은 별도 라이선스가 있습니다.',
+      '**라이선스.** 11개 모두 프레임워크 라이선스가 MIT 또는 Apache 2.0이며 모델은 별도 라이선스가 있습니다.',
     ],
   },
   all: { title: '디렉터리의 RAG 프레임워크 {N}개 전체', text: 'RAG 프레임워크로 분류된 리뷰 완료 항목 전체입니다. 최근 업데이트가 없는 항목에는 경고가 붙습니다.' },
@@ -91,7 +94,7 @@ export const copy: ListCopy = {
     title: '선정 방법',
     content: [
       '추천 항목은 PromptQuorum 개별 리뷰가 있고, 내 파일 검색을 만들거나 운영할 수 있으며, 최근 3개월 안에 업데이트가 있어야 합니다. 작업 유형별 편집부 선택이며 측정 순위가 아닙니다. 가격, 라이선스, 플랫폼, 최종 업데이트는 디렉터리 기록에서 읽습니다.',
-      '설치 정보는 각 개발사의 설치 페이지, README, 문서에서 가져왔으며 추천 항목에 링크했고 2026년 12월 26일에 확인했습니다. PromptQuorum은 이 목록을 위해 도구를 실행하거나 측정하지 않았으므로 답변 품질이나 속도에 대해 주장하지 않습니다.',
+      '설치 정보는 각 개발사의 설치 페이지, README, 문서에서 가져왔으며 추천 항목에 링크했고 2026년 12월 26일에 확인했습니다. PromptQuorum은 이 목록을 위해 도구를 실행하거나 측정하지 않았으므로 답변 품질이나 속도에 대해 주장하지 않습니다. RagLeap Core의 README는 2027년 1월 2일에 확인했습니다.',
     ],
   },
   mistakes: {
@@ -109,7 +112,7 @@ export const copy: ListCopy = {
       { q: 'RAG 프레임워크와 벡터 데이터베이스는 무엇이 다릅니까?', a: '프레임워크는 파일을 불러와 나누고 임베딩을 만들고 구절을 찾아 모델을 호출합니다. 벡터 데이터베이스는 임베딩을 저장하고 가장 가까운 것을 찾습니다. 벡터 DB 비교는 [로컬 RAG 도구 가이드](/local-llms/best-local-rag-tools)를 보십시오.' },
       { q: '로컬 모델을 쓸 수 있습니까?', a: 'LlamaIndex, LangChain, Haystack, txtai, PrivateGPT, lilbee는 로컬 구성을 설명합니다. RAGFlow는 모델 서비스를 직접 입력하며, OpenRAG 빠른 시작은 OpenAI 키를 사용합니다.' },
       { q: '어떤 것이 무료입니까?', a: '부분 유료인 CocoIndex를 제외하면 모두 무료로 등록되어 있습니다. 호스팅 모델 API는 요금이 있을 수 있습니다.' },
-      { q: 'Docker가 필요합니까?', a: 'RAGFlow와 Vespa는 컨테이너에서 실행되며 OpenRAG의 Windows 안내는 Docker Desktop을 요구합니다. 라이브러리는 pip으로 설치합니다.' },
+      { q: 'Docker가 필요합니까?', a: 'RAGFlow와 Vespa는 컨테이너에서 실행되며 OpenRAG의 Windows 안내는 Docker Desktop을 요구합니다. 라이브러리는 pip으로 설치합니다. RagLeap Core도 Docker로 실행합니다.' },
       { q: '어떤 운영체제가 좋습니까?', a: '라이브러리는 Windows, Mac, Linux에서 동작합니다. 운영체제별 설치 제한은 [Windows](/power-local-llm/best-local-rag-frameworks-for-windows), [Mac](/power-local-llm/best-local-rag-frameworks-for-mac), [Linux](/power-local-llm/best-local-rag-frameworks-for-linux) 목록에 있습니다.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 도구들과 제휴 관계가 없으며 링크에서 수수료를 받지 않습니다.' },
     ],
@@ -117,7 +120,7 @@ export const copy: ListCopy = {
   sources: {
     title: '출처',
     items: [
-      '각 도구의 설치 페이지, README, 문서(항목별 링크, 2026년 12월 26일 확인).',
+      '각 도구의 설치 페이지, README, 문서(항목별 링크, 2026년 12월 26일 확인). RagLeap Core의 README는 2027년 1월 2일에 확인했습니다.',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록입니다.',
     ],
   },

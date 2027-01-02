@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows向けローカルAIエージェントおすすめ10選：PC上で複数ステップの作業を任せる',
-  seoTitle: 'Windows向けローカルAIエージェントおすすめ10選と選び方',
-  metaDescription: 'Windowsで複数ステップの作業を任せられるローカルAIエージェント10個を紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。',
-  twitterDescription: 'WindowsにはどのローカルAIエージェントが合うでしょうか。インストーラー、署名、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで10個を比較します。',
-  intro: 'WindowsでローカルAIエージェントに複数ステップの作業を任せる主な方法を、アプリ10個で整理しました：{app:penguinharness}、{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。このリストは自分のPCで作業を実行するエージェントが対象です。すべての機器向けは[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、最後の表には自律エージェントのタグが付いたWindowsアプリ{N}件がすべて載っています。',
+  title: 'Windows向けローカルAIエージェントおすすめ11選：PC上で複数ステップの作業を任せる',
+  seoTitle: 'Windows向けローカルAIエージェントおすすめ11選と選び方',
+  metaDescription: 'Windowsで複数ステップの作業を任せられるローカルAIエージェント11個を紹介します。Atomic Agent、Zeraix、Aidenなどをインストーラー、署名、価格、ライセンスで比較します。',
+  twitterDescription: 'WindowsにはどのローカルAIエージェントが合うでしょうか。インストーラー、署名、価格、ライセンス、開発元が公開している承認とサンドボックスの仕組みで11個を比較します。',
+  intro: 'WindowsでローカルAIエージェントに複数ステップの作業を任せる主な方法を、アプリ11個で整理しました：{app:ragleap-core}、{app:penguinharness}、{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。このリストは自分のPCで作業を実行するエージェントが対象です。すべての機器向けは[ローカルAIエージェントのリスト](/power-local-llm/best-local-ai-agents)をご覧ください。価格、プラットフォーム、ライセンス、最終更新は各アプリのディレクトリ記録から取っており、最後の表には自律エージェントのタグが付いたWindowsアプリ{N}件がすべて載っています。',
   audience: '自分のPCで複数ステップの作業をこなすエージェントを探していて、各アプリのインストーラー、署名、権限を知りたいWindowsユーザー',
   readTime: '9分で読める',
   primaryTerm: 'Windows向けローカルAIエージェント',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Windows向けローカルAIエージェント10個を、インストーラー、署名、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取っています。',
+    one: 'Windows向けローカルAIエージェント11個を、インストーラー、署名、価格、任せられる範囲で選びました。プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録から取っています。',
     plain: 'ローカルAIエージェントは、目標を受け取って手順を計画し、ファイル、シェル、ブラウザーなどのツールを使い、作業が終わるまで進め続けます。チャット画面にはこれができません。「ローカル」とは、アプリが自分のPC上で動き、自分でホストするモデルも使えるという意味です。ホスト型モデルも使えるアプリが多いため、「動作環境」の列を確認してください。',
     items: [
       '署名済みのWindows用ダウンロードがある開発者プレビュー：{app:atomic-agent}。Windows 10と11向けの無料のApache-2.0ワークスペース：{app:zeraix}。',
@@ -33,7 +33,7 @@ export const copy: ListCopy = {
       '4つのアクセスプロファイルのあるデスクトップエージェント：{app:cowork-os}。.exeと.msiのインストーラーがあるクローズドソースのエージェント：{app:kruvo}。',
       '自分のOllamaモデルやクラウドキーで、音声でアプリを操作：{app:voik}（クローズドソース、7日後は有料）。',
       '実際のファイルやアカウントをつなぐ前に、各アプリの承認とサンドボックスの設定を読んでください。コーディングエージェント、ブラウザーエージェント、スマートフォン向けアシスタントは別の用途で、それぞれ専用のリストがあります。',
-      '選んだモデルで自分のエージェントを作る：{app:penguinharness}。',
+      '選んだモデルで自分のエージェントを作る：{app:penguinharness}。', '承認の手順があるセルフホスト型アシスタントをWindowsのDocker Desktopで：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**アカウントなしで自分のPCでオープンモデルを動かす：** 開発元がローカルのコアにアカウントは不要と説明する{app:local-by-base-compute}と{app:zeraix}。**調整できる承認プロファイル：** {app:cowork-os}と{app:local-operator}。',
       '**声で作業を頼み、ローカルのOllamaモデルを含めてモデルを自分で選びたい場合：**{app:voik}。',
       '**ブラウザーやデスクトップも操作する自作エージェント：** {app:penguinharness}。',
-      '**別の用途や別の機器：** [Mac](/power-local-llm/best-local-ai-agents-for-mac)向けと[オープンソース](/power-local-llm/best-local-ai-agents-open-source)のエージェントのリスト、[コンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ターミナルのコーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/power-local-llm/best-local-ai-personal-assistants)。',
+      '**別の用途や別の機器：** [Mac](/power-local-llm/best-local-ai-agents-for-mac)向けと[オープンソース](/power-local-llm/best-local-ai-agents-open-source)のエージェントのリスト、[コンピューター操作エージェント](/power-local-llm/best-local-computer-use-agents)、[ターミナルのコーディングエージェント](/power-local-llm/best-local-terminal-coding-agents)、[パーソナルアシスタント](/power-local-llm/best-local-ai-personal-assistants)。', '**Docker Desktopで文書回答と承認制の操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -121,9 +121,12 @@ export const copy: ListCopy = {
       why: '**PenguinHarnessは、[開発元](https://github.com/Prism-Shadow/penguin-harness)によると、プラグイン、MCPサーバー、編集可能なメモリー、定期タスクを備えたAIエージェントを動かすApache-2.0の無料ツールです。** エージェントはブラウザーやデスクトップのプログラムを操作できます。Mac・Windows・Linuxのデスクトップアプリ、Webアプリ、コマンドラインがあり、クラウドモデルか自分のサーバーを使います。',
       skip: '公開されたプライバシーポリシーや安定版が必要な場合は見送ってください。PromptQuorumは開発元のサイトとリポジトリでプライバシーポリシーを確認できず（2027年1月2日閲覧）、セキュリティポリシーによるとバージョン1.0前です。エージェントはコマンドを実行できるため、先にサンドボックスと権限モードを確認してください。クラウドモデルには入力内容とエージェントが読むファイルが送られます。',
     },
+    { slug: 'ragleap-core', role: '承認を受けてから動くセルフホスト型アシスタント', bestFor: '文書への回答と承認制の操作',
+      why: '**RagLeap CoreはMITライセンスのサーバーソフトで、READMEによると自分の文書をもとに回答し、役割ごとのAIアシスタントが操作を提案して、利用者の承認を待ちます。** [README](https://github.com/ragleap/ragleap-core)は、自律動作は初期状態でオフであること、チャットと埋め込みはOllamaでローカル実行できること、Docker上に1つのコマンドで導入できることを説明しています。',
+      skip: 'Dockerを使いたくない方には向きません。WindowsではREADMEがWSL 2を使うDocker DesktopとGit for Windowsを求めており、インストーラーはこれまで2台のWindows機で実行されたと説明しています。テキストをパソコン内に置きたい場合は導入時にOllamaを選んでください。' },
   ],
   table: {
-    title: '10個のおすすめの比較',
+    title: '11個のおすすめの比較',
     text: '行を横に読むとアプリ1つを、列を縦に読むと項目1つを比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリの記録から取っています。',
   },
   how: {
@@ -167,8 +170,8 @@ export const copy: ListCopy = {
       { q: 'これらのローカルAIエージェントのうち、署名済みのWindowsインストーラーがあるのはどれですか。', a: 'Atomic AgentのREADMEは、Windows用ファイルがAuthenticode署名済みと説明しています。AbuのREADME、CoWork OSのREADME、Kruvoのダウンロードページは、Windowsインストーラーが署名されておらずSmartScreenが警告を出す場合があると説明しています。Zeraix、Local、Local Operator、Aidenについて読んだページには記載がないため、インストール前に開発元のページを確認してください。Voikの公式サイトによると、Windowsベータ版は未署名です。' },
       { q: 'WindowsのローカルAIエージェントはサンドボックスの中で動きますか。', a: 'いつもそうとは限りません。AbuのREADMEは、WindowsにはOSが強制するサンドボックスがなく、そこでのシェルの封じ込めは参考程度だと説明し、ZeraixのREADMEは、承認モードはサンドボックスによる隔離の代わりにはならないと説明しています。PromptQuorumはこれらの説明を確認していないため、どの場合もバックアップを取ってください。' },
       { q: 'これらのWindowsエージェントのうち、PC上でモデルを動かせるのはどれですか。', a: '複数あります。開発元によると、Atomic Agentはllama.cppでモデルを動かし、ZeraixはGGUFモデルをダウンロードして動かし、Localはオープンモデルを自分のコンピューター上で動かし、Aiden、Local Operator、CoWork OS、Kruvo、AbuはOllamaを使えます。「動作環境」の列にはローカルかハイブリッドが表示され、ハイブリッドのエージェントはホスト型モデルも使えます。Voikは公式サイトによると、Ollamaなどの互換プログラムでローカルモデルを利用できます。' },
-      { q: 'これらのWindowsエージェントのうち、無料でオープンソースなのはどれですか。', a: 'Atomic Agent（MIT）、Local Operator（MIT）、CoWork OS（MIT）、Zeraix（Apache-2.0）、Abu（Apache-2.0）、Aiden（AGPL-3.0）はライセンスを公開しており、Local、Kruvo、Voikはクローズドソースです。AbuはEnterprise版があるためフリーミアムに分類され、Kruvoもフリーミアムに分類されています。制限や任意の有料部分は各レビューで確認してください。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。' },
-      { q: 'これらのエージェントをインストールするのにNode.jsやPowerShellは必要ですか。', a: '一部だけです。AidenのREADMEはNode.js 20または22とnpmでのインストールを挙げ、Atomic Agent、Local Operator、CoWork OSはPowerShellコマンドを文書化しており、Zeraix、Abu、Kruvoはインストーラーを提供しています。現在のインストール方法は、各おすすめにリンクした開発元のページで確認してください。' },
+      { q: 'これらのWindowsエージェントのうち、無料でオープンソースなのはどれですか。', a: 'Atomic Agent（MIT）、Local Operator（MIT）、CoWork OS（MIT）、Zeraix（Apache-2.0）、Abu（Apache-2.0）、Aiden（AGPL-3.0）はライセンスを公開しており、Local、Kruvo、Voikはクローズドソースです。AbuはEnterprise版があるためフリーミアムに分類され、Kruvoもフリーミアムに分類されています。制限や任意の有料部分は各レビューで確認してください。Voikはクローズドソースで、自分のAIを使う場合は7日間の無料期間後は有料です。RagLeap Coreも無料で、MITライセンスです。' },
+      { q: 'これらのエージェントをインストールするのにNode.jsやPowerShellは必要ですか。', a: '一部だけです。AidenのREADMEはNode.js 20または22とnpmでのインストールを挙げ、Atomic Agent、Local Operator、CoWork OSはPowerShellコマンドを文書化しており、Zeraix、Abu、Kruvoはインストーラーを提供しています。現在のインストール方法は、各おすすめにリンクした開発元のページで確認してください。RagLeap CoreのWindows向け手順はPowerShellのコマンドで、Docker Desktopが必要です。' },
       { q: 'コードを書いたり、ウェブを閲覧したり、パーソナルアシスタントとして働いたりするエージェントはどこにありますか。', a: 'それぞれ専用のリストがあります。ターミナルでコードを書くエージェントは[ターミナルのコーディングエージェントのリスト](/power-local-llm/best-local-terminal-coding-agents)、画面やブラウザーを操作するエージェントは[コンピューター操作エージェントのリスト](/power-local-llm/best-local-computer-use-agents)、メールやメモを扱うエージェントは[パーソナルアシスタントのリスト](/power-local-llm/best-local-ai-personal-assistants)にあります。' },
       { q: 'PromptQuorumはこれらのリンクで収益を得ていますか。', a: '執筆時点で、PromptQuorumはこのページのアプリと提携関係がなく、ここにあるどのリンクも手数料を生みません。' },
     ],

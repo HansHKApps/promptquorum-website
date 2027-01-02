@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Windows 本地 AI 智能体推荐：10 款可在电脑上完成多步骤任务的应用',
-  seoTitle: 'Windows 本地 AI 智能体推荐：10 款应用与选择方法',
-  metaDescription: '介绍 10 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。',
-  twitterDescription: 'Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 10 款应用。',
-  intro: '用 10 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：{app:penguinharness}、{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 {N} 款 Windows 应用。',
+  title: 'Windows 本地 AI 智能体推荐：11 款可在电脑上完成多步骤任务的应用',
+  seoTitle: 'Windows 本地 AI 智能体推荐：11 款应用与选择方法',
+  metaDescription: '介绍 11 款可在 Windows 上完成多步骤任务的本地 AI 智能体，包括 Atomic Agent、Zeraix、Aiden 等，按安装程序、签名、价格和许可证对比。',
+  twitterDescription: 'Windows 上该选哪款本地 AI 智能体？按安装程序、签名、价格、许可证以及开发者公布的授权与沙盒机制，对比 11 款应用。',
+  intro: '用 11 款应用梳理在 Windows 上让本地 AI 智能体完成多步骤任务的主要方式：{app:ragleap-core}、{app:penguinharness}、{app:voik}、{app:atomic-agent}、{app:zeraix}、{app:aiden}、{app:local-by-base-compute}、{app:local-operator}、{app:abu}、{app:cowork-os}、{app:kruvo}。这份清单针对在你自己的电脑上执行任务的智能体；覆盖所有设备的清单见[本地 AI 智能体清单](/power-local-llm/best-local-ai-agents)。价格、平台、许可证和最近更新来自各应用的目录记录，文末的表格列出了带有自主智能体标签的全部 {N} 款 Windows 应用。',
   audience: '想在自己的电脑上找一款能完成多步骤任务的智能体，并想了解每款应用的安装程序、签名和权限的 Windows 用户',
   readTime: '阅读约9分钟',
   primaryTerm: 'Windows 本地 AI 智能体',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按安装程序、签名、价格和可自主行动的范围挑选了 10 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。',
+    one: '按安装程序、签名、价格和可自主行动的范围挑选了 11 款 Windows 本地 AI 智能体；平台、价格和许可证来自各应用的目录记录。',
     plain: '本地 AI 智能体接收一个目标，规划步骤，使用文件、命令行或浏览器等工具，并一直做到任务完成，聊天窗口做不到这一点。“本地”指应用在你自己的电脑上运行，并且可以使用你自己托管的模型。许多应用也提供托管模型，所以请查看“运行方式”一列。',
     items: [
       '带已签名 Windows 下载的开发者预览版：{app:atomic-agent}。面向 Windows 10 和 11 的免费 Apache-2.0 工作区：{app:zeraix}。',
@@ -33,7 +33,7 @@ export const copy: ListCopy = {
       '带四种访问配置的桌面智能体：{app:cowork-os}。带 .exe 和 .msi 安装程序的闭源智能体：{app:kruvo}。',
       '用自己的 Ollama 模型或云端密钥语音操作应用：{app:voik}（闭源，7 天后收费）。',
       '在连接真实文件或账号之前，请阅读每款应用的授权与沙盒设置；编程智能体、浏览器智能体和手机助手是另外的用途，各有专门的清单。',
-      '用自选模型搭建自己的智能体：{app:penguinharness}。',
+      '用自选模型搭建自己的智能体：{app:penguinharness}。', '带审批步骤的自托管助手，在 Windows 的 Docker Desktop 中运行：{app:ragleap-core}。',
     ],
   },
   which: {
@@ -47,7 +47,7 @@ export const copy: ListCopy = {
       '**在自己的电脑上无需账号运行开源模型：**{app:local-by-base-compute} 和 {app:zeraix}，其开发者称本地核心不需要账号。**可调整的授权配置：**{app:cowork-os} 和 {app:local-operator}。',
       '**想开口下达任务，并自己选择模型（包括本地 Ollama 模型）：**{app:voik}。',
       '**能控制浏览器和桌面的自建智能体：** {app:penguinharness}。',
-      '**其他用途或其他设备：**[Mac](/power-local-llm/best-local-ai-agents-for-mac) 和[开源](/power-local-llm/best-local-ai-agents-open-source)智能体清单、[电脑操作智能体](/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)和[个人助手](/power-local-llm/best-local-ai-personal-assistants)。',
+      '**其他用途或其他设备：**[Mac](/power-local-llm/best-local-ai-agents-for-mac) 和[开源](/power-local-llm/best-local-ai-agents-open-source)智能体清单、[电脑操作智能体](/power-local-llm/best-local-computer-use-agents)、[终端编程智能体](/power-local-llm/best-local-terminal-coding-agents)和[个人助手](/power-local-llm/best-local-ai-personal-assistants)。', '**在 Docker Desktop 中做文档问答和审批式操作：** {app:ragleap-core}。',
     ],
   },
   picks: [
@@ -121,9 +121,12 @@ export const copy: ListCopy = {
       why: '**据[开发者](https://github.com/Prism-Shadow/penguin-harness)介绍，PenguinHarness 是一款 Apache-2.0 免费工作台，运行带插件、MCP 服务器、可编辑记忆和定时任务的 AI 智能体。** 智能体可以操作浏览器和桌面程序。它提供 Mac、Windows、Linux 桌面应用、网页应用和命令行，可用云端模型或你自己的服务器。',
       skip: '如果你需要公开的隐私政策或稳定版本，请跳过：PromptQuorum 未在开发者网站或代码仓库中找到隐私政策（2027 年 1 月 2 日查阅），安全政策称项目尚未达到 1.0。智能体可以执行命令，请先检查沙箱和权限模式。云端模型会接收你的提示以及智能体读取的文件。',
     },
+    { slug: 'ragleap-core', role: '经你批准后才执行的自托管助手', bestFor: '文档问答与经批准的操作',
+      why: '**RagLeap Core 是 MIT 许可的服务器软件。其 README 称，它依据你自己的文档回答问题，并让按角色划分的 AI 助手提出操作，等你批准。** [README](https://github.com/ragleap/ragleap-core) 称自主模式默认关闭，对话和嵌入可以用 Ollama 在本地运行，一条命令即可在 Docker 上完成安装。',
+      skip: '如果你不想用 Docker，请跳过：在 Windows 上，README 要求带 WSL 2 的 Docker Desktop 和 Git for Windows，并称安装脚本目前只在两台 Windows 电脑上运行过。如果希望文本留在自己的电脑上，安装时请选择 Ollama。' },
   ],
   table: {
-    title: '10 款推荐应用对比',
+    title: '11 款推荐应用对比',
     text: '横向读一行可以比较一款应用，纵向读一列可以比较一项信息。点击名称可打开 PromptQuorum 评测。所有信息都来自目录记录。',
   },
   how: {
@@ -167,8 +170,8 @@ export const copy: ListCopy = {
       { q: '这些本地 AI 智能体中，哪些有已签名的 Windows 安装程序？', a: 'Atomic Agent 的 README 称其 Windows 文件有 Authenticode 签名。Abu 的 README、CoWork OS 的 README 和 Kruvo 的下载页面称其 Windows 安装程序没有签名，SmartScreen 可能给出警告；为 Zeraix、Local、Local Operator 和 Aiden 读过的页面没有提到这一点，所以安装前请先查看开发者页面。Voik 官网称其 Windows 测试版未签名。' },
       { q: 'Windows 上的本地 AI 智能体是在沙盒里运行吗？', a: '并不总是。Abu 的 README 称 Windows 没有由操作系统强制执行的沙盒，那里对 shell 的约束只是参考性的；Zeraix 的 README 称授权模式不能取代沙盒隔离。PromptQuorum 没有核实这些说法，所以无论如何都要做好备份。' },
       { q: '这些 Windows 智能体中，哪些在电脑本机运行模型？', a: '有几款可以。据开发者称，Atomic Agent 通过 llama.cpp 运行模型，Zeraix 下载并运行 GGUF 模型，Local 在你的电脑上运行开源模型，Aiden、Local Operator、CoWork OS、Kruvo 和 Abu 可以使用 Ollama。“运行方式”一列显示本地或混合，混合型智能体也可以使用托管模型。Voik 官网称可通过 Ollama 或兼容程序使用本地模型。' },
-      { q: '这些 Windows 智能体中，哪些是免费且开源的？', a: 'Atomic Agent（MIT）、Local Operator（MIT）、CoWork OS（MIT）、Zeraix（Apache-2.0）、Abu（Apache-2.0）和 Aiden（AGPL-3.0）公布了许可证，而 Local、Kruvo 和 Voik 是闭源的。Abu 因有 Enterprise 版而被列为免费增值，Kruvo 也被列为免费增值。限制和可选的付费部分请查看各自的评测。Voik 为闭源软件，自带 AI 时免费 7 天后收费。' },
-      { q: '安装这些智能体需要 Node.js 或 PowerShell 吗？', a: '只有部分需要。Aiden 的 README 列出 Node.js 20 或 22 以及 npm 安装，Atomic Agent、Local Operator 和 CoWork OS 记录了 PowerShell 命令，而 Zeraix、Abu 和 Kruvo 提供安装程序。当前的安装方式请打开每项推荐中链接的开发者页面。' },
+      { q: '这些 Windows 智能体中，哪些是免费且开源的？', a: 'Atomic Agent（MIT）、Local Operator（MIT）、CoWork OS（MIT）、Zeraix（Apache-2.0）、Abu（Apache-2.0）和 Aiden（AGPL-3.0）公布了许可证，而 Local、Kruvo 和 Voik 是闭源的。Abu 因有 Enterprise 版而被列为免费增值，Kruvo 也被列为免费增值。限制和可选的付费部分请查看各自的评测。Voik 为闭源软件，自带 AI 时免费 7 天后收费。RagLeap Core 同样免费，采用 MIT 许可证。' },
+      { q: '安装这些智能体需要 Node.js 或 PowerShell 吗？', a: '只有部分需要。Aiden 的 README 列出 Node.js 20 或 22 以及 npm 安装，Atomic Agent、Local Operator 和 CoWork OS 记录了 PowerShell 命令，而 Zeraix、Abu 和 Kruvo 提供安装程序。当前的安装方式请打开每项推荐中链接的开发者页面。RagLeap Core 在 Windows 上通过一条 PowerShell 命令安装，并需要 Docker Desktop。' },
       { q: '能写代码、浏览网页或充当个人助手的智能体在哪里？', a: '它们各有专门的清单。在终端里写代码的智能体见[终端编程智能体清单](/power-local-llm/best-local-terminal-coding-agents)，操作屏幕或浏览器的智能体见[电脑操作智能体清单](/power-local-llm/best-local-computer-use-agents)，处理邮件和备忘录的智能体见[个人助手清单](/power-local-llm/best-local-ai-personal-assistants)。' },
       { q: 'PromptQuorum 会从这些链接获利吗？', a: '截至撰写时，PromptQuorum 与本页的应用没有任何联盟关系，这里的任何链接也不会产生佣金。' },
     ],
