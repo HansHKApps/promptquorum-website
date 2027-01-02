@@ -61,7 +61,7 @@ export const en: ListCopy = {
       '**A menu bar item:** {app:meeting-transcriber} sits in the menu bar, {app:openoats} starts from a menu bar icon or a shortcut, and {app:dicta-actnow} lets you show or hide its menu bar icon.',
       '**Free and open source:** {app:meeting-transcriber}, {app:humla} and {app:openoats} are MIT licensed according to their sites, {app:muesli} links its source on GitHub, and {app:biscotti} is free but source-available rather than open source.',
       '**Pay once:** {app:dicta-actnow} and {app:aloe-scribe} sell a one-time licence after a free trial, and {app:talat} lists a lifetime option next to monthly and yearly plans.',
-      '**Summaries the makers say stay on the Mac by default:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe} and {app:humla} in its on-device mode; according to its site, {app:meeting-transcriber} uses a Claude command-line tool for summaries unless you point it at a local model.',
+      '**Summaries the makers say stay on the Mac by default:** {app:talat}, {app:biscotti}, {app:dicta-actnow}, {app:aloe-scribe} and {app:humla} in its on-device mode; according to its site, a new install of {app:meeting-transcriber} writes no summary until you choose a local model or a cloud service.',
       '**Free live captions with speaker names, on Intel Macs too:** {app:huiyi}.',
     ],
   },
@@ -78,7 +78,7 @@ export const en: ListCopy = {
       role: 'Free Menu Bar Recorder With On-Device Transcription',
       bestFor: 'Menu bar, free, MIT licence',
       why: '**Meeting Transcriber is a free, MIT-licensed Mac menu bar app that, according to [its site](https://meetingtranscriber.app), captures the audio of Teams, Zoom or Webex calls as a track separate from your microphone, with no bot.** The site lists macOS 14.2 or later on Apple silicon (M1 or newer), says transcription with WhisperKit or Parakeet and speaker separation run on the Mac, says it remembers voices across meetings, and says it needs no account.',
-      skip: 'Skip it if you want summaries on the Mac without setup, or calendar integration: the [site](https://meetingtranscriber.app) says the summary step uses your Claude Code command-line tool by default, and a local model needs an OpenAI-compatible endpoint. The site does not mention a calendar, says Google Meet in a browser is off until you enable it and says speaker separation on noisy calls with many speakers is still hit and miss.',
+      skip: 'Skip it if you want summaries on the Mac without setup, or calendar integration: the [site](https://meetingtranscriber.app) says a new install writes no summary until you choose a provider, and a local model needs an OpenAI-compatible endpoint. The site does not mention a calendar, says Google Meet in a browser is off until you enable it and says speaker separation on noisy calls with many speakers is still hit and miss.',
     },
     {
       slug: 'biscotti',
@@ -153,7 +153,7 @@ export const en: ListCopy = {
     items: [
       '**Check macOS and the chip first.** The makers list Apple silicon for all eleven picks, and only HuiYi also names Intel Macs: Aloe Scribe and Humla list macOS 13, Meeting Transcriber, Muesli, OpenOats and HuiYi list macOS 14.2, and talat, Biscotti, Dicta and Prokoll list macOS 15. The Apple menu, About This Mac, shows yours.',
       '**Expect a permission prompt for system audio.** Capturing the other side of a call without a bot needs a macOS permission: Meeting Transcriber asks for microphone and system audio recording, Muesli for Screen and System Audio Recording, and Biscotti for microphone, system audio and calendar access. Grant them in System Settings, Privacy and Security.',
-      '**Separate the four jobs.** Capture, transcription, summary and storage can each run in a different place: Meeting Transcriber transcribes on the Mac but defaults to a Claude command-line tool for the summary, Humla and Muesli list optional hosted engines, and an assistant you connect through MCP, which Biscotti and Dicta describe, sends what it reads to its own provider. The Runs column shows Local or Hybrid.',
+      '**Separate the four jobs.** Capture, transcription, summary and storage can each run in a different place: Meeting Transcriber transcribes on the Mac and sends the transcript to a cloud service only if you choose one for the summary, Humla and Muesli list optional hosted engines, and an assistant you connect through MCP, which Biscotti and Dicta describe, sends what it reads to its own provider. The Runs column shows Local or Hybrid.',
       '**Test with Wi-Fi off before the first real call.** Download the models while you are online, switch Wi-Fi off, record a short test and check that a transcript and summary still appear; Biscotti and talat say theirs work offline, and Aloe Scribe and Dicta say they go online only for a few listed tasks such as model downloads and update checks.',
       '**Decide whether calendar and menu bar matter.** talat, Biscotti, Muesli and Dicta list calendar support, Meeting Transcriber and OpenOats a menu bar item; if neither matters to you, choose by price type.',
       '**Check speakers and exports.** talat and Aloe Scribe let you name voices and recognise them later, Meeting Transcriber says it remembers voices across meetings, and OpenOats labels only You and Them; exports range from OpenOats’ single Markdown file to Dicta’s seven formats. An app with no update for more than three months carries a warning on its tile and, for the picks, on this page.',
@@ -174,7 +174,7 @@ export const en: ListCopy = {
   mistakes: {
     title: 'Common Mistakes',
     items: [
-      '**Assuming “no bot” means “nothing leaves the Mac”.** Capture without a bot says only that no recorder joins the call; [Meeting Transcriber’s site](https://meetingtranscriber.app) says its summary step defaults to a cloud model through the Claude CLI, and [Muesli’s site](https://muesli.works) lists optional hosted engines. Check the Runs column and each pick’s line.',
+      '**Assuming “no bot” means “nothing leaves the Mac”.** Capture without a bot says only that no recorder joins the call; [Meeting Transcriber’s site](https://meetingtranscriber.app) says choosing the Claude CLI for summaries sends the transcript text to a cloud model, and [Muesli’s site](https://muesli.works) lists optional hosted engines. Check the Runs column and each pick’s line.',
       '**Installing on an Intel Mac or an old macOS.** Apart from HuiYi, which also lists Intel, the makers list Apple silicon, and the macOS minimums run from 13 to 15, so open the Apple menu, About This Mac before you install.',
       '**Skipping the system-audio permission.** Capturing the other side of a call needs it: [Meeting Transcriber’s site](https://meetingtranscriber.app) lists it as required, and [Muesli’s site](https://muesli.works) names the Screen and System Audio Recording permission. Grant it in System Settings, Privacy and Security.',
       '**Trusting the offline claim without a test.** Download the models while you are online, switch Wi-Fi off and record a short test meeting before you depend on the app.',
