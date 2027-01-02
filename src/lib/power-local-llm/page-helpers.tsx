@@ -925,6 +925,7 @@ const HUB_THEMES: Array<{
       'askimo-review',
       'local-llm-run-serve-compared',
       'local-llm-routers-gateways-compared',
+      'best-local-llm-routers-gateways',
       'best-local-inference-engines-for-windows',
       'best-local-inference-engines-for-mac',
       'best-local-inference-engines',
