@@ -6418,5 +6418,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "swanlab-review",
     "url": "/power-local-llm/swanlab-review"
+  },
+  "open-accountant": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-accountant-review",
+    "url": "/power-local-llm/open-accountant-review"
   }
 }

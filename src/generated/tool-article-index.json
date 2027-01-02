@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "opensre-review",
         "title": "OpenSRE Review: A 30-Day Health Report for Your CI",
         "url": "/power-local-llm/opensre-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/voik-review",
         "dateModified": "2027-01-01",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "timesheetme-review",
-        "title": "TimesheetMe Review: A 1.2B Local Model That Drafts Your Timesheet",
-        "url": "/power-local-llm/timesheetme-review",
-        "dateModified": "2026-12-29",
-        "tier": "about"
       }
     ],
-    "totalCount": 967,
+    "totalCount": 968,
     "capped": true
   },
   "llama.cpp": {
@@ -20153,6 +20153,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
+        "dateModified": "2027-01-02",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "ostt-review",
         "title": "OSTT Review: Hotkey Dictation in the Terminal, Offline by Default",
         "url": "/power-local-llm/ostt-review",
@@ -20190,17 +20198,9 @@
         "url": "/power-local-llm/atlarix-review",
         "dateModified": "2027-01-01",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-chat-with-documents-apps",
-        "title": "Best Local Chat With Documents Apps: 13 Picks for Computer and Phone",
-        "url": "/power-local-llm/best-local-chat-with-documents-apps",
-        "dateModified": "2027-01-01",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 638,
+    "totalCount": 639,
     "capped": true
   },
   "Qdrant": {
@@ -51376,7 +51376,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1125,
+    "totalCount": 1126,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -57352,6 +57352,20 @@
         "slug": "swanlab-review",
         "title": "SwanLab Review: Track Fine-Tuning Runs on Your Own Server",
         "url": "/power-local-llm/swanlab-review",
+        "dateModified": "2027-01-02",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Open Accountant": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-accountant-review",
+        "title": "Open Accountant Review: AI Bookkeeping for Bank Statements on Your Own Computer",
+        "url": "/power-local-llm/open-accountant-review",
         "dateModified": "2027-01-02",
         "tier": "about"
       }
