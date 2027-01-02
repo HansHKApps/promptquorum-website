@@ -95,12 +95,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Google Search impressions', value: '4.40 million in 28 days', note: 'About 157,000 per day' },
         { label: 'Average Google position', value: 'About 7', note: 'First page of results' },
         { label: 'Appearances in Google AI answers', value: '1.20 million impressions', note: '28 days to 31 December 2026' },
-        { label: 'Average active reading time per visit', value: 'About 45 seconds', note: 'Microsoft Clarity, mid-November 2026 (time spent scrolling, clicking or typing)' },
-        { label: 'Human visits per day (estimate)', value: 'About 4,000 to 4,500', note: 'Microsoft Clarity, 15 and 19 Nov 2026, sessions flagged as bots removed' },
         { label: 'Languages', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Pages', value: 'About 18,000', note: 'Site-wide' },
       ],
-      metricsAsOf: 'Google Search and Umami figures cover 4 to 31 December 2026. Microsoft Clarity figures date from mid-November 2026.',
+      metricsAsOf: 'All numbers above cover 4 to 31 December 2026.',
       countriesIntro:
         'Readers do not sit in one market. Japan, the United States, South Korea and Germany each deliver 13 to 15 percent of Google Search clicks, and together account for more than half. Every page exists in all 9 languages, so companies selling into Japan, Korea, Germany or France can reach readers there in their own language. The live country breakdown below updates automatically.',
       whoHeading: 'Who is reading',
@@ -121,7 +119,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         'Search is the main channel. Google referred about 49%, DuckDuckGo about 17%, Bing about 8% and Brave about 7% of visitors (Umami, 4 to 31 December 2026). PromptQuorum pages also appear as cited sources inside Google’s AI answers.',
       footnote:
-        'Figures are from Google Search Console and Umami (4 to 31 December 2026) and Microsoft Clarity (mid-November 2026). Visit and page-view figures include some automated traffic; Microsoft Clarity flags roughly 20 to 35 percent of sessions as bots.',
+        'Figures are from Google Search Console and Umami, 4 to 31 December 2026. Visit and page-view figures include some automated traffic.',
     },
     stats: {
       heading: 'Live traffic',
@@ -174,12 +172,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Google-Suchimpressionen', value: '4,40 Millionen in 28 Tagen', note: 'Etwa 157.000 pro Tag' },
         { label: 'Durchschnittliche Google-Position', value: 'Etwa 7', note: 'Erste Ergebnisseite' },
         { label: 'Erscheinungen in Google-KI-Antworten', value: '1,20 Millionen Impressionen', note: '28 Tage bis 31. Dezember 2026' },
-        { label: 'Durchschnittliche aktive Lesezeit pro Besuch', value: 'Etwa 45 Sekunden', note: 'Microsoft Clarity, Mitte November 2026 (Zeit, in der gescrollt, geklickt oder getippt wird)' },
-        { label: 'Menschliche Besuche pro Tag (Schätzung)', value: 'Etwa 4.000 bis 4.500', note: 'Microsoft Clarity, 15. und 19. November 2026, als Bots markierte Sitzungen entfernt' },
         { label: 'Sprachen', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Seiten', value: 'Etwa 18.000', note: 'Website-weit' },
       ],
-      metricsAsOf: 'Die Zahlen zu Google-Suche und Umami beziehen sich auf den 4. bis 31. Dezember 2026. Die Zahlen von Microsoft Clarity stammen von Mitte November 2026.',
+      metricsAsOf: 'Alle Zahlen oben beziehen sich auf den 4. bis 31. Dezember 2026.',
       countriesIntro:
         'Die Leserschaft konzentriert sich nicht auf einen Markt. Japan, die USA, Südkorea und Deutschland liefern jeweils 13 bis 15 Prozent der Google-Suchklicks und zusammen mehr als die Hälfte. Jede Seite existiert in allen 9 Sprachen, sodass Unternehmen, die nach Japan, Korea, Deutschland oder Frankreich verkaufen, Leser dort in ihrer eigenen Sprache erreichen können. Die Länderaufstellung unten aktualisiert sich automatisch live.',
       whoHeading: 'Wer liest',
@@ -200,7 +196,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         'Die Suche ist der wichtigste Kanal. Google verwies etwa 49 %, DuckDuckGo etwa 17 %, Bing etwa 8 % und Brave etwa 7 % der Besucher (Umami, 4. bis 31. Dezember 2026). PromptQuorum-Seiten erscheinen außerdem als zitierte Quellen in den KI-Antworten von Google.',
       footnote:
-        'Die Zahlen stammen aus der Google Search Console und aus Umami (4. bis 31. Dezember 2026) sowie aus Microsoft Clarity (Mitte November 2026). Die Zahlen zu Besuchen und Seitenaufrufen enthalten einen Anteil automatisierten Datenverkehrs; Microsoft Clarity stuft etwa 20 bis 35 Prozent der Sitzungen als Bots ein.',
+        'Die Zahlen stammen aus der Google Search Console und aus Umami, 4. bis 31. Dezember 2026. Die Zahlen zu Besuchen und Seitenaufrufen enthalten einen Anteil automatisierten Datenverkehrs.',
     },
     stats: {
       heading: 'Live-Zugriffszahlen',
@@ -253,12 +249,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Impressions de recherche Google', value: '4,40 millions sur 28 jours', note: 'Environ 157 000 par jour' },
         { label: 'Position moyenne sur Google', value: 'Environ 7', note: 'Première page de résultats' },
         { label: "Apparitions dans les réponses IA de Google", value: '1,20 million d’impressions', note: '28 jours jusqu’au 31 décembre 2026' },
-        { label: 'Temps de lecture actif moyen par visite', value: 'Environ 45 secondes', note: 'Microsoft Clarity, mi-novembre 2026 (temps passé à faire défiler, cliquer ou saisir)' },
-        { label: 'Visites humaines par jour (estimation)', value: 'Environ 4 000 à 4 500', note: 'Microsoft Clarity, 15 et 19 novembre 2026, sessions signalées comme bots exclues' },
         { label: 'Langues', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Pages', value: 'Environ 18 000', note: "Sur l'ensemble du site" },
       ],
-      metricsAsOf: 'Les chiffres de recherche Google et d’Umami portent sur la période du 4 au 31 décembre 2026. Ceux de Microsoft Clarity datent de mi-novembre 2026.',
+      metricsAsOf: 'Tous les chiffres ci-dessus portent sur la période du 4 au 31 décembre 2026.',
       countriesIntro:
         "Les lecteurs ne se concentrent pas sur un seul marché. Le Japon, les États-Unis, la Corée du Sud et l'Allemagne apportent chacun 13 à 15 % des clics de recherche Google, et plus de la moitié ensemble. Chaque page existe dans les 9 langues, donc les entreprises qui vendent au Japon, en Corée, en Allemagne ou en France peuvent atteindre ces lecteurs dans leur propre langue. Le détail par pays en direct ci-dessous se met à jour automatiquement.",
       whoHeading: 'Qui lit',
@@ -279,7 +273,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         'La recherche est le canal principal. Google a dirigé environ 49 %, DuckDuckGo environ 17 %, Bing environ 8 % et Brave environ 7 % des visiteurs (Umami, du 4 au 31 décembre 2026). Les pages de PromptQuorum apparaissent aussi comme sources citées dans les réponses IA de Google.',
       footnote:
-        'Les chiffres proviennent de Google Search Console et d’Umami (du 4 au 31 décembre 2026) ainsi que de Microsoft Clarity (mi-novembre 2026). Les chiffres de visites et de pages vues incluent une part de trafic automatisé ; Microsoft Clarity signale environ 20 à 35 % des sessions comme des bots.',
+        'Les chiffres proviennent de Google Search Console et d’Umami, du 4 au 31 décembre 2026. Les chiffres de visites et de pages vues incluent une part de trafic automatisé.',
     },
     stats: {
       heading: 'Trafic en direct',
@@ -332,12 +326,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Google検索表示回数', value: '28日間で440万回', note: '1日あたり約157,000回' },
         { label: 'Google平均掲載順位', value: '約7位', note: '検索結果の1ページ目' },
         { label: 'Google AI回答への表示', value: '120万インプレッション', note: '2026年12月31日までの28日間' },
-        { label: '1訪問あたりの平均アクティブ閲覧時間', value: '約45秒', note: 'Microsoft Clarity、2026年11月中旬（スクロール、クリック、入力に費やした時間）' },
-        { label: '1日あたりの人間の訪問数（推定）', value: '約4,000〜4,500', note: 'Microsoft Clarity、2026年11月15日と19日、ボットと判定されたセッションを除外' },
         { label: '対応言語数', value: '9言語', note: 'EN、DE、FR、ES、PT、JA、KO、ZH、AR' },
         { label: 'ページ数', value: '約18,000ページ', note: 'サイト全体' },
       ],
-      metricsAsOf: 'Google検索とUmamiの数値は2026年12月4日〜31日、Microsoft Clarityの数値は2026年11月中旬のものです。',
+      metricsAsOf: '上記の数値はすべて2026年12月4日〜31日のものです。',
       countriesIntro:
         '読者は一つの市場に集中していません。日本、米国、韓国、ドイツはそれぞれGoogle検索クリックの13〜15%を占め、合計で半分を超えます。すべてのページは9言語で公開されているため、日本、韓国、ドイツ、フランスに販路を持つ企業は、それぞれの言語で読者にアプローチできます。下にある国別の内訳はライブで自動更新されます。',
       whoHeading: '読者層の特徴',
@@ -358,7 +350,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         '検索が主要な流入経路です。訪問者のうちGoogleからが約49%、DuckDuckGoが約17%、Bingが約8%、Braveが約7%でした（Umami、2026年12月4日〜31日）。PromptQuorumのページは、GoogleのAI回答内で引用元としても表示されています。',
       footnote:
-        'これらの数値はGoogle Search ConsoleとUmami（2026年12月4日〜31日）、Microsoft Clarity（2026年11月中旬）によるものです。訪問数とページビューの数値には一部の自動化されたトラフィックが含まれており、Microsoft Clarityはセッションの約20〜35%をボットと判定しています。',
+        'これらの数値はGoogle Search ConsoleとUmamiによるもので、2026年12月4日〜31日が対象です。訪問数とページビューの数値には一部の自動化されたトラフィックが含まれています。',
     },
     stats: {
       heading: 'ライブアクセス状況',
@@ -410,12 +402,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Google 搜索展示次数', value: '28 天内 440 万次', note: '平均每天约 157,000 次' },
         { label: 'Google 平均排名', value: '约第 7 位', note: '搜索结果首页' },
         { label: '在 Google AI 回答中出现', value: '120 万次展示', note: '截至 2026 年 12 月 31 日的 28 天' },
-        { label: '每次访问的平均有效阅读时间', value: '约 45 秒', note: 'Microsoft Clarity，2026 年 11 月中旬（滚动、点击或输入所花的时间）' },
-        { label: '每日真人访问量（估算）', value: '约 4,000 到 4,500', note: 'Microsoft Clarity，2026 年 11 月 15 日和 19 日，已剔除被标记为机器人的会话' },
         { label: '支持语言数', value: '9 种', note: 'EN、DE、FR、ES、PT、JA、KO、ZH、AR' },
         { label: '页面数', value: '约 18,000 个', note: '覆盖全站' },
       ],
-      metricsAsOf: 'Google 搜索和 Umami 数据的统计期间为 2026 年 12 月 4 日至 31 日；Microsoft Clarity 数据为 2026 年 11 月中旬的数据。',
+      metricsAsOf: '以上所有数据的统计期间为 2026 年 12 月 4 日至 31 日。',
       countriesIntro:
         '读者并不集中在单一市场。日本、美国、韩国和德国各占 Google 搜索点击量的 13% 至 15%，合计超过一半。每个页面都提供全部 9 种语言版本，因此面向日本、韩国、德国或法国销售的企业可以用当地语言接触这些读者。下方的实时国家/地区分布会自动更新。',
       whoHeading: '读者画像',
@@ -436,7 +426,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         '搜索是主要渠道。Google 带来约 49% 的访问者，DuckDuckGo 约 17%，Bing 约 8%，Brave 约 7%（Umami，2026 年 12 月 4 日至 31 日）。PromptQuorum 的页面也作为引用来源出现在 Google 的 AI 回答中。',
       footnote:
-        '数据来自 Google Search Console 和 Umami（2026 年 12 月 4 日至 31 日）以及 Microsoft Clarity（2026 年 11 月中旬）。访问量和页面浏览量数据包含部分自动化流量；Microsoft Clarity 将约 20% 至 35% 的会话标记为机器人。',
+        '数据来自 Google Search Console 和 Umami，统计期间为 2026 年 12 月 4 日至 31 日。访问量和页面浏览量数据包含部分自动化流量。',
     },
     stats: {
       heading: '实时访问数据',
@@ -489,12 +479,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Impresiones de búsqueda de Google', value: '4,40 millones en 28 días', note: 'Unas 157.000 al día' },
         { label: 'Posición media en Google', value: 'Alrededor de 7', note: 'Primera página de resultados' },
         { label: 'Apariciones en respuestas de IA de Google', value: '1,20 millones de impresiones', note: '28 días hasta el 31 de diciembre de 2026' },
-        { label: 'Tiempo medio de lectura activa por visita', value: 'Unos 45 segundos', note: 'Microsoft Clarity, mediados de noviembre de 2026 (tiempo dedicado a desplazarse, hacer clic o escribir)' },
-        { label: 'Visitas humanas por día (estimación)', value: 'Entre 4.000 y 4.500, aproximadamente', note: 'Microsoft Clarity, 15 y 19 de noviembre de 2026, sesiones marcadas como bots excluidas' },
         { label: 'Idiomas', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Páginas', value: 'Unas 18.000', note: 'En todo el sitio' },
       ],
-      metricsAsOf: 'Las cifras de búsqueda de Google y de Umami corresponden del 4 al 31 de diciembre de 2026. Las de Microsoft Clarity son de mediados de noviembre de 2026.',
+      metricsAsOf: 'Todas las cifras de arriba corresponden del 4 al 31 de diciembre de 2026.',
       countriesIntro:
         'Los lectores no se concentran en un solo mercado. Japón, Estados Unidos, Corea del Sur y Alemania aportan, cada uno, entre el 13 % y el 15 % de los clics de búsqueda de Google, y juntos superan la mitad del total. Cada página existe en los 9 idiomas, así que las empresas que venden en Japón, Corea, Alemania o Francia pueden llegar a esos lectores en su propio idioma. El desglose por país en vivo, más abajo, se actualiza automáticamente.',
       whoHeading: 'Quién lee',
@@ -515,7 +503,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         'La búsqueda es el canal principal. Google dirigió alrededor del 49 %, DuckDuckGo alrededor del 17 %, Bing alrededor del 8 % y Brave alrededor del 7 % de los visitantes (Umami, del 4 al 31 de diciembre de 2026). Las páginas de PromptQuorum también aparecen como fuentes citadas dentro de las respuestas de IA de Google.',
       footnote:
-        'Las cifras provienen de Google Search Console y Umami (del 4 al 31 de diciembre de 2026) y de Microsoft Clarity (mediados de noviembre de 2026). Las cifras de visitas y de páginas vistas incluyen algo de tráfico automatizado; Microsoft Clarity marca como bots aproximadamente entre el 20 % y el 35 % de las sesiones.',
+        'Las cifras provienen de Google Search Console y Umami, del 4 al 31 de diciembre de 2026. Las cifras de visitas y de páginas vistas incluyen algo de tráfico automatizado.',
     },
     stats: {
       heading: 'Tráfico en directo',
@@ -568,12 +556,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Impressões de busca do Google', value: '4,40 milhões em 28 dias', note: 'Cerca de 157.000 por dia' },
         { label: 'Posição média no Google', value: 'Cerca de 7', note: 'Primeira página de resultados' },
         { label: 'Aparições nas respostas de IA do Google', value: '1,20 milhão de impressões', note: '28 dias até 31 de dezembro de 2026' },
-        { label: 'Tempo médio de leitura ativa por visita', value: 'Cerca de 45 segundos', note: 'Microsoft Clarity, meados de novembro de 2026 (tempo gasto rolando a página, clicando ou digitando)' },
-        { label: 'Visitas humanas por dia (estimativa)', value: 'De 4.000 a 4.500, aproximadamente', note: 'Microsoft Clarity, 15 e 19 de novembro de 2026, sessões sinalizadas como bots removidas' },
         { label: 'Idiomas', value: '9', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: 'Páginas', value: 'Cerca de 18.000', note: 'Em todo o site' },
       ],
-      metricsAsOf: 'Os números de busca do Google e do Umami se referem ao período de 4 a 31 de dezembro de 2026. Os do Microsoft Clarity são de meados de novembro de 2026.',
+      metricsAsOf: 'Todos os números acima se referem ao período de 4 a 31 de dezembro de 2026.',
       countriesIntro:
         'Os leitores não estão concentrados em um único mercado. Japão, Estados Unidos, Coreia do Sul e Alemanha respondem, cada um, por 13% a 15% dos cliques de busca do Google, somando mais da metade. Cada página existe nos 9 idiomas, então empresas que vendem para Japão, Coreia, Alemanha ou França podem alcançar esses leitores no próprio idioma deles. O detalhamento por país em tempo real, abaixo, se atualiza automaticamente.',
       whoHeading: 'Quem lê',
@@ -594,7 +580,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         'A busca é o principal canal. O Google encaminhou cerca de 49%, o DuckDuckGo cerca de 17%, o Bing cerca de 8% e o Brave cerca de 7% dos visitantes (Umami, de 4 a 31 de dezembro de 2026). As páginas do PromptQuorum também aparecem como fontes citadas nas respostas de IA do Google.',
       footnote:
-        'Os números vêm do Google Search Console e do Umami (de 4 a 31 de dezembro de 2026) e do Microsoft Clarity (meados de novembro de 2026). Os números de visitas e de visualizações de página incluem algum tráfego automatizado; o Microsoft Clarity sinaliza como bots cerca de 20% a 35% das sessões.',
+        'Os números vêm do Google Search Console e do Umami, de 4 a 31 de dezembro de 2026. Os números de visitas e de visualizações de página incluem algum tráfego automatizado.',
     },
     stats: {
       heading: 'Tráfego ao vivo',
@@ -647,12 +633,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'مرات ظهور بحث Google', value: '4.40 مليون خلال 28 يومًا', note: 'حوالي 157,000 يوميًا' },
         { label: 'متوسط ترتيب Google', value: 'حوالي 7', note: 'الصفحة الأولى من النتائج' },
         { label: 'الظهور في إجابات الذكاء الاصطناعي من Google', value: '1.20 مليون ظهور', note: '28 يومًا حتى 31 ديسمبر 2026' },
-        { label: 'متوسط وقت القراءة الفعلية لكل زيارة', value: 'نحو 45 ثانية', note: 'Microsoft Clarity، منتصف نوفمبر 2026 (الوقت المستغرق في التمرير أو النقر أو الكتابة)' },
-        { label: 'الزيارات البشرية يوميًا (تقدير)', value: 'من 4,000 إلى 4,500 تقريبًا', note: 'Microsoft Clarity، 15 و19 نوفمبر 2026، مع استبعاد الجلسات المصنّفة كروبوتات' },
         { label: 'اللغات', value: '9', note: 'EN، DE، FR، ES، PT، JA، KO، ZH، AR' },
         { label: 'الصفحات', value: 'حوالي 18,000', note: 'على مستوى الموقع كله' },
       ],
-      metricsAsOf: 'أرقام بحث Google وUmami تغطي الفترة من 4 إلى 31 ديسمبر 2026، أما أرقام Microsoft Clarity فتعود إلى منتصف نوفمبر 2026.',
+      metricsAsOf: 'جميع الأرقام أعلاه تغطي الفترة من 4 إلى 31 ديسمبر 2026.',
       countriesIntro:
         'لا يتركّز القرّاء في سوق واحدة. تساهم كل من اليابان والولايات المتحدة وكوريا الجنوبية وألمانيا بنسبة 13 إلى 15 بالمئة من نقرات بحث Google، ومجتمعة تتجاوز النصف. كل صفحة متوفرة بجميع 9 لغات، لذا يمكن للشركات التي تبيع في اليابان أو كوريا أو ألمانيا أو فرنسا الوصول إلى القرّاء هناك بلغتهم الخاصة. يتحدّث التوزيع المباشر حسب الدولة أدناه تلقائيًا.',
       whoHeading: 'من هم القرّاء',
@@ -673,7 +657,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         'البحث هو القناة الرئيسية. أحالت Google نحو 49% من الزوّار، وDuckDuckGo نحو 17%، وBing نحو 8%، وBrave نحو 7% (Umami، من 4 إلى 31 ديسمبر 2026). تظهر صفحات PromptQuorum أيضًا كمصادر مُقتبَسة داخل إجابات الذكاء الاصطناعي من Google.',
       footnote:
-        'الأرقام مأخوذة من Google Search Console وUmami (من 4 إلى 31 ديسمبر 2026) ومن Microsoft Clarity (منتصف نوفمبر 2026). تتضمن أرقام الزيارات ومشاهدات الصفحات جزءًا من الزيارات الآلية؛ وتصنّف Microsoft Clarity نحو 20 إلى 35% من الجلسات على أنها روبوتات.',
+        'الأرقام مأخوذة من Google Search Console وUmami، للفترة من 4 إلى 31 ديسمبر 2026. تتضمن أرقام الزيارات ومشاهدات الصفحات جزءًا من الزيارات الآلية.',
     },
     stats: {
       heading: 'حركة الزيارات المباشرة',
@@ -726,12 +710,10 @@ export const partnersContent: Record<Language, PartnersContent> = {
         { label: 'Google 검색 노출 수', value: '28일간 440만 회', note: '하루 평균 약 157,000회' },
         { label: 'Google 평균 순위', value: '약 7위', note: '검색 결과 첫 페이지' },
         { label: 'Google AI 답변 내 노출', value: '120만 회 노출', note: '2026년 12월 31일까지의 28일간' },
-        { label: '방문당 평균 활성 읽기 시간', value: '약 45초', note: 'Microsoft Clarity, 2026년 11월 중순 (스크롤, 클릭, 입력에 쓴 시간)' },
-        { label: '일일 실제 사람 방문 수(추정)', value: '약 4,000~4,500', note: 'Microsoft Clarity, 2026년 11월 15일과 19일, 봇으로 표시된 세션 제외' },
         { label: '지원 언어', value: '9개', note: 'EN, DE, FR, ES, PT, JA, KO, ZH, AR' },
         { label: '페이지 수', value: '약 18,000개', note: '사이트 전체' },
       ],
-      metricsAsOf: 'Google 검색 및 Umami 수치는 2026년 12월 4일~31일 기준이며, Microsoft Clarity 수치는 2026년 11월 중순 기준입니다.',
+      metricsAsOf: '위의 모든 수치는 2026년 12월 4일~31일 기준입니다.',
       countriesIntro:
         '독자는 한 시장에 집중되어 있지 않습니다. 일본, 미국, 한국, 독일이 각각 Google 검색 클릭의 13~15%를 차지하며, 합산하면 전체의 절반을 넘습니다. 모든 페이지는 9개 언어로 제공되므로, 일본·한국·독일·프랑스에 제품을 판매하는 기업은 해당 지역 독자에게 그들의 언어로 다가갈 수 있습니다. 아래의 실시간 국가별 현황은 자동으로 갱신됩니다.',
       whoHeading: '독자층의 특징',
@@ -752,7 +734,7 @@ export const partnersContent: Record<Language, PartnersContent> = {
       from:
         '검색이 주요 유입 경로입니다. 방문자 중 Google이 약 49%, DuckDuckGo가 약 17%, Bing이 약 8%, Brave가 약 7%를 차지했습니다(Umami, 2026년 12월 4일~31일). PromptQuorum의 페이지는 Google의 AI 답변 안에서 인용 출처로도 나타납니다.',
       footnote:
-        '수치는 Google Search Console과 Umami(2026년 12월 4일~31일), Microsoft Clarity(2026년 11월 중순)에서 가져온 것입니다. 방문 및 페이지뷰 수치에는 일부 자동화된 트래픽이 포함되어 있으며, Microsoft Clarity는 세션의 약 20~35%를 봇으로 분류합니다.',
+        '수치는 Google Search Console과 Umami에서 가져온 것이며, 2026년 12월 4일~31일 기준입니다. 방문 및 페이지뷰 수치에는 일부 자동화된 트래픽이 포함되어 있습니다.',
     },
     stats: {
       heading: '실시간 방문 현황',
