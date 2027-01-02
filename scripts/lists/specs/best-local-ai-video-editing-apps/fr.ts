@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de montage vidéo avec IA locale : 9 choix pour couper, sous-titrer et agrandir',
+  title: 'Meilleures applications de montage vidéo avec IA locale : 10 choix pour couper, sous-titrer et agrandir',
   seoTitle: 'Meilleures applis de montage vidéo avec IA locale',
-  metaDescription: 'Neuf applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.',
-  twitterDescription: 'Quelle application choisir pour monter une vidéo avec une IA locale ? Neuf choix pour couper, sous-titrer, créer des clips courts et agrandir, avec prix et licence issus des fiches.',
-  intro: 'Neuf applications couvrent la plupart des façons de couper, sous-titrer, nettoyer et agrandir une vidéo avec une IA locale sur votre propre ordinateur : {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} et {app:davinci-resolve-studio}. Cette liste vous dit laquelle choisir selon votre système d’exploitation, votre carte graphique et la tâche. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications étiquetées montage vidéo.',
+  metaDescription: 'Dix applications pour couper, sous-titrer et agrandir des vidéos avec une IA locale : Kdenlive, Concat, AutoClip, Vapourkit et d’autres. Prix, licence.',
+  twitterDescription: 'Quelle application choisir pour monter une vidéo avec une IA locale ? Dix choix pour couper, sous-titrer, créer des clips courts et agrandir, avec prix et licence issus des fiches.',
+  intro: 'Dix applications couvrent la plupart des façons de couper, sous-titrer, nettoyer et agrandir une vidéo avec une IA locale sur votre propre ordinateur : {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} et {app:davinci-resolve-studio}. Cette liste vous dit laquelle choisir selon votre système d’exploitation, votre carte graphique et la tâche. Le prix, les plateformes, la licence et la dernière mise à jour viennent de la fiche de chaque application dans le répertoire, et le tableau final recense les {N} applications étiquetées montage vidéo. Également retenu : {app:voxstudio}.',
   audience: 'Les personnes qui veulent couper, sous-titrer, nettoyer ou agrandir des vidéos sur leur propre ordinateur et cherchent une application adaptée à leur système, leur carte graphique et leur budget',
   readTime: '8 min de lecture',
   primaryTerm: 'applications de montage vidéo avec IA locale',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Neuf applications de montage vidéo choisies selon la tâche et la plateforme ; le prix, les plateformes et la licence viennent de la fiche de chaque application dans le répertoire.',
+    one: 'Dix applications de montage vidéo choisies selon la tâche et la plateforme ; le prix, les plateformes et la licence viennent de la fiche de chaque application dans le répertoire.',
     plain: 'Le montage vidéo désigne ici le fait de couper des images, d’ajouter des sous-titres, de les nettoyer et de les agrandir. « Local » signifie que l’application fait ce travail sur votre propre ordinateur au lieu de passer par un service web. Certaines applications proposent aussi des modèles cloud ou un rendu cloud ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Éditeurs gratuits à timeline : {app:kdenlive} (Windows, macOS, Linux) et {app:concat} (aussi Android).',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       'Restaurer de vieilles vidéos à prix unique : {app:crisp-video} (Windows et Mac, version gratuite à essayer).',
       'Suite complète avec outils Neural Engine : {app:davinci-resolve-studio} (payant).',
       'Créer une nouvelle vidéo à partir d’un prompt texte est une autre tâche ; voir le guide image et vidéo sous « À lire aussi ».',
-    ],
+      '{app:voxstudio} : sous-titres et montage multipiste sur Apple silicon, gratuit avec limites d’export.',
+  ],
   },
   which: {
     title: 'Quelle application pour quelle tâche',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**Restaurer des vidéos anciennes ou de faible résolution à prix unique :** {app:crisp-video} (Windows et Mac, avec une version gratuite à essayer).',
       '**Une suite payante pour l’étalonnage, l’audio et le montage avec des outils Neural Engine :** {app:davinci-resolve-studio}.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) et [les applications libres](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
-    ],
+      '**Des conférences et réunions à sous-titrer :** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**DaVinci Resolve Studio est l’édition payante de la suite de montage, d’étalonnage et d’audio de Blackmagic Design pour Mac, Windows et Linux.** [La page IA du développeur](https://www.blackmagicdesign.com/products/davinciresolve/ai) indique que Studio comprend tout ce que contient la version gratuite plus le DaVinci Neural Engine, et cite des outils comme le recadrage intelligent, Super Scale, IntelliSearch et l’isolation de la voix. Consultez les indications du développeur et la colonne « Exécution » pour savoir où chaque outil s’exécute avant de traiter des images privées.',
       skip: 'Passez votre chemin si vous voulez une application gratuite : Studio est payant, et d’après le développeur il ajoute le Neural Engine à la version gratuite de Resolve.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Montage depuis la transcription avec sous-titres',
+      bestFor: 'Conférences et réunions sous-titrées',
+      why: '**VoxStudio est une application Mac avec un éditeur multipiste qui, selon [son éditeur](https://voxstudio.me/mac), travaille à partir de la transcription, ajoute des sous-titres et exporte en MP4 ou ProRes sans filigrane.** Il exporte aussi SRT, VTT et des timelines XML pour Premiere Pro et Final Cut Pro.',
+      skip: 'À éviter sur un Mac Intel ou s’il vous faut beaucoup d’exports gratuits : l’offre gratuite permet 10 exports vidéo par jour de 30 minutes maximum, le code est fermé et PromptQuorum n’a pas testé l’éditeur.',
+    },
   ],
   table: {
-    title: 'Comparaison des 9 choix',
+    title: 'Comparaison des 10 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

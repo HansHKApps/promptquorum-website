@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de transcription hors ligne : 15 choix pour l’audio et la vidéo',
+  title: 'Meilleures applications de transcription hors ligne : 16 choix pour l’audio et la vidéo',
   seoTitle: 'Meilleures applis de transcription audio hors ligne',
-  metaDescription: 'Quinze applications qui transcrivent audio et vidéo sur votre appareil : Vibe, Buzz, OpenASR, Aiko, WhisperX et d’autres. Prix, plateformes et licence.',
-  twitterDescription: 'Quelle application de transcription choisir ? Quinze applications qui travaillent sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
-  intro: 'Quinze applications couvrent la plupart des façons de transformer un enregistrement en texte sur votre propre appareil : {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} et {app:whisper-cpp}. Cette liste vous dit laquelle choisir pour votre ordinateur, votre téléphone ou votre propre code. Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées reconnaissance vocale.',
+  metaDescription: 'Seize applications qui transcrivent audio et vidéo sur votre appareil : Vibe, Buzz, OpenASR, Aiko, WhisperX et d’autres. Prix, plateformes et licence.',
+  twitterDescription: 'Quelle application de transcription choisir ? Seize applications qui travaillent sur votre appareil, par plateforme et par besoin, avec prix et licence issus des fiches du répertoire.',
+  intro: 'Seize applications couvrent la plupart des façons de transformer un enregistrement en texte sur votre propre appareil : {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} et {app:whisper-cpp}. Cette liste vous dit laquelle choisir pour votre ordinateur, votre téléphone ou votre propre code. Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications étiquetées reconnaissance vocale. Également retenu : {app:voxstudio}.',
   audience: 'Les personnes qui veulent transformer des entretiens, cours, appels et vidéos en texte sans envoyer l’audio à un service de transcription',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de transcription hors ligne',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Quinze applications de reconnaissance vocale sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
+    one: 'Seize applications de reconnaissance vocale sont choisies par appareil et par besoin, avec prix, plateformes et licence lus dans la fiche de chacune.',
     plain: 'La reconnaissance vocale transforme la parole en texte écrit. « Local » signifie que l’application fait le travail sur votre ordinateur ou votre téléphone au lieu d’envoyer l’audio à un service en ligne. Certaines applications proposent aussi des moteurs en ligne optionnels : vérifiez la colonne « Exécution ».',
     items: [
       'Application de bureau gratuite pour la plupart : {app:vibe-transcribe} (Windows, macOS, Linux).',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       'Enregistrements sous Windows sans programme d’installation : {app:fully-local-transcribe}.',
       'Comptes rendus japonais à vérifier avec l’audio : {app:kea-voice} (Mac et Windows).',
       'Transcriptions gratuites et libres avec une liste de termes : {app:local-transcriber}.',
-    ],
+      '{app:voxstudio} : fichiers et enregistrements avec quatre modèles locaux au choix ; gratuit avec limites, Apple silicon seulement.',
+  ],
   },
   which: {
     title: 'Quelle application pour quel besoin',
@@ -58,7 +59,8 @@ export const copy: ListCopy = {
       '**Réunions qui exigent un compte rendu en japonais :** {app:kea-voice}, gratuit pour un usage personnel jusqu’à 45 minutes par réunion.',
       '**Enregistrements pleins de noms et de termes spécialisés, gratuitement :** {app:local-transcriber}.',
       '**Un seul appareil :** il existe une liste distincte, avec ses propres choix, pour [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) et [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
-    ],
+      '**Choix du modèle vocal et locuteurs dans une seule fenêtre :** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -166,9 +168,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriber est une application gratuite sous AGPL-3.0 qui, selon [son éditeur](https://koiyal.com/tools/local-transcriber), transcrit et résume les enregistrements sur votre ordinateur.** Elle enregistre dans l’application, utilise faster-whisper, prend un glossaire de noms et de termes et ajoute des étiquettes de locuteurs, que l’éditeur qualifie d’expérimentales.',
       skip: 'Passez votre chemin si vous voulez une application Mac signée ou une version pour Mac Intel : le téléchargement Mac n’est pas signé et vise Apple Silicon. L’éditeur présente la version Linux comme une version de test, et les résumés d’enregistrements très longs par un modèle local tronquent le milieu ; lisez donc aussi la transcription.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Quatre modèles vocaux locaux dans une app Mac',
+      bestFor: 'Transcriptions avec choix du modèle',
+      why: '**VoxStudio est une application Mac qui, selon [son éditeur](https://voxstudio.me/mac), transcrit fichiers et enregistrements sur votre Mac avec les locuteurs.** Sa [page d’aide](https://voxstudio.me/help/mac/speech-models) liste quatre modèles locaux, Qwen3-ASR, Parakeet v3, Cohere Transcribe et Whisper v3 turbo, avec export SRT, VTT, TXT, CSV et XLSX.',
+      skip: 'À éviter s’il vous faut un Mac Intel, de l’open source ou de longues transcriptions gratuites : le code est fermé, Apple silicon est requis et l’offre gratuite s’arrête à 15 minutes par fichier. Lifetime coûte 49 dollars US une fois.',
+    },
   ],
   table: {
-    title: 'Comparaison des 15 choix',
+    title: 'Comparaison des 16 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre son avis PromptQuorum. Toutes les informations viennent des fiches du répertoire.',
   },
   how: {

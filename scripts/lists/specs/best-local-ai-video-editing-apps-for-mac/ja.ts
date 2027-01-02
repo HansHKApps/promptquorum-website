@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mac向けローカルAI動画編集アプリおすすめ9選：字幕・クリップ・アップスケール',
-  seoTitle: 'Mac向けローカルAI動画編集アプリ9選：字幕・クリップ',
-  metaDescription: '字幕、クリップ作成、アップスケールをローカルAIで行えるMac向け動画編集アプリ9本を紹介します。Shotcut、Kdenlive、DaVinci Resolve Studioなど。価格とライセンス。',
-  twitterDescription: 'Macで動画を編集するなら、どのアプリを選ぶべきでしょうか。字幕、ショートクリップ、アップスケールをローカルAIで行える9本を、macOSビルド、チップ、価格別に、アプリ記録の情報付きで紹介します。',
-  intro: 'Mac上でローカルAIを使って動画をカット、字幕付け、高画質化する方法は、次の9本のアプリでほぼカバーできます：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:baocut}、{app:openscreen}、{app:topaz-video}、{app:crisp-video}、{app:videoproc-converter-ai}。このリストはMac専用のため、macOSビルド、Apple siliconとIntel、各アプリのインストール方法に注目しています。すべてのOSについては[全デバイス向けの動画編集リスト](/power-local-llm/best-local-ai-video-editing-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いたMac向けアプリ{N}個すべてを載せています。',
+  title: 'Mac向けローカルAI動画編集アプリおすすめ10選：字幕・クリップ・アップスケール',
+  seoTitle: 'Mac向けローカルAI動画編集アプリ10選：字幕・クリップ',
+  metaDescription: '字幕、クリップ作成、アップスケールをローカルAIで行えるMac向け動画編集アプリ10本を紹介します。Shotcut、Kdenlive、DaVinci Resolve Studioなど。価格とライセンス。',
+  twitterDescription: 'Macで動画を編集するなら、どのアプリを選ぶべきでしょうか。字幕、ショートクリップ、アップスケールをローカルAIで行える10本を、macOSビルド、チップ、価格別に、アプリ記録の情報付きで紹介します。',
+  intro: 'Mac上でローカルAIを使って動画をカット、字幕付け、高画質化する方法は、次の10本のアプリでほぼカバーできます：{app:shotcut}、{app:kdenlive}、{app:davinci-resolve-studio}、{app:autoclip}、{app:baocut}、{app:openscreen}、{app:topaz-video}、{app:crisp-video}、{app:videoproc-converter-ai}。このリストはMac専用のため、macOSビルド、Apple siliconとIntel、各アプリのインストール方法に注目しています。すべてのOSについては[全デバイス向けの動画編集リスト](/power-local-llm/best-local-ai-video-editing-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づいており、末尾の表には動画編集のタグが付いたMac向けアプリ{N}個すべてを載せています。ほかに{app:voxstudio}も選びました。',
   audience: 'MacでローカルAIを使って動画のカット、字幕付け、クリップ化、アップスケールを行いたく、チップ、macOSのバージョン、予算に合うアプリを探している方',
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルAI動画編集アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: 'Mac向けの動画編集アプリ9本を、macOSビルド、チップ、価格、作業内容で選びました。対応プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
+    one: 'Mac向けの動画編集アプリ10本を、macOSビルド、チップ、価格、作業内容で選びました。対応プラットフォーム、価格、ライセンスは各アプリのディレクトリ記録に基づきます。',
     plain: 'ここでの動画編集とは、映像のカット、字幕付け、ショートクリップの作成、画質の向上を指します。「ローカル」とは、Webサービスではなくお使いのMac上でその作業を行うという意味です。クラウドモデルやクラウドレンダリングを併用できるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '音声認識で字幕を作れる無料エディター：{app:shotcut}（ユニバーサルビルド）と{app:kdenlive}（Apple siliconとIntelのインストーラー）。',
@@ -33,7 +33,8 @@ export const copy: ListCopy = {
       '長い動画をクリップに：{app:autoclip}。画面録画：{app:openscreen}。ご自身でサインインするクラウドのコーディングエージェントと連携するエディター：{app:baocut}。',
       'まずチップを確認してください。AutoClipのデスクトップアプリとBaoCutのパッケージはApple silicon向けです。',
       'テキストの指示から新しい動画を作るのは別の作業です。「関連記事」の動画生成リストをご覧ください。',
-    ],
+      '{app:voxstudio}：Appleシリコンで字幕とマルチトラック編集。書き出し制限付きで無料。',
+  ],
   },
   which: {
     title: 'まず作業内容で選び、次にチップとmacOSのバージョンを確認する',
@@ -47,7 +48,8 @@ export const copy: ListCopy = {
       '**より鮮明、より大きく、より滑らかな映像：**{app:topaz-video}または{app:videoproc-converter-ai}。Apple siliconでアニメ映像なら{app:the-anime-scripter}。',
       '**古い動画や低解像度の動画を買い切り価格で復元：**{app:crisp-video}（macOS 14以降のApple silicon、無料版で試せます）。',
       '**別のOSや条件：**[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)と[オープンソース](/power-local-llm/best-local-ai-video-editing-apps-open-source)の動画編集リスト。',
-    ],
+      '**字幕が必要な講演や会議：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**VideoProc Converter AIは、MacとWindows向けの有料の動画・画像・音声の補正・変換アプリです。**[メーカーのページ](https://www.videoproc.com/video-converting-software/)には、AI超解像、フレーム補間、手ぶれ補正、ノイズ除去が載っており、ファイルはお使いのパソコンで処理されると説明され、M1からM5までのApple siliconに対応するとあり、無料体験もあります。',
       skip: 'タイムラインエディターが必要な方には向きません。メーカーは変換・補正アプリとして紹介しています。ページによると有料ライセンスで完全版になるため、まず無料体験でご自身の映像を試してください。「動作環境」の列はハイブリッドです。',
     },
+    {
+      slug: 'voxstudio',
+      role: '文字起こしから編集して字幕を付ける',
+      bestFor: '講演や会議の字幕動画',
+      why: '**VoxStudioは、[開発元](https://voxstudio.me/mac)によると文字起こしを基に編集し、字幕を付け、透かしなしでMP4やProResを書き出すマルチトラックエディタを備えたMacアプリです。** SRT、VTT、Premiere ProとFinal Cut Pro向けのXMLも出力します。',
+      skip: 'IntelのMacや無料で大量に書き出したい場合は不向きです。無料版の動画書き出しは1日10回、各30分まで。ソース非公開で、PromptQuorumはエディタを試していません。',
+    },
   ],
   table: {
-    title: '9つの候補の比較',
+    title: '10個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比較できます。名前をクリックするとPromptQuorumのレビューが開きます。情報はすべてディレクトリ記録に基づきます。',
   },
   how: {

@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '音声・動画向けオフライン文字起こしアプリおすすめ15選',
-  seoTitle: 'オフライン文字起こしアプリおすすめ15選｜音声・動画対応',
-  metaDescription: '音声や動画を自分の端末で文字起こしできる15個のアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの文字起こしアプリを選ぶべきか。自分の端末で動く15個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
-  intro: '録音を自分の端末でテキストに変える方法は、ほとんどが次の15個のアプリでカバーできます。{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx}、{app:whisper-cpp}です。このリストは、パソコン、スマートフォン、自作コードのそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声認識タグの付いた{N}個のアプリをすべて載せています。',
+  title: '音声・動画向けオフライン文字起こしアプリおすすめ16選',
+  seoTitle: 'オフライン文字起こしアプリおすすめ16選｜音声・動画対応',
+  metaDescription: '音声や動画を自分の端末で文字起こしできる16個のアプリを紹介します。Vibe、Buzz、OpenASR、Aiko、WhisperXなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの文字起こしアプリを選ぶべきか。自分の端末で動く16個のアプリを、対応環境と用途別に紹介します。価格とライセンスはアプリ記録に基づきます。',
+  intro: '録音を自分の端末でテキストに変える方法は、ほとんどが次の16個のアプリでカバーできます。{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx}、{app:whisper-cpp}です。このリストは、パソコン、スマートフォン、自作コードのそれぞれにどれを選ぶべきかを示します。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録から取っており、末尾の表には音声認識タグの付いた{N}個のアプリをすべて載せています。ほかに{app:voxstudio}も選びました。',
   audience: '音声を文字起こしサービスにアップロードせずに、インタビュー、講義、通話、動画をテキストにしたい人',
   readTime: '7分で読める',
   primaryTerm: 'オフライン文字起こしアプリ',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ15個の音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ16個の音声認識アプリです。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '音声認識は、話し言葉を文章に変える技術です。「ローカル」とは、音声をウェブサービスに送らず、自分のパソコンやスマートフォンの上でアプリが処理することを指します。オンラインのエンジンを任意で選べるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       'ほとんどの人向けの無料デスクトップアプリ：{app:vibe-transcribe}（Windows、macOS、Linux）。',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       'インストーラーなしでWindowsの録音を文字起こし：{app:fully-local-transcribe}。',
       '音声で確認できる日本語議事録：{app:kea-voice}（MacとWindows）。',
       '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
-    ],
+      '{app:voxstudio}：4つのローカルモデルから選べるファイル・録音の文字起こし。制限付き無料、Appleシリコン専用。',
+  ],
   },
   which: {
     title: '用途別に選ぶアプリ',
@@ -58,7 +59,8 @@ export const copy: ListCopy = {
       '**日本語の議事録が必要な会議：** {app:kea-voice}。個人利用は1会議45分まで無料です。',
       '**人名や専門用語が多い録音を無料で：** {app:local-transcriber}。',
       '**特定の端末だけ：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac)、[Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows)には、それぞれ独自のおすすめを載せた別リストがあります。',
-    ],
+      '**音声モデルの選択と話者ラベルを1画面で：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -166,9 +168,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriberは、[開発元](https://koiyal.com/tools/local-transcriber)によると、録音を手元のコンピューターで文字起こしして要約する、AGPL-3.0の無料アプリです。** アプリ内で録音でき、faster-whisperを使い、人名や用語の用語集を登録できます。話者ラベルも付きますが、開発元は実験的な機能としています。',
       skip: '署名済みのMacアプリやIntel Mac版が必要な場合は見送ってください。Mac版は署名がなく、Apple silicon向けです。開発元はLinux版をテスト版としています。長い録音をローカルモデルで要約すると中間部分が省かれるため、文字起こし本文も確認してください。',
     },
+    {
+      slug: 'voxstudio',
+      role: '4つのローカル音声モデルを選べるMacアプリ',
+      bestFor: 'モデルを選べる文字起こし',
+      why: '**VoxStudioは、[開発元](https://voxstudio.me/mac)によるとMac上でファイルや録音を話者ラベル付きで文字起こしするアプリです。** [ヘルプ](https://voxstudio.me/help/mac/speech-models)はQwen3-ASR、Parakeet v3、Cohere Transcribe、Whisper v3 turboの4モデルを挙げ、SRT、VTT、TXT、CSV、XLSXで書き出せます。',
+      skip: 'IntelのMac、オープンソース、長い無料文字起こしが必要なら不向きです。ソース非公開でAppleシリコンが必要、無料版は1ファイル15分までです。Lifetimeは49米ドルの買い切りです。',
+    },
   ],
   table: {
-    title: '15個の候補の比較',
+    title: '16個の候補の比較',
     text: '行を横に読むと1つのアプリを、列を縦に読むと1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリ記録に基づいています。',
   },
   how: {

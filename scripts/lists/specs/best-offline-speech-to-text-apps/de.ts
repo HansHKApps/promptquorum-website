@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste Offline-Speech-to-Text-Apps: 15 Empfehlungen für Audio und Video',
+  title: 'Beste Offline-Speech-to-Text-Apps: 16 Empfehlungen für Audio und Video',
   seoTitle: 'Beste Offline-Speech-to-Text-Apps für Audio und Video',
-  metaDescription: 'Fünfzehn Speech-to-Text-Apps, die Audio und Video auf Ihrem eigenen Gerät transkribieren: Vibe, Buzz, OpenASR, Aiko, WhisperX u. a. Preis, Lizenz.',
-  twitterDescription: 'Welche Speech-to-Text-App passt zu Ihnen? Fünfzehn Apps, die auf Ihrem eigenen Gerät transkribieren, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Fünfzehn Apps decken die meisten Wege ab, eine Aufnahme auf dem eigenen Gerät in Text zu verwandeln: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} und {app:whisper-cpp}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer, Ihr Smartphone oder Ihren eigenen Code wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Speech-to-Text auf.',
+  metaDescription: 'Sechzehn Speech-to-Text-Apps, die Audio und Video auf Ihrem eigenen Gerät transkribieren: Vibe, Buzz, OpenASR, Aiko, WhisperX u. a. Preis, Lizenz.',
+  twitterDescription: 'Welche Speech-to-Text-App passt zu Ihnen? Sechzehn Apps, die auf Ihrem eigenen Gerät transkribieren, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Sechzehn Apps decken die meisten Wege ab, eine Aufnahme auf dem eigenen Gerät in Text zu verwandeln: {app:braina}, {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:huiyi}, {app:ostt}, {app:vibe-transcribe}, {app:transcribeit}, {app:buzz-captions}, {app:openasr}, {app:aiko}, {app:private-transcriber}, {app:transcribe-offline}, {app:whisperx} und {app:whisper-cpp}. Diese Liste sagt Ihnen, welche Sie für Ihren Computer, Ihr Smartphone oder Ihren eigenen Code wählen sollten. Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Speech-to-Text auf. Ebenfalls ausgewählt: {app:voxstudio}.',
   audience: 'Menschen, die Interviews, Vorlesungen, Gespräche und Videos in Text umwandeln möchten, ohne die Audiodatei zu einem Transkriptionsdienst hochzuladen',
   readTime: '7 Min. Lesezeit',
   primaryTerm: 'Offline-Speech-to-Text-Apps',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Fünfzehn Speech-to-Text-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Sechzehn Speech-to-Text-Apps, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Speech-to-Text wandelt gesprochene Sprache in geschriebenen Text um. „Lokal“ heißt, dass die App die Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt, statt die Audiodatei an einen Webdienst zu schicken. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose Desktop-App für die meisten: {app:vibe-transcribe} (Windows, macOS, Linux).',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       'Aufnahmen unter Windows ohne Installationsprogramm: {app:fully-local-transcribe}.',
       'Japanische Protokolle mit Abgleich am Ton: {app:kea-voice} (Mac und Windows).',
       'Kostenlose, quelloffene Transkripte mit Begriffsliste: {app:local-transcriber}.',
-    ],
+      '{app:voxstudio}: Dateien und Aufnahmen mit vier lokalen Modellen zur Wahl; kostenlos mit Limits, nur Apple Silicon.',
+  ],
   },
   which: {
     title: 'Welche App für welchen Bedarf',
@@ -58,7 +59,8 @@ export const copy: ListCopy = {
       '**Meetings, die ein Protokoll auf Japanisch brauchen:** {app:kea-voice}, privat kostenlos bis 45 Minuten je Meeting.',
       '**Aufnahmen voller Namen und Fachbegriffe, kostenlos:** {app:local-transcriber}.',
       '**Nur ein bestimmtes Gerät:** Für [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone), [Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) und [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
-    ],
+      '**Wahl des Sprachmodells und Sprecherlabels in einem Fenster:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -166,9 +168,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriber ist eine kostenlose App unter AGPL-3.0, die laut [Hersteller](https://koiyal.com/tools/local-transcriber) Aufnahmen auf Ihrem Computer transkribiert und zusammenfasst.** Sie nimmt in der App auf, nutzt faster-whisper, verwendet ein Glossar für Namen und Fachbegriffe und ergänzt Sprecherkennzeichnungen, die der Hersteller als experimentell bezeichnet.',
       skip: 'Verzichten Sie darauf, wenn Sie eine signierte Mac-App oder eine Version für Intel-Macs wollen: Der Mac-Download ist unsigniert und für Apple Silicon. Den Linux-Build nennt der Hersteller einen Testbuild, und Zusammenfassungen sehr langer Aufnahmen durch ein lokales Modell kürzen den Mittelteil; lesen Sie daher auch das Transkript.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Vier lokale Sprachmodelle in einer Mac-App',
+      bestFor: 'Transkripte mit Modellwahl',
+      why: '**VoxStudio ist eine Mac-App, die laut [Hersteller](https://voxstudio.me/mac) Dateien und Aufnahmen auf dem Mac mit Sprecherkennzeichnung transkribiert.** Die [Hilfeseite](https://voxstudio.me/help/mac/speech-models) nennt vier lokale Modelle, Qwen3-ASR, Parakeet v3, Cohere Transcribe und Whisper v3 turbo; exportiert wird als SRT, VTT, TXT, CSV und XLSX.',
+      skip: 'Nichts für Sie, wenn Sie einen Intel-Mac, Open Source oder lange Gratis-Transkripte brauchen: Die App ist Closed Source, verlangt Apple Silicon und stoppt in der Gratisstufe bei 15 Minuten pro Datei. Lifetime kostet einmalig 49 US-Dollar.',
+    },
   ],
   table: {
-    title: 'Vergleich der 15 Empfehlungen',
+    title: 'Vergleich der 16 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

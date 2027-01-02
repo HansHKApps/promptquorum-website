@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications de dictée vocale hors ligne pour Mac : 11 choix pour saisir à la voix dans n’importe quelle appli',
-  seoTitle: 'Meilleures apps de dictée hors ligne pour Mac : 11 choix',
-  metaDescription: 'Onze apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.',
-  twitterDescription: 'Quelle application de dictée choisir sur Mac ? Onze applications qui saisissent votre voix dans n’importe quelle appli sur votre propre Mac, selon la puce, la version de macOS et le prix, avec des informations tirées des fiches du répertoire.',
-  intro: 'Onze applications couvrent les principales façons de saisir du texte à la voix sur un Mac : {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli de votre Mac ; pour transformer des enregistrements en texte, utilisez la [liste de transcription pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), et pour les autres appareils la [liste de dictée pour tous les appareils](/power-local-llm/best-offline-dictation-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications Mac étiquetées dictée.',
+  title: 'Meilleures applications de dictée vocale hors ligne pour Mac : 12 choix pour saisir à la voix dans n’importe quelle appli',
+  seoTitle: 'Meilleures apps de dictée hors ligne pour Mac : 12 choix',
+  metaDescription: 'Douze apps de dictée pour Mac qui tapent votre voix dans n’importe quelle app : VocaMac, VoiceInk, Handy, Blitztext… Puce, macOS, prix et licence.',
+  twitterDescription: 'Quelle application de dictée choisir sur Mac ? Douze applications qui saisissent votre voix dans n’importe quelle appli sur votre propre Mac, selon la puce, la version de macOS et le prix, avec des informations tirées des fiches du répertoire.',
+  intro: 'Douze applications couvrent les principales façons de saisir du texte à la voix sur un Mac : {app:vocaldi}, {app:ostt}, {app:vocamac}, {app:voiceink}, {app:handy}, {app:blitztext}, {app:talkify}, {app:open-wispr}, {app:muesli}, {app:superwhisper} et {app:heynixi}. Cette liste concerne la dictée, c’est-à-dire parler dans n’importe quelle appli de votre Mac ; pour transformer des enregistrements en texte, utilisez la [liste de transcription pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac), et pour les autres appareils la [liste de dictée pour tous les appareils](/power-local-llm/best-offline-dictation-apps). Prix, plateformes, licence et dernière mise à jour proviennent de la fiche de chaque application dans le répertoire ; le tableau final recense les {N} applications Mac étiquetées dictée. Également retenu : {app:voxstudio}.',
   audience: 'Les utilisateurs de Mac qui veulent dicter dans n’importe quelle appli et préfèrent un modèle vocal qui tourne sur leur propre Mac',
   readTime: '7 min de lecture',
   primaryTerm: 'applications de dictée hors ligne pour Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Onze applications de dictée pour Mac sont choisies selon la puce, la version de macOS, le prix et les options, avec plateformes, prix et licence lus dans la fiche de chacune.',
+    one: 'Douze applications de dictée pour Mac sont choisies selon la puce, la version de macOS, le prix et les options, avec plateformes, prix et licence lus dans la fiche de chacune.',
     plain: 'Dicter, c’est parler et obtenir le texte saisi dans l’appli que vous utilisez. « Local » signifie que l’application travaille sur votre propre Mac au lieu d’envoyer votre voix à un service web. Certaines applications proposent aussi des moteurs en ligne facultatifs : consultez donc la colonne Exécution.',
     items: [
       'Application gratuite de la barre des menus pour les Mac Apple silicon : {app:vocamac}. Application gratuite qui existe aussi sous Windows et Linux : {app:handy}.',
@@ -35,7 +35,8 @@ export const copy: ListCopy = {
       'Les enregistrements et les fichiers vidéo sont un autre usage et ont leur propre liste : voir la [liste de transcription pour Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac).',
       'Dictée scriptable par raccourci depuis le terminal : {app:ostt} (Linux, macOS).',
       'Dictée payante sur Mac avec réécoute : {app:vocaldi}.',
-    ],
+      '{app:voxstudio} : dictée et transcription de fichiers dans une app Mac ; dictée gratuite limitée à 2 minutes.',
+  ],
   },
   which: {
     title: 'Choisir d’abord la puce et la version de macOS, puis le prix et les options',
@@ -50,7 +51,8 @@ export const copy: ListCopy = {
       '**Dicter depuis le terminal et envoyer le texte à vos commandes :** {app:ostt}.',
       '**Dictée en allemand avec un mode local sur Mac :** {app:sprich}. **Un autre appareil :** les listes de dictée pour [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Windows](/power-local-llm/best-offline-dictation-apps-for-windows) et [Android](/power-local-llm/best-offline-dictation-apps-for-android).',
       '**Mac, réécouter une dictée mal transcrite :** {app:vocaldi}.',
-    ],
+      '**Dictée et transcription de fichiers dans une seule app :** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -130,9 +132,16 @@ export const copy: ListCopy = {
       why: '**Vocaldi est une application de la barre des menus du Mac qui, selon [le site de l’éditeur](https://vocaldi.com), insère votre parole à l’emplacement du curseur avec un modèle Parakeet exécuté sur le Mac.** Son historique peut rejouer l’enregistrement d’origine et le retranscrire ; une licence à paiement unique suit un essai gratuit.',
       skip: 'Passez votre chemin si vous voulez un logiciel libre ou une version 1.0 aboutie : le code est fermé et l’application est vendue en bêta payante. Elle exige Apple Silicon et macOS 14 ou plus récent. Selon la politique de confidentialité, la conservation des enregistrements d’origine est activée par défaut ; vérifiez ce réglage.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'La dictée avec la transcription et la vidéo',
+      bestFor: 'Dictée et transcription de fichiers',
+      why: '**VoxStudio saisit ce que vous dites dans l’application au premier plan et, selon [son éditeur](https://voxstudio.me/features/dictation-mac), reconnaît la parole sur votre Mac.** La même application transcrit aussi des fichiers et enregistre des réunions.',
+      skip: 'À éviter si vous voulez de longues dictées gratuites ou un texte intact par défaut : l’offre gratuite s’arrête à 2 minutes par dictée, et le [nettoyage du texte par IA est activé par défaut](https://voxstudio.me/help/mac/dictation-permissions) et peut envoyer le texte au modèle configuré. La version du Mac App Store ne saisit pas dans les autres applications.',
+    },
   ],
   table: {
-    title: 'Comparaison des 11 choix',
+    title: 'Comparaison des 12 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

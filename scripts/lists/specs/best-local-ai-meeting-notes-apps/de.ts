@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Beste lokale KI-Apps für Meeting-Notizen: 16 Empfehlungen für Mac, Windows, Smartphone und Server',
+  title: 'Beste lokale KI-Apps für Meeting-Notizen: 17 Empfehlungen für Mac, Windows, Smartphone und Server',
   seoTitle: 'Beste lokale KI-Apps für Meeting-Notizen: Mac und Windows',
-  metaDescription: 'Sechzehn lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Lizenz.',
-  twitterDescription: 'Welche Meeting-App passt zu Ihnen? Sechzehn Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
-  intro: 'Sechzehn Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} und {app:prokoll}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Meeting-Notizen auf.',
+  metaDescription: 'Siebzehn lokale KI-Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen: Yogurt, Meetily, StenoAI. Preis, Lizenz.',
+  twitterDescription: 'Welche Meeting-App passt zu Ihnen? Siebzehn Apps, die Meetings auf dem eigenen Gerät aufnehmen, transkribieren und zusammenfassen, nach Plattform und Bedarf, mit Preis und Lizenz aus den App-Einträgen.',
+  intro: 'Siebzehn Apps decken die wichtigsten Wege ab, ein Meeting auf dem eigenen Computer oder Smartphone statt in einem Cloud-Dienst aufzunehmen und ein Transkript samt Zusammenfassung zu erhalten: {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} und {app:prokoll}. Diese Liste gilt für Meetings, also für das Aufnehmen eines Gesprächs oder eines Raums und das Zurückbekommen von Notizen; zum Tippen per Sprache siehe die [Diktier-Liste](/power-local-llm/best-offline-dictation-apps), und zum Umwandeln beliebiger Aufnahmen in Text die [Speech-to-Text-Liste](/power-local-llm/best-offline-speech-to-text-apps). Preis, Plattformen, Lizenz und letztes Update stammen aus dem Verzeichniseintrag der jeweiligen App; die Tabelle am Ende führt alle {N} Apps mit dem Tag Meeting-Notizen auf. Ebenfalls ausgewählt: {app:voxstudio}.',
   audience: 'Menschen, die Meetings, Telefonate und Interviews aufnehmen und ein Transkript samt Zusammenfassung erhalten möchten, ohne die Audiodatei an einen Cloud-Notizdienst zu schicken',
   readTime: '8 Min. Lesezeit',
   primaryTerm: 'lokale KI-Apps für Meeting-Notizen',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Zusammenfassung',
-    one: 'Sechzehn Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
+    one: 'Siebzehn Apps für Meeting-Notizen, nach Gerät und Bedarf ausgewählt; Preis, Plattformen und Lizenz stammen aus dem Verzeichniseintrag jeder App.',
     plain: 'Eine Meeting-App nimmt ein Gespräch oder eine Besprechung auf, schreibt ein Transkript und danach eine Zusammenfassung mit Notizen oder Aufgaben. „Lokal“ heißt, dass die App diese Arbeit auf Ihrem eigenen Computer oder Smartphone erledigt statt in einem Webdienst, während „ohne Bot“ nur bedeutet, dass kein Aufnahmegerät dem Gespräch beitritt. Manche Apps bieten zusätzlich optionale Online-Engines; prüfen Sie daher die Spalte „Ausführung“.',
     items: [
       'Kostenlose App für die meisten: {app:yogurt} (Mac, Windows, Linux).',
@@ -40,7 +40,8 @@ export const copy: ListCopy = {
       'Kostenlose, quelloffene Transkripte mit Begriffsliste: {app:local-transcriber}.',
       'Recorder in der Menüleiste mit lokalem Modus, den Sie einschalten: {app:oats} (MIT).',
       'Kostenlose Meeting-Transkripte unter Windows und Linux: {app:voiceflow}.',
-    ],
+      '{app:voxstudio}: Aufnahme ohne Bot auf dem Mac; Zusammenfassungen brauchen ein lokales oder Cloud-Modell.',
+  ],
   },
   which: {
     title: 'Erst nach Gerät wählen, dann nach Preis und danach, wer die Notizen schreibt',
@@ -61,7 +62,8 @@ export const copy: ListCopy = {
       '**Quelloffener Recorder in der Menüleiste auf Apple Silicon:** {app:oats} mit gewähltem lokalem Modus.',
       '**Kostenlose Meeting-Transkripte unter Windows oder Linux:** {app:voiceflow}, Zusammenfassung über ein Modell, das Sie verbinden.',
       '**Eine engere Liste:** Für [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) und [Open-Source-Apps](/power-local-llm/best-local-ai-meeting-notes-apps-open-source) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
-    ],
+      '**Meetings ohne Bot aufnehmen und später als Video schneiden:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -176,9 +178,16 @@ export const copy: ListCopy = {
       why: '**VoiceFlow ist eine kostenlose App unter MIT-Lizenz, die laut [README](https://github.com/infiniV/VoiceFlow) Mikrofon und Gesprächston getrennt aufnimmt und auf Ihrem Computer transkribiert.** Ein Konto ist nicht nötig. Sie ist auch eine Diktier-App und kann eine Zusammenfassung über einen KI-Dienst schreiben, den Sie verbinden, etwa einen lokalen Ollama-Server.',
       skip: 'Verzichten Sie darauf, wenn Sie Zusammenfassungen ohne verbundenes Modell oder eine fertige Mac-App wollen: Der Hersteller nennt macOS experimentell und führt Windows und Linux mit Hyprland als funktionierend. Die Installationsdateien sind unsigniert, und ein Cloud-Dienst für Zusammenfassungen erhält das Transkript.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Aufnahme ohne Bot mit Live-Notizen',
+      bestFor: 'Meetings plus Videoschnitt',
+      why: '**VoxStudio nimmt Zoom-, Meet- und Teams-Gespräche laut [Hersteller](https://voxstudio.me/features/meeting-recorder-mac) ohne Bot auf dem Mac auf und zeigt Text und Notizen live.** Transkription und Sprecherlabels laufen auf dem Mac; Zusammenfassungen nutzen das eingestellte KI-Modell.',
+      skip: 'Nichts für Sie, wenn Sie unbegrenzten Gratis-Livetext oder Open Source wollen: Die Gratisstufe zeigt das Live-Transkript in den ersten 15 Minuten jeder Aufnahme, und bei einem Cloud-KI-Dienst geht der Transkripttext an den Anbieter. Der sichtbare Meet Bot ist eine kostenpflichtige Cloud-Funktion.',
+    },
   ],
   table: {
-    title: 'Vergleich der 16 Empfehlungen',
+    title: 'Vergleich der 17 Empfehlungen',
     text: 'Lesen Sie eine Zeile, um eine App zu beurteilen, oder eine Spalte, um eine Angabe zu vergleichen. Ein Klick auf den Namen öffnet die PromptQuorum-Rezension. Alle Angaben stammen aus den Verzeichniseinträgen.',
   },
   how: {

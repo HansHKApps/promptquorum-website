@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-video-editing-apps/ko'
 // Guide (guideSlug) = local-ai-video-editing-compared, the side-by-side feature table. Making new clips from text prompts is the generation side (local-llm-images-video-compared,
 // best-local-image-generation-apps); photos are best-local-photo-editing-upscaling-apps. Subtitles and dubbing get their own list. This one is the choice between apps for footage you already have.
 export const en: ListCopy = {
-  title: 'Best Local AI Video Editing Apps: 9 Picks for Cutting, Captions and Upscaling',
+  title: 'Best Local AI Video Editing Apps: 10 Picks for Cutting, Captions and Upscaling',
   seoTitle: 'Best Local AI Video Editing Apps: Cut, Caption, Upscale',
-  metaDescription: 'Nine apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.',
-  twitterDescription: 'Which app should you pick to edit video with local AI? Nine picks for cutting, captions, short clips and upscaling, with price and licence from the app records.',
-  intro: 'Nine apps cover most ways to cut, caption, clean up and upscale video with local AI on your own computer: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} and {app:davinci-resolve-studio}. This list tells you which one to pick for your operating system, your graphics card and the job. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged video editing.',
+  metaDescription: 'Ten apps to cut, caption and upscale video with local AI on your computer: Kdenlive, Concat, AutoClip, Vapourkit, Topaz Video and more. Price, licence.',
+  twitterDescription: 'Which app should you pick to edit video with local AI? Ten picks for cutting, captions, short clips and upscaling, with price and licence from the app records.',
+  intro: 'Ten apps cover most ways to cut, caption, clean up and upscale video with local AI on your own computer: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video} and {app:davinci-resolve-studio}. This list tells you which one to pick for your operating system, your graphics card and the job. Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} apps tagged video editing. Also picked: {app:voxstudio}.',
   audience: 'People who want to cut, caption, clean up or upscale video on their own computer and need an app that fits their operating system, graphics card and budget',
   readTime: '8 min read',
   primaryTerm: 'local ai video editing apps',
@@ -34,7 +34,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine video editing apps are picked by job and platform, with price, platforms and licence read from each app’s directory record.',
+    one: 'Ten video editing apps are picked by job and platform, with price, platforms and licence read from each app’s directory record.',
     plain: 'Video editing here means cutting footage, adding captions, cleaning it up and upscaling it. “Local” means the app does that work on your own computer instead of a web service. Some apps also offer cloud models or cloud rendering, so check the Runs column.',
     items: [
       'Free timeline editors: {app:kdenlive} (Windows, macOS, Linux) and {app:concat} (also Android).',
@@ -43,7 +43,8 @@ export const en: ListCopy = {
       'Restoring old or low-resolution video for a one-time price: {app:crisp-video} (Windows and Mac, free copy to try).',
       'Professional suite with Neural Engine tools: {app:davinci-resolve-studio} (paid).',
       'Making a new video from a text prompt is a different job; see the image and video guide under Related Reading.',
-    ],
+      '{app:voxstudio}: captions and multi-track editing on Apple silicon, free with export limits.',
+  ],
   },
   which: {
     title: 'Which App for Which Job',
@@ -57,7 +58,8 @@ export const en: ListCopy = {
       '**Restoring old or low-resolution video for a one-time price:** {app:crisp-video} (Windows and Mac, with a free copy to try).',
       '**A paid suite for colour, audio and editing with Neural Engine tools:** {app:davinci-resolve-studio}.',
       '**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [open-source apps](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
-    ],
+      '**Talks and meetings that need captions:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -123,9 +125,16 @@ export const en: ListCopy = {
       why: '**DaVinci Resolve Studio is the paid edition of Blackmagic Design’s editing, colour and audio suite for Mac, Windows and Linux.** [The maker’s AI page](https://www.blackmagicdesign.com/products/davinciresolve/ai) says Studio includes everything in the free version plus the DaVinci Neural Engine and lists tools such as smart reframing, Super Scale, IntelliSearch and voice isolation. Check the maker’s notes and the Runs column to see where each tool runs before you process private footage.',
       skip: 'Skip it if you want a free app: Studio is paid, and the maker says it adds the Neural Engine to the free version of Resolve.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Transcript-Based Editing With Captions',
+      bestFor: 'Captioned talks and meetings',
+      why: '**VoxStudio is a Mac app with a multi-track editor that, according to [its maker](https://voxstudio.me/mac), works from the transcript, adds captions and exports MP4 or ProRes without a watermark.** It also exports SRT, VTT and XML timelines for Premiere Pro and Final Cut Pro.',
+      skip: 'Skip it if you use an Intel Mac or need many free exports: the free tier allows 10 video exports a day of up to 30 minutes each, it is closed source, and PromptQuorum has not tested the editor.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

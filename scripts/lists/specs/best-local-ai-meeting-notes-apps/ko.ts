@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 16선',
-  seoTitle: '로컬 AI 회의록 앱 추천 16선: Mac·Windows·스마트폰',
-  metaDescription: '회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 16개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.',
-  twitterDescription: '어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 16개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
-  intro: '클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 16개 앱으로 대부분 해결됩니다. {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes}, {app:prokoll}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 {N}개 앱을 모두 담았습니다.',
+  title: '로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 17선',
+  seoTitle: '로컬 AI 회의록 앱 추천 17선: Mac·Windows·스마트폰',
+  metaDescription: '회의를 내 기기에서 녹음하고 받아쓰고 요약하는 로컬 AI 앱 17개를 소개합니다. Yogurt, Meetily, StenoAI 등을 가격, 플랫폼, 라이선스로 비교합니다.',
+  twitterDescription: '어떤 회의록 앱을 골라야 할까요? 회의를 내 기기에서 녹음하고 받아쓰고 요약하는 앱 17개를 플랫폼과 용도별로 정리했고, 가격과 라이선스는 앱 기록에서 가져왔습니다.',
+  intro: '클라우드 서비스가 아니라 내 컴퓨터나 스마트폰에서 회의를 녹음하고 받아쓰기와 요약을 얻는 주요 방법은 다음 17개 앱으로 대부분 해결됩니다. {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes}, {app:prokoll}입니다. 이 목록은 통화나 회의실의 소리를 녹음해 회의록을 받는 용도이며, 목소리로 글자를 입력하려면 [받아쓰기 앱 목록](/power-local-llm/best-offline-dictation-apps)을, 녹음을 텍스트로 바꾸려면 [음성 텍스트 변환 목록](/power-local-llm/best-offline-speech-to-text-apps)을 이용하십시오. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 마지막 표에는 회의록 태그가 붙은 {N}개 앱을 모두 담았습니다. {app:voxstudio}도 추천에 넣었습니다.',
   audience: '회의, 통화, 인터뷰를 녹음하고 오디오를 클라우드 메모 서비스에 보내지 않은 채 받아쓰기와 요약을 얻고 싶은 사람',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 회의록 앱',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '기기와 용도별로 고른 회의록 앱 16개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '기기와 용도별로 고른 회의록 앱 17개이며, 가격, 플랫폼, 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '회의록 앱은 통화나 회의를 녹음해 받아쓰기를 만들고, 이어서 메모나 할 일이 담긴 요약을 만듭니다. "로컬"은 앱이 그 작업을 웹 서비스가 아니라 내 컴퓨터나 스마트폰에서 처리한다는 뜻이고, "봇 없음"은 녹음용 봇이 통화에 들어오지 않는다는 뜻일 뿐입니다. 일부 앱은 온라인 엔진도 선택할 수 있게 하므로 "실행 방식" 열을 확인하십시오.',
     items: [
       '대부분의 사용자에게 맞는 무료 앱: {app:yogurt}(Mac, Windows, Linux).',
@@ -40,7 +40,8 @@ export const copy: ListCopy = {
       '용어 목록을 쓰는 무료 오픈소스 전사: {app:local-transcriber}.',
       '로컬 모드를 켜서 쓰는 메뉴 막대 녹음: {app:oats}(MIT).',
       'Windows와 Linux의 무료 회의 전사: {app:voiceflow}.',
-    ],
+      '{app:voxstudio}: Mac에서 봇 없이 녹음. 요약에는 로컬 또는 클라우드 AI 모델 필요.',
+  ],
   },
   which: {
     title: '먼저 기기로 고르고, 그다음 가격과 누가 메모를 쓰는지로 고릅니다',
@@ -61,7 +62,8 @@ export const copy: ListCopy = {
       '**Apple silicon의 오픈소스 메뉴 막대 녹음:** {app:oats}에서 로컬 모드를 선택합니다.',
       '**Windows나 Linux에서 무료 회의 전사:** {app:voiceflow}. 요약은 연결한 모델이 작성합니다.',
       '**범위를 좁히려면:** [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
-    ],
+      '**봇 없이 녹음한 회의를 나중에 영상으로 편집:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -176,9 +178,16 @@ export const copy: ListCopy = {
       why: '**VoiceFlow는 [README](https://github.com/infiniV/VoiceFlow)에 따르면 마이크와 통화 소리를 따로 녹음해 컴퓨터에서 전사하는 MIT 라이선스 무료 앱입니다.** 계정이 필요 없습니다. 받아쓰기 앱이기도 하며, 로컬 Ollama 서버처럼 사용자가 연결한 AI 서비스로 회의 요약을 작성할 수 있습니다.',
       skip: '모델 연결 없이 요약하거나 완성된 Mac 앱이 필요하다면 적합하지 않습니다. 개발사는 macOS를 실험적이라 하고 Windows와 Hyprland 환경의 Linux를 작동 대상으로 표시합니다. 설치 파일은 서명되지 않았으며, 클라우드 요약 서비스를 쓰면 전사문이 전송됩니다.',
     },
+    {
+      slug: 'voxstudio',
+      role: '봇 없는 녹음과 실시간 메모',
+      bestFor: '회의와 영상 편집',
+      why: '**[개발사](https://voxstudio.me/features/meeting-recorder-mac)에 따르면 VoxStudio는 봇 없이 Zoom, Meet, Teams 통화를 Mac에 녹음하고 글과 메모를 실시간으로 보여 줍니다.** 전사와 화자 구분은 Mac에서 처리하고 요약은 설정한 AI 모델을 씁니다.',
+      skip: '제한 없는 무료 실시간 자막이나 오픈소스를 원하면 맞지 않습니다. 무료 등급의 실시간 전사는 녹음마다 처음 15분이며, 클라우드 AI를 쓰면 전사문이 해당 업체로 갑니다. 보이는 Meet Bot은 유료 클라우드 기능입니다.',
+    },
   ],
   table: {
-    title: '추천 16개 비교',
+    title: '추천 17개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

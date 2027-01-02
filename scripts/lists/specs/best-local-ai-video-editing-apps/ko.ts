@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일',
-  seoTitle: '로컬 AI 동영상 편집 앱 추천 9선: 컷 편집·자막·업스케일',
-  metaDescription: '내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 9가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.',
-  twitterDescription: '로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 할까요? 컷 편집, 자막, 숏폼 클립, 업스케일 용도별로 9가지를 앱 기록의 가격과 라이선스와 함께 소개합니다.',
-  intro: '컷 편집, 자막 생성, 화질 정리, 업스케일을 내 컴퓨터의 로컬 AI로 처리하는 방법은 다음 9개 앱으로 대부분 해결됩니다: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video}, {app:davinci-resolve-studio}. 이 목록은 운영체제, 그래픽카드, 작업 종류에 맞는 앱을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 동영상 편집 태그가 붙은 {N}개 앱이 모두 나와 있습니다.',
+  title: '로컬 AI 동영상 편집 앱 추천 10선: 컷 편집·자막·업스케일',
+  seoTitle: '로컬 AI 동영상 편집 앱 추천 10선: 컷 편집·자막·업스케일',
+  metaDescription: '내 컴퓨터에서 로컬 AI로 컷 편집, 자막 생성, 업스케일을 하는 동영상 앱 10가지를 소개합니다. Kdenlive, Concat, AutoClip, Vapourkit 등. 가격과 라이선스 포함.',
+  twitterDescription: '로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 할까요? 컷 편집, 자막, 숏폼 클립, 업스케일 용도별로 10가지를 앱 기록의 가격과 라이선스와 함께 소개합니다.',
+  intro: '컷 편집, 자막 생성, 화질 정리, 업스케일을 내 컴퓨터의 로컬 AI로 처리하는 방법은 다음 10개 앱으로 대부분 해결됩니다: {app:kdenlive}, {app:concat}, {app:autoclip}, {app:openscreen}, {app:frameshift}, {app:vapourkit}, {app:topaz-video}, {app:crisp-video}, {app:davinci-resolve-studio}. 이 목록은 운영체제, 그래픽카드, 작업 종류에 맞는 앱을 알려 드립니다. 가격, 플랫폼, 라이선스, 마지막 업데이트는 각 앱의 디렉터리 기록에서 가져왔으며, 끝의 표에는 동영상 편집 태그가 붙은 {N}개 앱이 모두 나와 있습니다. {app:voxstudio}도 추천에 넣었습니다.',
   audience: '내 컴퓨터에서 동영상을 컷 편집하거나 자막을 넣거나 화질을 정리하거나 업스케일하고 싶고, 운영체제와 그래픽카드와 예산에 맞는 앱이 필요한 분',
   readTime: '8분 읽기',
   primaryTerm: '로컬 AI 동영상 편집 앱',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '핵심 내용',
-    one: '동영상 편집 앱 9개를 작업과 플랫폼에 따라 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
+    one: '동영상 편집 앱 10개를 작업과 플랫폼에 따라 골랐으며, 가격과 플랫폼과 라이선스는 각 앱의 디렉터리 기록에서 가져왔습니다.',
     plain: '여기서 동영상 편집은 영상 컷 편집, 자막 추가, 화질 정리, 업스케일을 뜻합니다. "로컬"은 웹 서비스로 보내지 않고 내 컴퓨터에서 앱이 직접 작업한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 제공하는 앱도 있으니 "실행 방식" 열을 확인하십시오.',
     items: [
       '타임라인이 있는 무료 편집기: {app:kdenlive}(Windows, macOS, Linux)와 {app:concat}(Android도 지원).',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       '오래된 영상을 한 번 결제 가격으로 복원: {app:crisp-video}(Windows와 Mac, 무료 버전으로 체험 가능).',
       'Neural Engine 도구를 갖춘 종합 스위트: {app:davinci-resolve-studio}(유료).',
       '텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. "관련 글"의 이미지·영상 가이드를 참고하십시오.',
-    ],
+      '{app:voxstudio}: Apple 실리콘에서 자막과 다중 트랙 편집. 내보내기 한도 있는 무료.',
+  ],
   },
   which: {
     title: '용도별로 고르는 앱',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**오래된 영상이나 저해상도 영상을 한 번 결제 가격으로 복원:** {app:crisp-video}(Windows와 Mac, 무료 버전으로 체험 가능).',
       '**Neural Engine 도구를 갖춘 색 보정·오디오·편집용 유료 스위트:** {app:davinci-resolve-studio}.',
       '**범위를 좁히려면:** [Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac), [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows), [오픈소스 앱](/power-local-llm/best-local-ai-video-editing-apps-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
-    ],
+      '**자막이 필요한 강연과 회의:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**DaVinci Resolve Studio는 Mac, Windows, Linux용 Blackmagic Design 편집·색 보정·오디오 스위트의 유료 에디션입니다.** [개발사의 AI 페이지](https://www.blackmagicdesign.com/products/davinciresolve/ai)에는 Studio가 무료 버전의 모든 기능에 DaVinci Neural Engine을 더한 것이라고 적혀 있으며, 스마트 리프레임, Super Scale, IntelliSearch, 음성 분리 같은 도구가 나와 있습니다. 개인적인 영상을 처리하기 전에 개발사의 안내와 "실행 방식" 열에서 각 도구가 어디서 실행되는지 확인하십시오.',
       skip: '무료 앱을 원한다면 건너뛰십시오. Studio는 유료이며, 개발사에 따르면 무료 버전 Resolve에 Neural Engine을 더한 것입니다.',
     },
+    {
+      slug: 'voxstudio',
+      role: '전사문 기반 편집과 자막',
+      bestFor: '자막이 필요한 강연과 회의',
+      why: '**[개발사](https://voxstudio.me/mac)에 따르면 VoxStudio는 전사문을 바탕으로 편집하고 자막을 넣으며 워터마크 없이 MP4·ProRes로 내보내는 다중 트랙 편집기를 갖춘 Mac 앱입니다.** SRT, VTT와 Premiere Pro·Final Cut Pro용 XML도 내보냅니다.',
+      skip: 'Intel Mac을 쓰거나 무료 내보내기가 많이 필요하면 맞지 않습니다. 무료 등급은 하루 영상 내보내기 10회(각 30분까지)이고, 비공개 소스이며 PromptQuorum은 편집기를 시험하지 않았습니다.',
+    },
   ],
   table: {
-    title: '추천 9개 비교',
+    title: '추천 10개 비교',
     text: '행을 따라 읽으면 앱 하나를, 열을 따라 읽으면 항목 하나를 비교할 수 있습니다. 이름을 누르면 PromptQuorum 리뷰가 열립니다. 모든 정보는 디렉터리 기록에서 가져왔습니다.',
   },
   how: {

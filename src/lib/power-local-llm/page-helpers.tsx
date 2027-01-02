@@ -2108,6 +2108,7 @@ const HUB_THEMES: Array<{
       'bloks-review',
       'vibe-transcribe-review',
       'transcribeit-review',
+      'voxstudio-review',
       'open-wispr-review',
       'localtext2voice-review',
       'dictate-keyboard-review',

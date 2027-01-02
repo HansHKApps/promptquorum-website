@@ -375,6 +375,10 @@
       "reason": "All dollar amounts are Braina licence prices set and billed by Brainasoft in US dollars ($99, $199, $299 on brainasoft.com); no hardware or shop prices.",
       "date": "2027-01-01"
     },
+    "src/lib/power-local-llm/articles/voxstudio-review.ts": {
+      "reason": "All dollar amounts are VoxStudio licence and plan prices set and billed by GREATWAY GLOBAL in US dollars (49 once, 5 and 15 a month, 48 and 144 a year on voxstudio.me); no hardware or shop prices.",
+      "date": "2027-01-02"
+    },
     "src/lib/power-local-llm/articles/transcribeit-review.ts": {
       "reason": "All dollar amounts are TranscribeIt licence prices set and billed by SoftOrbits in US dollars (from 6.99 a month on the product page, 49.99 on the order page); no hardware or shop prices.",
       "date": "2027-01-01"

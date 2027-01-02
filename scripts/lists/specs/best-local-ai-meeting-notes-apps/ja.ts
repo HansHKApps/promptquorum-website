@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'ローカルAI議事録アプリのおすすめ16選：Mac・Windows・スマホ・サーバー向け',
-  seoTitle: 'ローカルAI議事録アプリのおすすめ16選｜Mac・Windows',
-  metaDescription: '会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ16選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。',
-  twitterDescription: 'どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する16個のアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。',
-  intro: '会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の16個のアプリでほぼカバーできます。{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes}、{app:prokoll}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた{N}個のアプリすべてを掲載しています。',
+  title: 'ローカルAI議事録アプリのおすすめ17選：Mac・Windows・スマホ・サーバー向け',
+  seoTitle: 'ローカルAI議事録アプリのおすすめ17選｜Mac・Windows',
+  metaDescription: '会議を自分の端末で録音・文字起こし・要約するローカルAIアプリ17選。Yogurt、Meetily、StenoAIなどを価格・対応OS・ライセンスで比較します。',
+  twitterDescription: 'どの議事録アプリを選ぶべきでしょうか。会議を自分の端末で録音・文字起こし・要約する17個のアプリを、プラットフォームと用途別に整理しました。価格とライセンスはアプリの記録に基づきます。',
+  intro: '会議を録音し、クラウドサービスではなく自分のパソコンやスマホで文字起こしと要約を得る主な方法は、次の17個のアプリでほぼカバーできます。{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:oats}、{app:voiceflow}、{app:huiyi}、{app:yogurt}、{app:meetily}、{app:stenoai}、{app:anarlog}、{app:talat}、{app:clearminutes}、{app:viska}、{app:diariz}、{app:ghosty-notes}、{app:prokoll}です。このリストは会議用で、通話や会議室の音声を録音してメモを受け取ることを指します。音声で文字を入力したい場合は[音声入力アプリのリスト](/power-local-llm/best-offline-dictation-apps)を、録音ファイルを文字にしたい場合は[音声文字起こしアプリのリスト](/power-local-llm/best-offline-speech-to-text-apps)をご覧ください。価格、対応プラットフォーム、ライセンス、最終更新日は各アプリのディレクトリ記録に基づき、末尾の表には議事録タグが付いた{N}個のアプリすべてを掲載しています。ほかに{app:voxstudio}も選びました。',
   audience: '会議、通話、インタビューを録音し、音声をクラウドのメモサービスに送らずに文字起こしと要約を得たい人',
   readTime: '8分で読める',
   primaryTerm: 'ローカルAI議事録アプリ',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '重要ポイント',
-    one: '端末と用途別に選んだ議事録アプリ16個です。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
+    one: '端末と用途別に選んだ議事録アプリ17個です。価格、対応プラットフォーム、ライセンスは各アプリのディレクトリ記録から読み取っています。',
     plain: '議事録アプリは、通話や会議を録音して文字起こしを作り、そのあとメモや対応事項を含む要約を作ります。「ローカル」とは、アプリがその作業をWebサービスではなく自分のパソコンやスマホで行うことです。「ボットなし」は、録音用のボットが通話に参加しないという意味にすぎません。一部のアプリはオンラインのエンジンも任意で使えるため、「動作環境」列を確認してください。',
     items: [
       'ほとんどの人に向く無料アプリ：{app:yogurt}（Mac、Windows、Linux）。',
@@ -40,7 +40,8 @@ export const copy: ListCopy = {
       '用語リストが使える無料のオープンソース文字起こし：{app:local-transcriber}。',
       '切り替えて使うローカルモードを持つメニューバー録音：{app:oats}（MIT）。',
       'WindowsとLinuxで無料の会議文字起こし：{app:voiceflow}。',
-    ],
+      '{app:voxstudio}：ボットなしでMacに録音。要約にはローカルかクラウドのAIモデルが必要。',
+  ],
   },
   which: {
     title: 'まず端末で選び、次に価格とメモを誰が書くかで選ぶ',
@@ -61,7 +62,8 @@ export const copy: ListCopy = {
       '**Apple siliconで使うオープンソースのメニューバー録音：** {app:oats}でローカルモードを選びます。',
       '**WindowsやLinuxで無料の会議文字起こし：** {app:voiceflow}。要約は接続したモデルが作成します。',
       '**さらに絞り込むなら：**[iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone)、[Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows)、[オープンソース](/power-local-llm/best-local-ai-meeting-notes-apps-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
-    ],
+      '**ボットなしで録った会議を後で動画に編集：** {app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -131,7 +133,7 @@ export const copy: ListCopy = {
       slug: 'prokoll',
       role: '9言語のノートをMac上で作成、最初の会議は無料',
       bestFor: '9言語、北欧の言語、アカウント不要',
-      why: '**Prokollは、[サイト](https://prokoll.com/en/)によれば、マイクとMacが再生する音を録音し、誰が話したかを付けて文字起こしし、要約・決定事項・アクションポイントをMac上で作成するMac向けの会議ノートアプリで、通話にボットは参加せず、アカウントも不要です。** サイトにはApple Silicon（M1以降）で16 GBのメモリとmacOS 15以降が必要と記載され、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語を含む9つの会議言語が挙げられ、最初の会議は無料とされています。',
+      why: '**Prokollは、[サイト](https://prokoll.com/en/)によれば、マイクとMacが再生する音を録音し、誰が話したかを付けて文字起こしし、要約・決定事項・アクションポイントをMac上で作成するMac向けの会議ノートアプリで、通話にボットは参加せず、アカウントも不要です。** サイトにはApple Silicon（M1以降）で17 GBのメモリとmacOS 15以降が必要と記載され、スウェーデン語、ノルウェー語、デンマーク語、フィンランド語を含む9つの会議言語が挙げられ、最初の会議は無料とされています。',
       skip: '買い切り価格、オープンソース、途中で言語が切り替わる会議が必要な場合は見送ってください。[サイト](https://prokoll.com/en/pricing/)には、最初の会議のあとはMac 1台ごとの年間ライセンスと記載され、ソースコードは示されておらず、各会議は1つの言語で文字起こしされます。提供元によれば、文字起こしは話している間に表示されますが、話者の判別とノートは録音を止めた後になります。',
     },
     {
@@ -153,7 +155,7 @@ export const copy: ListCopy = {
       role: '音声で確かめられる日本語の議事録',
       bestFor: '日本語議事録、MacとWindows',
       why: '**Kea Voiceは、[製品ページ](https://www.elysai.io/keavoice)によると、会議の録音や音声・動画ファイルの読み込みを行い、手元のコンピューターで文字起こしするMacとWindows向けアプリです。** 通話にボットは参加しません。音声と照らし合わせて確認できる日本語の議事録を作成し、TXT・SRT・PDFで書き出せます。',
-      skip: '日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には16 GBのメモリが挙げられています。ソースコードは非公開です。',
+      skip: '日本語以外の議事録、Intel MacやLinux版、業務での無料利用が必要な場合は見送ってください。個人利用は1会議45分まで無料で、法人は30日の試用後にライセンスが必要です。議事録の作成には17 GBのメモリが挙げられています。ソースコードは非公開です。',
     },
     {
       slug: 'local-transcriber',
@@ -176,9 +178,16 @@ export const copy: ListCopy = {
       why: '**VoiceFlowは、[README](https://github.com/infiniV/VoiceFlow)によると、マイクと通話音声を別々に録音し、手元のコンピューターで文字起こしするMITライセンスの無料アプリです。** アカウントは不要です。音声入力アプリでもあり、ローカルのOllamaサーバーなど接続したAIサービスで要約も作成できます。',
       skip: 'モデルを接続せずに要約したい場合や、完成度の高いMacアプリを求める場合は見送ってください。開発元はmacOSを実験的とし、WindowsとHyprland環境のLinuxを動作確認済みとしています。インストーラーは署名がなく、クラウドの要約サービスを使うと文字起こしが送られます。',
     },
+    {
+      slug: 'voxstudio',
+      role: 'ボットなしの録音とライブメモ',
+      bestFor: '会議と動画編集',
+      why: '**[開発元](https://voxstudio.me/features/meeting-recorder-mac)によると、VoxStudioはZoom、Meet、Teamsの通話をボットなしでMacに録音し、文字とメモをライブ表示します。** 文字起こしと話者ラベルはMac上で処理し、要約は設定したAIモデルを使います。',
+      skip: '無制限の無料ライブ文字表示やオープンソースが欲しいなら不向きです。無料版のライブ文字起こしは各録音の最初の15分で、クラウドAIを使うと文章は提供元に送られます。参加型のMeet Botは有料のクラウド機能です。',
+    },
   ],
   table: {
-    title: '16個の候補の比較',
+    title: '17個の候補の比較',
     text: '行を横に読めば1つのアプリを、列を縦に読めば1つの項目を比べられます。名前をクリックするとPromptQuorumのレビューが開きます。すべての情報はディレクトリの記録に基づいています。',
   },
   how: {

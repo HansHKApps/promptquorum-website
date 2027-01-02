@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳本地 AI 视频剪辑应用：9款剪辑、字幕与画质放大工具推荐',
+  title: '最佳本地 AI 视频剪辑应用：10款剪辑、字幕与画质放大工具推荐',
   seoTitle: '本地 AI 视频剪辑应用推荐：剪辑、字幕、画质放大',
-  metaDescription: '精选9款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。',
-  twitterDescription: '想用本地 AI 编辑视频，该选哪款应用？按剪辑、字幕、短视频切片和画质放大推荐9款，价格与许可证来自应用记录。',
-  intro: '下面9款应用覆盖了在自己电脑上用本地 AI 剪辑、加字幕、清理和放大视频的大部分方式：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video} 和 {app:davinci-resolve-studio}。本页告诉你，按操作系统、显卡和具体任务该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末的表格列出了所有带视频剪辑标签的 {N} 款应用。',
+  metaDescription: '精选10款可在本机用本地 AI 剪辑、加字幕、放大画质的视频应用：Kdenlive、Concat、AutoClip、Vapourkit、Topaz Video 等，附价格与许可证。',
+  twitterDescription: '想用本地 AI 编辑视频，该选哪款应用？按剪辑、字幕、短视频切片和画质放大推荐10款，价格与许可证来自应用记录。',
+  intro: '下面10款应用覆盖了在自己电脑上用本地 AI 剪辑、加字幕、清理和放大视频的大部分方式：{app:kdenlive}、{app:concat}、{app:autoclip}、{app:openscreen}、{app:frameshift}、{app:vapourkit}、{app:topaz-video}、{app:crisp-video} 和 {app:davinci-resolve-studio}。本页告诉你，按操作系统、显卡和具体任务该选哪一款。价格、平台、许可证和最近更新日期来自各应用的目录记录，文末的表格列出了所有带视频剪辑标签的 {N} 款应用。另外入选：{app:voxstudio}。',
   audience: '想在自己电脑上剪辑、加字幕、清理或放大视频，并需要一款适合自己操作系统、显卡和预算的应用的用户',
   readTime: '阅读约8分钟',
   primaryTerm: '本地 AI 视频剪辑应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按任务和平台挑选9款视频剪辑应用，价格、平台和许可证均读取自各应用的目录记录。',
+    one: '按任务和平台挑选10款视频剪辑应用，价格、平台和许可证均读取自各应用的目录记录。',
     plain: '这里的视频剪辑指剪切素材、添加字幕、清理画面和放大画质。“本地”表示应用在你自己的电脑上完成这些工作，而不是交给网络服务。部分应用也提供云端模型或云端渲染，请查看“运行方式”一列。',
     items: [
       '带时间线的免费剪辑软件：{app:kdenlive}（Windows、macOS、Linux）和 {app:concat}（也支持 Android）。',
@@ -32,7 +32,8 @@ export const copy: ListCopy = {
       '以一次性价格修复老视频：{app:crisp-video}（Windows 和 Mac，可先用免费版试用）。',
       '带 Neural Engine 工具的专业套件：{app:davinci-resolve-studio}（付费）。',
       '根据文字提示生成全新视频是另一类任务，请参阅“相关阅读”中的图像与视频指南。',
-    ],
+      '{app:voxstudio}：在 Apple 芯片上加字幕、做多轨剪辑，免费版有导出限制。',
+  ],
   },
   which: {
     title: '按任务选择应用',
@@ -46,7 +47,8 @@ export const copy: ListCopy = {
       '**以一次性价格修复老视频或低分辨率视频：**{app:crisp-video}（Windows 和 Mac，可先用免费版试用）。',
       '**带 Neural Engine 工具、用于调色、音频和剪辑的付费套件：**{app:davinci-resolve-studio}。',
       '**想缩小范围：**[Mac](/power-local-llm/best-local-ai-video-editing-apps-for-mac)、[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) 和[开源应用](/power-local-llm/best-local-ai-video-editing-apps-open-source)各有一份单独的列表，有各自的推荐。',
-    ],
+      '**需要字幕的演讲和会议：**{app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -112,9 +114,16 @@ export const copy: ListCopy = {
       why: '**DaVinci Resolve Studio 是 Blackmagic Design 剪辑、调色和音频套件的付费版，支持 Mac、Windows 和 Linux。**[开发者的 AI 页面](https://www.blackmagicdesign.com/products/davinciresolve/ai)称 Studio 包含免费版的全部功能，外加 DaVinci Neural Engine，并列出了智能重构图、Super Scale、IntelliSearch 和人声隔离等工具。处理私密素材之前，请查看开发者的说明和“运行方式”一列，确认各工具在哪里运行。',
       skip: '如果你想要免费应用，可以跳过：Studio 是付费的，据开发者说明，它是在免费版 Resolve 之上加入了 Neural Engine。',
     },
+    {
+      slug: 'voxstudio',
+      role: '基于转写稿剪辑并加字幕',
+      bestFor: '需要字幕的演讲和会议',
+      why: '**据[开发者](https://voxstudio.me/mac)介绍，VoxStudio 是带多轨编辑器的 Mac 应用，基于转写稿剪辑、添加字幕，并无水印导出 MP4 或 ProRes。**还可导出 SRT、VTT 以及供 Premiere Pro 和 Final Cut Pro 使用的 XML 时间线。',
+      skip: '如果你用 Intel Mac 或需要大量免费导出，请跳过：免费版每天 10 次视频导出，每次最长 30 分钟；它闭源，PromptQuorum 也没有测试过该编辑器。',
+    },
   ],
   table: {
-    title: '9款推荐应用对比',
+    title: '10款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

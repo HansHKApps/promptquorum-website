@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Mejores apps de edición de video con IA local para Mac: 9 opciones para subtítulos, clips y escalado',
+  title: 'Mejores apps de edición de video con IA local para Mac: 10 opciones para subtítulos, clips y escalado',
   seoTitle: 'Mejores apps de edición de video con IA local para Mac',
-  metaDescription: 'Nueve apps de edición de video para Mac con IA local para subtítulos, clips y escalado: Shotcut, Kdenlive, DaVinci Resolve Studio. Chip, precio y licencia.',
-  twitterDescription: '¿Qué app de edición de video elegir en un Mac? Nueve apps para subtítulos, clips cortos y escalado con IA local, según la versión de macOS, el chip y el precio, con datos de los registros de las apps.',
-  intro: 'Nueve apps cubren las principales formas de cortar, subtitular y mejorar video con IA local en un Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} y {app:videoproc-converter-ai}. Esta lista es solo para Mac, así que se fija en las versiones de macOS, en Apple silicon e Intel y en cómo se instala cada app; para todos los sistemas, mira la [lista de edición de video para todos los dispositivos](/power-local-llm/best-local-ai-video-editing-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps de Mac con la etiqueta de edición de video.',
+  metaDescription: 'Diez apps de edición de video para Mac con IA local para subtítulos, clips y escalado: Shotcut, Kdenlive, DaVinci Resolve Studio. Chip, precio y licencia.',
+  twitterDescription: '¿Qué app de edición de video elegir en un Mac? Diez apps para subtítulos, clips cortos y escalado con IA local, según la versión de macOS, el chip y el precio, con datos de los registros de las apps.',
+  intro: 'Diez apps cubren las principales formas de cortar, subtitular y mejorar video con IA local en un Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} y {app:videoproc-converter-ai}. Esta lista es solo para Mac, así que se fija en las versiones de macOS, en Apple silicon e Intel y en cómo se instala cada app; para todos los sistemas, mira la [lista de edición de video para todos los dispositivos](/power-local-llm/best-local-ai-video-editing-apps). El precio, las plataformas, la licencia y la última actualización salen del registro de cada app en el directorio, y la tabla final reúne las {N} apps de Mac con la etiqueta de edición de video. También seleccionada: {app:voxstudio}.',
   audience: 'Usuarios de Mac que quieren cortar, subtitular, sacar clips o escalar video con IA local y necesitan una app que encaje con su chip, su versión de macOS y su presupuesto',
   readTime: '8 min de lectura',
   primaryTerm: 'apps de edición de video con IA local para Mac',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Puntos clave',
-    one: 'Nueve apps de edición de video para Mac elegidas por versión de macOS, chip, precio y tarea; las plataformas, el precio y la licencia salen del registro de cada app en el directorio.',
+    one: 'Diez apps de edición de video para Mac elegidas por versión de macOS, chip, precio y tarea; las plataformas, el precio y la licencia salen del registro de cada app en el directorio.',
     plain: 'Aquí, editar video significa cortar el material, añadir subtítulos, crear clips cortos y mejorar la calidad. «Local» significa que la app hace ese trabajo en tu propio Mac en lugar de usar un servicio web. Algunas apps ofrecen además modelos en la nube o renderizado en la nube, así que revisa la columna «Ejecución».',
     items: [
       'Editores gratuitos con subtítulos por reconocimiento de voz: {app:shotcut} (versión universal para macOS) y {app:kdenlive} (instaladores para Apple silicon e Intel).',
@@ -33,7 +33,8 @@ export const copy: ListCopy = {
       'Video largo en clips: {app:autoclip}. Grabaciones de pantalla: {app:openscreen}. Editor que funciona con un agente de programación en la nube en el que inicias sesión tú mismo: {app:baocut}.',
       'Comprueba primero tu chip: la app de escritorio de AutoClip y los paquetes de BaoCut apuntan a Apple silicon.',
       'Crear un video nuevo a partir de un texto es otra tarea; mira la lista de generación de video en «Lecturas relacionadas».',
-    ],
+      '{app:voxstudio}: subtítulos y edición multipista en Apple silicon, gratis con límites de exportación.',
+  ],
   },
   which: {
     title: 'Elige primero por tarea y después por chip y versión de macOS',
@@ -47,7 +48,8 @@ export const copy: ListCopy = {
       '**Imagen más nítida, más grande o más fluida:** {app:topaz-video} o {app:videoproc-converter-ai}, y {app:the-anime-scripter} para material de anime en Apple silicon.',
       '**Restaurar video antiguo o de baja resolución con pago único:** {app:crisp-video} (Apple silicon con macOS 14 o posterior, copia gratuita para probar).',
       '**Otro sistema o condición:** las listas de edición de video para [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) y de [código abierto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
-    ],
+      '**Charlas y reuniones que necesitan subtítulos:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -113,9 +115,16 @@ export const copy: ListCopy = {
       why: '**VideoProc Converter AI es un mejorador y conversor de pago de video, imagen y audio para Mac y Windows.** [La página del fabricante](https://www.videoproc.com/video-converting-software/) menciona superresolución con IA, interpolación de fotogramas, estabilización y reducción de ruido, dice que los archivos se procesan en tu ordenador, nombra Apple silicon de M1 a M5 y ofrece una prueba gratuita.',
       skip: 'Descártalo si necesitas un editor de línea de tiempo, porque el fabricante lo presenta como conversor y mejorador. Según la página, una licencia de pago desbloquea la versión completa; usa primero la prueba con tu propio material. La columna «Ejecución» muestra Híbrido.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Edición desde la transcripción con subtítulos',
+      bestFor: 'Charlas y reuniones subtituladas',
+      why: '**VoxStudio es una app de Mac con un editor multipista que, según [su desarrollador](https://voxstudio.me/mac), trabaja desde la transcripción, añade subtítulos y exporta MP4 o ProRes sin marca de agua.** También exporta SRT, VTT y líneas de tiempo XML para Premiere Pro y Final Cut Pro.',
+      skip: 'No es para ti si usas un Mac Intel o necesitas muchas exportaciones gratis: el nivel gratis permite 10 exportaciones de vídeo al día de hasta 30 minutos, es de código cerrado y PromptQuorum no ha probado el editor.',
+    },
   ],
   table: {
-    title: 'Comparación de las 9 opciones',
+    title: 'Comparación de las 10 opciones',
     text: 'Lee una fila para valorar una app o una columna para comparar un dato. Haz clic en un nombre para abrir su reseña de PromptQuorum. Todos los datos salen de los registros del directorio.',
   },
   how: {

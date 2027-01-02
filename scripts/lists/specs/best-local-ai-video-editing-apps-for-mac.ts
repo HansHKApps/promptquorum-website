@@ -12,11 +12,11 @@ import { copy as ko } from './best-local-ai-video-editing-apps-for-mac/ko'
 // Picks chosen for the Mac: macOS build and chip (Apple silicon, Intel, universal), install route, price model and where the AI runs; each checked on the maker's own page on 2026-12-26.
 // Windows-only and Windows/Linux-only apps (FrameShift, Vapourkit) are left out; Concat and The Anime Scripter appear in "which" only. Generators and render frameworks are excluded from the table.
 export const en: ListCopy = {
-  title: 'Best Local AI Video Editing Apps for Mac: 9 Picks for Captions, Clips and Upscaling',
-  seoTitle: 'Best Local AI Video Editing Apps for Mac: 9 Picks to Try',
-  metaDescription: 'Nine Mac video editing apps with local AI for captions, clips and upscaling: Shotcut, Kdenlive, DaVinci Resolve Studio, BaoCut. Chip, price, licence.',
-  twitterDescription: 'Which video editing app should you pick on a Mac? Nine apps for captions, short clips and upscaling with local AI, by macOS build, chip and price, with facts from the app records.',
-  intro: 'Nine apps cover the main ways to cut, caption and enhance video with local AI on a Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} and {app:videoproc-converter-ai}. This list is for the Mac only, so it looks at macOS builds, Apple silicon and Intel, and the way each app installs; for every operating system see the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged video editing.',
+  title: 'Best Local AI Video Editing Apps for Mac: 10 Picks for Captions, Clips and Upscaling',
+  seoTitle: 'Best Local AI Video Editing Apps for Mac: 10 Picks to Try',
+  metaDescription: 'Ten Mac video editing apps with local AI for captions, clips and upscaling: Shotcut, Kdenlive, DaVinci Resolve Studio, BaoCut. Chip, price, licence.',
+  twitterDescription: 'Which video editing app should you pick on a Mac? Ten apps for captions, short clips and upscaling with local AI, by macOS build, chip and price, with facts from the app records.',
+  intro: 'Ten apps cover the main ways to cut, caption and enhance video with local AI on a Mac: {app:shotcut}, {app:kdenlive}, {app:davinci-resolve-studio}, {app:autoclip}, {app:baocut}, {app:openscreen}, {app:topaz-video}, {app:crisp-video} and {app:videoproc-converter-ai}. This list is for the Mac only, so it looks at macOS builds, Apple silicon and Intel, and the way each app installs; for every operating system see the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps). Price, platforms, licence and last update come from each app’s directory record, and the table at the end lists all {N} Mac apps tagged video editing. Also picked: {app:voxstudio}.',
   audience: 'Mac users who want to cut, caption, clip or upscale video with local AI and need an app that fits their chip, macOS version and budget',
   readTime: '8 min read',
   primaryTerm: 'local ai video editing apps for mac',
@@ -35,7 +35,7 @@ export const en: ListCopy = {
   },
   tldr: {
     title: 'TL;DR',
-    one: 'Nine Mac video editing apps are picked by macOS build, chip, price and job, with platforms, price and licence read from each app’s directory record.',
+    one: 'Ten Mac video editing apps are picked by macOS build, chip, price and job, with platforms, price and licence read from each app’s directory record.',
     plain: 'Video editing here means cutting footage, adding captions, making short clips and enhancing quality. “Local” means the app does that work on your own Mac instead of a web service. Some apps also offer cloud models or cloud rendering, so check the Runs column.',
     items: [
       'Free editors with speech-to-text subtitles: {app:shotcut} (universal macOS build) and {app:kdenlive} (Apple silicon and Intel installers).',
@@ -44,7 +44,8 @@ export const en: ListCopy = {
       'Long video into clips: {app:autoclip}. Screen recordings: {app:openscreen}. An editor that works with a cloud coding agent you sign in to yourself: {app:baocut}.',
       'Check your chip first: AutoClip’s desktop app and BaoCut’s packages target Apple silicon.',
       'Making a new video from a text prompt is a different job; see the generation list under Related Reading.',
-    ],
+      '{app:voxstudio}: captions and multi-track editing on Apple silicon, free with export limits.',
+  ],
   },
   which: {
     title: 'Pick by Job First, Then by Chip and macOS Version',
@@ -58,7 +59,8 @@ export const en: ListCopy = {
       '**Sharper, larger or smoother footage:** {app:topaz-video} or {app:videoproc-converter-ai}, and {app:the-anime-scripter} for anime footage on Apple silicon.',
       '**Restoring old or low-resolution video for a one-time price:** {app:crisp-video} (Apple silicon with macOS 14 or later, free copy to try).',
       '**Another operating system or condition:** the [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) and [open-source](/power-local-llm/best-local-ai-video-editing-apps-open-source) video editing lists.',
-    ],
+      '**Talks and meetings that need captions:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -124,9 +126,16 @@ export const en: ListCopy = {
       why: '**VideoProc Converter AI is a paid video, image and audio enhancer and converter for Mac and Windows.** [The maker’s page](https://www.videoproc.com/video-converting-software/) lists AI super resolution, frame interpolation, stabilization and denoising, says files are processed on your computer, names Apple silicon from M1 to M5 and offers a free trial.',
       skip: 'Skip it if you want a timeline editor, because the maker presents it as a converter and enhancer. The page says a paid licence unlocks the full version, so use the trial on your own footage first; the Runs column shows Hybrid.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Transcript-Based Editing With Captions',
+      bestFor: 'Captioned talks and meetings',
+      why: '**VoxStudio is a Mac app with a multi-track editor that, according to [its maker](https://voxstudio.me/mac), works from the transcript, adds captions and exports MP4 or ProRes without a watermark.** It also exports SRT, VTT and XML timelines for Premiere Pro and Final Cut Pro.',
+      skip: 'Skip it if you use an Intel Mac or need many free exports: the free tier allows 10 video exports a day of up to 30 minutes each, it is closed source, and PromptQuorum has not tested the editor.',
+    },
   ],
   table: {
-    title: 'Comparison of the 9 Picks',
+    title: 'Comparison of the 10 Picks',
     text: 'Read across a row to compare one app, or down a column to compare one fact. Click a name to open its PromptQuorum review. All facts come from the directory records.',
   },
   how: {

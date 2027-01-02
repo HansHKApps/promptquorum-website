@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Meilleures applications d’IA locale pour notes de réunion : 16 choix pour Mac, Windows, mobile et serveur',
+  title: 'Meilleures applications d’IA locale pour notes de réunion : 17 choix pour Mac, Windows, mobile et serveur',
   seoTitle: 'Meilleures applis d’IA locale pour notes de réunion',
-  metaDescription: 'Seize applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.',
-  twitterDescription: 'Quelle application de notes de réunion choisir ? Seize applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.',
-  intro: 'Seize applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} et {app:prokoll}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette notes de réunion.',
+  metaDescription: 'Dix-sept applis d’IA locale qui enregistrent, transcrivent et résument vos réunions sur votre appareil : Yogurt, Meetily, StenoAI… Prix, plateformes, licence.',
+  twitterDescription: 'Quelle application de notes de réunion choisir ? Dix-sept applications qui enregistrent, transcrivent et résument vos réunions sur votre appareil, par plateforme et par besoin, avec prix et licence tirés des fiches.',
+  intro: 'Dix-sept applications couvrent les principales façons d’enregistrer une réunion et d’obtenir une transcription et un résumé sur votre ordinateur ou votre téléphone plutôt que dans un service cloud : {app:fully-local-transcribe}, {app:kea-voice}, {app:local-transcriber}, {app:oats}, {app:voiceflow}, {app:huiyi}, {app:yogurt}, {app:meetily}, {app:stenoai}, {app:anarlog}, {app:talat}, {app:clearminutes}, {app:viska}, {app:diariz}, {app:ghosty-notes} et {app:prokoll}. Cette liste concerne les réunions, c’est-à-dire enregistrer un appel ou une salle et recevoir des notes ; pour dicter au clavier par la voix, voir la [liste des applications de dictée](/power-local-llm/best-offline-dictation-apps), et pour transformer n’importe quel enregistrement en texte, la [liste de transcription audio](/power-local-llm/best-offline-speech-to-text-apps). Le prix, les plateformes, la licence et la dernière mise à jour proviennent de la fiche de chaque application ; le tableau final recense les {N} applications portant l’étiquette notes de réunion. Également retenu : {app:voxstudio}.',
   audience: 'Les personnes qui veulent enregistrer des réunions, des appels et des entretiens et obtenir une transcription et un résumé sans envoyer l’audio à un service de prise de notes dans le cloud',
   readTime: '8 min de lecture',
   primaryTerm: 'applications d’IA locale pour notes de réunion',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Points clés',
-    one: 'Seize applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
+    one: 'Dix-sept applications de notes de réunion choisies selon l’appareil et le besoin, avec prix, plateformes et licence lus dans la fiche de chaque application.',
     plain: 'Une application de notes de réunion enregistre un appel ou une réunion, produit une transcription, puis un résumé avec des notes ou des actions à mener. « Local » signifie que l’application fait ce travail sur votre propre ordinateur ou téléphone plutôt que sur un service web, alors que « sans bot » signifie seulement qu’aucun enregistreur ne rejoint l’appel. Certaines applications proposent aussi des moteurs en ligne en option ; vérifiez donc la colonne Exécution.',
     items: [
       'Application gratuite pour la plupart des gens : {app:yogurt} (Mac, Windows, Linux).',
@@ -40,7 +40,8 @@ export const copy: ListCopy = {
       'Transcriptions gratuites et libres avec une liste de termes : {app:local-transcriber}.',
       'Enregistreur de la barre des menus avec un mode local à activer : {app:oats} (MIT).',
       'Transcriptions de réunions gratuites sous Windows et Linux : {app:voiceflow}.',
-    ],
+      '{app:voxstudio} : enregistrement sans bot sur le Mac ; les résumés demandent un modèle local ou cloud.',
+  ],
   },
   which: {
     title: 'Choisir d’abord l’appareil, puis le prix et qui rédige les notes',
@@ -61,7 +62,8 @@ export const copy: ListCopy = {
       '**Enregistreur libre dans la barre des menus sur Apple Silicon :** {app:oats}, mode local sélectionné.',
       '**Transcriptions de réunions gratuites sous Windows ou Linux :** {app:voiceflow}, résumé via un modèle que vous connectez.',
       '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [iPhone](/power-local-llm/best-local-ai-meeting-notes-apps-for-iphone), [Mac](/power-local-llm/best-local-ai-meeting-notes-apps-for-mac), [Windows](/power-local-llm/best-local-ai-meeting-notes-apps-for-windows) et [les applications open source](/power-local-llm/best-local-ai-meeting-notes-apps-open-source).',
-    ],
+      '**Des réunions sans bot que vous montez ensuite en vidéo :** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -176,9 +178,16 @@ export const copy: ListCopy = {
       why: '**VoiceFlow est une application gratuite sous licence MIT qui, selon son [README](https://github.com/infiniV/VoiceFlow), enregistre séparément votre micro et le son de l’appel et transcrit sur votre ordinateur.** Aucun compte n’est requis. C’est aussi une application de dictée, et elle peut rédiger un résumé via un service IA que vous connectez, comme un serveur Ollama local.',
       skip: 'Passez votre chemin si vous voulez des résumés sans connecter de modèle, ou une application Mac aboutie : l’éditeur juge macOS expérimental et indique Windows et Linux avec Hyprland comme fonctionnels. Les installateurs ne sont pas signés, et un service cloud de résumé reçoit la transcription.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Enregistrement sans bot avec notes en direct',
+      bestFor: 'Réunions et montage vidéo',
+      why: '**Selon [son éditeur](https://voxstudio.me/features/meeting-recorder-mac), VoxStudio enregistre les appels Zoom, Meet et Teams sur votre Mac sans bot et affiche texte et notes en direct.** La transcription et les locuteurs sont traités sur le Mac ; les résumés utilisent le modèle d’IA configuré.',
+      skip: 'À éviter si vous voulez un texte en direct gratuit et illimité ou de l’open source : l’offre gratuite affiche la transcription en direct pendant les 15 premières minutes de chaque enregistrement, et avec une IA cloud le texte part chez ce fournisseur. Le Meet Bot visible est une fonction cloud payante.',
+    },
   ],
   table: {
-    title: 'Comparaison des 16 choix',
+    title: 'Comparaison des 17 choix',
     text: 'Lisez une ligne pour juger une application, ou une colonne pour comparer une information. Un clic sur le nom ouvre l’avis PromptQuorum. Toutes les informations proviennent des fiches du répertoire.',
   },
   how: {

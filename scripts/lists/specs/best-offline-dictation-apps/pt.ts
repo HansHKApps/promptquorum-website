@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'Melhores apps de ditado por voz offline: 13 opções para Mac, Windows, Linux e celular',
+  title: 'Melhores apps de ditado por voz offline: 14 opções para Mac, Windows, Linux e celular',
   seoTitle: 'Melhores apps de ditado por voz offline para Mac e celular',
-  metaDescription: 'Treze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.',
-  twitterDescription: 'Qual app de ditado por voz escolher? Treze apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
-  intro: 'Treze apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} e {app:heynixi}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como ditado.',
+  metaDescription: 'Catorze apps de ditado que digitam a sua voz em qualquer app, no seu dispositivo: Handy, VoiceInk, Murmure, Hex e mais. Compare preço, plataformas e licença.',
+  twitterDescription: 'Qual app de ditado por voz escolher? Catorze apps que transformam a sua voz em texto digitado no seu próprio dispositivo, por plataforma e necessidade, com preço e licença tirados dos registros dos apps.',
+  intro: 'Catorze apps cobrem as principais formas de digitar com a voz no seu próprio dispositivo: {app:braina}, {app:voiceflow}, {app:vocaldi}, {app:ostt}, {app:handy}, {app:voiceink}, {app:murmure}, {app:speechpulse}, {app:hyprwhspr}, {app:blitztext}, {app:futo-voice-input}, {app:hex} e {app:heynixi}. Esta lista é para o ditado, isto é, falar em qualquer app do computador ou do celular; para transformar gravações em texto, use a [lista de voz para texto](/power-local-llm/best-offline-speech-to-text-apps). Preço, plataformas, licença e última atualização vêm do registro de cada app no diretório, e a tabela no fim reúne os {N} apps marcados como ditado. Também selecionado: {app:voxstudio}.',
   audience: 'Pessoas que querem ditar em qualquer app do computador ou do celular e preferem um modelo de voz que rode no próprio dispositivo',
   readTime: '7 min de leitura',
   primaryTerm: 'apps de ditado por voz offline',
@@ -24,7 +24,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'Pontos principais',
-    one: 'Treze apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
+    one: 'Catorze apps de ditado escolhidos por dispositivo e necessidade, com preço, plataformas e licença lidos do registro de cada app no diretório.',
     plain: 'Ditar é falar e ver o texto digitado no app que você está usando. “Local” significa que o app faz o trabalho no seu próprio computador ou celular, em vez de enviar a sua voz para um serviço na web. Alguns apps também oferecem motores online opcionais, então confira a coluna “Execução”.',
     items: [
       'App de desktop gratuito para a maioria: {app:handy} (Windows, macOS, Linux).',
@@ -37,7 +37,8 @@ export const copy: ListCopy = {
       'Ditado pago com comandos de voz no Windows: {app:braina}.',
       'Ditado gratuito que registra para onde vai cada texto: {app:voiceflow} (Windows e Linux).',
       'Ditado pago no Mac com reprodução: {app:vocaldi}.',
-    ],
+      '{app:voxstudio}: ditado e transcrição de arquivos em um app para Mac; ditado grátis limitado a 2 minutos.',
+  ],
   },
   which: {
     title: 'Escolha primeiro pelo dispositivo, depois pelo preço e pela necessidade',
@@ -55,7 +56,8 @@ export const copy: ListCopy = {
       '**Ditados longos no Windows ou no Hyprland, de graça:** {app:voiceflow}.',
       '**Mac, ouvir de novo um ditado que saiu errado:** {app:vocaldi}.',
       '**Se você usa só um dispositivo:** há uma lista separada, com opções próprias, para [Android](/power-local-llm/best-offline-dictation-apps-for-android), [iPhone](/power-local-llm/best-offline-dictation-apps-for-iphone), [Mac](/power-local-llm/best-offline-dictation-apps-for-mac) e [Windows](/power-local-llm/best-offline-dictation-apps-for-windows).',
-    ],
+      '**Ditado e transcrição de arquivos em um só app:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -149,9 +151,16 @@ export const copy: ListCopy = {
       why: '**Vocaldi é um app da barra de menus do Mac que, segundo [o site dele](https://vocaldi.com), digita sua fala onde está o cursor com um modelo Parakeet no próprio Mac.** O histórico pode tocar a gravação original e transcrevê-la de novo, e há licença de pagamento único após um teste gratuito.',
       skip: 'Dispense se você quer código aberto ou uma versão 1.0 finalizada: o código é fechado e o app é vendido como beta pago. Exige Apple silicon e macOS 14 ou mais recente. A política de privacidade diz que manter as gravações originais vem ativado, então confira essa configuração.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'Ditado junto com transcrição e vídeo',
+      bestFor: 'Ditado e transcrição de arquivos',
+      why: '**O VoxStudio digita o que você fala no app em primeiro plano e, segundo o [desenvolvedor](https://voxstudio.me/features/dictation-mac), reconhece a fala no seu Mac.** O mesmo app também transcreve arquivos e grava reuniões.',
+      skip: 'Não é para você se quer ditados longos grátis ou o texto intocado por padrão: o nível grátis para em 2 minutos por ditado, e a [limpeza de texto com IA vem ligada](https://voxstudio.me/help/mac/dictation-permissions) e pode enviar o texto ao modelo configurado. A versão da Mac App Store não digita em outros apps.',
+    },
   ],
   table: {
-    title: 'Comparação das 13 opções',
+    title: 'Comparação das 14 opções',
     text: 'Leia uma linha para comparar um app, ou uma coluna para comparar um dado. Clique em um nome para abrir a análise dele no PromptQuorum. Todos os dados vêm dos registros do diretório.',
   },
   how: {

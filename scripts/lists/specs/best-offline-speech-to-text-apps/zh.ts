@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: '最佳离线语音转文字应用：15款音频与视频转写工具推荐',
-  seoTitle: '最佳离线语音转文字应用：15款音频与视频转写工具推荐',
-  metaDescription: '15款可在本机转写音频和视频的语音转文字应用：Vibe、Buzz、OpenASR、Aiko、WhisperX 等，按价格、支持平台和许可证对比。',
-  twitterDescription: '该选哪款语音转文字应用？15款在本机运行的转写应用，按平台和需求分类，价格与许可证来自应用记录。',
-  intro: '把录音在自己的设备上转成文字，大多数方式都能由这15款应用覆盖：{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx} 和 {app:whisper-cpp}。本列表告诉你，电脑、手机或自己的代码分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带语音转文字标签的 {N} 款应用。',
+  title: '最佳离线语音转文字应用：16款音频与视频转写工具推荐',
+  seoTitle: '最佳离线语音转文字应用：16款音频与视频转写工具推荐',
+  metaDescription: '16款可在本机转写音频和视频的语音转文字应用：Vibe、Buzz、OpenASR、Aiko、WhisperX 等，按价格、支持平台和许可证对比。',
+  twitterDescription: '该选哪款语音转文字应用？16款在本机运行的转写应用，按平台和需求分类，价格与许可证来自应用记录。',
+  intro: '把录音在自己的设备上转成文字，大多数方式都能由这16款应用覆盖：{app:braina}、{app:fully-local-transcribe}、{app:kea-voice}、{app:local-transcriber}、{app:huiyi}、{app:ostt}、{app:vibe-transcribe}、{app:transcribeit}、{app:buzz-captions}、{app:openasr}、{app:aiko}、{app:private-transcriber}、{app:transcribe-offline}、{app:whisperx} 和 {app:whisper-cpp}。本列表告诉你，电脑、手机或自己的代码分别该选哪一款。价格、支持平台、许可证和最近更新日期都来自各应用的目录记录，文末的表格列出了所有带语音转文字标签的 {N} 款应用。另外入选：{app:voxstudio}。',
   audience: '想把采访、讲座、通话和视频转成文字，又不想把音频上传到转写服务的人',
   readTime: '阅读约7分钟',
   primaryTerm: '离线语音转文字应用',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: '核心要点',
-    one: '按设备和需求挑选的15款语音转文字应用，价格、支持平台和许可证均读取自各应用的目录记录。',
+    one: '按设备和需求挑选的16款语音转文字应用，价格、支持平台和许可证均读取自各应用的目录记录。',
     plain: '语音转文字是把说出的话转成书面文字。“本地”指应用在你自己的电脑或手机上完成处理，而不是把音频发送给网络服务。有些应用还提供可选的在线引擎，请查看“运行方式”一列。',
     items: [
       '适合大多数人的免费桌面应用：{app:vibe-transcribe}（Windows、macOS、Linux）。',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       '在 Windows 上无需安装程序即可处理录音：{app:fully-local-transcribe}。',
       '可对照音频核查的日语纪要：{app:kea-voice}（Mac 和 Windows）。',
       '带术语列表的免费开源转写：{app:local-transcriber}。',
-    ],
+      '{app:voxstudio}：四种本地模型可选，转写文件和录音；有限制的免费版，仅限 Apple 芯片。',
+  ],
   },
   which: {
     title: '按需求选择应用',
@@ -58,7 +59,8 @@ export const copy: ListCopy = {
       '**需要日语纪要的会议：** {app:kea-voice}，个人使用每场 45 分钟以内免费。',
       '**人名和专业术语多的录音，免费处理：** {app:local-transcriber}。',
       '**只看某一种设备：**[iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone)、[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) 和 [Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows) 各有一份单独的列表，有各自的推荐。',
-    ],
+      '**在一个窗口里选语音模型并标注说话人：**{app:voxstudio}。',
+  ],
   },
   picks: [
     {
@@ -166,9 +168,16 @@ export const copy: ListCopy = {
       why: '**据[开发者](https://koiyal.com/tools/local-transcriber)介绍，Local Transcriber 是一款 AGPL-3.0 免费应用，在你的电脑上转写并总结录音。** 它可在应用内录音，使用 faster-whisper，支持人名和术语表，并添加说话人标签（开发者标注为实验性功能）。',
       skip: '如果你需要已签名的 Mac 应用或 Intel Mac 版本，请跳过：Mac 下载包未签名，面向 Apple silicon。开发者称 Linux 版为测试版，并说明本地模型总结超长录音时会裁掉中间部分，因此也请阅读转写原文。',
     },
+    {
+      slug: 'voxstudio',
+      role: '可选四种本地语音模型的 Mac 应用',
+      bestFor: '可选模型的转写',
+      why: '**据[开发者](https://voxstudio.me/mac)介绍，VoxStudio 在你的 Mac 上转写文件和录音并标注说话人。**[帮助页](https://voxstudio.me/help/mac/speech-models)列出 Qwen3-ASR、Parakeet v3、Cohere Transcribe 和 Whisper v3 turbo 四种本地模型，可导出 SRT、VTT、TXT、CSV 和 XLSX。',
+      skip: '如果你需要 Intel Mac 支持、开源或长时间免费转写，请跳过：它闭源，要求 Apple 芯片，免费版每个文件最多 15 分钟。Lifetime 一次性 49 美元。',
+    },
   ],
   table: {
-    title: '15款推荐应用对比',
+    title: '16款推荐应用对比',
     text: '横向阅读一行可比较一款应用，纵向阅读一列可比较一项信息。点击名称可打开 PromptQuorum 的评测。所有信息均来自目录记录。',
   },
   how: {

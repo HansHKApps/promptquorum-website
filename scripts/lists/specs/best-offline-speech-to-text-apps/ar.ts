@@ -1,11 +1,11 @@
 import type { ListCopy } from '../../list-spec'
 
 export const copy: ListCopy = {
-  title: 'أفضل تطبيقات تحويل الكلام إلى نص دون اتصال: 15 خيارًا للصوت والفيديو',
-  seoTitle: 'أفضل 15 تطبيقًا لتحويل الكلام إلى نص دون إنترنت',
-  metaDescription: '15 تطبيقًا تحوّل الصوت والفيديو إلى نص على جهازك: Vibe وBuzz وOpenASR وAiko وWhisperX وغيرها. قارن السعر والمنصات والترخيص.',
-  twitterDescription: 'أي تطبيق لتحويل الكلام إلى نص تختار؟ 15 تطبيقًا تعمل على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.',
-  intro: 'تغطي 15 تطبيقًا معظم طرق تحويل التسجيل إلى نص على جهازك: {app:braina} و{app:fully-local-transcribe} و{app:kea-voice} و{app:local-transcriber} و{app:huiyi} و{app:ostt} و{app:vibe-transcribe} و{app:transcribeit} و{app:buzz-captions} و{app:openasr} و{app:aiko} و{app:private-transcriber} و{app:transcribe-offline} و{app:whisperx} و{app:whisper-cpp}. تخبرك هذه القائمة بأي تطبيق تختار لحاسوبك أو هاتفك أو شيفرتك البرمجية. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ {N} الموسومة بتحويل الكلام إلى نص.',
+  title: 'أفضل تطبيقات تحويل الكلام إلى نص دون اتصال: 16 خيارًا للصوت والفيديو',
+  seoTitle: 'أفضل 16 تطبيقًا لتحويل الكلام إلى نص دون إنترنت',
+  metaDescription: '16 تطبيقًا تحوّل الصوت والفيديو إلى نص على جهازك: Vibe وBuzz وOpenASR وAiko وWhisperX وغيرها. قارن السعر والمنصات والترخيص.',
+  twitterDescription: 'أي تطبيق لتحويل الكلام إلى نص تختار؟ 16 تطبيقًا تعمل على جهازك، مرتبة حسب المنصة والحاجة، مع السعر والترخيص من سجلات التطبيقات.',
+  intro: 'تغطي 16 تطبيقًا معظم طرق تحويل التسجيل إلى نص على جهازك: {app:braina} و{app:fully-local-transcribe} و{app:kea-voice} و{app:local-transcriber} و{app:huiyi} و{app:ostt} و{app:vibe-transcribe} و{app:transcribeit} و{app:buzz-captions} و{app:openasr} و{app:aiko} و{app:private-transcriber} و{app:transcribe-offline} و{app:whisperx} و{app:whisper-cpp}. تخبرك هذه القائمة بأي تطبيق تختار لحاسوبك أو هاتفك أو شيفرتك البرمجية. يأتي السعر والمنصات والترخيص وتاريخ آخر تحديث من سجل كل تطبيق في الدليل، ويسرد الجدول الأخير جميع التطبيقات الـ {N} الموسومة بتحويل الكلام إلى نص. ومن اختياراتنا أيضًا {app:voxstudio}.',
   audience: 'من يريدون تحويل المقابلات والمحاضرات والمكالمات ومقاطع الفيديو إلى نص دون رفع الصوت إلى خدمة نسخ',
   readTime: '7 دقائق للقراءة',
   primaryTerm: 'تطبيقات تحويل الكلام إلى نص دون اتصال',
@@ -23,7 +23,7 @@ export const copy: ListCopy = {
   },
   tldr: {
     title: 'النقاط الرئيسية',
-    one: '15 تطبيقًا لتحويل الكلام إلى نص، اخترناها حسب الجهاز والحاجة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.',
+    one: '16 تطبيقًا لتحويل الكلام إلى نص، اخترناها حسب الجهاز والحاجة، مع السعر والمنصات والترخيص المقروءة من سجل كل تطبيق في الدليل.',
     plain: 'تحويل الكلام إلى نص يحوّل الصوت المنطوق إلى نص مكتوب. «محلي» يعني أن التطبيق ينجز العمل على حاسوبك أو هاتفك بدل إرسال الصوت إلى خدمة على الويب. تقدّم بعض التطبيقات أيضًا محركات اختيارية عبر الإنترنت، فتحقق من عمود «التشغيل».',
     items: [
       'تطبيق مكتبي مجاني لمعظم الناس: {app:vibe-transcribe} (Windows وmacOS وLinux).',
@@ -38,7 +38,8 @@ export const copy: ListCopy = {
       'تفريغ التسجيلات على Windows دون برنامج تثبيت: {app:fully-local-transcribe}.',
       'محاضر يابانية تطابقها مع الصوت: {app:kea-voice} (Mac وWindows).',
       'تفريغ مجاني مفتوح المصدر مع قائمة مصطلحات: {app:local-transcriber}.',
-    ],
+      '{app:voxstudio}: ملفات وتسجيلات مع أربعة نماذج محلية للاختيار؛ مجاني بحدود، ولمعالج Apple فقط.',
+  ],
   },
   which: {
     title: 'أي تطبيق لأي حاجة',
@@ -58,7 +59,8 @@ export const copy: ListCopy = {
       '**اجتماعات تحتاج إلى محضر باليابانية:** {app:kea-voice}، مجاني للاستخدام الشخصي حتى 45 دقيقة لكل اجتماع.',
       '**تسجيلات مليئة بالأسماء والمصطلحات المتخصصة، مجانًا:** {app:local-transcriber}.',
       '**جهاز واحد فقط:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [iPhone](/power-local-llm/best-offline-speech-to-text-apps-for-iphone) و[Mac](/power-local-llm/best-offline-speech-to-text-apps-for-mac) و[Windows](/power-local-llm/best-offline-speech-to-text-apps-for-windows).',
-    ],
+      '**اختيار النموذج وتمييز المتحدثين في نافذة واحدة:** {app:voxstudio}.',
+  ],
   },
   picks: [
     {
@@ -166,9 +168,16 @@ export const copy: ListCopy = {
       why: '**Local Transcriber تطبيق مجاني برخصة AGPL-3.0 يفرّغ التسجيلات ويلخّصها على حاسوبك، بحسب [مطوّره](https://koiyal.com/tools/local-transcriber).** يسجّل داخل التطبيق، ويستخدم faster-whisper، ويقبل مسردًا للأسماء والمصطلحات، ويضيف وسوم المتحدثين التي يصفها المطوّر بأنها تجريبية.',
       skip: 'تجاوزه إن أردت تطبيق Mac موقّعًا أو نسخة لمعالجات Intel: تنزيل Mac غير موقّع ومخصص لـ Apple silicon. يسمّي المطوّر نسخة Linux نسخة اختبارية، وملخصات التسجيلات الطويلة جدًا بنموذج محلي تقتطع الجزء الأوسط، لذا اقرأ التفريغ أيضًا.',
     },
+    {
+      slug: 'voxstudio',
+      role: 'أربعة نماذج صوتية محلية في تطبيق ماك',
+      bestFor: 'تفريغ مع اختيار النموذج',
+      why: '**VoxStudio تطبيق لماك يفرّغ، بحسب [مطوّره](https://voxstudio.me/mac)، الملفات والتسجيلات على جهازك مع تمييز المتحدثين.** تذكر [صفحة المساعدة](https://voxstudio.me/help/mac/speech-models) أربعة نماذج محلية هي Qwen3-ASR وParakeet v3 وCohere Transcribe وWhisper v3 turbo، ويصدّر SRT وVTT وTXT وCSV وXLSX.',
+      skip: 'تجاوزه إن احتجت إلى جهاز Intel أو مصدر مفتوح أو تفريغ مجاني طويل: فهو مغلق المصدر ويتطلب معالج Apple، وتتوقف الفئة المجانية عند 15 دقيقة لكل ملف. ترخيص Lifetime بـ49 دولارًا مرة واحدة.',
+    },
   ],
   table: {
-    title: 'مقارنة الخيارات 15',
+    title: 'مقارنة الخيارات 16',
     text: 'اقرأ الصف لتقارن تطبيقًا واحدًا، أو العمود لتقارن معلومة واحدة. انقر على الاسم لفتح مراجعته في PromptQuorum. كل المعلومات من سجلات الدليل.',
   },
   how: {
