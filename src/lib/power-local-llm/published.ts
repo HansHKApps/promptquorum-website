@@ -1831,6 +1831,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'why-local-llm-refuses-harmless-requests',
   'huiyi-review',
   'resume-matcher-review',
+  'career-ops-review',
+  'jadeai-review',
   'ostt-review',
   'local-studio-review',
   'ai-go-review',
@@ -1876,6 +1878,10 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'escriptorium-review',
   'google-ai-edge-eloquent-review',
   'swanlab-review',
+  'resuma-review',
+  'applire-review',
+  'destbreso-cv-generator-review',
+  'applyjin-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

@@ -1256,6 +1256,8 @@ import { app as app_dognugget } from './apps/dognugget'
 import { app as app_cedesk } from './apps/cedesk'
 import { app as app_huiyi } from './apps/huiyi'
 import { app as app_resume_matcher } from './apps/resume-matcher'
+import { app as app_jadeai } from './apps/jadeai'
+import { app as app_career_ops } from './apps/career-ops'
 import { app as app_ostt } from './apps/ostt'
 import { app as app_local_studio } from './apps/local-studio'
 import { app as app_ai_go } from './apps/ai-go'
@@ -1301,6 +1303,10 @@ import { app as app_baml } from './apps/baml'
 import { app as app_escriptorium } from './apps/escriptorium'
 import { app as app_google_ai_edge_eloquent } from './apps/google-ai-edge-eloquent'
 import { app as app_swanlab } from './apps/swanlab'
+import { app as app_resuma } from './apps/resuma'
+import { app as app_applire } from './apps/applire'
+import { app as app_destbreso_cv_generator } from './apps/destbreso-cv-generator'
+import { app as app_applyjin } from './apps/applyjin'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2545,6 +2551,8 @@ export const localAiApps: ToolRecord[] = [
   app_cedesk,
   app_huiyi,
   app_resume_matcher,
+  app_jadeai,
+  app_career_ops,
   app_ostt,
   app_local_studio,
   app_ai_go,
@@ -2590,6 +2598,10 @@ export const localAiApps: ToolRecord[] = [
   app_escriptorium,
   app_google_ai_edge_eloquent,
   app_swanlab,
+  app_resuma,
+  app_applire,
+  app_destbreso_cv_generator,
+  app_applyjin,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

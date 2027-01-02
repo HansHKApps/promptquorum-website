@@ -9,6 +9,7 @@ import { authorPerson } from '@/lib/author'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-en.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -396,6 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   de: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-de.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -783,6 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   fr: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-fr.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -1170,6 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   es: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-es.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -1557,6 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   pt: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-pt.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -1944,6 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   ja: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-ja.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -2331,6 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   zh: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-zh.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -2718,6 +2725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   ar: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-ar.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
@@ -3105,6 +3113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   ko: {
     "designSkin": "hub",
+    "heroImage": "/images/vocal2midi-review-hero-ko.webp",
     "freshness_tier": "semi_annual",
     "publishDate": "2027-01-01",
     "dateModified": "2027-01-01",
